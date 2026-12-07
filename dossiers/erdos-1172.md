@@ -12,7 +12,7 @@ GCH → OrdinalRamsey (ω_ 3) (ω_ 2) (ω_ 1 + 2) ∧ OrdinalRamsey (ω_ 3) (ω_
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-1172.R1.lean)
+The selected route uses these conditional reduction records; shared prefixes indicate branches, not a single linear implication: [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-1172.R1.lean)
 
 The selected route lists its open inputs below.
 

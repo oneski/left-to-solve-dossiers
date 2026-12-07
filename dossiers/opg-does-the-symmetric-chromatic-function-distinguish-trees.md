@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `opg-does-the-symmetric-chromatic-function-distinguish-trees`
 
-Show that two finite trees with identical chromatic symmetric coefficients are isomorphic; the selected route splits orders at29 and30. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-does-the-symmetric-chromatic-function-distinguish-trees.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-does-the-symmetric-chromatic-function-distinguish-trees)
+Show that two finite trees with identical chromatic symmetric coefficients are isomorphic; the selected route splits orders at 29 and 30. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-does-the-symmetric-chromatic-function-distinguish-trees.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-does-the-symmetric-chromatic-function-distinguish-trees)
 
 ## Reduction and accepted work
 

@@ -14,7 +14,7 @@ theorem green_93.variants.bskk_small :
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green93.green_93.variants.bskk_small.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean)
+The selected route uses these conditional reduction records; shared prefixes indicate branches, not a single linear implication: [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green93.green_93.variants.bskk_small.R1.lean) · [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green93.green_93.variants.bskk_small.R1.H1.lean).
 
@@ -23,6 +23,10 @@ Indexed proved ingredients on the selected route (their signatures describe the 
 - [OMA.R_Green93_green_93_variants_bskk_small_R1.uniformize_bounded_M](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Green93.green_93.variants.bskk_small.R1.lean#L42-L66): `(P : ℕ → ℕ → ℝ) (h : ∀ M : ℕ, 1 ≤ M → M ≤ 33 → ∃ δ : ℝ, 0 < δ ∧ ∃ n₀ : ℕ, ∀ n : ℕ, n₀ ≤ n → δ ≤ P M n) : ∃ δ : ℝ, 0 < δ ∧ ∃ n₀ : ℕ, ∀ M n : ℕ, 1 ≤ M → M ≤ 33 → n₀ ≤ n → δ ≤ P M n`.
 - [OMA.R_Green93_green_93_variants_bskk_small_R1.coeff_monic_of_coeffs](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Green93.green_93.variants.bskk_small.R1.lean#L69-L97): `{R : Type*} [CommRing R] {n : ℕ} (c : Fin n → R) (k : ℕ) : (X ^ n + ∑ j : Fin n, C (c j) * X ^ (j : ℕ)).coeff k = if h : k < n then c ⟨k, h⟩ else if k = n then 1 else 0`.
 - [OMA.R_Green93_green_93_variants_bskk_small_R1.degree_lower_sum_lt](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Green93.green_93.variants.bskk_small.R1.lean#L100-L119): `{R : Type*} [CommRing R] {n : ℕ} (c : Fin n → R) : (∑ j : Fin n, C (c j) * X ^ (j : ℕ)).degree < (n : WithBot ℕ)`.
+
+Contribution of the accepted input proofs:
+
+- [Green93.green_93.variants.bskk_small.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/Green93.green_93.variants.bskk_small.R1.H1.lean#L6756-L6757) discharges the route input with indexed signature `OMA.R_Green93_green_93_variants_bskk_small_R1_H1_R1.H2`.
 
 ## Remaining Lean goal
 

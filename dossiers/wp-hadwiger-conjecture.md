@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `wp-hadwiger-conjecture`
 
-Show that each n-dimensional convex body is covered by2^n smaller copies, with the sharp equality case characterized by parallelepipeds. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-hadwiger-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-hadwiger-conjecture)
+Show that each n-dimensional convex body is covered by 2^n smaller copies, with the sharp equality case characterized by parallelepipeds. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-hadwiger-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-hadwiger-conjecture)
 
 ## Reduction and accepted work
 

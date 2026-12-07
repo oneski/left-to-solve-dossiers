@@ -10,6 +10,8 @@ The selected route reduces the root to the listed inputs; these are conditional 
 
 Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-hilbert-arnold-problem.R1.H1.R1.H1.lean), [R1.H1.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-hilbert-arnold-problem.R1.H1.R1.H3.lean).
 
+The accepted R1.H1.R1.H1 excludes periodic orbits near a regular compact set that is not itself a periodic orbit. R1.H1.R1.H3 bounds the number of zeros of a smooth function by m when its m-th derivative never vanishes; this is the final counting step after constructing the displacement function.
+
 ## Remaining Lean goal
 
 - `wp-hilbert-arnold-problem.R1.H1.R1.H2.R1.H1` · [Lean declaration 1022613](https://wiki.lefttosolve.com/api/decl/1022613).
@@ -26,4 +28,4 @@ Prove uniqueness of intersection of a periodic orbit with the short transverse g
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-hilbert-arnold-problem.lean`, `proofs/wp-hilbert-arnold-problem.R1.H1.R1.H2.R1.H1.lean`, `proofs/wp-hilbert-arnold-problem.R1.H1.R1.H2.R1.H2.lean`, `proofs/wp-hilbert-arnold-problem.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-hilbert-arnold-problem)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-hilbert-arnold-problem.lean`, `proofs/wp-hilbert-arnold-problem.R1.H1.R1.H2.R1.H1.lean`, `proofs/wp-hilbert-arnold-problem.R1.H1.R1.H2.R1.H2.lean`, `proofs/wp-hilbert-arnold-problem.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths using the supplied upstream tree snapshot. No Lean computation or oma.sh check was run; proposed computations have no tested range. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-hilbert-arnold-problem)
