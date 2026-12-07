@@ -11,7 +11,7 @@ Ferreira proved that Andrica's conjecture is true for sufficiently large n.
 The batch frontier selects this route (each reduction derives its parent conditionally):
 
 - [Andrica.andrica_conjecture.ferreira_large_n.R3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Andrica.andrica_conjecture.ferreira_large_n.R3.lean): Andrica's inequality and empty intervals on the square-root scale.
-- Accepted/indexed proof [Andrica.andrica_conjecture.ferreira_large_n.R3.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Andrica.andrica_conjecture.ferreira_large_n.R3.H2.lean): Discharges the sibling node Andrica.andrica_conjecture.ferreira_large_n.R3.H2. Its indexed conclusion is `OMA.R_Andrica_andrica_conjecture_ferreira_large_n_R3.H2`.
+- Accepted/indexed proof [Andrica.andrica_conjecture.ferreira_large_n.R3.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Andrica.andrica_conjecture.ferreira_large_n.R3.H2.lean): Discharges the sibling node Andrica.andrica_conjecture.ferreira_large_n.R3.H2. Its indexed conclusion is `OMA.R_Andrica_andrica_conjecture_ferreira_large_n_R3.H2`. The sibling condition is `Prop := ∀ m p q : ℕ, 1 ≤ m → m ^ 2 ≤ p → p < (m + 1) ^ 2 → p + 2 * m ≤ q → (∀ a : ℕ, p < a → a < q → ¬ a.Prime) → m ≤ ((Finset.Icc (m ^ 2) (4 * m ^ 2)).filter (fun x => (Finset.Ioc x (x + m)).filter Nat.Prime = ∅)).card`.
 
 ## Remaining Lean goal
 

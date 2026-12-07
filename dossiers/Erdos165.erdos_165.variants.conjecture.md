@@ -12,8 +12,8 @@ conjecture that $R(3,k) \sim \frac{k^2}{2\log k}$.
 The batch frontier selects this route (each reduction derives its parent conditionally):
 
 - [Erdos165.erdos_165.variants.conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos165.erdos_165.variants.conjecture.R1.lean).
-- Accepted/indexed proof [Erdos165.erdos_165.variants.conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos165.erdos_165.variants.conjecture.R1.H1.lean): Proof of Erdős Problem 165 (Sharp Lower Bound `R(3, k) ≥ (1/2 - ε) k² / log k`).
-- Accepted/indexed proof [Erdos165.erdos_165.variants.conjecture.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos165.erdos_165.variants.conjecture.R1.H2.lean): Discharges the sibling node Erdos165.erdos_165.variants.conjecture.R1.H2.
+- Accepted/indexed proof [Erdos165.erdos_165.variants.conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos165.erdos_165.variants.conjecture.R1.H1.lean): Proof of Erdős Problem 165 (Sharp Lower Bound `R(3, k) ≥ (1/2 - ε) k² / log k`). The sibling condition is `Prop := ∀ δ > (0 : ℝ), ∀ᶠ k : ℕ in atTop, (1 - δ) * ((k : ℝ) ^ 2 / (2 * Real.log k)) ≤ (classicalRamsey 3 k : ℝ)`.
+- Accepted/indexed proof [Erdos165.erdos_165.variants.conjecture.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos165.erdos_165.variants.conjecture.R1.H2.lean): Discharges the sibling node Erdos165.erdos_165.variants.conjecture.R1.H2. The sibling condition is `Prop := ∀ δ > (0 : ℝ), ∀ᶠ k : ℕ in atTop, ∀ (n : ℕ) (G : SimpleGraph (Fin n)), (1 + δ) * ((k : ℝ) ^ 2 / (2 * Real.log k)) < n → G.CliqueFree 3 → 4 * G.edgeSet.ncard ≤ n * k → ¬G.IndepSetFree k`.
 
 ## Remaining Lean goal
 
