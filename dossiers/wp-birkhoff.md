@@ -12,6 +12,8 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 - Accepted `wp-birkhoff.R1.H1` supplies [this input declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-birkhoff.R1.lean#L26-L40): the full quantified input in the linked record. It is a proved input to the route, rather than the remaining leaf.
 
+The accepted H1 transfers the normalized origin-interior, unit-boundary-point case back to arbitrary admissible billiard tables. H2 is the normalized rigidity theorem still needed.
+
 ## Remaining Lean goal
 
 - `wp-birkhoff.R1.H2` · [Lean declaration 1021939](https://wiki.lefttosolve.com/api/decl/1021939).
