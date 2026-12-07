@@ -57,13 +57,31 @@ Contribution of accepted siblings:
 
 - `AlspachConjecture.alspach_conjecture.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.H3` · [Lean declaration 800624](https://wiki.lefttosolve.com/api/decl/800624).
 
+Indexed goal:
+
+```lean
+∀ (n : ℕ), Even n → 16 ≤ n → ∀ [NeZero n], let G := fun w : ℕ => circulantGraph (G := Fin n) {d | d.val ∈ (if w=5 ∨ w=6 then insert (w+1) (Finset.Icc 1 (w-1)) else Finset.Icc 1 w)} let R := fun (g : SimpleGraph (Fin n)) (m : Multiset ℕ) => ∃ C : Multiset (Cycle g), IsCycleDecomposition g C ∧ lengths C=m let r := Multiset.replicate (α := ℕ) ∀ (w x y z l : ℕ) (E : Multiset ℕ), (17≤n ∧ l=1) → 3 ≤ w ∧ w ≤ 3 → 2*w+1 ≤ n → (w=7 → 20 ≤ n) → (l=0 ∨ w=3 ∧ l=1) → E.card ≤ 1 → (∀ k∈E, 6 ≤ k ∧ k<n) → (w=5 → E=0 → x%10≠5 ∨ y≠0 ∨ 2≤z) → let m := r x 3+r y 4+r z 5+E+r l n; m.sum=w*n → R (G w) m
+```
+
 For even n≥16, with n≥17 and exactly one Hamilton cycle required, construct a decomposition of the w=3 circulant into x triangles, y four-cycles, z five-cycles, at most one extra cycle of length in [6,n), and that Hamilton cycle, whenever the lengths sum to 3*n.
 
 - `AlspachConjecture.alspach_conjecture.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H3` · [Lean declaration 800628](https://wiki.lefttosolve.com/api/decl/800628).
 
+Indexed goal:
+
+```lean
+∀ (n : ℕ), Even n → 16 ≤ n → ∀ [NeZero n], let G := fun w : ℕ => circulantGraph (G := Fin n) {d | d.val ∈ (if w=5 ∨ w=6 then insert (w+1) (Finset.Icc 1 (w-1)) else Finset.Icc 1 w)} let R := fun (g : SimpleGraph (Fin n)) (m : Multiset ℕ) => ∃ C : Multiset (Cycle g), IsCycleDecomposition g C ∧ lengths C=m let r := Multiset.replicate (α := ℕ) ∀ (w x y z l : ℕ) (E : Multiset ℕ), 7 ≤ w ∧ w ≤ 7 → 2*w+1 ≤ n → (w=7 → 20 ≤ n) → (l=0 ∨ w=3 ∧ l=1) → E.card ≤ 1 → (∀ k∈E, 6 ≤ k ∧ k<n) → (w=5 → E=0 → x%10≠5 ∨ y≠0 ∨ 2≤z) → let m := r x 3+r y 4+r z 5+E+r l n; m.sum=w*n → R (G w) m
+```
+
 For even n≥20 construct the corresponding cycle-length decomposition for the w=7 circulant. Here l=0 follows from the hypotheses; the lengths must sum to 7*n.
 
 - `AlspachConjecture.alspach_conjecture.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H2` · [Lean declaration 800653](https://wiki.lefttosolve.com/api/decl/800653).
+
+Indexed goal:
+
+```lean
+∀ (n : ℕ), Even n → 16 ≤ n → ∀ [NeZero n], let K := completeGraph (Fin n) let G := fun w : ℕ => circulantGraph (G := Fin n) {d | d.val ∈ (if w=5 ∨ w=6 then insert (w+1) (Finset.Icc 1 (w-1)) else Finset.Icc 1 w)} let R := fun (g : SimpleGraph (Fin n)) (m : Multiset ℕ) => ∃ C : Multiset (Cycle g), IsCycleDecomposition g C ∧ lengths C=m let r := Multiset.replicate (α := ℕ) let F := fun w (b : Multiset ℕ) => ∃ J : K.Subgraph, J.IsPerfectMatching ∧ G w ≤ K \ J.spanningCoe ∧ R ((K \ J.spanningCoe) \ G w) b ∀ h : ℕ, 2≤h → 8+5+h=n/2-1 → F 8 (r (0*n) 3+r (0*n) 4+r (1*n) 5+r h n)
+```
 
 For even n≥16 and h≥2 satisfying 8+5+h=n/2−1, construct a perfect matching J in the complete graph such that G 8 lies in its complement and the remaining graph decomposes into n five-cycles and h Hamilton cycles.
 
