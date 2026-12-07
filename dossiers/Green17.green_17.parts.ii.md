@@ -6,7 +6,7 @@ Force a three-term affine line in a dense subset of a vector space over F3, with
 
 ## Reduction and accepted work
 
-The selected route reduces the root to the open inputs below. Already solved inputs: [H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green17.green_17.parts.ii.R2.lean#L26-L34): The sampling inequality. A dense set with few progressions supplies a nearly as dense middle-layer-free set at every fixed template size.. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green17.green_17.parts.ii.R2.lean)
+The selected route reduces the root to the open inputs below. Already solved inputs: [H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green17.green_17.parts.ii.R2.lean#L26-L34): The sampling inequality. A dense set with few progressions supplies a nearly as dense middle-layer-free set at every fixed template size. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green17.green_17.parts.ii.R2.lean)
 
 Accepted proof files on this route include [R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green17.green_17.parts.ii.R2.H2.lean).
 

@@ -14,6 +14,8 @@ Accepted work discharges these sibling inputs; the reductions still require the 
 
 ## Remaining Lean goal
 
+For d≥2, assume a family S of words of length d+1 has all distinct-pair distances between one and two, has proposedMaximum(d+1)+1 members, and neither bit-slice gives the required small slice. Produce a coordinate and a subset C of S with |C|+proposedMaximum(d)≤proposedMaximum(d+1) covering every opposite-bit distance-one pair at that coordinate.
+
 - `arxiv-2402.02199.R1.H2` · [Lean declaration 956489](https://wiki.lefttosolve.com/api/decl/956489).
 
 ## Proof lead

@@ -2,11 +2,11 @@
 
 **Left to Solve ID** `Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn`
 
-Erdős Problem 766 — minExtremalNumber strictMonoOn. The selected frontier route below isolates the remaining formal obligations. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/766.lean#L155) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn)
+For fixed vertex count k and sufficiently large host size n, show that the minimum extremal number among k-vertex graphs increases strictly with the number of edges in the specified interval. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/766.lean#L155) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn)
 
 ## Reduction and accepted work
 
-The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn.R1.lean#L11-L17): Reduces Erdős Problem 766 (`minExtremalNumber_strictMonoOn`) by discharging `k ≤ 4` unconditionally (where `Set.Ioc k (k ^ 2 / 4)` is empty) and replacing `StrictMonoOn` on `ℕ∞` with the adjacent-step pure-`ℕ` extremal-number separation condition for `k ≥ 5` and `k < l`, `l + 1 ≤ k ^ 2 / 4`.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn.R1.lean)
+The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn.R1.lean#L11-L17): Reduces Erdős Problem 766 (`minExtremalNumber_strictMonoOn`) by discharging `k ≤ 4` unconditionally (where `Set.Ioc k (k ^ 2 / 4)` is empty) and replacing `StrictMonoOn` on `ℕ∞` with the adjacent-step pure-`ℕ` extremal-number separation condition for `k ≥ 5` and `k < l`, `l + 1 ≤ k ^ 2 / 4`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn.R1.H1.lean).
 

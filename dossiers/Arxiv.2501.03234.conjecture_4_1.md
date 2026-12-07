@@ -6,7 +6,7 @@ For sufficiently large primes, this reduction asks that an explicit inequality i
 
 ## Reduction and accepted work
 
-The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.2501.03234.conjecture_4_1.R1.lean#L34-L35): Finite range: `p < S p` for every prime `5 < p < 100000`.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.2501.03234.conjecture_4_1.R1.lean)
+The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.2501.03234.conjecture_4_1.R1.lean#L34-L35): Finite range: `p < S p` for every prime `5 < p < 100000`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.2501.03234.conjecture_4_1.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Arxiv.2501.03234.conjecture_4_1.R1.H1.lean).
 

@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos5.erdos_5.variants.dense`
 
-Erdős Problem 5 — dense. The remaining task is the exact tail or structural assertion below, after the indexed reductions. The root asks: `theorem erdos_5.variants.dense : Ici (0 : ℝ) ⊆ closure limitPointSet`. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/5.lean#L207) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos5.erdos_5.variants.dense)
+Ask whether normalized consecutive prime gaps are dense in the nonnegative real numbers, with arbitrarily large indices realizing each rational target to any prescribed accuracy. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/5.lean#L207) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos5.erdos_5.variants.dense)
 
 ## Reduction and accepted work
 

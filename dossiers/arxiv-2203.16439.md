@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `arxiv-2203.16439`
 
-Construct regular Hadamard objects at the specified twice-odd orders. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-2203.16439.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2203.16439)
+Construct a self-dual Hadamard bent sequence at every length (2m)²: a sign vector X with H X=2m X for an integer Hadamard matrix H. The remaining route asks for Regular (2m) in specified odd-m ranges. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-2203.16439.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2203.16439)
 
 ## Reduction and accepted work
 
@@ -25,7 +25,7 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 ## Proof lead
 
-Unfold Regular to determine the precise matrix or sequence certificate. For m=3,5,7 provide explicit finite data with kernel-checkable orthogonality and row-sum proofs. For all odd m≥9, identify a uniform composition or block construction and prove it preserves Regular; finite small-order certificates do not establish the unbounded second leaf. This is an unverified research lead.
+Unfold Regular and verify its relation to a matrix of order (2m)² with row sum 2m. For m=3,5,7 provide explicit finite sign-matrix data with kernel-checkable orthogonality and row-sum proofs. For all odd m≥9, identify a uniform composition or block construction and prove it preserves Regular; small certificates do not establish the unbounded second leaf. This is an unverified research lead.
 
 ## Verification
 

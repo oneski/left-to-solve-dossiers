@@ -6,7 +6,7 @@ Erdős Problem 11 — all odd. The selected frontier route below isolates the re
 
 ## Reduction and accepted work
 
-The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos11.erdos_11.variants.all_odd.R2.lean#L26-L27): Every odd `n` with `1 < n < 2 ^ 24` is a squarefree number plus a power of `2`.. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos11.erdos_11.variants.all_odd.R2.lean)
+The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos11.erdos_11.variants.all_odd.R2.lean#L26-L27): Every odd `n` with `1 < n < 2 ^ 24` is a squarefree number plus a power of `2`. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos11.erdos_11.variants.all_odd.R2.lean)
 
 Accepted proof files on this route include [R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos11.erdos_11.variants.all_odd.R2.H1.lean).
 

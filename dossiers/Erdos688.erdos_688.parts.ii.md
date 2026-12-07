@@ -2,11 +2,11 @@
 
 **Left to Solve ID** `Erdos688.erdos_688.parts.ii`
 
-Erdős Problem 688 — ii. The selected frontier route below isolates the remaining formal obligations. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/688.lean#L59) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos688.erdos_688.parts.ii)
+Prove the specified epsilon function tends to zero. The selected reduction asks for an integer at most n avoiding one arbitrarily chosen residue for each prime in a moving size range. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/688.lean#L59) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos688.erdos_688.parts.ii)
 
 ## Reduction and accepted work
 
-The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos688.erdos_688.parts.ii.R1.lean#L14-L18): Lossless pure-`ℕ` uncovered-integer reduction of Erdős Problem #688(ii): proves `0 ≤ Erdos688.epsilonFunction n` unconditionally for all `n ≥ 2` and translates `epsilonFunction =o[atTop] 1` into the pure-`ℕ` statement that for every `k ≥ 1` and sufficiently large `n`, no choice of residue classes `a p (mod p)` for primes `p ≤ n` with `n < p ^ k` can cover `[1, n]`, eliminating `ℝ`, `Real.rpow`, `sSup`, `=o[atTop]`, and `epsilonFunction`.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos688.erdos_688.parts.ii.R1.lean)
+The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos688.erdos_688.parts.ii.R1.lean#L14-L18): Lossless pure-`ℕ` uncovered-integer reduction of Erdős Problem #688(ii): proves `0 ≤ Erdos688.epsilonFunction n` unconditionally for all `n ≥ 2` and translates `epsilonFunction =o[atTop] 1` into the pure-`ℕ` statement that for every `k ≥ 1` and sufficiently large `n`, no choice of residue classes `a p (mod p)` for primes `p ≤ n` with `n < p ^ k` can cover `[1, n]`, eliminating `ℝ`, `Real.rpow`, `sSup`, `=o[atTop]`, and `epsilonFunction`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos688.erdos_688.parts.ii.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos688.erdos_688.parts.ii.R1.H1.lean).
 

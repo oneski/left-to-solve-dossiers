@@ -17,6 +17,8 @@ computes the adelic genus: every restricted family is integral off a finite set.
 
 ## Remaining Lean goal
 
+H2 assumes genusBound p, defined by an integral quadratic extension and finrank of a principal-parts quotient being at least two. It asks for an integral-domain instance whose fraction field has only finitely many nontrivial valuation rings containing all rational constants and having residue field isomorphic to ℚ. H3 separately transfers that finiteness to rational t with a nonzero rational y satisfying y²=p(t).
+
 - `ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw.R1.H1.R1.H2` · [Lean declaration 925462](https://wiki.lefttosolve.com/api/decl/925462).
 - `ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw.R1.H1.R1.H3` · [Lean declaration 925463](https://wiki.lefttosolve.com/api/decl/925463).
 

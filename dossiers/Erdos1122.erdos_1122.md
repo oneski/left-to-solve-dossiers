@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos1122.erdos_1122`
 
-An additive arithmetic function with descents on a set of density zero is asserted to be nondecreasing everywhere on positive integers. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1122.lean#L55) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1122.erdos_1122)
+An additive arithmetic function with descents on a set of density zero is conjectured to equal c log n on positive integers. The remaining input proves everywhere monotonicity from the density assumption. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1122.lean#L55) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1122.erdos_1122)
 
 ## Reduction and accepted work
 

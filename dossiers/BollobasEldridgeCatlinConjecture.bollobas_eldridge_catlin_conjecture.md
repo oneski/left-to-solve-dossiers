@@ -14,6 +14,8 @@ Accepted work discharges these sibling inputs; the reductions still require the 
 
 ## Remaining Lean goal
 
+Assume both graphs have maximum degree at least three, contain a cycle, satisfy the degree-product bound, and share precisely the edge xy. The red degree at x is minimal among endpoints of red edges. In both orientations of xy, assume the displayed degree and clean-vertex cardinality bounds, where clean vertices avoid both endpoints in both colors and have exactly one alternating two-edge link. Conclude that the graphs pack.
+
 - `BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.R1.H2` · [Lean declaration 805649](https://wiki.lefttosolve.com/api/decl/805649).
 
 ## Proof lead

@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `aist-rank-4x4-matrix-multiplication-char0`
 
-Can 4×4 matrices be multiplied with 47 multiplications in characteristic 0?. The remaining task is the exact tail or structural assertion below, after the indexed reductions. The root asks: `HasRankDecomposition 47`. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/aist-rank-4x4-matrix-multiplication-char0.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/aist-rank-4x4-matrix-multiplication-char0)
+Ask whether the 4-by-4 matrix multiplication tensor has a decomposition into 47 rank-one tensors over the rationals. Such a decomposition gives an algorithm using 47 scalar multiplications in characteristic zero. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/aist-rank-4x4-matrix-multiplication-char0.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/aist-rank-4x4-matrix-multiplication-char0)
 
 ## Reduction and accepted work
 

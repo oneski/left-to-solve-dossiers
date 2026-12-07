@@ -6,7 +6,7 @@ Every bridgeless graph has a nowhere-zero 5-flow. The selected frontier route be
 
 ## Reduction and accepted work
 
-The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow.R1.lean#L29-L34): Jaeger (1979): a 4-edge-connected graph has a nowhere-zero 4-flow, hence a 5-flow.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow.R1.lean)
+The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow.R1.lean#L29-L34): Jaeger (1979): a 4-edge-connected graph has a nowhere-zero 4-flow, hence a 5-flow. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow.R1.H1.lean).
 

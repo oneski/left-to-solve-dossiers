@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos342.erdos_342.parts.ii`
 
-The problem asks for an Ulam sequence whose tail is periodic up to a fixed positive translation. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/342.lean#L124) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos342.erdos_342.parts.ii)
+Every Ulam sequence is conjectured to have eventually periodic differences. The selected reduction leaves existence of an Ulam sequence with an affine-periodic tail; the accepted sibling must bridge to the universal root. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/342.lean#L124) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos342.erdos_342.parts.ii)
 
 ## Reduction and accepted work
 

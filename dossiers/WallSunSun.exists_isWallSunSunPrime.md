@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `WallSunSun.exists_isWallSunSunPrime`
 
-The problem asks for Wall–Sun–Sun primes. The open input requires arbitrarily late Fibonacci factorial indices divisible by the square of a larger prime. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/WallSunSun.lean#L135) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/WallSunSun.exists_isWallSunSunPrime)
+The root asks whether at least one Wall–Sun–Sun prime exists. The selected leaf is stronger: it requires arbitrarily late Fibonacci factorial indices divisible by the square of a prime larger than the factorial parameter. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/WallSunSun.lean#L135) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/WallSunSun.exists_isWallSunSunPrime)
 
 ## Reduction and accepted work
 

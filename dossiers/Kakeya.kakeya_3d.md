@@ -6,7 +6,7 @@ Show that three-dimensional Kakeya sets have Hausdorff dimension three. The rema
 
 ## Reduction and accepted work
 
-The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Kakeya.kakeya_3d.R1.lean#L27-L32): Direction-pigeonholing onto a bounded base ball: every Kakeya set in `R^3` admits a radius `R` such that the set of unit directions whose segments lie in `S` with basepoint in `closedBall 0 R` has strictly positive 2-dimensional Hausdorff measure.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Kakeya.kakeya_3d.R1.lean)
+The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Kakeya.kakeya_3d.R1.lean#L27-L32): Direction-pigeonholing onto a bounded base ball: every Kakeya set in `R^3` admits a radius `R` such that the set of unit directions whose segments lie in `S` with basepoint in `closedBall 0 R` has strictly positive 2-dimensional Hausdorff measure. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Kakeya.kakeya_3d.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Kakeya.kakeya_3d.R1.H1.lean).
 
