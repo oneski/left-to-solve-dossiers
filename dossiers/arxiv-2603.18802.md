@@ -6,10 +6,9 @@ Classify the simplest cubic fields of class number one using principal and nonpr
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2603.18802.R1.lean)
+The selected route derives the root statement from 3 open leaves. Each reduction below is conditional on its hypotheses; it is not a proof of the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2603.18802.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved ingredients (their signatures delimit what is already available):
 

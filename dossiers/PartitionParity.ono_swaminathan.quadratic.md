@@ -20,17 +20,19 @@ The selected route lists its open inputs below.
 
 ## Remaining Lean goal
 
-- `PartitionParity.ono_swaminathan.quadratic.R1.H1` · [Lean declaration 944526](https://wiki.lefttosolve.com/api/decl/944526).
+- `PartitionParity.ono_swaminathan.quadratic.R1.H1` · [Lean declaration 944526](https://wiki.lefttosolve.com/api/decl/944526). Section 4.1 of Ono and Swaminathan: an odd value.
 
 ```lean
 ∀ D : ℕ, 1 < D → Squarefree D → D % 24 = 23 → ∃ m : ℕ, m.Coprime 6 ∧ Odd (partitionNumber ((D * m ^ 2 + 1) / 24))
 ```
-- `PartitionParity.ono_swaminathan.quadratic.R1.H2` · [Lean declaration 944527](https://wiki.lefttosolve.com/api/decl/944527).
+
+- `PartitionParity.ono_swaminathan.quadratic.R1.H2` · [Lean declaration 944527](https://wiki.lefttosolve.com/api/decl/944527). Section 4.2: an even value.
 
 ```lean
 ∀ D : ℕ, 1 < D → Squarefree D → D % 24 = 23 → ∃ m : ℕ, m.Coprime 6 ∧ Even (partitionNumber ((D * m ^ 2 + 1) / 24))
 ```
-- `PartitionParity.ono_swaminathan.quadratic.R1.H3` · [Lean declaration 944528](https://wiki.lefttosolve.com/api/decl/944528).
+
+- `PartitionParity.ono_swaminathan.quadratic.R1.H3` · [Lean declaration 944528](https://wiki.lefttosolve.com/api/decl/944528). The infinitude implications of Theorem 8, without its first-occurrence bounds.
 
 ```lean
 ∀ D : ℕ, 1 < D → Squarefree D → D % 24 = 23 → ∀ P : ℕ → Prop, (P = Even ∨ P = Odd) → (∃ m : ℕ, m.Coprime 6 ∧ P (partitionNumber ((D * m ^ 2 + 1) / 24))) → {m : ℕ | m.Coprime 6 ∧ P (partitionNumber ((D * m ^ 2 + 1) / 24))}.Infinite

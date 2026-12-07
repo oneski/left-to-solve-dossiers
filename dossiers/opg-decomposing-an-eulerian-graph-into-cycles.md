@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `opg-decomposing-an-eulerian-graph-into-cycles`
 
-Decomposing an eulerian graph into cycles. The selected reduction route isolates the precise outstanding assertions listed below. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-decomposing-an-eulerian-graph-into-cycles.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-decomposing-an-eulerian-graph-into-cycles)
+Decompose a connected finite Eulerian graph into edge-disjoint cycles with at most (|V|−1)/2 cycles. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-decomposing-an-eulerian-graph-into-cycles.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-decomposing-an-eulerian-graph-into-cycles)
 
 Root assertion (with definitions in the linked statement):
 
@@ -15,7 +15,6 @@ Root assertion (with definitions in the linked statement):
 The pinned reductions below reduce the root to the listed open inputs; they do not prove those inputs. Accepted sibling proofs, when present, discharge the other inputs on this route. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-decomposing-an-eulerian-graph-into-cycles.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved helpers on this route:
 
@@ -36,7 +35,6 @@ Maximum degree between one and four.
 ```lean
 ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], G.Connected → (∀ v, Even (G.degree v)) → 5 ≤ G.maxDegree → ∃ D : Finset (Finset (Sym2 V)), (∀ S ∈ D, IsCycleEdgeSet G S) ∧ (D : Set (Finset (Sym2 V))).PairwiseDisjoint id ∧ D.sup id = G.edgeFinset ∧ 2 * D.card ≤ Fintype.card V - 1
 ```
-
 
 Maximum degree at least five.
 

@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected`
 
-The conjecture asks whether every point of the Mandelbrot set has arbitrarily small connected neighborhoods in the relative topology. This route isolates boundary points on and off the real axis. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected)
+Prove every point of the Mandelbrot set has arbitrarily small connected neighborhoods in its relative topology. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected)
 
 Root assertion (with definitions in the linked statement):
 
@@ -15,7 +15,6 @@ LocallyConnectedSpace ↥mandelbrot
 The pinned reductions below reduce the root to the listed open inputs; they do not prove those inputs. Accepted sibling proofs, when present, discharge the other inputs on this route. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved helpers on this route:
 
@@ -39,7 +38,6 @@ at all real frontier parameters `(x.1).im = 0`.
 ```lean
 IsCompact mandelbrot → ∀ x : ↥mandelbrot, x.1 ∈ frontier mandelbrot → 1 / 4 ≤ ‖x.1‖ → ‖x.1‖ ≤ 2 → (x.1).im ≠ 0 → ∀ U ∈ 𝓝 x, ∃ V : Set ↥mandelbrot, V ⊆ U ∧ IsOpen V ∧ x ∈ V ∧ IsConnected V
 ```
-
 
 Open Douady-Hubbard MLC Core: local connectivity of `↥mandelbrot` at non-real frontier
 parameters `(x.1).im ≠ 0`.

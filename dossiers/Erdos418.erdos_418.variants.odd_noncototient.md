@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos418.erdos_418.variants.odd_noncototient`
 
-Erdős Problem 418 — odd noncototient. The selected reduction route isolates the precise outstanding assertions listed below. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/418.lean#L97) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos418.erdos_418.variants.odd_noncototient)
+Show every odd natural number is a difference n−φ(n), so all noncototients are even. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/418.lean#L97) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos418.erdos_418.variants.odd_noncototient)
 
 Root assertion (with definitions in the linked statement):
 
@@ -16,7 +16,6 @@ theorem erdos_418.variants.odd_noncototient :
 The pinned reductions below reduce the root to the listed open inputs; they do not prove those inputs. Accepted sibling proofs, when present, discharge the other inputs on this route. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos418.erdos_418.variants.odd_noncototient.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved helpers on this route:
 
@@ -42,7 +41,6 @@ primes `q, r, s` (the cototients of numbers with at most three prime factors), i
 ```lean
 ∀ k : ℕ, Odd k → 100 ≤ k → (∀ p q : ℕ, p.Prime → q.Prime → k + 1 ≠ p + q) → (∀ q a : ℕ, q.Prime → k ≠ q ^ a) → (∀ q r a b : ℕ, q.Prime → r.Prime → q ≠ r → k ≠ q ^ a * r ^ b * (q + r - 1)) → (∀ q r s a b c : ℕ, q.Prime → r.Prime → s.Prime → q ≠ r → q ≠ s → r ≠ s → k ≠ q ^ a * r ^ b * s ^ c * (q * r + r * s + s * q + 1 - (q + r + s))) → ∃ n : ℕ, n - n.totient = k
 ```
-
 
 Case of a Goldbach counterexample: an odd `k ≥ 100` such that `k + 1` is not a sum of two
 primes, which is not a prime power and not of the forms `q ^ a r ^ b (q + r - 1)` or

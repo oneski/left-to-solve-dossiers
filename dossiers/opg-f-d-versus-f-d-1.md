@@ -16,14 +16,21 @@ The route below is conditional: its open hypotheses must all be supplied to obta
 
 The selected route lists its open inputs below.
 
+The indexed reduction already proves these intermediate facts:
+
+- [OMA.R_opg_f_d_versus_f_d_1_R1.formula_ind](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-f-d-versus-f-d-1.R1.lean#L41-L66): Structural induction principle for the nested inductive type `Formula`.
+
+- [OMA.R_opg_f_d_versus_f_d_1_R1.size_pos](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-f-d-versus-f-d-1.R1.lean#L69-L78): Every formula has syntax-tree size at least `1`.
+
 ## Remaining Lean goal
 
-- `opg-f-d-versus-f-d-1.R1.H1` · [Lean declaration 1019605](https://wiki.lefttosolve.com/api/decl/1019605).
+- `opg-f-d-versus-f-d-1.R1.H1` · [Lean declaration 1019605](https://wiki.lefttosolve.com/api/decl/1019605). Uniform constant-depth Frege hierarchy separation for even depths `Even d` (with global tautologyhood discharged unconditionally from eventual `F_{d+1}` provability via `isFdProof_sound`).
 
 ```lean
 ∃ k₁ : ℕ, ∀ d : ℕ, k₁ ≤ d → Even d → ∃ τ₀ : ℕ → Formula, (∀ n, (τ₀ n).depth ≤ k₁) ∧ (∀ n, n ≤ (τ₀ n).size) ∧ (∃ c : ℝ, ∀ᶠ n in Filter.atTop, ∃ π : List Sequent, IsFdProof (d + 1) π (τ₀ n) ∧ (proofSize π : ℝ) ≤ 2 ^ ((Real.logb 2 (τ₀ n).size) ^ c)) ∧ (∃ ε : ℝ, 0 < ε ∧ ∀ᶠ n in Filter.atTop, ∀ π : List Sequent, IsFdProof d π (τ₀ n) → (2 : ℝ) ^ (((τ₀ n).size : ℝ) ^ ε) ≤ proofSize π)
 ```
-- `opg-f-d-versus-f-d-1.R1.H2` · [Lean declaration 1019606](https://wiki.lefttosolve.com/api/decl/1019606).
+
+- `opg-f-d-versus-f-d-1.R1.H2` · [Lean declaration 1019606](https://wiki.lefttosolve.com/api/decl/1019606). Uniform constant-depth Frege hierarchy separation for odd depths `Odd d` (with global tautologyhood discharged unconditionally from eventual `F_{d+1}` provability via `isFdProof_sound`).
 
 ```lean
 ∃ k₂ : ℕ, ∀ d : ℕ, k₂ ≤ d → Odd d → ∃ τ₀ : ℕ → Formula, (∀ n, (τ₀ n).depth ≤ k₂) ∧ (∀ n, n ≤ (τ₀ n).size) ∧ (∃ c : ℝ, ∀ᶠ n in Filter.atTop, ∃ π : List Sequent, IsFdProof (d + 1) π (τ₀ n) ∧ (proofSize π : ℝ) ≤ 2 ^ ((Real.logb 2 (τ₀ n).size) ^ c)) ∧ (∃ ε : ℝ, 0 < ε ∧ ∀ᶠ n in Filter.atTop, ∀ π : List Sequent, IsFdProof d π (τ₀ n) → (2 : ℝ) ^ (((τ₀ n).size : ℝ) ^ ε) ≤ proofSize π)

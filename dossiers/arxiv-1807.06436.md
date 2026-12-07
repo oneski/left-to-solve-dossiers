@@ -18,6 +18,12 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 The indexed proof `arxiv-1807.06436.R1.H2.R1.H3` contributes: Theorem 1.2 (`thm:smp` for SSP): any supergraph `G` of `G₀` admits a cospectral SSP matrix preserving `B * B = 1` whenever `A * A = 1`.
 
+The indexed reduction already proves these intermediate facts:
+
+- [OMA.R_arxiv_1807_06436_R1_H2_R1.edge_erase_eq](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/arxiv-1807.06436.R1.H2.R1.lean#L142-L195): `{n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj] (S : Finset (Fin n)) {v : Fin n} (hv : v ∈ S) : ((S ×ˢ S).filter (fun p => p.1 < p.2 ∧ G.Adj p.1 p.2)).card = (((S.erase v) ×ˢ (S.erase v)).filter (fun p => p.1 < p.2 ∧ G.Adj p.1 p.2)).card + (S.filter (G.Adj v)).card`
+
+- [OMA.R_arxiv_1807_06436_R1_H2_R1.sum_deg_eq_two_mul_edges](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/arxiv-1807.06436.R1.H2.R1.lean#L197-L234): `{n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj] (S : Finset (Fin n)) : ∑ v ∈ S, (S.filter (G.Adj v)).card = 2 * ((S ×ˢ S).filter (fun p => p.1 < p.2 ∧ G.Adj p.1 p.2)).card`
+
 ## Remaining Lean goal
 
 - `arxiv-1807.06436.R1.H2.R1.H1` · [Lean declaration 954701](https://wiki.lefttosolve.com/api/decl/954701).
@@ -25,6 +31,7 @@ The indexed proof `arxiv-1807.06436.R1.H2.R1.H3` contributes: Theorem 1.2 (`thm:
 ```lean
 ∀ (m : ℕ) (G : SimpleGraph (Fin m)), 3 ≤ m → (∃ F : Finset (Sym2 (Fin m)), F.card + 3 ≤ m ∧ ∀ u v : Fin m, u ≠ v → ¬ G.Adj u v → s(u, v) ∈ F) → ∃ A ∈ S G, A.charpoly.roots.toFinset.card ≤ 2 ∧ ∀ X : Matrix (Fin m) (Fin m) ℝ, X.IsSymm → (∀ i, X i i = 0) → (∀ i j, A i j ≠ 0 → X i j = 0) → A * X = X * A → X = 0
 ```
+
 - `arxiv-1807.06436.R1.H2.R1.H2` · [Lean declaration 954702](https://wiki.lefttosolve.com/api/decl/954702).
 - `arxiv-1807.06436.R1.H2.R1.H4` · [Lean declaration 954704](https://wiki.lefttosolve.com/api/decl/954704).
 

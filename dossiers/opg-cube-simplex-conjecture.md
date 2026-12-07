@@ -6,10 +6,9 @@ Find simplex or cube faces of prescribed dimension in sufficiently high-dimensio
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-cube-simplex-conjecture.R1.lean)
+The selected route derives the root statement from 2 open leaves. Each reduction below is conditional on its hypotheses; it is not a proof of the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-cube-simplex-conjecture.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved ingredients (their signatures delimit what is already available):
 
@@ -19,8 +18,26 @@ Indexed proved ingredients (their signatures delimit what is already available):
 
 ## Remaining Lean goal
 
-- `opg-cube-simplex-conjecture.R1.H1` · [Lean declaration 1019174](https://wiki.lefttosolve.com/api/decl/1019174). The full quantified goal is recorded in that declaration; its constraints are addressed in the lead below.
-- `opg-cube-simplex-conjecture.R1.H2` · [Lean declaration 1019175](https://wiki.lefttosolve.com/api/decl/1019175). The full quantified goal is recorded in that declaration; its constraints are addressed in the lead below.
+- `opg-cube-simplex-conjecture.R1.H1` · [Lean declaration 1019174](https://wiki.lefttosolve.com/api/decl/1019174). The exact assumptions and conclusion are shown below.
+
+<details>
+<summary>Full Lean goal</summary>
+
+```lean
+∀ k : ℕ, 1 ≤ k → k ≤ 2 → ∃ d : ℕ, ∀ (n : ℕ) (S : Finset (EuclideanSpace ℝ (Fin n))), d ≤ n → d + 1 ≤ S.card → k + 2 ≤ S.card → (∀ x ∈ S, x ∉ convexHull ℝ ((S : Set (EuclideanSpace ℝ (Fin n))) \ {x})) → Set.extremePoints ℝ (convexHull ℝ (S : Set (EuclideanSpace ℝ (Fin n)))) = (S : Set (EuclideanSpace ℝ (Fin n))) → d ≤ dim (convexHull ℝ (S : Set (EuclideanSpace ℝ (Fin n)))) → ∃ F : Set (EuclideanSpace ℝ (Fin n)), F.Nonempty ∧ IsExposed ℝ (convexHull ℝ (S : Set (EuclideanSpace ℝ (Fin n)))) F ∧ dim F = k ∧ ((Set.extremePoints ℝ F).ncard = k + 1 ∨ Nonempty (Faces F ≃o Faces (cube k)))
+```
+
+</details>
+- `opg-cube-simplex-conjecture.R1.H2` · [Lean declaration 1019175](https://wiki.lefttosolve.com/api/decl/1019175). The exact assumptions and conclusion are shown below.
+
+<details>
+<summary>Full Lean goal</summary>
+
+```lean
+∀ k : ℕ, 3 ≤ k → ∃ d : ℕ, ∀ (n : ℕ) (S : Finset (EuclideanSpace ℝ (Fin n))), d ≤ n → d + 1 ≤ S.card → k + 2 ≤ S.card → (∀ x ∈ S, x ∉ convexHull ℝ ((S : Set (EuclideanSpace ℝ (Fin n))) \ {x})) → Set.extremePoints ℝ (convexHull ℝ (S : Set (EuclideanSpace ℝ (Fin n)))) = (S : Set (EuclideanSpace ℝ (Fin n))) → d ≤ dim (convexHull ℝ (S : Set (EuclideanSpace ℝ (Fin n)))) → ∃ F : Set (EuclideanSpace ℝ (Fin n)), F.Nonempty ∧ IsExposed ℝ (convexHull ℝ (S : Set (EuclideanSpace ℝ (Fin n)))) F ∧ dim F = k ∧ ((Set.extremePoints ℝ F).ncard = k + 1 ∨ Nonempty (Faces F ≃o Faces (cube k)))
+```
+
+</details>
 
 ## Proof lead
 

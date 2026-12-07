@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `wpc-lang-trotter-conjecture`
 
-For a non-CM elliptic curve over the rationals, predict the asymptotic number of good reductions with a prescribed Frobenius trace, with a constant coming from finite Galois images. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wpc-lang-trotter-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-lang-trotter-conjecture)
+For a non-CM rational elliptic curve, prove a Frobenius-trace counting asymptotic with a constant defined by finite Galois images. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wpc-lang-trotter-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-lang-trotter-conjecture)
 
 Root assertion (with definitions in the linked statement):
 
@@ -15,7 +15,6 @@ Root assertion (with definitions in the linked statement):
 The pinned reductions below reduce the root to the listed open inputs; they do not prove those inputs. Accepted sibling proofs, when present, discharge the other inputs on this route. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wpc-lang-trotter-conjecture.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved helpers on this route:
 
@@ -31,7 +30,6 @@ Supersingular Lang-Trotter Conjecture (`r = 0`, where Elkies 1987 proved infinit
 supersingular primes for every elliptic curve over `ℚ`), with `0 ≤ C` eliminated. Exact indexed assertion: `∀ (E : WeierstrassCurve ℚ) [E.IsElliptic], E.j ∉ cmInvariants → (∀ coordinates : ∀ n : ℕ, torsion E n.factorial ≃+ (Fin 2 → ZMod n.factorial), traceDensity (coordinates 0) 0 = 1 ∧ traceDensity (coordinates 1) 0 = 1 ∧ ∀ n : ℕ, 1 ≤ (galoisImage (coordinates n)).ncard ∧ 0 ≤ traceDensity (coordinates n) 0 ∧ traceDensity (coordinates n) 0 ≤ (n.factorial : ℝ)) → ∃ (coordinates : ∀ n : ℕ, torsion E n.factorial ≃+ (Fin 2 → ZMod n.factorial)) (C : ℝ), Tendsto (fun n : ℕ => (2 / Real.pi) * traceDensity (coordinates n) 0) atTop (𝓝 C) ∧ Tendsto (fun x : ℝ => ({v ∈ goodPlacesWithTrace E 0 | (residueSize v : ℝ) ≤ x}.ncard : ℝ) * Real.log x / Real.sqrt x) atTop (𝓝 C) ∧ (C = 0 → (goodPlacesWithTrace E 0).Finite)`.
 
 - `wpc-lang-trotter-conjecture.R1.H2` · [Lean declaration 1024175](https://wiki.lefttosolve.com/api/decl/1024175).
-
 
 Nonzero Frobenius Trace Lang-Trotter Conjecture (`r ≠ 0`), with `0 ≤ C` eliminated. Exact indexed assertion: `∀ (E : WeierstrassCurve ℚ) [E.IsElliptic], E.j ∉ cmInvariants → ∀ r : ℤ, r ≠ 0 → (∀ coordinates : ∀ n : ℕ, torsion E n.factorial ≃+ (Fin 2 → ZMod n.factorial), traceDensity (coordinates 0) r = 1 ∧ traceDensity (coordinates 1) r = 1 ∧ ∀ n : ℕ, 1 ≤ (galoisImage (coordinates n)).ncard ∧ 0 ≤ traceDensity (coordinates n) r ∧ traceDensity (coordinates n) r ≤ (n.factorial : ℝ)) → ∃ (coordinates : ∀ n : ℕ, torsion E n.factorial ≃+ (Fin 2 → ZMod n.factorial)) (C : ℝ), Tendsto (fun n : ℕ => (2 / Real.pi) * traceDensity (coordinates n) r) atTop (𝓝 C) ∧ Tendsto (fun x : ℝ => ({v ∈ goodPlacesWithTrace E r | (residueSize v : ℝ) ≤ x}.ncard : ℝ) * Real.log x / Real.sqrt x) atTop (𝓝 C) ∧ (C = 0 → (goodPlacesWithTrace E r).Finite)`.
 

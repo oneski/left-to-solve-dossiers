@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `arxiv-2609.28509`
 
-This route reduces an identity involving q-series to two Rogers–Ramanujan identities and a level-31 Nahm-sum identity, for real parameters strictly between zero and one. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-2609.28509.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2609.28509)
+Establish the Rogers–Ramanujan and level-31 Nahm-sum identities isolated by this q-series reduction. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-2609.28509.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2609.28509)
 
 Root assertion (with definitions in the linked statement):
 
@@ -15,7 +15,6 @@ Root assertion (with definitions in the linked statement):
 The pinned reductions below reduce the root to the listed open inputs; they do not prove those inputs. Accepted sibling proofs, when present, discharge the other inputs on this route. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2609.28509.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved helpers on this route:
 
@@ -42,7 +41,6 @@ First Rogers–Ramanujan identity in theta form, on the real interval `(0, 1)`.
 Second Rogers–Ramanujan identity in theta form, on the real interval `(0, 1)`.
 
 - `arxiv-2609.28509.R1.H3` · [Lean declaration 958511](https://wiki.lefttosolve.com/api/decl/958511).
-
 
 The open part: the four-term Nahm combination times the two Euler products is a
 difference of two products of theta series, on the real interval `(0, 1)`. Exact indexed assertion: `∀ x : ℝ, 0 < x → x < 1 → (∏' n : ℕ, (1 - (x : ℂ) ^ (n + 1))) * (∏' n : ℕ, (1 - ((x : ℂ) ^ 31) ^ (n + 1))) * (nahm (x : ℂ) 0 0 + (x : ℂ) ^ 2 * nahm (x : ℂ) 5 31 + (x : ℂ) ^ 8 * nahm (x : ℂ) 9 62 + (x : ℂ) ^ 9 * nahm (x : ℂ) 11 62) = (∑' n : ℤ, (-1 : ℂ) ^ n.natAbs * (x : ℂ) ^ (n * (5 * n - 3) / 2).toNat) * (∑' n : ℤ, (-1 : ℂ) ^ n.natAbs * ((x : ℂ) ^ 31) ^ (n * (5 * n - 1) / 2).toNat) - (x : ℂ) ^ 6 * (∑' n : ℤ, (-1 : ℂ) ^ n.natAbs * (x : ℂ) ^ (n * (5 * n - 1) / 2).toNat) * (∑' n : ℤ, (-1 : ℂ) ^ n.natAbs * ((x : ℂ) ^ 31) ^ (n * (5 * n - 3) / 2).toNat)`.

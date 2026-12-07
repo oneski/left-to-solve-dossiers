@@ -2,9 +2,9 @@
 
 **Left to Solve ID** `arxiv-2504.08938`
 
-Bound and attain normalized values of the parameterized expressions in this problem. The exact leaves separate k=3, extremal constructions for every k≥2, and the general upper bound with explicit resonant exceptions. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-2504.08938.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2504.08938)
+Bound and attain normalized mixed differences of first-passage times on finite grid boxes with two positive edge weights a<b. The leaves separate the third-order bound, constructions attaining the signed central binomial coefficient, and general upper bounds with explicit resonant exceptions. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-2504.08938.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2504.08938)
 
-The root asks for:
+The index truncates the root declaration; this is only its opening. Use the linked Lean statement for the full goal:
 
 ```lean
 ∀ d : ℕ, 3 ≤ d → ∀ k : ℕ, 2 ≤ k → ∀ a b : ℝ, 0 < a → a < b → let central : ℝ
@@ -12,7 +12,7 @@ The root asks for:
 
 ## Reduction and accepted work
 
-The selected route is conditional: its reduction theorems derive the parent from the listed hypotheses; they do not prove those hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2504.08938.R1.lean)
+Follow the node prefixes in the reduction tree below: each reduction derives its parent from its hypotheses, and reductions with different hypothesis prefixes are parallel branches. The open inputs on the selected route are listed below. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2504.08938.R1.lean)
 
 The selected route lists its open inputs below.
 

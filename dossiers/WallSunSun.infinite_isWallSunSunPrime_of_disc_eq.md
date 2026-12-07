@@ -6,10 +6,9 @@ Show infinitude of the specified Wall–Sun–Sun primes for real quadratic unit
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/WallSunSun.infinite_isWallSunSunPrime_of_disc_eq.R1.lean)
+The selected route derives the root statement from 2 open leaves. Each reduction below is conditional on its hypotheses; it is not a proof of the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/WallSunSun.infinite_isWallSunSunPrime_of_disc_eq.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved ingredients (their signatures delimit what is already available):
 
@@ -19,8 +18,26 @@ Indexed proved ingredients (their signatures delimit what is already available):
 
 ## Remaining Lean goal
 
-- `WallSunSun.infinite_isWallSunSunPrime_of_disc_eq.R1.H1` · [Lean declaration 949695](https://wiki.lefttosolve.com/api/decl/949695). The full quantified goal is recorded in that declaration; its constraints are addressed in the lead below.
-- `WallSunSun.infinite_isWallSunSunPrime_of_disc_eq.R1.H2` · [Lean declaration 949696](https://wiki.lefttosolve.com/api/decl/949696). The full quantified goal is recorded in that declaration; its constraints are addressed in the lead below.
+- `WallSunSun.infinite_isWallSunSunPrime_of_disc_eq.R1.H1` · [Lean declaration 949695](https://wiki.lefttosolve.com/api/decl/949695). The exact assumptions and conclusion are shown below.
+
+<details>
+<summary>Full Lean goal</summary>
+
+```lean
+∀ (d : ℤ), 2 ≤ d → ∀ [Fact (Squarefree d)] [Fact (d ≠ 1)], d ≡ 1 [ZMOD 4] → ∀ (η : (NumberField.RingOfIntegers (QuadraticAlgebra ℚ (d : ℚ) 0))ˣ), η ≠ 1 → η ≠ -1 → (∀ ε : (NumberField.RingOfIntegers (QuadraticAlgebra ℚ (d : ℚ) 0))ˣ, ∃ m : ℤ, ε = η ^ m ∨ ε = -(η ^ m)) → {p : ℕ | p.Prime ∧ Odd p ∧ ¬ (p : ℤ) ∣ NumberField.discr (QuadraticAlgebra ℚ (d : ℚ) 0) ∧ (p : NumberField.RingOfIntegers (QuadraticAlgebra ℚ (d : ℚ) 0)) ^ 2 ∣ (η : NumberField.RingOfIntegers (QuadraticAlgebra ℚ (d : ℚ) 0)) ^ (if jacobiSym (NumberField.discr (QuadraticAlgebra ℚ (d : ℚ) 0)) p = 1 then p - 1 else 2 * p + 2) - 1}.Infinite
+```
+
+</details>
+- `WallSunSun.infinite_isWallSunSunPrime_of_disc_eq.R1.H2` · [Lean declaration 949696](https://wiki.lefttosolve.com/api/decl/949696). The exact assumptions and conclusion are shown below.
+
+<details>
+<summary>Full Lean goal</summary>
+
+```lean
+∀ (d : ℤ), 2 ≤ d → ∀ [Fact (Squarefree d)] [Fact (d ≠ 1)], ¬ d ≡ 1 [ZMOD 4] → ∀ (η : (NumberField.RingOfIntegers (QuadraticAlgebra ℚ (d : ℚ) 0))ˣ), η ≠ 1 → η ≠ -1 → (∀ ε : (NumberField.RingOfIntegers (QuadraticAlgebra ℚ (d : ℚ) 0))ˣ, ∃ m : ℤ, ε = η ^ m ∨ ε = -(η ^ m)) → {p : ℕ | p.Prime ∧ Odd p ∧ ¬ (p : ℤ) ∣ NumberField.discr (QuadraticAlgebra ℚ (d : ℚ) 0) ∧ (p : NumberField.RingOfIntegers (QuadraticAlgebra ℚ (d : ℚ) 0)) ^ 2 ∣ (η : NumberField.RingOfIntegers (QuadraticAlgebra ℚ (d : ℚ) 0)) ^ (if jacobiSym (NumberField.discr (QuadraticAlgebra ℚ (d : ℚ) 0)) p = 1 then p - 1 else 2 * p + 2) - 1}.Infinite
+```
+
+</details>
 
 ## Proof lead
 

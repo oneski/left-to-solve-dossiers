@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `AgohGiuga.agoh_giuga.variants.giuga`
 
-The Giuga variant of the Agoh–Giuga conjecture rules out composite solutions of its prime-divisor congruences. This route reduces the obstruction to arithmetic constraints on a squarefree odd core and its two largest prime factors. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AgohGiuga.lean#L70) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/AgohGiuga.agoh_giuga.variants.giuga)
+Rule out composite solutions of the Giuga congruence conditions through the squarefree-core arithmetic cases below. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AgohGiuga.lean#L70) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/AgohGiuga.agoh_giuga.variants.giuga)
 
 Root assertion (with definitions in the linked statement):
 
@@ -28,7 +28,6 @@ Accepted proof files on this route include [R3.H1](https://github.com/lefttosolv
 Exact indexed assertion: `∀ h : ℕ, 1 < h → Odd h → Squarefree h → 887038347 ≤ h.primeFactors.card + 2 → let L := ∑ r ∈ h.primeFactors, h / r let A := h - L % h let M := h.primeFactors.lcm (fun r => r - 1) let R := ((((h : ZMod (A*M))^2)⁻¹ * (h+A : ℕ)).val) let S := R let T := (h*S-1)/A let D := (S^2-4*T).sqrt let p := (S-D)/2 let q := (S+D)/2 h ≤ L → h < 2*A^3 → S < 2*h → ¬ (p.Prime ∧ q.Prime ∧ p < q ∧ (∀ r ∈ h.primeFactors, r < p) ∧ h < A*p ∧ A*p < 2*h ∧ A*p*q+1 = h*(p+q) ∧ (p - 1 ∣ A*q-h) ∧ (q - 1 ∣ A*p-h) ∧ M ∣ h*p*q-1)`.
 
 - `AgohGiuga.agoh_giuga.variants.giuga.R3.H2.R1.H2.R1.H2.R1.H2` · [Lean declaration 800415](https://wiki.lefttosolve.com/api/decl/800415).
-
 
 Exact indexed assertion: `∀ h j : ℕ, 1 < h → Odd h → Squarefree h → 887038347 ≤ h.primeFactors.card + 2 → 0 < j → let L := ∑ r ∈ h.primeFactors, h / r let A := h - L % h let M := h.primeFactors.lcm (fun r => r - 1) let R := ((((h : ZMod (A*M))^2)⁻¹ * (h+A : ℕ)).val) let S := R+A*M*j let T := (h*S-1)/A let D := (S^2-4*T).sqrt let p := (S-D)/2 let q := (S+D)/2 h ≤ L → h < 2*A^3 → S < 2*h → ¬ (p.Prime ∧ q.Prime ∧ p < q ∧ (∀ r ∈ h.primeFactors, r < p) ∧ h < A*p ∧ A*p < 2*h ∧ A*p*q+1 = h*(p+q) ∧ (p - 1 ∣ A*q-h) ∧ (q - 1 ∣ A*p-h) ∧ M ∣ h*p*q-1)`.
 

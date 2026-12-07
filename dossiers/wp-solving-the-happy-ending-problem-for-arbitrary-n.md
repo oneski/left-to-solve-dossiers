@@ -6,10 +6,9 @@ Find N points in convex position among 1+2^(N-2) planar points in general positi
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-solving-the-happy-ending-problem-for-arbitrary-n.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-solving-the-happy-ending-problem-for-arbitrary-n.R1.H2.R1.lean)
+The selected route derives the root statement from 3 open leaves. Each reduction below is conditional on its hypotheses; it is not a proof of the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-solving-the-happy-ending-problem-for-arbitrary-n.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-solving-the-happy-ending-problem-for-arbitrary-n.R1.H2.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-solving-the-happy-ending-problem-for-arbitrary-n.R1.H1.lean).
-
 
 Indexed proved ingredients (their signatures delimit what is already available):
 

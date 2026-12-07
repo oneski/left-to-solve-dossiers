@@ -6,10 +6,9 @@ Analyze repeated binomial coefficients through cliques of rows sharing a coeffic
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos849.erdos_849.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos849.erdos_849.R1.H1.R1.lean)
+The selected route derives the root statement from 3 open leaves. Each reduction below is conditional on its hypotheses; it is not a proof of the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos849.erdos_849.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos849.erdos_849.R1.H1.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved ingredients (their signatures delimit what is already available):
 

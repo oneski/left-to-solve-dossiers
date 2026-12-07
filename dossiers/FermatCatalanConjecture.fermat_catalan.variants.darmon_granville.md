@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `FermatCatalanConjecture.fermat_catalan.variants.darmon_granville`
 
-Fermat-Catalan conjecture — darmon granville. The selected reduction route isolates the precise outstanding assertions listed below. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FermatCatalanConjecture.lean#L68) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville)
+For each fixed hyperbolic exponent signature, prove finiteness of primitive generalized Fermat solutions and the corresponding rational valuation sets. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FermatCatalanConjecture.lean#L68) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville)
 
 Root assertion (with definitions in the linked statement):
 
@@ -19,7 +19,6 @@ theorem fermat_catalan.variants.darmon_granville
 The pinned reductions below reduce the root to the listed open inputs; they do not prove those inputs. Accepted sibling proofs, when present, discharge the other inputs on this route. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville.R1.H2.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved helpers on this route:
 
@@ -51,7 +50,6 @@ subcase has already been eliminated by Fermat's descent.
 ```lean
 ∀ m n : ℕ, 2 ≤ m → 2 ≤ n → 1/(m:ℝ)+1/n+1/2<1 → {t : ℚ | 1<t ∧ ∀ p : ℕ, p.Prime → ¬p ∣ 2*m*n → m ∣ t.num.natAbs.factorization p ∧ n ∣ (t-1).num.natAbs.factorization p ∧ 2 ∣ t.den.factorization p}.Finite
 ```
-
 
 Invert the parameter when the square is a summand. This places the
 ramification of order two at infinity in both branches.

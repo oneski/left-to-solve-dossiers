@@ -4,7 +4,7 @@
 
 Bound the number of distinct total weights of matroid bases in a finite abelian group. The hypotheses require independent weight fibers and a trivial stabilizer of the set of base weights. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-bases-of-many-weights.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-bases-of-many-weights)
 
-The root asks for:
+The index truncates the root declaration; this is only its opening. Use the linked Lean statement for the full goal:
 
 ```lean
 ∀ (α G : Type) [Finite α] [AddCommGroup G] (M : Matroid α) (w : α → G), let S
@@ -12,7 +12,7 @@ The root asks for:
 
 ## Reduction and accepted work
 
-The selected route is conditional: its reduction theorems derive the parent from the listed hypotheses; they do not prove those hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-bases-of-many-weights.R1.lean)
+Follow the node prefixes in the reduction tree below: each reduction derives its parent from its hypotheses, and reductions with different hypothesis prefixes are parallel branches. The open inputs on the selected route are listed below. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-bases-of-many-weights.R1.lean)
 
 The selected route lists its open inputs below.
 

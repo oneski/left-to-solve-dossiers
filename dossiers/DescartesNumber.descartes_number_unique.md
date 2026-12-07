@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `DescartesNumber.descartes_number_unique`
 
-Descartes Numbers. The selected reduction route isolates the precise outstanding assertions listed below. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DescartesNumber.lean#L168) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/DescartesNumber.descartes_number_unique)
+Prove uniqueness of the known Descartes number through three remaining prime-factor cases. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DescartesNumber.lean#L168) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/DescartesNumber.descartes_number_unique)
 
 Root assertion (with definitions in the linked statement):
 
@@ -16,7 +16,6 @@ theorem descartes_number_unique :
 The pinned reductions below reduce the root to the listed open inputs; they do not prove those inputs. Accepted sibling proofs, when present, discharge the other inputs on this route. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/DescartesNumber.descartes_number_unique.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/DescartesNumber.descartes_number_unique.R1.H2.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/DescartesNumber.descartes_number_unique.R1.H1.lean).
-
 
 Accepted sibling contributions:
 
@@ -47,7 +46,6 @@ Branch `3 ∣ m ∧ ¬ 5 ∣ m` (containing `descartesExample`): forces `25 ≤ 
 ```lean
 ∀ m w : ℕ, IsDescartesFactorization m w → IsSquare m → w % 4 = 1 → ¬ 3 ∣ m → 9 ≤ w → 5 ≤ m.primeFactors.card → sigma 1 m < 2 * m → (2 * m - sigma 1 m) * w = sigma 1 m → False
 ```
-
 
 Branch `¬ 3 ∣ m`: forces `9 ≤ w`, `5 ≤ m.primeFactors.card`, `(2 * m - σ(m)) * w = σ(m)`,
 and excludes `descartesExample` (which has at most 4 prime factors outside `{3, 61}`).

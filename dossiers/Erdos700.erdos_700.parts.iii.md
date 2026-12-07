@@ -18,14 +18,21 @@ The route below is conditional: its open hypotheses must all be supplied to obta
 
 The selected route lists its open inputs below.
 
+The indexed reduction already proves these intermediate facts:
+
+- [OMA.R_Erdos700_erdos_700_parts_iii_R1.choose_prime_pow_modEq](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos700.erdos_700.parts.iii.R1.lean#L57-L80): Lucas' theorem, iterated: if `p ^ a ∣ n` then `C(n, p ^ a) ≡ n / p ^ a (mod p)`.
+
+- [OMA.R_Erdos700_erdos_700_parts_iii_R1.gcd_choose_component](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos700.erdos_700.parts.iii.R1.lean#L83-L111): For a prime `p ∣ n` with `v = v_p(n)`: `gcd(n, C(n, p ^ v)) = n / p ^ v`.
+
 ## Remaining Lean goal
 
-- `Erdos700.erdos_700.parts.iii.R1.H1` · [Lean declaration 916668](https://wiki.lefttosolve.com/api/decl/916668).
+- `Erdos700.erdos_700.parts.iii.R1.H1` · [Lean declaration 916668](https://wiki.lefttosolve.com/api/decl/916668). For `A > 1`: the bound `f(n) ≤ C n / (log n) ^ A` for squarefree composite `n` all of whose prime factors (equivalently its largest prime-power divisor `Q n`) lie below `(log n) ^ A`.
 
 ```lean
 ∀ A : ℝ, 1 < A → ∃ C : ℝ, 0 < C ∧ ∀ n : ℕ, ¬ n.Prime → 1 < n → Squarefree n → (Q n : ℝ) < Real.log n ^ A → (f n : ℝ) ≤ C * (n : ℝ) / Real.log n ^ A
 ```
-- `Erdos700.erdos_700.parts.iii.R1.H2` · [Lean declaration 916669](https://wiki.lefttosolve.com/api/decl/916669).
+
+- `Erdos700.erdos_700.parts.iii.R1.H2` · [Lean declaration 916669](https://wiki.lefttosolve.com/api/decl/916669). For `A > 1`: the bound `f(n) ≤ C n / (log n) ^ A` for composite `n` that are not squarefree and whose largest prime-power divisor `Q n` lies below `(log n) ^ A`.
 
 ```lean
 ∀ A : ℝ, 1 < A → ∃ C : ℝ, 0 < C ∧ ∀ n : ℕ, ¬ n.Prime → 1 < n → ¬ Squarefree n → (Q n : ℝ) < Real.log n ^ A → (f n : ℝ) ≤ C * (n : ℝ) / Real.log n ^ A

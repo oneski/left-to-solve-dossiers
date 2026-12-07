@@ -6,7 +6,7 @@ Establish a uniform spacetime bound for three-dimensional energy-critical nonlin
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/NLSCritical.NLS_apriori.R1.lean)
+The selected route derives the root statement from 2 open leaves. Each reduction below is conditional on its hypotheses; it is not a proof of the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/NLSCritical.NLS_apriori.R1.lean)
 
 The selected route lists its open inputs below.
 

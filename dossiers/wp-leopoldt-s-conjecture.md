@@ -6,10 +6,9 @@ Prove p-adic linear independence of logarithms of multiplicatively independent n
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-leopoldt-s-conjecture.R1.lean)
+The selected route derives the root statement from 2 open leaves. Each reduction below is conditional on its hypotheses; it is not a proof of the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-leopoldt-s-conjecture.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved ingredients (their signatures delimit what is already available):
 
@@ -19,8 +18,26 @@ Indexed proved ingredients (their signatures delimit what is already available):
 
 ## Remaining Lean goal
 
-- `wp-leopoldt-s-conjecture.R1.H1` · [Lean declaration 1022912](https://wiki.lefttosolve.com/api/decl/1022912). The full quantified goal is recorded in that declaration; its constraints are addressed in the lead below.
-- `wp-leopoldt-s-conjecture.R1.H2` · [Lean declaration 1022913](https://wiki.lefttosolve.com/api/decl/1022913). The full quantified goal is recorded in that declaration; its constraints are addressed in the lead below.
+- `wp-leopoldt-s-conjecture.R1.H1` · [Lean declaration 1022912](https://wiki.lefttosolve.com/api/decl/1022912). The exact assumptions and conclusion are shown below.
+
+<details>
+<summary>Full Lean goal</summary>
+
+```lean
+∀ (K : Type) [Field K] [NumberField K], Infinite (𝓞 K)ˣ → (IsGalois ℚ K ∧ ∀ σ τ : K ≃ₐ[ℚ] K, σ * τ = τ * σ) → ∀ (p : ℕ) [Fact p.Prime] (scalar : (v : PlaceAbove K p) → ℚ_[p] →+* v.val.adicCompletion K), (∀ v, Continuous (scalar v)) → (∀ (v : PlaceAbove K p) (s' : ℚ_[p] →+* v.val.adicCompletion K), Continuous s' → s' = scalar v) → ∀ (m : ℕ), 1 ≤ m → ∀ u : Fin m → (𝓞 K)ˣ, (∀ a : Fin m → ℤ, (∏ i, u i ^ a i) = 1 → ∀ i, a i = 0) → ∀ b : Fin m → ℚ_[p], (∀ v, ∑ i, scalar v (b i) * localLog v.val (u i) = 0) → ∀ i, b i = 0
+```
+
+</details>
+- `wp-leopoldt-s-conjecture.R1.H2` · [Lean declaration 1022913](https://wiki.lefttosolve.com/api/decl/1022913). The exact assumptions and conclusion are shown below.
+
+<details>
+<summary>Full Lean goal</summary>
+
+```lean
+∀ (K : Type) [Field K] [NumberField K], Infinite (𝓞 K)ˣ → ¬ (IsGalois ℚ K ∧ ∀ σ τ : K ≃ₐ[ℚ] K, σ * τ = τ * σ) → ∀ (p : ℕ) [Fact p.Prime] (scalar : (v : PlaceAbove K p) → ℚ_[p] →+* v.val.adicCompletion K), (∀ v, Continuous (scalar v)) → (∀ (v : PlaceAbove K p) (s' : ℚ_[p] →+* v.val.adicCompletion K), Continuous s' → s' = scalar v) → ∀ (m : ℕ), 1 ≤ m → ∀ u : Fin m → (𝓞 K)ˣ, (∀ a : Fin m → ℤ, (∏ i, u i ^ a i) = 1 → ∀ i, a i = 0) → ∀ b : Fin m → ℚ_[p], (∀ v, ∑ i, scalar v (b i) * localLog v.val (u i) = 0) → ∀ i, b i = 0
+```
+
+</details>
 
 ## Proof lead
 

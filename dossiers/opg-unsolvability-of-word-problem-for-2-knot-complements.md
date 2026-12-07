@@ -12,7 +12,7 @@ The root asks for:
 
 ## Reduction and accepted work
 
-The selected route is conditional: its reduction theorems derive the parent from the listed hypotheses; they do not prove those hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.lean)
+Follow the node prefixes in the reduction tree below: each reduction derives its parent from its hypotheses, and reductions with different hypothesis prefixes are parallel branches. The open inputs on the selected route are listed below. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.lean)
 
 The selected route lists its open inputs below.
 

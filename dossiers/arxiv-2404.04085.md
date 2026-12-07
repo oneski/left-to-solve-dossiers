@@ -18,17 +18,19 @@ Accepted proof files on this route include [R1.H1.R2.H1](https://github.com/left
 
 ## Remaining Lean goal
 
-- `arxiv-2404.04085.R1.H1.R2.H2` · [Lean declaration 956521](https://wiki.lefttosolve.com/api/decl/956521).
+- `arxiv-2404.04085.R1.H1.R2.H2` · [Lean declaration 956521](https://wiki.lefttosolve.com/api/decl/956521). Modular-forms bridge: the pairwise packet implies magnetic depth one for `candidateFour`. Packages the hypergeometric primitive, identification with `D 𝒫`, and composition of integer power series (Shvets §2–3 after Lemma 3.2).
 
 ```lean
 (∀ r s : ℕ, r + s + 1 ∣ (4 * r).choose (2 * r) * (2 * r).choose r * ((4 * s).choose (2 * s) * (2 * s).choose s)) → HasMagneticDepth 1 candidateFour
 ```
-- `arxiv-2404.04085.R1.H2` · [Lean declaration 956524](https://wiki.lefttosolve.com/api/decl/956524).
+
+- `arxiv-2404.04085.R1.H2` · [Lean declaration 956524](https://wiki.lefttosolve.com/api/decl/956524). The first level-two magnetic modular form of depth two.
 
 ```lean
 HasMagneticDepth 2 candidateSixA
 ```
-- `arxiv-2404.04085.R1.H3` · [Lean declaration 956525](https://wiki.lefttosolve.com/api/decl/956525).
+
+- `arxiv-2404.04085.R1.H3` · [Lean declaration 956525](https://wiki.lefttosolve.com/api/decl/956525). The second level-two magnetic modular form of depth two.
 
 ```lean
 HasMagneticDepth 2 candidateSixB

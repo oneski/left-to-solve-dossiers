@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `wp-are-there-infinitely-many-sexy-primes`
 
-Are there infinitely many sexy primes?. The selected reduction route isolates the precise outstanding assertions listed below. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-are-there-infinitely-many-sexy-primes.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-are-there-infinitely-many-sexy-primes)
+Prove infinitely many prime pairs differing by six through the displayed small- and large-divisor estimates. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-are-there-infinitely-many-sexy-primes.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-are-there-infinitely-many-sexy-primes)
 
 Root assertion (with definitions in the linked statement):
 
@@ -15,7 +15,6 @@ Root assertion (with definitions in the linked statement):
 The pinned reductions below reduce the root to the listed open inputs; they do not prove those inputs. Accepted sibling proofs, when present, discharge the other inputs on this route. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-are-there-infinitely-many-sexy-primes.R1.lean)
 
 The selected route lists its open inputs below.
-
 
 Indexed proved helpers on this route:
 
@@ -38,7 +37,6 @@ and the prime number theorem).
 ```lean
 ∀ᶠ N : ℕ in atTop, -(N : ℝ) ≤ ∑ n ∈ range (N + 1), (if n.Prime ∧ Squarefree (n + 6) then Real.log n else 0) * (-∑ d ∈ (n + 6).divisors.filter (fun d => ¬ d ≤ ⌊Real.sqrt N / (Real.log N) ^ 20⌋₊), (ArithmeticFunction.moebius d : ℝ) * Real.log d)
 ```
-
 
 The large-divisor part is at least `- N` for large `N` (the parity-sensitive part).
 
