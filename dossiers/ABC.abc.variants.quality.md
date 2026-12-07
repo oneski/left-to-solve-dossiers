@@ -6,13 +6,11 @@ The quality form of abc is reduced to three finiteness assertions for powerful c
 
 ## Reduction and accepted work
 
-The selected conditional route separates the root into the exact inputs listed below; all of these inputs are required. The reduction links give the pinned sources. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.variants.quality.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.variants.quality.R1.H2.R1.lean)
+The selected conditional route separates the root into the exact inputs listed below; all of these inputs are required. The reduction links give the pinned sources. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.variants.quality.R1.lean) · [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.variants.quality.R1.H2.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ABC.abc.variants.quality.R1.H1.lean).
 
-Contribution of accepted siblings:
-
-- `ABC.abc.variants.quality.R1.H1`: OMA.R_ABC_abc_variants_quality_R1.H1
+Accepted sibling contributions: `ABC.abc.variants.quality.R1.H1` — discharges the named sibling input of its parent reduction.
 
 ## Remaining Lean goal
 
