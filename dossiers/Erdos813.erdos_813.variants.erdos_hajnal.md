@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos813.erdos_813.variants.erdos_hajnal`
 
-Bound the extremal function Erdos813.h by a constant times the square root of its input.
+Prove the Erdős–Hajnal bounds placing Erdos813.h between constant multiples of the cube root and square root of n. The selected open leaf is the square-root upper bound.
 
 [Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos813.erdos_813.variants.erdos_hajnal) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos813.erdos_813.variants.erdos_hajnal).
 
