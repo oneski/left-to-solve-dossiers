@@ -15,12 +15,12 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 ## Remaining Lean goal
 
-- `Jacobson.jacobson_conjecture.R1.H2.R1.H1` · [Lean declaration 931533](https://wiki.lefttosolve.com/api/decl/931533).
+- `Jacobson.jacobson_conjecture.R1.H2.R1.H1` · [Lean declaration 931533](https://wiki.lefttosolve.com/api/decl/931533). The positive-characteristic obstruction. The least nonzero two-sided ideal is a square-zero bimodule of characteristic `p` in a nonsplit extension of characteristic `p^e`.
 
 ```lean
 ∀ (S : Type) [Ring S] [IsNoetherianRing S] [IsRightNoetherianRing S], ∀ (M : Ideal S) [M.IsTwoSided], M ≠ ⊥ → (∀ (I : Ideal S) [I.IsTwoSided], I ≠ ⊥ → M ≤ I) → M^2 = 0 → Ring.jacobson S * M = 0 → M * Ring.jacobson S = 0 → (∀ (I : Ideal S) [I.IsTwoSided], I ≠ ⊥ → Jacobson.JacobsonConjectureFor (S ⧸ I)) → (¬ ∃ sectionMap : S ⧸ M →+* S, ∀ q, Ideal.Quotient.mk M (sectionMap q) = q) → ∀ p e : ℕ, p.Prime → 0 < e → ringChar S = p^e → (∀ x ∈ M, (p:S)*x = 0) → IsNilpotent (Ring.jacobson S)
 ```
-- `Jacobson.jacobson_conjecture.R1.H2.R1.H2` · [Lean declaration 931534](https://wiki.lefttosolve.com/api/decl/931534).
+- `Jacobson.jacobson_conjecture.R1.H2.R1.H2` · [Lean declaration 931534](https://wiki.lefttosolve.com/api/decl/931534). The characteristic-zero obstruction. The ring is additively torsion-free and its least nonzero two-sided ideal is uniquely divisible as an additive group.
 
 ## Proof lead
 

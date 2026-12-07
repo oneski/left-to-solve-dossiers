@@ -15,12 +15,12 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 ## Remaining Lean goal
 
-- `Erdos483.erdos_483.R1.H2.R1.H1` · [Lean declaration 909923](https://wiki.lefttosolve.com/api/decl/909923).
+- `Erdos483.erdos_483.R1.H2.R1.H1` · [Lean declaration 909923](https://wiki.lefttosolve.com/api/decl/909923). An exponential bound for colourings in which every colour has at least half the average class size.
 
 ```lean
 ∃ C : ℕ, 2 ≤ C ∧ ∀ (k N : ℕ), 1 ≤ k → C ^ k ≤ N → ∀ χ : Fin N → Fin k, (∀ i : Fin k, N ≤ 2 * k * (Finset.univ.filter (fun x => χ x = i)).card) → Erdos483.HasTriple χ
 ```
-- `Erdos483.erdos_483.R1.H2.R1.H2` · [Lean declaration 909924](https://wiki.lefttosolve.com/api/decl/909924).
+- `Erdos483.erdos_483.R1.H2.R1.H2` · [Lean declaration 909924](https://wiki.lefttosolve.com/api/decl/909924). In a triple-free colouring with a colour below half the average class size, one can drop a colour at a bounded multiplicative cost in interval length.
 
 ```lean
 ∃ D : ℕ, 2 ≤ D ∧ ∀ (k N : ℕ), 1 ≤ k → 1 ≤ N → ∀ χ : Fin (D * N) → Fin (k + 1), ¬ Erdos483.HasTriple χ → (∃ i : Fin (k + 1), 2 * (k + 1) * (Finset.univ.filter (fun x => χ x = i)).card < D * N) → ∃ ψ : Fin N → Fin k, ¬ Erdos483.HasTriple ψ

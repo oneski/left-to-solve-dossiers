@@ -13,12 +13,12 @@ The selected route lists its open inputs below.
 
 ## Remaining Lean goal
 
-- `Erdos417.erdos_417.parts.i.R1.H1` · [Lean declaration 908205](https://wiki.lefttosolve.com/api/decl/908205).
+- `Erdos417.erdos_417.parts.i.R1.H1` · [Lean declaration 908205](https://wiki.lefttosolve.com/api/decl/908205). Regular variation of the number of distinct totients under fixed contractions.
 
 ```lean
 let V (x : ℝ) := ({k : ℕ | k ∈ range totient ∧ (k : ℝ) ≤ x}.ncard : ℝ) ∀ t ∈ Ioc (0 : ℝ) 1, Tendsto (fun x ↦ V (t*x) / V x) atTop (𝓝 t)
 ```
-- `Erdos417.erdos_417.parts.i.R1.H2` · [Lean declaration 908206](https://wiki.lefttosolve.com/api/decl/908206).
+- `Erdos417.erdos_417.parts.i.R1.H2` · [Lean declaration 908206](https://wiki.lefttosolve.com/api/decl/908206). For each efficiency threshold t, the fraction of totients k admitting a positive preimage m with k/m ≥ t has a limiting frequency.
 
 ```lean
 let V (x : ℝ) := ({k : ℕ | k ∈ range totient ∧ (k : ℝ) ≤ x}.ncard : ℝ) let S (t x : ℝ) := {k : ℕ | (k : ℝ) ≤ x ∧ ∃ m : ℕ, 1 ≤ m ∧ totient m = k ∧ t * m ≤ (k : ℝ)} ∀ t ∈ Icc (0 : ℝ) 1, ∃ p ∈ Icc (0 : ℝ) 1, Tendsto (fun x ↦ ((S t x).ncard : ℝ) / V x) atTop (𝓝 p)

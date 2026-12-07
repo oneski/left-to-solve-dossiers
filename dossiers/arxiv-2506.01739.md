@@ -12,12 +12,12 @@ The selected route lists its open inputs below.
 
 ## Remaining Lean goal
 
-- `arxiv-2506.01739.R1.H1` · [Lean declaration 956901](https://wiki.lefttosolve.com/api/decl/956901).
+- `arxiv-2506.01739.R1.H1` · [Lean declaration 956901](https://wiki.lefttosolve.com/api/decl/956901). Lower bound (Pikhurko–Sun construction).
 
 ```lean
 ∀ a : ℝ, a < 3 / 16 → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ edges : Finset (Finset (Fin n)), (∀ e ∈ edges, e.card = 3) ∧ AvoidsEightInTen edges ∧ a * (n : ℝ) ^ 2 ≤ (edges.card : ℝ)
 ```
-- `arxiv-2506.01739.R1.H2` · [Lean declaration 956902](https://wiki.lefttosolve.com/api/decl/956902).
+- `arxiv-2506.01739.R1.H2` · [Lean declaration 956902](https://wiki.lefttosolve.com/api/decl/956902). Upper bound (the open half).
 
 ```lean
 ∀ c : ℝ, 3 / 16 < c → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ edges : Finset (Finset (Fin n)), (∀ e ∈ edges, e.card = 3) → AvoidsEightInTen edges → (edges.card : ℝ) ≤ c * (n : ℝ) ^ 2

@@ -15,12 +15,12 @@ The selected route lists its open inputs below.
 
 ## Remaining Lean goal
 
-- `arxiv-1909.09275.R1.H1` · [Lean declaration 955547](https://wiki.lefttosolve.com/api/decl/955547).
+- `arxiv-1909.09275.R1.H1` · [Lean declaration 955547](https://wiki.lefttosolve.com/api/decl/955547). The over-under construction gives the upper bound for every regular polygon.
 
 ```lean
 ∀ n : ℕ, 3 ≤ n → ∃ (γ : ℝ → Pt n) (L : ℝ), IsKGeod n (2 * n) γ L
 ```
-- `arxiv-1909.09275.R1.H2` · [Lean declaration 955548](https://wiki.lefttosolve.com/api/decl/955548).
+- `arxiv-1909.09275.R1.H2` · [Lean declaration 955548](https://wiki.lefttosolve.com/api/decl/955548). On every closed unit-speed local geodesic on the doubled odd prime polygon, some arc of length exactly L/(2p-1) has a strictly shorter path between its ends.
 
 ```lean
 ∀ (p : ℕ), p.Prime → p ≠ 2 → ∀ (γ : ℝ → Pt p) (L : ℝ), 0 < L → (∀ t, D p (γ (t + L)) (γ t) = 0) → (∃ r : ℝ, 0 < r ∧ ∀ s t : ℝ, |s - t| ≤ r → D p (γ s) (γ t) = |s - t|) → ∃ t : ℝ, D p (γ (t + L / (2 * p - 1 : ℕ))) (γ t) < L / (2 * p - 1 : ℕ)

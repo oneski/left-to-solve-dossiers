@@ -14,12 +14,12 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 ## Remaining Lean goal
 
-- `DiophantineTuple.hasUniqueExtension_of_forall.R1.H2` · [Lean declaration 811083](https://wiki.lefttosolve.com/api/decl/811083).
+- `DiophantineTuple.hasUniqueExtension_of_forall.R1.H2` · [Lean declaration 811083](https://wiki.lefttosolve.com/api/decl/811083). Quintuple-generation input: two distinct larger extensions of the same integral Diophantine triple are mutually compatible, hence together with the triple they form a Diophantine 5-tuple.
 
 ```lean
 ∀ a b c d e : ℕ, ({a, b, c} : Finset ℕ).card = 3 → IsIntegralDiophantineTuple {a, b, c, d} → IsIntegralDiophantineTuple {a, b, c, e} → max a (max b c) < d → max a (max b c) < e → d ≠ e → IsIntegralDiophantineTuple {a, b, c, d, e} ∧ ({a, b, c, d, e} : Finset ℕ).card = 5
 ```
-- `DiophantineTuple.hasUniqueExtension_of_forall.R1.H3` · [Lean declaration 811084](https://wiki.lefttosolve.com/api/decl/811084).
+- `DiophantineTuple.hasUniqueExtension_of_forall.R1.H3` · [Lean declaration 811084](https://wiki.lefttosolve.com/api/decl/811084). He, Togbé and Ziegler's Diophantine 5-tuple theorem.
 
 ```lean
 NoIntegralDiophantineFiveTuple

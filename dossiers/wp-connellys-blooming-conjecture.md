@@ -16,12 +16,12 @@ Accepted proof files on this route include [R1.H2.R1.H1](https://github.com/left
 
 ## Remaining Lean goal
 
-- `wp-connellys-blooming-conjecture.R1.H1` · [Lean declaration 1022042](https://wiki.lefttosolve.com/api/decl/1022042).
+- `wp-connellys-blooming-conjecture.R1.H1` · [Lean declaration 1022042](https://wiki.lefttosolve.com/api/decl/1022042). Local geometry of the space of collision-free, plate-rigid placements.
 
 ```lean
 ∀ (vertices : Finset Space), let P := convexHull ℝ (vertices : Set Space) (interior P).Nonempty → ∀ (D : Set Paper) (folded flat : Paper → Space), IsNet P D folded flat → let S : Set C(D, Space) := {f | ∃ pos : Paper → Space, (∀ x : D, pos x = f x) ∧ RigidOnPlates P D folded pos ∧ WithoutOverlap D pos} LocallyPathConnectedSpace S
 ```
-- `wp-connellys-blooming-conjecture.R1.H2.R1.H2` · [Lean declaration 1022040](https://wiki.lefttosolve.com/api/decl/1022040).
+- `wp-connellys-blooming-conjecture.R1.H2.R1.H2` · [Lean declaration 1022040](https://wiki.lefttosolve.com/api/decl/1022040). The prescribed endpoint coordinates are in one component of the finite image.
 
 ## Proof lead
 

@@ -12,12 +12,12 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 ## Remaining Lean goal
 
-- `Erdos943.erdos_943.R1.H2.R1.H1` · [Lean declaration 923950](https://wiki.lefttosolve.com/api/decl/923950).
+- `Erdos943.erdos_943.R1.H2.R1.H1` · [Lean declaration 923950](https://wiki.lefttosolve.com/api/decl/923950). Uniform subpolynomial growth for the ordinary coprime powerful sum.
 
 ```lean
 let P (x : ℕ) : Prop := ∀ p : ℕ, p.Prime → p ∣ x → p^2 ∣ x ∀ k : ℕ, 1 ≤ k → ∃ N : ℕ, ∀ n ≥ N, ∀ m ≤ n, ((range (m+1)).filter fun u => u.Coprime (m-u) ∧ P u ∧ P (m-u)).card ^ k ≤ n
 ```
-- `Erdos943.erdos_943.R1.H2.R1.H2` · [Lean declaration 923951](https://wiki.lefttosolve.com/api/decl/923951).
+- `Erdos943.erdos_943.R1.H2.R1.H2` · [Lean declaration 923951](https://wiki.lefttosolve.com/api/decl/923951). Uniform subpolynomial growth for primitive sums with nontrivial squarefree coefficients. The definition of weighted enforces that the scaled summands are coprime.
 
 ```lean
 let P (x : ℕ) : Prop := ∀ p : ℕ, p.Prime → p ∣ x → p^2 ∣ x let weighted (m a b : ℕ) := (range (m+1)).filter fun u => u.Coprime (m-u) ∧ Squarefree a ∧ Squarefree b ∧ a.Coprime b ∧ ∃ i j : ℕ, u = a*i ∧ m-u = b*j ∧ a.Coprime i ∧ b.Coprime j ∧ P i ∧ P j ∀ k : ℕ, 1 ≤ k → ∃ N : ℕ, ∀ n ≥ N, ∀ m ≤ n, ∀ a b : ℕ, (a ≠ 1 ∨ b ≠ 1) → (weighted m a b).card ^ k ≤ n

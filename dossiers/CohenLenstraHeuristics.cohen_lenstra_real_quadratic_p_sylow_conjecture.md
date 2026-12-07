@@ -16,12 +16,12 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 ## Remaining Lean goal
 
-- `CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture.R1.H2` · [Lean declaration 807110](https://wiki.lefttosolve.com/api/decl/807110).
+- `CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture.R1.H2` · [Lean declaration 807110](https://wiki.lefttosolve.com/api/decl/807110). The normalized count for odd fundamental discriminants.
 
 ```lean
 ∀ (p : ℕ) [Fact p.Prime], p ≠ 2 → ∀ (G : Type) [CommGroup G] [Fintype G], IsPGroup p G → Tendsto (fun X : ℕ => (((realQuadRadicandsUpTo X).filter (HasQuadPSylowIso p G)).filter (fun d => d % 4 = 1)).card / (X : ℝ)) atTop (nhds ((2 / Real.pi ^ 2) * cohenLenstraWeight p 1 G))
 ```
-- `CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture.R1.H3` · [Lean declaration 807111](https://wiki.lefttosolve.com/api/decl/807111).
+- `CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture.R1.H3` · [Lean declaration 807111](https://wiki.lefttosolve.com/api/decl/807111). The normalized count for even fundamental discriminants.
 
 ```lean
 ∀ (p : ℕ) [Fact p.Prime], p ≠ 2 → ∀ (G : Type) [CommGroup G] [Fintype G], IsPGroup p G → Tendsto (fun X : ℕ => (((realQuadRadicandsUpTo X).filter (HasQuadPSylowIso p G)).filter (fun d => ¬ d % 4 = 1)).card / (X : ℝ)) atTop (nhds ((1 / Real.pi ^ 2) * cohenLenstraWeight p 1 G))
