@@ -6,7 +6,7 @@ Force a complete-graph immersion from sufficiently high chromatic number. [Lean 
 
 ## Reduction and accepted work
 
-The selected conditional route reduces the root to the exact open input(s) below; accepted sibling proofs discharge other inputs, rather than the remaining leaf itself. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-coloring-and-immersion.R1.lean)
+The selected route is conditional on the exact open inputs below. Its pinned reduction source is [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-coloring-and-immersion.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-coloring-and-immersion.R1.H1.lean).
 

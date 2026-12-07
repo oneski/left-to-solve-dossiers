@@ -6,7 +6,7 @@ Control ratios of neighboring Ramsey numbers and obtain an alteration constructi
 
 ## Reduction and accepted work
 
-The selected conditional route reduces the root to the exact open input(s) below; accepted sibling proofs discharge other inputs, rather than the remaining leaf itself. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1030.erdos_1030.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1030.erdos_1030.R1.H1.R1.lean) → [R1.H1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1030.erdos_1030.R1.H1.R1.H2.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1030.erdos_1030.R1.H2.R1.lean)
+The selected route is conditional on the exact open inputs below. Its pinned reduction source is [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1030.erdos_1030.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1030.erdos_1030.R1.H1.R1.lean) → [R1.H1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1030.erdos_1030.R1.H1.R1.H2.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1030.erdos_1030.R1.H2.R1.lean)
 
 Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1030.erdos_1030.R1.H1.R1.H1.lean), [R1.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1030.erdos_1030.R1.H1.R1.H2.R1.H1.lean), [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1030.erdos_1030.R1.H2.R1.H1.lean).
 
@@ -23,6 +23,7 @@ Sibling contributions (from indexed declarations and proof metadata):
 ```lean
 ∀ q : ℕ, 1 ≤ q → ∃ K : ℕ, ∀ k m : ℕ, K ≤ k → k ≤ m → q * (SimpleGraph.classicalRamsey (m + 1) m * SimpleGraph.classicalRamsey k k) ≤ q * (SimpleGraph.classicalRamsey (k + 1) k * SimpleGraph.classicalRamsey m m) + SimpleGraph.classicalRamsey m m * SimpleGraph.classicalRamsey k k
 ```
+
 - `Erdos1030.erdos_1030.R1.H2.R1.H2` · [Lean declaration 820526](https://wiki.lefttosolve.com/api/decl/820526).
 
 ```lean

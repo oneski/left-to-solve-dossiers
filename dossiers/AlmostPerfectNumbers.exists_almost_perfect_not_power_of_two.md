@@ -2,11 +2,11 @@
 
 **Left to Solve ID** `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two`
 
-Separate two arithmetic obstructions to the non-power-of-two almost-perfect-number question. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AlmostPerfectNumbers.lean#L48) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two)
+The root asks whether an almost-perfect number exists that is not a power of two. The selected route combines an arithmetic exclusion for even candidates with existence of an odd almost-perfect number greater than one. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AlmostPerfectNumbers.lean#L48) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two)
 
 ## Reduction and accepted work
 
-The selected conditional route reduces the root to the exact open input(s) below; accepted sibling proofs discharge other inputs, rather than the remaining leaf itself. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.lean) → [R1.H1.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.lean)
+The selected route is conditional on the exact open inputs below. Its pinned reduction source is [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.lean) → [R1.H1.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.lean)
 
 Accepted proof files on this route include [R1.H1.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H1.lean), [R1.H1.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H2.lean), [R1.H1.R2.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H3.lean).
 
@@ -23,6 +23,7 @@ Sibling contributions (from indexed declarations and proof metadata):
 ```lean
 ∀ a s q : ℕ, 1 ≤ a → Odd s → 1 < s → ¬ s.Prime → ¬ 3 ∣ s → 2 ≤ q → q + 1 = 2 ^ (a + 1) → 2 ^ (a + 1) < s → q * (σ 1 (s ^ 2) - s ^ 2) ≠ s ^ 2 - 1
 ```
+
 - `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H2` · [Lean declaration 800577](https://wiki.lefttosolve.com/api/decl/800577).
 
 ```lean

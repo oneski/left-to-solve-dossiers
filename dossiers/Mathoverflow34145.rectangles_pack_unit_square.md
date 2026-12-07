@@ -6,7 +6,7 @@ Pack every finite initial family of prescribed rectangles inside the unit square
 
 ## Reduction and accepted work
 
-The selected conditional route reduces the root to the exact open input(s) below; accepted sibling proofs discharge other inputs, rather than the remaining leaf itself. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Mathoverflow34145.rectangles_pack_unit_square.R1.lean)
+The selected route is conditional on the exact open inputs below. Its pinned reduction source is [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Mathoverflow34145.rectangles_pack_unit_square.R1.lean)
 
 Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Mathoverflow34145.rectangles_pack_unit_square.R1.H2.lean).
 

@@ -2,11 +2,11 @@
 
 **Left to Solve ID** `wp-j-barwise`
 
-Enumerate the true sentences in the Borel monadic theory of the real order. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-j-barwise.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-j-barwise)
+The root asks for decidability of the Borel monadic theory of the real order. The remaining input asks for an effective enumeration of its true sentence codes. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-j-barwise.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-j-barwise)
 
 ## Reduction and accepted work
 
-The selected conditional route reduces the root to the exact open input(s) below; accepted sibling proofs discharge other inputs, rather than the remaining leaf itself. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-j-barwise.R1.lean)
+The selected route is conditional on the exact open inputs below. Its pinned reduction source is [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-j-barwise.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-j-barwise.R1.H1.lean).
 

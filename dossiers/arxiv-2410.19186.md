@@ -6,7 +6,7 @@ Reduce rational antiderivatives to bounded polynomial linear algebra and classif
 
 ## Reduction and accepted work
 
-The selected conditional route reduces the root to the exact open input(s) below; accepted sibling proofs discharge other inputs, rather than the remaining leaf itself. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2410.19186.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2410.19186.R1.H2.R1.lean)
+The selected route is conditional on the exact open inputs below. Its pinned reduction source is [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2410.19186.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2410.19186.R1.H2.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2410.19186.R1.H1.lean).
 
@@ -21,6 +21,7 @@ Sibling contributions (from indexed declarations and proof metadata):
 ```lean
 ∀ (f : RatFunc ℂ) (P Q : ℂ[X]), Q ≠ 0 → algebraMap ℂ[X] (RatFunc ℂ) (P.derivative * Q - P * Q.derivative) = f * algebraMap ℂ[X] (RatFunc ℂ) (Q ^ 2) → ∃ A : ℂ[X], A.natDegree ≤ max f.denom.natDegree (f.num.natDegree + 1) ∧ A.derivative * f.denom - A * f.denom.derivative = f.num * f.denom
 ```
+
 - `arxiv-2410.19186.R1.H2.R1.H2` · [Lean declaration 956645](https://wiki.lefttosolve.com/api/decl/956645).
 
 ## Proof lead

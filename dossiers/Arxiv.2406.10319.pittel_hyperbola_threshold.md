@@ -6,7 +6,7 @@ Locate the probability threshold for stable-matching hyperbola behavior uniforml
 
 ## Reduction and accepted work
 
-The selected conditional route reduces the root to the exact open input(s) below; accepted sibling proofs discharge other inputs, rather than the remaining leaf itself. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.2406.10319.pittel_hyperbola_threshold.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.2406.10319.pittel_hyperbola_threshold.R1.H1.R1.lean)
+The selected route is conditional on the exact open inputs below. Its pinned reduction source is [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.2406.10319.pittel_hyperbola_threshold.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.2406.10319.pittel_hyperbola_threshold.R1.H1.R1.lean)
 
 Accepted proof files on this route include [R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Arxiv.2406.10319.pittel_hyperbola_threshold.R1.H1.R1.H2.lean).
 
@@ -21,6 +21,7 @@ Sibling contributions (from indexed declarations and proof metadata):
 ```lean
 ∀ η > (0 : ℝ), ∀ ε > (0 : ℝ), Tendsto (fun n : ℕ ↦ ⨆ p : {p : unitInterval // (9 / 4 : ℝ) * (1 + η) * (Real.log n) ^ 2 / n ≤ (p : ℝ)}, marketLaw n p.1 (hyperbolaEvent n p.1 ε)ᶜ) atTop (𝓝 0)
 ```
+
 - `Arxiv.2406.10319.pittel_hyperbola_threshold.R1.H2` · [Lean declaration 803031](https://wiki.lefttosolve.com/api/decl/803031).
 
 ```lean
