@@ -15,6 +15,9 @@ Save one Markdown file as `dossiers/<problem-id>.md`. Check the wiki and
 the repository for an existing dossier. Give parallel agents disjoint
 problem lists and coordinate requests under the shared rate limit.
 
+Update the dossier count in README.md when publishing a batch. Count the
+Markdown files under dossiers/ in the staged commit.
+
 Use the following structure.
 
 # <Problem title>
