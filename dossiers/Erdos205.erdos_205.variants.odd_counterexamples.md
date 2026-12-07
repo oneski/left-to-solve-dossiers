@@ -6,9 +6,17 @@ Construct arbitrarily large odd moduli whose common factors with a shifted power
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos205.erdos_205.variants.odd_counterexamples.R1.lean)
+
+
+The selected conditional reduction tree is:
+
+- `Erdos205.erdos_205.variants.odd_counterexamples` is reduced by [Erdos205.erdos_205.variants.odd_counterexamples.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos205.erdos_205.variants.odd_counterexamples.R1.lean).
 
 Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos205.erdos_205.variants.odd_counterexamples.R1.H2.lean).
+
+The completed inputs contribute:
+
+- `Erdos205.erdos_205.variants.odd_counterexamples.R1.H2`: `Î©` is monotone along divisibility. Elementary. [Accepted input declaration](https://wiki.lefttosolve.com/api/decl/896644).
 
 ## Remaining Lean goal
 
@@ -24,4 +32,4 @@ Use a covering system of exponents k and assign prime-power divisors of M so r â
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos205.erdos_205.variants.odd_counterexamples.lean`, `proofs/Erdos205.erdos_205.variants.odd_counterexamples.R1.H1.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos205.erdos_205.variants.odd_counterexamples)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos205.erdos_205.variants.odd_counterexamples.lean`, `proofs/Erdos205.erdos_205.variants.odd_counterexamples.R1.H1.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos205.erdos_205.variants.odd_counterexamples) Full Lean source files were not downloaded in this pass; source checks use the indexed declarations and their pinned source references. No complete reuse proof is proposed, and `oma.sh check` was not run. Desk availability and pending submissions were not checked.
