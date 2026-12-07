@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Arxiv.id2303_01089.conjecture_1_3`
 
-Identify an atomless probability measure invariant under two multiplicatively independent circle maps by vanishing Fourier coefficients. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean#L75) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.id2303_01089.conjecture_1_3)
+Show that an atomless probability measure invariant under multiplication by two multiplicatively independent integers on the circle is Lebesgue measure. The remaining route asks for vanishing nonzero Fourier coefficients. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean#L75) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.id2303_01089.conjecture_1_3)
 
 ## Reduction and accepted work
 
