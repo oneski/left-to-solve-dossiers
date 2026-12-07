@@ -2,13 +2,11 @@
 
 **Left to Solve ID** `ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias`
 
-Unconditional Rubinstein–Sarnak Chebyshev bias conjecture modulo $4$ (obtained by removing GRH and the linear independence hypothesis LI from Rubinstein and Sarnak's conditional theorem): the set of $n \in \mathbb{N}$ satisfying $\pi(n; 4, 3) > \pi(n; 4, 1)$ admits a logarithmic density $\delta \in (1/2, 1)$. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ChebyshevBias.lean#L96) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias)
+Prove an unconditional Chebyshev bias statement modulo four, with logarithmic density strictly between one half and one. The route asks for prime counting and distribution and moment estimates for a normalized prime-power statistic. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ChebyshevBias.lean#L96) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias)
 
 ## Reduction and accepted work
 
 The linked reductions derive the root conditionally from the following frontier. Every listed leaf is still required; these reductions do not prove their own hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias.R1.lean)
-
-
 
 The selected route lists its open inputs below.
 

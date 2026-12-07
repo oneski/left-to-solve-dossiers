@@ -2,19 +2,21 @@
 
 **Left to Solve ID** `Arxiv.2110.04263.multiplicative_persistence_conjecture`
 
-The multiplicative-persistence conjecture: every natural number reaches a single decimal digit after at most eleven iterations of the digit-product map. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean#L99) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2110.04263.multiplicative_persistence_conjecture)
+Show that every natural number reaches a single decimal digit after at most eleven iterations of the decimal digit-product map. The frontier treats several prime-exponent families separately. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean#L99) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2110.04263.multiplicative_persistence_conjecture)
 
 ## Reduction and accepted work
 
 The linked reductions derive the root conditionally from the following frontier. Every listed leaf is still required; these reductions do not prove their own hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H1.R1.lean) → [R1.H1.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H1.R1.H1.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H2.R1.lean)
 
-
-
 Accepted proof files on this route include [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H2.R1.H1.lean).
 
 Accepted contributions:
 
-- [Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H2.R1.H1.lean): Its accepted conclusion is `OMA.R_Arxiv_2110_04263_multiplicative_persistence_conjecture_R1_H2_R1.H1`.
+- [Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H2.R1.H1.lean): It discharges this exact sibling obligation:
+
+```lean
+(∀ b c d : ℕ, (1 ≤ b ∨ 1 ≤ c ∨ 1 ≤ d) → Odd (digitProduct (3 ^ b * 5 ^ (c + 1) * 7 ^ d / 10)) → (digitProduct^[9]) (5 * digitProduct (3 ^ b * 5 ^ (c + 1) * 7 ^ d / 10)) < 10) → (∀ b c d : ℕ, (digitProduct^[10]) (3^b * 5^(c+1) * 7^d) < 10)
+```
 
 ## Remaining Lean goal
 

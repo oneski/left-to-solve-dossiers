@@ -2,13 +2,11 @@
 
 **Left to Solve ID** `wp-which-transcendental-numbers-are-exponential-periods`
 
-The catalogue entry is an open-ended question. The one explicit conjecture the source page records about it (section Open questions) is stated here: [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/wp-which-transcendental-numbers-are-exponential-periods.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-which-transcendental-numbers-are-exponential-periods)
+Prove exclusions from the class of periods for nonzero rational multiples of 1/π, e and Euler’s constant. These are substantive transcendence-related conjectural assertions. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/wp-which-transcendental-numbers-are-exponential-periods.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-which-transcendental-numbers-are-exponential-periods)
 
 ## Reduction and accepted work
 
 The linked reductions derive the root conditionally from the following frontier. Every listed leaf is still required; these reductions do not prove their own hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/wp-which-transcendental-numbers-are-exponential-periods.R1.lean)
-
-
 
 The selected route lists its open inputs below.
 

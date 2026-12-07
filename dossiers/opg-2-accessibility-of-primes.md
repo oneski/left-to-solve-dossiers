@@ -2,19 +2,21 @@
 
 **Left to Solve ID** `opg-2-accessibility-of-primes`
 
-Question of Bruce M. Landman and Aaron Robertson, recorded at https://www.openproblemgarden.org/op/2_accessibility_of_primes. Oscar Quester proves the positive answer in https://arxiv.org/abs/2606.00410. Lean statement by @dk8827. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/opg-2-accessibility-of-primes.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-2-accessibility-of-primes)
+Prove 2-accessibility for shifted prime differences through finite cosine polynomials. The remaining inputs require arbitrarily small negative minima for frequencies p−1 and p+1. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/opg-2-accessibility-of-primes.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-2-accessibility-of-primes)
 
 ## Reduction and accepted work
 
 The linked reductions derive the root conditionally from the following frontier. Every listed leaf is still required; these reductions do not prove their own hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/opg-2-accessibility-of-primes.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/opg-2-accessibility-of-primes.R1.H1.R1.lean)
 
-
-
 Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/opg-2-accessibility-of-primes.R1.H1.R1.H1.lean).
 
 Accepted contributions:
 
-- [opg-2-accessibility-of-primes.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/opg-2-accessibility-of-primes.R1.H1.R1.H1.lean): Its accepted conclusion is `OMA.R_opg_2_accessibility_of_primes_R1_H1_R1.H1`.
+- [opg-2-accessibility-of-primes.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/opg-2-accessibility-of-primes.R1.H1.R1.H1.lean): It discharges this exact sibling obligation:
+
+```lean
+(∀ k : ℕ, 1 ≤ k → ∃ (F : Finset ℕ) (w : ℕ → ℝ), (∀ p ∈ F, p.Prime) ∧ (∑ p ∈ F, w p = 1) ∧ ∀ θ : ℝ, 0 ≤ θ → θ ≤ 1 / 2 → -1 ≤ (k : ℝ) * ∑ p ∈ F, w p * Real.cos (2 * Real.pi * ((p - 1 : ℕ) : ℝ) * θ)) → (∀ ε : ℝ, 0 < ε → ∃ (F : Finset ℕ) (w : ℕ → ℝ), (∀ p ∈ F, p.Prime) ∧ (∑ p ∈ F, w p = 1) ∧ ∀ θ : ℝ, -ε ≤ ∑ p ∈ F, w p * Real.cos (2 * Real.pi * ((p - 1 : ℕ) : ℝ) * θ))
+```
 
 ## Remaining Lean goal
 

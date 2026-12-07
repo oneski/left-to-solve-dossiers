@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `arxiv-2307.10325`
 
-The problem asks for the assertion in the exact Lean declaration below. Its selected frontier consists of 1 open input(s). [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2307.10325.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2307.10325)
+Prove sharp Wasserstein-cost asymptotics for Brownian occupation in a Euclidean ball and a flat torus, with the same positive limiting constant after the specified normalizations. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2307.10325.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2307.10325)
 
 ## Reduction and accepted work
 
@@ -30,4 +30,4 @@ Prove a subadditive Euclidean transport-cost limit for Brownian excursions in th
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki reported no existing dossier. Upstream revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/arxiv-2307.10325.lean`, `proofs/arxiv-2307.10325.lean`. The checks cover the indexed declarations and exact proof paths in the pinned, nontruncated proof tree. Declaration records are the source evidence; full Lean sources and proposed arguments were not compiled. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2307.10325)
+Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki reported no existing dossier. Upstream revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/arxiv-2307.10325.lean`. The checks cover the indexed declarations and exact proof paths in the pinned, nontruncated proof tree. Declaration records are the source evidence; full Lean sources and proposed arguments were not compiled. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2307.10325)

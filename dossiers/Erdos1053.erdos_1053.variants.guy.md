@@ -2,20 +2,26 @@
 
 **Left to Solve ID** `Erdos1053.erdos_1053.variants.guy`
 
-Guy further writes 'It has even been suggested that there may be only finitely many $k$-perfect numbers with $k\geq 3$.' [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1053.lean#L54) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1053.erdos_1053.variants.guy)
+Prove finiteness assertions for multiply perfect numbers with multiplier at least three. The remaining route separates even integers, odd integers with even multiplier, and odd square integers with odd multiplier. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1053.lean#L54) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1053.erdos_1053.variants.guy)
 
 ## Reduction and accepted work
 
 The linked reductions derive the root conditionally from the following frontier. Every listed leaf is still required; these reductions do not prove their own hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1053.erdos_1053.variants.guy.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1053.erdos_1053.variants.guy.R1.H1.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1053.erdos_1053.variants.guy.R1.H2.R1.lean) → [R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1053.erdos_1053.variants.guy.R1.H2.R1.H2.R1.lean)
 
-
-
 Accepted proof files on this route include [R1.H1.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1053.erdos_1053.variants.guy.R1.H1.R1.H3.lean), [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1053.erdos_1053.variants.guy.R1.H2.R1.H1.lean).
 
 Accepted contributions:
 
-- [Erdos1053.erdos_1053.variants.guy.R1.H1.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1053.erdos_1053.variants.guy.R1.H1.R1.H3.lean): Its accepted conclusion is `OMA.R_Erdos1053_erdos_1053_variants_guy_R1_H1_R1.H3`.
-- [Erdos1053.erdos_1053.variants.guy.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1053.erdos_1053.variants.guy.R1.H2.R1.H1.lean): Its accepted conclusion is `OMA.R_Erdos1053_erdos_1053_variants_guy_R1_H2_R1.H1`.
+- [Erdos1053.erdos_1053.variants.guy.R1.H1.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1053.erdos_1053.variants.guy.R1.H1.R1.H3.lean): It discharges this exact sibling obligation:
+
+```lean
+∀ b d r : ℕ, Odd d → {m : ℕ | Odd m ∧ d * σ 1 m = b * m ∧ m.primeFactors.card ≤ r}.Finite
+```
+- [Erdos1053.erdos_1053.variants.guy.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1053.erdos_1053.variants.guy.R1.H2.R1.H1.lean): It discharges this exact sibling obligation:
+
+```lean
+∀ r k : ℕ, 3 ≤ k → Even k → {n ∈ S k | n.primeFactors.card ≤ r}.Finite
+```
 
 ## Remaining Lean goal
 

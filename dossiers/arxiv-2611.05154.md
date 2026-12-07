@@ -2,13 +2,11 @@
 
 **Left to Solve ID** `arxiv-2611.05154`
 
-The problem asks for the assertion in the exact Lean declaration below. Its selected frontier consists of 4 open input(s). [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2611.05154.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2611.05154)
+Characterize strong Lᵖ boundedness of a generalized spherical maximal operator, including its critical boundary. The selected leaves separate necessity, two interior ranges and an endpoint estimate. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2611.05154.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2611.05154)
 
 ## Reduction and accepted work
 
 The linked reductions derive the root conditionally from the following frontier. Every listed leaf is still required; these reductions do not prove their own hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/arxiv-2611.05154.R1.lean)
-
-
 
 The selected route lists its open inputs below.
 

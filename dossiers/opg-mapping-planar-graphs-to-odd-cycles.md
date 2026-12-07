@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `opg-mapping-planar-graphs-to-odd-cycles`
 
-Conjecture: Every planar graph of girth `≥ 4k` has a homomorphism to `C_{2k+1}`. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/opg-mapping-planar-graphs-to-odd-cycles.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-mapping-planar-graphs-to-odd-cycles)
+For each k≥1, prove every finite planar graph of girth at least 4k admits a graph homomorphism to the cycle of length 2k+1. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/opg-mapping-planar-graphs-to-odd-cycles.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-mapping-planar-graphs-to-odd-cycles)
 
 ## Reduction and accepted work
 
@@ -26,4 +26,4 @@ For k=1 connect the goal to planar triangle-free graph 3-coloring, then examine 
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki reported no existing dossier. Upstream revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/opg-mapping-planar-graphs-to-odd-cycles.lean`, `proofs/opg-mapping-planar-graphs-to-odd-cycles.lean`. The checks cover the indexed declarations and exact proof paths in the pinned, nontruncated proof tree. Declaration records are the source evidence; full Lean sources and proposed arguments were not compiled. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/opg-mapping-planar-graphs-to-odd-cycles)
+Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki reported no existing dossier. Upstream revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/opg-mapping-planar-graphs-to-odd-cycles.lean`. The checks cover the indexed declarations and exact proof paths in the pinned, nontruncated proof tree. Declaration records are the source evidence; full Lean sources and proposed arguments were not compiled. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/opg-mapping-planar-graphs-to-odd-cycles)

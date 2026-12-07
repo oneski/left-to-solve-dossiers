@@ -6,7 +6,7 @@ For sufficiently many edges, the graph formed from a clique by adjoining one par
 
 ## Reduction and accepted work
 
-Follow [Erdos545.erdos_545.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos545.erdos_545.R1.lean) → [Erdos545.erdos_545.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos545.erdos_545.R1.H2.R1.lean). Each reduction proves its parent conditionally on its named hypotheses; the open frontier below contains the outstanding inputs.
+[Erdos545.erdos_545.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos545.erdos_545.R1.lean) reduces `Erdos545.erdos_545` to its named hypotheses; [Erdos545.erdos_545.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos545.erdos_545.R1.H2.R1.lean) reduces `Erdos545.erdos_545.R1.H2` to its named hypotheses. These are branches of the selected reduction tree, with the remaining inputs listed below.
 
 Accepted [Erdos545.erdos_545.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos545.erdos_545.R1.H1.lean) canonicalizes an isolate-free m-edge graph to Fin v with v≤2m while preserving its Ramsey number.
 
