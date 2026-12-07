@@ -10,9 +10,9 @@ The selected route is conditional: its reduction derives the parent from its hyp
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/HasseWeil.exists_hasAnalyticContinuation_rat.R1.H1.lean), [R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R1.H2.lean).
 
-The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/HasseWeil.exists_hasAnalyticContinuation_rat.R1.H1.lean#L1942-L1961) contributes Analyticity on the half-plane of absolute convergence..
+[HasseWeil.exists_hasAnalyticContinuation_rat.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/HasseWeil.exists_hasAnalyticContinuation_rat.R1.H1.lean) discharges the sibling obligation: Analyticity on the half-plane of absolute convergence.
 
-The indexed accepted declaration [HasseWeilR1H1.stepanov_master_deriv](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R1.H2.lean#L631-L679) contributes `{κ : Type*} [CommRing κ] {p : ℕ} [CharP κ p] (hp_odd : p % 2 = 1) (f A B : κ[X]) (r : ℕ) : (C 2 * f) ^ r * derivative^[r] (A + B * f ^ ((p - 1) / 2)) = iterU f r A + iterV f r B * f ^ ((p - 1) / 2)`.
+[HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/HasseWeil.exists_hasAnalyticContinuation_rat.R1.H2.R1.H2.lean) discharges the sibling obligation: Analyticity of the elliptic-curve series on the half-plane of absolute convergence.
 
 ## Remaining Lean goal
 

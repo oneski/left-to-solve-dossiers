@@ -10,7 +10,7 @@ The selected route is conditional: its reduction derives the parent from its hyp
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RudinsConjecture.rudins_conjecture.R1.H1.lean).
 
-The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RudinsConjecture.rudins_conjecture.R1.H1.lean#L5-L14) contributes Bridge: an integer bound `Q(N)² ≤ C N` gives `Q(N) = O(√N)`..
+[RudinsConjecture.rudins_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RudinsConjecture.rudins_conjecture.R1.H1.lean) discharges the sibling obligation: Bridge: an integer bound `Q(N)² ≤ C N` gives `Q(N) = O(√N)`.
 
 ## Remaining Lean goal
 

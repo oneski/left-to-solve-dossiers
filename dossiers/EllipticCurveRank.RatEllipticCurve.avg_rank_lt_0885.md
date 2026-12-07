@@ -17,7 +17,7 @@ Accepted proof files on this route include [R1.H1.R2.H1](https://github.com/left
 ```lean
 (∀ E : RatEllipticCurve, Finite (E.toWeierstrass.Point ⧸ LinearMap.range ((5 : ℤ) • LinearMap.id : E.toWeierstrass.Point →ₗ[ℤ] E.toWeierstrass.Point))) ∧ ∀ ε : ℝ, 0 < ε → ∀ᶠ H : ℕ in atTop, (∑ᶠ E : heightLE H, (Nat.card (E.1.toWeierstrass.Point ⧸ LinearMap.range ((5 : ℤ) • LinearMap.id : E.1.toWeierstrass.Point →ₗ[ℤ] E.1.toWeierstrass.Point)) : ℝ)) / (heightLE H).ncard ≤ 6 + ε
 ```
-- `EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R1.H2.R2.H2` · [Lean declaration 811605](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R1.H2.R2.lean#L205-L215).
+- `EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R1.H2.R2.H2` · [Lean declaration 811605](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R1.H2.R2.lean#L205-L215). For every positive error δ and sufficiently large height bound, extract from the full finite height set a subfamily of relative size at least 0.5501−δ with an integer statistic s. Zero s must force the point quotient by five to be finite of size at most one; at least a 0.5−δ fraction of the subfamily has even s, and its mean of 5^s is at most 6+δ.
 
 ## Proof lead
 

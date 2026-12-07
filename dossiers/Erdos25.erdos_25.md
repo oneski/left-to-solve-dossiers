@@ -10,7 +10,7 @@ The selected route is conditional: its reduction derives the parent from its hyp
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos25.erdos_25.R1.H1.lean).
 
-The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos25.erdos_25.R1.H1.lean#L77-L77) contributes Canonical-`ℕ`-residue and Cauchy-completeness bridge: the reciprocal-precision Cauchy criterion for canonical-residue sieves implies `Erdos25.erdos_25`..
+[Erdos25.erdos_25.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos25.erdos_25.R1.H1.lean) discharges the sibling obligation: Canonical-`ℕ`-residue and Cauchy-completeness bridge: the reciprocal-precision Cauchy criterion for canonical-residue sieves implies `Erdos25.erdos_25`.
 
 ## Remaining Lean goal
 

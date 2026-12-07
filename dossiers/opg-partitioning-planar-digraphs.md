@@ -10,11 +10,11 @@ The selected route is conditional: its reduction derives the parent from its hyp
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-partitioning-planar-digraphs.R1.H1.lean), [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-partitioning-planar-digraphs.R1.H2.lean), [R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-partitioning-planar-digraphs.R1.H3.lean).
 
-The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-partitioning-planar-digraphs.R1.H1.lean#L9-L34) contributes Elementary restriction of a plane drawing to an induced subgraph..
+[opg-partitioning-planar-digraphs.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-partitioning-planar-digraphs.R1.H1.lean) discharges the sibling obligation: Elementary restriction of a plane drawing to an induced subgraph.
 
-The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-partitioning-planar-digraphs.R1.H2.lean#L45-L108) contributes Elementary dichromatic criticality lemma: a vertex with at most one outneighbor or at most one inneighbor can always be colored last..
+[opg-partitioning-planar-digraphs.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-partitioning-planar-digraphs.R1.H2.lean) discharges the sibling obligation: Elementary dichromatic criticality lemma: a vertex with at most one outneighbor or at most one inneighbor can always be colored last.
 
-The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-partitioning-planar-digraphs.R1.H3.lean#L39-L73) contributes Elementary strongly connected component gluing: a non-strongly-connected graph is colorable whenever all its proper induced subgraphs are colorable. Every directed cycle lies in one strongly connected component..
+[opg-partitioning-planar-digraphs.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-partitioning-planar-digraphs.R1.H3.lean) discharges the sibling obligation: Elementary strongly connected component gluing: a non-strongly-connected graph is colorable whenever all its proper induced subgraphs are colorable. Every directed cycle lies in one strongly connected component.
 
 ## Remaining Lean goal
 

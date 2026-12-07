@@ -12,7 +12,7 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 ## Remaining Lean goal
 
-- `opg-p-vs-bpp.R1.H2` · [Lean declaration 1020123](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-p-vs-bpp.R1.lean#L41-L52).
+- `opg-p-vs-bpp.R1.H2` · [Lean declaration 1020123](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-p-vs-bpp.R1.lean#L41-L52). Given a polynomial random-bit budget and a polynomial-time verifier whose acceptance probability is always at most one-third or at least two-thirds, construct a polynomial-time decider for its majority outcome.
 
 ## Proof lead
 

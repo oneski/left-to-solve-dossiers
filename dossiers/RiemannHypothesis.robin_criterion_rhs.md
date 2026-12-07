@@ -10,9 +10,9 @@ The selected route is conditional: its reduction derives the parent from its hyp
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannHypothesis.robin_criterion_rhs.R1.H1.lean), [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannHypothesis.robin_criterion_rhs.R1.H2.lean).
 
-The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannHypothesis.robin_criterion_rhs.R1.H1.lean#L41-L49) contributes A finite integer certificate excludes all small maximizers using the single witness 55440. The comparison contains no real powers or logarithms..
+[RiemannHypothesis.robin_criterion_rhs.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannHypothesis.robin_criterion_rhs.R1.H1.lean) discharges the sibling obligation: A finite integer certificate excludes all small maximizers using the single witness 55440. The comparison contains no real powers or logarithms.
 
-The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannHypothesis.robin_criterion_rhs.R1.H2.lean#L418-L420) contributes The finite interval below the point where the tangent exponent is at most 1/28..
+[RiemannHypothesis.robin_criterion_rhs.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannHypothesis.robin_criterion_rhs.R1.H2.lean) discharges the sibling obligation: The finite interval below the point where the tangent exponent is at most 1/28.
 
 ## Remaining Lean goal
 

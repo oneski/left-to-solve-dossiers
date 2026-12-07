@@ -10,7 +10,7 @@ The selected route is conditional: its reduction derives the parent from its hyp
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wpc-hilbert-13-algebraic.R1.H1.lean).
 
-The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wpc-hilbert-13-algebraic.R1.H1.lean#L239-L254) contributes A construction of one root gives all seven in one tower, with a step of degree divisible by seven..
+[wpc-hilbert-13-algebraic.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wpc-hilbert-13-algebraic.R1.H1.lean) discharges the sibling obligation: A construction of one root gives all seven in one tower, with a step of degree divisible by seven.
 
 ## Remaining Lean goal
 

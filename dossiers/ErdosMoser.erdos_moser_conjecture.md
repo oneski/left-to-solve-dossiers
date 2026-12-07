@@ -10,6 +10,10 @@ The selected route is conditional: its reduction derives the parent from its hyp
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ErdosMoser.erdos_moser_conjecture.R1.H1.lean), [R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ErdosMoser.erdos_moser_conjecture.R1.H2.R2.H1.lean).
 
+[ErdosMoser.erdos_moser_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ErdosMoser.erdos_moser_conjecture.R1.H1.lean) discharges the sibling obligation: `Prop := ∀ k m : ℕ, 0 < k → 0 < m → Odd k → ErdosMoser.powerSum k m = m ^ k → k = 1 ∧ m = 3`.
+
+[ErdosMoser.erdos_moser_conjecture.R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ErdosMoser.erdos_moser_conjecture.R1.H2.R2.H1.lean) discharges the sibling obligation: Step H1 (Gallot-Moree-Zudilin 2010): analytic approximation and continued fraction convergent of log 2.
+
 ## Remaining Lean goal
 
 - `ErdosMoser.erdos_moser_conjecture.R1.H2.R2.H2` · [Lean declaration 925382](https://wiki.lefttosolve.com/api/decl/925382). Step H2 (open core, m ≡ 1 mod 3): no even-exponent solution satisfies all Moser/Krzysztofek/Voronoi/MTU/GMZ constraints.

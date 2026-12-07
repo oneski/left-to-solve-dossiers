@@ -10,7 +10,7 @@ The selected route is conditional: its reduction derives the parent from its hyp
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic.R1.H1.lean).
 
-The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic.R1.H1.lean#L5-L73) contributes Reduces Erdős Problem 359 (`isGoodFor_1_asymptotic`: `A k ~ k * log k / log(log k)` for the MacMahon sequence `IsGoodFor A 1`) by unfolding `IsGoodFor A 1` into pure elementary `ℕ` interval-sum non-representability and eliminating `Asymptotics.IsEquivalent` (`~[atTop]`) into the cleared-denominator inequality `|A k * log(log k) - k * log k| * M ≤ k * log k`..
+[Erdos359.erdos_359.variants.isGoodFor_1_asymptotic.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic.R1.H1.lean) discharges the sibling obligation: Reduces Erdős Problem 359 (`isGoodFor_1_asymptotic`: `A k ~ k * log k / log(log k)` for the MacMahon sequence `IsGoodFor A 1`) by unfolding `IsGoodFor A 1` into pure elementary `ℕ` interval-sum non-representability and eliminating `Asymptotics.IsEquivalent` (`~[atTop]`) into the cleared-denominator inequality `|A k * log(log k) - k * log k| * M ≤ k * log k`.
 
 ## Remaining Lean goal
 
