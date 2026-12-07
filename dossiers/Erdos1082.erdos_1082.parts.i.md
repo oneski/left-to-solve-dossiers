@@ -8,7 +8,7 @@ A planar set with no three collinear points should determine at least half as ma
 
 Selected frontier route: [Erdos1082.erdos_1082.parts.i.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1082.erdos_1082.parts.i.R2.lean). The reductions close their targets only after their hypotheses are supplied.
 
-The returned declaration page does not identify a solved sibling on this selected route. Other accepted work is indexed, including [Erdos1082.erdos_1082.parts.i.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1082.erdos_1082.parts.i.R1.H1.lean), [Erdos1082.erdos_1082.parts.i.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1082.erdos_1082.parts.i.R1.H2.R1.H2.R1.H1.lean). These are different nodes and are not proofs of the leaf below. Do not infer that a reduction alone proves its hypothesis.
+The selected R2 matrix route has no solved sibling identified in the returned declaration page. On the alternative R1 route, [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1082.erdos_1082.parts.i.R1.H1.lean) proves the desired distance bound for configurations with at most three distinct distances. The indexed hypothesis cites the one-, two-, and three-distance maxima 3, 5, and 7. That finite-distance classification reduces the alternative route's small cases, but does not prove the algebraic rank obstruction below.
 
 ## Remaining Lean goal
 
