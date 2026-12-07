@@ -10,8 +10,8 @@ The selected route is conditional: its main declarations combine the hypotheses 
 
 Accepted inputs (conclusions from the indexed proof declarations):
 
-- [opg-double-critical-graph-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-double-critical-graph-conjecture.R1.H1.lean) discharges `∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsDoubleCritical G → G.chromaticNumber = 3 → G = ⊤`. This supplies that input only, not the remaining tail.
-- [opg-double-critical-graph-conjecture.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-double-critical-graph-conjecture.R1.H2.lean) discharges `∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsDoubleCritical G → 4 ≤ G.chromaticNumber → G.chromaticNumber ≤ 5 → G = ⊤`. This supplies that input only, not the remaining tail.
+- [opg-double-critical-graph-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-double-critical-graph-conjecture.R1.H1.lean) discharges `∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsDoubleCritical G → G.chromaticNumber = 3 → G = ⊤`. This supplies that input only, not the remaining open goal.
+- [opg-double-critical-graph-conjecture.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-double-critical-graph-conjecture.R1.H2.lean) discharges `∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsDoubleCritical G → 4 ≤ G.chromaticNumber → G.chromaticNumber ≤ 5 → G = ⊤`. This supplies that input only, not the remaining open goal.
 
 ## Remaining Lean goal
 

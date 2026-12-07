@@ -10,7 +10,7 @@ The selected route is conditional: its main declarations combine the hypotheses 
 
 Accepted inputs (conclusions from the indexed proof declarations):
 
-- [arxiv-2602.08286.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2602.08286.R1.H1.lean) discharges `∀ n : ℕ, 1 < n → n ≤ 100 → ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ n = x + y ∧ Nat.Prime (x + n * y) ∧ Nat.Prime (x ^ 2 + n * y ^ 2)`. This supplies that input only, not the remaining tail.
+- [arxiv-2602.08286.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2602.08286.R1.H1.lean) discharges `∀ n : ℕ, 1 < n → n ≤ 100 → ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ n = x + y ∧ Nat.Prime (x + n * y) ∧ Nat.Prime (x ^ 2 + n * y ^ 2)`. This supplies that input only, not the remaining open goal.
 
 ## Remaining Lean goal
 

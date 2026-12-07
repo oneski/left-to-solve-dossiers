@@ -10,7 +10,7 @@ The selected route is conditional: its main declarations combine the hypotheses 
 
 Accepted inputs (conclusions from the indexed proof declarations):
 
-- [LamLitt.lam_litt.variants.omega_integrality_implies_algebraicity.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/LamLitt.lam_litt.variants.omega_integrality_implies_algebraicity.R1.H1.lean) discharges `∀ (f : PowerSeries ℚ) (g : MvRatFunc (Fin 1) ℚ), IsSolutionOfAlgebraicODE 0 f g → ∃ N : ℕ, IsCoeffIntegralAdjointInvNat f N`. This supplies that input only, not the remaining tail.
+- [LamLitt.lam_litt.variants.omega_integrality_implies_algebraicity.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/LamLitt.lam_litt.variants.omega_integrality_implies_algebraicity.R1.H1.lean) discharges `∀ (f : PowerSeries ℚ) (g : MvRatFunc (Fin 1) ℚ), IsSolutionOfAlgebraicODE 0 f g → ∃ N : ℕ, IsCoeffIntegralAdjointInvNat f N`. This supplies that input only, not the remaining open goal.
 
 ## Remaining Lean goal
 
