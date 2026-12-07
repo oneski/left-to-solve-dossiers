@@ -18,7 +18,9 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 The solved inputs supply the following facts:
 
-- [OMA.R_aist_alon_random_permutation_universality_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/aist-alon-random-permutation-universality.R1.lean#L2826-L2828): Intermediate quadratic regime `3 < ε < 255` (corresponding to `k² < n < 64 k²`)..
+- [OMA.R_aist_alon_random_permutation_universality_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/aist-alon-random-permutation-universality.R1.lean#L2826-L2828): Intermediate quadratic regime `3 < ε < 255` (corresponding to `k² < n < 64 k²`).
+
+Reduction composition: [aist-alon-random-permutation-universality.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/aist-alon-random-permutation-universality.R1.lean#L2837-L2844) has conditional conclusion `H1 → H2 → type_of% @OMA.S_aist_alon_random_permutation_universality.main`. These implications require the open inputs below; they are not standalone proofs of the root.
 
 ## Remaining Lean goal
 

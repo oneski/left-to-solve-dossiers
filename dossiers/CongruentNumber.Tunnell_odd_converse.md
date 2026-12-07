@@ -6,8 +6,6 @@ The odd converse of Tunnell’s criterion is reduced to congruent-number stateme
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `CongruentNumber.Tunnell_odd_converse` is reduced by [CongruentNumber.Tunnell_odd_converse.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CongruentNumber.Tunnell_odd_converse.R1.lean).
@@ -27,6 +25,7 @@ The completed inputs contribute:
 ```lean
 ∀ n : ℕ, 127 ≤ n → Squarefree n → (n % 8 = 5 ∨ n % 8 = 7) → CongruentNumber.congruentNumber n
 ```
+
 - `CongruentNumber.Tunnell_odd_converse.R1.H2.R1.H3` · [Lean declaration 808458](https://wiki.lefttosolve.com/api/decl/808458).
 
 ```lean

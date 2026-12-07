@@ -6,8 +6,6 @@ Among squarefree quadratic twists, ranks zero and one are each predicted to occu
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree` is reduced by [EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.squarefree.R1.lean).

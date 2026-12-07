@@ -6,8 +6,6 @@ Arithmetic progressions of three consecutive powerful numbers are conjectured to
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `Erdos938.erdos_938` is reduced by [Erdos938.erdos_938.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos938.erdos_938.R1.lean).

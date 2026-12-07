@@ -6,8 +6,6 @@ An entire power series with Fabry gaps and divergent reciprocal exponents should
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `Erdos517.erdos_517` is reduced by [Erdos517.erdos_517.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos517.erdos_517.R1.lean).

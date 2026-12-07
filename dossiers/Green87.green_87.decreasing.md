@@ -6,8 +6,6 @@ The limiting quantities in Green’s problem 87 should strictly decrease with th
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `Green87.green_87.decreasing` is reduced by [Green87.green_87.decreasing.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green87.green_87.decreasing.R1.lean).

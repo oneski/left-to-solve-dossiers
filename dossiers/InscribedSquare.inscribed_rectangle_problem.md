@@ -22,6 +22,8 @@ The solved inputs supply the following facts:
 
 - [OMA.R_InscribedSquare_inscribed_rectangle_problem_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/InscribedSquare.inscribed_rectangle_problem.R1.lean#L24-L30): establishes `Prop := (∀ (γ : Circle → ℝ²), IsEmbedding γ → γ 1 = 0 → dist (γ 1) (γ (-1)) = 1 → ∀ r : ℝ, 1 ≤ r → ∃ t₁ t₂ t₃ t₄ : Circle, IsRectangle (γ t₁) (γ t₂) (γ t₃) (γ t₄) r) → (∀ (γ : Circle → ℝ²), IsEmbedding γ → ∀ r : ℝ, r > 0 → ∃ t₁ t₂ t₃ t₄, IsRectangle (γ t₁) (γ t₂) (γ t₃) (γ t₄) r)`.
 
+Reduction composition: [InscribedSquare.inscribed_rectangle_problem.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/InscribedSquare.inscribed_rectangle_problem.R1.lean#L38-L39) has conditional conclusion `H1 → H2 → type_of% @InscribedSquare.inscribed_rectangle_problem`. These implications require the open inputs below; they are not standalone proofs of the root.
+
 ## Remaining Lean goal
 
 - `InscribedSquare.inscribed_rectangle_problem.R1.H2` · [Lean declaration 931188](https://wiki.lefttosolve.com/api/decl/931188).

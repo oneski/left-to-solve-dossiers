@@ -6,8 +6,6 @@ Finite planar point sets with few distinct distances are studied through lower b
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `erdos-132` is reduced by [erdos-132.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-132.R1.lean).
@@ -32,6 +30,7 @@ The completed inputs contribute:
 ```lean
 ∀ A : Finset (EuclideanSpace ℝ (Fin 2)), 5 ≤ A.card → (A.offDiag.image (fun p => dist p.1 p.2)).card ≤ A.card / 2 → (A.card ≤ 8 ∨ ∀ q ∈ A, ∃ c ∈ A.erase q, c ∈ convexHull ℝ (↑((A.erase q).erase c) : Set (EuclideanSpace ℝ (Fin 2)))) → 2 ≤ (rareDistances A).card
 ```
+
 - `erdos-132.R1.H2.R1.H2.R1.H2` · [Lean declaration 959213](https://wiki.lefttosolve.com/api/decl/959213).
 
 ```lean

@@ -6,8 +6,6 @@ The mean absolute two-point Liouville correlation tends to zero when the shift w
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point` is reduced by [ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.lean).

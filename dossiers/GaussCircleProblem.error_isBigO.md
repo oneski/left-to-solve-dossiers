@@ -19,7 +19,9 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 The solved inputs supply the following facts:
 
-- [OMA.R_GaussCircleProblem_error_isBigO_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/GaussCircleProblem.error_isBigO.R1.lean#L20-L24): Bridge: the fixed-exponent family gives an `o(1)` exponent error (diagonal argument)..
+- [OMA.R_GaussCircleProblem_error_isBigO_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/GaussCircleProblem.error_isBigO.R1.lean#L20-L24): Bridge: the fixed-exponent family gives an `o(1)` exponent error (diagonal argument).
+
+Reduction composition: [GaussCircleProblem.error_isBigO.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/GaussCircleProblem.error_isBigO.R1.lean#L31-L31) has conditional conclusion `H1 → H2 → type_of% @GaussCircleProblem.error_isBigO`. These implications require the open inputs below; they are not standalone proofs of the root.
 
 ## Remaining Lean goal
 

@@ -6,8 +6,6 @@ The two-colour van der Waerden threshold is reduced to a palindromic case and a 
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `Green14.W_3_18` is reduced by [Green14.W_3_18.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green14.W_3_18.R2.lean).
@@ -31,6 +29,7 @@ The completed inputs contribute:
 ```lean
 ∀ (n : Nat) (_ : n % 2 = 1), (∃ c : Nat → Bool, (∀ x < n, c (n-1-x)=c x) ∧ ∀ (b : Bool) (a d : Nat), 0 < d → a+((if b then 18 else 3)-1)*d<n → ∃ t < (if b then 18 else 3), c (a+t*d)=b) ↔ n ≤ 311
 ```
+
 - `Green14.W_3_18.R2.H3` · [Lean declaration 928082](https://wiki.lefttosolve.com/api/decl/928082).
 
 ```lean

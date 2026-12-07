@@ -20,6 +20,8 @@ The solved inputs supply the following facts:
 
 - [OMA.R_wp_are_there_infinitely_many_cousin_primes_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-are-there-infinitely-many-cousin-primes.R1.lean#L23-L27): establishes `Prop := (∀ N : ℕ, ∃ k : ℕ, max N 1 ≤ k ∧ ∀ q : ℕ, q.Prime → 5 ≤ q → q ^ 2 ≤ 6 * k + 5 → ¬ q ∣ (6 * k + 1) ∧ ¬ q ∣ (6 * k + 5)) → {p : ℕ | IsCousinPrime p}.Infinite`.
 
+Reduction composition: [wp-are-there-infinitely-many-cousin-primes.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-are-there-infinitely-many-cousin-primes.R1.lean#L34-L35) has conditional conclusion `H1 → H2 → type_of% @OMA.S_wp_are_there_infinitely_many_cousin_primes.main`. These implications require the open inputs below; they are not standalone proofs of the root.
+
 ## Remaining Lean goal
 
 - `wp-are-there-infinitely-many-cousin-primes.R1.H2` · [Lean declaration 1021786](https://wiki.lefttosolve.com/api/decl/1021786).

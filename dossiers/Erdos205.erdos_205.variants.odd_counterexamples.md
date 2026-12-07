@@ -6,8 +6,6 @@ Construct arbitrarily large odd moduli whose common factors with a shifted power
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `Erdos205.erdos_205.variants.odd_counterexamples` is reduced by [Erdos205.erdos_205.variants.odd_counterexamples.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos205.erdos_205.variants.odd_counterexamples.R1.lean).

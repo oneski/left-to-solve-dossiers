@@ -21,6 +21,8 @@ The solved inputs supply the following facts:
 
 - [OMA.R_Schanuel_schanuel_conjecture_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Schanuel.schanuel_conjecture.R1.lean#L21-L28): establishes `Prop := (∀ (n : ℕ) (w : Fin n → ℂ), 1 ≤ n → LinearIndependent ℚ w → (∀ i : Fin n, 1 ≤ ‖w i‖) → (∀ i j : Fin n, i ≠ j → 1 ≤ ‖w i - w j‖) → ∃ t : Fin n → ℂ, (∀ i : Fin n, t i ∈ adjoin ℚ (Set.range w ∪ Set.range (Complex.exp ∘ w))) ∧ AlgebraicIndependent ℚ t) → (∀ (n : ℕ) (z : Fin n → ℂ), LinearIndependent ℚ z → (n : Cardinal) ≤ Algebra.trdeg ℚ (adjoin ℚ (Set.range z ∪ Set.range (cexp ∘ z))))`.
 
+Reduction composition: [Schanuel.schanuel_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Schanuel.schanuel_conjecture.R1.lean#L37-L38) has conditional conclusion `H1 → H2 → type_of% @Schanuel.schanuel_conjecture`. These implications require the open inputs below; they are not standalone proofs of the root.
+
 ## Remaining Lean goal
 
 - `Schanuel.schanuel_conjecture.R1.H2` · [Lean declaration 947387](https://wiki.lefttosolve.com/api/decl/947387).

@@ -6,8 +6,6 @@ The chromatic number of a random graph should resist concentration in arbitraril
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `erdos-1156` is reduced by [erdos-1156.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-1156.R1.lean).

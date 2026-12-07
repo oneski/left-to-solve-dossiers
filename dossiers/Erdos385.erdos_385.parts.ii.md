@@ -18,7 +18,9 @@ Accepted proof files on this route include [R2.H1](https://github.com/lefttosolv
 
 The solved inputs supply the following facts:
 
-- [OMA.R_Erdos385_erdos_385_parts_ii_R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos385.erdos_385.parts.ii.R2.lean#L18-L20): Bridge: an eventual composite witness `m < n` with `n + M ≤ m + p(m)` gives `F(n) - n ≥ M` eventually..
+- [OMA.R_Erdos385_erdos_385_parts_ii_R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos385.erdos_385.parts.ii.R2.lean#L18-L20): Bridge: an eventual composite witness `m < n` with `n + M ≤ m + p(m)` gives `F(n) - n ≥ M` eventually.
+
+Reduction composition: [Erdos385.erdos_385.parts.ii.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos385.erdos_385.parts.ii.R2.lean#L26-L26) has conditional conclusion `H1 → H2 → type_of% @Erdos385.erdos_385.parts.ii`. These implications require the open inputs below; they are not standalone proofs of the root.
 
 ## Remaining Lean goal
 

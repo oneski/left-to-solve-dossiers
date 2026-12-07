@@ -20,7 +20,7 @@ Green14.W 3 21 ≤ 416
 
 ## Proof lead
 
-Construct a finite certificate that every 3-colouring of the relevant initial interval contains the forbidden progression encoded by W 3 21. First unfold W to confirm the progression lengths and endpoint convention; a SAT unsatisfiability certificate needs a Lean-checked decoding theorem and proof checker. No new computation or Lean check was run for this dossier. This is an unverified research lead.
+Construct a finite certificate that every colouring of the relevant initial interval contains the forbidden progression encoded by W 3 21. First unfold W to confirm the progression lengths and endpoint convention; a SAT unsatisfiability certificate needs a Lean-checked decoding theorem and proof checker. No new computation or Lean check was run for this dossier. This is an unverified research lead.
 
 ## Verification
 

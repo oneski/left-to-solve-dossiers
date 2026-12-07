@@ -6,8 +6,6 @@ A multicoloured complete graph should contain either a prescribed coloured patte
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `opg-multicolour-erdos-hajnal-conjecture` is reduced by [opg-multicolour-erdos-hajnal-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-multicolour-erdos-hajnal-conjecture.R1.lean).

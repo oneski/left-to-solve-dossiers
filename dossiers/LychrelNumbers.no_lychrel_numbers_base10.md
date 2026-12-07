@@ -26,6 +26,7 @@ The completed inputs contribute:
 ```lean
 ∃ k : ℕ, IsPalindrome10 (lychrelStep^[k] 196)
 ```
+
 - `LychrelNumbers.no_lychrel_numbers_base10.R1.H2.R1.H2` · [Lean declaration 933367](https://wiki.lefttosolve.com/api/decl/933367).
 
 ```lean

@@ -20,6 +20,8 @@ The solved inputs supply the following facts:
 
 - [OMA.R_wpc_log_rank_conjecture_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wpc-log-rank-conjecture.R1.lean#L19-L25): establishes `Prop := (∃ (k C : ℕ), 1 ≤ C ∧ ∀ (m n : ℕ) (f : Fin m → Fin n → Bool), 2 ≤ (commMatrix f).rank → (commComplexity f : ℝ) ≤ (C : ℝ) * Real.logb 2 (commMatrix f).rank ^ k) → (∃ (k : ℕ) (C : ℝ), ∀ (X Y : Type) [Fintype X] [Fintype Y] [DecidableEq X] [DecidableEq Y] (f : X → Y → Bool), (commComplexity f : ℝ) ≤ C * Real.logb 2 (commMatrix f).rank ^ k + C)`.
 
+Reduction composition: [wpc-log-rank-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wpc-log-rank-conjecture.R1.lean#L32-L33) has conditional conclusion `H1 → H2 → type_of% @OMA.S_wpc_log_rank_conjecture.main`. These implications require the open inputs below; they are not standalone proofs of the root.
+
 ## Remaining Lean goal
 
 - `wpc-log-rank-conjecture.R1.H2` · [Lean declaration 1024268](https://wiki.lefttosolve.com/api/decl/1024268).

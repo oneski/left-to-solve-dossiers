@@ -18,7 +18,9 @@ Accepted proof files on this route include [R1.H2](https://github.com/lefttosolv
 
 The solved inputs supply the following facts:
 
-- [OMA.R_Erdos261_erdos_261_parts_ii_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos261.erdos_261.parts.ii.R1.lean#L36-L38): A hit of the canonical residual orbit yields a representation with at least two terms..
+- [OMA.R_Erdos261_erdos_261_parts_ii_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos261.erdos_261.parts.ii.R1.lean#L36-L38): A hit of the canonical residual orbit yields a representation with at least two terms.
+
+Reduction composition: [Erdos261.erdos_261.parts.ii.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos261.erdos_261.parts.ii.R1.lean#L40-L43) has conditional conclusion `H1 → H2 → type_of% @Erdos261.erdos_261.parts.ii`. These implications require the open inputs below; they are not standalone proofs of the root.
 
 ## Remaining Lean goal
 

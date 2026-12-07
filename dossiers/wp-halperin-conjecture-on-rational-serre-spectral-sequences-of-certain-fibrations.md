@@ -4,11 +4,7 @@
 
 Prove vanishing of negative-degree derivations on weighted complete intersections. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations)
 
-Root Lean target:
-
-```lean
-∀ (n : ℕ) (weights : Fin n → ℕ) (relations : Fin n → MvPolynomial (Fin n) ℚ), (∀ i, 0 < weights i ∧ Even (weights i)) → (∀ i, ∃ d : ℕ, 0 < d ∧ (relations i).IsWeightedHomogeneous weights d) → let relationList
-```
+The root is the weighted complete-intersection derivation-vanishing assertion; its full statement is linked above (the indexed root signature is truncated).
 
 ## Reduction and accepted work
 
@@ -19,9 +15,11 @@ Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/left
 The solved inputs supply the following facts:
 
 - [OMA.R_wp_halperin_conjecture_on_rational_serre_spectral_sequences_of_certain_fibrations_R1_H1_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.R1.H1.R1.lean#L45-L66): Rank `n = 3` with sorted even positive weights, `D (project (X 0)) = 0`, and
-`D (project (X 1)) = 0`..
+`D (project (X 1)) = 0`.
 - [OMA.R_wp_halperin_conjecture_on_rational_serre_spectral_sequences_of_certain_fibrations_R1_H1_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.R1.H1.R1.lean#L70-L91): Rank `n = 3` with sorted even positive weights, `D (project (X 0)) = 0`, and
-`D (project (X 1)) ≠ 0`..
+`D (project (X 1)) ≠ 0`.
+
+Reduction composition: [wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.R1.lean#L319-L354) has conditional conclusion `H1 → H2 → type_of% @OMA.S_wp_halperin_conjecture_on_rational_serre_spectral_sequences_of_certain_fibrations.main`. [wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.R1.H1.R1.lean#L1600-L1631) has conditional conclusion `H1 → H2 → OMA.R_wp_halperin_conjecture_on_rational_serre_spectral_sequences_of_certain_fibrations_R1.H1`. [wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.R1.H2.R1.lean#L178-L193) has conditional conclusion `H1 → H2 → OMA.R_wp_halperin_conjecture_on_rational_serre_spectral_sequences_of_certain_fibrations_R1.H2`. These implications require the open inputs below; they are not standalone proofs of the root.
 
 ## Remaining Lean goal
 

@@ -6,8 +6,6 @@ The complete k-uniform hypergraph should decompose into tight Hamiltonian cycles
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `wp-walescki-s-theorem-for-hypergraphs` is reduced by [wp-walescki-s-theorem-for-hypergraphs.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-walescki-s-theorem-for-hypergraphs.R1.lean).

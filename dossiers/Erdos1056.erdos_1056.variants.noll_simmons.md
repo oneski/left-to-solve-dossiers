@@ -23,6 +23,8 @@ The solved inputs supply the following facts:
 
 - [OMA.R_Erdos1056_erdos_1056_variants_noll_simmons_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1056.erdos_1056.variants.noll_simmons.R1.lean#L24-L30): establishes `Prop := (∀ k ≥ 1, ∃ (p : ℕ) (_ : p.Prime) (b : Fin (k + 1) → ℕ) (_ : StrictMono b), 1 ≤ b ⟨0, Nat.zero_lt_succ k⟩ ∧ b ⟨k, Nat.lt_succ_self k⟩ ≤ p ∧ Erdos1056.AllModProdEqualsOne p b) → ∀ᶠ k in Filter.atTop, ∃ (p : ℕ) (_ : p.Prime) (Q : Fin k → ℕ) (_ : StrictMono Q) (_ : ∀ i, Q i < p), ∀ i j : Fin k, (Q i).factorial ≡ (Q j).factorial [MOD p]`.
 
+Reduction composition: [Erdos1056.erdos_1056.variants.noll_simmons.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1056.erdos_1056.variants.noll_simmons.R1.lean#L37-L38) has conditional conclusion `H1 → H2 → type_of% @Erdos1056.erdos_1056.variants.noll_simmons`. These implications require the open inputs below; they are not standalone proofs of the root.
+
 ## Remaining Lean goal
 
 - `Erdos1056.erdos_1056.variants.noll_simmons.R1.H2` · [Lean declaration 878739](https://wiki.lefttosolve.com/api/decl/878739).

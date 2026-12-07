@@ -20,6 +20,8 @@ The frontier combines the following conditional reductions. [R3](https://github.
 
 The selected route lists its open inputs below.
 
+Reduction composition: [OeisA1157.conjecture.R3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OeisA1157.conjecture.R3.lean#L176-L182) has conditional conclusion `H1 → H2 → type_of% @OeisA1157.conjecture`. These implications require the open inputs below; they are not standalone proofs of the root.
+
 ## Remaining Lean goal
 
 - `OeisA1157.conjecture.R3.H1` · [Lean declaration 935358](https://wiki.lefttosolve.com/api/decl/935358).

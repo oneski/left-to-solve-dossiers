@@ -19,7 +19,9 @@ Accepted proof files on this route include [R2.H1](https://github.com/lefttosolv
 
 The solved inputs supply the following facts:
 
-- [OMA.R_Erdos985_erdos_985_R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos985.erdos_985.R2.lean#L16-L18): The finite range, including the prime at the threshold..
+- [OMA.R_Erdos985_erdos_985_R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos985.erdos_985.R2.lean#L16-L18): The finite range, including the prime at the threshold.
+
+Reduction composition: [Erdos985.erdos_985.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos985.erdos_985.R2.lean#L33-L40) has conditional conclusion `H1 → H2 → H3 → type_of% @Erdos985.erdos_985`. These implications require the open inputs below; they are not standalone proofs of the root.
 
 ## Remaining Lean goal
 

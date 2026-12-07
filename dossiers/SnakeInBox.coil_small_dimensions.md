@@ -6,8 +6,6 @@ Upper bounds for induced cycles in the seven- and eight-dimensional hypercubes r
 
 ## Reduction and accepted work
 
-
-
 The selected conditional reduction tree is:
 
 - `SnakeInBox.coil_small_dimensions` is reduced by [SnakeInBox.coil_small_dimensions.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/SnakeInBox.coil_small_dimensions.R1.lean).
@@ -28,6 +26,7 @@ The completed inputs contribute:
 ```lean
 let R (a b : BitVec 6) := (a ^^^ b).toNat ∈ ({0,1,2,4,8,16,32} : Finset ℕ) ∀ E O : Finset (BitVec 6), 0 ∈ E → 25 ≤ E.card → (∀ v ∈ E, (O.filter (R v)).card=2) → (∀ w ∈ O, (E.filter (R w)).card=2) → (∀ u ∈ ([0,1,8,10,15,18,21,22,24,26,31,35,36,38,39,40,45,47,48,49,57,60,62,63] : List ℕ), ∀ i < 40, ∀ j < i, E ≠ Finset.univ.filter (fun a : BitVec 6 => let added : Array ℕ := #[2,3,4,5,6,7,9,11,12,13,14,16,17,19,20,23,25,27,28,29,30,32,33,34,37,41,42,43,44,46,50,51,52,53,54,55,56,58,59,61] (((0xd203a1d885648503 : ℕ) ^^^ (1 <<< u)) ||| (1 <<< added[i]!) ||| (1 <<< added[j]!)).testBit a.toNat)) → E ≠ univ.filter (fun a : BitVec 6 => (0xd223a15a85648581 : ℕ).testBit a.toNat) → ∃ A : Finset (BitVec 6), A ⊆ E ∧ A.Nonempty ∧ (E \ A).Nonempty ∧ (O.filter (fun w => (A.filter (R w)).card=1)).card<2
 ```
+
 - `SnakeInBox.coil_small_dimensions.R1.H4` · [Lean declaration 948161](https://wiki.lefttosolve.com/api/decl/948161).
 
 ```lean

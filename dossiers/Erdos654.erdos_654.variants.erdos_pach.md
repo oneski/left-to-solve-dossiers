@@ -21,7 +21,9 @@ Accepted proof files on this route include [R1.H2](https://github.com/lefttosolv
 The solved inputs supply the following facts:
 
 - [OMA.R_Erdos654_erdos_654_variants_erdos_pach_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos654.erdos_654.variants.erdos_pach.R1.lean#L50-L52): In a planar set with no three collinear points, the perpendicular bisector of
-two distinct points meets the set in at most two points..
+two distinct points meets the set in at most two points.
+
+Reduction composition: [Erdos654.erdos_654.variants.erdos_pach.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos654.erdos_654.variants.erdos_pach.R1.lean#L54-L132) has conditional conclusion `H1 → H2 → type_of% @Erdos654.erdos_654.variants.erdos_pach`. These implications require the open inputs below; they are not standalone proofs of the root.
 
 ## Remaining Lean goal
 
