@@ -8,9 +8,7 @@ For each finite graph H, construct a minor-monotone numerical parameter whose bo
 
 The indexed problem is statement-only: no reduction or accepted proof is listed. Prove the root theorem directly.
 
-The wiki record contains the statement and no accepted reductions, so the root is the remaining goal.
-
-The selected route lists its open inputs below.
+The open input is the root theorem listed below.
 
 ## Remaining Lean goal
 
