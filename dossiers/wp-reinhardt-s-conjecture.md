@@ -12,7 +12,7 @@ The linked reductions are conditional implications, not proofs of the root. Foll
 
 The selected route lists its open inputs below.
 
-Indexed proved bridges in the reduction: [latticePackingDensity_le_one](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-reinhardt-s-conjecture.R1.lean#L469-L479): Every compact convex planar set satisfies `latticePackingDensity K ≤ 1`. [latticePackingDensity_parallelogram_eq_one](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-reinhardt-s-conjecture.R1.lean#L483-L586): Every centrally symmetric parallelogram `T '' [-1, 1]²` has exact lattice packing density `1`,
+Indexed proved bridges on this route: [latticePackingDensity_le_one](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-reinhardt-s-conjecture.R1.lean#L469-L479): Every compact convex planar set satisfies `latticePackingDensity K ≤ 1`. [latticePackingDensity_parallelogram_eq_one](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-reinhardt-s-conjecture.R1.lean#L483-L586): Every centrally symmetric parallelogram `T '' [-1, 1]²` has exact lattice packing density `1`,
 resolving Reinhardt conjecture unconditionally for all parallelograms. These helpers do not discharge the open leaves.
 
 ## Remaining Lean goal

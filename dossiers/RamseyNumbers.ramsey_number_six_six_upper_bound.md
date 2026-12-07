@@ -6,11 +6,13 @@ Prove R(6,6)≤165: every graph on165 vertices has a six-vertex clique or a six-
 
 ## Reduction and accepted work
 
-The selected route splits the root into the following exact open inputs; every reduction remains conditional on its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.lean)
+The selected route splits the root into the following exact open inputs; every reduction remains conditional on its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.lean) · [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.lean)
 
 Accepted proof files on this route include [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H1.lean), [R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H3.lean).
 
-Accepted sibling contributions: `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H1` proves `Prop := IsGraphRamsey 18 3 6`. `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H3` proves `Prop := ∀ (G : SimpleGraph (Fin 165)) [DecidableRel G.Adj], (∀ v, 80 ≤ G.degree v ∧ G.degree v ≤ 84) → (∀ u v, G.Adj u v → (G.neighborFinset u ∩ G.neighborFinset v).card ≤ 40) → (∀ u v, Gᶜ.Adj u v → (Gᶜ.neighborFinset u ∩ Gᶜ.neighborFinset v).card ≤ 40) → G.CliqueFree 6 → Gᶜ.CliqueFree 6 → False`.
+Accepted sibling contributions: `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H1` supplies: **Off-diagonal Ramsey bound $R(3, 6) \le 18$** (Kéry 1964).. `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H3` supplies: **Extremal 165-vertex exclusion** (Mackey 1994 / Angeltveit–McKay): no `(6, 6)`-free simple
+graph on `165` vertices has all degrees in `[80, 84]` and every edge in `G` and `Gᶜ` having at
+most `40` common neighbors in the same color..
 
 ## Remaining Lean goal
 

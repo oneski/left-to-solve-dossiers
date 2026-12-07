@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `CarmichaelTotient.carchimaelTotient_bound`
 
-Force a large finite product from sets closed under specified prime-producing operations. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CarmichaelTotient.lean#L66) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/CarmichaelTotient.carchimaelTotient_bound)
+Prove the stated bounded form of Carmichael’s totient conjecture for every positive n<10^(10^10). The remaining route forces a huge product from sets closed under two specified prime-generating rules. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CarmichaelTotient.lean#L66) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/CarmichaelTotient.carchimaelTotient_bound)
 
 ## Reduction and accepted work
 
@@ -25,12 +25,12 @@ of `φ(d)` divides `n`, `e > 0` divides `n / d` with every prime factor of `e` d
 
 ## Remaining Lean goal
 
-- `CarmichaelTotient.carchimaelTotient_bound.R1.H1` · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/CarmichaelTotient.carchimaelTotient_bound.R1.lean#L456-L462) · [Lean declaration 806371](https://wiki.lefttosolve.com/api/decl/806371).
+- `CarmichaelTotient.carchimaelTotient_bound.R1.H1` · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/CarmichaelTotient.carchimaelTotient_bound.R1.lean#L456-L462) · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/CarmichaelTotient.carchimaelTotient_bound.R1.lean#L456-L462) · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/CarmichaelTotient.carchimaelTotient_bound.R1.lean#L456-L462) · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/CarmichaelTotient.carchimaelTotient_bound.R1.lean#L456-L462) · [Lean declaration 806371](https://wiki.lefttosolve.com/api/decl/806371).
 
 ```lean
 ∀ S : Set ℕ, (∀ T : Finset ℕ, (∀ q ∈ T, q ∈ S) → (6 * ∏ q ∈ T, q + 1).Prime → 6 * ∏ q ∈ T, q + 1 ∈ S) → (∀ T : Finset ℕ, (∀ q ∈ T, q ∈ S) → (12 * ∏ q ∈ T, q + 1).Prime → 12 * ∏ q ∈ T, q + 1 ∈ S) → ∃ F : Finset ℕ, (∀ p ∈ F, p ∈ S) ∧ 10 ^ (10 ^ 10) ≤ 36 * ∏ p ∈ F, p ^ 2
 ```
-- `CarmichaelTotient.carchimaelTotient_bound.R1.H2` · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/CarmichaelTotient.carchimaelTotient_bound.R1.lean#L467-L473) · [Lean declaration 806372](https://wiki.lefttosolve.com/api/decl/806372).
+- `CarmichaelTotient.carchimaelTotient_bound.R1.H2` · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/CarmichaelTotient.carchimaelTotient_bound.R1.lean#L467-L473) · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/CarmichaelTotient.carchimaelTotient_bound.R1.lean#L467-L473) · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/CarmichaelTotient.carchimaelTotient_bound.R1.lean#L467-L473) · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/CarmichaelTotient.carchimaelTotient_bound.R1.lean#L467-L473) · [Lean declaration 806372](https://wiki.lefttosolve.com/api/decl/806372).
 
 ```lean
 ∀ S : Set ℕ, (∀ T : Finset ℕ, (∀ q ∈ T, q ∈ S) → (6 * ∏ q ∈ T, q + 1).Prime → 6 * ∏ q ∈ T, q + 1 ∈ S) → (∀ T : Finset ℕ, (∀ q ∈ T, q ∈ S) → (18 * ∏ q ∈ T, q + 1).Prime → 18 * ∏ q ∈ T, q + 1 ∈ S) → ∃ F : Finset ℕ, (∀ p ∈ F, p ∈ S) ∧ 10 ^ (10 ^ 10) ≤ 108 * ∏ p ∈ F, p ^ 2

@@ -23,6 +23,7 @@ The selected route lists its open inputs below.
 ```lean
 ∀ k : ℕ, ∃ L : ℕ, ∀ m : ℕ, 0 < m → ∀ a : Fin k → ℕ, (∀ I : Finset (Fin k), I.Nonempty → ¬ (2 ^ m : ℕ) ∣ ∑ i ∈ I, a i) → ∃ col : ℕ → Fin L, ∀ (I : Finset (Fin k)) (u : Fin k → ℕ), I.Nonempty → (∀ i ∈ I, Odd (u i)) → (∀ i ∈ I, ∀ j ∈ I, col (u i) = col (u j)) → ¬ (2 ^ m : ℕ) ∣ ∑ i ∈ I, a i * u i
 ```
+
 - `Green21.green_21.variants.milicevic.R1.H2` · [Lean declaration 928557](https://wiki.lefttosolve.com/api/decl/928557).
 
 ```lean
@@ -35,4 +36,4 @@ For H1 color odd multipliers by suitably many binary digits after normalizing co
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Green21.green_21.variants.milicevic.lean`, `proofs/Green21.green_21.variants.milicevic.R1.H1.lean`, `proofs/Green21.green_21.variants.milicevic.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Green21.green_21.variants.milicevic)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Green21.green_21.variants.milicevic.lean`, `proofs/Green21.green_21.variants.milicevic.R1.H1.lean`, `proofs/Green21.green_21.variants.milicevic.R1.H2.lean`. The checks use the indexed declarations and exact proof paths in the supplied upstream tree snapshot; full source files were not downloaded. Pending submissions and desk availability were not checked. No reuse proof is proposed and oma.sh check was not run. [Frontier](https://wiki.lefttosolve.com/api/frontier/Green21.green_21.variants.milicevic)

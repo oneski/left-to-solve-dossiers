@@ -13,9 +13,15 @@ The linked reductions are conditional implications, not proofs of the root. Foll
 
 Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos151.erdos_151.R1.H1.R1.H1.lean).
 
-Indexed proved bridges in the reduction: [ramsey_mono](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos151.erdos_151.R2.H3.R1.lean#L163-L184): Its indexed type is `{a b : ℕ} (hab : a ≤ b) : Erdos151.H a ≤ Erdos151.H b`. [neighborhood_union_bound](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos151.erdos_151.R2.H3.R1.lean#L186-L245): Its indexed type is `{m k : ℕ} (G : SimpleGraph (Fin m)) (hd : ∀ v, (univ.filter (G.Adj v)).card < k) {K T : Finset (Fin m)} (hK : G.IsNClique 4 K) (hTK : T ⊆ K) (hT : T.card = 3) (hcommon : ∀ e ⊆ T, e.card = 2 → ∃ z ∉ K, ∀ u ∈ e, G.Adj u z) : (K ∪ T.biUnion (fun v => univ.filter (G.Adj v))).card ≤ 3 * k - 10`. These helpers do not discharge the open leaves.
+Indexed proved bridges on this route: [max_pair_no_common](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos151.erdos_151.R1.H2.R1.lean#L97-L108): Indexed type: `{V : Type*} [DecidableEq V] {G : SimpleGraph V} {x y : V} (hs : G.IsBigMaximalClique {x, y}) : ¬ ∃ z, G.Adj x z ∧ G.Adj y z`. [hitting_of_four_clique](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos151.erdos_151.R1.H2.R1.lean#L113-L360): Keep the outside edges, the cut between two halves of the four-clique, and the
+edges in no triangle. An uncovered maximal triple has one outside vertex and one
+full half. Join its outside vertex to the fixed representative of that half. These helpers do not discharge the open leaves.
+
+Accepted-input detail: `Erdos151.erdos_151.R1.H1.R1.H1`: The finite range of Ramsey thresholds through twelve.
 
 ## Remaining Lean goal
+
+All three leaves concern graphs on n+1 vertices at a strict increase H(n)<H(n+1), with every degree below H(n+1); they conclude cliqueTransversalNumber G≤n+1−H(n+1). The first also assumes H(n+1)≥13, K4-freeness, no triangle-free graph hitting every big maximal clique, and the stated vertex-separation condition. The other two assume the displayed minimality and no-triangle-free-hitting conditions; their K4-complement alternatives differ as recorded below. The full quantifiers remain in the declaration links.
 
 - `Erdos151.erdos_151.R1.H1.R1.H2` · [Lean declaration 894518](https://wiki.lefttosolve.com/api/decl/894518). The remaining Ramsey thresholds, with the same separation and degree conditions.
 - `Erdos151.erdos_151.R1.H2.R1.H1` · [Lean declaration 894530](https://wiki.lefttosolve.com/api/decl/894530). The remaining case with a four-clique whose complement has triangles but no four-clique.

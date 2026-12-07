@@ -12,7 +12,7 @@ The linked reductions are conditional implications, not proofs of the root. Foll
 
 The selected route lists its open inputs below.
 
-Indexed proved bridges in the reduction: [volume_unit_ball_eq](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-kneser-poulsen-conjecture.R1.lean#L42-L44): Two unit balls have the same volume. [small_case](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-kneser-poulsen-conjecture.R1.lean#L47-L58): The conjecture for at most one ball. These helpers do not discharge the open leaves.
+Indexed proved bridges on this route: [volume_unit_ball_eq](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-kneser-poulsen-conjecture.R1.lean#L42-L44): Two unit balls have the same volume. [small_case](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-kneser-poulsen-conjecture.R1.lean#L47-L58): The conjecture for at most one ball. These helpers do not discharge the open leaves.
 
 ## Remaining Lean goal
 

@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `wp-spectral-gap-conjecture`
 
-Prove the almost-everywhere spectral-gap assertion for a pair of Haar-random elements of SU2. The route combines positive measure of the gap event with a zero-one alternative. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-spectral-gap-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-spectral-gap-conjecture)
+Prove almost-everywhere spectral gap for Haar-random tuples of at least two elements of SU2. The selected route reduces to pairs and combines positive measure of the gap event with a zero-one alternative. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-spectral-gap-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-spectral-gap-conjecture)
 
 ## Reduction and accepted work
 

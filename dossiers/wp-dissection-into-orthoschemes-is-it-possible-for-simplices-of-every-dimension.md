@@ -12,7 +12,7 @@ The linked reductions are conditional implications, not proofs of the root. Foll
 
 The selected route lists its open inputs below.
 
-Indexed proved bridges in the reduction: [disjoint_interior_altitude_split](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.lean#L371-L448): Open interiors of the two altitude-split right triangles `conv{w₀, p, w₁}` and `conv{w₂, p, w₁}`
+Indexed proved bridges on this route: [disjoint_interior_altitude_split](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.lean#L371-L448): Open interiors of the two altitude-split right triangles `conv{w₀, p, w₁}` and `conv{w₂, p, w₁}`
 are disjoint, separated by the hyperplane `{z | inner ℝ (z - p) (w₂ - w₀) = 0}`. [orthoscheme_dissection_two](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.lean#L452-L622): Complete unconditional proof of Hadwiger's conjecture in dimension `d = 2`: every planar
 triangle dissects into `1` or `2` right triangles (`2`-orthoschemes). These helpers do not discharge the open leaves.
 

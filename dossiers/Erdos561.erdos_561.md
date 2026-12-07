@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos561.erdos_561`
 
-Prove the residual graph-coloring assertions in Erdős Problem 561. They require explicit avoiding colorings from matching bounds or component-separator allocations for two lists of star sizes. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/561.lean#L58) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos561.erdos_561)
+Determine the size Ramsey number of two vertex-disjoint unions of stars: it should equal the sum of the diagonal maxima of n_i+m_j−1. The remaining route constructs avoiding edge colorings under matching and component-separator hypotheses. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/561.lean#L58) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos561.erdos_561)
 
 ## Reduction and accepted work
 
