@@ -24,4 +24,4 @@ Count unordered secant pairs by projective direction. The desired direction has 
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/arxiv-2107.05744.lean`, `proofs/arxiv-2107.05744.R3.H1.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2107.05744)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/arxiv-2107.05744.lean`, `proofs/arxiv-2107.05744.R3.H1.lean`. The checks cover the wiki problem/declaration records and the supplied upstream proof-tree snapshot; full Lean source bodies were not downloaded. No Lean computation or `oma.sh check` was run. Desk availability and pending submissions were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2107.05744)

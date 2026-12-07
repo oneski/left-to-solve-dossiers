@@ -24,4 +24,4 @@ Unfold IsGood and isolate a growth inequality capable of contradicting an eventu
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos1101.erdos_1101.parts.i.lean`, `proofs/Erdos1101.erdos_1101.parts.i.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1101.erdos_1101.parts.i)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos1101.erdos_1101.parts.i.lean`, `proofs/Erdos1101.erdos_1101.parts.i.R1.H2.lean`. The checks cover the wiki problem/declaration records and the supplied upstream proof-tree snapshot; full Lean source bodies were not downloaded. No Lean computation or `oma.sh check` was run. Desk availability and pending submissions were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1101.erdos_1101.parts.i)
