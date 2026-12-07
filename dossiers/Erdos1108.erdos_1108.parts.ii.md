@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos1108.erdos_1108.parts.ii`
 
-Ask whether powerful sums of distinct factorials form a finite set. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1108.lean#L53) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1108.erdos_1108.parts.ii)
+Show that only finitely many powerful numbers are finite sums of distinct positive-index factorials. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1108.lean#L53) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1108.erdos_1108.parts.ii)
 
 ## Reduction and accepted work
 
