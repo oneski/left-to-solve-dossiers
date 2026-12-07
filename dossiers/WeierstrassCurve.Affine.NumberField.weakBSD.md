@@ -17,6 +17,7 @@ The selected route lists its open inputs below.
 ```lean
 ∀ (K : Type) [Field K] [NumberField K] [DecidableEq K] (E : WeierstrassCurve.Affine K) [E.IsElliptic], Finite {x : E.tateShafarevich // ∃ n : ℕ, (2 ^ n : ℕ) • x = 0}
 ```
+
 - `WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.H3` · [Lean declaration 949807](https://wiki.lefttosolve.com/api/decl/949807) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.lean#L154-L161).
 
 ```lean

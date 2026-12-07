@@ -2,13 +2,15 @@
 
 **Left to Solve ID** `Erdos359.erdos_359.variants.isGoodFor_1_asymptotic`
 
-The problem concerns Erdős Problem 359 — isGoodFor 1 asymptotic. The selected frontier leaves below specify the remaining quantified cases. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/359.lean#L66) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic)
+A greedy increasing sequence starts at 1 and avoids every sum of consecutive earlier terms. The target asymptotic is A(k) log log k ∼ k log k. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/359.lean#L66) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic)
 
 ## Reduction and accepted work
 
 The selected route is conditional: its reduction derives the parent from its hypotheses, and the listed open leaves remain obligations. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic.R1.H1.lean).
+
+The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic.R1.H1.lean#L5-L73) contributes Reduces Erdős Problem 359 (`isGoodFor_1_asymptotic`: `A k ~ k * log k / log(log k)` for the MacMahon sequence `IsGoodFor A 1`) by unfolding `IsGoodFor A 1` into pure elementary `ℕ` interval-sum non-representability and eliminating `Asymptotics.IsEquivalent` (`~[atTop]`) into the cleared-denominator inequality `|A k * log(log k) - k * log k| * M ≤ k * log k`..
 
 ## Remaining Lean goal
 
@@ -24,4 +26,4 @@ Formalize prefix sums and identify forbidden interval sums as differences of two
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic.lean`, `proofs/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic.lean`, `proofs/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths; full Lean sources were not downloaded or compiled. No reuse proof is recommended, and `oma.sh check` was not run. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic)

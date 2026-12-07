@@ -6,7 +6,7 @@ Show that crossing-minimal proper drawings of the two specified disconnected par
 
 ## Reduction and accepted work
 
-The selected route is `opg-drawing-disconnected-graphs-on-surfaces.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `opg-drawing-disconnected-graphs-on-surfaces.R1.H1` supplies The disjointness theorem whenever at least one part has a crossing-free plane drawing.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-drawing-disconnected-graphs-on-surfaces.R1.lean)
+The selected route is `opg-drawing-disconnected-graphs-on-surfaces.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `opg-drawing-disconnected-graphs-on-surfaces.R1.H1` supplies The disjointness theorem whenever at least one part has a crossing-free plane drawing . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-drawing-disconnected-graphs-on-surfaces.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-drawing-disconnected-graphs-on-surfaces.R1.H1.lean).
 

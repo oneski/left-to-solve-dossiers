@@ -6,7 +6,7 @@ Construct an absolutely maximally entangled state for eight parties of local dim
 
 ## Reduction and accepted work
 
-The selected route is `OpenQuantumProblem35.ame_8_10_open.R1` (Reduction of AME(8, 10) to the Heisenberg–Weyl QECC Moment Criterion). These reductions derive their targets from the open inputs below. Accepted inputs: `OpenQuantumProblem35.ame_8_10_open.R1.H2` supplies General qudit Heisenberg–Weyl character criterion (Scott 2004, Prop. 2; Huber–Grassl 2020, Thm. 1).. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OpenQuantumProblem35.ame_8_10_open.R1.lean)
+The selected route is `OpenQuantumProblem35.ame_8_10_open.R1` (Reduction of AME(8, 10) to the Heisenberg–Weyl QECC Moment Criterion). These reductions derive their targets from the open inputs below. Accepted inputs: `OpenQuantumProblem35.ame_8_10_open.R1.H2` supplies General qudit Heisenberg–Weyl character criterion (Scott 2004, Prop. 2; Huber–Grassl 2020, Thm. 1) . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OpenQuantumProblem35.ame_8_10_open.R1.lean)
 
 Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/OpenQuantumProblem35.ame_8_10_open.R1.H2.lean).
 

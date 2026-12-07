@@ -6,7 +6,7 @@ For Rosen's sequence, bound the number of pair sums at most x by (1+o(1))x. [Lea
 
 ## Reduction and accepted work
 
-The selected route is `Erdos954.erdos_954.variants.upper.R2` (Erdős Problem 954 (upper bound): an integer core over the error terms `1/j`). These reductions derive their targets from the open inputs below. Accepted inputs: `Erdos954.erdos_954.variants.upper.R2.H1` supplies Bridge: the integer bounds `j S(x) ≤ (j+1) x` for every `j` give the real `ε` statement.. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos954.erdos_954.variants.upper.R2.lean)
+The selected route is `Erdos954.erdos_954.variants.upper.R2` (Erdős Problem 954 (upper bound): an integer core over the error terms `1/j`). These reductions derive their targets from the open inputs below. Accepted inputs: `Erdos954.erdos_954.variants.upper.R2.H1` supplies Bridge: the integer bounds `j S(x) ≤ (j+1) x` for every `j` give the real `ε` statement . [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos954.erdos_954.variants.upper.R2.lean)
 
 Accepted proof files on this route include [R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos954.erdos_954.variants.upper.R2.H1.lean).
 

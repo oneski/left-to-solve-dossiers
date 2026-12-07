@@ -2,13 +2,15 @@
 
 **Left to Solve ID** `Erdos25.erdos_25`
 
-The problem concerns Logarithmic density of size-dependent congruences. The selected frontier leaves below specify the remaining quantified cases. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/25.lean#L39) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos25.erdos_25)
+For an increasing sequence of moduli, remove a size-dependent residue class for each modulus. The target is convergence of the harmonic-weighted proportion, expressed as a Cauchy condition. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/25.lean#L39) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos25.erdos_25)
 
 ## Reduction and accepted work
 
 The selected route is conditional: its reduction derives the parent from its hypotheses, and the listed open leaves remain obligations. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos25.erdos_25.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos25.erdos_25.R1.H1.lean).
+
+The indexed accepted declaration [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos25.erdos_25.R1.H1.lean#L77-L77) contributes Canonical-`ℕ`-residue and Cauchy-completeness bridge: the reciprocal-precision Cauchy criterion for canonical-residue sieves implies `Erdos25.erdos_25`..
 
 ## Remaining Lean goal
 
@@ -24,4 +26,4 @@ Prove logarithmic-density convergence by approximating the excluded size-depende
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos25.erdos_25.lean`, `proofs/Erdos25.erdos_25.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos25.erdos_25)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos25.erdos_25.lean`, `proofs/Erdos25.erdos_25.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths; full Lean sources were not downloaded or compiled. No reuse proof is recommended, and `oma.sh check` was not run. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos25.erdos_25)

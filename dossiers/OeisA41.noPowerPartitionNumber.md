@@ -17,6 +17,7 @@ The selected route lists its open inputs below.
 ```lean
 ∀ k : ℕ, let n := partitionNumber k 1 < n → 2 ∣ n.factorization n.minFac → (ordCompl[n.minFac] n).sqrt ^ 2 < (ordCompl[n.minFac] n)
 ```
+
 - `OeisA41.noPowerPartitionNumber.R2.H2` · [Lean declaration 942090](https://wiki.lefttosolve.com/api/decl/942090) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OeisA41.noPowerPartitionNumber.R2.lean#L24-L26).
 
 ```lean

@@ -6,7 +6,7 @@ Find a prime in every one of the n consecutive intervals of length n partitionin
 
 ## Reduction and accepted work
 
-The selected route is `arxiv-2512.22413.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `arxiv-2512.22413.R1.H1` supplies The finite range `n ≤ 60`.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2512.22413.R1.lean)
+The selected route is `arxiv-2512.22413.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `arxiv-2512.22413.R1.H1` supplies The finite range `n ≤ 60` . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2512.22413.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2512.22413.R1.H1.lean).
 

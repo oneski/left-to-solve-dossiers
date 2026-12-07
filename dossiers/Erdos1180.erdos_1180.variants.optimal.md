@@ -10,7 +10,6 @@ The selected conditional route is Erdos1180.erdos_1180.variants.optimal.R1. Its 
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1180.erdos_1180.variants.optimal.R1.H1.lean).
 
-
 `Erdos1180.erdos_1180.variants.optimal.R1.H1` contributes Short reciprocal denominators supply a set disjoint from its negative.
 
 ## Remaining Lean goal

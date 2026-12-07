@@ -10,7 +10,6 @@ The selected conditional route is arxiv-2605.20131.R1. Its reduction theorems as
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2605.20131.R1.H1.lean), [R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2605.20131.R1.H3.lean).
 
-
 `arxiv-2605.20131.R1.H1` contributes Construct the R and Kazhdan–Lusztig polynomial families for the given type A recursions.
 
 `arxiv-2605.20131.R1.H3` contributes Graded parabolic restriction: split the parts of the partition between the two blocks.

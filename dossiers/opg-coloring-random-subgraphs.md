@@ -6,7 +6,7 @@ Bound a graph's chromatic number in terms of the expected chromatic number after
 
 ## Reduction and accepted work
 
-The selected route is `opg-coloring-random-subgraphs.R1` (Coloring random subgraphs: a cleared-denominator core with `c = 1/(m+1)`). These reductions derive their targets from the open inputs below. Accepted inputs: `opg-coloring-random-subgraphs.R1.H1` supplies Bridge: `χ < (m+1) log χ E` gives `χ/((m+1) log χ) < E`.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-coloring-random-subgraphs.R1.lean)
+The selected route is `opg-coloring-random-subgraphs.R1` (Coloring random subgraphs: a cleared-denominator core with `c = 1/(m+1)`). These reductions derive their targets from the open inputs below. Accepted inputs: `opg-coloring-random-subgraphs.R1.H1` supplies Bridge: `χ < (m+1) log χ E` gives `χ/((m+1) log χ) < E` . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-coloring-random-subgraphs.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-coloring-random-subgraphs.R1.H1.lean).
 

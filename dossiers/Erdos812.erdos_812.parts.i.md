@@ -10,7 +10,6 @@ The selected conditional route is Erdos812.erdos_812.parts.i.R1. Its reduction t
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos812.erdos_812.parts.i.R1.H1.lean).
 
-
 `Erdos812.erdos_812.parts.i.R1.H1` contributes Proving two-color Ramsey finiteness and equivalence between 2-uniform hypergraph colorings
 and simple graphs eliminates `hypergraphRamsey`, `sInf`, and `ℝ` division, reducing Erdős
 Problem 812(i) to pure-`ℕ` graph-Ramsey growth witnesses `(k + 1) * R(n) ≤ k * R(n + 1)`.

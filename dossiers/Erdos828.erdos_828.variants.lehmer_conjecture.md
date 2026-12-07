@@ -6,7 +6,7 @@ Prove Lehmer's totient assertion: if n>1 and φ(n) divides n−1, then n is prim
 
 ## Reduction and accepted work
 
-The selected route is `Erdos828.erdos_828.variants.lehmer_conjecture.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `Erdos828.erdos_828.variants.lehmer_conjecture.R1.H2` supplies Backward direction: for a prime `n > 1`, `phi n = n - 1` divides `n - 1`.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos828.erdos_828.variants.lehmer_conjecture.R1.lean)
+The selected route is `Erdos828.erdos_828.variants.lehmer_conjecture.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `Erdos828.erdos_828.variants.lehmer_conjecture.R1.H2` supplies Backward direction: for a prime `n > 1`, `phi n = n - 1` divides `n - 1` . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos828.erdos_828.variants.lehmer_conjecture.R1.lean)
 
 Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos828.erdos_828.variants.lehmer_conjecture.R1.H2.lean).
 

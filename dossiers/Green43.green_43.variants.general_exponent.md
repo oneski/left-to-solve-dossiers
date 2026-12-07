@@ -10,7 +10,6 @@ The selected conditional route is Green43.green_43.variants.general_exponent.R1.
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green43.green_43.variants.general_exponent.R1.H1.lean).
 
-
 `Green43.green_43.variants.general_exponent.R1.H1` contributes The lower bound is monotone in the exponent: from `β` it passes to every smaller `α`.
 
 ## Remaining Lean goal

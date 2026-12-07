@@ -10,7 +10,6 @@ The selected conditional route is OpenQuantumProblem35.ame_11_3_open.R1. Its red
 
 Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/OpenQuantumProblem35.ame_11_3_open.R1.H2.lean).
 
-
 `OpenQuantumProblem35.ame_11_3_open.R1.H2` contributes General Scott purity bound and equality characterization (Scott 2004, Eq. (8)): for every
 `n, d, m` with `1 ≤ d`, `m ≤ n`, and every normalized `n`-qudit state `ψ`, the Hilbert–Schmidt
 purity of the `m`-party reduced density matrix is at least `(d ^ m)⁻¹`, and attaining `(d ^ m)⁻¹`

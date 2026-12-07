@@ -10,7 +10,6 @@ The selected conditional route is Constant14.c14_le_7910.R1. Its reduction theor
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Constant14.c14_le_7910.R1.H1.lean).
 
-
 `Constant14.c14_le_7910.R1.H1` contributes **Consistency and $\Sigma_1$-soundness of `𝗭𝗙𝗖`**:
 `𝗭𝗙𝗖` does not prove `⊥`, and every binary Turing machine `M` proved to halt in `𝗭𝗙𝗖` actually
 halts (`M.IsHalting`).

@@ -6,7 +6,7 @@ Prove Brocard's factorial-square assertion through a radical inequality and a fi
 
 ## Reduction and accepted work
 
-The selected route is `Erdos398.erdos_398.R1` (conditional reduction) → `Erdos398.erdos_398.R1.H3.R1` (Brocard's problem: a verified range, and the open tail) → `Erdos398.erdos_398.R1.H3.R1.H2.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `Erdos398.erdos_398.R1.H1` supplies Prop := ∀ n : ℕ, 4 ≤ n → ((∃ m : ℕ, n.factorial + 1 = m ^ 2) ↔ ∃ x : ℕ, x * (x + 1) = n.factorial / 4); `Erdos398.erdos_398.R1.H2` supplies Prop := ∀ n : ℕ, n < 128 → ((∃ m : ℕ, n.factorial + 1 = m ^ 2) ↔ n ∈ ({4, 5, 7} : Set ℕ)); `Erdos398.erdos_398.R1.H3.R1.H1` supplies No solution for `128 ≤ n < 10000`.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.lean) → [R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.H3.R1.lean) → [R1.H3.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.H3.R1.H2.R1.lean)
+The selected route is `Erdos398.erdos_398.R1` (conditional reduction) → `Erdos398.erdos_398.R1.H3.R1` (Brocard's problem: a verified range, and the open tail) → `Erdos398.erdos_398.R1.H3.R1.H2.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `Erdos398.erdos_398.R1.H1` supplies Prop := ∀ n : ℕ, 4 ≤ n → ((∃ m : ℕ, n.factorial + 1 = m ^ 2) ↔ ∃ x : ℕ, x * (x + 1) = n.factorial / 4); `Erdos398.erdos_398.R1.H2` supplies Prop := ∀ n : ℕ, n < 128 → ((∃ m : ℕ, n.factorial + 1 = m ^ 2) ↔ n ∈ ({4, 5, 7} : Set ℕ)); `Erdos398.erdos_398.R1.H3.R1.H1` supplies No solution for `128 ≤ n < 10000` . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.lean) → [R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.H3.R1.lean) → [R1.H3.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.H3.R1.H2.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos398.erdos_398.R1.H1.lean), [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos398.erdos_398.R1.H2.lean), [R1.H3.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos398.erdos_398.R1.H3.R1.H1.lean).
 
@@ -17,6 +17,7 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 ```lean
 ∀ a b : ℕ, 0<a → 0<b → a.Coprime b → (a+b)^10 ≤ (radical (a*b*(a+b)))^17
 ```
+
 - `Erdos398.erdos_398.R1.H3.R1.H2.R1.H2` · [Lean declaration 907479](https://wiki.lefttosolve.com/api/decl/907479) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.H3.R1.H2.R1.lean#L58-L59).
 
 ```lean

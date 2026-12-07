@@ -9,7 +9,7 @@ Establish a precise Gaussian matrix-integral asymptotic with its power, logarith
 The selected route is `arxiv-2611.22414.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `arxiv-2611.22414.R1.H3` supplies Karamata–Feller at the origin for a probability distribution, specialized
 to a power and a nonnegative integer logarithmic exponent. For a zero limit,
 the elementary bound on the interval CDF by `exp 1` times its Laplace transform
-at the reciprocal endpoint suffices. See Feller, Vol. II, XIII.5, Theorem 3.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2611.22414.R1.lean)
+at the reciprocal endpoint suffices. See Feller, Vol. II, XIII.5, Theorem 3 . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2611.22414.R1.lean)
 
 Accepted proof files on this route include [R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2611.22414.R1.H3.lean).
 

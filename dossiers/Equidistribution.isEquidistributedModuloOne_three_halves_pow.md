@@ -10,7 +10,6 @@ The selected conditional route is Equidistribution.isEquidistributedModuloOne_th
 
 Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Equidistribution.isEquidistributedModuloOne_three_halves_pow.R1.H1.R1.H1.lean).
 
-
 `Equidistribution.isEquidistributedModuloOne_three_halves_pow.R1.H1.R1.H1` contributes (∀ h k : ℕ, 0 < h → ¬ 2 ∣ h → ¬ 3 ∣ h → 1 ≤ k → ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N → (k : ℝ) * |∑ m ∈ Finset.range N, Real.cos (2 * Real.pi * (h : ℝ) * (3 / 2 : ℝ) ^ m)| ≤ (N : ℝ) ∧ (k : ℝ) * |∑ m ∈ Finset.range N, Real.sin (2 * Real.pi * (h : ℝ) * (3 / 2 : ℝ) ^ m)| ≤ (N : ℝ)) → (∀ h : ℕ, 0 < h → ¬ 2 ∣ h → ¬ 3 ∣ h → Tendsto (fun N : ℕ => (∑ m ∈ Finset.range N, Complex.exp (2 * Real.pi * Complex.I * (h : ℂ) * (((3 / 2 : ℝ) ^ m : ℝ) : ℂ))) / (N : ℂ)) atTop (𝓝 0)).
 
 ## Remaining Lean goal

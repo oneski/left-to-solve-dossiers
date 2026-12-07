@@ -6,7 +6,7 @@ Ask whether every nonzero residue modulo a sufficiently large prime is a product
 
 ## Reduction and accepted work
 
-The selected route is `Green62.green_62.R2` (Prime powers in modular product classes). These reductions derive their targets from the open inputs below. Accepted inputs: `Green62.green_62.R2.H2` supplies Count proper prime powers by their bases up to the square root and their exponents.. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green62.green_62.R2.lean)
+The selected route is `Green62.green_62.R2` (Prime powers in modular product classes). These reductions derive their targets from the open inputs below. Accepted inputs: `Green62.green_62.R2.H2` supplies Count proper prime powers by their bases up to the square root and their exponents . [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green62.green_62.R2.lean)
 
 Accepted proof files on this route include [R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green62.green_62.R2.H2.lean).
 

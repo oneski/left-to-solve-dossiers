@@ -6,7 +6,7 @@ Find a large affine subspace inside a tenfold sumset in a vector space over the 
 
 ## Reduction and accepted work
 
-The selected route is `Green50.green_50.R1` (Green's problem 50: an integer core). These reductions derive their targets from the open inputs below. Accepted inputs: `Green50.green_50.R1.H1` supplies Bridge: the integer core implies Problem 50 as stated.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green50.green_50.R1.lean)
+The selected route is `Green50.green_50.R1` (Green's problem 50: an integer core). These reductions derive their targets from the open inputs below. Accepted inputs: `Green50.green_50.R1.H1` supplies Bridge: the integer core implies Problem 50 as stated . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green50.green_50.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green50.green_50.R1.H1.lean).
 

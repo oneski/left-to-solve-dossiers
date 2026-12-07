@@ -10,7 +10,6 @@ The selected conditional route is opg-concavity-of-van-der-waerden-numbers.R1. I
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-concavity-of-van-der-waerden-numbers.R1.H1.lean).
 
-
 `opg-concavity-of-van-der-waerden-numbers.R1.H1` contributes The first open column, `ℓ = 3`: `w(k + 1, 2) ≤ w(k, 3)` for `k ≥ 3`.
 
 ## Remaining Lean goal

@@ -10,7 +10,6 @@ The selected conditional route is JugglerConjecture.juggler_conjecture.R1 → Ju
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/JugglerConjecture.juggler_conjecture.R1.H1.lean).
 
-
 `JugglerConjecture.juggler_conjecture.R1.H1` contributes The verified range.
 
 ## Remaining Lean goal

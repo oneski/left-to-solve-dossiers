@@ -10,7 +10,6 @@ The selected conditional route is Mersenne.new_mersenne_conjecture.R1. Its reduc
 
 Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Mersenne.new_mersenne_conjecture.R1.H2.lean).
 
-
 `Mersenne.new_mersenne_conjecture.R1.H2` contributes The settled regime: odd composite exponents (proved upstream).
 
 ## Remaining Lean goal

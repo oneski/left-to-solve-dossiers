@@ -10,7 +10,6 @@ The selected conditional route is RiemannHypothesis.robin_criterion.R1 → Riema
 
 Accepted proof files on this route include [R1.H1.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannHypothesis.robin_criterion.R1.H1.R2.H1.lean).
 
-
 `RiemannHypothesis.robin_criterion.R1.H1.R2.H1` contributes Lower tail estimate for the second theta weight under RH.
 
 ## Remaining Lean goal

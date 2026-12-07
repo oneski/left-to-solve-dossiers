@@ -10,7 +10,6 @@ The selected conditional route is wp-mckay-conjecture.R1. Its reduction theorems
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-mckay-conjecture.R1.H1.lean).
 
-
 `wp-mckay-conjecture.R1.H1` contributes (∀ (n : ℕ) (H : Subgroup (Equiv.Perm (Fin n))) (p : ℕ) [Fact p.Prime] (P : Sylow p H), 3 ≤ n → p ∣ Nat.card H → ¬ (P : Subgroup H).Normal → p'Count H p = p'Count (Subgroup.normalizer (P : Set H)) p) → (∀ (G : Type) [Group G] [Finite G] (p : ℕ) [Fact p.Prime] (P : Sylow p G), p'Count G p = p'Count (Subgroup.normalizer (P : Set G)) p).
 
 ## Remaining Lean goal

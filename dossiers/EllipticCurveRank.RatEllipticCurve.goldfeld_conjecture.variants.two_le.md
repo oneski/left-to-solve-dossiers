@@ -6,7 +6,7 @@ Prove the selected Goldfeld density statement for quadratic twists, separating c
 
 ## Reduction and accepted work
 
-The selected route is `EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2` (conditional reduction) → `EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.H1.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.H2` supplies Changing the twist index by a nonzero square leaves the rational rank unchanged.. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.lean) → [R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.H1.R1.lean)
+The selected route is `EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2` (conditional reduction) → `EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.H1.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.H2` supplies Changing the twist index by a nonzero square leaves the rational rank unchanged . [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.lean) → [R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.H1.R1.lean)
 
 Accepted proof files on this route include [R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.H2.lean).
 
@@ -17,6 +17,7 @@ Accepted proof files on this route include [R2.H2](https://github.com/lefttosolv
 ```lean
 ∀ E : RatEllipticCurve, Tendsto (fun H : ℕ ↦ ({d ∈ RatEllipticCurve.twistIndexLE H | Squarefree d ∧ (let W := E.quadraticTwist d Module.finrank ℤ W.Point + Nat.log 2 (Nat.card {x : W.tateShafarevich // (2 : ℕ) • x = 0 ∧ ∀ j : ℕ, ∃ y : W.tateShafarevich, (2 ^ j : ℕ) • y = x})) = 0}.ncard : ℝ) / {d ∈ RatEllipticCurve.twistIndexLE H | Squarefree d}.ncard) atTop (𝓝 (1 / 2))
 ```
+
 - `EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.H1.R1.H2` · [Lean declaration 811654](https://wiki.lefttosolve.com/api/decl/811654) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le.R2.H1.R1.lean#L17-L21).
 
 ```lean

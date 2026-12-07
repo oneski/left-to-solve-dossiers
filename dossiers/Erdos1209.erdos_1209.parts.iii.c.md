@@ -7,7 +7,7 @@ Find a fixed integer n satisfying the residue restrictions for which arbitrarily
 ## Reduction and accepted work
 
 The selected route is `Erdos1209.erdos_1209.parts.iii.c.R1` (Mod-30 residue-obstruction and trial-division reduction of Erdős Problem 1209 (iii)(c)). These reductions derive their targets from the open inputs below. Accepted inputs: `Erdos1209.erdos_1209.parts.iii.c.R1.H1` supplies Bridge: mod-2/3/5 Fermat-tower residue invariance and `Nat.minFac` trial-division bound reduce
-`Erdos1209.erdos_1209.parts.iii.c` to excluding prime divisors `p ≥ 7` up to `√(n + 2^(2^k))`.. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1209.erdos_1209.parts.iii.c.R1.lean)
+`Erdos1209.erdos_1209.parts.iii.c` to excluding prime divisors `p ≥ 7` up to `√(n + 2^(2^k))` . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1209.erdos_1209.parts.iii.c.R1.lean)
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1209.erdos_1209.parts.iii.c.R1.H1.lean).
 
