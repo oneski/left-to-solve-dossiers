@@ -16,6 +16,8 @@ The selected conditional route reduces the root to the exact open inputs below; 
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wpc-jones-unknot.R1.H1.lean).
 
+[wpc-jones-unknot.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wpc-jones-unknot.R1.lean#L398-L405) supplies the indexed hypothesis: It supplies `∀ (n : ℕ), 1 ≤ n → n ≤ 2 → ∀ w : Word n, n + 1 ≤ w.length → (∀ i : Fin n, ∃ c ∈ w, c.1 = i) → (n = 1 → Odd w.length ∧ 3 ≤ (∑ k : Fin w.length, if (w.get k).2 then (1 : ℤ) else -1).natAbs) → closesToKnot w → jones w = 1 → Relation.EqvGen MarkovMove ⟨n, w⟩ ⟨0, []⟩`.
+
 ## Remaining Lean goal
 
 - `wpc-jones-unknot.R1.H2` · [Lean declaration 1024142](https://wiki.lefttosolve.com/api/decl/1024142).
