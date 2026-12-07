@@ -2,8 +2,7 @@
 
 **Left to Solve ID** `Erdos60.erdos_60`
 
-Does every graph on $n$ vertices with $>\mathrm{ex}(n;C_4)$ edges contain $\gg n^{1/2}$ many
-copies of $C_4$?
+Does every graph on $n$ vertices with $>\mathrm{ex}(n;C_4)$ edges contain $\gg n^{1/2}$ many copies of $C_4$?
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos60.erdos_60) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos60.erdos_60.lean).
 
@@ -18,9 +17,10 @@ and every graph `G` on `Fin n` with more than `ex(n; C_4)` edges, the number of 
 
 [reductions/Erdos60.erdos_60.R1.H2.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos60.erdos_60.R1.H2.R1.lean): Each repeated common neighbor accounts for two orientations of a cycle.; The unresolved range at exactly one edge above the extremal number.
 
-Accepted proof evidence: [proofs/Erdos60.erdos_60.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos60.erdos_60.R1.H1.lean), `OMA.solution` proves `OMA.R_Erdos60_erdos_60_R1.H1`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Erdos60.erdos_60.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos60.erdos_60.R1.H1.lean), `OMA.solution` discharges `OMA.R_Erdos60_erdos_60_R1.H1`: `C_4`-subgraph construction, fiber bound, and pure-`ℕ` square-root bridge: a pure-`ℕ` quadratic
+lower bound on ordered 4-cycle tuples in graphs exceeding `ex(n; C_4)` implies `Erdos60.erdos_60`.. This is accepted sibling work; the frontier still requires the leaf below.
 
-Accepted proof evidence: [proofs/Erdos60.erdos_60.R1.H2.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos60.erdos_60.R1.H2.R1.H1.lean), `OMA.solution` proves `OMA.R_Erdos60_erdos_60_R1_H2_R1.H1`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Erdos60.erdos_60.R1.H2.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos60.erdos_60.R1.H2.R1.H1.lean), `OMA.solution` discharges `OMA.R_Erdos60_erdos_60_R1_H2_R1.H1`: Each repeated common neighbor accounts for two orientations of a cycle.. This is accepted sibling work; the frontier still requires the leaf below.
 
 ## Remaining Lean goal
 

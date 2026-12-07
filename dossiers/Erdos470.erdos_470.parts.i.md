@@ -18,9 +18,9 @@ Original statement location: `FormalConjectures/ErdosProblems/470.lean:44` (as r
 
 - [Erdos470.erdos_470.parts.i.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos470.erdos_470.parts.i.R2.H2.R1.lean): `H1 → H2 → OMA.R_Erdos470_erdos_470_parts_i_R2.H2`.
 
-- Accepted sibling [Erdos470.erdos_470.parts.i.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos470.erdos_470.parts.i.R2.H1.lean) discharges that named hypothesis of its parent reduction.
+- Accepted sibling [Erdos470.erdos_470.parts.i.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos470.erdos_470.parts.i.R2.H1.lean) discharges the parent hypothesis `∀ m t E : ℕ, Odd m → Odd t → Nat.Coprime m t → 0 < E → (∑ d ∈ m.divisors, d) * (∑ d ∈ t.divisors, d) = 2 * m * t + E → (∀ p ∈ t.primeFactors, E < p) → (∀ s ⊆ m.divisors, ∑ d ∈ s, d ≠ E) → (m * t).Weird ∧ Odd (m * t)`.
 
-- Accepted sibling [Erdos470.erdos_470.parts.i.R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos470.erdos_470.parts.i.R2.H2.R1.H1.lean) discharges that named hypothesis of its parent reduction.
+- Accepted sibling [Erdos470.erdos_470.parts.i.R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos470.erdos_470.parts.i.R2.H2.R1.H1.lean) discharges the parent hypothesis `∀ s D x y p q E : ℤ, 0 < D → D*p = s+x → D*q = s+y → (x*y+D*E = s*(s+D) ↔ s*((p+1)*(q+1)) = (s+D)*(p*q)+E)`.
 
 These reductions prove implications from their hypotheses; their `main` declarations are not unconditional proofs of the root.
 

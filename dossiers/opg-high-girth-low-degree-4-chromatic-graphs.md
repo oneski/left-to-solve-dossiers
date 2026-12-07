@@ -11,7 +11,7 @@ Problem: do there exist 4-regular 4-chromatic graphs of arbitrarily high girth?
 
 The frontier selects the route [`opg-high-girth-low-degree-4-chromatic-graphs.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-high-girth-low-degree-4-chromatic-graphs.R1.lean). Each reduction derives its parent from its hypotheses; it is not an unconditional proof.
 
-- [Accepted `opg-high-girth-low-degree-4-chromatic-graphs.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-high-girth-low-degree-4-chromatic-graphs.R1.H1.lean#L76-L77) proves `OMA.R_opg_high_girth_low_degree_4_chromatic_graphs_R1.H1`. This supplies a sibling obligation on the reduction route.
+- [Accepted `opg-high-girth-low-degree-4-chromatic-graphs.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-high-girth-low-degree-4-chromatic-graphs.R1.H1.lean#L76-L77) proves `OMA.R_opg_high_girth_low_degree_4_chromatic_graphs_R1.H1`: ∃ (V : Type) (_ : Fintype V) (G : SimpleGraph V) (_ : DecidableRel G.Adj), G.IsRegularOfDegree 4 ∧ G.chromaticNumber = 4 ∧ (4 : ℕ∞) ≤ G.egirth. This discharges that sibling, not the remaining leaf.
 
 ## Remaining Lean goal
 

@@ -47,7 +47,28 @@ Accepted proof files on this route (their node names identify the discharged hyp
 Open leaf **`LovaszPlummerConjecture.sheehan_conjecture.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2`**: [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/LovaszPlummerConjecture.sheehan_conjecture.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L63-L84) · [declaration record](https://wiki.lefttosolve.com/api/decl/933310).
 
 ```lean
-Prop := ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] (_four : ∀ u, G.degree u=4) (v : V) (c : G.Walk v v), IsHamiltonianCycle G c → (¬ ∃ (M : SimpleGraph V) (e : Sym2 V), M ≤ G ∧ e ∈ c.edges ∧ (∀ u, M.degree u ≤ 1) ∧ (∀ u, M.degree u = 0 → u ∈ e) ∧ (∀ f ∈ c.edges, f ∉ M.edgeSet)) → (¬ ∃ I : Finset V, I.Nonempty ∧ (∀ x ∈ I, ∀ y ∈ I, s(x,y) ∉ c.edges) ∧ (∀ u : V, u ∉ I → (∃ x ∈ I, s(u,x) ∈ c.edges) → ∃ w ∈ I, G.Adj u w ∧ s(u,w) ∉ c.edges)) → ∀ (n : ℕ) [NeZero n], 3 ≤ n → ∀ (e : Fin n ≃ V), (∀ x y, s(x,y) ∈ c.edges ↔ ∃ i : Fin n, s(x,y)=s(e i,e (i+1))) → ∀ i j : Fin n, G.Adj (e i) (e j) → ¬G.Adj (e (i+2)) (e (j+2)) → (∀ (q : (G\c.toSubgraph.spanningCoe).ConnectedComponent) (lo hi : Fin n),lo≤hi → ¬∀ s : Fin n,e s∈q.supp ↔ lo ≤ s ∧ s≤hi) → (∃ a b u w : Fin n,a<b ∧ b<u ∧ u<w ∧ (G\c.toSubgraph.spanningCoe).Reachable (e a) (e u) ∧ (G\c.toSubgraph.spanningCoe).Reachable (e b) (e w) ∧ ¬(G\c.toSubgraph.spanningCoe).Reachable (e a) (e b)) → (¬∃ l r : Fin 3 ↪ V,∀ i j,G
+open scoped Classical in
+def H2 : Prop :=
+  ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+    (_four : ∀ u, G.degree u=4) (v : V) (c : G.Walk v v), IsHamiltonianCycle G c →
+    (¬ ∃ (M : SimpleGraph V) (e : Sym2 V), M ≤ G ∧ e ∈ c.edges ∧
+      (∀ u, M.degree u ≤ 1) ∧ (∀ u, M.degree u = 0 → u ∈ e) ∧
+      (∀ f ∈ c.edges, f ∉ M.edgeSet)) →
+    (¬ ∃ I : Finset V, I.Nonempty ∧
+      (∀ x ∈ I, ∀ y ∈ I, s(x,y) ∉ c.edges) ∧
+      (∀ u : V, u ∉ I → (∃ x ∈ I, s(u,x) ∈ c.edges) →
+        ∃ w ∈ I, G.Adj u w ∧ s(u,w) ∉ c.edges)) →
+    ∀ (n : ℕ) [NeZero n], 3 ≤ n → ∀ (e : Fin n ≃ V),
+    (∀ x y, s(x,y) ∈ c.edges ↔ ∃ i : Fin n, s(x,y)=s(e i,e (i+1))) →
+    ∀ i j : Fin n, G.Adj (e i) (e j) → ¬G.Adj (e (i+2)) (e (j+2)) →
+    (∀ (q : (G\c.toSubgraph.spanningCoe).ConnectedComponent) (lo hi : Fin n),lo≤hi →
+      ¬∀ s : Fin n,e s∈q.supp ↔ lo ≤ s ∧ s≤hi) →
+    (∃ a b u w : Fin n,a<b ∧ b<u ∧ u<w ∧
+      (G\c.toSubgraph.spanningCoe).Reachable (e a) (e u) ∧
+      (G\c.toSubgraph.spanningCoe).Reachable (e b) (e w) ∧
+      ¬(G\c.toSubgraph.spanningCoe).Reachable (e a) (e b)) →
+    (¬∃ l r : Fin 3 ↪ V,∀ i j,G.Adj (l i) (r j)) →
+    ∃ (w : V) (d : G.Walk w w), IsHamiltonianCycle G d ∧ d.edges.toFinset ≠ c.edges.toFinset
 ```
 
 The frontier marks no ready reuse proof for this leaf. No candidate `OMA.solution` was downloaded or checked with `oma.sh check`.

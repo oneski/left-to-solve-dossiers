@@ -2,12 +2,7 @@
 
 **Left to Solve ID** `RingelConjecture.ringel_conjecture`
 
-For any tree $T$ with $n$ edges, the complete graph $K_{2n+1}$ decomposes into
-$2n+1$ edge-disjoint copies of $T$.
-
-A "copy" of $T$ is the image $T.\text{map}(f_i)$ of $T$ under a vertex embedding
-$f_i : V \hookrightarrow \text{Fin}(2n+1)$; the copies are pairwise edge-disjoint
-and together cover every edge of $K_{2n+1}$.
+Decompose the relevant complete graph into copies of an arbitrary tree. The selected route asks for graceful labels on non-path trees.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/RingelConjecture.ringel_conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/RingelConjecture.ringel_conjecture.lean).
 

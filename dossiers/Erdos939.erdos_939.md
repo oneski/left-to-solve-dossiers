@@ -4,14 +4,15 @@
 
 If $r≥4$ then can the sum of $r-2$ coprime $r$-powerful numbers ever be itself $r$-powerful?
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos939.erdos_939) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos939.erdos_939)
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/939.lean#L61) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos939.erdos_939)
 
 ## Reduction and accepted work
 
 The frontier selects the route [`Erdos939.erdos_939.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos939.erdos_939.R1.lean) → [`Erdos939.erdos_939.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos939.erdos_939.R1.H1.R1.lean). Each reduction derives its parent from its hypotheses; it is not an unconditional proof.
 
-- [Accepted `Erdos939.erdos_939.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos939.erdos_939.R1.H1.R1.H1.lean#L13-L48) proves `OMA.R_Erdos939_erdos_939_R1_H1_R1.H1`. This supplies a sibling obligation on the reduction route.
-- [Accepted `Erdos939.erdos_939.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos939.erdos_939.R1.H2.lean#L284-L287) proves `OMA.R_Erdos939_erdos_939_R1.H2`. This supplies a sibling obligation on the reduction route.
+- [Accepted `Erdos939.erdos_939.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos939.erdos_939.R1.H1.R1.H1.lean#L13-L48) proves `OMA.R_Erdos939_erdos_939_R1_H1_R1.H1`: A positive number is fourth-full exactly when it is a fourth power times a divisor of
+the cube of the same base.. This discharges that sibling, not the remaining leaf.
+- [Accepted `Erdos939.erdos_939.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos939.erdos_939.R1.H2.lean#L284-L287) proves `OMA.R_Erdos939_erdos_939_R1.H2`: The large-exponent range addressed by the binomial construction.. This discharges that sibling, not the remaining leaf.
 
 ## Remaining Lean goal
 

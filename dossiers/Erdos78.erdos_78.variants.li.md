@@ -2,8 +2,7 @@
 
 **Left to Solve ID** `Erdos78.erdos_78.variants.li`
 
-Li [Li23b] improved this to explicit graphs on $n$ vertices with no clique and no independent set
-of size $(\log n)^C$, for some constant $C > 0$.
+Construct a polynomial-time Boolean function that takes both values on every sufficiently large pair of sets of bounded-bit integers.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos78.erdos_78.variants.li) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos78.erdos_78.variants.li.lean).
 

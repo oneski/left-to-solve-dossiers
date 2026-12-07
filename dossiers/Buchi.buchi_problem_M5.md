@@ -2,11 +2,7 @@
 
 **Left to Solve ID** `Buchi.buchi_problem_M5`
 
-**Büchi's problem (first open case, $M = 5$)**:
-For all integers $x$ and $a$, if $(x+n)^2 + a$ is a perfect square for $n = 0, 1, 2, 3, 4$,
-then $a = 0$.
-
-Non-trivial sequences of length 3 and 4 are known to exist, so $M = 5$ is the first open case.
+Prove the five-term case of Büchi’s problem: the prescribed pattern of consecutive differences of integer squares must be trivial.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Buchi.buchi_problem_M5) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Buchi.buchi_problem_M5.lean).
 

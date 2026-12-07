@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos7.erdos_7`
 
-Is there a covering system all of whose moduli are odd (and greater than 1)?
+Construct a strict covering system of the integers whose distinct moduli are all odd and greater than one.
 
 [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/7.lean#L36) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos7.erdos_7)
 

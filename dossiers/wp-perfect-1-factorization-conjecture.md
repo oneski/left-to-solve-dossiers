@@ -2,19 +2,7 @@
 
 **Left to Solve ID** `wp-perfect-1-factorization-conjecture`
 
-# Perfect 1-factorization conjecture
-
-Source: https://en.wikipedia.org/wiki/Graph_factorization#Perfect_1-factorization
-Credit: @prophetlabs
-
-Source statement (Wikipedia, *List of unsolved problems in mathematics*): every complete graph on
-an even number of vertices admits a perfect 1-factorization.
-
-A 1-factorization of `G` is a partition of its edge set into 1-factors (perfect matchings). It is
-*perfect* if the union of every two distinct 1-factors is a Hamiltonian cycle. Here the union of
-two 1-factors is taken as a spanning subgraph of `G` on all vertices, and "is a Hamiltonian cycle"
-is expressed by Mathlib's `SimpleGraph.IsHamiltonian` of that spanning subgraph (a union of two
-disjoint perfect matchings is 2-regular, so containing a Hamiltonian cycle means being one).
+Construct a perfect one-factorization of every complete graph of the prescribed even order; the selected reduction is a strict positivity statement from inclusion-exclusion.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-perfect-1-factorization-conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-perfect-1-factorization-conjecture.lean).
 

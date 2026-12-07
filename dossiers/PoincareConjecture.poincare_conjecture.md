@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `PoincareConjecture.poincare_conjecture`
 
-The Millennium Problem, solved by Grigori Perelman in 2003: the Poincaré Conjecture holds.
+Every simply connected closed three-dimensional manifold is homeomorphic to the three-sphere.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/PoincareConjecture.poincare_conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/PoincareConjecture.poincare_conjecture.lean).
 

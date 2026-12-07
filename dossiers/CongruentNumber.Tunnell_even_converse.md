@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `CongruentNumber.Tunnell_even_converse`
 
-Tunnell's theorem (sufficient condition assuming BSD) for even squarefree congruent numbers.
+Prove the even-squarefree converse of the congruent-number criterion expressed by Tunnell’s representation counts.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/CongruentNumber.Tunnell_even_converse) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/CongruentNumber.Tunnell_even_converse.lean).
 

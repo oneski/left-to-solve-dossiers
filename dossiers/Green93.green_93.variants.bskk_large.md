@@ -2,14 +2,7 @@
 
 **Left to Solve ID** `Green93.green_93.variants.bskk_large`
 
-Bary-Soroker, Koukoulopoulos and Kozma [BSKK23, Theorem 1(a)] proved that a random monic
-polynomial of degree $n$ whose coefficients are uniform on $N \ge 35$ consecutive integers in
-$[-H, H]$, with nonzero constant term, is irreducible with probability at least $1 - n^{-c}$.
-Here $c > 0$ is an absolute constant, and $n$ must be at least an absolute constant and at least
-$(\log H)^3$. We state it for the integers
-$\{0, 1, \dots, M\}$ with $M \ge 34$, so $N = M + 1 \ge 35$ and $H = M$. In particular
-`irreducibleProb M n` $\to 1$ for each such $M$, which is the analogue of `green_93` for
-coefficients in $\{0, \dots, M\}$.
+Show that large random monic polynomials with bounded nonnegative coefficients rarely have factors in the specified intermediate degree range.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green93.green_93.variants.bskk_large) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Green93.green_93.variants.bskk_large.lean).
 

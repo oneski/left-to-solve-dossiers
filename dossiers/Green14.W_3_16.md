@@ -10,8 +10,8 @@ $W(3, 16) = 238$ from [AKS14].
 
 Selected frontier route: [Green14.W_3_16.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green14.W_3_16.R2.lean). These reductions derive their parent targets conditional on their hypotheses.
 
-- [Green14.W_3_16.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green14.W_3_16.R2.H1.lean): Complete spectrum of reflection-symmetric avoiding colorings at odd lengths..
-- [Green14.W_3_16.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green14.W_3_16.R2.H2.lean): Complete spectrum of reflection-symmetric avoiding colorings at even lengths..
+- [Green14.W_3_16.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green14.W_3_16.R2.H1.lean): Complete spectrum of reflection-symmetric avoiding colorings at odd lengths.. Indexed conclusion: `Prop := ∀ (n : Nat) (_ : n % 2 = 1), (∃ c : Nat → Bool, (∀ x < n, c (n-1-x)=c x) ∧ ∀ (b : Bool) (a d : Nat), 0 < d → a+((if b then 16 else 3)-1)*d<n → ∃ t < (if b then 16 else 3), c (a+t*d)=b) ↔ n ≤ 231`.
+- [Green14.W_3_16.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green14.W_3_16.R2.H2.lean): Complete spectrum of reflection-symmetric avoiding colorings at even lengths.. Indexed conclusion: `Prop := ∀ (n : Nat) (_ : n % 2 = 0), (∃ c : Nat → Bool, (∀ x < n, c (n-1-x)=c x) ∧ ∀ (b : Bool) (a d : Nat), 0 < d → a+((if b then 16 else 3)-1)*d<n → ∃ t < (if b then 16 else 3), c (a+t*d)=b) ↔ n ≤ 236`.
 
 ## Remaining Lean goal
 

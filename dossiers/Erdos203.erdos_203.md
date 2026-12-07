@@ -5,13 +5,13 @@
 Is there an integer $m$ with $(m, 6) = 1$ such that none of $2^k \cdot 3^\ell \cdot m + 1$ are prime,
 for any $k, \ell \ge 0$?
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos203.erdos_203) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos203.erdos_203)
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/203.lean#L35) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos203.erdos_203)
 
 ## Reduction and accepted work
 
 The frontier selects the route [`Erdos203.erdos_203.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos203.erdos_203.R1.lean). Each reduction derives its parent from its hypotheses; it is not an unconditional proof.
 
-- [Accepted `Erdos203.erdos_203.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos203.erdos_203.R1.H2.lean#L5-L40) proves `OMA.R_Erdos203_erdos_203_R1.H2`. This supplies a sibling obligation on the reduction route.
+- [Accepted `Erdos203.erdos_203.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos203.erdos_203.R1.H2.lean#L5-L40) proves `OMA.R_Erdos203_erdos_203_R1.H2`: Elementary CRT realisation: distinct primes outside 6 allow one m, coprime to 6 and larger than every p i, satisfying all the required congruences at once.. This discharges that sibling, not the remaining leaf.
 
 ## Remaining Lean goal
 

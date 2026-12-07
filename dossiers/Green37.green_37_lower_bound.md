@@ -2,9 +2,7 @@
 
 **Left to Solve ID** `Green37.green_37_lower_bound`
 
-Writing `F_k(N)` for `m(N, k)`, Green conjectures that `F_k(N) ≫_k N^(1 - c_k)` for some
-sequence `c_k` with `c_k → 0` as `k → ∞`.
-The restriction to `0 < k` excludes the degenerate case `m(N, 0) = 0`.
+For sets containing a k-term arithmetic progression of every prescribed difference up to N, prove a cardinality lower bound of order N^(1-c(k)), with c(k) tending to zero. The exact covering convention is in the linked definition of m.
 
 [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/37.lean#L101) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green37.green_37_lower_bound)
 

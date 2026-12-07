@@ -58,7 +58,30 @@ Accepted proof files on this route (their node names identify the discharged hyp
 Open leaf **`Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2`**: [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L70-L93) · [declaration record](https://wiki.lefttosolve.com/api/decl/915521).
 
 ```lean
-Prop := ∃ θ : ℝ, 0 < θ ∧ θ < 1 ∧ ∀ ε : ℝ, 0 < ε → ε < 1 → ∀ η : ℝ, 0 < η → ∀ᶠ x : ℕ in Filter.atTop, let L := ⌈(x : ℝ) ^ (1 + ε)⌉₊ / 2 let D := L / (Nat.log 2 L + 1) let Q := ∏ p ∈ (Finset.range (x + 1)).filter Nat.Prime, p; (Q : ℝ) ^ η ≤ (((Finset.range Q).filter fun M => ∑ d ∈ Q.divisors.filter (fun d => D < d), ((ArithmeticFunction.moebius d : ℝ) / (Nat.totient d : ℝ)) * ∑ r ∈ (Finset.range d).filter (fun r => Nat.Coprime r d), Real.cos (2 * Real.pi * (r : ℝ) * ((M + L : ℕ) : ℝ) / (d : ℝ)) * (‖∑ u ∈ Finset.range L, Complex.exp (((2 * Real.pi * (r : ℝ) * (u : ℝ) / (d : ℝ) : ℝ) : ℂ) * Complex.I)‖ ^ 2 / (L : ℝ)) < -((3 * θ / 4) * (L : ℝ))).card : ℝ) → (Q : ℝ) / Real.sqrt (L : ℝ) ≤ (((Finset.range Q).filter fun M => ∑ d ∈ Q.divisors.filter (fun d => D < d), ((ArithmeticFunction.moebius d : ℝ) / (Nat.totient d : ℝ)) * ∑ r ∈ (Finset.range d).filter (fun r => Nat.Coprime r d), Real.cos (2 * Real.pi * (r : ℝ) * ((M + L : ℕ) : ℝ) / (d : ℝ)) * (‖∑ u ∈ Finset.range L, Complex.exp (((2 * Real.pi * (r :
+def H2 : Prop :=
+  ∃ θ : ℝ, 0 < θ ∧ θ < 1 ∧ ∀ ε : ℝ, 0 < ε → ε < 1 → ∀ η : ℝ, 0 < η →
+    ∀ᶠ x : ℕ in Filter.atTop,
+      let L := ⌈(x : ℝ) ^ (1 + ε)⌉₊ / 2
+      let D := L / (Nat.log 2 L + 1)
+      let Q := ∏ p ∈ (Finset.range (x + 1)).filter Nat.Prime, p;
+      (Q : ℝ) ^ η ≤
+        (((Finset.range Q).filter fun M =>
+          ∑ d ∈ Q.divisors.filter (fun d => D < d),
+            ((ArithmeticFunction.moebius d : ℝ) / (Nat.totient d : ℝ)) *
+              ∑ r ∈ (Finset.range d).filter (fun r => Nat.Coprime r d),
+                Real.cos (2 * Real.pi * (r : ℝ) * ((M + L : ℕ) : ℝ) / (d : ℝ)) *
+                  (‖∑ u ∈ Finset.range L,
+                    Complex.exp (((2 * Real.pi * (r : ℝ) * (u : ℝ) / (d : ℝ) : ℝ) : ℂ) * Complex.I)‖ ^ 2 /
+                    (L : ℝ)) < -((3 * θ / 4) * (L : ℝ))).card : ℝ) →
+      (Q : ℝ) / Real.sqrt (L : ℝ) ≤
+        (((Finset.range Q).filter fun M =>
+          ∑ d ∈ Q.divisors.filter (fun d => D < d),
+            ((ArithmeticFunction.moebius d : ℝ) / (Nat.totient d : ℝ)) *
+              ∑ r ∈ (Finset.range d).filter (fun r => Nat.Coprime r d),
+                Real.cos (2 * Real.pi * (r : ℝ) * ((M + L : ℕ) : ℝ) / (d : ℝ)) *
+                  (‖∑ u ∈ Finset.range L,
+                    Complex.exp (((2 * Real.pi * (r : ℝ) * (u : ℝ) / (d : ℝ) : ℝ) : ℂ) * Complex.I)‖ ^ 2 /
+                    (L : ℝ)) < -((θ / 2) * (L : ℝ))).card : ℝ)
 ```
 
 The frontier marks no ready reuse proof for this leaf. No candidate `OMA.solution` was downloaded or checked with `oma.sh check`.

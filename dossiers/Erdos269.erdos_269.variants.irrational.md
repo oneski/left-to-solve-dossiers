@@ -2,11 +2,7 @@
 
 **Left to Solve ID** `Erdos269.erdos_269.variants.irrational`
 
-Let $P$ be a finite set of primes with $|P| \ge 2$ and let
-$\{a_1 < a_2 < \dots\}$ be the set of positive integers whose prime factors
-are all in $P$. Is the sum
-$$ \sum_{n=1}^\infty \frac{1}{[a_1,\ldots,a_n]} $$
-irrational?
+Prove the irrationality assertion in this variant of Erdős Problem 269; this route isolates a uniform modular separation property for partial sums.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos269.erdos_269.variants.irrational) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos269.erdos_269.variants.irrational.lean).
 

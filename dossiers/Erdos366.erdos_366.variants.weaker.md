@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos366.erdos_366.variants.weaker`
 
-Are there any consecutive pairs of $3$-full integers?
+Find two consecutive positive 3-full integers: every prime dividing either integer must divide it to at least the third power.
 
 [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/366.lean#L60) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos366.erdos_366.variants.weaker)
 

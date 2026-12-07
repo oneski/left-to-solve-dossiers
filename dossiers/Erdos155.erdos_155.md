@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos155.erdos_155`
 
-The target limits eventual growth of the function F across any fixed shift. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos155.erdos_155); [Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos155.erdos_155).
+Here F(N) is the maximum size of a Sidon subset of [1,N]. The target limits its eventual growth across any fixed shift. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos155.erdos_155); [Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos155.erdos_155).
 
 ## Reduction and accepted work
 
@@ -24,7 +24,7 @@ The frontier lists no ready reuse proof for this leaf. No adapted `OMA.solution`
 
 ## Proof lead
 
-Unfold F and seek a local insertion/deletion inequality comparing its defining objects at N and N+k. The required next lemma must give an eventual increment at most one for each fixed k, with the threshold allowed to depend on k. A global asymptotic equivalent alone need not control these short increments. This is a proposed, unverified route; no new Lean proof or computational range was checked.
+Seek a replacement lemma turning a Sidon subset of [1,N+k] into one of [1,N] while losing at most one element. If the set has at most one element in the tail this is immediate; the substantive case has at least two tail elements. The required next lemma must give an eventual increment at most one for each fixed k, with the threshold allowed to depend on k. A global asymptotic equivalent alone need not control these short increments. This is a proposed, unverified route; no new Lean proof or computational range was checked.
 
 ## Verification
 

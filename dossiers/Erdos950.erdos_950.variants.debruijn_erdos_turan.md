@@ -2,9 +2,7 @@
 
 **Left to Solve ID** `Erdos950.erdos_950.variants.debruijn_erdos_turan`
 
-This function was considered by de Bruijn, Erdős, and Turán, who showed that
-$\sum_{n<x}f(n)\sim \sum_{n<x}f(n)^2\sim x$. They gave no proofs, but a proof of the (harder) second
-claim is given by Gorodetsky here [mathoverflow/508491].
+This function was considered by de Bruijn, Erdős, and Turán, who showed that $\sum_{n<x}f(n)\sim \sum_{n<x}f(n)^2\sim x$. They gave no proofs, but a proof of the (harder) second claim is given by Gorodetsky here [mathoverflow/508491].
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos950.erdos_950.variants.debruijn_erdos_turan) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos950.erdos_950.variants.debruijn_erdos_turan.lean).
 
@@ -16,7 +14,7 @@ The supplied frontier selects the route `Erdos950.erdos_950.variants.debruijn_er
 
 [reductions/Erdos950.erdos_950.variants.debruijn_erdos_turan.R1.H2.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos950.erdos_950.variants.debruijn_erdos_turan.R1.H2.R1.lean): H1 → H2 → OMA.R_Erdos950_erdos_950_variants_debruijn_erdos_turan_R1.H2
 
-Accepted proof evidence: [proofs/Erdos950.erdos_950.variants.debruijn_erdos_turan.R1.H2.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos950.erdos_950.variants.debruijn_erdos_turan.R1.H2.R1.H1.lean), `OMA.solution` proves `OMA.R_Erdos950_erdos_950_variants_debruijn_erdos_turan_R1_H2_R1.H1`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Erdos950.erdos_950.variants.debruijn_erdos_turan.R1.H2.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos950.erdos_950.variants.debruijn_erdos_turan.R1.H2.R1.H1.lean), `OMA.solution` discharges `OMA.R_Erdos950_erdos_950_variants_debruijn_erdos_turan_R1_H2_R1.H1`: Prop := ∃ K : ℝ, 0 < K ∧ ∀ N p j : ℕ, let P := (range N).filter Nat.Prime ∑ q ∈ (P.erase p).filter (fun q => Nat.log 2 (Nat.dist p q) = j), (harmonic (Nat.dist p q) : ℝ) / Nat.dist p q ≤ K. This is accepted sibling work; the frontier still requires the leaf below.
 
 ## Remaining Lean goal
 

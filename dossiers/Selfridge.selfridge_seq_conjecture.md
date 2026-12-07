@@ -2,8 +2,7 @@
 
 **Left to Solve ID** `Selfridge.selfridge_seq_conjecture`
 
-Selfridge conjectured that the number of prime factors of the `n`-th Fermat number does not grow
-monotonically in $n$.
+Selfridge conjectured that the number of prime factors of the `n`-th Fermat number does not grow monotonically in $n$.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Selfridge.selfridge_seq_conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Selfridge.selfridge_seq_conjecture.lean).
 
@@ -15,9 +14,9 @@ The supplied frontier selects the route `Selfridge.selfridge_seq_conjecture.R1` 
 
 [reductions/Selfridge.selfridge_seq_conjecture.R1.H2.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Selfridge.selfridge_seq_conjecture.R1.H2.R1.lean): H1 → H2 → OMA.R_Selfridge_selfridge_seq_conjecture_R1.H2
 
-Accepted proof evidence: [proofs/Selfridge.selfridge_seq_conjecture.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Selfridge.selfridge_seq_conjecture.R1.H1.lean), `OMA.solution` proves `OMA.R_Selfridge_selfridge_seq_conjecture_R1.H1`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Selfridge.selfridge_seq_conjecture.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Selfridge.selfridge_seq_conjecture.R1.H1.lean), `OMA.solution` discharges `OMA.R_Selfridge_selfridge_seq_conjecture_R1.H1`: Six pairwise coprime divisors of F12 and a coprime cofactor that is composite and not a perfect power give this lower bound.. This is accepted sibling work; the frontier still requires the leaf below.
 
-Accepted proof evidence: [proofs/Selfridge.selfridge_seq_conjecture.R1.H2.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Selfridge.selfridge_seq_conjecture.R1.H2.R1.H1.lean), `OMA.solution` proves `OMA.R_Selfridge_selfridge_seq_conjecture_R1_H2_R1.H1`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Selfridge.selfridge_seq_conjecture.R1.H2.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Selfridge.selfridge_seq_conjecture.R1.H2.R1.H1.lean), `OMA.solution` discharges `OMA.R_Selfridge_selfridge_seq_conjecture_R1_H2_R1.H1`: Prop := (∃ n : ℕ, 13 ≤ n ∧ ∃ ps es : Fin 7 → ℕ, (∀ i : Fin 7, (ps i).Prime ∧ (es i = 0 ∨ 2 ^ (n + 2) ∣ ps i - 1)) ∧ 2 ^ (2 ^ n) + 1 = ∏ i : Fin 7, (ps i) ^ (es i)) → (∃ n : ℕ, 12 < n ∧ Selfridge.fermatFactors n ≤ 7). This is accepted sibling work; the frontier still requires the leaf below.
 
 ## Remaining Lean goal
 

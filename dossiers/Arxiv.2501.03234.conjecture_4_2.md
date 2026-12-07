@@ -18,7 +18,7 @@ Original statement location: `FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.
 
 - [Arxiv.2501.03234.conjecture_4_2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.lean): `H1 → H2 → OMA.R_Arxiv_2501_03234_conjecture_4_2_R1.H2`.
 
-- Accepted sibling [Arxiv.2501.03234.conjecture_4_2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Arxiv.2501.03234.conjecture_4_2.R1.H1.lean) discharges that named hypothesis of its parent reduction.
+- Accepted sibling [Arxiv.2501.03234.conjecture_4_2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Arxiv.2501.03234.conjecture_4_2.R1.H1.lean) discharges the parent hypothesis `∀ p : ℕ, p.Prime → 233 < p → p < 100000 → 2 * (p : ℤ) < Arxiv.«2501.03234».S p`.
 
 - Accepted sibling [Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H2.lean) discharges the following parent hypothesis: `∀ n : ℕ, 3 * 2 ^ 10 ≤ n → (4 : ℚ) < ∑ k ∈ Finset.range n, (1 : ℚ) / (2 * (k : ℚ) + 1)`.
 

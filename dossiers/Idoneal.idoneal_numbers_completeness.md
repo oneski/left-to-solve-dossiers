@@ -2,14 +2,7 @@
 
 **Left to Solve ID** `Idoneal.idoneal_numbers_completeness`
 
-Idoneal numbers completeness conjecture.
-
-This follows from the Generalized Riemann Hypothesis for Dirichlet $L$-functions, which is proved
-[Al26]. Under this hypothesis, Weinberger [We73, Theorem 1] proved that the class group of
-$\mathbb{Q}(\sqrt{-d})$ does not have exponent $2$ if its discriminant $-d$ satisfies $d > 5460$.
-Completeness of the list is deduced from this in [Ka11, Corollary 23]. Weinberger's proof uses a
-computation of Lehmer, without details, for $d < 200560490130$. The unconditional tabulation for
-$d < 2^{40}$ in [MJ15] covers this range.
+Show that the known list of idoneal numbers is complete. This route assumes a full Dirichlet L-function nonvanishing statement.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Idoneal.idoneal_numbers_completeness) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Idoneal.idoneal_numbers_completeness.lean).
 

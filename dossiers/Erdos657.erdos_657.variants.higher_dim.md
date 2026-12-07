@@ -15,7 +15,7 @@ Here the dimension $k$ is fixed and $f$ may depend on $k$.
 
 Selected frontier route: [Erdos657.erdos_657.variants.higher_dim.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos657.erdos_657.variants.higher_dim.R1.lean). These reductions derive their parent targets conditional on their hypotheses.
 
-- [Erdos657.erdos_657.variants.higher_dim.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos657.erdos_657.variants.higher_dim.R1.H1.lean): Equal displacement up to reversal. This part concerns additive energy.. Indexed conclusion: `OMA.R_Erdos657_erdos_657_variants_higher_dim_R1.H1`.
+- [Erdos657.erdos_657.variants.higher_dim.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos657.erdos_657.variants.higher_dim.R1.H1.lean): Equal displacement up to reversal. This part concerns additive energy.. Indexed conclusion: `Prop := ∀ k : ℕ, 1 ≤ k → ∀ t : ℕ, ∃ N : ℕ, ∀ A : Finset (ℝ^k), N ≤ A.card → (A : Set (ℝ^k)).IsIsoscelesFree → let F := fun d : ℝ => A.offDiag.filter fun e => dist e.1 e.2 = d t * (∑ d ∈ distanceSet A, (((F d) ×ˢ (F d)).filter fun p => p.1.1 - p.1.2 = p.2.1 - p.2.2 ∨ p.1.1 - p.1.2 = p.2.2 - p.2.1).card) ≤ A.card ^ 3`.
 
 ## Remaining Lean goal
 

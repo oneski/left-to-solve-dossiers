@@ -19,7 +19,7 @@ Original statement location: `FormalConjectures/ErdosProblems/67.lean:54` (as re
 
 - [Erdos67.erdos_67.variants.complex.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos67.erdos_67.variants.complex.R1.H2.R2.lean): the selected frontier uses this conditional reduction; consult the pinned file for its hypothesis wiring.
 
-- Accepted sibling [Erdos67.erdos_67.variants.complex.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos67.erdos_67.variants.complex.R1.H1.lean) discharges that named hypothesis of its parent reduction.
+- Accepted sibling [Erdos67.erdos_67.variants.complex.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos67.erdos_67.variants.complex.R1.H1.lean) discharges the parent hypothesis `∀ (f : ℕ → Metric.sphere (0 : ℂ) 1) (C : ℝ), 0 < C → (∀ d ≥ 1, ∀ m ≥ 1, ‖∑ k ∈ Finset.Icc 1 m, (f (k * d)).1‖ ≤ C) → ∃ B : ℝ, ∀ N : ℕ, ∃ μ : ProbabilityMeasure (ℕ → Metric.sphere (0 : ℂ) 1), ∀ n ≤ N, (∫ z : (ℕ → Metric.sphere (0 : ℂ) 1), ‖∑ j ∈ Finset.Icc 1 n, ∏ p ∈ j.primeFactors, (z p).1 ^ j.factorization p‖ ^ 2 ∂(μ : Measure (ℕ → Metric.sphere (0 : ℂ) 1))) ≤ B`.
 
 - Accepted sibling [Erdos67.erdos_67.variants.complex.R1.H2.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos67.erdos_67.variants.complex.R1.H2.R2.H2.lean) discharges that named hypothesis of its parent reduction.
 

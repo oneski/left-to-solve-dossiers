@@ -22,9 +22,9 @@ number of vertices.. This discharges that sibling, not the remaining leaf.
 
 [Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/959554)
 
-**`erdos-811.R1.H2.R1.H3`** — [declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-811.R1.H2.R1.lean#L42-L63).
+[Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-811.R1.H2.R1.lean#L42-L63)
 
-The full declaration assumes normalized, balanced finite marginals, consistency, permutation invariance, density and moment identities, a positive three-color cut condition, and absence of disjoint three-edge supports on triples. It concludes that the two-coordinate distribution gives zero mass to arrays whose diagonal sum is below `1/6`:
+**`erdos-811.R1.H2.R1.H3`** — [declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-811.R1.H2.R1.lean#L42-L63).
 
 The full declaration assumes normalized, balanced finite marginals, consistency, permutation invariance, density and moment identities, a positive three-color cut condition, and absence of disjoint three-edge supports on triples. It concludes that the two-coordinate distribution gives zero mass to arrays whose diagonal sum is below `1/6`:
 

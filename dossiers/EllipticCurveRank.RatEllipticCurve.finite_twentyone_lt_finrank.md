@@ -2,11 +2,7 @@
 
 **Left to Solve ID** `EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank`
 
-From [PPVW2016], Section 8.2:
-"Our heuristic predicts (a) All but finitely many E ∈ ℰ satisfy rk E(ℚ) ≤ 21".
-In other words, there are only finitely many elliptic curves over ℚ (up to isomorphism)
-with rank greater than 21.
-Notice that this contradicts the previous conjecture.
+From [PPVW2016], Section 8.2: "Our heuristic predicts (a) All but finitely many E ∈ ℰ satisfy rk E(ℚ) ≤ 21". In other words, there are only finitely many elliptic curves over ℚ (up to isomorphism) with rank greater than 21. Notice that this contradicts the previous conjecture.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank.lean).
 
@@ -16,9 +12,9 @@ The supplied frontier selects the route `EllipticCurveRank.RatEllipticCurve.fini
 
 [reductions/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank.R1.lean): H1 → H2 → type_of% @EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank
 
-Accepted proof evidence: [proofs/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank.R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank.R1.H2.lean), `OMA.solution` proves `OMA.R_EllipticCurveRank_RatEllipticCurve_finite_twentyone_lt_finrank_R1.H2`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank.R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank.R1.H2.lean), `OMA.solution` discharges `OMA.R_EllipticCurveRank_RatEllipticCurve_finite_twentyone_lt_finrank_R1.H2`: Prop := ∀ H : ℕ, (RatEllipticCurve.heightLE H).Finite. This is accepted sibling work; the frontier still requires the leaf below.
 
-Accepted proof evidence: [proofs/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank.R2.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank.R2.H2.lean), `OMA.solution` proves `OMA.R_EllipticCurveRank_RatEllipticCurve_finite_twentyone_lt_finrank_R2.H2`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank.R2.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank.R2.H2.lean), `OMA.solution` discharges `OMA.R_EllipticCurveRank_RatEllipticCurve_finite_twentyone_lt_finrank_R2.H2`: Prop := ∀ H : ℕ, (RatEllipticCurve.heightLE H).Finite. This is accepted sibling work; the frontier still requires the leaf below.
 
 ## Remaining Lean goal
 

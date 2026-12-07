@@ -2,9 +2,7 @@
 
 **Left to Solve ID** `Erdos912.erdos_912`
 
-Prove that there exists some $c>0$ such that
-$$h(n) \sim c \left(\frac{n}{\log n}\right)^{1/2}$$
-as $n\to \infty$.
+Prove that the function h in the pinned statement is asymptotic to c*sqrt(n/log n) for some positive constant c. Its exact combinatorial definition must be retained when proving the normalized estimate below.
 
 [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/912.lean#L50) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos912.erdos_912)
 

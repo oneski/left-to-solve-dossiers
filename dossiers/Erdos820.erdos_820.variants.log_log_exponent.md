@@ -2,15 +2,7 @@
 
 **Left to Solve ID** `Erdos820.erdos_820.variants.log_log_exponent`
 
-Is it true that there exists some constant $c > 0$ such that, for all $\epsilon > 0$,
-$$
-H(n) > \exp\left(n^{(c-\epsilon)/\log\log n}\right)
-$$
-for infinitely many $n$ and
-$$
-H(n) < \exp\left(n^{(c+\epsilon)/\log\log n}\right)
-$$
-for all large enough $n$?
+Is it true that there exists some constant $c > 0$ such that, for all $\epsilon > 0$, $$ H(n) > \exp\left(n^{(c-\epsilon)/\log\log n}\right) $$ for infinitely many $n$ and $$ H(n) < \exp\left(n^{(c+\epsilon)/\log\log n}\right) $$ for all large enough $n$?
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos820.erdos_820.variants.log_log_exponent) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos820.erdos_820.variants.log_log_exponent.lean).
 
@@ -23,9 +15,9 @@ The supplied frontier selects the route `Erdos820.erdos_820.variants.log_log_exp
 [reductions/Erdos820.erdos_820.variants.log_log_exponent.R1.H1.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos820.erdos_820.variants.log_log_exponent.R1.H1.R1.lean): Each prime contributes at least `gcd (p-1) k` different indices j in [1,x].; Average the counts over `x*k*j`. The extra factor `x` makes every
 witness at least `x`, which simplifies the eventual comparison of scales.
 
-Accepted proof evidence: [proofs/Erdos820.erdos_820.variants.log_log_exponent.R1.H1.R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos820.erdos_820.variants.log_log_exponent.R1.H1.R1.H2.lean), `OMA.solution` proves `OMA.R_Erdos820_erdos_820_variants_log_log_exponent_R1_H1_R1.H2`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Erdos820.erdos_820.variants.log_log_exponent.R1.H1.R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos820.erdos_820.variants.log_log_exponent.R1.H1.R1.H2.lean), `OMA.solution` discharges `OMA.R_Erdos820_erdos_820_variants_log_log_exponent_R1_H1_R1.H2`: Prop := ∀ t E : ℕ, 1 < E → ∃ k : ℕ, 0 < k ∧ k ≤ 4 ^ t ∧ ¬ E ∣ k ∧ 2 ^ (Nat.primeCounting t - 1) ≤ k.divisors.card. This is accepted sibling work; the frontier still requires the leaf below.
 
-Accepted proof evidence: [proofs/Erdos820.erdos_820.variants.log_log_exponent.R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos820.erdos_820.variants.log_log_exponent.R1.H2.lean), `OMA.solution` proves `OMA.R_Erdos820_erdos_820_variants_log_log_exponent_R1.H2`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Erdos820.erdos_820.variants.log_log_exponent.R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos820.erdos_820.variants.log_log_exponent.R1.H2.lean), `OMA.solution` discharges `OMA.R_Erdos820_erdos_820_variants_log_log_exponent_R1.H2`: An eventual finite upper exponent for the fixed-base function K.. This is accepted sibling work; the frontier still requires the leaf below.
 
 ## Remaining Lean goal
 

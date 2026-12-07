@@ -2,11 +2,7 @@
 
 **Left to Solve ID** `Erdos743.erdos_743.variants.almost_linear_degree`
 
-Allen, Böttcher, Clemens, Hladký, Piguet, and Taraz [ABCHPT21] proved that this conjecture holds
-when all the trees have maximum degree $\leq c\frac{n}{\log n}$ for some constant $c>0$. That is,
-there is $c > 0$ such that for all sufficiently large $n$ the following holds. If $T_k$ is a tree
-with $k$ vertices and maximum degree at most $cn/\log n$ for $2 \leq k \leq n$, then $K_n$
-decomposes into $T_2, \ldots, T_n$.
+Pack one tree of each size from 2 to n edge-disjointly into the complete graph on n vertices, assuming each tree has maximum degree at most c*n/log n for a fixed positive c and all sufficiently large n.
 
 [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/743.lean#L182) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos743.erdos_743.variants.almost_linear_degree)
 

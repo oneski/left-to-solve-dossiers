@@ -2,8 +2,7 @@
 
 **Left to Solve ID** `Erdos291.erdos_291.parts.i`
 
-Let $n\geq 1$ and define $L_n$ to be the least common multiple of $\{1,\ldots,n\}$ and $a_n$ by
-$\sum_{1\leq k\leq n}\frac{1}{k}=\frac{a_n}{L_n}$.
+Write the nth harmonic number as a(n)/L(n), where L(n) is the least common multiple of 1 through n. Prove that a(n) is coprime to L(n) for infinitely many n.
 
 [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/291.lean#L63) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos291.erdos_291.parts.i)
 

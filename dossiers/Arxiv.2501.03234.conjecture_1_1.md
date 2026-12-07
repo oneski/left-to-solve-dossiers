@@ -11,8 +11,8 @@ $S(k)$ is positive.
 
 Selected frontier route: [Arxiv.2501.03234.conjecture_1_1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.2501.03234.conjecture_1_1.R1.lean) → [Arxiv.2501.03234.conjecture_1_1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.2501.03234.conjecture_1_1.R1.H2.R1.lean). These reductions derive their parent targets conditional on their hypotheses.
 
-- [Arxiv.2501.03234.conjecture_1_1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Arxiv.2501.03234.conjecture_1_1.R1.H1.lean): Finite range: T(p) > 0 for every odd prime p below 100000 (checked by exact computation)..
-- [Arxiv.2501.03234.conjecture_1_1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Arxiv.2501.03234.conjecture_1_1.R1.H2.R1.H1.lean): Square-block estimate for the odd harmonic sum.. Indexed conclusion: `OMA.R_Arxiv_2501_03234_conjecture_1_1_R1_H2_R1.H1`.
+- [Arxiv.2501.03234.conjecture_1_1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Arxiv.2501.03234.conjecture_1_1.R1.H1.lean): Finite range: T(p) > 0 for every odd prime p below 100000 (checked by exact computation).. Indexed conclusion: `Prop := ∀ p : ℕ, p.Prime → 2 < p → p < 100000 → 0 < -2 * ∑ a ∈ Ico 1 p, ∑ m ∈ Ico 1 a, (-1 : ℤ) ^ m * ((m * p - 1) / a : ℕ)`.
+- [Arxiv.2501.03234.conjecture_1_1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Arxiv.2501.03234.conjecture_1_1.R1.H2.R1.H1.lean): Square-block estimate for the odd harmonic sum.. Indexed conclusion: `Prop := ∀ n L : ℕ, L ≤ n → n ≤ L^2 → ∑ k ∈ range n, (1 : ℚ)/(2*k+1) ≤ 2*∑ k ∈ range L, (1 : ℚ)/(2*k+1)`.
 
 ## Remaining Lean goal
 

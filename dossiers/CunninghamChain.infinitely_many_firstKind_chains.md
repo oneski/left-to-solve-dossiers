@@ -2,9 +2,7 @@
 
 **Left to Solve ID** `CunninghamChain.infinitely_many_firstKind_chains`
 
-Jones's conjecture (first kind): for every positive integer $k$, there are
-infinitely many primes $p$ that start a first-kind Cunningham chain of
-exactly length $k$.
+Show that Cunningham chains of the first kind exist with arbitrarily large finite length.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/CunninghamChain.infinitely_many_firstKind_chains) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/CunninghamChain.infinitely_many_firstKind_chains.lean).
 

@@ -6,14 +6,14 @@ Jones's conjecture (second kind): for every positive integer $k$, there are
 infinitely many primes $p$ that start a second-kind Cunningham chain of
 exactly length $k$.
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/CunninghamChain.infinitely_many_secondKind_chains) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/CunninghamChain.infinitely_many_secondKind_chains)
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/1104.1579/CunninghamChain.lean#L93) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/CunninghamChain.infinitely_many_secondKind_chains)
 
 ## Reduction and accepted work
 
 The frontier selects the route [`CunninghamChain.infinitely_many_secondKind_chains.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CunninghamChain.infinitely_many_secondKind_chains.R1.lean) → [`CunninghamChain.infinitely_many_secondKind_chains.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CunninghamChain.infinitely_many_secondKind_chains.R1.H2.R1.lean). Each reduction derives its parent from its hypotheses; it is not an unconditional proof.
 
-- [Accepted `CunninghamChain.infinitely_many_secondKind_chains.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/CunninghamChain.infinitely_many_secondKind_chains.R1.H1.lean#L28-L29) proves `OMA.R_CunninghamChain_infinitely_many_secondKind_chains_R1.H1`. This supplies a sibling obligation on the reduction route.
-- [Accepted `CunninghamChain.infinitely_many_secondKind_chains.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/CunninghamChain.infinitely_many_secondKind_chains.R1.H2.R1.H1.lean#L24-L35) proves `OMA.R_CunninghamChain_infinitely_many_secondKind_chains_R1_H2_R1.H1`. This supplies a sibling obligation on the reduction route.
+- [Accepted `CunninghamChain.infinitely_many_secondKind_chains.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/CunninghamChain.infinitely_many_secondKind_chains.R1.H1.lean#L28-L29) proves `OMA.R_CunninghamChain_infinitely_many_secondKind_chains_R1.H1`: Infinitely many chains of exact length one.. This discharges that sibling, not the remaining leaf.
+- [Accepted `CunninghamChain.infinitely_many_secondKind_chains.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/CunninghamChain.infinitely_many_secondKind_chains.R1.H2.R1.H1.lean#L24-L35) proves `OMA.R_CunninghamChain_infinitely_many_secondKind_chains_R1_H2_R1.H1`: (∀ k : ℕ, 2 ≤ k → ∀ B : ℕ, ∃ m : ℕ, B ≤ m ∧ (∀ i < k, (6 * 2 ^ i * m + 1).Prime) ∧ ¬ (6 * 2 ^ k * m + 1).Prime) → (∀ k : ℕ, 2 ≤ k → Set.Infinite {p : ℕ | CunninghamChain.IsSecondKindChainOfLength p k}). This discharges that sibling, not the remaining leaf.
 
 ## Remaining Lean goal
 

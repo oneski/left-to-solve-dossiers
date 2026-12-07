@@ -2,8 +2,7 @@
 
 **Left to Solve ID** `Green66.green_66`
 
-Is there always a sum of two squares between $X - \frac{1}{10}X^{1/4}$ and $X$?
-We formalize this as an eventual statement for sufficiently large real $X$.
+Find a sum of two squares close below every sufficiently large integer, with the explicit fourth-power gap bound.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green66.green_66) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Green66.green_66.lean).
 

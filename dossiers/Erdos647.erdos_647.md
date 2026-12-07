@@ -2,10 +2,7 @@
 
 **Left to Solve ID** `Erdos647.erdos_647`
 
-Let $\tau(n)$ count the number of divisors of $n$. Is there some $n > 24$ such that
-$$
-  \max_{m < n}(m + \tau(m)) \leq n + 2?
-$$
+Establish the divisor-count assertion in Erdős Problem 647; this route reduces it to a finite certificate involving divisor counts and interval coverage.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos647.erdos_647) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos647.erdos_647.lean).
 

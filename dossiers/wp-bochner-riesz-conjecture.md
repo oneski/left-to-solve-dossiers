@@ -15,10 +15,10 @@ which are dense in Lᵖ. Dilation gives the same operator bound at every radius.
 Selected frontier route: [wp-bochner-riesz-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-bochner-riesz-conjecture.R1.lean) → [wp-bochner-riesz-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-bochner-riesz-conjecture.R1.H2.R1.lean). These reductions derive their parent targets conditional on their hypotheses.
 
 - [wp-bochner-riesz-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-bochner-riesz-conjecture.R1.H1.lean): Dimension one: the unit Bochner-Riesz multiplier of any positive order is bounded on
-`L^p` for every `1 < p`.. Indexed conclusion: `OMA.R_wp_bochner_riesz_conjecture_R1.H1`.
-- [wp-bochner-riesz-conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-bochner-riesz-conjecture.R1.H2.R1.H1.lean): discharges the sibling obligation wp-bochner-riesz-conjecture.R1.H2.R1.H1. Indexed conclusion: `OMA.R_wp_bochner_riesz_conjecture_R1_H2_R1.H1`.
+`L^p` for every `1 < p`.. Indexed conclusion: `Prop := ∀ p δ : ℝ, 1 < p → 0 < δ → ∃ C : ℝ≥0, ∀ f : SchwartzMap (EuclideanSpace ℝ (Fin 1)) ℂ, eLpNorm (𝓕⁻ (fun ξ : EuclideanSpace ℝ (Fin 1) => (((max (1 - ‖ξ‖ ^ 2) 0) ^ δ : ℝ) : ℂ) * 𝓕 (f : EuclideanSpace ℝ (Fin 1) → ℂ) ξ)) (ENNReal.ofReal p) volume ≤ (C : ℝ≥0∞) * eLpNorm (f : EuclideanSpace ℝ (Fin 1) → ℂ) (ENNReal.ofReal p) volume`.
+- [wp-bochner-riesz-conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-bochner-riesz-conjecture.R1.H2.R1.H1.lean): discharges the sibling obligation wp-bochner-riesz-conjecture.R1.H2.R1.H1.
 - [wp-bochner-riesz-conjecture.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-bochner-riesz-conjecture.R1.H3.lean): Dimension at least two, necessity: at or below the unclipped critical index
-`n |1/p - 1/2| - 1/2` no uniform `L^p` bound holds..
+`n |1/p - 1/2| - 1/2` no uniform `L^p` bound holds.. Indexed conclusion: `Prop := ∀ n : ℕ, 2 ≤ n → ∀ p δ : ℝ, 1 < p → 0 < δ → δ ≤ (n : ℝ) * |1 / p - 1 / 2| - 1 / 2 → ¬ ∃ C : ℝ≥0, ∀ f : SchwartzMap (EuclideanSpace ℝ (Fin n)) ℂ, eLpNorm (𝓕⁻ (fun ξ : EuclideanSpace ℝ (Fin n) => (((max (1 - ‖ξ‖ ^ 2) 0) ^ δ : ℝ) : ℂ) * 𝓕 (f : EuclideanSpace ℝ (Fin n) → ℂ) ξ)) (ENNReal.ofReal p) volume ≤ (C : ℝ≥0∞) * eLpNorm (f : EuclideanSpace ℝ (Fin n) → ℂ) (ENNReal.ofReal p) volume`.
 
 ## Remaining Lean goal
 

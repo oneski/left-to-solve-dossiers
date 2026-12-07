@@ -25,10 +25,15 @@ Accepted proof files on this route (their node names identify the discharged hyp
 
 ## Remaining Lean goal
 
-Open leaf **`Erdos40.erdos_40.variants.weaker.R4.H2`**: [pinned declaration](https://wiki.lefttosolve.com/api/decl/907654) · [declaration record](https://wiki.lefttosolve.com/api/decl/907654).
+Open leaf **`Erdos40.erdos_40.variants.weaker.R4.H2`**: [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos40.erdos_40.variants.weaker.R4.lean#L24-L29) · [declaration record](https://wiki.lefttosolve.com/api/decl/907654).
 
 ```lean
-∃ g : ℕ → ℕ, (∀ n, 1 ≤ g n) ∧ (∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, M ≤ g n) ∧ ∀ A : Set ℕ, (∃ C N₀ : ℕ, 1 ≤ C ∧ ∀ N ≥ N₀, N ≤ (C * g N * ((Finset.Icc 1 N).filter (· ∈ A)).card) ^ 2) → ∀ K : ℕ, ∃ n : ℕ, K ≤ ((Finset.range (n + 1)).filter fun a => a ∈ A ∧ n - a ∈ A).card
+def H2 : Prop :=
+  ∃ g : ℕ → ℕ, (∀ n, 1 ≤ g n) ∧ (∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, M ≤ g n) ∧
+    ∀ A : Set ℕ,
+      (∃ C N₀ : ℕ, 1 ≤ C ∧ ∀ N ≥ N₀,
+        N ≤ (C * g N * ((Finset.Icc 1 N).filter (· ∈ A)).card) ^ 2) →
+      ∀ K : ℕ, ∃ n : ℕ, K ≤ ((Finset.range (n + 1)).filter fun a => a ∈ A ∧ n - a ∈ A).card
 ```
 
 The frontier marks no ready reuse proof for this leaf. No candidate `OMA.solution` was downloaded or checked with `oma.sh check`.

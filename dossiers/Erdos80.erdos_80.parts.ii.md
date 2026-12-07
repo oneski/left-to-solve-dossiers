@@ -4,14 +4,14 @@
 
 The weaker question from the same problem: is $f_c(n) \gg \log n$?
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos80.erdos_80.parts.ii) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos80.erdos_80.parts.ii)
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/80.lean#L97) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos80.erdos_80.parts.ii)
 
 ## Reduction and accepted work
 
 The frontier selects the route [`Erdos80.erdos_80.parts.ii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos80.erdos_80.parts.ii.R1.lean) → [`Erdos80.erdos_80.parts.ii.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos80.erdos_80.parts.ii.R1.H2.R1.lean). Each reduction derives its parent from its hypotheses; it is not an unconditional proof.
 
-- [Accepted `Erdos80.erdos_80.parts.ii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos80.erdos_80.parts.ii.R1.H1.lean#L239-L264) proves `OMA.R_Erdos80_erdos_80_parts_ii_R1.H1`. This supplies a sibling obligation on the reduction route.
-- [Accepted `Erdos80.erdos_80.parts.ii.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos80.erdos_80.parts.ii.R1.H2.R1.H1.lean#L7-L28) proves `OMA.R_Erdos80_erdos_80_parts_ii_R1_H2_R1.H1`. This supplies a sibling obligation on the reduction route.
+- [Accepted `Erdos80.erdos_80.parts.ii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos80.erdos_80.parts.ii.R1.H1.lean#L239-L264) proves `OMA.R_Erdos80_erdos_80_parts_ii_R1.H1`: The dense range `1/4 < c < 1/2`, where a book of linear size is forced.. This discharges that sibling, not the remaining leaf.
+- [Accepted `Erdos80.erdos_80.parts.ii.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos80.erdos_80.parts.ii.R1.H2.R1.H1.lean#L7-L28) proves `OMA.R_Erdos80_erdos_80_parts_ii_R1_H2_R1.H1`: The minimum book size obeys a logarithmic lower bound.. This discharges that sibling, not the remaining leaf.
 
 ## Remaining Lean goal
 

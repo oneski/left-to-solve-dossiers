@@ -2,11 +2,7 @@
 
 **Left to Solve ID** `Erdos430.erdos_430`
 
-Fix some integer $n$ and define a decreasing sequence in $[1,n)$ by $a_1=n-1$ and, for
-$k\geq 2$, letting $a_k$ be the greatest integer in $[1,a_{k-1})$ such that all of the prime
-factors of $a_k$ are $>n-a_k$.
-
-Is it true that, for sufficiently large $n$, not all of this sequence can be prime?
+Establish the eventual prime-factor assertion in Erdős Problem 430, reduced to finding at least two prime cofactors in a specified window.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos430.erdos_430) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos430.erdos_430.lean).
 

@@ -2,9 +2,7 @@
 
 **Left to Solve ID** `Erdos1160.erdos_1160.variants.sum`
 
-Question 22.18 of [BNV07] suggests the even stronger conjecture
-$$\sum_{n<2^m}g(n) \leq g(2^m)$$
-for all sufficiently large $m$ (perhaps even as soon as $m\geq 7$).
+Let g(n) count isomorphism classes of finite groups of order n. The goal is that, for all sufficiently large m, the total number of groups of orders below 2^m is at most g(2^m).
 
 [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1160.lean#L81) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1160.erdos_1160.variants.sum)
 
@@ -17,6 +15,8 @@ The problem record does not expose an `OMA.solution` declaration for a sibling o
 ## Remaining Lean goal
 
 [Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/882413)
+
+[Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1.H2.R3.lean#L17-L21)
 
 **`Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1.H2.R3.H2`** — [declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1.H2.R3.lean#L17-L21).
 

@@ -4,14 +4,17 @@
 
 **Erdős Problem 567 (H5)**
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos567.erdos_567.parts.iii) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos567.erdos_567.parts.iii)
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/567.lean#L78) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos567.erdos_567.parts.iii)
 
 ## Reduction and accepted work
 
 The frontier selects the route [`Erdos567.erdos_567.parts.iii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos567.erdos_567.parts.iii.R1.lean) → [`Erdos567.erdos_567.parts.iii.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos567.erdos_567.parts.iii.R1.H2.R1.lean). Each reduction derives its parent from its hypotheses; it is not an unconditional proof.
 
-- [Accepted `Erdos567.erdos_567.parts.iii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos567.erdos_567.parts.iii.R1.H1.lean#L37-L76) proves `OMA.R_Erdos567_erdos_567_parts_iii_R1.H1`. This supplies a sibling obligation on the reduction route.
-- [Accepted `Erdos567.erdos_567.parts.iii.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos567.erdos_567.parts.iii.R1.H2.R1.H1.lean#L149-L291) proves `OMA.R_Erdos567_erdos_567_parts_iii_R1_H2_R1.H1`. This supplies a sibling obligation on the reduction route.
+- [Accepted `Erdos567.erdos_567.parts.iii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos567.erdos_567.parts.iii.R1.H1.lean#L37-L76) proves `OMA.R_Erdos567_erdos_567_parts_iii_R1.H1`: Unpacking `Erdos567.H5 ⊑ C` into an explicit 5-tuple of pairwise distinct vertices carrying
+the 5-cycle plus two disjoint chords `(v₀,v₂)` and `(v₁,v₃)`, counting edges of `H` via ordered
+pairs `p.1 < p.2`, and unpacking `IsRamseySizeLinear` eliminates `Erdos567.H5`, `cycleGraph`,
+`graphRamsey`, `IsContained`, `degree`, `DecidableRel`, `edgeSet.ncard`, `sInf`, and `ℝ`.. This discharges that sibling, not the remaining leaf.
+- [Accepted `Erdos567.erdos_567.parts.iii.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos567.erdos_567.parts.iii.R1.H2.R1.H1.lean#L149-L291) proves `OMA.R_Erdos567_erdos_567_parts_iii_R1_H2_R1.H1`: Known cycle case, allowing any finite host with sufficiently many vertices.. This discharges that sibling, not the remaining leaf.
 
 ## Remaining Lean goal
 

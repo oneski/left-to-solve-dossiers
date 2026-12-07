@@ -18,8 +18,8 @@ Selected frontier route: [Erdos87.erdos_87.parts.i.R1](https://github.com/leftto
 
 - [Erdos87.erdos_87.parts.i.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos87.erdos_87.parts.i.R1.H1.lean): Clique number `k - 1`: for `0 < ε < 1` and `k` large, every graph `G` with `χ(G) = k` that
 contains `K_(k - 1)` but not `K_k`, and has at most `(1 - ε) ^ k R(k)` vertices, satisfies
-`R(G) > (1 - ε) ^ k R(k)`.. Indexed conclusion: `OMA.R_Erdos87_erdos_87_parts_i_R1.H1`.
-- [Erdos87.erdos_87.parts.i.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos87.erdos_87.parts.i.R1.H2.R1.H1.lean): discharges the sibling obligation Erdos87.erdos_87.parts.i.R1.H2.R1.H1. Indexed conclusion: `OMA.R_Erdos87_erdos_87_parts_i_R1_H2_R1.H1`.
+`R(G) > (1 - ε) ^ k R(k)`.. Indexed conclusion: `Prop := ∀ ε > (0 : ℝ), ε < 1 → ∀ᶠ k : ℕ in atTop, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), G.chromaticNumber = (k : ℕ∞) → ¬ completeGraph (Fin k) ⊑ G → completeGraph (Fin (k - 1)) ⊑ G → (Fintype.card V : ℝ) ≤ (1 - ε) ^ k * (diagonalRamsey k : ℝ) → (diagonalGraphRamsey G : ℝ) > (1 - ε) ^ k * (diagonalRamsey k : ℝ)`.
+- [Erdos87.erdos_87.parts.i.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos87.erdos_87.parts.i.R1.H2.R1.H1.lean): discharges the sibling obligation Erdos87.erdos_87.parts.i.R1.H2.R1.H1.
 
 ## Remaining Lean goal
 

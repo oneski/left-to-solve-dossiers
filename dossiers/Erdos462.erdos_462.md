@@ -2,9 +2,7 @@
 
 **Left to Solve ID** `Erdos462.erdos_462`
 
-Let $p(n)$ denote the least prime factor of $n$. Is there a constant $C>0$ such that
-$$\sum_{x\leq n\leq x+C\sqrt{x}(\log x)^2}\frac{p(n)}{n}\gg 1$$
-for all sufficiently large $x$?
+Prove a positive lower bound for a weighted sum of least prime factors in the specified short intervals.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos462.erdos_462) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos462.erdos_462.lean).
 

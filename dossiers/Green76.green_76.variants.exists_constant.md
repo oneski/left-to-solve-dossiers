@@ -2,12 +2,7 @@
 
 **Left to Solve ID** `Green76.green_76.variants.exists_constant`
 
-Is there a constant $k$ such that the answer to `green_76` is yes with $1000$ replaced by $k$?
-[PT11, Problem 5] asks this in an equivalent form, with $k = C + 1$: is there a constant $C$ such
-that every set of $n$ points in the plane has a set $Y$ of $n/2$ points such that every
-axis-parallel rectangle disjoint from $Y$ contains at most $C$ of the $n$ points?
-
-Each of `green_76` and `green_76.variants.weak_net` implies this.
+Is there a constant $k$ such that the answer to `green_76` is yes with $1000$ replaced by $k$? [PT11, Problem 5] asks this in an equivalent form, with $k = C + 1$: is there a constant $C$ such that every set of $n$ points in the plane has a set $Y$ of $n/2$ points such that every axis-parallel rectangle disjoint from $Y$ contains at most $C$ of the $n$ points?
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green76.green_76.variants.exists_constant) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Green76.green_76.variants.exists_constant.lean).
 
@@ -19,9 +14,9 @@ The supplied frontier selects the route `Green76.green_76.variants.exists_consta
 
 [reductions/Green76.green_76.variants.exists_constant.R1.H1.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green76.green_76.variants.exists_constant.R1.H1.R1.lean): H1 → H2 → OMA.R_Green76_green_76_variants_exists_constant_R1.H1
 
-Accepted proof evidence: [proofs/Green76.green_76.variants.exists_constant.R1.H1.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green76.green_76.variants.exists_constant.R1.H1.R1.H1.lean), `OMA.solution` proves `OMA.R_Green76_green_76_variants_exists_constant_R1_H1_R1.H1`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Green76.green_76.variants.exists_constant.R1.H1.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green76.green_76.variants.exists_constant.R1.H1.R1.H1.lean), `OMA.solution` discharges `OMA.R_Green76_green_76_variants_exists_constant_R1_H1_R1.H1`: Prop := (∃ m k : ℕ, ∀ A : Finset (ℝ × ℝ), ∃ A' : Finset (ℝ × ℝ), (m + 1) * #A' ≤ m * #A ∧ Green76.HitsRichRectangles k A A') → (∃ c : ℝ, c < 1 ∧ ∃ k : ℕ, ∀ A : Finset (ℝ × ℝ), ∃ A' : Finset (ℝ × ℝ), (#A' : ℝ) ≤ c * #A ∧ Green76.HitsRichRectangles k A A'). This is accepted sibling work; the frontier still requires the leaf below.
 
-Accepted proof evidence: [proofs/Green76.green_76.variants.exists_constant.R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green76.green_76.variants.exists_constant.R1.H2.lean), `OMA.solution` proves `OMA.R_Green76_green_76_variants_exists_constant_R1.H2`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Green76.green_76.variants.exists_constant.R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green76.green_76.variants.exists_constant.R1.H2.lean), `OMA.solution` discharges `OMA.R_Green76_green_76_variants_exists_constant_R1.H2`: Elementary: a rectangle with `4 ^ r (K + 1)` points of `A` holds `r + 1` points of `B`.. This is accepted sibling work; the frontier still requires the leaf below.
 
 ## Remaining Lean goal
 

@@ -2,13 +2,7 @@
 
 **Left to Solve ID** `Erdos535.erdos_535`
 
-Let $r \geq 3$, and let $f_r(N)$ denote the size of the largest subset of $\{1,\ldots,N\}$
-such that no subset of size $r$ has the same pairwise greatest common divisor between all
-elements. Erdős [Er64] proved that $f_3(N) > N^{c/\log\log N}$ for some constant $c > 0$, and
-conjectured this should also be an upper bound; here we state the conjectural upper bound
-for all $r \geq 3$.
-
-See also [536].
+Bound the size of a family of integers with a fixed number of prime factors when it avoids specified constant-gcd configurations.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos535.erdos_535) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos535.erdos_535.lean).
 

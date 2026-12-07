@@ -11,7 +11,7 @@ the fact that every topological 3-fold admits a smooth structure [mo296171].
 
 Selected frontier route: [PoincareConjecture.poincare_conjecture.variants.smooth_implication.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_implication.R1.lean). These reductions derive their parent targets conditional on their hypotheses.
 
-- [PoincareConjecture.poincare_conjecture.variants.smooth_implication.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/PoincareConjecture.poincare_conjecture.variants.smooth_implication.R1.H1.lean): A noncompact connected three-manifold has zero top-dimensional homology, whereas a homotopy three-sphere has the homology of the three-sphere.. Indexed conclusion: `OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_implication_R1.H1`.
+- [PoincareConjecture.poincare_conjecture.variants.smooth_implication.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/PoincareConjecture.poincare_conjecture.variants.smooth_implication.R1.H1.lean): A noncompact connected three-manifold has zero top-dimensional homology, whereas a homotopy three-sphere has the homology of the three-sphere.. Indexed conclusion: `Prop := ∀ (M : Type) [TopologicalSpace M] [T2Space M] [ChartedSpace (ℝ^3) M], (M ≃ₕ Metric.sphere (0 : EuclideanSpace ℝ (Fin 4)) 1) → CompactSpace M`.
 
 ## Remaining Lean goal
 

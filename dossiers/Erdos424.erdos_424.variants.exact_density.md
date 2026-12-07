@@ -11,7 +11,7 @@ A literal interpretation of "positive density": the natural density of `generate
 
 Selected frontier route: [Erdos424.erdos_424.variants.exact_density.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos424.erdos_424.variants.exact_density.R2.lean). These reductions derive their parent targets conditional on their hypotheses.
 
-- [Erdos424.erdos_424.variants.exact_density.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos424.erdos_424.variants.exact_density.R2.H1.lean): Bridge: integer Cauchy core plus `n ≤ K c(n)` gives a positive density.. Indexed conclusion: `OMA.R_Erdos424_erdos_424_variants_exact_density_R2.H1`.
+- [Erdos424.erdos_424.variants.exact_density.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos424.erdos_424.variants.exact_density.R2.H1.lean): Bridge: integer Cauchy core plus `n ≤ K c(n)` gives a positive density.. Indexed conclusion: `Prop := ((∀ M : ℕ, 0 < M → ∃ N : ℕ, 0 < N ∧ ∀ n ≥ N, (M : ℤ) * |((Erdos424.generatedSet ∩ Set.Iio N).ncard : ℤ) * n - ((Erdos424.generatedSet ∩ Set.Iio n).ncard : ℤ) * N| ≤ (N : ℤ) * n) ∧ (∃ K : ℕ, 0 < K ∧ ∃ N₁ : ℕ, ∀ n ≥ N₁, n ≤ K * (Erdos424.generatedSet ∩ Set.Iio n).ncard)) → Erdos424.generatedSet.HasPosDensity`.
 
 ## Remaining Lean goal
 

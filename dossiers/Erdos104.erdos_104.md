@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos104.erdos_104`
 
-Given $n$ points in $\mathbb{R}^2$ the number of distinct unit circles containing at least three points is $o(n^2)$.
+Show that the number of unit circles through at least three points of an n-point planar set grows more slowly than n squared.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos104.erdos_104) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos104.erdos_104.lean).
 

@@ -14,7 +14,7 @@ A problem of Erdős and Hajnal [Er87].
 Selected frontier route: [Erdos595.erdos_595.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos595.erdos_595.R1.lean). These reductions derive their parent targets conditional on their hypotheses.
 
 - [Erdos595.erdos_595.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos595.erdos_595.R1.H1.lean): Every graph of continuum-bounded edge codegree admits a countable cover by
-triangle-free graphs..
+triangle-free graphs.. Indexed conclusion: `Prop := ∀ (V : Type) (G : SimpleGraph V), (∀ a b, G.Adj a b → Nonempty ({w : V | G.Adj a w ∧ G.Adj b w} ↪ (ℕ → Bool))) → Erdos595.IsCountableUnionOfTriangleFree G`.
 
 ## Remaining Lean goal
 

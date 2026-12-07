@@ -2,9 +2,7 @@
 
 **Left to Solve ID** `Erdos1004.erdos_1004`
 
-For any fixed c > 0, if x is sufficiently large then there exists n ≤ x such that
-the values of φ(n+k) are all distinct for 1 ≤ k ≤ (log x)^c.
-This is an open problem.
+Find long blocks of pairwise distinct Euler totients within an exponential search bound.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1004.erdos_1004) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos1004.erdos_1004.lean).
 

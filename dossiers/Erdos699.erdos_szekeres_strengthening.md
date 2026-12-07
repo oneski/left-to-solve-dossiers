@@ -2,8 +2,7 @@
 
 **Left to Solve ID** `Erdos699.erdos_szekeres_strengthening`
 
-Erdős and Szekeres conjectured that, apart from a finite exceptional set of triples `(n, i, j)`,
-one can always take `p > i` in the prime divisor statement.
+Apart from finitely many triples 1≤i<j≤n/2, find a prime greater than i dividing both binomial coefficients choose(n,i) and choose(n,j).
 
 [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/699.lean#L53) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos699.erdos_szekeres_strengthening)
 

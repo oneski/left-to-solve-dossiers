@@ -2,11 +2,7 @@
 
 **Left to Solve ID** `Erdos422.erdos_422`
 
-Let $f(1) = f(2) = 1$ and for $n > 2$
-$$
-f(n) = f(n - f(n - 1)) + f(n - f(n - 2)).
-$$
-Does $f(n)$ miss infinitely many integers?
+Let $f(1) = f(2) = 1$ and for $n > 2$ $$ f(n) = f(n - f(n - 1)) + f(n - f(n - 2)). $$ Does $f(n)$ miss infinitely many integers?
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos422.erdos_422) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos422.erdos_422.lean).
 
@@ -20,9 +16,12 @@ infinitude of omitted values via unboundedness eliminates `PNat`, `IsHofstadterQ
 and `g n = g (n - g (n - 1)) + g (n - g (n - 2))` for `n ≥ 3`) omits arbitrarily large positive
 integers `m > N`.
 
-Accepted proof evidence: [proofs/Erdos422.erdos_422.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos422.erdos_422.R1.H1.lean), `OMA.solution` proves `OMA.R_Erdos422_erdos_422_R1.H1`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Erdos422.erdos_422.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos422.erdos_422.R1.H1.lean), `OMA.solution` discharges `OMA.R_Erdos422_erdos_422_R1.H1`: Extending Hofstadter's `Q`-sequence from `ℕ+` to `ℕ` (with `g 0 = 0`) and characterizing
+infinitude of omitted values via unboundedness eliminates `PNat`, `IsHofstadterQ`, and
+`Set.Infinite`, reducing Erdős Problem 422 to pure-`ℕ` recurrence and omission bounds.. This is accepted sibling work; the frontier still requires the leaf below.
 
-Accepted proof evidence: [proofs/Erdos422.erdos_422.R2.H3.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos422.erdos_422.R2.H3.lean), `OMA.solution` proves `OMA.R_Erdos422_erdos_422_R2.H3`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Erdos422.erdos_422.R2.H3.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos422.erdos_422.R2.H3.lean), `OMA.solution` discharges `OMA.R_Erdos422_erdos_422_R2.H3`: Pure iteration principle: a seeded strictly extensible chain of omitted positive integers is
+infinite.. This is accepted sibling work; the frontier still requires the leaf below.
 
 ## Remaining Lean goal
 

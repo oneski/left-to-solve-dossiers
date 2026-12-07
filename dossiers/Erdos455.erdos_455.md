@@ -11,7 +11,7 @@ Let `q : ℕ → ℕ` be a strictly increasing sequence of primes such that
 
 Selected frontier route: [Erdos455.erdos_455.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos455.erdos_455.R2.lean). These reductions derive their parent targets conditional on their hypotheses.
 
-- [Erdos455.erdos_455.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos455.erdos_455.R2.H1.lean): Bridge: the integer bounds `K n² ≤ q(n)` for every `K` give `q(n) / n² → ∞`.. Indexed conclusion: `OMA.R_Erdos455_erdos_455_R2.H1`.
+- [Erdos455.erdos_455.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos455.erdos_455.R2.H1.lean): Bridge: the integer bounds `K n² ≤ q(n)` for every `K` give `q(n) / n² → ∞`.. Indexed conclusion: `Prop := (∀ q : ℕ → ℕ, StrictMono q → (∀ n, (q n).Prime ∧ q (n + 2) - q (n + 1) ≥ q (n + 1) - q n) → ∀ K : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n → K * n ^ 2 ≤ q n) → ∀ q : ℕ → ℕ, StrictMono q → (∀ n, (q n).Prime ∧ q (n + 2) - q (n + 1) ≥ q (n + 1) - q n) → Tendsto (fun n : ℕ => (q n : ℝ) / n ^ 2) atTop atTop`.
 
 ## Remaining Lean goal
 

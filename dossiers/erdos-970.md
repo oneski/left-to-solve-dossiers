@@ -20,11 +20,11 @@ minimal, this says every run of consecutive integers `x ≤ y < x + C k²` conta
 Selected frontier route: [erdos-970.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-970.R1.lean) → [erdos-970.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-970.R1.H1.R1.lean). These reductions derive their parent targets conditional on their hypotheses.
 
 - [erdos-970.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/erdos-970.R1.H1.R1.H1.lean): Prime number theorem with the de la Vallée Poussin error term, for Chebyshev's θ:
-θ(x) − x = O(x exp(−c √(log x))) for some c > 0..
-- [erdos-970.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/erdos-970.R1.H1.R1.H2.lean): Mertens' third theorem: ∏_{p ≤ w} (1 − 1/p) ~ e^{−γ} / log w..
+θ(x) − x = O(x exp(−c √(log x))) for some c > 0.. Indexed conclusion: `Prop := ∃ c : ℝ, 0 < c ∧ Asymptotics.IsBigO Filter.atTop (fun x : ℝ => Chebyshev.theta x - x) (fun x : ℝ => x * Real.exp (-c * Real.sqrt (Real.log x)))`.
+- [erdos-970.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/erdos-970.R1.H1.R1.H2.lean): Mertens' third theorem: ∏_{p ≤ w} (1 − 1/p) ~ e^{−γ} / log w.. Indexed conclusion: `Prop := Filter.Tendsto (fun w : ℝ => Real.exp (-Real.eulerMascheroniConstant) / (Real.log w * ∏ p ∈ Finset.Ioc 0 ⌊w⌋₊ with p.Prime, (1 - (1 : ℝ) / p))) Filter.atTop (nhds 1)`.
 - [erdos-970.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/erdos-970.R1.H2.lean): H2 (classical upper bound sieve, proved in openai/math as cutoffSurvivors_le_uniform_log):
 if J ≤ z, then for any residue classes r p at most 255 * (1 + J / log J) offsets i < J avoid
-r p mod p for every prime p ≤ z..
+r p mod p for every prime p ≤ z.. Indexed conclusion: `Prop := ∀ J z : ℕ, J ≤ z → ∀ r : ℕ → ℤ, ((@Finset.filter ℕ (fun i : ℕ => ∀ p : ℕ, p.Prime → p ≤ z → ¬ (p : ℤ) ∣ (i : ℤ) - r p) (fun _ => Classical.propDecidable _) (Finset.range J)).card : ℝ) ≤ 255 * (1 + (J : ℝ) / Real.log J)`.
 
 ## Remaining Lean goal
 

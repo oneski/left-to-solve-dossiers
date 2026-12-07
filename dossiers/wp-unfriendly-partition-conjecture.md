@@ -17,9 +17,9 @@ include finite ones. The question is stated here in its positive form.
 
 Selected frontier route: [wp-unfriendly-partition-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-unfriendly-partition-conjecture.R1.lean) → [wp-unfriendly-partition-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-unfriendly-partition-conjecture.R1.H2.R1.lean). These reductions derive their parent targets conditional on their hypotheses.
 
-- [wp-unfriendly-partition-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-unfriendly-partition-conjecture.R1.H1.lean): Every locally finite graph has an unfriendly 2-partition.. Indexed conclusion: `OMA.R_wp_unfriendly_partition_conjecture_R1.H1`.
+- [wp-unfriendly-partition-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-unfriendly-partition-conjecture.R1.H1.lean): Every locally finite graph has an unfriendly 2-partition.. Indexed conclusion: `Prop := ∀ (V : Type) (G : SimpleGraph V), (∀ v, (G.neighborSet v).Finite) → ∃ f : V → Bool, IsUnfriendlyPartition G f`.
 - [wp-unfriendly-partition-conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-unfriendly-partition-conjecture.R1.H2.R1.H1.lean): Aharoni-Milner-Prikry (1990): every countable graph with finitely many vertices of infinite
-degree admits an unfriendly 2-partition.. Indexed conclusion: `OMA.R_wp_unfriendly_partition_conjecture_R1_H2_R1.H1`.
+degree admits an unfriendly 2-partition.. Indexed conclusion: `Prop := ∀ (V : Type) [Countable V] (G : SimpleGraph V), ({v : V | (G.neighborSet v).Infinite} : Set V).Finite → ∃ f : V → Bool, IsUnfriendlyPartition G f`.
 
 ## Remaining Lean goal
 

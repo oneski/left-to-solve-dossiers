@@ -2,9 +2,7 @@
 
 **Left to Solve ID** `Erdos359.erdos_359.parts.ii`
 
-Let $a_1< a_2 < ⋯ $ be an infinite sequence of integers such that $a_1=1$ and $a_{i+1}$ is the
-least integer which is not a sum of consecutive earlier $a_j$s. Show that $a_k / k ^ {1 + c} \to 0$
-for any $c > 0$.
+Establish the growth assertion in part ii of Erdős Problem 359 for sequences satisfying its IsGoodFor condition.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos359.erdos_359.parts.ii) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos359.erdos_359.parts.ii.lean).
 

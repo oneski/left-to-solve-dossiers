@@ -2,8 +2,7 @@
 
 **Left to Solve ID** `Erdos233.erdos_233`
 
-A conjecture by Heath-Brown:
-The sum of squares of the first $N$ gaps between consecutive primes behaves like $N * (log N)^2$.
+A conjecture by Heath-Brown: The sum of squares of the first $N$ gaps between consecutive primes behaves like $N * (log N)^2$.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos233.erdos_233) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos233.erdos_233.lean).
 
@@ -16,9 +15,11 @@ gaps over each dyadic interval `[2^k, 2^(k+1))` (`k ≥ 1`) implies the global a
 `∑_{n < N} (primeGap n)^2 = O(N * (log N)^2)`.; Dyadic-block second moment of prime gaps: there exists `C > 0` such that for every `k ≥ 1`,
 `∑_{n ∈ [2^k, 2^(k+1))} (primeGap n)^2 ≤ C * 2^k * k^2`.
 
-Accepted proof evidence: [proofs/Erdos233.erdos_233.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos233.erdos_233.R1.H1.lean), `OMA.solution` proves `OMA.R_Erdos233_erdos_233_R1.H1`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Erdos233.erdos_233.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos233.erdos_233.R1.H1.lean), `OMA.solution` discharges `OMA.R_Erdos233_erdos_233_R1.H1`: Dyadic-block summation bound: a uniform bound `C * 2^k * k^2` on the sum of squared prime
+gaps over each dyadic interval `[2^k, 2^(k+1))` (`k ≥ 1`) implies the global asymptotic bound
+`∑_{n < N} (primeGap n)^2 = O(N * (log N)^2)`.. This is accepted sibling work; the frontier still requires the leaf below.
 
-Accepted proof evidence: [proofs/Erdos233.erdos_233.R2.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos233.erdos_233.R2.H1.lean), `OMA.solution` proves `OMA.R_Erdos233_erdos_233_R2.H1`. This discharges that recorded declaration, not the open leaf below.
+Accepted proof evidence: [proofs/Erdos233.erdos_233.R2.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos233.erdos_233.R2.H1.lean), `OMA.solution` discharges `OMA.R_Erdos233_erdos_233_R2.H1`: Bridge: the binary-logarithm bound gives the real `O(N log² N)` bound.. This is accepted sibling work; the frontier still requires the leaf below.
 
 ## Remaining Lean goal
 

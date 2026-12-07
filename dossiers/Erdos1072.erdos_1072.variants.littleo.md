@@ -2,11 +2,7 @@
 
 **Left to Solve ID** `Erdos1072.erdos_1072.variants.littleo`
 
-Erdős, Hardy, and Subbarao [HaSu02], believed that the number of $p \le x$ for which $f(p)=p−1$
-is $o(x/\log x)$.
-
-[HaSu02] Hardy, G. E. and Subbarao, M. V., _A modified problem of Pillai and some related questions._
-Amer. Math. Monthly (2002), 554--559.
+Show that primes satisfying f(p)=p−1 form a set of size smaller than x/log x asymptotically.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1072.erdos_1072.variants.littleo) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos1072.erdos_1072.variants.littleo.lean).
 

@@ -11,7 +11,7 @@ Distributed on an AS IS basis, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
 Modifications: standalone namespace; no analytic helper theorems;
 removability quantifies over all homeomorphisms as in Rajala's paper.
 
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-2409.19103.lean) · [Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2409.19103) · [Indexed root declaration](https://wiki.lefttosolve.com/api/problem/arxiv-2409.19103)
+[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-2409.19103.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2409.19103) · [Indexed root declaration](https://wiki.lefttosolve.com/api/problem/arxiv-2409.19103)
 
 ## Reduction and accepted work
 
@@ -28,7 +28,9 @@ The selected frontier dependency tree uses [`arxiv-2409.19103.R1`](https://githu
 
 Open leaf **`arxiv-2409.19103.R1.H1.R1.H2.R1.H1`**, declaration `OMA.R_arxiv_2409_19103_R1_H1_R1_H2_R1.H1`: [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2409.19103.R1.H1.R1.H2.R1.lean#L9-L27) · [full declaration record](https://wiki.lefttosolve.com/api/decl/956555).
 
-See the linked Lean declaration for the full hypothesis.
+```lean
+Prop := ∀ (G : Set Sphere) (g : Sphere → Sphere), IsCircleDomain G → ∞ ∈ G → IsConformalEquivalence g G (g '' G) → g ∞ = ∞ → (fun z : ℂ => finiteCoord (g (z : Sphere)) - z) =O[Bornology.cobounded ℂ] (fun z : ℂ => z⁻¹) → IsCircleDomain (g '' G) → IsConformallyRemovable (frontier G) → let L (i : Fin 2) (y x : ℝ) : Sphere := ((if i = 0 then Complex.mk x y else Complex.mk y x : ℂ) : Sphere) let S (i : Fin 2) (y : ℝ) : Set ℝ := {x | L i y x ∉ G ∧ connectedComponentIn Gᶜ (L i y x) = {L i y x}} let T (i : Fin 2) (y x : ℝ) := let w := finiteCoord (limUnder (𝓝[G] (L i y x)) g) if i = 0 then w.re else w.im ∀ i, ∀ᵐ y ∂volume, ¬ (S i y).Countable → ∃ (C : Set ℝ) (E : ℕ → Set ℝ), ((S i y) \ C).Countable ∧ volume C = 0 ∧ (∀ n, MeasurableSet (E n)) ∧ Tendsto (fun n => volume (E n)) atTop (𝓝 0) ∧ let b := T i y let K (n : ℕ) (u : ℝ) := ∫ s in (0:ℝ)..u, (E n)ᶜ.indicator (fun _ => (1:ℝ)) s ∀ n x, x ∈ C → ∃ V : Set ℝ, IsOpen V ∧ x ∈ V ∧ ∃ q : ℝ → ℝ, Integrable q volume ∧ (∀ᵐ t ∂volume, 0 ≤ q t) ∧ ∀ u ∈ C ∩ V,
+```
 
 ## Proof lead
 
