@@ -15,9 +15,9 @@ Indexed proved helpers in these reductions include [OMA.R_wp_artin_conjecture_l_
 
 ## Remaining Lean goal
 
-- `wp-artin-conjecture-l-functions.R1.H1.R1.H2` · [Lean declaration 1021801](https://wiki.lefttosolve.com/api/decl/1021801).
-- `wp-artin-conjecture-l-functions.R1.H2.R1.H2` · [Lean declaration 1021804](https://wiki.lefttosolve.com/api/decl/1021804).
-- `wp-artin-conjecture-l-functions.R1.H3.R1.H2` · [Lean declaration 1021807](https://wiki.lefttosolve.com/api/decl/1021807).
+- `wp-artin-conjecture-l-functions.R1.H1.R1.H2` · [Lean declaration 1021801](https://wiki.lefttosolve.com/api/decl/1021801). For a faithful nontrivial one-dimensional character of an abelian finite Galois group, construct an entire function equal to the specified Euler product on Re(s)>1.
+- `wp-artin-conjecture-l-functions.R1.H2.R1.H2` · [Lean declaration 1021804](https://wiki.lefttosolve.com/api/decl/1021804). For a faithful irreducible two-dimensional representation of a nonabelian Galois group of order at least six, construct the same entire continuation with its local factors.
+- `wp-artin-conjecture-l-functions.R1.H3.R1.H2` · [Lean declaration 1021807](https://wiki.lefttosolve.com/api/decl/1021807). For faithful irreducible representations of dimension d≥3, with the stated group-order lower bounds, construct that entire continuation.
 
 ## Proof lead
 

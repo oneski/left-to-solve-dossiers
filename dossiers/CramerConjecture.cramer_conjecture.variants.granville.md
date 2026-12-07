@@ -15,9 +15,9 @@ Indexed proved helpers in these reductions include [OMA.R_CramerConjecture_crame
 
 ## Remaining Lean goal
 
-- `CramerConjecture.cramer_conjecture.variants.granville.R1.H1` · [Lean declaration 810477](https://wiki.lefttosolve.com/api/decl/810477).
-- `CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1` · [Lean declaration 810470](https://wiki.lefttosolve.com/api/decl/810470).
-- `CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H2` · [Lean declaration 810471](https://wiki.lefttosolve.com/api/decl/810471).
+- `CramerConjecture.cramer_conjecture.variants.granville.R1.H1` · [Lean declaration 810477](https://wiki.lefttosolve.com/api/decl/810477). For 0<c<2exp(−γ), choose d>0 and D>0 yielding arbitrarily large x with the specified y,K and a truncated inclusion–exclusion sum exceeding x^d.
+- `CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1` · [Lean declaration 810470](https://wiki.lefttosolve.com/api/decl/810470). For the prescribed c,d,D and sufficiently large x, the positive model surplus Z−V>x^d must imply Z−G≤x^d/2.
+- `CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H2` · [Lean declaration 810471](https://wiki.lefttosolve.com/api/decl/810471). For the same asymptotic parameters and surplus premise, establish the stated comparison involving the higher-gap statistic T; the declaration record contains the full bound.
 
 ## Proof lead
 

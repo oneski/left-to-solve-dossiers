@@ -15,8 +15,8 @@ Indexed proved helpers in these reductions include [OMA.R_wp_hopf_conjecture_R1.
 
 ## Remaining Lean goal
 
-- `wp-hopf-conjecture.R1.H1` · [Lean declaration 1022736](https://wiki.lefttosolve.com/api/decl/1022736).
-- `wp-hopf-conjecture.R1.H2` · [Lean declaration 1022737](https://wiki.lefttosolve.com/api/decl/1022737).
+- `wp-hopf-conjecture.R1.H1` · [Lean declaration 1022736](https://wiki.lefttosolve.com/api/decl/1022736). For d=1 or 2 and a compact connected smooth 2d-manifold with the displayed nonconstant-chart and curvature-sign assumptions, prove positivity of Euler characteristic for positive curvature and of (−1)^d times Euler characteristic for negative curvature.
+- `wp-hopf-conjecture.R1.H2` · [Lean declaration 1022737](https://wiki.lefttosolve.com/api/decl/1022737). Prove the same two sign conclusions for every d≥3 under the same metric and chart hypotheses.
 
 ## Proof lead
 
