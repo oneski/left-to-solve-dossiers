@@ -16,7 +16,7 @@ The supplied frontier selects this reduction route: [`Erdos60.erdos_60.variants.
 
 ## Remaining Lean goal
 
-Open leaf: **`Erdos60.erdos_60.variants.two_copies.R1.H1.R1.H1.R1.H2`** — [declaration record](https://wiki.lefttosolve.com/api/decl/912357); [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos60.erdos_60.variants.two_copies.R1.H1.R1.H1.R1.lean#L48-L53) . The exact remaining proposition is:
+Open leaf: **`Erdos60.erdos_60.variants.two_copies.R1.H1.R1.H1.R1.H2`** — [declaration record](https://wiki.lefttosolve.com/api/decl/912357); [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos60.erdos_60.variants.two_copies.R1.H1.R1.H1.R1.lean#L48-L53). The exact remaining proposition is:
 
 ```lean
 ∀ᶠ n : ℕ in atTop, ∀ (F : SimpleGraph (Fin n)) [DecidableRel F.Adj], (cycleGraph 4).Free F → F.edgeSet.ncard = extremalNumber n (cycleGraph 4) → ∀ u v : Fin n, u ≠ v → ¬ F.Adj u v → ({p : Fin n × Fin n | F.Adj u p.1 ∧ F.Adj p.1 p.2 ∧ F.Adj p.2 v} : Set (Fin n × Fin n)).ncard ≠ 1
@@ -32,4 +32,4 @@ This lead is conditional and unverified; no new Lean proof or computation was ch
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Checked the supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: exact paths `proofs/Erdos60.erdos_60.variants.two_copies.lean` and `proofs/Erdos60.erdos_60.variants.two_copies.R1.H1.R1.H1.R1.H2.lean` are absent. Accepted proof links above were checked against that tree. The problem record exposes 43 of 43 declarations; the batch frontier and pinned declaration record identify the exact leaf where the page is incomplete. Full Lean sources were not compiled or independently audited. Wiki dossier lookup found no existing dossier, and the local destination was absent before writing. Pending submissions and desk availability were not checked; no claim or submission was made.
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Checked the supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: exact paths `proofs/Erdos60.erdos_60.variants.two_copies.lean` and `proofs/Erdos60.erdos_60.variants.two_copies.R1.H1.R1.H1.R1.H2.lean` are absent. Accepted proof links above were checked against that tree. The problem record exposes 43 of 43 declarations; the batch frontier and pinned declaration record identify the exact leaf independently of pagination. Full Lean sources were not compiled or independently audited. Wiki dossier lookup found no existing dossier, and the local destination was absent before writing. Pending submissions and desk availability were not checked; no claim or submission was made.

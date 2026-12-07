@@ -14,7 +14,7 @@ The supplied frontier selects this reduction route: [`Green43.green_43.variants.
 
 ## Remaining Lean goal
 
-Open leaf: **`Green43.green_43.variants.range_N051_N052.R2.H2`** — [declaration record](https://wiki.lefttosolve.com/api/decl/928999); [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green43.green_43.variants.range_N051_N052.R2.lean#L23-L25) . The exact remaining proposition is:
+Open leaf: **`Green43.green_43.variants.range_N051_N052.R2.H2`** — [declaration record](https://wiki.lefttosolve.com/api/decl/928999); [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green43.green_43.variants.range_N051_N052.R2.lean#L23-L25). The exact remaining proposition is:
 
 ```lean
 ∃ c : ℝ, 0 < c ∧ ∀ᶠ N : ℕ in Filter.atTop, ∀ a : ℕ → ℤ, c * N ≤ Green43.sievedCard N a ((N : ℝ) ^ (0.51 : ℝ)) ((N : ℝ) ^ (0.52 : ℝ))
@@ -30,4 +30,4 @@ This lead is conditional and unverified; no new Lean proof or computation was ch
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Checked the supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: exact paths `proofs/Green43.green_43.variants.range_N051_N052.lean` and `proofs/Green43.green_43.variants.range_N051_N052.R2.H2.lean` are absent. Accepted proof links above were checked against that tree. The problem record exposes 27 of 27 declarations; the batch frontier and pinned declaration record identify the exact leaf where the page is incomplete. Full Lean sources were not compiled or independently audited. Wiki dossier lookup found no existing dossier, and the local destination was absent before writing. Pending submissions and desk availability were not checked; no claim or submission was made.
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Checked the supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: exact paths `proofs/Green43.green_43.variants.range_N051_N052.lean` and `proofs/Green43.green_43.variants.range_N051_N052.R2.H2.lean` are absent. Accepted proof links above were checked against that tree. The problem record exposes 27 of 27 declarations; the batch frontier and pinned declaration record identify the exact leaf independently of pagination. Full Lean sources were not compiled or independently audited. Wiki dossier lookup found no existing dossier, and the local destination was absent before writing. Pending submissions and desk availability were not checked; no claim or submission was made.
