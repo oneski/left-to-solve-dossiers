@@ -10,7 +10,6 @@ Conjecture: every prime congruent number p ≡ 1 (mod 8) is a reflecting congrue
 
 The open goal is the root theorem. No reduction is selected for this statement-only row.
 
-
 No separate accepted sibling proof file was found on this selected route in the pinned proof tree.
 
 ## Remaining Lean goal

@@ -10,7 +10,6 @@ The first few values of $F(n)$ and $f(n)$ (beginning with $n=2$) are $1,2,5,7,8$
 
 The selected conditional route is [R2](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1182.erdos_1182.variants.small_values.R2.lean) → [R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.lean) → [R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.lean). All open inputs below are required; the reduction alone does not close the root.
 
-
 Accepted [Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H1.lean) discharges the sibling input `Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H1`; its exact contribution is the proposition in that pinned proof file.
 
 Accepted [Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H2.lean) discharges the sibling input `Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H2`; its exact contribution is the proposition in that pinned proof file.
