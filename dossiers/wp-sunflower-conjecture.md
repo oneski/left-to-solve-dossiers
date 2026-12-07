@@ -16,7 +16,7 @@ The accepted inputs contribute:
 
 ## Remaining Lean goal
 
-- `wp-sunflower-conjecture.R1.H2` · [Lean declaration 1023405](https://wiki.lefttosolve.com/api/decl/1023405).
+- `wp-sunflower-conjecture.R1.H2` · [Lean declaration 1023405](https://wiki.lefttosolve.com/api/decl/1023405) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-sunflower-conjecture.R1.lean#L30-L35).
 
 ```lean
 ∀ r : ℕ, 2 < r → ∃ C : ℕ, ∀ k m : ℕ, 2 ≤ k → 1 ≤ m → ∀ F : Finset (Finset (Fin m)), (∀ A ∈ F, A.card = k) → F.biUnion id = Finset.univ → C ^ k < F.card → ∃ G : Finset (Finset (Fin m)), G ⊆ F ∧ G.card = r ∧ ∃ Y : Finset (Fin m), ∀ A ∈ G, ∀ B ∈ G, A ≠ B → A ∩ B = Y

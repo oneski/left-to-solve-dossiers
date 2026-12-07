@@ -17,6 +17,8 @@ Accepted proof files on this route include [R1.H2.R1.H1](https://github.com/left
 ```lean
 ∀ {V W : Type} [Fintype V] [Fintype W] (G : SimpleGraph V) (H : SimpleGraph W), (dominationNumber G = 2 ∨ dominationNumber H = 2) → dominationNumber G * dominationNumber H ≤ dominationNumber (G □ H)
 ```
+Assume both finite graphs have domination number at least three, neither has a minimum dominating set with disjoint closed neighbourhoods, and neither has the stated clique colouring by its domination number. Prove that domination of the Cartesian product is at least the product of the two domination numbers.
+
 - `wp-vizing-s-conjecture-on-the-domination-number-of-cartesian-products-of-graphs.R1.H2.R1.H2` · [Lean declaration 1023612](https://wiki.lefttosolve.com/api/decl/1023612).
 
 ## Proof lead

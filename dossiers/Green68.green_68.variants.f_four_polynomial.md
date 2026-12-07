@@ -16,7 +16,7 @@ The accepted inputs contribute:
 
 ## Remaining Lean goal
 
-- `Green68.green_68.variants.f_four_polynomial.R1.H2` · [Lean declaration 929534](https://wiki.lefttosolve.com/api/decl/929534).
+- `Green68.green_68.variants.f_four_polynomial.R1.H2` · [Lean declaration 929534](https://wiki.lefttosolve.com/api/decl/929534) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green68.green_68.variants.f_four_polynomial.R1.lean#L24-L26).
 
 ```lean
 ∀ j : ℕ, 0 < j → ∃ C : ℕ, ∀ (p : ℕ) [Fact p.Prime], Green68.maxNoThreeCollinear 4 p ^ j ≤ C ^ j * p ^ (2 * j + 1)

@@ -16,7 +16,7 @@ The accepted inputs contribute:
 
 ## Remaining Lean goal
 
-- `opg-intersecting-two-perfect-matchings.R1.H2` · [Lean declaration 1019808](https://wiki.lefttosolve.com/api/decl/1019808).
+- `opg-intersecting-two-perfect-matchings.R1.H2` · [Lean declaration 1019808](https://wiki.lefttosolve.com/api/decl/1019808) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-intersecting-two-perfect-matchings.R1.lean#L28-L33).
 
 ```lean
 ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj], G.IsRegularOfDegree 3 → (∀ e ∈ G.edgeSet, ¬ G.IsBridge e) → ∀ M₁ : G.Subgraph, M₁.IsPerfectMatching → ∃ M₂ : G.Subgraph, M₂.IsPerfectMatching ∧ ¬ ContainsOddEdgeCut G (M₁.edgeSet ∩ M₂.edgeSet)

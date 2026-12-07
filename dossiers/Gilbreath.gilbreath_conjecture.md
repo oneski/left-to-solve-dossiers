@@ -17,12 +17,12 @@ The accepted inputs contribute:
 
 ## Remaining Lean goal
 
-- `Gilbreath.gilbreath_conjecture.R1.H2.R1.H2` · [Lean declaration 926194](https://wiki.lefttosolve.com/api/decl/926194).
+- `Gilbreath.gilbreath_conjecture.R1.H2.R1.H2` · [Lean declaration 926194](https://wiki.lefttosolve.com/api/decl/926194) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Gilbreath.gilbreath_conjecture.R1.H2.R1.lean#L13-L14).
 
 ```lean
 ∀ r : ℕ, 500 ≤ r → Gilbreath.d r 1 = 0 → Gilbreath.d r 2 ≤ 2
 ```
-- `Gilbreath.gilbreath_conjecture.R1.H2.R1.H3` · [Lean declaration 926195](https://wiki.lefttosolve.com/api/decl/926195).
+- `Gilbreath.gilbreath_conjecture.R1.H2.R1.H3` · [Lean declaration 926195](https://wiki.lefttosolve.com/api/decl/926195) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Gilbreath.gilbreath_conjecture.R1.H2.R1.lean#L16-L17).
 
 ```lean
 ∀ r : ℕ, 500 ≤ r → Gilbreath.d r 1 = 2 → Gilbreath.d r 2 ≤ 4
@@ -30,7 +30,9 @@ The accepted inputs contribute:
 
 ## Proof lead
 
-Analyze two adjacent entries of the iterated absolute-difference triangle under d r 1=0. Seek an invariant forcing d r 2≤2 for all r≥500; finite triangle generation cannot establish propagation in r without a recurrence-level invariant. This is an unverified research lead.
+Analyze two adjacent entries of the iterated absolute-difference triangle under d r 1=0. Seek an invariant forcing d r 2≤2 for all r≥500; finite triangle generation cannot establish propagation in r without a recurrence-level invariant.
+
+The second leaf is the branch d r 1=2 and requires d r 2≤4. Prove its own triangle invariant or a common bound d r 2≤d r 1+2 valid in both branches; proving the zero branch alone leaves this route open. These are unverified research leads.
 
 ## Verification
 

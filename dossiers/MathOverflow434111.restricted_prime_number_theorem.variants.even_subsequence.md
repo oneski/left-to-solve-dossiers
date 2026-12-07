@@ -12,12 +12,12 @@ The selected route lists its open inputs below.
 
 ## Remaining Lean goal
 
-- `MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R2.H1` · [Lean declaration 933525](https://wiki.lefttosolve.com/api/decl/933525).
+- `MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R2.H1` · [Lean declaration 933525](https://wiki.lefttosolve.com/api/decl/933525) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R2.lean#L115-L118).
 
 ```lean
 ∀ ε : ℝ, 0 < ε → ∀ᶠ m : ℕ in atTop, (1 - ε) * ((m : ℝ) / Real.log m) ≤ (((Finset.Icc 1 m).filter (fun k => ∀ i < 2 * k, ¬ Nat.nth Nat.Prime i ∣ S (2 * k))).card : ℝ)
 ```
-- `MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R2.H2` · [Lean declaration 933526](https://wiki.lefttosolve.com/api/decl/933526).
+- `MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R2.H2` · [Lean declaration 933526](https://wiki.lefttosolve.com/api/decl/933526) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R2.lean#L120-L123).
 
 ```lean
 ∀ ε : ℝ, 0 < ε → ∀ᶠ m : ℕ in atTop, (((Finset.Icc 1 m).filter (fun k => ∀ i < 2 * k, ¬ Nat.nth Nat.Prime i ∣ S (2 * k))).card : ℝ) ≤ (1 + ε) * ((m : ℝ) / Real.log m)
@@ -25,7 +25,9 @@ The selected route lists its open inputs below.
 
 ## Proof lead
 
-Express the forbidden small-prime divisibility condition on S(2k) as a sieve condition. A lower-bound sieve must retain density asymptotic to m/log m with constant one; merely proving infinitely many surviving even indices is much weaker. This is an unverified research lead.
+Express the forbidden small-prime divisibility condition on S(2k) as a sieve condition. A lower-bound sieve must retain density asymptotic to m/log m with constant one; merely proving infinitely many surviving even indices is much weaker.
+
+The second leaf requires the complementary upper bound with coefficient 1+ε. Establish a matching upper sieve estimate on the same surviving set; the lower bound alone cannot yield asymptotic equivalence. These are unverified research leads.
 
 ## Verification
 

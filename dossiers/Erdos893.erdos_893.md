@@ -19,7 +19,7 @@ divisor-sum ratio.
 
 ## Remaining Lean goal
 
-- `Erdos893.erdos_893.R1.H2` · [Lean declaration 922689](https://wiki.lefttosolve.com/api/decl/922689).
+- `Erdos893.erdos_893.R1.H2` · [Lean declaration 922689](https://wiki.lefttosolve.com/api/decl/922689) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos893.erdos_893.R1.lean#L19-L22).
 
 ```lean
 ∀ M : ℕ, ∃ N₀ : ℕ, ∀ n : ℕ, N₀ ≤ n → M * (∑ k ∈ Finset.Icc 1 n, ∏ p ∈ (2 ^ k - 1).primeFactors, ((2 ^ k - 1).factorization p + 1)) ≤ ∑ k ∈ Finset.Icc (n + 1) (2 * n), ∏ p ∈ (2 ^ k - 1).primeFactors, ((2 ^ k - 1).factorization p + 1)

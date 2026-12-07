@@ -16,7 +16,7 @@ The accepted inputs contribute:
 
 ## Remaining Lean goal
 
-- `arxiv-2610.21210.R1.H2` · [Lean declaration 958618](https://wiki.lefttosolve.com/api/decl/958618).
+- `arxiv-2610.21210.R1.H2` · [Lean declaration 958618](https://wiki.lefttosolve.com/api/decl/958618) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2610.21210.R1.lean#L29-L32).
 
 ```lean
 ∀ n : ℕ, n < 34 → ¬ ∃ G : SimpleGraph (Fin n), IsPlanar G ∧ IsHypohamiltonian G ∧ (∀ v : Fin n, 3 ≤ (G.neighborSet v).ncard) ∧ (∀ u w : Fin n, (G.induce {x | x ≠ u ∧ x ≠ w}).Connected)

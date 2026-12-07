@@ -20,7 +20,7 @@ strictly between consecutive terms.
 
 ## Remaining Lean goal
 
-- `Erdos141.erdos_141.variants.infinite_general_case.R1.H2` · [Lean declaration 884623](https://wiki.lefttosolve.com/api/decl/884623).
+- `Erdos141.erdos_141.variants.infinite_general_case.R1.H2` · [Lean declaration 884623](https://wiki.lefttosolve.com/api/decl/884623) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos141.erdos_141.variants.infinite_general_case.R1.lean#L21-L27).
 
 ```lean
 ∀ k : ℕ, 3 ≤ k → ∀ N : ℕ, ∃ p m : ℕ, N ≤ p ∧ k < p ∧ 0 < m ∧ (∀ i < k, Nat.Prime (p + i * (m * ∏ q ∈ (Finset.Icc 1 k).filter Nat.Prime, q))) ∧ (∀ i < k - 1, ∀ r : ℕ, p + i * (m * ∏ q ∈ (Finset.Icc 1 k).filter Nat.Prime, q) < r → r < p + (i + 1) * (m * ∏ q ∈ (Finset.Icc 1 k).filter Nat.Prime, q) → ¬ Nat.Prime r)

@@ -16,12 +16,14 @@ The accepted inputs contribute:
 
 ## Remaining Lean goal
 
-- `WrittenOnTheWallII.GraphConjecture189.conjecture189.R1.H1.R1.H2` · [Lean declaration 953336](https://wiki.lefttosolve.com/api/decl/953336).
+- `WrittenOnTheWallII.GraphConjecture189.conjecture189.R1.H1.R1.H2` · [Lean declaration 953336](https://wiki.lefttosolve.com/api/decl/953336) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/WrittenOnTheWallII.GraphConjecture189.conjecture189.R1.H1.R1.lean#L1549-L1559).
 - `WrittenOnTheWallII.GraphConjecture189.conjecture189.R1.H2.R1.H1` · [Lean declaration 953338](https://wiki.lefttosolve.com/api/decl/953338).
 
 ## Proof lead
 
-Use a longest-path rotation argument and translate the independent-set neighborhood inequality into an obstruction to nonspanning paths. The degree-sum bounds, diameter three, triangle, and distEven assumption must all be carried through; a Hamiltonian-cycle theorem with stronger connectivity is not automatically applicable. This is an unverified research lead.
+Use a longest-path rotation argument and translate the independent-set neighborhood inequality into an obstruction to nonspanning paths. The degree-sum bounds, diameter three, triangle, and distEven assumption must all be carried through; a Hamiltonian-cycle theorem with stronger connectivity is not automatically applicable.
+
+For the diameter-four leaf, develop the same longest-path rotation argument without importing the diameter-three or minimum-degree-three restrictions. A separate lemma must exploit the triangle and neighborhood condition to bridge the extra distance layer. These are unverified research leads.
 
 ## Verification
 

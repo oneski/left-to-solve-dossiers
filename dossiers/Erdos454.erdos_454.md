@@ -19,7 +19,7 @@ eventually clear twice the central prime by that margin. Known mathematics
 
 ## Remaining Lean goal
 
-- `Erdos454.erdos_454.R1.H2` · [Lean declaration 908911](https://wiki.lefttosolve.com/api/decl/908911).
+- `Erdos454.erdos_454.R1.H2` · [Lean declaration 908911](https://wiki.lefttosolve.com/api/decl/908911) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos454.erdos_454.R1.lean#L49-L51).
 
 ```lean
 ∀ B : ℕ, ∃ᶠ n in Filter.atTop, ∀ i : ℕ, 0 < i → i * (Nat.log 2 n) ^ 2 < n → 2 * Nat.nth Prime n + B ≤ Nat.nth Prime (n + i) + Nat.nth Prime (n - i)

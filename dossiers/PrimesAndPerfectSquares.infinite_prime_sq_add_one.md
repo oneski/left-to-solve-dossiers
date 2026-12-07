@@ -16,7 +16,7 @@ The accepted inputs contribute:
 
 ## Remaining Lean goal
 
-- `PrimesAndPerfectSquares.infinite_prime_sq_add_one.R1.H2` · [Lean declaration 945703](https://wiki.lefttosolve.com/api/decl/945703).
+- `PrimesAndPerfectSquares.infinite_prime_sq_add_one.R1.H2` · [Lean declaration 945703](https://wiki.lefttosolve.com/api/decl/945703) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PrimesAndPerfectSquares.infinite_prime_sq_add_one.R1.lean#L18-L22).
 
 ```lean
 ∀ M : ℕ, ∃ q : ℕ, M ≤ q ∧ ((100 * q ^ 2 + 1).Prime ∨ (100 * q ^ 2 + 80 * q + 17).Prime ∨ (100 * q ^ 2 + 120 * q + 37).Prime)

@@ -16,7 +16,7 @@ The accepted inputs contribute:
 
 ## Remaining Lean goal
 
-- `Dickson.infinite_cousin_primes.R1.H2` · [Lean declaration 811075](https://wiki.lefttosolve.com/api/decl/811075).
+- `Dickson.infinite_cousin_primes.R1.H2` · [Lean declaration 811075](https://wiki.lefttosolve.com/api/decl/811075) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Dickson.infinite_cousin_primes.R1.lean#L21-L22).
 
 ```lean
 ∀ N : ℕ, ∃ k : ℕ, N ≤ k ∧ 1 ≤ k ∧ (6 * k + 1).Prime ∧ (6 * k + 5).Prime
