@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `FeitThompsonPrimeConjecture.feit_thompson_primes`
 
-The Feit-Thompson prime divisibility conjecture is reduced to a restricted cyclotomic-sum case. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FeitThompsonPrimeConjecture.lean#L34) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/FeitThompsonPrimeConjecture.feit_thompson_primes)
+For primes p<q, the conjecture asserts that (q^p-1)/(q-1) does not divide (p^q-1)/(p-1). The selected route leaves a restricted cyclotomic-sum case. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FeitThompsonPrimeConjecture.lean#L34) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/FeitThompsonPrimeConjecture.feit_thompson_primes)
 
 ## Reduction and accepted work
 

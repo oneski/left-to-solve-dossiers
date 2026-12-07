@@ -18,7 +18,7 @@ These accepted inputs discharge the following parts of the route:
 
 ## Remaining Lean goal
 
-- `arxiv-2411.07234.R1.H2.R1.H2.R1.H2` · [Lean declaration 956669](https://wiki.lefttosolve.com/api/decl/956669). The long goal is linked in full via the declaration record; the frontier excerpt is not a complete Lean type.
+- `arxiv-2411.07234.R1.H2.R1.H2.R1.H2` · [Lean declaration 956669](https://wiki.lefttosolve.com/api/decl/956669). The long goal is linked in full via the declaration record; the frontier excerpt is not a complete Lean type. The long goal is linked in full via the declaration record; the frontier excerpt is not a complete Lean type.
 
 ## Proof lead
 

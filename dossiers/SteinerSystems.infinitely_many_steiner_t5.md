@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `SteinerSystems.infinitely_many_steiner_t5`
 
-The target asks for infinitely many Steiner systems with block size six and t=5. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/SteinerSystem.lean#L292) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SteinerSystems.infinitely_many_steiner_t5)
+The target asks for infinitely many Steiner systems with t=5 and nontrivial block sizes. The selected reduction fixes the block size at six. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/SteinerSystem.lean#L292) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SteinerSystems.infinitely_many_steiner_t5)
 
 The indexed root statement is:
 

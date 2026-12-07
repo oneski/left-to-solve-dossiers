@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos87.erdos_87.parts.ii`
 
-A uniform Ramsey comparison is required for graphs of chromatic number k. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/87.lean#L60) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos87.erdos_87.parts.ii)
+The problem asks for a fixed positive c such that every graph of chromatic number k has diagonal graph Ramsey number greater than c·R(k), for all sufficiently large k. The remaining leaf expresses this through uniform coloring certificates. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/87.lean#L60) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos87.erdos_87.parts.ii)
 
 ## Reduction and accepted work
 
