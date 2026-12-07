@@ -10,6 +10,8 @@ The selected conditional route reduces the root to the exact open inputs below; 
 
 Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos78.erdos_78.variants.cohen.R1.H2.lean).
 
+An alternative [R3 route](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos78.erdos_78.variants.cohen.R3.lean) works directly with graphs at the integer threshold `2 ^ (Nat.log 3 (Nat.log 3 n) ^ C)`, avoiding the stronger bipartite rectangle construction. Its [accepted H1 bridge](https://wiki.lefttosolve.com/api/decl/920597) converts this threshold to the real-logarithm threshold. The alternative open node `Erdos78.erdos_78.variants.cohen.R3.H2` ([declaration](https://wiki.lefttosolve.com/api/decl/920598)) still asks for a uniform polynomial-time adjacency function and eventual absence of homogeneous sets.
+
 ## Remaining Lean goal
 
 - `Erdos78.erdos_78.variants.cohen.R1.H1` · [Lean declaration 920585](https://wiki.lefttosolve.com/api/decl/920585).

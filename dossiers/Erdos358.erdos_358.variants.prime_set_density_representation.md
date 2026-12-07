@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos358.erdos_358.variants.prime_set_density_representation`
 
-The problem concerns repeated representations by sums of consecutive primes. The selected leaf bounds the proportion of dyadic blocks whose sum has excessively many representations. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/358.lean#L109) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos358.erdos_358.variants.prime_set_density_representation)
+The conjecture says the integers representable as a sum of consecutive primes have positive upper density. The selected leaf bounds the proportion of dyadic blocks whose sum has excessively many representations. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/358.lean#L109) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos358.erdos_358.variants.prime_set_density_representation)
 
 ## Reduction and accepted work
 
