@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos940.erdos_940`
 
-Let $r \ge 3$. Is it true that the set of integers which are the sum of at most $r$ $r$-powerful numbers has density $0$? [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/940.lean#L42) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos940.erdos_940)
+Prove density-zero assertions for values with prescribed representation multiplicities as sums of equal powers, together with the weighted diagonal-form assertions used in the reduction. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/940.lean#L42) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos940.erdos_940)
 
 ## Reduction and accepted work
 

@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Catalan.pillais_conjecture`
 
-For positive integers a, b, and c, there are only finitely many positive solutions (x, y, m, n) to the equation $ax^n - by^m = c$ where $(m, n) \neq (2, 2)$ and $x, y > 1$. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Catalan.lean#L48) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Catalan.pillais_conjecture)
+Bound solutions of the specified differences of perfect powers. The remaining leaves include generalized Pillai-type uniform bounds and must be distinguished from the isolated consecutive-power assertion of Catalan's theorem. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Catalan.lean#L48) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Catalan.pillais_conjecture)
 
 ## Reduction and accepted work
 

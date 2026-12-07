@@ -8,8 +8,6 @@ The conjecture asks whether every k-arc-strong tournament can have its arcs part
 
 The conditional route below reduces the root to the exact open inputs listed here. Each arrow is a reduction, not a proof of its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/opg-decomposing-k-arc-strong-tournament-into-k-spanning-strong-digraphs.R1.lean)
 
-
-
 The selected route lists its open inputs below.
 
 ## Remaining Lean goal
@@ -19,6 +17,7 @@ The selected route lists its open inputs below.
 ```lean
 ∀ (V : Type) [Fintype V] (G : Digraph V), IsTournament G → IsKArcStrong G 2 → ∃ col : V → V → Fin 2, ∀ i : Fin 2, IsStrong ({ Adj := fun u v => G.Adj u v ∧ col u v = i } : Digraph V)
 ```
+
 - `opg-decomposing-k-arc-strong-tournament-into-k-spanning-strong-digraphs.R1.H2` · [Lean declaration 1019265](https://wiki.lefttosolve.com/api/decl/1019265).
 
 ```lean

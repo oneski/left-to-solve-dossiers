@@ -8,8 +8,6 @@ Dubner's conjecture says that every even number greater than 4208 is the sum of 
 
 The conditional route below reduces the root to the exact open inputs listed here. Each arrow is a reduction, not a proof of its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/DubnerConjecture.dubner_conjecture.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/DubnerConjecture.dubner_conjecture.R1.H2.R1.lean)
 
-
-
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/DubnerConjecture.dubner_conjecture.R1.H1.lean).
 
 `DubnerConjecture.dubner_conjecture.R1.H1` supplies the route input with indexed conclusion `OMA.R_DubnerConjecture_dubner_conjecture_R1.H1`. Its full declaration is [recorded here](https://wiki.lefttosolve.com/api/decl/19256).
@@ -21,11 +19,13 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 ```lean
 ∀ n : ℕ, 10000 < n → n % 6 = 0 → ¬ IsTwinPrime (n - 3) → ¬ IsTwinPrime (n - 5) → ¬ IsTwinPrime (n - 7) → ¬ IsTwinPrime (n - 11) → ¬ IsTwinPrime (n - 13) → ¬ IsTwinPrime (n - 17) → ¬ IsTwinPrime (n - 19) → ∃ p q : ℕ, p.Prime ∧ (p + 2).Prime ∧ q.Prime ∧ (q - 2).Prime ∧ 29 ≤ p ∧ 31 ≤ q ∧ p % 6 = 5 ∧ q % 6 = 1 ∧ p + q = n
 ```
+
 - `DubnerConjecture.dubner_conjecture.R1.H2.R1.H2` · [Lean declaration 811273](https://wiki.lefttosolve.com/api/decl/811273).
 
 ```lean
 ∀ n : ℕ, 10000 < n → n % 6 = 2 → ¬ IsTwinPrime (n - 3) → ¬ IsTwinPrime (n - 5) → ¬ IsTwinPrime (n - 7) → ¬ IsTwinPrime (n - 11) → ¬ IsTwinPrime (n - 13) → ¬ IsTwinPrime (n - 17) → ¬ IsTwinPrime (n - 19) → ∃ p q : ℕ, p.Prime ∧ (p - 2).Prime ∧ q.Prime ∧ (q - 2).Prime ∧ 31 ≤ p ∧ 31 ≤ q ∧ p % 6 = 1 ∧ q % 6 = 1 ∧ p + q = n
 ```
+
 - `DubnerConjecture.dubner_conjecture.R1.H2.R1.H3` · [Lean declaration 811274](https://wiki.lefttosolve.com/api/decl/811274).
 
 ```lean

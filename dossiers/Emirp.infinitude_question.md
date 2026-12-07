@@ -8,8 +8,6 @@ The root asks whether there are infinitely many emirps: primes whose decimal rev
 
 The conditional route below reduces the root to the exact open inputs listed here. Each arrow is a reduction, not a proof of its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Emirp.infinitude_question.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Emirp.infinitude_question.R1.H1.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Emirp.infinitude_question.R1.H2.R1.lean)
 
-
-
 The selected route lists its open inputs below.
 
 ## Remaining Lean goal
@@ -19,16 +17,19 @@ The selected route lists its open inputs below.
 ```lean
 ∃ K : ℕ, ∀ k ≥ K, let X := 10 ^ (k + 1) X / (6 * (k + 1) ^ 2) ≤ ((Finset.Ico (10 ^ k) X).filter fun p => p.Prime ∧ (p / 10 ^ k = 1 ∨ p / 10 ^ k = 3 ∨ p / 10 ^ k = 7 ∨ p / 10 ^ k = 9) ∧ p / 10 ^ k < p % 10 ∧ X < (Emirp.reverse10 p).minFac ^ 3).card
 ```
+
 - `Emirp.infinitude_question.R1.H1.R1.H2` · [Lean declaration 811750](https://wiki.lefttosolve.com/api/decl/811750).
 
 ```lean
 ∃ K : ℕ, ∀ k ≥ K, let X := 10 ^ (k + 1) X / (25 * (k + 1) ^ 2) ≤ ((Finset.Ico (10 ^ k) X).filter fun p => p.Prime ∧ p / 10 ^ k = p % 10 ∧ p < Emirp.reverse10 p ∧ X < (Emirp.reverse10 p).minFac ^ 3).card
 ```
+
 - `Emirp.infinitude_question.R1.H2.R1.H1` · [Lean declaration 811754](https://wiki.lefttosolve.com/api/decl/811754).
 
 ```lean
 ∃ K : ℕ, ∀ k ≥ K, let X := 10 ^ (k + 1) (((Finset.range X) ×ˢ (Finset.range X)).filter fun w : ℕ × ℕ => let m := w.1 * w.2 w.1.Prime ∧ w.2.Prime ∧ 23 ≤ w.1 ∧ w.1 < w.2 ∧ w.1.Coprime 30 ∧ w.2.Coprime 30 ∧ X < w.1 ^ 3 ∧ w.1 ^ 5 ≤ X ^ 2 ∧ w.2 ^ 3 < X ^ 2 ∧ 10 ^ k ≤ m ∧ m < X ∧ (Emirp.reverse10 m).Prime ∧ Emirp.reverse10 m < m).card ≤ X / (12 * (k + 1) ^ 2)
 ```
+
 - `Emirp.infinitude_question.R1.H2.R1.H2` · [Lean declaration 811755](https://wiki.lefttosolve.com/api/decl/811755).
 
 ```lean

@@ -8,8 +8,6 @@ This ordinal partition variant seeks Baumgartner's negative relation on the lexi
 
 The conditional route below reduces the root to the exact open inputs listed here. Each arrow is a reduction, not a proof of its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos597.erdos_597.variants.baumgartner.R1.lean)
 
-
-
 The selected route lists its open inputs below.
 
 ## Remaining Lean goal
@@ -19,11 +17,13 @@ The selected route lists its open inputs below.
 ```lean
 let W := (ω_ 1 : Ordinal.{0}).ToType ∃ G : SimpleGraph (W ×ₗ W), (∀ (l r : ℕ ↪ (W ×ₗ W)), ((∃ a, ∀ i, (ofLex (l i)).1 = a) ∨ Injective (fun i => (ofLex (l i)).1)) → ((∃ a, ∀ i, (ofLex (r i)).1 = a) ∨ Injective (fun i => (ofLex (r i)).1)) → ∃ i j, ¬ G.Adj (l i) (r j)) ∧ ∀ (r : ℕ ↪ W) (c : (ℕ × W) ↪ W), (∀ i j x, r i < c (j,x)) → ∃ i j x y, i ≠ j ∧ G.Adj (toLex (r i,c (i,x))) (toLex (r j,c (j,y)))
 ```
+
 - `Erdos597.erdos_597.variants.baumgartner.R1.H2` · [Lean declaration 912191](https://wiki.lefttosolve.com/api/decl/912191).
 
 ```lean
 let W := (ω_ 1 : Ordinal.{0}).ToType ∀ S : Set (W ×ₗ W), (∃ f : (ℕ ×ₗ W) ↪o (W ×ₗ W), ∀ z, f z ∈ S) ↔ {a : W | ¬ {b : W | toLex (a,b) ∈ S}.Countable}.Infinite
 ```
+
 - `Erdos597.erdos_597.variants.baumgartner.R1.H3` · [Lean declaration 912192](https://wiki.lefttosolve.com/api/decl/912192).
 
 ```lean

@@ -8,8 +8,6 @@ The extended Sierpiński problem asks whether 271129 is the second-smallest Sier
 
 The conditional route below reduces the root to the exact open inputs listed here. Each arrow is a reduction, not a proof of its hypotheses. [R2](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/SierpinskiNumber.extended_sierpinski_problem.R2.lean) → [R2.H4.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/SierpinskiNumber.extended_sierpinski_problem.R2.H4.R1.lean)
 
-
-
 The selected route lists its open inputs below.
 
 ## Remaining Lean goal
@@ -19,21 +17,25 @@ The selected route lists its open inputs below.
 ```lean
 IsLeast {k : ℕ | k.IsSierpinskiNumber} 78557
 ```
+
 - `SierpinskiNumber.extended_sierpinski_problem.R2.H2` · [Lean declaration 947972](https://wiki.lefttosolve.com/api/decl/947972).
 
 ```lean
 IsLeast {k : ℕ | k.IsSierpinskiNumber ∧ k.Prime} 271129
 ```
+
 - `SierpinskiNumber.extended_sierpinski_problem.R2.H3` · [Lean declaration 947973](https://wiki.lefttosolve.com/api/decl/947973).
 
 ```lean
 ∀ k : ℕ, 78557 < k → k < 271129 → ¬ 2 ∣ k → ¬ k.Prime → k ∉ ([91549, 131179, 163187, 200749, 209611, 227723, 229673, 238411] : List ℕ) → ∃ n : ℕ, (k * 2 ^ n + 1).Prime
 ```
+
 - `SierpinskiNumber.extended_sierpinski_problem.R2.H4.R1.H1` · [Lean declaration 947960](https://wiki.lefttosolve.com/api/decl/947960).
 
 ```lean
 ∀ c ∈ ([(91549, 24, 6), (131179, 36, 2), (163187, 24, 15), (200749, 24, 18), (209611, 24, 8), (227723, 24, 13), (229673, 36, 33), (238411, 12, 0)] : List (ℕ × ℕ × ℕ)), ∃ n : ℕ, (c.1 * 2 ^ n + 1).Prime
 ```
+
 - `SierpinskiNumber.extended_sierpinski_problem.R2.H4.R1.H2` · [Lean declaration 947961](https://wiki.lefttosolve.com/api/decl/947961).
 
 ```lean

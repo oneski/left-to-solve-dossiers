@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Green68.green_68.variants.blocking_set`
 
-Let $\mathrm{PG}(2, q)$ be the projective plane over $\mathbb{F}_q$. Is there a set $B \subset \mathrm{PG}(2, q)$ (a "blocking set") meeting every line in at least 1, but at most 1000, points? A question of this kind goes back to Erdős (see [Gr24]). For $q$ not prime such sets exist in many [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/68.lean#L166) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green68.green_68.variants.blocking_set)
+Bound projective blocking configurations over prime fields. The remaining route combines polynomial approximation, a count of lines avoiding a low-degree zero set, and an incidence bound. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/68.lean#L166) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green68.green_68.variants.blocking_set)
 
 ## Reduction and accepted work
 

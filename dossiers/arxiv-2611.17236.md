@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `arxiv-2611.17236`
 
-Sharp second-order maximum of a random permutation characteristic polynomial. The remaining task is the exact quantified declaration recorded below. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2611.17236.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2611.17236)
+Derive the proposed second-order concentration law for the maximum of a random permutation characteristic polynomial from the stated Brownian survival exponent assumptions. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2611.17236.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2611.17236)
 
 ## Reduction and accepted work
 
@@ -22,4 +22,4 @@ First derive a barrier-survival estimate with the exact exponent g and variance 
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The problem and dossier endpoints were checked using the shared rate-limited scratch helper; the wiki reported no existing dossier. The complete pinned upstream proof tree at `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/arxiv-2611.17236.lean`, `proofs/arxiv-2611.17236.lean`. This is declaration and proof-path verification, not a Lean build. No computation was performed for this dossier; proposed ranges and certificates above are future work. Pending submissions and desk availability were not checked.
+Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The problem and dossier endpoints were checked using the shared rate-limited scratch helper; the wiki reported no existing dossier. The complete pinned upstream proof tree at `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/arxiv-2611.17236.lean`. This is declaration and proof-path verification, not a Lean build. No computation was performed for this dossier; proposed ranges and certificates above are future work. Pending submissions and desk availability were not checked.

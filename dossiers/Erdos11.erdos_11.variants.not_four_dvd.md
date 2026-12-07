@@ -8,8 +8,6 @@ This variant asks for a representation as a squarefree number plus a power of tw
 
 The conditional route below reduces the root to the exact open inputs listed here. Each arrow is a reduction, not a proof of its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos11.erdos_11.variants.not_four_dvd.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos11.erdos_11.variants.not_four_dvd.R1.H1.R1.lean) → [R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos11.erdos_11.variants.not_four_dvd.R1.H2.R2.lean)
 
-
-
 Accepted proof files on this route include [R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos11.erdos_11.variants.not_four_dvd.R1.H2.R2.H1.lean).
 
 `Erdos11.erdos_11.variants.not_four_dvd.R1.H2.R2.H1` supplies the route input with indexed conclusion `OMA.R_Erdos11_erdos_11_variants_not_four_dvd_R1_H2_R2.H1`. Its full declaration is [recorded here](https://wiki.lefttosolve.com/api/decl/1196946).
@@ -21,11 +19,13 @@ Accepted proof files on this route include [R1.H2.R2.H1](https://github.com/left
 ```lean
 ∀ n : ℕ, Odd n → 10^7 ≤ n → let L := Nat.log 2 (n-1) let hits := fun p : ℕ => (Finset.range L).filter fun j => p^2 ∣ n-2^(j+1) let active := ((Finset.range (n+1)).filter Nat.Prime).filter fun p => 23< p ∧ (hits p).Nonempty 2*active.card+8 ≤ L
 ```
+
 - `Erdos11.erdos_11.variants.not_four_dvd.R1.H1.R1.H2` · [Lean declaration 880400](https://wiki.lefttosolve.com/api/decl/880400).
 
 ```lean
 ∀ n : ℕ, Odd n → 10^7 ≤ n → let L := Nat.log 2 (n-1) let hits := fun p : ℕ => (Finset.range L).filter fun j => p^2 ∣ n-2^(j+1) let active := ((Finset.range (n+1)).filter Nat.Prime).filter fun p => 23< p ∧ (hits p).Nonempty 156 ≤ L → 10*(∑ p ∈ active, ((hits p).card-1))+41 ≤ 2*L
 ```
+
 - `Erdos11.erdos_11.variants.not_four_dvd.R1.H2.R2.H2` · [Lean declaration 880420](https://wiki.lefttosolve.com/api/decl/880420).
 
 ```lean

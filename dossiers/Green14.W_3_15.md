@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Green14.W_3_15`
 
-Ben Green's Open Problem 14 — W 3 15. The remaining task is the exact quantified declaration recorded below. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/14.lean#L214) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green14.W_3_15)
+Determine the indicated asymmetric van der Waerden number for progressions of lengths three and fifteen. The remaining route excludes Boolean colorings of 218 positions in four specified central-color branches. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/14.lean#L214) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green14.W_3_15)
 
 ## Reduction and accepted work
 

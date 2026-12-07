@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `wp-hodge-conjecture`
 
-We use the equivalent homological statement for a connected smooth projective complex variety. The geometry, tangent-space type test, periods and supports are defined below. No choice of cohomology theory or cycle-class map occurs in the hypotheses. Every smooth projective variety admits a projective embedding. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/wp-hodge-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-hodge-conjecture)
+Show that rational Hodge cycles on smooth projective varieties have algebraic representatives. The selected reduction asks for support and chain-boundary witnesses in specified dimensions. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/wp-hodge-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-hodge-conjecture)
 
 ## Reduction and accepted work
 

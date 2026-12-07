@@ -8,8 +8,6 @@ The question asks for bounds on symbol length in positive-degree Milnor K theory
 
 The conditional route below reduces the root to the exact open inputs listed here. Each arrow is a reduction, not a proof of its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H1.R1.lean)
 
-
-
 Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H1.R1.H1.lean).
 
 `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H1.R1.H1` supplies the route input with indexed conclusion `[CharZero E] {p : ℕ} (hp : p.Prime) (hp2 : p ≠ 2) (u v : (RatFunc E)ˣ) : weilSum hp hp2 (of p u * of p v) = 0`. Its full declaration is [recorded here](https://wiki.lefttosolve.com/api/decl/261617).
@@ -21,16 +19,19 @@ Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/left
 ```lean
 ∀ m p : ℕ, 3 ≤ m → p.Prime → p ≠ 2 → 0 ∈ MilnorK.symbolLengthBounds (MvRatFunc (Fin m) ℂ) p (m + 1)
 ```
+
 - `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H2` · [Lean declaration 948836](https://wiki.lefttosolve.com/api/decl/948836).
 
 ```lean
 ∀ m n : ℕ, 3 ≤ n → n < m → ∃ k : ℕ, k ∈ MilnorK.symbolLengthBounds (MvRatFunc (Fin m) ℂ) 2 n
 ```
+
 - `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H3` · [Lean declaration 948837](https://wiki.lefttosolve.com/api/decl/948837).
 
 ```lean
 ∀ m : ℕ, 2 ≤ m → ∃ k : ℕ, ∀ p : ℕ, p.Prime → p ≠ 2 → k ∈ MilnorK.symbolLengthBounds (MvRatFunc (Fin m) ℂ) p 2
 ```
+
 - `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H4` · [Lean declaration 948838](https://wiki.lefttosolve.com/api/decl/948838).
 
 ```lean
