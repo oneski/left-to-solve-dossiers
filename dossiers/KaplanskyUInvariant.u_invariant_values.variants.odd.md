@@ -4,7 +4,7 @@
 
 The expectation recorded in [MerkurjevParimala2025, §5.1]: every odd integer $\ge 9$ is a
 $u$-invariant. By `u_invariant_values.variants.karpenko` this is open exactly for the integers
-$2^r - 1$ and $2^r - 3$ with $r \ge 4$. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/KaplanskyUInvariant.u_invariant_values.variants.odd.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/KaplanskyUInvariant.u_invariant_values.variants.odd)
+$2^r - 1$ and $2^r - 3$ with $r \ge 4$. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/KaplanskyUInvariant.lean#L230) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/KaplanskyUInvariant.u_invariant_values.variants.odd)
 
 ## Reduction and accepted work
 

@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `RamseyNumbers.ramsey_number_four_five`
 
-$R(4,5) = 25$ (McKay–Radziszowski). [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/RamseyNumbers.ramsey_number_four_five.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/RamseyNumbers.ramsey_number_four_five)
+$R(4,5) = 25$ (McKay–Radziszowski). [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/RamseyNumbers.lean#L170) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/RamseyNumbers.ramsey_number_four_five)
 
 ## Reduction and accepted work
 

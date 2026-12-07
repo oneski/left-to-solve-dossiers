@@ -4,7 +4,7 @@
 
 Erdős Problem 556 (Bondy–Erdős): for all $n \ge 4$,
 $$R(C_n; 3) \le 4n - 3.$$
-The case $n = 3$ is excluded since $R(K_3; 3) = 17$. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/Erdos556.erdos_556.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos556.erdos_556)
+The case $n = 3$ is excluded since $R(K_3; 3) = 17$. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/556.lean#L60) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos556.erdos_556)
 
 ## Reduction and accepted work
 

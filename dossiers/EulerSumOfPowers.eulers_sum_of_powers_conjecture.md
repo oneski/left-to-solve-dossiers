@@ -4,7 +4,7 @@
 
 Euler's sum of powers conjecture states that for integers $n > 1$ and $k > 1$,
 if the sum of $n$ positive integers each raised to the $k$-th power equals another integer
-raised to the $k$-th power, then $n ≥ k$. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/EulerSumOfPowers.eulers_sum_of_powers_conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/EulerSumOfPowers.eulers_sum_of_powers_conjecture)
+raised to the $k$-th power, then $n ≥ k$. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/EulerSumOfPowers.lean#L39) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/EulerSumOfPowers.eulers_sum_of_powers_conjecture)
 
 ## Reduction and accepted work
 
