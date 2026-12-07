@@ -12,7 +12,9 @@ NOTE: according to [CKS05, 4.1], the conditions should be $A_i + B_j$ disjoint f
 $i
 eq k$. See `green_36.variants.cks05`.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Green36.green_36) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Green36.green_36) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Green36.green_36.lean)
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Green36.green_36) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Green36.green_36) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Green36.green_36)
+
+Original statement location: `FormalConjectures/GreensOpenProblems/36.lean:60`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 
 ## Reduction and accepted work
 

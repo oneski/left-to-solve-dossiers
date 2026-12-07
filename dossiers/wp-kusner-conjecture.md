@@ -33,6 +33,8 @@ Selected frontier route: [`wp-kusner-conjecture.R1`](https://github.com/lefttoso
 
 ## Remaining Lean goal
 
+An equilateral finite set for the repository Manhattan distance in dimension d≥5 has at most 2d points.
+
 Open leaf **`wp-kusner-conjecture.R1.H3`**: [OMA.R_wp_kusner_conjecture_R1.H3](https://wiki.lefttosolve.com/api/decl/1022839) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-kusner-conjecture.R1.lean).
 
 ```lean

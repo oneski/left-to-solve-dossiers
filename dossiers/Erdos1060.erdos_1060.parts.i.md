@@ -7,7 +7,9 @@ $k\sigma(k)=n$, where $\sigma(k)$ is the sum of divisors of $k$. The first bound
 than any power of $n^(\frac{1}{\log\log n})$. The second bound is that $f(n)$ is at most a power of
 $\log n$.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1060.erdos_1060.parts.i) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos1060.erdos_1060.parts.i) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos1060.erdos_1060.parts.i.lean)
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1060.erdos_1060.parts.i) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos1060.erdos_1060.parts.i) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos1060.erdos_1060.parts.i)
+
+Original statement location: `FormalConjectures/ErdosProblems/1060.lean:40`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 
 ## Reduction and accepted work
 
@@ -26,6 +28,8 @@ Selected frontier route: [`Erdos1060.erdos_1060.parts.i.R1`](https://github.com/
 - Accepted proof [`Erdos1060.erdos_1060.parts.i.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1060.erdos_1060.parts.i.R1.H2.R1.H1.lean): `OMA.R_Erdos1060_erdos_1060_parts_i_R1_H2_R1.H1`.
 
 ## Remaining Lean goal
+
+For each m≥1, eventually the number of k≤√n satisfying kσ(k)=n, raised to m log₂log₂n, is at most n.
 
 Open leaf **`Erdos1060.erdos_1060.parts.i.R1.H2.R1.H2`**: [OMA.R_Erdos1060_erdos_1060_parts_i_R1_H2_R1.H2](https://wiki.lefttosolve.com/api/decl/879009) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1060.erdos_1060.parts.i.R1.H2.R1.lean).
 

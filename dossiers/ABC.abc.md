@@ -4,7 +4,9 @@
 
 For every positive real number `ε`, there exist only finitely many triples `(a, b, c)` of coprime positive integers, with `a + b = c`, such that `c > rad(abc)^(1+ε)`
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/ABC.abc) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/ABC.abc) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/ABC.abc.lean)
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/ABC.abc) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/ABC.abc) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/ABC.abc)
+
+Original statement location: `FormalConjectures/Wikipedia/ABC.lean:63`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 
 ## Reduction and accepted work
 
@@ -29,6 +31,8 @@ Selected frontier route: [`ABC.abc.R1`](https://github.com/lefttosolve2/open-mat
 - Accepted proof [`ABC.abc.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean): `OMA.R_ABC_abc_R1_H2_R1_H2_R1.H1`.
 
 ## Remaining Lean goal
+
+For every integer exponent m≥1, sufficiently large radicals of coprime positive a,b must dominate the m-th power of 2(a²+ab+b²) by the exact exponent 2m+2.
 
 Open leaf **`ABC.abc.R1.H2.R1.H2.R1.H2`**: [OMA.R_ABC_abc_R1_H2_R1_H2_R1.H2](https://wiki.lefttosolve.com/api/decl/799293) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.R1.H2.R1.H2.R1.lean).
 

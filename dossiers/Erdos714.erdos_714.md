@@ -4,7 +4,9 @@
 
 Is it true that $$\mathrm{ex}(n; K_{r,r}) \gg n^{2-1/r}?$$
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos714.erdos_714) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos714.erdos_714) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos714.erdos_714.lean)
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos714.erdos_714) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos714.erdos_714) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos714.erdos_714)
+
+Original statement location: `FormalConjectures/ErdosProblems/714.lean:43`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 
 ## Reduction and accepted work
 
@@ -23,6 +25,8 @@ Selected frontier route: [`Erdos714.erdos_714.R1`](https://github.com/lefttosolv
 - Accepted proof [`Erdos714.erdos_714.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos714.erdos_714.R1.H2.R1.H1.lean): `OMA.R_Erdos714_erdos_714_R1_H2_R1.H1`.
 
 ## Remaining Lean goal
+
+For every r≥4, find a uniform constant C≥1 giving n^(2r−1)≤C·ex(n,K_{r,r})^r for all sufficiently large n.
 
 Open leaf **`Erdos714.erdos_714.R1.H2.R1.H2`**: [OMA.R_Erdos714_erdos_714_R1_H2_R1.H2](https://wiki.lefttosolve.com/api/decl/917508) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos714.erdos_714.R1.H2.R1.lean).
 

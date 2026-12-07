@@ -8,7 +8,9 @@ be computed in polynomial time?
 We state the problem by asking if `Nat.primeFactorsList` is polynomial-time computable
 (assuming typical encodings of ℕ and List ℕ into bitstrings).
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/PolyTime.isPolyTime_primeFactorsList) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/PolyTime.isPolyTime_primeFactorsList) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/PolyTime.isPolyTime_primeFactorsList.lean)
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/PolyTime.isPolyTime_primeFactorsList) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/PolyTime.isPolyTime_primeFactorsList) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/PolyTime.isPolyTime_primeFactorsList)
+
+Original statement location: `FormalConjectures/Wikipedia/IntegerFactorization.lean:52`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 
 ## Reduction and accepted work
 
@@ -39,6 +41,8 @@ Selected frontier route: [`PolyTime.isPolyTime_primeFactorsList.R1`](https://git
 - Accepted proof [`PolyTime.isPolyTime_primeFactorsList.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/PolyTime.isPolyTime_primeFactorsList.R1.H4.lean): closes this named sibling hypothesis on the route; full proof source is linked (its solution declaration is not in the first declaration page).
 
 ## Remaining Lean goal
+
+Produce a polynomial-time Boolean query deciding whether an odd n≥3 has least prime factor at most b, for 2≤b and b²≤n.
 
 Open leaf **`PolyTime.isPolyTime_primeFactorsList.R1.H1.R1.H2.R1.H2`**: [OMA.R_PolyTime_isPolyTime_primeFactorsList_R1_H1_R1_H2_R1.H2](https://wiki.lefttosolve.com/api/decl/945642) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PolyTime.isPolyTime_primeFactorsList.R1.H1.R1.H2.R1.lean).
 

@@ -6,7 +6,9 @@ Let $f(n)$ be minimal such that any $f(n)$ points in $ℝ^2$, no three on a line
 contain $n$ points which form the vertices of a convex $n$-gon.
 Prove that $f(n) = 2^{n-2} + 1$.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos107.erdos_107) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos107.erdos_107) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos107.erdos_107.lean)
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos107.erdos_107) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos107.erdos_107) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos107.erdos_107)
+
+Original statement location: `FormalConjectures/ErdosProblems/107.lean:50`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 
 ## Reduction and accepted work
 
@@ -17,6 +19,8 @@ Selected frontier route: [`Erdos107.erdos_107.R1`](https://github.com/lefttosolv
 - [OMA.R_Erdos107_erdos_107_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos107.erdos_107.R1.lean#L37-L39) (proved): `H1 → H2 → type_of% @Erdos107.erdos_107`
 
 ## Remaining Lean goal
+
+For n≥5, an x-injective, noncollinear set of 2^(n−2) planar points with no negative (n−1)-cup must contain n points whose interior vertices do not see both orientation signs.
 
 Open leaf **`Erdos107.erdos_107.R1.H1.R2.H2`**: [OMA.R_Erdos107_erdos_107_R1_H1_R2.H2](https://wiki.lefttosolve.com/api/decl/879644) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos107.erdos_107.R1.H1.R2.lean).
 

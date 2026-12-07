@@ -4,7 +4,9 @@
 
 Can $\binom{n}{2}$ be the product of consecutive primes infinitely often?
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos386.erdos_386.variants.two) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos386.erdos_386.variants.two) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos386.erdos_386.variants.two.lean)
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos386.erdos_386.variants.two) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos386.erdos_386.variants.two) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos386.erdos_386.variants.two)
+
+Original statement location: `FormalConjectures/ErdosProblems/386.lean:57`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 
 ## Reduction and accepted work
 
@@ -17,6 +19,8 @@ Selected frontier route: [`Erdos386.erdos_386.variants.two.R2`](https://github.c
 - Accepted proof [`Erdos386.erdos_386.variants.two.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos386.erdos_386.variants.two.R2.H1.lean): `OMA.R_Erdos386_erdos_386_variants_two_R2.H1`.
 
 ## Remaining Lean goal
+
+Construct arbitrarily large n≥4 for which n(n−1)/2 is squarefree and its prime divisors form exactly an interval in the ordered primes.
 
 Open leaf **`Erdos386.erdos_386.variants.two.R2.H2`**: [OMA.R_Erdos386_erdos_386_variants_two_R2.H2](https://wiki.lefttosolve.com/api/decl/901037) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos386.erdos_386.variants.two.R2.lean).
 

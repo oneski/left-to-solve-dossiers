@@ -5,7 +5,9 @@
 Pollock's (tetrahedral numbers) conjecture:
 every integer is the sum of at most $5$ tetrahedral numbers.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/PollocksConjecture.pollock_tetrahedral.lean)
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral)
+
+Original statement location: `FormalConjectures/Wikipedia/PollocksConjecture.lean:59`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 
 ## Reduction and accepted work
 
@@ -18,6 +20,8 @@ Selected frontier route: [`PollocksConjecture.pollock_tetrahedral.R1`](https://g
 - Accepted proof [`PollocksConjecture.pollock_tetrahedral.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/PollocksConjecture.pollock_tetrahedral.R1.H2.lean): `OMA.R_PollocksConjecture_pollock_tetrahedral_R1.H2`.
 
 ## Remaining Lean goal
+
+Prove that 343867 is the greatest natural number not representable by four tetrahedral numbers.
 
 Open leaf **`PollocksConjecture.pollock_tetrahedral.R1.H1`**: [OMA.R_PollocksConjecture_pollock_tetrahedral_R1.H1](https://wiki.lefttosolve.com/api/decl/945625) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PollocksConjecture.pollock_tetrahedral.R1.lean).
 

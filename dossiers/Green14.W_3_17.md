@@ -2,9 +2,11 @@
 
 **Left to Solve ID** `Green14.W_3_17`
 
-$W(3, 17) = 279$ from [AKS14].
+The mixed van der Waerden number W(3,17) is 279: every two-coloring of an interval of length 279 has either a three-term progression in one color or a seventeen-term progression in the other, and the threshold is sharp.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Green14.W_3_17) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Green14.W_3_17) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Green14.W_3_17.lean)
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Green14.W_3_17) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Green14.W_3_17) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Green14.W_3_17)
+
+Original statement location: `FormalConjectures/GreensOpenProblems/14.lean:222`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 
 ## Reduction and accepted work
 
@@ -21,6 +23,8 @@ Selected frontier route: [`Green14.W_3_17.R2`](https://github.com/lefttosolve2/o
 - Accepted proof [`Green14.W_3_17.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green14.W_3_17.R2.H2.lean): closes this named sibling hypothesis on the route; full proof source is linked (its solution declaration is not in the first declaration page).
 
 ## Remaining Lean goal
+
+Every coloring satisfying the two specified folded-window crossing conditions must have a monochromatic progression of length 3 in color true or length 17 in color false before 279.
 
 Open leaf **`Green14.W_3_17.R2.H3`**: [OMA.R_Green14_W_3_17_R2.H3](https://wiki.lefttosolve.com/api/decl/928034) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green14.W_3_17.R2.lean).
 

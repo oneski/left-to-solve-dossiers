@@ -6,7 +6,9 @@ For every $k \geq 5$ there is $c_k > 0$ such that $r_k(N) \ll_k N \exp(-(\log \l
 
 Proved by Leng, Sah and Sawhney [LSS24].
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos3.erdos_3.variants.leng_sah_sawhney) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos3.erdos_3.variants.leng_sah_sawhney) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos3.erdos_3.variants.leng_sah_sawhney.lean)
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos3.erdos_3.variants.leng_sah_sawhney) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos3.erdos_3.variants.leng_sah_sawhney) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos3.erdos_3.variants.leng_sah_sawhney)
+
+Original statement location: `FormalConjectures/ErdosProblems/3.lean:117`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 
 ## Reduction and accepted work
 
@@ -32,11 +34,17 @@ Selected frontier route: [`Erdos3.erdos_3.variants.leng_sah_sawhney.R1`](https:/
 
 ## Remaining Lean goal
 
+For k≥5 and a dense finite set in [1,N] above the double-exponential threshold, construct a bounded model g constant on many disjoint long progressions, with exact conditional averages and the stated Gowers-type error.
+
 Open leaf **`Erdos3.erdos_3.variants.leng_sah_sawhney.R1.H1.R1.H1.R1.H1`**: [OMA.R_Erdos3_erdos_3_variants_leng_sah_sawhney_R1_H1_R1_H1_R1.H1](https://wiki.lefttosolve.com/api/decl/899070) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos3.erdos_3.variants.leng_sah_sawhney.R1.H1.R1.H1.R1.lean).
 
+The long frontier statement begins:
+
 ```lean
-Prop := ∀ k : ℕ, 5 ≤ k → ∀ θ β : ℝ, 0 < θ → 0 < β → ∃ C : ℝ, 0 < C ∧ ∃ D : ℕ, ∀ (N : ℕ) (A : Finset ℕ), 3 ≤ N → 0 < A.card → A ⊆ Icc 1 N → let S := Icc 1 N let δ := (A.card : ℝ) / N let loss := C * (1 + Real.log ((N : ℝ) / A.card)) ^ D let f (x : ℕ) : ℝ := if x ∈ A then 1 else 0 let L := 2^k * N + 1 let r := k-1 let ap (p : ℕ × ℕ × ℕ) := (range p.2.2).image (fun i => p.1 + i*p.2.1) Real.exp (Real.exp loss) < (N : ℝ) → ∃ (g : ℕ → ℝ) (P : Finset (ℕ × ℕ × ℕ)), (∀ x, 0 ≤ g x ∧ g x ≤ 1) ∧ (∀ x ∉ S, g x = 0) ∧ (∀ V : Set ℝ, ∑ x ∈ S.filter (fun x => g x ∈ V), f x = ∑ x ∈ S.filter (fun x => g x ∈ V), g x) ∧ (P : Set (ℕ × ℕ × ℕ)).PairwiseDisjoint ap ∧ P.biUnion ap ⊆ S ∧ ((S \ P.biUnion ap).card : ℝ) ≤ β * δ^(k+1) * N ∧ (∀ p ∈ P, 0 < p.2.1 ∧ (N : ℝ)^Real.exp (-loss) ≤ (p.2.2 : ℝ) ∧ ∀ x ∈ ap p, ∀ y ∈ ap p, g x = g y) ∧ (∑ x : ZMod L, ∑ t : Fin r → ZMod L, ∏ ω : Fin r → Bool, (f - g) (x + ∑ i : Fin r, if ω i then t i else 0).val) / ((L : ℝ)^k) ≤ θ * δ^(k * 2^r)
+Prop := ∀ k : ℕ, 5 ≤ k → ∀ θ β : ℝ, 0 < θ → 0 < β → ∃ C : ℝ, 0 < C ∧ ∃ D : ℕ, ∀ (N : ℕ) (A : Finset ℕ), 3 ≤ N → 0 < A.card → A ⊆ Icc 1 N → let S := Icc 1 N let δ := (A.card : ℝ) / N let loss := C * (1 + Real.log ((N : ℝ) / A.card)) ^ D let f (x : ℕ) : ℝ := if x ∈ A then 1 else 0 let L := 2^k * N + 1 let r := k-1 let ap (p : ℕ × ℕ × ℕ) := (range p.2.2).image (fun i => p.1 + i*p.2.1) Real.exp (Real.exp loss) < (N : ℝ) → ∃ (g : ℕ → ℝ) (P : Finset (ℕ × ℕ × ℕ)), (∀ x, 0 ≤ g x ∧ g x ≤ 1) ∧ (∀ x ∉ S, g x = 0) ∧ (∀ V : Set ℝ, ∑ x ∈ S.filter (fun x => g x ∈ V), f x = ∑ x ∈ S.filter (fun x => g x ∈ V), g x) ∧ (P : Set (ℕ × ℕ × ℕ)).PairwiseDisjoint ap ∧
 ```
+
+This is an excerpt, not the full goal. Use the declaration record above for the complete quantifiers, local definitions, and conclusion.
 
 A count-approximating factor together with long progression pieces on which
 the factor is constant. The fibres have the same indicator and factor masses.

@@ -9,7 +9,9 @@ $\sum_{n \le x} \tau(f(n)) \approx c \cdot x \log x$?
 Note that it is unclear whether the polynomial should have integer coefficients or merely be
 integer-valued. We assume the former.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos975.erdos_975) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos975.erdos_975) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos975.erdos_975.lean)
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos975.erdos_975) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos975.erdos_975) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos975.erdos_975)
+
+Original statement location: `FormalConjectures/ErdosProblems/975.lean:58`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 
 ## Reduction and accepted work
 
@@ -32,6 +34,8 @@ Selected frontier route: [`Erdos975.erdos_975.R1`](https://github.com/lefttosolv
 - Accepted proof [`Erdos975.erdos_975.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos975.erdos_975.R1.H3.R1.H1.lean): `OMA.R_Erdos975_erdos_975_R1_H3_R1.H1`.
 
 ## Remaining Lean goal
+
+For every irreducible eventually positive integer polynomial of degree greater than two, the normalized count of large divisor pairs satisfies the exact uniform Cauchy inequality for all K≤j≤k.
 
 Open leaf **`Erdos975.erdos_975.R1.H3.R1.H2`**: [OMA.R_Erdos975_erdos_975_R1_H3_R1.H2](https://wiki.lefttosolve.com/api/decl/924671) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos975.erdos_975.R1.H3.R1.lean).
 
