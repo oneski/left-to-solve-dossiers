@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos600.erdos_600.parts.ii`
 
-The leaf compares edge thresholds forcing books of r and r+1 triangles in graphs where every edge lies in a triangle. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/600.lean#L62) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos600.erdos_600.parts.ii)
+The root asks whether the extremal thresholds forcing books of r and r+1 triangles have ratio tending to one. The leaf compares edge thresholds forcing books of r and r+1 triangles in graphs where every edge lies in a triangle. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/600.lean#L62) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos600.erdos_600.parts.ii)
 
 ## Reduction and accepted work
 

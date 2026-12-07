@@ -10,9 +10,11 @@ The linked reductions give a conditional route to the root; each remaining input
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Exponentials.four_exponentials_conjecture.R1.H1.lean).
 
+The indexed solved inputs contribute: [OMA.R_Exponentials_four_exponentials_conjecture_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Exponentials.four_exponentials_conjecture.R1.lean#L20-L25): Prop := (∀ w α β : ℂ, w ≠ 0 → (∀ q : ℚ, α ≠ (q : ℂ)) → (∀ q : ℚ, β ≠ (q : ℂ)) → Transcendental ℚ (exp w) ∨ Transcendental ℚ (exp (α * w)) ∨ Transcendental ℚ (exp (β * w)) ∨ Transcendental ℚ (exp (α * β * w))) → (∀ (x y : Fin 2 → ℂ), LinearIndependent ℚ x → LinearIndependent ℚ y → ∃ i j : Fin 2, Transcendental ℚ (exp (x i * y j)))
+
 ## Remaining Lean goal
 
-- `Exponentials.four_exponentials_conjecture.R1.H2` · [Lean declaration 925572](https://wiki.lefttosolve.com/api/decl/925572).
+- `Exponentials.four_exponentials_conjecture.R1.H2` · [Lean declaration 925572](https://wiki.lefttosolve.com/api/decl/925572) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Exponentials.four_exponentials_conjecture.R1.lean#L27-L30).
 
 ```lean
 ∀ w α β : ℂ, w ≠ 0 → (∀ q : ℚ, α ≠ (q : ℂ)) → (∀ q : ℚ, β ≠ (q : ℂ)) → Transcendental ℚ (exp w) ∨ Transcendental ℚ (exp (α * w)) ∨ Transcendental ℚ (exp (β * w)) ∨ Transcendental ℚ (exp (α * β * w))
@@ -24,4 +26,4 @@ The exact statement is the four-exponentials configuration with nonzero w and ir
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Exponentials.four_exponentials_conjecture.lean`, `proofs/Exponentials.four_exponentials_conjecture.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Exponentials.four_exponentials_conjecture)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Exponentials.four_exponentials_conjecture.lean`, `proofs/Exponentials.four_exponentials_conjecture.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths; full Lean sources were not downloaded or compiled for this dossier. No reuse proof is proposed. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Exponentials.four_exponentials_conjecture)

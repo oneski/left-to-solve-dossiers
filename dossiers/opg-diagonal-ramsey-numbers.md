@@ -28,6 +28,10 @@ The indexed accepted contributions are:
 ∀ m : ℕ, ∃ N : ℕ, ∀ j k : ℕ, N ≤ j → N ≤ k → |Real.log (diagonalRamsey j : ℝ) / (j : ℝ) - Real.log (diagonalRamsey k : ℝ) / (k : ℝ)| ≤ 1 / ((m : ℝ) + 1)
 ```
 
+Definition context from the index:
+
+- [`OMA.S_opg_diagonal_ramsey_numbers.diagonalRamsey`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-diagonal-ramsey-numbers.lean#L38-L40): The diagonal Ramsey number `R(k,k)`: the least `N` such that every red/blue colouring of the edges of `K_N` (red edges `C`, blue edges `Cᶜ`) has a red or a blue copy of `K_k`.
+
 ## Proof lead
 
 The leaf is the Cauchy criterion for log(R(j,j))/j. Seek a near-supermultiplicative or near-submultiplicative inequality with sublinear error that yields this criterion. Standard exponential upper and lower Ramsey bounds leave a fixed gap and cannot prove it. This is an unverified research lead.

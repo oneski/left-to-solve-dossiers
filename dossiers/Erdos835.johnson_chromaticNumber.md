@@ -10,6 +10,10 @@ The frontier combines the following conditional reductions. [R1](https://github.
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos835.johnson_chromaticNumber.R1.H1.lean).
 
+These accepted inputs discharge the following parts of the route:
+
+- [Erdos835.johnson_chromaticNumber.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos835.johnson_chromaticNumber.R1.H1.lean): The composite case: if `k + 1` is composite then `χ(J(2k, k)) > k + 1` (Ma and Tang).
+
 ## Remaining Lean goal
 
 - `Erdos835.johnson_chromaticNumber.R1.H2.R1.H1` · [Lean declaration 921546](https://wiki.lefttosolve.com/api/decl/921546).
@@ -29,4 +33,4 @@ Treat the fixed J(20,10) obstruction separately from the prime-parameter family.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos835.johnson_chromaticNumber.lean`, `proofs/Erdos835.johnson_chromaticNumber.R1.H2.R1.H1.lean`, `proofs/Erdos835.johnson_chromaticNumber.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos835.johnson_chromaticNumber)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos835.johnson_chromaticNumber.lean`, `proofs/Erdos835.johnson_chromaticNumber.R1.H2.R1.H1.lean`, `proofs/Erdos835.johnson_chromaticNumber.R1.H2.R1.H2.lean`. The checks cover the indexed declaration records and exact proof paths; full Lean sources were not compiled. No `oma.sh check`, computation, desk lease, or pending-submission check was performed. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos835.johnson_chromaticNumber)

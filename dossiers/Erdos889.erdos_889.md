@@ -10,6 +10,10 @@ The frontier combines the following conditional reductions. [R1](https://github.
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos889.erdos_889.R1.H1.lean).
 
+The indexed reduction [Erdos889.erdos_889.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos889.erdos_889.R1.lean#L23-L24) has conclusion `H1 → H2 → type_of% @Erdos889.erdos_889`; its hypothesis inputs remain conditional until separately proved.
+
+[Erdos889.erdos_889.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos889.erdos_889.R1.H1.lean#L47-L60) proves `OMA.R_Erdos889_erdos_889_R1.H1`, whose indexed statement is `Prop := (∀ M : ℕ, ∃ N₀ : ℕ, ∀ n : ℕ, N₀ ≤ n → ∃ k : ℕ, M ≤ ((n + k).primeFactors.filter (fun p => k < p)).card) → Tendsto Erdos889.v₀ atTop (𝓝 ⊤)`.
+
 ## Remaining Lean goal
 
 - `Erdos889.erdos_889.R1.H2` · [Lean declaration 922273](https://wiki.lefttosolve.com/api/decl/922273).
@@ -24,4 +28,4 @@ Choose a collection of large prime divisors through a suitable shift k and prove
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos889.erdos_889.lean`, `proofs/Erdos889.erdos_889.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos889.erdos_889)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos889.erdos_889.lean`, `proofs/Erdos889.erdos_889.R1.H2.lean`. The source evidence used here is the wiki problem record and its pinned declaration records; full Lean source files were not downloaded or compiled. The upstream check used the supplied recursive proof-tree snapshot. No `oma.sh check` was run, and no reuse proof is proposed. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos889.erdos_889)

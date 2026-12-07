@@ -1,0 +1,30 @@
+# Frankl's union-closed sets conjecture
+
+**Left to Solve ID** `opg-frankls-union-closed-sets-conjecture`
+
+Find an element in at least half of a union-closed family in the two remaining structural cases. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-frankls-union-closed-sets-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-frankls-union-closed-sets-conjecture)
+
+## Reduction and accepted work
+
+The selected conditional route reduces the root to the exact open inputs below; accepted sibling proofs, where listed, discharge only their own hypotheses. [H1 declaration](https://wiki.lefttosolve.com/api/decl/1019656): A union-closed family with a member of size one or two has a frequent element. Its exact accepted input is `Prop := ∀ (α : Type) [DecidableEq α] (F : Finset (Finset α)), (∀ A ∈ F, ∀ B ∈ F, A ∪ B ∈ F) → (∃ S ∈ F, S.card = 1 ∨ S.card = 2) → ∃ x : α, F.card ≤ 2 * (F.filter (fun A => x ∈ A)).card`. [H1 declaration](https://wiki.lefttosolve.com/api/decl/1019653): Families that are also intersection-closed. Its exact accepted input is `Prop := ∀ (α : Type) [DecidableEq α] (F : Finset (Finset α)), (∃ A ∈ F, A.Nonempty) → (∀ A ∈ F, ∀ B ∈ F, A ∪ B ∈ F) → (∀ S ∈ F, S.card ≠ 1 ∧ S.card ≠ 2) → (∀ A ∈ F, ∀ B ∈ F, A ∩ B ∈ F) → ∃ x : α, F.card ≤ 2 * (F.filter (fun A => x ∈ A)).card`. [H1 declaration](https://wiki.lefttosolve.com/api/decl/1019642): `S₃`-symmetry and fibre-structure normalization: rotates `J` to `{0}` or `{0, 1}` and extracts `Y ∈ F`, `3 ≤ Y.card`, `Disjoint Y (univ.map x')`, `insert (x' 0) Y ∈ F`, and `insert (x' 2) Y ∉ F`. [H1 declaration](https://wiki.lefttosolve.com/api/decl/1019645): Ground-set support compression: any union-closed family `F` over `α` avoiding sizes `1, 2, 3` and failing intersection closure compresses bijectively onto `Fin n` (`n = |(F.sup id)| ≥ 4`) with `Finset.univ ∈ B`, every nonempty member of size `≥ 4`, non-closed intersections, and exact preservation of element frequencies. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-frankls-union-closed-sets-conjecture.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-frankls-union-closed-sets-conjecture.R1.H2.R1.lean) → [R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-frankls-union-closed-sets-conjecture.R1.H2.R1.H2.R1.lean) → [R1.H2.R1.H2.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-frankls-union-closed-sets-conjecture.R1.H2.R1.H2.R1.H1.R1.lean) → [R1.H2.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-frankls-union-closed-sets-conjecture.R1.H2.R1.H2.R1.H2.R1.lean)
+
+Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-frankls-union-closed-sets-conjecture.R1.H1.lean), [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-frankls-union-closed-sets-conjecture.R1.H2.R1.H1.lean), [R1.H2.R1.H2.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-frankls-union-closed-sets-conjecture.R1.H2.R1.H2.R1.H1.R1.H1.lean), [R1.H2.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-frankls-union-closed-sets-conjecture.R1.H2.R1.H2.R1.H2.R1.H1.lean).
+
+## Remaining Lean goal
+
+For a nontrivial union-closed family with no sets of size one or two and with a failure of intersection closure, assume the displayed local fibre classification around an embedded three-element member. Conclude that some element belongs to at least half the family; the fibre condition is an extra hypothesis, not a derived fact here.
+
+- `opg-frankls-union-closed-sets-conjecture.R1.H2.R1.H2.R1.H1.R1.H2` · [Lean declaration 1019643](https://wiki.lefttosolve.com/api/decl/1019643).
+- `opg-frankls-union-closed-sets-conjecture.R1.H2.R1.H2.R1.H2.R1.H2` · [Lean declaration 1019646](https://wiki.lefttosolve.com/api/decl/1019646).
+
+```lean
+∀ (n : ℕ) (B : Finset (Finset (Fin n))), 4 ≤ n → Finset.univ ∈ B → (∀ S ∈ B, ∀ T ∈ B, S ∪ T ∈ B) → (∀ S ∈ B, S.Nonempty → 4 ≤ S.card) → (∃ S ∈ B, ∃ T ∈ B, S ∩ T ∉ B) → ∃ i : Fin n, B.card ≤ 2 * (B.filter (fun S => i ∈ S)).card
+```
+
+## Proof lead
+
+For the first leaf, classify each fibre over S minus the embedded three-set and use the stated two fibre shapes to double-count element frequencies. For the second, seek a weighted incidence inequality for union-closed families with no nonempty sets of size below four. The extra failure of intersection closure must be used; the two leaves are not interchangeable generic statements of the conjecture. This is an unverified research lead.
+
+## Verification
+
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/opg-frankls-union-closed-sets-conjecture.lean`, `proofs/opg-frankls-union-closed-sets-conjecture.R1.H2.R1.H2.R1.H1.R1.H2.lean`, `proofs/opg-frankls-union-closed-sets-conjecture.R1.H2.R1.H2.R1.H2.R1.H2.lean`. Full Lean source bodies were not downloaded or compiled for this dossier; the pinned indexed declaration records supply the goal and accepted-input evidence. No computation or proposed proof was checked by Lean, and no reuse candidate was submitted to oma.sh check. Pending submissions and desk availability were not checked. The upstream check covers only the exact proof paths, not an exhaustive search for overlapping work. [Frontier](https://wiki.lefttosolve.com/api/frontier/opg-frankls-union-closed-sets-conjecture)

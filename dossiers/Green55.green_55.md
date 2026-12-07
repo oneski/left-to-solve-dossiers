@@ -13,6 +13,8 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 ## Remaining Lean goal
 
+For each odd prime p and k≥1, find c>0 independent of dimension. A bounded complex function with averaged diagonal-derivative box norm at least 1/k must correlate by at least c with bounded functions of x, y and x-y times a bilinear additive character.
+
 - `Green55.green_55.R1.H2` · [Lean declaration 929418](https://wiki.lefttosolve.com/api/decl/929418).
 
 ## Proof lead
@@ -21,4 +23,4 @@ Apply repeated Cauchy–Schwarz to the diagonal multiplicative derivative hypoth
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Green55.green_55.lean`, `proofs/Green55.green_55.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Green55.green_55)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Green55.green_55.lean`, `proofs/Green55.green_55.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Green55.green_55) Full Lean sources were not downloaded or compiled in this pass; the pinned declaration records and indexed solution signatures are the evidence used. No reuse proof was proposed or checked with `oma.sh check`. Pending submissions and desk availability were not checked.

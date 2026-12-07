@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `BetrothedNumbers.infinitely_many_betrothed`
 
-The conjecture asks for arbitrarily large pairs of positive integers whose proper-divisor sums equal one less than the other member. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BetrothedNumbers.lean#L77) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BetrothedNumbers.infinitely_many_betrothed)
+The conjecture asks for arbitrarily large pairs of positive integers whose proper-divisor sums equal one more than the other member. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BetrothedNumbers.lean#L77) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BetrothedNumbers.infinitely_many_betrothed)
 
 ## Reduction and accepted work
 

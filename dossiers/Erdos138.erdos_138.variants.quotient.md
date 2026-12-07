@@ -10,6 +10,10 @@ The frontier combines the following conditional reductions. [R1](https://github.
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos138.erdos_138.variants.quotient.R1.H1.lean).
 
+The indexed reduction [Erdos138.erdos_138.variants.quotient.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos138.erdos_138.variants.quotient.R1.lean#L56-L92) has conclusion `H1 → H2 → type_of% @Erdos138.erdos_138.variants.quotient`; its hypothesis inputs remain conditional until separately proved.
+
+[Erdos138.erdos_138.variants.quotient.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos138.erdos_138.variants.quotient.R1.H1.lean#L70-L73) proves `OMA.R_Erdos138_erdos_138_variants_quotient_R1.H1`, whose indexed statement is `Prop := ∀ k : ℕ, 1 ≤ k → (Erdos138.monoAP_guarantee_set 2 k).Nonempty ∧ 1 ≤ Erdos138.W k`.
+
 ## Remaining Lean goal
 
 - `Erdos138.erdos_138.variants.quotient.R1.H2` · [Lean declaration 884484](https://wiki.lefttosolve.com/api/decl/884484).
@@ -24,4 +28,4 @@ Construct c′ by a block substitution using the given coloring c of length W(k)
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos138.erdos_138.variants.quotient.lean`, `proofs/Erdos138.erdos_138.variants.quotient.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos138.erdos_138.variants.quotient)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos138.erdos_138.variants.quotient.lean`, `proofs/Erdos138.erdos_138.variants.quotient.R1.H2.lean`. The source evidence used here is the wiki problem record and its pinned declaration records; full Lean source files were not downloaded or compiled. The upstream check used the supplied recursive proof-tree snapshot. No `oma.sh check` was run, and no reuse proof is proposed. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos138.erdos_138.variants.quotient)

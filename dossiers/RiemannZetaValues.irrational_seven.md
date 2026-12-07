@@ -10,9 +10,11 @@ The linked reductions give a conditional route to the root; each remaining input
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannZetaValues.irrational_seven.R1.H1.lean).
 
+The indexed solved inputs contribute: [OMA.R_RiemannZetaValues_irrational_seven_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RiemannZetaValues.irrational_seven.R1.lean#L20-L24): Prop := (∀ ε : ℝ, 0 < ε → ∃ (p : ℤ) (q : ℕ), 0 < |(q : ℝ) * (∑' n : ℕ, (1 : ℝ) / ((2 * n + 1 : ℕ) : ℝ) ^ 7) - (p : ℝ)| ∧ |(q : ℝ) * (∑' n : ℕ, (1 : ℝ) / ((2 * n + 1 : ℕ) : ℝ) ^ 7) - (p : ℝ)| < ε) → (∃ x : ℝ, Irrational x ∧ riemannZeta 7 = x)
+
 ## Remaining Lean goal
 
-- `RiemannZetaValues.irrational_seven.R1.H2` · [Lean declaration 947307](https://wiki.lefttosolve.com/api/decl/947307).
+- `RiemannZetaValues.irrational_seven.R1.H2` · [Lean declaration 947307](https://wiki.lefttosolve.com/api/decl/947307) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RiemannZetaValues.irrational_seven.R1.lean#L26-L29).
 
 ```lean
 ∀ ε : ℝ, 0 < ε → ∃ (p : ℤ) (q : ℕ), 0 < |(q : ℝ) * (∑' n : ℕ, (1 : ℝ) / ((2 * n + 1 : ℕ) : ℝ) ^ 7) - (p : ℝ)| ∧ |(q : ℝ) * (∑' n : ℕ, (1 : ℝ) / ((2 * n + 1 : ℕ) : ℝ) ^ 7) - (p : ℝ)| < ε
@@ -24,4 +26,4 @@ Prove the odd sum equals (1-2^(-7))*zeta(7) using absolute convergence and even/
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/RiemannZetaValues.irrational_seven.lean`, `proofs/RiemannZetaValues.irrational_seven.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/RiemannZetaValues.irrational_seven)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/RiemannZetaValues.irrational_seven.lean`, `proofs/RiemannZetaValues.irrational_seven.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths; full Lean sources were not downloaded or compiled for this dossier. No reuse proof is proposed. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/RiemannZetaValues.irrational_seven)

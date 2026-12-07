@@ -10,6 +10,10 @@ The frontier combines the following conditional reductions. [R1](https://github.
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2503.08406.R1.H1.lean).
 
+These accepted inputs discharge the following parts of the route:
+
+- [arxiv-2503.08406.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2503.08406.R1.H1.lean): Its accepted target is `∀ (n : ℕ) (edges : Finset (Finset (Fin n))), 6 ≤ n → (∀ e ∈ edges, e.card = 3) → (∀ e ∈ edges, ∀ f ∈ edges, ¬ Disjoint e f) → HasMatchingNumber edges 1 → IsResilient edges 1 → edges.card ≤ (5 : ℕ).choose 3`.
+
 ## Remaining Lean goal
 
 - `arxiv-2503.08406.R1.H2.R1.H1` · [Lean declaration 956806](https://wiki.lefttosolve.com/api/decl/956806).
@@ -29,4 +33,4 @@ Analyze shifting or compression while preserving the exact matching-number conve
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/arxiv-2503.08406.lean`, `proofs/arxiv-2503.08406.R1.H2.R1.H1.lean`, `proofs/arxiv-2503.08406.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2503.08406)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/arxiv-2503.08406.lean`, `proofs/arxiv-2503.08406.R1.H2.R1.H1.lean`, `proofs/arxiv-2503.08406.R1.H2.R1.H2.lean`. The checks cover the indexed declaration records and exact proof paths; full Lean sources were not compiled. No `oma.sh check`, computation, desk lease, or pending-submission check was performed. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2503.08406)

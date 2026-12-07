@@ -10,6 +10,10 @@ The frontier combines the following conditional reductions. [R1](https://github.
 
 Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos418.erdos_418.variants.density.R1.H1.lean).
 
+The indexed reduction [Erdos418.erdos_418.variants.density.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos418.erdos_418.variants.density.R1.lean#L33-L34) has conclusion `H1 → H2 → type_of% @Erdos418.erdos_418.variants.density`; its hypothesis inputs remain conditional until separately proved.
+
+[Erdos418.erdos_418.variants.density.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos418.erdos_418.variants.density.R1.H1.lean#L66-L103) proves `OMA.R_Erdos418_erdos_418_variants_density_R1.H1`, whose indexed statement is `Prop := (∃ c N₀ : ℕ, 1 ≤ c ∧ ∀ N ≥ N₀, N ≤ c * ((Finset.Ico 2 N).filter (fun k => ∀ n ≤ k * k, n - n.totient ≠ k)).card) → 0 < { (n - n.totient : ℕ) | n }ᶜ.lowerDensity`.
+
 ## Remaining Lean goal
 
 - `Erdos418.erdos_418.variants.density.R1.H2` · [Lean declaration 908227](https://wiki.lefttosolve.com/api/decl/908227).
@@ -24,4 +28,4 @@ Construct a positive-density congruence family of k excluded from n−φ(n), the
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos418.erdos_418.variants.density.lean`, `proofs/Erdos418.erdos_418.variants.density.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos418.erdos_418.variants.density)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos418.erdos_418.variants.density.lean`, `proofs/Erdos418.erdos_418.variants.density.R1.H2.lean`. The source evidence used here is the wiki problem record and its pinned declaration records; full Lean source files were not downloaded or compiled. The upstream check used the supplied recursive proof-tree snapshot. No `oma.sh check` was run, and no reuse proof is proposed. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos418.erdos_418.variants.density)
