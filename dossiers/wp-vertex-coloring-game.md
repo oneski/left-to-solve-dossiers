@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `wp-vertex-coloring-game`
 
-Show that Alice winning a vertex coloring game persists on adding one color in the remaining dense-core cases. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-vertex-coloring-game.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-vertex-coloring-game)
+If Alice can win the vertex coloring game with k colors, she should also win with k+1 colors. The remaining leaves handle dense-core graphs in two ranges of k. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-vertex-coloring-game.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-vertex-coloring-game)
 
 ## Reduction and accepted work
 
