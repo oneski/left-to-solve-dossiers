@@ -1,4 +1,4 @@
-# arxiv-2611.20267
+# Measurable coding of multidimensional shift equivalence
 
 **Left to Solve ID** `arxiv-2611.20267`
 

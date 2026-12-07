@@ -1,4 +1,4 @@
-# wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold
+# Hilbert’s tenth problem over rings of integers
 
 **Left to Solve ID** `wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold`
 

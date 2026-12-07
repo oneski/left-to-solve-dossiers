@@ -2,8 +2,7 @@
 
 **Left to Solve ID** `RiemannZetaMoments.moment_isEquiv-109`
 
-The constant in the asymptotic formula for the 3rd zeta moment is conjectured
-to be $42a_3/9!$ [CG98]. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/RiemannZetaMoments.lean#L109) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/RiemannZetaMoments.moment_isEquiv-109)
+The conjecture gives the asymptotic third zeta moment, with leading coefficient `42 * arithmeticFactor 3 / 9!` and ninth power of the logarithm. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/RiemannZetaMoments.lean#L109) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/RiemannZetaMoments.moment_isEquiv-109)
 
 ## Reduction and accepted work
 

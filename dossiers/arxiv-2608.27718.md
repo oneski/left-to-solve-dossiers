@@ -1,4 +1,4 @@
-# arxiv-2608.27718
+# Sparse zero-free cycle types in symmetric groups
 
 **Left to Solve ID** `arxiv-2608.27718`
 

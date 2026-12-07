@@ -1,4 +1,4 @@
-# arxiv-2609.16392
+# Local-to-global zeros of exponential recurrences
 
 **Left to Solve ID** `arxiv-2609.16392`
 
@@ -7,6 +7,9 @@ Prove local-to-global zero statements for exponential recurrences over finite-de
 ## Reduction and accepted work
 
 The conditional route is [arxiv-2609.16392.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/arxiv-2609.16392.R1.lean). Each reduction derives its parent from its hypotheses; it does not establish the open inputs.
+
+Indexed bridge context: The target follows from the two-term case `H1` and the normalized case `H2` of at least three
+terms.
 
 No accepted leaf proof on this selected route is recorded in the checked upstream proof tree. The reduction itself supplies the conditional bridge.
 

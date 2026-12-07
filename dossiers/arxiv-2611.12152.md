@@ -1,4 +1,4 @@
-# arxiv-2611.12152
+# Theta-kernel moment inequalities for real Dirichlet characters
 
 **Left to Solve ID** `arxiv-2611.12152`
 
@@ -7,6 +7,8 @@ Prove the indexed moment inequalities for theta series of primitive real Dirichl
 ## Reduction and accepted work
 
 The conditional route is [arxiv-2611.12152.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/arxiv-2611.12152.R1.lean). Each reduction derives its parent from its hypotheses; it does not establish the open inputs.
+
+Indexed bridge context: Main reduction of `OMA.S_arxiv_2611_12152.main` to `H1`, `H2`, and `H3`.
 
 - [arxiv-2611.12152.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/arxiv-2611.12152.R1.H1.lean) — Its accepted conclusion is `Prop := ∀ (N : ℕ) (hN : NeZero N), letI := hN ∀ χ : DirichletCharacter ℂ N, χ.IsPrimitive → χ ≠ 1 → χ * χ = 1 → DirichletCharacter.rootNumber χ = 1`.
 

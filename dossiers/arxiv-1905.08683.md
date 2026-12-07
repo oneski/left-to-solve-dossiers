@@ -2,15 +2,7 @@
 
 **Left to Solve ID** `arxiv-1905.08683`
 
-From the abstract. Given a distribution of pebbles to the vertices of a graph, a pebbling
-move removes two pebbles from a single vertex and places a single pebble on an adjacent
-vertex. The pebbling number pi(G) is the smallest number such that, for any distribution
-of pi(G) pebbles to the vertices of G and choice of root vertex r of G, there exists a
-sequence of pebbling moves that places a pebble on r.
-
-Graham conjectured that pi(G box H) <= pi(G) pi(H), where G box H is the Cartesian
-product of G and H. While the conjecture has been verified for specific families of
-graphs, in general it remains open. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/arxiv-1905.08683.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1905.08683)
+The problem asks whether the pebbling number of a Cartesian product of connected finite graphs is at most the product of their pebbling numbers. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/arxiv-1905.08683.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1905.08683)
 
 ## Reduction and accepted work
 
