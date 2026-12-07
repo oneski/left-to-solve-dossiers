@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `arxiv-2303.15610`
 
-This problem asks for crossing-free Hamiltonian cycles and paths in simple drawings. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2303.15610.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2303.15610)
+Prove that every simple drawing of the complete graph has a crossing-free Hamiltonian cycle, and has a crossing-free Hamiltonian path between any two distinct prescribed endpoints. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2303.15610.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2303.15610)
 
 ## Reduction and accepted work
 

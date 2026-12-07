@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `arxiv-1907.13343`
 
-This problem asks for fractal classes of matroids. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-1907.13343.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1907.13343)
+For every infinite field K, prove that the excluded-minor class count divided by the sum of representable and excluded-minor class counts tends to one as the ground-set size grows. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-1907.13343.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1907.13343)
 
 ## Reduction and accepted work
 

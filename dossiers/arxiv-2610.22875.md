@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `arxiv-2610.22875`
 
-This problem asks for bounding the augmented count by second-order and limited-hole counts. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2610.22875.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2610.22875)
+For m,n≥2, bound the augmented count by the second-order count plus one third of the limited-hole count, with division interpreted in natural numbers. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2610.22875.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2610.22875)
 
 ## Reduction and accepted work
 

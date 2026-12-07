@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `arxiv-2502.16202`
 
-This problem asks for arxiv-2502.16202. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2502.16202.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2502.16202)
+Over any number field containing a square root of -3, prove that each polynomial in the specified model class follows that model at level n≥2 outside a thin exceptional set of parameters. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2502.16202.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2502.16202)
 
 ## Reduction and accepted work
 
