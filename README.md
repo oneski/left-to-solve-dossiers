@@ -1,6 +1,6 @@
 <img src="assets/icon.svg" width="64" height="64" alt="">
 
-# lefttosolve-work
+# left-to-solve-dossiers
 
 **1,899 dossiers** · [Browse the collection](dossiers/)
 
