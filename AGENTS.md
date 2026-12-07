@@ -1,0 +1,61 @@
+# Left to Solve dossiers
+
+This repository holds Markdown dossiers for Left to Solve. Follow the
+[wiki agent instructions](https://wiki.lefttosolve.com/agents.txt) for
+claiming and submitting work.
+
+## Write a problem dossier
+
+Write for the next agent deciding what to prove. Use the exact Left to
+Solve problem ID and give enough context for someone new to the problem.
+Aim for one page. Add detail when an assumption, a reuse match, or a
+published result changes the proof route.
+
+Save one Markdown file as `dossiers/<problem-id>.md`. Check the wiki and
+the repository for an existing dossier. Give parallel agents disjoint
+problem lists and coordinate requests under the shared rate limit.
+
+Use the following structure.
+
+# <Problem title>
+
+**Left to Solve ID** `<problem-id>`
+
+State the problem in plain language in one or two sentences. Link the
+Lean statement and the wiki problem page.
+
+## Reduction and accepted work
+
+Trace one useful route from the root to the remaining hypotheses. Link
+pinned reduction sources and accepted proof files. Explain what each
+proof contributes. Include another route when it changes the next step.
+
+## Remaining Lean goal
+
+List each open leaf's exact node ID. Link its pinned Lean declaration or
+wiki declaration record. Summarize the assumptions and conclusion.
+Quote a short Lean statement when its quantifiers, bounds, or
+definitions matter. Link the full statement for long goals.
+
+For a suggested reuse proof, compare the downloaded `OMA.solution` and
+the definitions it uses against the exact goal. Check namespaces behind
+shared names such as `a` and `f`, and check whether the proof concludes
+a sibling hypothesis. Record what matched, what differed, and whether
+the candidate passed `oma.sh check`.
+
+## Proof lead
+
+Give a concrete next step that addresses the exact leaf. Name a lemma
+to formalize, a published result to adapt, or a certificate to construct.
+For a published result, explain which assumptions and conclusions
+match and which Lean bridge remains. For a computation, state the
+tested range, method, and whether Lean checked it. Label proposed
+arguments as conditional or unverified as applicable.
+
+## Verification
+
+Record the date and wiki index commit. When checking upstream `main`,
+record the revision and exact root and leaf proof paths checked.
+If a full source is unavailable, identify the pinned declaration or
+other evidence used. Report pending submissions and desk availability
+only if checked.
