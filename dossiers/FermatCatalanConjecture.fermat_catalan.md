@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `FermatCatalanConjecture.fermat_catalan`
 
-Prove finiteness of primitive generalized Fermat solutions. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FermatCatalanConjecture.lean#L59) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/FermatCatalanConjecture.fermat_catalan)
+Prove finiteness of primitive generalized Fermat solutions. The short root name expands through the conjecture definition in the linked statement; the two leaves below isolate its proposed quartic and valuation route. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/FermatCatalanConjecture.lean#L59) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/FermatCatalanConjecture.fermat_catalan)
 
 Root statement (in its declaration context):
 

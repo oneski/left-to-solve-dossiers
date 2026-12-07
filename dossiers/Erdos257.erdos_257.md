@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos257.erdos_257`
 
-Prove irrationality of a reciprocal Mersenne series over sufficiently dense index sets. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/257.lean#L38) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos257.erdos_257)
+Prove irrationality of the reciprocal Mersenne series over every infinite set of natural-number indices; this route leaves the divergent harmonic-subseries case. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/257.lean#L38) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos257.erdos_257)
 
 Root statement (in its declaration context):
 

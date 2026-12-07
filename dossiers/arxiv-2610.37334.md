@@ -18,6 +18,8 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 The pinned [arxiv-2610.37334.R1 reduction theorem](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2610.37334.R1.lean#L723-L742) has type `H1 → H2 → type_of% @OMA.S_arxiv_2610_37334.main`.
 
+The indexed solved input `R1.H1` gives rational conjugacy growth for virtually abelian groups that are infinite and have a noncommuting pair. It handles a branch of the rationality direction; the displayed open input concerns non-virtually-abelian groups.
+
 ## Remaining Lean goal
 
 - `arxiv-2610.37334.R1.H2` · [Lean declaration 958678](https://wiki.lefttosolve.com/api/decl/958678).

@@ -28,6 +28,8 @@ These are indexed declaration checks; full proof bodies were not independently d
 
 - `Erdos627.erdos_627.R1.H2` · [Lean declaration 912633](https://wiki.lefttosolve.com/api/decl/912633).
 
+For every k≥1, the leaf requires a common rational parameter p/q (q≥1) and cutoff N. Above N it simultaneously bounds every graph’s chromatic/clique ratio and constructs a graph with the matching lower ratio, using the exact factors kq, kp+q and (Nat.log 2 n)² in the linked declaration.
+
 ## Proof lead
 
 Separate the two conjuncts: a universal coloring upper bound and a family witnessing a matching lower bound. Formalize the elementary conversions between colorings, chromatic obstruction and clique bounds first. The common rational p/q must work for both and for every sufficiently large n, so independent loose estimates will not establish the stated asymptotic precision. This is an unverified research lead.

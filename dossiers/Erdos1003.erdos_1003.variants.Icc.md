@@ -20,7 +20,7 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 
 ## Proof lead
 
-Rewrite the displayed cross-product equality as equality of phi(n)/n on consecutive integers, using positivity to justify cancellation. Then seek arbitrarily long runs of that ratio, not merely two neighboring values. CRT control of small prime divisors leaves uncontrolled large prime factors and needs an additional argument. This is an unverified research lead.
+Rewrite the displayed cross-product equality as phi(n+i)=phi(n+i+1), using the prime-factor product formula for the totient and positivity of the radical products. Then seek arbitrarily long runs of equal totients. CRT control of small prime divisors leaves uncontrolled factors and does not by itself produce these exact equalities. This is an unverified research lead.
 
 ## Verification
 

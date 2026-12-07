@@ -37,6 +37,8 @@ Other indexed reduction tools: [OMA.R_opg_strong_colorability_R1.small_card_stro
 ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] (D : ℕ), 3 ≤ D → G.maxDegree ≤ D → ∀ (part : V → V) (S : Finset V), 2 * D < S.card → (∀ x, (S.filter (fun v => part v = x)).card ≤ 2 * D) → (∀ u ∈ S, 2 * D ≤ (S.filter (fun v => G.Adj u v ∨ (part u = part v ∧ u ≠ v))).card) → (∀ A B, A ∪ B = S → Respects part A B → IsCoreCut G part (2 * D) A B) → ∃ c : V → Fin (2 * D), ValidOn (fun u v => G.Adj u v ∨ (part u = part v ∧ u ≠ v)) S c
 ```
 
+Both leaves assume a finite graph of degree at most D, part fibers of size at most 2D inside S, |S|>2D, augmented degree at least 2D on S and the stated core-cut condition for every respecting cut. They require a proper 2D-coloring on S for the augmented edges (original adjacency or distinct vertices in one part). The first covers 1≤D≤2; the second D≥3.
+
 ## Proof lead
 
 Split the D≤2 leaf into D=1 and D=2 and use component paths/cycles to build the required coloring under the core-cut condition. For D≥3, isolate a recoloring or transversal lemma using IsCoreCut. The added part-cliques can raise degrees, so ordinary max-degree coloring of G alone is insufficient. This is an unverified research lead.

@@ -29,6 +29,8 @@ These are indexed declaration checks; full proof bodies were not independently d
 
 - `SerreMultiplicityConjectures.intersectionMultiplicity_eq_zero_of_lt.R1.H3` · [Lean declaration 947487](https://wiki.lefttosolve.com/api/decl/947487).
 
+For every complete regular local commutative ring S, H3 asks for rational vector spaces indexed by ideals, distinguished classes, bilinear intersection maps, length maps and operators ψ. The operators must preserve products, compute intersection multiplicity on prime quotients with finite-length tensor product, scale length by 2^dim(S), and satisfy the explicit polynomial annihilator on each prime class of quotient dimension r. The linked declaration gives all quantifiers and the foldr operator product.
+
 ## Proof lead
 
 The leaf asks for rational support groups with products, length functionals and an Adams-like operator, not merely a numerical inequality. Construct these from bounded complexes of finite free modules and prove the displayed eigenvalue annihilator for prime quotient classes. The accepted linear algebra can then force vanishing; constructing the operations and their compatibility is the main bridge. This is an unverified research lead.

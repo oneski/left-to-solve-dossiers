@@ -1,4 +1,4 @@
-# wpc-jones-unknot
+# Jones polynomial detection of the unknot
 
 **Left to Solve ID** `wpc-jones-unknot`
 
