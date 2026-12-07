@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `HyperperfectNumber.mccranie_odd_hyperperfect_conjecture`
 
-Exclude exactly three prime factors for the specified odd hyperperfect-number configuration. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/HyperperfectNumber.lean#L92) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/HyperperfectNumber.mccranie_odd_hyperperfect_conjecture)
+For odd k>1, every k-hyperperfect number should equal ((3k+1)/2)²(3k+4), with both displayed factors prime. The selected route leaves two prime-factor-count exclusions. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/HyperperfectNumber.lean#L92) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/HyperperfectNumber.mccranie_odd_hyperperfect_conjecture)
 
 ## Reduction and accepted work
 
@@ -17,6 +17,7 @@ Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/left
 ```lean
 ∀ k n : ℕ, Odd k → 1 < k → IsHyperperfect k n → (∀ p : ℕ, p.Prime → p ∣ n → k < p) → (∑ d ∈ n.divisors, d) % 4 = 2 → (∃ q : ℕ, q.Prime ∧ q % 4 = 1 ∧ n.factorization q % 4 = 1 ∧ ∀ p : ℕ, p ≠ q → Even (n.factorization p)) → (∀ p : ℕ, p.Prime → p ∣ n → p ∣ 1 + k * (σ 1 (n / p ^ n.factorization p) - 1)) → n.primeFactors.card ≠ 3
 ```
+
 - `HyperperfectNumber.mccranie_odd_hyperperfect_conjecture.R1.H2.R1.H2` · [Lean declaration 930990](https://wiki.lefttosolve.com/api/decl/930990).
 
 ```lean

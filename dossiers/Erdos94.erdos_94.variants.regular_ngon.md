@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos94.erdos_94.variants.regular_ngon`
 
-Bound the sum of squared distance multiplicities for a convex point set containing a large similar regular polygon. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/94.lean#L82) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos94.erdos_94.variants.regular_ngon)
+For all sufficiently large n, a regular n-gon should maximize the sum of squared distance multiplicities among convex n-point sets. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/94.lean#L82) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos94.erdos_94.variants.regular_ngon)
 
 ## Reduction and accepted work
 
@@ -17,6 +17,7 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 ```lean
 ∀ (n : ℕ) (P : Finset ℝ²), P.card = n → ConvexIndep (P : Set ℝ²) → (∃ u ∈ distanceSet P, n < distanceMultiplicity P u) → (∃ (q : ℕ) (f : ℝ² →ᵃ[ℝ] ℝ²) (c : ℝ), 1048576 ≤ q ∧ 0 < c ∧ (∀ x y, dist (f x) (f y) = c*dist x y) ∧ (Erdos94.regularNGon q).image f ⊆ P ∧ P.card ≤ 2*q) → ∑ u ∈ distanceSet P, (distanceMultiplicity P u : ℝ)^2 ≤ (if n % 2 = 1 then (n : ℝ)^2*((n : ℝ)-1)/2 else (n : ℝ)^3/2-3*(n : ℝ)^2/4)
 ```
+
 - `Erdos94.erdos_94.variants.regular_ngon.R1.H3.R1.H2` · [Lean declaration 923526](https://wiki.lefttosolve.com/api/decl/923526).
 
 ```lean

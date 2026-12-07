@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `AlspachConjecture.alspach_conjecture.variants.even`
 
-Decompose the complete graph on an even number of vertices minus a fixed perfect matching into cycles with prescribed even lengths. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AlspachConjecture.lean#L81) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/AlspachConjecture.alspach_conjecture.variants.even)
+Decompose a complete graph of even order minus a perfect matching into cycles of prescribed lengths satisfying the necessary size and sum conditions. The remaining leaves split all-even lengths from multisets containing an odd length. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AlspachConjecture.lean#L81) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/AlspachConjecture.alspach_conjecture.variants.even)
 
 ## Reduction and accepted work
 
@@ -17,6 +17,7 @@ Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/left
 ```lean
 ∀ (n : ℕ), Even n → 10 ≤ n → ∀ (m : Multiset ℕ), (∀ x ∈ m, 3 ≤ x ∧ x ≤ n) → (∀ x ∈ m, Even x) → m.sum = n.choose 2 - n / 2 → ∃ L : List (List (Fin n)), ((∀ l ∈ L, 3 ≤ l.length ∧ l.Nodup ∧ ∀ p ∈ l.zip (l.rotate 1), p.1.val / 2 ≠ p.2.val / 2) ∧ (L.flatMap fun l => (l.zip (l.rotate 1)).map fun p => s(p.1, p.2)).Nodup ∧ ∀ a b : Fin n, a.val / 2 ≠ b.val / 2 → s(a, b) ∈ L.flatMap fun l => (l.zip (l.rotate 1)).map fun p => s(p.1, p.2)) ∧ ((L.map List.length : List ℕ) : Multiset ℕ) = m
 ```
+
 - `AlspachConjecture.alspach_conjecture.variants.even.R1.H2` · [Lean declaration 800709](https://wiki.lefttosolve.com/api/decl/800709).
 
 ```lean

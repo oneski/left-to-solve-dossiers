@@ -17,6 +17,7 @@ Accepted proof files on this route include [R1.H1](https://github.com/lefttosolv
 ```lean
 ∀ m : ℕ, 1 ≤ m → ∃ K : ℕ, ∀ k ≥ K, ∀ (V : Type) [DecidableEq V] (G : Finset (Finset V)), (∀ e ∈ G, e.card = k) → (∀ E : Finset (Finset V), E ⊆ G → E.card ≤ 7 → (E : Set (Finset V)).HasFiniteTransversal 2) → (∃ a ∈ G, ¬ ({e : Finset V | e ∈ G ∧ k/4 < (a ∩ e).card} : Set (Finset V)).HasFiniteTransversal (k/(3*m))) → (G : Set (Finset V)).HasFiniteTransversal ((3*m+4)*k/(4*m))
 ```
+
 - `Erdos644.erdos_644.parts.i.R1.H2.R1.H2` · [Lean declaration 914675](https://wiki.lefttosolve.com/api/decl/914675).
 
 ```lean
