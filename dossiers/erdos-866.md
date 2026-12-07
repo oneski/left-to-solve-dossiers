@@ -10,6 +10,8 @@ The selected frontier route reduces the root to the following inputs; each reduc
 
 Accepted proof files on this route include [R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/erdos-866.R1.H3.lean).
 
+R1.H3 supplies the upper bound g(6,N)=O(sqrt(N)). It does not prove the bounded k=4 case or logarithmic k=5 upper bound, which remain separate inputs on the selected route.
+
 ## Remaining Lean goal
 
 - `erdos-866.R1.H1` · [Lean declaration 959565](https://wiki.lefttosolve.com/api/decl/959565).

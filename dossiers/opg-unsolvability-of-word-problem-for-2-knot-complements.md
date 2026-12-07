@@ -4,6 +4,12 @@
 
 Construct a smooth 2-knot complement whose fundamental group has an undecidable word problem. The route separates a computability construction in a group presentation from a geometric realization. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-unsolvability-of-word-problem-for-2-knot-complements.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-unsolvability-of-word-problem-for-2-knot-complements)
 
+The root asks for:
+
+```lean
+∃ (e : S2 → E4) (x : ↥(Set.range e)ᶜ), IsSmoothEmbedding e ∧ ¬ SolvableWordProblem (FundamentalGroup (↥(Set.range e)ᶜ) x)
+```
+
 ## Reduction and accepted work
 
 The selected route is conditional: its reduction theorems derive the parent from the listed hypotheses; they do not prove those hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.lean)
@@ -29,4 +35,4 @@ For H1 construct a finite conjugation presentation encoding the halting problem 
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.lean`, `proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H1.lean`, `proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/opg-unsolvability-of-word-problem-for-2-knot-complements)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.lean`, `proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H1.lean`, `proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths in the cached upstream tree. Full reduction sources were not downloaded; pinned declaration records were used. Problem declaration lists may be paginated; no exhaustive library or alternate-route search was performed. Pending submissions and desk availability were not checked. No reuse proof is recommended and no `oma.sh check` was run. [Frontier](https://wiki.lefttosolve.com/api/frontier/opg-unsolvability-of-word-problem-for-2-knot-complements)

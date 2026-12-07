@@ -4,6 +4,14 @@
 
 Show that a finite group cannot be partitioned into cosets of subgroups having pairwise distinct indices. The remaining faithful exact-cover cases split into solvable nonnilpotent and nonsolvable groups. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/274.lean#L90) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos274.herzog_schonheim)
 
+The root asks for:
+
+```lean
+theorem herzog_schonheim {G : Type*} [Group G] (hG : 1 < ENat.card G) {ι : Type*} [Fintype ι]
+    (hι : 1 < Fintype.card ι) (P : Group.ExactCovering G ι) :
+    ∃ i j, i ≠ j ∧ (P.parts i).index = (P.parts j).index
+```
+
 ## Reduction and accepted work
 
 The selected route is conditional: its reduction theorems derive the parent from the listed hypotheses; they do not prove those hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos274.herzog_schonheim.R1.lean)
@@ -29,4 +37,4 @@ Use the exact covering to obtain a permutation action on cosets and exploit the 
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos274.herzog_schonheim.lean`, `proofs/Erdos274.herzog_schonheim.R1.H1.lean`, `proofs/Erdos274.herzog_schonheim.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos274.herzog_schonheim)
+Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos274.herzog_schonheim.lean`, `proofs/Erdos274.herzog_schonheim.R1.H1.lean`, `proofs/Erdos274.herzog_schonheim.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths in the cached upstream tree. Full reduction sources were not downloaded; pinned declaration records were used. Problem declaration lists may be paginated; no exhaustive library or alternate-route search was performed. Pending submissions and desk availability were not checked. No reuse proof is recommended and no `oma.sh check` was run. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos274.herzog_schonheim)

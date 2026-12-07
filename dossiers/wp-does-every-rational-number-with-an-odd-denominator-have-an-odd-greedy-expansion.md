@@ -10,6 +10,8 @@ The selected frontier route reduces the root to the following inputs; each reduc
 
 Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H1.lean).
 
+R1.H1.R1.H1 proves finite-block numerator descent when the numerator is two and either (denominator+1)/2 is odd or the denominator is divisible by three. The complementary numerator-two case is the first remaining leaf; the other two leaves treat larger odd and even numerators.
+
 ## Remaining Lean goal
 
 - `wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2` · [Lean declaration 1022201](https://wiki.lefttosolve.com/api/decl/1022201).
