@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Bugeaud01.problem_10_2`
 
-Bound a dyadic-window maximum of distances of e^k to the integers away from excessive smallness. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Books/BugeaudDistributionModuloOne/IntDistanceDistribution.lean#L62) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bugeaud01.problem_10_2)
+Show that the distance from e^n to the nearest integer does not tend to zero. The remaining leaf gives a quantitative lower bound using the maximum over n≤k≤2n. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Books/BugeaudDistributionModuloOne/IntDistanceDistribution.lean#L62) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bugeaud01.problem_10_2)
 
 ## Reduction and accepted work
 

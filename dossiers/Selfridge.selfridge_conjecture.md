@@ -12,8 +12,6 @@ The selected conditional route reduces the root to the exact open inputs below; 
 
 ## Remaining Lean goal
 
-
-
 - `Selfridge.selfridge_conjecture.R1.H2.R1.H1` · [Declaration 947449](https://wiki.lefttosolve.com/api/decl/947449). No squarefree cofactor passes both residual tests with a prime from either Fibonacci gcd.
 
 ```lean
