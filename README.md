@@ -2,6 +2,6 @@
 
 # left-to-solve-dossiers
 
-**5,100 dossiers** · [Browse the collection](dossiers/)
+**5,200 dossiers** · [Browse the collection](dossiers/)
 
 Created in [T3 Code](https://t3.codes).
