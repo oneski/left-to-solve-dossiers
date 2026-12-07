@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Mandelbrot.density_of_hyperbolicity`
 
-Approximate parameters in the remaining upper half of the Mandelbrot set by parameters with an attracting cycle. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L147) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Mandelbrot.density_of_hyperbolicity)
+Parameters for which z↦z²+c has an attracting cycle should be dense in the Mandelbrot set. The remaining leaf treats an upper-half-plane region outside two explicit hyperbolic components. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L147) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Mandelbrot.density_of_hyperbolicity)
 
 ## Reduction and accepted work
 

@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber`
 
-Bound the cardinality of nonmetrizable completely regular weakly first countable spaces with countable Souslin number. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/WeaklyFirstCountable.lean#L144) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber)
+Does every Tychonoff weakly first countable space with countable Souslin number have cardinality at most the continuum? The remaining branch assumes the space is nonmetrizable. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/WeaklyFirstCountable.lean#L144) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber)
 
 ## Reduction and accepted work
 

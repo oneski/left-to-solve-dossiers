@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `wp-in-meissner-body`
 
-Bound volumes of constant width one bodies lacking central and axial symmetry by the Meissner volume. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-in-meissner-body.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-in-meissner-body)
+Among three-dimensional constant width one bodies, the Meissner tetrahedra should minimize volume. The remaining branch excludes centrally symmetric and axially symmetric bodies. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-in-meissner-body.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-in-meissner-body)
 
 ## Reduction and accepted work
 

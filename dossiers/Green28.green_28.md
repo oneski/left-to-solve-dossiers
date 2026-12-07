@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Green28.green_28`
 
-Show that factors of a zero-one polynomial also have zero-one coefficients in two residual support cases. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/28.lean#L52) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green28.green_28)
+If two independent finitely supported integer-valued random variables have a sum uniform on its range, must each variable be uniform on its own range? The selected route studies nonnegative polynomial factors of a zero-one polynomial. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/28.lean#L52) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green28.green_28)
 
 ## Reduction and accepted work
 

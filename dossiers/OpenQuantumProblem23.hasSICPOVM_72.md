@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `OpenQuantumProblem23.hasSICPOVM_72`
 
-Produce a finite complex array and field embedding satisfying the dimension 72 SIC equations. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OpenQuantumProblems/23.lean#L356) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OpenQuantumProblem23.hasSICPOVM_72)
+Construct a symmetric informationally complete positive operator valued measure in dimension 72. The remaining reduction seeks an exact complex array satisfying convolution and norm equations. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OpenQuantumProblems/23.lean#L356) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OpenQuantumProblem23.hasSICPOVM_72)
 
 ## Reduction and accepted work
 

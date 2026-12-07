@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos389.erdos_389`
 
-Compare prime valuations of two adjacent blocks of consecutive integers. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/389.lean#L37) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos389.erdos_389)
+For each positive n, find a positive block length k such that the product n through n+k−1 divides the product n+k through n+2k−1. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/389.lean#L37) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos389.erdos_389)
 
 ## Reduction and accepted work
 
