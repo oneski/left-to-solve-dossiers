@@ -32,5 +32,3 @@ Rewrite the double prime sum as a weighted count of semiprimes in [ceil(x),floor
 ## Verification
 
 Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The problem endpoint reported the root open and the dossier endpoint reported no existing dossier. Upstream `main` tree at `1e99b5a3aec37484f26b0f846707cc3bc7f14151` contains no file at `proofs/arxiv-2608.24930.lean`, `proofs/arxiv-2608.24930.R1.H1.lean`, `proofs/arxiv-2608.24930.R1.H2.lean`. Accepted links above were checked against that tree. Goal and sibling-input descriptions use pinned wiki declaration records; full Lean source was not downloaded. No reuse proof is proposed. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2608.24930)
-
-<!-- batch-07 -->

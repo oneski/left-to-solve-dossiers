@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold`
 
-Give a computable reduction of integer polynomial solvability to integral polynomial solvability over each number field in the stated encoding. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold)
+Prove undecidability of integral polynomial solvability over rings of integers of number fields, using computable reductions from integer polynomial solvability. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold)
 
 ## Reduction and accepted work
 
