@@ -14,6 +14,8 @@ The selected frontier route is [`DirichletDivisorProblem.dirichlet_divisor_probl
 
 ## Remaining Lean goal
 
+For every positive ε, a divisor-weighted oscillatory sum truncated at sqrt x is O(x^ε).
+
 Open leaf: [`DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2`](https://wiki.lefttosolve.com/api/decl/811232) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.lean).
 
 ```lean

@@ -15,6 +15,8 @@ The selected frontier route is [`wpc-entropy-influence-conjecture.R1`](https://g
 
 ## Remaining Lean goal
 
+A single natural constant K must bound the within-level Fourier entropy of every Boolean function by its total influence.
+
 Open leaf: [`wpc-entropy-influence-conjecture.R1.H2.R1.H2`](https://wiki.lefttosolve.com/api/decl/1023801) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wpc-entropy-influence-conjecture.R1.H2.R1.lean).
 
 ```lean

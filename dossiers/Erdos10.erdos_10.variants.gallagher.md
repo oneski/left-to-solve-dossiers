@@ -17,6 +17,8 @@ The selected frontier route is [`Erdos10.erdos_10.variants.gallagher.R1`](https:
 
 ## Remaining Lean goal
 
+For large k and eventually N, bound a prime-weighted Fourier energy against binary-block factors by an arbitrarily small multiple of the stated normalization, uniformly over the allowed B.
+
 Open leaf: [`Erdos10.erdos_10.variants.gallagher.R1.H2.R1.H1.R1.H1.R1.H2`](https://wiki.lefttosolve.com/api/decl/812471) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos10.erdos_10.variants.gallagher.R1.H2.R1.H1.R1.H1.R1.lean).
 
 ```lean

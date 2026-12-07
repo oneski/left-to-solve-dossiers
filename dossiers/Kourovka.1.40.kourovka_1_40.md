@@ -14,6 +14,8 @@ The selected frontier route is [`Kourovka.1.40.kourovka_1_40.R1`](https://github
 
 ## Remaining Lean goal
 
+The join of two normal Engel subgroups is Engel when their intersection is not central; the other case is handled elsewhere on the route.
+
 Open leaf: [`Kourovka.1.40.kourovka_1_40.R1.H2`](https://wiki.lefttosolve.com/api/decl/931873) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Kourovka.1.40.kourovka_1_40.R1.lean).
 
 ```lean

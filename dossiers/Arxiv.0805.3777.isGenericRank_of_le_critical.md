@@ -16,6 +16,8 @@ The selected frontier route is [`Arxiv.0805.3777.isGenericRank_of_le_critical.R1
 
 ## Remaining Lean goal
 
+For every nonexceptional strict critical tensor format, find bounded integer coordinates whose rank-one tangent spaces span every complex tensor.
+
 Open leaf: [`Arxiv.0805.3777.isGenericRank_of_le_critical.R1.H2.R3.H2.R1.H2`](https://wiki.lefttosolve.com/api/decl/802199) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Arxiv.0805.3777.isGenericRank_of_le_critical.R1.H2.R3.H2.R1.lean).
 
 ```lean

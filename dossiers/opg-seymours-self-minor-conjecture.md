@@ -15,6 +15,8 @@ The selected frontier route is [`opg-seymours-self-minor-conjecture.R1`](https:/
 
 ## Remaining Lean goal
 
+A countably infinite graph with neither a finite vertex cover nor an infinite complete-minor model must have a proper self-minor model.
+
 Open leaf: [`opg-seymours-self-minor-conjecture.R1.H3`](https://wiki.lefttosolve.com/api/decl/1020422) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-seymours-self-minor-conjecture.R1.lean).
 
 ```lean

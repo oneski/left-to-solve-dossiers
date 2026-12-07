@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos241.erdos_241`
 
-Is it true that $f(N)\sim N^{1/3}$? Originally asked to Erdős by Bose. This is discussed in problem C11 of Guy's collection [Gu04].
+The problem asks whether the largest size f(N) of a subset of {1,…,N} with unique unordered three-term sums is asymptotic to N^(1/3). The leaf isolates sets not confined to a short subinterval.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos241.erdos_241) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos241.erdos_241.lean)
 
@@ -14,6 +14,8 @@ The selected frontier route is [`Erdos241.erdos_241.R1`](https://github.com/left
 - Accepted indexed proof [`Erdos241.erdos_241.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos241.erdos_241.R1.H2.R1.H1.lean) closes that named sibling obligation; its indexed conclusion is `Prop := ∀ (A : Finset ℕ) (L d : ℕ), A ⊆ Icc L (L + d) → (∀ u v : Multiset ℕ, u.card = 3 → v.card = 3 → (∀ x ∈ u, x ∈ A) → (∀ x ∈ v, x ∈ A) → u.sum = v.sum → u = v) → A.card ^ 3 ≤ 18 * d + 6`. It does not close the remaining leaf below.
 
 ## Remaining Lean goal
+
+For all large N, every B₃ subset of [1,N] not contained in an interval of length N/32 has cardinality at most (1+ε(N))N^(1/3), for one uniform nonnegative ε tending to zero.
 
 Open leaf: [`Erdos241.erdos_241.R1.H2.R1.H2`](https://wiki.lefttosolve.com/api/decl/897760) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos241.erdos_241.R1.H2.R1.lean).
 

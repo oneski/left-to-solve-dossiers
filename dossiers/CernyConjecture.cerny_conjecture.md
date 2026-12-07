@@ -14,6 +14,8 @@ The selected frontier route is [`CernyConjecture.cerny_conjecture.R2`](https://g
 
 ## Remaining Lean goal
 
+A finite synchronizing automaton whose incoming transition counts are not all equal must admit a reset word of quadratic length.
+
 Open leaf: [`CernyConjecture.cerny_conjecture.R2.H2`](https://wiki.lefttosolve.com/api/decl/806744) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CernyConjecture.cerny_conjecture.R2.lean).
 
 ```lean

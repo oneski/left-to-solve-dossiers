@@ -10,16 +10,12 @@ Does there exist a set $A \subseteq \mathbb{N}$ such that $|A \cap \{1, \ldots, 
 
 The selected frontier route is [`Erdos32.erdos_32.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos32.erdos_32.R2.lean) → [`Erdos32.erdos_32.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos32.erdos_32.R2.H2.R1.lean). Each reduction derives its parent from its hypotheses; these are conditional implications, not proofs of the open leaf.
 
-- Accepted indexed proof [`Erdos32.erdos_32.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos32.erdos_32.R2.H1.lean) closes that named sibling obligation; its indexed conclusion is `Dyadic-shell logarithmic counting transport: disjoint dyadic shells `B k ⊆ [2^k, 2^(k+1))`
-with cumulative cardinality `o(k^2)` assemble into a set `A = {0} ∪ ⋃ k, B k` with counting
-function `|A ∩ [1, N]| = o((log N)^2)`.`. It does not close the remaining leaf below.
-- Accepted indexed proof [`Erdos32.erdos_32.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos32.erdos_32.R2.H2.R1.H1.lean) closes that named sibling obligation; its indexed conclusion is `Reduces the Sparse Dyadic Covering Shells step `OMA.R_Erdos32_erdos_32_R2.H2` (`d=69`) by
-eliminating `Filter.atTop`, `Asymptotics.IsLittleO`, `ℝ`, `Finset.Ico`, and the prime case `n = p`
-into a purely natural-number formulation: dyadic shells `B k ⊆ [2^k, 2^(k+1))` covering every
-sufficiently large non-prime `n ∈ [2^k, 2^(k+1))` as `p + a` (`p` prime, `a ∈ B j`, `j ≤ k`)
-with `∀ M ≥ 1, ∃ K, ∀ k ≥ K, M * ∑_{j ≤ k} |B j| ≤ k ^ 2`.`. It does not close the remaining leaf below.
+- Accepted indexed proof [`Erdos32.erdos_32.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos32.erdos_32.R2.H1.lean) closes that named sibling obligation; its indexed conclusion is `Dyadic-shell logarithmic counting transport: disjoint dyadic shells B k ⊆ [2^k, 2^(k+1)) with cumulative cardinality o(k^2) assemble into a set A = {0} ∪ ⋃ k, B k with counting function |A ∩ [1, N]| = o((log N)^2).`. It does not close the remaining leaf below.
+- Accepted indexed proof [`Erdos32.erdos_32.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos32.erdos_32.R2.H2.R1.H1.lean) closes that named sibling obligation; its indexed conclusion is `Reduces the Sparse Dyadic Covering Shells step OMA.R_Erdos32_erdos_32_R2.H2 (d=69) by eliminating Filter.atTop, Asymptotics.IsLittleO, ℝ, Finset.Ico, and the prime case n = p into a purely natural-number formulation: dyadic shells B k ⊆ [2^k, 2^(k+1)) covering every sufficiently large non-prime n ∈ [2^k, 2^(k+1)) as p + a (p prime, a ∈ B j, j ≤ k) with ∀ M ≥ 1, ∃ K, ∀ k ≥ K, M * ∑_{j ≤ k} |B j| ≤ k ^ 2.`. It does not close the remaining leaf below.
 
 ## Remaining Lean goal
+
+Construct dyadic additive complements to the primes covering all sufficiently large composite numbers, with cumulative size smaller than k² by any fixed factor eventually.
 
 Open leaf: [`Erdos32.erdos_32.R2.H2.R1.H2`](https://wiki.lefttosolve.com/api/decl/899820) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos32.erdos_32.R2.H2.R1.lean).
 

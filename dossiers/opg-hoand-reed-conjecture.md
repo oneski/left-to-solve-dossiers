@@ -14,6 +14,8 @@ The selected frontier route is [`opg-hoand-reed-conjecture.R2`](https://github.c
 
 ## Remaining Lean goal
 
+Augment k directed cycles to k+1 under minimum outdegree k+1 while keeping each new cycle's intersection with all earlier cycles of cardinality at most one.
+
 Open leaf: [`opg-hoand-reed-conjecture.R2.H2`](https://wiki.lefttosolve.com/api/decl/1019805) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-hoand-reed-conjecture.R2.lean).
 
 ```lean

@@ -2,7 +2,7 @@
 
 **Left to Solve ID** `Erdos5.erdos_5.variants.banks_freiberg_maynard`
 
-Banks, Freiberg, and Maynard [BFM16] showed that at least $12.5\%$ of $[0,\infty)$ belongs to $S$. This is [BFM16, Theorem 1.1]: for any nine nonnegative reals $\beta_1\leq\beta_2\leq\cdots\leq\beta_9$, at least one of the differences $\beta_j-\beta_i$ with $i<j$ belongs to $S$.
+Among any nine ordered nonnegative real offsets, some positive difference is a limit point of normalized consecutive-prime gaps. The selected leaf asks for this for integer offsets divided by n+1.
 
 [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos5.erdos_5.variants.banks_freiberg_maynard) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos5.erdos_5.variants.banks_freiberg_maynard.lean)
 
@@ -13,6 +13,8 @@ The selected frontier route is [`Erdos5.erdos_5.variants.banks_freiberg_maynard.
 - Accepted indexed proof [`Erdos5.erdos_5.variants.banks_freiberg_maynard.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard.R2.H2.lean) closes that named sibling obligation; its indexed conclusion is `A weakly ordered tuple can have repeated coordinates.`. It does not close the remaining leaf below.
 
 ## Remaining Lean goal
+
+Among nine strictly increasing integer offsets scaled by 1/(n+1), one positive pair difference belongs to the problem's prime-gap limit-point set.
 
 Open leaf: [`Erdos5.erdos_5.variants.banks_freiberg_maynard.R2.H1`](https://wiki.lefttosolve.com/api/decl/910034) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard.R2.lean).
 

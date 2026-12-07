@@ -15,6 +15,8 @@ The selected frontier route is [`Erdos420.erdos_420.parts.i.R1`](https://github.
 
 ## Remaining Lean goal
 
+Every sufficiently large x is within a fixed polylogarithmic distance of a prime multiple with a polylogarithmic cofactor smaller than its prime factor.
+
 Open leaf: [`Erdos420.erdos_420.parts.i.R1.H1.R1.H2`](https://wiki.lefttosolve.com/api/decl/908241) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos420.erdos_420.parts.i.R1.H1.R1.lean).
 
 ```lean

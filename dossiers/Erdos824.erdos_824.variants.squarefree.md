@@ -15,6 +15,8 @@ The selected frontier route is [`Erdos824.erdos_824.variants.squarefree.R1`](htt
 
 ## Remaining Lean goal
 
+The von Mangoldt mass of n≤5y whose successor has no prime factor above y^δ is at least y^(1-e), eventually for every δ∈(0,1/4) and e>0.
+
 Open leaf: [`Erdos824.erdos_824.variants.squarefree.R1.H1.R1.H1`](https://wiki.lefttosolve.com/api/decl/920960) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos824.erdos_824.variants.squarefree.R1.H1.R1.lean).
 
 ```lean
