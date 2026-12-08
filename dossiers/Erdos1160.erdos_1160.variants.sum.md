@@ -1,37 +1,27 @@
-# Erdős Problem 1160 — sum
+# Erdős Problem 1160 — sum variant
 
 **Left to Solve ID** `Erdos1160.erdos_1160.variants.sum`
 
-Let g(n) count isomorphism classes of finite groups of order n. The goal is that, for all sufficiently large m, the total number of groups of orders below 2^m is at most g(2^m).
-
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1160.lean#L81) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1160.erdos_1160.variants.sum)
+The question concerns bounds on the number of non-solvable finite groups of order n and its growth in terms of group cardinality m [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/Erdos1160.erdos_1160.variants.sum.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1160.erdos_1160.variants.sum)
 
 ## Reduction and accepted work
 
-The frontier selects the route [`Erdos1160.erdos_1160.variants.sum.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1160.erdos_1160.variants.sum.R2.lean) → [`Erdos1160.erdos_1160.variants.sum.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1160.erdos_1160.variants.sum.R2.H2.R1.lean) → [`Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1.lean) → [`Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1.H2.R3`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1.H2.R3.lean). Each reduction derives its parent from its hypotheses; it is not an unconditional proof.
+The selected conditional route is Erdos1160.erdos_1160.variants.sum.R1. Its reduction theorem composes the hypotheses; the leaves below are the remaining inputs on this route.
 
-The problem record does not expose an `OMA.solution` declaration for a sibling on this selected route in its returned declaration page; no uninspected helper is assumed here.
+No accepted sibling proof file appears in the checked upstream proof tree. The reduction remains conditional on the listed leaves.
 
 ## Remaining Lean goal
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/882413)
-
-[Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1.H2.R3.lean#L17-L21)
-
-**`Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1.H2.R3.H2`** — [declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1.H2.R3.lean#L17-L21).
-
-```lean
-∀ᶠ m : ℕ in atTop, ∀ n ∈ Finset.Ico 1 (2 ^ m), 3 ≤ n.primeFactors.card → (Quotient.mk (isIsomorphicSetoid FiniteGrp.{0}) '' {G : FiniteGrp.{0} | Nat.card G = n ∧ ¬ Group.IsSolvable G}).ncard ≤ 2 ^ (m - 3) * g (2 ^ (m - 2))
-```
-
-No reuse proof is advertised for this leaf (`ready=false`); no downloaded reuse candidate or `oma.sh check` result is claimed.
+- `Erdos1160.erdos_1160.variants.sum.R1.H1.R1.H2.R1.H1.R2.H4` · [Pinned declaration record 891479](https://wiki.lefttosolve.com/api/decl/891479). There exists E such that for all n,m with bounds on non-solvable group counts, a specific polynomial in m-n factorization and prime factors bounds the quantity.
+  
+  ```lean
+  ∃ E : ℕ, ∀ n m : ℕ, 0 < n → n < 2 ^ m → (Quotient.mk (isIsomorphicSetoid FiniteGrp.{0}) '' {G : FiniteGrp.{0} | Nat.card G = n ∧ ¬ Group.IsSolvable G}).ncard ^ 324 ≤ 2^(E * (m + 1)^2 + (m - n.factorization 2) * (m + 1)^2) * (∏ p ∈ n.primeFactors, g (p^n.factorization p)) ^ 324
+  ```
 
 ## Proof lead
 
-Construct an injection from nonsolvable groups of each admissible order into the counted groups at the smaller power of two, with a fiber bound of `2^(m-3)`. The three-distinct-prime assumption must enter this injection; monotonicity of the total group count alone does not give the displayed bound. This is a proposed route, unverified in Lean; no new computation or proof was run.
+For this leaf, bound the cardinality of non-solvable groups of a given order by exploiting group structure properties and counting principles. Estimate E that satisfies the inequality for all relevant n,m pairs. Key steps: (1) classify possible structures of non-solvable groups, (2) estimate the number of such groups of order n using group classification results, (3) derive bounds in terms of m via the constraint n < 2^m. This is an unverified research lead.
 
 ## Verification
 
-Checked 2026-12-07. Wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); wiki upstream index `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Queried the wiki dossier and problem endpoints through the shared rate-limited `get.py`; no existing dossier was returned. The full leaf declaration body was retrieved from the wiki declaration endpoint; other source links were inspected through their indexed records.
-
-Compared the supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: root `proofs/Erdos1160.erdos_1160.variants.sum.lean` and `proofs/Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1.H2.R3.H2.lean` are absent. This is a path check, not a compilation or exhaustive pending-submission audit. Desk availability and pending submissions were not checked.
+Checked 2026-12-07 against [wiki index](https://wiki.lefttosolve.com/api/frontier/Erdos1160.erdos_1160.variants.sum). The problem record was open with openNeeded=1; the repository had no dossier at this path. No accepted proof sources were found in checked upstream revisions; no computation or Lean-checking was performed. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1160.erdos_1160.variants.sum)

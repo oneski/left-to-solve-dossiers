@@ -1,27 +1,27 @@
-# Erdős Problem 723: The prime power conjecture. — leq 11
+# Erdős Problem 723: The prime power conjecture — leq 11
 
 **Left to Solve ID** `Erdos723.erdos_723.variants.leq_11`
 
-This conjecture has been proved for $n \leq 11$. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/723.lean#L54) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos723.erdos_723.variants.leq_11)
+The question concerns the existence of projective planes over finite fields and a combinatorial contradiction at order 10 [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/Erdos723.erdos_723.variants.leq_11.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos723.erdos_723.variants.leq_11)
 
 ## Reduction and accepted work
 
-The selected conditional route is shown below; its reduction theorems require the remaining inputs, rather than asserting them unconditionally. [R2](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos723.erdos_723.variants.leq_11.R2.lean)
+The selected conditional route is Erdos723.erdos_723.variants.leq_11.R2. Its reduction theorem composes the hypotheses; the leaves below are the remaining inputs on this route.
 
-The selected route lists its open inputs below.
+No accepted sibling proof file appears in the checked upstream proof tree. The reduction remains conditional on the listed leaves.
 
 ## Remaining Lean goal
 
-- `Erdos723.erdos_723.variants.leq_11.R2.H3` · [Lean declaration 920081](https://wiki.lefttosolve.com/api/decl/920081).
-
-```lean
-∀ {P L : Type} [Membership P L] [Fintype P] [Fintype L], ∀ pp : ProjectivePlane P L, pp.order = 10 → False
-```
+- `Erdos723.erdos_723.variants.leq_11.R2.H3` · [Pinned declaration record 929847](https://wiki.lefttosolve.com/api/decl/929847). For projective planes PP over P and L with order 10, derive a contradiction.
+  
+  ```lean
+  ∀ {P L : Type} [Membership P L] [Fintype P] [Fintype L], ∀ pp : ProjectivePlane P L, pp.order = 10 → False
+  ```
 
 ## Proof lead
 
-Construct a checkable nonexistence certificate for a projective plane of order 10. The finite incidence axioms must be connected to the certificate search space; an unchecked enumeration cannot discharge the universal type quantifiers. This is an unverified research lead.
+For this leaf, apply combinatorial design theory to rule out the existence of projective planes of order 10. Use incidence count arguments and known bounds on number of points/lines in such structures to derive a contradiction from order = 10. Key steps: (1) establish the point-line incidence relations for a projective plane, (2) use the order parameter to determine size constraints on P and L, (3) derive counting contradictions when these parameters are inconsistent with planar geometry axioms. This is an unverified research lead.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier. Upstream revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/Erdos723.erdos_723.variants.leq_11.lean`, `proofs/Erdos723.erdos_723.variants.leq_11.R2.H3.lean`. The checks cover the indexed declarations and exact proof paths. Full Lean source bodies were not downloaded for this dossier; the linked pinned declarations and indexed signatures supply the goal evidence. No Lean compilation, new numerical experiment, pending-submission audit, or desk-availability check was performed. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos723.erdos_723.variants.leq_11)
+Checked 2026-12-07 against [wiki index](https://wiki.lefttosolve.com/api/frontier/Erdos723.erdos_723.variants.leq_11). The problem record was open with openNeeded=1; the repository had no dossier at this path. No accepted proof sources were found in checked upstream revisions; no computation or Lean-checking was performed. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos723.erdos_723.variants.leq_11)
