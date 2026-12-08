@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1075 accepted · 0 submitted and unconfirmed · 0 rejected**
+**1100 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -9,6 +9,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | Dossier | Status | Last attempt (UTC) | Evidence or next step |
 | --- | --- | --- | --- |
 | [`ABC.abc`](dossiers/ABC.abc.md) | Accepted | 2026-12-08T19:02:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ABC.abc) |
+| [`ABC.abc.variants.lt_constant_mul`](dossiers/ABC.abc.variants.lt_constant_mul.md) | Accepted | 2026-12-08T19:02:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ABC.abc.variants.lt_constant_mul) |
+| [`ABC.abc.variants.quality`](dossiers/ABC.abc.variants.quality.md) | Accepted | 2026-12-08T19:02:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ABC.abc.variants.quality) |
+| [`AgohGiuga.agoh_giuga`](dossiers/AgohGiuga.agoh_giuga.md) | Accepted | 2026-12-08T19:02:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AgohGiuga.agoh_giuga) |
+| [`AgrawalConjecture.agrawal_conjecture`](dossiers/AgrawalConjecture.agrawal_conjecture.md) | Accepted | 2026-12-08T19:02:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AgrawalConjecture.agrawal_conjecture) |
+| [`AgrawalConjecture.agrawal_conjecture.variants.popovych`](dossiers/AgrawalConjecture.agrawal_conjecture.variants.popovych.md) | Accepted | 2026-12-08T19:02:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AgrawalConjecture.agrawal_conjecture.variants.popovych) |
+| [`AlgebraicNormality.irrational_algebraic_absolutely_normal`](dossiers/AlgebraicNormality.irrational_algebraic_absolutely_normal.md) | Accepted | 2026-12-08T19:02:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlgebraicNormality.irrational_algebraic_absolutely_normal) |
+| [`AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two`](dossiers/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.md) | Accepted | 2026-12-08T19:02:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two) |
+| [`AlspachConjecture.alspach_conjecture.variants.oberwolfach`](dossiers/AlspachConjecture.alspach_conjecture.variants.oberwolfach.md) | Accepted | 2026-12-08T19:02:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlspachConjecture.alspach_conjecture.variants.oberwolfach) |
+| [`AmicableNumbers.infinitely_many_amicable`](dossiers/AmicableNumbers.infinitely_many_amicable.md) | Accepted | 2026-12-08T19:02:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AmicableNumbers.infinitely_many_amicable) |
+| [`AndrewsCurtis.andrews_curtis_conjecture`](dossiers/AndrewsCurtis.andrews_curtis_conjecture.md) | Accepted | 2026-12-08T19:03:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AndrewsCurtis.andrews_curtis_conjecture) |
+| [`Andrica.andrica_conjecture.ferreira_large_n`](dossiers/Andrica.andrica_conjecture.ferreira_large_n.md) | Accepted | 2026-12-08T19:03:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Andrica.andrica_conjecture.ferreira_large_n) |
+| [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one`](dossiers/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one.md) | Accepted | 2026-12-08T19:03:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one) |
+| [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one`](dossiers/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.md) | Accepted | 2026-12-08T19:03:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one) |
+| [`Arxiv.0912.2382.curling_number_conjecture`](dossiers/Arxiv.0912.2382.curling_number_conjecture.md) | Accepted | 2026-12-08T19:03:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.0912.2382.curling_number_conjecture) |
+| [`Arxiv.1207.5099.conjecture`](dossiers/Arxiv.1207.5099.conjecture.md) | Accepted | 2026-12-08T19:03:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.1207.5099.conjecture) |
+| [`Arxiv.1609.08688.maximalLength_le_strong`](dossiers/Arxiv.1609.08688.maximalLength_le_strong.md) | Accepted | 2026-12-08T19:03:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.1609.08688.maximalLength_le_strong) |
+| [`Arxiv.2001.02665.kotzig_conjecture_large`](dossiers/Arxiv.2001.02665.kotzig_conjecture_large.md) | Accepted | 2026-12-08T19:03:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2001.02665.kotzig_conjecture_large) |
+| [`Arxiv.2001.02665.ringel_conjecture_large`](dossiers/Arxiv.2001.02665.ringel_conjecture_large.md) | Accepted | 2026-12-08T19:03:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2001.02665.ringel_conjecture_large) |
+| [`Arxiv.2107.12475.CollatzLike`](dossiers/Arxiv.2107.12475.CollatzLike.md) | Accepted | 2026-12-08T19:03:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2107.12475.CollatzLike) |
+| [`Arxiv.2110.04263.multiplicative_persistence_conjecture`](dossiers/Arxiv.2110.04263.multiplicative_persistence_conjecture.md) | Accepted | 2026-12-08T19:03:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2110.04263.multiplicative_persistence_conjecture) |
+| [`Arxiv.2501.03234.conjecture_1_1`](dossiers/Arxiv.2501.03234.conjecture_1_1.md) | Accepted | 2026-12-08T19:03:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2501.03234.conjecture_1_1) |
+| [`Arxiv.2501.03234.conjecture_4_1`](dossiers/Arxiv.2501.03234.conjecture_4_1.md) | Accepted | 2026-12-08T19:04:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2501.03234.conjecture_4_1) |
+| [`Arxiv.2606.03696.bondy_conjecture`](dossiers/Arxiv.2606.03696.bondy_conjecture.md) | Accepted | 2026-12-08T19:04:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2606.03696.bondy_conjecture) |
+| [`Arxiv.id2303_01089.conjecture_1_3`](dossiers/Arxiv.id2303_01089.conjecture_1_3.md) | Accepted | 2026-12-08T19:04:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.id2303_01089.conjecture_1_3) |
+| [`AuslanderReiten.auslander_reiten.variants.commutative`](dossiers/AuslanderReiten.auslander_reiten.variants.commutative.md) | Accepted | 2026-12-08T19:04:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AuslanderReiten.auslander_reiten.variants.commutative) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
