@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1725 accepted · 0 submitted and unconfirmed · 0 rejected**
+**1750 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -659,6 +659,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`InscribedSquare.exists_inscribed_rectangle_of_smooth`](dossiers/InscribedSquare.exists_inscribed_rectangle_of_smooth.md) | Accepted | 2026-12-08T19:52:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/InscribedSquare.exists_inscribed_rectangle_of_smooth) |
 | [`InscribedSquare.inscribed_rectangle_problem`](dossiers/InscribedSquare.inscribed_rectangle_problem.md) | Accepted | 2026-12-08T19:52:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/InscribedSquare.inscribed_rectangle_problem) |
 | [`InscribedSquare.inscribed_square_problem`](dossiers/InscribedSquare.inscribed_square_problem.md) | Accepted | 2026-12-08T19:52:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/InscribedSquare.inscribed_square_problem) |
+| [`InvariantSubspaceProblem.Invariant_subspace_problem`](dossiers/InvariantSubspaceProblem.Invariant_subspace_problem.md) | Accepted | 2026-12-08T19:52:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/InvariantSubspaceProblem.Invariant_subspace_problem) |
+| [`InverseGalois.inverse_galois_problem`](dossiers/InverseGalois.inverse_galois_problem.md) | Accepted | 2026-12-08T19:52:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/InverseGalois.inverse_galois_problem) |
+| [`Irrational.algebraicIndependent_e_pi`](dossiers/Irrational.algebraicIndependent_e_pi.md) | Accepted | 2026-12-08T19:52:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Irrational.algebraicIndependent_e_pi) |
+| [`Irrational.irrational_e_plus_pi`](dossiers/Irrational.irrational_e_plus_pi.md) | Accepted | 2026-12-08T19:52:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Irrational.irrational_e_plus_pi) |
+| [`Irrational.irrational_e_times_pi`](dossiers/Irrational.irrational_e_times_pi.md) | Accepted | 2026-12-08T19:52:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Irrational.irrational_e_times_pi) |
+| [`Irrational.irrational_e_to_e`](dossiers/Irrational.irrational_e_to_e.md) | Accepted | 2026-12-08T19:52:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Irrational.irrational_e_to_e) |
+| [`Irrational.irrational_pi_to_e`](dossiers/Irrational.irrational_pi_to_e.md) | Accepted | 2026-12-08T19:52:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Irrational.irrational_pi_to_e) |
+| [`Irrational.irrational_pi_to_pi`](dossiers/Irrational.irrational_pi_to_pi.md) | Accepted | 2026-12-08T19:52:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Irrational.irrational_pi_to_pi) |
+| [`IrvingLeather.irving_leather_growth_rate`](dossiers/IrvingLeather.irving_leather_growth_rate.md) | Accepted | 2026-12-08T19:52:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/IrvingLeather.irving_leather_growth_rate) |
+| [`IrvingLeather.irving_leather_pow_two`](dossiers/IrvingLeather.irving_leather_pow_two.md) | Accepted | 2026-12-08T19:52:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/IrvingLeather.irving_leather_pow_two) |
+| [`JacobianConjecture.jacobian_conjecture_two_variables`](dossiers/JacobianConjecture.jacobian_conjecture_two_variables.md) | Accepted | 2026-12-08T19:53:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/JacobianConjecture.jacobian_conjecture_two_variables) |
+| [`Jacobson.jacobson_conjecture`](dossiers/Jacobson.jacobson_conjecture.md) | Accepted | 2026-12-08T19:53:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Jacobson.jacobson_conjecture) |
+| [`JugglerConjecture.juggler_conjecture`](dossiers/JugglerConjecture.juggler_conjecture.md) | Accepted | 2026-12-08T19:53:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/JugglerConjecture.juggler_conjecture) |
+| [`Kakeya.kakeya_3d`](dossiers/Kakeya.kakeya_3d.md) | Accepted | 2026-12-08T19:53:13Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Kakeya.kakeya_3d) |
+| [`Kakeya.kakeya_set_conjecture`](dossiers/Kakeya.kakeya_set_conjecture.md) | Accepted | 2026-12-08T19:53:18Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Kakeya.kakeya_set_conjecture) |
+| [`KaplanskyUInvariant.u_invariant_values.variants.fifteen`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.fifteen.md) | Accepted | 2026-12-08T19:53:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/KaplanskyUInvariant.u_invariant_values.variants.fifteen) |
+| [`KaplanskyUInvariant.u_invariant_values.variants.nine`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.nine.md) | Accepted | 2026-12-08T19:53:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/KaplanskyUInvariant.u_invariant_values.variants.nine) |
+| [`KaplanskyUInvariant.u_invariant_values.variants.odd`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.odd.md) | Accepted | 2026-12-08T19:53:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/KaplanskyUInvariant.u_invariant_values.variants.odd) |
+| [`KaplanskyUInvariant.u_invariant_values.variants.two_pow_add_one`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.two_pow_add_one.md) | Accepted | 2026-12-08T19:53:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/KaplanskyUInvariant.u_invariant_values.variants.two_pow_add_one) |
+| [`KeithNumber.keith_numbers_infinite`](dossiers/KeithNumber.keith_numbers_infinite.md) | Accepted | 2026-12-08T19:53:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/KeithNumber.keith_numbers_infinite) |
+| [`Kourovka.1.40.kourovka_1_40`](dossiers/Kourovka.1.40.kourovka_1_40.md) | Accepted | 2026-12-08T19:53:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Kourovka.1.40.kourovka_1_40) |
+| [`Kourovka.1.74.kourovka_1_74.variants.tarski_monster`](dossiers/Kourovka.1.74.kourovka_1_74.variants.tarski_monster.md) | Accepted | 2026-12-08T19:53:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Kourovka.1.74.kourovka_1_74.variants.tarski_monster) |
+| [`Kourovka.20.51.kourovka_20_51`](dossiers/Kourovka.20.51.kourovka_20_51.md) | Accepted | 2026-12-08T19:53:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Kourovka.20.51.kourovka_20_51) |
+| [`Kourovka.8.8.kourovka_8_8a`](dossiers/Kourovka.8.8.kourovka_8_8a.md) | Accepted | 2026-12-08T19:53:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Kourovka.8.8.kourovka_8_8a) |
+| [`Kurepa.kurepa_conjecture`](dossiers/Kurepa.kurepa_conjecture.md) | Accepted | 2026-12-08T19:54:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Kurepa.kurepa_conjecture) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
