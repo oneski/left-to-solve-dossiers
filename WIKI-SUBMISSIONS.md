@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**2075 accepted · 0 submitted and unconfirmed · 0 rejected**
+**2100 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -1009,6 +1009,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`OpenQuantumProblem23.hasSICPOVM_70`](dossiers/OpenQuantumProblem23.hasSICPOVM_70.md) | Accepted | 2026-12-08T20:19:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_70) |
 | [`OpenQuantumProblem23.hasSICPOVM_71`](dossiers/OpenQuantumProblem23.hasSICPOVM_71.md) | Accepted | 2026-12-08T20:19:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_71) |
 | [`OpenQuantumProblem23.hasSICPOVM_75`](dossiers/OpenQuantumProblem23.hasSICPOVM_75.md) | Accepted | 2026-12-08T20:20:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_75) |
+| [`OpenQuantumProblem23.sicPOVMs`](dossiers/OpenQuantumProblem23.sicPOVMs.md) | Accepted | 2026-12-08T20:20:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.sicPOVMs) |
+| [`OpenQuantumProblem35.ame_10_10_open`](dossiers/OpenQuantumProblem35.ame_10_10_open.md) | Accepted | 2026-12-08T20:20:13Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_10_10_open) |
+| [`OpenQuantumProblem35.ame_11_3_open`](dossiers/OpenQuantumProblem35.ame_11_3_open.md) | Accepted | 2026-12-08T20:20:18Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_11_3_open) |
+| [`OpenQuantumProblem35.ame_11_6_open`](dossiers/OpenQuantumProblem35.ame_11_6_open.md) | Accepted | 2026-12-08T20:20:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_11_6_open) |
+| [`OpenQuantumProblem35.ame_12_10_open`](dossiers/OpenQuantumProblem35.ame_12_10_open.md) | Accepted | 2026-12-08T20:20:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_12_10_open) |
+| [`OpenQuantumProblem35.ame_8_10_open`](dossiers/OpenQuantumProblem35.ame_8_10_open.md) | Accepted | 2026-12-08T20:20:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_8_10_open) |
+| [`OpenQuantumProblem35.ame_8_4_open`](dossiers/OpenQuantumProblem35.ame_8_4_open.md) | Accepted | 2026-12-08T20:20:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_8_4_open) |
+| [`OpenQuantumProblem35.ame_8_6_open`](dossiers/OpenQuantumProblem35.ame_8_6_open.md) | Accepted | 2026-12-08T20:20:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_8_6_open) |
+| [`Oppermann.oppermann_conjecture.ferreira_large_x`](dossiers/Oppermann.oppermann_conjecture.ferreira_large_x.md) | Accepted | 2026-12-08T20:20:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Oppermann.oppermann_conjecture.ferreira_large_x) |
+| [`Oppermann.oppermann_conjecture.parts.ii`](dossiers/Oppermann.oppermann_conjecture.parts.ii.md) | Accepted | 2026-12-08T20:20:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Oppermann.oppermann_conjecture.parts.ii) |
+| [`PartitionParity.bellaiche_green_soundararajan.odd`](dossiers/PartitionParity.bellaiche_green_soundararajan.odd.md) | Accepted | 2026-12-08T20:20:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PartitionParity.bellaiche_green_soundararajan.odd) |
+| [`PartitionParity.bellaiche_nicolas.even_explicit`](dossiers/PartitionParity.bellaiche_nicolas.even_explicit.md) | Accepted | 2026-12-08T20:20:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PartitionParity.bellaiche_nicolas.even_explicit) |
+| [`PartitionParity.ono.polynomial`](dossiers/PartitionParity.ono.polynomial.md) | Accepted | 2026-12-08T20:20:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PartitionParity.ono.polynomial) |
+| [`PartitionParity.ono_swaminathan.quadratic`](dossiers/PartitionParity.ono_swaminathan.quadratic.md) | Accepted | 2026-12-08T20:21:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PartitionParity.ono_swaminathan.quadratic) |
+| [`PartitionParity.parkin_shanks`](dossiers/PartitionParity.parkin_shanks.md) | Accepted | 2026-12-08T20:21:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PartitionParity.parkin_shanks) |
+| [`PartitionParity.subbarao.even`](dossiers/PartitionParity.subbarao.even.md) | Accepted | 2026-12-08T20:21:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PartitionParity.subbarao.even) |
+| [`PartitionParity.subbarao.odd`](dossiers/PartitionParity.subbarao.odd.md) | Accepted | 2026-12-08T20:21:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PartitionParity.subbarao.odd) |
+| [`PerfectNumbers.infinitely_many_even_perfect`](dossiers/PerfectNumbers.infinitely_many_even_perfect.md) | Accepted | 2026-12-08T20:21:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PerfectNumbers.infinitely_many_even_perfect) |
+| [`PerfectNumbers.infinitely_many_perfect`](dossiers/PerfectNumbers.infinitely_many_perfect.md) | Accepted | 2026-12-08T20:21:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PerfectNumbers.infinitely_many_perfect) |
+| [`PerfectNumbers.odd_perfect_number_conjecture`](dossiers/PerfectNumbers.odd_perfect_number_conjecture.md) | Accepted | 2026-12-08T20:21:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PerfectNumbers.odd_perfect_number_conjecture) |
+| [`PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow`](dossiers/PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow.md) | Accepted | 2026-12-08T20:21:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow) |
+| [`PierpontPrime.infinitely_many_pierpont_primes`](dossiers/PierpontPrime.infinitely_many_pierpont_primes.md) | Accepted | 2026-12-08T20:21:37Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PierpontPrime.infinitely_many_pierpont_primes) |
+| [`PoincareConjecture.poincare_conjecture.variants.dimension_four`](dossiers/PoincareConjecture.poincare_conjecture.variants.dimension_four.md) | Accepted | 2026-12-08T20:21:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PoincareConjecture.poincare_conjecture.variants.dimension_four) |
+| [`PoincareConjecture.poincare_conjecture.variants.dimension_ge_five`](dossiers/PoincareConjecture.poincare_conjecture.variants.dimension_ge_five.md) | Accepted | 2026-12-08T20:21:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PoincareConjecture.poincare_conjecture.variants.dimension_ge_five) |
+| [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four`](dossiers/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.md) | Accepted | 2026-12-08T20:21:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
