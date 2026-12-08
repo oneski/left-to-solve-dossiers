@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1046 accepted · 0 submitted and unconfirmed · 4 rejected**
+**1071 accepted · 0 submitted and unconfirmed · 3 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -375,7 +375,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-470827`](dossiers/mo-470827.md) | Accepted | 2026-12-08T18:00:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-470827) |
 | [`mo-472150`](dossiers/mo-472150.md) | Accepted | 2026-12-08T18:00:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-472150) |
 | [`mo-472424`](dossiers/mo-472424.md) | Accepted | 2026-12-08T18:00:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-472424) |
-| [`mo-472452`](dossiers/mo-472452.md) | Rejected | 2026-12-08T18:00:43Z | Wiki validation declined the dossier (HTTP 422) |
+| [`mo-472452`](dossiers/mo-472452.md) | Accepted | 2026-12-08T18:59:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-472452) |
 | [`mo-477961`](dossiers/mo-477961.md) | Accepted | 2026-12-08T18:00:50Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-477961) |
 | [`mo-483107`](dossiers/mo-483107.md) | Accepted | 2026-12-08T18:00:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-483107) |
 | [`mo-483734`](dossiers/mo-483734.md) | Accepted | 2026-12-08T18:01:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-483734) |
@@ -1058,3 +1058,27 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a400469`](dossiers/oeis-a400469.md) | Accepted | 2026-12-08T18:50:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a400469) |
 | [`oeis-a401046`](dossiers/oeis-a401046.md) | Accepted | 2026-12-08T18:50:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401046) |
 | [`opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture`](dossiers/opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture.md) | Accepted | 2026-12-08T18:50:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture) |
+| [`opg-approximation-ratio-for-k-outerplanar-graphs`](dossiers/opg-approximation-ratio-for-k-outerplanar-graphs.md) | Accepted | 2026-12-08T18:50:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-approximation-ratio-for-k-outerplanar-graphs) |
+| [`opg-growth-of-finitely-presented-groups`](dossiers/opg-growth-of-finitely-presented-groups.md) | Accepted | 2026-12-08T18:50:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-growth-of-finitely-presented-groups) |
+| [`opg-hamiltonian-cycles-in-powers-of-infinite-graphs`](dossiers/opg-hamiltonian-cycles-in-powers-of-infinite-graphs.md) | Accepted | 2026-12-08T18:50:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-hamiltonian-cycles-in-powers-of-infinite-graphs) |
+| [`opg-mapping-planar-graphs-to-odd-cycles`](dossiers/opg-mapping-planar-graphs-to-odd-cycles.md) | Accepted | 2026-12-08T18:50:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-mapping-planar-graphs-to-odd-cycles) |
+| [`wp-albertson-conjecture`](dossiers/wp-albertson-conjecture.md) | Accepted | 2026-12-08T18:50:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-albertson-conjecture) |
+| [`wp-are-there-any-wieferich-primes-in-base-47`](dossiers/wp-are-there-any-wieferich-primes-in-base-47.md) | Accepted | 2026-12-08T18:50:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-any-wieferich-primes-in-base-47) |
+| [`wp-are-there-infinitely-many-giuga-numbers`](dossiers/wp-are-there-infinitely-many-giuga-numbers.md) | Accepted | 2026-12-08T18:51:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-infinitely-many-giuga-numbers) |
+| [`wp-babai-s-problem`](dossiers/wp-babai-s-problem.md) | Accepted | 2026-12-08T18:51:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-babai-s-problem) |
+| [`wp-bombieri-lang-conjecture`](dossiers/wp-bombieri-lang-conjecture.md) | Accepted | 2026-12-08T18:51:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-bombieri-lang-conjecture) |
+| [`wp-chvatal-s-toughness-conjecture`](dossiers/wp-chvatal-s-toughness-conjecture.md) | Accepted | 2026-12-08T18:51:13Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-chvatal-s-toughness-conjecture) |
+| [`wp-decidable`](dossiers/wp-decidable.md) | Accepted | 2026-12-08T18:51:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-decidable) |
+| [`wp-dittert-conjecture`](dossiers/wp-dittert-conjecture.md) | Accepted | 2026-12-08T18:51:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-dittert-conjecture) |
+| [`wp-does-every-convex-polyhedron-have-rupert-s-property`](dossiers/wp-does-every-convex-polyhedron-have-rupert-s-property.md) | Accepted | 2026-12-08T18:51:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-does-every-convex-polyhedron-have-rupert-s-property) |
+| [`wp-does-there-exist-a-jonsson-algebra-on`](dossiers/wp-does-there-exist-a-jonsson-algebra-on.md) | Accepted | 2026-12-08T18:51:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-does-there-exist-a-jonsson-algebra-on) |
+| [`wp-feit-thompson-conjecture`](dossiers/wp-feit-thompson-conjecture.md) | Accepted | 2026-12-08T18:51:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-feit-thompson-conjecture) |
+| [`wp-finite-lattice-representation-problem`](dossiers/wp-finite-lattice-representation-problem.md) | Accepted | 2026-12-08T18:51:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-finite-lattice-representation-problem) |
+| [`wp-gold-partition-conjecture`](dossiers/wp-gold-partition-conjecture.md) | Accepted | 2026-12-08T18:51:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-gold-partition-conjecture) |
+| [`wp-hilbert-s-9th-problem`](dossiers/wp-hilbert-s-9th-problem.md) | Accepted | 2026-12-08T18:51:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hilbert-s-9th-problem) |
+| [`wp-minimum-overlap-problem`](dossiers/wp-minimum-overlap-problem.md) | Accepted | 2026-12-08T18:51:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-minimum-overlap-problem) |
+| [`wp-new-mersenne-conjecture`](dossiers/wp-new-mersenne-conjecture.md) | Accepted | 2026-12-08T18:51:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-new-mersenne-conjecture) |
+| [`wp-rota-s-basis-conjecture`](dossiers/wp-rota-s-basis-conjecture.md) | Accepted | 2026-12-08T18:52:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-rota-s-basis-conjecture) |
+| [`wp-yau-s-conjecture-on-the-first-eigenvalue`](dossiers/wp-yau-s-conjecture-on-the-first-eigenvalue.md) | Accepted | 2026-12-08T18:52:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-yau-s-conjecture-on-the-first-eigenvalue) |
+| [`wpc-heesch-problem`](dossiers/wpc-heesch-problem.md) | Accepted | 2026-12-08T18:52:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wpc-heesch-problem) |
+| [`wpc-isometric-immersion-hyperbolic-plane-r4`](dossiers/wpc-isometric-immersion-hyperbolic-plane-r4.md) | Accepted | 2026-12-08T18:52:13Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wpc-isometric-immersion-hyperbolic-plane-r4) |
