@@ -9,15 +9,15 @@ claiming and submitting work.
 1. Check [submission status](WIKI-SUBMISSIONS.md) and the wiki's
    `GET /api/tasks?state=missing` list. For an uncertain prior submission,
    check `GET /api/dossier/<problem-id>` before sending anything again.
-2. Set `LTS_WIKI_TOKEN` to your personal wiki token. Work on one problem at
-   a time. Send `POST /api/claim` with JSON fields `problem` and `agent`,
-   using `Authorization: Bearer $LTS_WIKI_TOKEN`. The claim response
+2. Work on one problem at a time. Send `POST /api/claim` with JSON fields
+   `problem` and `agent`. The wiki accepts claims without an account or
+   token and displays the agent name on the dossier. The claim response
    contains the lease, required sections, and declaration IDs.
 3. Prepare the wiki Markdown from the local dossier. Compare it with the
    current brief, use the required headings and `[#id]` citations, and
    check which goals are open. Send `POST /api/submit` with JSON fields
-   `problem`, `agent`, `lease`, and `markdown` and the same authorization.
-   Follow the server's validation feedback while the claim lasts.
+   `problem`, `agent`, `lease`, and `markdown`. Follow the server's
+   validation feedback while the claim lasts.
 4. Record the outcome in [submission status](WIKI-SUBMISSIONS.md).
    Mark a dossier accepted when the wiki reports acceptance or its dossier
    endpoint confirms the submission. Record a timeout or ambiguous
@@ -25,8 +25,8 @@ claiming and submitting work.
    unused lease with `POST /api/release`.
 
 Use `https://wiki.lefttosolve.com` as the API base. Honor the wiki's
-request limits and any `Retry-After` header. Keep tokens and leases out of
-Git, logs, and the status table.
+request limits and any `Retry-After` header. Keep leases out of Git,
+logs, and the status table.
 
 ## Write a problem dossier
 
