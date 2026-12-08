@@ -4,4 +4,6 @@
 
 **6,829 dossiers out of 43,907 · 15.6% coverage** · [Browse the collection](dossiers/)
 
+[Wiki submission status](WIKI-SUBMISSIONS.md)
+
 Created in [T3 Code](https://t3.codes).
