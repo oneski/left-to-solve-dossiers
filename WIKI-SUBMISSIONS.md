@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1225 accepted · 0 submitted and unconfirmed · 0 rejected**
+**1250 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -159,6 +159,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos124.erdos124.ne_zero`](dossiers/Erdos124.erdos124.ne_zero.md) | Accepted | 2026-12-08T19:14:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos124.erdos124.ne_zero) |
 | [`Erdos125.erdos_125.variants.positive_upper_density`](dossiers/Erdos125.erdos_125.variants.positive_upper_density.md) | Accepted | 2026-12-08T19:14:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos125.erdos_125.variants.positive_upper_density) |
 | [`Erdos125.erdos_125.variants.zero_density`](dossiers/Erdos125.erdos_125.variants.zero_density.md) | Accepted | 2026-12-08T19:14:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos125.erdos_125.variants.zero_density) |
+| [`Erdos125.erdos_125.variants.zero_lower_positive_upper_density`](dossiers/Erdos125.erdos_125.variants.zero_lower_positive_upper_density.md) | Accepted | 2026-12-08T19:14:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos125.erdos_125.variants.zero_lower_positive_upper_density) |
+| [`Erdos128.erdos_128`](dossiers/Erdos128.erdos_128.md) | Accepted | 2026-12-08T19:14:37Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos128.erdos_128) |
+| [`Erdos13.erdos_13.variants.general`](dossiers/Erdos13.erdos_13.variants.general.md) | Accepted | 2026-12-08T19:14:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos13.erdos_13.variants.general) |
+| [`Erdos137.erdos_137`](dossiers/Erdos137.erdos_137.md) | Accepted | 2026-12-08T19:14:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos137.erdos_137) |
+| [`Erdos138.erdos_138.variants.quotient`](dossiers/Erdos138.erdos_138.variants.quotient.md) | Accepted | 2026-12-08T19:14:50Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos138.erdos_138.variants.quotient) |
+| [`Erdos138.erdos_138.variants.upper`](dossiers/Erdos138.erdos_138.variants.upper.md) | Accepted | 2026-12-08T19:14:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos138.erdos_138.variants.upper) |
+| [`Erdos141.erdos_141`](dossiers/Erdos141.erdos_141.md) | Accepted | 2026-12-08T19:14:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos141.erdos_141) |
+| [`Erdos141.erdos_141.variants.eleven`](dossiers/Erdos141.erdos_141.variants.eleven.md) | Accepted | 2026-12-08T19:15:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos141.erdos_141.variants.eleven) |
+| [`Erdos141.erdos_141.variants.infinite_general_case`](dossiers/Erdos141.erdos_141.variants.infinite_general_case.md) | Accepted | 2026-12-08T19:15:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos141.erdos_141.variants.infinite_general_case) |
+| [`Erdos141.erdos_141.variants.infinite_three`](dossiers/Erdos141.erdos_141.variants.infinite_three.md) | Accepted | 2026-12-08T19:15:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos141.erdos_141.variants.infinite_three) |
+| [`Erdos145.erdos_145`](dossiers/Erdos145.erdos_145.md) | Accepted | 2026-12-08T19:15:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos145.erdos_145) |
+| [`Erdos15.erdos_15`](dossiers/Erdos15.erdos_15.md) | Accepted | 2026-12-08T19:15:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos15.erdos_15) |
+| [`Erdos151.erdos_151`](dossiers/Erdos151.erdos_151.md) | Accepted | 2026-12-08T19:15:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos151.erdos_151) |
+| [`Erdos153.erdos_153`](dossiers/Erdos153.erdos_153.md) | Accepted | 2026-12-08T19:15:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos153.erdos_153) |
+| [`Erdos155.erdos_155`](dossiers/Erdos155.erdos_155.md) | Accepted | 2026-12-08T19:15:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos155.erdos_155) |
+| [`Erdos158.erdos_158`](dossiers/Erdos158.erdos_158.md) | Accepted | 2026-12-08T19:15:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos158.erdos_158) |
+| [`Erdos159.erdos_159`](dossiers/Erdos159.erdos_159.md) | Accepted | 2026-12-08T19:15:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos159.erdos_159) |
+| [`Erdos162.erdos_162`](dossiers/Erdos162.erdos_162.md) | Accepted | 2026-12-08T19:15:50Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos162.erdos_162) |
+| [`Erdos165.erdos_165.variants.conjecture`](dossiers/Erdos165.erdos_165.variants.conjecture.md) | Accepted | 2026-12-08T19:15:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos165.erdos_165.variants.conjecture) |
+| [`Erdos168.erdos_168.parts.ii`](dossiers/Erdos168.erdos_168.parts.ii.md) | Accepted | 2026-12-08T19:15:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos168.erdos_168.parts.ii) |
+| [`Erdos17.erdos_17`](dossiers/Erdos17.erdos_17.md) | Accepted | 2026-12-08T19:16:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos17.erdos_17) |
+| [`Erdos19.erdos_19.variants.large_n`](dossiers/Erdos19.erdos_19.variants.large_n.md) | Accepted | 2026-12-08T19:16:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos19.erdos_19.variants.large_n) |
+| [`Erdos197.erdos_197`](dossiers/Erdos197.erdos_197.md) | Accepted | 2026-12-08T19:16:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos197.erdos_197) |
+| [`Erdos203.erdos_203`](dossiers/Erdos203.erdos_203.md) | Accepted | 2026-12-08T19:16:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos203.erdos_203) |
+| [`Erdos205.erdos_205.variants.odd_counterexamples`](dossiers/Erdos205.erdos_205.variants.odd_counterexamples.md) | Accepted | 2026-12-08T19:16:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos205.erdos_205.variants.odd_counterexamples) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
