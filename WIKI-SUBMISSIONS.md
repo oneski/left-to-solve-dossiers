@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**2199 accepted · 0 submitted and unconfirmed · 1 rejected**
+**2200 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -1074,7 +1074,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Rule30.centerColumn_not_eventually_periodic`](dossiers/Rule30.centerColumn_not_eventually_periodic.md) | Accepted | 2026-12-08T20:24:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Rule30.centerColumn_not_eventually_periodic) |
 | [`SatoTateConjecture.satoTate_conjecture`](dossiers/SatoTateConjecture.satoTate_conjecture.md) | Accepted | 2026-12-08T20:24:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SatoTateConjecture.satoTate_conjecture) |
 | [`Schanuel.schanuel_conjecture`](dossiers/Schanuel.schanuel_conjecture.md) | Accepted | 2026-12-08T20:24:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Schanuel.schanuel_conjecture) |
-| [`Schinzel.schinzel_conjecture`](dossiers/Schinzel.schinzel_conjecture.md) | Rejected | 2026-12-08T20:24:51Z | Wiki validation declined the dossier (HTTP 422) |
+| [`Schinzel.schinzel_conjecture`](dossiers/Schinzel.schinzel_conjecture.md) | Accepted | 2026-12-08T20:29:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Schinzel.schinzel_conjecture) |
 | [`ScholzConjecture.scholz_conjecture`](dossiers/ScholzConjecture.scholz_conjecture.md) | Accepted | 2026-12-08T20:24:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ScholzConjecture.scholz_conjecture) |
 | [`Selfridge.selfridge_conjecture`](dossiers/Selfridge.selfridge_conjecture.md) | Accepted | 2026-12-08T20:25:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Selfridge.selfridge_conjecture) |
 | [`Selfridge.selfridge_seq_conjecture`](dossiers/Selfridge.selfridge_seq_conjecture.md) | Accepted | 2026-12-08T20:25:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Selfridge.selfridge_seq_conjecture) |
