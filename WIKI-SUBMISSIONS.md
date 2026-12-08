@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**3596 accepted · 0 submitted and unconfirmed · 0 rejected**
+**3600 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -3161,7 +3161,11 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a204814`](dossiers/oeis-a204814.md) | Accepted | 2026-12-08T23:00:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a204814) |
 | [`oeis-a204844`](dossiers/oeis-a204844.md) | Accepted | 2026-12-08T23:01:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a204844) |
 | [`oeis-a205321`](dossiers/oeis-a205321.md) | Accepted | 2026-12-08T23:01:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a205321) |
+| [`oeis-a205322`](dossiers/oeis-a205322.md) | Accepted | 2026-12-08T23:20:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a205322) |
+| [`oeis-a205510`](dossiers/oeis-a205510.md) | Accepted | 2026-12-08T23:20:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a205510) |
+| [`oeis-a205649`](dossiers/oeis-a205649.md) | Accepted | 2026-12-08T23:20:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a205649) |
 | [`oeis-a206328`](dossiers/oeis-a206328.md) | Accepted | 2026-12-08T18:20:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a206328) |
+| [`oeis-a206722`](dossiers/oeis-a206722.md) | Accepted | 2026-12-08T23:20:37Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a206722) |
 | [`oeis-a210380`](dossiers/oeis-a210380.md) | Accepted | 2026-12-08T18:20:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a210380) |
 | [`oeis-a210393`](dossiers/oeis-a210393.md) | Accepted | 2026-12-08T18:20:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a210393) |
 | [`oeis-a210471`](dossiers/oeis-a210471.md) | Accepted | 2026-12-08T18:20:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a210471) |
