@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1625 accepted · 0 submitted and unconfirmed · 0 rejected**
+**1650 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -559,6 +559,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`FibonacciPrimes.fib_primes_infinite`](dossiers/FibonacciPrimes.fib_primes_infinite.md) | Accepted | 2026-12-08T19:44:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FibonacciPrimes.fib_primes_infinite) |
 | [`FibonacciPrimes.fib_primes_infinite.variant`](dossiers/FibonacciPrimes.fib_primes_infinite.variant.md) | Accepted | 2026-12-08T19:44:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FibonacciPrimes.fib_primes_infinite.variant) |
 | [`Firoozbakht.firoozbakht_conjecture`](dossiers/Firoozbakht.firoozbakht_conjecture.md) | Accepted | 2026-12-08T19:44:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Firoozbakht.firoozbakht_conjecture) |
+| [`Firoozbakht.firoozbakht_conjecture_consequence`](dossiers/Firoozbakht.firoozbakht_conjecture_consequence.md) | Accepted | 2026-12-08T19:44:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Firoozbakht.firoozbakht_conjecture_consequence) |
+| [`FusibleNumber.conj_7_1`](dossiers/FusibleNumber.conj_7_1.md) | Accepted | 2026-12-08T19:44:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FusibleNumber.conj_7_1) |
+| [`GapConjecture.gap_conjecture`](dossiers/GapConjecture.gap_conjecture.md) | Accepted | 2026-12-08T19:44:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GapConjecture.gap_conjecture) |
+| [`GaussCircleProblem.error_isBigO`](dossiers/GaussCircleProblem.error_isBigO.md) | Accepted | 2026-12-08T19:45:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GaussCircleProblem.error_isBigO) |
+| [`Gilbreath.gilbreath_conjecture`](dossiers/Gilbreath.gilbreath_conjecture.md) | Accepted | 2026-12-08T19:45:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Gilbreath.gilbreath_conjecture) |
+| [`GoldbachConjecture.goldbach`](dossiers/GoldbachConjecture.goldbach.md) | Accepted | 2026-12-08T19:45:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GoldbachConjecture.goldbach) |
+| [`GoodmanConjecture.goodman_conjecture`](dossiers/GoodmanConjecture.goodman_conjecture.md) | Accepted | 2026-12-08T19:45:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GoodmanConjecture.goodman_conjecture) |
+| [`GracefulLabeling.graceful_tree_conjecture`](dossiers/GracefulLabeling.graceful_tree_conjecture.md) | Accepted | 2026-12-08T19:45:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GracefulLabeling.graceful_tree_conjecture) |
+| [`Green100.green_100.variants.higman_isSofic`](dossiers/Green100.green_100.variants.higman_isSofic.md) | Accepted | 2026-12-08T19:45:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green100.green_100.variants.higman_isSofic) |
+| [`Green12.green_12`](dossiers/Green12.green_12.md) | Accepted | 2026-12-08T19:45:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green12.green_12) |
+| [`Green14.W_3_16`](dossiers/Green14.W_3_16.md) | Accepted | 2026-12-08T19:45:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_16) |
+| [`Green14.W_3_17`](dossiers/Green14.W_3_17.md) | Accepted | 2026-12-08T19:45:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_17) |
+| [`Green14.W_3_18`](dossiers/Green14.W_3_18.md) | Accepted | 2026-12-08T19:45:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_18) |
+| [`Green14.W_3_20`](dossiers/Green14.W_3_20.md) | Accepted | 2026-12-08T19:45:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_20) |
+| [`Green14.W_3_21_eq`](dossiers/Green14.W_3_21_eq.md) | Accepted | 2026-12-08T19:45:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_21_eq) |
+| [`Green14.W_3_22_eq`](dossiers/Green14.W_3_22_eq.md) | Accepted | 2026-12-08T19:46:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_22_eq) |
+| [`Green14.W_3_24_eq`](dossiers/Green14.W_3_24_eq.md) | Accepted | 2026-12-08T19:46:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_24_eq) |
+| [`Green14.W_3_25_eq`](dossiers/Green14.W_3_25_eq.md) | Accepted | 2026-12-08T19:46:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_25_eq) |
+| [`Green14.W_3_28_eq`](dossiers/Green14.W_3_28_eq.md) | Accepted | 2026-12-08T19:46:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_28_eq) |
+| [`Green16.zhao_question`](dossiers/Green16.zhao_question.md) | Accepted | 2026-12-08T19:46:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green16.zhao_question) |
+| [`Green17.green_17.parts.ii`](dossiers/Green17.green_17.parts.ii.md) | Accepted | 2026-12-08T19:46:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green17.green_17.parts.ii) |
+| [`Green17.green_17.variants.bklm`](dossiers/Green17.green_17.variants.bklm.md) | Accepted | 2026-12-08T19:46:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green17.green_17.variants.bklm) |
+| [`Green17.green_17.variants.exponential`](dossiers/Green17.green_17.variants.exponential.md) | Accepted | 2026-12-08T19:46:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green17.green_17.variants.exponential) |
+| [`Green18.green_18`](dossiers/Green18.green_18.md) | Accepted | 2026-12-08T19:46:37Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green18.green_18) |
+| [`Green2.green_2`](dossiers/Green2.green_2.md) | Accepted | 2026-12-08T19:46:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green2.green_2) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
