@@ -1,8 +1,8 @@
 # left-to-solve-dossiers
 
-**8,100 dossiers out of 43,907 · 18.4% coverage** · [Browse the collection](dossiers/)
+**8,500 dossiers out of 43,907 · 19.4% coverage** · [Browse the collection](dossiers/)
 
-**3,225 submitted out of 8,100 repo dossiers · 39.8%** · [Wiki submission status](WIKI-SUBMISSIONS.md)
+**3,225 submitted out of 8,500 repo dossiers · 37.9%** · [Wiki submission status](WIKI-SUBMISSIONS.md)
 
 Created in [T3 Code](https://t3.codes).
 
