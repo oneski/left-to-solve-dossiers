@@ -1,51 +1,27 @@
-# Riemann Hypothesis and its generalizations
+# Erdős Problem 1052: Unitary perfect numbers — bound on 2-adic valuation
 
-**Left to Solve ID** `ERH.extended_riemann_hypothesis`
+**Left to Solve ID** `Erdos1052.erdos_1052`
 
-The extended Riemann hypothesis asserts that the zeros of each number field's Dedekind zeta function in the critical strip lie on its middle line.
-
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/ERH.extended_riemann_hypothesis.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ERH.extended_riemann_hypothesis)
+The question concerns the prime factorization structure of unitary perfect numbers and whether all such numbers satisfy a 2-adic valuation bound [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/Erdos1052.erdos_1052.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1052.erdos_1052)
 
 ## Reduction and accepted work
 
-The supplied frontier selects this route (each reduction is conditional on its hypotheses): [`ERH.extended_riemann_hypothesis.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ERH.extended_riemann_hypothesis.R1.lean) → [`ERH.extended_riemann_hypothesis.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ERH.extended_riemann_hypothesis.R1.H2.R1.lean) → [`ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.lean) → [`ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.lean).
+The selected conditional route is Erdos1052.erdos_1052.R1. Its reduction theorem composes the hypotheses; the leaves below are the remaining inputs on this route.
 
-At `ERH.extended_riemann_hypothesis.R1`, the indexed reduction concludes `H1 → H2 → type_of% @ERH.extended_riemann_hypothesis`.
-
-- [Accepted `ERH.extended_riemann_hypothesis.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ERH.extended_riemann_hypothesis.R1.H1.lean) discharges Zero reflection in the critical strip, as supplied by the functional equation.
-
-At `ERH.extended_riemann_hypothesis.R1.H2.R1`, the indexed reduction concludes `H1 → H2 → OMA.R_ERH_extended_riemann_hypothesis_R1.H2`.
-
-- [Accepted `ERH.extended_riemann_hypothesis.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H1.lean) discharges The signed prime-ideal sums are the coefficients of the reciprocal Euler product.
-
-At `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1`, the indexed reduction concludes `H1 → H2 → OMA.R_ERH_extended_riemann_hypothesis_R1_H2_R1.H2`.
-
-- [Accepted `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H1.lean) discharges Subpolynomial growth of the individual signed norm coefficients.
-
-At `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1`, the indexed reduction concludes `H1 → H2 → OMA.R_ERH_extended_riemann_hypothesis_R1_H2_R1_H2_R1.H2`.
-
-- [Accepted `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H1.lean) discharges A Möbius factor times the full ideal-counting factor is the Dirichlet unit.
+No accepted sibling proof file appears in the checked upstream proof tree. The reduction remains conditional on the listed leaves.
 
 ## Remaining Lean goal
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/811319)
+- `Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R1.H2.R1.H2` · [Pinned declaration record 870238](https://wiki.lefttosolve.com/api/decl/870238). For unitary perfect numbers, there is an absolute bound A on the 2-adic valuation.
 
-Open leaf: **`ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2`**, declaration `OMA.R_ERH_extended_riemann_hypothesis_R1_H2_R1_H2_R1_H2_R1.H2` ([pinned declaration / declaration record](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.lean#L129-L140); [full reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.lean)).
-
-The exact quantified goal is:
-
-```lean
-∀ (K : Type) [Field K] [NumberField K], let P := {I : Ideal (𝓞 K) // I.IsPrime ∧ I ≠ ⊥} let N (S : Finset P) : ℕ := ∏ p ∈ S, Ideal.absNorm p.1 let a (n : ℕ) : ℂ := ∑' S : N ⁻¹' {n}, (-1 : ℂ)^S.1.card let f : ArithmeticFunction ℂ := ⟨fun n => if n = 0 then 0 else a n, by simp⟩ let z : ArithmeticFunction ℂ := ⟨fun n => if n = 0 then 0 else (Nat.card {I : Ideal (𝓞 K) // Ideal.absNorm I = n} : ℂ), by simp⟩ let b (m : ℕ) : ArithmeticFunction ℂ := ⟨fun n => if n ≤ m then f n else 0, by simp⟩ ∀ r : ℝ, 1/2 < r → r < 1 → (fun m : ℕ => ∑ k ∈ Icc 1 (m^2), (b m * b m * z) k) =O[atTop] fun m : ℕ => ((m^2 : ℕ) : ℝ)^r
-```
-
-The frontier reports no ready reuse proof for this leaf. No downloaded `OMA.solution` is proposed as a match, and `oma.sh check` was not run.
+  ```lean
+  ∃ A : ℕ, ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → 0 < padicValNat 2 n → 2 ^ padicValNat 2 n + 1 ∣ n / 2 ^ padicValNat 2 n → (∃ p : ℕ, p.Prime ∧ p ≠ 2 ∧ 2 ≤ n.factorization p) → padicValNat 2 n ≤ A
+  ```
 
 ## Proof lead
 
-Proposed and unverified: Expand the convolution into pairs of squarefree prime-ideal sets and an ideal-counting term; isolate the cancellation estimate uniform in the number field for every 1/2 < r < 1. The analytic cancellation bound is the unresolved step, not a consequence of the formal convolution identity. No new computation or Lean proof was performed for this dossier.
+For this leaf, construct unitary perfect numbers and analyze their structure using the multiplicative properties of unitary divisors. Show that the 2-adic valuation of any unitary perfect number is bounded by an absolute constant A. Key steps: (1) classify the form of n based on its prime factorization conditions, (2) bound v_2(n) using divisibility constraints from the hypothesis, and (3) derive a contradiction or direct bound from these conditions. This is an unverified research lead.
 
 ## Verification
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Batch-11 evidence: the supplied frontier, downloaded problem/declaration metadata and wiki dossier lookup; no full Lean source was downloaded or compiled. Some problem declaration lists are paginated; absence from that list is not a proof of absence.
-
-The supplied upstream `main` proof-tree snapshot is at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked, all absent: `proofs/ERH.extended_riemann_hypothesis.lean`, `proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.lean`. Accepted proof links above are pinned to the wiki index, which can lag this snapshot. Pending submissions and desk availability were not checked; no claim was made.
+Checked 2026-12-07 against [wiki index](https://wiki.lefttosolve.com/api/frontier/Erdos1052.erdos_1052). The problem record was open with openNeeded=1; the repository had no dossier at this path. No accepted proof sources were found in checked upstream revisions; no computation or Lean-checking was performed. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1052.erdos_1052)
