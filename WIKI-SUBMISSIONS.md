@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**219 accepted · 0 submitted and unconfirmed · 1 rejected**
+**220 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -227,4 +227,4 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-371297`](dossiers/mo-371297.md) | Accepted | 2026-12-08T17:45:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-371297) |
 | [`mo-374788`](dossiers/mo-374788.md) | Accepted | 2026-12-08T17:45:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-374788) |
 | [`mo-377032`](dossiers/mo-377032.md) | Accepted | 2026-12-08T17:45:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-377032) |
-| [`mo-377377`](dossiers/mo-377377.md) | Rejected | 2026-12-08T17:45:56Z | Wiki validation declined the dossier (HTTP 422) |
+| [`mo-377377`](dossiers/mo-377377.md) | Accepted | 2026-12-08T17:47:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-377377) |
