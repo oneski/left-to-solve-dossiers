@@ -2,6 +2,6 @@
 
 # left-to-solve-dossiers
 
-**6,600 dossiers out of 43,907 · 15.0% coverage** · [Browse the collection](dossiers/)
+**6,653 dossiers out of 43,907 · 15.2% coverage** · [Browse the collection](dossiers/)
 
 Created in [T3 Code](https://t3.codes).
