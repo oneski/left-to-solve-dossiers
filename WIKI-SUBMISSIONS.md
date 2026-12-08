@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1072 accepted · 0 submitted and unconfirmed · 2 rejected**
+**1073 accepted · 0 submitted and unconfirmed · 1 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -839,7 +839,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a276533`](dossiers/oeis-a276533.md) | Accepted | 2026-12-08T18:34:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a276533) |
 | [`oeis-a277150`](dossiers/oeis-a277150.md) | Accepted | 2026-12-08T18:34:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a277150) |
 | [`oeis-a277312`](dossiers/oeis-a277312.md) | Accepted | 2026-12-08T18:34:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a277312) |
-| [`oeis-a277640`](dossiers/oeis-a277640.md) | Rejected | 2026-12-08T18:34:37Z | Wiki validation declined the dossier (HTTP 422) |
+| [`oeis-a277640`](dossiers/oeis-a277640.md) | Accepted | 2026-12-08T18:59:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a277640) |
 | [`oeis-a278919`](dossiers/oeis-a278919.md) | Accepted | 2026-12-08T18:34:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a278919) |
 | [`oeis-a280074`](dossiers/oeis-a280074.md) | Accepted | 2026-12-08T18:34:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a280074) |
 | [`oeis-a280717`](dossiers/oeis-a280717.md) | Accepted | 2026-12-08T18:34:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a280717) |
