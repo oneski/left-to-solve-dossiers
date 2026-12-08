@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1100 accepted · 0 submitted and unconfirmed · 0 rejected**
+**1125 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -34,6 +34,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Arxiv.2606.03696.bondy_conjecture`](dossiers/Arxiv.2606.03696.bondy_conjecture.md) | Accepted | 2026-12-08T19:04:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2606.03696.bondy_conjecture) |
 | [`Arxiv.id2303_01089.conjecture_1_3`](dossiers/Arxiv.id2303_01089.conjecture_1_3.md) | Accepted | 2026-12-08T19:04:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.id2303_01089.conjecture_1_3) |
 | [`AuslanderReiten.auslander_reiten.variants.commutative`](dossiers/AuslanderReiten.auslander_reiten.variants.commutative.md) | Accepted | 2026-12-08T19:04:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AuslanderReiten.auslander_reiten.variants.commutative) |
+| [`AuslanderReiten.auslander_reiten.variants.local_free`](dossiers/AuslanderReiten.auslander_reiten.variants.local_free.md) | Accepted | 2026-12-08T19:04:27Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AuslanderReiten.auslander_reiten.variants.local_free) |
+| [`BabaiSeressConjectures.babai_seress_conjecture`](dossiers/BabaiSeressConjectures.babai_seress_conjecture.md) | Accepted | 2026-12-08T19:04:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BabaiSeressConjectures.babai_seress_conjecture) |
+| [`BabaiSeressConjectures.babai_seress_conjecture_alternating`](dossiers/BabaiSeressConjectures.babai_seress_conjecture_alternating.md) | Accepted | 2026-12-08T19:04:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BabaiSeressConjectures.babai_seress_conjecture_alternating) |
+| [`BalancedPrimes.balanced_primes`](dossiers/BalancedPrimes.balanced_primes.md) | Accepted | 2026-12-08T19:04:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BalancedPrimes.balanced_primes) |
+| [`BatemanHornConjecture.bateman_horn_conjecture`](dossiers/BatemanHornConjecture.bateman_horn_conjecture.md) | Accepted | 2026-12-08T19:04:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BatemanHornConjecture.bateman_horn_conjecture) |
+| [`BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.variants.set`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.variants.set.md) | Accepted | 2026-12-08T19:04:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.variants.set) |
+| [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge`](dossiers/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.md) | Accepted | 2026-12-08T19:04:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge) |
+| [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud`](dossiers/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.md) | Accepted | 2026-12-08T19:04:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud) |
+| [`BetrothedNumbers.infinitely_many_betrothed`](dossiers/BetrothedNumbers.infinitely_many_betrothed.md) | Accepted | 2026-12-08T19:05:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BetrothedNumbers.infinitely_many_betrothed) |
+| [`BingBorsuk.bing_borsuk_conjecture`](dossiers/BingBorsuk.bing_borsuk_conjecture.md) | Accepted | 2026-12-08T19:05:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BingBorsuk.bing_borsuk_conjecture) |
+| [`Bloch.blochConstant_exact_value`](dossiers/Bloch.blochConstant_exact_value.md) | Accepted | 2026-12-08T19:05:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bloch.blochConstant_exact_value) |
+| [`Bloch.landauConstant_exact_value`](dossiers/Bloch.landauConstant_exact_value.md) | Accepted | 2026-12-08T19:05:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bloch.landauConstant_exact_value) |
+| [`BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture`](dossiers/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.md) | Accepted | 2026-12-08T19:05:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture) |
+| [`Borsuk.borsuk_conjecture.four`](dossiers/Borsuk.borsuk_conjecture.four.md) | Accepted | 2026-12-08T19:05:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Borsuk.borsuk_conjecture.four) |
+| [`BoundedBurnsideProblem.bounded_burnside_problem`](dossiers/BoundedBurnsideProblem.bounded_burnside_problem.md) | Accepted | 2026-12-08T19:05:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BoundedBurnsideProblem.bounded_burnside_problem) |
+| [`Brocard.brocard_conjecture`](dossiers/Brocard.brocard_conjecture.md) | Accepted | 2026-12-08T19:05:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Brocard.brocard_conjecture) |
+| [`Brocard.brocard_conjecture.ferreira_large_n`](dossiers/Brocard.brocard_conjecture.ferreira_large_n.md) | Accepted | 2026-12-08T19:05:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Brocard.brocard_conjecture.ferreira_large_n) |
+| [`Buchi.buchi_problem_M5`](dossiers/Buchi.buchi_problem_M5.md) | Accepted | 2026-12-08T19:05:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Buchi.buchi_problem_M5) |
+| [`Bugeaud01.problem_10_2`](dossiers/Bugeaud01.problem_10_2.md) | Accepted | 2026-12-08T19:05:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud01.problem_10_2) |
+| [`Bugeaud01.problem_10_3`](dossiers/Bugeaud01.problem_10_3.md) | Accepted | 2026-12-08T19:05:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud01.problem_10_3) |
+| [`Bugeaud01.waldschmidt`](dossiers/Bugeaud01.waldschmidt.md) | Accepted | 2026-12-08T19:05:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud01.waldschmidt) |
+| [`Bugeaud07.problem_10_7`](dossiers/Bugeaud07.problem_10_7.md) | Accepted | 2026-12-08T19:05:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud07.problem_10_7) |
+| [`Bugeaud08.problem_10_8`](dossiers/Bugeaud08.problem_10_8.md) | Accepted | 2026-12-08T19:06:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud08.problem_10_8) |
+| [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero`](dossiers/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.md) | Accepted | 2026-12-08T19:06:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero) |
+| [`Bugeaud32.adamczewski_faverjon`](dossiers/Bugeaud32.adamczewski_faverjon.md) | Accepted | 2026-12-08T19:06:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud32.adamczewski_faverjon) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
