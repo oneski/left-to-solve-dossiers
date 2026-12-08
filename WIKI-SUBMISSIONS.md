@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1650 accepted · 0 submitted and unconfirmed · 0 rejected**
+**1675 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -584,6 +584,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Green17.green_17.variants.exponential`](dossiers/Green17.green_17.variants.exponential.md) | Accepted | 2026-12-08T19:46:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green17.green_17.variants.exponential) |
 | [`Green18.green_18`](dossiers/Green18.green_18.md) | Accepted | 2026-12-08T19:46:37Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green18.green_18) |
 | [`Green2.green_2`](dossiers/Green2.green_2.md) | Accepted | 2026-12-08T19:46:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green2.green_2) |
+| [`Green21.green_21`](dossiers/Green21.green_21.md) | Accepted | 2026-12-08T19:46:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green21.green_21) |
+| [`Green21.green_21.variants.fox_kleitman_modular`](dossiers/Green21.green_21.variants.fox_kleitman_modular.md) | Accepted | 2026-12-08T19:46:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green21.green_21.variants.fox_kleitman_modular) |
+| [`Green23.green_23`](dossiers/Green23.green_23.md) | Accepted | 2026-12-08T19:46:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green23.green_23) |
+| [`Green24.variants.conjecture`](dossiers/Green24.variants.conjecture.md) | Accepted | 2026-12-08T19:47:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green24.variants.conjecture) |
+| [`Green26.green_26.variants.open`](dossiers/Green26.green_26.variants.open.md) | Accepted | 2026-12-08T19:47:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green26.green_26.variants.open) |
+| [`Green29.green_29`](dossiers/Green29.green_29.md) | Accepted | 2026-12-08T19:47:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green29.green_29) |
+| [`Green31.green_31.variants.abelian`](dossiers/Green31.green_31.variants.abelian.md) | Accepted | 2026-12-08T19:47:13Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green31.green_31.variants.abelian) |
+| [`Green31.green_31.variants.sidon_01n`](dossiers/Green31.green_31.variants.sidon_01n.md) | Accepted | 2026-12-08T19:47:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green31.green_31.variants.sidon_01n) |
+| [`Green31.green_31.variants.zmod_p`](dossiers/Green31.green_31.variants.zmod_p.md) | Accepted | 2026-12-08T19:47:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green31.green_31.variants.zmod_p) |
+| [`Green32.green_32`](dossiers/Green32.green_32.md) | Accepted | 2026-12-08T19:47:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green32.green_32) |
+| [`Green32.green_32.variants.log_regime`](dossiers/Green32.green_32.variants.log_regime.md) | Accepted | 2026-12-08T19:47:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green32.green_32.variants.log_regime) |
+| [`Green36.green_36`](dossiers/Green36.green_36.md) | Accepted | 2026-12-08T19:47:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green36.green_36) |
+| [`Green36.green_36.variants.cks05`](dossiers/Green36.green_36.variants.cks05.md) | Accepted | 2026-12-08T19:47:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green36.green_36.variants.cks05) |
+| [`Green37.green_37_lower_bound`](dossiers/Green37.green_37_lower_bound.md) | Accepted | 2026-12-08T19:47:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green37.green_37_lower_bound) |
+| [`Green39.green_39`](dossiers/Green39.green_39.md) | Accepted | 2026-12-08T19:47:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green39.green_39) |
+| [`Green40.green_40`](dossiers/Green40.green_40.md) | Accepted | 2026-12-08T19:47:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green40.green_40) |
+| [`Green40.green_40.f_eq_one_for_all`](dossiers/Green40.green_40.f_eq_one_for_all.md) | Accepted | 2026-12-08T19:47:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green40.green_40.f_eq_one_for_all) |
+| [`Green40.green_40.variants.all_n`](dossiers/Green40.green_40.variants.all_n.md) | Accepted | 2026-12-08T19:48:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green40.green_40.variants.all_n) |
+| [`Green40.green_40.variants.arbitrary_subsets`](dossiers/Green40.green_40.variants.arbitrary_subsets.md) | Accepted | 2026-12-08T19:48:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green40.green_40.variants.arbitrary_subsets) |
+| [`Green43.green_43`](dossiers/Green43.green_43.md) | Accepted | 2026-12-08T19:48:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green43.green_43) |
+| [`Green43.green_43.variants.alon_peres`](dossiers/Green43.green_43.variants.alon_peres.md) | Accepted | 2026-12-08T19:48:13Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green43.green_43.variants.alon_peres) |
+| [`Green43.green_43.variants.general_exponent`](dossiers/Green43.green_43.variants.general_exponent.md) | Accepted | 2026-12-08T19:48:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green43.green_43.variants.general_exponent) |
+| [`Green43.green_43.variants.range_N051_N052`](dossiers/Green43.green_43.variants.range_N051_N052.md) | Accepted | 2026-12-08T19:48:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green43.green_43.variants.range_N051_N052) |
+| [`Green43.green_43.variants.range_N051_N052_linear`](dossiers/Green43.green_43.variants.range_N051_N052_linear.md) | Accepted | 2026-12-08T19:48:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green43.green_43.variants.range_N051_N052_linear) |
+| [`Green46.green_46.improve_upper_conjectured`](dossiers/Green46.green_46.improve_upper_conjectured.md) | Accepted | 2026-12-08T19:48:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green46.green_46.improve_upper_conjectured) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
