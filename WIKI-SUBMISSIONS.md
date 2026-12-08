@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1600 accepted · 0 submitted and unconfirmed · 0 rejected**
+**1625 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -534,6 +534,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos963.erdos_963.variants.positive`](dossiers/Erdos963.erdos_963.variants.positive.md) | Accepted | 2026-12-08T19:42:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos963.erdos_963.variants.positive) |
 | [`Erdos967.erdos_967.variants.finite`](dossiers/Erdos967.erdos_967.variants.finite.md) | Accepted | 2026-12-08T19:42:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos967.erdos_967.variants.finite) |
 | [`Erdos967.erdos_967.variants.two_three_five`](dossiers/Erdos967.erdos_967.variants.two_three_five.md) | Accepted | 2026-12-08T19:42:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos967.erdos_967.variants.two_three_five) |
+| [`Erdos971.erdos_971`](dossiers/Erdos971.erdos_971.md) | Accepted | 2026-12-08T19:42:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos971.erdos_971) |
+| [`Erdos972.erdos_972`](dossiers/Erdos972.erdos_972.md) | Accepted | 2026-12-08T19:42:50Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos972.erdos_972) |
+| [`Erdos975.erdos_975`](dossiers/Erdos975.erdos_975.md) | Accepted | 2026-12-08T19:42:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos975.erdos_975) |
+| [`Erdos976.erdos_976.parts.i`](dossiers/Erdos976.erdos_976.parts.i.md) | Accepted | 2026-12-08T19:42:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos976.erdos_976.parts.i) |
+| [`Erdos976.erdos_976.parts.ii`](dossiers/Erdos976.erdos_976.parts.ii.md) | Accepted | 2026-12-08T19:43:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos976.erdos_976.parts.ii) |
+| [`Erdos977.erdos_977.variants.factorial`](dossiers/Erdos977.erdos_977.variants.factorial.md) | Accepted | 2026-12-08T19:43:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos977.erdos_977.variants.factorial) |
+| [`Erdos977.erdos_977.variants.stewart`](dossiers/Erdos977.erdos_977.variants.stewart.md) | Accepted | 2026-12-08T19:43:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos977.erdos_977.variants.stewart) |
+| [`Erdos98.erdos_98`](dossiers/Erdos98.erdos_98.md) | Accepted | 2026-12-08T19:43:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos98.erdos_98) |
+| [`Erdos985.erdos_985`](dossiers/Erdos985.erdos_985.md) | Accepted | 2026-12-08T19:43:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos985.erdos_985) |
+| [`Erdos985.erdos_985.variants.two_three_five_primitive_root`](dossiers/Erdos985.erdos_985.variants.two_three_five_primitive_root.md) | Accepted | 2026-12-08T19:43:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos985.erdos_985.variants.two_three_five_primitive_root) |
+| [`Erdos99.erdos_99`](dossiers/Erdos99.erdos_99.md) | Accepted | 2026-12-08T19:43:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos99.erdos_99) |
+| [`ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw`](dossiers/ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw.md) | Accepted | 2026-12-08T19:43:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw) |
+| [`EswarathasanLevineConjecture.eswarathasan_levine_harmonic_conjecture`](dossiers/EswarathasanLevineConjecture.eswarathasan_levine_harmonic_conjecture.md) | Accepted | 2026-12-08T19:43:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EswarathasanLevineConjecture.eswarathasan_levine_harmonic_conjecture) |
+| [`EuclidNumbers.infinite_prime_euclid_numbers`](dossiers/EuclidNumbers.infinite_prime_euclid_numbers.md) | Accepted | 2026-12-08T19:43:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EuclidNumbers.infinite_prime_euclid_numbers) |
+| [`EulerBrick.cuboidThree`](dossiers/EulerBrick.cuboidThree.md) | Accepted | 2026-12-08T19:43:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EulerBrick.cuboidThree) |
+| [`EulerSumOfPowers.eulers_sum_of_powers_conjecture`](dossiers/EulerSumOfPowers.eulers_sum_of_powers_conjecture.md) | Accepted | 2026-12-08T19:43:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EulerSumOfPowers.eulers_sum_of_powers_conjecture) |
+| [`Exponentials.four_exponentials_conjecture`](dossiers/Exponentials.four_exponentials_conjecture.md) | Accepted | 2026-12-08T19:44:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Exponentials.four_exponentials_conjecture) |
+| [`Exponentials.two_pow_three_pow_transcendental`](dossiers/Exponentials.two_pow_three_pow_transcendental.md) | Accepted | 2026-12-08T19:44:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Exponentials.two_pow_three_pow_transcendental) |
+| [`FactorialPrime.infinitely_many_factorial_primes`](dossiers/FactorialPrime.infinitely_many_factorial_primes.md) | Accepted | 2026-12-08T19:44:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FactorialPrime.infinitely_many_factorial_primes) |
+| [`Fermat.exists_fermat_not_squarefree`](dossiers/Fermat.exists_fermat_not_squarefree.md) | Accepted | 2026-12-08T19:44:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Fermat.exists_fermat_not_squarefree) |
+| [`FermatCatalanConjecture.fermat_catalan`](dossiers/FermatCatalanConjecture.fermat_catalan.md) | Accepted | 2026-12-08T19:44:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FermatCatalanConjecture.fermat_catalan) |
+| [`FermatCatalanConjecture.fermat_catalan.variants.darmon_granville`](dossiers/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville.md) | Accepted | 2026-12-08T19:44:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville) |
+| [`FibonacciPrimes.fib_primes_infinite`](dossiers/FibonacciPrimes.fib_primes_infinite.md) | Accepted | 2026-12-08T19:44:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FibonacciPrimes.fib_primes_infinite) |
+| [`FibonacciPrimes.fib_primes_infinite.variant`](dossiers/FibonacciPrimes.fib_primes_infinite.variant.md) | Accepted | 2026-12-08T19:44:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FibonacciPrimes.fib_primes_infinite.variant) |
+| [`Firoozbakht.firoozbakht_conjecture`](dossiers/Firoozbakht.firoozbakht_conjecture.md) | Accepted | 2026-12-08T19:44:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Firoozbakht.firoozbakht_conjecture) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
