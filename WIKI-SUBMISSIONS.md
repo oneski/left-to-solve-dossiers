@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1950 accepted · 0 submitted and unconfirmed · 0 rejected**
+**1975 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -884,6 +884,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`OeisA236998.conjecture_1`](dossiers/OeisA236998.conjecture_1.md) | Accepted | 2026-12-08T20:09:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA236998.conjecture_1) |
 | [`OeisA236998.conjecture_2`](dossiers/OeisA236998.conjecture_2.md) | Accepted | 2026-12-08T20:09:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA236998.conjecture_2) |
 | [`OeisA236998.conjecture_3`](dossiers/OeisA236998.conjecture_3.md) | Accepted | 2026-12-08T20:09:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA236998.conjecture_3) |
+| [`OeisA237348.conjecture_1`](dossiers/OeisA237348.conjecture_1.md) | Accepted | 2026-12-08T20:09:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA237348.conjecture_1) |
+| [`OeisA237348.conjecture_2`](dossiers/OeisA237348.conjecture_2.md) | Accepted | 2026-12-08T20:09:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA237348.conjecture_2) |
+| [`OeisA237413.conjecture`](dossiers/OeisA237413.conjecture.md) | Accepted | 2026-12-08T20:09:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA237413.conjecture) |
+| [`OeisA237578.conjecture_1`](dossiers/OeisA237578.conjecture_1.md) | Accepted | 2026-12-08T20:09:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA237578.conjecture_1) |
+| [`OeisA237578.conjecture_2`](dossiers/OeisA237578.conjecture_2.md) | Accepted | 2026-12-08T20:09:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA237578.conjecture_2) |
+| [`OeisA237578.conjecture_3`](dossiers/OeisA237578.conjecture_3.md) | Accepted | 2026-12-08T20:09:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA237578.conjecture_3) |
+| [`OeisA237720.conjecture_1`](dossiers/OeisA237720.conjecture_1.md) | Accepted | 2026-12-08T20:09:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA237720.conjecture_1) |
+| [`OeisA237720.conjecture_2`](dossiers/OeisA237720.conjecture_2.md) | Accepted | 2026-12-08T20:09:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA237720.conjecture_2) |
+| [`OeisA237720.conjecture_3`](dossiers/OeisA237720.conjecture_3.md) | Accepted | 2026-12-08T20:09:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA237720.conjecture_3) |
+| [`OeisA238224.conjecture`](dossiers/OeisA238224.conjecture.md) | Accepted | 2026-12-08T20:09:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238224.conjecture) |
+| [`OeisA238281.conjecture_1`](dossiers/OeisA238281.conjecture_1.md) | Accepted | 2026-12-08T20:09:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238281.conjecture_1) |
+| [`OeisA238281.conjecture_3`](dossiers/OeisA238281.conjecture_3.md) | Accepted | 2026-12-08T20:10:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238281.conjecture_3) |
+| [`OeisA238568.conjecture_1`](dossiers/OeisA238568.conjecture_1.md) | Accepted | 2026-12-08T20:10:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238568.conjecture_1) |
+| [`OeisA238568.conjecture_2`](dossiers/OeisA238568.conjecture_2.md) | Accepted | 2026-12-08T20:10:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238568.conjecture_2) |
+| [`OeisA238568.conjecture_4`](dossiers/OeisA238568.conjecture_4.md) | Accepted | 2026-12-08T20:10:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238568.conjecture_4) |
+| [`OeisA238568.conjecture_5`](dossiers/OeisA238568.conjecture_5.md) | Accepted | 2026-12-08T20:10:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238568.conjecture_5) |
+| [`OeisA238585.conjecture_1`](dossiers/OeisA238585.conjecture_1.md) | Accepted | 2026-12-08T20:10:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238585.conjecture_1) |
+| [`OeisA238585.conjecture_2`](dossiers/OeisA238585.conjecture_2.md) | Accepted | 2026-12-08T20:10:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238585.conjecture_2) |
+| [`OeisA238585.conjecture_3`](dossiers/OeisA238585.conjecture_3.md) | Accepted | 2026-12-08T20:10:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238585.conjecture_3) |
+| [`OeisA238585.conjecture_4`](dossiers/OeisA238585.conjecture_4.md) | Accepted | 2026-12-08T20:10:37Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238585.conjecture_4) |
+| [`OeisA238585.conjecture_5`](dossiers/OeisA238585.conjecture_5.md) | Accepted | 2026-12-08T20:10:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238585.conjecture_5) |
+| [`OeisA238902.conjecture_1`](dossiers/OeisA238902.conjecture_1.md) | Accepted | 2026-12-08T20:10:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238902.conjecture_1) |
+| [`OeisA238902.conjecture_2`](dossiers/OeisA238902.conjecture_2.md) | Accepted | 2026-12-08T20:10:50Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA238902.conjecture_2) |
+| [`OeisA239957.conjecture`](dossiers/OeisA239957.conjecture.md) | Accepted | 2026-12-08T20:10:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA239957.conjecture) |
+| [`OeisA2407.conjecture`](dossiers/OeisA2407.conjecture.md) | Accepted | 2026-12-08T20:10:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA2407.conjecture) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
