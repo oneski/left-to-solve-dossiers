@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1575 accepted · 0 submitted and unconfirmed · 0 rejected**
+**1600 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -509,6 +509,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos931.erdos_931.variants.additional_condition`](dossiers/Erdos931.erdos_931.variants.additional_condition.md) | Accepted | 2026-12-08T19:40:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos931.erdos_931.variants.additional_condition) |
 | [`Erdos932.erdos_932`](dossiers/Erdos932.erdos_932.md) | Accepted | 2026-12-08T19:40:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos932.erdos_932) |
 | [`Erdos935.erdos_935.parts.i`](dossiers/Erdos935.erdos_935.parts.i.md) | Accepted | 2026-12-08T19:40:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos935.erdos_935.parts.i) |
+| [`Erdos936.erdos_936.variants.factorial_add_one`](dossiers/Erdos936.erdos_936.variants.factorial_add_one.md) | Accepted | 2026-12-08T19:40:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos936.erdos_936.variants.factorial_add_one) |
+| [`Erdos936.erdos_936.variants.two_pow_sub_one`](dossiers/Erdos936.erdos_936.variants.two_pow_sub_one.md) | Accepted | 2026-12-08T19:41:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos936.erdos_936.variants.two_pow_sub_one) |
+| [`Erdos938.erdos_938`](dossiers/Erdos938.erdos_938.md) | Accepted | 2026-12-08T19:41:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos938.erdos_938) |
+| [`Erdos939.erdos_939`](dossiers/Erdos939.erdos_939.md) | Accepted | 2026-12-08T19:41:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos939.erdos_939) |
+| [`Erdos94.erdos_94.variants.regular_ngon`](dossiers/Erdos94.erdos_94.variants.regular_ngon.md) | Accepted | 2026-12-08T19:41:14Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos94.erdos_94.variants.regular_ngon) |
+| [`Erdos940.erdos_940`](dossiers/Erdos940.erdos_940.md) | Accepted | 2026-12-08T19:41:18Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos940.erdos_940) |
+| [`Erdos940.erdos_940.variants.three_cubes`](dossiers/Erdos940.erdos_940.variants.three_cubes.md) | Accepted | 2026-12-08T19:41:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos940.erdos_940.variants.three_cubes) |
+| [`Erdos940.erdos_940.variants.three_powerful`](dossiers/Erdos940.erdos_940.variants.three_powerful.md) | Accepted | 2026-12-08T19:41:27Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos940.erdos_940.variants.three_powerful) |
+| [`Erdos942.erdos_942`](dossiers/Erdos942.erdos_942.md) | Accepted | 2026-12-08T19:41:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos942.erdos_942) |
+| [`Erdos943.erdos_943`](dossiers/Erdos943.erdos_943.md) | Accepted | 2026-12-08T19:41:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos943.erdos_943) |
+| [`Erdos945.erdos_945`](dossiers/Erdos945.erdos_945.md) | Accepted | 2026-12-08T19:41:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos945.erdos_945) |
+| [`Erdos945.erdos_945.variants.constant`](dossiers/Erdos945.erdos_945.variants.constant.md) | Accepted | 2026-12-08T19:41:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos945.erdos_945.variants.constant) |
+| [`Erdos949.erdos_949`](dossiers/Erdos949.erdos_949.md) | Accepted | 2026-12-08T19:41:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos949.erdos_949) |
+| [`Erdos950.erdos_950.parts.ii`](dossiers/Erdos950.erdos_950.parts.ii.md) | Accepted | 2026-12-08T19:41:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos950.erdos_950.parts.ii) |
+| [`Erdos950.erdos_950.parts.iii`](dossiers/Erdos950.erdos_950.parts.iii.md) | Accepted | 2026-12-08T19:41:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos950.erdos_950.parts.iii) |
+| [`Erdos950.erdos_950.variants.debruijn_erdos_turan`](dossiers/Erdos950.erdos_950.variants.debruijn_erdos_turan.md) | Accepted | 2026-12-08T19:42:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos950.erdos_950.variants.debruijn_erdos_turan) |
+| [`Erdos950.erdos_950.variants.weaker_pi`](dossiers/Erdos950.erdos_950.variants.weaker_pi.md) | Accepted | 2026-12-08T19:42:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos950.erdos_950.variants.weaker_pi) |
+| [`Erdos954.erdos_954`](dossiers/Erdos954.erdos_954.md) | Accepted | 2026-12-08T19:42:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos954.erdos_954) |
+| [`Erdos954.erdos_954.variants.upper`](dossiers/Erdos954.erdos_954.variants.upper.md) | Accepted | 2026-12-08T19:42:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos954.erdos_954.variants.upper) |
+| [`Erdos955.erdos_955`](dossiers/Erdos955.erdos_955.md) | Accepted | 2026-12-08T19:42:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos955.erdos_955) |
+| [`Erdos962.erdos_962`](dossiers/Erdos962.erdos_962.md) | Accepted | 2026-12-08T19:42:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos962.erdos_962) |
+| [`Erdos963.erdos_963.parts.ii`](dossiers/Erdos963.erdos_963.parts.ii.md) | Accepted | 2026-12-08T19:42:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos963.erdos_963.parts.ii) |
+| [`Erdos963.erdos_963.variants.positive`](dossiers/Erdos963.erdos_963.variants.positive.md) | Accepted | 2026-12-08T19:42:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos963.erdos_963.variants.positive) |
+| [`Erdos967.erdos_967.variants.finite`](dossiers/Erdos967.erdos_967.variants.finite.md) | Accepted | 2026-12-08T19:42:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos967.erdos_967.variants.finite) |
+| [`Erdos967.erdos_967.variants.two_three_five`](dossiers/Erdos967.erdos_967.variants.two_three_five.md) | Accepted | 2026-12-08T19:42:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos967.erdos_967.variants.two_three_five) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
