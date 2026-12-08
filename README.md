@@ -2,7 +2,7 @@
 
 **9,874 dossiers out of 43,907 · 22.5% coverage** · [Browse the collection](dossiers/)
 
-**3,850 submitted out of 9,874 repo dossiers · 39.0%** · [Wiki submission status](WIKI-SUBMISSIONS.md)
+**3,875 submitted out of 9,874 repo dossiers · 39.2%** · [Wiki submission status](WIKI-SUBMISSIONS.md)
 
 Created in [T3 Code](https://t3.codes).
 
