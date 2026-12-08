@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**2174 accepted · 0 submitted and unconfirmed · 1 rejected**
+**2199 accepted · 0 submitted and unconfirmed · 1 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -1109,7 +1109,32 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Transcendental.pi_pow_pi_pow_pi_transcendental`](dossiers/Transcendental.pi_pow_pi_pow_pi_transcendental.md) | Accepted | 2026-12-08T20:27:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Transcendental.pi_pow_pi_pow_pi_transcendental) |
 | [`Transcendental.pi_pow_pi_transcendental`](dossiers/Transcendental.pi_pow_pi_transcendental.md) | Accepted | 2026-12-08T20:27:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Transcendental.pi_pow_pi_transcendental) |
 | [`Transcendental.pi_pow_sqrt_two_transcendental`](dossiers/Transcendental.pi_pow_sqrt_two_transcendental.md) | Accepted | 2026-12-08T20:27:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Transcendental.pi_pow_sqrt_two_transcendental) |
+| [`Transcendental.transcendental_catalanConstant`](dossiers/Transcendental.transcendental_catalanConstant.md) | Accepted | 2026-12-08T20:27:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Transcendental.transcendental_catalanConstant) |
+| [`Transcendental.transcendental_gamma_one_div_four`](dossiers/Transcendental.transcendental_gamma_one_div_four.md) | Accepted | 2026-12-08T20:27:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Transcendental.transcendental_gamma_one_div_four) |
+| [`Transcendental.transcendental_gamma_one_div_six`](dossiers/Transcendental.transcendental_gamma_one_div_six.md) | Accepted | 2026-12-08T20:27:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Transcendental.transcendental_gamma_one_div_six) |
+| [`Transcendental.transcendental_gamma_one_div_three`](dossiers/Transcendental.transcendental_gamma_one_div_three.md) | Accepted | 2026-12-08T20:27:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Transcendental.transcendental_gamma_one_div_three) |
+| [`TwinPrimes.twin_primes`](dossiers/TwinPrimes.twin_primes.md) | Accepted | 2026-12-08T20:27:37Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/TwinPrimes.twin_primes) |
+| [`UnionClosed.union_closed`](dossiers/UnionClosed.union_closed.md) | Accepted | 2026-12-08T20:27:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/UnionClosed.union_closed) |
+| [`UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight`](dossiers/UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight.md) | Accepted | 2026-12-08T20:27:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight) |
+| [`UntouchableNumber.unique_odd_untouchable_conjecture`](dossiers/UntouchableNumber.unique_odd_untouchable_conjecture.md) | Accepted | 2026-12-08T20:27:50Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/UntouchableNumber.unique_odd_untouchable_conjecture) |
+| [`WallSunSun.exists_isWallSunSunPrime`](dossiers/WallSunSun.exists_isWallSunSunPrime.md) | Accepted | 2026-12-08T20:27:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WallSunSun.exists_isWallSunSunPrime) |
+| [`WallSunSun.infinite_isWallSunSunPrime`](dossiers/WallSunSun.infinite_isWallSunSunPrime.md) | Accepted | 2026-12-08T20:27:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WallSunSun.infinite_isWallSunSunPrime) |
+| [`WallSunSun.infinite_isWallSunSunPrime_of_disc_eq`](dossiers/WallSunSun.infinite_isWallSunSunPrime_of_disc_eq.md) | Accepted | 2026-12-08T20:28:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WallSunSun.infinite_isWallSunSunPrime_of_disc_eq) |
+| [`WeierstrassCurve.Affine.NumberField.weakBSD`](dossiers/WeierstrassCurve.Affine.NumberField.weakBSD.md) | Accepted | 2026-12-08T20:28:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WeierstrassCurve.Affine.NumberField.weakBSD) |
+| [`WeighingMatrix.weighing_matrix_conjecture`](dossiers/WeighingMatrix.weighing_matrix_conjecture.md) | Accepted | 2026-12-08T20:28:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WeighingMatrix.weighing_matrix_conjecture) |
+| [`WieferichMirimanoffPrime.isMirimanoffPrime_iff`](dossiers/WieferichMirimanoffPrime.isMirimanoffPrime_iff.md) | Accepted | 2026-12-08T20:28:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WieferichMirimanoffPrime.isMirimanoffPrime_iff) |
+| [`WieferichPrime.infinite_isWieferichPrime`](dossiers/WieferichPrime.infinite_isWieferichPrime.md) | Accepted | 2026-12-08T20:28:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WieferichPrime.infinite_isWieferichPrime) |
+| [`WieferichPrime.infinite_isWieferichPrimeBase`](dossiers/WieferichPrime.infinite_isWieferichPrimeBase.md) | Accepted | 2026-12-08T20:28:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WieferichPrime.infinite_isWieferichPrimeBase) |
+| [`WieferichPrime.isWieferichPrime_iff`](dossiers/WieferichPrime.isWieferichPrime_iff.md) | Accepted | 2026-12-08T20:28:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WieferichPrime.isWieferichPrime_iff) |
+| [`WilsonPrime.infinitely_many_wilson_primes`](dossiers/WilsonPrime.infinitely_many_wilson_primes.md) | Accepted | 2026-12-08T20:28:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WilsonPrime.infinitely_many_wilson_primes) |
+| [`WolstenholmePrime.wolstenholme_prime_infinite`](dossiers/WolstenholmePrime.wolstenholme_prime_infinite.md) | Accepted | 2026-12-08T20:28:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WolstenholmePrime.wolstenholme_prime_infinite) |
+| [`ZagierMZV.zagier_upper_bound`](dossiers/ZagierMZV.zagier_upper_bound.md) | Accepted | 2026-12-08T20:28:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ZagierMZV.zagier_upper_bound) |
+| [`aist-alon-random-permutation-universality`](dossiers/aist-alon-random-permutation-universality.md) | Accepted | 2026-12-08T20:28:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-alon-random-permutation-universality) |
+| [`aist-complex-grothendieck-constant`](dossiers/aist-complex-grothendieck-constant.md) | Accepted | 2026-12-08T20:29:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-complex-grothendieck-constant) |
+| [`aist-loebl-komlos-sos-conjecture`](dossiers/aist-loebl-komlos-sos-conjecture.md) | Accepted | 2026-12-08T20:29:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-loebl-komlos-sos-conjecture) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
+| [`aist-rank-3x3-matrix-multiplication`](dossiers/aist-rank-3x3-matrix-multiplication.md) | Accepted | 2026-12-08T20:29:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-rank-3x3-matrix-multiplication) |
+| [`aist-rank-4x4-matrix-multiplication-char0`](dossiers/aist-rank-4x4-matrix-multiplication-char0.md) | Accepted | 2026-12-08T20:29:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-rank-4x4-matrix-multiplication-char0) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
 | [`arxiv-1809.06877`](dossiers/arxiv-1809.06877.md) | Accepted | 2026-12-08T17:26:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1809.06877) |
