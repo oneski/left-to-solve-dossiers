@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**2050 accepted · 0 submitted and unconfirmed · 0 rejected**
+**2075 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -984,6 +984,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`OeisA76495.conjecture`](dossiers/OeisA76495.conjecture.md) | Accepted | 2026-12-08T20:18:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA76495.conjecture) |
 | [`OeisA78680.conjecture`](dossiers/OeisA78680.conjecture.md) | Accepted | 2026-12-08T20:18:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA78680.conjecture) |
 | [`OeisA78729.conjecture`](dossiers/OeisA78729.conjecture.md) | Accepted | 2026-12-08T20:18:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA78729.conjecture) |
+| [`OeisA7918.conjecture1`](dossiers/OeisA7918.conjecture1.md) | Accepted | 2026-12-08T20:18:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA7918.conjecture1) |
+| [`OeisA7918.conjecture2`](dossiers/OeisA7918.conjecture2.md) | Accepted | 2026-12-08T20:18:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA7918.conjecture2) |
+| [`OeisA80101.conjecture`](dossiers/OeisA80101.conjecture.md) | Accepted | 2026-12-08T20:18:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA80101.conjecture) |
+| [`OeisA80326.conjecture`](dossiers/OeisA80326.conjecture.md) | Accepted | 2026-12-08T20:18:37Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA80326.conjecture) |
+| [`OeisA83753.conjecture`](dossiers/OeisA83753.conjecture.md) | Accepted | 2026-12-08T20:18:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA83753.conjecture) |
+| [`OeisA87207.conjecture`](dossiers/OeisA87207.conjecture.md) | Accepted | 2026-12-08T20:18:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA87207.conjecture) |
+| [`OeisA87455.conjecture`](dossiers/OeisA87455.conjecture.md) | Accepted | 2026-12-08T20:18:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA87455.conjecture) |
+| [`OeisA87571.conjecture`](dossiers/OeisA87571.conjecture.md) | Accepted | 2026-12-08T20:18:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA87571.conjecture) |
+| [`OeisA91591.conjecture`](dossiers/OeisA91591.conjecture.md) | Accepted | 2026-12-08T20:18:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA91591.conjecture) |
+| [`OeisA92243.conjecture2`](dossiers/OeisA92243.conjecture2.md) | Accepted | 2026-12-08T20:19:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA92243.conjecture2) |
+| [`OeisA92243.conjecture3`](dossiers/OeisA92243.conjecture3.md) | Accepted | 2026-12-08T20:19:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA92243.conjecture3) |
+| [`OeisA92243.conjecture5`](dossiers/OeisA92243.conjecture5.md) | Accepted | 2026-12-08T20:19:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA92243.conjecture5) |
+| [`OeisA93818.conjecture`](dossiers/OeisA93818.conjecture.md) | Accepted | 2026-12-08T20:19:14Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA93818.conjecture) |
+| [`OeisA945.every_prime_occurs`](dossiers/OeisA945.every_prime_occurs.md) | Accepted | 2026-12-08T20:19:18Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA945.every_prime_occurs) |
+| [`OeisA96535.conjecture`](dossiers/OeisA96535.conjecture.md) | Accepted | 2026-12-08T20:19:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA96535.conjecture) |
+| [`OpenQuantumProblem23.hasSICPOVM_56`](dossiers/OpenQuantumProblem23.hasSICPOVM_56.md) | Accepted | 2026-12-08T20:19:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_56) |
+| [`OpenQuantumProblem23.hasSICPOVM_58`](dossiers/OpenQuantumProblem23.hasSICPOVM_58.md) | Accepted | 2026-12-08T20:19:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_58) |
+| [`OpenQuantumProblem23.hasSICPOVM_59`](dossiers/OpenQuantumProblem23.hasSICPOVM_59.md) | Accepted | 2026-12-08T20:19:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_59) |
+| [`OpenQuantumProblem23.hasSICPOVM_60`](dossiers/OpenQuantumProblem23.hasSICPOVM_60.md) | Accepted | 2026-12-08T20:19:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_60) |
+| [`OpenQuantumProblem23.hasSICPOVM_64`](dossiers/OpenQuantumProblem23.hasSICPOVM_64.md) | Accepted | 2026-12-08T20:19:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_64) |
+| [`OpenQuantumProblem23.hasSICPOVM_68`](dossiers/OpenQuantumProblem23.hasSICPOVM_68.md) | Accepted | 2026-12-08T20:19:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_68) |
+| [`OpenQuantumProblem23.hasSICPOVM_69`](dossiers/OpenQuantumProblem23.hasSICPOVM_69.md) | Accepted | 2026-12-08T20:19:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_69) |
+| [`OpenQuantumProblem23.hasSICPOVM_70`](dossiers/OpenQuantumProblem23.hasSICPOVM_70.md) | Accepted | 2026-12-08T20:19:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_70) |
+| [`OpenQuantumProblem23.hasSICPOVM_71`](dossiers/OpenQuantumProblem23.hasSICPOVM_71.md) | Accepted | 2026-12-08T20:19:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_71) |
+| [`OpenQuantumProblem23.hasSICPOVM_75`](dossiers/OpenQuantumProblem23.hasSICPOVM_75.md) | Accepted | 2026-12-08T20:20:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_75) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
