@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**1074 accepted · 0 submitted and unconfirmed · 0 rejected**
+**1075 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -8,6 +8,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 
 | Dossier | Status | Last attempt (UTC) | Evidence or next step |
 | --- | --- | --- | --- |
+| [`ABC.abc`](dossiers/ABC.abc.md) | Accepted | 2026-12-08T19:02:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ABC.abc) |
 | [`aist-ovals-problem-benguria-loss`](dossiers/aist-ovals-problem-benguria-loss.md) | Accepted | 2026-12-08T17:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-ovals-problem-benguria-loss) |
 | [`arxiv-1804.06328`](dossiers/arxiv-1804.06328.md) | Accepted | 2026-12-08T17:25:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.06328) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-08T17:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
