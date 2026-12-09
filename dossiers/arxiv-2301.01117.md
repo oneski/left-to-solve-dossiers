@@ -1,8 +1,8 @@
-# arxiv-2301.01117
+## Summary
+
+**arxiv-2301.01117**
 
 **Left to Solve ID** `arxiv-2301.01117`
-
-## Summary
 
 The indexed record has no separate prose; the formal root is the Lean statement below.
 
@@ -12,9 +12,8 @@ Root statement:
 ∀ d : ℕ, 0 < d → ∀ f : Form, (∀ t ∈ f, t.i + t.j ≤ d) → reduced d f → supersolvable d f → freeCurve d f
 ```
 
-The root declaration is status `open` and is not treated as proved. [#1299816]
+The indexed root declaration is open. [#1299816]
 [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/arxiv-2301.01117.lean#L61-L62) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2301.01117)
-Frontier: openNeeded=1, ready=0, reduced=False, settled=False, progress={'open': 1, 'solved': 0, 'closed': False}.
 
 ## Reduction tree
 
@@ -25,7 +24,7 @@ The frontier response lists no intermediate `via` nodes. The open leaves below a
 Open leaves on the cheapest frontier path (1). `ready` is the wiki reuse flag, not a checked proof.
 
 - `arxiv-2301.01117` · `OMA.S_arxiv_2301_01117.main` · [#1299816] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/arxiv-2301.01117.lean#L61-L62)
-  File `statements/arxiv-2301.01117.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+  File `statements/arxiv-2301.01117.lean`.
 
 ```lean
 ∀ d : ℕ, 0 < d → ∀ f : Form, (∀ t ∈ f, t.i + t.j ≤ d) → reduced d f → supersolvable d f → freeCurve d f
@@ -42,4 +41,10 @@ The failure index for target `arxiv-2301.01117` returned no reports.
 
 Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
 
-Verification: 2026-12-09. Wiki index commit `6b0658b70e2ecb29d81e8b29ceff156f30b508ba`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-2301.01117.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-2301.01117.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+### Original verification
+
+Verified 2026-12-09. Wiki index commit `6b0658b70e2ecb29d81e8b29ceff156f30b508ba`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-2301.01117.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-2301.01117.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+
+### Prep check
+
+Wiki index for declaration citations `83251062880d8f1cc36de07b8b51e7ed4f53f169`. Checked exact root and open-leaf proof paths on upstream main `73932651abc8c600379b0ce41170b6631388b4e4`.
