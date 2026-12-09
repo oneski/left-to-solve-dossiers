@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**825 dossiers to review.**
+**820 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -13,7 +13,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | --- | ---: |
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
-| pinned source missing | 48 |
+| pinned source missing | 43 |
 | proof lead misstates Lean goal | 29 |
 | failure history changed | 22 |
 | unresolved live citation | 16 |
@@ -42,12 +42,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`arxiv-2306.17377`](dossiers/arxiv-2306.17377.md) | Grok prep | open frontier changed | Rebuild the open-goal section for the current frontier. Newly unlisted leaves: arxiv-2306.17377.R1.H1, arxiv-2306.17377.R1.H2, arxiv-2306.17377.R1.H3. Previously listed but absent: arxiv-2306.17377. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2507.12737`](dossiers/arxiv-2507.12737.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for arxiv-2507.12737. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2610.06141`](dossiers/arxiv-2610.06141.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2610.06141`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2610.06141) with Attempts and obstacles before retrying. |
-| [`Arxiv.2610.08796.exists_isPolyTime_bayesNash`](dossiers/Arxiv.2610.08796.exists_isPolyTime_bayesNash.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Arxiv.2610.08796.exists_isPolyTime_bayesNash.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`BeaverMathOlympiad.beaver_math_olympiad_problem_1`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_1.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/BeaverMathOlympiad.beaver_math_olympiad_problem_1.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`Buchi.buchi_problem`](dossiers/Buchi.buchi_problem.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Buchi.buchi_problem.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`burdzy-exit-directions-sphere-hemisphere`](dossiers/burdzy-exit-directions-sphere-hemisphere.md) | Grok submission | disallowed source link | The wiki rejected `https://sites.math.washington.edu/~[redacted].php`. Use an accepted source link for the same evidence and revalidate the Markdown. |
-| [`BusyBeaver.BB_5`](dossiers/BusyBeaver.BB_5.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/BusyBeaver.BB_5.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture`](dossiers/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`DensityHypothesis.guth_maynard_zero_density`](dossiers/DensityHypothesis.guth_maynard_zero_density.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/DensityHypothesis.guth_maynard_zero_density.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture`](dossiers/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |

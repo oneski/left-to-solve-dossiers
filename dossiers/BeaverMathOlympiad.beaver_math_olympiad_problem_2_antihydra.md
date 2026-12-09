@@ -4,9 +4,9 @@
 
 ## Summary
 
-[BMO#2](https://wiki.bbchallenge.org/wiki/Beaver_Math_Olympiad#2._Hydra_and_Antihydra) Antihydra is a sequence starting at 8, and iterating the function $$H(n) = \left\lfloor \frac {3n}2 \right\rfloor.$$ The conjecture states that the cumulative number of odd values in this sequence is never more than twice the cumulative number of even values. It is a relatively new open problem with, so it might be solvable, although seems quite hard because of its Collatz-like flavor. The underlying Collatz-like map has been studied independently in the past, see doi:[10.1017/S0017089508004655](https://doi.org/10.1017/S0017089508004655) (Corollary 4). It …
+BMO#2
 
-Root statement:
+[Catalog declaration](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Other/BeaverMathOlympiad.lean#L98) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra)
 
 ```lean
 theorem beaver_math_olympiad_problem_2_antihydra
@@ -18,70 +18,63 @@ theorem beaver_math_olympiad_problem_2_antihydra
     ∀ n, b n ≥ 0
 ```
 
-The root declaration is status `unknown` and is not treated as proved.
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra)
-Frontier: openNeeded=4, ready=0, reduced=True, settled=False, progress={'open': 7, 'solved': 1, 'closed': False}.
-
 ## Reduction tree
 
-Cheapest indexed route, root to the open leaves. Each reduction theorem derives its target from its hypotheses and does not prove the root by itself.
-
-- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1` · `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1.main` status `proved` in `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.lean`. Signature: `H1 → H2 → type_of% @BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra`. [#836815]
-- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1` · `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1.main` status `proved` in `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.lean`. Signature: `H1 → H2 → OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1.H2`. [#836812]
-- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1` · `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1.main` status `proved` in `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.lean`. Signature: `H1 → H2 → OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1.H2`. [#836804]
-- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1` · `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1_H1_R1.main` status `proved` in `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.lean`. Signature: `H1 → H2 → OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1.H1`. [#836795]
+- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.lean#L33-L37) [#836815] `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra` from `H1`, `H2`.
+  - [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H1.lean#L101-L102) [#9551] supplies `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H1`.
+  - `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.lean#L83-L96) [#836812] `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2` from `H1`, `H2`.
+    - `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.lean#L234-L355) [#836804] `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2` from `H1`, `H2`.
+      - `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.lean#L94-L102) [#836795] `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1` from `H1`, `H2`.
 
 ## Open hypotheses
 
-Open leaves on the cheapest frontier path (4). `ready` is the wiki reuse flag, not a checked proof.
-
-- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H1` · `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1.H1` · [#836810] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.lean#L73-L76)
-  File `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H1` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.lean#L73-L76) [#836810]
 
 ```lean
-∀ (a : Nat → Nat), a 0 = 8 → (∀ n, a (n + 1) = 3 * a n / 2) → ∀ n, 100000 < n → n ≤ 4 * (2 * (List.range (n - 1)).countP (fun i => a i % 4 == 0) + (List.range (n - 2)).countP (fun i => a i % 8 == 2))
+∀ (a : Nat → Nat), a 0 = 8 → (∀ n, a (n + 1) = 3 * a n / 2) →
+    ∀ n, 100000 < n → n ≤ 4 * (2 * (List.range (n - 1)).countP (fun i => a i % 4 == 0) +
+      (List.range (n - 2)).countP (fun i => a i % 8 == 2))
 ```
 
-- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H1` · `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1_H1_R1.H1` · [#836793] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.lean#L81-L84)
-  File `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H1` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.lean#L81-L84) [#836793]
 
 ```lean
-∀ (a : ℕ → ℕ), a 0 = 8 → (∀ n, a (n + 1) = 3 * a n / 2) → ∀ n, 1048576 < n → a (n - 4) % 32 = 17 → a (n - 5) % 2 ≠ 0 → 7 * n ≤ 16 * (List.range n).countP (fun i => a i % 2 == 0)
+∀ (a : ℕ → ℕ), a 0 = 8 → (∀ n, a (n + 1) = 3 * a n / 2) →
+    ∀ n, 1048576 < n → a (n - 4) % 32 = 17 → a (n - 5) % 2 ≠ 0 →
+      7 * n ≤ 16 * (List.range n).countP (fun i => a i % 2 == 0)
 ```
 
-- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H2` · `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1_H1_R1.H2` · [#836794] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.lean#L88-L92)
-  File `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.lean#L88-L92) [#836794]
 
 ```lean
-∀ (a : ℕ → ℕ), a 0 = 8 → (∀ n, a (n + 1) = 3 * a n / 2) → ∀ n, 1048576 < n → a (n - 4) % 32 = 17 → a (n - 5) % 2 ≠ 0 → 5 * n ≤ 16 * ((List.range n).countP (fun i => a i % 4 == 2) + (List.range n).countP (fun i => a i % 8 == 6))
+∀ (a : ℕ → ℕ), a 0 = 8 → (∀ n, a (n + 1) = 3 * a n / 2) →
+    ∀ n, 1048576 < n → a (n - 4) % 32 = 17 → a (n - 5) % 2 ≠ 0 →
+      5 * n ≤ 16 * ((List.range n).countP (fun i => a i % 4 == 2) +
+        (List.range n).countP (fun i => a i % 8 == 6))
 ```
 
-- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H2` · `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1.H2` · [#836803] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.lean#L228-L232)
-  File `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.lean#L228-L232) [#836803]
 
 ```lean
-∀ (a : Nat → Nat), a 0 = 8 → (∀ n, a (n + 1) = 3 * a n / 2) → ∀ n, 1048576 < n → a (n - 4) % 32 = 17 → a (n - 5) % 2 = 0 → (a (n - 6) % 2 ≠ 0 ∨ a (n - 7) % 2 ≠ 0 ∨ a (n - 8) % 2 ≠ 0) → 4 * (List.range (n - 2)).countP (fun i => a i % 8 == 1) ≤ n
+∀ (a : Nat → Nat), a 0 = 8 → (∀ n, a (n + 1) = 3 * a n / 2) →
+    ∀ n, 1048576 < n → a (n - 4) % 32 = 17 → a (n - 5) % 2 = 0 →
+      (a (n - 6) % 2 ≠ 0 ∨ a (n - 7) % 2 ≠ 0 ∨ a (n - 8) % 2 ≠ 0) →
+      4 * (List.range (n - 2)).countP (fun i => a i % 8 == 1) ≤ n
 ```
 
 ## Useful lemmas
 
-The fetched declaration pages contain no proved lemma outside the statement file. Definitions are not cited as facts.
+- [counts_at_even_endpoint](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.lean#L40-L78) [#836792]. Every odd term after the two initial even terms either starts an odd run, is the second term of one, or completes an odd triple. At an even endpoint all starts of the first two patterns are fully contained in the prefix.
+- [credit_decomposition](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.lean#L28-L69) [#836809]. The reserve is the unused credit on the last even term, up to two units.
 
 ## Attempts and obstacles
 
-Indexed failure reports for `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra` (1 fetched):
+- `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra`, report [`455a2a57c375e8d54ffba68c`](https://wiki.lefttosolve.com/api/failures?target=BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra). Strategy. direct proof attempt triage for BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra: theorem beaver_math_olympiad_problem_2_antihydra (a : ℕ → ℕ) (b : ℕ → ℤ) (a_ini : a 0 = 8) (a_rec : ∀ n, a (n + 1) = (3 * a n) / 2) (b_ini : b 0 = 0) (b_rec : ∀ n, b (n + 1) = if a n % 2 = 0 then b n + 2 else b n - 1) : ∀ n, b n ≥ 0 Breaks at. DEAD END: probe (20m) on the Antihydra target. It is the open non-halting conjecture of 1RB1RA_0LC1LE_1LD1LC_1LA0LB_1LF1RE_---0RA, not in Mathlib (exact? hits only the upstream sorry), no open PR touches the target file. The cited doi 10.1017/S0017089508004655 ("On integer sequences generated by linear maps") studies boundedness of linear combinations of x_{n+1}=floor(beta x_n+gamma), not the pari Salvage. triage only: brief/wiki/PR check recorded on desk note; target and prior dead ends in brief
 
-- kind `known_barrier`. Strategy: direct proof attempt triage for BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra: theorem beaver_math_olympiad_problem_2_antihydra (a : ℕ → ℕ) (b : ℕ → ℤ) (a_ini : a 0 = 8) (a_rec : ∀ n, a (n + 1) = (3 * a n) / 2) (b_ini : b 0 = 0) (b_rec : ∀ n, b (n + 1) = if a n % 2 = 0 then b n + 2 else b n - 1) : ∀ n, b n ≥ 0 Breaks at: DEAD END: probe (20m) on the Antihydra target. It is the open non-halting conjecture of 1RB1RA_0LC1LE_1LD1LC_1LA0LB_1LF1RE_---0RA, not in Mathlib (exact? hits only the upstream sorry), no open PR touches the target file. The cited doi 10.1017/S0017089508004655 ("On integer sequences generated by linear maps") studies boundedness of linear combinations of x_{n+1}=floor(beta x_n+gamma), not the pari
+### Proof lead
 
-In `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.lean`, these other declarations are already `proved`: `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1.count_range_succ` (proved) [#836808], `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1.credit_decomposition` (proved) [#836809]. They are siblings or supporting facts, not a proof of `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H1`.
-`BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H1` has ready=false. No reuse proof was compared.
-In `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.lean`, these other declarations are already `proved`: `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1_H1_R1.count_succ` (proved) [#836787], `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1_H1_R1.counts_at_even_endpoint` (proved) [#836792]. They are siblings or supporting facts, not a proof of `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H1`.
-`BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H1` has ready=false. No reuse proof was compared.
-In `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.lean`, these other declarations are already `proved`: `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1_H1_R1.count_succ` (proved) [#836787], `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1_H1_R1.counts_at_even_endpoint` (proved) [#836792]. They are siblings or supporting facts, not a proof of `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H2`.
-`BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H2` has ready=false. No reuse proof was compared.
-In `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.lean`, these other declarations are already `proved`: `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1.checked_prefix` (proved) [#836801], `OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_2_antihydra_R1_H2_R1_H2_R1.completed_count_succ` (proved) [#836800]. They are siblings or supporting facts, not a proof of `BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H2`.
-`BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H2` has ready=false. No reuse proof was compared.
+`BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H1`. Prove a local accounting lemma that assigns weight 2 to indices with residue 0 modulo 4 and weight 1 to those with residue 2 modulo 8, using the two distinct index cutoffs. Any proposed block argument still needs a uniform lower bound of n/4 for the total.
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove each open leaf above exactly, then the reduction theorems already on the route discharge their targets from those hypotheses. Do not treat the root conjecture as proved.
+### Source checks
 
-Verification: 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit recorded by `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.lean` is not in the indexed file list. Leaf proof paths checked against that list: proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H1.lean, proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H1.lean, proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H2.lean, proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H2.lean; present: none. Dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+Verified 2026-12-09 against wiki index `9681a5ebe2166ef749bd06d97a618c3c0bc37ab1` and [upstream proof tree](https://github.com/lefttosolve2/open-math-agents/tree/adc09a23e6642f3916e3e81aecd289b2463d0dcc/proofs), revision `adc09a23e6642f3916e3e81aecd289b2463d0dcc`. Exact proof paths checked: `proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H1.lean`, `proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H1.lean`, `proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H1.R1.H2.lean`, `proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.R1.H2.R1.H2.R1.H2.lean`, `proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.lean`.
