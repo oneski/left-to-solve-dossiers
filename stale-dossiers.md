@@ -14,17 +14,17 @@
 
 **Title**: Erdős Problem 687 — maier pomerance
 
-### [Erdos128.erdos_128](https://wiki.lefttosolve.com/api/task/Erdos128.erdos_128)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 128
-
 ### [mo-234062](https://wiki.lefttosolve.com/api/task/mo-234062)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Vanishing elementary symmetric polynomials from a system of complex equations
+
+### [Erdos128.erdos_128](https://wiki.lefttosolve.com/api/task/Erdos128.erdos_128)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 128
 
 ### [erdos-132](https://wiki.lefttosolve.com/api/task/erdos-132)
 
@@ -74,11 +74,23 @@
 
 **Title**: Erdős Problem 13 — general
 
+### [wp-1-factorization-conjecture](https://wiki.lefttosolve.com/api/task/wp-1-factorization-conjecture)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: 1-factorization conjecture
+
 ### [Erdos151.erdos_151](https://wiki.lefttosolve.com/api/task/Erdos151.erdos_151)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 151
+
+### [GoldbachConjecture.goldbach](https://wiki.lefttosolve.com/api/task/GoldbachConjecture.goldbach)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Goldbach's conjecture
 
 ### [Green14.W_3_16](https://wiki.lefttosolve.com/api/task/Green14.W_3_16)
 
@@ -103,6 +115,18 @@
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 7
+
+### [Hilbert5.hilbert_fifth_problem](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_fifth_problem)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Hilbert's fifth problem
+
+### [mse-4815847](https://wiki.lefttosolve.com/api/task/mse-4815847)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Can this be done? Split Pascal's triangle (without the $1$s) with a straight line into two regions of equal sums.
 
 ### [oeis-a087705](https://wiki.lefttosolve.com/api/task/oeis-a087705)
 
@@ -134,12 +158,6 @@
 
 **Title**: Erdős Problem 963 — ii
 
-### [mse-4815847](https://wiki.lefttosolve.com/api/task/mse-4815847)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can this be done? Split Pascal's triangle (without the $1$s) with a straight line into two regions of equal sums.
-
 ### [GracefulLabeling.graceful_tree_conjecture](https://wiki.lefttosolve.com/api/task/GracefulLabeling.graceful_tree_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -152,11 +170,23 @@
 
 **Title**: Zhi-Wei Sun's Conjecture (A287616)
 
+### [opg-a-nowhere-zero-point-in-a-linear-mapping](https://wiki.lefttosolve.com/api/task/opg-a-nowhere-zero-point-in-a-linear-mapping)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A nowhere-zero point in a linear mapping
+
 ### [TwinPrimes.twin_primes](https://wiki.lefttosolve.com/api/task/TwinPrimes.twin_primes)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Twin prime conjecture
+
+### [Constant14.c14_lower_bound_improved](https://wiki.lefttosolve.com/api/task/Constant14.c14_lower_bound_improved)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Tao's Optimization Constant 14 / Smallest $n$ for which the value of $BB(n)$ is undecidable — c14 lower bound improved
 
 ### [Erdos414.erdos_414](https://wiki.lefttosolve.com/api/task/Erdos414.erdos_414)
 
@@ -188,6 +218,18 @@
 
 **Title**: Erdős Problem 542 — only two
 
+### [Erdos835.johnson_chromaticNumber](https://wiki.lefttosolve.com/api/task/Erdos835.johnson_chromaticNumber)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 835 — johnson chromaticNumber
+
+### [oeis-a007374](https://wiki.lefttosolve.com/api/task/oeis-a007374)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A007374: Smallest k such that phi(x) = k has exactly n solutions, n>=2.
+
 ### [oeis-a085044](https://wiki.lefttosolve.com/api/task/oeis-a085044)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -206,12 +248,6 @@
 
 **Title**: Non-negativity
 
-### [oeis-a007374](https://wiki.lefttosolve.com/api/task/oeis-a007374)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A007374: Smallest k such that phi(x) = k has exactly n solutions, n>=2.
-
 ### [oeis-a034878](https://wiki.lefttosolve.com/api/task/oeis-a034878)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -223,6 +259,24 @@
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Carmichael's totient function conjecture — charmichaelTotient
+
+### [Erdos559.erdos_559.variants.draganic_petrova](https://wiki.lefttosolve.com/api/task/Erdos559.erdos_559.variants.draganic_petrova)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 559 — draganic petrova
+
+### [mo-239499](https://wiki.lefttosolve.com/api/task/mo-239499)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A proposed primality test for numbers of the form 2² + n²
+
+### [arxiv-1810.06660](https://wiki.lefttosolve.com/api/task/arxiv-1810.06660)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Connected strongly regular graphs of even order are class 1
 
 ### [Erdos1020.erdos_1020](https://wiki.lefttosolve.com/api/task/Erdos1020.erdos_1020)
 
@@ -242,6 +296,12 @@
 
 **Title**: Erdős Problem 699.
 
+### [Kakeya.kakeya_set_conjecture](https://wiki.lefttosolve.com/api/task/Kakeya.kakeya_set_conjecture)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Kakeya problem — kakeya set conjecture
+
 ### [LovaszPlummerConjecture.sheehan_conjecture](https://wiki.lefttosolve.com/api/task/LovaszPlummerConjecture.sheehan_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -253,6 +313,30 @@
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A089654: the rows `2n + 1 - 2^k`, related to a conjecture of Erdős
+
+### [OeisA7406.conjecture](https://wiki.lefttosolve.com/api/task/OeisA7406.conjecture)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Wolstenholme numbers
+
+### [Erdos210.erdos_210.variants.green_tao_odd](https://wiki.lefttosolve.com/api/task/Erdos210.erdos_210.variants.green_tao_odd)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 210 — green tao odd
+
+### [Erdos743.erdos_743.variants.almost_linear_degree](https://wiki.lefttosolve.com/api/task/Erdos743.erdos_743.variants.almost_linear_degree)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 743 — almost linear degree
+
+### [Erdos78.erdos_78](https://wiki.lefttosolve.com/api/task/Erdos78.erdos_78)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 78
 
 ### [Green69.green_69](https://wiki.lefttosolve.com/api/task/Green69.green_69)
 
@@ -266,11 +350,11 @@
 
 **Title**: Meyniel's conjecture (c. 1985).
 
-### [mo-239499](https://wiki.lefttosolve.com/api/task/mo-239499)
+### [oeis-a143935](https://wiki.lefttosolve.com/api/task/oeis-a143935)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
-**Title**: A proposed primality test for numbers of the form 2² + n²
+**Title**: oeis-a143935
 
 ### [oeis-a223732](https://wiki.lefttosolve.com/api/task/oeis-a223732)
 
@@ -283,12 +367,6 @@
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A336344: Number of k's, 1 <= k <= n where gcd(n,k) = 1, such that the continued fraction for n^2/k^2 has twice as many elements as the continued fraction for n/k.
-
-### [OeisA7406.conjecture](https://wiki.lefttosolve.com/api/task/OeisA7406.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Wolstenholme numbers
 
 ### [AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two](https://wiki.lefttosolve.com/api/task/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two)
 
@@ -320,17 +398,29 @@
 
 **Title**: Erdős Problem 552 — ii
 
+### [Erdos61.erdos_61](https://wiki.lefttosolve.com/api/task/Erdos61.erdos_61)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 61 -- Erdős–Hajnal Conjecture
+
 ### [Erdos628.erdos_628](https://wiki.lefttosolve.com/api/task/Erdos628.erdos_628)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 628
 
-### [Erdos78.erdos_78](https://wiki.lefttosolve.com/api/task/Erdos78.erdos_78)
+### [mse-3587363](https://wiki.lefttosolve.com/api/task/mse-3587363)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
-**Title**: Erdős Problem 78
+**Title**: If n! + k is a perfect power with k > 3, must n ≤ k?
+
+### [oeis-a000959](https://wiki.lefttosolve.com/api/task/oeis-a000959)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A000959: Lucky numbers
 
 ### [oeis-a007675](https://wiki.lefttosolve.com/api/task/oeis-a007675)
 
@@ -368,11 +458,23 @@
 
 **Title**: Erdős Problem 263 — i
 
-### [Erdos61.erdos_61](https://wiki.lefttosolve.com/api/task/Erdos61.erdos_61)
+### [Erdos409.erdos_409.variants.sigma_prime_termination](https://wiki.lefttosolve.com/api/task/Erdos409.erdos_409.variants.sigma_prime_termination)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
-**Title**: Erdős Problem 61 -- Erdős–Hajnal Conjecture
+**Title**: Erdős Problem 409 — sigma prime termination
+
+### [Erdos617.erdos_617](https://wiki.lefttosolve.com/api/task/Erdos617.erdos_617)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 617
+
+### [mo-297054](https://wiki.lefttosolve.com/api/task/mo-297054)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: The Krzyż conjecture
 
 ### [mo-461219](https://wiki.lefttosolve.com/api/task/mo-461219)
 
@@ -380,11 +482,11 @@
 
 **Title**: A totient divisibility condition for primality
 
-### [oeis-a000959](https://wiki.lefttosolve.com/api/task/oeis-a000959)
+### [oeis-a000041](https://wiki.lefttosolve.com/api/task/oeis-a000041)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
-**Title**: A000959: Lucky numbers
+**Title**: A000041: a(n) is the number of partitions of n (the partition numbers).
 
 ### [oeis-a014573](https://wiki.lefttosolve.com/api/task/oeis-a014573)
 
@@ -410,11 +512,11 @@
 
 **Title**: Erdős Problem 811
 
-### [Erdos617.erdos_617](https://wiki.lefttosolve.com/api/task/Erdos617.erdos_617)
+### [Erdos60.erdos_60.variants.two_copies](https://wiki.lefttosolve.com/api/task/Erdos60.erdos_60.variants.two_copies)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
-**Title**: Erdős Problem 617
+**Title**: Erdős Problem 60 — two copies
 
 ### [mo-337981](https://wiki.lefttosolve.com/api/task/mo-337981)
 
@@ -470,135 +572,33 @@
 
 **Title**: OEIS A398603 versus A093365
 
-### [Erdos208.erdos_208.variants.log_bound](https://wiki.lefttosolve.com/api/task/Erdos208.erdos_208.variants.log_bound)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 208 — log bound
-
-### [Erdos409.erdos_409.variants.sigma_prime_termination](https://wiki.lefttosolve.com/api/task/Erdos409.erdos_409.variants.sigma_prime_termination)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 409 — sigma prime termination
-
-### [Erdos60.erdos_60.variants.two_copies](https://wiki.lefttosolve.com/api/task/Erdos60.erdos_60.variants.two_copies)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 60 — two copies
-
 ### [Constant14.c14_lower_bound](https://wiki.lefttosolve.com/api/task/Constant14.c14_lower_bound)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Tao's Optimization Constant 14 / Smallest $n$ for which the value of $BB(n)$ is undecidable — c14 lower bound
 
-### [Erdos137.erdos_137](https://wiki.lefttosolve.com/api/task/Erdos137.erdos_137)
+### [EquationalTheories_677_255.Finite.Equation677_implies_Equation255](https://wiki.lefttosolve.com/api/task/EquationalTheories_677_255.Finite.Equation677_implies_Equation255)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
-**Title**: Erdős Problem 137
+**Title**: Equational Theories, Problem 8.1.
 
-### [Erdos243.erdos_243](https://wiki.lefttosolve.com/api/task/Erdos243.erdos_243)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 243
-
-### [Erdos583.erdos_583](https://wiki.lefttosolve.com/api/task/Erdos583.erdos_583)
+### [Erdos208.erdos_208.variants.log_bound](https://wiki.lefttosolve.com/api/task/Erdos208.erdos_208.variants.log_bound)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
-**Title**: Erdős Problem 583
+**Title**: Erdős Problem 208 — log bound
 
-### [Erdos949.erdos_949](https://wiki.lefttosolve.com/api/task/Erdos949.erdos_949)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 949
-
-### [Green97.green_97.variants.simkin](https://wiki.lefttosolve.com/api/task/Green97.green_97.variants.simkin)
+### [InscribedSquare.exists_inscribed_rectangle_of_smooth](https://wiki.lefttosolve.com/api/task/InscribedSquare.exists_inscribed_rectangle_of_smooth)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
-**Title**: Simkin's theorem.
+**Title**: Inscribed square problem — exists inscribed rectangle of smooth
 
-### [IrvingLeather.irving_leather_pow_two](https://wiki.lefttosolve.com/api/task/IrvingLeather.irving_leather_pow_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Irving–Leather conjecture on stable matchings — irving leather pow two
-
-### [mo-83550](https://wiki.lefttosolve.com/api/task/mo-83550)
+### [mo-179790](https://wiki.lefttosolve.com/api/task/mo-179790)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
-**Title**: Has `n² |sin n|` a limit?
-
-### [oeis-a000043](https://wiki.lefttosolve.com/api/task/oeis-a000043)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mersenne exponents and a Fermat-type congruence
-
-### [oeis-a005479](https://wiki.lefttosolve.com/api/task/oeis-a005479)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A005479: Prime Lucas numbers (cf. A000032)
-
-### [oeis-a006577](https://wiki.lefttosolve.com/api/task/oeis-a006577)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A006577: Number of halving and tripling steps to reach 1 in '3x+1' problem, or -1 if 1 is never reached.
-
-### [oeis-a033093](https://wiki.lefttosolve.com/api/task/oeis-a033093)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A033093: zeros of `n` written in all bases
-
-### [oeis-a182049](https://wiki.lefttosolve.com/api/task/oeis-a182049)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A182049: Numbers m such that m! is not pandigital in decimal representation.
-
-### [oeis-a241100](https://wiki.lefttosolve.com/api/task/oeis-a241100)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A241100: smallest `n`-digit prime with at least `n - 1` identical digits
-
-### [oeis-a242442](https://wiki.lefttosolve.com/api/task/oeis-a242442)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A242442: Ways of writing n as a sum of a triangular number, an odd square and a pentagonal number
-
-### [oeis-a273875](https://wiki.lefttosolve.com/api/task/oeis-a273875)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A273875: Number of ordered ways to write n as w^2 + x^2 + y^2 + z^2 with x*y + 2*y*z + 4*z*x a nonnegative cube, where w,x,y,z are integers with w >= 0 and x > 0.
-
-### [oeis-a373610](https://wiki.lefttosolve.com/api/task/oeis-a373610)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A373610: Positive integers that cannot be written as a sum of a practical number and an octagonal number.
-
-### [oeis-a373611](https://wiki.lefttosolve.com/api/task/oeis-a373611)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A373611: Positive integers that cannot be written as a sum of a practical number and a nonagonal number
-
-### [OeisA228425.conjecture_5](https://wiki.lefttosolve.com/api/task/OeisA228425.conjecture_5)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime — conjecture 5
+**Title**: Is the fixed point property for posets preserved by products?
 

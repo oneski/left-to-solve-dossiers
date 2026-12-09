@@ -2,36 +2,28 @@
 
 **Left to Solve ID** `wp-first-order-theories`
 
-Main-gap assertions are posed for uncountable first-order theories, AECs, and saturated models. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-first-order-theories.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-first-order-theories)
+## Summary
 
-## Reduction and accepted work
+The formal root requires three main-gap predicates universally, including the first-order uncountable-theory predicate for every signature, theory and cardinal. The Left to Solve index records an accepted root disproof. [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/wp-first-order-theories.lean#L336-L342) [#1221981] [Wiki problem](https://wiki.lefttosolve.com/p/wp-first-order-theories)
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-first-order-theories.R1.lean)
+## Reduction tree
 
-The selected route lists its open inputs below.
+The indexed root certificate is `OMA.disproof` in `proofs/wp-first-order-theories.lean`. [Pinned Lean disproof](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/proofs/wp-first-order-theories.lean#L8-L13) [#824457] This direct certificate settles the root independently of the alternative reduction.
 
-## Remaining Lean goal
+[Alternate R1 reduction](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/wp-first-order-theories.R1.lean)
 
-- `wp-first-order-theories.R1.H1` · [Lean declaration 1022383](https://wiki.lefttosolve.com/api/decl/1022383).
+## Open hypotheses
 
-```lean
-∀ (σ : FOSignature) (T : Set (FOFormula σ 0)) (card : Cardinal), mainGapFirstOrderUncountable σ T card
-```
-- `wp-first-order-theories.R1.H2` · [Lean declaration 1022384](https://wiki.lefttosolve.com/api/decl/1022384).
+The live frontier lists zero remaining hypotheses for this root. [#824457]
 
-```lean
-∀ (σ : FOSignature) (K : AEC σ) (card : Cardinal), mainGapAEC σ K card
-```
-- `wp-first-order-theories.R1.H3` · [Lean declaration 1022385](https://wiki.lefttosolve.com/api/decl/1022385).
+## Useful lemmas
 
-```lean
-∀ (σ : FOSignature) (T : Set (FOFormula σ 0)) (card : Cardinal), mainGapSaturatedCountable σ T card
-```
+Specialize the first conjunct to the empty signature, empty theory, and target cardinal zero. The predicate would then imply that the cardinality of the empty theory is strictly below zero. The contradiction refutes the exact universal statement, and the argument concerns the omitted restrictions on its quantifiers. [#824457]
 
-## Proof lead
+## Attempts and obstacles
 
-Unfold each mainGap predicate and identify its exact spectrum and cardinal hypotheses before choosing a classification theorem. Separate the first-order stability dichotomy from the AEC and saturated-model cases. A concrete next bridge is a coding lemma transferring the specified model-counting equivalence to the cardinal spectrum used by the appropriate main-gap statement. This is an unverified research lead.
+The wiki returned no recorded failed attempts for this problem. [Failure history](https://wiki.lefttosolve.com/api/failures?target=wp-first-order-theories)
 
-## Verification
+### Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-first-order-theories.lean`, `proofs/wp-first-order-theories.R1.H1.lean`, `proofs/wp-first-order-theories.R1.H2.lean`, `proofs/wp-first-order-theories.R1.H3.lean`. The checks cover the indexed declarations and exact proof paths in the supplied upstream tree snapshot. Full Lean sources were not compiled; pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-first-order-theories)
+Checked on 2026-12-09 against wiki index commit `2833412018b05ee918168e6fb62de938663c18a3` and upstream main `5f4875fc64527c55764bf81bf3989cddffb6ac46`. Checked `proofs/wp-first-order-theories.lean`, `reductions/wp-first-order-theories.R1.lean`. The accepted root disproof was read at the indexed revision and matched the upstream file byte for byte. Verification here used the accepted index and source, without a fresh Lean build.
