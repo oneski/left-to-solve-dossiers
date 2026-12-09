@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**812 dossiers to review.**
+**807 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -15,7 +15,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
 | pinned source missing | 48 |
-| failure history changed | 30 |
+| failure history changed | 25 |
 | proof lead misstates Lean goal | 29 |
 | unresolved live citation | 16 |
 | root now closed | 0 |
@@ -112,17 +112,12 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-491563`](dossiers/mo-491563.md) | Grok prep | accepted discharge unverified | Check how mo-491563.R1.H3 was discharged and cite its exact accepted proof path proofs/mo-491563.R1.H3.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-504306`](dossiers/mo-504306.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-504306. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-507347`](dossiers/mo-507347.md) | Grok prep | accepted discharge unverified | Check how mo-507347.R1.H1 was discharged and cite its exact accepted proof path proofs/mo-507347.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-514708`](dossiers/mo-514708.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for mo-514708. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-95337`](dossiers/mo-95337.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for mo-95337. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mse-3925067`](dossiers/mse-3925067.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for mse-3925067. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mse-403786`](dossiers/mse-403786.md) | Grok prep | failure history changed | Reconcile the changed failure reports for mse-403786 before submitting. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a000521`](dossiers/oeis-a000521.md) | Grok prep | upstream and index differ | Reconcile the current Lean files with the wiki frontier before submitting. Changed paths include reductions/oeis-a000521.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a002122`](dossiers/oeis-a002122.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a002122. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a002450`](dossiers/oeis-a002450.md) | Grok prep | open frontier changed | Rebuild the open-goal section for the current frontier. Newly unlisted leaves: oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1, oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2, oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3, oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H4. Previously listed but absent: none. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a007377`](dossiers/oeis-a007377.md) | Grok prep | unresolved live citation | Resolve old citation [#1008549] by exact declaration name in reductions/oeis-a007377.R1.H2.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a008848`](dossiers/oeis-a008848.md) | Grok prep | unresolved live citation | Resolve old citation [#1008879] by exact declaration name in reductions/oeis-a008848.R1.H2.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a016069`](dossiers/oeis-a016069.md) | Grok prep | accepted discharge unverified | Check how oeis-a016069.R1.H1.R1.H2 was discharged and cite its exact accepted proof path proofs/oeis-a016069.R1.H1.R1.H2.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`oeis-a030701`](dossiers/oeis-a030701.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a030701. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a083338`](dossiers/oeis-a083338.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a083338. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a084824`](dossiers/oeis-a084824.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 3 current indexed report(s) for oeis-a084824. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a087599`](dossiers/oeis-a087599.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a087599. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
