@@ -6,51 +6,57 @@
 
 The target is the Dimca–Sernesi extremality conjecture. The exact assertion below is the scope of this dossier; the surrounding catalogue question may be broader.
 
-[Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2611.25767) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2611.25767.lean).
+## Reduction and accepted work
 
-## Reduction tree
+The cheapest indexed route is the root `arxiv-2611.25767` itself. The frontier lists 1 open leaf and 0 ready reuse proofs. No reduction is indexed, so there is no accepted intermediate route.
 
-The complete fetched problem record has one statement file and one public open theorem. The route is the root `arxiv-2611.25767` itself, with no indexed reduction or accepted proof in this record. Its open declaration is `OMA.S_arxiv_2611_25767.main` [#1076523]. Thus there is no accepted intermediate result here that discharges any part of the root.
+- `statements` [`statements/arxiv-2611.25767.lean`](https://github.com/lefttosolve2/open-math-agents/blob/343f8aaeeb4fe2298b43c376de5eaef74ce9f140/statements/arxiv-2611.25767.lean), node `arxiv-2611.25767`: The Dimca–Sernesi extremality conjecture. Raw fetch at the wiki index returned 200; upstream main returned 200.
+  Still open in this file: [#1076523] `main`.
 
-## Open hypotheses
+## Remaining Lean goal
 
-The sole open leaf is `arxiv-2611.25767`, namely [OMA.S_arxiv_2611_25767.main](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L71-L71) [#1076523]. Its exact signature is:
+- Open leaf `arxiv-2611.25767`, [#1076523] `OMA.S_arxiv_2611_25767.main` ([pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/343f8aaeeb4fe2298b43c376de5eaef74ce9f140/statements/arxiv-2611.25767.lean#L71-L71), [record](https://wiki.lefttosolve.com/api/decl/1076523)). Indexed status open. Ready reuse: false.
 
 ```lean
 Conjecture
 ```
 
-All quantifiers, side conditions and conjunctions displayed here remain obligations. This open theorem is not available as a reusable fact.
+Pinned file `statements/arxiv-2611.25767.lean` downloaded at index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` has 75 lines. The declared range L71-L71 lies inside that file. The declaration name ends in `main`.
 
-## Useful lemmas
+Definitions in the indexed record, not accepted proofs:
 
-- [OMA.S_arxiv_2611_25767.CubicAmbient](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L18-L18) [#1076509] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.Form](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L19-L19) [#1076510] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.BinaryForm](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L20-L20) [#1076511] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.DerivationVector](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L21-L21) [#1076512] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.contract](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L23-L24) [#1076513] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.crossGradient](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L26-L29) [#1076514] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.SyzygyDegree](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L31-L32) [#1076515] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.MinimalSyzygy](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L34-L35) [#1076516] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.Pencil](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L37-L43) [#1076517] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.affineChart](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L45-L46) [#1076518] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.SingularInChart](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L48-L49) [#1076519] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.LocalWeightedModel](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L51-L60) [#1076520] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.DSExtremal](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L62-L66) [#1076521] is a definition, not an established lemma.
-- [OMA.S_arxiv_2611_25767.Conjecture](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/arxiv-2611.25767.lean#L68-L69) [#1076522] is a definition, not an established lemma.
-
-Proposed next step (unverified): Extract a pencil from an extremal minimal Jacobian syzygy, preserving weighted homogeneity and the analytic local-model hypotheses. A formal cross-gradient identity proves only one part of Pencil and does not construct its generators.
-
-No reuse proof is proposed: no downloaded solution has been compared or passed through the official Lean proof checker for this dossier.
+- [#1076509] `OMA.S_arxiv_2611_25767.CubicAmbient`: no indexed docstring.
+- [#1076510] `OMA.S_arxiv_2611_25767.Form`: no indexed docstring.
+- [#1076511] `OMA.S_arxiv_2611_25767.BinaryForm`: no indexed docstring.
+- [#1076512] `OMA.S_arxiv_2611_25767.DerivationVector`: no indexed docstring.
+- [#1076513] `OMA.S_arxiv_2611_25767.contract`: no indexed docstring.
+- [#1076514] `OMA.S_arxiv_2611_25767.crossGradient`: no indexed docstring.
+- 8 further definitions are in the same problem record and were not needed to name the leaf.
 
 ## Attempts and obstacles
 
-The failures endpoint returned no recorded attempts (zero items). This is evidence about the registry only, not evidence that the proposed route has succeeded or has never been tried.
+1 failure report for `arxiv-2611.25767` were read as untrusted notes. The frontier leaf is the root, so there was no further node target.
 
-The lead above is a proof plan, not a verified reduction. No new Lean proof or numerical experiment was executed here, and no conclusion is inferred from finite examples mentioned in source comments.
+- Kind `known_barrier` on 2026-12-09. Report id `c65230873b227eb88eac8741`. Reported break: open per prior team notes; no feasible proof path in triage. Reported salvage: none recorded.
 
-### Verification
+Implication: the next proof has to change the recorded break. Repeating that step on the same leaf is the obstacle these reports exist to prevent.
 
-Checked 2026-12-08. Wiki index commit: `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94`. The problem, dossier and failure records were read; the dossier endpoint reported no dossier. The complete root statement file `statements/arxiv-2611.25767.lean` was read locally and its Git blob hash matched the pinned upstream statement tree. Definitions named above belong to this statement's namespace, not a sibling sequence.
+## Proof lead
 
-Upstream main snapshot: `b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6`. The complete proof tree was checked for `proofs/arxiv-2611.25767.lean` (the root is also the leaf), and no such proof path was present. The complete reduction tree had no file for this root. [Pinned upstream statement](https://github.com/lefttosolve2/open-math-agents/blob/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/statements/arxiv-2611.25767.lean) and [wiki declaration](https://wiki.lefttosolve.com/api/decl/1076523) preserve the source route. This records the checked snapshots; pending submissions and desk availability were not checked. No claim or submission was made.
+**Alternate lead (scope checked against the indexed signature; the argument was not Lean-checked).**
+
+Leaf `arxiv-2611.25767` is declaration [#1076523]. Its indexed status is open.
+
+Replace the recorded mathematical step, which was not re-run: open per prior team notes; no feasible proof path in triage. Use only binders that appear in the indexed signature. Statement definitions, none of them proofs: `CubicAmbient` (#1076509); `Form` (#1076510); `BinaryForm` (#1076511).
+
+Verified scope: the leaf is [#1076523] in `statements/arxiv-2611.25767.lean` at wiki index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140`, not a sibling hypothesis and not a different problem that reuses a short name from this signature. Raw HTTP for that file at the index was 200, and at upstream main `5cea6c008058ad4d7992f5928593a8b9e77d2ef5` was 200. No same-statement candidate was checked in the official proof checker. No numerical search was run for this dossier. The salvage sentences above stay reports.
+
+## Verification
+
+Checked 2026-12-09 against wiki index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` (built 2026-12-09T20:19:51.217Z). The dossier endpoint returned 404. Upstream open-math-agents main was `5cea6c008058ad4d7992f5928593a8b9e77d2ef5`. Formal-conjectures upstream commit recorded by the wiki info endpoint was `9097e2f90e66d2f6244209cb1c07f7120d17ec53`; those blobs were not re-fetched.
+
+Exact root proof path `proofs/arxiv-2611.25767.lean`: index 404, main 404.
+Exact leaf proof path `proofs/arxiv-2611.25767.lean`: index 404, main 404.
+All 1 indexed file path(s) returned HTTP 200 at `343f8aaeeb4fe2298b43c376de5eaef74ce9f140`.
+
+Limits: shared-limiter reads from 2026-12-09T20:39:59Z through 2026-12-09T20:48:45Z, plus one index re-check, recorded no HTTP 503. No claim, lease, release, or proof submission was made. Desk availability and pending submissions were not checked. Declaration identifiers were re-read from this index; older numbers that do not appear here are stale. The alternate lead was not compiled.
