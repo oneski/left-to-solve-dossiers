@@ -2,9 +2,9 @@
 
 **Left to Solve ID** `LocalUniformization.local_uniformization_of_trdeg_le_three`
 
-Uniformize valuations of function fields in transcendence degrees two and three. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LocalUniformization.lean#L153) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/LocalUniformization.local_uniformization_of_trdeg_le_three)
+## Summary
 
-The catalogue root is:
+Find a regular local model dominated by the given valuation ring when the function field has transcendence degree at most three. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LocalUniformization.lean#L153) [Wiki problem](https://wiki.lefttosolve.com/api/problem/LocalUniformization.local_uniformization_of_trdeg_le_three)
 
 ```lean
 theorem local_uniformization_of_trdeg_le_three (k F : Type*) [Field k] [Field F] [Algebra k F]
@@ -13,29 +13,38 @@ theorem local_uniformization_of_trdeg_le_three (k F : Type*) [Field k] [Field F]
     𝒪.HasLocalUniformization k
 ```
 
-## Reduction and accepted work
+## Reduction tree
 
-The frontier combines the following conditional reductions. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/LocalUniformization.local_uniformization_of_trdeg_le_three.R2.lean)
+- `LocalUniformization.local_uniformization_of_trdeg_le_three.R1` derives `LocalUniformization.local_uniformization_of_trdeg_le_three` from its inputs. [#966094] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/LocalUniformization.local_uniformization_of_trdeg_le_three.R1.lean#L3722-L3928)
+- `LocalUniformization.local_uniformization_of_trdeg_le_three.R1.H2.R4` derives `LocalUniformization.local_uniformization_of_trdeg_le_three.R1.H2` from its inputs. [#966054] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/LocalUniformization.local_uniformization_of_trdeg_le_three.R1.H2.R4.lean#L130-L156)
 
-The selected route lists its open inputs below.
+## Open hypotheses
 
-## Remaining Lean goal
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/LocalUniformization.local_uniformization_of_trdeg_le_three)
 
-- `LocalUniformization.local_uniformization_of_trdeg_le_three.R2.H1` · [Lean declaration 932695](https://wiki.lefttosolve.com/api/decl/932695).
-
-```lean
-∀ (k F : Type) [Field k] [Field F] [Algebra k F] [Algebra.EssFiniteType k F] [Countable k] [Countable F] (O : ValuationSubring F) [Algebra k O] [IsScalarTower k O F], O ≠ ⊤ → Algebra.IsAlgebraic k (ResidueField O) → Algebra.trdeg k F = 2 → O.HasLocalUniformization k
-```
-- `LocalUniformization.local_uniformization_of_trdeg_le_three.R2.H2` · [Lean declaration 932696](https://wiki.lefttosolve.com/api/decl/932696).
+- `LocalUniformization.local_uniformization_of_trdeg_le_three.R1.H1` is indexed open. [#966055] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/LocalUniformization.local_uniformization_of_trdeg_le_three.R1.lean#L25-L30)
 
 ```lean
-∀ (k F : Type) [Field k] [Field F] [Algebra k F] [Algebra.EssFiniteType k F] [Countable k] [Countable F] (O : ValuationSubring F) [Algebra k O] [IsScalarTower k O F], O ≠ ⊤ → Algebra.IsAlgebraic k (ResidueField O) → Algebra.trdeg k F = 3 → O.HasLocalUniformization k
+∀ (k F : Type) [Field k] [Field F] [Algebra k F] [Algebra.EssFiniteType k F] [CharZero k] (𝒪 : ValuationSubring F) [Algebra k 𝒪] [IsScalarTower k 𝒪 F], Algebra.trdeg k (IsLocalRing.ResidueField 𝒪) + 1 < Algebra.trdeg k F → Algebra.trdeg k F ≤ 3 → 𝒪.HasLocalUniformization k
+```
+- `LocalUniformization.local_uniformization_of_trdeg_le_three.R1.H2.R4.H2` is indexed open. [#966052] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/LocalUniformization.local_uniformization_of_trdeg_le_three.R1.H2.R4.lean#L24-L29) Transcendence degree two or three.
+
+```lean
+∀ (k F : Type) [Field k] [Field F] [Algebra k F] [Algebra.EssFiniteType k F] (p : ℕ) [Fact p.Prime] [CharP k p] (𝒪 : ValuationSubring F) (_ : ∀ x : k, algebraMap k F x ∈ 𝒪), 𝒪 ≠ ⊤ → 2 ≤ Algebra.trdeg k F → Algebra.trdeg k F ≤ 3 → 𝒪.HasLocalUniformization k
 ```
 
-## Proof lead
+## Useful lemmas
 
-Separate the surface and threefold leaves and compare their residue-field algebraicity assumptions with a local-uniformization theorem. A bridge must turn a regular local model dominated by O into O.HasLocalUniformization k; do not import characteristic-zero resolution when the leaf allows arbitrary fields. This is an unverified research lead.
+- Accepted proof for `LocalUniformization.local_uniformization_of_trdeg_le_three.R1.H2.R4.H1`. [#1257462] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/LocalUniformization.local_uniformization_of_trdeg_le_three.R1.H2.R4.H1.lean#L573-L576) Transcendence degree one, but F is not a purely transcendental extension of k.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/LocalUniformization.local_uniformization_of_trdeg_le_three.lean`, `proofs/LocalUniformization.local_uniformization_of_trdeg_le_three.R2.H1.lean`, `proofs/LocalUniformization.local_uniformization_of_trdeg_le_three.R2.H2.lean`. Source evidence is the pinned declaration records and indexed accepted signatures above; full source bodies were not downloaded. The main check used the shared recursive proof-tree snapshot and exact proof paths. No candidate reuse proof was submitted or checked with `oma.sh check`; no computation or Lean verification was performed for the proposed leads. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/LocalUniformization.local_uniformization_of_trdeg_le_three)
+The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=LocalUniformization.local_uniformization_of_trdeg_le_three)
+
+### Proof lead
+
+In characteristic zero, start with a finite-type integral model with function field F, take a proper birational resolution, and use the valuative criterion to find the point dominated by 𝒪. Identify its local ring in HasLocalUniformization. In positive characteristic, use the dimension-three quasi-excellent desingularization result as a candidate and check its hypotheses for a model over the arbitrary base field k, then run the same properness and fraction-field argument. [Cossart–Piltant](https://arxiv.org/abs/1412.0868) This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/LocalUniformization.local_uniformization_of_trdeg_le_three.lean`, `proofs/LocalUniformization.local_uniformization_of_trdeg_le_three.R1.H1.lean`, `proofs/LocalUniformization.local_uniformization_of_trdeg_le_three.R1.H2.R4.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof was checked.
