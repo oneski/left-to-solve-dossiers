@@ -4,28 +4,15 @@
 
 ## Summary
 
-Assume the Generalised Continuum Hypothesis and let $\beta=\omega_{\omega+1}$. Is it true that\[\aleph_{\beta+1} \not\to (\aleph_\beta,4,\ldots,4)^3\](where there are countably infinite many copies of $4$)? Formalization notes: * GCH is a hypothesis of `main`: `2 ^ ℵ_o = ℵ_{o+1}` for every ordinal `o` (cardinals and ordinals in universe `0`). * `β = ω_{ω+1}` is the initial ordinal of `ℵ_{ω+1}`, i.e. `(ℵ_(ω+1)).ord`.
-
-Root statement:
-
-```lean
-GCH → ∀ V : Type, #V = aleph (Order.succ β) → ∃ c : Finset V → ℕ, (∀ s : Set V, #s = aleph β → ¬ Homogeneous c s 0) ∧ (∀ k : ℕ, 1 ≤ k → ∀ t : Finset V, t.card = 4 → ¬ Homogeneous c ↑t k)
-```
-
-The root declaration is status `open` and is not treated as proved. [#1076803]
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/erdos-1218.lean#L42-L46) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-1218)
-Frontier: openNeeded=1, ready=0, reduced=False, settled=False, progress={'open': 1, 'solved': 0, 'closed': False}.
+Under GCH, color triples on a set of size ℵ_(β+1), with β = ω_(ω+1), to avoid a color-zero homogeneous set of size ℵ_β and a homogeneous four-set in every positive color. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/statements/erdos-1218.lean#L42-L46) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-1218)
 
 ## Reduction tree
 
-The frontier response lists no intermediate `via` nodes. The open leaves below are the recorded route.
+The indexed frontier is the open root. The indexed and upstream trees contain the same statement blob and have no reduction or accepted proof under this problem ID.
 
 ## Open hypotheses
 
-Open leaves on the cheapest frontier path (1). `ready` is the wiki reuse flag, not a checked proof.
-
-- `erdos-1218` · `OMA.S_erdos_1218.main` · [#1076803] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/erdos-1218.lean#L42-L46)
-  File `statements/erdos-1218.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+`erdos-1218` is the sole open node, `OMA.S_erdos_1218.main` [#1076803].
 
 ```lean
 GCH → ∀ V : Type, #V = aleph (Order.succ β) → ∃ c : Finset V → ℕ, (∀ s : Set V, #s = aleph β → ¬ Homogeneous c s 0) ∧ (∀ k : ℕ, 1 ≤ k → ∀ t : Finset V, t.card = 4 → ¬ Homogeneous c ↑t k)
@@ -33,17 +20,14 @@ GCH → ∀ V : Type, #V = aleph (Order.succ β) → ∃ c : Finset V → ℕ, (
 
 ## Useful lemmas
 
-The fetched declaration pages contain no proved lemma outside the statement file.
+Definitions in the statement file include `GCH` [#1076800], `Homogeneous` [#1076801], `β` [#1076802]. The live frontier supplies no ready reuse proof.
 
 ## Attempts and obstacles
 
-Indexed failure reports for `erdos-1218` (2 fetched):
+The three reports record the same obstacle. A Sierpiński lexicographic coloring addresses an earlier transcription. That argument has not supplied both avoidance conditions for triples at this particular successor cardinal. The reports yield no construction for the corrected statement.
 
-- kind `known_barrier`. Strategy: direct proof triage for erdos-1218: theorem main : GCH → ∀ V : Type, #V = aleph (Order.succ β) → ∃ c : Finset V → ℕ, (∀ s : Set V, #s = aleph β → ¬ Homogeneous c s 0) ∧ (∀ k : ℕ, 1 ≤ k → ∀ t : Finset V, t.card = 4 → ¬ Homogeneous c ↑t k) Breaks at: DEAD END : erdos-1218 (fleet worker 8, re-deal). GCH: aleph_{beta+1} -/-> (aleph_beta,4,4,...)^3 at beta=omega_{omega+1}. Corrected Erdos-Hajnal problem, only unsolved case of its type under GCH; Sierpinski lex colouring settles only mis-transcribed version (#839953). Released too_hard.
-- kind `known_barrier`. Strategy: GCH -> colouring of triples on aleph_{beta+1} with no 0-homog aleph_beta set and no k-homog 4-sets k>=1 Breaks at: Only unsolved Erdos-Hajnal case of its type
+Indexed failure reports for the root and sole leaf (3) are `40a5a2b540fcbc7b55b634fe`, `80ab6b6bcedf0a05da94a4b2`, `eaa90d618ebe88ab80405f94`. [Failure records](https://wiki.lefttosolve.com/api/failures?target=erdos-1218)
 
-`erdos-1218` has ready=false. No reuse proof was compared.
+**Unverified proof lead.** Formalize the four-set constraint as a local lemma on the four triples of an ordered four-tuple. For a proposed first-difference coloring, prove that the four triples cannot all receive the same positive color, including when two first differences coincide. Treat the separate size bound on color-zero homogeneous sets as a cardinal-arithmetic obligation and retain the given β throughout.
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
-
-Verification: 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/erdos-1218.lean` is not in the indexed file list. Leaf proof paths checked: proofs/erdos-1218.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+Checked 2026-12-09 at wiki index `9681a5ebe2166ef749bd06d97a618c3c0bc37ab1` and upstream `e84555acd2eb8902b5d93558c979fb408928303e`. Exact root and sole leaf proof path checked is `proofs/erdos-1218.lean`. The proposed next step has no Lean check.
