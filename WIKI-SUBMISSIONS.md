@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**8440 accepted · 0 submitted and unconfirmed · 0 rejected**
+**8442 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -8291,6 +8291,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`wp-bochner-riesz-conjecture`](dossiers/wp-bochner-riesz-conjecture.md) | Accepted | 2026-12-09T04:34:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-bochner-riesz-conjecture) |
 | [`wp-bombieri-lang-conjecture`](dossiers/wp-bombieri-lang-conjecture.md) | Accepted | 2026-12-08T18:51:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-bombieri-lang-conjecture) |
 | [`wp-borel-conjecture`](dossiers/wp-borel-conjecture.md) | Accepted | 2026-12-09T04:34:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-borel-conjecture) |
+| [`wp-brouwer-s-conjecture`](dossiers/wp-brouwer-s-conjecture.md) | Accepted | 2026-12-09T18:02:57.416Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-brouwer-s-conjecture) |
 | [`wp-can-a-discrete-logarithm-be-computed-in-polynomial-time`](dossiers/wp-can-a-discrete-logarithm-be-computed-in-polynomial-time.md) | Accepted | 2026-12-09T04:34:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-can-a-discrete-logarithm-be-computed-in-polynomial-time) |
 | [`wp-can-every-integer-be-written-as-a-sum-of-four-perfect-cubes`](dossiers/wp-can-every-integer-be-written-as-a-sum-of-four-perfect-cubes.md) | Accepted | 2026-12-09T04:34:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-can-every-integer-be-written-as-a-sum-of-four-perfect-cubes) |
 | [`wp-catalan-dickson-conjecture-on-aliquot-sequences`](dossiers/wp-catalan-dickson-conjecture-on-aliquot-sequences.md) | Accepted | 2026-12-09T04:34:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-catalan-dickson-conjecture-on-aliquot-sequences) |
@@ -8332,6 +8333,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`wp-finding-matching-upper-and-lower-bounds-for-k-sets-and-halving-lines`](dossiers/wp-finding-matching-upper-and-lower-bounds-for-k-sets-and-halving-lines.md) | Accepted | 2026-12-09T06:36:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-finding-matching-upper-and-lower-bounds-for-k-sets-and-halving-lines) |
 | [`wp-finite-lattice-representation-problem`](dossiers/wp-finite-lattice-representation-problem.md) | Accepted | 2026-12-08T18:51:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-finite-lattice-representation-problem) |
 | [`wp-first-move-advantage-in-chess`](dossiers/wp-first-move-advantage-in-chess.md) | Accepted | 2026-12-09T06:11:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-first-move-advantage-in-chess) |
+| [`wp-first-order-theories`](dossiers/wp-first-order-theories.md) | Accepted | 2026-12-09T18:03:08.648Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-first-order-theories) |
 | [`wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold`](dossiers/wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold.md) | Accepted | 2026-12-09T04:36:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold) |
 | [`wp-fujita-conjecture`](dossiers/wp-fujita-conjecture.md) | Accepted | 2026-12-09T04:36:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-fujita-conjecture) |
 | [`wp-generalized-riemann-hypothesis-for-selberg-class`](dossiers/wp-generalized-riemann-hypothesis-for-selberg-class.md) | Accepted | 2026-12-09T04:36:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-generalized-riemann-hypothesis-for-selberg-class) |
