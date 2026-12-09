@@ -4,9 +4,12 @@
 
 ## Summary
 
-Let $\phi(n)$ be the Euler totient function and $\phi_k(n)$ be the iterated $\phi$ function, so that $\phi_1(n)=\phi(n)$ and $\phi_k(n)=\phi(\phi_{k-1}(n))$. Let $$f(n) = \min\{k : \phi_k(n)=1\}.$$ Does $f(n)/\log n$ have a distribution function? We ask for a distribution function $F$ (non-decreasing, with $F(-\infty) = 0$ and $F(+\infty) = 1$) such that, for every continuity point $c$ of $F$, the set $\{n : f(n)/\log n \leq c\}$ has natural density $F(c)$. For $n \leq 1$ the quotient is $0$ in Lean, which does not affect densities. Erdős, Granville, Pomerance and Spiro [EGPS90] proved that the answer is yes, conditional on a form of the Elliott–Halberstam conjecture.
+Let $\phi(n)$ be the Euler totient function and $\phi_k(n)$ be the iterated $\phi$ function, so
+that $\phi_1(n)=\phi(n)$ and $\phi_k(n)=\phi(\phi_{k-1}(n))$. Let
+$$f(n) = \min\{k : \phi_k(n)=1\}.$$
+Does $f(n)/\log n$ have a distribution function?
 
-Root statement:
+[Catalog declaration](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/408.lean#L118) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos408.erdos_408.parts.i)
 
 ```lean
 theorem erdos_408.parts.i :
@@ -15,29 +18,19 @@ theorem erdos_408.parts.i :
         {n : ℕ | (f n : ℝ) / Real.log n ≤ c}.HasDensity (F c)
 ```
 
-The root declaration is status `unknown` and is not treated as proved.
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/Erdos408.erdos_408.parts.i.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos408.erdos_408.parts.i)
-Frontier: openNeeded=2, ready=0, reduced=True, settled=False, progress={'open': 2, 'solved': 0, 'closed': False}.
-
 ## Reduction tree
 
-Cheapest indexed route. Each reduction theorem derives its target from its hypotheses and does not prove the root by itself.
-
-- `Erdos408.erdos_408.parts.i.R1` · `OMA.R_Erdos408_erdos_408_parts_i_R1.main` status `proved` in `reductions/Erdos408.erdos_408.parts.i.R1.lean`. Signature: `H1 → H2 → type_of% @Erdos408.erdos_408.parts.i`. [#1287167]
+- `Erdos408.erdos_408.parts.i.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/Erdos408.erdos_408.parts.i.R1.lean#L27-L134) [#1287167] `Erdos408.erdos_408.parts.i` from `H1`, `H2`.
 
 ## Open hypotheses
 
-Open leaves on the cheapest frontier path (2). `ready` is the wiki reuse flag, not a checked proof.
-
-- `Erdos408.erdos_408.parts.i.R1.H1` · `OMA.R_Erdos408_erdos_408_parts_i_R1.H1` · [#1287165] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos408.erdos_408.parts.i.R1.lean#L21-L22)
-  File `reductions/Erdos408.erdos_408.parts.i.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+- `Erdos408.erdos_408.parts.i.R1.H1` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/Erdos408.erdos_408.parts.i.R1.lean#L21-L22) [#1287165]
 
 ```lean
 ∀ q : ℚ, ∃ d : ℝ, {n : ℕ | (Erdos408.f n : ℝ) / Real.log n ≤ (q : ℝ)}.HasDensity d
 ```
 
-- `Erdos408.erdos_408.parts.i.R1.H2` · `OMA.R_Erdos408_erdos_408_parts_i_R1.H2` · [#1287166] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos408.erdos_408.parts.i.R1.lean#L24-L25)
-  File `reductions/Erdos408.erdos_408.parts.i.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+- `Erdos408.erdos_408.parts.i.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/Erdos408.erdos_408.parts.i.R1.lean#L24-L25) [#1287166]
 
 ```lean
 ∃ M : ℝ, ∀ n : ℕ, 2 ≤ n → (Erdos408.f n : ℝ) ≤ M * Real.log n
@@ -45,16 +38,16 @@ Open leaves on the cheapest frontier path (2). `ready` is the wiki reuse flag, n
 
 ## Useful lemmas
 
-Proved lemmas on or beside this route. Status `proved` is a checked Lean fact and does not close an open leaf.
-
-- `OMA.R_Erdos408_erdos_408_parts_i_R1.partialDensity_mono` in `reductions/Erdos408.erdos_408.parts.i.R1.lean` status `proved`. `{A B : Set ℕ} (h : A ⊆ B) (b : ℕ) : A.partialDensity Set.univ b ≤ B.partialDensity Set.univ b` [#1287164]
+The pinned route gives the checked local lemmas and their import context.
 
 ## Attempts and obstacles
 
-The failure index for target `Erdos408.erdos_408.parts.i` returned no reports.
-`Erdos408.erdos_408.parts.i.R1.H1` has ready=false. No reuse proof was compared.
-`Erdos408.erdos_408.parts.i.R1.H2` has ready=false. No reuse proof was compared.
+The wiki failure index returned no reports for the root or the listed open hypotheses.
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
+### Proof lead
 
-Verification: 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/Erdos408.erdos_408.parts.i.lean` is not in the indexed file list. Leaf proof paths checked: proofs/Erdos408.erdos_408.parts.i.R1.H1.lean, proofs/Erdos408.erdos_408.parts.i.R1.H2.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+`Erdos408.erdos_408.parts.i.R1.H2`. Open the catalog definition of f and bound its admissible indices by a logarithmic function. Isolate the passage from a bound in an integer logarithm base to M times Real.log n for all n ≥ 2.
+
+### Source checks
+
+Verified 2026-12-09 against wiki index `9681a5ebe2166ef749bd06d97a618c3c0bc37ab1` and [upstream proof tree](https://github.com/lefttosolve2/open-math-agents/tree/adc09a23e6642f3916e3e81aecd289b2463d0dcc/proofs), revision `adc09a23e6642f3916e3e81aecd289b2463d0dcc`. Exact proof paths checked: `proofs/Erdos408.erdos_408.parts.i.R1.H1.lean`, `proofs/Erdos408.erdos_408.parts.i.R1.H2.lean`, `proofs/Erdos408.erdos_408.parts.i.lean`.

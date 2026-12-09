@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**815 dossiers to review.**
+**810 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -13,7 +13,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | --- | ---: |
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
-| pinned source missing | 38 |
+| pinned source missing | 33 |
 | proof lead misstates Lean goal | 29 |
 | failure history changed | 22 |
 | unresolved live citation | 16 |
@@ -44,12 +44,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`arxiv-2610.06141`](dossiers/arxiv-2610.06141.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2610.06141`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2610.06141) with Attempts and obstacles before retrying. |
 | [`burdzy-exit-directions-sphere-hemisphere`](dossiers/burdzy-exit-directions-sphere-hemisphere.md) | Grok submission | disallowed source link | The wiki rejected `https://sites.math.washington.edu/~[redacted].php`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`erdos-796`](dossiers/erdos-796.md) | Grok prep | unresolved live citation | Resolve old citation [#994052] by exact declaration name in reductions/erdos-796.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`Erdos19.erdos_19`](dossiers/Erdos19.erdos_19.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Erdos19.erdos_19.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`Erdos408.erdos_408.parts.i`](dossiers/Erdos408.erdos_408.parts.i.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Erdos408.erdos_408.parts.i.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Erdos470.erdos_470.variants.odd_weird_10_pow_21`](dossiers/Erdos470.erdos_470.variants.odd_weird_10_pow_21.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Erdos470.erdos_470.variants.odd_weird_10_pow_21.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`Erdos49.erdos_49.variants.primes_maximal`](dossiers/Erdos49.erdos_49.variants.primes_maximal.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Erdos49.erdos_49.variants.primes_maximal.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`Erdos680.erdos_680.parts.i`](dossiers/Erdos680.erdos_680.parts.i.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Erdos680.erdos_680.parts.i.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`Erdos891.erdos_891.variants.case_k_2`](dossiers/Erdos891.erdos_891.variants.case_k_2.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Erdos891.erdos_891.variants.case_k_2.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`EswarathasanLevineConjecture.eswarathasan_levine_harmonic_primes_infinite`](dossiers/EswarathasanLevineConjecture.eswarathasan_levine_harmonic_primes_infinite.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/EswarathasanLevineConjecture.eswarathasan_levine_harmonic_primes_infinite.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Goormaghtigh.goormaghtigh_conjecture`](dossiers/Goormaghtigh.goormaghtigh_conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Goormaghtigh.goormaghtigh_conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Green50.green_50`](dossiers/Green50.green_50.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/Green50.green_50) Latest batch finding: upstream 9ef1a679f7 contains proofs/Green50.green_50.R1.H2.R1.H1.lean; wiki frontier reconciliation pending. |
