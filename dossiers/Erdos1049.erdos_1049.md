@@ -2,36 +2,43 @@
 
 **Left to Solve ID** `Erdos1049.erdos_1049`
 
-Study irrationality through a divisor-sum generating series. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1049.lean#L43) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1049.erdos_1049)
+## Summary
 
-## Reduction and accepted work
-
-The selected conditional route is [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos1049.erdos_1049.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos1049.erdos_1049.R1.H2.R1.lean). Each reduction derives its parent from its hypotheses; the remaining inputs are listed below.
-
-- [Erdos1049.erdos_1049.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/Erdos1049.erdos_1049.R1.H1.lean): Erdős (1948): the integer case.
-
-## Remaining Lean goal
-
-**`Erdos1049.erdos_1049.R1.H2.R1.H1`** — [declaration 820780](https://wiki.lefttosolve.com/api/decl/820780).
-
-A uniform one-sided tail estimate for the divisor generating series.
+The Lambert series at any rational parameter greater than one should be irrational. The residual branch concerns reciprocal arguments b/a with 1<b<a. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1049.lean#L43) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1049.erdos_1049)
 
 ```lean
-∀ r : ℝ, 0 < r → r < 1 → ∀ N : ℕ, let f : ℕ → ℝ := fun n => ((n + 1).divisors.card : ℝ) * r ^ (n + 1) let R := (∑' n, f n) - ∑ n ∈ Finset.range N, f n 0 ≤ R ∧ R ≤ (N + 1 : ℝ) * r ^ (N + 1) / (1 - r) ^ 2
+theorem erdos_1049 :
+    ∀ t : ℚ, t > 1 → Irrational (∑' n : ℕ+, 1 / ((t : ℝ) ^ (n : ℕ) - 1))
 ```
 
-**`Erdos1049.erdos_1049.R1.H2.R1.H2`** — [declaration 820782](https://wiki.lefttosolve.com/api/decl/820782).
+## Reduction tree
 
-A finite residue certificate for each candidate denominator `d`.
+- `Erdos1049.erdos_1049.R1` derives `Erdos1049.erdos_1049` from its inputs. [#852213] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1049.erdos_1049.R1.lean#L30-L41)
+- `Erdos1049.erdos_1049.R1.H2.R1` derives `Erdos1049.erdos_1049.R1.H2` from its inputs. [#852210] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1049.erdos_1049.R1.H2.R1.lean#L43-L119)
+
+## Open hypotheses
+
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1049.erdos_1049)
+
+- `Erdos1049.erdos_1049.R1.H2.R1.H2` is indexed open. [#852208] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1049.erdos_1049.R1.H2.R1.lean#L24-L28) A finite residue certificate for each candidate denominator `d`.
 
 ```lean
 ∀ a b : ℤ, 1 < b → b < a → a.natAbs.Coprime b.natAbs → ∀ d : ℤ, 0 < d → ∃ N : ℕ, d * (N + 1 : ℤ) * b ^ (N + 1) * a < (a - b) ^ 2 * ((-(d * scaledPartial a b N)) % a ^ N)
 ```
 
-## Proof lead
+## Useful lemmas
 
-Prove the tail estimate by bounding the divisor count by the index and summing a differentiated geometric series. The second leaf needs a separate modular lower bound for scaledPartial; a real tail bound alone does not ensure the displayed residue is large. This is an unverified research lead; no computation or Lean proof was run for this dossier.
+- Accepted proof for `Erdos1049.erdos_1049.R1.H1`. [#43165] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Erdos1049.erdos_1049.R1.H1.lean#L1150-L1153) Erdős (1948): the integer case.
+- Accepted proof for `Erdos1049.erdos_1049.R1.H2.R1.H1`. [#1273742] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Erdos1049.erdos_1049.R1.H2.R1.H1.lean#L14-L89) A uniform one-sided tail estimate for the divisor generating series.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier, and the repository destination was absent before writing. Upstream `main` revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/Erdos1049.erdos_1049.lean`, `proofs/Erdos1049.erdos_1049.R1.H2.R1.H1.lean`, `proofs/Erdos1049.erdos_1049.R1.H2.R1.H2.lean`. Evidence comprises the cached problem/declaration records, pinned reduction links, and the complete upstream proof-tree listing; full Lean source bodies were not downloaded or compiled. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1049.erdos_1049)
+The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos1049.erdos_1049)
+
+### Proof lead
+
+Prove the integer recurrence for scaledPartial a b (N+1) from its definition and use it to track the residue of −d times the partial sum modulo a^N. The missing lemma must find some N with the residue exceeding the indexed geometric tail after scaling. The accepted tail estimate lets this arithmetic question be treated without redoing the real series bound. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Erdos1049.erdos_1049.lean`, `proofs/Erdos1049.erdos_1049.R1.H2.R1.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
