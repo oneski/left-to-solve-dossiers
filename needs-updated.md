@@ -15,16 +15,17 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
 | pinned source missing | 48 |
-| failure history changed | 3 |
 | proof lead misstates Lean goal | 29 |
 | unresolved live citation | 16 |
-| root now closed | 0 |
 | accepted discharge unverified | 11 |
 | exact proof path now present | 9 |
 | open frontier changed | 9 |
 | upstream and index differ | 2 |
+| pending upstream reduction | 1 |
 | pinned source identity | 1 |
+| prize exclusion | 1 |
 | root declaration unverified | 1 |
+| root now closed | 1 |
 
 ## Dossiers
 
@@ -113,7 +114,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-504306`](dossiers/mo-504306.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-504306. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-507347`](dossiers/mo-507347.md) | Grok prep | accepted discharge unverified | Check how mo-507347.R1.H1 was discharged and cite its exact accepted proof path proofs/mo-507347.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a000521`](dossiers/oeis-a000521.md) | Grok prep | upstream and index differ | Reconcile the current Lean files with the wiki frontier before submitting. Changed paths include reductions/oeis-a000521.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`oeis-a002122`](dossiers/oeis-a002122.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a002122. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
+| [`oeis-a002122`](dossiers/oeis-a002122.md) | Grok prep | root now closed | The current frontier is settled and the root has an [accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/proofs/oeis-a002122.lean#L1407-L1408). Prepare a closed-root dossier and recheck wiki eligibility before submitting. |
 | [`oeis-a002450`](dossiers/oeis-a002450.md) | Grok prep | open frontier changed | Rebuild the open-goal section for the current frontier. Newly unlisted leaves: oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1, oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2, oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3, oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H4. Previously listed but absent: none. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a007377`](dossiers/oeis-a007377.md) | Grok prep | unresolved live citation | Resolve old citation [#1008549] by exact declaration name in reductions/oeis-a007377.R1.H2.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a008848`](dossiers/oeis-a008848.md) | Grok prep | unresolved live citation | Resolve old citation [#1008879] by exact declaration name in reductions/oeis-a008848.R1.H2.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
@@ -705,7 +706,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`opg-jones-conjecture`](dossiers/opg-jones-conjecture.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=opg-jones-conjecture) and update the dossier’s obstacles and proof lead. |
 | [`opg-kneser-poulsen-conjecture`](dossiers/opg-kneser-poulsen-conjecture.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/opg-kneser-poulsen-conjecture) |
 | [`opg-linear-hypergraphs-with-dimension-3`](dossiers/opg-linear-hypergraphs-with-dimension-3.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=opg-linear-hypergraphs-with-dimension-3) and update the dossier’s obstacles and proof lead. |
-| [`opg-minimum-number-of-transitive-subtournaments-of-order-3-in-a-tournament`](dossiers/opg-minimum-number-of-transitive-subtournaments-of-order-3-in-a-tournament.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for opg-minimum-number-of-transitive-subtournaments-of-order-3-in-a-tournament. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
+| [`opg-minimum-number-of-transitive-subtournaments-of-order-3-in-a-tournament`](dossiers/opg-minimum-number-of-transitive-subtournaments-of-order-3-in-a-tournament.md) | Grok prep | pending upstream reduction | Open [PR #224615](https://github.com/lefttosolve2/open-math-agents/pull/224615) proposes R1 and its first hypothesis. Recheck the live frontier after the PR is resolved before revising or submitting. |
 | [`opg-monochromatoc-reachability-in-arc-colored-digraphs`](dossiers/opg-monochromatoc-reachability-in-arc-colored-digraphs.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/opg-monochromatoc-reachability-in-arc-colored-digraphs) |
 | [`opg-mso-alternation-hierarchy-over-pictures`](dossiers/opg-mso-alternation-hierarchy-over-pictures.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/opg-mso-alternation-hierarchy-over-pictures) |
 | [`opg-negative-association-in-uniform-forests`](dossiers/opg-negative-association-in-uniform-forests.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=opg-negative-association-in-uniform-forests) and update the dossier’s obstacles and proof lead. |
@@ -778,7 +779,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`wp-in-parallelohedron`](dossiers/wp-in-parallelohedron.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-in-parallelohedron) and update the dossier’s obstacles and proof lead. |
 | [`wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever`](dossiers/wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever) and update the dossier’s obstacles and proof lead. |
 | [`wp-is-oca-the-open-coloring-axiom-consistent-with-2-aleph-0-aleph-2`](dossiers/wp-is-oca-the-open-coloring-axiom-consistent-with-2-aleph-0-aleph-2.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-is-oca-the-open-coloring-axiom-consistent-with-2-aleph-0-aleph-2) and update the dossier’s obstacles and proof lead. |
-| [`wp-is-there-a-covering-system-with-odd-distinct-moduli`](dossiers/wp-is-there-a-covering-system-with-odd-distinct-moduli.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for wp-is-there-a-covering-system-with-odd-distinct-moduli. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
+| [`wp-is-there-a-covering-system-with-odd-distinct-moduli`](dossiers/wp-is-there-a-covering-system-with-odd-distinct-moduli.md) | Grok prep | prize exclusion | The [indexed failure reports](https://wiki.lefttosolve.com/api/failures?target=wp-is-there-a-covering-system-with-odd-distinct-moduli) identify this as an alias of the owner-excluded Erdős #7 prize problem. Keep it out of the submission queue while the exclusion applies. |
 | [`wp-isomorphism-problem-of-coxeter-groups`](dossiers/wp-isomorphism-problem-of-coxeter-groups.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-isomorphism-problem-of-coxeter-groups) and update the dossier’s obstacles and proof lead. |
 | [`wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon`](dossiers/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon) |
 | [`wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio`](dossiers/wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio) |
