@@ -2,36 +2,42 @@
 
 **Left to Solve ID** `BalancedPrimes.balanced_primes_order`
 
-The conjecture asks for balanced prime configurations of arbitrary order. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BalancedPrimes.lean#L47) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BalancedPrimes.balanced_primes_order)
+## Summary
 
-Root assertion: `theorem balanced_primes_order :
-    ∀ k > 0, {n : ℕ | k ≤ n ∧ 2 * k * Nat.nth Prime n = ∑ i ∈ .Ioc 0 k,
-      ((n - i).nth Prime + (n + i).nth Prime)}.Infinite`.
-
-## Reduction and accepted work
-
-R1 separates a CRT-style covering construction with admissibility from arbitrarily large simultaneous prime values of the resulting admissible linear forms. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/BalancedPrimes.balanced_primes_order.R1.lean)
-
-The selected route lists its open inputs below.
-
-## Remaining Lean goal
-
-- `BalancedPrimes.balanced_primes_order.R1.H1` · [Lean declaration 804327](https://wiki.lefttosolve.com/api/decl/804327). [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/BalancedPrimes.balanced_primes_order.R1.lean#L19-L21). A residue class blocks every unmarked offset while preserving local admissibility of all the marked linear forms.
+For every positive order k there should be infinitely many primes equal to the mean of the k preceding and k following primes. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BalancedPrimes.lean#L47) [Wiki problem](https://wiki.lefttosolve.com/api/problem/BalancedPrimes.balanced_primes_order)
 
 ```lean
-∀ s : ℕ, ∃ d M r : ℕ, 0 < d ∧ 0 < M ∧ (∀ h ≤ s*d, ¬ d ∣ h → ∃ q : ℕ, q.Prime ∧ q ∣ M ∧ q ∣ r+h ∧ q ≤ r) ∧ (∀ q : ℕ, q.Prime → ∃ t : ℕ, ∀ j ≤ s, ¬ q ∣ M*t+r+j*d)
+theorem balanced_primes_order :
+    ∀ k > 0, {n : ℕ | k ≤ n ∧ 2 * k * Nat.nth Prime n = ∑ i ∈ .Ioc 0 k,
+      ((n - i).nth Prime + (n + i).nth Prime)}.Infinite
 ```
 
-- `BalancedPrimes.balanced_primes_order.R1.H2` · [Lean declaration 804328](https://wiki.lefttosolve.com/api/decl/804328). [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/BalancedPrimes.balanced_primes_order.R1.lean#L24-L26). Dickson's conjecture restricted to parallel linear forms in arithmetic progression.
+## Reduction tree
+
+- `BalancedPrimes.balanced_primes_order.R1` derives `BalancedPrimes.balanced_primes_order` from its inputs. [#834798] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/BalancedPrimes.balanced_primes_order.R1.lean#L113-L114)
+
+## Open hypotheses
+
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/BalancedPrimes.balanced_primes_order)
+
+- `BalancedPrimes.balanced_primes_order.R1.H2` is indexed open. [#834794] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/BalancedPrimes.balanced_primes_order.R1.lean#L24-L26) Dickson's conjecture restricted to parallel linear forms in arithmetic progression.
 
 ```lean
 ∀ s d M r : ℕ, 0 < d → 0 < M → (∀ q : ℕ, q.Prime → ∃ t : ℕ, ∀ j ≤ s, ¬ q ∣ M*t+r+j*d) → ∀ B : ℕ, ∃ t ≥ B, ∀ j ≤ s, (M*t+r+j*d).Prime
 ```
 
-## Proof lead
+## Useful lemmas
 
-For H1, assign a separate auxiliary prime to each unwanted intermediate offset and solve the resulting CRT system while retaining admissibility of the desired forms. H2 is the simultaneous-primality step for an admissible family of linear forms. The CRT construction only excludes unwanted primes; it does not provide the prime tuple demanded by H2. This is an unverified research lead.
+- Accepted proof for `BalancedPrimes.balanced_primes_order.R1.H1`. [#9231] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/BalancedPrimes.balanced_primes_order.R1.H1.lean#L14-L152) A residue class blocks every unmarked offset while preserving local admissibility of all the marked linear forms.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/BalancedPrimes.balanced_primes_order.lean`, `proofs/BalancedPrimes.balanced_primes_order.R1.H1.lean`, `proofs/BalancedPrimes.balanced_primes_order.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths; they do not establish desk availability or absence of pending submissions. No Lean proof was compiled or computation certified for this dossier. [Frontier](https://wiki.lefttosolve.com/api/frontier/BalancedPrimes.balanced_primes_order)
+The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=BalancedPrimes.balanced_primes_order)
+
+### Proof lead
+
+The remaining input is an all-prime block for the finite admissible arithmetic system M t+r+j d. To reduce it to the prime-tuples conjecture, establish that the displayed local condition is exactly admissibility for the family indexed by j≤s, and that the positive coefficient M makes infinitely many witnesses equivalent to the for-every-B statement. A theorem supplying arbitrarily long prime progressions with free common difference does not give this fixed system. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/BalancedPrimes.balanced_primes_order.lean`, `proofs/BalancedPrimes.balanced_primes_order.R1.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.

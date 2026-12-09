@@ -4,44 +4,38 @@
 
 ## Summary
 
-For algebraic real numbers of degree greater than two, prove that every convergent rational approximation has error times denominator squared times log denominator tending to infinity.
+For an algebraic real of degree greater than two, the displayed logarithm-weighted quadratic approximation error should diverge along every rational approximation sequence converging to it. [#1068483] [Pinned root](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/arxiv-2208.14359.lean#L11-L18) [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2208.14359)
 
-[Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2208.14359) · [Pinned complete Lean source](https://github.com/lefttosolve2/open-math-agents/blob/e60c9d82eabedc3729259f45cccb2a38a0ab94a3/statements/arxiv-2208.14359.lean). Source comments describe context; the formal target below controls the task.
+```lean
+∀ a : ℝ, IsAlgebraic ℚ a → 2 < (minpoly ℚ a).natDegree → ∀ (A : ℕ → ℤ) (B : ℕ → ℕ), (∀ n, 0 < B n) → Tendsto (approximation A B) atTop (nhds a) → Tendsto (fun n : ℕ => |a - approximation A B n| * (B n : ℝ) ^ 2 * Real.log (B n : ℝ)) atTop atTop
+```
 
 ## Reduction tree
 
-The live problem record has one file, `statements/arxiv-2208.14359.lean`, and one open root theorem [#1066387]. There is no indexed reduction branch or accepted proof in this record. The route is therefore the root `arxiv-2208.14359` itself; proving a special case does not close it.
+The current frontier points directly to the root declaration.
 
 ## Open hypotheses
 
-Exact open node: `arxiv-2208.14359`. Declaration `OMA.S_arxiv_2208_14359.main` [#1066387] ([wiki declaration](https://wiki.lefttosolve.com/api/decl/1066387), [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2208.14359.lean#L11-L18)). The complete signature from the hash-matched source is:
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2208.14359)
+
+- `arxiv-2208.14359` is indexed open. [#1068483] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/arxiv-2208.14359.lean#L11-L18) Conjecture C3 on logarithmically normalized approximation of nonquadratic algebraic reals.
 
 ```lean
-theorem main :
-    ∀ a : ℝ, IsAlgebraic ℚ a → 2 < (minpoly ℚ a).natDegree →
-      ∀ (A : ℕ → ℤ) (B : ℕ → ℕ), (∀ n, 0 < B n) →
-        Tendsto (approximation A B) atTop (nhds a) →
-          Tendsto (fun n : ℕ =>
-            |a - approximation A B n| * (B n : ℝ) ^ 2 * Real.log (B n : ℝ))
-            atTop atTop
+∀ a : ℝ, IsAlgebraic ℚ a → 2 < (minpoly ℚ a).natDegree → ∀ (A : ℕ → ℤ) (B : ℕ → ℕ), (∀ n, 0 < B n) → Tendsto (approximation A B) atTop (nhds a) → Tendsto (fun n : ℕ => |a - approximation A B n| * (B n : ℝ) ^ 2 * Real.log (B n : ℝ)) atTop atTop
 ```
-
-All short names in this signature refer to the namespace and definitions in the linked source, not to similarly named sequences in other problems.
 
 ## Useful lemmas
 
-- [#1066386] `OMA.S_arxiv_2208_14359.approximation` (definition): (A : ℕ → ℤ) (B : ℕ → ℕ) (n : ℕ) : ℝ
-
-These definition citations provide interfaces, not proved hypotheses. No adapted reuse proof was downloaded or compared, and no candidate passed the official Lean proof checker in this dossier task.
-
-Concrete unverified proof lead: Reformulate the limit as a uniform lower bound for |a-A/B| B² log B outside finitely many rational approximants. Show denominators escape to infinity using irrationality. Ordinary irrationality estimates do not automatically give this logarithmic strengthening.
+The linked root and reduction declarations give the definitions needed for the proof route.
 
 ## Attempts and obstacles
 
-The read-only failures lookup returned zero reported attempts. This is absence of indexed reports, not evidence that the problem has never been tried.
+- 2026-12-09 known barrier. DEAD END: The novelty gate fails because open batch PR #195184 explicitly includes the exact root target arxiv-2208.14359 (along with seven other problems). It cannot be counted as a new proof target. The fresh local sorry skeleton is removed after release. [Failure history](https://wiki.lefttosolve.com/api/failures?target=arxiv-2208.14359)
 
-The proposed lead above has not been Lean checked, and no new computation or mathematical proof is claimed. Bounds and comments copied from the statement are source context rather than independently verified experiments.
+### Proof lead
+
+First derive B n tends to infinity from irrationality and local finiteness of rationals with bounded denominators in a bounded interval. For the stronger estimate, package the desired negation as infinitely many pairs with |a−A/B| bounded by C/(B² log B). Check whether the competing proof covers this exact logarithmic scale and allows unreduced pairs before pursuing a separate argument. This is a proposed approach.
 
 ### Verification
 
-Checked 2026-12-08. Wiki index commit `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94`. Pinned upstream main revision `e60c9d82eabedc3729259f45cccb2a38a0ab94a3`. Local statement bytes match Git blob `8f1a340da54cba066e7d17f99e67f3edfd31c502` in the complete upstream statements tree. Checked exact root and leaf proof path `proofs/arxiv-2208.14359.lean` (the same path because this is a direct root): absent from the complete pinned proofs tree. No reduction path with this node prefix occurs in the pinned reductions tree. The live dossier endpoint reports no dossier; the local target path was absent before this atomic write. The live record reports open, not solved. Pending submissions and desk availability were not checked; absence from main is not a novelty or availability guarantee.
+Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/arxiv-2208.14359.lean`, `proofs/arxiv-2208.14359.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.

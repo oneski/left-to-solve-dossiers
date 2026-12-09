@@ -2,36 +2,40 @@
 
 **Left to Solve ID** `erdos-334`
 
-Bound the least smoothness threshold for consecutive integers. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/erdos-334.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-334)
+## Summary
 
-## Reduction and accepted work
-
-The selected conditional route is [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/erdos-334.R1.lean). Each reduction derives its parent from its hypotheses; the remaining inputs are listed below.
-
-No accepted sibling proof file on this selected route was identified in the cached problem record and upstream proof tree. This does not assert that other routes have no accepted work.
-
-## Remaining Lean goal
-
-**`erdos-334.R1.H1`** — [declaration 959325](https://wiki.lefttosolve.com/api/decl/959325).
-
-The exponent `k = 2`.
+For each fixed exponent k, sufficiently large n should be a sum of two natural numbers whose prime factors are all at most the k-th root of n, as measured by bestSmoothBound. [#1076871] [Pinned root](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/erdos-334.lean#L22-L24) [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-334)
 
 ```lean
-∀ᶠ n in Filter.atTop, (bestSmoothBound n) ^ 2 ≤ n
+∀ k : ℕ, 1 ≤ k → ∀ᶠ n in Filter.atTop, (bestSmoothBound n) ^ k ≤ n
 ```
 
-**`erdos-334.R1.H2`** — [declaration 959326](https://wiki.lefttosolve.com/api/decl/959326).
+## Reduction tree
 
-All exponents `k ≥ 3`.
+- `erdos-334.R1` derives `erdos-334` from its inputs. [#993821] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/erdos-334.R1.lean#L44-L54)
+
+## Open hypotheses
+
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/erdos-334)
+
+- `erdos-334.R1.H2` is indexed open. [#993819] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/erdos-334.R1.lean#L30-L31) All exponents `k ≥ 3`.
 
 ```lean
 ∀ k : ℕ, 3 ≤ k → ∀ᶠ n in Filter.atTop, (bestSmoothBound n) ^ k ≤ n
 ```
 
-## Proof lead
+## Useful lemmas
 
-Unfold bestSmoothBound and seek a construction yielding arbitrarily strong eventual power bounds. The square leaf is only the first exponent case; a proof for all k ≥ 3 must control the threshold uniformly in n for each fixed k. This is an unverified research lead; no computation or Lean proof was run for this dossier.
+- Accepted proof for `erdos-334.R1.H1`. [#314857] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/erdos-334.R1.H1.lean#L46-L56) The exponent `k = 2`.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier, and the repository destination was absent before writing. Upstream `main` revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/erdos-334.lean`, `proofs/erdos-334.R1.H1.lean`, `proofs/erdos-334.R1.H2.lean`. Evidence comprises the cached problem/declaration records, pinned reduction links, and the complete upstream proof-tree listing; full Lean source bodies were not downloaded or compiled. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/erdos-334)
+The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=erdos-334)
+
+### Proof lead
+
+For k≥3, lower-bound the number of representations n=a+b with both summands smooth at the exact threshold. A usable intermediate is a positive lower bound on the convolution of the two smooth-number indicators for every sufficiently large n. Independently formalize the passage from one witness pair to the Nat.sInf power inequality, including nonemptiness of the admissible thresholds. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/erdos-334.lean`, `proofs/erdos-334.R1.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.

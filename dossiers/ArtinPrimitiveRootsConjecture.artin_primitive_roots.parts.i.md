@@ -2,33 +2,43 @@
 
 **Left to Solve ID** `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i`
 
-Prove positive density of finite primitive-root tests and negligibility of large-prime obstructions. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L108) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i)
+## Summary
 
-## Reduction and accepted work
-
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H1.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.lean)
-
-Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H1.R1.H1.lean), [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.H1.lean).
-
-The pinned [ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1 composition](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.lean#L153-L171) has type `H1 → H2 → type_of% @ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i`; its hypotheses remain inputs, rather than consequences of the reduction. The pinned [ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H1.R1 composition](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H1.R1.lean#L39-L48) has type `H1 → H2 → OMA.R_ArtinPrimitiveRootsConjecture_artin_primitive_roots_parts_i_R1.H1`; its hypotheses remain inputs, rather than consequences of the reduction. The pinned [ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1 composition](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.lean#L43-L44) has type `H1 → H2 → OMA.R_ArtinPrimitiveRootsConjecture_artin_primitive_roots_parts_i_R1.H2`; its hypotheses remain inputs, rather than consequences of the reduction. The accepted `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H1.R1.H1` supplies [Chebotarev step: densities of the truncated sieve sets exist and converge to a positive limit.](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.lean#L24-L29). The accepted `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.H1` supplies [Chebotarev step: densities of the truncated sieve sets exist and converge to a positive limit.](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.lean#L24-L29).
-
-## Remaining Lean goal
-
-- `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H1.R1.H2` · [Lean declaration 801241](https://wiki.lefttosolve.com/api/decl/801241).
+Artin’s first primitive-root conjecture asks for a positive relative density of primes at which a fixed nonsquare integer other than minus one is primitive. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L108) [Wiki problem](https://wiki.lefttosolve.com/api/problem/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i)
 
 ```lean
-∀ a : ℤ, ¬IsSquare a → a ≠ -1 → ∃ (c : ℝ) (δ : ℕ → ℝ), 0 < c ∧ ∀ y : ℕ, c ≤ δ y ∧ ({p : ℕ | p.Prime ∧ (a : ZMod p) ≠ 0 ∧ ∀ q : ℕ, q.Prime → q ≤ y → q ∣ p - 1 → (a : ZMod p) ^ ((p - 1) / q) ≠ 1}).HasDensity (δ y) {p | p.Prime}
+theorem artin_primitive_roots.parts.i (a : ℤ) (ha : ¬IsSquare a) (ha' : a ≠ -1) :
+    ∃ x > 0, (S a).HasDensity x {p | p.Prime}
 ```
-- `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.H2` · [Lean declaration 801244](https://wiki.lefttosolve.com/api/decl/801244).
+
+## Reduction tree
+
+- `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1` derives `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i` from its inputs. [#831682] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.lean#L153-L171)
+- `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1` derives `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2` from its inputs. [#831674] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.lean#L43-L44)
+
+## Open hypotheses
+
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i)
+
+- `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.H2` is indexed open. [#831673] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.lean#L35-L41)
 
 ```lean
 ∀ a : ℤ, ¬ IsSquare a → 2 ≤ a.natAbs → ∀ k : ℕ, 1 ≤ k → ∃ y B : ℕ, ∀ b : ℕ, B ≤ b → k * (@Finset.filter ℕ (fun p => p.Prime ∧ (a : ZMod p) ≠ 0 ∧ ∃ q : ℕ, q.Prime ∧ y < q ∧ q ∣ p - 1 ∧ (a : ZMod p) ^ ((p - 1) / q) = 1) (fun _ => Classical.propDecidable _) (Finset.range b)).card ≤ ((Finset.range b).filter Nat.Prime).card
 ```
 
-## Proof lead
+## Useful lemmas
 
-For the finite-test leaf, translate power exclusions into splitting restrictions in finitely many Kummer extensions and establish a density bounded below uniformly in y. For the tail leaf, bound primes admitting a large q obstruction relative to π(b). Finite-level density without a uniform positive lower bound is insufficient; both uniformity and the large-q tail are essential. This is an unverified research lead.
+- Accepted proof for `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H1`. [#831675] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/62f5512761de50b128033827dc9056b2fbf014c1/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H1.lean#L9543) Chebotarev step: densities of the truncated sieve sets exist and converge to a positive limit.
+- Accepted proof for `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.H1`. [#1983] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.H1.lean#L13-L77)
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.lean`, `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H1.R1.H2.lean`, `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.H2.lean`. The checks cover cached wiki declaration records and the exact proof paths in the supplied upstream tree; full Lean source files were not downloaded or compiled. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i)
+- 2026-12-09 known barrier. DEAD END: fleet worker 4 triage. Root is already reduced on main (reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H1.R1.lean, reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.lean, reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.lean). Target: theorem artin_primitive_roots.parts.i (a : ℤ) (ha : ¬IsSquare a) (ha' : a [Failure history](https://wiki.lefttosolve.com/api/failures?target=ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i)
+
+### Proof lead
+
+For the remaining tail bound, characterize the obstruction at q by complete splitting in the Kummer field generated by a qth root of a and the qth roots of unity, excluding primes that divide a or q. Use that equivalence only in the range where an estimate is available uniformly in q, and isolate the complementary large-q range before summing over the primes below b. A conditional estimate must keep its analytic assumptions explicit. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.lean`, `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.

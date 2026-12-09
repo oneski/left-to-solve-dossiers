@@ -2,31 +2,53 @@
 
 **Left to Solve ID** `CongruentNumber.Tunnell_odd`
 
-Establish the odd congruent-number implication through modular L-values and a theta-sum identity. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CongruentNumber.lean#L105) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/CongruentNumber.Tunnell_odd)
+## Summary
 
-## Reduction and accepted work
-
-The root is obtained conditionally from the following reduction route; proving a reduction is distinct from discharging its inputs. The indexed accepted input [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CongruentNumber.Tunnell_odd.R1.lean#L68-L71) supplies `∀ (n : ℕ), n ≠ 0 → ∀ (P : (⟨0, 0, 0, -((n : ℚ) ^ 2), 0⟩ : WeierstrassCurve ℚ).toAffine.Point) (m : ℕ), 0 < m → m • P = 0 → (2 : ℕ) • P = 0`. The indexed accepted input [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CongruentNumber.Tunnell_odd.R1.H2.R2.lean#L36-L38) supplies `∀ (n : ℕ), n ≠ 0 → Module.Finite ℤ (⟨0, 0, 0, -((n : ℚ) ^ 2), 0⟩ : WeierstrassCurve ℚ).toAffine.Point`. The indexed accepted input [H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CongruentNumber.Tunnell_odd.R1.H2.R2.lean#L44-L50) supplies `∀ (n : ℕ), n ≠ 0 → ∃ (N : ℕ) (_ : NeZero N) (f : CuspForm (CongruenceSubgroup.Gamma0 N : Subgroup (GL (Fin 2) ℝ)) 2), ∀ m : ℕ, 1 ≤ m → (UpperHalfPlane.qExpansion 1 f).coeff m = (((⟨0, 0, 0, -((n : ℚ) ^ 2), 0⟩ : WeierstrassCurve ℚ).LFunction m : ℤ) : ℂ)`. The indexed accepted input [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CongruentNumber.Tunnell_odd.R1.H3.R1.lean#L17-L20) supplies `∀ n:ℕ, Squarefree n → (n%8=5 ∨ n%8=7) → ∃ L:ℂ→ℂ, Differentiable ℂ L ∧ (∀ s:ℂ, 2<s.re → L s=(⟨0,0,0,-(n:ℚ)^2,0⟩:WeierstrassCurve ℚ).LSeries s) ∧ L 1=0 ∧ 2*(CongruentNumber.A n).ncard=(CongruentNumber.B n).ncard`. The indexed accepted input [H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CongruentNumber.Tunnell_odd.R1.H3.R1.lean#L25-L34) supplies `∃ M:ℤ→ℤ→ℤ→ℤ→ℂ, ((∀ a b d:ℤ, a*d=1 → M a b 0 d=Complex.I^(b*d)) ∧ ∀ a b c d:ℤ, a*d-2*b*c=1 → ∀ j:ℤ, M (a+2*j*c) (b+j*d) c d=Complex.I^j*M a b c d ∧ M a b (c+j*a) (d+2*j*b)=1+Complex.I^(-j)*(M a b c d-1)) ∧ ∀ n:ℕ, ∀ hs:Squarefree n, Odd n → letI : NeZero n := ⟨hs.ne_zero⟩ ∃ L:ℂ→ℂ, Differentiable ℂ L ∧ (∀ s:ℂ, 2<s.re → L s=(⟨0,0,0,-(n:ℚ)^2,0⟩:WeierstrassCurve ℚ).LSeries s) ∧ (L 1=0 ↔ (∑ u:(ZMod n)ˣ, let a := (u:ZMod n).val (jacobiSym (a:ℤ) n:ℂ)*M (Nat.gcdA n (8*a)) (4*(a:ℤ)) (-(Nat.gcdB n (8*a))) n)=0)`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CongruentNumber.Tunnell_odd.R1.lean) → [R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CongruentNumber.Tunnell_odd.R1.H2.R2.lean) → [R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CongruentNumber.Tunnell_odd.R1.H3.R1.lean)
-
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/CongruentNumber.Tunnell_odd.R1.H1.lean), [R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/CongruentNumber.Tunnell_odd.R1.H2.R2.H1.lean), [R1.H2.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/CongruentNumber.Tunnell_odd.R1.H2.R2.H2.lean), [R1.H3.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/CongruentNumber.Tunnell_odd.R1.H3.R1.H1.lean), [R1.H3.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/CongruentNumber.Tunnell_odd.R1.H3.R1.H2.lean).
-
-## Remaining Lean goal
-
-- `CongruentNumber.Tunnell_odd.R1.H2.R2.H3` · [Lean declaration 808279](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CongruentNumber.Tunnell_odd.R1.H2.R2.lean#L55-L63).
+A squarefree odd congruent number must satisfy Tunnell’s equality between the two representation counts. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CongruentNumber.lean#L105) [Wiki problem](https://wiki.lefttosolve.com/api/problem/CongruentNumber.Tunnell_odd)
 
 ```lean
-∀ (n : ℕ), n ≠ 0 → 1 ≤ Module.finrank ℤ (⟨0, 0, 0, -((n : ℚ) ^ 2), 0⟩ : WeierstrassCurve ℚ).toAffine.Point → ∀ (N : ℕ) [NeZero N] (f : CuspForm (CongruenceSubgroup.Gamma0 N : Subgroup (GL (Fin 2) ℝ)) 2), (∀ m : ℕ, 1 ≤ m → (UpperHalfPlane.qExpansion 1 f).coeff m = (((⟨0, 0, 0, -((n : ℚ) ^ 2), 0⟩ : WeierstrassCurve ℚ).LFunction m : ℤ) : ℂ)) → ModularForm.L (by decide : (0 : ℤ) < 2) f 1 = 0
+theorem Tunnell_odd (n : ℕ) (hsqf : Squarefree n) (hodd : Odd n) :
+    congruentNumber n → 2 * (A n).ncard = (B n).ncard
 ```
-- `CongruentNumber.Tunnell_odd.R1.H3.R1.H3` · [Lean declaration 808286](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CongruentNumber.Tunnell_odd.R1.H3.R1.lean#L37-L44).
+
+## Reduction tree
+
+- `CongruentNumber.Tunnell_odd.R1` derives `CongruentNumber.Tunnell_odd` from its inputs. [#839656] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/CongruentNumber.Tunnell_odd.R1.lean#L96-L131)
+- `CongruentNumber.Tunnell_odd.R1.H2.R1` derives `CongruentNumber.Tunnell_odd.R1.H2` from its inputs. [#839631] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/CongruentNumber.Tunnell_odd.R1.H2.R1.lean#L40-L60)
+- `CongruentNumber.Tunnell_odd.R1.H3.R1` derives `CongruentNumber.Tunnell_odd.R1.H3` from its inputs. [#839642] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/CongruentNumber.Tunnell_odd.R1.H3.R1.lean#L46-L68)
+
+## Open hypotheses
+
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/CongruentNumber.Tunnell_odd)
+
+- `CongruentNumber.Tunnell_odd.R1.H2.R1.H4` is indexed open. [#839630] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/CongruentNumber.Tunnell_odd.R1.H2.R1.lean#L34-L38) The residual positive-sign squarefree case of the CM vanishing theorem.
+
+```lean
+∀ d:ℕ, 2<d → Squarefree d → (d%8=1 ∨ d%8=2 ∨ d%8=3) → ¬((d.Prime ∧ d%8=3) ∨ ∃ p:ℕ, p.Prime ∧ p%8=5 ∧ d=2*p) → ∀ L:ℂ→ℂ, Differentiable ℂ L → (∀ s:ℂ, 2<s.re → L s=(⟨0,0,0,-((d:ℚ)^2),0⟩ : WeierstrassCurve ℚ).LSeries s) → (∃ P : (⟨0,0,0,-((d:ℚ)^2),0⟩ : WeierstrassCurve ℚ).toAffine.Point, ∀ m:ℕ, 0 < m → m • P≠0) → L 1=0
+```
+- `CongruentNumber.Tunnell_odd.R1.H3.R1.H3` is indexed open. [#839641] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/CongruentNumber.Tunnell_odd.R1.H3.R1.lean#L37-L44) The finite arithmetic comparison on the positive-sign twists.
 
 ```lean
 ∀ M:ℤ→ℤ→ℤ→ℤ→ℂ, ((∀ a b d:ℤ, a*d=1 → M a b 0 d=Complex.I^(b*d)) ∧ ∀ a b c d:ℤ, a*d-2*b*c=1 → ∀ j:ℤ, M (a+2*j*c) (b+j*d) c d=Complex.I^j*M a b c d ∧ M a b (c+j*a) (d+2*j*b)=1+Complex.I^(-j)*(M a b c d-1)) → ∀ n:ℕ, ∀ hs:Squarefree n, (n%8=1 ∨ n%8=3) → letI : NeZero n := ⟨hs.ne_zero⟩ ((∑ u:(ZMod n)ˣ, let a := (u:ZMod n).val (jacobiSym (a:ℤ) n:ℂ)*M (Nat.gcdA n (8*a)) (4*(a:ℤ)) (-(Nat.gcdB n (8*a))) n)=0 ↔ 2*(CongruentNumber.A n).ncard=(CongruentNumber.B n).ncard)
 ```
 
-## Proof lead
+## Useful lemmas
 
-Treat the two leaves separately: H1 needs the rank-positive-to-L(1)=0 bridge for the given modular form, while H2 needs the explicit character-weighted matrix sum evaluated as the difference 2|A|-|B|. Check the unusual recurrence imposed on M before importing any multiplier formula. Neither a numerical count nor assuming BSD closes both leaves. This is an unverified research lead.
+- Accepted proof for `CongruentNumber.Tunnell_odd.R1.H1`. [#15933] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/CongruentNumber.Tunnell_odd.R1.H1.lean#L874-L928) **Torsion of the congruent-number elliptic curve `E_n : y² = x³ - n² x`**: for every nonzero natural number `n`, every torsion point of `E_n(ℚ)` has order dividing `2` (`E_n(ℚ)_tors = E_n(ℚ)[2] ≅ ℤ/2ℤ × ℤ/2ℤ`).
+- Accepted proof for `CongruentNumber.Tunnell_odd.R1.H2.R1.H1`. [#1256772] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/CongruentNumber.Tunnell_odd.R1.H2.R1.H1.lean#L361-L403) Strip rational squares from the index, preserving each Euler coefficient and the full additive group of rational points.
+- Accepted proof for `CongruentNumber.Tunnell_odd.R1.H2.R1.H2`. [#839628] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/62f5512761de50b128033827dc9056b2fbf014c1/proofs/CongruentNumber.Tunnell_odd.R1.H2.R1.H2.lean#L5082) All three negative-sign classes, including both odd and even composite indices, have vanishing central value in every entire registered continuation.
+- Accepted proof for `CongruentNumber.Tunnell_odd.R1.H2.R1.H3`. [#16004] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/CongruentNumber.Tunnell_odd.R1.H2.R1.H3.lean#L714-L718) Two infinite families and the two smallest indices admit only rational points of order dividing two.
+- Accepted proof for `CongruentNumber.Tunnell_odd.R1.H3.R1.H1`. [#839639] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/62f5512761de50b128033827dc9056b2fbf014c1/proofs/CongruentNumber.Tunnell_odd.R1.H3.R1.H1.lean#L4123) Both vanishing statements on the two odd negative-sign classes.
+- Accepted proof for `CongruentNumber.Tunnell_odd.R1.H3.R1.H2`. [#839640] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/62f5512761de50b128033827dc9056b2fbf014c1/proofs/CongruentNumber.Tunnell_odd.R1.H3.R1.H2.lean#L3889) The Gaussian modular-symbol table and its central-value test. The two recurrences determine the table on every admissible matrix by the Euclidean algorithm. The numerical test sums over the units modulo n.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/CongruentNumber.Tunnell_odd.lean`, `proofs/CongruentNumber.Tunnell_odd.R1.H2.R2.H3.lean`, `proofs/CongruentNumber.Tunnell_odd.R1.H3.R1.H3.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/CongruentNumber.Tunnell_odd) Full Lean sources were not downloaded for this dossier; the linked pinned declaration records and problem index supplied the statements and accepted-input status. Pending submissions and desk availability were not checked. No Lean proof or `oma.sh check` was run.
+The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=CongruentNumber.Tunnell_odd)
+
+### Proof lead
+
+For the analytic leaf, identify the curve with the congruent-number elliptic curve and use the non-torsion point to obtain the rank-positive vanishing direction at s=1, retaining the exact exceptional discriminant cases in the hypothesis. For the theta-sum leaf, formalize the two displayed recurrence transformations for M and use a finite orbit or residue-class calculation to equate vanishing of the Jacobi-weighted sum with Tunnell’s count identity. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/CongruentNumber.Tunnell_odd.lean`, `proofs/CongruentNumber.Tunnell_odd.R1.H2.R1.H4.lean`, `proofs/CongruentNumber.Tunnell_odd.R1.H3.R1.H3.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
