@@ -1,33 +1,81 @@
-# Erdős Problem 660
+## Summary
 
-**Left to Solve ID** `Erdos660.erdos_660`
+**Erdős Problem 660** · Left to Solve ID `Erdos660.erdos_660`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos660.erdos_660)
 
-Let $x_1, \ldots, x_n \in \mathbb{R}^3$ be the vertices of a convex polyhedron. Are there at least $$(1 - o(1)) \frac{n}{2}$$ many distinct distances between the $x_i$? The $(1 - o(1)) \frac{n}{2}$ lower bound is formalised as: for every $\varepsilon > 0$, every set of $n$ vertices of a convex polyhedron with $n$ sufficiently large determines at least $(1 - \varepsilon) \frac{n}{2}$ distinct distances.
+Show that the vertices of a convex polyhedron in three-dimensional space determine at least (1−ε)n/2 distinct distances for every positive ε and all sufficiently large vertex counts n.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos660.erdos_660) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos660.erdos_660.lean)
-
-## Reduction and accepted work
-
-The selected frontier route is [`Erdos660.erdos_660.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos660.erdos_660.R1.lean). Each reduction derives its parent from its hypotheses; these are conditional implications, not proofs of the open leaf.
-
-- Accepted indexed proof [`Erdos660.erdos_660.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos660.erdos_660.R1.H1.lean) closes that named sibling obligation; its indexed conclusion is `Pure-ℕ reciprocal-scale and division-elimination bridge: pure-ℕ bounds (K - 1) * n ≤ 2 * K * distinctDistances P for all K ≥ 1 imply Erdos660.erdos_660.`. It does not close the remaining leaf below.
-
-## Remaining Lean goal
-
-Uniformly over sufficiently large polyhedron vertex sets, the number of distinct distances is asymptotically at least half the number of vertices.
-
-Open leaf: [`Erdos660.erdos_660.R1.H2`](https://wiki.lefttosolve.com/api/decl/914932) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos660.erdos_660.R1.lean).
+The target is displayed below. The current index/frontier status is **open**. [#947948]
 
 ```lean
-∀ K : ℕ, 1 ≤ K → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ P : Finset ℝ³, P.card = n → Erdos660.IsPolyhedronVertices P → (K - 1) * n ≤ 2 * K * distinctDistances P
+theorem erdos_660 :
+    ∀ ε : ℝ, 0 < ε → ∀ᶠ n in Filter.atTop, ∀ P : Finset ℝ³,
+      P.card = n → IsPolyhedronVertices P →
+      (1 - ε) * ((n : ℝ) / 2) ≤ (distinctDistances P : ℝ)
 ```
 
-The displayed quantifiers and side conditions are part of the obligation. Definitions and namespace context must be taken from the linked declaration/source. The frontier marks no ready reuse proof for this leaf; no downloaded `OMA.solution` is proposed and `oma.sh check` was not run.
+[Root statement evidence](https://wiki.lefttosolve.com/api/problem/Erdos660.erdos_660)
 
-## Proof lead
+The root text is the catalogue statement returned by the problem endpoint, rather than a separately indexed root declaration. The citation identifies the reduction that names this target.
 
-Derive a lower bound distinctDistances P≥(1/2-o(1))*card P uniformly over polyhedron vertex sets. Identify which convex-position incidence lemma uses IsPolyhedronVertices rather than arbitrary points in ℝ³. This is a proposed, unverified route; no computation or Lean proof was performed for this dossier.
+## Reduction tree
 
-## Verification
+The frontier selects the following route. Each reduction theorem is conditional on its displayed inputs; a proved reduction does not establish those inputs.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki problem and dossier endpoints were fetched; no existing wiki dossier was returned. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` was checked for exact paths `proofs/Erdos660.erdos_660.lean` and `proofs/Erdos660.erdos_660.R1.H2.lean`: all absent. This is a path-presence check, not a source compilation or an exhaustive search of alternate proof routes. The root catalog statement and pinned leaf declaration above are the statement evidence; full reduction sources were not downloaded. Pending submissions and desk availability were not checked.
+`OMA.R_Erdos660_erdos_660_R1.main` — **proved**, `reductions/Erdos660.erdos_660.R1.lean`. [#947948] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/Erdos660.erdos_660.R1.lean#L42-L44)
+
+```lean
+H1 → H2 → type_of% @Erdos660.erdos_660
+```
+
+These inputs on the selected route are now marked **solved** by the index:
+
+`OMA.R_Erdos660_erdos_660_R1.H1` — **solved**, `reductions/Erdos660.erdos_660.R1.lean`. [#947946] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/Erdos660.erdos_660.R1.lean#L26-L32)
+
+Pure-`ℕ` reciprocal-scale and division-elimination bridge: pure-`ℕ` bounds
+`(K - 1) * n ≤ 2 * K * distinctDistances P` for all `K ≥ 1` imply `Erdos660.erdos_660`.
+
+```lean
+Prop := (∀ K : ℕ, 1 ≤ K → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ P : Finset ℝ³, P.card = n → Erdos660.IsPolyhedronVertices P → (K - 1) * n ≤ 2 * K * distinctDistances P) → ∀ ε : ℝ, 0 < ε → ∀ᶠ n in Filter.atTop, ∀ P : Finset ℝ³, P.card = n → Erdos660.IsPolyhedronVertices P → (1 - ε) * ((n : ℝ) / 2) ≤ (distinctDistances P : ℝ)
+```
+
+The solved-input statuses are index evidence; where a large proof was not indexed as an `OMA.solution` declaration, consult its exact proof file rather than infer a new statement from a sibling proof.
+
+Accepted proof declarations (their conclusions show exactly what they supply):
+
+`OMA.solution` — **proved**, `proofs/Erdos660.erdos_660.R1.H1.lean`. [#1245661] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/proofs/Erdos660.erdos_660.R1.H1.lean#L3-L12)
+
+```lean
+OMA.R_Erdos660_erdos_660_R1.H1
+```
+
+## Open hypotheses
+
+The selected route still requires these exact leaves. They are obligations, not established lemmas.
+
+### `Erdos660.erdos_660.R1.H2`
+
+`OMA.R_Erdos660_erdos_660_R1.H2` — **open**, `reductions/Erdos660.erdos_660.R1.lean`. [#947947] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/Erdos660.erdos_660.R1.lean#L37-L40)
+
+Pure-`ℕ` polyhedron distinct-distances core: for every `K ≥ 1`, there exists `N` such that
+every `n`-vertex convex polyhedron `P ⊆ ℝ³` with `n ≥ N` satisfies
+`(K - 1) * n ≤ 2 * K * distinctDistances P`.
+
+```lean
+Prop := ∀ K : ℕ, 1 ≤ K → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ P : Finset ℝ³, P.card = n → Erdos660.IsPolyhedronVertices P → (K - 1) * n ≤ 2 * K * distinctDistances P
+```
+
+## Useful lemmas
+
+The displayed reduction theorems and accepted proof conclusions give the verified interfaces for this route. No additional helper or unchecked reuse proof is asserted here.
+
+## Attempts and obstacles
+
+No recorded failure was returned by the problem's failure endpoint at this check. [Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos660.erdos_660)
+
+**Earlier mathematical proposal (unverified):** Derive a lower bound distinctDistances P≥(1/2-o(1))*card P uniformly over polyhedron vertex sets. Identify which convex-position incidence lemma uses IsPolyhedronVertices rather than arbitrary points in ℝ³. This is a proposed, unverified route; no computation or Lean proof was performed for this dossier.
+
+This remains a proposal; the refresh did not run Lean or establish the missing implication.
+
+**Current status correction:** `OMA.R_Erdos660_erdos_660_R1.H1` are already solved (see the route evidence above). Any steps proposed for those inputs in the earlier route are background. The next proof work is restricted to `Erdos660.erdos_660.R1.H2`.
+
+Verified 2026-12-09 against wiki index `9ce0bb038571b8ff573cf09d6765a983ab676c87`. Reviewed the prior public dossier, claim brief, full indexed declarations, frontier and recorded failures. Pinned Lean links above identify the evidence used; upstream main, pending submissions and LTS desk availability were not checked, and `oma.sh check` was not run.
