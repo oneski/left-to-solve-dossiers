@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**816 dossiers to review.**
+**813 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -15,7 +15,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
 | pinned source missing | 48 |
-| failure history changed | 34 |
+| failure history changed | 31 |
 | proof lead misstates Lean goal | 29 |
 | unresolved live citation | 16 |
 | root now closed | 0 |
@@ -36,10 +36,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`arxiv-2112.01385`](dossiers/arxiv-2112.01385.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2112.01385) Batch review 2026-12-09 — current frontier has no open leaf to document. |
 | [`arxiv-2210.05851`](dossiers/arxiv-2210.05851.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for arxiv-2210.05851. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2210.13935`](dossiers/arxiv-2210.13935.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2210.13935) Batch review 2026-12-09 — spatial gene-drive dissemination goal left unsubmitted. |
-| [`arxiv-2305.08580`](dossiers/arxiv-2305.08580.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for arxiv-2305.08580. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2306.17377`](dossiers/arxiv-2306.17377.md) | Grok prep | open frontier changed | Rebuild the open-goal section for the current frontier. Newly unlisted leaves: arxiv-2306.17377.R1.H1, arxiv-2306.17377.R1.H2, arxiv-2306.17377.R1.H3. Previously listed but absent: arxiv-2306.17377. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`arxiv-2311.07974`](dossiers/arxiv-2311.07974.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for arxiv-2311.07974. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`arxiv-2412.04288`](dossiers/arxiv-2412.04288.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for arxiv-2412.04288. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2507.12737`](dossiers/arxiv-2507.12737.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for arxiv-2507.12737. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Arxiv.2610.08796.exists_isPolyTime_bayesNash`](dossiers/Arxiv.2610.08796.exists_isPolyTime_bayesNash.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Arxiv.2610.08796.exists_isPolyTime_bayesNash.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`BeaverMathOlympiad.beaver_math_olympiad_problem_1`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_1.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/BeaverMathOlympiad.beaver_math_olympiad_problem_1.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |

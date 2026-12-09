@@ -4,42 +4,34 @@
 
 ## Summary
 
-Conjectures 7.1 and 7.2, https://arxiv.org/html/2311.07974#S7. Use the standard contact form dz - y dx and the half-turn about the x-axis from Section 1. The usual and equivariant Thurston–Bennequin maxima range over all representatives of the smooth knot type, as in Definition 1.6. The named smooth knot types use the handed planar diagram codes in https://katlas.org/wiki/9_42 and Bar-Natan's table https://katlas.math.toronto.edu/drorbn/AcademicPensieve/2019-09/Dalyell/nb/AllKnots.pdf for 9_42 and 10_125. The smooth mirror in Conjecture 7.2 reflects one coordinate. The reversed Legendrian mirror reverses the parametrization after the half-turn.
-
-Root statement:
-
-```lean
-(∃ equivariant usual : ℤ, IsGreatest equivariantTB942 equivariant ∧ IsGreatest ordinaryTB942 usual ∧ equivariant < usual) ∧ (∀ K : Curve, IsLegendrian K → IsMirror10125 K → HasTB K (-6) → LegendrianIsotopic K (reverseMirror K) ∧ ¬ ∃ J : Curve, IsStronglyInvertible J ∧ LegendrianIsotopic K J)
-```
-
-The root declaration is status `open` and is not treated as proved. [#1238500]
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/arxiv-2311.07974.lean#L139-L145) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2311.07974)
-Frontier: openNeeded=1, ready=0, reduced=False, settled=False, progress={'open': 1, 'solved': 0, 'closed': False}.
+The first conjunct compares the maximal Thurston–Bennequin numbers for ordinary and strongly invertible Legendrian representatives of 9_42. The second concerns reversed-mirror isotopy and the absence of a strongly invertible Legendrian representative for mirror 10_125 at Thurston–Bennequin number −6. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/statements/arxiv-2311.07974.lean#L139-L145) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2311.07974)
 
 ## Reduction tree
 
-The frontier response lists no intermediate `via` nodes. The open leaves below are the recorded route.
+The indexed frontier is the open root. The indexed and upstream trees contain the same statement blob and have no reduction or accepted proof under this problem ID.
 
 ## Open hypotheses
 
-Open leaves on the cheapest frontier path (1). `ready` is the wiki reuse flag, not a checked proof.
-
-- `arxiv-2311.07974` · `OMA.S_arxiv_2311_07974.main` · [#1238500] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/arxiv-2311.07974.lean#L139-L145)
-  File `statements/arxiv-2311.07974.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+`arxiv-2311.07974` is the sole open node, `OMA.S_arxiv_2311_07974.main` [#1238500].
 
 ```lean
-(∃ equivariant usual : ℤ, IsGreatest equivariantTB942 equivariant ∧ IsGreatest ordinaryTB942 usual ∧ equivariant < usual) ∧ (∀ K : Curve, IsLegendrian K → IsMirror10125 K → HasTB K (-6) → LegendrianIsotopic K (reverseMirror K) ∧ ¬ ∃ J : Curve, IsStronglyInvertible J ∧ LegendrianIsotopic K J)
+(∃ equivariant usual : ℤ, IsGreatest equivariantTB942 equivariant ∧
+  IsGreatest ordinaryTB942 usual ∧ equivariant < usual) ∧
+(∀ K : Curve, IsLegendrian K → IsMirror10125 K → HasTB K (-6) →
+  LegendrianIsotopic K (reverseMirror K) ∧
+  ¬ ∃ J : Curve, IsStronglyInvertible J ∧ LegendrianIsotopic K J)
 ```
 
 ## Useful lemmas
 
-The fetched declaration pages contain no proved lemma outside the statement file.
+Definitions in the statement file include `ordinaryTB942` [#1238498], `equivariantTB942` [#1238499], `reverseMirror` [#1238481], `HasTB` [#1238497]. The live frontier supplies no ready reuse proof.
 
 ## Attempts and obstacles
 
-The failure index for target `arxiv-2311.07974` returned no reports.
-`arxiv-2311.07974` has ready=false. No reuse proof was compared.
+The previous work stopped at a reported statement skeleton. The current pinned file supplies both conjuncts and concrete predicates. The report produced no isotopy or numerical bound, so the earlier missing-statement obstacle has changed.
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
+Indexed failure reports for the root and sole leaf (1) are `ad406ae3ad200abacfe28f2f`. [Failure records](https://wiki.lefttosolve.com/api/failures?target=arxiv-2311.07974)
 
-Verification: 2026-12-09. Wiki index commit `6b0658b70e2ecb29d81e8b29ceff156f30b508ba`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-2311.07974.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-2311.07974.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+**Unverified proof lead.** Work on the first conjunct independently. An upper-bound lemma for membership in the equivariant set can use an invariant of equivariant fronts only after a bridge identifies those fronts with the half-turn symmetry in the source. Prove attainment separately by relating an explicit front to the source's knot-type and linking-number definitions.
+
+Checked 2026-12-09 at wiki index `9681a5ebe2166ef749bd06d97a618c3c0bc37ab1` and upstream `e84555acd2eb8902b5d93558c979fb408928303e`. Exact root and sole leaf proof path checked is `proofs/arxiv-2311.07974.lean`. The proposed next step has no Lean check.
