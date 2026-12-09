@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**8769 accepted · 0 submitted and unconfirmed · 0 rejected**
+**8771 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -833,6 +833,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`MinimalPrime.base_seventeen_f19_family_minimal_prime_question`](dossiers/MinimalPrime.base_seventeen_f19_family_minimal_prime_question.md) | Accepted | 2026-12-08T19:57:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MinimalPrime.base_seventeen_f19_family_minimal_prime_question) |
 | [`MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture`](dossiers/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.md) | Accepted | 2026-12-08T19:57:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture) |
 | [`MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area`](dossiers/MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area.md) | Accepted | 2026-12-08T19:57:14Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area) |
+| [`MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture`](dossiers/MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture.md) | Accepted | 2026-12-09T19:59:58.341Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture) |
 | [`NLSCritical.NLS_apriori`](dossiers/NLSCritical.NLS_apriori.md) | Accepted | 2026-12-09T03:27:01.903Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/NLSCritical.NLS_apriori) |
 | [`NavierStokes.navier_stokes_existence_and_smoothness_R3`](dossiers/NavierStokes.navier_stokes_existence_and_smoothness_R3.md) | Accepted | 2026-12-08T19:57:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/NavierStokes.navier_stokes_existence_and_smoothness_R3) |
 | [`NavierStokes.navier_stokes_existence_and_smoothness_periodic`](dossiers/NavierStokes.navier_stokes_existence_and_smoothness_periodic.md) | Accepted | 2026-12-08T19:57:27Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/NavierStokes.navier_stokes_existence_and_smoothness_periodic) |
@@ -3667,6 +3668,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mse-5008052`](dossiers/mse-5008052.md) | Accepted | 2026-12-08T21:39:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-5008052) |
 | [`mse-5011086`](dossiers/mse-5011086.md) | Accepted | 2026-12-09T05:02:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-5011086) |
 | [`mse-5038841`](dossiers/mse-5038841.md) | Accepted | 2026-12-08T21:39:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-5038841) |
+| [`mse-5042058`](dossiers/mse-5042058.md) | Accepted | 2026-12-09T19:59:49.652Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-5042058) |
 | [`mse-5094186`](dossiers/mse-5094186.md) | Accepted | 2026-12-08T18:05:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-5094186) |
 | [`mse-5097283`](dossiers/mse-5097283.md) | Accepted | 2026-12-08T21:39:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-5097283) |
 | [`mse-5099977`](dossiers/mse-5099977.md) | Accepted | 2026-12-08T21:39:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-5099977) |
