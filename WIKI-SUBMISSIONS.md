@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**9524 accepted · 0 submitted and unconfirmed · 0 rejected**
+**9526 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -9473,6 +9473,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`wp-piltz-divisor-problem-on-bounding-delta-k-x-d-k-x-xp-k-log-x`](dossiers/wp-piltz-divisor-problem-on-bounding-delta-k-x-d-k-x-xp-k-log-x.md) | Accepted | 2026-12-09T04:39:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-piltz-divisor-problem-on-bounding-delta-k-x-d-k-x-xp-k-log-x) |
 | [`wp-proof-theoretic-ordinal`](dossiers/wp-proof-theoretic-ordinal.md) | Accepted | 2026-12-09T05:54:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-proof-theoretic-ordinal) |
 | [`wp-quadrisecants-of-wild-knots`](dossiers/wp-quadrisecants-of-wild-knots.md) | Accepted | 2026-12-09T04:39:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-quadrisecants-of-wild-knots) |
+| [`wp-quantum-pcp-conjecture`](dossiers/wp-quantum-pcp-conjecture.md) | Accepted | 2026-12-09T21:57:20.487Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-quantum-pcp-conjecture) |
 | [`wp-quantum-unique-ergodicity-conjecture`](dossiers/wp-quantum-unique-ergodicity-conjecture.md) | Accepted | 2026-12-09T04:39:14Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-quantum-unique-ergodicity-conjecture) |
 | [`wp-regularity-of-solutions-of-euler-equations`](dossiers/wp-regularity-of-solutions-of-euler-equations.md) | Accepted | 2026-12-09T04:39:18Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-regularity-of-solutions-of-euler-equations) |
 | [`wp-reinhardt-cardinals`](dossiers/wp-reinhardt-cardinals.md) | Accepted | 2026-12-09T06:07:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-reinhardt-cardinals) |
@@ -9494,6 +9495,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`wp-szymanski-s-conjecture`](dossiers/wp-szymanski-s-conjecture.md) | Accepted | 2026-12-09T04:40:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-szymanski-s-conjecture) |
 | [`wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24`](dossiers/wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24.md) | Accepted | 2026-12-09T06:41:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24) |
 | [`wp-triangular-billiards-does-every-triangle-have-a-periodic-billiards-path`](dossiers/wp-triangular-billiards-does-every-triangle-have-a-periodic-billiards-path.md) | Accepted | 2026-12-09T04:40:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-triangular-billiards-does-every-triangle-have-a-periodic-billiards-path) |
+| [`wp-types`](dossiers/wp-types.md) | Accepted | 2026-12-09T21:57:29.616Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-types) |
 | [`wp-unfriendly-partition-conjecture`](dossiers/wp-unfriendly-partition-conjecture.md) | Accepted | 2026-12-09T04:40:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-unfriendly-partition-conjecture) |
 | [`wp-values-of-g-k-and-g-k-in-waring-s-problem`](dossiers/wp-values-of-g-k-and-g-k-in-waring-s-problem.md) | Accepted | 2026-12-09T05:24:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-values-of-g-k-and-g-k-in-waring-s-problem) |
 | [`wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0`](dossiers/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.md) | Accepted | 2026-12-09T04:40:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0) |

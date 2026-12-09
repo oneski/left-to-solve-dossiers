@@ -1,47 +1,29 @@
-# wp-types
+# Omitting types and transfer to the continuum
 
 **Left to Solve ID** `wp-types`
 
-The indexed record has no separate prose; the formal root is the Lean statement below.
+## Summary
 
-Root statement:
+The root asks whether a countable first-order language and countable family of partial types that admit an omitting model of size ℵ at ordinal ω₁ also admit one of size continuum. [Lean root](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/statements/wp-types.lean#L19-L24) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-types)
 
-```lean
-∀ (L : Language) [Countable L.Symbols] (T : L.Theory) (Γ : Set (PartialType L)), Γ.Countable → HasOmittingModel L T Γ (Cardinal.aleph (Ordinal.omega 1)) → HasOmittingModel L T Γ Cardinal.continuum
-```
+## Reduction tree
 
-The root declaration `OMA.S_wp_types.main` has status `open` and is not treated as proved. [#1222892]
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/wp-types.lean#L19-L24) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-types)
+The live frontier consists of the open root.
 
-## Reduction and accepted work
+## Open hypotheses
 
-The checked frontier lists no intermediate reduction. The open goal is the root declaration itself. No accepted proof file is treated as closing that goal.
+- `wp-types` · [main](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/statements/wp-types.lean#L19-L24) [#1222892]. `∀ (L : Language) [Countable L.Symbols] (T : L.Theory) (Γ : Set (PartialType L)), Γ.Countable → HasOmittingModel L T Γ (Cardinal.aleph (Ordinal.omega 1)) → HasOmittingModel L T Γ Cardinal.continuum`.
 
-## Remaining Lean goal
+## Useful lemmas
 
-Open leaves on the cheapest frontier path (1). Frontier openNeeded=1, ready=0, reduced=False, settled=False, progress={'open': 1, 'solved': 0, 'closed': False}. `ready` is the wiki reuse flag, not a checked proof.
+Relevant definitions and indexed lemmas: [PartialType](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/statements/wp-types.lean#L9-L9) [#1222890], [HasOmittingModel](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/statements/wp-types.lean#L12-L17) [#1222891].
 
-- `wp-types` · `OMA.S_wp_types.main` · [#1222892] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/wp-types.lean#L19-L24)
-  File `statements/wp-types.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+## Attempts and obstacles
 
-```lean
-∀ (L : Language) [Countable L.Symbols] (T : L.Theory) (Γ : Set (PartialType L)), Γ.Countable → HasOmittingModel L T Γ (Cardinal.aleph (Ordinal.omega 1)) → HasOmittingModel L T Γ Cardinal.continuum
-```
+The reports audit the exact cardinality and pointwise omission conditions. Downward Löwenheim–Skolem addresses continuum at most the given cardinal, leaving the upward transfer when the continuum is larger.
 
-The root declaration `OMA.S_wp_types.main` has status `open` and is not treated as proved. [#1222892]
+- `wp-types`: `10fafd369160b03d54776d08`, `af7583bd61da4be033befb33`, `f89ec464bed98d4d4b495c28`. [Indexed failures](https://wiki.lefttosolve.com/api/failures?target=wp-types)
 
-## Proof lead
+**Unverified proof lead.** Formalize preservation of omission under an elementary substructure by transporting realizing tuples along the elementary embedding, and pair it with the exact-cardinality downward theorem. For the larger continuum case, formulate a conditional transfer via the Hanf number of the countable infinitary sentence encoding the omission constraints. Check that the needed Hanf bound really lies at or below the source cardinal.
 
-Address `wp-types` (`OMA.S_wp_types.main`) first. The exact goal is `∀ (L : Language) [Countable L.Symbols] (T : L.Theory) (Γ : Set (PartialType L)), Γ.Countable → HasOmittingModel L T Γ (Cardinal.aleph (Ordinal.omega 1)) → HasOmittingModel L T Γ Cardinal.continuum`. Prove that statement without changing a binder, a bound, or a definition named in it. The statement names `L`, `Language`, `Countable`, `L.Symbols`, `T`, `L.Theory`. The frontier lists no intermediate reduction, so this leaf is the root goal. An indexed attempt (kind `known_barrier`) does not close it. Strategy: HasOmittingModel aleph(omega 1) -> HasOmittingModel continuum Breaks at: Hanf number transfer open (possibly independent) `wp-types` has ready=false. No reuse proof was compared, and `oma.sh check` was not run. This lead is conditional on the indexed frontier and was not Lean-checked.
-
-Indexed failure reports for `wp-types` (1 fetched):
-
-- kind `known_barrier`. Strategy: HasOmittingModel aleph(omega 1) -> HasOmittingModel continuum Breaks at: Hanf number transfer open (possibly independent)
-
-`wp-types` has ready=false, so no suggested reuse proof was available to compare.
-
-## Verification
-
-Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba`. Upstream revision recorded by `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. A full upstream checkout was not used. Root proof path `proofs/wp-types.lean` was checked on the wiki file list (1 of 1 files returned) and by HTTP status against raw GitHub at that upstream revision: HTTP 404. Leaf proof paths checked: proofs/wp-types.lean. Present in the wiki file list: none. GitHub statuses: proofs/wp-types.lean HTTP 404.
-The dossier endpoint returned no public dossier. Declaration paging covered the fetched pages. Pending submissions and desk availability were not checked. The proof lead was not Lean-checked and `oma.sh check` was not run.
-[Wiki record](https://wiki.lefttosolve.com/api/problem/wp-types)
+Checked 2026-12-09 at wiki index `9681a5ebe2166ef749bd06d97a618c3c0bc37ab1` and upstream `1a54ba0761d643dcd82d95338c03082f153bd93d`. Exact root and open leaf proof paths checked: `proofs/wp-types.lean`. The proposed lead has no Lean check.

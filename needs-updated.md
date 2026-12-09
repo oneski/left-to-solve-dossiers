@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**787 dossiers to review.**
+**785 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -15,7 +15,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
 | pinned source missing | 48 |
-| failure history changed | 5 |
+| failure history changed | 3 |
 | proof lead misstates Lean goal | 29 |
 | unresolved live citation | 16 |
 | root now closed | 0 |
@@ -784,7 +784,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio`](dossiers/wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio) |
 | [`wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected`](dossiers/wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-mlc-conjecture-is-the-mandelbrot-set-locally-connected) and update the dossier’s obstacles and proof lead. |
 | [`wp-n-conjecture`](dossiers/wp-n-conjecture.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-n-conjecture) and update the dossier’s obstacles and proof lead. |
-| [`wp-quantum-pcp-conjecture`](dossiers/wp-quantum-pcp-conjecture.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 3 current indexed report(s) for wp-quantum-pcp-conjecture. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`wp-regularity-of-solutions-of-vlasov-maxwell-equations`](dossiers/wp-regularity-of-solutions-of-vlasov-maxwell-equations.md) | Grok prep | accepted discharge unverified | Check how wp-regularity-of-solutions-of-vlasov-maxwell-equations.R1.H2 was discharged and cite its exact accepted proof path proofs/wp-regularity-of-solutions-of-vlasov-maxwell-equations.R1.H2.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`wp-selberg-s-1-4-conjecture`](dossiers/wp-selberg-s-1-4-conjecture.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-selberg-s-1-4-conjecture) and update the dossier’s obstacles and proof lead. |
 | [`wp-selberg-s-orthogonality-conjecture`](dossiers/wp-selberg-s-orthogonality-conjecture.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-selberg-s-orthogonality-conjecture) and update the dossier’s obstacles and proof lead. |
@@ -793,7 +792,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`wp-square-packing-in-a-square`](dossiers/wp-square-packing-in-a-square.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/wp-square-packing-in-a-square) |
 | [`wp-supersingular-primes`](dossiers/wp-supersingular-primes.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-supersingular-primes) and update the dossier’s obstacles and proof lead. |
 | [`wp-torsion-conjecture`](dossiers/wp-torsion-conjecture.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-torsion-conjecture) and update the dossier’s obstacles and proof lead. |
-| [`wp-types`](dossiers/wp-types.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for wp-types. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`wp-ulam-s-packing-conjecture-about-the-identity-of-the-worst-packing-convex-solid`](dossiers/wp-ulam-s-packing-conjecture-about-the-identity-of-the-worst-packing-convex-solid.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-ulam-s-packing-conjecture-about-the-identity-of-the-worst-packing-convex-solid) and update the dossier’s obstacles and proof lead. |
 | [`wp-unique-games-conjecture`](dossiers/wp-unique-games-conjecture.md) | Grok prep | accepted discharge unverified | Check how wp-unique-games-conjecture.R1.H1 was discharged and cite its exact accepted proof path proofs/wp-unique-games-conjecture.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`wp-vizing-s-conjecture-on-the-domination-number-of-cartesian-products-of-graphs`](dossiers/wp-vizing-s-conjecture-on-the-domination-number-of-cartesian-products-of-graphs.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/wp-vizing-s-conjecture-on-the-domination-number-of-cartesian-products-of-graphs) |
