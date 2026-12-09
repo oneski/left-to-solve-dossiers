@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**8457 accepted · 0 submitted and unconfirmed · 0 rejected**
+**8462 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -479,10 +479,12 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos704.erdos_704.parts.ii`](dossiers/Erdos704.erdos_704.parts.ii.md) | Accepted | 2026-12-08T19:34:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos704.erdos_704.parts.ii) |
 | [`Erdos706.erdos_706`](dossiers/Erdos706.erdos_706.md) | Accepted | 2026-12-08T19:34:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos706.erdos_706) |
 | [`Erdos711.erdos_711.parts.i`](dossiers/Erdos711.erdos_711.parts.i.md) | Accepted | 2026-12-08T19:34:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos711.erdos_711.parts.i) |
+| [`Erdos713.erdos_713.parts.i`](dossiers/Erdos713.erdos_713.parts.i.md) | Accepted | 2026-12-09T18:15:49.158Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos713.erdos_713.parts.i) |
 | [`Erdos713.erdos_713.parts.ii`](dossiers/Erdos713.erdos_713.parts.ii.md) | Accepted | 2026-12-08T19:34:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos713.erdos_713.parts.ii) |
 | [`Erdos714.erdos_714`](dossiers/Erdos714.erdos_714.md) | Accepted | 2026-12-08T19:34:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos714.erdos_714) |
 | [`Erdos719.erdos_719`](dossiers/Erdos719.erdos_719.md) | Accepted | 2026-12-08T19:34:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos719.erdos_719) |
 | [`Erdos722.erdos_722`](dossiers/Erdos722.erdos_722.md) | Accepted | 2026-12-08T19:34:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos722.erdos_722) |
+| [`Erdos723.erdos_723`](dossiers/Erdos723.erdos_723.md) | Accepted | 2026-12-09T18:15:56.128Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos723.erdos_723) |
 | [`Erdos724.erdos_724`](dossiers/Erdos724.erdos_724.md) | Accepted | 2026-12-08T19:35:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos724.erdos_724) |
 | [`Erdos726.erdos_726`](dossiers/Erdos726.erdos_726.md) | Accepted | 2026-12-08T19:35:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos726.erdos_726) |
 | [`Erdos733.erdos_733.variants.limit_exists`](dossiers/Erdos733.erdos_733.variants.limit_exists.md) | Accepted | 2026-12-08T19:35:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos733.erdos_733.variants.limit_exists) |
@@ -615,6 +617,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`FibonacciPrimes.fib_primes_infinite.variant`](dossiers/FibonacciPrimes.fib_primes_infinite.variant.md) | Accepted | 2026-12-09T03:20:26.274Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FibonacciPrimes.fib_primes_infinite.variant) |
 | [`Firoozbakht.firoozbakht_conjecture`](dossiers/Firoozbakht.firoozbakht_conjecture.md) | Accepted | 2026-12-08T19:44:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Firoozbakht.firoozbakht_conjecture) |
 | [`Firoozbakht.firoozbakht_conjecture_consequence`](dossiers/Firoozbakht.firoozbakht_conjecture_consequence.md) | Accepted | 2026-12-08T19:44:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Firoozbakht.firoozbakht_conjecture_consequence) |
+| [`Fuglede.FugledeConjecture.variants.dim_1`](dossiers/Fuglede.FugledeConjecture.variants.dim_1.md) | Accepted | 2026-12-09T18:16:00.678Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Fuglede.FugledeConjecture.variants.dim_1) |
 | [`FusibleNumber.conj_7_1`](dossiers/FusibleNumber.conj_7_1.md) | Accepted | 2026-12-08T19:44:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FusibleNumber.conj_7_1) |
 | [`GapConjecture.gap_conjecture`](dossiers/GapConjecture.gap_conjecture.md) | Accepted | 2026-12-08T19:44:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GapConjecture.gap_conjecture) |
 | [`GaussCircleProblem.error_isBigO`](dossiers/GaussCircleProblem.error_isBigO.md) | Accepted | 2026-12-08T19:45:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GaussCircleProblem.error_isBigO) |
@@ -624,9 +627,11 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`GracefulLabeling.graceful_tree_conjecture`](dossiers/GracefulLabeling.graceful_tree_conjecture.md) | Accepted | 2026-12-08T19:45:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GracefulLabeling.graceful_tree_conjecture) |
 | [`Green100.green_100.variants.higman_isSofic`](dossiers/Green100.green_100.variants.higman_isSofic.md) | Accepted | 2026-12-08T19:45:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green100.green_100.variants.higman_isSofic) |
 | [`Green12.green_12`](dossiers/Green12.green_12.md) | Accepted | 2026-12-08T19:45:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green12.green_12) |
+| [`Green14.W_3_15`](dossiers/Green14.W_3_15.md) | Accepted | 2026-12-09T18:16:05.212Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_15) |
 | [`Green14.W_3_16`](dossiers/Green14.W_3_16.md) | Accepted | 2026-12-08T19:45:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_16) |
 | [`Green14.W_3_17`](dossiers/Green14.W_3_17.md) | Accepted | 2026-12-08T19:45:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_17) |
 | [`Green14.W_3_18`](dossiers/Green14.W_3_18.md) | Accepted | 2026-12-08T19:45:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_18) |
+| [`Green14.W_3_19`](dossiers/Green14.W_3_19.md) | Accepted | 2026-12-09T18:16:09.751Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_19) |
 | [`Green14.W_3_20`](dossiers/Green14.W_3_20.md) | Accepted | 2026-12-08T19:45:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_20) |
 | [`Green14.W_3_21_eq`](dossiers/Green14.W_3_21_eq.md) | Accepted | 2026-12-08T19:45:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_21_eq) |
 | [`Green14.W_3_22_eq`](dossiers/Green14.W_3_22_eq.md) | Accepted | 2026-12-08T19:46:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_22_eq) |

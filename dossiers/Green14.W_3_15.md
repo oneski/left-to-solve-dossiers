@@ -2,44 +2,41 @@
 
 **Left to Solve ID** `Green14.W_3_15`
 
-Determine the indicated asymmetric van der Waerden number for progressions of lengths three and fifteen. The remaining route excludes Boolean colorings of 218 positions in four specified central-color branches. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/14.lean#L214) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green14.W_3_15)
+## Summary
 
-## Reduction and accepted work
-
-The selected conditional route is [Green14.W_3_15.R2](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Green14.W_3_15.R2.lean) → [Green14.W_3_15.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Green14.W_3_15.R2.H2.R1.lean). Each reduction discharges its parent only after its hypotheses are proved; the open inputs are listed below.
-
-Accepted sibling [Green14.W_3_15.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/17b53fc6e6af43569512a7bbb03f2e8452a7e810/proofs/Green14.W_3_15.R2.H1.lean) supplies the `H1` input to `Green14.W_3_15.R2`. Its path is present in the pinned proof tree; its full hypothesis is in the linked source.
-
-## Remaining Lean goal
-
-- **`Green14.W_3_15.R2.H2.R1.H1`** — [declaration 927891](https://wiki.lefttosolve.com/api/decl/927891); [pinned file](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Green14.W_3_15.R2.H2.R1.lean).
+The target determines the asymmetric van der Waerden number W(3,15) as 218. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/14.lean#L214) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green14.W_3_15)
 
 ```lean
-∀ c : ℕ → Bool, c 102 = true → (∀ a d : ℕ, 0 < d → a + 2 * d < 218 → ¬ ∀ t ≤ 2, c (a + t * d) = true) → (∀ a d : ℕ, 0 < d → a + 14 * d < 218 → ¬ ∀ t ≤ 14, c (a + t * d) = false) → (∀ n o : ℕ, n = 201 ∨ n = 206 → o + n ≤ 218 → (∃ a d : ℕ, 0 < d ∧ a + 2 * d < n ∧ ∀ t ≤ 2, c (o + (a + t * d)) = true ∨ c (o + (n - 1 - (a + t * d))) = true) ∧ (∃ a d : ℕ, 0 < d ∧ a + 14 * d < n ∧ ∀ t ≤ 14, c (o + (a + t * d)) = false ∨ c (o + (n - 1 - (a + t * d))) = false)) → False
+theorem W_3_15 : W 3 15 = 218
 ```
 
-- **`Green14.W_3_15.R2.H2.R1.H2`** — [declaration 927892](https://wiki.lefttosolve.com/api/decl/927892); [pinned file](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Green14.W_3_15.R2.H2.R1.lean).
+## Reduction tree
 
-```lean
-∀ (c : ℕ → Bool) (i : ℕ), 103 ≤ i → i ≤ 104 → c i = true → (∀ j, 102 ≤ j → j < i → c j = false) → (∀ a d : ℕ, 0 < d → a + 2 * d < 218 → ¬ ∀ t ≤ 2, c (a + t * d) = true) → (∀ a d : ℕ, 0 < d → a + 14 * d < 218 → ¬ ∀ t ≤ 14, c (a + t * d) = false) → (∀ n o : ℕ, n = 201 ∨ n = 206 → o + n ≤ 218 → (∃ a d : ℕ, 0 < d ∧ a + 2 * d < n ∧ ∀ t ≤ 2, c (o + (a + t * d)) = true ∨ c (o + (n - 1 - (a + t * d))) = true) ∧ (∃ a d : ℕ, 0 < d ∧ a + 14 * d < n ∧ ∀ t ≤ 14, c (o + (a + t * d)) = false ∨ c (o + (n - 1 - (a + t * d))) = false)) → False
-```
+- `Green14.W_3_15.R2` derives `Green14.W_3_15` from its inputs. [#961266] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Green14.W_3_15.R2.lean#L262-L295)
+  - The index marks `Green14.W_3_15.R2.H1` solved. [#961257] [Indexed input](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Green14.W_3_15.R2.lean#L48-L52)
+- `Green14.W_3_15.R2.H2.R1` derives `Green14.W_3_15.R2.H2` from its inputs. [#961161] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Green14.W_3_15.R2.H2.R1.lean#L68-L101)
 
-- **`Green14.W_3_15.R2.H2.R1.H3`** — [declaration 927893](https://wiki.lefttosolve.com/api/decl/927893); [pinned file](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Green14.W_3_15.R2.H2.R1.lean).
+## Open hypotheses
 
-```lean
-∀ (c : ℕ → Bool) (i : ℕ), 105 ≤ i → i ≤ 107 → c i = true → (∀ j, 102 ≤ j → j < i → c j = false) → (∀ a d : ℕ, 0 < d → a + 2 * d < 218 → ¬ ∀ t ≤ 2, c (a + t * d) = true) → (∀ a d : ℕ, 0 < d → a + 14 * d < 218 → ¬ ∀ t ≤ 14, c (a + t * d) = false) → (∀ n o : ℕ, n = 201 ∨ n = 206 → o + n ≤ 218 → (∃ a d : ℕ, 0 < d ∧ a + 2 * d < n ∧ ∀ t ≤ 2, c (o + (a + t * d)) = true ∨ c (o + (n - 1 - (a + t * d))) = true) ∧ (∃ a d : ℕ, 0 < d ∧ a + 14 * d < n ∧ ∀ t ≤ 14, c (o + (a + t * d)) = false ∨ c (o + (n - 1 - (a + t * d))) = false)) → False
-```
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/Green14.W_3_15)
 
-- **`Green14.W_3_15.R2.H2.R1.H4`** — [declaration 927894](https://wiki.lefttosolve.com/api/decl/927894); [pinned file](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Green14.W_3_15.R2.H2.R1.lean).
+- `Green14.W_3_15.R2.H2.R1.H1` is indexed open. [#961157] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Green14.W_3_15.R2.H2.R1.lean#L18-L27) The first red point in the central interval is 102.
+- `Green14.W_3_15.R2.H2.R1.H2` is indexed open. [#961158] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Green14.W_3_15.R2.H2.R1.lean#L30-L40) The first red point in the central interval is between 103 and 104.
+- `Green14.W_3_15.R2.H2.R1.H3` is indexed open. [#961159] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Green14.W_3_15.R2.H2.R1.lean#L43-L53) The first red point in the central interval is between 105 and 107.
+- `Green14.W_3_15.R2.H2.R1.H4` is indexed open. [#961160] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Green14.W_3_15.R2.H2.R1.lean#L56-L66) The first red point in the central interval is between 108 and 116.
 
-```lean
-∀ (c : ℕ → Bool) (i : ℕ), 108 ≤ i → i ≤ 116 → c i = true → (∀ j, 102 ≤ j → j < i → c j = false) → (∀ a d : ℕ, 0 < d → a + 2 * d < 218 → ¬ ∀ t ≤ 2, c (a + t * d) = true) → (∀ a d : ℕ, 0 < d → a + 14 * d < 218 → ¬ ∀ t ≤ 14, c (a + t * d) = false) → (∀ n o : ℕ, n = 201 ∨ n = 206 → o + n ≤ 218 → (∃ a d : ℕ, 0 < d ∧ a + 2 * d < n ∧ ∀ t ≤ 2, c (o + (a + t * d)) = true ∨ c (o + (n - 1 - (a + t * d))) = true) ∧ (∃ a d : ℕ, 0 < d ∧ a + 14 * d < n ∧ ∀ t ≤ 14, c (o + (a + t * d)) = false ∨ c (o + (n - 1 - (a + t * d))) = false)) → False
-```
+## Useful lemmas
 
-## Proof lead
+The linked reduction declarations give the exact interfaces for the proof route.
 
-Encode the 218 Boolean colors and every forbidden length-three and length-fifteen progression as clauses. Include the translated reflected-window assumptions and the indicated first-true-color interval in each branch. Produce a checked unsatisfiability certificate for each exact leaf. This is an unverified research lead.
+## Attempts and obstacles
 
-## Verification
+The failure history returned no reports for this problem. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Green14.W_3_15)
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The problem and dossier endpoints were checked using the shared rate-limited scratch helper; the wiki reported no existing dossier. The complete pinned upstream proof tree at `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/Green14.W_3_15.lean`, `proofs/Green14.W_3_15.R2.H2.R1.H1.lean`, `proofs/Green14.W_3_15.R2.H2.R1.H2.lean`, `proofs/Green14.W_3_15.R2.H2.R1.H3.lean`, `proofs/Green14.W_3_15.R2.H2.R1.H4.lean`. This is declaration and proof-path verification, not a Lean build. No computation was performed for this dossier; proposed ranges and certificates above are future work. Pending submissions and desk availability were not checked.
+### Proof lead
+
+Encode all progression clauses on the 218 positions, the translated and reflected-window premises at lengths 201 and 206, and each branch's first-true-position constraint. Replay a separate unsatisfiability certificate for the four ranges. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `2833412018b05ee918168e6fb62de938663c18a3` and upstream main `b04b7a8b1b564f8146e6bd8e199099665e9dc611`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Green14.W_3_15.lean`, `proofs/Green14.W_3_15.R2.H2.R1.H1.lean`, `proofs/Green14.W_3_15.R2.H2.R1.H2.lean`, `proofs/Green14.W_3_15.R2.H2.R1.H3.lean`, `proofs/Green14.W_3_15.R2.H2.R1.H4.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
