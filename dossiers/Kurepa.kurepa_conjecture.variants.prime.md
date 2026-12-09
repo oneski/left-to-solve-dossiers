@@ -2,7 +2,7 @@
 
 **Kurepa's conjecture — prime** · Left to Solve ID `Kurepa.kurepa_conjecture.variants.prime`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Kurepa.kurepa_conjecture.variants.prime)
 
-Kurepa's conjecture — prime.
+For every prime p greater than two, prove that the left factorial 0!+1!+…+(p-1)! is nonzero modulo p.
 
 The target is displayed below. The current index/frontier status is **open**. [#965456]
 
@@ -105,6 +105,8 @@ Recorded attempt 9eb2f25dd9ad569482c094b8 (known_barrier): DEAD END: fleet worke
 
 Breaks at: reduction merged on main; open step remains
 
-The selected frontier differs from the prior dossier, so its old leaf-specific lead is superseded. Start from the displayed exact obligations and use the accepted proof conclusions to avoid redoing solved siblings; no new mathematical proof is claimed.
+**Earlier parent-route research context (unverified):** Derive the displayed factorial sum from the original left-factorial expression in ZMod p, checking the half-index signs in each residue class. A new nonvanishing argument is still needed above 50000; rewriting Kurepa's conjecture does not establish it. No new computation or Lean compilation was performed for this dossier. This is an unverified research lead.
+
+This older proposal addresses the parent route. It has not been established for the new leaf statements; any discussion of solved inputs is background, and only the exact open leaves above remain obligations. The new route and exact obligations above supersede the earlier frontier.
 
 Verified 2026-12-09 against wiki index `9ce0bb038571b8ff573cf09d6765a983ab676c87`. Reviewed the prior public dossier, claim brief, full indexed declarations, frontier and recorded failures. Pinned Lean links above identify the evidence used; upstream main, pending submissions and LTS desk availability were not checked, and `oma.sh check` was not run.

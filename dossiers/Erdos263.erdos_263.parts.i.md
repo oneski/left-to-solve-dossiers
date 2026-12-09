@@ -92,6 +92,8 @@ If the total value is `p/q`, then `T n` is `p/q` minus the partial sum.
 
 No recorded failure was returned by the problem's failure endpoint at this check. [Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos263.erdos_263.parts.i)
 
-The selected frontier differs from the prior dossier, so its old leaf-specific lead is superseded. Start from the displayed exact obligations and use the accepted proof conclusions to avoid redoing solved siblings; no new mathematical proof is claimed.
+**Earlier parent-route research context (unverified):** Derive the exact recurrence relating reciprocal remainders, denominators a k, and errors g k. Compare accumulated errors with the double-exponential normalization; handle eventual positivity and infinitely recurring sign changes separately, keeping the lcm-growth assumption available. This is an unverified research lead; no computation or Lean proof was run for this dossier.
+
+This older proposal addresses the parent route. It has not been established for the new leaf statements; any discussion of solved inputs is background, and only the exact open leaves above remain obligations. The new route and exact obligations above supersede the earlier frontier.
 
 Verified 2026-12-09 against wiki index `9ce0bb038571b8ff573cf09d6765a983ab676c87`. Reviewed the prior public dossier, claim brief, full indexed declarations, frontier and recorded failures. Pinned Lean links above identify the evidence used; upstream main, pending submissions and LTS desk availability were not checked, and `oma.sh check` was not run.

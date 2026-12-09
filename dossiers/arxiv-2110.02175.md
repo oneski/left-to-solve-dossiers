@@ -119,6 +119,8 @@ The displayed reduction theorems and accepted proof conclusions give the verifie
 
 No recorded failure was returned by the problem's failure endpoint at this check. [Failure records](https://wiki.lefttosolve.com/api/failures?target=arxiv-2110.02175)
 
-The selected frontier differs from the prior dossier, so its old leaf-specific lead is superseded. Start from the displayed exact obligations and use the accepted proof conclusions to avoid redoing solved siblings; no new mathematical proof is claimed.
+**Earlier parent-route research context (unverified):** For H2 identify a matching with a fixed-point-free involution and use a clique-coclique counting argument for ordinary edge intersection. For the spectral H3 leaf construct W on matching cycle types and prove its row sum and quadratic-form lower bound explicitly. H4 concerns every t≥3 with 2t≤k; do not infer this general bound from the set-wise two-intersection case in the title. This is an unverified research lead.
+
+This older proposal addresses the parent route. It has not been established for the new leaf statements; any discussion of solved inputs is background, and only the exact open leaves above remain obligations. The new route and exact obligations above supersede the earlier frontier.
 
 Verified 2026-12-09 against wiki index `9ce0bb038571b8ff573cf09d6765a983ab676c87`. Reviewed the prior public dossier, claim brief, full indexed declarations, frontier and recorded failures. Pinned Lean links above identify the evidence used; upstream main, pending submissions and LTS desk availability were not checked, and `oma.sh check` was not run.

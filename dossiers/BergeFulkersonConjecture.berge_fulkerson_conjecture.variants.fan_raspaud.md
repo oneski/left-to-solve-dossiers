@@ -2,7 +2,7 @@
 
 **The Fan–Raspaud conjecture (1994).** · Left to Solve ID `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud)
 
-**The Fan–Raspaud conjecture (1994).**
+The Fan–Raspaud conjecture asks whether every finite bridgeless cubic graph has three perfect matchings with empty triple intersection.
 
 Every bridgeless cubic graph has three perfect matchings with no edge common to all three.
 This would follow from the Berge–Fulkerson conjecture.
@@ -98,6 +98,8 @@ there is a subset `A ⊆ T` whose odd-degree vertices are exactly `W`.
 
 No recorded failure was returned by the problem's failure endpoint at this check. [Failure records](https://wiki.lefttosolve.com/api/failures?target=BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud)
 
-The selected frontier differs from the prior dossier, so its old leaf-specific lead is superseded. Start from the displayed exact obligations and use the accepted proof conclusions to avoid redoing solved siblings; no new mathematical proof is claimed.
+**Earlier parent-route research context (unverified):** Use a triangle-free neighborhood vertex to set up a local matching reduction. Construct three perfect matchings with no common edge and prove that the reduction lifts them without creating a triple-covered edge. This lead is proposed and unverified; no published theorem is asserted to match the exact goal.
+
+This older proposal addresses the parent route. It has not been established for the new leaf statements; any discussion of solved inputs is background, and only the exact open leaves above remain obligations. The new route and exact obligations above supersede the earlier frontier.
 
 Verified 2026-12-09 against wiki index `9ce0bb038571b8ff573cf09d6765a983ab676c87`. Reviewed the prior public dossier, claim brief, full indexed declarations, frontier and recorded failures. Pinned Lean links above identify the evidence used; upstream main, pending submissions and LTS desk availability were not checked, and `oma.sh check` was not run.

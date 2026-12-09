@@ -87,6 +87,8 @@ The displayed reduction theorems and accepted proof conclusions give the verifie
 
 No recorded failure was returned by the problem's failure endpoint at this check. [Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos889.erdos_889.variants.general)
 
-The selected frontier differs from the prior dossier, so its old leaf-specific lead is superseded. Start from the displayed exact obligations and use the accepted proof conclusions to avoid redoing solved siblings; no new mathematical proof is claimed.
+**Earlier parent-route research context (unverified):** Unfold v and prove that for fixed l,M only finitely many n fail to have an eligible k≥l. The witness k may depend on n. Establishing merely infinitely many successful n is weaker than the eventual statement. This is a proposed, unverified route; no new Lean proof or computational range was checked.
+
+This older proposal addresses the parent route. It has not been established for the new leaf statements; any discussion of solved inputs is background, and only the exact open leaves above remain obligations. The new route and exact obligations above supersede the earlier frontier.
 
 Verified 2026-12-09 against wiki index `9ce0bb038571b8ff573cf09d6765a983ab676c87`. Reviewed the prior public dossier, claim brief, full indexed declarations, frontier and recorded failures. Pinned Lean links above identify the evidence used; upstream main, pending submissions and LTS desk availability were not checked, and `oma.sh check` was not run.

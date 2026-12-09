@@ -91,6 +91,8 @@ type_of% @Kurepa.kurepa_conjecture → H1 ∧ H2
 
 No recorded failure was returned by the problem's failure endpoint at this check. [Failure records](https://wiki.lefttosolve.com/api/failures?target=Kurepa.kurepa_conjecture)
 
-The selected frontier differs from the prior dossier, so its old leaf-specific lead is superseded. Start from the displayed exact obligations and use the accepted proof conclusions to avoid redoing solved siblings; no new mathematical proof is claimed.
+**Earlier parent-route research context (unverified):** Relate the displayed finite-field sum to the left-factorial congruence by multiplying by a nonzero factorial and reversing indices. Establish this bridge first, then identify the actual nonvanishing argument; the p≡1 and p≡3 mod4 split alone does not prove Kurepa’s conjecture. This is an unverified research lead.
+
+This older proposal addresses the parent route. It has not been established for the new leaf statements; any discussion of solved inputs is background, and only the exact open leaves above remain obligations. The new route and exact obligations above supersede the earlier frontier.
 
 Verified 2026-12-09 against wiki index `9ce0bb038571b8ff573cf09d6765a983ab676c87`. Reviewed the prior public dossier, claim brief, full indexed declarations, frontier and recorded failures. Pinned Lean links above identify the evidence used; upstream main, pending submissions and LTS desk availability were not checked, and `oma.sh check` was not run.

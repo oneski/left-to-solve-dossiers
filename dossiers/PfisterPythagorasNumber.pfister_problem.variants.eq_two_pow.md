@@ -2,7 +2,7 @@
 
 **Pfister's problem on the Pythagoras number of $\mathbb{R}(X_1, \dots, X_n)$ — eq two pow** · Left to Solve ID `PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/PfisterPythagorasNumber.pfister_problem.variants.eq_two_pow)
 
-Pfister's problem in its common yes/no form (e.g.
+Determine whether the least uniform sum-of-squares bound for the field of rational functions in n real variables equals 2^n for every n.
 
 The target is displayed below. The current index/frontier status is **open**. [#978935]
 

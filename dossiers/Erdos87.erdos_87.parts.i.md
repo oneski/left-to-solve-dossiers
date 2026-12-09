@@ -2,7 +2,7 @@
 
 **Erdős Problem 87 — i** · Left to Solve ID `Erdos87.erdos_87.parts.i`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos87.erdos_87.parts.i)
 
-Let $0 < \epsilon < 1$.
+For every positive epsilon below one and all sufficiently large chromatic numbers k, seek a lower bound of (1-epsilon)^k times the clique Ramsey number for the diagonal Ramsey number of every k-chromatic graph.
 
 The target is displayed below. The current index/frontier status is **open**. [#955208]
 

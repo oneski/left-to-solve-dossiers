@@ -81,6 +81,8 @@ The displayed reduction theorems and accepted proof conclusions give the verifie
 
 No recorded failure was returned by the problem's failure endpoint at this check. [Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos400.erdos_400.parts.ii)
 
-The selected frontier differs from the prior dossier, so its old leaf-specific lead is superseded. Start from the displayed exact obligations and use the accepted proof conclusions to avoid redoing solved siblings; no new mathematical proof is claimed.
+**Earlier parent-route research context (unverified):** Unfold g k n and express it as additive contributions over prime-power divisors. Prove a normal-order theorem with an explicit candidate c and turn exceptional-set estimates into density one; an average-value asymptotic alone does not imply concentration. This is an unverified research lead.
+
+This older proposal addresses the parent route. It has not been established for the new leaf statements; any discussion of solved inputs is background, and only the exact open leaves above remain obligations. The new route and exact obligations above supersede the earlier frontier.
 
 Verified 2026-12-09 against wiki index `4106e0d889ba1c37c179a3fc146f9eec866a9dae`. Reviewed the prior public dossier, claim brief, full indexed declarations, frontier and recorded failures. Pinned Lean links above identify the evidence used; upstream main, pending submissions and LTS desk availability were not checked, and `oma.sh check` was not run.

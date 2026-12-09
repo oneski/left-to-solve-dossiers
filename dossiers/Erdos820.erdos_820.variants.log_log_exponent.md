@@ -139,6 +139,8 @@ The forced primes for a minimal coprime pair give the lower bound of van Doorn.
 
 No recorded failure was returned by the problem's failure endpoint at this check. [Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos820.erdos_820.variants.log_log_exponent)
 
-The selected frontier differs from the prior dossier, so its old leaf-specific lead is superseded. Start from the displayed exact obligations and use the accepted proof conclusions to avoid redoing solved siblings; no new mathematical proof is claimed.
+**Earlier parent-route research context (unverified):** Establish a uniform lower bound for primes p≡1 mod d outside multiples of one exceptional modulus E, for d^C≤x. The bridge requires an effective exceptional-modulus theorem with constants uniform in d and the displayed factor 2 log x. This is a proposed, unverified route, not an established proof. No numerical range was tested and no new Lean proof was checked.
+
+This older proposal addresses the parent route. It has not been established for the new leaf statements; any discussion of solved inputs is background, and only the exact open leaves above remain obligations. The new route and exact obligations above supersede the earlier frontier.
 
 Verified 2026-12-09 against wiki index `9ce0bb038571b8ff573cf09d6765a983ab676c87`. Reviewed the prior public dossier, claim brief, full indexed declarations, frontier and recorded failures. Pinned Lean links above identify the evidence used; upstream main, pending submissions and LTS desk availability were not checked, and `oma.sh check` was not run.
