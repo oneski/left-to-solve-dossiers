@@ -2,39 +2,55 @@
 
 **Left to Solve ID** `Erdos1160.erdos_1160`
 
-Compare the group-count function g at an integer with its power-of-two benchmark. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1160.lean#L72) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1160.erdos_1160)
+## Summary
 
-## Reduction and accepted work
+The problem compares the number of groups of order n with the count at a power of two at least n. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1160.lean#L72) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1160.erdos_1160)
 
-The linked reductions are conditional implications, not proofs of their hypotheses. Follow them in order to the displayed remaining inputs; accepted siblings, when listed, close only their own branches. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1160.erdos_1160.R2.lean) → [R2.H4.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1160.erdos_1160.R2.H4.R1.lean)
+```lean
+theorem erdos_1160 : ∀ n m : ℕ, 0 < n → n ≤ 2 ^ m → g n ≤ g (2 ^ m)
+```
 
-Accepted proof files on this route include [R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1160.erdos_1160.R2.H1.lean), [R2.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1160.erdos_1160.R2.H3.lean), [R2.H4.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1160.erdos_1160.R2.H4.R1.H3.lean).
+## Reduction tree
 
-The indexed checked helper [OMA.R_Erdos1160_erdos_1160_R1.monoidHom_equiv_sigma_inj](https://wiki.lefttosolve.com/api/decl/881641) supplies `(K A : Type) [Group K] [Group A] : Nonempty ((K →* A) ≃ Σ N : { N : Subgroup K // N.Normal }, letI := N.2 { f : K ⧸ N.1 →* A // Function.Injective f })`; it can be copied with its source credit, but does not discharge the open inputs.
-The indexed checked helper [OMA.R_Erdos1160_erdos_1160_R1.card_inj_eq_of_card_hom_eq](https://wiki.lefttosolve.com/api/decl/881642) supplies `{G H : Type} [Group G] [Group H] [Finite G] [Finite H] (hhom : ∀ (K : Type) [Group K] [Finite K], Nat.card (K →* G) = Nat.card (K →* H)) : ∀ n (K : Type) [Group K] [Finite K], Nat.card K = n → Nat.card { f : K →* G // Function.Injective f } = Nat.card { f : K →* H // Function.Injective f }`; it can be copied with its source credit, but does not discharge the open inputs.
+- `Erdos1160.erdos_1160.R2` derives `Erdos1160.erdos_1160` from its inputs. [#913590] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1160.erdos_1160.R2.lean#L422-L471)
+  - The index marks `Erdos1160.erdos_1160.R2.H1` solved. [#913574] [Indexed input](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1160.erdos_1160.R2.lean#L35-L39)
+  - The index marks `Erdos1160.erdos_1160.R2.H3` solved. [#913576] [Indexed input](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1160.erdos_1160.R2.lean#L46-L51)
+- `Erdos1160.erdos_1160.R2.H4.R1` derives `Erdos1160.erdos_1160.R2.H4` from its inputs. [#913573] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1160.erdos_1160.R2.H4.R1.lean#L24-L50)
+  - The index marks `Erdos1160.erdos_1160.R2.H4.R1.H3` solved. [#913572] [Indexed input](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1160.erdos_1160.R2.H4.R1.lean#L20-L22)
 
-## Remaining Lean goal
+## Open hypotheses
 
-- `Erdos1160.erdos_1160.R2.H2` · [Lean declaration 881659](https://wiki.lefttosolve.com/api/decl/881659).
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1160.erdos_1160)
+
+- `Erdos1160.erdos_1160.R2.H2` is indexed open. [#913575] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1160.erdos_1160.R2.lean#L42-L43) Feit–Thompson odd order theorem: every finite group of odd order is solvable.
 
 ```lean
 ∀ G : FiniteGrp.{0}, Odd (Nat.card G) → Group.IsSolvable G
 ```
-- `Erdos1160.erdos_1160.R2.H4.R1.H1` · [Lean declaration 881654](https://wiki.lefttosolve.com/api/decl/881654).
+- `Erdos1160.erdos_1160.R2.H4.R1.H1` is indexed open. [#913570] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1160.erdos_1160.R2.H4.R1.lean#L8-L10) Orders with an odd composite part.
 
 ```lean
 ∀ a u m : ℕ, 1 ≤ a → 1 < u → Odd u → ¬ u.Prime → 3 ≤ m → 2^(m-1) < 2^a*u → 2^a*u < 2^m → Erdos1160.g (2^a*u) ≤ Erdos1160.g (2^m)
 ```
-- `Erdos1160.erdos_1160.R2.H4.R1.H2` · [Lean declaration 881655](https://wiki.lefttosolve.com/api/decl/881655).
+- `Erdos1160.erdos_1160.R2.H4.R1.H2` is indexed open. [#913571] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1160.erdos_1160.R2.H4.R1.lean#L14-L16) Orders with a single odd prime factor whose value is at most the
+order of the Sylow 2-subgroup.
 
 ```lean
 ∀ a p m : ℕ, 2 ≤ a → p.Prime → Odd p → p ≤ 2^a → 3 ≤ m → 2^(m-1) < 2^a*p → 2^a*p < 2^m → Erdos1160.g (2^a*p) ≤ Erdos1160.g (2^m)
 ```
 
-## Proof lead
+## Useful lemmas
 
-The first leaf is the odd-order solvability theorem and requires a substantial independent formalization or an exact existing theorem. For the numerical leaves, unfold g and classify groups of orders 2^a*u and 2^a*p to obtain explicit upper bounds matching the power-of-two benchmark. Odd-order solvability alone does not yield those inequalities. This is an unverified research lead.
+The linked reduction declarations give the exact interfaces for the proof route.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos1160.erdos_1160.lean`, `proofs/Erdos1160.erdos_1160.R2.H2.lean`, `proofs/Erdos1160.erdos_1160.R2.H4.R1.H1.lean`, `proofs/Erdos1160.erdos_1160.R2.H4.R1.H2.lean`. The problem endpoint paginates its declarations; exact leaf records here come from the pinned frontier, and only the returned first page of helpers was inspected. The checks cover the indexed records and exact proof paths. No proof computation or `oma.sh check` was run; desk leases and pending submissions were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1160.erdos_1160)
+The failure history returned no reports for this problem. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos1160.erdos_1160)
+
+### Proof lead
+
+The odd-order solvability input is a formalization of Feit–Thompson for the leaf's FiniteGrp universe. The two count comparisons require separate uniform bounds for orders 2^a times an odd composite or an odd prime, with the displayed dyadic bounds. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `2833412018b05ee918168e6fb62de938663c18a3` and upstream main `b04b7a8b1b564f8146e6bd8e199099665e9dc611`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Erdos1160.erdos_1160.lean`, `proofs/Erdos1160.erdos_1160.R2.H2.lean`, `proofs/Erdos1160.erdos_1160.R2.H4.R1.H1.lean`, `proofs/Erdos1160.erdos_1160.R2.H4.R1.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
