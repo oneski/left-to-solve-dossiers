@@ -1,38 +1,11 @@
 # Dossiers needing re-audit
 
-**268 dossiers awaiting re-audit.**
+**241 dossiers awaiting re-audit.**
 
 These dossiers were revised using read-only wiki evidence. Review the changes against the live wiki before claiming or submitting.
 
 | Dossier | Wiki index at check | Moved (UTC) | Re-audit notes |
 | --- | --- | --- | --- |
-| [`oeis-a060003`](dossiers/oeis-a060003.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Prove every odd n outside that finite set is a prime plus twice a square, by a local-to-global check with an explicit bound. |
-| [`oeis-a061068`](dossiers/oeis-a061068.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Prove the composite runs from Shiu's strings, and leave the prime values as the remaining hypothesis. |
-| [`oeis-a062694`](dossiers/oeis-a062694.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Certify the 28 listed curves, and isolate the  unlisted Selmer candidates as a finite remainder. |
-| [`oeis-a064237`](dossiers/oeis-a064237.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Produce an explicit prime p for which p² divides (p m)! + 1 at infinitely many m, or show that no such p is known. |
-| [`oeis-a065026`](dossiers/oeis-a065026.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Rule out subset products by a primitive prime factor, not by a fixed number of factors. |
-| [`oeis-a066881`](dossiers/oeis-a066881.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Give four explicit witnesses for m ≤ 4, and replace the m = 5 sieve by a multiplicative equation. |
-| [`oeis-a069136`](dossiers/oeis-a069136.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | State the equivalence with G(3) ≤ 5, and do not cite Linnik's G(3) ≤ 7 as if it were 5. |
-| [`oeis-a069218`](dossiers/oeis-a069218.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Find an invariant that forbids a cycle, rather than a short-window drift that the reports say is absent. |
-| [`oeis-a069601`](dossiers/oeis-a069601.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Prove minimality from the multiset equality in one direction, and keep existence of a triangular arrangement as the other. |
-| [`oeis-a070077`](dossiers/oeis-a070077.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Prove a joint-rank statement for the squarefree and cubefree enumerations, which marginal densities do not give. |
-| [`oeis-a070916`](dossiers/oeis-a070916.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Replace the constant interval by a lemma that names the least prime in the progression -1 modulo the previous term. |
-| [`oeis-a071681`](dossiers/oeis-a071681.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | State the equivalence with a Goldbach representation of 2 p_n that avoids the summand p_n. |
-| [`oeis-a072926`](dossiers/oeis-a072926.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Test the constant by a second-moment lower bound, not by Cauchy-Schwarz. |
-| [`oeis-a073131`](dossiers/oeis-a073131.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Bound a sum of g consecutive prime gaps, and say plainly that one-gap Cramér bounds are not available. |
-| [`oeis-a073653`](dossiers/oeis-a073653.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Separate coverage of the odd primes from the asymptotic density. |
-| [`oeis-a076449`](dossiers/oeis-a076449.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Construct one m for each count n. The recorded Keith-number note does not apply to this definition. |
-| [`oeis-a077361`](dossiers/oeis-a077361.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Fix the outside prime with two digits and vary an interior prime in a short interval. |
-| [`oeis-a078345`](dossiers/oeis-a078345.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Import a prime-in-progression count for one explicit family, and bound the sporadic terms separately. |
-| [`oeis-a078605`](dossiers/oeis-a078605.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Prove existence of the limit of the logarithmic derivative, not a numerical estimate of ν. |
-| [`oeis-a080200`](dossiers/oeis-a080200.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Turn the finite computed prefix into a proof that a later term cannot create one of the fifty differences. |
-| [`oeis-a080865`](dossiers/oeis-a080865.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Treat n = 24 as the known case and state n = 15 through 23 and 25 through 50 as the open range. |
-| [`oeis-a081237`](dossiers/oeis-a081237.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Attack the sparse twin-budget case that the proved overflow lemmas do not cover. |
-| [`oeis-a081545`](dossiers/oeis-a081545.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Ask for a prime in a progression whose modulus is the product of the first k composites, with exponent 1+o(1). |
-| [`oeis-a081884`](dossiers/oeis-a081884.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove termination for denominator 4 before the average-step limit. |
-| [`oeis-a083016`](dossiers/oeis-a083016.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Name the next square above the current prime and the primality of that difference. |
-| [`oeis-a083439`](dossiers/oeis-a083439.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove the sequence never skips a prime 1 mod 6, by controlling both concatenations at the moment that prime is still available. |
-| [`oeis-a084141`](dossiers/oeis-a084141.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Record the implication to twin primes, and make that implication the lemma rather than a hidden obstacle. |
 | [`oeis-a084761`](dossiers/oeis-a084761.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Force the next gap to be r times the previous gap, for the least unused r, by an explicit prime search. |
 | [`oeis-a085114`](dossiers/oeis-a085114.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Separate base-2 normality from the infinitude of Artin primes, and prove only the implication that is actually elementary. |
 | [`oeis-a086097`](dossiers/oeis-a086097.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Drop the digit-sum conditions and state the consecutive-semiprime lemma that already blocks the root. |

@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**869 dossiers to review.**
+**871 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -13,7 +13,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | --- | ---: |
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
-| failure history changed | 103 |
+| failure history changed | 105 |
 | proof lead misstates Lean goal | 29 |
 | open frontier changed | 18 |
 | unresolved live citation | 16 |
@@ -120,6 +120,8 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a016054`](dossiers/oeis-a016054.md) | Grok submission | disallowed source link | The wiki rejected `https://listserv.nodak.edu/cgi-bin/wa.exe?A2=NMBRTHRY;417ab0d6.0906`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`oeis-a016069`](dossiers/oeis-a016069.md) | Grok prep | accepted discharge unverified | Check how oeis-a016069.R1.H1.R1.H2 was discharged and cite its exact accepted proof path proofs/oeis-a016069.R1.H1.R1.H2.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a052999`](dossiers/oeis-a052999.md) | Grok submission | upstream source changed | Recheck the relevant Lean files `proofs/oeis-a052999.R1.H2.lean` on current upstream main and refresh the affected reduction or proof citations. |
+| [`oeis-a064237`](dossiers/oeis-a064237.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a064237`](https://wiki.lefttosolve.com/api/failures?target=oeis-a064237) with Attempts and obstacles before retrying. |
+| [`oeis-a066881`](dossiers/oeis-a066881.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a066881`](https://wiki.lefttosolve.com/api/failures?target=oeis-a066881) with Attempts and obstacles before retrying. |
 | [`oeis-a085909`](dossiers/oeis-a085909.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a085909`](https://wiki.lefttosolve.com/api/failures?target=oeis-a085909) with Attempts and obstacles before retrying. |
 | [`oeis-a087704`](dossiers/oeis-a087704.md) | Grok prep | open frontier changed | Rebuild the open-goal section for the current frontier. Newly unlisted leaves: oeis-a087704.R1.H2.R1.H1, oeis-a087704.R1.H2.R1.H2, oeis-a087704.R1.H2.R1.H3, oeis-a087704.R1.H2.R1.H4. Previously listed but absent: none. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a090075`](dossiers/oeis-a090075.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a090075`](https://wiki.lefttosolve.com/api/failures?target=oeis-a090075) with Attempts and obstacles before retrying. |
