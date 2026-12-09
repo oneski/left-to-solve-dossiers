@@ -1,27 +1,44 @@
-# Rowmotion orbit invariance for alternate Tamari lattices
+# arxiv-2609.12983
 
 **Left to Solve ID** `arxiv-2609.12983`
 
-Two alternate Tamari lattice structures on the same path should have conjugate rowmotion permutations with equal orbit sums of down-degree. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2609.12983)
+## Summary
 
-## Reduction and accepted work
+An accepted Lean proof establishes the displayed target. [#310457]
 
-The wiki record contains only `statements/arxiv-2609.12983.lean`: no indexed reduction or accepted proof contributes an intermediate result. The root itself remains open.
-
-## Remaining Lean goal
-
-- `arxiv-2609.12983` · [exact Lean declaration](https://wiki.lefttosolve.com/api/decl/1036199).
+The formal target is `OMA.S_arxiv_2609_12983.main`. [#1075255] [Pinned statement](https://github.com/lefttosolve2/open-math-agents/blob/0b8b2cf95134ba80ad68fb567f97de47e692f89a/statements/arxiv-2609.12983.lean#L61-L72)
 
 ```lean
 ∀ (w : List Step) (δ₁ δ₂ : ℕ → ℕ), IsIncrement w δ₁ → IsIncrement w δ₂ → ∀ (L₁ L₂ : Type) [Fintype L₁] [Fintype L₂] [Lattice L₁] [Lattice L₂] (e₁ : L₁ ≃ Dyck w) (e₂ : L₂ ≃ Dyck w), (∀ a b : L₁, a ≤ b ↔ AltLE δ₁ (e₁ a) (e₁ b)) → (∀ a b : L₂, a ≤ b ↔ AltLE δ₂ (e₂ a) (e₂ b)) → ∃ (r₁ : Equiv.Perm L₁) (r₂ : Equiv.Perm L₂) (f : L₁ ≃ L₂), IsRowmotion r₁ ∧ IsRowmotion r₂ ∧ (∀ x : L₁, f (r₁ x) = r₂ (f x)) ∧ ∀ x : L₁, (∑ y ∈ orbit r₁ x, downDegree y) = ∑ y ∈ orbit r₁ x, downDegree (f y)
 ```
 
-Definition context: [`OMA.S_arxiv_2609_12983.Step`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L7-L10); [`OMA.S_arxiv_2609_12983.northCount`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L12-L12); [`OMA.S_arxiv_2609_12983.eastAfter`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L14-L16); [`OMA.S_arxiv_2609_12983.IsIncrement`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L18-L19); [`OMA.S_arxiv_2609_12983.Dyck`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L21-L23); [`OMA.S_arxiv_2609_12983.altitude`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L25-L29); [`OMA.S_arxiv_2609_12983.Rotation`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L31-L38); [`OMA.S_arxiv_2609_12983.AltLE`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L40-L42); [`OMA.S_arxiv_2609_12983.Covers`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L44-L45); [`OMA.S_arxiv_2609_12983.Label`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L47-L48); [`OMA.S_arxiv_2609_12983.IsRowmotion`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L50-L51); [`OMA.S_arxiv_2609_12983.downDegree`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L53-L54); [`OMA.S_arxiv_2609_12983.orbit`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2609.12983.lean#L56-L58).
+## Reduction tree
 
-## Proof lead
+The accepted certificate acts directly on the root statement. The direct root certificate is `OMA.solution` in `proofs/arxiv-2609.12983.lean`. [#310457] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/0b8b2cf95134ba80ad68fb567f97de47e692f89a/proofs/arxiv-2609.12983.lean#L2866-L2899)
 
-Construct rowmotion through the join-irreducible labels in `IsRowmotion`, then seek a common path encoding for both increment functions. A conjugacy alone is insufficient: prove that the down-degree difference is a telescoping coboundary along each orbit, which would give the required sum identity. This is an unverified research lead; no numerical range or Lean proof was checked, and no reuse proof is asserted.
+## Open hypotheses
 
-## Verification
+The root is closed and there are no remaining hypotheses on this direct route. [#310457]
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki dossier endpoint reported no existing dossier and the problem endpoint reported an open root. In the complete pinned upstream `main` proof tree at `480c335ac5c68105c151e2b5664104e475baa8d5`, the exact root and leaf path `proofs/arxiv-2609.12983.lean` is absent (root and leaf coincide). Statement and definition details above use indexed declaration records; full source bodies were not independently checked. Pending submissions and desk availability were not checked.
+## Useful lemmas
+
+The direct root certificate is `OMA.solution` in `proofs/arxiv-2609.12983.lean`. [#310457] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/0b8b2cf95134ba80ad68fb567f97de47e692f89a/proofs/arxiv-2609.12983.lean#L2866-L2899)
+
+The proof chooses marks for both increment sequences and uses a conjugacy between the resulting actions. The accepted argument transports orbit sums under that conjugacy.
+
+Selected lines from the accepted proof body identify the formal steps used in the certificate.
+
+```lean
+obtain ⟨s₁, _, hs₁⟩ := choose_marks w δ₁ h₁
+  obtain ⟨s₂, _, hs₂⟩ := choose_marks w δ₂ h₂
+  obtain ⟨F, p, hF, hp⟩ := conjugate_trans
+    apply E₂.injective
+```
+
+## Attempts and obstacles
+
+The failure history returned no recorded attempts for this problem. [Failure records](https://wiki.lefttosolve.com/api/failures?target=arxiv-2609.12983)
+
+### Verification
+
+The live index marked the root solved and the linked certificate proved. The certificate target and relation were checked against the root. The pinned proof source is linked above. The accepted Lean proof was inspected through the wiki record. No separate local Lean run was performed.
