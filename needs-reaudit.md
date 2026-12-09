@@ -1,13 +1,11 @@
 # Dossiers needing re-audit
 
-**270 dossiers awaiting re-audit.**
+**268 dossiers awaiting re-audit.**
 
 These dossiers were revised using read-only wiki evidence. Review the changes against the live wiki before claiming or submitting.
 
 | Dossier | Wiki index at check | Moved (UTC) | Re-audit notes |
 | --- | --- | --- | --- |
-| [`oeis-a058129`](dossiers/oeis-a058129.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Prove the labeled equivalence first; it does not need the Kleitman-Rothschild structure theorem. |
-| [`oeis-a059850`](dossiers/oeis-a059850.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Record the independence statement that would yield transcendence of π^e; Lindemann-Weierstrass does not supply it. |
 | [`oeis-a060003`](dossiers/oeis-a060003.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Prove every odd n outside that finite set is a prime plus twice a square, by a local-to-global check with an explicit bound. |
 | [`oeis-a061068`](dossiers/oeis-a061068.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Prove the composite runs from Shiu's strings, and leave the prime values as the remaining hypothesis. |
 | [`oeis-a062694`](dossiers/oeis-a062694.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Certify the 28 listed curves, and isolate the  unlisted Selmer candidates as a finite remainder. |
