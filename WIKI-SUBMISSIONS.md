@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**5175 accepted · 0 submitted and unconfirmed · 0 rejected**
+**5200 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -5169,13 +5169,38 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`wp-convergence-of-the-flint-hills-series`](dossiers/wp-convergence-of-the-flint-hills-series.md) | Accepted | 2026-12-09T04:35:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-convergence-of-the-flint-hills-series) |
 | [`wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices`](dossiers/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices.md) | Accepted | 2026-12-09T04:35:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices) |
 | [`wp-crossing-number`](dossiers/wp-crossing-number.md) | Accepted | 2026-12-09T04:35:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-crossing-number) |
+| [`wp-dade-s-conjecture`](dossiers/wp-dade-s-conjecture.md) | Accepted | 2026-12-09T04:35:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-dade-s-conjecture) |
+| [`wp-de-polignac-s-conjecture`](dossiers/wp-de-polignac-s-conjecture.md) | Accepted | 2026-12-09T04:35:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-de-polignac-s-conjecture) |
 | [`wp-decidable`](dossiers/wp-decidable.md) | Accepted | 2026-12-08T18:51:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-decidable) |
+| [`wp-dirac-motzkin-conjecture`](dossiers/wp-dirac-motzkin-conjecture.md) | Accepted | 2026-12-09T04:35:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-dirac-motzkin-conjecture) |
+| [`wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension`](dossiers/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.md) | Accepted | 2026-12-09T04:35:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension) |
 | [`wp-dittert-conjecture`](dossiers/wp-dittert-conjecture.md) | Accepted | 2026-12-08T18:51:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-dittert-conjecture) |
 | [`wp-does-every-convex-polyhedron-have-rupert-s-property`](dossiers/wp-does-every-convex-polyhedron-have-rupert-s-property.md) | Accepted | 2026-12-08T18:51:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-does-every-convex-polyhedron-have-rupert-s-property) |
 | [`wp-does-there-exist-a-jonsson-algebra-on`](dossiers/wp-does-there-exist-a-jonsson-algebra-on.md) | Accepted | 2026-12-08T18:51:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-does-there-exist-a-jonsson-algebra-on) |
+| [`wp-earth-moon-problem`](dossiers/wp-earth-moon-problem.md) | Accepted | 2026-12-09T04:35:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-earth-moon-problem) |
+| [`wp-ehrhart-s-volume-conjecture`](dossiers/wp-ehrhart-s-volume-conjecture.md) | Accepted | 2026-12-09T04:35:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-ehrhart-s-volume-conjecture) |
+| [`wp-erdos-conjecture-on-arithmetic-progressions`](dossiers/wp-erdos-conjecture-on-arithmetic-progressions.md) | Accepted | 2026-12-09T04:35:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-erdos-conjecture-on-arithmetic-progressions) |
+| [`wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques`](dossiers/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.md) | Accepted | 2026-12-09T04:35:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques) |
+| [`wp-erdos-mollin-walsh-conjecture`](dossiers/wp-erdos-mollin-walsh-conjecture.md) | Accepted | 2026-12-09T04:35:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-erdos-mollin-walsh-conjecture) |
+| [`wp-erdos-oler-conjecture`](dossiers/wp-erdos-oler-conjecture.md) | Accepted | 2026-12-09T04:36:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-erdos-oler-conjecture) |
+| [`wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow`](dossiers/wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow.md) | Accepted | 2026-12-09T04:36:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow) |
+| [`wp-existence-of-perfect-cuboids-and-associated-cuboid-conjectures`](dossiers/wp-existence-of-perfect-cuboids-and-associated-cuboid-conjectures.md) | Accepted | 2026-12-09T04:36:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-existence-of-perfect-cuboids-and-associated-cuboid-conjectures) |
+| [`wp-falconer-s-conjecture`](dossiers/wp-falconer-s-conjecture.md) | Accepted | 2026-12-09T04:36:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-falconer-s-conjecture) |
 | [`wp-feit-thompson-conjecture`](dossiers/wp-feit-thompson-conjecture.md) | Accepted | 2026-12-08T18:51:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-feit-thompson-conjecture) |
+| [`wp-filling-area-conjecture`](dossiers/wp-filling-area-conjecture.md) | Accepted | 2026-12-09T04:36:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-filling-area-conjecture) |
 | [`wp-finite-lattice-representation-problem`](dossiers/wp-finite-lattice-representation-problem.md) | Accepted | 2026-12-08T18:51:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-finite-lattice-representation-problem) |
+| [`wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold`](dossiers/wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold.md) | Accepted | 2026-12-09T04:36:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold) |
+| [`wp-fujita-conjecture`](dossiers/wp-fujita-conjecture.md) | Accepted | 2026-12-09T04:36:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-fujita-conjecture) |
+| [`wp-generalized-riemann-hypothesis-for-selberg-class`](dossiers/wp-generalized-riemann-hypothesis-for-selberg-class.md) | Accepted | 2026-12-09T04:36:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-generalized-riemann-hypothesis-for-selberg-class) |
+| [`wp-gilbert-pollak-conjecture`](dossiers/wp-gilbert-pollak-conjecture.md) | Accepted | 2026-12-09T04:36:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-gilbert-pollak-conjecture) |
+| [`wp-gnrs-conjecture`](dossiers/wp-gnrs-conjecture.md) | Accepted | 2026-12-09T04:36:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-gnrs-conjecture) |
 | [`wp-gold-partition-conjecture`](dossiers/wp-gold-partition-conjecture.md) | Accepted | 2026-12-08T18:51:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-gold-partition-conjecture) |
+| [`wp-grand-riemann-hypothesis`](dossiers/wp-grand-riemann-hypothesis.md) | Accepted | 2026-12-09T04:36:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-grand-riemann-hypothesis) |
+| [`wp-green-s-conjecture`](dossiers/wp-green-s-conjecture.md) | Accepted | 2026-12-09T04:36:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-green-s-conjecture) |
+| [`wp-grothendieck-katz-p-curvature-conjecture`](dossiers/wp-grothendieck-katz-p-curvature-conjecture.md) | Accepted | 2026-12-09T04:36:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-grothendieck-katz-p-curvature-conjecture) |
+| [`wp-hadwiger-conjecture`](dossiers/wp-hadwiger-conjecture.md) | Accepted | 2026-12-09T04:37:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hadwiger-conjecture) |
+| [`wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations`](dossiers/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.md) | Accepted | 2026-12-09T04:37:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations) |
+| [`wp-harborth-s-conjecture`](dossiers/wp-harborth-s-conjecture.md) | Accepted | 2026-12-09T04:37:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-harborth-s-conjecture) |
 | [`wp-hilbert-s-9th-problem`](dossiers/wp-hilbert-s-9th-problem.md) | Accepted | 2026-12-08T18:51:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hilbert-s-9th-problem) |
 | [`wp-minimum-overlap-problem`](dossiers/wp-minimum-overlap-problem.md) | Accepted | 2026-12-08T18:51:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-minimum-overlap-problem) |
 | [`wp-new-mersenne-conjecture`](dossiers/wp-new-mersenne-conjecture.md) | Accepted | 2026-12-08T18:51:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-new-mersenne-conjecture) |
