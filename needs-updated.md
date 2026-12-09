@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**824 dossiers to review.**
+**825 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -17,7 +17,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | proof lead misstates Lean goal | 29 |
 | failure history changed | 22 |
 | unresolved live citation | 16 |
-| open frontier changed | 12 |
+| open frontier changed | 13 |
 | accepted discharge unverified | 11 |
 | exact proof path now present | 10 |
 | disallowed source link | 8 |
@@ -221,6 +221,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a224299`](dossiers/oeis-a224299.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a224299) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a225060`](dossiers/oeis-a225060.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a225060) |
 | [`oeis-a225064`](dossiers/oeis-a225064.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a225064) and update the dossier’s obstacles and proof lead. |
+| [`oeis-a225400`](dossiers/oeis-a225400.md) | Grok submission | open frontier changed | Recheck the [live frontier](https://wiki.lefttosolve.com/api/frontier/oeis-a225400) and update the reduction route, open leaves and declaration citations before retrying. Current leaves are `oeis-a225400.R1.H1`, `oeis-a225400.R1.H2`. |
 | [`oeis-a225552`](dossiers/oeis-a225552.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a225552) |
 | [`oeis-a225889`](dossiers/oeis-a225889.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a225889) |
 | [`oeis-a226476`](dossiers/oeis-a226476.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a226476) |
