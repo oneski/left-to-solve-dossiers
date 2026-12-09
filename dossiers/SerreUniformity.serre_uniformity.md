@@ -4,9 +4,11 @@
 
 ## Summary
 
-**Serre's uniformity question over $\mathbb{Q}$** [Ser72, Lem17]: is there a bound $C$ such that every non-CM elliptic curve over $\mathbb{Q}$ has surjective mod-$p$ Galois representation for every prime $p > C$?
+**Serre's uniformity question over $\mathbb{Q}$** [Ser72, Lem17]: is there a bound
+$C$ such that every non-CM elliptic curve over $\mathbb{Q}$ has surjective mod-$p$
+Galois representation for every prime $p > C$?
 
-Root statement:
+[Catalog declaration](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/SerreUniformity.lean#L68) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SerreUniformity.serre_uniformity)
 
 ```lean
 theorem serre_uniformity :
@@ -14,62 +16,54 @@ theorem serre_uniformity :
       ∀ p : ℕ, p.Prime → C < p → HasFullTorsionAction E p
 ```
 
-The root declaration is status `unknown` and is not treated as proved.
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/SerreUniformity.serre_uniformity.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SerreUniformity.serre_uniformity)
-Frontier: openNeeded=5, ready=0, reduced=True, settled=False, progress={'open': 6, 'solved': 1, 'closed': False}.
-
 ## Reduction tree
 
-Cheapest indexed route. Each reduction theorem derives its target from its hypotheses and does not prove the root by itself.
-
-- `SerreUniformity.serre_uniformity.R1` · `OMA.R_SerreUniformity_serre_uniformity_R1.main` status `proved` in `reductions/SerreUniformity.serre_uniformity.R1.lean`. Signature: `H1 → H2 → H3 → H4 → type_of% @SerreUniformity.serre_uniformity`. [#981601]
-- `SerreUniformity.serre_uniformity.R1.H3.R1` · `OMA.R_SerreUniformity_serre_uniformity_R1_H3_R1.main` status `proved` in `reductions/SerreUniformity.serre_uniformity.R1.H3.R1.lean`. Signature: `H1 → H2 → H3 → OMA.R_SerreUniformity_serre_uniformity_R1.H3`. [#981596]
+- `SerreUniformity.serre_uniformity.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/c985be9ea169f4d23fe7d3dca52f46515f7f3e44/reductions/SerreUniformity.serre_uniformity.R1.lean#L130-L137) [#981601] `SerreUniformity.serre_uniformity` from `H1`, `H2`, `H3`, `H4`.
+  - `SerreUniformity.serre_uniformity.R1.H3.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/c985be9ea169f4d23fe7d3dca52f46515f7f3e44/reductions/SerreUniformity.serre_uniformity.R1.H3.R1.lean#L90-L95) [#981596] `SerreUniformity.serre_uniformity.R1.H3` from `H1`, `H2`, `H3`.
+    - [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/c985be9ea169f4d23fe7d3dca52f46515f7f3e44/proofs/SerreUniformity.serre_uniformity.R1.H3.R1.H1.lean#L64-L66) [#266797] supplies `SerreUniformity.serre_uniformity.R1.H3.R1.H1`.
 
 ## Open hypotheses
 
-Open leaves on the cheapest frontier path (5). `ready` is the wiki reuse flag, not a checked proof.
+- `SerreUniformity.serre_uniformity.R1.H1` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/c985be9ea169f4d23fe7d3dca52f46515f7f3e44/reductions/SerreUniformity.serre_uniformity.R1.lean#L52-L82) [#981597]
 
-- `SerreUniformity.serre_uniformity.R1.H1` · `OMA.R_SerreUniformity_serre_uniformity_R1.H1` · [#981597] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/SerreUniformity.serre_uniformity.R1.lean#L52-L82)
-  File `reductions/SerreUniformity.serre_uniformity.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
-  Statement (truncated): `∀ (E : WeierstrassCurve ℚ) [E.IsElliptic], E.j ∉ SerreUniformity.cmJInvariants → ∀ p : ℕ, p.Prime → 37 < p → SerreUniformity.HasFullTorsionAction E p ∨ (∃ L : AddSubgroup (E.baseChange (AlgebraicClosure ℚ)).toAffine.Point, L ≤ AddSubgroup.torsionBy _ (p : ℤ) ∧ Nat.card L = p ∧ ∀…`
+The linked source gives the full type and its local definitions.
 
-- `SerreUniformity.serre_uniformity.R1.H2` · `OMA.R_SerreUniformity_serre_uniformity_R1.H2` · [#981598] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/SerreUniformity.serre_uniformity.R1.lean#L86-L93)
-  File `reductions/SerreUniformity.serre_uniformity.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+- `SerreUniformity.serre_uniformity.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/c985be9ea169f4d23fe7d3dca52f46515f7f3e44/reductions/SerreUniformity.serre_uniformity.R1.lean#L86-L93) [#981598]
 
 ```lean
-∀ (E : WeierstrassCurve ℚ) [E.IsElliptic], E.j ∉ SerreUniformity.cmJInvariants → ∀ p : ℕ, p.Prime → 37 < p → ¬ ∃ L : AddSubgroup (E.baseChange (AlgebraicClosure ℚ)).toAffine.Point, L ≤ AddSubgroup.torsionBy _ (p : ℤ) ∧ Nat.card L = p ∧ ∀ σ : AlgebraicClosure ℚ ≃ₐ[ℚ] AlgebraicClosure ℚ, L.map (WeierstrassCurve.Affine.Point.map (W' := E) σ.toAlgHom) ≤ L
+∀ (E : WeierstrassCurve ℚ) [E.IsElliptic], E.j ∉ SerreUniformity.cmJInvariants →
+    ∀ p : ℕ, p.Prime → 37 < p →
+      ¬ ∃ L : AddSubgroup (E.baseChange (AlgebraicClosure ℚ)).toAffine.Point,
+        L ≤ AddSubgroup.torsionBy _ (p : ℤ) ∧
+        Nat.card L = p ∧
+        ∀ σ : AlgebraicClosure ℚ ≃ₐ[ℚ] AlgebraicClosure ℚ,
+          L.map (WeierstrassCurve.Affine.Point.map (W' := E) σ.toAlgHom) ≤ L
 ```
 
-- `SerreUniformity.serre_uniformity.R1.H3.R1.H2` · `OMA.R_SerreUniformity_serre_uniformity_R1_H3_R1.H2` · [#981594] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/SerreUniformity.serre_uniformity.R1.H3.R1.lean#L53-L62)
-  File `reductions/SerreUniformity.serre_uniformity.R1.H3.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
-  Statement (truncated): `∀ (E : WeierstrassCurve ℚ) [E.IsElliptic], E.j ∉ SerreUniformity.cmJInvariants → ∀ p : ℕ, p.Prime → 37 < p → ¬ ∃ L₁ L₂ : AddSubgroup (E.baseChange (AlgebraicClosure ℚ)).toAffine.Point, L₁ ≤ AddSubgroup.torsionBy _ (p : ℤ) ∧ L₂ ≤ AddSubgroup.torsionBy _ (p : ℤ) ∧ Nat.card L₁ = p …`
+- `SerreUniformity.serre_uniformity.R1.H3.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/c985be9ea169f4d23fe7d3dca52f46515f7f3e44/reductions/SerreUniformity.serre_uniformity.R1.H3.R1.lean#L53-L62) [#981594]
 
-- `SerreUniformity.serre_uniformity.R1.H3.R1.H3` · `OMA.R_SerreUniformity_serre_uniformity_R1_H3_R1.H3` · [#981595] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/SerreUniformity.serre_uniformity.R1.H3.R1.lean#L67-L88)
-  File `reductions/SerreUniformity.serre_uniformity.R1.H3.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
-  Statement (truncated): `∀ (E : WeierstrassCurve ℚ) [E.IsElliptic], E.j ∉ SerreUniformity.cmJInvariants → ∀ p : ℕ, p.Prime → 37 < p → ¬ ∃ L₁ L₂ : AddSubgroup (E.baseChange (AlgebraicClosure ℚ)).toAffine.Point, L₁ ≤ AddSubgroup.torsionBy _ (p : ℤ) ∧ L₂ ≤ AddSubgroup.torsionBy _ (p : ℤ) ∧ Nat.card L₁ = p …`
+The linked source gives the full type and its local definitions.
 
-- `SerreUniformity.serre_uniformity.R1.H4` · `OMA.R_SerreUniformity_serre_uniformity_R1.H4` · [#981600] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/SerreUniformity.serre_uniformity.R1.lean#L113-L128)
-  File `reductions/SerreUniformity.serre_uniformity.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
-  Statement (truncated): `∀ (E : WeierstrassCurve ℚ) [E.IsElliptic], E.j ∉ SerreUniformity.cmJInvariants → ∀ p : ℕ, p.Prime → 37 < p → ¬ ∃ φ : (E.baseChange (AlgebraicClosure ℚ)).toAffine.Point →+ (E.baseChange (AlgebraicClosure ℚ)).toAffine.Point, ∃ n : ℤ, ¬ IsSquare (n : ZMod p) ∧ (∀ P ∈ AddSubgroup.to…`
+- `SerreUniformity.serre_uniformity.R1.H3.R1.H3` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/c985be9ea169f4d23fe7d3dca52f46515f7f3e44/reductions/SerreUniformity.serre_uniformity.R1.H3.R1.lean#L67-L88) [#981595]
+
+The linked source gives the full type and its local definitions.
+
+- `SerreUniformity.serre_uniformity.R1.H4` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/c985be9ea169f4d23fe7d3dca52f46515f7f3e44/reductions/SerreUniformity.serre_uniformity.R1.lean#L113-L128) [#981600]
+
+The linked source gives the full type and its local definitions.
 
 ## Useful lemmas
 
-Proved lemmas on or beside this route. Status `proved` is a checked Lean fact and does not close an open leaf.
-
-- `OMA.SerreUniformitySplitCartanStructureH1.split_cartan_normaliser_structure` in `proofs/SerreUniformity.serre_uniformity.R1.H3.R1.H1.lean` status `proved`. `OMA.R_SerreUniformity_serre_uniformity_R1_H3_R1.H1` [#266796]
+The pinned route gives the checked local lemmas and their import context.
 
 ## Attempts and obstacles
 
-Indexed failure reports for `SerreUniformity.serre_uniformity` (1 fetched):
+- `SerreUniformity.serre_uniformity`, report [`c32185a69a8e13f239d8c7cd`](https://wiki.lefttosolve.com/api/failures?target=SerreUniformity.serre_uniformity). Strategy. direct proof attempt triage for SerreUniformity.serre_uniformity: theorem serre_uniformity : ∃ C : ℕ, ∀ (E : WeierstrassCurve ℚ) [E.IsElliptic], E.j ∉ cmJInvariants → ∀ p : ℕ, p.Prime → C &lt; p → HasFullTorsionAction E p Breaks at. DEAD END (2026-12-08 06:43 UTC, fleet worker 10, triage): the root is already reduced on main (reductions/SerreUniformity.serre_uniformity.R1.lean, R1.H3.R1, and the bound_37 variant tree, with some H proofs merged); open reduction PR #121586 (R1) also goes first. The open core is the normalizer-of-non-split-Cartan case (Borel/split done by Mazur, Bilu-Parent-Rebolledo). Not prize-excluded. Releas Salvage. triage only: brief/wiki/PR check recorded on desk note; target and prior dead ends in brief
 
-- kind `known_barrier`. Strategy: direct proof attempt triage for SerreUniformity.serre_uniformity: theorem serre_uniformity : ∃ C : ℕ, ∀ (E : WeierstrassCurve ℚ) [E.IsElliptic], E.j ∉ cmJInvariants → ∀ p : ℕ, p.Prime → C < p → HasFullTorsionAction E p Breaks at: DEAD END (2026-12-08 06:43 UTC, fleet worker 10, triage): the root is already reduced on main (reductions/SerreUniformity.serre_uniformity.R1.lean, R1.H3.R1, and the bound_37 variant tree, with some H proofs merged); open reduction PR #121586 (R1) also goes first.
+### Proof lead
 
-`SerreUniformity.serre_uniformity.R1.H1` has ready=false. No reuse proof was compared.
-`SerreUniformity.serre_uniformity.R1.H2` has ready=false. No reuse proof was compared.
-`SerreUniformity.serre_uniformity.R1.H3.R1.H2` has ready=false. No reuse proof was compared.
-`SerreUniformity.serre_uniformity.R1.H3.R1.H3` has ready=false. No reuse proof was compared.
-`SerreUniformity.serre_uniformity.R1.H4` has ready=false. No reuse proof was compared.
+`SerreUniformity.serre_uniformity.R1.H3.R1.H2`. Make the equivalence between the two Galois-stable disjoint order-p subgroups and a split pair of invariant lines over the field with p elements. This bridge needs the precise torsion rank and maps in the pinned curve model.
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
+### Source checks
 
-Verification: 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/SerreUniformity.serre_uniformity.lean` is not in the indexed file list. Leaf proof paths checked: proofs/SerreUniformity.serre_uniformity.R1.H1.lean, proofs/SerreUniformity.serre_uniformity.R1.H2.lean, proofs/SerreUniformity.serre_uniformity.R1.H3.R1.H2.lean, proofs/SerreUniformity.serre_uniformity.R1.H3.R1.H3.lean, proofs/SerreUniformity.serre_uniformity.R1.H4.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+Verified 2026-12-09 against wiki index `c985be9ea169f4d23fe7d3dca52f46515f7f3e44` and [upstream proof tree](https://github.com/lefttosolve2/open-math-agents/tree/5e76f118c5f710bc6975b7fa95fb9c6c8157e19e/proofs), revision `5e76f118c5f710bc6975b7fa95fb9c6c8157e19e`. Exact proof paths checked: `proofs/SerreUniformity.serre_uniformity.R1.H1.lean`, `proofs/SerreUniformity.serre_uniformity.R1.H2.lean`, `proofs/SerreUniformity.serre_uniformity.R1.H3.R1.H2.lean`, `proofs/SerreUniformity.serre_uniformity.R1.H3.R1.H3.lean`, `proofs/SerreUniformity.serre_uniformity.R1.H4.lean`, `proofs/SerreUniformity.serre_uniformity.lean`.

@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**787 dossiers to review.**
+**782 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -19,9 +19,9 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | open frontier changed | 13 |
 | accepted discharge unverified | 11 |
 | exact proof path now present | 10 |
-| pinned source missing | 9 |
 | disallowed source link | 8 |
 | root now closed | 5 |
+| pinned source missing | 4 |
 | prize exclusion | 2 |
 | upstream and index differ | 2 |
 | pending upstream reduction | 1 |
@@ -745,15 +745,10 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`Oppermann.oppermann_conjecture.parts.i`](dossiers/Oppermann.oppermann_conjecture.parts.i.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/Oppermann.oppermann_conjecture.parts.i) |
 | [`PartitionParity.ono_swaminathan.odd_bound`](dossiers/PartitionParity.ono_swaminathan.odd_bound.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/PartitionParity.ono_swaminathan.odd_bound) |
 | [`PudlakFiniteDomain.sat_no_p_optimal_proof_system`](dossiers/PudlakFiniteDomain.sat_no_p_optimal_proof_system.md) | Grok prep | prize exclusion | Indexed failure dadd6d01510a5cbb2777c965 records this specific target as prize excluded. [Catalog declaration](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L137). [Live wiki record](https://wiki.lefttosolve.com/api/problem/PudlakFiniteDomain.sat_no_p_optimal_proof_system). [Indexed failure history](https://wiki.lefttosolve.com/api/failures?target=PudlakFiniteDomain.sat_no_p_optimal_proof_system). |
-| [`PudlakFiniteDomain.up_no_complete_language`](dossiers/PudlakFiniteDomain.up_no_complete_language.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/PudlakFiniteDomain.up_no_complete_language.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`RiemannHypothesis.lagarias_criterion_rhs`](dossiers/RiemannHypothesis.lagarias_criterion_rhs.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/RiemannHypothesis.lagarias_criterion_rhs) |
 | [`RiemannHypothesis.robin_criterion`](dossiers/RiemannHypothesis.robin_criterion.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/RiemannHypothesis.robin_criterion) |
 | [`riemannZeta.simple_prop_lt`](dossiers/riemannZeta.simple_prop_lt.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/riemannZeta.simple_prop_lt) |
-| [`SerreUniformity.serre_uniformity`](dossiers/SerreUniformity.serre_uniformity.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/SerreUniformity.serre_uniformity.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`SierpinskiNumber.selfridge_conjecture`](dossiers/SierpinskiNumber.selfridge_conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/SierpinskiNumber.selfridge_conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`Singmaster.singmaster`](dossiers/Singmaster.singmaster.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Singmaster.singmaster.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`SmallCohenMacaulayModules.exists_isBalancedBigCohenMacaulay`](dossiers/SmallCohenMacaulayModules.exists_isBalancedBigCohenMacaulay.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/SmallCohenMacaulayModules.exists_isBalancedBigCohenMacaulay.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`SpectralSetProduct.isSpectral_right_of_product_of_convexBody`](dossiers/SpectralSetProduct.isSpectral_right_of_product_of_convexBody.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/SpectralSetProduct.isSpectral_right_of_product_of_convexBody.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Superperfect.twoFivePerfect`](dossiers/Superperfect.twoFivePerfect.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Superperfect.twoFivePerfect.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`TarskiExponentialFunctionProblem.tarski_exponential_function_problem`](dossiers/TarskiExponentialFunctionProblem.tarski_exponential_function_problem.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/TarskiExponentialFunctionProblem.tarski_exponential_function_problem.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`TernaryGoldbachConjecture.ternaryGoldbach`](dossiers/TernaryGoldbachConjecture.ternaryGoldbach.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/TernaryGoldbachConjecture.ternaryGoldbach.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
