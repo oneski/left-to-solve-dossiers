@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**9653 accepted · 0 submitted and unconfirmed · 0 rejected**
+**9656 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -656,6 +656,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos99.erdos_99`](dossiers/Erdos99.erdos_99.md) | Accepted | 2026-12-08T19:43:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos99.erdos_99) |
 | [`ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw`](dossiers/ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw.md) | Accepted | 2026-12-08T19:43:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw) |
 | [`EswarathasanLevineConjecture.eswarathasan_levine_harmonic_conjecture`](dossiers/EswarathasanLevineConjecture.eswarathasan_levine_harmonic_conjecture.md) | Accepted | 2026-12-08T19:43:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EswarathasanLevineConjecture.eswarathasan_levine_harmonic_conjecture) |
+| [`EswarathasanLevineConjecture.eswarathasan_levine_harmonic_primes_infinite`](dossiers/EswarathasanLevineConjecture.eswarathasan_levine_harmonic_primes_infinite.md) | Accepted | 2026-12-09T22:17:46.397Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EswarathasanLevineConjecture.eswarathasan_levine_harmonic_primes_infinite) |
 | [`EuclidNumbers.infinite_prime_euclid_numbers`](dossiers/EuclidNumbers.infinite_prime_euclid_numbers.md) | Accepted | 2026-12-08T19:43:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EuclidNumbers.infinite_prime_euclid_numbers) |
 | [`EulerBrick.cuboidThree`](dossiers/EulerBrick.cuboidThree.md) | Accepted | 2026-12-08T19:43:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EulerBrick.cuboidThree) |
 | [`EulerSumOfPowers.eulers_sum_of_powers_conjecture`](dossiers/EulerSumOfPowers.eulers_sum_of_powers_conjecture.md) | Accepted | 2026-12-08T19:43:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EulerSumOfPowers.eulers_sum_of_powers_conjecture) |
@@ -677,6 +678,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Gilbreath.gilbreath_conjecture`](dossiers/Gilbreath.gilbreath_conjecture.md) | Accepted | 2026-12-08T19:45:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Gilbreath.gilbreath_conjecture) |
 | [`GoldbachConjecture.goldbach`](dossiers/GoldbachConjecture.goldbach.md) | Accepted | 2026-12-08T19:45:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GoldbachConjecture.goldbach) |
 | [`GoodmanConjecture.goodman_conjecture`](dossiers/GoodmanConjecture.goodman_conjecture.md) | Accepted | 2026-12-08T19:45:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GoodmanConjecture.goodman_conjecture) |
+| [`Goormaghtigh.goormaghtigh_conjecture`](dossiers/Goormaghtigh.goormaghtigh_conjecture.md) | Accepted | 2026-12-09T22:17:56.913Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Goormaghtigh.goormaghtigh_conjecture) |
 | [`GracefulLabeling.graceful_tree_conjecture`](dossiers/GracefulLabeling.graceful_tree_conjecture.md) | Accepted | 2026-12-08T19:45:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GracefulLabeling.graceful_tree_conjecture) |
 | [`Green100.green_100.variants.higman_isSofic`](dossiers/Green100.green_100.variants.higman_isSofic.md) | Accepted | 2026-12-08T19:45:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green100.green_100.variants.higman_isSofic) |
 | [`Green12.green_12`](dossiers/Green12.green_12.md) | Accepted | 2026-12-08T19:45:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green12.green_12) |
@@ -724,6 +726,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Green43.green_43.variants.range_N051_N052_linear`](dossiers/Green43.green_43.variants.range_N051_N052_linear.md) | Accepted | 2026-12-08T19:48:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green43.green_43.variants.range_N051_N052_linear) |
 | [`Green46.green_46.improve_upper_conjectured`](dossiers/Green46.green_46.improve_upper_conjectured.md) | Accepted | 2026-12-08T19:48:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green46.green_46.improve_upper_conjectured) |
 | [`Green5.green_5.variants.kedlaya`](dossiers/Green5.green_5.variants.kedlaya.md) | Accepted | 2026-12-08T19:48:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green5.green_5.variants.kedlaya) |
+| [`Green52.green_52`](dossiers/Green52.green_52.md) | Accepted | 2026-12-09T22:18:06.176Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green52.green_52) |
 | [`Green53.green_53`](dossiers/Green53.green_53.md) | Accepted | 2026-12-08T19:48:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green53.green_53) |
 | [`Green55.green_55`](dossiers/Green55.green_55.md) | Accepted | 2026-12-08T19:48:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green55.green_55) |
 | [`Green58.green_58`](dossiers/Green58.green_58.md) | Accepted | 2026-12-08T19:48:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green58.green_58) |
