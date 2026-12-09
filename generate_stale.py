@@ -49,7 +49,7 @@ def generate_markdown(initial_data, output_file):
         CURRENT_DATE = datetime.now().strftime('%Y-%m-%d')
         
         # Start Markdown file header
-        f.write(f'# Stale Left-to-Solve Dossiers\n\n')
+        f.write('# Stale Left-to-Solve Dossiers\n\n')
         f.write(f'**Last updated: {CURRENT_DATE}**\n\n')
         f.write('These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.lefttosolve.com)\n\n')
         
@@ -60,12 +60,12 @@ def generate_markdown(initial_data, output_file):
         while has_more is True or (OFFSET < total_count):
             PAGE_COUNT += 1
             
-            # Build URL with offset parameter - FIX: use + for proper query string concatenation
+            # Build URL with offset parameter using + for proper query string concatenation
             url = API_BASE + "?state=stale&offset=" + str(OFFSET) + "&limit=" + str(LIMIT)
             
             # Fetch API data - first iteration uses initial_data, subsequent fetch from API
             if PAGE_COUNT == 1 and initial_data is not None:
-                tasks = initial_data.get('tasks', []) or []
+                tasks = list(initial_data.get('tasks', [])) or []
                 current_total = initial_data.get('total', total_count)
                 has_more = initial_data.get('hasMore', False)
             else:
@@ -73,7 +73,7 @@ def generate_markdown(initial_data, output_file):
                 if data_page is None:
                     print("Error fetching data, breaking loop")
                     break
-                tasks = data_page.get('tasks', []) or []
+                tasks = list(data_page.get('tasks', [])) or []
                 current_total = data_page.get('total', 0)
                 has_more = data_page.get('hasMore', False)
             
@@ -98,14 +98,12 @@ def generate_markdown(initial_data, output_file):
         
         print(f"\nPagination complete. Processed {PAGE_COUNT} pages")
     
-    return len(problems)
+    return total_count  # Return the authoritative count from API
 
 def main():
     """Generate Markdown from API data with pagination support."""
     
     # Initial fetch - will start the chain for pagination
-    # No output here - fetch and generate are silent
-    
     data = fetch_api(f"{API_BASE}?state=stale&offset=0&limit={LIMIT}")
     
     if not data:
@@ -114,9 +112,12 @@ def main():
     total_count = data.get('total', 0)
     has_more = data.get('hasMore', False)
     
+    print(f"Initial API response: total={total_count}, hasMore={has_more}")
+    print("Starting pagination...")
+    
     problems_count = generate_markdown(data, OUTPUT_FILE)
     
-    print(f"✓ Successfully wrote stale dossier list to: {OUTPUT_FILE}")
+    print(f"\n✓ Successfully wrote stale dossier list to: {OUTPUT_FILE}")
     print(f"  Total items processed: {problems_count}")
 
 if __name__ == '__main__':
