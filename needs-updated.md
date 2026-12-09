@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**842 dossiers to review.**
+**837 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -18,7 +18,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | failure history changed | 46 |
 | proof lead misstates Lean goal | 29 |
 | unresolved live citation | 16 |
-| root now closed | 14 |
+| root now closed | 9 |
 | accepted discharge unverified | 11 |
 | exact proof path now present | 9 |
 | open frontier changed | 9 |
@@ -72,11 +72,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`Lemoine.lemoine_conjecture`](dossiers/Lemoine.lemoine_conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Lemoine.lemoine_conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`MaximalPrimeGap.shanks_maximal_prime_gap_conjecture`](dossiers/MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Mersenne.new_mersenne_conjecture.variants.prime`](dossiers/Mersenne.new_mersenne_conjecture.variants.prime.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Mersenne.new_mersenne_conjecture.variants.prime.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-106302`](dossiers/mo-106302.md) | Grok prep | root now closed | Replace the open-goal discussion with an account of the accepted closure or disproof. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-113813`](dossiers/mo-113813.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for mo-113813. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-122345`](dossiers/mo-122345.md) | Grok prep | root now closed | Replace the open-goal discussion with an account of the accepted closure or disproof. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-133832`](dossiers/mo-133832.md) | Grok prep | root now closed | Replace the open-goal discussion with an account of the accepted closure or disproof. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-136813`](dossiers/mo-136813.md) | Grok prep | root now closed | Replace the open-goal discussion with an account of the accepted closure or disproof. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-160945`](dossiers/mo-160945.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-160945. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-165280`](dossiers/mo-165280.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-165280.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-172530`](dossiers/mo-172530.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 3 current indexed report(s) for mo-172530. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
@@ -88,7 +84,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-195198`](dossiers/mo-195198.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-195198. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-223769`](dossiers/mo-223769.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-223769.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-228950`](dossiers/mo-228950.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/mo-228950) Latest batch finding: current frontier has no open leaf to document. |
-| [`mo-238715`](dossiers/mo-238715.md) | Grok prep | root now closed | Replace the open-goal discussion with an account of the accepted closure or disproof. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-243861`](dossiers/mo-243861.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for mo-243861. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-251509`](dossiers/mo-251509.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for mo-251509. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-254269`](dossiers/mo-254269.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-254269. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
