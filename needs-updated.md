@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**822 dossiers to review.**
+**823 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -13,7 +13,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | --- | ---: |
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
-| failure history changed | 60 |
+| failure history changed | 61 |
 | proof lead misstates Lean goal | 29 |
 | open frontier changed | 16 |
 | unresolved live citation | 16 |
@@ -513,6 +513,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a330024`](dossiers/oeis-a330024.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a330024) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a330073`](dossiers/oeis-a330073.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a330073) |
 | [`oeis-a330165`](dossiers/oeis-a330165.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a330165) and update the dossier’s obstacles and proof lead. |
+| [`oeis-a330433`](dossiers/oeis-a330433.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a330433`](https://wiki.lefttosolve.com/api/failures?target=oeis-a330433) with Attempts and obstacles before retrying. |
 | [`oeis-a330437`](dossiers/oeis-a330437.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a330437) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a330487`](dossiers/oeis-a330487.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a330487) |
 | [`oeis-a330995`](dossiers/oeis-a330995.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a330995) and update the dossier’s obstacles and proof lead. |
