@@ -1,8 +1,8 @@
-# arxiv-1806.00968
+## Summary
+
+**arxiv-1806.00968**
 
 **Left to Solve ID** `arxiv-1806.00968`
-
-## Summary
 
 The indexed statement has no separate prose. The formal root is the Lean statement below.
 
@@ -12,9 +12,8 @@ Root statement:
 ∀ i : Fin 9, let excursions
 ```
 
-The root declaration is status `open` and is not treated as proved. [#1063790]
+The indexed root declaration is open. [#1063790]
 [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/arxiv-1806.00968.lean#L40-L45) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1806.00968)
-Frontier: openNeeded=1, ready=0, reduced=False, settled=False, progress={'open': 1, 'solved': 0, 'closed': False}.
 
 ## Reduction tree
 
@@ -25,7 +24,7 @@ The frontier response lists no intermediate `via` nodes. The open leaves below a
 Open leaves on the cheapest frontier path (1). `ready` is the wiki reuse flag, not a checked proof.
 
 - `arxiv-1806.00968` · `OMA.S_arxiv_1806_00968.main` · [#1063790] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/arxiv-1806.00968.lean#L40-L45)
-  File `statements/arxiv-1806.00968.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+  File `statements/arxiv-1806.00968.lean`.
 
 ```lean
 ∀ i : Fin 9, let excursions
@@ -42,4 +41,10 @@ The failure index for target `arxiv-1806.00968` returned no reports.
 
 Next step, conditional on the indexed frontier and not Lean-checked here: prove `arxiv-1806.00968` exactly as stated, including the quantifiers and bounds in the displayed signatures. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
 
-Verification: 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Cached upstream proof-tree sha `0aeb40eb020c95aa9f98486094e2c11fe18b1011` was used only as a prefilter; the live problem file list is the root-proof check. Root proof path `proofs/arxiv-1806.00968.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-1806.00968.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked. No local Lean run and no `oma.sh check` were performed.
+### Original verification
+
+Verified 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Cached upstream proof-tree sha `0aeb40eb020c95aa9f98486094e2c11fe18b1011` was used only as a prefilter; the live problem file list is the root-proof check. Root proof path `proofs/arxiv-1806.00968.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-1806.00968.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked. No local Lean run and no `oma.sh check` were performed.
+
+### Prep check
+
+Wiki index for declaration citations `83251062880d8f1cc36de07b8b51e7ed4f53f169`. Checked exact root and open-leaf proof paths on upstream main `73932651abc8c600379b0ce41170b6631388b4e4`.
