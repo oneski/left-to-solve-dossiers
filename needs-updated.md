@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**797 dossiers to review.**
+**792 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -15,8 +15,8 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Open goal or reduction route differs | 310 |
 | proof lead misstates Lean goal | 29 |
 | failure history changed | 22 |
-| pinned source missing | 20 |
 | unresolved live citation | 16 |
+| pinned source missing | 15 |
 | open frontier changed | 13 |
 | accepted discharge unverified | 11 |
 | exact proof path now present | 10 |
@@ -679,16 +679,11 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`OeisA153330.conjecture1`](dossiers/OeisA153330.conjecture1.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/OeisA153330.conjecture1) |
 | [`OeisA159829.conjecture2`](dossiers/OeisA159829.conjecture2.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/OeisA159829.conjecture2) |
 | [`OeisA218656.conjecture_4`](dossiers/OeisA218656.conjecture_4.md) | Grok prep | pinned source identity | Establish a unique source revision and exact root statement. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`OeisA228591.conjecture`](dossiers/OeisA228591.conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/OeisA228591.conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`OeisA229969.conjecture_3b`](dossiers/OeisA229969.conjecture_3b.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/OeisA229969.conjecture_3b) |
 | [`OeisA231577.conjecture`](dossiers/OeisA231577.conjecture.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/OeisA231577.conjecture) |
 | [`OeisA232616.conjecture_3`](dossiers/OeisA232616.conjecture_3.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=OeisA232616.conjecture_3) and update the dossier’s obstacles and proof lead. |
 | [`OeisA234246.conjecture_3`](dossiers/OeisA234246.conjecture_3.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/OeisA234246.conjecture_3) |
 | [`OeisA245211.conjecture`](dossiers/OeisA245211.conjecture.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/OeisA245211.conjecture) |
-| [`OeisA53000.conjecture`](dossiers/OeisA53000.conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/OeisA53000.conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`OeisA56777.comesFromPrimeQuadruple_of_a`](dossiers/OeisA56777.comesFromPrimeQuadruple_of_a.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/OeisA56777.comesFromPrimeQuadruple_of_a.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`OeisA63880.mod_216_of_a`](dossiers/OeisA63880.mod_216_of_a.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/OeisA63880.mod_216_of_a.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`OeisA63880.unique_primitive_108`](dossiers/OeisA63880.unique_primitive_108.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/OeisA63880.unique_primitive_108.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`OpenQuantumProblem35.ame_10_6_open`](dossiers/OpenQuantumProblem35.ame_10_6_open.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/OpenQuantumProblem35.ame_10_6_open) |
 | [`opg-3-colourability-of-arrangements-of-great-circles`](dossiers/opg-3-colourability-of-arrangements-of-great-circles.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/opg-3-colourability-of-arrangements-of-great-circles) |
 | [`opg-3-edge-coloring-conjecture`](dossiers/opg-3-edge-coloring-conjecture.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=opg-3-edge-coloring-conjecture) and update the dossier’s obstacles and proof lead. |

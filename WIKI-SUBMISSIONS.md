@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**9666 accepted · 0 submitted and unconfirmed · 0 rejected**
+**9671 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -968,6 +968,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`OeisA228425.conjecture_4`](dossiers/OeisA228425.conjecture_4.md) | Accepted | 2026-12-08T20:04:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA228425.conjecture_4) |
 | [`OeisA228425.conjecture_5`](dossiers/OeisA228425.conjecture_5.md) | Accepted | 2026-12-08T20:04:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA228425.conjecture_5) |
 | [`OeisA228552.conjecture`](dossiers/OeisA228552.conjecture.md) | Accepted | 2026-12-08T20:05:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA228552.conjecture) |
+| [`OeisA228591.conjecture`](dossiers/OeisA228591.conjecture.md) | Accepted | 2026-12-09T22:24:07.648Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA228591.conjecture) |
 | [`OeisA228623.conjecture`](dossiers/OeisA228623.conjecture.md) | Accepted | 2026-12-08T20:05:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA228623.conjecture) |
 | [`OeisA228624.conjecture_1`](dossiers/OeisA228624.conjecture_1.md) | Accepted | 2026-12-08T20:05:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA228624.conjecture_1) |
 | [`OeisA228624.conjecture_2`](dossiers/OeisA228624.conjecture_2.md) | Accepted | 2026-12-08T20:05:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA228624.conjecture_2) |
@@ -1103,7 +1104,11 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`OeisA5153.conjecture`](dossiers/OeisA5153.conjecture.md) | Accepted | 2026-12-08T20:16:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA5153.conjecture) |
 | [`OeisA51903.conjecture1`](dossiers/OeisA51903.conjecture1.md) | Accepted | 2026-12-08T20:16:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA51903.conjecture1) |
 | [`OeisA5258.conjecture`](dossiers/OeisA5258.conjecture.md) | Accepted | 2026-12-08T20:16:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA5258.conjecture) |
+| [`OeisA53000.conjecture`](dossiers/OeisA53000.conjecture.md) | Accepted | 2026-12-09T22:24:17.654Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA53000.conjecture) |
 | [`OeisA55487.conjecture`](dossiers/OeisA55487.conjecture.md) | Accepted | 2026-12-08T20:17:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA55487.conjecture) |
+| [`OeisA56777.comesFromPrimeQuadruple_of_a`](dossiers/OeisA56777.comesFromPrimeQuadruple_of_a.md) | Accepted | 2026-12-09T22:24:31.458Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA56777.comesFromPrimeQuadruple_of_a) |
+| [`OeisA63880.mod_216_of_a`](dossiers/OeisA63880.mod_216_of_a.md) | Accepted | 2026-12-09T22:24:44.031Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA63880.mod_216_of_a) |
+| [`OeisA63880.unique_primitive_108`](dossiers/OeisA63880.unique_primitive_108.md) | Accepted | 2026-12-09T22:24:55.787Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA63880.unique_primitive_108) |
 | [`OeisA64313.conjecture`](dossiers/OeisA64313.conjecture.md) | Accepted | 2026-12-09T03:26:14.717Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA64313.conjecture) |
 | [`OeisA67599.conjecture`](dossiers/OeisA67599.conjecture.md) | Accepted | 2026-12-08T20:17:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA67599.conjecture) |
 | [`OeisA67720.prime_add_one_of_a`](dossiers/OeisA67720.prime_add_one_of_a.md) | Accepted | 2026-12-08T20:17:14Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA67720.prime_add_one_of_a) |
