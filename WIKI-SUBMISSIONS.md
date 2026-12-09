@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**9656 accepted · 0 submitted and unconfirmed · 0 rejected**
+**9661 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -419,6 +419,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos463.erdos_463`](dossiers/Erdos463.erdos_463.md) | Accepted | 2026-12-08T19:26:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos463.erdos_463) |
 | [`Erdos467.erdos_467`](dossiers/Erdos467.erdos_467.md) | Accepted | 2026-12-08T19:26:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos467.erdos_467) |
 | [`Erdos470.erdos_470.parts.ii`](dossiers/Erdos470.erdos_470.parts.ii.md) | Accepted | 2026-12-08T19:26:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos470.erdos_470.parts.ii) |
+| [`Erdos470.erdos_470.variants.odd_weird_10_pow_21`](dossiers/Erdos470.erdos_470.variants.odd_weird_10_pow_21.md) | Accepted | 2026-12-09T22:20:33.386Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos470.erdos_470.variants.odd_weird_10_pow_21) |
 | [`Erdos472.erdos_472`](dossiers/Erdos472.erdos_472.md) | Accepted | 2026-12-08T19:27:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos472.erdos_472) |
 | [`Erdos478.erdos_478`](dossiers/Erdos478.erdos_478.md) | Accepted | 2026-12-09T03:40:27.336Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos478.erdos_478) |
 | [`Erdos479.erdos_479`](dossiers/Erdos479.erdos_479.md) | Accepted | 2026-12-08T19:27:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos479.erdos_479) |
@@ -767,7 +768,10 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Hall.weak_hall_conjecture`](dossiers/Hall.weak_hall_conjecture.md) | Accepted | 2026-12-08T19:51:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Hall.weak_hall_conjecture) |
 | [`HasseWeil.exists_hasAnalyticContinuation_rat`](dossiers/HasseWeil.exists_hasAnalyticContinuation_rat.md) | Accepted | 2026-12-08T19:51:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/HasseWeil.exists_hasAnalyticContinuation_rat) |
 | [`Hilbert5.hilbert_fifth_problem`](dossiers/Hilbert5.hilbert_fifth_problem.md) | Accepted | 2026-12-08T19:51:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Hilbert5.hilbert_fifth_problem) |
+| [`Hilbert5.hilbert_smith_conjecture`](dossiers/Hilbert5.hilbert_smith_conjecture.md) | Accepted | 2026-12-09T22:20:43.200Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Hilbert5.hilbert_smith_conjecture) |
+| [`Hilbert5.hilbert_smith_conjecture.variants.dimension_three`](dossiers/Hilbert5.hilbert_smith_conjecture.variants.dimension_three.md) | Accepted | 2026-12-09T22:20:53.728Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Hilbert5.hilbert_smith_conjecture.variants.dimension_three) |
 | [`Hilbert5.hilbert_smith_conjecture.variants.riemannian`](dossiers/Hilbert5.hilbert_smith_conjecture.variants.riemannian.md) | Accepted | 2026-12-08T19:51:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Hilbert5.hilbert_smith_conjecture.variants.riemannian) |
+| [`Hilbert5.hilbert_smith_padic_formulation`](dossiers/Hilbert5.hilbert_smith_padic_formulation.md) | Accepted | 2026-12-09T22:21:03.726Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Hilbert5.hilbert_smith_padic_formulation) |
 | [`Homogeneous.countablyMonolithicSpace_card_lt`](dossiers/Homogeneous.countablyMonolithicSpace_card_lt.md) | Accepted | 2026-12-08T19:51:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Homogeneous.countablyMonolithicSpace_card_lt) |
 | [`Homogeneous.firstCountableTopology_of_countablyMonolithicSpace`](dossiers/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.md) | Accepted | 2026-12-08T19:51:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace) |
 | [`Homogeneous.homogeneousSpace_exists_inj_tendsto`](dossiers/Homogeneous.homogeneousSpace_exists_inj_tendsto.md) | Accepted | 2026-12-08T19:51:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Homogeneous.homogeneousSpace_exists_inj_tendsto) |
@@ -797,6 +801,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`JugglerConjecture.juggler_conjecture`](dossiers/JugglerConjecture.juggler_conjecture.md) | Accepted | 2026-12-08T19:53:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/JugglerConjecture.juggler_conjecture) |
 | [`Kakeya.kakeya_3d`](dossiers/Kakeya.kakeya_3d.md) | Accepted | 2026-12-08T19:53:13Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Kakeya.kakeya_3d) |
 | [`Kakeya.kakeya_set_conjecture`](dossiers/Kakeya.kakeya_set_conjecture.md) | Accepted | 2026-12-08T19:53:18Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Kakeya.kakeya_set_conjecture) |
+| [`Kaplansky.idempotent_conjecture`](dossiers/Kaplansky.idempotent_conjecture.md) | Accepted | 2026-12-09T22:21:15.196Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Kaplansky.idempotent_conjecture) |
 | [`KaplanskyUInvariant.u_invariant_values.variants.fifteen`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.fifteen.md) | Accepted | 2026-12-08T19:53:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/KaplanskyUInvariant.u_invariant_values.variants.fifteen) |
 | [`KaplanskyUInvariant.u_invariant_values.variants.nine`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.nine.md) | Accepted | 2026-12-08T19:53:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/KaplanskyUInvariant.u_invariant_values.variants.nine) |
 | [`KaplanskyUInvariant.u_invariant_values.variants.odd`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.odd.md) | Accepted | 2026-12-08T19:53:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/KaplanskyUInvariant.u_invariant_values.variants.odd) |
