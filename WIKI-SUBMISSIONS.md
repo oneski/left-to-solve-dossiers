@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**8531 accepted · 0 submitted and unconfirmed · 0 rejected**
+**8536 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -192,14 +192,19 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos1095.erdos_1095.variants.lower_conjecture`](dossiers/Erdos1095.erdos_1095.variants.lower_conjecture.md) | Accepted | 2026-12-09T12:25:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1095.erdos_1095.variants.lower_conjecture) |
 | [`Erdos11.erdos_11`](dossiers/Erdos11.erdos_11.md) | Accepted | 2026-12-09T18:51:28.672Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos11.erdos_11) |
 | [`Erdos11.erdos_11.variants.all_odd`](dossiers/Erdos11.erdos_11.variants.all_odd.md) | Accepted | 2026-12-09T18:51:47.535Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos11.erdos_11.variants.all_odd) |
+| [`Erdos11.erdos_11.variants.finite_bound2`](dossiers/Erdos11.erdos_11.variants.finite_bound2.md) | Accepted | 2026-12-09T18:52:20.623Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos11.erdos_11.variants.finite_bound2) |
 | [`Erdos11.erdos_11.variants.not_four_dvd`](dossiers/Erdos11.erdos_11.variants.not_four_dvd.md) | Accepted | 2026-12-09T12:25:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos11.erdos_11.variants.not_four_dvd) |
 | [`Erdos1106.erdos_1106.parts.ii`](dossiers/Erdos1106.erdos_1106.parts.ii.md) | Accepted | 2026-12-09T12:25:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1106.erdos_1106.parts.ii) |
 | [`Erdos1107.erdos_1107`](dossiers/Erdos1107.erdos_1107.md) | Accepted | 2026-12-09T12:25:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1107.erdos_1107) |
+| [`Erdos1107.erdos_1107.variants.two`](dossiers/Erdos1107.erdos_1107.variants.two.md) | Accepted | 2026-12-09T18:52:36.129Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1107.erdos_1107.variants.two) |
+| [`Erdos1108.erdos_1108.parts.i`](dossiers/Erdos1108.erdos_1108.parts.i.md) | Accepted | 2026-12-09T18:52:51.525Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1108.erdos_1108.parts.i) |
 | [`Erdos1109.erdos_1109.variants.polylog`](dossiers/Erdos1109.erdos_1109.variants.polylog.md) | Accepted | 2026-12-09T12:25:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1109.erdos_1109.variants.polylog) |
 | [`Erdos1113.erdos_1113`](dossiers/Erdos1113.erdos_1113.md) | Accepted | 2026-12-09T12:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1113.erdos_1113) |
+| [`Erdos1113.erdos_1113.variants.filaseta_finch_kozek`](dossiers/Erdos1113.erdos_1113.variants.filaseta_finch_kozek.md) | Accepted | 2026-12-09T18:53:05.132Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1113.erdos_1113.variants.filaseta_finch_kozek) |
 | [`Erdos1119.erdos_1119`](dossiers/Erdos1119.erdos_1119.md) | Accepted | 2026-12-09T12:26:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1119.erdos_1119) |
 | [`Erdos1122.erdos_1122`](dossiers/Erdos1122.erdos_1122.md) | Accepted | 2026-12-09T12:26:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1122.erdos_1122) |
 | [`Erdos1142.erdos_1142`](dossiers/Erdos1142.erdos_1142.md) | Accepted | 2026-12-09T12:26:14Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1142.erdos_1142) |
+| [`Erdos1154.erdos_1154.parts.i`](dossiers/Erdos1154.erdos_1154.parts.i.md) | Accepted | 2026-12-09T18:53:19.636Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1154.erdos_1154.parts.i) |
 | [`Erdos1154.erdos_1154.parts.ii`](dossiers/Erdos1154.erdos_1154.parts.ii.md) | Accepted | 2026-12-09T12:26:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1154.erdos_1154.parts.ii) |
 | [`Erdos1159.erdos_1159`](dossiers/Erdos1159.erdos_1159.md) | Accepted | 2026-12-09T12:26:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1159.erdos_1159) |
 | [`Erdos1160.erdos_1160`](dossiers/Erdos1160.erdos_1160.md) | Accepted | 2026-12-09T18:14:40.149Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1160.erdos_1160) |
