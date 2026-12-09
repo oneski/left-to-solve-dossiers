@@ -1,25 +1,42 @@
-# Classification of triples of disjoint triangles in 3-space (Kogan Conj. 6a)
+# Linking of three triangles in 3-space
 
 **Left to Solve ID** `arxiv-1908.03865`
 
-Kogan's conjecture 6(a): every unordered triple of pairwise disjoint non-degenerate triangles (outlines) in `ℝ^3` is combinatorially isotopic (modulo re-indexing) to one of five types: trivial, Borromean (T^B model), type-1, type-2, or type-3 (classified by number of linked pairs). [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/db8e14c76273a10ba83031a530acc7013d906632/statements/arxiv-1908.03865.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1908.03865)
+## Summary
 
-## Reduction and accepted work
+An accepted Lean proof establishes the displayed target. [#286158]
 
-The checked wiki record contains the root statement and no reduction or accepted proof file. The open goal is the root declaration itself.
-
-## Remaining Lean goal
-
-- `arxiv-1908.03865` · [Lean declaration 1037099](https://wiki.lefttosolve.com/api/decl/1037099) (`OMA.S_arxiv_1908_03865.main`).
+The formal target is `OMA.S_arxiv_1908_03865.main`. [#1065091] [Pinned statement](https://github.com/lefttosolve2/open-math-agents/blob/0b8b2cf95134ba80ad68fb567f97de47e692f89a/statements/arxiv-1908.03865.lean#L138-L140)
 
 ```lean
 ∀ L : Fin 3 → Set E, IsTriangleSet L → IsTrivial L ∨ IsBorromean L ∨ IsOfType 1 L ∨ IsOfType 2 L ∨ IsOfType 3 L
 ```
 
-## Proof lead
+## Reduction tree
 
-The paper's Theorem 2 (every pair is trivial or linked, exclusively) reduces the classification to analyzing the three pairwise link invariants and showing that when all three pairs are trivial but the triple is not trivial, it is the Borromean type. Lean plan: (1) formalize the `IsLinkedOrd`/`IsLinked` dichotomy for pairs (Theorem 2); (2) cases on `(k₁, k₂, k₃) ∈ {trivial, linked}^3` giving types 0/1/2/3; (3) the 3-linked non-trivial case reduces to isotopy to `T^B`. Mathlib has `convexHull`, `AffineIndependent`, `Relation.ReflTransGen`, but no PL isotopy framework — a genuine engineering task. The 5 types are unordered, so `UCombIsotopic` uses `Equiv.Perm (Fin 3)`. This is an unverified research lead.
+The accepted certificate acts directly on the root statement. The direct root certificate is `OMA.solution` in `proofs/arxiv-1908.03865.lean`. [#286158] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/0b8b2cf95134ba80ad68fb567f97de47e692f89a/proofs/arxiv-1908.03865.lean#L6838-L6839)
 
-## Verification
+## Open hypotheses
 
-Checked 2026-12-07 against wiki index `db8e14c76273a10ba83031a530acc7013d906632`. The wiki reported no existing dossier. Upstream revision `d3b1933a9c2d34036bcfd130ce02211b57c31ed1` has no file at `proofs/arxiv-1908.03865.lean`. The checks cover the indexed declarations and exact proof paths. The proposed lead was not Lean-checked. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-1908.03865)
+The root is closed and there are no remaining hypotheses on this direct route. [#286158]
+
+## Useful lemmas
+
+The direct root certificate is `OMA.solution` in `proofs/arxiv-1908.03865.lean`. [#286158] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/0b8b2cf95134ba80ad68fb567f97de47e692f89a/proofs/arxiv-1908.03865.lean#L6838-L6839)
+
+The root certificate invokes the formal classification theorem Arxiv190803865.arxiv_1908_03865. Its conclusion is the disjunction of the trivial, Borromean and three numbered configurations, under the triangle-set hypothesis.
+
+Selected lines from the accepted proof body identify the formal steps used in the certificate.
+
+```lean
+theorem OMA.solution : type_of% @OMA.S_arxiv_1908_03865.main :=
+  Arxiv190803865.arxiv_1908_03865
+```
+
+## Attempts and obstacles
+
+The failure history returned no recorded attempts for this problem. [Failure records](https://wiki.lefttosolve.com/api/failures?target=arxiv-1908.03865)
+
+### Verification
+
+The live index marked the root solved and the linked certificate proved. The certificate target and relation were checked against the root. The pinned proof source is linked above. The accepted Lean proof was inspected through the wiki record. No separate local Lean run was performed.
