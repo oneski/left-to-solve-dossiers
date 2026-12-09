@@ -2,35 +2,43 @@
 
 **Left to Solve ID** `Erdos1154.erdos_1154.parts.i`
 
-The problem concerns Erdős Problem 1154 — i. The selected reduction isolates the exact unresolved assertions below. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1154.lean#L49) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1154.erdos_1154.parts.i)
+## Summary
 
-Indexed root assertion: `theorem erdos_1154.parts.i :
-    ∀ a ∈ Icc (0 : ℝ≥0∞) 1, ∃ R : Subring ℝ, dimH (R : Set ℝ) = a`.
-
-## Reduction and accepted work
-
-The selected conditional route is listed below; its open inputs must all be proved. Accepted sibling contributions: `Erdos1154.erdos_1154.parts.i.R1.H1` proves Boundary subring resolution (`a = 0` via `⊥`, `a = 1` via `⊤`) and `ENNReal.ofReal` bridge:
-realizing all interior dimensions `x ∈ (0, 1)` implies `Erdos1154.erdos_1154.parts.i`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1154.erdos_1154.parts.i.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1154.erdos_1154.parts.i.R1.H2.R1.lean)
-
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1154.erdos_1154.parts.i.R1.H1.lean).
-
-## Remaining Lean goal
-
-- `Erdos1154.erdos_1154.parts.i.R1.H2.R1.H1` · [Lean declaration 881549](https://wiki.lefttosolve.com/api/decl/881549).
+Every Hausdorff dimension between zero and one should occur for a subring of the reals. The current leaf asks to contain an arbitrary real additive subgroup in a subring without increasing Hausdorff dimension. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1154.lean#L49) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1154.erdos_1154.parts.i)
 
 ```lean
-∀ x : ℝ, 0 < x → x < 1 → ∃ D : Set ℝ, dimH D ≤ ENNReal.ofReal x ∧ ((⊥ : Subring ℝ) : Set ℝ) ⊆ D ∧ ∀ R : Subring ℝ, (R : Set ℝ).Countable → (R : Set ℝ) ⊆ D → ENNReal.ofReal x ≤ dimH {y : ℝ | (Subring.closure (insert y (R : Set ℝ)) : Set ℝ) ⊆ D}
+theorem erdos_1154.parts.i :
+    ∀ a ∈ Icc (0 : ℝ≥0∞) 1, ∃ R : Subring ℝ, dimH (R : Set ℝ) = a
 ```
-- `Erdos1154.erdos_1154.parts.i.R1.H2.R1.H2` · [Lean declaration 881550](https://wiki.lefttosolve.com/api/decl/881550).
+
+## Reduction tree
+
+- `Erdos1154.erdos_1154.parts.i.R2` derives `Erdos1154.erdos_1154.parts.i` from its inputs. [#913450] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1154.erdos_1154.parts.i.R2.lean#L28-L34)
+
+## Open hypotheses
+
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1154.erdos_1154.parts.i)
+
+- `Erdos1154.erdos_1154.parts.i.R2.H2` is indexed open. [#913448] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1154.erdos_1154.parts.i.R2.lean#L19-L21) Multiplicative thickening without dimensional growth: every additive subgroup is contained
+in a subring whose Hausdorff dimension is no larger.
 
 ```lean
-∀ x : ℝ, 0 < x → x < 1 → ∃ (ι : Type) (_ : LinearOrder ι) (_ : WellFoundedLT ι) (B : ι → Set ℝ), (∀ i : ι, (Iio i).Countable) ∧ (∀ i, dimH (B i) < ENNReal.ofReal x) ∧ ∀ E : Set ℝ, dimH E < ENNReal.ofReal x → ∃ i, E ⊆ B i
+∀ G : AddSubgroup ℝ, ∃ R : Subring ℝ, (G : Set ℝ) ⊆ (R : Set ℝ) ∧ dimH (R : Set ℝ) ≤ dimH (G : Set ℝ)
 ```
 
-## Proof lead
+## Useful lemmas
 
-For H1 build a small-dimensional set closed under adjoining many possible generators to any countable subring it contains. For H2 construct the stated well-ordered cofinal cover with countable initial segments. Check possible set-theoretic hypotheses: neither cover existence nor the Hausdorff-dimension extension estimate follows from countability alone. This is an unverified research lead.
+- Accepted proof for `Erdos1154.erdos_1154.parts.i.R2.H1`. [#109709] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Erdos1154.erdos_1154.parts.i.R2.H1.lean#L772-L773) Erdős–Volkmann additive-group spectrum: every Hausdorff dimension in `[0, 1]` is realized by an additive subgroup of `ℝ`.
+- Accepted proof for `Erdos1154.erdos_1154.parts.i.R2.H3`. [#109710] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Erdos1154.erdos_1154.parts.i.R2.H3.lean#L4-L6) Monotonicity of Hausdorff dimension under inclusion.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos1154.erdos_1154.parts.i.lean`, `proofs/Erdos1154.erdos_1154.parts.i.R1.H2.R1.H1.lean`, `proofs/Erdos1154.erdos_1154.parts.i.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1154.erdos_1154.parts.i) Desk leases and pending submissions were not checked; no Lean proof or computation was run for this dossier.
+- 2026-12-09 known barrier. Root reduced R1/R2 on main; open PRs are step files (R2.H3, R1.H2.R1.H1 batches), no exact root. Known in ZFC: alpha=0 (arXiv:2411.13519) and alpha=1 (R); all alpha under CH (Mauldin/Davies). Erdos1154 proof claims checked: Yi Wang assumes binary-interleaving (Turing join) closure and proves dim in {0,1} for that subclass; Yongxi Lin assumes ZF+strong Turing determinacy [Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos1154.erdos_1154.parts.i)
+
+### Proof lead
+
+First reduce the claim to bounding the dimension of the subring generated by G, since it is contained in every possible witness. Write it as a countable union of finite sum-product images of G. The missing lemma is a dimension bound for those images; continuity alone gives no such bound on products of arbitrary subsets. Conversely, an explicit G with a sum-product image of larger dimension would refute this reduction input without deciding the root. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Erdos1154.erdos_1154.parts.i.lean`, `proofs/Erdos1154.erdos_1154.parts.i.R2.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
