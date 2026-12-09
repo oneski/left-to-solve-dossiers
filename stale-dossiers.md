@@ -1028,6 +1028,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Sato–Tate conjecture
 
+### [arxiv-1812.05930](https://wiki.lefttosolve.com/api/task/arxiv-1812.05930)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Unweighted induced matching: integrality gap and approximation
+
 ### [arxiv-2107.09838](https://wiki.lefttosolve.com/api/task/arxiv-2107.09838)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1172,6 +1178,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A003016: Singmaster's conjecture on multiplicities in Pascal's triangle
 
+### [oeis-a014015](https://wiki.lefttosolve.com/api/task/oeis-a014015)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A014015: Denominators of sign-alternating Egyptian fraction expansion of e - 2.
+
 ### [oeis-a016742](https://wiki.lefttosolve.com/api/task/oeis-a016742)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1196,6 +1208,8 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A077028: Primes in every row of the rascal triangle except rows 0, 1, 6, 30, and 54
 
+<!-- Page 3 of 7 -->
+
 ### [oeis-a083125](https://wiki.lefttosolve.com/api/task/oeis-a083125)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1207,8 +1221,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A087952: Smallest prime == 1 (mod n) and > n^2.
-
-<!-- Page 3 of 7 -->
 
 ### [oeis-a092950](https://wiki.lefttosolve.com/api/task/oeis-a092950)
 
@@ -1492,6 +1504,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 954
 
+### [Fermat.exists_fermat_not_squarefree](https://wiki.lefttosolve.com/api/task/Fermat.exists_fermat_not_squarefree)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Open questions about Fermat numbers — exists fermat not squarefree
+
 ### [LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three](https://wiki.lefttosolve.com/api/task/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1654,6 +1672,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A242170: primitive prime divisors of central trinomial coefficients
 
+### [oeis-a269043](https://wiki.lefttosolve.com/api/task/oeis-a269043)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A269043: sums prime(n+k) + prime(n-k) taken twice
+
 ### [oeis-a279931](https://wiki.lefttosolve.com/api/task/oeis-a279931)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1756,6 +1780,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Infinitely many linked runs of three semiprimes
 
+### [OeisA238568.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA238568.conjecture_4)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Number of positive integers $k < n$ such that $n^2 - \pi(k n)$ is prime — conjecture 4
+
 ### [OeisA24356.conjecture](https://wiki.lefttosolve.com/api/task/OeisA24356.conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1779,6 +1809,8 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The permanent conjecture
+
+<!-- Page 4 of 7 -->
 
 ### [UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight](https://wiki.lefttosolve.com/api/task/UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight)
 
@@ -1809,8 +1841,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Triangular billiards: does every triangle have a periodic billiard path?
-
-<!-- Page 4 of 7 -->
 
 ### [arxiv-1911.12345](https://wiki.lefttosolve.com/api/task/arxiv-1911.12345)
 
@@ -2316,6 +2346,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A276415: Number of ways to write n as p + x^3 + y^4, where p is a prime, and x and y are nonnegative integers.
 
+### [oeis-a276830](https://wiki.lefttosolve.com/api/task/oeis-a276830)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A276830: Number of ways to write n as ((p-1)/2)^2 + P_2, where p is an odd prime and P_2 is a product of at most two primes.
+
 ### [oeis-a280356](https://wiki.lefttosolve.com/api/task/oeis-a280356)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2376,6 +2412,8 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A308691: record minimum fraction of zeros in 2^k
 
+<!-- Page 5 of 7 -->
+
 ### [oeis-a321766](https://wiki.lefttosolve.com/api/task/oeis-a321766)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2411,8 +2449,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A343564: a(n) is the sum of 2*n mod p for primes p such that 2*n-p is prime.
-
-<!-- Page 5 of 7 -->
 
 ### [oeis-a344018](https://wiki.lefttosolve.com/api/task/oeis-a344018)
 
@@ -2461,6 +2497,18 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A364654: numbers which are the sum or difference of two seventh powers
+
+### [oeis-a372368](https://wiki.lefttosolve.com/api/task/oeis-a372368)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A372368: a primorial-radical driven permutation candidate
+
+### [oeis-a373623](https://wiki.lefttosolve.com/api/task/oeis-a373623)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A373623: share a factor with the most recent term of the opposite parity
 
 ### [oeis-a380386](https://wiki.lefttosolve.com/api/task/oeis-a380386)
 
@@ -2924,6 +2972,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Rigid fields containing $\mathbb{C}$
 
+### [mo-203629](https://wiki.lefttosolve.com/api/task/mo-203629)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Almost-everywhere convergence of Neumann eigenfunction gradient expansions
+
 ### [mo-211376](https://wiki.lefttosolve.com/api/task/mo-211376)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2959,6 +3013,8 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Recovering a coordinate from uniformly sampled binary sparse vectors
+
+<!-- Page 6 of 7 -->
 
 ### [mo-249189](https://wiki.lefttosolve.com/api/task/mo-249189)
 
@@ -3013,8 +3069,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Discrete vs. finitely generated subgroups of the adèles
-
-<!-- Page 6 of 7 -->
 
 ### [mo-293429](https://wiki.lefttosolve.com/api/task/mo-293429)
 
@@ -3562,6 +3616,8 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A334625: cyclic arrangements with every three neighbours in arithmetic progression
 
+<!-- Page 7 of 7 -->
+
 ### [oeis-a335225](https://wiki.lefttosolve.com/api/task/oeis-a335225)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -3615,8 +3671,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A366908: lexicographically earliest sequence sharing a factor with n but not with a(n-1)
-
-<!-- Page 7 of 7 -->
 
 ### [oeis-a369818](https://wiki.lefttosolve.com/api/task/oeis-a369818)
 
@@ -3677,6 +3731,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Undirected circular permutations with adjacent products minus one all prime — conjecture 3
+
+### [opg-divisibility-of-central-binomial-coefficients](https://wiki.lefttosolve.com/api/task/opg-divisibility-of-central-binomial-coefficients)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Divisibility of central binomial coefficients
 
 ### [opg-weak-saturation-of-the-cube-in-the-clique](https://wiki.lefttosolve.com/api/task/opg-weak-saturation-of-the-cube-in-the-clique)
 
