@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**807 dossiers to review.**
+**802 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -15,7 +15,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
 | pinned source missing | 48 |
-| failure history changed | 25 |
+| failure history changed | 20 |
 | proof lead misstates Lean goal | 29 |
 | unresolved live citation | 16 |
 | root now closed | 0 |
@@ -118,13 +118,8 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a007377`](dossiers/oeis-a007377.md) | Grok prep | unresolved live citation | Resolve old citation [#1008549] by exact declaration name in reductions/oeis-a007377.R1.H2.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a008848`](dossiers/oeis-a008848.md) | Grok prep | unresolved live citation | Resolve old citation [#1008879] by exact declaration name in reductions/oeis-a008848.R1.H2.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a016069`](dossiers/oeis-a016069.md) | Grok prep | accepted discharge unverified | Check how oeis-a016069.R1.H1.R1.H2 was discharged and cite its exact accepted proof path proofs/oeis-a016069.R1.H1.R1.H2.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`oeis-a083338`](dossiers/oeis-a083338.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a083338. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`oeis-a084824`](dossiers/oeis-a084824.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 3 current indexed report(s) for oeis-a084824. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`oeis-a087599`](dossiers/oeis-a087599.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a087599. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a087704`](dossiers/oeis-a087704.md) | Grok prep | open frontier changed | Rebuild the open-goal section for the current frontier. Newly unlisted leaves: oeis-a087704.R1.H2.R1.H1, oeis-a087704.R1.H2.R1.H2, oeis-a087704.R1.H2.R1.H3, oeis-a087704.R1.H2.R1.H4. Previously listed but absent: none. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`oeis-a092969`](dossiers/oeis-a092969.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a092969. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a093504`](dossiers/oeis-a093504.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a093504) Latest batch finding: R1.H2.R1.H1 is contradicted at x=2. Its upper endpoint is 2+(log 2)^2<3, so the interval contains no natural prime. The wiki-selected route needs a corrected threshold or a different verified reduction. |
-| [`oeis-a094776`](dossiers/oeis-a094776.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a094776.R1.H3.R1.H1. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a102612`](dossiers/oeis-a102612.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a102612. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a131614`](dossiers/oeis-a131614.md) | Grok prep | unresolved live citation | Resolve old citation [#1022247] by exact declaration name in reductions/oeis-a131614.R1.H1.R1.H3.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a151819`](dossiers/oeis-a151819.md) | Grok prep | unresolved live citation | Resolve old citation [#1023439] by exact declaration name in reductions/oeis-a151819.R1.H1.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
