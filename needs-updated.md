@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**820 dossiers to review.**
+**815 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -13,7 +13,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | --- | ---: |
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
-| pinned source missing | 43 |
+| pinned source missing | 38 |
 | proof lead misstates Lean goal | 29 |
 | failure history changed | 22 |
 | unresolved live citation | 16 |
@@ -43,12 +43,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`arxiv-2507.12737`](dossiers/arxiv-2507.12737.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for arxiv-2507.12737. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2610.06141`](dossiers/arxiv-2610.06141.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2610.06141`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2610.06141) with Attempts and obstacles before retrying. |
 | [`burdzy-exit-directions-sphere-hemisphere`](dossiers/burdzy-exit-directions-sphere-hemisphere.md) | Grok submission | disallowed source link | The wiki rejected `https://sites.math.washington.edu/~[redacted].php`. Use an accepted source link for the same evidence and revalidate the Markdown. |
-| [`ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture`](dossiers/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`DensityHypothesis.guth_maynard_zero_density`](dossiers/DensityHypothesis.guth_maynard_zero_density.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/DensityHypothesis.guth_maynard_zero_density.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture`](dossiers/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`erdos-796`](dossiers/erdos-796.md) | Grok prep | unresolved live citation | Resolve old citation [#994052] by exact declaration name in reductions/erdos-796.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`Erdos11.erdos_11.variants.two_pow_two`](dossiers/Erdos11.erdos_11.variants.two_pow_two.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Erdos11.erdos_11.variants.two_pow_two.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`Erdos114.erdos_114`](dossiers/Erdos114.erdos_114.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Erdos114.erdos_114.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Erdos19.erdos_19`](dossiers/Erdos19.erdos_19.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Erdos19.erdos_19.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Erdos408.erdos_408.parts.i`](dossiers/Erdos408.erdos_408.parts.i.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Erdos408.erdos_408.parts.i.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Erdos470.erdos_470.variants.odd_weird_10_pow_21`](dossiers/Erdos470.erdos_470.variants.odd_weird_10_pow_21.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Erdos470.erdos_470.variants.odd_weird_10_pow_21.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
