@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**5050 accepted · 0 submitted and unconfirmed · 0 rejected**
+**5075 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -5033,6 +5033,31 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a401119`](dossiers/oeis-a401119.md) | Accepted | 2026-12-09T04:25:27Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401119) |
 | [`oeis-a401145`](dossiers/oeis-a401145.md) | Accepted | 2026-12-09T04:25:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401145) |
 | [`oeis-a401194`](dossiers/oeis-a401194.md) | Accepted | 2026-12-09T04:25:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401194) |
+| [`oeis-a401314`](dossiers/oeis-a401314.md) | Accepted | 2026-12-09T04:25:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401314) |
+| [`oeis-a401368`](dossiers/oeis-a401368.md) | Accepted | 2026-12-09T04:25:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401368) |
+| [`oeis-a401378`](dossiers/oeis-a401378.md) | Accepted | 2026-12-09T04:25:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401378) |
+| [`oeis-a401477`](dossiers/oeis-a401477.md) | Accepted | 2026-12-09T04:25:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401477) |
+| [`oeis-a401609`](dossiers/oeis-a401609.md) | Accepted | 2026-12-09T04:25:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401609) |
+| [`oeis-a401670`](dossiers/oeis-a401670.md) | Accepted | 2026-12-09T04:26:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401670) |
+| [`oeis-a401688`](dossiers/oeis-a401688.md) | Accepted | 2026-12-09T04:26:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401688) |
+| [`oeis-a401735`](dossiers/oeis-a401735.md) | Accepted | 2026-12-09T04:26:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401735) |
+| [`oeis-a401736`](dossiers/oeis-a401736.md) | Accepted | 2026-12-09T04:26:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401736) |
+| [`oeis-a401737`](dossiers/oeis-a401737.md) | Accepted | 2026-12-09T04:26:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401737) |
+| [`oeis-a401787`](dossiers/oeis-a401787.md) | Accepted | 2026-12-09T04:26:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401787) |
+| [`oeis-a401805`](dossiers/oeis-a401805.md) | Accepted | 2026-12-09T04:26:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401805) |
+| [`oeis-a401895`](dossiers/oeis-a401895.md) | Accepted | 2026-12-09T04:26:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401895) |
+| [`oeis-a402155`](dossiers/oeis-a402155.md) | Accepted | 2026-12-09T04:26:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402155) |
+| [`oeis-a402157`](dossiers/oeis-a402157.md) | Accepted | 2026-12-09T04:26:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402157) |
+| [`oeis-a402170`](dossiers/oeis-a402170.md) | Accepted | 2026-12-09T04:26:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402170) |
+| [`oeis-a402173`](dossiers/oeis-a402173.md) | Accepted | 2026-12-09T04:26:50Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402173) |
+| [`oeis-a402275`](dossiers/oeis-a402275.md) | Accepted | 2026-12-09T04:26:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402275) |
+| [`oeis-a402276`](dossiers/oeis-a402276.md) | Accepted | 2026-12-09T04:26:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402276) |
+| [`oeis-a402459`](dossiers/oeis-a402459.md) | Accepted | 2026-12-09T04:27:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402459) |
+| [`opg-2-accessibility-of-primes`](dossiers/opg-2-accessibility-of-primes.md) | Accepted | 2026-12-09T04:27:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-2-accessibility-of-primes) |
+| [`opg-4-connected-graphs-are-not-uniquely-hamiltonian`](dossiers/opg-4-connected-graphs-are-not-uniquely-hamiltonian.md) | Accepted | 2026-12-09T04:27:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-4-connected-graphs-are-not-uniquely-hamiltonian) |
+| [`opg-4-flow-conjecture`](dossiers/opg-4-flow-conjecture.md) | Accepted | 2026-12-09T04:27:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-4-flow-conjecture) |
+| [`opg-5-local-tensions`](dossiers/opg-5-local-tensions.md) | Accepted | 2026-12-09T04:27:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-5-local-tensions) |
+| [`opg-a-discrete-iteration-related-to-pierce-expansions`](dossiers/opg-a-discrete-iteration-related-to-pierce-expansions.md) | Accepted | 2026-12-09T04:27:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-a-discrete-iteration-related-to-pierce-expansions) |
 | [`opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture`](dossiers/opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture.md) | Accepted | 2026-12-08T18:50:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-a-sextic-counterexample-to-eulers-sum-of-powers-conjecture) |
 | [`opg-approximation-ratio-for-k-outerplanar-graphs`](dossiers/opg-approximation-ratio-for-k-outerplanar-graphs.md) | Accepted | 2026-12-08T18:50:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-approximation-ratio-for-k-outerplanar-graphs) |
 | [`opg-growth-of-finitely-presented-groups`](dossiers/opg-growth-of-finitely-presented-groups.md) | Accepted | 2026-12-08T18:50:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-growth-of-finitely-presented-groups) |
