@@ -1,8 +1,8 @@
-# wp-varieties
+## Summary
+
+**wp-varieties**
 
 **Left to Solve ID** `wp-varieties`
-
-## Summary
 
 The indexed record has no separate prose; the formal root is the Lean statement below.
 
@@ -12,9 +12,8 @@ Root statement:
 ¬MultiplicityIsTopological
 ```
 
-The root declaration is status `open` and is not treated as proved. [#1222947]
+The indexed root declaration is open. [#1299235]
 [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/wp-varieties.lean#L36-L37) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-varieties)
-Frontier: openNeeded=1, ready=0, reduced=False, settled=False, progress={'open': 1, 'solved': 0, 'closed': False}.
 
 ## Reduction tree
 
@@ -24,8 +23,8 @@ The frontier response lists no intermediate `via` nodes. The open leaves below a
 
 Open leaves on the cheapest frontier path (1). `ready` is the wiki reuse flag, not a checked proof.
 
-- `wp-varieties` · `OMA.S_wp_varieties.main` · [#1222947] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/wp-varieties.lean#L36-L37)
-  File `statements/wp-varieties.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+- `wp-varieties` · `OMA.S_wp_varieties.main` · [#1299235] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/wp-varieties.lean#L36-L37)
+  File `statements/wp-varieties.lean`.
 
 ```lean
 ¬MultiplicityIsTopological
@@ -42,4 +41,10 @@ The failure index for target `wp-varieties` returned no reports.
 
 Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
 
-Verification: 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/wp-varieties.lean` is not in the indexed file list. Leaf proof paths checked: proofs/wp-varieties.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+### Original verification
+
+Verified 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/wp-varieties.lean` is not in the indexed file list. Leaf proof paths checked: proofs/wp-varieties.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+
+### Prep check
+
+Wiki index for declaration citations `1a6c937364b71edcd74d25f35431fd7518557c19`. Checked exact root and open-leaf proof paths on upstream main `b728401bd0a25637b9b33da3755f01bfb9246bbc`.
