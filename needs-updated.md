@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**792 dossiers to review.**
+**787 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -16,10 +16,10 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | proof lead misstates Lean goal | 29 |
 | failure history changed | 22 |
 | unresolved live citation | 16 |
-| pinned source missing | 15 |
 | open frontier changed | 13 |
 | accepted discharge unverified | 11 |
 | exact proof path now present | 10 |
+| pinned source missing | 10 |
 | disallowed source link | 8 |
 | root now closed | 5 |
 | upstream and index differ | 2 |
@@ -743,12 +743,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`opg-unit-vector-flows`](dossiers/opg-unit-vector-flows.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=opg-unit-vector-flows) and update the dossier’s obstacles and proof lead. |
 | [`opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere`](dossiers/opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere) and update the dossier’s obstacles and proof lead. |
 | [`Oppermann.oppermann_conjecture.parts.i`](dossiers/Oppermann.oppermann_conjecture.parts.i.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/Oppermann.oppermann_conjecture.parts.i) |
-| [`PartitionParity.ahlgren.odd`](dossiers/PartitionParity.ahlgren.odd.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/PartitionParity.ahlgren.odd.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`PartitionParity.ono_swaminathan.odd_bound`](dossiers/PartitionParity.ono_swaminathan.odd_bound.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/PartitionParity.ono_swaminathan.odd_bound) |
-| [`PerfectNumbers.odd_perfect_number.lower_bound`](dossiers/PerfectNumbers.odd_perfect_number.lower_bound.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/PerfectNumbers.odd_perfect_number.lower_bound.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`PoincareConjecture.poincare_conjecture.variants.smooth_other_cases`](dossiers/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`PolyTime.isPolyTime_squareRootSum`](dossiers/PolyTime.isPolyTime_squareRootSum.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/PolyTime.isPolyTime_squareRootSum.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`PrimeTriplets.prime_triplets`](dossiers/PrimeTriplets.prime_triplets.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/PrimeTriplets.prime_triplets.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`PudlakFiniteDomain.sat_no_p_optimal_proof_system`](dossiers/PudlakFiniteDomain.sat_no_p_optimal_proof_system.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/PudlakFiniteDomain.sat_no_p_optimal_proof_system.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`PudlakFiniteDomain.up_no_complete_language`](dossiers/PudlakFiniteDomain.up_no_complete_language.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/PudlakFiniteDomain.up_no_complete_language.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`RiemannHypothesis.lagarias_criterion_rhs`](dossiers/RiemannHypothesis.lagarias_criterion_rhs.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/RiemannHypothesis.lagarias_criterion_rhs) |
