@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**9681 accepted · 0 submitted and unconfirmed · 0 rejected**
+**9683 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -1251,10 +1251,12 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`SternPrime.isSternPrime_iff`](dossiers/SternPrime.isSternPrime_iff.md) | Accepted | 2026-12-08T20:26:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SternPrime.isSternPrime_iff) |
 | [`SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9`](dossiers/SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9.md) | Accepted | 2026-12-08T20:26:13Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9) |
 | [`SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n`](dossiers/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.md) | Accepted | 2026-12-08T20:26:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n) |
+| [`Superperfect.twoFivePerfect`](dossiers/Superperfect.twoFivePerfect.md) | Accepted | 2026-12-09T22:52:24.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Superperfect.twoFivePerfect) |
 | [`SymbolLengthMilnorKTheory.symbol_length_problem.variants.bounded`](dossiers/SymbolLengthMilnorKTheory.symbol_length_problem.variants.bounded.md) | Accepted | 2026-12-08T20:26:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SymbolLengthMilnorKTheory.symbol_length_problem.variants.bounded) |
 | [`SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast`](dossiers/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast.md) | Accepted | 2026-12-08T20:26:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast) |
 | [`SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform`](dossiers/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.md) | Accepted | 2026-12-08T20:26:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform) |
 | [`TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture`](dossiers/TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture.md) | Accepted | 2026-12-08T20:26:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture) |
+| [`TernaryGoldbachConjecture.ternaryGoldbach`](dossiers/TernaryGoldbachConjecture.ternaryGoldbach.md) | Accepted | 2026-12-09T22:52:38.723Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/TernaryGoldbachConjecture.ternaryGoldbach) |
 | [`TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed`](dossiers/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.md) | Accepted | 2026-12-08T20:26:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed) |
 | [`Transcendental.exp_add_pi_transcendental`](dossiers/Transcendental.exp_add_pi_transcendental.md) | Accepted | 2026-12-08T20:26:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Transcendental.exp_add_pi_transcendental) |
 | [`Transcendental.exp_exp_transcendental`](dossiers/Transcendental.exp_exp_transcendental.md) | Accepted | 2026-12-08T20:26:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Transcendental.exp_exp_transcendental) |

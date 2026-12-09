@@ -4,84 +4,73 @@
 
 ## Summary
 
-Can every odd integer greater than 5 be written as the sum of three primes? (A prime may be used more than once.) NB. While Harald Helfgott's solution is not published in a peer-reviewed journal yet, his results seem generally accepted.
+Can every odd integer greater than 5 be written as the sum of three primes?
+(A prime may be used more than once.)
 
-Root statement:
+[Catalog declaration](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/GoldbachConjecture.lean#L52) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/TernaryGoldbachConjecture.ternaryGoldbach)
 
 ```lean
 theorem ternaryGoldbach (n : ℕ) (hn : 5 < n) (hn_odd : Odd n) :
     ∃ p q r, Nat.Prime p ∧ Nat.Prime q ∧ Nat.Prime r ∧ n = p + q + r
 ```
 
-The root declaration is status `unknown` and is not treated as proved.
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/TernaryGoldbachConjecture.ternaryGoldbach.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/TernaryGoldbachConjecture.ternaryGoldbach)
-Frontier: openNeeded=5, ready=0, reduced=True, settled=False, progress={'open': 8, 'solved': 2, 'closed': False}.
-
 ## Reduction tree
 
-Cheapest indexed route, root to the open leaves. Each reduction theorem derives its target from its hypotheses and does not prove the root by itself.
-
-- `TernaryGoldbachConjecture.ternaryGoldbach.R1` · `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1.main` status `proved` in `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.lean`. Signature: `H1 → H2 → H3 → type_of% @TernaryGoldbachConjecture.ternaryGoldbach`. [#982960]
-- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1` · `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H1_R1.main` status `proved` in `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.lean`. Signature: `H1 → H2 → OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1.H1`. [#982934]
-- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1` · `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H1_R1_H2_R1.main` status `proved` in `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean`. Signature: `H1 → H2 → H3 → OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H1_R1.H2`. [#982927]
-- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1` · `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H3_R1.main` status `proved` in `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.lean`. Signature: `H1 → H2 → OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1.H3`. [#982956]
+- `TernaryGoldbachConjecture.ternaryGoldbach.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.lean#L36-L47) [#1042465] `TernaryGoldbachConjecture.ternaryGoldbach` from `H1`, `H2`, `H3`.
+  - `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.lean#L153-L162) [#1042439] `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1` from `H1`, `H2`.
+    - [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H1.lean#L165-L166) [#289112] supplies `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H1`.
+    - `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean#L721-L724) [#1042432] `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2` from `H1`, `H2`, `H3`.
+      - [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H1.lean#L993-L1033) [#289155] supplies `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H1`.
+  - `TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.lean#L323-L350) [#1042461] `TernaryGoldbachConjecture.ternaryGoldbach.R1.H3` from `H1`, `H2`.
 
 ## Open hypotheses
 
-Open leaves on the cheapest frontier path (5). `ready` is the wiki reuse flag, not a checked proof.
+- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean#L536-L549) [#1042423]
 
-- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H2` · `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H1_R1_H2_R1.H2` · [#982918] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean#L536-L549)
-  File `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
-  Statement (truncated): `∀ n : ℕ, 10^27 ≤ n → Odd n → let x : ℝ := n / (2 + 9/(196*Real.sqrt (2*Real.pi))) let P := fun t : ℝ => (∫ r in (0:ℝ)..2, r*(2-r)^3*Real.exp (r-1/2) * (200/Real.pi*Real.sinc (200*Real.log (t/r)))) * t * Real.exp (-(t^2)/2) let g := fun s : ℝ => s^2 * Real.exp (-(s^2)/2) let B := fun t : ℝ => 4 * ∫ …`
+The linked source gives the full type and its local definitions.
 
-- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H3` · `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H1_R1_H2_R1.H3` · [#982919] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean#L555-L569)
-  File `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
-  Statement (truncated): `∀ x : ℝ, 49*10^25 ≤ x → let P := fun t : ℝ => (∫ r in (0:ℝ)..2, r*(2-r)^3*Real.exp (r-1/2) * (200/Real.pi*Real.sinc (200*Real.log (t/r)))) * t * Real.exp (-(t^2)/2) let g := fun s : ℝ => s^2 * Real.exp (-(s^2)/2) let B := fun t : ℝ => 4 * ∫ u in 0..Real.log 2, ∫ v in 0..Real.log 2, g (49*t*Real.exp…`
+- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H3` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean#L555-L569) [#1042424]
 
-- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H2` · `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1.H2` · [#982958] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.lean#L29-L30)
-  File `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+The linked source gives the full type and its local definitions.
+
+- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.lean#L29-L30) [#1042463]
 
 ```lean
 ∀ n : ℕ, 4 ≤ n → n ≤ 4 * 10 ^ 18 → Even n → ∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ n = p + q
 ```
 
-- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H1` · `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H3_R1.H1` · [#982935] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.lean#L21-L23)
-  File `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H1` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.lean#L21-L23) [#1042440]
 
 ```lean
-∀ ρ : ℂ, riemannZeta ρ = 0 → 0 < ρ.re → ρ.re < 1 → 0 < ρ.im → ρ.im ≤ 3 * 10 ^ 12 → ρ.re = 1 / 2
+∀ ρ : ℂ, riemannZeta ρ = 0 → 0 < ρ.re → ρ.re < 1 → 0 < ρ.im →
+    ρ.im ≤ 3 * 10 ^ 12 → ρ.re = 1 / 2
 ```
 
-- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H2` · `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H3_R1.H2` · [#982936] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.lean#L26-L32)
-  File `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+- `TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.lean#L26-L32) [#1042441]
 
 ```lean
-∀ T : ℝ, 0 < T → (∀ ρ : ℂ, riemannZeta ρ = 0 → 0 < ρ.re → ρ.re < 1 → 0 < ρ.im → ρ.im ≤ T → ρ.re = 1 / 2) → ∀ y : ℝ, 10 ^ 18 ≤ y → y ≤ 10 ^ 27 → (119 / 100) * Real.sqrt (y / (Real.log y) ^ 3) ≤ T → |ψ y - y| ≤ Real.sqrt y * (Real.log y) ^ 2
+∀ T : ℝ, 0 < T →
+    (∀ ρ : ℂ, riemannZeta ρ = 0 → 0 < ρ.re → ρ.re < 1 → 0 < ρ.im →
+      ρ.im ≤ T → ρ.re = 1 / 2) →
+    ∀ y : ℝ, 10 ^ 18 ≤ y → y ≤ 10 ^ 27 →
+      (119 / 100) * Real.sqrt (y / (Real.log y) ^ 3) ≤ T →
+      |ψ y - y| ≤ Real.sqrt y * (Real.log y) ^ 2
 ```
 
 ## Useful lemmas
 
-Proved lemmas on or beside this route. Status `proved` is a checked Lean fact; it does not close an open leaf.
-
-- `OMA.P_TG_R1_H1_R1_H1.Q_card` in `proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H1.lean` status `proved`. `(n : ℕ) : (Q n).card ≤ 2 * Nat.sqrt n` [#268886]
-- `OMA.P_TG_R1_H1_R1_H1.bound` in `proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H1.lean` status `proved`. `(n : ℕ) (hno : ∀ a b c : ℕ, a.Prime → b.Prime → c.Prime → a + b + c ≠ n) : (∑ v ∈ (((Ioc 0 n) ×ˢ (Ioc 0 n)).filter (fun v : ℕ × ℕ => v.1 + v.2 < n)), vonMangoldt v.1 * vonMangoldt v.2 * vonMangoldt (…` [#268887]
-- `OMA.P_TG_R1_H1_R1_H1.two_le_fact` in `proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H1.lean` status `proved`. `{q : ℕ} (h : IsPrimePow q) (hp : ¬ q.Prime) : 2 ≤ q.factorization q.minFac` [#268885]
-- `FourierSinc.fourierInv_eq_exp_integral` in `proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H1.lean` status `proved`. `(f : ℝ → ℂ) (x : ℝ) : FourierTransform.fourierInv f x = ∫ η : ℝ, Complex.exp (((2 * Real.pi * η * x) : ℝ) * Complex.I) * f η` [#268925]
+- [coeff_continuous](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean#L18-L22) [#1042395]. Extracting one coefficient is continuous for uniform convergence on the circle.
+- [uniform_series](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean#L25-L28) [#1042396]. Absolute summability of the coefficients gives convergence in the uniform norm.
+- [finite_stability](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean#L31-L52) [#1042397]. Positive frequencies stabilize the coefficient before the polynomials themselves stabilize.
 
 ## Attempts and obstacles
 
-The failure index for target `TernaryGoldbachConjecture.ternaryGoldbach` returned no reports.
-In `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean`, these other declarations are already `proved`: `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H1_R1_H2_R1.arc_gap` (proved) [#982920], `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H1_R1_H2_R1.arc_mass` (proved) [#982895]. They are siblings or supporting facts, not a proof of `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H2`.
-`TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H2` has ready=false. No reuse proof was compared.
-In `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.lean`, these other declarations are already `proved`: `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H1_R1_H2_R1.arc_gap` (proved) [#982920], `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H1_R1_H2_R1.arc_mass` (proved) [#982895]. They are siblings or supporting facts, not a proof of `TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H3`.
-`TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H3` has ready=false. No reuse proof was compared.
-In `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.lean`, these other declarations are already `proved`: `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1.main` (proved) [#982960]. They are siblings or supporting facts, not a proof of `TernaryGoldbachConjecture.ternaryGoldbach.R1.H2`.
-`TernaryGoldbachConjecture.ternaryGoldbach.R1.H2` has ready=false. No reuse proof was compared.
-In `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.lean`, these other declarations are already `proved`: `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H3_R1.certified_rung` (proved) [#982945], `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H3_R1.checkedRungs` (proved) [#982944]. They are siblings or supporting facts, not a proof of `TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H1`.
-`TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H1` has ready=false. No reuse proof was compared.
-In `reductions/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.lean`, these other declarations are already `proved`: `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H3_R1.certified_rung` (proved) [#982945], `OMA.R_TernaryGoldbachConjecture_ternaryGoldbach_R1_H3_R1.checkedRungs` (proved) [#982944]. They are siblings or supporting facts, not a proof of `TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H2`.
-`TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H2` has ready=false. No reuse proof was compared.
+The wiki failure index returned no reports for the root or the listed open hypotheses.
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove each open leaf above exactly, then the reduction theorems already on the route discharge their targets from those hypotheses. Do not treat the root conjecture as proved.
+### Proof lead
 
-Verification: 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit recorded by `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/TernaryGoldbachConjecture.ternaryGoldbach.lean` is not in the indexed file list. Leaf proof paths checked against that list: proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H2.lean, proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H3.lean, proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H2.lean, proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H1.lean, proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H2.lean; present: none. Dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+`TernaryGoldbachConjecture.ternaryGoldbach.R1.H2`. Formalize a checker for a covering certificate of Goldbach pairs across the even range 4≤n≤4·10^18. Its soundness must bridge integer or machine arithmetic to Nat.Prime and exact addition. The published finite bound still needs certified data or a verified reconstruction.
+
+### Source checks
+
+Verified 2026-12-09 against wiki index `1a6c937364b71edcd74d25f35431fd7518557c19` and [upstream proof tree](https://github.com/lefttosolve2/open-math-agents/tree/9f353bfc6024a310b7586118040c46a0832635f4/proofs), revision `9f353bfc6024a310b7586118040c46a0832635f4`. Exact proof paths checked: `proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H2.lean`, `proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H1.R1.H2.R1.H3.lean`, `proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H2.lean`, `proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H1.lean`, `proofs/TernaryGoldbachConjecture.ternaryGoldbach.R1.H3.R1.H2.lean`, `proofs/TernaryGoldbachConjecture.ternaryGoldbach.lean`.
