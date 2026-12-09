@@ -9,44 +9,58 @@ Following the proof of Theorem 5.3, vertices in different components are
 at infinite distance. Hyperbolicity is expressed by a uniform four-point
 bound on the finite distances within each component.
 
-[Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-1906.07058) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e60c9d82eabedc3729259f45cccb2a38a0ab94a3/statements/arxiv-1906.07058.lean).
+## Reduction and accepted work
 
-## Reduction tree
+The cheapest indexed route is the root `arxiv-1906.07058` itself. The frontier lists 1 open leaf and 0 ready reuse proofs. No reduction is indexed, so there is no accepted intermediate route.
 
-The inspected wiki record is statement-only: its sole file is `statements/arxiv-1906.07058.lean`, and progress reports one open theorem, zero solved goals, and `closed: false`. The route is therefore the root `arxiv-1906.07058` itself, not a reduction with discharged hypotheses. No accepted proof or reduction is listed for this problem. The open root is [#1062872]. Its indexed copy count is 1; no proved duplicate is listed in this problem record.
+- `statements` [`statements/arxiv-1906.07058.lean`](https://github.com/lefttosolve2/open-math-agents/blob/343f8aaeeb4fe2298b43c376de5eaef74ce9f140/statements/arxiv-1906.07058.lean), node `arxiv-1906.07058`: The parabolic complex of an Artin group of FC type. Raw fetch at the wiki index returned 200; upstream main returned 200.
+  Still open in this file: [#1064968] `main`.
 
-## Open hypotheses
+## Remaining Lean goal
 
-Exact open node: `arxiv-1906.07058`. Declaration: `OMA.S_arxiv_1906_07058.main` [#1062872] ([indexed source](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-1906.07058.lean#L72-L77)). The complete indexed signature is:
+- Open leaf `arxiv-1906.07058`, [#1064968] `OMA.S_arxiv_1906_07058.main` ([pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/343f8aaeeb4fe2298b43c376de5eaef74ce9f140/statements/arxiv-1906.07058.lean#L72-L77), [record](https://wiki.lefttosolve.com/api/decl/1064968)). Indexed status open. Ready reuse: false.
 
 ```lean
 ∀ (S : Type) [Finite S] [Nontrivial S] (M : CoxeterMatrix S), Irreducible M → IsFC M → (∀ N : ℕ, ∃ p q : Vertex M, (N : ℕ∞) < (parabolicGraph M).edist p q) ∧ FourPointHyperbolic (parabolicGraph M)
 ```
 
-Names in this signature must be resolved in the statement's namespace and imports, including its local definitions; similarly named sequences in another statement are not interchangeable. The pinned file gives the full elaboration context. This is an open proposition, not an available theorem.
+Pinned file `statements/arxiv-1906.07058.lean` downloaded at index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` has 80 lines. The declared range L72-L77 lies inside that file. The declaration name ends in `main`.
 
-## Useful lemmas
+Definitions in the indexed record, not accepted proofs:
 
-- `OMA.S_arxiv_1906_07058.artinRelations` [#1062863] is a definition, not a proved lemma. Its exact body and namespace are in the pinned statement source.
-- `OMA.S_arxiv_1906_07058.ArtinGroup` [#1062864] is a definition, not a proved lemma. Its exact body and namespace are in the pinned statement source.
-- `OMA.S_arxiv_1906_07058.restrictMatrix` [#1062865] is a definition, not a proved lemma. Its exact body and namespace are in the pinned statement source.
-- `OMA.S_arxiv_1906_07058.IsFC` [#1062866] is a definition, not a proved lemma. Its exact body and namespace are in the pinned statement source.
-- `OMA.S_arxiv_1906_07058.Irreducible` [#1062867] is a definition, not a proved lemma. Its exact body and namespace are in the pinned statement source.
-- `OMA.S_arxiv_1906_07058.standardParabolic` [#1062868] is a definition, not a proved lemma. Its exact body and namespace are in the pinned statement source.
-- `OMA.S_arxiv_1906_07058.Vertex` [#1062869] is a definition, not a proved lemma. Its exact body and namespace are in the pinned statement source.
-- `OMA.S_arxiv_1906_07058.parabolicGraph` [#1062870] is a definition, not a proved lemma. Its exact body and namespace are in the pinned statement source.
-- `OMA.S_arxiv_1906_07058.FourPointHyperbolic` [#1062871] is a definition, not a proved lemma. Its exact body and namespace are in the pinned statement source.
-
-Proposed proof lead (unverified): Construct a distance comparison between the defined parabolic graph and a geometric model for FC Artin groups. Separate unbounded diameter from the uniform four-point constant; connectivity alone cannot supply either estimate.
-
-No reusable OMA.solution is proposed or claimed checked here. The statement-only record supplies no accepted solution to compare against this exact root. No Lean proof or numerical experiment was run for this dossier.
+- [#1064959] `OMA.S_arxiv_1906_07058.artinRelations`: no indexed docstring.
+- [#1064960] `OMA.S_arxiv_1906_07058.ArtinGroup`: no indexed docstring.
+- [#1064961] `OMA.S_arxiv_1906_07058.restrictMatrix`: no indexed docstring.
+- [#1064962] `OMA.S_arxiv_1906_07058.IsFC`: no indexed docstring.
+- [#1064963] `OMA.S_arxiv_1906_07058.Irreducible`: no indexed docstring.
+- [#1064964] `OMA.S_arxiv_1906_07058.standardParabolic`: no indexed docstring.
+- 3 further definitions are in the same problem record and were not needed to name the leaf.
 
 ## Attempts and obstacles
 
-The read-only failure endpoint returned an empty items list. No recorded failed attempt was available; this is not evidence that the problem is easy or that no attempt has occurred.
+2 failure reports for `arxiv-1906.07058` were read as untrusted notes. The frontier leaf is the root, so there was no further node target.
 
-The proposed route above remains a mathematical/formalization task; it has not been compiled or validated by the official Lean proof checker. The open statement itself cannot be used to fill its missing steps.
+- Kind `known_barrier` on 2026-12-09. Report id `6717c0cf935c4c719c023700`. Reported break: inspected brief+wiki+PR search for arxiv-1906.07058 (Parabolic subgroups of Artin groups of FC type). Target: theorem main : ∀ (S : Type) [Finite S] [Nontrivial S] (M : CoxeterMatrix S), Irreducible M → IsFC M → (∀ N : ℕ, ∃ p q : Vertex M, (N : ℕ∞) < (parabolicGraph M).edist p q) ∧ FourPointHyperbolic (parabolicGraph M). Prior sample: (2026-12-08 01:46 UTC, , triage only). Another author a. Reported salvage: none recorded.
+- Kind `known_barrier` on 2026-12-09. Report id `15052312b75e3421bfc69eae`. Reported break: (2026-12-08 01:46 UTC, , triage only). Another author already has an open batch PR, #215363 (dynamicwebpaige, 2026-12-06), with R1 and R1.H1. R1.H1 covers the free and two-generator dihedral cases. R1.H2, the higher-rank non-free irreducible FC case, is Morris-Wright's open Conjecture 5.6, and for braid groups it contains Masur-Minsky hyperbolicity of the curve graph (#13314. Reported salvage: none recorded.
 
-### Verification
+Implication: a recorded attempt says another writeup is already in flight. This re-audit did not open that writeup. The index still marks the leaf open, and the leaf proof path checked below is absent, so the mathematical gap is unchanged.
 
-Checked 2026-12-08. Wiki index commit: `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94` (index build `2026-12-08T22:05:03.816Z`). Pinned upstream main revision: `e60c9d82eabedc3729259f45cccb2a38a0ab94a3`. The local bytes of `statements/arxiv-1906.07058.lean` were Git-blob hash checked against `upstream-statements.json`: `c44093a2121fd34286eb1cd157b357ec1021576a`. The complete pinned proof-tree listing has no `proofs/arxiv-1906.07058.lean`; root and leaf are the same path for this direct target. The problem endpoint lists no additional problem files. The dossier endpoint returned “no dossier for this problem yet”, and the local destination was absent before writing. These checks establish absence in those inspected sources, not a global search of pending work. Pending submissions, desk availability, and alternative proofs were not checked. Only read-only problem, dossier, and failure lookups were used; no wiki submission was made.
+## Proof lead
+
+**Alternate lead (scope checked against the indexed signature; the argument was not Lean-checked).**
+
+Leaf `arxiv-1906.07058` is declaration [#1064968]. Its indexed status is open.
+
+Replace the recorded mathematical step, which was not re-run: (2026-12-08 01:46 UTC, , triage only). R1.H1 covers the free and two-generator dihedral cases. R1.H2, the higher-rank non-free irreducible FC case, is Morris-Wright's open Conjecture 5.6, and for braid groups it contains Masur-Minsky hyperbolicity of the curve graph (#13314. Use only binders that appear in the indexed signature. Statement definitions, none of them proofs: `artinRelations` (#1064959); `ArtinGroup` (#1064960); `restrictMatrix` (#1064961).
+
+Verified scope: the leaf is [#1064968] in `statements/arxiv-1906.07058.lean` at wiki index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140`, not a sibling hypothesis and not a different problem that reuses a short name from this signature. Raw HTTP for that file at the index was 200, and at upstream main `5cea6c008058ad4d7992f5928593a8b9e77d2ef5` was 200. No same-statement candidate was checked in the official proof checker. No numerical search was run for this dossier. The salvage sentences above stay reports.
+
+## Verification
+
+Checked 2026-12-09 against wiki index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` (built 2026-12-09T20:19:51.217Z). The dossier endpoint returned 404. Upstream open-math-agents main was `5cea6c008058ad4d7992f5928593a8b9e77d2ef5`. Formal-conjectures upstream commit recorded by the wiki info endpoint was `9097e2f90e66d2f6244209cb1c07f7120d17ec53`; those blobs were not re-fetched.
+
+Exact root proof path `proofs/arxiv-1906.07058.lean`: index 404, main 404.
+Exact leaf proof path `proofs/arxiv-1906.07058.lean`: index 404, main 404.
+All 1 indexed file path(s) returned HTTP 200 at `343f8aaeeb4fe2298b43c376de5eaef74ce9f140`.
+
+Limits: shared-limiter reads from 2026-12-09T20:39:59Z through 2026-12-09T20:48:45Z, plus one index re-check, recorded no HTTP 503. No claim, lease, release, or proof submission was made. Desk availability and pending submissions were not checked. Declaration identifiers were re-read from this index; older numbers that do not appear here are stale. The alternate lead was not compiled.

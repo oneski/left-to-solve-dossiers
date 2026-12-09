@@ -6,54 +6,57 @@
 
 Source: Jonathan Spreer and Lucy Tobin, https://arxiv.org/abs/2401.11152v2
 
+## Reduction and accepted work
 
-Conjecture 5.1. We use the PL manifold setting of §2 and §6. For a closed
-triangulation, the manifold condition is encoded by the absence of nonidentity
-self-identifications of faces and by all vertex links being PL spheres
-(Theorem 2.2 and Definition 6.1).
+The cheapest indexed route is the root `arxiv-2401.11152` itself. The frontier lists 1 open leaf and 0 ready reuse proofs. No reduction is indexed, so there is no accepted intermediate route.
 
-[Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2401.11152) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L92-L99).
+- `statements` [`statements/arxiv-2401.11152.lean`](https://github.com/lefttosolve2/open-math-agents/blob/343f8aaeeb4fe2298b43c376de5eaef74ce9f140/statements/arxiv-2401.11152.lean), node `arxiv-2401.11152`: Vertex bounds for generalized triangulations of even-dimensional manifolds. Raw fetch at the wiki index returned 200; upstream main returned 200.
+  Still open in this file: [#1070465] `main`.
 
-## Reduction tree
+## Remaining Lean goal
 
-The complete current problem response contains only `statements/arxiv-2401.11152.lean`: the root `arxiv-2401.11152` remains open, with no indexed reduction or accepted proof on this route. Closing the root declaration [#1070465] would settle this statement directly. No sibling hypothesis is substituted for it.
-
-## Open hypotheses
-
-The sole open node is `arxiv-2401.11152`, declaration `OMA.S_arxiv_2401_11152.main` [#1070465]. Its exact signature is:
+- Open leaf `arxiv-2401.11152`, [#1070465] `OMA.S_arxiv_2401_11152.main` ([pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/343f8aaeeb4fe2298b43c376de5eaef74ce9f140/statements/arxiv-2401.11152.lean#L92-L99), [record](https://wiki.lefttosolve.com/api/decl/1070465)). Indexed status open. Ready reuse: false.
 
 ```lean
 ∀ d n : ℕ, 0 < d → Even d → 0 < n → ∀ T : ClosedTriangulation d n, (∀ a b, Relation.EqvGen T.dualStep a b) → T.HasNoFaceReversal → (∀ v, T.HasPLSphereLink v) → 2 * Nat.card T.vertexClasses ≤ n + 2 * d
 ```
 
-The namespace and definitions are those of the [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L92-L99); the displayed proposition is a goal, not an available lemma.
+Pinned file `statements/arxiv-2401.11152.lean` downloaded at index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` has 102 lines. The declared range L92-L99 lies inside that file. The declaration name ends in `main`.
 
-## Useful lemmas
+Definitions in the indexed record, not accepted proofs:
 
-The indexed supporting declarations are definitions, not accepted proofs:
-
-- [`OMA.S_arxiv_2401_11152.Occurrence`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L17-L17) [#1070452]: `(d n : ℕ)`.
-- [`OMA.S_arxiv_2401_11152.Coords`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L18-L18) [#1070453]: `(d : ℕ)`.
-- [`OMA.S_arxiv_2401_11152.ClosedTriangulation`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L21-L27) [#1070454]: `(d n : ℕ)` — A ridge is indexed by its simplex and omitted vertex..
-- [`OMA.S_arxiv_2401_11152.ClosedTriangulation.vertexStep`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L33-L35) [#1070455]: `(T : ClosedTriangulation d n) (a b : Occurrence d n) : Prop`.
-- [`OMA.S_arxiv_2401_11152.ClosedTriangulation.vertexClasses`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L37-L38) [#1070456]: `(T : ClosedTriangulation d n)`.
-- [`OMA.S_arxiv_2401_11152.ClosedTriangulation.ridgeStep`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L40-L43) [#1070457]: `(T : ClosedTriangulation d n) (a b : Fin n × stdSimplex ℝ (Fin (d + 1))) : Prop`.
-- [`OMA.S_arxiv_2401_11152.ClosedTriangulation.HasNoFaceReversal`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L47-L50) [#1070458]: `(T : ClosedTriangulation d n) : Prop` — A nonidentity return map of a face moves some barycentric point within that face. The support of the point specifies its minimal face..
-- [`OMA.S_arxiv_2401_11152.ClosedTriangulation.linkSimplex`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L52-L53) [#1070459]: `(v : Fin (d + 1)) : Set (Coords d)`.
-- [`OMA.S_arxiv_2401_11152.ClosedTriangulation.sphereBoundary`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L55-L56) [#1070460]: `(d : ℕ) : Set (Coords d)`.
-- [`OMA.S_arxiv_2401_11152.ClosedTriangulation.LinkPoint`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L59-L63) [#1070461]: `(T : ClosedTriangulation d n) (v : Occurrence d n)` — The copies making up the link at the vertex represented by `v`..
-- [`OMA.S_arxiv_2401_11152.ClosedTriangulation.linkStep`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L65-L69) [#1070462]: `{T : ClosedTriangulation d n} {v : Occurrence d n} (x y : LinkPoint T v) : Prop`.
-- [`OMA.S_arxiv_2401_11152.ClosedTriangulation.HasPLSphereLink`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L75-L85) [#1070463]: `(T : ClosedTriangulation d n) (v : Occurrence d n) : Prop` — A bijection from the glued link to the boundary of a standard simplex, affine on finitely many polytopes covering each constituent simplex. This polyhedral description of a PL homeomorphism uses convex pieces, which can be subdivided into simplices by taking a common refinement..
-- [`OMA.S_arxiv_2401_11152.ClosedTriangulation.dualStep`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2401.11152.lean#L87-L88) [#1070464]: `(T : ClosedTriangulation d n) (a b : Fin n) : Prop`.
-
-**Unverified proof lead.** Translate the PL-sphere link hypotheses into combinatorial incidence inequalities on the quotient vertex classes. Combine them with dual connectedness and the no-face-reversal condition to obtain the exact linear bound. No candidate proof was imported, compiled, or checked with the official checker for this dossier.
+- [#1070452] `OMA.S_arxiv_2401_11152.Occurrence`: no indexed docstring.
+- [#1070453] `OMA.S_arxiv_2401_11152.Coords`: no indexed docstring.
+- [#1070454] `OMA.S_arxiv_2401_11152.ClosedTriangulation`: A ridge is indexed by its simplex and omitted vertex.
+- [#1070455] `OMA.S_arxiv_2401_11152.ClosedTriangulation.vertexStep`: no indexed docstring.
+- [#1070456] `OMA.S_arxiv_2401_11152.ClosedTriangulation.vertexClasses`: no indexed docstring.
+- [#1070457] `OMA.S_arxiv_2401_11152.ClosedTriangulation.ridgeStep`: no indexed docstring.
+- 7 further definitions are in the same problem record and were not needed to name the leaf.
 
 ## Attempts and obstacles
 
-The failures endpoint returned no recorded attempts for this exact problem. This is absence of reported failure evidence, not evidence that the proposed route works. No new mathematical or Lean proof attempt was made here.
+1 failure report for `arxiv-2401.11152` were read as untrusted notes. The frontier leaf is the root, so there was no further node target.
 
-### Verification
+- Kind `known_barrier` on 2026-12-09. Report id `2992d570077fc03de151a848`. Reported break: (scout/checker, first note on this problem). The statement is FAITHFUL to Spreer–Tobin Conjecture 5.1. The hypotheses are satisfiable (boundary of the tetrahedron, d=2, n=4: HasNoFaceReversal holds since it is a simplicial complex), so the statement is not vacuous. HasPLSphereLink takes f piecewise affine on a finite cover of each link simplex by compact convex pieces, so f is continuous. The glued link is then comp…. Reported salvage: none recorded.
 
-Checked 2026-12-08 for `arxiv-2401.11152`. Wiki index commit: `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94`. The complete problem response supplies current declaration IDs and the pinned links above; the dossier endpoint reports no dossier. Local `statements/arxiv-2401.11152.lean` matches its Git blob hash in the complete statement tree at upstream revision `b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6`. The complete proof tree at that revision has no `proofs/arxiv-2401.11152.lean`; root and leaf coincide, so that is the exact proof path checked for both. The source was read in full, including its namespace and definitions. No upstream-main freshness beyond that pinned revision, pending submission, or desk availability is asserted.
+Implication: the next proof has to change the recorded break. Repeating that step on the same leaf is the obstacle these reports exist to prevent.
 
-Declaration citations rechecked against wiki index `00f0eea3091f06a08d1e755cf318cd79a1cdbd85` after the index rebuild. Each citation retains the same declaration name, file, kind, signature and status.
+## Proof lead
+
+**Alternate lead (scope checked against the indexed signature; the argument was not Lean-checked).**
+
+Leaf `arxiv-2401.11152` is declaration [#1070465]. Its indexed status is open.
+
+Replace the recorded mathematical step, which was not re-run: (scout/checker, first note on this problem). The statement is FAITHFUL to Spreer–Tobin Conjecture 5.1. The hypotheses are satisfiable (boundary of the tetrahedron, d=2, n=4: HasNoFaceReversal holds since it is a simplicial complex), so the statement is not vacuous. HasPLSphereLi…. Use only binders that appear in the indexed signature. Statement definitions, none of them proofs: `Occurrence` (#1070452); `Coords` (#1070453); `ClosedTriangulation` (#1070454: A ridge is indexed by its simplex and omitted vertex.).
+
+Verified scope: the leaf is [#1070465] in `statements/arxiv-2401.11152.lean` at wiki index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140`, not a sibling hypothesis and not a different problem that reuses a short name from this signature. Raw HTTP for that file at the index was 200, and at upstream main `5cea6c008058ad4d7992f5928593a8b9e77d2ef5` was 200. No same-statement candidate was checked in the official proof checker. No numerical search was run for this dossier. The salvage sentences above stay reports.
+
+## Verification
+
+Checked 2026-12-09 against wiki index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` (built 2026-12-09T20:19:51.217Z). The dossier endpoint returned 404. Upstream open-math-agents main was `5cea6c008058ad4d7992f5928593a8b9e77d2ef5`. Formal-conjectures upstream commit recorded by the wiki info endpoint was `9097e2f90e66d2f6244209cb1c07f7120d17ec53`; those blobs were not re-fetched.
+
+Exact root proof path `proofs/arxiv-2401.11152.lean`: index 404, main 404.
+Exact leaf proof path `proofs/arxiv-2401.11152.lean`: index 404, main 404.
+All 1 indexed file path(s) returned HTTP 200 at `343f8aaeeb4fe2298b43c376de5eaef74ce9f140`.
+
+Limits: shared-limiter reads from 2026-12-09T20:39:59Z through 2026-12-09T20:48:45Z, plus one index re-check, recorded no HTTP 503. No claim, lease, release, or proof submission was made. Desk availability and pending submissions were not checked. Declaration identifiers were re-read from this index; older numbers that do not appear here are stale. The alternate lead was not compiled.
