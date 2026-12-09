@@ -1,8 +1,8 @@
-# Zero-free disk for the minimum bipartite matching cost
+## Summary
+
+**Zero-free disk for the minimum bipartite matching cost**
 
 **Left to Solve ID** `arxiv-2602.07563`
-
-## Summary
 
 A k-matching is represented by an enumeration of its distinct row and column endpoints. The cost is the minimum over these finite choices. Independent mean-one exponential edge costs give the product density exp(-sum of the entries) on the nonnegative orthant.
 
@@ -12,9 +12,8 @@ Root statement:
 ∀ (k m n : ℕ), 0 < k → k ≤ m → k ≤ n → ∀ z : ℂ, ‖z‖ < ((m : ℝ) * n) / k → momentGF k m n z ≠ 0
 ```
 
-The root declaration is status `open` and is not treated as proved. [#1073726]
+The indexed root declaration is open. [#1073726]
 [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/arxiv-2602.07563.lean#L27-L30) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2602.07563)
-Frontier: openNeeded=3, ready=0, reduced=True, settled=False, progress={'open': 4, 'solved': 0, 'closed': False}.
 
 ## Reduction tree
 
@@ -27,15 +26,15 @@ Cheapest indexed route. Each reduction theorem derives its target from its hypot
 Open leaves on the cheapest frontier path (3). `ready` is the wiki reuse flag, not a checked proof.
 
 - `arxiv-2602.07563.R1.H1` · `OMA.R_arxiv_2602_07563_R1.H1` · [#991615] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/arxiv-2602.07563.R1.lean#L31-L45)
-  File `reductions/arxiv-2602.07563.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+  File `reductions/arxiv-2602.07563.R1.lean`.
   Statement (truncated): `∀ k m n : ℕ, 2 ≤ k → k ≤ m → k ≤ n → ∀ z : ℂ, ‖z‖ < ((m : ℝ) * n) / k → ∃ L : ℕ → ℕ → ℂ, L 0 0 = 1 ∧ (∀ i : ℕ, 1 ≤ i → i ≤ k → ∀ j : ℕ, j < i → (((m - j : ℕ) : ℂ) * ((n - k + i : ℕ) : ℂ) - ((i - j : ℕ) : ℂ) * z) * L i j = ((n - k + i : ℕ) : ℂ) * L (i - 1) j + if j = 0 then 0 els…`
 
 - `arxiv-2602.07563.R1.H2` · `OMA.R_arxiv_2602_07563_R1.H2` · [#991616] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/arxiv-2602.07563.R1.lean#L49-L63)
-  File `reductions/arxiv-2602.07563.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+  File `reductions/arxiv-2602.07563.R1.lean`.
   Statement (truncated): `∀ m n : ℕ, 4 ≤ m → 4 ≤ n → ∀ z : ℂ, ‖z‖ < ((m : ℝ) * n) / 4 → ∀ L : ℕ → ℕ → ℂ, L 0 0 = 1 → (∀ i : ℕ, 1 ≤ i → i ≤ 4 → ∀ j : ℕ, j < i → (((m - j : ℕ) : ℂ) * ((n - 4 + i : ℕ) : ℂ) - ((i - j : ℕ) : ℂ) * z) * L i j = ((n - 4 + i : ℕ) : ℂ) * L (i - 1) j + if j = 0 then 0 else ((i - j …`
 
 - `arxiv-2602.07563.R1.H3` · `OMA.R_arxiv_2602_07563_R1.H3` · [#991617] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/arxiv-2602.07563.R1.lean#L67-L81)
-  File `reductions/arxiv-2602.07563.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+  File `reductions/arxiv-2602.07563.R1.lean`.
   Statement (truncated): `∀ k m n : ℕ, 5 ≤ k → k ≤ m → k ≤ n → ∀ z : ℂ, ‖z‖ < ((m : ℝ) * n) / k → ∀ L : ℕ → ℕ → ℂ, L 0 0 = 1 → (∀ i : ℕ, 1 ≤ i → i ≤ k → ∀ j : ℕ, j < i → (((m - j : ℕ) : ℂ) * ((n - k + i : ℕ) : ℂ) - ((i - j : ℕ) : ℂ) * z) * L i j = ((n - k + i : ℕ) : ℂ) * L (i - 1) j + if j = 0 then 0 els…`
 
 ## Useful lemmas
@@ -55,4 +54,10 @@ The failure index for target `arxiv-2602.07563` returned no reports.
 
 Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
 
-Verification: 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-2602.07563.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-2602.07563.R1.H1.lean, proofs/arxiv-2602.07563.R1.H2.lean, proofs/arxiv-2602.07563.R1.H3.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+### Original verification
+
+Verified 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-2602.07563.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-2602.07563.R1.H1.lean, proofs/arxiv-2602.07563.R1.H2.lean, proofs/arxiv-2602.07563.R1.H3.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+
+### Prep check
+
+Wiki index for declaration citations `83251062880d8f1cc36de07b8b51e7ed4f53f169`. Checked exact root and open-leaf proof paths on upstream main `73932651abc8c600379b0ce41170b6631388b4e4`.
