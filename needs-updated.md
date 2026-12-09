@@ -19,13 +19,13 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | open frontier changed | 13 |
 | accepted discharge unverified | 11 |
 | exact proof path now present | 10 |
-| pinned source missing | 10 |
+| pinned source missing | 9 |
 | disallowed source link | 8 |
 | root now closed | 5 |
+| prize exclusion | 2 |
 | upstream and index differ | 2 |
 | pending upstream reduction | 1 |
 | pinned source identity | 1 |
-| prize exclusion | 1 |
 | root declaration unverified | 1 |
 | upstream source changed | 1 |
 
@@ -744,7 +744,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere`](dossiers/opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere) and update the dossier’s obstacles and proof lead. |
 | [`Oppermann.oppermann_conjecture.parts.i`](dossiers/Oppermann.oppermann_conjecture.parts.i.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/Oppermann.oppermann_conjecture.parts.i) |
 | [`PartitionParity.ono_swaminathan.odd_bound`](dossiers/PartitionParity.ono_swaminathan.odd_bound.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/PartitionParity.ono_swaminathan.odd_bound) |
-| [`PudlakFiniteDomain.sat_no_p_optimal_proof_system`](dossiers/PudlakFiniteDomain.sat_no_p_optimal_proof_system.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/PudlakFiniteDomain.sat_no_p_optimal_proof_system.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
+| [`PudlakFiniteDomain.sat_no_p_optimal_proof_system`](dossiers/PudlakFiniteDomain.sat_no_p_optimal_proof_system.md) | Grok prep | prize exclusion | Indexed failure dadd6d01510a5cbb2777c965 records this specific target as prize excluded. [Catalog declaration](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean#L137). [Live wiki record](https://wiki.lefttosolve.com/api/problem/PudlakFiniteDomain.sat_no_p_optimal_proof_system). [Indexed failure history](https://wiki.lefttosolve.com/api/failures?target=PudlakFiniteDomain.sat_no_p_optimal_proof_system). |
 | [`PudlakFiniteDomain.up_no_complete_language`](dossiers/PudlakFiniteDomain.up_no_complete_language.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/PudlakFiniteDomain.up_no_complete_language.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`RiemannHypothesis.lagarias_criterion_rhs`](dossiers/RiemannHypothesis.lagarias_criterion_rhs.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/RiemannHypothesis.lagarias_criterion_rhs) |
 | [`RiemannHypothesis.robin_criterion`](dossiers/RiemannHypothesis.robin_criterion.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/RiemannHypothesis.robin_criterion) |
