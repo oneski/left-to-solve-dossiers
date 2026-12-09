@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**797 dossiers to review.**
+**792 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -15,7 +15,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
 | pinned source missing | 48 |
-| failure history changed | 15 |
+| failure history changed | 10 |
 | proof lead misstates Lean goal | 29 |
 | unresolved live citation | 16 |
 | root now closed | 0 |
@@ -314,7 +314,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a270920`](dossiers/oeis-a270920.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a270920) |
 | [`oeis-a270921`](dossiers/oeis-a270921.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a270921) |
 | [`oeis-a270966`](dossiers/oeis-a270966.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a270966) and update the dossier’s obstacles and proof lead. |
-| [`oeis-a271106`](dossiers/oeis-a271106.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 3 current indexed report(s) for oeis-a271106. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a271620`](dossiers/oeis-a271620.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a271620) |
 | [`oeis-a271983`](dossiers/oeis-a271983.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a271983) |
 | [`oeis-a272322`](dossiers/oeis-a272322.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a272322) |
@@ -335,7 +334,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a278560`](dossiers/oeis-a278560.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a278560) |
 | [`oeis-a279142`](dossiers/oeis-a279142.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a279142) |
 | [`oeis-a279143`](dossiers/oeis-a279143.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a279143) |
-| [`oeis-a279144`](dossiers/oeis-a279144.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for oeis-a279144. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a279486`](dossiers/oeis-a279486.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a279486) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a279609`](dossiers/oeis-a279609.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a279609) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a279732`](dossiers/oeis-a279732.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a279732) and update the dossier’s obstacles and proof lead. |
@@ -445,7 +443,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a328078`](dossiers/oeis-a328078.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a328078) |
 | [`oeis-a328418`](dossiers/oeis-a328418.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a328418) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a329073`](dossiers/oeis-a329073.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a329073) |
-| [`oeis-a329230`](dossiers/oeis-a329230.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a329230.R1.H1.R1.H1. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a329254`](dossiers/oeis-a329254.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a329254) |
 | [`oeis-a329414`](dossiers/oeis-a329414.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a329414) |
 | [`oeis-a329425`](dossiers/oeis-a329425.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a329425) and update the dossier’s obstacles and proof lead. |
@@ -529,7 +526,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a352478`](dossiers/oeis-a352478.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a352478) |
 | [`oeis-a352542`](dossiers/oeis-a352542.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a352542) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a352594`](dossiers/oeis-a352594.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a352594) and update the dossier’s obstacles and proof lead. |
-| [`oeis-a352627`](dossiers/oeis-a352627.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a352627.R2.H2. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a352628`](dossiers/oeis-a352628.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a352628) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a353960`](dossiers/oeis-a353960.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a353960) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a354385`](dossiers/oeis-a354385.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a354385) and update the dossier’s obstacles and proof lead. |
@@ -550,7 +546,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a358339`](dossiers/oeis-a358339.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a358339) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a358618`](dossiers/oeis-a358618.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a358618) |
 | [`oeis-a359199`](dossiers/oeis-a359199.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a359199) |
-| [`oeis-a359337`](dossiers/oeis-a359337.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a359337. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a359734`](dossiers/oeis-a359734.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a359734) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a359945`](dossiers/oeis-a359945.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a359945) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a361314`](dossiers/oeis-a361314.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a361314) and update the dossier’s obstacles and proof lead. |
