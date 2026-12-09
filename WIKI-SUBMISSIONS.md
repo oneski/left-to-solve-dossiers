@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**9683 accepted · 0 submitted and unconfirmed · 0 rejected**
+**9685 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -1238,6 +1238,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture`](dossiers/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.md) | Accepted | 2026-12-08T20:25:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture) |
 | [`SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture_tournamenton`](dossiers/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture_tournamenton.md) | Accepted | 2026-12-08T20:25:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture_tournamenton) |
 | [`SierpinskiNumber.extended_sierpinski_problem`](dossiers/SierpinskiNumber.extended_sierpinski_problem.md) | Accepted | 2026-12-08T20:25:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SierpinskiNumber.extended_sierpinski_problem) |
+| [`SierpinskiNumber.selfridge_conjecture`](dossiers/SierpinskiNumber.selfridge_conjecture.md) | Accepted | 2026-12-09T22:53:01.001Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SierpinskiNumber.selfridge_conjecture) |
 | [`Singmaster.singmaster`](dossiers/Singmaster.singmaster.md) | Accepted | 2026-12-09T22:51:50.283Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Singmaster.singmaster) |
 | [`SkewesNumber.skewes_crossover_known_bounds`](dossiers/SkewesNumber.skewes_crossover_known_bounds.md) | Accepted | 2026-12-08T20:25:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SkewesNumber.skewes_crossover_known_bounds) |
 | [`SkewesNumber.skewes_number.variants.no_crossover_below_known_region`](dossiers/SkewesNumber.skewes_number.variants.no_crossover_below_known_region.md) | Accepted | 2026-12-08T20:25:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SkewesNumber.skewes_number.variants.no_crossover_below_known_region) |
@@ -1256,6 +1257,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast`](dossiers/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast.md) | Accepted | 2026-12-08T20:26:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast) |
 | [`SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform`](dossiers/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.md) | Accepted | 2026-12-08T20:26:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform) |
 | [`TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture`](dossiers/TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture.md) | Accepted | 2026-12-08T20:26:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/TarskiExponentialFunctionProblem.isDecidable_completeTheory_realExp_of_realSchanuelConjecture) |
+| [`TarskiExponentialFunctionProblem.tarski_exponential_function_problem`](dossiers/TarskiExponentialFunctionProblem.tarski_exponential_function_problem.md) | Accepted | 2026-12-09T22:53:10.203Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/TarskiExponentialFunctionProblem.tarski_exponential_function_problem) |
 | [`TernaryGoldbachConjecture.ternaryGoldbach`](dossiers/TernaryGoldbachConjecture.ternaryGoldbach.md) | Accepted | 2026-12-09T22:52:38.723Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/TernaryGoldbachConjecture.ternaryGoldbach) |
 | [`TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed`](dossiers/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.md) | Accepted | 2026-12-08T20:26:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed) |
 | [`Transcendental.exp_add_pi_transcendental`](dossiers/Transcendental.exp_add_pi_transcendental.md) | Accepted | 2026-12-08T20:26:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Transcendental.exp_add_pi_transcendental) |

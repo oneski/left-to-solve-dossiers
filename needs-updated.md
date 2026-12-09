@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**780 dossiers to review.**
+**778 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -21,7 +21,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | exact proof path now present | 10 |
 | disallowed source link | 8 |
 | root now closed | 5 |
-| pinned source missing | 2 |
 | prize exclusion | 2 |
 | upstream and index differ | 2 |
 | pending upstream reduction | 1 |
@@ -748,8 +747,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`RiemannHypothesis.lagarias_criterion_rhs`](dossiers/RiemannHypothesis.lagarias_criterion_rhs.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/RiemannHypothesis.lagarias_criterion_rhs) |
 | [`RiemannHypothesis.robin_criterion`](dossiers/RiemannHypothesis.robin_criterion.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/RiemannHypothesis.robin_criterion) |
 | [`riemannZeta.simple_prop_lt`](dossiers/riemannZeta.simple_prop_lt.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/riemannZeta.simple_prop_lt) |
-| [`SierpinskiNumber.selfridge_conjecture`](dossiers/SierpinskiNumber.selfridge_conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/SierpinskiNumber.selfridge_conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`TarskiExponentialFunctionProblem.tarski_exponential_function_problem`](dossiers/TarskiExponentialFunctionProblem.tarski_exponential_function_problem.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/TarskiExponentialFunctionProblem.tarski_exponential_function_problem.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Transcendental.exp_pow_pi_sq_transcendental`](dossiers/Transcendental.exp_pow_pi_sq_transcendental.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/Transcendental.exp_pow_pi_sq_transcendental) |
 | [`VaughtConjecture.vaught_conjecture`](dossiers/VaughtConjecture.vaught_conjecture.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/VaughtConjecture.vaught_conjecture) |
 | [`wp-agrawal-s-conjecture`](dossiers/wp-agrawal-s-conjecture.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wp-agrawal-s-conjecture) and update the dossier’s obstacles and proof lead. |
