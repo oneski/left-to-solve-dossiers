@@ -2,36 +2,40 @@
 
 **Left to Solve ID** `arxiv-2410.10147`
 
-Maximize asymmetric half-stability among balanced Boolean functions. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/arxiv-2410.10147.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2410.10147)
+## Summary
 
-## Reduction and accepted work
-
-The selected conditional route is [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/arxiv-2410.10147.R1.lean). Each reduction derives its parent from its hypotheses; the remaining inputs are listed below.
-
-No accepted sibling proof file on this selected route was identified in the cached problem record and upstream proof tree. This does not assert that other routes have no accepted work.
-
-## Remaining Lean goal
-
-**`arxiv-2410.10147.R1.H1`** — [declaration 956638](https://wiki.lefttosolve.com/api/decl/956638).
-
-Asymmetric 1/2-stability in the moderate-correlation regime `1/16 < ρ ≤ 1/2`.
+Dictators should maximize the displayed half-stability functionals among balanced Boolean functions. The current leaf concerns asymmetric stability at correlation strictly between one half and one. [#1071410] [Pinned root](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/arxiv-2410.10147.lean#L60-L66) [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2410.10147)
 
 ```lean
-∀ (n : ℕ) (ρ : ℝ), 1 ≤ n → (1 : ℝ) / 16 < ρ → ρ ≤ 1 / 2 → ∀ f : Cube n → Bool, Balanced f → ∀ (k : Fin n) (s : Bool), stab ρ f ≤ stab ρ (fun x => x k == s)
+∀ (n : ℕ) (ρ : ℝ), 1 ≤ n → 0 ≤ ρ → ρ ≤ 1 → ∀ f : Cube n → Bool, Balanced f → ∀ (k : Fin n) (s : Bool), stab ρ f ≤ stab ρ (fun x => x k == s) ∧ stabSym ρ f ≤ stabSym ρ (fun x => x k == s)
 ```
 
-**`arxiv-2410.10147.R1.H2`** — [declaration 956639](https://wiki.lefttosolve.com/api/decl/956639).
+## Reduction tree
 
-Asymmetric 1/2-stability in the high-correlation regime `1/2 < ρ < 1`.
+- `arxiv-2410.10147.R1` derives `arxiv-2410.10147` from its inputs. [#990895] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/arxiv-2410.10147.R1.lean#L1566-L1586)
+
+## Open hypotheses
+
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2410.10147)
+
+- `arxiv-2410.10147.R1.H2` is indexed open. [#990894] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/arxiv-2410.10147.R1.lean#L1561-L1564) Asymmetric 1/2-stability in the high-correlation regime `1/2 < ρ < 1`.
 
 ```lean
 ∀ (n : ℕ) (ρ : ℝ), 1 ≤ n → (1 : ℝ) / 2 < ρ → ρ < 1 → ∀ f : Cube n → Bool, Balanced f → ∀ (k : Fin n) (s : Bool), stab ρ f ≤ stab ρ (fun x => x k == s)
 ```
 
-## Proof lead
+## Useful lemmas
 
-The indexed stab is E[Φ_{1/2}(T_ρ f)], not merely the quadratic noise correlation. Establish a sharp inequality for this nonlinear functional relative to a dictator, retaining the balance constraint. Split 1/16<ρ≤1/2 from 1/2<ρ<1 as the leaves do; a Fourier-level comparison for quadratic stability alone would not discharge either goal. This is an unverified research lead; no computation or Lean proof was run for this dossier.
+- Accepted proof for `arxiv-2410.10147.R1.H1`. [#990893] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/62f5512761de50b128033827dc9056b2fbf014c1/proofs/arxiv-2410.10147.R1.H1.lean#L2435) Asymmetric 1/2-stability in the moderate-correlation regime `1/16 < ρ ≤ 1/2`.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier, and the repository destination was absent before writing. Upstream `main` revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/arxiv-2410.10147.lean`, `proofs/arxiv-2410.10147.R1.H1.lean`, `proofs/arxiv-2410.10147.R1.H2.lean`. Evidence comprises the cached problem/declaration records, pinned reduction links, and the complete upstream proof-tree listing; full Lean source bodies were not downloaded or compiled. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2410.10147)
+The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=arxiv-2410.10147)
+
+### Proof lead
+
+Express the functional using the conditional probabilities supplied by the cube noise operator, then look for an inequality that transfers the high-correlation case to a coordinate exposing a large first-level coefficient. Keep the endpoint and symmetric inequalities separate because the accepted inputs have already isolated them. The missing comparison must use balancedness and hold uniformly over the displayed interval. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/arxiv-2410.10147.lean`, `proofs/arxiv-2410.10147.R1.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
