@@ -1,8 +1,8 @@
-# arxiv-2610.41155
+## Summary
+
+**arxiv-2610.41155**
 
 **Left to Solve ID** `arxiv-2610.41155`
-
-## Summary
 
 The indexed record has no separate prose; the formal root is the Lean statement below.
 
@@ -12,9 +12,8 @@ Root statement:
 ∀ d : ℕ, ∀ lambda ∈ partitions d, ∃ b : (Fin (d + 1) → Fin (d + 1)) → Polynomial ℤ, (∀ mu ∈ partitions d, ∀ k : ℕ, 0 ≤ (b mu).coeff k) ∧ let t : Functions (d + 1)
 ```
 
-The root declaration is status `open` and is not treated as proved. [#1076122]
+The indexed root declaration is open. [#1076122]
 [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/arxiv-2610.41155.lean#L38-L47) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2610.41155)
-Frontier: openNeeded=3, ready=0, reduced=True, settled=False, progress={'open': 4, 'solved': 0, 'closed': False}.
 
 ## Reduction tree
 
@@ -27,15 +26,15 @@ Cheapest indexed route. Each reduction theorem derives its target from its hypot
 Open leaves on the cheapest frontier path (3). `ready` is the wiki reuse flag, not a checked proof.
 
 - `arxiv-2610.41155.R1.H1` · `OMA.R_arxiv_2610_41155_R1.H1` · [#993173] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/arxiv-2610.41155.R1.lean#L23-L48)
-  File `reductions/arxiv-2610.41155.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+  File `reductions/arxiv-2610.41155.R1.lean`.
   Statement (truncated): `∀ d : ℕ, 3 ≤ d → let parts : Finset (Fin (d + 1) → Fin (d + 1)) := Finset.univ.filter fun p => Antitone p ∧ (∑ i, (p i).val) = d ∀ lambda ∈ parts, 2 ≤ (lambda 0).val → (lambda 1).val ≤ 1 → ∃ b : (Fin (d + 1) → Fin (d + 1)) → Polynomial ℤ, (∀ mu ∈ parts, ∀ k : ℕ, 0 ≤ (b mu).coeff…`
 
 - `arxiv-2610.41155.R1.H2` · `OMA.R_arxiv_2610_41155_R1.H2` · [#993174] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/arxiv-2610.41155.R1.lean#L50-L75)
-  File `reductions/arxiv-2610.41155.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+  File `reductions/arxiv-2610.41155.R1.lean`.
   Statement (truncated): `∀ d : ℕ, 4 ≤ d → let parts : Finset (Fin (d + 1) → Fin (d + 1)) := Finset.univ.filter fun p => Antitone p ∧ (∑ i, (p i).val) = d ∀ lambda ∈ parts, (lambda 0).val = 2 → 2 ≤ (lambda 1).val → ∃ b : (Fin (d + 1) → Fin (d + 1)) → Polynomial ℤ, (∀ mu ∈ parts, ∀ k : ℕ, 0 ≤ (b mu).coeff…`
 
 - `arxiv-2610.41155.R1.H3` · `OMA.R_arxiv_2610_41155_R1.H3` · [#993175] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/arxiv-2610.41155.R1.lean#L77-L102)
-  File `reductions/arxiv-2610.41155.R1.lean`, ready=False, reuseOpenId=None, sameStatementTotal=0, claim=None.
+  File `reductions/arxiv-2610.41155.R1.lean`.
   Statement (truncated): `∀ d : ℕ, 5 ≤ d → let parts : Finset (Fin (d + 1) → Fin (d + 1)) := Finset.univ.filter fun p => Antitone p ∧ (∑ i, (p i).val) = d ∀ lambda ∈ parts, 3 ≤ (lambda 0).val → 2 ≤ (lambda 1).val → ∃ b : (Fin (d + 1) → Fin (d + 1)) → Polynomial ℤ, (∀ mu ∈ parts, ∀ k : ℕ, 0 ≤ (b mu).coeff…`
 
 ## Useful lemmas
@@ -55,4 +54,10 @@ The failure index for target `arxiv-2610.41155` returned no reports.
 
 Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
 
-Verification: 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-2610.41155.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-2610.41155.R1.H1.lean, proofs/arxiv-2610.41155.R1.H2.lean, proofs/arxiv-2610.41155.R1.H3.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+### Original verification
+
+Verified 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-2610.41155.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-2610.41155.R1.H1.lean, proofs/arxiv-2610.41155.R1.H2.lean, proofs/arxiv-2610.41155.R1.H3.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+
+### Prep check
+
+Wiki index for declaration citations `83251062880d8f1cc36de07b8b51e7ed4f53f169`. Checked exact root and open-leaf proof paths on upstream main `73932651abc8c600379b0ce41170b6631388b4e4`.
