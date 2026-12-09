@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**802 dossiers to review.**
+**797 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -14,8 +14,8 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
 | proof lead misstates Lean goal | 29 |
-| pinned source missing | 25 |
 | failure history changed | 22 |
+| pinned source missing | 20 |
 | unresolved live citation | 16 |
 | open frontier changed | 13 |
 | accepted discharge unverified | 11 |
@@ -45,9 +45,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`burdzy-exit-directions-sphere-hemisphere`](dossiers/burdzy-exit-directions-sphere-hemisphere.md) | Grok submission | disallowed source link | The wiki rejected `https://sites.math.washington.edu/~[redacted].php`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`erdos-796`](dossiers/erdos-796.md) | Grok prep | unresolved live citation | Resolve old citation [#994052] by exact declaration name in reductions/erdos-796.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Green50.green_50`](dossiers/Green50.green_50.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/Green50.green_50) Latest batch finding: upstream 9ef1a679f7 contains proofs/Green50.green_50.R1.H2.R1.H1.lean; wiki frontier reconciliation pending. |
-| [`Lemoine.lemoine_conjecture`](dossiers/Lemoine.lemoine_conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Lemoine.lemoine_conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`MaximalPrimeGap.shanks_maximal_prime_gap_conjecture`](dossiers/MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`Mersenne.new_mersenne_conjecture.variants.prime`](dossiers/Mersenne.new_mersenne_conjecture.variants.prime.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/Mersenne.new_mersenne_conjecture.variants.prime.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-160945`](dossiers/mo-160945.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-160945. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-165280`](dossiers/mo-165280.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-165280.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-179898`](dossiers/mo-179898.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/mo-179898) Latest batch finding: Open H2 universally quantifies over arbitrary changes of charts, including orientation-reversing homeomorphisms. The formal reduction needs an admissible-transition hypothesis or an independent verified route. |
@@ -677,8 +674,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a401478`](dossiers/oeis-a401478.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a401478) |
 | [`oeis-a401848`](dossiers/oeis-a401848.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a401848) |
 | [`oeis-a402036`](dossiers/oeis-a402036.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a402036) |
-| [`OeisA103151.conjecture`](dossiers/OeisA103151.conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/OeisA103151.conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`OeisA108301.conjecture`](dossiers/OeisA108301.conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/OeisA108301.conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`OeisA115257.conjecture`](dossiers/OeisA115257.conjecture.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=OeisA115257.conjecture) and update the dossier’s obstacles and proof lead. |
 | [`OeisA11545.conjecture2`](dossiers/OeisA11545.conjecture2.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/OeisA11545.conjecture2) |
 | [`OeisA153330.conjecture1`](dossiers/OeisA153330.conjecture1.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/OeisA153330.conjecture1) |
