@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**5200 accepted · 0 submitted and unconfirmed · 0 rejected**
+**5225 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -5202,8 +5202,33 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations`](dossiers/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.md) | Accepted | 2026-12-09T04:37:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations) |
 | [`wp-harborth-s-conjecture`](dossiers/wp-harborth-s-conjecture.md) | Accepted | 2026-12-09T04:37:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-harborth-s-conjecture) |
 | [`wp-hilbert-s-9th-problem`](dossiers/wp-hilbert-s-9th-problem.md) | Accepted | 2026-12-08T18:51:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hilbert-s-9th-problem) |
+| [`wp-hilbert-s-sixteenth-problem`](dossiers/wp-hilbert-s-sixteenth-problem.md) | Accepted | 2026-12-09T04:37:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hilbert-s-sixteenth-problem) |
+| [`wp-hilbert-s-third-problem-for-non-euclidean-geometries`](dossiers/wp-hilbert-s-third-problem-for-non-euclidean-geometries.md) | Accepted | 2026-12-09T04:37:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hilbert-s-third-problem-for-non-euclidean-geometries) |
+| [`wp-hopf-conjecture`](dossiers/wp-hopf-conjecture.md) | Accepted | 2026-12-09T04:37:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hopf-conjecture) |
+| [`wp-is-509-203-the-lowest-riesel-number`](dossiers/wp-is-509-203-the-lowest-riesel-number.md) | Accepted | 2026-12-09T04:37:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-is-509-203-the-lowest-riesel-number) |
+| [`wp-is-every-finitely-presented-periodic-group-finite`](dossiers/wp-is-every-finitely-presented-periodic-group-finite.md) | Accepted | 2026-12-09T04:37:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-is-every-finitely-presented-periodic-group-finite) |
+| [`wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions`](dossiers/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.md) | Accepted | 2026-12-09T04:37:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions) |
+| [`wp-j-barwise`](dossiers/wp-j-barwise.md) | Accepted | 2026-12-09T04:37:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-j-barwise) |
+| [`wp-journal-of-algebra`](dossiers/wp-journal-of-algebra.md) | Accepted | 2026-12-09T04:37:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-journal-of-algebra) |
+| [`wp-keating-snaith-conjecture`](dossiers/wp-keating-snaith-conjecture.md) | Accepted | 2026-12-09T04:37:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-keating-snaith-conjecture) |
+| [`wp-kusner-conjecture`](dossiers/wp-kusner-conjecture.md) | Accepted | 2026-12-09T04:37:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-kusner-conjecture) |
+| [`wp-lander-s-conjecture`](dossiers/wp-lander-s-conjecture.md) | Accepted | 2026-12-09T04:37:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-lander-s-conjecture) |
+| [`wp-lenstra-pomerance-wagstaff-conjecture`](dossiers/wp-lenstra-pomerance-wagstaff-conjecture.md) | Accepted | 2026-12-09T04:38:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-lenstra-pomerance-wagstaff-conjecture) |
+| [`wp-leopoldt-s-conjecture`](dossiers/wp-leopoldt-s-conjecture.md) | Accepted | 2026-12-09T04:38:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-leopoldt-s-conjecture) |
+| [`wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs`](dossiers/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.md) | Accepted | 2026-12-09T04:38:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs) |
+| [`wp-margulis`](dossiers/wp-margulis.md) | Accepted | 2026-12-09T04:38:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-margulis) |
+| [`wp-marshall-hall-s-conjecture`](dossiers/wp-marshall-hall-s-conjecture.md) | Accepted | 2026-12-09T04:38:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-marshall-hall-s-conjecture) |
+| [`wp-mckay-conjecture`](dossiers/wp-mckay-conjecture.md) | Accepted | 2026-12-09T04:38:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-mckay-conjecture) |
 | [`wp-minimum-overlap-problem`](dossiers/wp-minimum-overlap-problem.md) | Accepted | 2026-12-08T18:51:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-minimum-overlap-problem) |
+| [`wp-monomial-conjecture-on-noetherian-local-rings`](dossiers/wp-monomial-conjecture-on-noetherian-local-rings.md) | Accepted | 2026-12-09T04:38:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-monomial-conjecture-on-noetherian-local-rings) |
+| [`wp-nagata-biran-conjecture`](dossiers/wp-nagata-biran-conjecture.md) | Accepted | 2026-12-09T04:38:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-nagata-biran-conjecture) |
+| [`wp-nakai-conjecture`](dossiers/wp-nakai-conjecture.md) | Accepted | 2026-12-09T04:38:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-nakai-conjecture) |
+| [`wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers`](dossiers/wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers.md) | Accepted | 2026-12-09T04:38:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers) |
 | [`wp-new-mersenne-conjecture`](dossiers/wp-new-mersenne-conjecture.md) | Accepted | 2026-12-08T18:51:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-new-mersenne-conjecture) |
+| [`wp-no-three-in-line-problem`](dossiers/wp-no-three-in-line-problem.md) | Accepted | 2026-12-09T04:38:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-no-three-in-line-problem) |
+| [`wp-osserman-conjecture`](dossiers/wp-osserman-conjecture.md) | Accepted | 2026-12-09T04:38:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-osserman-conjecture) |
+| [`wp-parshin-s-conjecture`](dossiers/wp-parshin-s-conjecture.md) | Accepted | 2026-12-09T04:38:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-parshin-s-conjecture) |
+| [`wp-perfect-1-factorization-conjecture`](dossiers/wp-perfect-1-factorization-conjecture.md) | Accepted | 2026-12-09T04:39:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-perfect-1-factorization-conjecture) |
 | [`wp-rota-s-basis-conjecture`](dossiers/wp-rota-s-basis-conjecture.md) | Accepted | 2026-12-08T18:52:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-rota-s-basis-conjecture) |
 | [`wp-yau-s-conjecture-on-the-first-eigenvalue`](dossiers/wp-yau-s-conjecture-on-the-first-eigenvalue.md) | Accepted | 2026-12-08T18:52:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-yau-s-conjecture-on-the-first-eigenvalue) |
 | [`wpc-heesch-problem`](dossiers/wpc-heesch-problem.md) | Accepted | 2026-12-08T18:52:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wpc-heesch-problem) |
