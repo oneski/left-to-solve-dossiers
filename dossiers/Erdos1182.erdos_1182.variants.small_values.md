@@ -2,54 +2,59 @@
 
 **Left to Solve ID** `Erdos1182.erdos_1182.variants.small_values`
 
-The first few values of $F(n)$ and $f(n)$ (beginning with $n=2$) are $1,2,5,7,8$ and $1,2,5,8,12$ respectively, as reported in [BEFRS80, Table I]. Brandt, Brinkmann and Harmuth [BBH98, Table 2] extended these (by computer) to all $n\le 12$: $$F(n):\ 1,2,5,7,8,11,11,16,18,23,23,\qquad f(n):\ 1,2,5,8,12,16,20,27,33,41,49$$ for $n=2,\ldots,12$. (The value for $n=2$ is from [BEFRS80]; [BBH98] start at $n=3$.)
+## Summary
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1182.lean#L270) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1182.erdos_1182.variants.small_values)
-
-## Reduction and accepted work
-
-The selected conditional route is [R2](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1182.erdos_1182.variants.small_values.R2.lean) → [R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.lean) → [R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.lean). All open inputs below are required; the reduction alone does not close the root.
-
-Accepted [Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H1.lean) discharges the sibling input `Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H1`; its exact contribution is the proposition in that pinned proof file.
-
-Accepted [Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H2.lean) discharges the sibling input `Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H2`; its exact contribution is the proposition in that pinned proof file.
-
-Accepted [Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H3.lean) discharges the sibling input `Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H3`; its exact contribution is the proposition in that pinned proof file.
-
-Accepted [Erdos1182.erdos_1182.variants.small_values.R2.H3](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1182.erdos_1182.variants.small_values.R2.H3.lean) discharges the sibling input `Erdos1182.erdos_1182.variants.small_values.R2.H3`; its exact contribution is the proposition in that pinned proof file.
-
-Accepted [Erdos1182.erdos_1182.variants.small_values.R2.H4](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1182.erdos_1182.variants.small_values.R2.H4.lean) discharges the sibling input `Erdos1182.erdos_1182.variants.small_values.R2.H4`; its exact contribution is the proposition in that pinned proof file.
-
-## Remaining Lean goal
-
-- `Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H1`: [declaration 883466](https://wiki.lefttosolve.com/api/decl/883466). Defined in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.lean).
+The root gives the values of both graph functions F and f for n from 2 through 12. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1182.lean#L270) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1182.erdos_1182.variants.small_values)
 
 ```lean
-(∀ m ∈ ([8757838336, 33688088] : List ℕ), ∀ C : SimpleGraph (Fin 13), C.CliqueFree 3 → let G : SimpleGraph (Fin 7) := { Adj := fun i j => i ≠ j ∧ m.testBit ((min i j).val*7+(max i j).val) = false symm := ⟨fun i j h => ⟨h.1.symm, by simpa [min_comm j i, max_comm j i] using h.2⟩⟩ loopless := ⟨by simp⟩ } G ⊑ Cᶜ) ∧ (∀ m ∈ ([36169948434793600, 70781333153792] : List ℕ), ∀ C : SimpleGraph (Fin 15), C.CliqueFree 3 → let G : SimpleGraph (Fin 8) := { Adj := fun i j => i ≠ j ∧ m.testBit ((min i j).val*8+(max i j).val) = false symm := ⟨fun i j h => ⟨h.1.symm, by simpa [min_comm j i, max_comm j i] using h.2⟩⟩ loopless := ⟨by simp⟩ } G ⊑ Cᶜ)
+theorem erdos_1182.variants.small_values :
+    (F 2 = 1 ∧ F 3 = 2 ∧ F 4 = 5 ∧ F 5 = 7 ∧ F 6 = 8 ∧ F 7 = 11 ∧ F 8 = 11 ∧ F 9 = 16 ∧
+      F 10 = 18 ∧ F 11 = 23 ∧ F 12 = 23) ∧
+    (f 2 = 1 ∧ f 3 = 2 ∧ f 4 = 5 ∧ f 5 = 8 ∧ f 6 = 12 ∧ f 7 = 16 ∧ f 8 = 20 ∧ f 9 = 27 ∧
+      f 10 = 33 ∧ f 11 = 41 ∧ f 12 = 49)
 ```
 
-- `Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2`: [declaration 883467](https://wiki.lefttosolve.com/api/decl/883467). Defined in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.lean).
+## Reduction tree
 
-```lean
-(∀ m ∈ ([2251801971660822] : List ℕ), ∀ C : SimpleGraph (Fin 17), C.CliqueFree 3 → let G : SimpleGraph (Fin 9) := { Adj := fun i j => i ≠ j ∧ m.testBit ((min i j).val*9+(max i j).val) = false symm := ⟨fun i j h => ⟨h.1.symm, by simpa [min_comm j i, max_comm j i] using h.2⟩⟩ loopless := ⟨by simp⟩ } G ⊑ Cᶜ) ∧ (∀ m ∈ ([618970019714747783169716278, 72057645653176374] : List ℕ), ∀ C : SimpleGraph (Fin 19), C.CliqueFree 3 → let G : SimpleGraph (Fin 10) := { Adj := fun i j => i ≠ j ∧ m.testBit ((min i j).val*10+(max i j).val) = false symm := ⟨fun i j h => ⟨h.1.symm, by simpa [min_comm j i, max_comm j i] using h.2⟩⟩ loopless := ⟨by simp⟩ } G ⊑ Cᶜ)
-```
+- `Erdos1182.erdos_1182.variants.small_values.R2` derives `Erdos1182.erdos_1182.variants.small_values` from its inputs. [#915407] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.lean#L5225-L5233)
+- `Erdos1182.erdos_1182.variants.small_values.R2.H1.R1` derives `Erdos1182.erdos_1182.variants.small_values.R2.H1` from its inputs. [#915389] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.lean#L1848-L1854)
+  - The index marks `Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H1` solved. [#915386] [Indexed input](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.lean#L1830-L1834)
+  - The index marks `Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H2` solved. [#915387] [Indexed input](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.lean#L1836-L1840)
+  - The index marks `Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.H3` solved. [#915388] [Indexed input](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H1.R1.lean#L1842-L1846)
+- `Erdos1182.erdos_1182.variants.small_values.R2.H2.R1` derives `Erdos1182.erdos_1182.variants.small_values.R2.H2` from its inputs. [#915394] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.lean#L68-L92)
+  - The index marks `Erdos1182.erdos_1182.variants.small_values.R2.H3` solved. [#915404] [Indexed input](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.lean#L5019-L5033)
+  - The index marks `Erdos1182.erdos_1182.variants.small_values.R2.H4` solved. [#915405] [Indexed input](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.lean#L5035-L5041)
 
-- `Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H3`: [declaration 883468](https://wiki.lefttosolve.com/api/decl/883468). Defined in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.lean).
+## Open hypotheses
+
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1182.erdos_1182.variants.small_values)
+
+- `Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H1` is indexed open. [#915390] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.lean#L15-L29) Orders 7-8 (four masks): universal containment of the template graph in the
+complement of every triangle-free graph.
+- `Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2` is indexed open. [#915391] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.lean#L32-L46) Orders 9-10 (three masks): universal containment.
+- `Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H3` is indexed open. [#915392] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.lean#L49-L56) Order 11 (two masks): universal containment.
 
 ```lean
 ∀ m ∈ ([158495020111019088292975255562, 9444734656926049394710] : List ℕ), ∀ C : SimpleGraph (Fin 21), C.CliqueFree 3 → let G : SimpleGraph (Fin 11) := { Adj := fun i j => i ≠ j ∧ m.testBit ((min i j).val*11+(max i j).val) = false symm := ⟨fun i j h => ⟨h.1.symm, by simpa [min_comm j i, max_comm j i] using h.2⟩⟩ loopless := ⟨by simp⟩ } G ⊑ Cᶜ
 ```
-
-- `Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H4`: [declaration 883469](https://wiki.lefttosolve.com/api/decl/883469). Defined in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.lean).
+- `Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H4` is indexed open. [#915393] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.lean#L59-L66) Order 12 (four masks): universal containment.
 
 ```lean
 ∀ m ∈ ([14855280693082744087392632874, 4951760378943817067685560330, 604831853708092460023990, 40564825856395375891792278241302] : List ℕ), ∀ C : SimpleGraph (Fin 23), C.CliqueFree 3 → let G : SimpleGraph (Fin 12) := { Adj := fun i j => i ≠ j ∧ m.testBit ((min i j).val*12+(max i j).val) = false symm := ⟨fun i j h => ⟨h.1.symm, by simpa [min_comm j i, max_comm j i] using h.2⟩⟩ loopless := ⟨by simp⟩ } G ⊑ Cᶜ
 ```
 
-## Proof lead
+## Useful lemmas
 
-Decode each listed mask into its finite graph and turn failure of the desired embedding into a finite coloring constraint. Produce a checked exhaustive certificate for each mask and target vertex count, exploiting triangle-free propagation to prune assignments. Completeness of the certificate checker, not external enumeration alone, is needed. This is an unverified research lead; no new computation or Lean check was performed.
+The linked reduction declarations give the exact interfaces for the proof route.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The problem and dossier endpoints were checked through the shared scratch fetcher; the wiki reported no dossier. Upstream `main` revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/Erdos1182.erdos_1182.variants.small_values.lean`, `proofs/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H1.lean`, `proofs/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2.lean`, `proofs/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H3.lean`, `proofs/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H4.lean`, using the complete pinned proof tree. Goal details use the indexed declarations and pinned source links above; full source was not downloaded and no reuse proof is proposed. Pending submissions and desk availability were not checked.
+The failure history returned no reports for this problem. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos1182.erdos_1182.variants.small_values)
+
+### Proof lead
+
+Decode the pinned masks with the exact false-bit adjacency convention. For each target graph size, formalize that triangle-free colorings whose complements avoid the required embedding satisfy the finite search constraints, then replay an exhaustive certificate in Lean. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `2833412018b05ee918168e6fb62de938663c18a3` and upstream main `b04b7a8b1b564f8146e6bd8e199099665e9dc611`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Erdos1182.erdos_1182.variants.small_values.lean`, `proofs/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H1.lean`, `proofs/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2.lean`, `proofs/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H3.lean`, `proofs/Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H4.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.

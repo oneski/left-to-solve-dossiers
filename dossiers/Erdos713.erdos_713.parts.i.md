@@ -2,29 +2,45 @@
 
 **Left to Solve ID** `Erdos713.erdos_713.parts.i`
 
-The question asks whether a fixed forbidden graph has an extremal number asymptotic to a positive constant times a power. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos713.erdos_713.parts.i); [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos713.erdos_713.parts.i).
+## Summary
 
-## Reduction and accepted work
+The root asks whether each forbidden bipartite graph with at least two edges has an extremal number asymptotic to a positive constant times a power. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/713.lean#L49) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos713.erdos_713.parts.i)
 
-Selected frontier route: [`Erdos713.erdos_713.parts.i.R4`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos713.erdos_713.parts.i.R4.lean). Each reduction derives its parent from its hypotheses; it is not an unconditional proof.
+```lean
+theorem erdos_713.parts.i :
+    ∀ (q : ℕ) (G : SimpleGraph (Fin q)), G.IsBipartite → 2 ≤ G.edgeFinset.card →
+      ∃ α c : ℝ, α ∈ Set.Ico 1 2 ∧ 0 < c ∧
+        Asymptotics.IsEquivalent atTop
+          (fun n : ℕ => (extremalNumber n G : ℝ))
+          (fun n : ℕ => c * (n : ℝ) ^ α)
+```
 
+## Reduction tree
 
-The R4 declaration record explains that removing isolated vertices, splitting cyclic components, and pruning leaves reduce the cyclic case to connected minimum-degree-two graphs. These operations change extremal counts by lower-order linear terms; they do not prove the remaining power-law limit.
+- `Erdos713.erdos_713.parts.i.R4` derives `Erdos713.erdos_713.parts.i` from its inputs. [#950449] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos713.erdos_713.parts.i.R4.lean#L1265-L1314)
 
-## Remaining Lean goal
+## Open hypotheses
 
-Open leaf **`Erdos713.erdos_713.parts.i.R4.H2`**, declaration `OMA.R_Erdos713_erdos_713_parts_i_R4.H2` ([pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos713.erdos_713.parts.i.R4.lean#L1261-L1263); [wiki declaration](https://wiki.lefttosolve.com/api/decl/917344)).
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/Erdos713.erdos_713.parts.i)
+
+- `Erdos713.erdos_713.parts.i.R4.H2` is indexed open. [#950448] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos713.erdos_713.parts.i.R4.lean#L1261-L1263)
 
 ```lean
 ∀ {V : Type} [Fintype V] (J : SimpleGraph V), J.IsBipartite → J.Connected → ¬ J.IsAcyclic → (∀ v, 2 ≤ J.degree v) → ∃ a c : ℝ, 0 < c ∧ Tendsto (fun n : ℕ => (extremalNumber n J : ℝ) / (n : ℝ) ^ a) atTop (𝓝 c)
 ```
 
-The frontier lists no ready reuse proof for this leaf. No adapted `OMA.solution` was proposed or downloaded, and `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+- Accepted proof for `Erdos713.erdos_713.parts.i.R4.H1`. [#195085] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/proofs/Erdos713.erdos_713.parts.i.R4.H1.lean#L580-L582)
 
-Isolate a power-law asymptotic theorem for connected bipartite graphs of minimum degree at least two containing a cycle. The leaf still quantifies over every such graph, so estimates giving only upper and lower powers do not suffice: one needs a single exponent and an actual positive limit. This is a proposed, unverified route; no new Lean proof or computational range was checked.
+## Attempts and obstacles
 
-## Verification
+The failure history returned no reports for this problem. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos713.erdos_713.parts.i)
 
-Checked 2026-12-07 using wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The wiki dossier endpoint reported no existing dossier; the local destination was absent before writing. Frontier data is the supplied batch snapshot. The supplied upstream `main` proof-tree snapshot is at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked: `proofs/Erdos713.erdos_713.parts.i.lean` and `proofs/Erdos713.erdos_713.parts.i.R4.H2.lean`: absent. This checks exact files, not all possible ancestor closures. The exact leaf declaration was separately downloaded from the wiki declaration endpoint; full Lean files were not downloaded; pinned wiki declaration records and their signatures are the evidence used. Pending submissions and desk availability were not checked.
+### Proof lead
+
+Isolate a convergence theorem for the normalized extremal number for connected bipartite graphs with a cycle and minimum degree at least two. Two power bounds alone leave the required positive limit unresolved. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `2833412018b05ee918168e6fb62de938663c18a3` and upstream main `b04b7a8b1b564f8146e6bd8e199099665e9dc611`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Erdos713.erdos_713.parts.i.lean`, `proofs/Erdos713.erdos_713.parts.i.R4.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
