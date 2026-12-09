@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**8521 accepted · 0 submitted and unconfirmed · 0 rejected**
+**8526 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -84,9 +84,12 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture`](dossiers/CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture.md) | Accepted | 2026-12-08T19:07:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CohenLenstraHeuristics.cohen_lenstra_real_quadratic_p_sylow_conjecture) |
 | [`ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture`](dossiers/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.md) | Accepted | 2026-12-08T19:07:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture) |
 | [`ComplexityTheory.NP_ne_coNP`](dossiers/ComplexityTheory.NP_ne_coNP.md) | Accepted | 2026-12-08T19:07:13Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ComplexityTheory.NP_ne_coNP) |
+| [`ComplexityTheory.P_eq_BPP`](dossiers/ComplexityTheory.P_eq_BPP.md) | Accepted | 2026-12-09T18:48:35.100Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ComplexityTheory.P_eq_BPP) |
 | [`ComplexityTheory.P_ne_NP`](dossiers/ComplexityTheory.P_ne_NP.md) | Accepted | 2026-12-08T19:07:18Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ComplexityTheory.P_ne_NP) |
 | [`CongruentNumber.Tunnell_even_converse`](dossiers/CongruentNumber.Tunnell_even_converse.md) | Accepted | 2026-12-08T19:07:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CongruentNumber.Tunnell_even_converse) |
+| [`CongruentNumber.Tunnell_odd`](dossiers/CongruentNumber.Tunnell_odd.md) | Accepted | 2026-12-09T18:48:55.725Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CongruentNumber.Tunnell_odd) |
 | [`CongruentNumber.Tunnell_odd_converse`](dossiers/CongruentNumber.Tunnell_odd_converse.md) | Accepted | 2026-12-08T19:07:27Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CongruentNumber.Tunnell_odd_converse) |
+| [`Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3`](dossiers/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.md) | Accepted | 2026-12-09T18:49:14.317Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3) |
 | [`ConjugacyClassSizes.conjClassSizes_iff_sym_three`](dossiers/ConjugacyClassSizes.conjClassSizes_iff_sym_three.md) | Accepted | 2026-12-08T19:07:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ConjugacyClassSizes.conjClassSizes_iff_sym_three) |
 | [`Constant14.c14_le_748`](dossiers/Constant14.c14_le_748.md) | Accepted | 2026-12-09T18:14:14.748Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Constant14.c14_le_748) |
 | [`Constant14.c14_le_7910`](dossiers/Constant14.c14_le_7910.md) | Accepted | 2026-12-08T19:07:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Constant14.c14_le_7910) |
@@ -102,6 +105,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Conway99Graph.conway99Graph`](dossiers/Conway99Graph.conway99Graph.md) | Accepted | 2026-12-08T19:08:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Conway99Graph.conway99Graph) |
 | [`CramerConjecture.cramer_conjecture`](dossiers/CramerConjecture.cramer_conjecture.md) | Accepted | 2026-12-08T19:08:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CramerConjecture.cramer_conjecture) |
 | [`CramerConjecture.cramer_conjecture.variants.baker_harman_pintz`](dossiers/CramerConjecture.cramer_conjecture.variants.baker_harman_pintz.md) | Accepted | 2026-12-08T19:08:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CramerConjecture.cramer_conjecture.variants.baker_harman_pintz) |
+| [`CramerConjecture.cramer_conjecture.variants.granville`](dossiers/CramerConjecture.cramer_conjecture.variants.granville.md) | Accepted | 2026-12-09T18:49:34.271Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CramerConjecture.cramer_conjecture.variants.granville) |
 | [`CramerConjecture.cramer_conjecture.variants.limsup_eq_one`](dossiers/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.md) | Accepted | 2026-12-08T19:08:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CramerConjecture.cramer_conjecture.variants.limsup_eq_one) |
 | [`CramerConjecture.cramer_conjecture.variants.strict_bound`](dossiers/CramerConjecture.cramer_conjecture.variants.strict_bound.md) | Accepted | 2026-12-08T19:08:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CramerConjecture.cramer_conjecture.variants.strict_bound) |
 | [`CunninghamChain.infinitely_many_firstKind_chains`](dossiers/CunninghamChain.infinitely_many_firstKind_chains.md) | Accepted | 2026-12-09T03:28:08.708Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CunninghamChain.infinitely_many_firstKind_chains) |
@@ -1670,6 +1674,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`burdzy-kendall-shy-couplings-rigid`](dossiers/burdzy-kendall-shy-couplings-rigid.md) | Accepted | 2026-12-08T20:38:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/burdzy-kendall-shy-couplings-rigid) |
 | [`burdzy-percolation-dimension-planar-brownian-trace`](dossiers/burdzy-percolation-dimension-planar-brownian-trace.md) | Accepted | 2026-12-08T20:38:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/burdzy-percolation-dimension-planar-brownian-trace) |
 | [`burdzy-synchronous-coupling-bounded-domain`](dossiers/burdzy-synchronous-coupling-bounded-domain.md) | Accepted | 2026-12-08T17:30:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/burdzy-synchronous-coupling-bounded-domain) |
+| [`dales-zelazko-conjecture`](dossiers/dales-zelazko-conjecture.md) | Accepted | 2026-12-09T18:49:49.917Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/dales-zelazko-conjecture) |
 | [`erdos-1016`](dossiers/erdos-1016.md) | Accepted | 2026-12-09T07:53:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1016) |
 | [`erdos-1103`](dossiers/erdos-1103.md) | Accepted | 2026-12-08T17:30:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1103) |
 | [`erdos-1144`](dossiers/erdos-1144.md) | Accepted | 2026-12-09T05:44:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1144) |

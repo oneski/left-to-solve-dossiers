@@ -2,38 +2,46 @@
 
 **Left to Solve ID** `Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3`
 
-The one-third–two-thirds conjecture asks whether every finite non-total poset has a pair ordered in either direction in between one third and two thirds of its linear extensions.
+## Summary
 
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3)
-
-## Reduction and accepted work
-
-The supplied frontier selects this route (each reduction is conditional on its hypotheses): [`Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.lean).
-
-At `Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2`, the indexed reduction concludes `H1 → H2 → type_of% @Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3`.
-
-- [Accepted `Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H1.lean) discharges Posets with an order automorphism swapping two distinct elements.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/808477)
-
-Open leaf: **`Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H2`**, declaration `OMA.R_Conjecture_1_3_to_2_3_conjecture_1_3_to_2_3_R2.H2` ([pinned declaration / declaration record](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.lean#L29-L35); [full reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.lean)).
-
-The exact quantified goal is:
+A finite nontotal partial order should have incomparable elements whose two relative orders each occur in at least one third of the linear extensions. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/conjecture_1_3_to_2_3.lean#L39) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3)
 
 ```lean
-∀ (P : Type) [Finite P] [PartialOrder P] (not_total : ¬ Std.Total (α := P) (· ≤ ·)) (no_swap : ∀ (φ : P ≃o P) (x y : P), φ x = y → φ y = x → x = y) (total_ext : Set <| OrderHom P ℕ) (total_ext_def : ∀ σ, σ ∈ total_ext ↔ Set.range σ = Set.Icc 1 (Nat.card P)), ∃ x y : P, ({σ ∈ total_ext | σ x < σ y}.ncard / total_ext.ncard : ℚ) ∈ Set.Icc (1/3) (2/3)
+theorem conjecture_1_3_to_2_3 : ∀ (P : Type) [Finite P] [PartialOrder P]
+    (not_total : ¬ Std.Total (α := P) (· ≤ ·)) (total_ext : Set <| OrderHom P ℕ)
+    (total_ext_def : ∀ σ, σ ∈ total_ext ↔ Set.range σ = Set.Icc 1 (Nat.card P)),
+    ∃ x y : P, ({σ ∈ total_ext | σ x < σ y}.ncard / total_ext.ncard : ℚ)
+      ∈ Set.Icc (1/3) (2/3)
 ```
 
-The frontier reports no ready reuse proof for this leaf. No downloaded `OMA.solution` is proposed as a match, and `oma.sh check` was not run.
+## Reduction tree
 
-## Proof lead
+- `Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2` derives `Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3` from its inputs. [#839852] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.lean#L37-L43)
+- `Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H2.R1` derives `Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H2` from its inputs. [#839849] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H2.R1.lean#L935-L958)
 
-Proposed and unverified: Work with linear extensions represented as surjective order homomorphisms onto Icc 1 (Nat.card P). Prove a balanced pair lemma for posets with no automorphism swapping distinct elements. The no_swap restriction must enter the argument; ordinary symmetry reduction alone does not supply the remaining balanced pair. No new computation or Lean proof was performed for this dossier.
+## Open hypotheses
 
-## Verification
+[Current frontier](https://wiki.lefttosolve.com/api/frontier/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3)
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Batch-11 evidence: the supplied frontier, downloaded problem/declaration metadata and wiki dossier lookup; no full Lean source was downloaded or compiled. Some problem declaration lists are paginated; absence from that list is not a proof of absence.
+- `Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H2.R1.H2` is indexed open. [#839848] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H2.R1.lean#L923-L933)
 
-The supplied upstream `main` proof-tree snapshot is at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked, all absent: `proofs/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.lean`, `proofs/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H2.lean`. Accepted proof links above are pinned to the wiki index, which can lag this snapshot. Pending submissions and desk availability were not checked; no claim was made.
+```lean
+∀ (P : Type) [Finite P] [PartialOrder P] (not_total : ¬ Std.Total (α := P) (· ≤ ·)) (rigid : ∀ (φ : P ≃o P) (x : P), φ x = x) (no_small_LR : ∀ x y : P, ¬ x ≤ y → ¬ y ≤ x → 3 < Set.ncard {z : P | z ≤ x ∧ ¬ z ≤ y} + Set.ncard {z : P | y ≤ z ∧ ¬ x ≤ z} ∨ 3 < Set.ncard {z : P | z ≤ y ∧ ¬ z ≤ x} + Set.ncard {z : P | x ≤ z ∧ ¬ y ≤ z}) (three : ∃ a b c : P, ¬ a ≤ b ∧ ¬ b ≤ a ∧ ¬ a ≤ c ∧ ¬ c ≤ a ∧ ¬ b ≤ c ∧ ¬ c ≤ b) (total_ext : Set <| OrderHom P ℕ) (total_ext_def : ∀ σ, σ ∈ total_ext ↔ Set.range σ = Set.Icc 1 (Nat.card P)), ∃ x y : P, ({σ ∈ total_ext | σ x < σ y}.ncard / total_ext.ncard : ℚ) ∈ Set.Icc (1/3) (2/3)
+```
+
+## Useful lemmas
+
+- Accepted proof for `Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H1`. [#18324] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H1.lean#L27-L101) Posets with an order automorphism swapping two distinct elements.
+- Accepted proof for `Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H2.R1.H1`. [#18344] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H2.R1.H1.lean#L1024-L1053)
+
+## Attempts and obstacles
+
+The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3)
+
+### Proof lead
+
+For R2.H2.R1.H2, choose a three-element antichain and partition linear extensions by the six relative orders of its elements. Seek an injection from a dominant fibre into the adjacent fibre obtained by swapping one incomparable pair, with explicit control of the obstructions measured by the two L/R sets. The source assumptions remove automorphism and small-L/R cases, so retain rigidity and the lower bound on those sets throughout. This is a proposed approach.
+
+### Verification
+
+Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.lean`, `proofs/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R2.H2.R1.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
