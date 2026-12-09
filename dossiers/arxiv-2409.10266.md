@@ -4,42 +4,34 @@
 
 ## Summary
 
-Source: https://arxiv.org/html/2409.10266, Section 8.
-The spectrum is expressed through the unit-modulus Floquet multipliers
-of Section 2.1. The conclusion includes vanishing of the constant Fourier
-coefficient.
+An accepted disproof settles the target in the negative. [#1264196]
 
-[Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2409.10266) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e60c9d82eabedc3729259f45cccb2a38a0ab94a3/statements/arxiv-2409.10266.lean).
-
-## Reduction tree
-
-The inspected wiki record is statement-only: its sole file is `statements/arxiv-2409.10266.lean`, and progress reports one open theorem, zero solved goals, and `closed: false`. The route is therefore the root `arxiv-2409.10266` itself, not a reduction with discharged hypotheses. No accepted proof or reduction is listed for this problem. The open root is [#1069162]. Its indexed copy count is 1; no proved duplicate is listed in this problem record.
-
-## Open hypotheses
-
-Exact open node: `arxiv-2409.10266`. Declaration: `OMA.S_arxiv_2409_10266.main` [#1069162] ([indexed source](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2409.10266.lean#L25-L31)). The complete indexed signature is:
+The formal target is `OMA.S_arxiv_2409_10266.main`. [#1071297] [Pinned statement](https://github.com/lefttosolve2/open-math-agents/blob/8de755eb6a3441c60f16627980ba1cc2c7cd5ca9/statements/arxiv-2409.10266.lean#L25-L31)
 
 ```lean
 ∀ q : ℂ → ℂ, Differentiable ℂ q → Function.Periodic q (2 * (Real.pi : ℂ)) → floquetSpectrum q = Complex.ofReal '' Set.Ici (0 : ℝ) → (∀ k : ℤ, 0 ≤ k → fourierCoeff q k = 0) ∨ (∀ k : ℤ, k ≤ 0 → fourierCoeff q k = 0)
 ```
 
-Names in this signature must be resolved in the statement's namespace and imports, including its local definitions; similarly named sequences in another statement are not interchangeable. The pinned file gives the full elaboration context. This is an open proposition, not an available theorem.
+## Reduction tree
+
+The accepted certificate acts directly on the root statement. The direct root certificate is `OMA.disproof` in `proofs/arxiv-2409.10266.lean`. [#1264196] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/8de755eb6a3441c60f16627980ba1cc2c7cd5ca9/proofs/arxiv-2409.10266.lean#L2085-L2094)
+
+## Open hypotheses
+
+The root is closed and there are no remaining hypotheses on this direct route. [#1264196]
 
 ## Useful lemmas
 
-- `OMA.S_arxiv_2409_10266.floquetSpectrum` [#1069160] is a definition, not a proved lemma. Its exact body and namespace are in the pinned statement source.
-- `OMA.S_arxiv_2409_10266.fourierCoeff` [#1069161] is a definition, not a proved lemma. Its exact body and namespace are in the pinned statement source.
+The direct root certificate is `OMA.disproof` in `proofs/arxiv-2409.10266.lean`. [#1264196] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/8de755eb6a3441c60f16627980ba1cc2c7cd5ca9/proofs/arxiv-2409.10266.lean#L2085-L2094)
 
-Proposed proof lead (unverified): Express the free-spectrum assumption through the monodromy discriminant and derive constraints on the Fourier coefficients. The decisive rigidity lemma must eliminate one entire half of the Fourier support, rather than only individual low coefficients.
+The disproof tests the two necessary conditions at the explicit values 1 and −2. These substitutions are the final contradictions in the two branches of the pinned proof.
 
-No reusable OMA.solution is proposed or claimed checked here. The statement-only record supplies no accepted solution to compare against this exact root. No Lean proof or numerical experiment was run for this dossier.
+The pinned declaration contains the full proof body and its dependencies.
 
 ## Attempts and obstacles
 
-The read-only failure endpoint returned an empty items list. No recorded failed attempt was available; this is not evidence that the problem is easy or that no attempt has occurred.
-
-The proposed route above remains a mathematical/formalization task; it has not been compiled or validated by the official Lean proof checker. The open statement itself cannot be used to fill its missing steps.
+The failure history returned no recorded attempts for this problem. [Failure records](https://wiki.lefttosolve.com/api/failures?target=arxiv-2409.10266)
 
 ### Verification
 
-Checked 2026-12-08. Wiki index commit: `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94` (index build `2026-12-08T22:05:03.816Z`). Pinned upstream main revision: `e60c9d82eabedc3729259f45cccb2a38a0ab94a3`. The local bytes of `statements/arxiv-2409.10266.lean` were Git-blob hash checked against `upstream-statements.json`: `07bb434c74aae7ab577fe13779ac63ae0ac66306`. The complete pinned proof-tree listing has no `proofs/arxiv-2409.10266.lean`; root and leaf are the same path for this direct target. The problem endpoint lists no additional problem files. The dossier endpoint returned “no dossier for this problem yet”, and the local destination was absent before writing. These checks establish absence in those inspected sources, not a global search of pending work. Pending submissions, desk availability, and alternative proofs were not checked. Only read-only problem, dossier, and failure lookups were used; no wiki submission was made.
+Checked on 2026-12-09 against wiki index revision `8de755eb6a3441c60f16627980ba1cc2c7cd5ca9`. The live index marked the root solved and the linked certificate proved. The certificate target and relation were checked against the root. The pinned proof source is linked above. The accepted Lean proof was inspected through the wiki record. No separate local Lean run was performed.

@@ -2,37 +2,40 @@
 
 **Left to Solve ID** `arxiv-2609.07728`
 
-The problem compares two graph invariants, loopy and the U-polynomial, for graphs with the same edge count. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/arxiv-2609.07728.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2609.07728)
+## Summary
 
-## Reduction and accepted work
+An accepted disproof settles the target in the negative. [#310390]
 
-The selected conditional route is [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/arxiv-2609.07728.R1.lean). Its reduction theorem composes the hypotheses; the leaves below are the remaining inputs on this route.
-
-No accepted sibling proof file on this selected route appears in the checked upstream proof tree. The reduction remains conditional on the listed leaves.
-
-## Remaining Lean goal
-
-- `arxiv-2609.07728.R1.H1` · [Pinned declaration record 958334](https://wiki.lefttosolve.com/api/decl/958334). Forward direction of the simple-graph Equivalence Conjecture
-(Kirillov-Nenashev-Shapiro-Vaintrob, arXiv:2609.07728, Conjecture 8.1):
-for simple graphs on the same vertex set `Fin n` (`n ≥ 3`) with the same number of edges,
-equality of loopy polynomials implies equality of Noble-Welsh `U`-polynomials.
+The formal target is `OMA.S_arxiv_2609_07728.main`. [#1075203] [Pinned statement](https://github.com/lefttosolve2/open-math-agents/blob/8de755eb6a3441c60f16627980ba1cc2c7cd5ca9/statements/arxiv-2609.07728.lean#L61-L66)
 
 ```lean
-∀ (n : ℕ) (G H : SimpleGraph (Fin n)), 3 ≤ n → (edges G).card = (edges H).card → loopy G = loopy H → uPolynomial G = uPolynomial H
+∀ (n m : ℕ) (G : SimpleGraph (Fin n)) (H : SimpleGraph (Fin m)), (loopy G = loopy H ↔ uPolynomial G = uPolynomial H) ∧ (uPolynomial G = uPolynomial H ↔ polychromate G = polychromate H) ∧ (polychromate G = polychromate H ↔ tutteSymmetric G = tutteSymmetric H)
 ```
-- `arxiv-2609.07728.R1.H2` · [Pinned declaration record 958335](https://wiki.lefttosolve.com/api/decl/958335). Reverse direction of the simple-graph Equivalence Conjecture / simple-graph Merino-Noble
-specialization (Kirillov-Nenashev-Shapiro-Vaintrob, arXiv:2609.07728, Conjecture 8.1 and Section 8.3):
-for simple graphs on the same vertex set `Fin n` (`n ≥ 3`) with the same number of edges,
-equality of Noble-Welsh `U`-polynomials implies equality of loopy polynomials.
+
+## Reduction tree
+
+The accepted certificate acts directly on the root statement. The direct root certificate is `OMA.disproof` in `proofs/arxiv-2609.07728.lean`. [#310390] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/8de755eb6a3441c60f16627980ba1cc2c7cd5ca9/proofs/arxiv-2609.07728.lean#L2298-L2302)
+
+## Open hypotheses
+
+The root is closed and there are no remaining hypotheses on this direct route. [#310390]
+
+## Useful lemmas
+
+The direct root certificate is `OMA.disproof` in `proofs/arxiv-2609.07728.lean`. [#310390] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/8de755eb6a3441c60f16627980ba1cc2c7cd5ca9/proofs/arxiv-2609.07728.lean#L2298-L2302)
+
+The proof transfers equality through the three implications h1, h2 and h3, using the checked equality of the symmetric Tutte invariants for the two named graphs as its starting point.
+
+Selected lines from the accepted proof body identify the formal steps used in the certificate.
 
 ```lean
-∀ (n : ℕ) (G H : SimpleGraph (Fin n)), 3 ≤ n → (edges G).card = (edges H).card → uPolynomial G = uPolynomial H → loopy G = loopy H
+exact OMA.P_arxiv_2609_07728.loopy_G13_ne_H13
 ```
 
-## Proof lead
+## Attempts and obstacles
 
-For H1, express coefficients of uPolynomial in terms of loopy data by grouping spanning edge subsets according to component sizes and cycle ranks. For H2, invert that grouping to reconstruct loopy from equal U-polynomials at fixed n and edge count. The concrete first lemma is a bijection between the combinatorial objects defining the two invariants, retaining multiplicities. Equality after a specialization is not enough for the reverse direction unless the lost grading can be recovered from the shared edge count. This is an unverified research lead, not a completed Lean proof.
+The failure history returned no recorded attempts for this problem. [Failure records](https://wiki.lefttosolve.com/api/failures?target=arxiv-2609.07728)
 
-## Verification
+### Verification
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The problem record was open and the wiki reported no existing dossier; the repository had no dossier at this path. Upstream `main` revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/arxiv-2609.07728.lean`, `proofs/arxiv-2609.07728.R1.H1.lean`, `proofs/arxiv-2609.07728.R1.H2.lean`. Accepted proof links above were matched against that revision’s proof tree; their contributions are described from the pinned indexed declarations. Full proof source was not downloaded or rechecked with `oma.sh check`; no reuse proof is proposed. No computation was run or Lean-checked for this dossier. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2609.07728)
+Checked on 2026-12-09 against wiki index revision `8de755eb6a3441c60f16627980ba1cc2c7cd5ca9`. The live index marked the root solved and the linked certificate proved. The certificate target and relation were checked against the root. The pinned proof source is linked above. The accepted Lean proof was inspected through the wiki record. No separate local Lean run was performed.
