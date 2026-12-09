@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**818 dossiers to review.**
+**816 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -15,7 +15,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
 | pinned source missing | 48 |
-| failure history changed | 36 |
+| failure history changed | 34 |
 | proof lead misstates Lean goal | 29 |
 | unresolved live citation | 16 |
 | root now closed | 0 |
@@ -99,7 +99,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-386981`](dossiers/mo-386981.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-386981.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-388852`](dossiers/mo-388852.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-388852. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-389177`](dossiers/mo-389177.md) | Grok prep | root declaration unverified | The exact frontier and problem declaration disagree. Resolve the index provenance before using the citation. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-393590`](dossiers/mo-393590.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for mo-393590. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-397581`](dossiers/mo-397581.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-397581.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-400830`](dossiers/mo-400830.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-400830.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-408178`](dossiers/mo-408178.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for mo-408178. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
@@ -109,7 +108,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-433748`](dossiers/mo-433748.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-433748. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-441934`](dossiers/mo-441934.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-441934. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-443476`](dossiers/mo-443476.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=mo-443476) and update the dossier’s obstacles and proof lead. |
-| [`mo-453662`](dossiers/mo-453662.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for mo-453662. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-460882`](dossiers/mo-460882.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-460882. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-462606`](dossiers/mo-462606.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-462606. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-467014`](dossiers/mo-467014.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-467014.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
