@@ -1,6 +1,6 @@
 # Dossiers needing re-audit
 
-**50 dossiers awaiting re-audit.**
+**100 dossiers awaiting re-audit.**
 
 These dossiers were revised using read-only wiki evidence. Review the changes against the live wiki before claiming or submitting.
 
@@ -56,3 +56,53 @@ These dossiers were revised using read-only wiki evidence. Review the changes ag
 | [`oeis-a077361`](dossiers/oeis-a077361.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Fix the outside prime with two digits and vary an interior prime in a short interval. |
 | [`oeis-a078345`](dossiers/oeis-a078345.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Import a prime-in-progression count for one explicit family, and bound the sporadic terms separately. |
 | [`oeis-a078605`](dossiers/oeis-a078605.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Prove existence of the limit of the logarithmic derivative, not a numerical estimate of ν. |
+| [`oeis-a080200`](dossiers/oeis-a080200.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Turn the finite computed prefix into a proof that a later term cannot create one of the fifty differences. |
+| [`oeis-a080865`](dossiers/oeis-a080865.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Treat n = 24 as the known case and state n = 15 through 23 and 25 through 50 as the open range. |
+| [`oeis-a081237`](dossiers/oeis-a081237.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Attack the sparse twin-budget case that the proved overflow lemmas do not cover. |
+| [`oeis-a081545`](dossiers/oeis-a081545.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Ask for a prime in a progression whose modulus is the product of the first k composites, with exponent 1+o(1). |
+| [`oeis-a081884`](dossiers/oeis-a081884.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove termination for denominator 4 before the average-step limit. |
+| [`oeis-a083016`](dossiers/oeis-a083016.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Name the next square above the current prime and the primality of that difference. |
+| [`oeis-a083439`](dossiers/oeis-a083439.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove the sequence never skips a prime 1 mod 6, by controlling both concatenations at the moment that prime is still available. |
+| [`oeis-a084141`](dossiers/oeis-a084141.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Record the implication to twin primes, and make that implication the lemma rather than a hidden obstacle. |
+| [`oeis-a084761`](dossiers/oeis-a084761.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Force the next gap to be r times the previous gap, for the least unused r, by an explicit prime search. |
+| [`oeis-a085114`](dossiers/oeis-a085114.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Separate base-2 normality from the infinitude of Artin primes, and prove only the implication that is actually elementary. |
+| [`oeis-a086097`](dossiers/oeis-a086097.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Drop the digit-sum conditions and state the consecutive-semiprime lemma that already blocks the root. |
+| [`oeis-a086519`](dossiers/oeis-a086519.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove the sequence does not stall, then prove it does not skip a prime 7 mod 12. |
+| [`oeis-a087595`](dossiers/oeis-a087595.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Build p from a prescribed prime digit-difference of length n-1, instead of searching all n-digit primes. |
+| [`oeis-a087711`](dossiers/oeis-a087711.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Use the square-root lower bound on the φ/σ defect to cap m, then compare with one prime pair. |
+| [`oeis-a087788`](dossiers/oeis-a087788.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Name the Granville-Pomerance constant and the Euler-product hypothesis the asymptotic needs. |
+| [`oeis-a088125`](dossiers/oeis-a088125.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove irreducibility for each fixed n separately from the prime-value statement. |
+| [`oeis-a088568`](dossiers/oeis-a088568.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Convert the indexed limit into a density error stronger than the known Chvátal bound. |
+| [`oeis-a088648`](dossiers/oeis-a088648.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Decide whether the non-multiples of 5 are finite by a prime-in-progression bound with modulus a power of 10. |
+| [`oeis-a091689`](dossiers/oeis-a091689.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Bridge Ono's published corollary to Mathlib's partition cardinality, instead of searching for a new modular-form proof. |
+| [`oeis-a092193`](dossiers/oeis-a092193.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Bound the p-adic valuation of harmonic numerators on each dyadic scale of p. |
+| [`oeis-a092212`](dossiers/oeis-a092212.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | The companion sequence is only heuristic, so the leaf needs a definition that does not quantify over an unproved distinctness list. |
+| [`oeis-a093343`](dossiers/oeis-a093343.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove both sequences are infinite with the same counting function, or show that infinitude of either one is the whole gap. |
+| [`oeis-a094045`](dossiers/oeis-a094045.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove the greedy choice exists at every step, then prove no integer coprime to 10 is skipped. |
+| [`oeis-a095223`](dossiers/oeis-a095223.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Ask for a prime of the form F_j - F_i at a prescribed earlier Fibonacci number, which an index-gap sieve does not produce. |
+| [`oeis-a097060`](dossiers/oeis-a097060.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Give one parametric family whose reversal equals the recurrence output, or state that no family is known. |
+| [`oeis-a097590`](dossiers/oeis-a097590.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Compare the predicted constant from the Mertens model with π/2 before any prime-gap search near a primorial. |
+| [`oeis-a103667`](dossiers/oeis-a103667.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove the joint distribution of the largest prime factors of p-1 and p+1 exists, which is the whole limit. |
+| [`oeis-a103784`](dossiers/oeis-a103784.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Ask for the least prime in the progression -1 modulo the primorial to fall below primorial times p_k². |
+| [`oeis-a105018`](dossiers/oeis-a105018.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Separate the density from the still-open infinitude of regular primes. |
+| [`oeis-a108315`](dossiers/oeis-a108315.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Produce two neighboring composites whose prime-power sums are simultaneously prime. |
+| [`oeis-a109730`](dossiers/oeis-a109730.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Couple two admirable shapes that do not each demand a fresh prime factor. |
+| [`oeis-a109812`](dossiers/oeis-a109812.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Keep the cubic bound that counting already gives, and aim the next lemma at late small terms. |
+| [`oeis-a111489`](dossiers/oeis-a111489.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Compare p_k + c_k with the integers near k log k + k, and name the missing prime-producing window. |
+| [`oeis-a113703`](dossiers/oeis-a113703.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Find an invariant that separates 10 from every later return, using the recorded rise in the forward orbit. |
+| [`oeis-a116086`](dossiers/oeis-a116086.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Reduce the gap between consecutive perfect powers to a prime in (m², (m+1)²), and keep Pillai out of the finite-check range. |
+| [`oeis-a117149`](dossiers/oeis-a117149.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Use the closed form of the odd and even subsequences, then rule out a cycle in that form. |
+| [`oeis-a118955`](dossiers/oeis-a118955.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove the limit exists by showing the upper and lower densities are equal, not merely positive and bounded. |
+| [`oeis-a121716`](dossiers/oeis-a121716.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Bound the fixed-point equation a(n) = n by the greedy gcd constraint, instead of by a growth law that is not known. |
+| [`oeis-a126717`](dossiers/oeis-a126717.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Record the distance between proved prime-in-progression bounds and the linear-logarithmic target. |
+| [`oeis-a129786`](dossiers/oeis-a129786.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove the leaf is exactly the compositeness of the Fermat number 2^{2^n} + 1. |
+| [`oeis-a133501`](dossiers/oeis-a133501.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Find a measure that falls even when a step increases the number of digits. |
+| [`oeis-a133745`](dossiers/oeis-a133745.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Couple the two greedy rules at the agreement indices instead of simulating both histories. |
+| [`oeis-a135535`](dossiers/oeis-a135535.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Test the polynomial 4^k - 3 for a fixed prime divisor before invoking a Mersenne heuristic. |
+| [`oeis-a137582`](dossiers/oeis-a137582.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove a zero appears in the middle digits, which a trailing-zero count does not see. |
+| [`oeis-a141779`](dossiers/oeis-a141779.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Compute the determinant by the matrix-determinant lemma, then isolate the one progression whose least prime is too large to control. |
+| [`oeis-a143589`](dossiers/oeis-a143589.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove a row-growth recurrence with ratio 3/2, which is stronger than a letter-density statement and should be stated that way. |
+| [`oeis-a144264`](dossiers/oeis-a144264.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Compare prime counts in adjacent square intervals by their difference, not by a lower bound in each. |
+| [`oeis-a144327`](dossiers/oeis-a144327.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Use the residue 191 mod 342, which already forces 2^p - 1 to be composite for p above an explicit bound. |
+| [`oeis-a144686`](dossiers/oeis-a144686.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Match the upper and lower constants to two different counting arguments, and keep them separate. |
+| [`oeis-a145040`](dossiers/oeis-a145040.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:16+00:00 | Prove the forward congruence from the order of 5, and treat the converse as a separate primality constraint. |
