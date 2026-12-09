@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**5100 accepted · 0 submitted and unconfirmed · 0 rejected**
+**5125 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -5085,9 +5085,34 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`opg-equality-in-a-matroidal-circumference-bound`](dossiers/opg-equality-in-a-matroidal-circumference-bound.md) | Accepted | 2026-12-09T04:29:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-equality-in-a-matroidal-circumference-bound) |
 | [`opg-erdos-szekeres-conjecture`](dossiers/opg-erdos-szekeres-conjecture.md) | Accepted | 2026-12-09T04:29:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-erdos-szekeres-conjecture) |
 | [`opg-exponential-algorithms-for-knapsack`](dossiers/opg-exponential-algorithms-for-knapsack.md) | Accepted | 2026-12-09T04:29:27Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-exponential-algorithms-for-knapsack) |
+| [`opg-f-d-versus-f-d-1`](dossiers/opg-f-d-versus-f-d-1.md) | Accepted | 2026-12-09T04:29:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-f-d-versus-f-d-1) |
+| [`opg-forcing-a-k-6-minor`](dossiers/opg-forcing-a-k-6-minor.md) | Accepted | 2026-12-09T04:29:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-forcing-a-k-6-minor) |
+| [`opg-fractional-hadwiger`](dossiers/opg-fractional-hadwiger.md) | Accepted | 2026-12-09T04:29:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-fractional-hadwiger) |
+| [`opg-frankls-union-closed-sets-conjecture`](dossiers/opg-frankls-union-closed-sets-conjecture.md) | Accepted | 2026-12-09T04:29:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-frankls-union-closed-sets-conjecture) |
+| [`opg-friendly-partitions`](dossiers/opg-friendly-partitions.md) | Accepted | 2026-12-09T04:29:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-friendly-partitions) |
+| [`opg-giugas-conjecture-on-primality`](dossiers/opg-giugas-conjecture-on-primality.md) | Accepted | 2026-12-09T04:29:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-giugas-conjecture-on-primality) |
 | [`opg-growth-of-finitely-presented-groups`](dossiers/opg-growth-of-finitely-presented-groups.md) | Accepted | 2026-12-08T18:50:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-growth-of-finitely-presented-groups) |
+| [`opg-hamiltonian-cycles-in-line-graphs-of-infinite-graphs`](dossiers/opg-hamiltonian-cycles-in-line-graphs-of-infinite-graphs.md) | Accepted | 2026-12-09T04:30:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-hamiltonian-cycles-in-line-graphs-of-infinite-graphs) |
 | [`opg-hamiltonian-cycles-in-powers-of-infinite-graphs`](dossiers/opg-hamiltonian-cycles-in-powers-of-infinite-graphs.md) | Accepted | 2026-12-08T18:50:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-hamiltonian-cycles-in-powers-of-infinite-graphs) |
+| [`opg-hamiltonian-paths-and-cycles-in-vertex-transitive-graphs`](dossiers/opg-hamiltonian-paths-and-cycles-in-vertex-transitive-graphs.md) | Accepted | 2026-12-09T04:30:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-hamiltonian-paths-and-cycles-in-vertex-transitive-graphs) |
+| [`opg-hamiltonicity-of-cayley-graphs`](dossiers/opg-hamiltonicity-of-cayley-graphs.md) | Accepted | 2026-12-09T04:30:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-hamiltonicity-of-cayley-graphs) |
+| [`opg-high-connectivity-no-k-n`](dossiers/opg-high-connectivity-no-k-n.md) | Accepted | 2026-12-09T04:30:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-high-connectivity-no-k-n) |
+| [`opg-high-girth-low-degree-4-chromatic-graphs`](dossiers/opg-high-girth-low-degree-4-chromatic-graphs.md) | Accepted | 2026-12-09T04:30:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-high-girth-low-degree-4-chromatic-graphs) |
+| [`opg-hoand-reed-conjecture`](dossiers/opg-hoand-reed-conjecture.md) | Accepted | 2026-12-09T04:30:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-hoand-reed-conjecture) |
+| [`opg-jorgensens-conjecture`](dossiers/opg-jorgensens-conjecture.md) | Accepted | 2026-12-09T04:30:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-jorgensens-conjecture) |
+| [`opg-linear-size-circuits-for-stable-0-1-2-sorting`](dossiers/opg-linear-size-circuits-for-stable-0-1-2-sorting.md) | Accepted | 2026-12-09T04:30:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-linear-size-circuits-for-stable-0-1-2-sorting) |
+| [`opg-linial-berge-path-partition-duality`](dossiers/opg-linial-berge-path-partition-duality.md) | Accepted | 2026-12-09T04:30:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-linial-berge-path-partition-duality) |
+| [`opg-list-colorings-of-edge-critical-graphs`](dossiers/opg-list-colorings-of-edge-critical-graphs.md) | Accepted | 2026-12-09T04:30:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-list-colorings-of-edge-critical-graphs) |
+| [`opg-lovasz-path-removal-conjecture`](dossiers/opg-lovasz-path-removal-conjecture.md) | Accepted | 2026-12-09T04:30:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-lovasz-path-removal-conjecture) |
+| [`opg-m-n-cycle-covers`](dossiers/opg-m-n-cycle-covers.md) | Accepted | 2026-12-09T04:30:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-m-n-cycle-covers) |
+| [`opg-maceachen-conjecture`](dossiers/opg-maceachen-conjecture.md) | Accepted | 2026-12-09T04:30:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-maceachen-conjecture) |
 | [`opg-mapping-planar-graphs-to-odd-cycles`](dossiers/opg-mapping-planar-graphs-to-odd-cycles.md) | Accepted | 2026-12-08T18:50:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-mapping-planar-graphs-to-odd-cycles) |
+| [`opg-matchings-extends-to-hamilton-cycles-in-hypercubes`](dossiers/opg-matchings-extends-to-hamilton-cycles-in-hypercubes.md) | Accepted | 2026-12-09T04:31:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-matchings-extends-to-hamilton-cycles-in-hypercubes) |
+| [`opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees`](dossiers/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.md) | Accepted | 2026-12-09T04:31:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees) |
+| [`opg-multicolour-erdos-hajnal-conjecture`](dossiers/opg-multicolour-erdos-hajnal-conjecture.md) | Accepted | 2026-12-09T04:31:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-multicolour-erdos-hajnal-conjecture) |
+| [`opg-non-edges-vs-feedback-edge-sets-in-digraphs`](dossiers/opg-non-edges-vs-feedback-edge-sets-in-digraphs.md) | Accepted | 2026-12-09T04:31:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-non-edges-vs-feedback-edge-sets-in-digraphs) |
+| [`opg-olsons-conjecture`](dossiers/opg-olsons-conjecture.md) | Accepted | 2026-12-09T04:31:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-olsons-conjecture) |
+| [`opg-oriented-trees-in-n-chromatic-digraphs`](dossiers/opg-oriented-trees-in-n-chromatic-digraphs.md) | Accepted | 2026-12-09T04:31:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-oriented-trees-in-n-chromatic-digraphs) |
 | [`wp-albertson-conjecture`](dossiers/wp-albertson-conjecture.md) | Accepted | 2026-12-08T18:50:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-albertson-conjecture) |
 | [`wp-are-there-any-wieferich-primes-in-base-47`](dossiers/wp-are-there-any-wieferich-primes-in-base-47.md) | Accepted | 2026-12-08T18:50:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-any-wieferich-primes-in-base-47) |
 | [`wp-are-there-infinitely-many-giuga-numbers`](dossiers/wp-are-there-infinitely-many-giuga-numbers.md) | Accepted | 2026-12-08T18:51:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-infinitely-many-giuga-numbers) |
