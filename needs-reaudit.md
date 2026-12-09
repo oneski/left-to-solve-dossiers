@@ -1,14 +1,11 @@
 # Dossiers needing re-audit
 
-**299 dossiers awaiting re-audit.**
+**296 dossiers awaiting re-audit.**
 
 These dossiers were revised using read-only wiki evidence. Review the changes against the live wiki before claiming or submitting.
 
 | Dossier | Wiki index at check | Moved (UTC) | Re-audit notes |
 | --- | --- | --- | --- |
-| [`mo-504280`](dossiers/mo-504280.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Replace the failed fixed-base construction with a uniform gap lemma that would refute every base. |
-| [`mo-510733`](dossiers/mo-510733.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Stop computing TREE(n); extract a modular constraint from the embedding order. |
-| [`mo-511399`](dossiers/mo-511399.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Leave the Sadowski Pell word group and search elliptic curves of rank at least 2 outside that subgroup. |
 | [`mo-513849`](dossiers/mo-513849.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Prove a recursive upper bound for F(j, k+1) from a blow-up that the recorded triage never stated. |
 | [`mo-514605`](dossiers/mo-514605.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Replace spacing bounds with a comparison of consecutive record residues. |
 | [`mo-514659`](dossiers/mo-514659.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:01:02+00:00 | Build the approximate diagonal on a radical-preserving extension, not on the projective tensor product of A itself. |

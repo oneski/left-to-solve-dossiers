@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**866 dossiers to review.**
+**869 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -13,7 +13,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | --- | ---: |
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
-| failure history changed | 101 |
+| failure history changed | 104 |
 | proof lead misstates Lean goal | 29 |
 | open frontier changed | 18 |
 | unresolved live citation | 16 |
@@ -99,10 +99,13 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-491563`](dossiers/mo-491563.md) | Grok prep | accepted discharge unverified | Check how mo-491563.R1.H3 was discharged and cite its exact accepted proof path proofs/mo-491563.R1.H3.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-491776`](dossiers/mo-491776.md) | Grok submission | disallowed source link | The wiki rejected `https://www.hairer.org/notes/SPDEs.pdf#page=26`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`mo-497795`](dossiers/mo-497795.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-497795`](https://wiki.lefttosolve.com/api/failures?target=mo-497795) with Attempts and obstacles before retrying. |
+| [`mo-504280`](dossiers/mo-504280.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-504280`](https://wiki.lefttosolve.com/api/failures?target=mo-504280) with Attempts and obstacles before retrying. |
 | [`mo-504306`](dossiers/mo-504306.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-504306. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-507347`](dossiers/mo-507347.md) | Grok prep | accepted discharge unverified | Check how mo-507347.R1.H1 was discharged and cite its exact accepted proof path proofs/mo-507347.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-508770`](dossiers/mo-508770.md) | Grok submission | root now closed | Review the [closed frontier](https://wiki.lefttosolve.com/api/frontier/mo-508770) and replace the open-goal draft with the accepted proof route. |
 | [`mo-509760`](dossiers/mo-509760.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-509760`](https://wiki.lefttosolve.com/api/failures?target=mo-509760) with Attempts and obstacles before retrying. |
+| [`mo-510733`](dossiers/mo-510733.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-510733`](https://wiki.lefttosolve.com/api/failures?target=mo-510733) with Attempts and obstacles before retrying. |
+| [`mo-511399`](dossiers/mo-511399.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-511399`](https://wiki.lefttosolve.com/api/failures?target=mo-511399) with Attempts and obstacles before retrying. |
 | [`mo-512630`](dossiers/mo-512630.md) | Grok submission | open frontier changed | Recheck the [live frontier](https://wiki.lefttosolve.com/api/frontier/mo-512630) and update the reduction route, open leaves and declaration citations before retrying. Current leaves are `mo-512630.R1.H1`, `mo-512630.R1.H2`. |
 | [`mo-67673`](dossiers/mo-67673.md) | Grok submission | disallowed source link | The wiki rejected `https://mathweb.ucsd.edu/~[redacted].pdf`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`mse-3200433`](dossiers/mse-3200433.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mse-3200433`](https://wiki.lefttosolve.com/api/failures?target=mse-3200433) with Attempts and obstacles before retrying. |
