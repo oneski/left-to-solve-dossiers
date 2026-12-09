@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**823 dossiers to review.**
+**818 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -15,7 +15,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
 | pinned source missing | 48 |
-| failure history changed | 41 |
+| failure history changed | 36 |
 | proof lead misstates Lean goal | 29 |
 | unresolved live citation | 16 |
 | root now closed | 0 |
@@ -79,26 +79,21 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-195198`](dossiers/mo-195198.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-195198. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-223769`](dossiers/mo-223769.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-223769.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-228950`](dossiers/mo-228950.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/mo-228950) Latest batch finding: current frontier has no open leaf to document. |
-| [`mo-243861`](dossiers/mo-243861.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for mo-243861. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-251509`](dossiers/mo-251509.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for mo-251509. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-254269`](dossiers/mo-254269.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-254269. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-259537`](dossiers/mo-259537.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-259537. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-264127`](dossiers/mo-264127.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/mo-264127) Latest batch finding: current frontier has no open leaf to document. |
 | [`mo-303312`](dossiers/mo-303312.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-303312. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-306039`](dossiers/mo-306039.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-306039.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-314703`](dossiers/mo-314703.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-314703. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-330350`](dossiers/mo-330350.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for mo-330350. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-334845`](dossiers/mo-334845.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/mo-334845) Latest batch finding: current frontier has no open leaf to document. |
 | [`mo-342018`](dossiers/mo-342018.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-342018. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-345963`](dossiers/mo-345963.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-345963. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-346880`](dossiers/mo-346880.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-346880. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-346883`](dossiers/mo-346883.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for mo-346883. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-357060`](dossiers/mo-357060.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-357060. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-361613`](dossiers/mo-361613.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-361613. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-364861`](dossiers/mo-364861.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-364861. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-365845`](dossiers/mo-365845.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-365845. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-374585`](dossiers/mo-374585.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-374585.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-379367`](dossiers/mo-379367.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for mo-379367. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-380464`](dossiers/mo-380464.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-380464. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-381245`](dossiers/mo-381245.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-381245. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-386981`](dossiers/mo-386981.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-386981.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
