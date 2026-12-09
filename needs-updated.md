@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**871 dossiers to review.**
+**873 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -13,7 +13,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | --- | ---: |
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
-| failure history changed | 105 |
+| failure history changed | 106 |
 | proof lead misstates Lean goal | 29 |
 | open frontier changed | 18 |
 | unresolved live citation | 16 |
@@ -27,12 +27,15 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | pending upstream reduction | 1 |
 | pinned source identity | 1 |
 | root declaration unverified | 1 |
+| unconfirmed submission | 1 |
 
 ## Dossiers
 
 | Dossier | Source | Recorded blocker | Evidence and next step |
 | --- | --- | --- | --- |
+| [`alspach-hamilton-decomposition-abelian-cayley`](dossiers/alspach-hamilton-decomposition-abelian-cayley.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `alspach-hamilton-decomposition-abelian-cayley`](https://wiki.lefttosolve.com/api/failures?target=alspach-hamilton-decomposition-abelian-cayley) with Attempts and obstacles before retrying. |
 | [`arxiv-1804.09847`](dossiers/arxiv-1804.09847.md) | Grok prep | unresolved live citation | Resolve old citation [#988670] by exact declaration name in reductions/arxiv-1804.09847.R1.H1.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
+| [`arxiv-1908.03647`](dossiers/arxiv-1908.03647.md) | Grok submission | unconfirmed submission | Check the [public dossier](https://wiki.lefttosolve.com/api/dossier/arxiv-1908.03647) for the exact author and Markdown hash before any retry. |
 | [`arxiv-1911.11038`](dossiers/arxiv-1911.11038.md) | Grok prep | accepted discharge unverified | Check how arxiv-1911.11038.R1.H1 was discharged and cite its exact accepted proof path proofs/arxiv-1911.11038.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2107.02037`](dossiers/arxiv-2107.02037.md) | Grok prep | accepted discharge unverified | Check how arxiv-2107.02037.R1.H1 was discharged and cite its exact accepted proof path proofs/arxiv-2107.02037.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2112.01385`](dossiers/arxiv-2112.01385.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2112.01385) Batch review 2026-12-09 — current frontier has no open leaf to document. |
