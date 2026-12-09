@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**792 dossiers to review.**
+**787 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -15,7 +15,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
 | pinned source missing | 48 |
-| failure history changed | 10 |
+| failure history changed | 5 |
 | proof lead misstates Lean goal | 29 |
 | unresolved live citation | 16 |
 | root now closed | 0 |
@@ -585,7 +585,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a375286`](dossiers/oeis-a375286.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a375286) |
 | [`oeis-a375345`](dossiers/oeis-a375345.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a375345) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a375351`](dossiers/oeis-a375351.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a375351) and update the dossier’s obstacles and proof lead. |
-| [`oeis-a375824`](dossiers/oeis-a375824.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a375824.R1.H2.R1.H1. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a375890`](dossiers/oeis-a375890.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a375890) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a376084`](dossiers/oeis-a376084.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a376084) |
 | [`oeis-a376336`](dossiers/oeis-a376336.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a376336) |
@@ -595,13 +594,11 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a377224`](dossiers/oeis-a377224.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a377224) |
 | [`oeis-a377570`](dossiers/oeis-a377570.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a377570) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a379153`](dossiers/oeis-a379153.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a379153) and update the dossier’s obstacles and proof lead. |
-| [`oeis-a379775`](dossiers/oeis-a379775.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a379775. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a379854`](dossiers/oeis-a379854.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a379854) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a380354`](dossiers/oeis-a380354.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a380354) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a380974`](dossiers/oeis-a380974.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a380974) |
 | [`oeis-a381044`](dossiers/oeis-a381044.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a381044) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a381678`](dossiers/oeis-a381678.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a381678) |
-| [`oeis-a381762`](dossiers/oeis-a381762.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 4 current indexed report(s) for oeis-a381762. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a382681`](dossiers/oeis-a382681.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a382681) and update the dossier’s obstacles and proof lead. |
 | [`oeis-a383131`](dossiers/oeis-a383131.md) | Grok prep | unresolved live citation | Resolve old citation [#1052684] by exact declaration name in reductions/oeis-a383131.R1.H1.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a384228`](dossiers/oeis-a384228.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=oeis-a384228) and update the dossier’s obstacles and proof lead. |
@@ -660,7 +657,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a401478`](dossiers/oeis-a401478.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a401478) |
 | [`oeis-a401848`](dossiers/oeis-a401848.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a401848) |
 | [`oeis-a402036`](dossiers/oeis-a402036.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a402036) |
-| [`oeis-a402096`](dossiers/oeis-a402096.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 1 current indexed report(s) for oeis-a402096.R2.H2. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`OeisA103151.conjecture`](dossiers/OeisA103151.conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/OeisA103151.conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`OeisA108301.conjecture`](dossiers/OeisA108301.conjecture.md) | Grok prep | pinned source missing | The dossier quotes a Lean path absent at its pinned revision. Replace statements/OeisA108301.conjecture.lean with the exact indexed declaration or catalogue source and verify its type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`OeisA115257.conjecture`](dossiers/OeisA115257.conjecture.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=OeisA115257.conjecture) and update the dossier’s obstacles and proof lead. |
@@ -703,7 +699,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle`](dossiers/opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle) and update the dossier’s obstacles and proof lead. |
 | [`opg-exact-colorings-of-graphs`](dossiers/opg-exact-colorings-of-graphs.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/opg-exact-colorings-of-graphs) |
 | [`opg-extremal-4-neighbour-bootstrap-percolation-in-the-hypercube`](dossiers/opg-extremal-4-neighbour-bootstrap-percolation-in-the-hypercube.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/opg-extremal-4-neighbour-bootstrap-percolation-in-the-hypercube) |
-| [`opg-faithful-cycle-covers`](dossiers/opg-faithful-cycle-covers.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for opg-faithful-cycle-covers. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`opg-gaos-theorem-for-nonabelian-groups`](dossiers/opg-gaos-theorem-for-nonabelian-groups.md) | Grok prep | open frontier changed | Rebuild the open-goal section for the current frontier. Newly unlisted leaves: opg-gaos-theorem-for-nonabelian-groups.R1.H1, opg-gaos-theorem-for-nonabelian-groups.R1.H2, opg-gaos-theorem-for-nonabelian-groups.R1.H3, opg-gaos-theorem-for-nonabelian-groups.R1.H4. Previously listed but absent: opg-gaos-theorem-for-nonabelian-groups. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded`](dossiers/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded) and update the dossier’s obstacles and proof lead. |
 | [`opg-intersecting-two-perfect-matchings`](dossiers/opg-intersecting-two-perfect-matchings.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=opg-intersecting-two-perfect-matchings) and update the dossier’s obstacles and proof lead. |
