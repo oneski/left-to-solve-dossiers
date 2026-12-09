@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**813 dossiers to review.**
+**812 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -15,7 +15,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
 | pinned source missing | 48 |
-| failure history changed | 31 |
+| failure history changed | 30 |
 | proof lead misstates Lean goal | 29 |
 | unresolved live citation | 16 |
 | root now closed | 0 |
@@ -98,7 +98,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-389177`](dossiers/mo-389177.md) | Grok prep | root declaration unverified | The exact frontier and problem declaration disagree. Resolve the index provenance before using the citation. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-397581`](dossiers/mo-397581.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-397581.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-400830`](dossiers/mo-400830.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-400830.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-408178`](dossiers/mo-408178.md) | Grok prep | failure history changed | Update Attempts and obstacles with the 2 current indexed report(s) for mo-408178. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-420865`](dossiers/mo-420865.md) | Grok prep | accepted discharge unverified | Check how mo-420865.R1.H2 was discharged and cite its exact accepted proof path proofs/mo-420865.R1.H2.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-432568`](dossiers/mo-432568.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-432568.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-433746`](dossiers/mo-433746.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/mo-433746) Latest batch finding: current frontier has no open leaf to document. |

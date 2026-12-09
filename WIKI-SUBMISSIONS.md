@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**9446 accepted · 0 submitted and unconfirmed · 0 rejected**
+**9447 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -3404,6 +3404,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-407675`](dossiers/mo-407675.md) | Accepted | 2026-12-09T04:56:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-407675) |
 | [`mo-408125`](dossiers/mo-408125.md) | Accepted | 2026-12-08T21:25:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-408125) |
 | [`mo-408141`](dossiers/mo-408141.md) | Accepted | 2026-12-09T21:06:25.915Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-408141) |
+| [`mo-408178`](dossiers/mo-408178.md) | Accepted | 2026-12-09T21:41:53.892Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-408178) |
 | [`mo-408200`](dossiers/mo-408200.md) | Accepted | 2026-12-09T19:30:39.862Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-408200) |
 | [`mo-408496`](dossiers/mo-408496.md) | Accepted | 2026-12-09T15:34:37.572Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-408496) |
 | [`mo-408581`](dossiers/mo-408581.md) | Accepted | 2026-12-09T07:23:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-408581) |
