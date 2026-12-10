@@ -2,28 +2,64 @@
 
 **Left to Solve ID** `wp-nearby-lagrangian-conjecture`
 
-This problem asks for wp-nearby-lagrangian-conjecture. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/wp-nearby-lagrangian-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-nearby-lagrangian-conjecture)
+## Summary
 
-## Reduction and accepted work
+An exact Lagrangian embedding in a cotangent bundle should be related to the zero section by the Hamiltonian isotopy encoded in the Lean goal.
 
-The selected conditional route is listed below; each reduction derives its parent only after its hypotheses are supplied. [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-nearby-lagrangian-conjecture.R1.lean)
+[Wiki problem](https://wiki.lefttosolve.com/problem/wp-nearby-lagrangian-conjecture) · [Root Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/statements/wp-nearby-lagrangian-conjecture.lean#L71-L82)
 
-The selected route lists its open inputs below.
+## Reduction tree
 
-## Remaining Lean goal
+- `OMA.R_wp_nearby_lagrangian_conjecture_R1.main` [#1135418] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-nearby-lagrangian-conjecture.R1.lean#L183-L194)) derives `wp-nearby-lagrangian-conjecture` from `wp-nearby-lagrangian-conjecture.R1.H1`, `wp-nearby-lagrangian-conjecture.R1.H2`.
 
-- `wp-nearby-lagrangian-conjecture.R1.H1` · [Lean declaration 1023026](https://wiki.lefttosolve.com/api/decl/1023026).
-- `wp-nearby-lagrangian-conjecture.R1.H2` · [Lean declaration 1023027](https://wiki.lefttosolve.com/api/decl/1023027).
+## Open hypotheses
 
-`wp-nearby-lagrangian-conjecture.R1.H1`: Dimension `n = 1` Nearby Lagrangian Theorem (exact Lagrangians in cotangent bundles of compact
-connected `1`-manifolds).
+- `wp-nearby-lagrangian-conjecture.R1.H1` is open. `OMA.R_wp_nearby_lagrangian_conjecture_R1.H1` [#1135416] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-nearby-lagrangian-conjecture.R1.lean#L152-L165))
 
-`wp-nearby-lagrangian-conjecture.R1.H2`: Higher-dimensional Arnold Nearby Lagrangian Conjecture (`2 ≤ n`).
+```lean
+∀ (Q L : Type)
+    [TopologicalSpace Q] [T2Space Q] [CompactSpace Q] [ConnectedSpace Q]
+    [ChartedSpace (Model 1) Q] [IsManifold (𝓡 1) ∞ Q]
+    [TopologicalSpace L] [T2Space L] [CompactSpace L] [ConnectedSpace L]
+    [ChartedSpace (Model 1) L] [IsManifold (𝓡 1) ∞ L]
+    (e : L → Cotangent 1 Q),
+    range e ≠
+      range (Bundle.zeroSection (DualModel 1)
+        (fun x : Q => TangentSpace (𝓡 1) x →L[ℝ] Bundle.Trivial Q ℝ x)) →
+    IsExactLagrangian e →
+      HamiltonianIsotopic (range e)
+        (range (Bundle.zeroSection (DualModel 1)
+          (fun x : Q => TangentSpace (𝓡 1) x →L[ℝ] Bundle.Trivial Q ℝ x)))
+```
 
-## Proof lead
+- `wp-nearby-lagrangian-conjecture.R1.H2` is open. `OMA.R_wp_nearby_lagrangian_conjecture_R1.H2` [#1135417] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-nearby-lagrangian-conjecture.R1.lean#L168-L181))
 
-Start with the one-dimensional cotangent-bundle case and express exact Lagrangian embeddings in the local chart model. The n≥2 branch remains a general nearby-Lagrangian assertion; dimension-one topology does not provide the required higher-dimensional Hamiltonian isotopy. This is an unverified research lead. No computation or Lean check was run for this dossier. No reusable proof is recommended without downloading and comparing its definitions and `OMA.solution`; no `oma.sh check` was run. Desk availability and pending submissions were not checked.
+```lean
+∀ (n : ℕ), 2 ≤ n → ∀ (Q L : Type)
+    [TopologicalSpace Q] [T2Space Q] [CompactSpace Q] [ConnectedSpace Q]
+    [ChartedSpace (Model n) Q] [IsManifold (𝓡 n) ∞ Q]
+    [TopologicalSpace L] [T2Space L] [CompactSpace L] [ConnectedSpace L]
+    [ChartedSpace (Model n) L] [IsManifold (𝓡 n) ∞ L]
+    (e : L → Cotangent n Q),
+    range e ≠
+      range (Bundle.zeroSection (DualModel n)
+        (fun x : Q => TangentSpace (𝓡 n) x →L[ℝ] Bundle.Trivial Q ℝ x)) →
+    IsExactLagrangian e →
+      HamiltonianIsotopic (range e)
+        (range (Bundle.zeroSection (DualModel n)
+          (fun x : Q => TangentSpace (𝓡 n) x →L[ℝ] Bundle.Trivial Q ℝ x)))
+```
 
-## Verification
+## Useful lemmas
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier. Upstream revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/wp-nearby-lagrangian-conjecture.lean`, `proofs/wp-nearby-lagrangian-conjecture.R1.H1.lean`, `proofs/wp-nearby-lagrangian-conjecture.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-nearby-lagrangian-conjecture)
+The selected route has no accepted leaf discharge.
+
+## Attempts and obstacles
+
+The failure queries returned no reports for the exact root or the displayed open leaves. [`wp-nearby-lagrangian-conjecture`](https://wiki.lefttosolve.com/api/failures?target=wp-nearby-lagrangian-conjecture) · [`wp-nearby-lagrangian-conjecture.R1.H1`](https://wiki.lefttosolve.com/api/failures?target=wp-nearby-lagrangian-conjecture.R1.H1) · [`wp-nearby-lagrangian-conjecture.R1.H2`](https://wiki.lefttosolve.com/api/failures?target=wp-nearby-lagrangian-conjecture.R1.H2)
+
+**Unverified proof lead.** Start with the one-dimensional cotangent-bundle case and express exact Lagrangian embeddings in the local chart model. The n≥2 branch remains a general nearby-Lagrangian assertion; dimension-one topology does not provide the required higher-dimensional Hamiltonian isotopy.
+
+### Verification
+
+Checked 2026-12-10 UTC at wiki index `cbca7557de8ea4239ee3de83b0393f888fadec57` and upstream `main` `25c7c39350476f8ebf1d93d0aead22d5ac083934`. Compared the pinned declaration files by Git blob ID. The exact proof and reduction inventory checked for pending work was `proofs/wp-nearby-lagrangian-conjecture.R1.H1.lean`, `proofs/wp-nearby-lagrangian-conjecture.R1.H2.lean`, `proofs/wp-nearby-lagrangian-conjecture.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H1.R1.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H1.R2.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H1.R3.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H1.R4.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H2.R1.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H2.R2.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H2.R3.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H2.R4.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.lean`, `reductions/wp-nearby-lagrangian-conjecture.R2.lean`, `reductions/wp-nearby-lagrangian-conjecture.R3.lean`, `reductions/wp-nearby-lagrangian-conjecture.R4.lean`, `statements/wp-nearby-lagrangian-conjecture.lean`. The query returned no matches.

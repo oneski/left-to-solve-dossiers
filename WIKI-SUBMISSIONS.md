@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10,661 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10,679 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10669,3 +10669,21 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a367750`](dossiers/oeis-a367750.md) | Accepted | 2026-12-10T10:06:37.290Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a367750) |
 | [`oeis-a377838`](dossiers/oeis-a377838.md) | Accepted | 2026-12-10T10:06:46.254Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a377838) |
 | [`oeis-a379724`](dossiers/oeis-a379724.md) | Accepted | 2026-12-10T10:06:57.209Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a379724) |
+| [`oeis-a076614`](dossiers/oeis-a076614.md) | Accepted | 2026-12-10T10:09:33.074Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a076614) |
+| [`oeis-a176584`](dossiers/oeis-a176584.md) | Accepted | 2026-12-10T10:09:40.646Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a176584) |
+| [`oeis-a386430`](dossiers/oeis-a386430.md) | Accepted | 2026-12-10T10:07:33.936Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a386430) |
+| [`oeis-a387940`](dossiers/oeis-a387940.md) | Accepted | 2026-12-10T10:07:43.344Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a387940) |
+| [`oeis-a390550`](dossiers/oeis-a390550.md) | Accepted | 2026-12-10T10:07:49.395Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390550) |
+| [`oeis-a392548`](dossiers/oeis-a392548.md) | Accepted | 2026-12-10T10:07:54.525Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392548) |
+| [`oeis-a393024`](dossiers/oeis-a393024.md) | Accepted | 2026-12-10T10:08:01.764Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a393024) |
+| [`oeis-a394508`](dossiers/oeis-a394508.md) | Accepted | 2026-12-10T10:08:09.778Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a394508) |
+| [`oeis-a397790`](dossiers/oeis-a397790.md) | Accepted | 2026-12-10T10:08:19.165Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a397790) |
+| [`oeis-a399918`](dossiers/oeis-a399918.md) | Accepted | 2026-12-10T10:08:24.100Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399918) |
+| [`OeisA245212.conjecture`](dossiers/OeisA245212.conjecture.md) | Accepted | 2026-12-10T10:08:34.747Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA245212.conjecture) |
+| [`opg-5-flow-conjecture`](dossiers/opg-5-flow-conjecture.md) | Accepted | 2026-12-10T10:08:42.204Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-5-flow-conjecture) |
+| [`opg-algorithm-for-graph-homomorphisms`](dossiers/opg-algorithm-for-graph-homomorphisms.md) | Accepted | 2026-12-10T10:08:48.093Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-algorithm-for-graph-homomorphisms) |
+| [`opg-which-homology-3-spheres-bound-homology-4-balls`](dossiers/opg-which-homology-3-spheres-bound-homology-4-balls.md) | Accepted | 2026-12-10T10:08:54.450Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-which-homology-3-spheres-bound-homology-4-balls) |
+| [`wp-cartan-hadamard-conjecture`](dossiers/wp-cartan-hadamard-conjecture.md) | Accepted | 2026-12-10T10:09:01.059Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-cartan-hadamard-conjecture) |
+| [`wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function`](dossiers/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.md) | Accepted | 2026-12-10T10:09:11.211Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function) |
+| [`wp-nearby-lagrangian-conjecture`](dossiers/wp-nearby-lagrangian-conjecture.md) | Accepted | 2026-12-10T10:09:18.768Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-nearby-lagrangian-conjecture) |
+| [`wp-tate-conjecture`](dossiers/wp-tate-conjecture.md) | Accepted | 2026-12-10T10:09:24.874Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-tate-conjecture) |

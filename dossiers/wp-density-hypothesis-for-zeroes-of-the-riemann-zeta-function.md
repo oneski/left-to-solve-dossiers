@@ -2,44 +2,66 @@
 
 **Left to Solve ID** `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function`
 
-Bound the number of Riemann-zeta zeros to the right of a vertical line by the density-hypothesis exponent, with an arbitrary positive slack. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function)
+## Summary
 
-## Reduction and accepted work
+Bound the number of Riemann-zeta zeros to the right of a vertical line by the density-hypothesis exponent, with an arbitrary positive slack.
 
-[R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.lean) reduces the root to its hypotheses; [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.lean) reduces `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1` to its hypotheses; [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.lean) reduces `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2` to its hypotheses. These are conditional implications; the exact remaining inputs are below.
+[Wiki problem](https://wiki.lefttosolve.com/problem/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function) · [Root Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/statements/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.lean#L34-L38)
 
-No accepted sibling proof is listed on this selected route. Proved helper declarations inside reductions do not discharge the open leaves.
+## Reduction tree
 
-## Remaining Lean goal
+- `OMA.R_wp_density_hypothesis_for_zeroes_of_the_riemann_zeta_function_R1.main` [#1134463] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.lean#L678-L771)) derives `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function` from `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1`, `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2`.
+- `OMA.R_wp_density_hypothesis_for_zeroes_of_the_riemann_zeta_function_R1_H1_R1.main` [#1134413] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.lean#L61-L111)) derives `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1` from `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H1`, `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H2`.
+- `OMA.R_wp_density_hypothesis_for_zeroes_of_the_riemann_zeta_function_R1_H2_R1.main` [#1134419] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.lean#L101-L135)) derives `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2` from `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H1`, `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H2`.
 
-- **`wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H1`** · [declaration 1022128](https://wiki.lefttosolve.com/api/decl/1022128). Indexed description (publication attribution not independently checked): Pointwise Density Hypothesis at rational parameters `1 / 2 < q ≤ 3 / 4` and `0 < δ ≤ 2 * q - 1` (Ingham critical-strip regime).
+## Open hypotheses
 
-```lean
-∀ q δ : ℚ, (1 / 2 : ℚ) < q → q ≤ 3 / 4 → 0 < δ → δ ≤ 2 * q - 1 → ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 2 ≤ T → ((∑ᶠ s ∈ {s : ℂ | (q : ℝ) ≤ s.re ∧ s.re ≤ 1 ∧ 0 < s.im ∧ s.im ≤ T}, analyticOrderNatAt riemannZeta s : ℕ) : ℝ) ≤ C * T ^ (2 * (1 - (q : ℝ)) + (δ : ℝ))
-```
-
-- **`wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H2`** · [declaration 1022129](https://wiki.lefttosolve.com/api/decl/1022129). Pointwise Density Hypothesis at rational parameters `3 / 4 < q ≤ 25 / 32` and `0 < δ ≤ 2 * q - 1` (Guth–Maynard / Jutila regime).
+- `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H1` is open. `OMA.R_wp_density_hypothesis_for_zeroes_of_the_riemann_zeta_function_R1_H1_R1.H1` [#1134411] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.lean#L48-L52))
 
 ```lean
-∀ q δ : ℚ, (3 / 4 : ℚ) < q → q ≤ 25 / 32 → 0 < δ → δ ≤ 2 * q - 1 → ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 2 ≤ T → ((∑ᶠ s ∈ {s : ℂ | (q : ℝ) ≤ s.re ∧ s.re ≤ 1 ∧ 0 < s.im ∧ s.im ≤ T}, analyticOrderNatAt riemannZeta s : ℕ) : ℝ) ≤ C * T ^ (2 * (1 - (q : ℝ)) + (δ : ℝ))
+∀ q δ : ℚ, (1 / 2 : ℚ) < q → q ≤ 3 / 4 → 0 < δ → δ ≤ 2 * q - 1 →
+    ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 2 ≤ T →
+      ((∑ᶠ s ∈ {s : ℂ | (q : ℝ) ≤ s.re ∧ s.re ≤ 1 ∧ 0 < s.im ∧ s.im ≤ T},
+        analyticOrderNatAt riemannZeta s : ℕ) : ℝ) ≤ C * T ^ (2 * (1 - (q : ℝ)) + (δ : ℝ))
 ```
 
-- **`wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H1`** · [declaration 1022134](https://wiki.lefttosolve.com/api/decl/1022134). Indexed description (publication attribution not independently checked): Bourgain (2000) zero-density theorem at rational parameters `25 / 32 < q < 5 / 6` and `0 < δ ≤ 2 * q - 1`.
+- `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H2` is open. `OMA.R_wp_density_hypothesis_for_zeroes_of_the_riemann_zeta_function_R1_H1_R1.H2` [#1134412] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.lean#L55-L59))
 
 ```lean
-∀ q δ : ℚ, (25 / 32 : ℚ) < q → q < 5 / 6 → 0 < δ → δ ≤ 2 * q - 1 → ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 2 ≤ T → ((∑ᶠ s ∈ {s : ℂ | (q : ℝ) ≤ s.re ∧ s.re ≤ 1 ∧ 0 < s.im ∧ s.im ≤ T}, analyticOrderNatAt riemannZeta s : ℕ) : ℝ) ≤ C * T ^ (2 * (1 - (q : ℝ)) + (δ : ℝ))
+∀ q δ : ℚ, (3 / 4 : ℚ) < q → q ≤ 25 / 32 → 0 < δ → δ ≤ 2 * q - 1 →
+    ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 2 ≤ T →
+      ((∑ᶠ s ∈ {s : ℂ | (q : ℝ) ≤ s.re ∧ s.re ≤ 1 ∧ 0 < s.im ∧ s.im ≤ T},
+        analyticOrderNatAt riemannZeta s : ℕ) : ℝ) ≤ C * T ^ (2 * (1 - (q : ℝ)) + (δ : ℝ))
 ```
 
-- **`wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H2`** · [declaration 1022135](https://wiki.lefttosolve.com/api/decl/1022135). Indexed description (publication attribution not independently checked): Huxley (1972) zero-density theorem at rational parameters `5 / 6 ≤ q < 1` and `0 < δ ≤ 2 * q - 1`.
+- `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H1` is open. `OMA.R_wp_density_hypothesis_for_zeroes_of_the_riemann_zeta_function_R1_H2_R1.H1` [#1134417] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.lean#L88-L92))
 
 ```lean
-∀ q δ : ℚ, (5 / 6 : ℚ) ≤ q → q < 1 → 0 < δ → δ ≤ 2 * q - 1 → ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 2 ≤ T → ((∑ᶠ s ∈ {s : ℂ | (q : ℝ) ≤ s.re ∧ s.re ≤ 1 ∧ 0 < s.im ∧ s.im ≤ T}, analyticOrderNatAt riemannZeta s : ℕ) : ℝ) ≤ C * T ^ (2 * (1 - (q : ℝ)) + (δ : ℝ))
+∀ q δ : ℚ, (25 / 32 : ℚ) < q → q < 5 / 6 → 0 < δ → δ ≤ 2 * q - 1 →
+    ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 2 ≤ T →
+      ((∑ᶠ s ∈ {s : ℂ | (q : ℝ) ≤ s.re ∧ s.re ≤ 1 ∧ 0 < s.im ∧ s.im ≤ T},
+        analyticOrderNatAt riemannZeta s : ℕ) : ℝ) ≤ C * T ^ (2 * (1 - (q : ℝ)) + (δ : ℝ))
 ```
 
-## Proof lead
+- `wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H2` is open. `OMA.R_wp_density_hypothesis_for_zeroes_of_the_riemann_zeta_function_R1_H2_R1.H2` [#1134418] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.lean#L95-L99))
 
-Formalize a bridge between the finitely supported analytic-order sum and a conventional multiplicity-weighted zero-counting function, proving local finiteness and positivity. The four leaves divide the rational real-part parameter at 3/4, 25/32 and 5/6. A zero-density estimate must achieve 2(1-q)+δ uniformly in T with a constant depending on q,δ; a weaker classical exponent will not close the leaf. The index attributes the last two regimes to published zero-density results, but their full publications and exact exponent matches were not checked here; the earlier regimes retain the difficult density-hypothesis content. This is an unverified research lead. No candidate reuse proof was proposed or checked with `oma.sh check`.
+```lean
+∀ q δ : ℚ, (5 / 6 : ℚ) ≤ q → q < 1 → 0 < δ → δ ≤ 2 * q - 1 →
+    ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 2 ≤ T →
+      ((∑ᶠ s ∈ {s : ℂ | (q : ℝ) ≤ s.re ∧ s.re ≤ 1 ∧ 0 < s.im ∧ s.im ≤ T},
+        analyticOrderNatAt riemannZeta s : ℕ) : ℝ) ≤ C * T ^ (2 * (1 - (q : ℝ)) + (δ : ℝ))
+```
 
-## Verification
+## Useful lemmas
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. Wiki dossier lookup reported no existing dossier; the local destination did not exist before writing. Upstream `main` revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` was checked through its complete proof-tree snapshot for these exact absent paths: `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.lean`, `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H1.lean`, `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H2.lean`, `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H1.lean`, `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H2.lean`. Downloaded accepted-proof excerpts and indexed declarations were inspected; some full sources were unavailable (HTTP 429). The cached problem/declaration records and frontier at the pinned wiki revision supply the statement and contribution evidence above. No pending-submission or desk-availability check was made. No computation or Lean build was run for these proposed leads.
+The selected route has no accepted leaf discharge.
+
+## Attempts and obstacles
+
+The failure queries returned no reports for the exact root or the displayed open leaves. [`wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function`](https://wiki.lefttosolve.com/api/failures?target=wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function) · [`wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H1`](https://wiki.lefttosolve.com/api/failures?target=wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H1) · [`wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H2`](https://wiki.lefttosolve.com/api/failures?target=wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H2) · [`wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H1`](https://wiki.lefttosolve.com/api/failures?target=wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H1) · [`wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H2`](https://wiki.lefttosolve.com/api/failures?target=wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H2)
+
+**Unverified proof lead.** Formalize a bridge between the finitely supported analytic-order sum and a conventional multiplicity-weighted zero-counting function, proving local finiteness and positivity. The four leaves divide the rational real-part parameter at 3/4, 25/32 and 5/6. A zero-density estimate must achieve 2(1-q)+δ uniformly in T with a constant depending on q,δ; a weaker classical exponent will not close the leaf. The index attributes the last two regimes to published zero-density results, but their full publications and exact exponent matches were not checked here; the earlier regimes retain the difficult density-hypothesis content.
+
+### Verification
+
+Checked 2026-12-10 UTC at wiki index `cbca7557de8ea4239ee3de83b0393f888fadec57` and upstream `main` `25c7c39350476f8ebf1d93d0aead22d5ac083934`. Compared the pinned declaration files by Git blob ID. The exact proof and reduction inventory checked for pending work was `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H1.lean`, `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H2.lean`, `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.lean`, `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H1.lean`, `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H2.lean`, `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.lean`, `proofs/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H1.R1.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H1.R2.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H1.R3.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H1.R4.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H2.R1.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H2.R2.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H2.R3.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.H2.R4.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R1.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R2.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R3.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H1.R4.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H1.R1.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H1.R2.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H1.R3.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H1.R4.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H2.R1.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H2.R2.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H2.R3.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.H2.R4.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R1.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R2.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R3.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.H2.R4.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R1.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R2.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R3.lean`, `reductions/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.R4.lean`, `statements/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function.lean`. The query returned no matches.
