@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**818 dossiers to review.**
+**822 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -25,9 +25,11 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | pending proof or reduction | 5 |
 | live declaration or brief changed | 4 |
 | pending exact path unresolved | 4 |
+| evidence read failed | 2 |
 | prize exclusion | 2 |
 | upstream and index differ | 2 |
 | upstream source changed | 2 |
+| wiki index changed | 2 |
 | claim conflict | 1 |
 | counterexample report needs verification | 1 |
 | owner exclusion needs reconciliation | 1 |
@@ -860,3 +862,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a337275`](dossiers/oeis-a337275.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/oeis-a337275.lean` in PR #240418](https://github.com/lefttosolve2/open-math-agents/pull/240418). |
 | [`oeis-a343755`](dossiers/oeis-a343755.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/oeis-a343755.lean` in PR #181727](https://github.com/lefttosolve2/open-math-agents/pull/181727). |
 | [`wp-brumer-stark-conjecture`](dossiers/wp-brumer-stark-conjecture.md) | Still-to-audit | pending upstream reduction | Review the proposed work against the exact open target and update the proof route after checking [`reductions/wp-brumer-stark-conjecture.R1.lean` in PR #180746](https://github.com/lefttosolve2/open-math-agents/pull/180746). |
+| [`arxiv-2001.08705`](dossiers/arxiv-2001.08705.md) | New dossier | evidence read failed | CalledProcessError Repeat the exact current eligibility and citation checks before making a claim. |
+| [`arxiv-2003.05205`](dossiers/arxiv-2003.05205.md) | New dossier | evidence read failed | CalledProcessError Repeat the exact current eligibility and citation checks before making a claim. |
+| [`arxiv-2412.06557`](dossiers/arxiv-2412.06557.md) | New dossier | wiki index changed | Current index 55cdf5e46e607ff7f35c31900bf03ecd94a84717 differs from the reviewed index 2d5e8e9dd6e9dc422738ab483053f51ea866b372. Remap every citation to the new index and check the pinned blobs and exact open nodes again. |
+| [`arxiv-2605.01093`](dossiers/arxiv-2605.01093.md) | New dossier | wiki index changed | Current index 55cdf5e46e607ff7f35c31900bf03ecd94a84717 differs from the reviewed index 2d5e8e9dd6e9dc422738ab483053f51ea866b372. Remap every citation to the new index and check the pinned blobs and exact open nodes again. |

@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10326 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10332 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10334,3 +10334,9 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a305319`](dossiers/oeis-a305319.md) | Accepted | 2026-12-10T04:34:27.984Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a305319) · SHA-256 `ef636e2ee1532d042f3930589bc42fe644d0f1d71f4d5fdfda0d348e75bdeb2f` |
 | [`oeis-a365970`](dossiers/oeis-a365970.md) | Accepted | 2026-12-10T04:34:42.412Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a365970) · SHA-256 `85eb249b22603774a9c262681213c5245bb796695c4a0190a79809899b2b0091` |
 | [`oeis-a372916`](dossiers/oeis-a372916.md) | Accepted | 2026-12-10T04:34:46.697Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a372916) · SHA-256 `d80e59b9e5e5cea29c598fec78d762f1418e55f575c14e668a4cd0bccef34cbc` |
+| [`arxiv-1906.10655`](dossiers/arxiv-1906.10655.md) | Accepted | 2026-12-10T04:35:57.910Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1906.10655) · SHA-256 `7f141bf497498172fc2d5dc8d0fd3cd85c46f622e7e6017d54d0573fc9818315` |
+| [`arxiv-2310.19648`](dossiers/arxiv-2310.19648.md) | Accepted | 2026-12-10T04:35:21.218Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2310.19648) · SHA-256 `e71b4817269684da0e5a53df5b62335274df9e9fbc2dd8db8b0d2c887059262c` |
+| [`mo-1975`](dossiers/mo-1975.md) | Accepted | 2026-12-10T04:35:33.041Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-1975) · SHA-256 `f83748ccb7a50877ad1bcd6a53f144e12fe09a2f4af8477a8a24ccac547d02be` |
+| [`mo-21003`](dossiers/mo-21003.md) | Accepted | 2026-12-10T04:35:39.224Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-21003) · SHA-256 `d0ea8a6a3af87e21095bdd93f5b90a377daf8e11dfcd19a4ce6b18d01e0b8bbc` |
+| [`mo-283228`](dossiers/mo-283228.md) | Accepted | 2026-12-10T04:35:44.248Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-283228) · SHA-256 `0d468c2f1d2cfb5f670b493a0fe90ba2e7332d4df5cc2f3a6bd80f2157e3e77b` |
+| [`mo-414063`](dossiers/mo-414063.md) | Accepted | 2026-12-10T04:35:52.657Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-414063) · SHA-256 `01f2967949fb2746fd4194e9c3174f9bbf9155e9dc12d69d6f90c02034ecd2e8` |
