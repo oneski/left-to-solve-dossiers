@@ -1,39 +1,74 @@
-# Non-Power-of-2 Almost Perfect Numbers Conjecture.
+## Summary
 
 **Left to Solve ID** `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two`
 
-The root asks whether an almost-perfect number exists that is not a power of two. The selected route combines an arithmetic exclusion for even candidates with existence of an odd almost-perfect number greater than one. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AlmostPerfectNumbers.lean#L48) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two)
+Non-Power-of-2 Almost Perfect Numbers Conjecture.
 
-## Reduction and accepted work
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/AlmostPerfectNumbers.lean#L48).
 
-The selected route is conditional on the exact open inputs below. Its pinned reduction source is [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.lean) → [R1.H1.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.lean)
+```lean
+theorem exists_almost_perfect_not_power_of_two :
+    ∃ n : ℕ, AlmostPerfect n ∧ ¬ ∃ k : ℕ, n = 2^k
+```
 
-Accepted proof files on this route include [R1.H1.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H1.lean), [R1.H1.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H2.lean), [R1.H1.R2.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H3.lean).
+## Reduction tree
 
-Sibling contributions (from indexed declarations and proof metadata):
+- `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1` uses the conditional theorem `OMA.R_AlmostPerfectNumbers_exists_almost_perfect_not_power_of_two_R1.main` [#888272] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.lean#L81-L112).
 
-- [AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H1.lean): Antalan (2014): if `2 ^ a * m` is almost perfect with `m` odd and `m > 1`, then `m` is not divisible by `3`.
-- [AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H2.lean): The odd part is the square of an odd composite number: `m = s ^ 2` with `s` odd, `s > 1` and `s` not prime.
-- [AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H3.lean): Antalan-Dris (2016): the square root of the odd part is larger than `2 ^ (a + 1)`.
+```lean
+H1 → H2 → type_of% @AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two
+```
 
-## Remaining Lean goal
+- `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2` uses the conditional theorem `OMA.R_AlmostPerfectNumbers_exists_almost_perfect_not_power_of_two_R1_H1_R2.main` [#888249] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.lean#L88-L107).
 
-- `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H4` · [Lean declaration 800552](https://wiki.lefttosolve.com/api/decl/800552).
+```lean
+H1 → H2 → H3 → H4 → OMA.R_AlmostPerfectNumbers_exists_almost_perfect_not_power_of_two_R1.H1
+```
+
+## Open hypotheses
+
+### `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H4`
+
+`OMA.R_AlmostPerfectNumbers_exists_almost_perfect_not_power_of_two_R1_H1_R2.H4` [#888246] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.lean#L57-L60).
 
 ```lean
 ∀ a s q : ℕ, 1 ≤ a → Odd s → 1 < s → ¬ s.Prime → ¬ 3 ∣ s → 2 ≤ q → q + 1 = 2 ^ (a + 1) → 2 ^ (a + 1) < s → q * (σ 1 (s ^ 2) - s ^ 2) ≠ s ^ 2 - 1
 ```
 
-- `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H2` · [Lean declaration 800577](https://wiki.lefttosolve.com/api/decl/800577).
+### `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H2`
+
+`OMA.R_AlmostPerfectNumbers_exists_almost_perfect_not_power_of_two_R1.H2` [#888271] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.lean#L78-L79).
 
 ```lean
 ∃ n : ℕ, AlmostPerfectNumbers.AlmostPerfect n ∧ Odd n ∧ 1 < n
 ```
 
-## Proof lead
+## Useful lemmas
 
-For the divisor-sum inequality, use multiplicativity on prime powers of odd composite s and exploit q+1=2^(a+1). The other leaf explicitly asks for an odd almost-perfect n>1, so verify the conditional reduction and its logical direction before treating either branch as a known theorem. This is an unverified research lead.
+- `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H1` is discharged by `OMA.solution` [#668] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H1.lean#L51-L53).
 
-## Verification
+```lean
+OMA.R_AlmostPerfectNumbers_exists_almost_perfect_not_power_of_two_R1_H1_R2.H1
+```
+- `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H2` is discharged by `OMA.solution` [#671] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H2.lean#L136-L138).
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.lean`, `proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H4.lean`, `proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H2.lean`. The checks use the cached wiki problem/declaration metadata and the upstream proof-tree snapshot, not a fresh checkout or Lean compilation. Full source bodies were not downloaded. No reuse proof is recommended or claimed checked with `oma.sh check`. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two)
+```lean
+OMA.R_AlmostPerfectNumbers_exists_almost_perfect_not_power_of_two_R1_H1_R2.H2
+```
+- `AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H3` is discharged by `OMA.solution` [#673] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H3.lean#L88-L90).
+
+```lean
+OMA.R_AlmostPerfectNumbers_exists_almost_perfect_not_power_of_two_R1_H1_R2.H3
+```
+
+## Attempts and obstacles
+
+The failure endpoint returned no reports for the root or the displayed leaves at this check.
+
+[Failure records](https://wiki.lefttosolve.com/api/failures?target=AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two)
+
+**Proof lead (unverified).** For the odd composite s inequality, factor the divisor sum of `s^2` into prime-power sums and use `q+1=2^(a+1)` before handling natural subtraction. The separate existence leaf requires an odd almost-perfect n greater than 1.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.lean`, `proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H4.lean`, `proofs/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H2.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.

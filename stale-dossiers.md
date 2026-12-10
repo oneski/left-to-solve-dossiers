@@ -38,29 +38,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A071636: Numbers n=4*k+2 such that there is no pair of primes p and q of form 4*i+1 with p+q=n; A071635(n)=0.
 
-### [oeis-a089654](https://wiki.lefttosolve.com/api/task/oeis-a089654)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A089654: the rows `2n + 1 - 2^k`, related to a conjecture of Erdős
-
-### [oeis-a336344](https://wiki.lefttosolve.com/api/task/oeis-a336344)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A336344: Number of k's, 1 <= k <= n where gcd(n,k) = 1, such that the continued fraction for n^2/k^2 has twice as many elements as the continued fraction for n/k.
-
 ### [oeis-a366274](https://wiki.lefttosolve.com/api/task/oeis-a366274)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A366274: a(n) is the least k such that prime(n+1+k) >= prime(n)+prime(n+1).
-
-### [OeisA215926.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA215926.conjecture_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest deficient multiplier for non-deficiency — conjecture 1
 
 ### [OeisA234809.conjecture](https://wiki.lefttosolve.com/api/task/OeisA234809.conjecture)
 
@@ -79,138 +61,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Agrawal's Primality Conjecture.
-
-### [arxiv-2603.17434](https://wiki.lefttosolve.com/api/task/arxiv-2603.17434)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arXiv 2603.17434: the set `{a : 1 ≤ a < n, n ∣ a² - 1, a ∣ n² - 1}` has at most 3 elements
-
-### [Brocard.brocard_conjecture.ferreira_large_n](https://wiki.lefttosolve.com/api/task/Brocard.brocard_conjecture.ferreira_large_n)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Brocard's Conjecture — ferreira large n
-
-### [Erdos743.erdos_743.variants.almost_linear_degree](https://wiki.lefttosolve.com/api/task/Erdos743.erdos_743.variants.almost_linear_degree)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 743 — almost linear degree
-
-### [Erdos940.erdos_940.variants.three_powerful](https://wiki.lefttosolve.com/api/task/Erdos940.erdos_940.variants.three_powerful)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 940 — three powerful
-
-### [Green69.green_69](https://wiki.lefttosolve.com/api/task/Green69.green_69)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 69
-
-### [MeynielConjecture.meyniel_conjecture](https://wiki.lefttosolve.com/api/task/MeynielConjecture.meyniel_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Meyniel's conjecture (c. 1985).
-
-### [oeis-a000330](https://wiki.lefttosolve.com/api/task/oeis-a000330)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A000330
-
-### [oeis-a059998](https://wiki.lefttosolve.com/api/task/oeis-a059998)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A059998: Primes occurring in ternary Goldbach representations
-
-### [oeis-a064708](https://wiki.lefttosolve.com/api/task/oeis-a064708)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A064708: runs of numbers with exactly two distinct prime factors
-
-### [oeis-a143935](https://wiki.lefttosolve.com/api/task/oeis-a143935)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a143935
-
-### [oeis-a400171](https://wiki.lefttosolve.com/api/task/oeis-a400171)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A400171 and the primorial-base logarithm
-
-### [AgohGiuga.agoh_giuga](https://wiki.lefttosolve.com/api/task/AgohGiuga.agoh_giuga)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Agoh-Giuga conjecture — agoh giuga
-
-### [AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two](https://wiki.lefttosolve.com/api/task/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Non-Power-of-2 Almost Perfect Numbers Conjecture.
-
-### [Andrica.andrica_conjecture.ferreira_large_n](https://wiki.lefttosolve.com/api/task/Andrica.andrica_conjecture.ferreira_large_n)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Andrica's conjecture — ferreira large n
-
-### [ComplexityTheory.P_eq_BPP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.P_eq_BPP)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: P = BPP
-
-### [Constant14.c14_upper_bound](https://wiki.lefttosolve.com/api/task/Constant14.c14_upper_bound)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tao's Optimization Constant 14 / Smallest $n$ for which the value of $BB(n)$ is undecidable — c14 upper bound
-
-### [DensityHypothesis.guth_maynard_zero_density](https://wiki.lefttosolve.com/api/task/DensityHypothesis.guth_maynard_zero_density)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Density hypothesis for Riemann zeta zeros — guth maynard zero density
-
-### [DeterminantalConjecture.determinantal_conjecture](https://wiki.lefttosolve.com/api/task/DeterminantalConjecture.determinantal_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Determinantal conjecture
-
-### [DirichletCharacter.simple_prop_one_hundred](https://wiki.lefttosolve.com/api/task/DirichletCharacter.simple_prop_one_hundred)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simple zeros of the Riemann zeta function on the critical line — simple prop one hundred
-
-### [Erdos141.erdos_141](https://wiki.lefttosolve.com/api/task/Erdos141.erdos_141)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 141
-
-### [Erdos5.erdos_5.variants.hildebrand_maier_measure](https://wiki.lefttosolve.com/api/task/Erdos5.erdos_5.variants.hildebrand_maier_measure)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 5 — hildebrand maier measure
-
-### [Erdos552.erdos_552.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos552.erdos_552.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 552 — ii
 
 ### [Erdos60.erdos_60.variants.two_copies](https://wiki.lefttosolve.com/api/task/Erdos60.erdos_60.variants.two_copies)
 
