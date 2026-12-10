@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10,819 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10,844 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -15,6 +15,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`AgohGiuga.agoh_giuga.variants.giuga`](dossiers/AgohGiuga.agoh_giuga.variants.giuga.md) | Accepted | 2026-12-09T18:13:18.154Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AgohGiuga.agoh_giuga.variants.giuga) |
 | [`AgrawalConjecture.agrawal_conjecture`](dossiers/AgrawalConjecture.agrawal_conjecture.md) | Accepted | 2026-12-08T19:02:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AgrawalConjecture.agrawal_conjecture) |
 | [`AgrawalConjecture.agrawal_conjecture.variants.popovych`](dossiers/AgrawalConjecture.agrawal_conjecture.variants.popovych.md) | Accepted | 2026-12-08T19:02:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AgrawalConjecture.agrawal_conjecture.variants.popovych) |
+| [`aist-latin-square-imbalance-1-mod-3`](dossiers/aist-latin-square-imbalance-1-mod-3.md) | Accepted | 2026-12-10T13:51:30.729Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-latin-square-imbalance-1-mod-3) |
 | [`AlgebraicNormality.irrational_algebraic_absolutely_normal`](dossiers/AlgebraicNormality.irrational_algebraic_absolutely_normal.md) | Accepted | 2026-12-08T19:02:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlgebraicNormality.irrational_algebraic_absolutely_normal) |
 | [`AlgebraicNormality.irrational_algebraic_normal_in_some_base`](dossiers/AlgebraicNormality.irrational_algebraic_normal_in_some_base.md) | Accepted | 2026-12-09T18:35:55.923Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlgebraicNormality.irrational_algebraic_normal_in_some_base) |
 | [`AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two`](dossiers/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.md) | Accepted | 2026-12-08T19:02:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two) |
@@ -27,6 +28,8 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii`](dossiers/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.md) | Accepted | 2026-12-09T18:36:15.477Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii) |
 | [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one`](dossiers/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one.md) | Accepted | 2026-12-08T19:03:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one) |
 | [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one`](dossiers/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.md) | Accepted | 2026-12-08T19:03:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one) |
+| [`arxiv-1809.08324`](dossiers/arxiv-1809.08324.md) | Accepted | 2026-12-10T13:51:53.624Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1809.08324) |
+| [`arxiv-2607.27702`](dossiers/arxiv-2607.27702.md) | Accepted | 2026-12-10T13:51:57.681Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2607.27702) |
 | [`Arxiv.0912.2382.curling_number_conjecture`](dossiers/Arxiv.0912.2382.curling_number_conjecture.md) | Accepted | 2026-12-08T19:03:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.0912.2382.curling_number_conjecture) |
 | [`Arxiv.1207.5099.conjecture`](dossiers/Arxiv.1207.5099.conjecture.md) | Accepted | 2026-12-08T19:03:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.1207.5099.conjecture) |
 | [`Arxiv.1601.03081.crystals_components_unique`](dossiers/Arxiv.1601.03081.crystals_components_unique.md) | Accepted | 2026-12-09T18:13:57.016Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.1601.03081.crystals_components_unique) |
@@ -159,6 +162,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Emirp.infinitude_question`](dossiers/Emirp.infinitude_question.md) | Accepted | 2026-12-08T19:11:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Emirp.infinitude_question) |
 | [`EquationalTheories_677_255.Finite.Equation677_implies_Equation255`](dossiers/EquationalTheories_677_255.Finite.Equation677_implies_Equation255.md) | Accepted | 2026-12-09T03:25:17.071Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EquationalTheories_677_255.Finite.Equation677_implies_Equation255) |
 | [`Equidistribution.isEquidistributedModuloOne_three_halves_pow`](dossiers/Equidistribution.isEquidistributedModuloOne_three_halves_pow.md) | Accepted | 2026-12-08T19:11:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Equidistribution.isEquidistributedModuloOne_three_halves_pow) |
+| [`erdos-585`](dossiers/erdos-585.md) | Accepted | 2026-12-10T13:52:01.663Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-585) |
 | [`Erdos10.erdos_10`](dossiers/Erdos10.erdos_10.md) | Accepted | 2026-12-08T19:11:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos10.erdos_10) |
 | [`Erdos10.erdos_10.variants.gallagher`](dossiers/Erdos10.erdos_10.variants.gallagher.md) | Accepted | 2026-12-08T19:11:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos10.erdos_10.variants.gallagher) |
 | [`Erdos10.erdos_10.variants.granville_soundararajan_odd`](dossiers/Erdos10.erdos_10.variants.granville_soundararajan_odd.md) | Accepted | 2026-12-08T19:11:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos10.erdos_10.variants.granville_soundararajan_odd) |
@@ -875,14 +879,35 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`MeynielConjecture.meyniel_conjecture`](dossiers/MeynielConjecture.meyniel_conjecture.md) | Accepted | 2026-12-08T19:56:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MeynielConjecture.meyniel_conjecture) |
 | [`Mills.mem_Ioo`](dossiers/Mills.mem_Ioo.md) | Accepted | 2026-12-08T19:57:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mills.mem_Ioo) |
 | [`MinimalPrime.base_seventeen_f19_family_minimal_prime_question`](dossiers/MinimalPrime.base_seventeen_f19_family_minimal_prime_question.md) | Accepted | 2026-12-08T19:57:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MinimalPrime.base_seventeen_f19_family_minimal_prime_question) |
+| [`mo-350448`](dossiers/mo-350448.md) | Accepted | 2026-12-10T13:52:06.117Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-350448) |
+| [`mo-509919`](dossiers/mo-509919.md) | Accepted | 2026-12-10T13:52:41.008Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-509919) |
+| [`mo-514243`](dossiers/mo-514243.md) | Accepted | 2026-12-10T13:52:10.040Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-514243) |
 | [`MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture`](dossiers/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.md) | Accepted | 2026-12-08T19:57:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture) |
 | [`MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area`](dossiers/MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area.md) | Accepted | 2026-12-08T19:57:14Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area) |
+| [`mse-1803721`](dossiers/mse-1803721.md) | Accepted | 2026-12-10T13:52:15.635Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1803721) |
+| [`mse-1838931`](dossiers/mse-1838931.md) | Accepted | 2026-12-10T13:52:20.974Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1838931) |
+| [`mse-2161989`](dossiers/mse-2161989.md) | Accepted | 2026-12-10T13:52:24.980Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-2161989) |
+| [`mse-3219050`](dossiers/mse-3219050.md) | Accepted | 2026-12-10T13:52:29.137Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3219050) |
+| [`mse-3534503`](dossiers/mse-3534503.md) | Accepted | 2026-12-10T13:52:33.098Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3534503) |
+| [`mse-4941096`](dossiers/mse-4941096.md) | Accepted | 2026-12-10T13:52:37.059Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-4941096) |
 | [`MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture`](dossiers/MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture.md) | Accepted | 2026-12-09T19:59:58.341Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture) |
 | [`NLSCritical.NLS_apriori`](dossiers/NLSCritical.NLS_apriori.md) | Accepted | 2026-12-09T03:27:01.903Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/NLSCritical.NLS_apriori) |
 | [`NavierStokes.navier_stokes_existence_and_smoothness_R3`](dossiers/NavierStokes.navier_stokes_existence_and_smoothness_R3.md) | Accepted | 2026-12-08T19:57:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/NavierStokes.navier_stokes_existence_and_smoothness_R3) |
 | [`NavierStokes.navier_stokes_existence_and_smoothness_periodic`](dossiers/NavierStokes.navier_stokes_existence_and_smoothness_periodic.md) | Accepted | 2026-12-08T19:57:27Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/NavierStokes.navier_stokes_existence_and_smoothness_periodic) |
 | [`NormalNumber.pi_normal_base_ten`](dossiers/NormalNumber.pi_normal_base_ten.md) | Accepted | 2026-12-08T19:57:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/NormalNumber.pi_normal_base_ten) |
 | [`NowhereDenseSpectralSet.exists_nowhereDense_spectralSet`](dossiers/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.md) | Accepted | 2026-12-08T19:57:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet) |
+| [`oeis-a000215`](dossiers/oeis-a000215.md) | Accepted | 2026-12-10T13:52:48.901Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a000215) |
+| [`oeis-a001013`](dossiers/oeis-a001013.md) | Accepted | 2026-12-10T13:52:53.261Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a001013) |
+| [`oeis-a002145`](dossiers/oeis-a002145.md) | Accepted | 2026-12-10T13:52:59.689Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a002145) |
+| [`oeis-a002385`](dossiers/oeis-a002385.md) | Accepted | 2026-12-10T13:53:03.605Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a002385) |
+| [`oeis-a004277`](dossiers/oeis-a004277.md) | Accepted | 2026-12-10T13:53:08.457Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a004277) |
+| [`oeis-a005432`](dossiers/oeis-a005432.md) | Accepted | 2026-12-10T13:53:13.940Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a005432) |
+| [`oeis-a024206`](dossiers/oeis-a024206.md) | Accepted | 2026-12-10T13:53:18.945Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a024206) |
+| [`oeis-a046932`](dossiers/oeis-a046932.md) | Accepted | 2026-12-10T13:53:23.907Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a046932) |
+| [`oeis-a054767`](dossiers/oeis-a054767.md) | Accepted | 2026-12-10T13:53:29.433Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a054767) |
+| [`oeis-a085758`](dossiers/oeis-a085758.md) | Accepted | 2026-12-10T13:53:35.542Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a085758) |
+| [`oeis-a087665`](dossiers/oeis-a087665.md) | Accepted | 2026-12-10T13:53:39.402Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a087665) |
+| [`oeis-a100593`](dossiers/oeis-a100593.md) | Accepted | 2026-12-10T13:53:43.441Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a100593) |
 | [`OeisA101779.conjecture`](dossiers/OeisA101779.conjecture.md) | Accepted | 2026-12-08T19:57:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA101779.conjecture) |
 | [`OeisA103151.conjecture`](dossiers/OeisA103151.conjecture.md) | Accepted | 2026-12-09T22:23:44.555Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA103151.conjecture) |
 | [`OeisA103662.conjecture.variants.a_40`](dossiers/OeisA103662.conjecture.variants.a_40.md) | Accepted | 2026-12-08T19:57:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA103662.conjecture.variants.a_40) |
