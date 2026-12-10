@@ -62,12 +62,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Agrawal's Primality Conjecture.
 
-### [oeis-a376338](https://wiki.lefttosolve.com/api/task/oeis-a376338)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A376338: `φ(k)/2 - 1 = φ(k+1)`
-
 ### [BatemanHornConjecture.bateman_horn_conjecture](https://wiki.lefttosolve.com/api/task/BatemanHornConjecture.bateman_horn_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
