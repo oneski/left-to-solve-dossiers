@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10,731 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10,756 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10739,3 +10739,28 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a352189`](dossiers/oeis-a352189.md) | Accepted | 2026-12-10T13:25:33.273Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a352189) |
 | [`oeis-a354385`](dossiers/oeis-a354385.md) | Accepted | 2026-12-10T13:25:37.608Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a354385) |
 | [`oeis-a359945`](dossiers/oeis-a359945.md) | Accepted | 2026-12-10T13:25:40.868Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a359945) |
+| [`oeis-a368546`](dossiers/oeis-a368546.md) | Accepted | 2026-12-10T13:25:47.543Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a368546) |
+| [`oeis-a373443`](dossiers/oeis-a373443.md) | Accepted | 2026-12-10T13:25:51.227Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373443) |
+| [`oeis-a374911`](dossiers/oeis-a374911.md) | Accepted | 2026-12-10T13:25:55.485Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a374911) |
+| [`oeis-a375215`](dossiers/oeis-a375215.md) | Accepted | 2026-12-10T13:25:59.279Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a375215) |
+| [`oeis-a375286`](dossiers/oeis-a375286.md) | Accepted | 2026-12-10T13:26:02.481Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a375286) |
+| [`oeis-a375890`](dossiers/oeis-a375890.md) | Accepted | 2026-12-10T13:26:06.086Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a375890) |
+| [`oeis-a380354`](dossiers/oeis-a380354.md) | Accepted | 2026-12-10T13:26:10.809Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a380354) |
+| [`oeis-a386437`](dossiers/oeis-a386437.md) | Accepted | 2026-12-10T13:26:15.176Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a386437) |
+| [`oeis-a392283`](dossiers/oeis-a392283.md) | Accepted | 2026-12-10T13:26:19.719Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392283) |
+| [`oeis-a393306`](dossiers/oeis-a393306.md) | Accepted | 2026-12-10T13:26:24.304Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a393306) |
+| [`oeis-a393331`](dossiers/oeis-a393331.md) | Accepted | 2026-12-10T13:26:27.516Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a393331) |
+| [`oeis-a397501`](dossiers/oeis-a397501.md) | Accepted | 2026-12-10T13:26:31.819Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a397501) |
+| [`oeis-a400487`](dossiers/oeis-a400487.md) | Accepted | 2026-12-10T13:26:36.076Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a400487) |
+| [`oeis-a401848`](dossiers/oeis-a401848.md) | Accepted | 2026-12-10T13:26:40.727Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401848) |
+| [`oeis-a402036`](dossiers/oeis-a402036.md) | Accepted | 2026-12-10T13:26:44.326Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402036) |
+| [`opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected`](dossiers/opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected.md) | Accepted | 2026-12-10T13:26:47.486Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected) |
+| [`opg-drawing-disconnected-graphs-on-surfaces`](dossiers/opg-drawing-disconnected-graphs-on-surfaces.md) | Accepted | 2026-12-10T13:26:50.735Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-drawing-disconnected-graphs-on-surfaces) |
+| [`opg-jones-conjecture`](dossiers/opg-jones-conjecture.md) | Accepted | 2026-12-10T13:26:54.697Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-jones-conjecture) |
+| [`opg-partitioning-planar-digraphs`](dossiers/opg-partitioning-planar-digraphs.md) | Accepted | 2026-12-10T13:26:58.235Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-partitioning-planar-digraphs) |
+| [`opg-pebbling-a-cartesian-product`](dossiers/opg-pebbling-a-cartesian-product.md) | Accepted | 2026-12-10T13:27:02.489Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-pebbling-a-cartesian-product) |
+| [`opg-ramsey-properties-of-cayley-graphs`](dossiers/opg-ramsey-properties-of-cayley-graphs.md) | Accepted | 2026-12-10T13:27:06.695Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-ramsey-properties-of-cayley-graphs) |
+| [`oeis-a308403`](dossiers/oeis-a308403.md) | Accepted | 2026-12-10T13:27:16.208Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a308403) |
+| [`oeis-a330995`](dossiers/oeis-a330995.md) | Accepted | 2026-12-10T13:27:19.419Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a330995) |
+| [`oeis-a334164`](dossiers/oeis-a334164.md) | Accepted | 2026-12-10T13:27:24.427Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a334164) |
+| [`wp-are-there-infinitely-many-palindromic-primes-to-every-base`](dossiers/wp-are-there-infinitely-many-palindromic-primes-to-every-base.md) | Accepted | 2026-12-10T13:27:27.964Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-infinitely-many-palindromic-primes-to-every-base) |
