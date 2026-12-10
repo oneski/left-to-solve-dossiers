@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**1,051 dossiers to review.**
+**1,049 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -19,7 +19,7 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | failure history changed | 83 |
 | open frontier changed | 71 |
 | root link needs a pinned source | 60 |
-| pending upstream reduction | 43 |
+| pending upstream reduction | 44 |
 | root declaration unverified | 40 |
 | unresolved live citation | 38 |
 | current frontier incomplete | 37 |
@@ -39,7 +39,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | catalogue statement link missing | 4 |
 | live declaration or brief changed | 4 |
 | pending exact path unresolved | 4 |
-| pinned source missing | 3 |
 | Safety review | 3 |
 | prize exclusion | 2 |
 | Reduction hypothesis needs correction | 2 |
@@ -175,7 +174,7 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`Erdos273.erdos_273`](dossiers/Erdos273.erdos_273.md) | Still-to-audit | pinned source changed | Compare the original and current Lean types at proofs/Erdos273.erdos_273.R2.H1.lean and update the dossier and citations. |
 | [`Erdos28.erdos_28`](dossiers/Erdos28.erdos_28.md) | Still-to-audit | current failed attempts need comparison | Review the recorded attempts for Erdos28.erdos_28 (3). Summarize where each approach broke, then verify the exact catalogue root and its pinned reduction before preparing the dossier. |
 | [`Erdos288.erdos_288`](dossiers/Erdos288.erdos_288.md) | Still-to-audit | current failed attempts need comparison | Review the recorded attempts for Erdos288.erdos_288 (1). Summarize where each approach broke, then verify the exact catalogue root and its pinned reduction before preparing the dossier. |
-| [`Erdos3.erdos_3.variants.green_tao`](dossiers/Erdos3.erdos_3.variants.green_tao.md) | Still-to-audit | pinned source missing | Replace the unavailable historical path statements/Erdos3.erdos_3.variants.green_tao.lean with the exact indexed declaration and compare its type. |
+| [`Erdos3.erdos_3.variants.green_tao`](dossiers/Erdos3.erdos_3.variants.green_tao.md) | Still-to-audit | pending upstream reduction | Recheck [PR #114541](https://github.com/lefttosolve2/open-math-agents/pull/114541) for the alternate root reduction and refresh the indexed frontier before submitting. The exact root declaration was recovered from the pinned Formal Conjectures catalog. |
 | [`Erdos30.erdos_30.variants.O_one`](dossiers/Erdos30.erdos_30.variants.O_one.md) | Still-to-audit | pending upstream reduction | Review the proposed work against the exact open target and update the proof route after checking [`reductions/Erdos30.erdos_30.variants.O_one.R3.H2.R1.lean` in PR #180320](https://github.com/lefttosolve2/open-math-agents/pull/180320). |
 | [`Erdos317.erdos_317`](dossiers/Erdos317.erdos_317.md) | Still-to-audit | current failed attempts need comparison | Review the recorded attempts for Erdos317.erdos_317 (1). Summarize where each approach broke, then verify the exact catalogue root and its pinned reduction before preparing the dossier. |
 | [`Erdos322.erdos_322`](dossiers/Erdos322.erdos_322.md) | Still-to-audit | current failed attempts need comparison | Review the recorded attempts for Erdos322.erdos_322 (1). Summarize where each approach broke, then verify the exact catalogue root and its pinned reduction before preparing the dossier. |
@@ -919,7 +918,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`oeis-a401168`](dossiers/oeis-a401168.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |
 | [`oeis-a401365`](dossiers/oeis-a401365.md) | Original review | current failed attempts need comparison | The root and displayed leaves have 1 recorded failure entries. Compare their break points against `oeis-a401365.R1.H2` and revise the proof lead for the live goal. |
 | [`OeisA1146.conjecture`](dossiers/OeisA1146.conjecture.md) | Still-to-audit | external root pin needs comparison | Compare the formal-conjectures source and its namespace with the live wiki root, then cite the indexed declaration alongside it. |
-| [`OeisA115257.conjecture`](dossiers/OeisA115257.conjecture.md) | Original review | pinned source missing | Locate the pinned root declaration for `OeisA115257.conjecture` and compare its full type with the live node before updating the proof lead. |
 | [`OeisA11545.conjecture2`](dossiers/OeisA11545.conjecture2.md) | Original review | current failed attempts need comparison | The root and displayed leaves have 2 recorded failure entries. Compare their break points against `OeisA11545.conjecture2.R2.H2`, `OeisA11545.conjecture2.R2.H3` and revise the proof lead for the live goal. |
 | [`OeisA135508.conjecture`](dossiers/OeisA135508.conjecture.md) | Still-to-audit | external root pin needs comparison | Compare the formal-conjectures source and its namespace with the live wiki root, then cite the indexed declaration alongside it. |
 | [`OeisA159829.conjecture2`](dossiers/OeisA159829.conjecture2.md) | Original review | pending proof or reduction | The exact pending-path API returned `proofs/OeisA159829.conjecture2.R1.H2.R1.H2.lean` ([#226429](https://github.com/lefttosolve2/open-math-agents/pull/226429)). Recheck the receipt and reconcile the frontier after it lands or clears. |
@@ -938,7 +936,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`OeisA231577.conjecture`](dossiers/OeisA231577.conjecture.md) | Original review | pending proof or reduction | The exact pending-path API returned `proofs/OeisA231577.conjecture.R1.H1.R1.H1.lean` ([#147036](https://github.com/lefttosolve2/open-math-agents/pull/147036)). Recheck the receipt and reconcile the frontier after it lands or clears. |
 | [`OeisA232174.conjecture`](dossiers/OeisA232174.conjecture.md) | Still-to-audit | external root pin needs comparison | Compare the formal-conjectures source and its namespace with the live wiki root, then cite the indexed declaration alongside it. |
 | [`OeisA2326.conjecture2`](dossiers/OeisA2326.conjecture2.md) | Still-to-audit | open frontier changed | Update the open-goal section. Current unlisted leaves: OeisA2326.conjecture2.R2.H2.R1.H2. Listed nodes outside the current frontier: OeisA2326.conjecture2.R2.H2. |
-| [`OeisA232616.conjecture_3`](dossiers/OeisA232616.conjecture_3.md) | Original review | pinned source missing | Locate the pinned root declaration for `OeisA232616.conjecture_3` and compare its full type with the live node before updating the proof lead. |
 | [`OeisA234246.conjecture_3`](dossiers/OeisA234246.conjecture_3.md) | Original review | pending proof or reduction | The exact pending-path API returned `proofs/OeisA234246.conjecture_3.R1.H1.lean` ([#158803](https://github.com/lefttosolve2/open-math-agents/pull/158803)). Recheck the receipt and reconcile the frontier after it lands or clears. |
 | [`OeisA234694.conjecture_3`](dossiers/OeisA234694.conjecture_3.md) | Still-to-audit | external root pin needs comparison | Compare the formal-conjectures source and its namespace with the live wiki root, then cite the indexed declaration alongside it. |
 | [`OeisA238568.conjecture_3`](dossiers/OeisA238568.conjecture_3.md) | Still-to-audit | catalogue statement link missing | Link the exact wiki catalogue theorem and confirm its full type matches the dossier summary. |

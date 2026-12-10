@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10,796 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10,798 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10804,3 +10804,5 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`RiemannZetaValues.irrational_odd`](dossiers/RiemannZetaValues.irrational_odd.md) | Accepted | 2026-12-10T13:40:28.485Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RiemannZetaValues.irrational_odd) |
 | [`OeisA249609.conjecture`](dossiers/OeisA249609.conjecture.md) | Accepted | 2026-12-10T13:39:22.004Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA249609.conjecture) |
 | [`riemannZeta.distinct_prop_one_hundred`](dossiers/riemannZeta.distinct_prop_one_hundred.md) | Accepted | 2026-12-10T13:39:24.808Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/riemannZeta.distinct_prop_one_hundred) |
+| [`OeisA232616.conjecture_3`](dossiers/OeisA232616.conjecture_3.md) | Accepted | 2026-12-10T13:44:16.623Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA232616.conjecture_3) |
+| [`OeisA115257.conjecture`](dossiers/OeisA115257.conjecture.md) | Accepted | 2026-12-10T13:44:10.933Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA115257.conjecture) |
