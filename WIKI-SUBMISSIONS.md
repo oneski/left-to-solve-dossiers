@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10109 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10113 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -173,11 +173,14 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos1029.erdos_1029`](dossiers/Erdos1029.erdos_1029.md) | Accepted | 2026-12-08T19:12:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1029.erdos_1029) |
 | [`Erdos103.erdos_103`](dossiers/Erdos103.erdos_103.md) | Accepted | 2026-12-08T19:12:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos103.erdos_103) |
 | [`Erdos1030.erdos_1030`](dossiers/Erdos1030.erdos_1030.md) | Accepted | 2026-12-08T19:12:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1030.erdos_1030) |
+| [`Erdos1035.erdos_1035`](dossiers/Erdos1035.erdos_1035.md) | Accepted | 2026-12-10T03:31:55.879Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1035.erdos_1035) |
 | [`Erdos104.erdos_104`](dossiers/Erdos104.erdos_104.md) | Accepted | 2026-12-09T12:23:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos104.erdos_104) |
 | [`Erdos1044.erdos_1044.variants.fixed_degree`](dossiers/Erdos1044.erdos_1044.variants.fixed_degree.md) | Accepted | 2026-12-09T12:23:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1044.erdos_1044.variants.fixed_degree) |
 | [`Erdos1049.erdos_1049`](dossiers/Erdos1049.erdos_1049.md) | Accepted | 2026-12-09T18:50:38.083Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1049.erdos_1049) |
 | [`Erdos1050.erdos_1050.variants.transcendental`](dossiers/Erdos1050.erdos_1050.variants.transcendental.md) | Accepted | 2026-12-09T12:23:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1050.erdos_1050.variants.transcendental) |
+| [`Erdos1053.erdos_1053`](dossiers/Erdos1053.erdos_1053.md) | Accepted | 2026-12-10T03:32:01.511Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1053.erdos_1053) |
 | [`Erdos1053.erdos_1053.variants.guy`](dossiers/Erdos1053.erdos_1053.variants.guy.md) | Accepted | 2026-12-09T18:51:07.396Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1053.erdos_1053.variants.guy) |
+| [`Erdos1055.erdos_1055`](dossiers/Erdos1055.erdos_1055.md) | Accepted | 2026-12-10T03:32:09.184Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1055.erdos_1055) |
 | [`Erdos1056.erdos_1056`](dossiers/Erdos1056.erdos_1056.md) | Accepted | 2026-12-09T12:24:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1056.erdos_1056) |
 | [`Erdos1057.erdos_1057`](dossiers/Erdos1057.erdos_1057.md) | Accepted | 2026-12-09T12:24:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1057.erdos_1057) |
 | [`Erdos1057.erdos_1057.variants.agp_lower_bound`](dossiers/Erdos1057.erdos_1057.variants.agp_lower_bound.md) | Accepted | 2026-12-09T12:24:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1057.erdos_1057.variants.agp_lower_bound) |
@@ -2656,6 +2659,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-263763`](dossiers/mo-263763.md) | Accepted | 2026-12-09T20:35:53.524Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-263763) |
 | [`mo-264572`](dossiers/mo-264572.md) | Accepted | 2026-12-08T17:51:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-264572) |
 | [`mo-264799`](dossiers/mo-264799.md) | Accepted | 2026-12-09T07:52:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-264799) |
+| [`mo-265679`](dossiers/mo-265679.md) | Accepted | 2026-12-10T03:32:40.685Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-265679) |
 | [`mo-265770`](dossiers/mo-265770.md) | Accepted | 2026-12-09T08:13:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-265770) |
 | [`mo-265883`](dossiers/mo-265883.md) | Accepted | 2026-12-09T15:31:27.024Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-265883) |
 | [`mo-265902`](dossiers/mo-265902.md) | Accepted | 2026-12-09T20:36:09.376Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-265902) |
