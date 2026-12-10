@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**1,143 dossiers to review.**
+**1,141 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -45,7 +45,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | Safety review | 3 |
 | prize exclusion | 2 |
 | Reduction hypothesis needs correction | 2 |
-| root now closed | 2 |
 | upstream source changed | 2 |
 | wiki evidence unavailable | 2 |
 | catalogue target needs exact reduction | 1 |
@@ -329,7 +328,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`mo-304687`](dossiers/mo-304687.md) | Still-to-audit | current failed attempts need comparison | Review recorded attempts for mo-304687 (1). Summarize the failed approach, break point and usable follow-up in Attempts and obstacles. |
 | [`mo-306039`](dossiers/mo-306039.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-306039.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-314703`](dossiers/mo-314703.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-314703. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-317210`](dossiers/mo-317210.md) | Still-to-audit | root now closed | Check the root settlement or refutation against `proofs/mo-317210.lean` and replace the open-goal section with the verified outcome. |
 | [`mo-318811`](dossiers/mo-318811.md) | Still-to-audit | quoted Lean type needs comparison | Compare each quoted Lean block in the open hypotheses with the complete current declaration, including binders and definitions. |
 | [`mo-319175`](dossiers/mo-319175.md) | Failure history review | pending upstream proof | Recheck [#235272](https://github.com/lefttosolve2/open-math-agents/pull/235272), [#239587](https://github.com/lefttosolve2/open-math-agents/pull/239587) after resolution. Compare `proofs/mo-319175.R1.H2.lean`, `reductions/mo-319175.R1.H1.R1.lean` with the live frontier and revise the proof route. |
 | [`mo-320016`](dossiers/mo-320016.md) | Still-to-audit | current failed attempts need comparison | Review recorded attempts for mo-320016 (1). Summarize the failed approach, break point and usable follow-up in Attempts and obstacles. |
@@ -420,7 +418,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`mo-514659`](dossiers/mo-514659.md) | Failure history review | pending upstream proof | Recheck [#241921](https://github.com/lefttosolve2/open-math-agents/pull/241921) after resolution. Compare `proofs/mo-514659.lean` with the live frontier and revise the proof route. |
 | [`mo-514678`](dossiers/mo-514678.md) | Still-to-audit | current failed attempts need comparison | Review recorded attempts for mo-514678 (1), mo-514678.R1.H1 (3). Summarize the failed approach, break point and usable follow-up in Attempts and obstacles. |
 | [`mo-515117`](dossiers/mo-515117.md) | Still-to-audit | open frontier changed | Update the open-goal section. Current unlisted leaves: none. Listed nodes outside the current frontier: mo-515117.R1.H1. |
-| [`mo-81205`](dossiers/mo-81205.md) | Still-to-audit | root now closed | Check the root settlement or refutation against `proofs/mo-81205.lean` and replace the open-goal section with the verified outcome. |
 | [`mse-122690`](dossiers/mse-122690.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mse-122690.lean` in PR #91159](https://github.com/lefttosolve2/open-math-agents/pull/91159). |
 | [`mse-158293`](dossiers/mse-158293.md) | Still-to-audit | pending proof or reduction | Outstanding upstream files include `proofs/mse-158293.R1.H1.lean` ([#160277](https://github.com/lefttosolve2/open-math-agents/pull/160277)). Recheck those receipts or PRs and reconcile the goal at `mse-158293.R1.H1`, `mse-158293.R1.H2` after they land or clear. |
 | [`mse-1803721`](dossiers/mse-1803721.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |

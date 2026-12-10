@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10,704 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10,706 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10712,3 +10712,5 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`opg-extremal-4-neighbour-bootstrap-percolation-in-the-hypercube`](dossiers/opg-extremal-4-neighbour-bootstrap-percolation-in-the-hypercube.md) | Accepted | 2026-12-10T10:13:27.310Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-extremal-4-neighbour-bootstrap-percolation-in-the-hypercube) |
 | [`wpc-local-langlands`](dossiers/wpc-local-langlands.md) | Accepted | 2026-12-10T10:13:30.546Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wpc-local-langlands) |
 | [`mo-180069`](dossiers/mo-180069.md) | Accepted | 2026-12-10T10:13:33.775Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-180069) |
+| [`mo-317210`](dossiers/mo-317210.md) | Accepted | 2026-12-10T10:13:40.183Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-317210) |
+| [`mo-81205`](dossiers/mo-81205.md) | Accepted | 2026-12-10T10:13:43.385Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-81205) |
