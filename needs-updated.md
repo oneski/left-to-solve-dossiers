@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**914 dossiers to review.**
+**921 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -13,15 +13,15 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | --- | ---: |
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
-| failure history changed | 126 |
+| failure history changed | 131 |
 | proof lead misstates Lean goal | 29 |
 | open frontier changed | 23 |
 | unresolved live citation | 16 |
 | exact proof path now present | 14 |
 | live declaration or brief changed | 14 |
 | accepted discharge unverified | 11 |
-| disallowed source link | 8 |
-| root now closed | 7 |
+| disallowed source link | 9 |
+| root now closed | 8 |
 | prize exclusion | 2 |
 | upstream and index differ | 2 |
 | upstream source changed | 2 |
@@ -99,14 +99,21 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-203957`](dossiers/mo-203957.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-203957`](https://wiki.lefttosolve.com/api/failures?target=mo-203957) with Attempts and obstacles before retrying. |
 | [`mo-223769`](dossiers/mo-223769.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-223769.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-228950`](dossiers/mo-228950.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/mo-228950) Latest batch finding: current frontier has no open leaf to document. |
+| [`mo-235191`](dossiers/mo-235191.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-235191`](https://wiki.lefttosolve.com/api/failures?target=mo-235191) with Attempts and obstacles before retrying. |
 | [`mo-248810`](dossiers/mo-248810.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-248810`](https://wiki.lefttosolve.com/api/failures?target=mo-248810) with Attempts and obstacles before retrying. |
 | [`mo-254269`](dossiers/mo-254269.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-254269. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-259537`](dossiers/mo-259537.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-259537. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-264127`](dossiers/mo-264127.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/mo-264127) Latest batch finding: current frontier has no open leaf to document. |
+| [`mo-265679`](dossiers/mo-265679.md) | Grok submission | disallowed source link | The wiki rejected `https://gowers.wordpress.[redacted]`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`mo-290274`](dossiers/mo-290274.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-290274`](https://wiki.lefttosolve.com/api/failures?target=mo-290274) with Attempts and obstacles before retrying. |
 | [`mo-296585`](dossiers/mo-296585.md) | Grok submission | disallowed source link | The wiki rejected `https:[redacted].[redacted].0/`. Use an accepted source link for the same evidence and revalidate the Markdown. |
+| [`mo-300589`](dossiers/mo-300589.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-300589`](https://wiki.lefttosolve.com/api/failures?target=mo-300589) with Attempts and obstacles before retrying. |
+| [`mo-302507`](dossiers/mo-302507.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-302507`](https://wiki.lefttosolve.com/api/failures?target=mo-302507) with Attempts and obstacles before retrying. |
 | [`mo-303312`](dossiers/mo-303312.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-303312. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
+| [`mo-303500`](dossiers/mo-303500.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-303500`](https://wiki.lefttosolve.com/api/failures?target=mo-303500) with Attempts and obstacles before retrying. |
 | [`mo-306039`](dossiers/mo-306039.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-306039.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
+| [`mo-309169`](dossiers/mo-309169.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-309169`](https://wiki.lefttosolve.com/api/failures?target=mo-309169) with Attempts and obstacles before retrying. |
+| [`mo-314142`](dossiers/mo-314142.md) | Grok submission | root now closed | Review the [closed frontier](https://wiki.lefttosolve.com/api/frontier/mo-314142) and replace the open-goal draft with the accepted proof route. |
 | [`mo-314703`](dossiers/mo-314703.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-314703. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-319175`](dossiers/mo-319175.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-319175`](https://wiki.lefttosolve.com/api/failures?target=mo-319175) with Attempts and obstacles before retrying. |
 | [`mo-330947`](dossiers/mo-330947.md) | Grok submission | exact proof path now present | Reconcile the prepared open goal with the accepted upstream path `proofs/mo-330947.lean` and refresh the proof route. |
