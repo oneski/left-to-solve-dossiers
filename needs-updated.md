@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**873 dossiers to review.**
+**888 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -13,14 +13,14 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | --- | ---: |
 | Prior proof attempts | 346 |
 | Open goal or reduction route differs | 310 |
-| failure history changed | 106 |
+| failure history changed | 117 |
 | proof lead misstates Lean goal | 29 |
-| open frontier changed | 18 |
+| open frontier changed | 20 |
 | unresolved live citation | 16 |
-| exact proof path now present | 13 |
+| exact proof path now present | 14 |
 | accepted discharge unverified | 11 |
 | disallowed source link | 8 |
-| root now closed | 6 |
+| root now closed | 7 |
 | prize exclusion | 2 |
 | upstream and index differ | 2 |
 | upstream source changed | 2 |
@@ -35,14 +35,29 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | --- | --- | --- | --- |
 | [`alspach-hamilton-decomposition-abelian-cayley`](dossiers/alspach-hamilton-decomposition-abelian-cayley.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `alspach-hamilton-decomposition-abelian-cayley`](https://wiki.lefttosolve.com/api/failures?target=alspach-hamilton-decomposition-abelian-cayley) with Attempts and obstacles before retrying. |
 | [`arxiv-1804.09847`](dossiers/arxiv-1804.09847.md) | Grok prep | unresolved live citation | Resolve old citation [#988670] by exact declaration name in reductions/arxiv-1804.09847.R1.H1.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`arxiv-1908.03647`](dossiers/arxiv-1908.03647.md) | Grok submission | unconfirmed submission | Check the [public dossier](https://wiki.lefttosolve.com/api/dossier/arxiv-1908.03647) for the exact author and Markdown hash before any retry. |
+| [`arxiv-1908.03647`](dossiers/arxiv-1908.03647.md) | Grok submission | unconfirmed submission | Check the [public dossier](https://wiki.lefttosolve.com/api/dossier/arxiv-1908.03647) for the exact author and Markdown hash before any retry. Re-audit submission check (claim conflict). Check the [public dossier](https://wiki.lefttosolve.com/api/dossier/arxiv-1908.03647) and missing task. Retry only if the ID is still missing and the conflicting claim has cleared. |
+| [`arxiv-1908.05879`](dossiers/arxiv-1908.05879.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-1908.05879`](https://wiki.lefttosolve.com/api/failures?target=arxiv-1908.05879) with Attempts and obstacles before retrying. |
 | [`arxiv-1911.11038`](dossiers/arxiv-1911.11038.md) | Grok prep | accepted discharge unverified | Check how arxiv-1911.11038.R1.H1 was discharged and cite its exact accepted proof path proofs/arxiv-1911.11038.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
+| [`arxiv-2007.08565`](dossiers/arxiv-2007.08565.md) | Grok submission | exact proof path now present | Reconcile the prepared open goal with the accepted upstream path `proofs/arxiv-2007.08565.R1.H1.lean` and refresh the proof route. |
+| [`arxiv-2012.13070`](dossiers/arxiv-2012.13070.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2012.13070`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2012.13070) with Attempts and obstacles before retrying. |
+| [`arxiv-2103.10004`](dossiers/arxiv-2103.10004.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2103.10004`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2103.10004) with Attempts and obstacles before retrying. |
+| [`arxiv-2106.06262`](dossiers/arxiv-2106.06262.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2106.06262`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2106.06262) with Attempts and obstacles before retrying. |
 | [`arxiv-2107.02037`](dossiers/arxiv-2107.02037.md) | Grok prep | accepted discharge unverified | Check how arxiv-2107.02037.R1.H1 was discharged and cite its exact accepted proof path proofs/arxiv-2107.02037.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2112.01385`](dossiers/arxiv-2112.01385.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2112.01385) Batch review 2026-12-09 — current frontier has no open leaf to document. |
 | [`arxiv-2210.05851`](dossiers/arxiv-2210.05851.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for arxiv-2210.05851. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2210.13935`](dossiers/arxiv-2210.13935.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2210.13935) Batch review 2026-12-09 — spatial gene-drive dissemination goal left unsubmitted. |
+| [`arxiv-2306.02959`](dossiers/arxiv-2306.02959.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2306.02959`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2306.02959) with Attempts and obstacles before retrying. |
 | [`arxiv-2306.17377`](dossiers/arxiv-2306.17377.md) | Grok prep | open frontier changed | Rebuild the open-goal section for the current frontier. Newly unlisted leaves: arxiv-2306.17377.R1.H1, arxiv-2306.17377.R1.H2, arxiv-2306.17377.R1.H3. Previously listed but absent: arxiv-2306.17377. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
+| [`arxiv-2401.05843`](dossiers/arxiv-2401.05843.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2401.05843`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2401.05843) with Attempts and obstacles before retrying. |
+| [`arxiv-2403.14378`](dossiers/arxiv-2403.14378.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2403.14378`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2403.14378) with Attempts and obstacles before retrying. |
+| [`arxiv-2409.16778`](dossiers/arxiv-2409.16778.md) | Grok submission | open frontier changed | Recheck the [live frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2409.16778) and update the reduction route, open leaves and declaration citations before retrying. Current leaves are `arxiv-2409.16778.R1.H1`, `arxiv-2409.16778.R1.H2`. |
+| [`arxiv-2504.17184`](dossiers/arxiv-2504.17184.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2504.17184`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2504.17184) with Attempts and obstacles before retrying. |
+| [`arxiv-2507.05732`](dossiers/arxiv-2507.05732.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2507.05732`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2507.05732) with Attempts and obstacles before retrying. |
 | [`arxiv-2507.12737`](dossiers/arxiv-2507.12737.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for arxiv-2507.12737. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
+| [`arxiv-2508.16152`](dossiers/arxiv-2508.16152.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2508.16152`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2508.16152) with Attempts and obstacles before retrying. |
+| [`arxiv-2511.07557`](dossiers/arxiv-2511.07557.md) | Grok submission | root now closed | Review the [closed frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2511.07557) and replace the open-goal draft with the accepted proof route. |
+| [`arxiv-2603.00007`](dossiers/arxiv-2603.00007.md) | Grok submission | open frontier changed | Recheck the [live frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2603.00007) and update the reduction route, open leaves and declaration citations before retrying. Current leaves are `arxiv-2603.00007.R1.H1`, `arxiv-2603.00007.R1.H2`. |
+| [`arxiv-2605.13567`](dossiers/arxiv-2605.13567.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2605.13567`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2605.13567) with Attempts and obstacles before retrying. |
 | [`arxiv-2610.06141`](dossiers/arxiv-2610.06141.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2610.06141`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2610.06141) with Attempts and obstacles before retrying. |
 | [`burdzy-exit-directions-sphere-hemisphere`](dossiers/burdzy-exit-directions-sphere-hemisphere.md) | Grok submission | disallowed source link | The wiki rejected `https://sites.math.washington.edu/~[redacted].php`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`erdos-796`](dossiers/erdos-796.md) | Grok prep | unresolved live citation | Resolve old citation [#994052] by exact declaration name in reductions/erdos-796.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
