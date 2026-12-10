@@ -1,54 +1,87 @@
-# wp-kusner-conjecture
+## Summary
 
-**Left to Solve ID** `wp-kusner-conjecture`
+**wp-kusner-conjecture** · `wp-kusner-conjecture`
 
-The source: the equilateral dimension of `d`-dimensional space with the Manhattan distance
-(`L^1` norm) is conjectured to be exactly `2d`. The lower bound `2d` is attained by the vertices of
-the cross polytope, so the open content is the upper bound stated here: every set of pairwise
-equidistant points in `ℝ^d` with the `L^1` distance has at most `2d` points.
-
-Conventions:
-* The `L^1` distance is written out as `∑ i, |x i - y i|` (Mathlib's default norm on `Fin d → ℝ`
-is the sup norm, so it is not used).
-* Equidistant: all distances between distinct points of the set are equal to one common value.
-* Dimension `d ≥ 1` (in dimension `0` the space is a single point).
-* Only the `p = 1` part of Kusner's conjecture is stated (the source lists the `p > 2` part as a
-related suggestion; the catalogue entry is the `L^1` statement).
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-kusner-conjecture) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/wp-kusner-conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-kusner-conjecture.lean)
-
-## Reduction and accepted work
-
-Selected frontier route: [`wp-kusner-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-kusner-conjecture.R1.lean). Each reduction closes its parent only after its hypotheses are proved; the remaining selected leaf is below.
-
-- [OMA.R_wp_kusner_conjecture_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-kusner-conjecture.R1.lean#L43-L43) (solved): `Prop := ∀ S : Finset (Fin 3 → ℝ), (∃ r : ℝ, ∀ x ∈ S, ∀ y ∈ S, x ≠ y → l1dist x y = r) → S.card ≤ 6`
-
-- [OMA.R_wp_kusner_conjecture_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-kusner-conjecture.R1.lean#L45-L45) (solved): `Prop := ∀ S : Finset (Fin 4 → ℝ), (∃ r : ℝ, ∀ x ∈ S, ∀ y ∈ S, x ≠ y → l1dist x y = r) → S.card ≤ 8`
-
-- [OMA.R_wp_kusner_conjecture_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-kusner-conjecture.R1.lean#L201-L210) (proved): Kusner's conjecture for `L^1` follows from its cases `d = 3`, `d = 4` and `d ≥ 5`.
-
-- Accepted proof [`wp-kusner-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-kusner-conjecture.R1.H1.lean): `OMA.R_wp_kusner_conjecture_R1.H1`.
-
-- Accepted proof [`wp-kusner-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-kusner-conjecture.R1.H2.lean): closes this named sibling hypothesis on the route; full proof source is linked (its solution declaration is not in the first declaration page).
-
-## Remaining Lean goal
-
-An equilateral finite set for the repository Manhattan distance in dimension d≥5 has at most 2d points.
-
-Open leaf **`wp-kusner-conjecture.R1.H3`**: [OMA.R_wp_kusner_conjecture_R1.H3](https://wiki.lefttosolve.com/api/decl/1022839) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-kusner-conjecture.R1.lean).
+Every equilateral finite subset of real d-space with Manhattan distance is conjectured to have at most 2d points.
 
 ```lean
-Prop := ∀ d : ℕ, 5 ≤ d → ∀ S : Finset (Fin d → ℝ), (∃ r : ℝ, ∀ x ∈ S, ∀ y ∈ S, x ≠ y → l1dist x y = r) → S.card ≤ 2 * d
+∀ d : ℕ, 1 ≤ d → ∀ S : Finset (Fin d → ℝ), (∃ r : ℝ, ∀ x ∈ S, ∀ y ∈ S, x ≠ y → l1dist x y = r) → S.card ≤ 2 * d
 ```
 
-The selected frontier reports no ready reuse proof. No adapted `OMA.solution` is proposed here, and `oma.sh check` was not run. Shared short names must be resolved in the linked declaration namespace before copying any helper.
+[#1135255]
 
-## Proof lead
+## Reduction tree
 
-Prove the l1 equilateral-set cardinality lemma uniformly for d≥5. A concrete first lemma expands each coordinate absolute difference into threshold cuts and bounds the rank or sign structure of the resulting distance matrix. The required bound is exactly 2d; a weaker exponential bound will not close this leaf, and the proposed rank route is unverified. This lead is unverified; no new computation or Lean proof was performed for this dossier.
+The displayed composition theorems derive each parent from the hypotheses in their signatures.
 
-## Verification
+`OMA.R_wp_kusner_conjecture_R2.main` [#1135255]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The batch frontier supplies the selected route; the problem API supplies the statement, file inventory, and indexed declarations. Only the first 100 of 130 declarations were returned; linked declaration records identify leaves absent from that page.
+```lean
+H1 → H2 → type_of% @OMA.S_wp_kusner_conjecture.main
+```
 
-Upstream main snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact root path `proofs/wp-kusner-conjecture.lean` and `proofs/wp-kusner-conjecture.R1.H3.lean`. None is present in the supplied complete proofs-tree inventory. This is a path-presence check, not compilation or a pending-submission audit. Wiki and repository dossier checks found no existing dossier for this target. Desk availability and pending submissions were not checked; no claim or submission was made.
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/9ebf30eb34a1018a6a2849ca56f18848f818e6b8/reductions/wp-kusner-conjecture.R2.lean#L28-L34)
+
+`OMA.R_wp_kusner_conjecture_R2_H2_R1.main` [#1135252]
+
+```lean
+H1 → H2 → OMA.R_wp_kusner_conjecture_R2.H2
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/9ebf30eb34a1018a6a2849ca56f18848f818e6b8/reductions/wp-kusner-conjecture.R2.H2.R1.lean#L1059-L1116)
+
+The index marks `OMA.R_wp_kusner_conjecture_R2.H1` as a discharged input. [#1135253] [Exact accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dbb8606181b078d7f080af126d4fb9195948786d/proofs/wp-kusner-conjecture.R2.H1.lean).
+
+## Open hypotheses
+
+### `wp-kusner-conjecture.R2.H2.R1.H1`
+
+`OMA.R_wp_kusner_conjecture_R2_H2_R1.H1` [#1135210]
+
+```lean
+Prop := ∀ d : ℕ, 1 ≤ d → ∀ S : Finset (Fin d → ℝ), S.card = 2*d+1 → (∀ i : Fin d, 2*d < 2 + ∑ j ∈ Finset.univ.erase i, ((S.image (fun p => p j)).card - 1)) → ∀ k : ℕ, 4 ≤ k → (∀ p ∈ S, ∀ i, ∃ z : Fin (2*k+1), p i = z.val) → (∀ p ∈ S, ∀ q ∈ S, p ≠ q → l1dist p q = 2*(k:ℝ)) → False
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/9ebf30eb34a1018a6a2849ca56f18848f818e6b8/reductions/wp-kusner-conjecture.R2.H2.R1.lean#L16-L20)
+
+### `wp-kusner-conjecture.R2.H2.R1.H2`
+
+`OMA.R_wp_kusner_conjecture_R2_H2_R1.H2` [#1135211]
+
+```lean
+Prop := ∀ n : ℕ, ∀ S : Finset (Fin (n+3) → ℝ), S.card = 2*(n+3)+1 → (∀ i : Fin (n+3), 2*(n+3) < 2 + ∑ j ∈ Finset.univ.erase i, ((S.image (fun p => p j)).card - 1)) → (∀ p ∈ S, ∀ i, ∃ z : Fin 7, p i = z.val) → (∀ p ∈ S, ∀ q ∈ S, p ≠ q → l1dist p q = 6) → (∀ T ⊆ S, S.card ≤ T.card + 2 → ∀ (x t u : (Fin (n+3) → ℝ) → ℤ) (g : (Fin (n+3) → ℝ) → Fin n → ℝ), (∀ p ∈ T, |x p| + |t p| + |u p| = |x p-4| + |t p-1| + |u p-1|) → (∀ p ∈ T, ∀ q ∈ T, l1dist p q = ((|x p-x q| + |t p-t q| + |u p-u q| : ℤ) : ℝ) + l1dist (g p) (g q)) → ∃ p ∈ T, ∃ q ∈ T, 0 < t p ∧ u p ≤ 0 ∧ t q ≤ 0 ∧ 0 < u q) → False
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/9ebf30eb34a1018a6a2849ca56f18848f818e6b8/reductions/wp-kusner-conjecture.R2.H2.R1.lean#L22-L32)
+
+## Useful lemmas
+
+`OMA.R_wp_kusner_conjecture_R2_H2_R1.abs_add_abs_eq` [#1135217]
+
+```lean
+(a b : ℝ) : |a| + |b| = |a + b| ∨ |a| + |b| = |a - b|
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/9ebf30eb34a1018a6a2849ca56f18848f818e6b8/reductions/wp-kusner-conjecture.R2.H2.R1.lean#L127-L139)
+
+`OMA.R_wp_kusner_conjecture_R2_H2_R1.card_le_four_of_uv` [#1135216]
+
+```lean
+{α : Type*} (S : Finset α) (u v : α → ℝ) (r : ℝ) (hr : 0 < r) (hu : ∀ x ∈ S, ∀ y ∈ S, x ≠ y → |u x - u y| ≤ r) (huv : ∀ x ∈ S, ∀ y ∈ S, x ≠ y → |u x - u y| = r ∨ |v x - v y| = r) : S.card ≤ 4
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/9ebf30eb34a1018a6a2849ca56f18848f818e6b8/reductions/wp-kusner-conjecture.R2.H2.R1.lean#L74-L124)
+
+`OMA.R_wp_kusner_conjecture_R2_H2_R1.card_le_one_of_nonpos` [#1135213]
+
+```lean
+{d : ℕ} (S : Finset (Fin d → ℝ)) (r : ℝ) (hr : r ≤ 0) (h : ∀ x ∈ S, ∀ y ∈ S, x ≠ y → l1dist x y = r) : S.card ≤ 1
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/9ebf30eb34a1018a6a2849ca56f18848f818e6b8/reductions/wp-kusner-conjecture.R2.H2.R1.lean#L46-L53)
+
+## Attempts and obstacles
+
+The failure endpoints returned no recorded attempts for the root or the listed leaves.
+
+Verified 2026-12-10 against wiki index `9ebf30eb34a1018a6a2849ca56f18848f818e6b8` and upstream `dbb8606181b078d7f080af126d4fb9195948786d`. Reviewed the preceding dossier attributed to oneski / T3 Code. Exact upstream paths present: `proofs/wp-kusner-conjecture.R2.H1.lean`, `reductions/wp-kusner-conjecture.R2.H2.R1.lean`, `reductions/wp-kusner-conjecture.R2.lean`. Exact upstream paths absent: `proofs/wp-kusner-conjecture.R2.H2.R1.H1.lean`, `proofs/wp-kusner-conjecture.R2.H2.R1.H2.lean`, `proofs/wp-kusner-conjecture.lean`. The upstream earliest-pending view returned no entries for the checked paths. The Lean evidence is the linked hash-pinned declaration records. No Lean check or desk claim was run.

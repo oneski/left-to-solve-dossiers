@@ -106,48 +106,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A339624: Perfect powers p^k, k >= 2 of palindromic primes p when p^k is not a palindrome.
 
-### [OeisA261307.conjecture](https://wiki.lefttosolve.com/api/task/OeisA261307.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime values in recurrence $a(n+1) = |a(n) - \gcd(a(n), 7n+6)|$
-
-### [OeisA34693.exists_k_stronger](https://wiki.lefttosolve.com/api/task/OeisA34693.exists_k_stronger)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest number $k$ such that $kn + 1$ is prime — exists k stronger
-
-### [ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture](https://wiki.lefttosolve.com/api/task/ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Reed's omega, delta, and chi conjecture — reed omega delta chi conjecture
-
-### [SymbolLengthMilnorKTheory.symbol_length_problem.variants.bounded](https://wiki.lefttosolve.com/api/task/SymbolLengthMilnorKTheory.symbol_length_problem.variants.bounded)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The symbol length of $K^M_n(\mathbb{C}(x_1, \dots, x_m))/p$ — bounded
-
-### [wp-kusner-conjecture](https://wiki.lefttosolve.com/api/task/wp-kusner-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-kusner-conjecture
-
-### [arxiv-2110.02175](https://wiki.lefttosolve.com/api/task/arxiv-2110.02175)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An extension of the Erdős-Ko-Rado theorem to set-wise 2-intersecting families of perfect matchings
-
-### [arxiv-2509.13432](https://wiki.lefttosolve.com/api/task/arxiv-2509.13432)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2509.13432
-
 ### [CongruentNumber.Tunnell_odd_converse](https://wiki.lefttosolve.com/api/task/CongruentNumber.Tunnell_odd_converse)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -250,125 +208,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Has `n² |sin n|` a limit?
 
-### [mse-2410720](https://wiki.lefttosolve.com/api/task/mse-2410720)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Even numbers as `a + b` with `(a ^ 2 + b ^ 2) / 2` prime
-
 ### [oeis-a010048](https://wiki.lefttosolve.com/api/task/oeis-a010048)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A010048: Triangle of Fibonomial coefficients, read by rows
 
-### [oeis-a227759](https://wiki.lefttosolve.com/api/task/oeis-a227759)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A227759: numbers n with sigma(sigma(n)) - sigma(n) - n < 0
-
-### [oeis-a241100](https://wiki.lefttosolve.com/api/task/oeis-a241100)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A241100: smallest `n`-digit prime with at least `n - 1` identical digits
-
-### [oeis-a242442](https://wiki.lefttosolve.com/api/task/oeis-a242442)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A242442: Ways of writing n as a sum of a triangular number, an odd square and a pentagonal number
-
-### [oeis-a248008](https://wiki.lefttosolve.com/api/task/oeis-a248008)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A248008: Least positive integer m such that m + n divides sigma(m*n), where sigma(k) denotes the sum of all positive divisors of k.
-
-### [oeis-a249061](https://wiki.lefttosolve.com/api/task/oeis-a249061)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A249061: a(n) is the least number of successive numbers 1, 2, 3, ... which when added to n produce a prime number.
-
-### [oeis-a257313](https://wiki.lefttosolve.com/api/task/oeis-a257313)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A257313: EKG-like sequence on numbers of the form prime + 8
-
-### [oeis-a273875](https://wiki.lefttosolve.com/api/task/oeis-a273875)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A273875: Number of ordered ways to write n as w^2 + x^2 + y^2 + z^2 with x*y + 2*y*z + 4*z*x a nonnegative cube, where w,x,y,z are integers with w >= 0 and x > 0.
-
-### [oeis-a275345](https://wiki.lefttosolve.com/api/task/oeis-a275345)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A275345: a modified divisor matrix and prime signatures
-
-### [oeis-a279931](https://wiki.lefttosolve.com/api/task/oeis-a279931)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Legendre's conjecture (suggested by OEIS A279931)
-
-### [oeis-a286885](https://wiki.lefttosolve.com/api/task/oeis-a286885)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A286885: 6n + 1 = x^2 + 3y^2 + 54z^2
-
-### [oeis-a347228](https://wiki.lefttosolve.com/api/task/oeis-a347228)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A347228: Dirichlet inverse of A344695(n) = gcd(sigma(n), psi(n))
-
-### [oeis-a365938](https://wiki.lefttosolve.com/api/task/oeis-a365938)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A365938: Gilbreath transform of the Euler phi function, third column halved
-
 ### [oeis-a373610](https://wiki.lefttosolve.com/api/task/oeis-a373610)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A373610: Positive integers that cannot be written as a sum of a practical number and an octagonal number.
-
-### [oeis-a373611](https://wiki.lefttosolve.com/api/task/oeis-a373611)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A373611: Positive integers that cannot be written as a sum of a practical number and a nonagonal number
-
-### [oeis-a375580](https://wiki.lefttosolve.com/api/task/oeis-a375580)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A375580: a(n) is the number of partitions n = x + y + z of positive integers such that x*y*z is a perfect cube
-
-### [OeisA228425.conjecture_5](https://wiki.lefttosolve.com/api/task/OeisA228425.conjecture_5)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime — conjecture 5
-
-### [OeisA231830.conjecture](https://wiki.lefttosolve.com/api/task/OeisA231830.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sequence designed to show there are infinitely many primes congruent to $1$ modulo $4$
-
-### [OeisA262880.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA262880.conjecture_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sums of a triangular number and three weighted cubes — conjecture 1
 
 ### [OeisA5258.conjecture](https://wiki.lefttosolve.com/api/task/OeisA5258.conjecture)
 
