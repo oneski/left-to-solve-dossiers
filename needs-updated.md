@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**1,054 dossiers to review.**
+**1,051 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -19,11 +19,11 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | failure history changed | 83 |
 | open frontier changed | 71 |
 | root link needs a pinned source | 60 |
-| pending upstream reduction | 42 |
+| pending upstream reduction | 43 |
 | root declaration unverified | 40 |
 | unresolved live citation | 38 |
 | current frontier incomplete | 37 |
-| pending upstream proof | 36 |
+| pending upstream proof | 37 |
 | external root pin needs comparison | 35 |
 | proof lead misstates Lean goal | 29 |
 | pinned source changed | 28 |
@@ -36,7 +36,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | root declaration needs editorial review | 7 |
 | wiki catalogue ID unavailable | 7 |
 | dossier sections need mapping | 6 |
-| reduction route changed | 5 |
 | catalogue statement link missing | 4 |
 | live declaration or brief changed | 4 |
 | pending exact path unresolved | 4 |
@@ -134,7 +133,7 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`Constant14.c14_le_432`](dossiers/Constant14.c14_le_432.md) | Still-to-audit | root declaration unverified | The wiki index tree has no standalone root Lean file at the expected problem path. Match the catalogue theorem and its complete type to the indexed source or original Lean declaration, then cite that source. |
 | [`Constant14.c14_le_432.constant_14_le_432`](dossiers/Constant14.c14_le_432.constant_14_le_432.md) | Still-to-audit | wiki catalogue ID unavailable | Both exact frontier and problem GETs returned 404. Find the canonical wiki or variant ID and compare its Lean statement before moving the dossier. |
 | [`Constant14.c14_le_748.constant_14_le_748`](dossiers/Constant14.c14_le_748.constant_14_le_748.md) | Still-to-audit | wiki catalogue ID unavailable | Both exact frontier and problem GETs returned 404. Find the canonical wiki or variant ID and compare its Lean statement before moving the dossier. |
-| [`Constant14.c14_upper_bound_improved`](dossiers/Constant14.c14_upper_bound_improved.md) | Still-to-audit | reduction route changed | Update the conditional reduction route and cite: reductions/Constant14.c14_upper_bound_improved.R1.H1.R1.H1.R1.H1.R1.lean, reductions/Constant14.c14_upper_bound_improved.R1.H1.R1.H1.R1.lean, reductions/Constant14.c14_upper_bound_improved.R1.H1.R1.lean, reductions/Constant14.c14_upper_bound_improved.R1.lean. |
+| [`Constant14.c14_upper_bound_improved`](dossiers/Constant14.c14_upper_bound_improved.md) | Still-to-audit | pending upstream proof | Compare pending PR #243726 at `proofs/Constant14.c14_upper_bound_improved.R1.H1.R1.H1.R1.H1.lean` with the selected nested reduction. Refresh the exact proof tree and frontier to see whether it discharges the interior premise directly. |
 | [`Constant14.c14_upper_bound_improved.constant_14_upper_bound_improved`](dossiers/Constant14.c14_upper_bound_improved.constant_14_upper_bound_improved.md) | Still-to-audit | wiki catalogue ID unavailable | Both exact frontier and problem GETs returned 404. Find the canonical wiki or variant ID and compare its Lean statement before moving the dossier. |
 | [`DensityHypothesis.density_hypothesis_zeta_zeros`](dossiers/DensityHypothesis.density_hypothesis_zeta_zeros.md) | Still-to-audit | current failed attempts need comparison | Review the recorded attempts for DensityHypothesis.density_hypothesis_zeta_zeros.R1.H1.R1.H2 (1). Summarize where each approach broke, then verify the exact catalogue root and its pinned reduction before preparing the dossier. |
 | [`erdos-1208`](dossiers/erdos-1208.md) | Still-to-audit | source identity | Restore the title and exact Left to Solve ID in the source dossier. |
@@ -945,8 +944,7 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`OeisA238568.conjecture_3`](dossiers/OeisA238568.conjecture_3.md) | Still-to-audit | catalogue statement link missing | Link the exact wiki catalogue theorem and confirm its full type matches the dossier summary. |
 | [`OeisA240088.conjecture`](dossiers/OeisA240088.conjecture.md) | Still-to-audit | catalogue statement link missing | Link the exact wiki catalogue theorem and confirm its full type matches the dossier summary. |
 | [`OeisA245211.conjecture`](dossiers/OeisA245211.conjecture.md) | Original review | pending proof or reduction | The exact pending-path API returned `proofs/OeisA245211.conjecture.R3.H2.R1.H2.lean`, `reductions/OeisA245211.conjecture.R2.H3.R1.H2.R1.H2.R1.H2.R1.H4.R1.lean`, `reductions/OeisA245211.conjecture.R4.lean` ([#113166](https://github.com/lefttosolve2/open-math-agents/pull/113166), [#189819](https://github.com/lefttosolve2/open-math-agents/pull/189819), [#189856](https://github.com/lefttosolve2/open-math-agents/pull/189856)). Recheck the receipt and reconcile the frontier after it lands or clears. |
-| [`OeisA249609.conjecture`](dossiers/OeisA249609.conjecture.md) | Still-to-audit | reduction route changed | Update the conditional reduction route and cite: reductions/OeisA249609.conjecture.R2.lean. |
-| [`OeisA250131.conjecture_1`](dossiers/OeisA250131.conjecture_1.md) | Still-to-audit | reduction route changed | Update the conditional reduction route and cite: reductions/OeisA250131.conjecture_1.R2.lean. |
+| [`OeisA250131.conjecture_1`](dossiers/OeisA250131.conjecture_1.md) | Still-to-audit | pending upstream reduction | Compare pending PR #160329 at `reductions/OeisA250131.conjecture_1.R2.H2.R1.lean` against the exact R2.H2 declaration, then refresh the index and frontier before submitting. |
 | [`OeisA255916.conjecture_1`](dossiers/OeisA255916.conjecture_1.md) | Still-to-audit | pinned source changed | Compare the original and current Lean types at proofs/OeisA255916.conjecture_1.R2.H1.lean and update the dossier and citations. |
 | [`OeisA255916.conjecture_2`](dossiers/OeisA255916.conjecture_2.md) | Still-to-audit | external root pin needs comparison | Compare the formal-conjectures source and its namespace with the live wiki root, then cite the indexed declaration alongside it. |
 | [`OeisA259667.conjecture_1`](dossiers/OeisA259667.conjecture_1.md) | Still-to-audit | external root pin needs comparison | Compare the formal-conjectures source and its namespace with the live wiki root, then cite the indexed declaration alongside it. |
@@ -1040,9 +1038,7 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`ReconstructionConjecture.reconstruction_conjecture`](dossiers/ReconstructionConjecture.reconstruction_conjecture.md) | Still-to-audit | external root pin needs comparison | Compare the formal-conjectures source and its namespace with the live wiki root, then cite the indexed declaration alongside it. |
 | [`RiemannHypothesis.lagarias_criterion_rhs`](dossiers/RiemannHypothesis.lagarias_criterion_rhs.md) | Original review | declaration inventory too large | The initial problem record shows 100 of 103 declarations. Page the remaining current declarations and match the pinned open inputs for `RiemannHypothesis.lagarias_criterion_rhs.R1.H1`, `RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3.R1.H2`. |
 | [`RiemannHypothesis.robin_criterion`](dossiers/RiemannHypothesis.robin_criterion.md) | Original review | pending proof or reduction | The exact pending-path API returned `proofs/RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.lean` ([#166954](https://github.com/lefttosolve2/open-math-agents/pull/166954)). Recheck the receipt and reconcile the frontier after it lands or clears. |
-| [`riemannZeta.distinct_prop_one_hundred`](dossiers/riemannZeta.distinct_prop_one_hundred.md) | Still-to-audit | reduction route changed | Update the conditional reduction route and cite: reductions/riemannZeta.distinct_prop_one_hundred.R2.lean. |
 | [`riemannZeta.simple_prop_lt`](dossiers/riemannZeta.simple_prop_lt.md) | Original review | pending proof or reduction | The exact pending-path API returned `proofs/riemannZeta.simple_prop_lt.R2.H1.lean` ([#166111](https://github.com/lefttosolve2/open-math-agents/pull/166111)). Recheck the receipt and reconcile the frontier after it lands or clears. |
-| [`RiemannZetaValues.irrational_odd`](dossiers/RiemannZetaValues.irrational_odd.md) | Still-to-audit | reduction route changed | Update the conditional reduction route and cite: reductions/RiemannZetaValues.irrational_odd.R2.lean. |
 | [`RowlandSequence.rowland_generates_all_odd_primes`](dossiers/RowlandSequence.rowland_generates_all_odd_primes.md) | Still-to-audit | external root pin needs comparison | Compare the formal-conjectures source and its namespace with the live wiki root, then cite the indexed declaration alongside it. |
 | [`SierpinskiEgyptianFractionConjecture.sierpinski_egyptian_fraction_conjecture`](dossiers/SierpinskiEgyptianFractionConjecture.sierpinski_egyptian_fraction_conjecture.md) | Still-to-audit | external root pin needs comparison | Compare the formal-conjectures source and its namespace with the live wiki root, then cite the indexed declaration alongside it. |
 | [`SierpinskiNumber.prime_sierpinski_problem`](dossiers/SierpinskiNumber.prime_sierpinski_problem.md) | Still-to-audit | external root pin needs comparison | Compare the formal-conjectures source and its namespace with the live wiki root, then cite the indexed declaration alongside it. |

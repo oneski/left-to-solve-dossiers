@@ -1,51 +1,30 @@
-# Particular values of the Riemann zeta function — irrational odd
+# Irrationality of odd zeta values
 
-**Left to Solve ID** `RiemannZetaValues.irrational_odd`
+## Summary
 
-$\zeta(2n + 1)$ is irrational for any $n\in\mathbb{N}^{+}$.
+`RiemannZetaValues.irrational_odd` has target `theorem irrational_odd (n : ℕ) (hn : 0 < n) :     ∃ x, Irrational x ∧ riemannZeta (2 * n + 1) = x`. [#1045695]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/RiemannZetaValues.irrational_odd) · [Frontier](https://wiki.lefttosolve.com/api/frontier/RiemannZetaValues.irrational_odd) · [Pinned parent](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RiemannZetaValues.irrational_odd.R2.lean)
+## Reduction tree
 
-## Exact remaining hypothesis
+- `R1` takes `R1.H1` [#1045692], `R1.H2` [#1045693], `R1.H3` [#1045694] and derives the root. Its conditional conclusion is `H1 → H2 → H3 → type_of% @RiemannZetaValues.irrational_odd`. [#1045695]
+- `R1.H2.R1` takes `R1.H2.R1.H1` [#1045686], `R1.H2.R1.H2` [#1045687] and derives `R1.H2`. Its conditional conclusion is `H1 → H2 → OMA.R_RiemannZetaValues_irrational_odd_R1.H2`. [#1045688]
+- `R1.H3.R1` takes `R1.H3.R1.H1` [#1045689], `R1.H3.R1.H2` [#1045690] and derives `R1.H3`. Its conditional conclusion is `H1 → H2 → OMA.R_RiemannZetaValues_irrational_odd_R1.H3`. [#1045691]
 
-The checked frontier reports one open leaf on its cheapest route, zero ready proofs, and an unsettled root: `RiemannZetaValues.irrational_odd.R2.H2`. This measures reduction structure, not mathematical difficulty or desk availability. The exact parent declaration, with its original namespace and imports, is:
+## Open hypotheses
 
-```lean
-import FormalConjectures.Wikipedia.RiemannZetaValues
-namespace OMA.R_RiemannZetaValues_irrational_odd_R2
-open Filter
-open scoped Topology
+- `RiemannZetaValues.irrational_odd.R1.H2.R1.H2` asks for `∀ m : ℕ, ∃ p q : ℤ, 0 < |(q : ℝ) * (∑' n : ℕ, 1 / ((n : ℝ) + 1) ^ 5) - (p : ℝ)| ∧ |(q : ℝ) * (∑' n : ℕ, 1 / ((n : ℝ) + 1) ^ 5) - (p : ℝ)| < 1 / ((m : ℝ) + 1)`. [#1045687]
+- `RiemannZetaValues.irrational_odd.R1.H3.R1.H2` asks for `∀ n : ℕ, 3 ≤ n → ∀ ε : ℝ, 0 < ε → ∃ p q : ℤ, 0 < |(q : ℝ) * (∑' k : ℕ, (1 : ℝ) / ((k : ℝ) + 1) ^ (2 * n + 1)) - (p : ℝ)| ∧ |(q : ℝ) * (∑' k : ℕ, (1 : ℝ) / ((k : ℝ) + 1) ^ (2 * n + 1)) - (p : ℝ)| < ε`. [#1045690]
 
-def H2 : Prop := ∀ q : ℕ, 0 < q → ∃ M : ℕ, 0 < M ∧
-  ∀ n : ℕ, 0 < n → 2 ^ (2*n-1) ≤ q →
-  let A := ∑ k ∈ Finset.range M, (1 : ℚ) / ((k : ℚ) + 1) ^ (2*n+1)
-  (q : ℚ) * (A + 1 / ((M : ℚ) * (M + 1) ^ (2*n-1))) < (⌊(q : ℚ) * A⌋ : ℚ) + 1
-```
+## Useful lemmas
 
-[Exact declaration](https://wiki.lefttosolve.com/api/decl/947300). The parent proves `H1 → H2 → type_of% @RiemannZetaValues.irrational_odd`; its `main` is a conditional reduction, not a proof of the remaining hypothesis. [Parent proof body](https://wiki.lefttosolve.com/api/decl/947305).
+- The accepted discharge of `R1.H1` establishes `∃ x, Irrational x ∧ riemannZeta 3 = x`. [#1045692]
+- The accepted discharge of `R1.H2.R1.H1` establishes `(∀ m : ℕ, ∃ p q : ℤ, 0 < |(q : ℝ) * (∑' n : ℕ, 1 / ((n : ℝ) + 1) ^ 5) - (p : ℝ)| ∧ |(q : ℝ) * (∑' n : ℕ, 1 / ((n : ℝ) + 1) ^ 5) - (p : ℝ)| < 1 / ((m : ℝ) + 1)) → (∃ x : ℝ, Irrational x ∧ riemannZeta 5 = x)`. [#1045686] [#287817]
+- The accepted discharge of `R1.H3.R1.H1` establishes `(∀ n : ℕ, 1 ≤ n → riemannZeta (2 * (n : ℂ) + 1) = ((∑' k : ℕ, (1 : ℝ) / ((k : ℝ) + 1) ^ (2 * n + 1)) : ℂ)) ∧ (∀ α : ℝ, (∀ ε : ℝ, 0 < ε → ∃ p q : ℤ, 0 < |(q : ℝ) * α - (p : ℝ)| ∧ |(q : ℝ) * α - (p : ℝ)| < ε) → Irrational α)`. [#1045689] [#287818]
 
-## Accepted dependencies
+## Attempts and obstacles
 
-The problem API marks the following hypotheses solved. Their signatures record what may be reused; hypotheses on alternative routes do not automatically form premises of this parent.
+For the exponent-five leaf, compare any external proof with the exact positive, arbitrarily small integer linear forms in the real series. For the second leaf, a result about some odd exponent does not supply the forms for each n≥3. The R2 denominator-grid route is an alternative and has its own residual work. [#1045687] [#1045690]
 
-- [`OMA.R_RiemannZetaValues_irrational_odd_R1.H1`](https://wiki.lefttosolve.com/api/decl/947295): `Prop := ∃ x, Irrational x ∧ riemannZeta 3 = x`
-- [`OMA.R_RiemannZetaValues_irrational_odd_R1_H2_R1.H1`](https://wiki.lefttosolve.com/api/decl/947289): `Prop := (∀ m : ℕ, ∃ p q : ℤ, 0 < |(q : ℝ) * (∑' n : ℕ, 1 / ((n : ℝ) + 1) ^ 5) - (p : ℝ)| ∧ |(q : ℝ) * (∑' n : ℕ, 1 / ((n : ℝ) + 1) ^ 5) - (p : ℝ)| < 1 / ((m : ℝ) + 1)) → (∃ x : ℝ, Irrational x ∧ riemannZeta 5 = x)`
-- [`OMA.R_RiemannZetaValues_irrational_odd_R1_H3_R1.H1`](https://wiki.lefttosolve.com/api/decl/947292): `Prop := (∀ n : ℕ, 1 ≤ n → riemannZeta (2 * (n : ℂ) + 1) = ((∑' k : ℕ, (1 : ℝ) / ((k : ℝ) + 1) ^ (2 * n + 1)) : ℂ)) ∧ (∀ α : ℝ, (∀ ε : ℝ, 0 < ε → ∃ p q : ℤ, 0 < |(q : ℝ) * α - (p : ℝ)| ∧ |(q : ℝ) * α - (p : ℝ)| < ε) → Irrational α)`
-- [`OMA.R_RiemannZetaValues_irrational_odd_R2.H1`](https://wiki.lefttosolve.com/api/decl/947299): `Prop := ∀ n M : ℕ, 0 < n → 0 < M → let f := fun k : ℕ => (1 : ℝ) / ((k : ℝ) + 1) ^ (2*n+1) 0 < (∑' k : ℕ, f k) - ∑ k ∈ Finset.range M, f k ∧ (∑' k : ℕ, f k) - ∑ k ∈ Finset.range M, f k ≤ 1 / ((M : ℝ) * ((M : ℝ) + 1) ^ (2*n-1))`
+The failure history records work on the R2 denominator cutoff and reports an external exponent-five result. The chosen R1 route still has both exact Lean leaves open. [Failure history](https://wiki.lefttosolve.com/api/failures?target=RiemannZetaValues.irrational_odd)
 
-The supplied upstream exact proofs tree contains these files for this problem:
-
-- [`RiemannZetaValues.irrational_odd.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannZetaValues.irrational_odd.R1.H1.lean)
-- [`RiemannZetaValues.irrational_odd.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannZetaValues.irrational_odd.R1.H2.R1.H1.lean)
-- [`RiemannZetaValues.irrational_odd.R1.H3.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannZetaValues.irrational_odd.R1.H3.R1.H1.lean)
-- [`RiemannZetaValues.irrational_odd.R2.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RiemannZetaValues.irrational_odd.R2.H1.lean)
-
-There is no exact proof file for the selected leaf or the root in that tree. Proof filenames alone are not a substitute for checking a statement before reuse. Copy accepted declarations with their source credit; LTS proof files are not importable packages.
-
-## Concrete mathematical lead
-
-For each fixed q only finitely many n satisfy 2^(2*n-1) ≤ q. Search for a common M using exact rational arithmetic and the explicit positive tail bound. For any exponent whose zeta value avoids the 1/q grid, sufficiently large M works; the difficulty is proving that avoidance uniformly for arbitrary q. This is not a finite proof of all odd-zeta irrationality: the denominator q is unbounded.
-
-## Freshness and limits
-
-Checked 2026-12-07: the wiki dossier endpoint returned 404 with “no dossier for this problem yet”; no local dossier of this name existed before creation. Problem and frontier were read live. The supplied index was built at `2026-12-07T18:41:45.201Z` with LTS commit `5f302851fdad06232e043f894cce5cc07b09bb80` and external upstream commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`; pinned parent links use `5f302851fdad06232e043f894cce5cc07b09bb80`. The supplied proofs subtree reports `truncated=False`. Direct raw GitHub retrieval was rate-limited; the exact hypothesis and parent main proof were checked through wiki declaration bodies whose source URLs pin the same commit. No pending-submission or live desk availability audit was performed, and no lease or submission was made. The lead is a proposed investigation, not a proved result or a freshness clearance for implementation.
+Checked on 2026-12-10 against wiki index `cfa750bce968b6cda228a86a84b8e414d77839a1` and upstream main `56085b25e5636d1e261abfb5b10a3f6bf842b463`. The root and listed leaves have no exact accepted proof file at that upstream revision.
