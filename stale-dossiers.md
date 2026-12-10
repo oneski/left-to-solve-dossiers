@@ -668,18 +668,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 985 — two three five primitive root
 
-### [Green65.green_65.variants.prime_minus_one](https://wiki.lefttosolve.com/api/task/Green65.green_65.variants.prime_minus_one)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 65 — prime minus one
-
-### [Green85.green_85](https://wiki.lefttosolve.com/api/task/Green85.green_85)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Green's Open Problem 85 — green 85
-
 ### [Hilbert5.hilbert_smith_conjecture.variants.dimension_three](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_conjecture.variants.dimension_three)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -697,12 +685,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Conjectures about Latin Squares — oddOrderLatinSquareTransversal
-
-### [mo-119134](https://wiki.lefttosolve.com/api/task/mo-119134)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Irrational limiting probabilities for independent coin flips
 
 ### [mo-136061](https://wiki.lefttosolve.com/api/task/mo-136061)
 
@@ -722,53 +704,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Characterizing the RSK correspondence
 
-### [mo-281138](https://wiki.lefttosolve.com/api/task/mo-281138)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Statistics of ordered arithmetic formulas with leaves equal to one
-
-### [mo-314229](https://wiki.lefttosolve.com/api/task/mo-314229)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tiling squares with oblongs
-
-### [mo-412276](https://wiki.lefttosolve.com/api/task/mo-412276)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Collatz conjecture for powers of 3
-
-### [mo-452400](https://wiki.lefttosolve.com/api/task/mo-452400)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ball games: how to allocate N balls into M boxes so as to maximise the expected number of balls removed
-
-### [mo-480766](https://wiki.lefttosolve.com/api/task/mo-480766)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-480766
-
 ### [mo-495190](https://wiki.lefttosolve.com/api/task/mo-495190)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: For n=4, p^k, 2p^k, does there always exist a primitive root that is a prime number?
-
-### [mo-501319](https://wiki.lefttosolve.com/api/task/mo-501319)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-501319
-
-### [mo-506281](https://wiki.lefttosolve.com/api/task/mo-506281)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are there primitive weird numbers divisible by the cube of an odd prime?
 
 ### [mo-510979](https://wiki.lefttosolve.com/api/task/mo-510979)
 
@@ -782,12 +722,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Even losing positions in the subtract-a-prime-divisor game
 
-### [mo-513417](https://wiki.lefttosolve.com/api/task/mo-513417)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Gardam's support-21 unit in `𝔽₂[P]` is support-minimal
-
 ### [oeis-a003001](https://wiki.lefttosolve.com/api/task/oeis-a003001)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -799,18 +733,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A006960: Reverse and Add! sequence starting with 196.
-
-### [oeis-a016742](https://wiki.lefttosolve.com/api/task/oeis-a016742)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A016742: regular Hadamard matrices exist exactly in even-square orders
-
-### [oeis-a018894](https://wiki.lefttosolve.com/api/task/oeis-a018894)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A018894: Numbers k such that sigma(k)/phi(k) sets a new record
 
 ### [oeis-a047802](https://wiki.lefttosolve.com/api/task/oeis-a047802)
 
@@ -884,23 +806,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A273003: Arrange the base 10 digits of the n-th Fibonacci number in descending order.
 
-### [oeis-a273616](https://wiki.lefttosolve.com/api/task/oeis-a273616)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A273616: Four squares x^2 + y^2 + z^2 + w^2 with (3x^2 + 13y^2) z a square
-
 ### [oeis-a279141](https://wiki.lefttosolve.com/api/task/oeis-a279141)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A279141: Binary representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular automaton defined by 'Rule 137', based on the 5-celled von Neumann neighborhood.
-
-### [oeis-a282135](https://wiki.lefttosolve.com/api/task/oeis-a282135)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A282135: Expansion of (Sum_{k = p*q, p prime, q prime} x^k)^3.
 
 ### [oeis-a282290](https://wiki.lefttosolve.com/api/task/oeis-a282290)
 
@@ -914,47 +824,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A282318: Number of ways of writing n as a sum of a prime and a nonprime squarefree number.
 
-### [oeis-a288530](https://wiki.lefttosolve.com/api/task/oeis-a288530)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A288530: Triangle read by rows in reverse order: T(n,k), (0 <= k <= n), in which each term is the least nonnegative integer such that no row, column, diagonal, or antidiagonal contains a repeated term.
-
-### [oeis-a290844](https://wiki.lefttosolve.com/api/task/oeis-a290844)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A290844: Square array read by antidiagonals downwards: A(n, k) = (Sum_{i=1..n} i^k) - (n+1)^k for n >= 1, k >= 1.
-
-### [oeis-a292764](https://wiki.lefttosolve.com/api/task/oeis-a292764)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A292764: Minimum moves in four-peg cyclic Hanoi
-
-### [oeis-a300984](https://wiki.lefttosolve.com/api/task/oeis-a300984)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A300984: factorization and the observed majority of primes
-
 ### [oeis-a306459](https://wiki.lefttosolve.com/api/task/oeis-a306459)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A306459: n as a cube plus three tetrahedral numbers
-
-### [oeis-a321576](https://wiki.lefttosolve.com/api/task/oeis-a321576)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A321576: for composite n, 2^n - 1 has a divisor not congruent to 1 modulo n
-
-### [oeis-a330775](https://wiki.lefttosolve.com/api/task/oeis-a330775)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A330775: Irregular triangle read by rows: row n gives the primes of the form m*prime(n)+1 where m is an even number <= prime(n) and prime(n) is the n-th prime, or 0 if no such prime exists for any n.
 
 ### [oeis-a338686](https://wiki.lefttosolve.com/api/task/oeis-a338686)
 
@@ -968,23 +842,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A339185: `n` consecutive primes whose sum has exactly `n` prime factors
 
-### [oeis-a344018](https://wiki.lefttosolve.com/api/task/oeis-a344018)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A344018: cycles of each length in the binary de Bruijn graph
-
 ### [oeis-a344146](https://wiki.lefttosolve.com/api/task/oeis-a344146)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A344146: a(n) is the number of pentanomials x^n + x^a + x^b + x^c + 1 that are irreducible over GF(2) for n > a > b > c > 0.
-
-### [oeis-a346275](https://wiki.lefttosolve.com/api/task/oeis-a346275)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A346275: Number of n-digit primes with digital product = 3.
 
 ### [oeis-a350034](https://wiki.lefttosolve.com/api/task/oeis-a350034)
 
@@ -1034,12 +896,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A373617: Positive integers that cannot be written as a sum of a practical number and a 14-gonal number
 
-### [oeis-a379061](https://wiki.lefttosolve.com/api/task/oeis-a379061)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A379061: first differences of A377091
-
 ### [oeis-a396456](https://wiki.lefttosolve.com/api/task/oeis-a396456)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1057,12 +913,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Riesel Problem
-
-### [OeisA191004.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA191004.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Representations of $n = p + q + (n \bmod 2)q$ with Jacobi symbol constraints — conjecture 2
 
 <!-- Page 6 of 20 -->
 

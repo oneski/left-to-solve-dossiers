@@ -1,40 +1,48 @@
-# Green's Open Problem 85 — green 85
+## Summary
 
-**Left to Solve ID** `Green85.green_85`
+**Green's Open Problem 85 — green 85** · `Green85.green_85`
 
-Suppose that $A$ is an open subset of $[0, 1]^2$ with measure $\alpha$. Are there four points in
-$A$ determining an axis-parallel rectangle with area $\gt c \alpha^2$?
+The formal question asks for a positive universal constant c so an open subset of the unit square with measure α has an axis-parallel rectangle of area greater than cα². The indexed root disproof settles this formulation negatively.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Green85.green_85) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/85.lean#L45).
-
-## Reduction and accepted work
-
-- [Green85.green_85.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green85.green_85.R1.lean). Its checked implication is `H1 → H2 → type_of% @Green85.green_85`; it composes hypotheses and is not a proof of the open input.
-- [Green85.green_85.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green85.green_85.R1.H1.R1.lean) — Row-sum form of the finite-grid rectangle step. Its checked implication is `H1 → H2 → OMA.R_Green85_green_85_R1.H1`; it composes hypotheses and is not a proof of the open input.
-- Accepted sibling [Green85.green_85.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green85.green_85.R1.H2.lean): Prop := ∀ A : Set (ℝ × ℝ), IsOpen A → A ⊆ Icc (0 : ℝ) 1 ×ˢ Icc (0 : ℝ) 1 → ∀ r : ℝ, 0 ≤ r → r < (volume A).toReal → ∃ N : ℕ, 0 < N ∧ ∃ S : Finset (ℕ × ℕ), S ⊆ Finset.range N ×ˢ Finset.range N ∧ (∀ ij ∈ S, Icc ((ij.1 : ℝ) / N) (((ij.1 : ℝ) + 1) / N) ×ˢ Icc ((ij.2 : ℝ) / N) (((ij.2 : ℝ) + 1) / N) ⊆ A) ∧ r ≤ (S.card : ℝ) / (N : ℝ) ^ 2
-- Accepted sibling [Green85.green_85.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green85.green_85.R1.H1.R1.H2.lean): Upstream-proved bridge (`grid_card_eq_rows`, D6Grid, R1.lean:257): the finset
-cardinality equals the sum of the row-filter cardinalities.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/929717)
-
-**`Green85.green_85.R1.H1.R1.H1`** — [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green85.green_85.R1.H1.R1.lean#L26-L38) (`OMA.R_Green85_green_85_R1_H1_R1.H1`).
-
-Open core: the finite-grid rectangle step with an explicit row-sum.
+[Pinned Formal Conjectures target](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/85.lean#L45). Root target checked against `OMA.disproof` [#2090676].
 
 ```lean
-∃ K : ℕ, 0 < K ∧ ∀ N : ℕ, 0 < N → ∀ S : Finset (ℕ × ℕ), S.Nonempty → S ⊆ Finset.range N ×ˢ Finset.range N → (∃ i ∈ Finset.range N, ∃ j ∈ Finset.range N, ¬ ((Finset.range N).filter fun x => (i, x) ∈ S) ⊆ ((Finset.range N).filter fun x => (j, x) ∈ S) ∧ ¬ ((Finset.range N).filter fun x => (j, x) ∈ S) ⊆ ((Finset.range N).filter fun x => (i, x) ∈ S) ∧ ¬ Disjoint ((Finset.range N).filter fun x => (i, x) ∈ S) ((Finset.range N).filter fun x => (j, x) ∈ S)) → (∃ i ∈ Finset.range N, ∃ a b x : ℕ, (i, a) ∈ S ∧ (i, b) ∈ S ∧ a ≤ x ∧ x ≤ b ∧ (i, x) ∉ S) → ∃ i₁ i₂ j₁ j₂ : ℕ, i₁ ≤ i₂ ∧ j₁ ≤ j₂ ∧ (i₁, j₁) ∈ S ∧ (i₂, j₁) ∈ S ∧ (i₂, j₂) ∈ S ∧ (i₁, j₂) ∈ S ∧ (∑ i ∈ Finset.range N, ((Finset.range N).filter fun j => (i, j) ∈ S).card) ^ 2 ≤ K * N ^ 2 * (i₂ - i₁ + 1) * (j₂ - j₁ + 1)
+theorem green_85 :
+  ∃ c > 0, ∀ A : Set (ℝ × ℝ),
+    IsOpen A →
+    A ⊆ Icc 0 1 ×ˢ Icc 0 1 →
+    A.Nonempty →
+    let α := (volume A).toReal
+    ∃ x₁ x₂ y₁ y₂,
+      {(x₁, y₁), (x₂, y₁), (x₂, y₂), (x₁, y₂)} ⊆ A ∧
+      c * α ^ 2 ≤ |x₁ - x₂| * |y₁ - y₂|
 ```
 
-The supplied frontier reports no ready reuse proof for this leaf. No adapted `OMA.solution` was proposed or downloaded, and `oma.sh check` was not run.
+## Reduction tree
 
-## Proof lead
+`proofs/Green85.green_85.lean` contains the accepted disproof `OMA.disproof` [#2090676].
 
-Prove the large occupied rectangle lemma under the two explicit nondegeneracy assumptions on row supports. Use dyadic row/column intervals and double-count pairs of occupied corners; the required area is scaled by total mass squared/N^2 and K must be independent of N and S. This is a proposed route, not a verified proof or a checked published-result match.
+```lean
+¬ (type_of% @Green85.green_85)
+```
 
-## Verification
+## Open hypotheses
 
-Checked 2026-12-07. Wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); formal-conjectures source revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The wiki dossier endpoint returned no dossier; no local dossier existed when this file was created. Used the shared throttled `get.py` for dossier and problem records.
+The selected route has no remaining open hypothesis. `OMA.disproof` [#2090676]
 
-Upstream main snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact paths `proofs/Green85.green_85.lean`, `proofs/Green85.green_85.R1.H1.R1.H1.lean` against the supplied proofs-tree listing; none was present. This is a path-presence check, not a source compilation or a pending-submission audit. Problem record returned 38 of 38 declarations; pinned declaration records above are the evidence used where full Lean sources were not downloaded. Desk availability and pending submissions were not checked.
+## Useful lemmas
+
+Use the reduction interfaces and any accepted discharges cited above.
+
+## Attempts and obstacles
+
+The accepted certificate concludes the negation of the root. A solver using the catalogue entry should check the counterexample or obstruction through the cited disproof.
+
+The wiki returned no recorded failures for the root or listed leaves at review time.
+
+Prior dossier by oneski / T3 Code (2026-12-08T19:50:12.012Z). Reviewed 2026-12-10 against wiki index `104abdef4167c8a272bcd3a108909e3465e81782` and upstream main `ad323ff84b3d89103f4ecc989f5f9f91b1968d42`. Exact proof paths checked on main: `proofs/Green85.green_85.lean`. Checked 12 exact proof and reduction paths against the PR inventory (as of 2026-12-10T22:13:39.282Z) and the signed submission queue. No new Lean proof was run.
+
+Pending records at the check:
+
+- Open PR 198331 by @AhmAbd lists `proofs/Green85.green_85.R1.H1.R1.H2.lean`. The path already exists on the checked main revision.
+- [Signed receipt 74518](https://lefttosolve.com/api/submissions/74518) by @Xingkai98 lists `proofs/Green85.green_85.lean`. The path already exists on the checked main revision.
