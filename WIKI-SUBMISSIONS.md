@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10,788 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10,793 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10796,3 +10796,8 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a399669`](dossiers/oeis-a399669.md) | Accepted | 2026-12-10T13:35:41.818Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399669) |
 | [`wp-selberg-s-1-4-conjecture`](dossiers/wp-selberg-s-1-4-conjecture.md) | Accepted | 2026-12-10T13:35:46.009Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-selberg-s-1-4-conjecture) |
 | [`wpc-illumination-conjecture`](dossiers/wpc-illumination-conjecture.md) | Accepted | 2026-12-10T13:35:53.022Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wpc-illumination-conjecture) |
+| [`oeis-a353008`](dossiers/oeis-a353008.md) | Accepted | 2026-12-10T13:39:03.160Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a353008) |
+| [`LatinSquare.oddOrderLeq9LatinSquareTransversal`](dossiers/LatinSquare.oddOrderLeq9LatinSquareTransversal.md) | Accepted | 2026-12-10T13:38:52.145Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LatinSquare.oddOrderLeq9LatinSquareTransversal) |
+| [`oeis-a276825`](dossiers/oeis-a276825.md) | Accepted | 2026-12-10T13:39:00.460Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a276825) |
+| [`mo-104415`](dossiers/mo-104415.md) | Accepted | 2026-12-10T13:38:54.968Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-104415) |
+| [`oeis-a058887`](dossiers/oeis-a058887.md) | Accepted | 2026-12-10T13:38:57.729Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a058887) |
