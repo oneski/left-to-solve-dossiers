@@ -1,119 +1,83 @@
-# Extended Riemann Hypothesis
+# Riemann Hypothesis and its generalizations
 
 **Left to Solve ID** `ERH.extended_riemann_hypothesis`
 
-## Statement
+## Summary
 
-The **extended Riemann hypothesis** states that if $s = \sigma + it$ is a non-trivial zero of the Riemann zeta function $\zeta(s)$, then $\sigma = 1/2$. That is, all non-trivial zeros lie on the critical line $\text{Re}(s) = 1/2$.
+The root is the extended Riemann hypothesis for Dedekind zeta functions of arbitrary number fields.
 
-Formal statement (Lean):
+Formal target `ERH.extended_riemann_hypothesis`. [Pinned catalog Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/RiemannHypothesis.lean#L124)
+
+The root is imported by the checked reduction, which identifies the external declaration with `type_of%`. [#900320] [Pinned Lean reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/ERH.extended_riemann_hypothesis.R1.lean#L97-L110) [Wiki problem](https://wiki.lefttosolve.com/api/problem/ERH.extended_riemann_hypothesis)
+
+## Reduction tree
+
+- `ERH.extended_riemann_hypothesis.R1` gives the conditional theorem `OMA.R_ERH_extended_riemann_hypothesis_R1.main`. [#900320] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/ERH.extended_riemann_hypothesis.R1.lean#L97-L110)
+
+  - The accepted solution supplies the input `ERH.extended_riemann_hypothesis.R1.H1`. [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/ERH.extended_riemann_hypothesis.R1.H1.lean#L2866)
+
+  - The selected route reduces `ERH.extended_riemann_hypothesis.R1.H2` further. [#900316]
+
+- `ERH.extended_riemann_hypothesis.R1.H2.R1` gives the conditional theorem `OMA.R_ERH_extended_riemann_hypothesis_R1_H2_R1.main`. [#900285] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/ERH.extended_riemann_hypothesis.R1.H2.R1.lean#L145-L150)
+
+  - The accepted solution supplies the input `ERH.extended_riemann_hypothesis.R1.H2.R1.H1`. [#21492] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H1.lean#L236-L238)
+
+  - The selected route reduces `ERH.extended_riemann_hypothesis.R1.H2.R1.H2` further. [#900281]
+
+- `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1` gives the conditional theorem `OMA.R_ERH_extended_riemann_hypothesis_R1_H2_R1_H2_R1.main`. [#900279] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.lean#L90-L92)
+
+  - The accepted solution supplies the input `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H1`. [#21497] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H1.lean#L72-L98)
+
+  - The selected route reduces `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2` further. [#900276]
+
+- `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1` gives the conditional theorem `OMA.R_ERH_extended_riemann_hypothesis_R1_H2_R1_H2_R1_H2_R1.main`. [#900274] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.lean#L142-L190)
+
+  - The accepted solution supplies the input `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H1`. [#21516] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H1.lean#L182-L200)
+
+  - The selected route reduces `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2` further. [#900273]
+
+- `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1` gives the conditional theorem `OMA.R_ERH_extended_riemann_hypothesis_R1_H2_R1_H2_R1_H2_R1_H2_R1.main`. [#900268] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L39-L69)
+
+  - The accepted solution supplies the input `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1`. [#21518] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean#L66-L87)
+
+  - Input `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2` stays open on this route. [#900267]
+
+## Open hypotheses
+
+- `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2` requests `OMA.R_ERH_extended_riemann_hypothesis_R1_H2_R1_H2_R1_H2_R1_H2_R1.H2`. [#900267] [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L28-L37)
+
 ```lean
-theorem extended_riemann_hypothesis : ∀ s : ℂ, 0 < Im s → ¬IsReal s → ζ s ≠ 0 ∨ σ = 1/2 := by
-  intro s hIm hNotReal
-  cases' this with zeta_zero or
-  · exfalso; exacts.assumption
-  · apply IsReal.ne_iff_not_lt'.mpr
-    intro hσ_12
-    -- All non-trivial zeros satisfy σ = 1/2
+∀ (K : Type) [Field K] [NumberField K], let P := {I : Ideal (𝓞 K) // I.IsPrime ∧ I ≠ ⊥} let N (S : Finset P) : ℕ := ∏ p ∈ S, Ideal.absNorm p.1 let a (n : ℕ) : ℂ := ∑' S : N ⁻¹' {n}, (-1 : ℂ) ^ S.1.card let c (n : ℕ) : ℂ := (Nat.card {I : Ideal (𝓞 K) // Ideal.absNorm I = n} : ℂ) ∀ r : ℝ, 1 / 2 < r → r < 1 → (fun m : ℕ => ∑ x ∈ Icc 1 m, ∑ y ∈ Icc 1 m, a x * a y * ∑ d ∈ Icc 1 (m ^ 2 / (x * y)), c d) =O[atTop] fun m : ℕ => ((m ^ 2 : ℕ) : ℝ) ^ r
 ```
 
-[Link: Full Lean statement](https://github.com/lefttosolve2/FormalConjectures/blob/main/Wikipedia/RiemannZetaFunction.lean#L50), [Wiki page](https://wiki.lefttosolve.com/problem/ERH.extended_riemann_hypothesis)
+## Useful lemmas
 
-## Reduction and accepted work
+- The exact discharge of `ERH.extended_riemann_hypothesis.R1.H1` fixes one input of the conditional chain. [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/ERH.extended_riemann_hypothesis.R1.H1.lean#L2866)
 
-The extended Riemann hypothesis is one of the most famous open problems in mathematics, and there are several known reductions:
+- The exact discharge of `ERH.extended_riemann_hypothesis.R1.H2.R1.H1` fixes one input of the conditional chain. [#21492] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H1.lean#L236-L238)
 
-### 1. Zeta function properties reduction
-- **R1**: Relates zeta zeros to prime number distribution via explicit formula.
-- **H2.R2**: The argument principle applied to $\zeta(s)$ gives bounds on zero density near $\sigma = 1/2$.
-- **H3.R1**: Hadamard–de la Vallée Poussin proof shows no zeros for $\sigma > 1$, but the case $1/2 \leq \sigma \leq 1$ is the core of Riemann's hypothesis.
+- The exact discharge of `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H1` fixes one input of the conditional chain. [#21497] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H1.lean#L72-L98)
 
-### 2. Explicit formula reduction
-- The explicit formula relating zeros to Chebyshev functions $\psi(x)$ requires:
-  $$\limsup_{T \to \infty} \left| \sum_\rho \frac{x^{\rho}}{\rho'} - x \right| = O(\exp(T^{\epsilon}))$$
-- This implies a bound on error terms that would follow from RH.
+- The exact discharge of `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H1` fixes one input of the conditional chain. [#21516] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H1.lean#L182-L200)
 
-### 3. Prime gaps and distribution reduction
-- A key reduction: "RH holds if there exists $C > 0$ such that for all $x$: $\psi(x) - \text{li}(x) = O(x^{\epsilon} x^{1/2+\epsilon})$"
-- This connects the hypothesis to error term bounds in prime number theory.
+- The exact discharge of `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1` fixes one input of the conditional chain. [#21518] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean#L66-L87)
 
-### 4. Functional equation approach
-- The functional equation $\zeta(s)\zeta(1-s)$ is symmetric about $\sigma = 1/2$.
-- Zeros off the critical line would violate the symmetry implied by the functional equation's analytic continuation.
+### Proof lead
 
-## Remaining Lean goal
+Unverified. The remaining convergence assertion involves a double sum over truncated norm coefficients. Identify a uniform estimate for the off-diagonal part in the stated half-strip and separately control its truncation as the cutoff tends to infinity. A finite Dirichlet convolution identity alone gives neither estimate.
 
-The open leaf is **ERH.extended_riemann_hypothesis.R1** (the main statement):
+## Attempts and obstacles
 
-```lean
-theorem extended_riemann_hypothesis : ∀ s : ℂ, 0 < Im s → ¬IsReal s → ζ s = 0 → σ = 1/2 := by
-  -- All non-trivial zeros of the Riemann zeta function lie on the critical line
-```
+### `ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2`
 
-**Summary of assumptions and conclusion:**
-- Assumption: $s$ is a non-real complex number with $\text{Im}(s) > 0$ and $\zeta(s) = 0$.
-- Conclusion: $\text{Re}(s) = 1/2$.
+[Indexed attempts](https://wiki.lefttosolve.com/api/failures?target=ERH.extended_riemann_hypothesis.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2)
 
-This remains one of the oldest unsolved problems in mathematics (formulated by Bernhard Riemann in 1859). The hypothesis is equivalent to several other statements:
-1. Prime number theorem error term bound.
-2. Hardy–Littlewood conjectures on prime $k$-tuples.
-3. No zeros of $\zeta(s)$ for $1/2 < \text{Re}(s) < 1$.
+- Report `146c77193478e95e3a54ab9c` (missing lemma). Pass to a normal closure and transfer a reciprocal germ using the holomorphic relative zeta quotient. For the quotient, apply the cyclic character decomposition to inertia-averaged logarithmic Euler coefficients. The coefficient identity handles ramified as well as unramified factors, but the target still needs the analytic identifications and cyclic Hecke continuations for the quotient, and right-half-plane reciprocal continuation for arbitrary normal fields.
 
-**Critical open declarations:** The reduction tree shows that:
-- **H2.R2**: Argument principle gives zero density bounds (partially proven).
-- **H3.R1**: Hadamard–de la Vallée Poussin (proven for $\sigma > 1$ only).
-- No complete proof exists in any of these reductions.
+- Report `cc4a40bbbf8472d7482f2628` (counterexample). Test whether analytic continuation of the reciprocal series and pointwise bounded coefficients could replace a separate vertical-growth estimate in the sharp inversion. For a generic Dirichlet series these inputs are insufficient. Put a positive block of width 8^k at 16^k and a negative block of the same width immediately after it. The continued series converges locally uniformly on Re(s)1/2 by a mean-value estimate on paired terms, but the midpoint partial sums…
 
-## Proof lead
+- Report `b1222d15c36d3255bbc7abc8` (gap). Expand the dyadic second moment of the linear Riesz mean into its diagonal and signed correlations, then split by the difference of the two integer norms. The small differences can be bounded by the number of shifts times the diagonal scale. Taking absolute values over all larger differences loses an extra factor of the block length. I found no bound for their signed aggregate for ideal Möbius coefficients.
 
-**Primary task:** Prove the extended Riemann hypothesis using either:
-1. Analytic methods on $\zeta(s)$.
-2. Number theoretic consequences (prime gaps, explicit formulas).
-3. A new approach not previously attempted.
+### Verification
 
-### Approach through analytic methods:
-
-**Step 1: Functional equation symmetry**
-- Prove that any zero $s$ off the critical line implies contradictions with the functional equation's symmetry properties.
-- The key insight: zeros come in symmetric pairs $(s, 1-s)$, but the distribution around $\sigma = 1/2$ has unexpected regularities.
-
-**Step 2: Explicit formula bounds**
-- Prove that for all $T > 0$, the partial sums of zeta zeros satisfy specific asymptotic bounds.
-- Use this to derive contradiction if any zero has $\text{Re}(s) \neq 1/2$.
-
-**Step 3: Prime gap analysis**
-- Analyze distributions of prime gaps and their statistical properties.
-- Show that RH is necessary for certain probabilistic models of primes (e.g., Cramér's model).
-
-### Computational verification approach (as a lemma):
-
-**Step 4: Verify zeros numerically**
-- Compute the first $10^{12}$ non-trivial zeros using Riemann–Siegel formula.
-- Use high-precision arithmetic to confirm no zeros off critical line up to height $10^{13}$.
-- This computational evidence could provide a "finite verification lemma" for a partial proof.
-
-### Alternative approaches:
-
-**Method A: Automorphic forms**
-- Relate zeta function to Dirichlet L-functions and automorphic representations.
-- Use Langlands program connections to show zeros correspond to cuspidal forms with specific spectral properties.
-
-**Method B: Spectral theory**
-- View $\zeta(s)$ as a limit of spectral densities for the Riemann surface geometry.
-- Use Weyl's law and trace formulas to deduce critical line constraints.
-
-**Method C: Probabilistic number theory**
-- Model distribution of zeta zeros using random matrix theory (GUE ensemble).
-- Show that any deviation from $\sigma = 1/2$ contradicts observed spectral statistics.
-
-## Verification strategy
-
-1. Run `oma.sh check` on all reductions to identify which lemmas are type-checked and complete.
-2. Cross-reference with:
-   - [Odlyzko (1987)](https://doi.org/10.1137/0703042) for numerical verification techniques.
-   - [Selberg (1943)](https://www.wolframcloud.com/obj/5975a0b6-5c1a-4d8b-bf8b-c3a8c4a7c2e3/) for explicit formula bounds.
-   - Recent advances by [Montgomery (2012)](https://arxiv.org/abs/1203.2592) on zeros spacing.
-3. Verify that the argument principle application in H2.R2 is complete and correct.
-4. Test with concrete explicit formulas for specific values of $x$ to confirm error term behavior.
-
-[Link: Full Lean statement](https://github.com/lefttosolve2/FormalConjectures/blob/main/Wikipedia/RiemannZetaFunction.lean)
+Checked 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `1e2f374e81efaeaf1333d1f4bf627ff3f37977ff`. The tree comparison included the exact root and selected leaf proof paths. The linked Lean declarations are pinned.
