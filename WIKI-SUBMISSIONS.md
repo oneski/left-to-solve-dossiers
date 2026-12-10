@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10,694 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10,699 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10702,3 +10702,8 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a002122`](dossiers/oeis-a002122.md) | Accepted | 2026-12-10T10:12:29.082Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a002122) |
 | [`oeis-a096136`](dossiers/oeis-a096136.md) | Accepted | 2026-12-10T10:12:32.251Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a096136) |
 | [`oeis-a119479`](dossiers/oeis-a119479.md) | Accepted | 2026-12-10T10:12:35.466Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a119479) |
+| [`oeis-a161795`](dossiers/oeis-a161795.md) | Accepted | 2026-12-10T10:12:41.972Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a161795) |
+| [`oeis-a168243`](dossiers/oeis-a168243.md) | Accepted | 2026-12-10T10:12:45.244Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a168243) |
+| [`oeis-a289176`](dossiers/oeis-a289176.md) | Accepted | 2026-12-10T10:12:48.482Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a289176) |
+| [`oeis-a324480`](dossiers/oeis-a324480.md) | Accepted | 2026-12-10T10:12:51.658Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a324480) |
+| [`oeis-a328418`](dossiers/oeis-a328418.md) | Accepted | 2026-12-10T10:12:54.896Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a328418) |
