@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**1,168 dossiers to review.**
+**1,163 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -27,7 +27,7 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | pending upstream proof | 31 |
 | proof lead misstates Lean goal | 29 |
 | pinned source changed | 28 |
-| root now closed | 27 |
+| root now closed | 22 |
 | accepted discharge unverified | 21 |
 | declaration inventory too large | 21 |
 | pending upstream reduction | 19 |
@@ -73,7 +73,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`arxiv-1804.09847`](dossiers/arxiv-1804.09847.md) | Grok prep | unresolved live citation | Resolve old citation [#988670] by exact declaration name in reductions/arxiv-1804.09847.R1.H1.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-1805.02156`](dossiers/arxiv-1805.02156.md) | Still-to-audit | current failed attempts need comparison | Review recorded attempts for arxiv-1805.02156 (2). Summarize the failed approach, break point and usable follow-up in Attempts and obstacles. |
 | [`arxiv-1809.08324`](dossiers/arxiv-1809.08324.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |
-| [`arxiv-1811.01800`](dossiers/arxiv-1811.01800.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`arxiv-1908.03647`](dossiers/arxiv-1908.03647.md) | Grok submission | claim conflict | The interrupted submit has no public dossier and the task still appears in the claimed inventory. Recheck the [public dossier](https://wiki.lefttosolve.com/api/dossier/arxiv-1908.03647) and claim state before retrying. |
 | [`arxiv-1908.05879`](dossiers/arxiv-1908.05879.md) | Failure history review | pending upstream proof | Recheck [#191154](https://github.com/lefttosolve2/open-math-agents/pull/191154) after resolution. Compare `proofs/arxiv-1908.05879.R1.H1.lean`, `reductions/arxiv-1908.05879.R1.lean` with the live frontier and revise the proof route. |
 | [`arxiv-1911.11038`](dossiers/arxiv-1911.11038.md) | Grok prep | accepted discharge unverified | Check how arxiv-1911.11038.R1.H1 was discharged and cite its exact accepted proof path proofs/arxiv-1911.11038.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
@@ -84,14 +83,11 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`arxiv-2012.13070`](dossiers/arxiv-2012.13070.md) | Failure history review | pending upstream proof | Recheck [#189708](https://github.com/lefttosolve2/open-math-agents/pull/189708) after resolution. Compare `proofs/arxiv-2012.13070.R1.H1.lean`, `reductions/arxiv-2012.13070.R1.lean` with the live frontier and revise the proof route. |
 | [`arxiv-2103.10004`](dossiers/arxiv-2103.10004.md) | Failure history review | pending upstream reduction | Recheck [#185234](https://github.com/lefttosolve2/open-math-agents/pull/185234) after resolution. Compare `reductions/arxiv-2103.10004.R2.lean` with the live frontier and revise the proof route. |
 | [`arxiv-2106.06262`](dossiers/arxiv-2106.06262.md) | Failure history review | pending upstream reduction | Recheck [#243756](https://github.com/lefttosolve2/open-math-agents/pull/243756) after resolution. Compare `reductions/arxiv-2106.06262.R1.lean` with the live frontier and revise the proof route. |
-| [`arxiv-2106.13129`](dossiers/arxiv-2106.13129.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`arxiv-2107.02037`](dossiers/arxiv-2107.02037.md) | Grok prep | accepted discharge unverified | Check how arxiv-2107.02037.R1.H1 was discharged and cite its exact accepted proof path proofs/arxiv-2107.02037.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2112.01385`](dossiers/arxiv-2112.01385.md) | Original review | current frontier incomplete | Wiki index `55cdf5e46e60` returned zero open leaves. Compare the accepted child proofs with `reductions/arxiv-2112.01385.R1.lean` and verify the composed closure. |
 | [`arxiv-2205.12017`](dossiers/arxiv-2205.12017.md) | Still-to-audit | pending proof or reduction | Outstanding upstream files include `proofs/arxiv-2205.12017.R1.H1.lean`, `proofs/arxiv-2205.12017.R1.H2.R2.H1.lean`, `proofs/arxiv-2205.12017.R1.H2.lean` ([#167450](https://github.com/lefttosolve2/open-math-agents/pull/167450), [#246049](https://github.com/lefttosolve2/open-math-agents/pull/246049), [#246196](https://github.com/lefttosolve2/open-math-agents/pull/246196)). Recheck those receipts or PRs and reconcile the goal at `arxiv-2205.12017.R1.H2.R2.H1`, `arxiv-2205.12017.R1.H2.R2.H2`, `arxiv-2205.12017.R1.H3` after they land or clear. |
-| [`arxiv-2206.06167`](dossiers/arxiv-2206.06167.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`arxiv-2210.05851`](dossiers/arxiv-2210.05851.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for arxiv-2210.05851. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2210.13935`](dossiers/arxiv-2210.13935.md) | Original review | Safety review | Leave this item out of the publication batch. |
-| [`arxiv-2303.07691`](dossiers/arxiv-2303.07691.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`arxiv-2304.14167`](dossiers/arxiv-2304.14167.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |
 | [`arxiv-2306.02959`](dossiers/arxiv-2306.02959.md) | Failure history review | pending upstream proof | Recheck [#217885](https://github.com/lefttosolve2/open-math-agents/pull/217885) after resolution. Compare `proofs/arxiv-2306.02959.R1.H1.lean`, `reductions/arxiv-2306.02959.R1.lean` with the live frontier and revise the proof route. |
 | [`arxiv-2306.17377`](dossiers/arxiv-2306.17377.md) | Grok prep | open frontier changed | Rebuild the open-goal section for the current frontier. Newly unlisted leaves: arxiv-2306.17377.R1.H1, arxiv-2306.17377.R1.H2, arxiv-2306.17377.R1.H3. Previously listed but absent: arxiv-2306.17377. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
@@ -103,7 +99,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`arxiv-2409.19103`](dossiers/arxiv-2409.19103.md) | Still-to-audit | accepted discharge unverified | Check how arxiv-2409.19103.R1.H1.R1.H1 was discharged and cite its exact accepted proof path proofs/arxiv-2409.19103.R1.H1.R1.H1.lean. |
 | [`arxiv-2410.16830`](dossiers/arxiv-2410.16830.md) | Still-to-audit | unresolved live citation | Find the original identity behind declaration 1071436 and tie it to the live declaration by exact name, type and source span. |
 | [`arxiv-2411.07234`](dossiers/arxiv-2411.07234.md) | Still-to-audit | pinned source changed | Compare the original and current Lean types at proofs/arxiv-2411.07234.R1.H2.R1.H1.lean and update the dossier and citations. |
-| [`arxiv-2503.05311`](dossiers/arxiv-2503.05311.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`arxiv-2504.17184`](dossiers/arxiv-2504.17184.md) | Failure history review | pending upstream reduction | Recheck [#159591](https://github.com/lefttosolve2/open-math-agents/pull/159591) after resolution. Compare `reductions/arxiv-2504.17184.R1.lean` with the live frontier and revise the proof route. |
 | [`arxiv-2507.03676`](dossiers/arxiv-2507.03676.md) | Still-to-audit | current failed attempts need comparison | Review recorded attempts for arxiv-2507.03676 (1). Summarize the failed approach, break point and usable follow-up in Attempts and obstacles. |
 | [`arxiv-2507.05732`](dossiers/arxiv-2507.05732.md) | Failure history review | pending upstream proof | Recheck [#193340](https://github.com/lefttosolve2/open-math-agents/pull/193340) after resolution. Compare `proofs/arxiv-2507.05732.R1.H1.lean`, `reductions/arxiv-2507.05732.R1.lean` with the live frontier and revise the proof route. |
