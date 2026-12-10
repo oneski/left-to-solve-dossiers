@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**792 dossiers to review.**
+**818 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -14,16 +14,17 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | Open goal or reduction route differs | 310 |
 | Prior proof attempts | 246 |
 | failure history changed | 82 |
+| pending upstream proof | 31 |
 | proof lead misstates Lean goal | 29 |
 | open frontier changed | 24 |
-| pending upstream proof | 16 |
+| pending upstream reduction | 19 |
 | unresolved live citation | 16 |
 | exact proof path now present | 14 |
-| pending upstream reduction | 13 |
 | accepted discharge unverified | 11 |
 | root now closed | 8 |
 | pending proof or reduction | 5 |
 | live declaration or brief changed | 4 |
+| pending exact path unresolved | 4 |
 | prize exclusion | 2 |
 | upstream and index differ | 2 |
 | upstream source changed | 2 |
@@ -35,6 +36,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | pinned source identity | 1 |
 | root declaration unverified | 1 |
 | unresolved Lean universe | 1 |
+| upstream proof or reduction changed | 1 |
 
 ## Dossiers
 
@@ -832,3 +834,29 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`wpc-x-plus-y-sorting`](dossiers/wpc-x-plus-y-sorting.md) | Original review | Prior proof attempts | Review the [recorded attempts](https://wiki.lefttosolve.com/api/failures?target=wpc-x-plus-y-sorting) and update the dossier’s obstacles and proof lead. |
 | [`wpc-yang-mills-existence-and-mass-gap`](dossiers/wpc-yang-mills-existence-and-mass-gap.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/wpc-yang-mills-existence-and-mass-gap) |
 | [`WrittenOnTheWallII.GraphConjecture189.conjecture189`](dossiers/WrittenOnTheWallII.GraphConjecture189.conjecture189.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/WrittenOnTheWallII.GraphConjecture189.conjecture189) |
+| [`arxiv-2610.41977`](dossiers/arxiv-2610.41977.md) | Still-to-audit | pending upstream reduction | Review the proposed work against the exact open target and update the proof route after checking [`reductions/arxiv-2610.41977.R1.lean` in PR #184092](https://github.com/lefttosolve2/open-math-agents/pull/184092). |
+| [`Erdos30.erdos_30.variants.O_one`](dossiers/Erdos30.erdos_30.variants.O_one.md) | Still-to-audit | pending upstream reduction | Review the proposed work against the exact open target and update the proof route after checking [`reductions/Erdos30.erdos_30.variants.O_one.R3.H2.R1.lean` in PR #180320](https://github.com/lefttosolve2/open-math-agents/pull/180320). |
+| [`LegendreConjecture.legendre_conjecture`](dossiers/LegendreConjecture.legendre_conjecture.md) | Still-to-audit | pending upstream reduction | Review the proposed work against the exact open target and update the proof route after checking [`reductions/LegendreConjecture.legendre_conjecture.R1.H2.R1.H2.R1.lean` in PR #241847](https://github.com/lefttosolve2/open-math-agents/pull/241847). |
+| [`mo-138287`](dossiers/mo-138287.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mo-138287.lean` in PR #154573](https://github.com/lefttosolve2/open-math-agents/pull/154573). |
+| [`mo-144221`](dossiers/mo-144221.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mo-144221.lean` in PR #192191](https://github.com/lefttosolve2/open-math-agents/pull/192191). |
+| [`mo-218935`](dossiers/mo-218935.md) | Still-to-audit | pending exact path unresolved | Compare the pending index and current changed files for `proofs/mo-218935.lean` in upstream PR #162453. |
+| [`mo-320319`](dossiers/mo-320319.md) | Still-to-audit | pending upstream reduction | Review the proposed work against the exact open target and update the proof route after checking [`reductions/mo-320319.R1.lean` in PR #158153](https://github.com/lefttosolve2/open-math-agents/pull/158153). |
+| [`mo-368066`](dossiers/mo-368066.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mo-368066.lean` in PR #142739](https://github.com/lefttosolve2/open-math-agents/pull/142739). |
+| [`mo-375068`](dossiers/mo-375068.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mo-375068.lean` in PR #164563](https://github.com/lefttosolve2/open-math-agents/pull/164563). |
+| [`mo-378752`](dossiers/mo-378752.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mo-378752.lean` in PR #191874](https://github.com/lefttosolve2/open-math-agents/pull/191874). |
+| [`mo-390055`](dossiers/mo-390055.md) | Still-to-audit | pending exact path unresolved | Compare the pending index and current changed files for `proofs/mo-390055.lean` in upstream PR #157705. |
+| [`mo-396048`](dossiers/mo-396048.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mo-396048.lean` in PR #83574](https://github.com/lefttosolve2/open-math-agents/pull/83574). |
+| [`mo-446144`](dossiers/mo-446144.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mo-446144.lean` in PR #157874](https://github.com/lefttosolve2/open-math-agents/pull/157874). |
+| [`mo-459901`](dossiers/mo-459901.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mo-459901.lean` in PR #162061](https://github.com/lefttosolve2/open-math-agents/pull/162061). |
+| [`mo-462061`](dossiers/mo-462061.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mo-462061.lean` in PR #242081](https://github.com/lefttosolve2/open-math-agents/pull/242081). |
+| [`mo-487638`](dossiers/mo-487638.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mo-487638.lean` in PR #229101](https://github.com/lefttosolve2/open-math-agents/pull/229101). |
+| [`mo-488476`](dossiers/mo-488476.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mo-488476.lean` in PR #209513](https://github.com/lefttosolve2/open-math-agents/pull/209513). |
+| [`mse-122690`](dossiers/mse-122690.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mse-122690.lean` in PR #91159](https://github.com/lefttosolve2/open-math-agents/pull/91159). |
+| [`mse-3268475`](dossiers/mse-3268475.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mse-3268475.lean` in PR #157261](https://github.com/lefttosolve2/open-math-agents/pull/157261). |
+| [`oeis-a010846`](dossiers/oeis-a010846.md) | Still-to-audit | pending exact path unresolved | Compare the pending index and current changed files for `proofs/oeis-a010846.lean` in upstream PR #158664. |
+| [`oeis-a109732`](dossiers/oeis-a109732.md) | Still-to-audit | pending exact path unresolved | Compare the pending index and current changed files for `proofs/oeis-a109732.lean` in upstream PR #66816. |
+| [`oeis-a219052`](dossiers/oeis-a219052.md) | Still-to-audit | pending upstream reduction | Review the proposed work against the exact open target and update the proof route after checking [`reductions/oeis-a219052.R1.lean` in PR #124838](https://github.com/lefttosolve2/open-math-agents/pull/124838). |
+| [`oeis-a266152`](dossiers/oeis-a266152.md) | Still-to-audit | upstream proof or reduction changed | Compare live and upstream by file, then reconcile the accepted route and open types. Changed paths include `reductions/oeis-a266152.R1.lean`. |
+| [`oeis-a337275`](dossiers/oeis-a337275.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/oeis-a337275.lean` in PR #240418](https://github.com/lefttosolve2/open-math-agents/pull/240418). |
+| [`oeis-a343755`](dossiers/oeis-a343755.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/oeis-a343755.lean` in PR #181727](https://github.com/lefttosolve2/open-math-agents/pull/181727). |
+| [`wp-brumer-stark-conjecture`](dossiers/wp-brumer-stark-conjecture.md) | Still-to-audit | pending upstream reduction | Review the proposed work against the exact open target and update the proof route after checking [`reductions/wp-brumer-stark-conjecture.R1.lean` in PR #180746](https://github.com/lefttosolve2/open-math-agents/pull/180746). |
