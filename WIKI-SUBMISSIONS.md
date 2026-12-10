@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10250 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10275 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10258,3 +10258,28 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`wpc-sausage-conjecture`](dossiers/wpc-sausage-conjecture.md) | Accepted | 2026-12-09T04:42:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wpc-sausage-conjecture) |
 | [`wpc-zeta-5-irrational`](dossiers/wpc-zeta-5-irrational.md) | Accepted | 2026-12-09T04:42:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wpc-zeta-5-irrational) |
 | [`zariski-cancellation-affine-three-space`](dossiers/zariski-cancellation-affine-three-space.md) | Accepted | 2026-12-09T04:44:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/zariski-cancellation-affine-three-space) |
+| [`arxiv-1802.07309`](dossiers/arxiv-1802.07309.md) | Accepted | 2026-12-10T04:20:16.103Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1802.07309) · SHA-256 `e43f63e02bd193757ef9138be50ddcb7c2b6dac6c4cf739db054743d491d0305` |
+| [`arxiv-1807.02955`](dossiers/arxiv-1807.02955.md) | Accepted | 2026-12-10T04:20:19.195Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1807.02955) · SHA-256 `378174ba71c86e53b636601134e4129506fe138472a01b2bad587a25d2e16a28` |
+| [`arxiv-2205.05408`](dossiers/arxiv-2205.05408.md) | Accepted | 2026-12-10T04:20:22.344Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2205.05408) · SHA-256 `43963a5bb811e0bab7e7b995bc6422a901e8de03d61108d576635d53d7748bf9` |
+| [`arxiv-2510.00020`](dossiers/arxiv-2510.00020.md) | Accepted | 2026-12-10T04:20:25.489Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2510.00020) · SHA-256 `3ca1801c022817dd6302ad7414389f624265a751fe011305967531bfa7f15a3d` |
+| [`arxiv-2611.22003`](dossiers/arxiv-2611.22003.md) | Accepted | 2026-12-10T04:20:31.318Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2611.22003) · SHA-256 `b1ead402afa30a936df4e12886c0b5f53d34c46ba5c457fe11f09e93132bc7ea` |
+| [`Erdos1087.erdos_1087`](dossiers/Erdos1087.erdos_1087.md) | Accepted | 2026-12-10T04:21:13.467Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1087.erdos_1087) · SHA-256 `c2e2ff89a0e7471cf1db8679ff718e2182c7e51aab7fdcd6f77b81de06f014c5` |
+| [`Erdos1162.erdos_1162.variants.roney_dougal_tracey`](dossiers/Erdos1162.erdos_1162.variants.roney_dougal_tracey.md) | Accepted | 2026-12-10T04:21:17.596Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1162.erdos_1162.variants.roney_dougal_tracey) · SHA-256 `11ecb063300d23ca3e42b2bd5847f7c8f0d779c80411146648bfc9f387a28fd2` |
+| [`Erdos456.erdos_456.parts.iii`](dossiers/Erdos456.erdos_456.parts.iii.md) | Accepted | 2026-12-10T04:21:27.052Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos456.erdos_456.parts.iii) · SHA-256 `59cff64bde0e39ae997f0a4e3779a17c490378c9d173e0be5200abbfdb913b40` |
+| [`Erdos5.erdos_5`](dossiers/Erdos5.erdos_5.md) | Accepted | 2026-12-10T04:21:31.725Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos5.erdos_5) · SHA-256 `288bc13d13e723dee8c4274336bebde97976c1a73306fad1fb3e7465abbd40c0` |
+| [`Erdos668.erdos_668.parts.i`](dossiers/Erdos668.erdos_668.parts.i.md) | Accepted | 2026-12-10T04:21:36.510Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos668.erdos_668.parts.i) · SHA-256 `6eb72431d29ccddac0064be4e53880125710e2261b0f6c2b7c53681aed36a8b7` |
+| [`Kurepa.kurepa_conjecture.variants.gcd`](dossiers/Kurepa.kurepa_conjecture.variants.gcd.md) | Accepted | 2026-12-10T04:21:39.946Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Kurepa.kurepa_conjecture.variants.gcd) · SHA-256 `c9a0e09a940e1699f118bbb6557b7430c2e76f6dbe94711dc049bfab702754f9` |
+| [`mo-176987`](dossiers/mo-176987.md) | Accepted | 2026-12-10T04:21:59.557Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-176987) · SHA-256 `3459898f2f636f97eac43a4b8e3810600561d90d54f8ad16c474480331e1c54a` |
+| [`mo-19944`](dossiers/mo-19944.md) | Accepted | 2026-12-10T04:22:02.650Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-19944) · SHA-256 `e794354a8540a18c7ea6b8f4428041659b8d4c08ac88ae2846be3bae102a3ab6` |
+| [`mo-222316`](dossiers/mo-222316.md) | Accepted | 2026-12-10T04:22:10.369Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-222316) · SHA-256 `4d33ddf96c515e0ffdd23e91250725cc1f5305d63e8b7d65c756984ebbb2e0d1` |
+| [`mo-233102`](dossiers/mo-233102.md) | Accepted | 2026-12-10T04:22:15.362Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-233102) · SHA-256 `0a9ad686556b351eb75c0cb620ea203ff8e7d51838449f31d4e11994b1f0151c` |
+| [`mo-31537`](dossiers/mo-31537.md) | Accepted | 2026-12-10T04:22:23.608Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-31537) · SHA-256 `f92d1b531a13d6b232cdf19c6eb716294c625aa37768d8221216d5df81d2a61d` |
+| [`mo-326629`](dossiers/mo-326629.md) | Accepted | 2026-12-10T04:22:35.670Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-326629) · SHA-256 `3ec850325021237a32e92c95b89a24ff8f155eb668377e2d232b6f9bf30ab70a` |
+| [`mo-333725`](dossiers/mo-333725.md) | Accepted | 2026-12-10T04:23:03.062Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-333725) · SHA-256 `f2be090eeea953f97e533b9f198872f6a074f1b7435ae0b3c092c89c64411220` |
+| [`mo-34692`](dossiers/mo-34692.md) | Accepted | 2026-12-10T04:23:16.793Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-34692) · SHA-256 `baeccde21fb0b44ce8c65c2a793b7afd5ccada1f4b3ccdd53cdf2b5143086249` |
+| [`mo-382047`](dossiers/mo-382047.md) | Accepted | 2026-12-10T04:23:42.812Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-382047) · SHA-256 `2b198040af04579d45d9b3c9ad3932e916f17299fb3c5a9f510ef36a5318ad7f` |
+| [`mo-391468`](dossiers/mo-391468.md) | Accepted | 2026-12-10T04:23:57.846Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-391468) · SHA-256 `64e06ba88829811ce640a27e8cab2e7eeda1976ba92f1e931ac894e92d30e928` |
+| [`mo-461637`](dossiers/mo-461637.md) | Accepted | 2026-12-10T04:24:25.052Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-461637) · SHA-256 `b9e7dfb5b6060d2d69906a5d417fd60038695b137e1b1fe356278d93fd7451c8` |
+| [`mo-485585`](dossiers/mo-485585.md) | Accepted | 2026-12-10T04:24:36.516Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-485585) · SHA-256 `fca81bf30fd2eb4055d25788dfc5f54c672668c6386c33eb8fe5e8ffb4ae65f1` |
+| [`mo-495278`](dossiers/mo-495278.md) | Accepted | 2026-12-10T04:24:47.035Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-495278) · SHA-256 `4a587d59751c90d5ac55b4c53a8db65bf4516fb6dee689ffc859f3a43d663733` |
+| [`mo-514686`](dossiers/mo-514686.md) | Accepted | 2026-12-10T04:24:50.471Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-514686) · SHA-256 `755bff38e97cdf74c416bb0a053daddf333f3035c21153ecca6c802f2740f74d` |

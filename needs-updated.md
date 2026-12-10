@@ -24,17 +24,17 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | root now closed | 8 |
 | pending proof or reduction | 5 |
 | live declaration or brief changed | 4 |
+| prize exclusion | 2 |
 | upstream and index differ | 2 |
 | upstream source changed | 2 |
-| prize exclusion | 2 |
 | claim conflict | 1 |
-| root declaration unverified | 1 |
-| pending upstream statement | 1 |
-| unresolved Lean universe | 1 |
-| owner exclusion needs reconciliation | 1 |
 | counterexample report needs verification | 1 |
+| owner exclusion needs reconciliation | 1 |
 | pending exact proof | 1 |
+| pending upstream statement | 1 |
 | pinned source identity | 1 |
+| root declaration unverified | 1 |
+| unresolved Lean universe | 1 |
 
 ## Dossiers
 
