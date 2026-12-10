@@ -2,36 +2,57 @@
 
 **Left to Solve ID** `Erdos1020.erdos_1020`
 
-Let $f(n;r,k)$ be the maximal number of edges in an $r$-uniform hypergraph which contains no set of $k$ many independent edges. For all $r\geq 3$, $$f(n;r,k)=\max\left(\binom{rk-1}{r}, \binom{n}{r}-\binom{n-k+1}{r}\right).$$ Note: the source states the formula with no range on `n` or `k`, but some restriction is needed: e.g. for `r = 3`, `k = 2`, `n = 4` no two disjoint triples fit in `4` vertices, so the left-hand side is `4.choose 3 = 4` while the right-hand side is `5.choose 3 = 10`. We require `k ≥ 1` and `n ≥ r*k - 1`: this is the smallest `n` accommodating the construction counted by the first term (all `r`-subsets of a fixed `(r*k - 1)`-set), and at `n = r*k - 1` the equality holds trivially, since the complete `r`-uniform hypergraph has no `k`-matching. The source's commentary likewise calls the case `n < k*r` trivial. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1020.lean#L73) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1020.erdos_1020)
+## Summary
 
-## Reduction and accepted work
+The conjecture gives the largest size of an r-uniform family with no matching of size k by the maximum of two explicit binomial expressions.
 
-The selected route reduces the root to the open inputs below; each reduction theorem is conditional on its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1020.erdos_1020.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1020.erdos_1020.R1.H2.R1.lean) → [R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1020.erdos_1020.R1.H2.R1.H2.R1.lean)
-
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1020.erdos_1020.R1.H1.lean), [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1020.erdos_1020.R1.H2.R1.H1.lean).
-
-The accepted inputs contribute the following facts (their Lean signatures are quoted where no explanatory docstring is indexed):
-
-- [Erdos1020.erdos_1020.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1020.erdos_1020.R1.H1.lean) supplies: ∀ r : ℕ, 3 ≤ r → ∀ n k : ℕ, 0 < k → r * k - 1 ≤ n → max ((r * k - 1).choose r) (n.choose r - (n - k + 1).choose r) ≤ f n r k.
-- [Erdos1020.erdos_1020.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1020.erdos_1020.R1.H2.R1.H1.lean) supplies: The step for `k ≥ 3` and `n` at or above Frankl's threshold `(2 k - 1) r - k + 1`.
-
-## Remaining Lean goal
-
-- `Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H1` · [Lean declaration 820271](https://wiki.lefttosolve.com/api/decl/820271). The strict middle range for triple systems.
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1020.lean#L73) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1020.erdos_1020)
 
 ```lean
-∀ n k : ℕ, 3 ≤ k → 3*k < n → n < (2*k-1)*3-k+1 → Erdos1020.f n 3 k ≤ max ((3*k-1).choose 3) (n.choose 3 - (n-k+1).choose 3)
+theorem erdos_1020 (r : ℕ) (hr : 3 ≤ r) (n k : ℕ) (hk : 0 < k)
+    (hrk : r * k - 1 ≤ n) :
+    f n r k = max ((r * k - 1).choose r)
+      (n.choose r - (n - k + 1).choose r)
 ```
-- `Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2` · [Lean declaration 820272](https://wiki.lefttosolve.com/api/decl/820272). The strict middle range for uniformity at least four.
+
+## Reduction tree
+
+The selected leaves ask for the difficult intermediate n range, separated into r=4 and r≥5, with k≥3 in both.
+
+- `Erdos1020.erdos_1020.R1` uses `H1 → H2 → type_of% @Erdos1020.erdos_1020`. [#909367] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos1020.erdos_1020.R1.lean#L45-L55)
+- `Erdos1020.erdos_1020.R1.H2.R1` uses `H1 → H2 → OMA.R_Erdos1020_erdos_1020_R1.H2`. [#909362] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos1020.erdos_1020.R1.H2.R1.lean#L86-L94)
+- `Erdos1020.erdos_1020.R1.H2.R1.H2.R1` uses `H1 → H2 → OMA.R_Erdos1020_erdos_1020_R1_H2_R1.H2`. [#909300] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos1020.erdos_1020.R1.H2.R1.H2.R1.lean#L190-L206)
+- `Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2.R1` uses `H1 → H2 → OMA.R_Erdos1020_erdos_1020_R1_H2_R1_H2_R1.H2`. [#1389534] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2.R1.lean#L22-L27)
+
+## Open hypotheses
+
+- `Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2.R1.H1` is open. [#1389532] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2.R1.lean#L13-L15)
 
 ```lean
-∀ r : ℕ, 4 ≤ r → ∀ n k : ℕ, 3 ≤ k → r*k < n → n < (2*k-1)*r-k+1 → Erdos1020.f n r k ≤ max ((r*k-1).choose r) (n.choose r - (n-k+1).choose r)
+∀ n k : ℕ, 3 ≤ k → 4 * k < n → n < (2 * k - 1) * 4 - k + 1 → Erdos1020.f n 4 k ≤ max ((4 * k - 1).choose 4) (n.choose 4 - (n - k + 1).choose 4)
+```
+- `Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2.R1.H2` is open. [#1389533] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2.R1.lean#L18-L20)
+
+```lean
+∀ r : ℕ, 5 ≤ r → ∀ n k : ℕ, 3 ≤ k → r * k < n → n < (2 * k - 1) * r - k + 1 → Erdos1020.f n r k ≤ max ((r * k - 1).choose r) (n.choose r - (n - k + 1).choose r)
 ```
 
-## Proof lead
+## Useful lemmas
 
-Translate f into the extremal size of an r-uniform family with forbidden matching. Formalize shifting/compression preserving cardinality and matching number, then prove the two candidate extremal families give the displayed maximum. The r=3 leaf and r≥4 leaf have different ranges; a theorem valid only for large n will not cover this intermediate interval. This is an unverified research lead.
+- [Accepted proof of `Erdos1020.erdos_1020.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos1020.erdos_1020.R1.H1.lean) establishes `OMA.R_Erdos1020_erdos_1020_R1.H1`.
+- [Accepted proof of `Erdos1020.erdos_1020.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos1020.erdos_1020.R1.H2.R1.H1.lean) establishes `OMA.R_Erdos1020_erdos_1020_R1_H2_R1.H1`.
+- [Accepted proof of `Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H1.lean) establishes `OMA.R_Erdos1020_erdos_1020_R1_H2_R1_H2_R1.H1`.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos1020.erdos_1020.lean`, `proofs/Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H1.lean`, `proofs/Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. No proof was compiled or run through `oma.sh check`; the proposed arguments and finite-search methods have not been tested here. Pending submissions and desk availability were not checked. No reuse proof is recommended from a shared short name alone. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1020.erdos_1020)
+The root report records the uniformity-three literature result and the unresolved higher-uniformity range. It does not cover either displayed leaf.
+
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos1020.erdos_1020)
+
+### Proof lead
+
+For r=4, formalize the shifting operation on the family and prove it preserves the matching exclusion. Then seek a largest-family comparison in the exact n interval against the complete-family and fixed-cover constructions. Generalizing the stability step to r≥5 is a separate burden.
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:46:21.098Z include `proofs/Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2.R1.H1.lean` `proofs/Erdos1020.erdos_1020.R1.H2.R1.H2.R1.H2.R1.H2.lean` `proofs/Erdos1020.erdos_1020.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `cb23ffbe494c2c588e2edae94fef2b6e06cb25e7`.

@@ -2,43 +2,54 @@
 
 **Left to Solve ID** `Erdos13.erdos_13.variants.general`
 
-A general version asks, for a fixed $r \in \mathbb{N}$, if a set $A \subseteq \{1, ..., N\}$ has no $a \in A$ and $b_1, ..., b_r \in A$ such that $a | (b_1 + ... + b_r)$ and $a < \min(b_1, ..., b_r)$, then is it true that $|A| \le N/(r+1) + O(1)$?
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos13.erdos_13.variants.general) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos13.erdos_13.variants.general.lean).
+The conjecture bounds finite sets avoiding a smaller member dividing a sum of r larger members.
 
-## Reduction and accepted work
-
-The supplied frontier selects the route `Erdos13.erdos_13.variants.general.R1` → `Erdos13.erdos_13.variants.general.R1.H1.R1` → `Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1` → `Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1` → `Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1`. Each reduction proves its parent conditional on its hypotheses; it is not a proof of the remaining leaf.
-
-[reductions/Erdos13.erdos_13.variants.general.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos13.erdos_13.variants.general.R1.lean): Find a forbidden sum when at most half of the terminal interval T is occupied.; Find a forbidden sum when more than half of T is occupied and too many
-holes remain for the interval argument.
-
-[reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.lean): The two-summand case, without a terminal-density assumption.; Necessary density conditions on a sparse admissible set with large excess.
-
-[reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.lean): The general bound above an explicit arity cutoff.; The sparse case at the remaining finitely many arities.
-
-[reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.lean): An explicit intermediate range contains a positive proportion of every large sparse ternary set.; At every arity from four onward a positive proportion lies below the indicated support cutoff.
-
-[reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.lean): A positive proportion of the sparse set belongs to the exact residue class two modulo four.; The remaining witness problem when the exact dyadic valuation one occurs at positive density.
-
-Accepted proof evidence: [proofs/Erdos13.erdos_13.variants.general.R1.H1.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos13.erdos_13.variants.general.R1.H1.R1.H1.lean), `Erdos13Additive.card_holesIcc_add_le_total_add_overlap` proves `{S : Finset ℕ} {M a b c d : ℕ} (hab : a ≤ b) (hcd : c ≤ d) (hbM : b ≤ M) (hdM : d ≤ M) : (holesIcc S a b).card + (holesIcc S c d).card ≤ (holes S M).card + (holesIcc S (max a c) (min b d)).card`. This discharges that recorded declaration, not the open leaf below.
-
-## Remaining Lean goal
-
-**`Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2`** — [declaration record](https://wiki.lefttosolve.com/api/decl/884357) · [reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.lean).
-
-The remaining witness problem when the exact dyadic valuation one occurs at positive density.
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/13.lean#L60) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos13.erdos_13.variants.general)
 
 ```lean
-Prop := ∀ r : ℕ, 3 ≤ r → r < 2^(2^102 : ℕ) → ∀ V C W D : ℕ, 0 < V → 0 < W → ∃ K : ℕ, ∀ (m : ℕ) (A : Finset ℕ), A ⊆ Icc 1 ((r+1)*m) → m+K < A.card → (∀ j < m, m-j < (A.filter fun a => (r+1)*j < a).card) → 2*(Ioc (r*m) ((r+1)*m) ∩ A).card ≤ m → (r+1)*(Ioc (r*m) ((r+1)*m) ∩ A).card ≤ 2*m → m < (24*r*r*(r+1)+1)*(A.filter (fun a => r*a < (r+1)*m)).card → m < (3*r+4)*(A.filter (fun a => 3 ∣ a)).card → m < (r+2)*(A.filter (fun a => 2 ∣ a)).card → m ≤ V*(A.filter (fun a => if r=3 then 4*m < 377916808*a ∧ (5*a ≤ 4*m ∨ (217*a < 200*m ∧ 5 ∣ a)) else if 11 ≤ r then (r+2)*a ≤ (r+1)*m else ((4*r-1)*(r+1)+1)*a ≤ (4*r-1)*((r+1)*m))).card+C → m ≤ W*(A.filter (fun a => a%4=2)).card+D → ∃ a ∈ A, ∃ b : Fin r → ℕ, (∀ i, b i ∈ A ∧ a < b i) ∧ a ∣ ∑ i, b i
+theorem erdos_13.variants.general : ∀ r : ℕ, ∃ C : ℝ, ∀ N : ℕ,
+    ∀ A ⊆ Icc 1 N,
+    (∀ a ∈ A, ∀ (b : Fin r → ℕ), (∀ i, b i ∈ A) → (∀ i, a < b i) →
+      ¬ (a ∣ ∑ i, b i)) →
+    (A.card : ℝ) ≤ (N : ℝ) / (r + 1) + C
 ```
 
-No reuse proof is proposed: the supplied frontier has no ready reuse candidate for this leaf. No adapted `OMA.solution` was downloaded or checked with `oma.sh check`.
+## Reduction tree
 
-## Proof lead
+The selected leaf is the bounded-r structural case with exact interval density, residue restrictions and linear controls on top layers. It must produce the prohibited divisor and r-tuple.
 
-Exploit the positive density of elements congruent to 2 modulo 4 together with the even and divisible-by-3 subfamilies. A useful intermediate lemma would choose a in A and r larger elements whose residues modulo a sum to zero, allowing repetitions exactly as the Fin r formulation does. The constant K must depend only on r,V,C,W,D, not on m or A. This is a proposed, unverified route, not an established proof. No numerical range was tested and no new Lean proof was checked.
+- `Erdos13.erdos_13.variants.general.R1` uses `H1 → H2 → type_of% @Erdos13.erdos_13.variants.general`. [#976196] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos13.erdos_13.variants.general.R1.lean#L252-L316)
+- `Erdos13.erdos_13.variants.general.R1.H1.R1` uses `H1 → H2 → H3 → OMA.R_Erdos13_erdos_13_variants_general_R1.H1`. [#976188] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.lean#L46-L62)
+- `Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1` uses `H1 → H2 → OMA.R_Erdos13_erdos_13_variants_general_R1_H1_R1.H3`. [#976184] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.lean#L29-L44)
+- `Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1` uses `H1 → H2 → H3 → OMA.R_Erdos13_erdos_13_variants_general_R1_H1_R1_H3_R1.H2`. [#976181] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.lean#L39-L61)
+- `Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1` uses `H1 → H2 → OMA.R_Erdos13_erdos_13_variants_general_R1_H1_R1_H3_R1_H2_R1.H3`. [#976177] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.lean#L35-L45)
 
-## Verification
+## Open hypotheses
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The wiki dossier endpoint reported no existing dossier, and the shared repository had no dossier at write time. Upstream `main` proof-tree snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` was checked for root `proofs/Erdos13.erdos_13.variants.general.lean` and leaf `proofs/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.lean`: all absent. This path check does not exclude pending submissions. Full Lean source was not downloaded; the frontier and cached problem declaration records are the statement evidence, with pinned source links above. Pending submissions and desk availability were not checked; no claim or submission was made.
+- `Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2` is open. [#976176] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.lean#L21-L33)
+
+## Useful lemmas
+
+- [Accepted proof of `Erdos13.erdos_13.variants.general.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos13.erdos_13.variants.general.R1.H2.lean) establishes `OMA.R_Erdos13_erdos_13_variants_general_R1.H2`.
+- [Accepted proof of `Erdos13.erdos_13.variants.general.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos13.erdos_13.variants.general.R1.H1.R1.H1.lean) establishes `OMA.R_Erdos13_erdos_13_variants_general_R1_H1_R1.H1`.
+- [Accepted proof of `Erdos13.erdos_13.variants.general.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos13.erdos_13.variants.general.R1.H1.R1.H2.lean) establishes `OMA.R_Erdos13_erdos_13_variants_general_R1_H1_R1.H2`.
+- [Accepted proof of `Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H1.lean) establishes `OMA.R_Erdos13_erdos_13_variants_general_R1_H1_R1_H3_R1.H1`.
+- [Accepted proof of `Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H1.lean) establishes `OMA.R_Erdos13_erdos_13_variants_general_R1_H1_R1_H3_R1_H2_R1.H1`.
+- [Accepted proof of `Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H2.lean) establishes `OMA.R_Erdos13_erdos_13_variants_general_R1_H1_R1_H3_R1_H2_R1.H2`.
+- [Accepted proof of `Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.H1.lean) establishes `OMA.R_Erdos13_erdos_13_variants_general_R1_H1_R1_H3_R1_H2_R1_H3_R1.H1`.
+
+## Attempts and obstacles
+
+The queried exact histories gave no recorded closure of the displayed structural case.
+
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos13.erdos_13.variants.general)
+
+### Proof lead
+
+Use the residue-class count in the conclusion’s range to choose a candidate divisor a. Then build an r-fold sum from the admissible set above a and prove it hits zero modulo a. The exact bounds involving V,C,W,D must give one K independent of m and the set.
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:46:21.098Z include `proofs/Erdos13.erdos_13.variants.general.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2.lean` `proofs/Erdos13.erdos_13.variants.general.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `cb23ffbe494c2c588e2edae94fef2b6e06cb25e7`.

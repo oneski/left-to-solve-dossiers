@@ -2,33 +2,49 @@
 
 **Left to Solve ID** `Erdos241.erdos_241`
 
-The problem asks whether the largest size f(N) of a subset of {1,…,N} with unique unordered three-term sums is asymptotic to N^(1/3). The leaf isolates sets not confined to a short subinterval.
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos241.erdos_241) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos241.erdos_241.lean)
+The conjecture predicts that the largest 3-Sidon set in [1,N] has size asymptotic to the cube root of N.
 
-## Reduction and accepted work
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/241.lean#L64) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos241.erdos_241)
 
-The selected frontier route is [`Erdos241.erdos_241.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos241.erdos_241.R1.lean) → [`Erdos241.erdos_241.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos241.erdos_241.R1.H2.R1.lean). Each reduction derives its parent from its hypotheses; these are conditional implications, not proofs of the open leaf.
+```lean
+theorem erdos_241 :
+    (fun N ↦ (f N 3 : ℝ)) ~[atTop] (fun N ↦ (N : ℝ) ^ ((1 : ℝ) / 3))
+```
 
-- Accepted indexed proof [`Erdos241.erdos_241.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos241.erdos_241.R1.H1.lean) closes that named sibling obligation; its indexed conclusion is `(fun x : ℝ ↦ x.sqrt * x.log) =o[atTop] _root_.id`. It does not close the remaining leaf below.
-- Accepted indexed proof [`Erdos241.erdos_241.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos241.erdos_241.R1.H2.R1.H1.lean) closes that named sibling obligation; its indexed conclusion is `Prop := ∀ (A : Finset ℕ) (L d : ℕ), A ⊆ Icc L (L + d) → (∀ u v : Multiset ℕ, u.card = 3 → v.card = 3 → (∀ x ∈ u, x ∈ A) → (∀ x ∈ v, x ∈ A) → u.sum = v.sum → u = v) → A.card ^ 3 ≤ 18 * d + 6`. It does not close the remaining leaf below.
+## Reduction tree
 
-## Remaining Lean goal
+The leaf fixes the nonconcentrated case, where the set is in no interval of length N/32. Its distinctness condition covers equal sums of three-element multisets, including repeated elements.
 
-For all large N, every B₃ subset of [1,N] not contained in an interval of length N/32 has cardinality at most (1+ε(N))N^(1/3), for one uniform nonnegative ε tending to zero.
+- `Erdos241.erdos_241.R1` uses `H1 → H2 → type_of% @Erdos241.erdos_241`. [#990401] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos241.erdos_241.R1.lean#L25-L38)
+- `Erdos241.erdos_241.R1.H2.R1` uses `H1 → H2 → OMA.R_Erdos241_erdos_241_R1.H2`. [#990398] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos241.erdos_241.R1.H2.R1.lean#L22-L49)
 
-Open leaf: [`Erdos241.erdos_241.R1.H2.R1.H2`](https://wiki.lefttosolve.com/api/decl/897760) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos241.erdos_241.R1.H2.R1.lean).
+## Open hypotheses
+
+- `Erdos241.erdos_241.R1.H2.R1.H2` is open. [#990397] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos241.erdos_241.R1.H2.R1.lean#L14-L20)
 
 ```lean
 ∃ ε : ℕ → ℝ, ε =o[atTop] (fun _ ↦ (1 : ℝ)) ∧ (∀ N, 0 ≤ ε N) ∧ ∀ᶠ N : ℕ in atTop, ∀ A : Finset ℕ, A ⊆ Icc 1 N → (∀ u v : Multiset ℕ, u.card = 3 → v.card = 3 → (∀ x ∈ u, x ∈ A) → (∀ x ∈ v, x ∈ A) → u.sum = v.sum → u = v) → (¬ ∃ L : ℕ, A ⊆ Icc L (L + N / 32)) → (A.card : ℝ) ≤ (1 + ε N) * (N : ℝ) ^ ((1 : ℝ) / 3)
 ```
 
-The displayed quantifiers and side conditions are part of the obligation. Definitions and namespace context must be taken from the linked declaration/source. The frontier marks no ready reuse proof for this leaf; no downloaded `OMA.solution` is proposed and `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+- [Accepted proof of `Erdos241.erdos_241.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos241.erdos_241.R1.H1.lean) establishes `OMA.R_Erdos241_erdos_241_R1.H1`.
+- [Accepted proof of `Erdos241.erdos_241.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos241.erdos_241.R1.H2.R1.H1.lean) establishes `OMA.R_Erdos241_erdos_241_R1_H2_R1.H1`.
 
-Prove a stability estimate for B₃ sets: a set violating the (1+ε)N^(1/3) bound must lie in an interval of length N/32. The required error is uniform over A and tends to zero. This is a proposed, unverified route; no computation or Lean proof was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+The surfaced report concerns an earlier exact PR for the separate generalization ID. The exact queries supplied no gap report for the nonconcentrated 3-Sidon branch.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki problem and dossier endpoints were fetched; no existing wiki dossier was returned. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` was checked for exact paths `proofs/Erdos241.erdos_241.lean` and `proofs/Erdos241.erdos_241.R1.H2.R1.H2.lean`: all absent. This is a path-presence check, not a source compilation or an exhaustive search of alternate proof routes. The root catalog statement and pinned leaf declaration above are the statement evidence; full reduction sources were not downloaded. Pending submissions and desk availability were not checked.
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos241.erdos_241)
+
+### Proof lead
+
+Formalize the exact multiplicity-sensitive injection from multisets of three elements to their sums. Then seek a count with coefficient 1+o(1) using the nonconcentration assumption, since a bound from the entire interval of possible sums only gives a coarser constant.
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:30:56.938Z include `proofs/Erdos241.erdos_241.R1.H2.R1.H2.lean` `proofs/Erdos241.erdos_241.lean`. No new Lean proof or computation was run.
+
+At resubmission, the wiki index was `df2f84311089e48341b6b83fdcdb3197eba3479e`. The displayed frontier and cited declaration identities and statuses were rechecked against that revision. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.

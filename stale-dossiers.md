@@ -12,18 +12,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 470 — odd weird 10 pow 21
 
-### [Erdos19.erdos_19](https://wiki.lefttosolve.com/api/task/Erdos19.erdos_19)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 19
-
-### [LonelyRunnerConjecture.lonely_runner_conjecture](https://wiki.lefttosolve.com/api/task/LonelyRunnerConjecture.lonely_runner_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lonely runner conjecture
-
 ### [mo-234062](https://wiki.lefttosolve.com/api/task/mo-234062)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -35,12 +23,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The even case (Bryant–Horsley–Pettersson 2014).
-
-### [Erdos128.erdos_128](https://wiki.lefttosolve.com/api/task/Erdos128.erdos_128)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 128
 
 ### [Erdos114.erdos_114](https://wiki.lefttosolve.com/api/task/Erdos114.erdos_114)
 
@@ -60,77 +42,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 827 — n five le
 
-### [OeisA247824.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA247824.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Least $m$ such that $m + n$ divides $\mathrm{prime}(m) + \mathrm{prime}(n)$ — conjecture 2
-
-### [Erdos1029.erdos_1029](https://wiki.lefttosolve.com/api/task/Erdos1029.erdos_1029)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1029
-
-### [Arxiv.2610.08796.exists_isPolyTime_bayesNash](https://wiki.lefttosolve.com/api/task/Arxiv.2610.08796.exists_isPolyTime_bayesNash)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Computing Bayes–Nash equilibria in Bayesian simple security games
-
-### [Erdos30.erdos_30](https://wiki.lefttosolve.com/api/task/Erdos30.erdos_30)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 30
-
 ### [OeisA63880.mod_216_of_a](https://wiki.lefttosolve.com/api/task/OeisA63880.mod_216_of_a)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Conjectures associated with A063880 — mod 216 of a
-
-### [Erdos13.erdos_13.variants.general](https://wiki.lefttosolve.com/api/task/Erdos13.erdos_13.variants.general)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 13 — general
-
-### [OeisA287616.conjecture](https://wiki.lefttosolve.com/api/task/OeisA287616.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zhi-Wei Sun's Conjecture (A287616)
-
-### [Arxiv.2607.06396.alon_tarsi_short_cycle_cover](https://wiki.lefttosolve.com/api/task/Arxiv.2607.06396.alon_tarsi_short_cycle_cover)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjecture 4 (Alon-Tarsi, 1985), simple-graph specialization.
-
-### [Green14.W_3_16](https://wiki.lefttosolve.com/api/task/Green14.W_3_16)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 14 — W 3 16
-
-### [Hilbert5.hilbert_fifth_problem](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_fifth_problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hilbert's fifth problem
-
-### [oeis-a087705](https://wiki.lefttosolve.com/api/task/oeis-a087705)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A087705: x ↦ (5/3)⌊x⌋ reaches a larger integer
-
-### [oeis-a284760](https://wiki.lefttosolve.com/api/task/oeis-a284760)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A284760: a(n) = Sum_{i=1..n-1}(i^(n-2)) mod n^4.
 
 ### [RiemannHypothesis.lagarias_criterion](https://wiki.lefttosolve.com/api/task/RiemannHypothesis.lagarias_criterion)
 
@@ -143,42 +59,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 10 — gallagher
-
-### [GracefulLabeling.graceful_tree_conjecture](https://wiki.lefttosolve.com/api/task/GracefulLabeling.graceful_tree_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Graceful Tree Conjecture (Ringel–Kotzig conjecture)
-
-### [opg-a-nowhere-zero-point-in-a-linear-mapping](https://wiki.lefttosolve.com/api/task/opg-a-nowhere-zero-point-in-a-linear-mapping)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A nowhere-zero point in a linear mapping
-
-### [oeis-a121571](https://wiki.lefttosolve.com/api/task/oeis-a121571)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A121571: sums of fourth powers of distinct primes
-
-### [opg-behzads-conjecture](https://wiki.lefttosolve.com/api/task/opg-behzads-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Total Colouring Conjecture (Behzad)
-
-### [Erdos1020.erdos_1020](https://wiki.lefttosolve.com/api/task/Erdos1020.erdos_1020)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1020
-
-### [Erdos414.erdos_414](https://wiki.lefttosolve.com/api/task/Erdos414.erdos_414)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 414
 
 ### [arxiv-2509.07792](https://wiki.lefttosolve.com/api/task/arxiv-2509.07792)
 
@@ -264,47 +144,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Fibonacci totients and Sophie Germain primes: the converse conjecture
 
-### [Constant14.c14_le_748](https://wiki.lefttosolve.com/api/task/Constant14.c14_le_748)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tao's Optimization Constant 14 / Smallest $n$ for which the value of $BB(n)$ is undecidable — c14 le 748
-
 ### [Erdos17.erdos_17](https://wiki.lefttosolve.com/api/task/Erdos17.erdos_17)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 17.
 
-### [Erdos210.erdos_210.variants.green_tao_odd](https://wiki.lefttosolve.com/api/task/Erdos210.erdos_210.variants.green_tao_odd)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 210 — green tao odd
-
-### [Erdos241.erdos_241](https://wiki.lefttosolve.com/api/task/Erdos241.erdos_241)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 241
-
 ### [Erdos409.erdos_409.variants.sigma_prime_termination](https://wiki.lefttosolve.com/api/task/Erdos409.erdos_409.variants.sigma_prime_termination)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 409 — sigma prime termination
-
-### [Erdos78.erdos_78](https://wiki.lefttosolve.com/api/task/Erdos78.erdos_78)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 78
-
-### [Kakeya.kakeya_set_conjecture](https://wiki.lefttosolve.com/api/task/Kakeya.kakeya_set_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kakeya problem — kakeya set conjecture
 
 <!-- Page 2 of 20 -->
 

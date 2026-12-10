@@ -2,28 +2,50 @@
 
 **Left to Solve ID** `Hilbert5.hilbert_fifth_problem`
 
-**Hilbert's fifth problem** (Gleason–Montgomery–Zippin, 1952): every Hausdorff topological
-group modeled on a finite-dimensional Euclidean space is continuously isomorphic to a real-analytic
-Lie group. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/HilbertProblems/5.lean#L146) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Hilbert5.hilbert_fifth_problem)
+## Summary
 
-## Reduction and accepted work
+The formal statement asks for a Lie group presentation for a Hausdorff topological group charted on finite-dimensional Euclidean space.
 
-The selected conditional route is listed below. Proved local lemmas include [OMA.R_Hilbert5_hilbert_fifth_problem_R1_H1_R1_H2_R1.hasFDerivAt_diag_of_unit](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Hilbert5.hilbert_fifth_problem.R1.H1.R1.H2.R1.lean#L39-L71): If `F (u, x₀) = u` and `F (x₀, v) = v` near `x₀` and `F` is differentiable at `(x₀, x₀)`, then `u ↦ F (u, u)` has derivative `2 • id` at `x₀`; [OMA.R_Hilbert5_hilbert_fifth_problem_R1_H1_R1_H2_R1.expand_of_hasFDerivAt_two](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Hilbert5.hilbert_fifth_problem.R1.H1.R1.H2.R1.lean#L74-L88): A map with derivative `2 • id` at `x₀` expands distances to `x₀` by `3 / 2` near `x₀`; [OMA.R_Hilbert5_hilbert_fifth_problem_R1_H1_R1_H2_R1.chart_mul_differentiableAt](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Hilbert5.hilbert_fifth_problem.R1.H1.R1.H2.R1.lean#L91-L103): In the chart at `1`, multiplication of a Lie group is differentiable at `(φ 1, φ 1)` . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Hilbert5.hilbert_fifth_problem.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Hilbert5.hilbert_fifth_problem.R1.H1.R1.lean) → [R1.H1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Hilbert5.hilbert_fifth_problem.R1.H1.R1.H2.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Hilbert5.hilbert_fifth_problem.R1.H2.R1.lean)
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/HilbertProblems/5.lean#L146) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Hilbert5.hilbert_fifth_problem)
 
-Accepted proof files on this route include [R1.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Hilbert5.hilbert_fifth_problem.R1.H1.R1.H2.R1.H1.lean), [R1.H1.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Hilbert5.hilbert_fifth_problem.R1.H1.R1.H2.R1.H2.lean), [R1.H1.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Hilbert5.hilbert_fifth_problem.R1.H1.R1.H3.lean), [R1.H2.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Hilbert5.hilbert_fifth_problem.R1.H2.R1.H3.lean), [R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Hilbert5.hilbert_fifth_problem.R1.H3.lean).
+```lean
+theorem hilbert_fifth_problem
+    [IsTopologicalGroup G] [T2Space G]
+    [ChartedSpace (EuclideanSpace ℝ (Fin n)) G] :
+    Nonempty (LieGroupPresentation G n)
+```
 
-## Remaining Lean goal
+## Reduction tree
 
-The first leaf asks for arbitrarily small compact normal kernels with Lie quotients, together with closure of that property under intersecting two kernels. The NSS branch asks first for local coordinates taking lines to local one-parameter subgroups, then for analytic multiplication on a smaller coordinate ball. All leaves assume a connected Hausdorff topological group with finite-dimensional Euclidean charts.
+The remaining inputs concern intersections of compact normal kernels with Lie quotients, a local linear one-parameter chart in the no-small-subgroups case, and local smoothness of the multiplication operation in such a chart.
 
-- `Hilbert5.hilbert_fifth_problem.R1.H1.R1.H1` · [Lean declaration 930756](https://wiki.lefttosolve.com/api/decl/930756).
-- `Hilbert5.hilbert_fifth_problem.R1.H2.R1.H1` · [Lean declaration 930778](https://wiki.lefttosolve.com/api/decl/930778).
-- `Hilbert5.hilbert_fifth_problem.R1.H2.R1.H2` · [Lean declaration 930779](https://wiki.lefttosolve.com/api/decl/930779).
+- `Hilbert5.hilbert_fifth_problem.R1` uses `H1 → H2 → H3 → type_of% @Hilbert5.hilbert_fifth_problem`. [#1027840] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Hilbert5.hilbert_fifth_problem.R1.lean#L274-L577)
+- `Hilbert5.hilbert_fifth_problem.R1.H1.R1` uses `H1 → H2 → H3 → OMA.R_Hilbert5_hilbert_fifth_problem_R1.H1`. [#1027791] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Hilbert5.hilbert_fifth_problem.R1.H1.R1.lean#L145-L247)
+- `Hilbert5.hilbert_fifth_problem.R1.H2.R1` uses `H1 → H2 → H3 → OMA.R_Hilbert5_hilbert_fifth_problem_R1.H2`. [#1027813] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Hilbert5.hilbert_fifth_problem.R1.H2.R1.lean#L141-L412)
 
-## Proof lead
+## Open hypotheses
 
-For the compact-kernel leaf establish both existence of arbitrarily small compact normal kernels and compatibility under intersections. The NSS branch needs local one-parameter coordinates, then analytic multiplication on a smaller ball. A concrete bridge is construction of the local exponential map with the stated additive-on-lines identity. This is an unverified research lead.
+- `Hilbert5.hilbert_fifth_problem.R1.H1.R1.H1` is open. [#1027788] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Hilbert5.hilbert_fifth_problem.R1.H1.R1.lean#L102-L112)
+- `Hilbert5.hilbert_fifth_problem.R1.H2.R1.H1` is open. [#1027810] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Hilbert5.hilbert_fifth_problem.R1.H2.R1.lean#L98-L106)
+- `Hilbert5.hilbert_fifth_problem.R1.H2.R1.H2` is open. [#1027811] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Hilbert5.hilbert_fifth_problem.R1.H2.R1.lean#L115-L128)
 
-## Verification
+## Useful lemmas
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Hilbert5.hilbert_fifth_problem.lean`, `proofs/Hilbert5.hilbert_fifth_problem.R1.H1.R1.H1.lean`, `proofs/Hilbert5.hilbert_fifth_problem.R1.H2.R1.H1.lean`, `proofs/Hilbert5.hilbert_fifth_problem.R1.H2.R1.H2.lean`. The checks use the indexed declarations and exact proof paths in the supplied upstream tree snapshot; full source files were not downloaded. The problem response exposed 100 of 223 declarations; the exact remaining-leaf links come from the supplied frontier record. Pending submissions and desk availability were not checked. No reuse proof is proposed and oma.sh check was not run. [Frontier](https://wiki.lefttosolve.com/api/frontier/Hilbert5.hilbert_fifth_problem)
+- [Accepted proof of `Hilbert5.hilbert_fifth_problem.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Hilbert5.hilbert_fifth_problem.R1.H3.lean) establishes `OMA.R_Hilbert5_hilbert_fifth_problem_R1.H3`.
+- [Accepted proof of `Hilbert5.hilbert_fifth_problem.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Hilbert5.hilbert_fifth_problem.R1.H1.R1.H2.lean) establishes `OMA.R_Hilbert5_hilbert_fifth_problem_R1_H1_R1.H2`.
+- [Accepted proof of `Hilbert5.hilbert_fifth_problem.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Hilbert5.hilbert_fifth_problem.R1.H1.R1.H3.lean) establishes `OMA.R_Hilbert5_hilbert_fifth_problem_R1_H1_R1.H3`.
+- [Accepted proof of `Hilbert5.hilbert_fifth_problem.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Hilbert5.hilbert_fifth_problem.R1.H2.R1.H3.lean) establishes `OMA.R_Hilbert5_hilbert_fifth_problem_R1_H2_R1.H3`.
+
+## Attempts and obstacles
+
+The queried exact histories did not report a discharge for the three displayed local Lie-group steps.
+
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=Hilbert5.hilbert_fifth_problem)
+
+### Proof lead
+
+For the quotient-intersection input, construct the diagonal homomorphism into the two Lie quotients and identify its kernel and image; then formalize the closed-subgroup and dimension comparison. Separately match the local chart identities to the smoothness statement on a smaller product ball.
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:46:21.098Z include `proofs/Hilbert5.hilbert_fifth_problem.R1.H1.R1.H1.lean` `proofs/Hilbert5.hilbert_fifth_problem.R1.H2.R1.H1.lean` `proofs/Hilbert5.hilbert_fifth_problem.R1.H2.R1.H2.lean` `proofs/Hilbert5.hilbert_fifth_problem.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `cb23ffbe494c2c588e2edae94fef2b6e06cb25e7`.

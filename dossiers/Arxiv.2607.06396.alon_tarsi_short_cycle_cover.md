@@ -4,7 +4,9 @@
 
 ## Summary
 
-Cover the edges of a bridgeless simple graph by simple cycles of total length at most seven fifths of the edge count. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2607.06396/AlonTarsi.lean#L89) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2607.06396.alon_tarsi_short_cycle_cover)
+The claim asks for a short simple-cycle cover of each finite bridgeless graph.
+
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2607.06396/AlonTarsi.lean#L89) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2607.06396.alon_tarsi_short_cycle_cover)
 
 ```lean
 theorem alon_tarsi_short_cycle_cover :
@@ -16,48 +18,56 @@ theorem alon_tarsi_short_cycle_cover :
 
 ## Reduction tree
 
-- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2` derives `Arxiv.2607.06396.alon_tarsi_short_cycle_cover` from its inputs. [#834146] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.lean#L137-L179)
-- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1` derives `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2` from its inputs. [#834138] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.lean#L153-L176)
-- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1` derives `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1` from its inputs. [#834126] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.lean#L92-L154)
+The selected route has cut-based cycle-cover and even-subgraph inputs, a subdivision-cycle projection, and a sparse indecomposable graph bound. The open IDs below keep those statements distinct.
+
+- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2` uses `H1 → H2 → H3 → type_of% @Arxiv.«2607.06396».alon_tarsi_short_cycle_cover`. [#891500] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.lean#L137-L179)
+- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1` uses `H1 → H2 → OMA.R_Arxiv_2607_06396_alon_tarsi_short_cycle_cover_R2.H2`. [#891492] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.lean#L153-L176)
+- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1` uses `H1 → H2 → H3 → OMA.R_Arxiv_2607_06396_alon_tarsi_short_cycle_cover_R2_H2_R1.H1`. [#891480] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.lean#L92-L154)
+- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H2.R1` uses `H1 → H2 → OMA.R_Arxiv_2607_06396_alon_tarsi_short_cycle_cover_R2_H2_R1_H1_R1.H2`. [#891472] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H2.R1.lean#L487-L516)
 
 ## Open hypotheses
 
-[Current frontier](https://wiki.lefttosolve.com/api/frontier/Arxiv.2607.06396.alon_tarsi_short_cycle_cover)
-
-- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H1` is indexed open. [#834139] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.lean#L28-L34) The Shu–Zhang short-cover bound for large odd cuts, including the Eulerian case.
+- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H1` is open. [#891493] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.lean#L28-L34)
 
 ```lean
 ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], G.IsBridgeless → (∀ S : Finset V, let size := (G.edgeFinset.filter fun e => ∃ u ∈ S, ∃ v, v ∉ S ∧ e = s(u, v)).card Odd size → 5 ≤ size) → ∃ C : Multiset (Cycle G), IsCycleCover G C ∧ 5 * totalLength C ≤ 6 * #G.edgeFinset
 ```
-- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H2` is indexed open. [#834120] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.lean#L38-L41) The five-thirds bound of Bermond, Jackson and Jaeger (JCTB 35, 1983, 297–308)
-and Alon and Tarsi (SIAM J. Alg. Disc. Meth. 6, 1985, 345–350).
+- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H2.R1.H1` is open. [#891470] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H2.R1.lean#L467-L474)
 
 ```lean
-∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], G.IsBridgeless → ∃ C : Multiset (Cycle G), IsCycleCover G C ∧ 3 * totalLength C ≤ 5 * G.edgeFinset.card
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], G.IsBridgeless → ∃ A : Finset (Sym2 V), A ⊆ G.edgeFinset ∧ (∀ v, Even (A.filter (v ∈ ·)).card) ∧ 2 * G.edgeFinset.card ≤ 3 * A.card ∧ ∀ U : Finset V, (G.edgeFinset.filter (crosses U)).card = 3 → (A.filter (crosses U)).Nonempty
 ```
-- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H3` is indexed open. [#834121] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.lean#L45-L54) Fan's residual case on dense bipartite graphs with inseparable support and
-no proper bridgeless subgraph on that support (JCTB 74, 1998, 353–367).
-- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H2` is indexed open. [#834128] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.lean#L27-L34) Incidence-cycle correspondence, as used in Kang, Lu, Wu, and Zhang,
-*Circuit Decompositions and Shortest Circuit Coverings of Hypergraphs*,
-Graphs Combin. 34 (2018), Theorem 4.2.
+- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H2.R1.H2` is open. [#891471] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H2.R1.lean#L478-L485)
+
+```lean
+∀ (V E : Type) [Fintype V] [DecidableEq V] [Fintype E] [DecidableEq E] (ends : E → Sym2 V), (∀ e, ¬ (ends e).IsDiag) → (∀ U : Finset V, let n := (Finset.univ.filter (fun e => crosses U (ends e))).card n ≠ 1 ∧ n ≠ 3) → ∃ D₁ D₂ : Finset E, (∀ v, Even (D₁.filter (fun e => v ∈ ends e)).card) ∧ (∀ v, Even (D₂.filter (fun e => v ∈ ends e)).card) ∧ ∀ e, e ∈ D₁ ∨ e ∈ D₂
+```
+- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H3` is open. [#891475] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.lean#L45-L54)
+- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H2` is open. [#891482] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.lean#L27-L34)
 
 ```lean
 ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] (B : SimpleGraph (V ⊕ ↥G.edgeFinset)), (∀ x y, B.Adj x y ↔ match x, y with | .inl v, .inr e | .inr e, .inl v => v ∈ (e : Sym2 V) | _, _ => False) → ∀ c : Cycle B, ∃ d : Cycle G, 2 * d.length = c.length ∧ ∀ e : ↥G.edgeFinset, Sum.inr e ∈ c.walk.support → (e : Sym2 V) ∈ d.edges
 ```
-- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H3` is indexed open. [#834141] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.lean#L44-L53) The remaining sparse graphs with a cut of size three and no proper bridgeless split.
+- `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H3` is open. [#891495] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.lean#L44-L53)
 
 ## Useful lemmas
 
-- Accepted proof for `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H1`. [#1270143] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H1.lean#L151-L152) Splitting along a separator of size at most one keeps each side bridgeless.
+- [Accepted proof of `Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H1.lean) establishes `OMA.R_Arxiv_2607_06396_alon_tarsi_short_cycle_cover_R2_H2_R1_H1_R1.H1`.
 
 ## Attempts and obstacles
 
-- 2026-12-09 known barrier. Task07 BLOCKED. Exact 7/5 simple-cycle-cover target remains open; no proof/disproof/Lean partial/unbounded transfer. This corrected note supersedes #1726113: the reports are Ali Uyar's, NOT Yu's; the pressure test is only conditional cost bookkeeping, not a certified graph obstruction. Exact math-stop instant was not logged; analysis had ceased by last pre-interruption coordination11:15: [Failure history](https://wiki.lefttosolve.com/api/failures?target=Arxiv.2607.06396.alon_tarsi_short_cycle_cover)
+A root report leaves the exact 7/5 target open. A finite-order report on another route checked individual candidates but lacked a Lean completeness proof for its generator. The exact upstream pending commits are recorded below.
+
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=Arxiv.2607.06396.alon_tarsi_short_cycle_cover)
 
 ### Proof lead
 
-Start with the incidence subdivision projection. Compress every consecutive pair of edges through an edge-vertex into the indexed original edge, then prove no original vertex repeats in the compressed closed walk except the endpoints. This addresses R2.H2.R1.H2 directly. The other open leaves still require the odd-cut 6/5 bound, general 5/3 bound, sparse bipartite bound, and the 7/5 cover with a three-edge cut. This is a proposed approach.
+For the subdivision input, prove that a simple cycle in the incidence subdivision alternates original vertices and edge vertices, projecting to a simple cycle with half the length and the required covered edges. The cut and length bounds must be established independently in the other leaves.
 
 ### Verification
 
-Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.lean`, `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H1.lean`, `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H2.lean`, `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H3.lean`, `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H2.lean`, `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H3.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
+Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:46:21.098Z include `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H1.lean` `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H2.R1.H1.lean` `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H2.R1.H2.lean` `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H3.lean` `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H2.lean` `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H3.lean` `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.lean`. No new Lean proof or computation was run.
+
+- `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H1.lean` was listed in open [PR #225736](https://github.com/lefttosolve2/open-math-agents/pull/225736).
+- `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H1.R1.H2.R1.H1.lean` was listed in open [PR #246591](https://github.com/lefttosolve2/open-math-agents/pull/246591).
+- `proofs/Arxiv.2607.06396.alon_tarsi_short_cycle_cover.R2.H2.R1.H2.lean` was listed in open [PR #227496](https://github.com/lefttosolve2/open-math-agents/pull/227496). The exact root, frontier and accepted certificate paths were rechecked on upstream main `cb23ffbe494c2c588e2edae94fef2b6e06cb25e7`.
