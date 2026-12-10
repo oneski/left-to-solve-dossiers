@@ -986,18 +986,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 323 — ii
 
-### [Erdos409.erdos_409.variants.sigma_termination](https://wiki.lefttosolve.com/api/task/Erdos409.erdos_409.variants.sigma_termination)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 409 — sigma termination
-
-### [Erdos461.erdos_461](https://wiki.lefttosolve.com/api/task/Erdos461.erdos_461)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 461
-
 ### [Erdos517.erdos_517](https://wiki.lefttosolve.com/api/task/Erdos517.erdos_517)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1009,12 +997,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 567 (K33)
-
-### [Erdos644.erdos_644.parts.i](https://wiki.lefttosolve.com/api/task/Erdos644.erdos_644.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 644 — i
 
 ### [Erdos65.erdos_65.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos65.erdos_65.parts.ii)
 
@@ -1244,143 +1226,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A077028: Primes in every row of the rascal triangle except rows 0, 1, 6, 30, and 54
 
-### [oeis-a081169](https://wiki.lefttosolve.com/api/task/oeis-a081169)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A081169: Trajectories under the `3x - 1` map.
-
-### [oeis-a081391](https://wiki.lefttosolve.com/api/task/oeis-a081391)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A081391: Numbers k such that the central binomial coefficient C(2*k,k) has only one prime divisor whose exponent exceeds one.
-
-### [oeis-a083125](https://wiki.lefttosolve.com/api/task/oeis-a083125)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A083125: a(1) = 1, then the smallest number not occurring earlier such that the product of a pair of successive terms is a palindrome.
-
-### [oeis-a085053](https://wiki.lefttosolve.com/api/task/oeis-a085053)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A085053: Primes of the form `n * k + 1`
-
-### [oeis-a087200](https://wiki.lefttosolve.com/api/task/oeis-a087200)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a087200
-
-### [oeis-a092950](https://wiki.lefttosolve.com/api/task/oeis-a092950)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A092950: Beginning with n, add the next number, subtract the previous number and so on until one gets a prime, or 0 if no such prime is reached.
-
 ### [oeis-a099143](https://wiki.lefttosolve.com/api/task/oeis-a099143)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A099143: least k such that S(k) = S(k + n), S the Kempner function
-
-### [oeis-a101183](https://wiki.lefttosolve.com/api/task/oeis-a101183)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A101183: no term is zero
-
-### [oeis-a102084](https://wiki.lefttosolve.com/api/task/oeis-a102084)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A102084: a(1) = 0; for n>0, write 2n=p+q (p, q prime), p*q maximal; then a(n)=p*q (see A073046).
-
-### [oeis-a103794](https://wiki.lefttosolve.com/api/task/oeis-a103794)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A103794: Smallest number b such that b^prime(n) - (b - 1)^prime(n) is prime
-
-### [oeis-a131280](https://wiki.lefttosolve.com/api/task/oeis-a131280)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A131280: Sums of exactly 4 positive octahedral numbers A005900.
-
-### [oeis-a141822](https://wiki.lefttosolve.com/api/task/oeis-a141822)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A141822: Maximum term in the continued fraction of A141821(n)/n.
-
-### [oeis-a154258](https://wiki.lefttosolve.com/api/task/oeis-a154258)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A154258: Number of triples <p,s,t> such that p+F_s+(F_t)^2=n, where p is an odd prime, s and t are greater than one and the Fibonacci number F_s or F_t is odd.
-
-### [oeis-a154417](https://wiki.lefttosolve.com/api/task/oeis-a154417)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A154417: Number of ways to express n as the sum of an odd prime, a positive Fibonacci number and half of a positive Fibonacci number.
-
-### [oeis-a195378](https://wiki.lefttosolve.com/api/task/oeis-a195378)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A195378: Numbers n such that n-th Fibonacci number has all digits 0 to 9.
-
-### [oeis-a202940](https://wiki.lefttosolve.com/api/task/oeis-a202940)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A202940: Positive numbers n such that n is not a multiple of 10 and n^3 has at most three different digits.
-
-### [oeis-a218867](https://wiki.lefttosolve.com/api/task/oeis-a218867)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A218867: Number of prime pairs {p,q} with p>q and {p-4,q+4} also prime such that p+(1+(n mod 6))q=n if n is not congruent to 4 (mod 6), and p-q=n and q<n/2 if n=4 (mod 6).
-
-### [oeis-a220848](https://wiki.lefttosolve.com/api/task/oeis-a220848)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A220848: `a(n) = Σ_{d ∣ n} Π_{d' ∣ n, d' ≤ d} d'`
-
-### [oeis-a223942](https://wiki.lefttosolve.com/api/task/oeis-a223942)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A223942: least prime q such that (x^p - 1)/(x - 1) is irreducible modulo q
-
-### [oeis-a228143](https://wiki.lefttosolve.com/api/task/oeis-a228143)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A228143: Hankel determinants of the Apery numbers
-
-### [oeis-a230121](https://wiki.lefttosolve.com/api/task/oeis-a230121)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A230121: Number of ways to write n = x + y + z (0 < x <= y <= z) such that x*(x+1)/2 + y*(y+1)/2 + z*(z+1)/2 is a triangular number.
-
-### [oeis-a258141](https://wiki.lefttosolve.com/api/task/oeis-a258141)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A258141: Number of ways to write n as p^2 + q with p, q and 2*p + 3 all prime.
-
-### [oeis-a260406](https://wiki.lefttosolve.com/api/task/oeis-a260406)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A260406: numbers n such that (n-1)^2 - 1 divides 2^(n-1) - 1
 
 ### [oeis-a262730](https://wiki.lefttosolve.com/api/task/oeis-a262730)
 
