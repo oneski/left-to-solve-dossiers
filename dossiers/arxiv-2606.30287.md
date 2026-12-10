@@ -1,33 +1,59 @@
-# A weighted Bernoulli sum exceeds its mean with probability at least `p` (for `p ≤ 1/3`)
+## Summary
 
-**Left to Solve ID** `arxiv-2606.30287`
+**A weighted Bernoulli sum exceeds its mean with probability at least `p` (for `p ≤ 1/3`)** · `arxiv-2606.30287`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2606.30287)
 
-For positive weights summing to one and Bernoulli parameter p<=1/3, prove that the weighted sum exceeds its mean with probability at least p. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/arxiv-2606.30287.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2606.30287)
-
-## Reduction and accepted work
-
-The conditional route is [arxiv-2606.30287.R2](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/arxiv-2606.30287.R2.lean). Each reduction derives its parent from its hypotheses; it does not establish the open inputs.
-
-No accepted leaf proof on this selected route is recorded in the checked upstream proof tree. The reduction itself supplies the conditional bridge.
-
-## Remaining Lean goal
-
-- `arxiv-2606.30287.R2.H1` · [declaration 957881](https://wiki.lefttosolve.com/api/decl/957881). The exact quantified assumptions and conclusion are shown below.
+The selected route still requires 2 open leaves.  [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/9b3afe21fe2e1fea4611cce0e4650307bd7232cf/statements/arxiv-2606.30287.lean). [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2606.30287).
 
 ```lean
-∀ (m : ℕ) (w : Fin m → ℝ), 1 ≤ m → (∀ i, 0 < w i) → ∑ i, w i = 1 → ∀ S : Finset (Fin m), let s := ∑ i ∈ S, w i 1/4 < s → s < 1/3 → ((3 : ℝ)^m+1)*s^m < 3*s → (∀ i, w i < s) → (∀ i, (1-2*s)^3*(w i)^2 < (1-s)*(∑ j, if j=i then 0 else (w j)^2)) → (∀ i, (∑ j, if j ≠ i ∧ s < w i+w j then w j else 0) ≤ 2*s) → (∃ y : Fin m → Fin 4, ∀ c, (∑ i, if y i=c then w i else 0) ≤ s) → S.card = 2 → s ≤ ∑ x : Fin m → Bool, (∏ i, if x i then s else 1-s) * (if (∑ i ∈ S, if x i then 0 else w i) < ∑ i ∈ Sᶜ, if x i then w i else 0 then 1 else 0)
+∀ (p : ℝ), 0 ≤ p → p ≤ 1 / 3 → ∀ (m : ℕ) (w : Fin m → ℝ), 1 ≤ m → (∀ i, 0 < w i) → ∑ i, w i = 1 → p ≤ probAboveMean m w p
 ```
 
-- `arxiv-2606.30287.R2.H2` · [declaration 957882](https://wiki.lefttosolve.com/api/decl/957882). The exact quantified assumptions and conclusion are shown below.
+[#2099774]
+
+## Reduction tree
+
+`OMA.R_arxiv_2606_30287_R1.main` [#2099774]
 
 ```lean
-∀ (m : ℕ) (w : Fin m → ℝ), 1 ≤ m → (∀ i, 0 < w i) → ∑ i, w i = 1 → ∀ S : Finset (Fin m), let s := ∑ i ∈ S, w i 1/4 < s → s < 1/3 → ((3 : ℝ)^m+1)*s^m < 3*s → (∀ i, w i < s) → (∀ i, (1-2*s)^3*(w i)^2 < (1-s)*(∑ j, if j=i then 0 else (w j)^2)) → (∀ i, (∑ j, if j ≠ i ∧ s < w i+w j then w j else 0) ≤ 2*s) → (∃ y : Fin m → Fin 4, ∀ c, (∑ i, if y i=c then w i else 0) ≤ s) → 3 ≤ S.card → s ≤ ∑ x : Fin m → Bool, (∏ i, if x i then s else 1-s) * (if (∑ i ∈ S, if x i then 0 else w i) < ∑ i ∈ Sᶜ, if x i then w i else 0 then 1 else 0)
+H1 → H2 → type_of% @OMA.S_arxiv_2606_30287.main
 ```
 
-## Proof lead
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/ca80aa9d4ed46aed36e277243c578a586eee87c6/reductions/arxiv-2606.30287.R1.lean#L494-L525)
 
-Rewrite the Boolean sum as an exact product Bernoulli probability and condition on coordinates in S. H1 has exactly two selected weights; H2 has at least three. Use the four-bin packing and second-moment side conditions to bound the favorable configurations, retaining 1/4<s<1/3 and the strict comparison inside the indicator. This is an unverified research lead; no new Lean proof or computation was checked for this dossier.
+## Open hypotheses
 
-## Verification
+### `arxiv-2606.30287.R1.H1`
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier. Upstream `main` revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/arxiv-2606.30287.lean`, `proofs/arxiv-2606.30287.R2.H1.lean`, `proofs/arxiv-2606.30287.R2.H2.lean`. Accepted-file presence was checked in that revision’s proof tree; the linked statements and reductions are pinned to the wiki index. This dossier uses indexed declaration records rather than a local compilation of full sources. Pending submissions and desk availability were not checked. No reuse proof is proposed, and `oma.sh check` was not run. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2606.30287)
+`OMA.R_arxiv_2606_30287_R1.H1` [#2099757]
+
+```lean
+Prop := ∀ k n : ℕ, 0 < k → 10^46 * k ≤ n → ∀ z : Fin n → ℝ, ∑ j, z j = 0 → (n-1).choose (k-1) ≤ ((Finset.univ.powersetCard k).filter (fun T : Finset (Fin n) => 0 ≤ ∑ j ∈ T, z j)).card
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/ca80aa9d4ed46aed36e277243c578a586eee87c6/reductions/arxiv-2606.30287.R1.lean#L8-L11)
+
+### `arxiv-2606.30287.R1.H2`
+
+`OMA.R_arxiv_2606_30287_R1.H2` [#2099758]
+
+```lean
+Prop := ∀ a b C L : ℕ, 0 < a → 3*a < b → b < 10^46 * a → ¬ a ∣ 2*b → ∃ t : ℕ, L < t ∧ ∀ z : Fin (b*t) → ℝ, ∑ j, z j = 0 → (Finset.univ.filter (fun j => 0 ≤ z j)).card ≤ C → (∀ j, z j < 0 → z j = -(1 / ((b*t:ℕ):ℝ))) → (∀ j, z j < (((a*t:ℕ):ℝ)-1) / ((b*t:ℕ):ℝ)) → (b*t-1).choose (a*t-1) ≤ ((Finset.univ.powersetCard (a*t)).filter (fun T : Finset (Fin (b*t)) => 0 ≤ ∑ j ∈ T, z j)).card
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/ca80aa9d4ed46aed36e277243c578a586eee87c6/reductions/arxiv-2606.30287.R1.lean#L15-L22)
+
+## Useful lemmas
+
+The selected reduction signatures and the discharged inputs above give the interfaces used by this route.
+
+## Attempts and obstacles
+
+Report 3ef64e0ad0c81ed2efaf657f on `arxiv-2606.30287` records direct proof attempt triage for arxiv-2606.30287: theorem main : ∀ (p : ℝ), 0 ≤ p → p ≤ 1 / 3 → ∀ (m : ℕ) (w : Fin m → ℝ), 1 ≤ m → (∀ i, 0 < w i) → ∑ i, w i = 1 → p ≤ probAboveMean m w p
+
+DEAD END (triage): P[X >= E X] >= p for weighted Bernoulli(p) sums for all p <= 1/3 (source conjecture, tied to a Manickam-Miklos-Singhi variant; proved only for small p). Root already reduced on main (reductions R2, R3; all steps open); this owner's R1 reduction is in open PR #115700 and a R2.H1.R1 step in PR #170243. The large-weight case is handled (hkvst #717785) but the residual MMS case is t
+
+triage only: brief/wiki/PR check recorded on desk note; target and prior dead ends in brief
+
+**Proof lead.** For the large-ratio leaf, seek the exact lower bound on nonnegative k-subsets of an arbitrary zero-sum list with `n ≥ 10^46*k`. The other leaf must choose an arbitrarily large dilation t first, then prove the count uniformly for weights with the prescribed negative value, upper bound and bounded number of nonnegative coordinates.
+
+Verified 2026-12-10 against wiki index `ca80aa9d4ed46aed36e277243c578a586eee87c6` and upstream `13881b910c6dc744bd0fa5161110e1c1b4bea0f5`. The exact paths checked include `proofs/arxiv-2606.30287.lean` and `proofs/arxiv-2606.30287.R1.H1.lean`, `proofs/arxiv-2606.30287.R1.H2.lean`. Reviewed the prior public dossier attributed to oneski / T3 Code. The evidence is the hash-pinned Lean declarations and upstream file inventory.

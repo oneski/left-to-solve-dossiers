@@ -90,60 +90,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 4 of 20 -->
 
-### [mo-438166](https://wiki.lefttosolve.com/api/task/mo-438166)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finitistic dimension conjecture — why artin algebras?
-
-### [mo-446494](https://wiki.lefttosolve.com/api/task/mo-446494)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On sums of cubes of four integer valued polynomials
-
-### [oeis-a000225](https://wiki.lefttosolve.com/api/task/oeis-a000225)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A000225: a(n) = 2^n - 1
-
-### [oeis-a003016](https://wiki.lefttosolve.com/api/task/oeis-a003016)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A003016: Singmaster's conjecture on multiplicities in Pascal's triangle
-
-### [oeis-a004152](https://wiki.lefttosolve.com/api/task/oeis-a004152)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A004152: digit sum of n!
-
-### [oeis-a005259](https://wiki.lefttosolve.com/api/task/oeis-a005259)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A005259: Apery (Apéry) numbers: Sum_{k=0..n} (binomial(n,k)*binomial(n+k,k))^2
-
-### [oeis-a100351](https://wiki.lefttosolve.com/api/task/oeis-a100351)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A100351: Numbers n such that n-2^k is a semiprime for all k > 0 with 2^k < n.
-
-### [oeis-a109095](https://wiki.lefttosolve.com/api/task/oeis-a109095)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A109095: Numbers N such that N! is the product of exactly two smaller factorials (larger than 1).
-
-### [oeis-a127329](https://wiki.lefttosolve.com/api/task/oeis-a127329)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A127329: semiprimes that are the sum of three primes in arithmetic progression
-
 ### [oeis-a131615](https://wiki.lefttosolve.com/api/task/oeis-a131615)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -167,30 +113,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A397526: Number of ways to write 6*n as p + q, where p and q are primes such that 2*p+1 and 4*q+1 are also prime.
-
-### [OeisA160324.conjecture4](https://wiki.lefttosolve.com/api/task/OeisA160324.conjecture4)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers — conjecture4
-
-### [OeisA228552.conjecture](https://wiki.lefttosolve.com/api/task/OeisA228552.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Square root of the absolute value of the determinant of the prime sum indicator matrix
-
-### [OeisA229969.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA229969.conjecture_4)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ways to write $n = x + y + z$ with six linear and quadratic forms prime — conjecture 4
-
-### [OeisA233864.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA233864.conjecture_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Values $m = \sigma(k)$ ($0 < m < 2n$) with $2n - 1 - m$ and $2n - 1 + m$ prime — conjecture 1
 
 ### [OeisA236511.conjecture](https://wiki.lefttosolve.com/api/task/OeisA236511.conjecture)
 
@@ -228,83 +150,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Pollock's (tetrahedral numbers) conjecture
 
-### [SatoTateConjecture.satoTate_conjecture](https://wiki.lefttosolve.com/api/task/SatoTateConjecture.satoTate_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Sato–Tate conjecture
-
-### [Singmaster.singmaster](https://wiki.lefttosolve.com/api/task/Singmaster.singmaster)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Singmaster's conjecture
-
-### [SmallCohenMacaulayModules.exists_isBalancedBigCohenMacaulay](https://wiki.lefttosolve.com/api/task/SmallCohenMacaulayModules.exists_isBalancedBigCohenMacaulay)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Existence of balanced big Cohen-Macaulay modules.
-
 ### [wp-ehrhart-s-volume-conjecture](https://wiki.lefttosolve.com/api/task/wp-ehrhart-s-volume-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ehrhart's volume conjecture
 
-### [arxiv-1812.05930](https://wiki.lefttosolve.com/api/task/arxiv-1812.05930)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Unweighted induced matching: integrality gap and approximation
-
-### [arxiv-2010.10326](https://wiki.lefttosolve.com/api/task/arxiv-2010.10326)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Vertex and edge metric dimensions differ by at most the cyclomatic number
-
-### [arxiv-2011.07386](https://wiki.lefttosolve.com/api/task/arxiv-2011.07386)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: No walk to infinity on the primes of `ℤ[√2]`
-
 ### [arxiv-2107.09838](https://wiki.lefttosolve.com/api/task/arxiv-2107.09838)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sahi's `n`-function FKG conjecture on the unit cube `[0,1]^k`
-
-### [arxiv-2309.16624](https://wiki.lefttosolve.com/api/task/arxiv-2309.16624)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Generalised majority edge-colourings: minimum degree $k^2$ suffices
-
-### [arxiv-2410.19186](https://wiki.lefttosolve.com/api/task/arxiv-2410.19186)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2410.19186
-
-### [arxiv-2501.07319](https://wiki.lefttosolve.com/api/task/arxiv-2501.07319)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2501.07319
-
-### [arxiv-2606.30287](https://wiki.lefttosolve.com/api/task/arxiv-2606.30287)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A weighted Bernoulli sum exceeds its mean with probability at least `p` (for `p ≤ 1/3`)
-
-### [arxiv-2609.13666](https://wiki.lefttosolve.com/api/task/arxiv-2609.13666)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2609.13666
 
 ### [arxiv-2610.01216](https://wiki.lefttosolve.com/api/task/arxiv-2610.01216)
 
@@ -317,12 +173,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Catalan's conjecture and related Diophantine equations
-
-### [erdos-167](https://wiki.lefttosolve.com/api/task/erdos-167)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 167
 
 <!-- Page 5 of 20 -->
 
