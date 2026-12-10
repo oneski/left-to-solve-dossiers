@@ -384,24 +384,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Erdős–Ulam problem — solymosi de zeeuw
 
-### [Hilbert5.hilbert_smith_conjecture.variants.riemannian](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_conjecture.variants.riemannian)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hilbert's Fifth Problem and the Hilbert–Smith Conjecture — riemannian
-
-### [mo-153208](https://wiki.lefttosolve.com/api/task/mo-153208)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 153208: is the poset of graphs automorphism-free?
-
-### [mo-155196](https://wiki.lefttosolve.com/api/task/mo-155196)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Extending a line arrangement to triangulate its bounded cells
-
 ### [mo-202008](https://wiki.lefttosolve.com/api/task/mo-202008)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -582,53 +564,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A177800: Record lengths of chains of consecutive odious primes
 
-### [oeis-a339676](https://wiki.lefttosolve.com/api/task/oeis-a339676)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A339676: nonpalindromic numbers that are products of repunits
-
-### [oeis-a339991](https://wiki.lefttosolve.com/api/task/oeis-a339991)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A339991: The number of steps that n requires to reach 1 under the map: m -> m/2 if m is even, m-> m^2 - 1 if m is an odd prime, otherwise m -> m - 1. a(n) = -1 if 1 is never reached.
-
-### [oeis-a348429](https://wiki.lefttosolve.com/api/task/oeis-a348429)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A348429: Palindromic perfect powers with palindromic base
-
 ### [oeis-a357992](https://wiki.lefttosolve.com/api/task/oeis-a357992)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A357992: least novel multiple of a prime of a(n-2) not dividing a(n-1)
-
-### [oeis-a373616](https://wiki.lefttosolve.com/api/task/oeis-a373616)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A373616: Positive integers that cannot be written as a sum of a practical number and a 13-gonal number.
-
-### [oeis-a379442](https://wiki.lefttosolve.com/api/task/oeis-a379442)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A379442: neighbours whose prime exponents differ by exactly one
-
-### [oeis-a381464](https://wiki.lefttosolve.com/api/task/oeis-a381464)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A381464: Lexicographically earliest positive sequence with a(n) = a(a(n))/n
-
-### [oeis-a394500](https://wiki.lefttosolve.com/api/task/oeis-a394500)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A394500: Ways to represent n = k + p where p is prime and k > 0 is not squarefree.
 
 ### [oeis-a397526](https://wiki.lefttosolve.com/api/task/oeis-a397526)
 
@@ -835,12 +775,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 323 — ii
-
-### [Erdos517.erdos_517](https://wiki.lefttosolve.com/api/task/Erdos517.erdos_517)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 517
 
 ### [Erdos567.erdos_567.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos567.erdos_567.parts.ii)
 
