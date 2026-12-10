@@ -1,32 +1,78 @@
-# Oppermann's Conjecture — ii
+## Summary
 
-**Left to Solve ID** `Oppermann.oppermann_conjecture.parts.ii`
+**Oppermann's Conjecture — ii** · `Oppermann.oppermann_conjecture.parts.ii`
 
-Find primes between x² and x(x+1), using a finite branch and a large-prime-gap branch. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Oppermann.lean#L46) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Oppermann.oppermann_conjecture.parts.ii)
-
-## Reduction and accepted work
-
-The root is obtained conditionally from the following reduction route; proving a reduction is distinct from discharging its inputs. The indexed accepted input [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.lean#L17-L18) supplies `∀ x : ℕ, 2 ≤ x → x ≤ 1000 → ∃ p ∈ Finset.Ioo (x ^ 2) (x * (x + 1)), p.Prime`. The indexed accepted input [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.lean#L12-L13) supplies `∀ x : ℕ, 1000 < x → x ≤ 70500000000000 → x ≤ 2500 → ∃ p ∈ Ioo (x ^ 2) (x * (x + 1)), p.Prime`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.lean) → [R1.H2.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.lean)
-
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H1.lean), [R1.H2.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H1.lean).
-
-## Remaining Lean goal
-
-- `Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2` · [Lean declaration 944224](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.lean#L16-L17).
+Find primes between x² and x(x+1), using a finite branch and a large-prime-gap branch.
 
 ```lean
-∀ x : ℕ, 1000 < x → x ≤ 70500000000000 → 2500 < x → ∃ p ∈ Ioo (x ^ 2) (x * (x + 1)), p.Prime
+theorem oppermann_conjecture.parts.ii (x : ℕ) (hx : 2 ≤ x) :
+    ∃ p ∈ Ioo (x^2) (x * (x + 1)), p.Prime
 ```
-- `Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H2` · [Lean declaration 944227](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.lean#L21-L26).
+
+[#1042372]
+
+## Reduction tree
+
+The displayed composition theorems derive each parent from the hypotheses in their signatures.
+
+`OMA.R_Oppermann_oppermann_conjecture_parts_ii_R1.main` [#1042372]
 
 ```lean
-∀ p q : ℕ, p.Prime → q.Prime → p < q → (∀ r : ℕ, p < r → r < q → ¬r.Prime) → let x := p.sqrt + 1 70500000000000 < x → x ^ 2 < q → x < q - p → q < x * (x + 1)
+H1 → H2 → type_of% @Oppermann.oppermann_conjecture.parts.ii
 ```
 
-## Proof lead
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.lean#L24-L28)
 
-For H1 construct prime witnesses for each x in the stated finite interval only via a scalable interval certificate, since the upper endpoint is 70500000000000. H2 needs a uniform estimate for consecutive primes near squares. Existing numerical prime-gap data would require a verified coverage certificate and careful strict endpoints; none was downloaded or checked. This is an unverified research lead.
+`OMA.R_Oppermann_oppermann_conjecture_parts_ii_R1_H2_R2.main` [#1042369]
 
-## Verification
+```lean
+H1 → H2 → H3 → OMA.R_Oppermann_oppermann_conjecture_parts_ii_R1.H2
+```
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Oppermann.oppermann_conjecture.parts.ii.lean`, `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.lean`, `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Oppermann.oppermann_conjecture.parts.ii) Full Lean sources were not downloaded for this dossier; the linked pinned declaration records and problem index supplied the statements and accepted-input status. Pending submissions and desk availability were not checked. No Lean proof or `oma.sh check` was run.
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.lean#L28-L37)
+
+The index marks `OMA.R_Oppermann_oppermann_conjecture_parts_ii_R1.H1` as a discharged input. [#1042370] [Exact accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/fea1b677f2d9daf7411fb53c410fd0ca808f6cb5/proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H1.lean).
+
+The index marks `OMA.R_Oppermann_oppermann_conjecture_parts_ii_R1_H2_R2.H3` as a discharged input. [#1042368] [Exact accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/fea1b677f2d9daf7411fb53c410fd0ca808f6cb5/proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.H3.lean).
+
+## Open hypotheses
+
+### `Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.H1`
+
+`OMA.R_Oppermann_oppermann_conjecture_parts_ii_R1_H2_R2.H1` [#1042366]
+
+```lean
+Prop := ∀ x : ℕ, 1000 < x → ∃ n ∈ Ioo (x ^ 2) (x * (x + 1)), IsPrimePow n
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.lean#L11-L13)
+
+### `Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.H2`
+
+`OMA.R_Oppermann_oppermann_conjecture_parts_ii_R1_H2_R2.H2` [#1042367]
+
+```lean
+Prop := ∀ x : ℕ, 1000 < x → (∃ n ∈ Ioo (x ^ 2) (x * (x + 1)), IsPrimePow n ∧ ¬ n.Prime) → (Real.log (↑(x * (x + 1)) : ℝ)) ^ 2 / 2 < ∑ n ∈ Ioo (x ^ 2) (x * (x + 1)), (vonMangoldt n) ^ 2
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.lean#L16-L20)
+
+## Useful lemmas
+
+The reduction signatures and the discharged inputs give the available interfaces for this route.
+
+## Attempts and obstacles
+
+For `Oppermann.oppermann_conjecture.parts.ii`, report 0dbbfdd388f8986658c435fa (other) records **Reduction tree on main**
+
+Breaks at Work on open leaves
+
+Salvage Several steps proved (#1825713)
+
+For `Oppermann.oppermann_conjecture.parts.ii`, report 372186a0dd6f4e935ec57562 (known_barrier) records **direct proof attempt triage for Oppermann.oppermann_conjecture.parts.ii: theorem oppermann_conjecture.parts.ii (x : ℕ) (hx : 2 ≤ x) : ∃ p ∈ Ioo (x^2) (x * (x + 1)), p.Prime**
+
+Breaks at DEAD END: Oppermann.oppermann_conjecture.parts.ii (fleet worker 8, re-deal). Oppermann prime in (x^2,x(x+1)) open stronger than Legendre (#877496); reduction tree on main. Released other.
+
+Salvage triage only: brief/wiki/PR check recorded on desk note; target and prior dead ends in brief
+
+Verified 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream `fea1b677f2d9daf7411fb53c410fd0ca808f6cb5`. Reviewed the preceding dossier attributed to oneski / T3 Code. Exact upstream paths present: `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H1.lean`, `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.H3.lean`, `reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.lean`, `reductions/Oppermann.oppermann_conjecture.parts.ii.R1.lean`. Exact upstream paths absent: `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.H1.lean`, `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.H2.lean`, `proofs/Oppermann.oppermann_conjecture.parts.ii.lean`. The upstream earliest-pending view returned no entries for the checked paths. The Lean evidence is the linked hash-pinned declaration records. No Lean check or desk claim was run.

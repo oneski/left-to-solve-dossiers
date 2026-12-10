@@ -1,34 +1,23 @@
-# Bhangale, Khot, Liu and Minzer.
+## Summary
 
-**Left to Solve ID** `Green17.green_17.variants.bklm`
+`Green17.green_17.variants.bklm` is the Bhangale–Khot–Liu–Minzer density bound for three-term progressions in powers of the three-element field whose nonzero common difference has coordinates in {0, 1}. The wiki frontier marks the root settled. The accepted root theorem has type `type_of% @Green17.green_17.variants.bklm`. [#1363647]
 
-The target is a quantitative correlation inequality on powers of the three-element field. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green17.green_17.variants.bklm); [Lean statement record](https://wiki.lefttosolve.com/api/problem/Green17.green_17.variants.bklm).
+## Reduction tree
 
-## Reduction and accepted work
+The accepted root proof applies the `R2` composition to two separately discharged hypotheses. Its final application names both case proofs explicitly. The composition and the statements of its two discharged inputs are indexed. [#1363647] [#1025366]
 
-Selected frontier route: [`Green17.green_17.variants.bklm.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green17.green_17.variants.bklm.R1.lean) → [`Green17.green_17.variants.bklm.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green17.green_17.variants.bklm.R1.H1.R1.lean). Each reduction derives its parent from its hypotheses; it is not an unconditional proof.
+The earlier dossier followed `R1` through `R1.H1.R1`. Those conditional reductions remain useful for locating the earlier correlation argument. The accepted root proof uses `R2`. [#1025325] [#1025298] [#1363647]
 
-At `Green17.green_17.variants.bklm.R1`, the indexed composition theorem has type `H1 → H2 → type_of% @Green17.green_17.variants.bklm`.
+## Open hypotheses
 
-- Accepted `Green17.green_17.variants.bklm.R1.H2`: Prop := ∃ C₂ : ℝ, 1 ≤ C₂ ∧ ∀ (m : ℕ) (f : 𝔽₃ m → ℝ) (P : Fin m → ZMod 3 → ℂ) (δ : ℝ), 0 < δ → δ ≤ 1 / 2 → (∀ x, |f x| ≤ 1) → (∀ i, ∑ a : ZMod 3, ‖P i a‖ ^ 2 ≤ 3) → δ ≤ ‖(∑ x : 𝔽₃ m, (f x : ℂ) * ∏ i : Fin m, P i (x i)) / (3 : ℂ) ^ m‖ → ∃ Q : Fin m → ZMod 3 → ℂ, (∀ i a, ‖Q i a‖ ≤ 1) ∧ δ ^ C₂ ≤ ‖(∑ x : 𝔽₃ m, (f x : ℂ) * ∏ i : Fin m, Q i (x i)) / (3 : ℂ) ^ m‖ [Declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green17.green_17.variants.bklm.R1.lean#L47-L55); [proof](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green17.green_17.variants.bklm.R1.H2.lean).
-At `Green17.green_17.variants.bklm.R1.H1.R1`, the indexed composition theorem has type `H1 → H2 → OMA.R_Green17_green_17_variants_bklm_R1.H1`.
+The current frontier has zero required open hypotheses. The earlier route's `R1.H1.R1.H1` box estimate remains open in the index and is unnecessary for the accepted root proof. [#1025296] [#1363647]
 
-- Accepted `Green17.green_17.variants.bklm.R1.H1.R1.H2`: Prop := ∀ α : ℝ, 0 < α → α ≤ 1 → ∃ C : ℝ, 1 ≤ C ∧ ∀ η : ℝ, 0 < η → η ≤ 1 → ∃ δ : ℝ, Real.exp (-(C * η ^ (-C))) ≤ δ ∧ δ ≤ 1 / 2 ∧ ∀ (n : ℕ) (f : 𝔽₃ n → ℝ), (∀ x, |f x| ≤ 1) → η ≤ ∑ J : Finset (Fin n), α ^ J.card * (1 - α) ^ (n - J.card) * ((∑ z : 𝔽₃ n, ∑ x : 𝔽₃ n, ∑ y : 𝔽₃ n, ∑ s : Fin n → Bool, f (fun i => if i ∈ J then x i else z i) * f (fun i => if i ∈ J then y i else z i) * f (fun i => if i ∈ J then (if s i then y i else x i) else z i) * f (fun i => if i ∈ J then (if s i then x i else y i) else z i)) / (54 : ℝ) ^ n) → δ ≤ ∑ J : Finset (Fin n), δ ^ J.card * (1 - δ) ^ (n - J.card) * (({z : 𝔽₃ n | ∃ P : Fin n → ZMod 3 → ℂ, (∀ i, ∑ a : ZMod 3, ‖P i a‖ ^ 2 ≤ 3) ∧ δ ≤ ‖(∑ w : 𝔽₃ n, ((f (fun i => if i ∈ J then w i else z i) : ℂ) * ∏ i ∈ J, P i (w i))) / (3 : ℂ) ^ n‖}.ncard : ℝ) / (3 : ℝ) ^ n) [Declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green17.green_17.variants.bklm.R1.H1.R1.lean#L31-L48); [proof](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green17.green_17.variants.bklm.R1.H1.R1.H2.lean).
+## Useful lemmas
 
-## Remaining Lean goal
+The pinned root proof contains the two case proofs as `OMACombCase1.Green17_green_17_variants_bklm_case1Proof` and `OMACombCase2.Green17_green_17_variants_bklm_case2Proof`. The final theorem shows where each is used. [#1363647]
 
-Open leaf **`Green17.green_17.variants.bklm.R1.H1.R1.H1`**, declaration `OMA.R_Green17_green_17_variants_bklm_R1_H1_R1.H1` ([pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green17.green_17.variants.bklm.R1.H1.R1.lean#L15-L27); [wiki declaration](https://wiki.lefttosolve.com/api/decl/928361)).
+## Attempts and obstacles
 
-```lean
-∃ α : ℝ, 0 < α ∧ α ≤ 1 ∧ ∃ c : ℝ, 0 < c ∧ ∃ D : ℕ, 0 < D ∧ ∀ (n : ℕ) (f g h : 𝔽₃ n → ℝ), (∀ x, |f x| ≤ 1) → (∀ x, |g x| ≤ 1) → (∀ x, |h x| ≤ 1) → c * |((∑ x : 𝔽₃ n, ∑ b : Fin n → Bool, f x * g (x + fun i => if b i then 1 else 0) * h (x + 2 • fun i => if b i then 1 else 0)) / (6 : ℝ) ^ n)| ^ D ≤ ∑ J : Finset (Fin n), α ^ J.card * (1 - α) ^ (n - J.card) * ((∑ z : 𝔽₃ n, ∑ x : 𝔽₃ n, ∑ y : 𝔽₃ n, ∑ s : Fin n → Bool, f (fun i => if i ∈ J then x i else z i) * f (fun i => if i ∈ J then y i else z i) * f (fun i => if i ∈ J then (if s i then y i else x i) else z i) * f (fun i => if i ∈ J then (if s i then x i else y i) else z i)) / (54 : ℝ) ^ n)
-```
+The root failure endpoint returned no reports. The previous oneski / T3 Code dossier discussed bounding the (6^n)-normalized three-term correlation using a random coordinate restriction and a (54^n)-normalized box expression. That proposal pertains to the remaining input of the historical route. [#1025296]
 
-The frontier lists no ready reuse proof for this leaf. No adapted `OMA.solution` was proposed or downloaded, and `oma.sh check` was not run.
-
-## Proof lead
-
-Rewrite the right-hand sum as an expectation over a random coordinate restriction J and a four-point box expression. The next lemma should bound the normalized three-term correlation by a power of this expectation with dimension-independent α,c,D. Verify the factors 6^n and 54^n before adapting an analytic inequality. This is a proposed, unverified route; no new Lean proof or computational range was checked.
-
-## Verification
-
-Checked 2026-12-07 using wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The wiki dossier endpoint reported no existing dossier; the local destination was absent before writing. Frontier data is the supplied batch snapshot. The supplied upstream `main` proof-tree snapshot is at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked: `proofs/Green17.green_17.variants.bklm.lean` and `proofs/Green17.green_17.variants.bklm.R1.H1.R1.H1.lean`: absent. This checks exact files, not all possible ancestor closures. Full Lean sources were not downloaded; pinned wiki declaration records and their signatures are the evidence used. Pending submissions and desk availability were not checked.
+Verified 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` using its hash-pinned Lean declaration excerpts. Upstream `fea1b677f2d9daf7411fb53c410fd0ca808f6cb5` contains the exact root proof, the `R2` reduction, and both `R2` child proof files. The exact `proofs/Green17.green_17.variants.bklm.R1.H1.R1.H1.lean` path is absent. The pending view as of 2026-12-10T18:17:26.011Z lists #166887 on that historical input and #227664 on `R2.H1`, whose proof file is already on main. No Lean check or desk claim was run.

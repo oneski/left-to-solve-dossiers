@@ -82,77 +82,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 3 of 20 -->
 
-### [Green17.green_17.variants.bklm](https://wiki.lefttosolve.com/api/task/Green17.green_17.variants.bklm)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bhangale, Khot, Liu and Minzer.
-
-### [LocalUniformization.local_uniformization_of_trdeg_le_three](https://wiki.lefttosolve.com/api/task/LocalUniformization.local_uniformization_of_trdeg_le_three)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Local uniformization
-
-### [mse-1416221](https://wiki.lefttosolve.com/api/task/mse-1416221)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectured new primality test for Mersenne numbers
-
-### [oeis-a005479](https://wiki.lefttosolve.com/api/task/oeis-a005479)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A005479: Prime Lucas numbers (cf. A000032)
-
-### [oeis-a034918](https://wiki.lefttosolve.com/api/task/oeis-a034918)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A034918: Maximal determinant of persymmetric {-1, 0, +1} matrices
-
-### [oeis-a046927](https://wiki.lefttosolve.com/api/task/oeis-a046927)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A046927: Number of ways to express 2n+1 as p+2q where p and q are primes
-
-### [oeis-a060324](https://wiki.lefttosolve.com/api/task/oeis-a060324)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A060324: a(n) is the minimal prime q such that n*(q+1)-1 is prime.
-
 ### [oeis-a069003](https://wiki.lefttosolve.com/api/task/oeis-a069003)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A069003: Upper bound 4*sqrt(n+1) on smallest d with n^2 + d^2 prime
 
-### [oeis-a078611](https://wiki.lefttosolve.com/api/task/oeis-a078611)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A078611: Radius of the shortest interval (of positive length) centered at prime(n) that has prime endpoints.
-
-### [oeis-a108069](https://wiki.lefttosolve.com/api/task/oeis-a108069)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A108069: ordered positive pairs with `i! * j! = n`
-
 ### [oeis-a185091](https://wiki.lefttosolve.com/api/task/oeis-a185091)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a185091
-
-### [oeis-a249112](https://wiki.lefttosolve.com/api/task/oeis-a249112)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A249112: Second smallest k > 0 such that n+(1+2+...+k) is prime.
 
 ### [oeis-a331784](https://wiki.lefttosolve.com/api/task/oeis-a331784)
 
@@ -166,42 +106,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A339624: Perfect powers p^k, k >= 2 of palindromic primes p when p^k is not a palindrome.
 
-### [oeis-a349500](https://wiki.lefttosolve.com/api/task/oeis-a349500)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A349500: Ore's conjecture, that `1` is the only odd harmonic number
-
-### [oeis-a365020](https://wiki.lefttosolve.com/api/task/oeis-a365020)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A365020: k^5 as a sum of seven positive fifth powers
-
-### [oeis-a373613](https://wiki.lefttosolve.com/api/task/oeis-a373613)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A373613: Positive integers that cannot be written as a sum of a practical number and a decagonal number.
-
-### [oeis-a391205](https://wiki.lefttosolve.com/api/task/oeis-a391205)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A391205: a(n) is the least k for which n^k contains at least one decimal digit 7, or -1 if there is no such k.
-
-### [oeis-a392116](https://wiki.lefttosolve.com/api/task/oeis-a392116)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A392116: a(n) = floor(prime(n + 1) / 5) - floor(prime(n) / 5)
-
-### [oeis-a402459](https://wiki.lefttosolve.com/api/task/oeis-a402459)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A402459: no base-three solution
-
 ### [OeisA261307.conjecture](https://wiki.lefttosolve.com/api/task/OeisA261307.conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -213,12 +117,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Smallest number $k$ such that $kn + 1$ is prime — exists k stronger
-
-### [Oppermann.oppermann_conjecture.parts.ii](https://wiki.lefttosolve.com/api/task/Oppermann.oppermann_conjecture.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Oppermann's Conjecture — ii
 
 ### [ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture](https://wiki.lefttosolve.com/api/task/ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture)
 
@@ -358,59 +256,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Even numbers as `a + b` with `(a ^ 2 + b ^ 2) / 2` prime
 
-### [oeis-a000043](https://wiki.lefttosolve.com/api/task/oeis-a000043)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mersenne exponents and a Fermat-type congruence
-
-### [oeis-a006577](https://wiki.lefttosolve.com/api/task/oeis-a006577)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A006577: Number of halving and tripling steps to reach 1 in '3x+1' problem, or -1 if 1 is never reached.
-
 ### [oeis-a010048](https://wiki.lefttosolve.com/api/task/oeis-a010048)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A010048: Triangle of Fibonomial coefficients, read by rows
-
-### [oeis-a020483](https://wiki.lefttosolve.com/api/task/oeis-a020483)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A020483: Least prime p such that p+2n is also prime.
-
-### [oeis-a022558](https://wiki.lefttosolve.com/api/task/oeis-a022558)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A022558: The patterns 1342 and the pair 2143, 415263 have equal avoidance counts
-
-### [oeis-a033093](https://wiki.lefttosolve.com/api/task/oeis-a033093)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A033093: zeros of `n` written in all bases
-
-### [oeis-a088018](https://wiki.lefttosolve.com/api/task/oeis-a088018)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A088018: twin-prime pairs in `[n, 2n]`
-
-### [oeis-a182049](https://wiki.lefttosolve.com/api/task/oeis-a182049)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A182049: Numbers m such that m! is not pandigital in decimal representation.
-
-### [oeis-a224363](https://wiki.lefttosolve.com/api/task/oeis-a224363)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A224363: Primes p such that there are no squares between p and the prime following p.
 
 ### [oeis-a227759](https://wiki.lefttosolve.com/api/task/oeis-a227759)
 
