@@ -56,18 +56,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: (m,k)-perfect numbers
 
-### [AgrawalConjecture.agrawal_conjecture](https://wiki.lefttosolve.com/api/task/AgrawalConjecture.agrawal_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Agrawal's Primality Conjecture.
-
-### [BatemanHornConjecture.bateman_horn_conjecture](https://wiki.lefttosolve.com/api/task/BatemanHornConjecture.bateman_horn_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Bateman-Horn Conjecture
-
 ### [NLSCritical.NLS_apriori](https://wiki.lefttosolve.com/api/task/NLSCritical.NLS_apriori)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -91,12 +79,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A083382: Schinzel's conjecture on prime counts in rows
-
-### [OeisA117545.conjecture](https://wiki.lefttosolve.com/api/task/OeisA117545.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Least $k$ such that cyclotomic polynomial $\Phi_k(n)$ is prime
 
 <!-- Page 3 of 20 -->
 
