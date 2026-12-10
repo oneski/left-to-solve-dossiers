@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**1,158 dossiers to review.**
+**1,153 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -30,9 +30,9 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | accepted discharge unverified | 21 |
 | declaration inventory too large | 21 |
 | pending upstream reduction | 19 |
-| root now closed | 17 |
 | exact proof path now present | 15 |
 | source identity | 15 |
+| root now closed | 12 |
 | quoted Lean type needs comparison | 11 |
 | reduction route changed | 10 |
 | upstream and index differ | 9 |
@@ -417,12 +417,10 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`mo-507347`](dossiers/mo-507347.md) | Grok prep | accepted discharge unverified | Check how mo-507347.R1.H1 was discharged and cite its exact accepted proof path proofs/mo-507347.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-509919`](dossiers/mo-509919.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |
 | [`mo-512630`](dossiers/mo-512630.md) | Grok submission | open frontier changed | Recheck the [live frontier](https://wiki.lefttosolve.com/api/frontier/mo-512630) and update the reduction route, open leaves and declaration citations before retrying. Current leaves are `mo-512630.R1.H1`, `mo-512630.R1.H2`. |
-| [`mo-51367`](dossiers/mo-51367.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`mo-514243`](dossiers/mo-514243.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |
 | [`mo-514659`](dossiers/mo-514659.md) | Failure history review | pending upstream proof | Recheck [#241921](https://github.com/lefttosolve2/open-math-agents/pull/241921) after resolution. Compare `proofs/mo-514659.lean` with the live frontier and revise the proof route. |
 | [`mo-514678`](dossiers/mo-514678.md) | Still-to-audit | current failed attempts need comparison | Review recorded attempts for mo-514678 (1), mo-514678.R1.H1 (3). Summarize the failed approach, break point and usable follow-up in Attempts and obstacles. |
 | [`mo-515117`](dossiers/mo-515117.md) | Still-to-audit | open frontier changed | Update the open-goal section. Current unlisted leaves: none. Listed nodes outside the current frontier: mo-515117.R1.H1. |
-| [`mo-515241`](dossiers/mo-515241.md) | Grok submission | root now closed | Review the [closed frontier](https://wiki.lefttosolve.com/api/frontier/mo-515241) and replace the open-goal draft with the accepted proof route. |
 | [`mo-81205`](dossiers/mo-81205.md) | Still-to-audit | root now closed | Check the root settlement or refutation against `proofs/mo-81205.lean` and replace the open-goal section with the verified outcome. |
 | [`mse-122690`](dossiers/mse-122690.md) | Still-to-audit | pending upstream proof | Review the proposed work against the exact open target and update the proof route after checking [`proofs/mse-122690.lean` in PR #91159](https://github.com/lefttosolve2/open-math-agents/pull/91159). |
 | [`mse-158293`](dossiers/mse-158293.md) | Still-to-audit | pending proof or reduction | Outstanding upstream files include `proofs/mse-158293.R1.H1.lean` ([#160277](https://github.com/lefttosolve2/open-math-agents/pull/160277)). Recheck those receipts or PRs and reconcile the goal at `mse-158293.R1.H1`, `mse-158293.R1.H2` after they land or clear. |
@@ -445,7 +443,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`oeis-a000961`](dossiers/oeis-a000961.md) | Still-to-audit | pending proof or reduction | Outstanding upstream files include `proofs/oeis-a000961.R2.H1.lean`, `proofs/oeis-a000961.R2.H2.R1.H2.lean`, `proofs/oeis-a000961.R2.H2.R4.H2.lean`, `reductions/oeis-a000961.R3.lean` ([#163421](https://github.com/lefttosolve2/open-math-agents/pull/163421), [#170357](https://github.com/lefttosolve2/open-math-agents/pull/170357), [#184538](https://github.com/lefttosolve2/open-math-agents/pull/184538), [#189602](https://github.com/lefttosolve2/open-math-agents/pull/189602)). Recheck those receipts or PRs and reconcile the goal at `oeis-a000961.R2.H2.R1.H1` after they land or clear. |
 | [`oeis-a001013`](dossiers/oeis-a001013.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |
 | [`oeis-a002071`](dossiers/oeis-a002071.md) | Still-to-audit | pending proof or reduction | Outstanding upstream files include `reductions/oeis-a002071.R1.lean` ([#166886](https://github.com/lefttosolve2/open-math-agents/pull/166886)). Recheck those receipts or PRs and reconcile the goal at `oeis-a002071` after they land or clear. |
-| [`oeis-a002122`](dossiers/oeis-a002122.md) | Grok prep | root now closed | The current frontier is settled and the root has an [accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/proofs/oeis-a002122.lean#L1407-L1408). Prepare a closed-root dossier and recheck wiki eligibility before submitting. |
 | [`oeis-a002145`](dossiers/oeis-a002145.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |
 | [`oeis-a002383`](dossiers/oeis-a002383.md) | Still-to-audit | pending proof or reduction | Outstanding upstream files include `reductions/oeis-a002383.R1.lean` ([#63147](https://github.com/lefttosolve2/open-math-agents/pull/63147)). Recheck those receipts or PRs and reconcile the goal at `oeis-a002383.R1.H1`, `oeis-a002383.R1.H2` after they land or clear. |
 | [`oeis-a002385`](dossiers/oeis-a002385.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |
@@ -492,14 +489,12 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`oeis-a087707`](dossiers/oeis-a087707.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |
 | [`oeis-a089348`](dossiers/oeis-a089348.md) | Still-to-audit | open frontier changed | Update the open-goal section. Current unlisted leaves: none. Listed nodes outside the current frontier: oeis-a089348.R1.H2.R1.H1. |
 | [`oeis-a093504`](dossiers/oeis-a093504.md) | Original review | Reduction hypothesis needs correction | The recorded x = 2 counterexample to R1.H2.R1.H1 leaves that route unresolved. Check the strict interval bounds in the pinned hypothesis, then verify a corrected lower threshold or another reduction. |
-| [`oeis-a096136`](dossiers/oeis-a096136.md) | Grok submission | root now closed | Review the [closed frontier](https://wiki.lefttosolve.com/api/frontier/oeis-a096136) and replace the open-goal draft with the accepted proof route. |
 | [`oeis-a100593`](dossiers/oeis-a100593.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |
 | [`oeis-a103274`](dossiers/oeis-a103274.md) | Still-to-audit | open frontier changed | Update the open-goal section. Current unlisted leaves: none. Listed nodes outside the current frontier: oeis-a103274.R1.H2.R1.H1. |
 | [`oeis-a109732`](dossiers/oeis-a109732.md) | Still-to-audit | pending exact path unresolved | Compare the pending index and current changed files for `proofs/oeis-a109732.lean` in upstream PR #66816. |
 | [`oeis-a109907`](dossiers/oeis-a109907.md) | Still-to-audit | pending proof or reduction | Outstanding upstream files include `proofs/oeis-a109907.R1.H2.lean` ([#157903](https://github.com/lefttosolve2/open-math-agents/pull/157903)). Recheck those receipts or PRs and reconcile the goal at `oeis-a109907.R1.H1`, `oeis-a109907.R1.H2` after they land or clear. |
 | [`oeis-a116997`](dossiers/oeis-a116997.md) | Still-to-audit | unresolved live citation | Find the original identity behind declaration 1163855 and tie it to the live declaration by exact name, type and source span. |
 | [`oeis-a117054`](dossiers/oeis-a117054.md) | Grok submission | open frontier changed | Recheck the [live frontier](https://wiki.lefttosolve.com/api/frontier/oeis-a117054) and update the reduction route, open leaves and declaration citations before retrying. Current leaves are `oeis-a117054.R1.H1`, `oeis-a117054.R1.H2`. |
-| [`oeis-a119479`](dossiers/oeis-a119479.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`oeis-a120561`](dossiers/oeis-a120561.md) | Grok submission | open frontier changed | Recheck the [live frontier](https://wiki.lefttosolve.com/api/frontier/oeis-a120561) and update the reduction route, open leaves and declaration citations before retrying. Current leaves are `oeis-a120561.R1.H1`, `oeis-a120561.R1.H2`. |
 | [`oeis-a126193`](dossiers/oeis-a126193.md) | Failure history review | pending upstream reduction | Recheck [#183669](https://github.com/lefttosolve2/open-math-agents/pull/183669) after resolution. Compare `reductions/oeis-a126193.R1.lean` with the live frontier and revise the proof route. |
 | [`oeis-a129811`](dossiers/oeis-a129811.md) | Still-to-audit | open frontier changed | Update the open-goal section. Current unlisted leaves: oeis-a129811.R1.H1, oeis-a129811.R1.H2. Listed nodes outside the current frontier: none. |
