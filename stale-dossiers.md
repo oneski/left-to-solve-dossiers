@@ -74,132 +74,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Bateman-Horn Conjecture
 
-### [oeis-a059958](https://wiki.lefttosolve.com/api/task/oeis-a059958)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Wilson's conjecture comparing the first occurrences of prime-factor counts
-
-### [oeis-a113890](https://wiki.lefttosolve.com/api/task/oeis-a113890)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A113890: Smallest prime of the form: all eights followed by prime(n), or 0 if no such prime exists
-
-### [oeis-a240232](https://wiki.lefttosolve.com/api/task/oeis-a240232)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A240232: `prime(n) + a(n)` and `prime(n) + a(n) ^ 2` both prime
-
-### [oeis-a338790](https://wiki.lefttosolve.com/api/task/oeis-a338790)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A338790: a(n) = rad(n)^2 - sigma(n), where rad(n) is the squarefree kernel of n (A007947) and sigma(n) is the sum of divisors of n (A000203).
-
-### [oeis-a398603](https://wiki.lefttosolve.com/api/task/oeis-a398603)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A398603 versus A093365
-
-### [OeisA166944.conjecture](https://wiki.lefttosolve.com/api/task/OeisA166944.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rowland-style prime-generating recurrence
-
-### [OeisA41.noPowerPartitionNumber](https://wiki.lefttosolve.com/api/task/OeisA41.noPowerPartitionNumber)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: No powers as partition numbers
-
-### [opg-non-edges-vs-feedback-edge-sets-in-digraphs](https://wiki.lefttosolve.com/api/task/opg-non-edges-vs-feedback-edge-sets-in-digraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Non-edges vs. feedback edge sets in digraphs
-
-### [wp-fujita-conjecture](https://wiki.lefttosolve.com/api/task/wp-fujita-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fujita conjecture
-
-### [AlgebraicNormality.irrational_algebraic_normal_in_some_base](https://wiki.lefttosolve.com/api/task/AlgebraicNormality.irrational_algebraic_normal_in_some_base)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Normality of Irrational Algebraic Numbers — irrational algebraic normal in some base
-
-### [Arxiv.2001.02665.kotzig_conjecture_large](https://wiki.lefttosolve.com/api/task/Arxiv.2001.02665.kotzig_conjecture_large)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ringel's Conjecture and Kotzig's Conjecture for large $n$ — kotzig conjecture large
-
-### [erdos-811](https://wiki.lefttosolve.com/api/task/erdos-811)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 811
-
-### [Erdos402.erdos_402](https://wiki.lefttosolve.com/api/task/Erdos402.erdos_402)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 402
-
-### [InscribedSquare.exists_inscribed_rectangle_of_smooth](https://wiki.lefttosolve.com/api/task/InscribedSquare.exists_inscribed_rectangle_of_smooth)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Inscribed square problem — exists inscribed rectangle of smooth
-
-### [Kourovka.20.51.kourovka_20_51](https://wiki.lefttosolve.com/api/task/Kourovka.20.51.kourovka_20_51)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjecture 20.51
-
-### [LebesgueNagell.lebesgue_nagell](https://wiki.lefttosolve.com/api/task/LebesgueNagell.lebesgue_nagell)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lebesgue-Nagell Equation Conjecture
-
-### [mo-179790](https://wiki.lefttosolve.com/api/task/mo-179790)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the fixed point property for posets preserved by products?
-
-### [mo-268590](https://wiki.lefttosolve.com/api/task/mo-268590)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 268590: can a number be palindromic in more than 3 consecutive bases?
-
-### [mo-337981](https://wiki.lefttosolve.com/api/task/mo-337981)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-337981
-
-### [mo-361229](https://wiki.lefttosolve.com/api/task/mo-361229)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finitely generated commutative rings with the same profinite completion
-
-### [mo-514705](https://wiki.lefttosolve.com/api/task/mo-514705)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An algebraic strengthening of Frankl's union-closed sets conjecture
-
 ### [NLSCritical.NLS_apriori](https://wiki.lefttosolve.com/api/task/NLSCritical.NLS_apriori)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -212,41 +86,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A002893: a(n) = Sum_{k=0..n} binomial(n,k)^2 * binomial(2*k,k).
 
-### [oeis-a064097](https://wiki.lefttosolve.com/api/task/oeis-a064097)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A064097: bounds for a quasi-logarithm
-
 ### [oeis-a067843](https://wiki.lefttosolve.com/api/task/oeis-a067843)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A067843: Least k > n with phi(k - n) + phi(k + n) = phi(2k) Satisfies k ≥ n + 4
 
-### [oeis-a067992](https://wiki.lefttosolve.com/api/task/oeis-a067992)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A067992: adjacent terms are coprime
-
 ### [oeis-a083382](https://wiki.lefttosolve.com/api/task/oeis-a083382)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A083382: Schinzel's conjecture on prime counts in rows
-
-### [oeis-a087717](https://wiki.lefttosolve.com/api/task/oeis-a087717)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A087717: Start with x=n, then iterate the map x -> A322982(x) with A322982(x)=2*x-1 if x is noncomposite, otherwise A322982(x) = A032742(x), the largest proper divisor of x. If this iteration leads to a fixed point then a(n) is the value of that fixed point. If the iteration leads to a cycle, a(n) is the smallest value in that cycle.
-
-### [oeis-a187808](https://wiki.lefttosolve.com/api/task/oeis-a187808)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A187808: k < n with 2k+3, n(n-k)-1 and n(n+k)-1 all prime
 
 ### [oeis-a229110](https://wiki.lefttosolve.com/api/task/oeis-a229110)
 

@@ -1,38 +1,77 @@
-# Fujita conjecture
+## Summary
 
 **Left to Solve ID** `wp-fujita-conjecture`
 
-For a positive holomorphic line bundle `L` on a compact complex manifold `M` of
-dimension `n`, the adjoint bundle `K_M ⊗ L^⊗m` is spanned by global holomorphic
-sections for `m ≥ n + 1` and is very ample for `m ≥ n + 2`. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-fujita-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-fujita-conjecture)
+Fujita conjecture
 
-## Reduction and accepted work
-
-The selected conditional route is listed below. Proved local lemmas include [OMA.R_wp_fujita_conjecture_R1.dimension_zero](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-fujita-conjecture.R1.lean#L37-L69): Each chart in dimension zero contains just its indexing point. Thus an indicator in the frame index is a global section for the adjoint cocycle; [OMA.R_wp_fujita_conjecture_R1.subtract_multiple](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-fujita-conjecture.R1.lean#L72-L91): Linear combinations glue in every frame and commute with the local first derivative; [OMA.R_wp_fujita_conjecture_R1.small_carrier](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-fujita-conjecture.R1.lean#L135-L144): A compact manifold is covered by finitely many chart sources. The inverse chart maps therefore give a surjection from a small type onto the manifold . [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-fujita-conjecture.R2.lean) → [R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-fujita-conjecture.R2.H1.R1.lean) → [R2.H1.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-fujita-conjecture.R2.H1.R1.H1.R1.lean)
-
-Accepted proof files on this route include [R2.H1.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-fujita-conjecture.R2.H1.R1.H1.R1.H2.lean), [R2.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-fujita-conjecture.R2.H1.R1.H2.lean), [R2.H1.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-fujita-conjecture.R2.H1.R1.H3.lean).
-
-## Remaining Lean goal
-
-The curve leaf is a jet-obstruction statement for a divisor of total degree at most two; its indexed text is incomplete, so the linked declaration must be read before implementation. H2 asks global generation at m≥3 and very ampleness at m≥4 on positive line bundles over compact complex surfaces. H3 asks the corresponding m≥n+1 and m≥n+2 bounds in dimensions n≥3.
-
-- `wp-fujita-conjecture.R2.H1.R1.H1.R1.H1` · [Lean declaration 1022443](https://wiki.lefttosolve.com/api/decl/1022443).
-- `wp-fujita-conjecture.R2.H2` · [Lean declaration 1022452](https://wiki.lefttosolve.com/api/decl/1022452).
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-fujita-conjecture). Formal statement `OMA.S_wp_fujita_conjecture.main` [#1305857] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/statements/wp-fujita-conjecture.lean#L84-L90).
 
 ```lean
-∀ (M : Type) [TopologicalSpace M] [T2Space M] [CompactSpace M] [ChartedSpace (Coordinates 2) M] [IsManifold (𝓘(ℂ, Coordinates 2)) ω M] (L : HolomorphicLineBundle 2 M), IsPositive L → ∀ m : ℕ, (3 ≤ m → SpannedBySections L (adjointTransition L m)) ∧ (4 ≤ m → VeryAmple L (adjointTransition L m))
+∀ (n : ℕ) (M : Type*) [TopologicalSpace M] [T2Space M] [CompactSpace M] [ChartedSpace (Coordinates n) M] [IsManifold (𝓘(ℂ, Coordinates n)) ω M] (L : HolomorphicLineBundle n M), IsPositive L → ∀ m : ℕ, (n + 1 ≤ m → SpannedBySections L (adjointTransition L m)) ∧ (n + 2 ≤ m → VeryAmple L (adjointTransition L m))
 ```
 
-- `wp-fujita-conjecture.R2.H3` · [Lean declaration 1022453](https://wiki.lefttosolve.com/api/decl/1022453).
+## Reduction tree
+
+- `wp-fujita-conjecture.R1` uses the conditional theorem `OMA.R_wp_fujita_conjecture_R1.main` [#1134728] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/wp-fujita-conjecture.R1.lean#L245-L246).
 
 ```lean
-∀ (n : ℕ) (_ : 3 ≤ n) (M : Type) [TopologicalSpace M] [T2Space M] [CompactSpace M] [ChartedSpace (Coordinates n) M] [IsManifold (𝓘(ℂ, Coordinates n)) ω M] (L : HolomorphicLineBundle n M), IsPositive L → ∀ m : ℕ, (n + 1 ≤ m → SpannedBySections L (adjointTransition L m)) ∧ (n + 2 ≤ m → VeryAmple L (adjointTransition L m))
+H1 → H2 → H3 → type_of% @OMA.S_wp_fujita_conjecture.main
 ```
 
-## Proof lead
+- `wp-fujita-conjecture.R1.H2.R1` uses the conditional theorem `OMA.R_wp_fujita_conjecture_R1_H2_R1.main` [#1134719] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/wp-fujita-conjecture.R1.H2.R1.lean#L91-L114).
 
-For the curve leaf first retrieve the full jet-obstruction declaration, whose indexed excerpt ends before its conclusion. Formalize the section/cohomology duality giving the obstruction functional. The surface and higher-dimensional leaves demand global generation and very ampleness at different thresholds and require their own positivity-to-vanishing bridge. This is an unverified research lead.
+```lean
+H1 → H2 → OMA.R_wp_fujita_conjecture_R1.H2
+```
 
-## Verification
+## Open hypotheses
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-fujita-conjecture.lean`, `proofs/wp-fujita-conjecture.R2.H1.R1.H1.R1.H1.lean`, `proofs/wp-fujita-conjecture.R2.H2.lean`, `proofs/wp-fujita-conjecture.R2.H3.lean`. The checks use the indexed declarations and exact proof paths in the supplied upstream tree snapshot; full source files were not downloaded. Pending submissions and desk availability were not checked. No reuse proof is proposed and oma.sh check was not run. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-fujita-conjecture)
+### `wp-fujita-conjecture.R1.H1`
+
+`OMA.R_wp_fujita_conjecture_R1.H1` [#1134720] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/wp-fujita-conjecture.R1.lean#L10-L14).
+
+```lean
+∀ (n : ℕ) (_ : 0 < n) (M : Type) [TopologicalSpace M] [T2Space M] [CompactSpace M] [ChartedSpace (Coordinates n) M] [IsManifold (𝓘(ℂ, Coordinates n)) ω M] (L : HolomorphicLineBundle n M), IsPositive L → SpannedBySections L (adjointTransition L (n + 1))
+```
+
+### `wp-fujita-conjecture.R1.H2.R1.H1`
+
+`OMA.R_wp_fujita_conjecture_R1_H2_R1.H1` [#1134717] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/wp-fujita-conjecture.R1.H2.R1.lean#L73-L79).
+
+```lean
+∀ (n : ℕ) (_ : 0 < n) (M : Type) [TopologicalSpace M] [T2Space M] [CompactSpace M] [ChartedSpace (Coordinates n) M] [IsManifold (𝓘(ℂ, Coordinates n)) ω M] (L : HolomorphicLineBundle n M), IsPositive L → ∀ y : M, ∃ d : ℕ, 0 < d ∧ ∃ s : GlobalSection L (fun i j x => L.transition i j x ^ d), s.val y (L.chart y y) ≠ 0
+```
+
+### `wp-fujita-conjecture.R1.H2.R1.H2`
+
+`OMA.R_wp_fujita_conjecture_R1_H2_R1.H2` [#1134718] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/wp-fujita-conjecture.R1.H2.R1.lean#L82-L89).
+
+```lean
+∀ (n : ℕ) (_ : 0 < n) (M : Type) [TopologicalSpace M] [T2Space M] [CompactSpace M] [ChartedSpace (Coordinates n) M] [IsManifold (𝓘(ℂ, Coordinates n)) ω M] (L : HolomorphicLineBundle n M), IsPositive L → ∀ d : ℕ, 0 < d → SpannedBySections L (fun i j x => L.transition i j x ^ d) → ∀ m, n + 2 ≤ m → m < n + 2 + d → ∀ x y : M, x ≠ y → ∀ c : ℂ, ∃ s : GlobalSection L (adjointTransition L m), s.val y (L.chart y y) ≠ c * s.val x (L.chart x x)
+```
+
+### `wp-fujita-conjecture.R1.H3`
+
+`OMA.R_wp_fujita_conjecture_R1.H3` [#1134722] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/wp-fujita-conjecture.R1.lean#L27-L33).
+
+```lean
+∀ (n : ℕ) (_ : 0 < n) (M : Type) [TopologicalSpace M] [T2Space M] [CompactSpace M] [ChartedSpace (Coordinates n) M] [IsManifold (𝓘(ℂ, Coordinates n)) ω M] (L : HolomorphicLineBundle n M), IsPositive L → ∀ m, n + 2 ≤ m → ∀ (x : M) (v : Coordinates n), v ≠ 0 → ∀ a b : ℂ, (a ≠ 0 ∨ b ≠ 0) → ∃ s : GlobalSection L (adjointTransition L m), a * s.val x (L.chart x x) + b * fderiv ℂ (s.val x) (L.chart x x) v ≠ 0
+```
+
+## Useful lemmas
+
+The pinned declaration links give the definitions and imports for the displayed goals.
+
+## Attempts and obstacles
+
+- `wp-fujita-conjecture` (other). Reduced on main Break point reported as R1 R2.
+- `wp-fujita-conjecture` (known_barrier). Global generation very ampleness K+L^m general dim Break point reported as Fujita open.
+- `wp-fujita-conjecture` (known_barrier). direct proof attempt triage for wp-fujita-conjecture: theorem main : ∀ (n : ℕ) (M : Type*) [TopologicalSpace M] [T2Space M] [CompactSpace M] [ChartedSpace (Coordinates n) M] [IsManifold (𝓘(ℂ, Coordinates n)) ω M] (L : HolomorphicLineBundle n M), IsPositive L → ∀ m : ℕ, (n + 1 ≤ m → SpannedBySections L ( Break point reported as DEAD END: fleet worker 4 triage. Root is already reduced on main (reductions/wp-fujita-conjecture.R1.H2.R1.lean, reductions/wp-fujita-conjecture.R1.lean, reductions/wp-fujita-conjecture.R2.H1.R1.H1.R1.lean). Target: theorem main : ∀ (n : ℕ) (M : Type*) [TopologicalSpace M] [T2Space M] [CompactSpace M] [ChartedSpace (Coordinates n) M] [IsManifold (𝓘(ℂ, Coordinates n)) ω M] (L : HolomorphicLineBundl.
+
+[Failure records](https://wiki.lefttosolve.com/api/failures?target=wp-fujita-conjecture)
+
+**Proof lead (unverified).** Formalize the exact local section-evaluation and first-derivative predicates in the given transition model. A positivity-to-vanishing bridge must supply sections at the stated adjoint powers, including the distinct-point separation leaf.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/wp-fujita-conjecture.lean`, `proofs/wp-fujita-conjecture.R1.H1.lean`, `proofs/wp-fujita-conjecture.R1.H2.R1.H1.lean`, `proofs/wp-fujita-conjecture.R1.H2.R1.H2.lean`, `proofs/wp-fujita-conjecture.R1.H3.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
