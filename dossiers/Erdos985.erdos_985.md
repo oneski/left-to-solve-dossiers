@@ -2,44 +2,52 @@
 
 **Left to Solve ID** `Erdos985.erdos_985`
 
-Combine a critical-line assertion for primitive Dirichlet L-functions with a small primitive-root consequence. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/985.lean#L44) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos985.erdos_985)
+## Summary
 
-Root Lean target:
+Every odd prime should have a smaller prime that is a primitive root modulo it.
+
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/985.lean#L44) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos985.erdos_985)
 
 ```lean
 theorem erdos_985 : ∀ᵉ (p : ℕ) (hp_prime : p.Prime) (hp_nontrivial : p ≠ 2),
     ∃ q, q.Prime ∧ q < p ∧ orderOf (q : ZMod p) = p - 1
 ```
 
-## Reduction and accepted work
+## Reduction tree
 
-The frontier combines the following conditional reductions. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos985.erdos_985.R2.lean)
+The selected route has two open inputs. H2 states a Dirichlet L-function zero condition. H3 assumes that condition and asks for a prime primitive root below √p−2 for p>2791.
 
-Accepted proof files on this route include [R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos985.erdos_985.R2.H1.lean).
+- `Erdos985.erdos_985.R2` uses `H1 → H2 → H3 → type_of% @Erdos985.erdos_985`. [#1021886] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos985.erdos_985.R2.lean#L33-L40)
 
-The solved inputs supply the following facts:
+## Open hypotheses
 
-- [OMA.R_Erdos985_erdos_985_R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos985.erdos_985.R2.lean#L16-L18): The finite range, including the prime at the threshold.
-
-Reduction composition: [Erdos985.erdos_985.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos985.erdos_985.R2.lean#L33-L40) has conditional conclusion `H1 → H2 → H3 → type_of% @Erdos985.erdos_985`. These implications require the open inputs below; they are not standalone proofs of the root.
-
-## Remaining Lean goal
-
-- `Erdos985.erdos_985.R2.H2` · [Lean declaration 925049](https://wiki.lefttosolve.com/api/decl/925049).
+- `Erdos985.erdos_985.R2.H2` is open. [#1021884] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos985.erdos_985.R2.lean#L21-L23)
 
 ```lean
 ∀ (m : ℕ) [NeZero m] (χ : DirichletCharacter ℂ m), χ.IsPrimitive → ∀ s : ℂ, 0 < s.re → s.re < 1 → χ.LFunction s = 0 → s.re = 1 / 2
 ```
-- `Erdos985.erdos_985.R2.H3` · [Lean declaration 925050](https://wiki.lefttosolve.com/api/decl/925050).
+- `Erdos985.erdos_985.R2.H3` is open. [#1021885] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos985.erdos_985.R2.lean#L26-L31)
 
 ```lean
 (∀ (m : ℕ) [NeZero m] (χ : DirichletCharacter ℂ m), χ.IsPrimitive → ∀ s : ℂ, 0 < s.re → s.re < 1 → χ.LFunction s = 0 → s.re = 1 / 2) → ∀ p : ℕ, p.Prime → 2791 < p → ∃ q : ℕ, q.Prime ∧ (q : ℝ) < Real.sqrt (p : ℝ) - 2 ∧ orderOf (q : ZMod p) = p - 1
 ```
 
-## Proof lead
+## Useful lemmas
 
-Keep the two leaves separate: the first is the stated generalized critical-line claim, while the second assumes it. For the conditional leaf, derive an explicit least-prime-primitive-root estimate strong enough for q<√p−2 and audit the cutoff 2791 and strict inequality. This is an unverified research lead.
+- [Accepted proof of `Erdos985.erdos_985.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos985.erdos_985.R2.H1.lean) establishes `OMA.R_Erdos985_erdos_985_R2.H1`.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos985.erdos_985.lean`, `proofs/Erdos985.erdos_985.R2.H2.lean`, `proofs/Erdos985.erdos_985.R2.H3.lean`. Source review used the wiki problem record (declaration signatures, statuses, definition names and pinned source links); full Lean source files were not downloaded. No reuse proof is proposed, and `oma.sh check` was not run. No computations were executed or Lean-certified. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos985.erdos_985)
+A report for an alternate finite-check branch records a Lean checker timeout when hundreds of kernel-decision certificates were combined. It leaves the GRH hypothesis and the conditional analytic implication open.
+
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos985.erdos_985)
+
+### Proof lead
+
+McGown, Treviño and Trudgian prove the p>2791 prime primitive-root bound assuming GRH. For H3, match their GRH formulation to the primitive Dirichlet-character hypothesis and formalize the order condition in `ZMod p`. This route supplies no proof of H2. [Resolving Grosswald’s conjecture on GRH](https://arxiv.org/abs/1508.05182)
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:30:56.938Z include `proofs/Erdos985.erdos_985.R2.H2.lean` `proofs/Erdos985.erdos_985.R2.H3.lean` `proofs/Erdos985.erdos_985.lean`. No new Lean proof or computation was run.
+
+At resubmission, the wiki index was `df2f84311089e48341b6b83fdcdb3197eba3479e`. The displayed frontier and cited declaration identities and statuses were rechecked against that revision. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.

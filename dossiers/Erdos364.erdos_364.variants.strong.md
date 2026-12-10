@@ -4,7 +4,9 @@
 
 ## Summary
 
-The strong powerful-number variant asks for a uniform positive exponent in the lower bound for the gap across two steps. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/364.lean#L45) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos364.erdos_364.variants.strong)
+The strong variant asks for a fixed positive power lower bound on the gap spanning three successive powerful numbers.
+
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/364.lean#L45) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos364.erdos_364.variants.strong)
 
 ```lean
 theorem erdos_364.variants.strong :
@@ -14,21 +16,18 @@ theorem erdos_364.variants.strong :
 
 ## Reduction tree
 
-- `Erdos364.erdos_364.variants.strong.R2` derives `Erdos364.erdos_364.variants.strong` from its inputs. [#933009] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos364.erdos_364.variants.strong.R2.lean#L606-L643)
+The selected reduction requires a uniform gap inequality for m,n and R with R² dividing mn, and a separate bound on an integer three-term product that is a square under the displayed divisor and nonsquare assumptions.
+
+- `Erdos364.erdos_364.variants.strong.R2` uses `H1 → H2 → type_of% @Erdos364.erdos_364.variants.strong`. [#993585] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos364.erdos_364.variants.strong.R2.lean#L606-L643)
 
 ## Open hypotheses
 
-[Current frontier](https://wiki.lefttosolve.com/api/frontier/Erdos364.erdos_364.variants.strong)
-
-- `Erdos364.erdos_364.variants.strong.R2.H1` is indexed open. [#932985] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos364.erdos_364.variants.strong.R2.lean#L24-L28) A gap form of abc for pairs whose prime support is covered by a
-square divisor of their product. The factor R covers the prime support
-of the endpoints, and the entire gap covers the remaining primes.
+- `Erdos364.erdos_364.variants.strong.R2.H1` is open. [#993561] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos364.erdos_364.variants.strong.R2.lean#L24-L28)
 
 ```lean
 ∀ e : ℕ, 0 < e → ∃ A : ℕ, ∀ m n R : ℕ, 0 < m → m < n → R ^ 2 ∣ m * n → (∀ p : ℕ, p.Prime → p ∣ m * n → p ∣ R) → n ^ e ≤ A * ((n - m) * R) ^ (e + 1)
 ```
-- `Erdos364.erdos_364.variants.strong.R2.H2` is indexed open. [#932986] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos364.erdos_364.variants.strong.R2.lean#L32-L38) A polynomial height bound on a family of split cubics, restricted to
-integral points with the indicated divisibility at the twist.
+- `Erdos364.erdos_364.variants.strong.R2.H2` is open. [#993562] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos364.erdos_364.variants.strong.R2.lean#L32-L38)
 
 ```lean
 ∃ K B : ℕ, 0 < K ∧ ∀ d X Y h w : ℕ, 0 < d → Squarefree d → 0 < X → 0 < h → h < w → w ≠ 2 * h → d ∣ X → d ^ 3 ∣ Y → ¬ (IsSquare X ∨ IsSquare (X + d * h) ∨ IsSquare (X + d * w)) → Y ^ 2 = X * (X + d * h) * (X + d * w) → X ≤ B * (d * w) ^ K
@@ -36,16 +35,18 @@ integral points with the indicated divisibility at the twist.
 
 ## Useful lemmas
 
-The linked reduction declarations give the exact interfaces for the proof route.
+The pinned reduction declarations above give the interfaces for this route.
 
 ## Attempts and obstacles
 
-The failure history returned no reports for this problem. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos364.erdos_364.variants.strong)
+The root record points to earlier R1 work. The exact failure queries did not identify an established uniform bound for either R2 input.
+
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos364.erdos_364.variants.strong)
 
 ### Proof lead
 
-For the first input compare R with the radical of mn while preserving both the square-divisibility and prime-support assumptions. For the second, seek a uniform integral-point bound for the displayed three-factor product parametrized by d and w, retaining squarefree d and w ≠ 2h. This is a proposed approach.
+For the second input, first reduce the product identity by the exact squarefree d and factor the three rescaled terms. State an integral-point bound that preserves the height parameters h,w and the exclusion w=2*h. The uniform exponent across choices of d and w is part of the goal.
 
 ### Verification
 
-Checked 2026-12-09 against wiki index `2833412018b05ee918168e6fb62de938663c18a3` and upstream main `b04b7a8b1b564f8146e6bd8e199099665e9dc611`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Erdos364.erdos_364.variants.strong.lean`, `proofs/Erdos364.erdos_364.variants.strong.R2.H1.lean`, `proofs/Erdos364.erdos_364.variants.strong.R2.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
+Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:30:56.938Z include `proofs/Erdos364.erdos_364.variants.strong.R2.H1.lean` `proofs/Erdos364.erdos_364.variants.strong.R2.H2.lean` `proofs/Erdos364.erdos_364.variants.strong.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.

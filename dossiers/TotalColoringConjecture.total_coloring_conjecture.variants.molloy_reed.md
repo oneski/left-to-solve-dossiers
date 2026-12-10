@@ -2,57 +2,44 @@
 
 **Left to Solve ID** `TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed`
 
-**Molloy–Reed (1998): $\chi''(G) \le \Delta(G) + C$ for an absolute constant $C$.** There is a constant $C$ (Molloy and Reed obtain $C = 10^{26}$) such that every graph satisfies $\chi''(G) \le \Delta(G) + C$.
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.lean).
+The target bounds the total chromatic number of every finite graph by its maximum degree plus an absolute constant.
 
-## Reduction and accepted work
-
-The supplied frontier selects the route `TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1` → `TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1`. Each reduction proves its parent conditional on its hypotheses; it is not a proof of the remaining leaf.
-
-[reductions/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.lean): Molloy-Reed (1998) in the large-degree regime: above an absolute threshold `Delta0` the total
-chromatic number exceeds the maximum degree by at most an absolute constant `C1`.; Universal greedy total colouring bound: the total graph on `V (+) E(G)` has maximum degree at
-most `2 * Delta(G)`, so a greedy colouring uses at most `2 * Delta(G) + 1` colours.
-
-[reductions/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.lean): The symmetric Lovasz Local Lemma in the conditional (multiplicative) form, for an arbitrary
-finite index type. `D i j` means event `i` depends on event `j`; the conditional hypothesis says
-that for every `i` and every set `S` of events `i` does not depend on, the probability of `A i`
-together with none of the `S` events is at most `p` times the probability that none of the `S`
-events occur. Under `e * p * (d + 1) <= 1` the probability that NO event occurs is positive.; The Molloy-Reed instance: for every graph whose maximum degree is at least some threshold
-`Delta0`, there are constants `C1`, `p`, `d`, a finite probability space, a bad-event family
-`B` indexed by vertices and edges, and a dependency relation `D` such that the family satisfies
-exactly the LLL conditional hypotheses with these `p`, `d`, and avoiding all bad events yields a
-proper total colouring with `maxDegree + C1` colours.
-
-Accepted proof evidence: [proofs/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.H1.lean), `OMA.solution` discharges `OMA.R_TotalColoringConjecture_total_coloring_conjecture_variants_molloy_reed_R1_H1_R1.H1`: The symmetric Lovasz Local Lemma in the conditional (multiplicative) form, for an arbitrary
-finite index type. `D i j` means event `i` depends on event `j`; the conditional hypothesis says
-that for every `i` and every set `S` of events `i` does not depend on, the probability of `A i`
-together with none of the `S` events is at most `p` times the probability that none of the `S`
-events occur. Under `e * p * (d + 1) <= 1` the probability that NO event occurs is positive.. This is accepted sibling work; the frontier still requires the leaf below.
-
-Accepted proof evidence: [proofs/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H2.lean), `OMA.solution` discharges `OMA.R_TotalColoringConjecture_total_coloring_conjecture_variants_molloy_reed_R1.H2`: Universal greedy total colouring bound: the total graph on `V (+) E(G)` has maximum degree at
-most `2 * Delta(G)`, so a greedy colouring uses at most `2 * Delta(G) + 1` colours.. This is accepted sibling work; the frontier still requires the leaf below.
-
-## Remaining Lean goal
-
-**`TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.H2`** — [declaration record](https://wiki.lefttosolve.com/api/decl/949131) · [reductions/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.lean).
-
-The Molloy-Reed instance: for every graph whose maximum degree is at least some threshold
-`Delta0`, there are constants `C1`, `p`, `d`, a finite probability space, a bad-event family
-`B` indexed by vertices and edges, and a dependency relation `D` such that the family satisfies
-exactly the LLL conditional hypotheses with these `p`, `d`, and avoiding all bad events yields a
-proper total colouring with `maxDegree + C1` colours.
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/TotalColoringConjecture.lean#L91) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed)
 
 ```lean
-Prop := ∃ Delta0 C1 : ℕ, ∃ p : ℝ≥0∞, ∃ d : ℕ, ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], Delta0 ≤ G.maxDegree → ∃ (Ω : Type) (_ : MeasurableSpace Ω) (μ : Measure Ω) (_ : IsProbabilityMeasure μ), ∃ (B : V ⊕ G.edgeSet → Set Ω) (D : V ⊕ G.edgeSet → V ⊕ G.edgeSet → Prop), (∀ i, μ (B i) ≤ p) ∧ (∀ i, {j : V ⊕ G.edgeSet | D i j}.ncard ≤ d) ∧ (∀ i (S : Finset (V ⊕ G.edgeSet)), (∀ j ∈ S, ¬ D i j) → μ (B i ∩ ⋂ j ∈ S, (B j)ᶜ) ≤ p * μ (⋂ j ∈ S, (B j)ᶜ)) ∧ (ENNReal.ofReal (Real.exp 1)) * ((d + 1 : ℕ) : ℝ≥0∞) * p ≤ 1 ∧ (∀ ω, (∀ i, ω ∉ B i) → G.TotalColorable (G.maxDegree + C1))
+theorem total_coloring_conjecture.variants.molloy_reed :
+    ∃ C : ℕ, ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],
+      G.totalChromaticNumber ≤ G.maxDegree + C
 ```
 
-No reuse proof is proposed: the supplied frontier has no ready reuse candidate for this leaf. No adapted `OMA.solution` was downloaded or checked with `oma.sh check`.
+## Reduction tree
 
-## Proof lead
+The remaining leaf asks for a probability space and bad events indexed by vertices and edges of a graph of sufficiently large maximum degree. The events must satisfy the stated conditional bound, dependency-neighbor bound and local-lemma inequality. Every outcome avoiding them must yield the total coloring.
 
-Construct the random partial total-coloring experiment, identify one bad event per vertex or edge, and prove the displayed conditional probability estimate. The key bridge is uniform constants p,d,Delta0,C1 independent of G, with e(d+1)p ≤ 1; applying a local lemma without this experiment only proves a sibling step. This is a proposed, unverified route, not an established proof. No numerical range was tested and no new Lean proof was checked.
+- `TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1` uses `H1 → H2 → type_of% @TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed`. [#1047632] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.lean#L42-L53)
+- `TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1` uses `H1 → H2 → OMA.R_TotalColoringConjecture_total_coloring_conjecture_variants_molloy_reed_R1.H1`. [#1047629] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.lean#L54-L71)
 
-## Verification
+## Open hypotheses
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The wiki dossier endpoint reported no existing dossier, and the shared repository had no dossier at write time. Upstream `main` proof-tree snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` was checked for root `proofs/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.lean` and leaf `proofs/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.H2.lean`: all absent. This path check does not exclude pending submissions. Full Lean source was not downloaded; the frontier and cached problem declaration records are the statement evidence, with pinned source links above. Pending submissions and desk availability were not checked; no claim or submission was made.
+- `TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.H2` is open. [#1047628] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.lean#L41-L52)
+
+## Useful lemmas
+
+- [Accepted proof of `TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H2.lean) establishes `OMA.R_TotalColoringConjecture_total_coloring_conjecture_variants_molloy_reed_R1.H2`.
+- [Accepted proof of `TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.H1.lean) establishes `OMA.R_TotalColoringConjecture_total_coloring_conjecture_variants_molloy_reed_R1_H1_R1.H1`.
+
+## Attempts and obstacles
+
+The queried root and exact leaf records contained no failure reports.
+
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed)
+
+### Proof lead
+
+For the exact leaf, choose a randomized partial total-coloring procedure and define its bad events. First prove that a bad event has probability at most p even after excluding any finite family of its specified non-neighbor events. Then verify e(d+1)p≤1 and the deterministic repair step for a good outcome.
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:30:56.938Z include `proofs/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R1.H1.R1.H2.lean` `proofs/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.

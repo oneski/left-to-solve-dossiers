@@ -120,12 +120,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hilbert's fifth problem
 
-### [mse-4815847](https://wiki.lefttosolve.com/api/task/mse-4815847)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can this be done? Split Pascal's triangle (without the $1$s) with a straight line into two regions of equal sums.
-
 ### [oeis-a087705](https://wiki.lefttosolve.com/api/task/oeis-a087705)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -150,30 +144,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 10 — gallagher
 
-### [Erdos564.erdos_564](https://wiki.lefttosolve.com/api/task/Erdos564.erdos_564)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 564
-
-### [Erdos963.erdos_963.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos963.erdos_963.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 963 — ii
-
-### [Erdos985.erdos_985](https://wiki.lefttosolve.com/api/task/Erdos985.erdos_985)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 985
-
-### [Erdos677.erdos_677](https://wiki.lefttosolve.com/api/task/Erdos677.erdos_677)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 677
-
 ### [GracefulLabeling.graceful_tree_conjecture](https://wiki.lefttosolve.com/api/task/GracefulLabeling.graceful_tree_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -185,24 +155,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A nowhere-zero point in a linear mapping
-
-### [TwinPrimes.twin_primes](https://wiki.lefttosolve.com/api/task/TwinPrimes.twin_primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Twin prime conjecture
-
-### [Erdos104.erdos_104](https://wiki.lefttosolve.com/api/task/Erdos104.erdos_104)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 104
-
-### [Erdos699.erdos_699](https://wiki.lefttosolve.com/api/task/Erdos699.erdos_699)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 699.
 
 ### [oeis-a121571](https://wiki.lefttosolve.com/api/task/oeis-a121571)
 
@@ -216,35 +168,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Total Colouring Conjecture (Behzad)
 
-### [Constant14.c14_lower_bound_improved](https://wiki.lefttosolve.com/api/task/Constant14.c14_lower_bound_improved)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tao's Optimization Constant 14 / Smallest $n$ for which the value of $BB(n)$ is undecidable — c14 lower bound improved
-
 ### [Erdos1020.erdos_1020](https://wiki.lefttosolve.com/api/task/Erdos1020.erdos_1020)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 1020
 
-### [Erdos242.erdos_242](https://wiki.lefttosolve.com/api/task/Erdos242.erdos_242)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 242
-
 ### [Erdos414.erdos_414](https://wiki.lefttosolve.com/api/task/Erdos414.erdos_414)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 414
-
-### [Erdos52.erdos_52](https://wiki.lefttosolve.com/api/task/Erdos52.erdos_52)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 52
 
 ### [arxiv-2509.07792](https://wiki.lefttosolve.com/api/task/arxiv-2509.07792)
 
@@ -264,23 +198,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 19 — large n
 
-### [Erdos364.erdos_364.variants.strong](https://wiki.lefttosolve.com/api/task/Erdos364.erdos_364.variants.strong)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 364 — strong
-
 ### [Erdos542.erdos_542.variants.only_two](https://wiki.lefttosolve.com/api/task/Erdos542.erdos_542.variants.only_two)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 542 — only two
-
-### [Erdos835.johnson_chromaticNumber](https://wiki.lefttosolve.com/api/task/Erdos835.johnson_chromaticNumber)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 835 — johnson chromaticNumber
 
 ### [oeis-a007374](https://wiki.lefttosolve.com/api/task/oeis-a007374)
 
@@ -300,41 +222,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A387947: Number of prime pairs {p, q} with n >= p > q such that (p-1)^2 == (q-1)^2 (mod n).
 
-### [OeisA160324.conjecture2](https://wiki.lefttosolve.com/api/task/OeisA160324.conjecture2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers — conjecture2
-
 ### [SerreMultiplicityConjectures.intersectionMultiplicity_nonneg](https://wiki.lefttosolve.com/api/task/SerreMultiplicityConjectures.intersectionMultiplicity_nonneg)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Non-negativity
-
-### [UnionClosed.union_closed](https://wiki.lefttosolve.com/api/task/UnionClosed.union_closed)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Union-closed sets conjecture
-
-### [Erdos50.erdos_50](https://wiki.lefttosolve.com/api/task/Erdos50.erdos_50)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 50 — erdos 50
-
-### [Erdos559.erdos_559.variants.draganic_petrova](https://wiki.lefttosolve.com/api/task/Erdos559.erdos_559.variants.draganic_petrova)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 559 — draganic petrova
-
-### [mo-239499](https://wiki.lefttosolve.com/api/task/mo-239499)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A proposed primality test for numbers of the form 2² + n²
 
 ### [oeis-a034878](https://wiki.lefttosolve.com/api/task/oeis-a034878)
 
@@ -342,47 +234,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A034878 versus the Jordan–Pólya numbers
 
-### [oeis-a047949](https://wiki.lefttosolve.com/api/task/oeis-a047949)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A047949: Largest m such that n - m and n + m are both primes
-
 ### [arxiv-1810.06660](https://wiki.lefttosolve.com/api/task/arxiv-1810.06660)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Connected strongly regular graphs of even order are class 1
 
-### [CarmichaelTotient.charmichaelTotient](https://wiki.lefttosolve.com/api/task/CarmichaelTotient.charmichaelTotient)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Carmichael's totient function conjecture — charmichaelTotient
-
-### [dales-zelazko-conjecture](https://wiki.lefttosolve.com/api/task/dales-zelazko-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dales–Żelazko conjecture
-
 ### [Erdos138.erdos_138.variants.upper](https://wiki.lefttosolve.com/api/task/Erdos138.erdos_138.variants.upper)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 138 — upper
-
-### [Erdos388.erdos_388](https://wiki.lefttosolve.com/api/task/Erdos388.erdos_388)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 388
-
-### [oeis-a223732](https://wiki.lefttosolve.com/api/task/oeis-a223732)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A223732: Positive numbers that are the sum of three nonzero squares with no common factor > 1 in exactly one way.
 
 ### [oeis-a234429](https://wiki.lefttosolve.com/api/task/oeis-a234429)
 
@@ -395,18 +257,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Number of decompositions of $2n+1$ into $2p+q$, where $p$ and $q$ are both odd primes
-
-### [OeisA7406.conjecture](https://wiki.lefttosolve.com/api/task/OeisA7406.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Wolstenholme numbers
-
-### [TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed](https://wiki.lefttosolve.com/api/task/TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Molloy–Reed (1998): $\chi''(G) \le \Delta(G) + C$ for an absolute constant $C$.
 
 ### [arxiv-2604.17847](https://wiki.lefttosolve.com/api/task/arxiv-2604.17847)
 
