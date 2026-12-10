@@ -25,10 +25,10 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | prize exclusion | 2 |
 | upstream and index differ | 2 |
 | upstream source changed | 2 |
+| claim conflict | 1 |
 | pending upstream reduction | 1 |
 | pinned source identity | 1 |
 | root declaration unverified | 1 |
-| unconfirmed submission | 1 |
 
 ## Dossiers
 
@@ -36,7 +36,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | --- | --- | --- | --- |
 | [`alspach-hamilton-decomposition-abelian-cayley`](dossiers/alspach-hamilton-decomposition-abelian-cayley.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `alspach-hamilton-decomposition-abelian-cayley`](https://wiki.lefttosolve.com/api/failures?target=alspach-hamilton-decomposition-abelian-cayley) with Attempts and obstacles before retrying. |
 | [`arxiv-1804.09847`](dossiers/arxiv-1804.09847.md) | Grok prep | unresolved live citation | Resolve old citation [#988670] by exact declaration name in reductions/arxiv-1804.09847.R1.H1.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`arxiv-1908.03647`](dossiers/arxiv-1908.03647.md) | Grok submission | unconfirmed submission | Check the [public dossier](https://wiki.lefttosolve.com/api/dossier/arxiv-1908.03647) for the exact author and Markdown hash before any retry. Re-audit submission check (claim conflict). Check the [public dossier](https://wiki.lefttosolve.com/api/dossier/arxiv-1908.03647) and missing task. Retry only if the ID is still missing and the conflicting claim has cleared. |
+| [`arxiv-1908.03647`](dossiers/arxiv-1908.03647.md) | Grok submission | claim conflict | The interrupted submit has no public dossier and the task still appears in the claimed inventory. Recheck the [public dossier](https://wiki.lefttosolve.com/api/dossier/arxiv-1908.03647) and claim state before retrying. |
 | [`arxiv-1908.05879`](dossiers/arxiv-1908.05879.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-1908.05879`](https://wiki.lefttosolve.com/api/failures?target=arxiv-1908.05879) with Attempts and obstacles before retrying. |
 | [`arxiv-1911.11038`](dossiers/arxiv-1911.11038.md) | Grok prep | accepted discharge unverified | Check how arxiv-1911.11038.R1.H1 was discharged and cite its exact accepted proof path proofs/arxiv-1911.11038.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2007.08565`](dossiers/arxiv-2007.08565.md) | Grok submission | exact proof path now present | Reconcile the prepared open goal with the accepted upstream path `proofs/arxiv-2007.08565.R1.H1.lean` and refresh the proof route. |
