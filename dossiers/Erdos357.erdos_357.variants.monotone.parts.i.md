@@ -2,42 +2,42 @@
 
 **Left to Solve ID** `Erdos357.erdos_357.variants.monotone.parts.i`
 
+## Summary
+
 Prove that the monotone extremal sequence in Erdős Problem 357 is sublinear. The remaining leaf is the exact little-o assertion for the real-valued coercion of f.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos357.erdos_357.variants.monotone.parts.i) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos357.erdos_357.variants.monotone.parts.i)
+Formal target `Erdos357.erdos_357.variants.monotone.parts.i`. [Pinned catalog Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/357.lean#L170)
 
-```lean
-theorem erdos_357.variants.monotone.parts.i : (fun n ↦ (h n : ℝ)) =o[atTop] (fun n ↦ (n : ℝ))
-```
+The root is imported by the checked reduction, which identifies the external declaration with `type_of%`. [#993302] [Pinned Lean reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos357.erdos_357.variants.monotone.parts.i.R1.lean#L35-L41) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos357.erdos_357.variants.monotone.parts.i)
 
-Original statement location: `FormalConjectures/ErdosProblems/357.lean:170` (as recorded by the wiki).
+## Reduction tree
 
-## Reduction and accepted work
+- `Erdos357.erdos_357.variants.monotone.parts.i.R1` gives the conditional theorem `OMA.R_Erdos357_erdos_357_variants_monotone_parts_i_R1.main`. [#993302] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos357.erdos_357.variants.monotone.parts.i.R1.lean#L35-L41)
 
-- [Erdos357.erdos_357.variants.monotone.parts.i.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos357.erdos_357.variants.monotone.parts.i.R1.lean): `H1 → H2 → type_of% @Erdos357.erdos_357.variants.monotone.parts.i`.
+  - Input `Erdos357.erdos_357.variants.monotone.parts.i.R1.H1` stays open on this route. [#993300]
 
-- Accepted sibling [Erdos357.erdos_357.variants.monotone.parts.i.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos357.erdos_357.variants.monotone.parts.i.R1.H2.lean) discharges the following parent hypothesis: `∀ n : ℕ, Erdos357.h n = Erdos357.f n`.
+  - The accepted solution supplies the input `Erdos357.erdos_357.variants.monotone.parts.i.R1.H2`. [#175896] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Erdos357.erdos_357.variants.monotone.parts.i.R1.H2.lean#L7-L18)
 
-These reductions prove implications from their hypotheses; their `main` declarations are not unconditional proofs of the root.
+## Open hypotheses
 
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/900223)
-
-**`Erdos357.erdos_357.variants.monotone.parts.i.R1.H1`** — [OMA.R_Erdos357_erdos_357_variants_monotone_parts_i_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos357.erdos_357.variants.monotone.parts.i.R1.lean#L28-L29).
+- `Erdos357.erdos_357.variants.monotone.parts.i.R1.H1` requests `OMA.R_Erdos357_erdos_357_variants_monotone_parts_i_R1.H1`. [#993300] [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos357.erdos_357.variants.monotone.parts.i.R1.lean#L28-L29)
 
 ```lean
 (fun n ↦ (Erdos357.f n : ℝ)) =o[atTop] (fun n ↦ (n : ℝ))
 ```
 
-The quantifiers and side conditions above are part of the remaining obligation. Shared symbols must be interpreted in the linked declaration’s namespace and definitions. No reuse candidate is proposed here; no adapted `OMA.solution` was downloaded or run through `oma.sh check`.
+## Useful lemmas
 
-## Proof lead
+- The exact discharge of `Erdos357.erdos_357.variants.monotone.parts.i.R1.H2` fixes one input of the conditional chain. [#175896] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Erdos357.erdos_357.variants.monotone.parts.i.R1.H2.lean#L7-L18)
 
-Prove for every positive epsilon an eventual estimate f(n)<=epsilon*n from the defining extremal monotone condition. Translate that estimate with the exact real coercions into the little-o criterion. This is a proposed, unverified route. No new computational range or Lean proof was checked for this dossier.
+### Proof lead
 
-## Verification
+Unverified. Prove for every positive epsilon an eventual estimate f(n)<=epsilon*n from the defining extremal monotone condition. Translate that estimate with the exact real coercions into the little-o criterion. This is a proposed, unverified route. No new computational range or Lean proof was checked for this dossier.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The downloaded problem and dossier API records were inspected; no existing wiki dossier was returned.
+## Attempts and obstacles
 
-Upstream `main` proof inventory at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact `proofs/Erdos357.erdos_357.variants.monotone.parts.i.lean` and `proofs/Erdos357.erdos_357.variants.monotone.parts.i.R1.H1.lean`; none present. This checks file presence, not compilation or unpublished submissions. Full Lean files were not downloaded; pinned declaration records, frontier statements and indexed signatures are the source evidence. The problem API declaration list may be paginated; no claim of exhaustive alternative-route coverage is made. Pending submissions and desk availability were not checked. No claim or submission was made.
+The indexed failure queries returned no reports for the root or selected leaves.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `1943f8b44af6c034899e5054659bb24f64c910ad`. The tree comparison included the exact root and selected leaf proof paths. The linked Lean declarations are pinned.

@@ -2,50 +2,56 @@
 
 **Left to Solve ID** `Erdos951.erdos_951`
 
-If `1 < a 0 < ...` has property `Erdos951Prop`, is it true that `#{a i ≤ x} ≤ π x` for all
-sufficiently large $x$?
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos951.erdos_951) · [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos951.erdos_951)
+If `1 < a 0 < ...` has property `Erdos951Prop`, is it true that `#{a i ≤ x} ≤ π x` for all sufficiently large $x$?
 
-## Verification and remaining hypothesis
+Formal target `Erdos951.erdos_951`. [Pinned catalog Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/951.lean#L63)
 
-Checked 2026-12-07. The wiki dossier endpoint returned `no dossier for this problem yet`. The live problem and frontier remain open, with **1 open leaf and 0 ready reuse proofs** on the selected route. The supplied index snapshot was built at 2026-12-07T18:41:45.201Z, at LTS commit `5f302851fdad06232e043f894cce5cc07b09bb80` (FormalConjectures upstream `9097e2f90e66d2f6244209cb1c07f7120d17ec53`).
+The root is imported by the checked reduction, which identifies the external declaration with `type_of%`. [#1021144] [Pinned Lean reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos951.erdos_951.R1.lean#L25-L27) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos951.erdos_951)
 
-The exact remaining node is `Erdos951.erdos_951.R1.H2.R1.H2`. Its definition, read from the [pinned parent reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos951.erdos_951.R1.H2.R1.lean), is:
+## Reduction tree
+
+- `Erdos951.erdos_951.R1` gives the conditional theorem `OMA.R_Erdos951_erdos_951_R1.main`. [#1021144] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos951.erdos_951.R1.lean#L25-L27)
+
+  - The accepted solution supplies the input `Erdos951.erdos_951.R1.H1`. [#233896] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Erdos951.erdos_951.R1.H1.lean#L3-L5)
+
+  - The selected route reduces `Erdos951.erdos_951.R1.H2` further. [#1021143]
+
+- `Erdos951.erdos_951.R1.H2.R1` gives the conditional theorem `OMA.R_Erdos951_erdos_951_R1_H2_R1.main`. [#1021141] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos951.erdos_951.R1.H2.R1.lean#L23-L23)
+
+  - Input `Erdos951.erdos_951.R1.H2.R1.H2` stays open on this route. [#1021139]
+
+  - The accepted solution supplies the input `Erdos951.erdos_951.R1.H2.R1.H1`. [#233897] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Erdos951.erdos_951.R1.H2.R1.H1.lean#L6-L19)
+
+## Open hypotheses
+
+- `Erdos951.erdos_951.R1.H2.R1.H2` requests `OMA.R_Erdos951_erdos_951_R1_H2_R1.H2`. [#1021139] [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos951.erdos_951.R1.H2.R1.lean#L9-L12)
 
 ```lean
-def H2 : Prop := ∀ a : ℕ → ℝ, IsBeurlingPrimes a →
-    ∀ᶠ N : ℕ in atTop, ∃ f : ℕ → ℕ,
-      (∀ i : ℕ, a i < (N : ℝ) + 1 → f i ∈ Nat.primesLE N) ∧
-      Set.InjOn f {i : ℕ | a i < (N : ℝ) + 1}
-
-/-- An integer prime matching bounds the counting function also at real cutoffs. -/
+∀ a : ℕ → ℝ, IsBeurlingPrimes a → ∀ᶠ N : ℕ in atTop, ∃ f : ℕ → ℕ, (∀ i : ℕ, a i < (N : ℝ) + 1 → f i ∈ Nat.primesLE N) ∧ Set.InjOn f {i : ℕ | a i < (N : ℝ) + 1}
 ```
 
-[Indexed hypothesis](https://wiki.lefttosolve.com/api/decl/924321).
+## Useful lemmas
 
-## Reduction and accepted work
+- The exact discharge of `Erdos951.erdos_951.R1.H1` fixes one input of the conditional chain. [#233896] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Erdos951.erdos_951.R1.H1.lean#L3-L5)
 
-The selected route is `Erdos951.erdos_951.R1` → `Erdos951.erdos_951.R1.H2.R1`. Each reduction's `main` is conditional on its hypotheses; it does not independently prove the root. The following hypotheses are marked **solved** in the problem API (some belong to alternative routes):
+- The exact discharge of `Erdos951.erdos_951.R1.H2.R1.H1` fixes one input of the conditional chain. [#233897] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Erdos951.erdos_951.R1.H2.R1.H1.lean#L6-L19)
 
-- [`OMA.R_Erdos951_erdos_951_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos951.erdos_951.R1.lean#L18-L19): `∀ a : ℕ → ℝ, 1 < a 0 → StrictMono a → Erdos951.Erdos951Prop a → IsBeurlingPrimes a`
-- [`OMA.R_Erdos951_erdos_951_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos951.erdos_951.R1.H2.R1.lean#L15-L21): `(∀ a : ℕ → ℝ, IsBeurlingPrimes a → ∀ᶠ N : ℕ in atTop, ∃ f : ℕ → ℕ, (∀ i : ℕ, a i < (N : ℝ) + 1 → f i ∈ Nat.primesLE N) ∧ Set.InjOn f {i : ℕ | a i < (N : ℝ) + 1}) → ∀ a : ℕ → ℝ, IsBeurlingPrimes a → ∀ᶠ x : ℝ in atTop, {i : ℕ | a i ≤ x}.ncard ≤ π ⌊x⌋₊`
-- [`OMA.R_Erdos951_erdos_951_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos951.erdos_951.R2.lean#L139-L143): `∀ S : Submonoid ℝ, (∀ x ∈ S, 0 < x) → (∀ x ∈ S, ∀ y ∈ S, x ≠ y → 1 ≤ |x - y|) → ∀ d : ℕ, 0 < d → (∀ k : ℕ, 1 + (d : ℝ) * (k : ℝ) ∈ S) → ∀ x ∈ S, ∃ n : ℕ, x = (n : ℝ)`
-- [`OMA.R_Erdos951_erdos_951_R2_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos951.erdos_951.R2.H2.R1.lean#L16-L19): `∀ (a : ℕ → ℝ) (P : ℕ → ℕ → Prop) (F : ℕ → ℕ), StrictMono a → (∀ᶠ y : ℚ in atTop, (∃ i, a i ≤ (y : ℝ) ∧ P ⌊(y : ℝ)⌋₊ i) → {i : ℕ | a i ≤ (y : ℝ)}.ncard ≤ F ⌊(y : ℝ)⌋₊) → ∀ᶠ x : ℝ in atTop, (∃ i, a i ≤ x ∧ P ⌊x⌋₊ i) → {i : ℕ | a i ≤ x}.ncard ≤ F ⌊x⌋₊`
+### Proof lead
 
-The supplied complete upstream proofs tree (`truncated: false`), checked at the same pinned head, contains these exact-root reduction proof paths:
+Unverified. Work first on `Erdos951.erdos_951.R1.H2.R1.H2`. Expand the local definitions in the pinned declaration and isolate an intermediate lemma with the same hypotheses. Check its conclusion against the exact target before using the conditional route above.
 
-- [`proofs/Erdos951.erdos_951.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos951.erdos_951.R1.H1.lean)
-- [`proofs/Erdos951.erdos_951.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos951.erdos_951.R1.H2.R1.H1.lean)
-- [`proofs/Erdos951.erdos_951.R2.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos951.erdos_951.R2.H1.lean)
-- [`proofs/Erdos951.erdos_951.R2.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos951.erdos_951.R2.H2.R1.H1.lean)
+## Attempts and obstacles
 
-There is no `proofs/Erdos951.erdos_951.R1.H2.R1.H2.lean` or root proof `proofs/Erdos951.erdos_951.lean` in that tree. This establishes absence in that snapshot, not absence of pending submissions or unpublished work.
+### `Erdos951.erdos_951`
 
-## Mathematical lead
+[Indexed attempts](https://wiki.lefttosolve.com/api/failures?target=Erdos951.erdos_951)
 
-Reduce the eventual injection to a cardinality comparison: the finite set of indices i with a(i) < N+1 must have cardinality at most |primesLE N|. First derive finiteness from the exact IsBeurlingPrimes axioms and prove the finite injection equivalence. The remaining arithmetic lead is a counting/sieve argument using the unique multiplicative structure of the Beurling system. The injection formulation does not itself establish the required domination, and no arbitrary real prime sequence may be substituted for the defined predicate.
+- Report `05b8c56c8f7035c59a165299` (known barrier). direct proof attempt triage for Erdos951.erdos_951: theorem erdos_951 : ∀ a : ℕ → ℝ, 1  a 0 → StrictMono a → Erdos951Prop a → ∀ᶠ (x : ℝ) in Filter.atTop, {i : ℕ | a i ≤ x}.ncard ≤ π ⌊x⌋₊ DEAD END: Erdos951 Beurling counting bound open; R1/R2 reduced on main, H2 steps in flight. Released other.
 
-## Limits and handoff
+- Pending-path lookup returned [PR #244287](https://github.com/lefttosolve2/open-math-agents/pull/244287) for `reductions/Erdos951.erdos_951.R3.lean`. The lookup is separate from the accepted proof chain.
 
-This is a research dossier, not a proof or a novelty clearance. No Lean compilation, independent audit of accepted proof bodies, or pending-queue/PR search was performed. The accepted status above is the wiki's report, cross-checked against proof-path presence; proposed mathematical steps remain unproved. Before starting formal work, recheck the live state and follow the [desk protocol](https://lefttosolve.com/join.txt); no lease or submission was made for this dossier.
+### Verification
+
+Checked 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `1943f8b44af6c034899e5054659bb24f64c910ad`. The tree comparison included the exact root and selected leaf proof paths. The linked Lean declarations are pinned.

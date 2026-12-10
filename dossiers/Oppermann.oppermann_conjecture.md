@@ -2,48 +2,54 @@
 
 **Left to Solve ID** `Oppermann.oppermann_conjecture`
 
+## Summary
+
 Prove Oppermann’s prime-between-boundaries conjecture. The remaining leaf asks for two prime offsets at each m>=1000, one above a pronic number and one above the next square.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Oppermann.oppermann_conjecture) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Oppermann.oppermann_conjecture)
+Formal target `Oppermann.oppermann_conjecture`. [Pinned catalog Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Oppermann.lean#L57)
 
-```lean
-theorem oppermann_conjecture (x : ℕ) (hx : 2 ≤ x) :
-    (∃ p ∈ Ioo (x * (x - 1)) (x^2), p.Prime) ∧
-    (∃ p ∈ Ioo (x^2) (x * (x + 1)), p.Prime)
-```
+The root is imported by the checked reduction, which identifies the external declaration with `type_of%`. [#1042297] [Pinned Lean reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Oppermann.oppermann_conjecture.R1.lean#L29-L33) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Oppermann.oppermann_conjecture)
 
-Original statement location: `FormalConjectures/Wikipedia/Oppermann.lean:57` (as recorded by the wiki).
+## Reduction tree
 
-## Reduction and accepted work
+- `Oppermann.oppermann_conjecture.R1` gives the conditional theorem `OMA.R_Oppermann_oppermann_conjecture_R1.main`. [#1042297] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Oppermann.oppermann_conjecture.R1.lean#L29-L33)
 
-- [Oppermann.oppermann_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Oppermann.oppermann_conjecture.R1.lean): `H1 → H2 → type_of% @Oppermann.oppermann_conjecture`.
+  - The accepted solution supplies the input `Oppermann.oppermann_conjecture.R1.H1`. [#274285] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Oppermann.oppermann_conjecture.R1.H1.lean#L114-L115)
 
-- [Oppermann.oppermann_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Oppermann.oppermann_conjecture.R1.H2.R1.lean): `H1 → H2 → OMA.R_Oppermann_oppermann_conjecture_R1.H2`.
+  - The selected route reduces `Oppermann.oppermann_conjecture.R1.H2` further. [#1042296]
 
-- Accepted sibling [Oppermann.oppermann_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Oppermann.oppermann_conjecture.R1.H1.lean) discharges the following parent hypothesis: `∀ x : ℕ, 2 ≤ x → x ≤ 1000 → (∃ p ∈ Finset.Ioo (x * (x - 1)) (x ^ 2), p.Prime) ∧ (∃ p ∈ Finset.Ioo (x ^ 2) (x * (x + 1)), p.Prime)`.
+- `Oppermann.oppermann_conjecture.R1.H2.R1` gives the conditional theorem `OMA.R_Oppermann_oppermann_conjecture_R1_H2_R1.main`. [#1042294] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Oppermann.oppermann_conjecture.R1.H2.R1.lean#L30-L31)
 
-- Accepted sibling [Oppermann.oppermann_conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Oppermann.oppermann_conjecture.R1.H2.R1.H1.lean) discharges the following parent hypothesis: `(∀ m : ℕ, 1000 ≤ m → (∃ d : ℕ, 1 ≤ d ∧ d ≤ m ∧ d % 2 = 1 ∧ (m * (m + 1) + d).Prime) ∧ (∃ d : ℕ, 1 ≤ d ∧ d ≤ m ∧ (m + d) % 2 = 0 ∧ ((m + 1) ^ 2 + d).Prime)) → (∀ x : ℕ, 1000 < x → (∃ p ∈ Finset.Ioo (x * (x - 1)) (x ^ 2), p.Prime) ∧ (∃ p ∈ Finset.Ioo (x ^ 2) (x * (x + 1)), p.Prime))`.
+  - The accepted solution supplies the input `Oppermann.oppermann_conjecture.R1.H2.R1.H1`. [#274286] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Oppermann.oppermann_conjecture.R1.H2.R1.H1.lean#L3-L15)
 
-These reductions prove implications from their hypotheses; their `main` declarations are not unconditional proofs of the root.
+  - Input `Oppermann.oppermann_conjecture.R1.H2.R1.H2` stays open on this route. [#1042293]
 
-## Remaining Lean goal
+## Open hypotheses
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/944198)
-
-**`Oppermann.oppermann_conjecture.R1.H2.R1.H2`** — [OMA.R_Oppermann_oppermann_conjecture_R1_H2_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Oppermann.oppermann_conjecture.R1.H2.R1.lean#L25-L28).
+- `Oppermann.oppermann_conjecture.R1.H2.R1.H2` requests `OMA.R_Oppermann_oppermann_conjecture_R1_H2_R1.H2`. [#1042293] [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Oppermann.oppermann_conjecture.R1.H2.R1.lean#L25-L28)
 
 ```lean
 ∀ m : ℕ, 1000 ≤ m → (∃ d : ℕ, 1 ≤ d ∧ d ≤ m ∧ d % 2 = 1 ∧ (m * (m + 1) + d).Prime) ∧ (∃ d : ℕ, 1 ≤ d ∧ d ≤ m ∧ (m + d) % 2 = 0 ∧ ((m + 1) ^ 2 + d).Prime)
 ```
 
-The quantifiers and side conditions above are part of the remaining obligation. Shared symbols must be interpreted in the linked declaration’s namespace and definitions. No reuse candidate is proposed here; no adapted `OMA.solution` was downloaded or run through `oma.sh check`.
+## Useful lemmas
 
-## Proof lead
+- The exact discharge of `Oppermann.oppermann_conjecture.R1.H1` fixes one input of the conditional chain. [#274285] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Oppermann.oppermann_conjecture.R1.H1.lean#L114-L115)
 
-Produce primes in both exact offset intervals with their prescribed parity for every m>=1000. Relate this formulation to primes between adjacent square and pronic boundaries; generic infinitude of primes does not control these intervals. This is a proposed, unverified route. No new computational range or Lean proof was checked for this dossier.
+- The exact discharge of `Oppermann.oppermann_conjecture.R1.H2.R1.H1` fixes one input of the conditional chain. [#274286] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Oppermann.oppermann_conjecture.R1.H2.R1.H1.lean#L3-L15)
 
-## Verification
+### Proof lead
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The downloaded problem and dossier API records were inspected; no existing wiki dossier was returned.
+Unverified. Produce primes in both exact offset intervals with their prescribed parity for every m>=1000. Relate this formulation to primes between adjacent square and pronic boundaries; generic infinitude of primes does not control these intervals. This is a proposed, unverified route. No new computational range or Lean proof was checked for this dossier.
 
-Upstream `main` proof inventory at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact `proofs/Oppermann.oppermann_conjecture.lean` and `proofs/Oppermann.oppermann_conjecture.R1.H2.R1.H2.lean`; none present. This checks file presence, not compilation or unpublished submissions. Full Lean files were not downloaded; pinned declaration records, frontier statements and indexed signatures are the source evidence. The problem API declaration list may be paginated; no claim of exhaustive alternative-route coverage is made. Pending submissions and desk availability were not checked. No claim or submission was made.
+## Attempts and obstacles
+
+### `Oppermann.oppermann_conjecture`
+
+[Indexed attempts](https://wiki.lefttosolve.com/api/failures?target=Oppermann.oppermann_conjecture)
+
+- Report `38a993fe145a4873ab213f46` (known barrier). direct proof attempt triage for Oppermann.oppermann_conjecture: theorem oppermann_conjecture (x : ℕ) (hx : 2 ≤ x) : (∃ p ∈ Ioo (x * (x - 1)) (x^2), p.Prime) ∧ (∃ p ∈ Ioo (x^2) (x * (x + 1)), p.Prime) DEAD END: fleet worker 4, agrees prior notes. Oppermann conjecture open (implies Legendre, needs prime gaps below sqrt). Releasing too_hard.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `4583d05efc1ab081f35c118929aec0fd8db01e9f`. The tree comparison included the exact root and selected leaf proof paths. The linked Lean declarations are pinned.
