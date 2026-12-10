@@ -1,33 +1,69 @@
-# Rokhlin multiple mixing: compact zero-entropy correlation
+# Rokhlin's multiple mixing problem
 
 **Left to Solve ID** `wp-rokhlin-s`
 
-The remaining compact-model theorem concerns a strongly mixing homeomorphism of a compact metrizable probability space, a finite index set, mixing of every proper subfamily along d, and one centered observable factoring through a finite partition with entropy rate zero.
+## Summary
 
-[Problem record](https://wiki.lefttosolve.com/api/problem/wp-rokhlin-s) · [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-rokhlin-s)
+Show that two-fold mixing implies three-fold mixing in the stated measure-preserving setting.
 
-## Reduction and accepted work
+Formal target `OMA.S_wp_rokhlin_s.main`. [#1306581] [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/statements/wp-rokhlin-s.lean#L27-L35) [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-rokhlin-s)
 
-Selected route: `R1` → `R1.H2.R1` → `R1.H2.R1.H3.R1`. Accepted dependencies are R1.H1, R1.H2.R1.H1, R1.H2.R1.H2 and the immediate sibling R1.H2.R1.H3.R1.H2 (symbolic coding). The pinned parent's main transports the compact correlation theorem through the coding to the earlier H3 interface.
+## Reduction tree
 
-Indexed accepted proof files for this problem (including alternative routes): [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-rokhlin-s.R1.H1.lean), [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-rokhlin-s.R1.H2.R1.H1.lean), [R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-rokhlin-s.R1.H2.R1.H2.lean), [R1.H2.R1.H3.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H2.lean).
+- `wp-rokhlin-s.R1` gives the conditional theorem `OMA.R_wp_rokhlin_s_R1.main`. [#1135654] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/wp-rokhlin-s.R1.lean#L78-L83)
 
-## Exact remaining hypothesis
+  - The accepted solution supplies the input `wp-rokhlin-s.R1.H1`. [#883039] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/wp-rokhlin-s.R1.H1.lean#L18-L54)
 
-`wp-rokhlin-s.R1.H2.R1.H3.R1.H1` in [the pinned Lean parent](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.lean). The frontier reports one required open leaf and no ready reuse proof.
+  - The selected route reduces `wp-rokhlin-s.R1.H2` further. [#1135650]
+
+- `wp-rokhlin-s.R1.H2.R1` gives the conditional theorem `OMA.R_wp_rokhlin_s_R1_H2_R1.main`. [#1135648] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/wp-rokhlin-s.R1.H2.R1.lean#L504-L506)
+
+  - The accepted solution supplies the input `wp-rokhlin-s.R1.H2.R1.H1`. [#883057] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/wp-rokhlin-s.R1.H2.R1.H1.lean#L282-L286)
+
+  - The accepted solution supplies the input `wp-rokhlin-s.R1.H2.R1.H2`. [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/wp-rokhlin-s.R1.H2.R1.H2.lean#L1359)
+
+  - The selected route reduces `wp-rokhlin-s.R1.H2.R1.H3` further. [#1135629]
+
+- `wp-rokhlin-s.R1.H2.R1.H3.R1` gives the conditional theorem `OMA.R_wp_rokhlin_s_R1_H2_R1_H3_R1.main`. [#1135626] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.lean#L41-L107)
+
+  - The selected route reduces `wp-rokhlin-s.R1.H2.R1.H3.R1.H1` further. [#1135624]
+
+  - The accepted solution supplies the input `wp-rokhlin-s.R1.H2.R1.H3.R1.H2`. [#883103] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H2.lean#L4-L41)
+
+- `wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1` gives the conditional theorem `OMA.R_wp_rokhlin_s_R1_H2_R1_H3_R1_H1_R1.main`. [#1135623] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.lean#L73-L98)
+
+  - The accepted solution supplies the input `wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H1`. [#883102] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H1.lean#L426-L447)
+
+  - Input `wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2` stays open on this route. [#1135621]
+
+## Open hypotheses
+
+- `wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2` requests `OMA.R_wp_rokhlin_s_R1_H2_R1_H3_R1_H1_R1.H2`. [#1135621] [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.lean#L33-L54)
 
 ```lean
-∀ (X I : Type) [TopologicalSpace X] [T2Space X] [MetrizableSpace X] [CompactSpace X] [MeasurableSpace X] [BorelSpace X] [Fintype I] [DecidableEq I] (μ : Measure X) [IsProbabilityMeasure μ] (S : X ≃ₜ X), MeasurePreserving S μ μ → (∀ s t : Set X, MeasurableSet s → MeasurableSet t → Tendsto (fun n : ℕ => μ (s ∩ (S^[n]) ⁻¹' t)) atTop (𝓝 (μ s * μ t))) → 3 ≤ Fintype.card I → ∀ d : ℕ → I → ℕ, (∀ J : Finset I, J ≠ Finset.univ → ∀ s : J → Set X, (∀ j, MeasurableSet (s j)) → Tendsto (fun r => μ (⋂ j : J, (S^[d r j]) ⁻¹' s j)) atTop (𝓝 (∏ j : J, μ (s j)))) → ∀ (B : Type) [Fintype B] [MeasurableSpace B] [MeasurableSingletonClass B] (α : X → B), Measurable α → ∀ v : B → ℝ, (∫ x, v (α x) ∂μ) = 0 → Tendsto (fun n : ℕ => (∑ w : Fin n → B, let p := μ.real {x | (fun i : Fin n => α ((S^[i.val]) x)) = w}; -p * Real.log p) / n) atTop (𝓝 0) → ∀ (i : I) (f : I → C(X,ℝ)), (∀ j x, |f j x| ≤ 1) → (∀ x, f i x = v (α x)) → Tendsto (fun r => ∫ x, ∏ j, f j ((S^[d r j]) x) ∂μ) atTop (𝓝 0)
+∀ (X I : Type) [TopologicalSpace X] [T2Space X] [MetrizableSpace X] [CompactSpace X] [MeasurableSpace X] [BorelSpace X] [Fintype I] [DecidableEq I] (μ : Measure X) [IsProbabilityMeasure μ] (S : X ≃ₜ X), MeasurePreserving S μ μ → (∀ s t : Set X, MeasurableSet s → MeasurableSet t → Tendsto (fun n : ℕ => μ (s ∩ (S^[n]) ⁻¹' t)) atTop (𝓝 (μ s * μ t))) → 3 ≤ Fintype.card I → ∀ (B : Type) [Fintype B] [MeasurableSpace B] [MeasurableSingletonClass B] (α : X → B), Measurable α → ∀ v : B → ℝ, (∫ x, v (α x) ∂μ) = 0 → Tendsto (fun n : ℕ => (∑ w : Fin n → B, let p := μ.real {x | (fun i : Fin n => α ((S^[i.val]) x)) = w}; -p * Real.log p) / n) atTop (𝓝 0) → let plane := fun n (k : Fin (n+1)) (i : I) (y : (Fin (n+1) → I) → X) (v : Fin n → I) => y (k.insertNth i v) ∀ L : (n : ℕ) → ProbabilityMeasure ((Fin n → I) → X), (L 0).toMeasure.map (fun y => y Fin.elim0) = μ ∧ (∀ n, MeasurePreserving (fun y v => S (y v)) (L n).toMeasure (L n).toMeasure) ∧ (∀ n k i, (L (n+1)).toMeasure.map (plane n k i) = (L n).
 ```
 
-Names and typeclass context are those of the parent module. [Declaration record](https://wiki.lefttosolve.com/api/decl/1023223).
+## Useful lemmas
 
-## Mathematical lead
+- The exact discharge of `wp-rokhlin-s.R1.H1` fixes one input of the conditional chain. [#883039] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/wp-rokhlin-s.R1.H1.lean#L18-L54)
 
-The parent explicitly cites the previously published Lean development OAI.Dynamics.MultipleMixing.Tail and WeakLimits at openai/math commit 3344da59991ed94f9ba711217b29c1d760badfa6. Treat that as a lead requiring independent inspection, not a verified reusable proof. Build a subsequential joining/weak-limit argument: proper-subfamily mixing fixes the proper marginals, while the zero-entropy factor must force vanishing of the centered full correlation. The exact missing step is that entropy-to-correlation implication. No pairwise time-separation assumption may be silently added to the displayed leaf.
+- The exact discharge of `wp-rokhlin-s.R1.H2.R1.H1` fixes one input of the conditional chain. [#883057] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/wp-rokhlin-s.R1.H2.R1.H1.lean#L282-L286)
 
-## Verification and limits
+- The exact discharge of `wp-rokhlin-s.R1.H2.R1.H2` fixes one input of the conditional chain. [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/wp-rokhlin-s.R1.H2.R1.H2.lean#L1359)
 
-Checked 2026-12-07: the wiki dossier endpoint returned “no dossier for this problem yet”; the live problem and frontier records agree with the batch leaf. The supplied index was built at `2026-12-07T18:41:45.201Z`, using LTS commit `5f302851fdad06232e043f894cce5cc07b09bb80` and formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The supplied upstream proofs tree (`eaedd14899456c97fe210c636cf0b90095fd2165`) at the supplied head contains 4 exact problem proof filenames; 4 match the indexed proof filenames. The filename sets agree. The exact remaining leaf has no proof file there.
+- The exact discharge of `wp-rokhlin-s.R1.H2.R1.H3.R1.H2` fixes one input of the conditional chain. [#883103] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H2.lean#L4-L41)
 
-The pinned parent source was read. This checks the supplied head snapshot, not pending PRs or desk availability. Accepted files were identified from the index and exact proof tree; their full proofs were not independently compiled or audited here. The lead is proposed research, not a proof or a verified literature transfer. No lease or submission was made.
+- The exact discharge of `wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H1` fixes one input of the conditional chain. [#883102] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H1.lean#L426-L447)
+
+### Proof lead
+
+Unverified. Work with the remaining multiple-correlation limit over the product filter and keep the two gaps independently large. A diagonal limit along a chosen sequence would need a separate uniformity argument to imply the product-filter statement.
+
+## Attempts and obstacles
+
+The indexed failure queries returned no reports for the root or selected leaves.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `ca3e2b6abc740cdcd591064dace6b33e4c102ae2`. The tree comparison included the exact root and selected leaf proof paths. The linked Lean declarations are pinned.

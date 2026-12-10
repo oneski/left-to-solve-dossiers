@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10,922 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10,928 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -1284,8 +1284,12 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`OpenQuantumProblem35.ame_8_10_open`](dossiers/OpenQuantumProblem35.ame_8_10_open.md) | Accepted | 2026-12-08T20:20:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_8_10_open) |
 | [`OpenQuantumProblem35.ame_8_4_open`](dossiers/OpenQuantumProblem35.ame_8_4_open.md) | Accepted | 2026-12-08T20:20:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_8_4_open) |
 | [`OpenQuantumProblem35.ame_8_6_open`](dossiers/OpenQuantumProblem35.ame_8_6_open.md) | Accepted | 2026-12-08T20:20:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_8_6_open) |
+| [`opg-3-flow-conjecture`](dossiers/opg-3-flow-conjecture.md) | Accepted | 2026-12-10T16:47:05.412Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-3-flow-conjecture) |
+| [`opg-monochromatic-reachability-vs-rainbow-triangles`](dossiers/opg-monochromatic-reachability-vs-rainbow-triangles.md) | Accepted | 2026-12-10T16:47:15.957Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-monochromatic-reachability-vs-rainbow-triangles) |
 | [`opg-odd-incongruent-covering-systems`](dossiers/opg-odd-incongruent-covering-systems.md) | Accepted | 2026-12-10T13:56:05.680Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-odd-incongruent-covering-systems) |
 | [`opg-sets-with-distinct-subset-sums`](dossiers/opg-sets-with-distinct-subset-sums.md) | Accepted | 2026-12-10T13:56:09.913Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-sets-with-distinct-subset-sums) |
+| [`opg-splitting-a-digraph-with-minimum-outdegree-constraints`](dossiers/opg-splitting-a-digraph-with-minimum-outdegree-constraints.md) | Accepted | 2026-12-10T16:47:21.657Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-splitting-a-digraph-with-minimum-outdegree-constraints) |
+| [`opg-textbf-convex-fair-partitions-of-convex-polygons`](dossiers/opg-textbf-convex-fair-partitions-of-convex-polygons.md) | Accepted | 2026-12-10T16:47:25.970Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-textbf-convex-fair-partitions-of-convex-polygons) |
 | [`opg-the-crossing-number-of-the-hypercube`](dossiers/opg-the-crossing-number-of-the-hypercube.md) | Accepted | 2026-12-10T13:56:14.300Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-the-crossing-number-of-the-hypercube) |
 | [`opg-unfriendly-partitions`](dossiers/opg-unfriendly-partitions.md) | Accepted | 2026-12-10T13:56:22.454Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-unfriendly-partitions) |
 | [`opg-what-is-the-largest-graph-of-positive-curvature`](dossiers/opg-what-is-the-largest-graph-of-positive-curvature.md) | Accepted | 2026-12-10T13:56:26.422Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-what-is-the-largest-graph-of-positive-curvature) |
@@ -1419,6 +1423,8 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`WilsonPrime.infinitely_many_wilson_primes`](dossiers/WilsonPrime.infinitely_many_wilson_primes.md) | Accepted | 2026-12-08T20:28:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WilsonPrime.infinitely_many_wilson_primes) |
 | [`WolstenholmePrime.wolstenholme_prime_infinite`](dossiers/WolstenholmePrime.wolstenholme_prime_infinite.md) | Accepted | 2026-12-08T20:28:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WolstenholmePrime.wolstenholme_prime_infinite) |
 | [`wp-1-3-2-3-conjecture`](dossiers/wp-1-3-2-3-conjecture.md) | Accepted | 2026-12-10T13:56:31.596Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-1-3-2-3-conjecture) |
+| [`wp-rokhlin-s`](dossiers/wp-rokhlin-s.md) | Accepted | 2026-12-10T16:47:33.559Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-rokhlin-s) |
+| [`wpc-generalized-ramanujan`](dossiers/wpc-generalized-ramanujan.md) | Accepted | 2026-12-10T16:47:38.998Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wpc-generalized-ramanujan) |
 | [`WrittenOnTheWallII.GraphConjecture133.conjecture133`](dossiers/WrittenOnTheWallII.GraphConjecture133.conjecture133.md) | Accepted | 2026-12-09T18:26:56.551Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WrittenOnTheWallII.GraphConjecture133.conjecture133) |
 | [`WrittenOnTheWallII.GraphConjecture199.conjecture199`](dossiers/WrittenOnTheWallII.GraphConjecture199.conjecture199.md) | Accepted | 2026-12-09T18:27:07.378Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WrittenOnTheWallII.GraphConjecture199.conjecture199) |
 | [`ZagierMZV.zagier_upper_bound`](dossiers/ZagierMZV.zagier_upper_bound.md) | Accepted | 2026-12-08T20:28:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ZagierMZV.zagier_upper_bound) |
