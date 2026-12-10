@@ -1,32 +1,130 @@
-# Erdős Problem 243
+## Summary
 
-**Left to Solve ID** `Erdos243.erdos_243`
+**Erdős Problem 243** · `Erdos243.erdos_243`
 
-If an increasing integer sequence has successive terms asymptotic to the square of the preceding term and a rational reciprocal sum, show that it eventually satisfies a(n+1)=a(n)^2-a(n)+1. The selected route rules out unbounded auxiliary denominators. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/243.lean#L41) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos243.erdos_243)
+If an increasing integer sequence has successive terms asymptotic to the square of the preceding term and a rational reciprocal sum, show that it eventually satisfies a(n+1)=a(n)^2-a(n)+1. The selected route rules out unbounded auxiliary denominators.
 
-## Reduction and accepted work
-
-The linked reductions are conditional implications: supplying all remaining leaves on this route closes the root. At `Erdos243.erdos_243.R1`, accepted input [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos243.erdos_243.R1.lean#L17-L26) supplies `∀ (a : ℕ → ℕ), StrictMono a → Tendsto (fun n ↦ (a n : ℝ) / a (n - 1) ^ 2) atTop (𝓝 1) → Summable (fun n ↦ (1 : ℚ) / a n) → ∃ (s : ℕ) (c d : ℕ → ℕ), (∀ n, 0 < c n) ∧ (∀ n, 0 < d n) ∧ (∀ n, c (n + 1) + d n = a (n + s) * c n) ∧ (∀ n, d (n + 1) = a (n + s) * d n) ∧ (∀ k : ℕ, ∃ N, ∀ n ≥ N, k * (c (n + 1) - c n) < c n ∧ k * (c n - c (n + 1)) < c n)`. At `Erdos243.erdos_243.R1.H2.R1.H1.R1`, accepted input [H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos243.erdos_243.R1.H2.R1.H1.R1.lean#L54-L67) supplies `∀ (a c d : ℕ → ℕ), StrictMono a → (∀ n, 0 < c n) → (∀ n, 0 < d n) → (∀ n, c (n + 1) + d n = a n * c n) → (∀ n, d (n + 1) = a n * d n) → (∀ k : ℕ, ∃ N, ∀ n ≥ N, k * (c (n + 1) - c n) < c n ∧ k * (c n - c (n + 1)) < c n) → (∃ N, ∀ n ≥ N, a (n + 1) ≤ a n * a n - a n + 1) → (∀ N, ∃ n ≥ N, a (n + 1) = a n * a n - a n + 1) → (∀ N, ∃ n ≥ N, a (n + 1) < a n * a n - a n + 1) → (∀ k : ℕ, ∃ N, ∀ n ≥ N, k * (a n * a n - a n + 1 - a (n + 1)) < a (n + 1) + a n - 1) → ¬ (∀ B, ∃ N, ∀ n ≥ N, B < c n)`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos243.erdos_243.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos243.erdos_243.R1.H2.R1.lean) → [R1.H2.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos243.erdos_243.R1.H2.R1.H1.R1.lean)
-
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos243.erdos_243.R1.H1.lean), [R1.H2.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos243.erdos_243.R1.H2.R1.H1.R1.H2.lean).
-
-## Remaining Lean goal
-
-- `Erdos243.erdos_243.R1.H2.R1.H1.R1.H1` · [Lean declaration 897907](https://wiki.lefttosolve.com/api/decl/897907).
+The current brief omits the catalogue excerpt. The earlier indexed statement is shown here, and the pinned theorem below identifies the same root target.
 
 ```lean
-∀ (a c d : ℕ → ℕ), StrictMono a → (∀ n, 0 < c n) → (∀ n, 0 < d n) → (∀ n, c (n + 1) + d n = a n * c n) → (∀ n, d (n + 1) = a n * d n) → (∀ k : ℕ, ∃ N, ∀ n ≥ N, k * (c (n + 1) - c n) < c n ∧ k * (c n - c (n + 1)) < c n) → (∃ N, ∀ n ≥ N, a (n + 1) < a n * a n - a n + 1) → (∀ k : ℕ, ∃ N, ∀ n ≥ N, k * (a n * a n - a n + 1 - a (n + 1)) < a (n + 1) + a n - 1) → ¬ (∀ B, ∃ N, ∀ n ≥ N, B < c n)
+theorem erdos_243 (a : ℕ → ℕ) (ha₀ : StrictMono a)
+    (ha₁ : Tendsto (fun n ↦ (a n : ℝ) / a (n - 1) ^ 2) atTop (𝓝 1))
+    (ha₂ : Summable ((1 : ℚ) / a ·)) :
+      ∀ᶠ n in atTop, a n = a (n - 1) ^ 2 - a (n - 1) + 1
 ```
-- `Erdos243.erdos_243.R1.H2.R1.H2` · [Lean declaration 897916](https://wiki.lefttosolve.com/api/decl/897916).
+
+[#929555]
+
+## Reduction tree
+
+The displayed composition theorems derive each parent from the hypotheses in their signatures.
+
+`OMA.R_Erdos243_erdos_243_R1.main` [#929555]
 
 ```lean
-∀ (a c d : ℕ → ℕ), StrictMono a → (∀ n, 0 < c n) → (∀ n, 0 < d n) → (∀ n, c (n + 1) + d n = a n * c n) → (∀ n, d (n + 1) = a n * d n) → (∀ k : ℕ, ∃ N, ∀ n ≥ N, k * (c (n + 1) - c n) < c n ∧ k * (c n - c (n + 1)) < c n) → (∀ N, ∃ n ≥ N, a (n + 1) < a n * a n - a n + 1) → (∀ N, ∃ n ≥ N, a n * a n - a n + 1 < a (n + 1)) → ¬ (∀ B, ∃ N, ∀ n ≥ N, B < c n)
+H1 → H2 → type_of% @Erdos243.erdos_243
 ```
 
-## Proof lead
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/87f687ea577634998a47c2d0b999dd4333232126/reductions/Erdos243.erdos_243.R1.lean#L127-L146)
 
-Eliminate d from c(n+1)+d n=a n*c n and d(n+1)=a n*d n to obtain a second-order recurrence for c. Compare the sign of its increment with a(n+1)-(a n)^2+a n-1; eventual one-sided behavior and infinitely oscillating behavior are separate leaves requiring distinct arguments. This is an unverified research lead.
+`OMA.R_Erdos243_erdos_243_R1_H2_R1.main` [#929550]
 
-## Verification
+```lean
+H1 → H2 → OMA.R_Erdos243_erdos_243_R1.H2
+```
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos243.erdos_243.lean`, `proofs/Erdos243.erdos_243.R1.H2.R1.H1.R1.H1.lean`, `proofs/Erdos243.erdos_243.R1.H2.R1.H2.lean`. The checks cover the wiki problem/declaration records and the supplied upstream proof-tree snapshot; full Lean source bodies were not downloaded. No Lean computation or `oma.sh check` was run. Desk availability and pending submissions were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos243.erdos_243)
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/87f687ea577634998a47c2d0b999dd4333232126/reductions/Erdos243.erdos_243.R1.H2.R1.lean#L203-L213)
+
+`OMA.R_Erdos243_erdos_243_R1_H2_R1_H1_R1.main` [#929543]
+
+```lean
+H1 → H2 → OMA.R_Erdos243_erdos_243_R1_H2_R1.H1
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/87f687ea577634998a47c2d0b999dd4333232126/reductions/Erdos243.erdos_243.R1.H2.R1.H1.R1.lean#L212-L232)
+
+`OMA.R_Erdos243_erdos_243_R1_H2_R1_H1_R1_H1_R1.main` [#1264344]
+
+```lean
+H1 → H2 → OMA.R_Erdos243_erdos_243_R1_H2_R1_H1_R1.H1
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/87f687ea577634998a47c2d0b999dd4333232126/reductions/Erdos243.erdos_243.R1.H2.R1.H1.R1.H1.R1.lean#L36-L354)
+
+The index marks `OMA.R_Erdos243_erdos_243_R1.H1` as a discharged input. [#929551] [Exact accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/proofs/Erdos243.erdos_243.R1.H1.lean).
+
+The index marks `OMA.R_Erdos243_erdos_243_R1_H2_R1_H1_R1.H2` as a discharged input. [#929537] [Exact accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/proofs/Erdos243.erdos_243.R1.H2.R1.H1.R1.H2.lean).
+
+## Open hypotheses
+
+### `Erdos243.erdos_243.R1.H2.R1.H1.R1.H1.R1.H1`
+
+`OMA.R_Erdos243_erdos_243_R1_H2_R1_H1_R1_H1_R1.H1` [#1264342]
+
+```lean
+Prop := ∀ (a c b : ℕ → ℕ), (∀ n, 3 ≤ a n ∧ 0 < b n ∧ b n < c n) → (∀ k : ℕ, ∃ N, ∀ n ≥ N, k * b n < c n) → (∀ n, let m := c n + b n let x := a n * a n * b n let q := x / m 0 < q ∧ a (n + 1) = a n * a n - a n + 1 - q ∧ c (n + 1) = m ∧ b (n + 1) = x % m ∧ Nat.gcd (c n) (b n) = 1) → False
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/87f687ea577634998a47c2d0b999dd4333232126/reductions/Erdos243.erdos_243.R1.H2.R1.H1.R1.H1.R1.lean#L6-L16)
+
+### `Erdos243.erdos_243.R1.H2.R1.H1.R1.H1.R1.H2`
+
+`OMA.R_Erdos243_erdos_243_R1_H2_R1_H1_R1_H1_R1.H2` [#1264343]
+
+```lean
+Prop := ∀ (a c b : ℕ → ℕ), (∀ n, 3 ≤ a n ∧ 0 < b n ∧ b n < c n) → (∀ k : ℕ, ∃ N, ∀ n ≥ N, k * b n < c n) → (∀ n, let m := c n + b n let x := a n * a n * b n let q := x / m let r := x % m let g := Nat.gcd m r 0 < q ∧ a (n + 1) = a n * a n - a n + 1 - q ∧ m = g * c (n + 1) ∧ r = g * b (n + 1) ∧ Nat.gcd (c n) (b n) = 1) → (∀ N, ∃ n ≥ N, c (n + 1) < c n) → (∀ L N, ∃ n ≥ N, ∀ i, n ≤ i → i < n + L → c i ≤ c (i + 1)) → False
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/87f687ea577634998a47c2d0b999dd4333232126/reductions/Erdos243.erdos_243.R1.H2.R1.H1.R1.H1.R1.lean#L20-L34)
+
+### `Erdos243.erdos_243.R1.H2.R1.H2`
+
+`OMA.R_Erdos243_erdos_243_R1_H2_R1.H2` [#929545]
+
+```lean
+Prop := ∀ (a c d : ℕ → ℕ), StrictMono a → (∀ n, 0 < c n) → (∀ n, 0 < d n) → (∀ n, c (n + 1) + d n = a n * c n) → (∀ n, d (n + 1) = a n * d n) → (∀ k : ℕ, ∃ N, ∀ n ≥ N, k * (c (n + 1) - c n) < c n ∧ k * (c n - c (n + 1)) < c n) → (∀ N, ∃ n ≥ N, a (n + 1) < a n * a n - a n + 1) → (∀ N, ∃ n ≥ N, a n * a n - a n + 1 < a (n + 1)) → ¬ (∀ B, ∃ N, ∀ n ≥ N, B < c n)
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/87f687ea577634998a47c2d0b999dd4333232126/reductions/Erdos243.erdos_243.R1.H2.R1.lean#L45-L55)
+
+## Useful lemmas
+
+`OMA.R_Erdos243_erdos_243_R1.stationaryTail` [#929553]
+
+```lean
+{a c d : ℕ → ℕ} {start : ℕ} (hpos : ∀ n, 0 < c n) (hcenter : ∀ n ≥ start, c (n + 1) < 2 * c n) (hc : ∀ n, c (n + 1) + d n = a n * c n) (hd : ∀ n, d (n + 1) = a n * d n) (hstart : c (start + 1) = c start) : ∀ n ≥ start, c (n + 1) = c n ∧ a (n + 1) = a n * (a n - 1) + 1
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/87f687ea577634998a47c2d0b999dd4333232126/reductions/Erdos243.erdos_243.R1.lean#L41-L94)
+
+`OMA.R_Erdos243_erdos_243_R1.sylvester_of_boundedSubsequence` [#929554]
+
+```lean
+{a c d : ℕ → ℕ} (hpos : ∀ n, 0 < c n) (hc : ∀ n, c (n + 1) + d n = a n * c n) (hd : ∀ n, d (n + 1) = a n * d n) (hsmall : ∀ k : ℕ, ∃ N, ∀ n ≥ N, k * (c (n + 1) - c n) < c n ∧ k * (c n - c (n + 1)) < c n) (hbounded : ∃ B, ∀ N, ∃ n ≥ N, c n ≤ B) : ∃ N, ∀ n ≥ N, a (n + 1) = a n * (a n - 1) + 1
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/87f687ea577634998a47c2d0b999dd4333232126/reductions/Erdos243.erdos_243.R1.lean#L98-L125)
+
+`OMA.R_Erdos243_erdos_243_R1_H2_R1.increment_grows` [#929547]
+
+```lean
+{a c d : ℕ → ℕ} (hrec1 : ∀ n, c (n + 1) + d n = a n * c n) (hrec2 : ∀ n, d (n + 1) = a n * d n) {n : ℕ} (hsyl : a n * a n - a n + 1 ≤ a (n + 1)) (h3 : 3 ≤ a (n + 1) + a n - 1) (hinc : c n ≤ c (n + 1)) : 3 * ((c (n + 1) : ℤ) - c n) ≤ (c (n + 2) : ℤ) - c (n + 1)
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/87f687ea577634998a47c2d0b999dd4333232126/reductions/Erdos243.erdos_243.R1.H2.R1.lean#L69-L96)
+
+## Attempts and obstacles
+
+For `Erdos243.erdos_243`, report 8dbb4f2b5379fcef8d0121cd (other) records **R1 on main (PR #13211 merged)**
+
+Breaks at Work on R1 leaves
+
+Salvage Quadratic regime partial (#839653)
+
+For `Erdos243.erdos_243`, report f223d14415a56bf8158bdff8 (known_barrier) records **direct proof attempt triage for Erdos243.erdos_243: theorem erdos_243 (a : ℕ → ℕ) (ha₀ : StrictMono a) (ha₁ : Tendsto (fun n ↦ (a n : ℝ) / a (n - 1) ^ 2) atTop (𝓝 1)) (ha₂ : Summable ((1 : ℚ) / a ·)) : ∀ᶠ n in atTop, a n = a (n - 1) ^ 2 - a (n - 1) + 1**
+
+Breaks at DEAD END: Fresh Erdos open deal, statement checked: Sylvester-type rigidity — a_n / a_{n-1}^2 -> 1 with rational reciprocal sum forces a_n = a_{n-1}^2 - a_{n-1} + 1 eventually. OPEN. Releasing too_hard.
+
+Salvage triage only: brief/wiki/PR check recorded on desk note; target and prior dead ends in brief
+
+Verified 2026-12-10 against wiki index `87f687ea577634998a47c2d0b999dd4333232126` and upstream `296c4a02c3c1fdd737ce2b6fdc14e366bb78d152`. Reviewed the preceding dossier attributed to oneski / T3 Code. Exact upstream paths present: `proofs/Erdos243.erdos_243.R1.H1.lean`, `proofs/Erdos243.erdos_243.R1.H2.R1.H1.R1.H2.lean`, `reductions/Erdos243.erdos_243.R1.H2.R1.H1.R1.H1.R1.lean`, `reductions/Erdos243.erdos_243.R1.H2.R1.H1.R1.lean`, `reductions/Erdos243.erdos_243.R1.H2.R1.lean`, `reductions/Erdos243.erdos_243.R1.lean`. Exact upstream paths absent: `proofs/Erdos243.erdos_243.R1.H2.R1.H1.R1.H1.R1.H1.lean`, `proofs/Erdos243.erdos_243.R1.H2.R1.H1.R1.H1.R1.H2.lean`, `proofs/Erdos243.erdos_243.R1.H2.R1.H2.lean`, `proofs/Erdos243.erdos_243.lean`. The upstream earliest-pending view returned no entries for the checked paths. The Lean evidence is the linked hash-pinned declaration records. No Lean check or desk claim was run.

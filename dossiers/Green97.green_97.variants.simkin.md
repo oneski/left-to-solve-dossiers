@@ -1,41 +1,94 @@
-# Simkin's theorem.
+## Summary
 
-**Left to Solve ID** `Green97.green_97.variants.simkin`
+**Simkin's theorem.** · `Green97.green_97.variants.simkin`
 
 The target is an asymptotic enumeration of nonattacking n-queens configurations. The selected route describes the limiting exponential constant through a matrix entropy variational problem.
 
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Green97.green_97.variants.simkin.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green97.green_97.variants.simkin)
-
-## Reduction and accepted work
-
-The supplied frontier selects this route (each reduction is conditional on its hypotheses): [`Green97.green_97.variants.simkin.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green97.green_97.variants.simkin.R2.lean).
-
-At `Green97.green_97.variants.simkin.R2`, the indexed reduction concludes `H1 → H2 → H3 → type_of% @Green97.green_97.variants.simkin`.
-
-- [Accepted `Green97.green_97.variants.simkin.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green97.green_97.variants.simkin.R2.H2.lean) discharges Uniform upper certificate with a strict margin.
-
-- [Accepted `Green97.green_97.variants.simkin.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green97.green_97.variants.simkin.R2.H3.lean) discharges A finite step density giving a strict lower certificate.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/930032)
-
-Open leaf: **`Green97.green_97.variants.simkin.R2.H1`**, declaration `OMA.R_Green97_green_97_variants_simkin_R2.H1` ([pinned declaration / declaration record](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green97.green_97.variants.simkin.R2.lean#L24-L35); [full reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green97.green_97.variants.simkin.R2.lean)).
-
-The exact quantified goal is:
-
 ```lean
-let S : Set ℝ := {r | ∃ N : ℕ, 0 < N ∧ ∃ A : Fin N → Fin N → ℝ, let f := fun x : ℝ ↦ x * Real.log x let d := fun (b : Bool) (k : ℕ) ↦ 1 - (∑ i : Fin N, ∑ j : Fin N, if i.val + j.val + 1 = k then A i (if b then j.rev else j) else 0) / N (∀ i j, 0 ≤ A i j) ∧ (∀ i, ∑ j, A i j = N) ∧ (∀ j, ∑ i, A i j = N) ∧ (∀ b (k : Fin (2*N+1)), 0 ≤ d b k.val) ∧ r = -3 - (∑ i, ∑ j, f (A i j)) / (N : ℝ)^2 - (∑ b : Bool, ∑ k : Fin (2*N), ∫ t in (0:ℝ)..1, f ((1-t) * d b k.val + t * d b (k.val+1))) / N} ∃ s : ℝ, IsLUB S s ∧ Tendsto (fun n : ℕ ↦ (Green97.numQueens n : ℝ) ^ ((1 : ℝ) / n) / n) atTop (𝓝 (Real.exp s))
+theorem green_97.variants.simkin :
+    ∃ α : ℝ, 1.94 < α ∧ α < 1.9449 ∧
+      Tendsto (fun n : ℕ ↦ (numQueens n : ℝ) ^ ((1 : ℝ) / n) / n) atTop
+        (𝓝 (Real.exp (-α)))
 ```
 
-The frontier reports no ready reuse proof for this leaf. No downloaded `OMA.solution` is proposed as a match, and `oma.sh check` was not run.
+[#962483]
 
-## Proof lead
+## Reduction tree
 
-Proposed and unverified: Prove the entropy variational limit for the nonnegative matrices and diagonal deficits in the statement. First identify the finite-dimensional feasible set and prove the entropy functional is bounded above; then the counting upper and lower bounds must converge to the same supremum. No entropy-to-queen-count theorem is verified here. No new computation or Lean proof was performed for this dossier.
+The displayed composition theorems derive each parent from the hypotheses in their signatures.
 
-## Verification
+`OMA.R_Green97_green_97_variants_simkin_R2.main` [#962483]
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Batch-11 evidence: the supplied frontier, downloaded problem/declaration metadata and wiki dossier lookup; no full Lean source was downloaded or compiled. Some problem declaration lists are paginated; absence from that list is not a proof of absence.
+```lean
+H1 → H2 → H3 → type_of% @Green97.green_97.variants.simkin
+```
 
-The supplied upstream `main` proof-tree snapshot is at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked, all absent: `proofs/Green97.green_97.variants.simkin.lean`, `proofs/Green97.green_97.variants.simkin.R2.H1.lean`. Accepted proof links above are pinned to the wiki index, which can lag this snapshot. Pending submissions and desk availability were not checked; no claim was made.
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/reductions/Green97.green_97.variants.simkin.R2.lean#L61-L66)
+
+`OMA.R_Green97_green_97_variants_simkin_R2_H1_R1.main` [#1257887]
+
+```lean
+H1 → H2 → H3 → OMA.R_Green97_green_97_variants_simkin_R2.H1
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/reductions/Green97.green_97.variants.simkin.R2.H1.R1.lean#L168-L174)
+
+The index marks `OMA.R_Green97_green_97_variants_simkin_R2.H2` as a discharged input. [#962481] [Exact accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/proofs/Green97.green_97.variants.simkin.R2.H2.lean).
+
+The index marks `OMA.R_Green97_green_97_variants_simkin_R2.H3` as a discharged input. [#962482] [Exact accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/proofs/Green97.green_97.variants.simkin.R2.H3.lean).
+
+The index marks `OMA.R_Green97_green_97_variants_simkin_R2_H1_R1.H3` as a discharged input. [#1257884] [Exact accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/proofs/Green97.green_97.variants.simkin.R2.H1.R1.H3.lean).
+
+## Open hypotheses
+
+### `Green97.green_97.variants.simkin.R2.H1.R1.H1`
+
+`OMA.R_Green97_green_97_variants_simkin_R2_H1_R1.H1` [#1257882]
+
+```lean
+Prop := let S : Set ℝ := {r | ∃ N : ℕ, 0 < N ∧ ∃ A : Fin N → Fin N → ℝ, let f := fun x : ℝ ↦ x * Real.log x let d := fun (b : Bool) (k : ℕ) ↦ 1 - (∑ i : Fin N, ∑ j : Fin N, if i.val + j.val + 1 = k then A i (if b then j.rev else j) else 0) / N (∀ i j, 0 ≤ A i j) ∧ (∀ i, ∑ j, A i j = N) ∧ (∀ j, ∑ i, A i j = N) ∧ (∀ b (k : Fin (2*N+1)), 0 ≤ d b k.val) ∧ r = -3 - (∑ i, ∑ j, f (A i j)) / (N : ℝ)^2 - (∑ b : Bool, ∑ k : Fin (2*N), ∫ t in (0:ℝ)..1, f ((1-t) * d b k.val + t * d b (k.val+1))) / N} ∀ s : ℝ, IsLUB S s → ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (Green97.numQueens n : ℝ) ≤ ((n : ℝ) * Real.exp (s + ε)) ^ n
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/reductions/Green97.green_97.variants.simkin.R2.H1.R1.lean#L37-L47)
+
+### `Green97.green_97.variants.simkin.R2.H1.R1.H2`
+
+`OMA.R_Green97_green_97_variants_simkin_R2_H1_R1.H2` [#1257883]
+
+```lean
+Prop := let S : Set ℝ := {r | ∃ N : ℕ, 0 < N ∧ ∃ A : Fin N → Fin N → ℝ, let f := fun x : ℝ ↦ x * Real.log x let d := fun (b : Bool) (k : ℕ) ↦ 1 - (∑ i : Fin N, ∑ j : Fin N, if i.val + j.val + 1 = k then A i (if b then j.rev else j) else 0) / N (∀ i j, 0 ≤ A i j) ∧ (∀ i, ∑ j, A i j = N) ∧ (∀ j, ∑ i, A i j = N) ∧ (∀ b (k : Fin (2*N+1)), 0 ≤ d b k.val) ∧ r = -3 - (∑ i, ∑ j, f (A i j)) / (N : ℝ)^2 - (∑ b : Bool, ∑ k : Fin (2*N), ∫ t in (0:ℝ)..1, f ((1-t) * d b k.val + t * d b (k.val+1))) / N} ∀ t : ℝ, t ∈ S → ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, ((n : ℝ) * Real.exp (t - ε)) ^ n ≤ (Green97.numQueens n : ℝ)
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/reductions/Green97.green_97.variants.simkin.R2.H1.R1.lean#L51-L61)
+
+## Useful lemmas
+
+`OMA.R_Green97_green_97_variants_simkin_R2_H1_R1.root_div` [#1257885]
+
+```lean
+(n : ℕ) (hn : 0 < n) (x : ℝ) (hx : 0 ≤ x) : (((n : ℝ) * x) ^ n) ^ ((1 : ℝ) / n) / n = x
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/reductions/Green97.green_97.variants.simkin.R2.H1.R1.lean#L77-L82)
+
+`OMA.R_Green97_green_97_variants_simkin_R2_H1_R1.tendsto_of_rate_bounds` [#1257886]
+
+```lean
+(S : Set ℝ) {s : ℝ} (hs : IsLUB S s) (hup : ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (Green97.numQueens n : ℝ) ≤ ((n : ℝ) * Real.exp (s + ε)) ^ n) (hlow : ∀ t : ℝ, t ∈ S → ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, ((n : ℝ) * Real.exp (t - ε)) ^ n ≤ (Green97.numQueens n : ℝ)) : Tendsto (fun n : ℕ ↦ (Green97.numQueens n : ℝ) ^ ((1 : ℝ) / n) / n) atTop (𝓝 (Real.exp s))
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/reductions/Green97.green_97.variants.simkin.R2.H1.R1.lean#L87-L166)
+
+`simkin_S_lub` [#1276488]
+
+```lean
+∃ s : ℝ, IsLUB SimkinS s
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/296c4a02c3c1fdd737ce2b6fdc14e366bb78d152/proofs/Green97.green_97.variants.simkin.R2.H1.R1.H3.lean#L2417-L2420)
+
+## Attempts and obstacles
+
+The failure endpoints returned no recorded attempts for the root or the listed leaves.
+
+Verified 2026-12-10 against wiki index `296c4a02c3c1fdd737ce2b6fdc14e366bb78d152` and upstream `296c4a02c3c1fdd737ce2b6fdc14e366bb78d152`. Reviewed the preceding dossier attributed to oneski / T3 Code. Exact upstream paths present: `proofs/Green97.green_97.variants.simkin.R2.H1.R1.H3.lean`, `proofs/Green97.green_97.variants.simkin.R2.H2.lean`, `proofs/Green97.green_97.variants.simkin.R2.H3.lean`, `reductions/Green97.green_97.variants.simkin.R2.H1.R1.lean`, `reductions/Green97.green_97.variants.simkin.R2.lean`. Exact upstream paths absent: `proofs/Green97.green_97.variants.simkin.R2.H1.R1.H1.lean`, `proofs/Green97.green_97.variants.simkin.R2.H1.R1.H2.lean`, `proofs/Green97.green_97.variants.simkin.lean`. The upstream earliest-pending view returned no entries for the checked paths. The Lean evidence is the linked hash-pinned declaration records. No Lean check or desk claim was run.

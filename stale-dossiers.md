@@ -82,24 +82,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 3 of 20 -->
 
-### [oeis-a069003](https://wiki.lefttosolve.com/api/task/oeis-a069003)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A069003: Upper bound 4*sqrt(n+1) on smallest d with n^2 + d^2 prime
-
-### [oeis-a185091](https://wiki.lefttosolve.com/api/task/oeis-a185091)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a185091
-
-### [oeis-a331784](https://wiki.lefttosolve.com/api/task/oeis-a331784)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A331784: ratio A331912(n)/A331784(n) tends to 1
-
 ### [oeis-a339624](https://wiki.lefttosolve.com/api/task/oeis-a339624)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -112,119 +94,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Congruent Number — Tunnell odd converse
 
-### [CramerConjecture.cramer_conjecture](https://wiki.lefttosolve.com/api/task/CramerConjecture.cramer_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cramér's Conjecture
-
-### [EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885](https://wiki.lefttosolve.com/api/task/EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Some conjectures about ranks of elliptic curves over ℚ — avg rank lt 0885
-
-### [erdos-451](https://wiki.lefttosolve.com/api/task/erdos-451)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 451
-
-### [Erdos11.erdos_11.variants.finite_bound2](https://wiki.lefttosolve.com/api/task/Erdos11.erdos_11.variants.finite_bound2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 11 — finite bound2
-
-### [Erdos11.erdos_11.variants.not_four_dvd](https://wiki.lefttosolve.com/api/task/Erdos11.erdos_11.variants.not_four_dvd)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 11 — not four dvd
-
-### [Erdos137.erdos_137](https://wiki.lefttosolve.com/api/task/Erdos137.erdos_137)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 137
-
-### [Erdos243.erdos_243](https://wiki.lefttosolve.com/api/task/Erdos243.erdos_243)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 243
-
-### [Erdos49.erdos_49.variants.primes_maximal](https://wiki.lefttosolve.com/api/task/Erdos49.erdos_49.variants.primes_maximal)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 49 — primes maximal
-
-### [Erdos5.erdos_5.variants.banks_freiberg_maynard](https://wiki.lefttosolve.com/api/task/Erdos5.erdos_5.variants.banks_freiberg_maynard)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 5 — banks freiberg maynard
-
-### [Erdos583.erdos_583](https://wiki.lefttosolve.com/api/task/Erdos583.erdos_583)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 583
-
-### [Green97.green_97.variants.simkin](https://wiki.lefttosolve.com/api/task/Green97.green_97.variants.simkin)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simkin's theorem.
-
-### [IrvingLeather.irving_leather_pow_two](https://wiki.lefttosolve.com/api/task/IrvingLeather.irving_leather_pow_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Irving–Leather conjecture on stable matchings — irving leather pow two
-
-### [mo-242299](https://wiki.lefttosolve.com/api/task/mo-242299)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Intervals of finite groups versus subgroup lattices
-
-### [mo-315679](https://wiki.lefttosolve.com/api/task/mo-315679)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chen primes and permutations
-
-### [mo-75585](https://wiki.lefttosolve.com/api/task/mo-75585)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kruskal-Katona type question for union-closed families
-
 ### [mo-83550](https://wiki.lefttosolve.com/api/task/mo-83550)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Has `n² |sin n|` a limit?
 
-### [oeis-a010048](https://wiki.lefttosolve.com/api/task/oeis-a010048)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A010048: Triangle of Fibonomial coefficients, read by rows
-
 ### [oeis-a373610](https://wiki.lefttosolve.com/api/task/oeis-a373610)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A373610: Positive integers that cannot be written as a sum of a practical number and an octagonal number.
-
-### [OeisA5258.conjecture](https://wiki.lefttosolve.com/api/task/OeisA5258.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Apéry numbers
 
 ### [opg-linial-berge-path-partition-duality](https://wiki.lefttosolve.com/api/task/opg-linial-berge-path-partition-duality)
 
@@ -280,12 +160,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Conway's 99-graph problem
 
-### [Erdos10.erdos_10](https://wiki.lefttosolve.com/api/task/Erdos10.erdos_10)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 10
-
 ### [Erdos1049.erdos_1049](https://wiki.lefttosolve.com/api/task/Erdos1049.erdos_1049)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -310,35 +184,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 295 — erdos 295
 
-### [Erdos357.erdos_357.parts.i](https://wiki.lefttosolve.com/api/task/Erdos357.erdos_357.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 357 — i
-
-### [Erdos364.erdos_364](https://wiki.lefttosolve.com/api/task/Erdos364.erdos_364)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 364
-
-### [Erdos504.erdos_504.variants.sendov](https://wiki.lefttosolve.com/api/task/Erdos504.erdos_504.variants.sendov)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sendov (1995).
-
 ### [Erdos657.erdos_657.variants.higher_dim](https://wiki.lefttosolve.com/api/task/Erdos657.erdos_657.variants.higher_dim)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 657 — higher dim
-
-### [Erdos749.erdos_749](https://wiki.lefttosolve.com/api/task/Erdos749.erdos_749)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 749
 
 ### [Erdos770.erdos_770.parts.i](https://wiki.lefttosolve.com/api/task/Erdos770.erdos_770.parts.i)
 
