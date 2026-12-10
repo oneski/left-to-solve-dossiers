@@ -1,42 +1,11 @@
 # Dossiers needing re-audit
 
-**67 dossiers awaiting re-audit.**
+**36 dossiers awaiting re-audit.**
 
 These dossiers were revised using read-only wiki evidence. Review the changes against the live wiki before claiming or submitting.
 
 | Dossier | Wiki index at check | Moved (UTC) | Re-audit notes |
 | --- | --- | --- | --- |
-| [`mo-324164`](dossiers/mo-324164.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | Pull request 219973 is not on main; the next lemma is that f_* O_X is free of rank 1, using nonempty connected reduced geometric fibers. |
-| [`mo-3307`](dossiers/mo-3307.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | Solomon-Weiss covers model sets only; the indexed statement quantifies over every uniformly dense planar set. |
-| [`mo-332336`](dossiers/mo-332336.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | An exact-arithmetic search over coefficient strings cannot prove simplicity of Padé poles for every natural-boundary series. |
-| [`mo-334039`](dossiers/mo-334039.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | The octahedron shows the triangulation predicate is inhabited and not Kempe-locked; uniqueness still needs a size bound before any enumeration. |
-| [`mo-334461`](dossiers/mo-334461.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | The report calls the trivial-center claim false and says a Lean disproof needs Schreier's conjecture; the counterexample is not fully specified in the record. |
-| [`mo-336569`](dossiers/mo-336569.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | Prime zeros would need the Mertens function to vanish immediately before the prime; the next family should not reduce to that placement. |
-| [`mo-337954`](dossiers/mo-337954.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | The Booker-Sutherland solution has a negative coordinate and solves a different sign pattern; the goal needs a second positive solution besides (4,4,5). |
-| [`mo-342618`](dossiers/mo-342618.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | Shalev's bound covers derived length 2 only; D_8 cubed is a length-3 example where the equality hypothesis already fails. |
-| [`mo-344896`](dossiers/mo-344896.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | A witness must be a Jonsson group of uncountable limit cardinality; a successor cardinal produces a proper subgroup of full size. |
-| [`mo-345749`](dossiers/mo-345749.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | The two implications are separate, and a forcing separation was not checked; productive ccc does not discharge the Knaster-to-Martin arrow. |
-| [`mo-347798`](dossiers/mo-347798.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | Dirichlet's theorem does not avoid pathological primes; the goal needs one odd non-pathological prime in each eligible progression, not an infinitude theorem. |
-| [`mo-351120`](dossiers/mo-351120.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | For n≥2 the real solution of zeta(x)=n lies in (1,2), so the integer case is an inequality and the open case is a reduced fraction. |
-| [`mo-352741`](dossiers/mo-352741.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | A perturbation supported at one vertex can stretch a distant pair; δ has to work uniformly for every finite convex vertex set. |
-| [`mo-352984`](dossiers/mo-352984.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | The report says j21=z is independent, so neither a ZFC proof nor the random-model strict inequality discharges the indexed equation. |
-| [`mo-355701`](dossiers/mo-355701.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | The missing piece is a Fodor/Solovay splitting lemma for a κ-complete κ+-saturated ideal; a club argument does not start without it. |
-| [`mo-359491`](dossiers/mo-359491.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | Solvable groups, residually finite bounded-exponent groups, Grigorchuk-type groups, and the Heisenberg direct sum each miss a different hypothesis. |
-| [`mo-363266`](dossiers/mo-363266.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | Class-number checks through n=16, and GRH checks through n=30, do not prove the statement for every degree. |
-| [`mo-369969`](dossiers/mo-369969.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:40+00:00 | Twin primes in every late interval between triangular numbers imply infinitely many twin primes; a finite check before 188805 does not prove the tail. |
-| [`mo-379489`](dossiers/mo-379489.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | Integrability of the direction selection is automatic for compact Kakeya sets, so it does not weaken the dimension conjecture. |
-| [`mo-379560`](dossiers/mo-379560.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | IsRigidMotion fixes time 0 as the identity, so a cage argument cannot start from a motion placed far from the body. |
-| [`mo-380153`](dossiers/mo-380153.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | Prime values of Φ_m(2) include the Mersenne and Fermat questions, so a thinner infinitude theorem does not imply the set is infinite. |
-| [`mo-382334`](dossiers/mo-382334.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | Drawings give the lower bound; the upper bound has to reach 4n-11, not stop at the Euler bound 4n-8. |
-| [`mo-382345`](dossiers/mo-382345.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | Angle-credit bounds do not control polygons with several sharp corners, and any uniform N has to be at least 18. |
-| [`mo-383413`](dossiers/mo-383413.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | The proved reduction splits transcendence of cOne and cTwo; irrationality of either series is not the leaf. |
-| [`mo-389307`](dossiers/mo-389307.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | A direction list that works in the plane can acquire fixed points in higher dimension; Theta has to be identified with chord reflection first. |
-| [`mo-389436`](dossiers/mo-389436.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | The coarea formula is the missing lemma; a reduction said to be kernel-accepted is not on the checked index or main. |
-| [`mo-390617`](dossiers/mo-390617.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | An open batch pull request is not a construction; the isomorphism has to preserve addition on the intersection of definable cuts. |
-| [`mo-392059`](dossiers/mo-392059.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | Pull request 162896 is not on main; reflexivity of the space does not give reflexivity of the operator algebra. |
-| [`mo-392690`](dossiers/mo-392690.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | A Stallings-graph description is not a proof until the folding procedure is a Computable function that returns the least envelope rank. |
-| [`mo-395069`](dossiers/mo-395069.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | The digit equivalence only restates factorial-base digits of pi and does not prove equidistribution. |
-| [`mo-401407`](dossiers/mo-401407.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | Pull request 193850 is not on main; a zero-free half-plane still has to be turned into the Chebyshev error bound. |
 | [`mo-407685`](dossiers/mo-407685.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | The mean of the principal argument is the mean of a sawtooth of S(t), not the mean of the continuous argument. |
 | [`mo-411943`](dossiers/mo-411943.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | Neither the upper nor the lower T^{1/3} bound on inverse derivatives of zeta zeros is a theorem under RH. |
 | [`mo-413401`](dossiers/mo-413401.md) | `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` | 2026-12-09T21:09:48+00:00 | A direct sum decomposition of E produces complemented weak-star subspaces, so a witness has to be indecomposable and non-separable. |
