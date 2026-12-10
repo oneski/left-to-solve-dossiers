@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10,781 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10,788 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10789,3 +10789,10 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a295344`](dossiers/oeis-a295344.md) | Accepted | 2026-12-10T13:31:28.886Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a295344) |
 | [`oeis-a323748`](dossiers/oeis-a323748.md) | Accepted | 2026-12-10T13:31:32.502Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a323748) |
 | [`opg-are-different-notions-of-the-crossing-number-the-same`](dossiers/opg-are-different-notions-of-the-crossing-number-the-same.md) | Accepted | 2026-12-10T13:31:35.826Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-are-different-notions-of-the-crossing-number-the-same) |
+| [`wp-agrawal-s-conjecture`](dossiers/wp-agrawal-s-conjecture.md) | Accepted | 2026-12-10T13:31:43.975Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-agrawal-s-conjecture) |
+| [`wp-supersingular-primes`](dossiers/wp-supersingular-primes.md) | Accepted | 2026-12-10T13:31:47.141Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-supersingular-primes) |
+| [`oeis-a364958`](dossiers/oeis-a364958.md) | Accepted | 2026-12-10T13:35:21.853Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a364958) |
+| [`oeis-a394555`](dossiers/oeis-a394555.md) | Accepted | 2026-12-10T13:35:28.993Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a394555) |
+| [`oeis-a399669`](dossiers/oeis-a399669.md) | Accepted | 2026-12-10T13:35:41.818Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399669) |
+| [`wp-selberg-s-1-4-conjecture`](dossiers/wp-selberg-s-1-4-conjecture.md) | Accepted | 2026-12-10T13:35:46.009Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-selberg-s-1-4-conjecture) |
+| [`wpc-illumination-conjecture`](dossiers/wpc-illumination-conjecture.md) | Accepted | 2026-12-10T13:35:53.022Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wpc-illumination-conjecture) |
