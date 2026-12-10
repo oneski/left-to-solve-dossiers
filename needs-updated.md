@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**922 dossiers to review.**
+**917 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -19,9 +19,9 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | unresolved live citation | 16 |
 | exact proof path now present | 14 |
 | accepted discharge unverified | 11 |
-| disallowed source link | 8 |
 | root now closed | 8 |
 | live declaration or brief changed | 4 |
+| disallowed source link | 3 |
 | prize exclusion | 2 |
 | upstream and index differ | 2 |
 | upstream source changed | 2 |
@@ -65,7 +65,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`arxiv-2610.22151`](dossiers/arxiv-2610.22151.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2610.22151`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2610.22151) with Attempts and obstacles before retrying. |
 | [`arxiv-2610.34320`](dossiers/arxiv-2610.34320.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2610.34320`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2610.34320) with Attempts and obstacles before retrying. |
 | [`arxiv-2611.25767`](dossiers/arxiv-2611.25767.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `arxiv-2611.25767`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2611.25767) with Attempts and obstacles before retrying. |
-| [`burdzy-exit-directions-sphere-hemisphere`](dossiers/burdzy-exit-directions-sphere-hemisphere.md) | Grok submission | disallowed source link | The wiki rejected `https://sites.math.washington.edu/~[redacted].php`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`erdos-1143`](dossiers/erdos-1143.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `erdos-1143`](https://wiki.lefttosolve.com/api/failures?target=erdos-1143) with Attempts and obstacles before retrying. |
 | [`erdos-796`](dossiers/erdos-796.md) | Grok prep | unresolved live citation | Resolve old citation [#994052] by exact declaration name in reductions/erdos-796.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`Erdos1056.erdos_1056.variants.noll_simmons`](dossiers/Erdos1056.erdos_1056.variants.noll_simmons.md) | Grok submission | live declaration or brief changed | Cannot identify one exact pinned root declaration. Rebuild the affected citations and compare the exact Lean signatures and required headings with the live claim brief. Re-audit submission check (submission review required). Catalog root identity is unresolved. Recheck the exact source dossier, live task and current claim requirements before retrying. Re-audit submission check (failure history changed). Reconcile new or changed [failure reports for `Erdos1056.erdos_1056.variants.noll_simmons`](https://wiki.lefttosolve.com/api/failures?target=Erdos1056.erdos_1056.variants.noll_simmons) with Attempts and obstacles before retrying. |
@@ -95,7 +94,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-259537`](dossiers/mo-259537.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-259537. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-264127`](dossiers/mo-264127.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/mo-264127) Latest batch finding: current frontier has no open leaf to document. |
 | [`mo-290274`](dossiers/mo-290274.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-290274`](https://wiki.lefttosolve.com/api/failures?target=mo-290274) with Attempts and obstacles before retrying. |
-| [`mo-296585`](dossiers/mo-296585.md) | Grok submission | disallowed source link | The wiki rejected `https:[redacted].[redacted].0/`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`mo-300589`](dossiers/mo-300589.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-300589`](https://wiki.lefttosolve.com/api/failures?target=mo-300589) with Attempts and obstacles before retrying. |
 | [`mo-302507`](dossiers/mo-302507.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-302507`](https://wiki.lefttosolve.com/api/failures?target=mo-302507) with Attempts and obstacles before retrying. |
 | [`mo-303312`](dossiers/mo-303312.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-303312. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
@@ -150,7 +148,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-486551`](dossiers/mo-486551.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-486551. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-490051`](dossiers/mo-490051.md) | Grok prep | unresolved live citation | Resolve old citation [#1001283] by exact declaration name in reductions/mo-490051.R1.H2.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-491563`](dossiers/mo-491563.md) | Grok prep | accepted discharge unverified | Check how mo-491563.R1.H3 was discharged and cite its exact accepted proof path proofs/mo-491563.R1.H3.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-491776`](dossiers/mo-491776.md) | Grok submission | disallowed source link | The wiki rejected `https://www.hairer.org/notes/SPDEs.pdf#page=26`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`mo-497795`](dossiers/mo-497795.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-497795`](https://wiki.lefttosolve.com/api/failures?target=mo-497795) with Attempts and obstacles before retrying. |
 | [`mo-504306`](dossiers/mo-504306.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-504306. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-507347`](dossiers/mo-507347.md) | Grok prep | accepted discharge unverified | Check how mo-507347.R1.H1 was discharged and cite its exact accepted proof path proofs/mo-507347.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
@@ -160,7 +157,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`mo-514605`](dossiers/mo-514605.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-514605`](https://wiki.lefttosolve.com/api/failures?target=mo-514605) with Attempts and obstacles before retrying. |
 | [`mo-514659`](dossiers/mo-514659.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mo-514659`](https://wiki.lefttosolve.com/api/failures?target=mo-514659) with Attempts and obstacles before retrying. |
 | [`mo-515241`](dossiers/mo-515241.md) | Grok submission | root now closed | Review the [closed frontier](https://wiki.lefttosolve.com/api/frontier/mo-515241) and replace the open-goal draft with the accepted proof route. |
-| [`mo-67673`](dossiers/mo-67673.md) | Grok submission | disallowed source link | The wiki rejected `https://mathweb.ucsd.edu/~[redacted].pdf`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`mse-3200433`](dossiers/mse-3200433.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `mse-3200433`](https://wiki.lefttosolve.com/api/failures?target=mse-3200433) with Attempts and obstacles before retrying. |
 | [`oeis-a000521`](dossiers/oeis-a000521.md) | Grok prep | upstream and index differ | Reconcile the current Lean files with the wiki frontier before submitting. Changed paths include reductions/oeis-a000521.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a002072`](dossiers/oeis-a002072.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a002072`](https://wiki.lefttosolve.com/api/failures?target=oeis-a002072) with Attempts and obstacles before retrying. |
@@ -168,7 +164,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a002450`](dossiers/oeis-a002450.md) | Grok prep | open frontier changed | Rebuild the open-goal section for the current frontier. Newly unlisted leaves: oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1, oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2, oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3, oeis-a002450.R1.H2.R1.H1.R1.H1.R1.H2.R1.H4. Previously listed but absent: none. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a005250`](dossiers/oeis-a005250.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a005250`](https://wiki.lefttosolve.com/api/failures?target=oeis-a005250) with Attempts and obstacles before retrying. |
 | [`oeis-a007377`](dossiers/oeis-a007377.md) | Grok prep | unresolved live citation | Resolve old citation [#1008549] by exact declaration name in reductions/oeis-a007377.R1.H2.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`oeis-a007504`](dossiers/oeis-a007504.md) | Grok submission | disallowed source link | The wiki rejected `https://raw.[redacted].[redacted].seq`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`oeis-a008848`](dossiers/oeis-a008848.md) | Grok prep | unresolved live citation | Resolve old citation [#1008879] by exact declaration name in reductions/oeis-a008848.R1.H2.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a016054`](dossiers/oeis-a016054.md) | Grok submission | disallowed source link | The wiki rejected `https://listserv.nodak.edu/cgi-bin/wa.exe?A2=NMBRTHRY;417ab0d6.0906`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`oeis-a016069`](dossiers/oeis-a016069.md) | Grok prep | accepted discharge unverified | Check how oeis-a016069.R1.H1.R1.H2 was discharged and cite its exact accepted proof path proofs/oeis-a016069.R1.H1.R1.H2.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
