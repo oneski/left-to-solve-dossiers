@@ -6,29 +6,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 1 of 20 -->
 
-### [Erdos470.erdos_470.variants.odd_weird_10_pow_21](https://wiki.lefttosolve.com/api/task/Erdos470.erdos_470.variants.odd_weird_10_pow_21)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 470 — odd weird 10 pow 21
-
 ### [mo-234062](https://wiki.lefttosolve.com/api/task/mo-234062)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Vanishing elementary symmetric polynomials from a system of complex equations
-
-### [AlspachConjecture.alspach_conjecture.variants.even](https://wiki.lefttosolve.com/api/task/AlspachConjecture.alspach_conjecture.variants.even)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The even case (Bryant–Horsley–Pettersson 2014).
-
-### [Erdos114.erdos_114](https://wiki.lefttosolve.com/api/task/Erdos114.erdos_114)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 114
 
 ### [erdos-132](https://wiki.lefttosolve.com/api/task/erdos-132)
 
@@ -42,127 +24,13 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 827 — n five le
 
-### [OeisA63880.mod_216_of_a](https://wiki.lefttosolve.com/api/task/OeisA63880.mod_216_of_a)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures associated with A063880 — mod 216 of a
-
-### [RiemannHypothesis.lagarias_criterion](https://wiki.lefttosolve.com/api/task/RiemannHypothesis.lagarias_criterion)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lagarias' Criterion
-
 ### [Erdos10.erdos_10.variants.gallagher](https://wiki.lefttosolve.com/api/task/Erdos10.erdos_10.variants.gallagher)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 10 — gallagher
 
-### [arxiv-2509.07792](https://wiki.lefttosolve.com/api/task/arxiv-2509.07792)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integer moments of mixed derivatives of ζ at its nontrivial zeros
-
-### [arxiv-2511.19744](https://wiki.lefttosolve.com/api/task/arxiv-2511.19744)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Toda primes
-
-### [Erdos19.erdos_19.variants.large_n](https://wiki.lefttosolve.com/api/task/Erdos19.erdos_19.variants.large_n)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 19 — large n
-
-### [Erdos542.erdos_542.variants.only_two](https://wiki.lefttosolve.com/api/task/Erdos542.erdos_542.variants.only_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 542 — only two
-
-### [oeis-a007374](https://wiki.lefttosolve.com/api/task/oeis-a007374)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A007374: Smallest k such that phi(x) = k has exactly n solutions, n>=2.
-
-### [oeis-a085044](https://wiki.lefttosolve.com/api/task/oeis-a085044)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A085044: τ(n) + τ(k) = τ(n + k) always solvable
-
-### [oeis-a387947](https://wiki.lefttosolve.com/api/task/oeis-a387947)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A387947: Number of prime pairs {p, q} with n >= p > q such that (p-1)^2 == (q-1)^2 (mod n).
-
-### [SerreMultiplicityConjectures.intersectionMultiplicity_nonneg](https://wiki.lefttosolve.com/api/task/SerreMultiplicityConjectures.intersectionMultiplicity_nonneg)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Non-negativity
-
-### [oeis-a034878](https://wiki.lefttosolve.com/api/task/oeis-a034878)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A034878 versus the Jordan–Pólya numbers
-
-### [arxiv-1810.06660](https://wiki.lefttosolve.com/api/task/arxiv-1810.06660)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Connected strongly regular graphs of even order are class 1
-
-### [Erdos138.erdos_138.variants.upper](https://wiki.lefttosolve.com/api/task/Erdos138.erdos_138.variants.upper)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 138 — upper
-
-### [oeis-a234429](https://wiki.lefttosolve.com/api/task/oeis-a234429)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A234429: Numbers which are the digital sum of the square of some prime.
-
-### [OeisA103151.conjecture](https://wiki.lefttosolve.com/api/task/OeisA103151.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of decompositions of $2n+1$ into $2p+q$, where $p$ and $q$ are both odd primes
-
-### [arxiv-2604.17847](https://wiki.lefttosolve.com/api/task/arxiv-2604.17847)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fibonacci totients and Sophie Germain primes: the converse conjecture
-
-### [Erdos17.erdos_17](https://wiki.lefttosolve.com/api/task/Erdos17.erdos_17)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 17.
-
-### [Erdos409.erdos_409.variants.sigma_prime_termination](https://wiki.lefttosolve.com/api/task/Erdos409.erdos_409.variants.sigma_prime_termination)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 409 — sigma prime termination
-
 <!-- Page 2 of 20 -->
-
-### [LovaszPlummerConjecture.sheehan_conjecture](https://wiki.lefttosolve.com/api/task/LovaszPlummerConjecture.sheehan_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sheehan's conjecture (1977).
 
 ### [oeis-a071636](https://wiki.lefttosolve.com/api/task/oeis-a071636)
 

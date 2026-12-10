@@ -2,31 +2,58 @@
 
 **Left to Solve ID** `arxiv-1810.06660`
 
-Show that every connected strongly regular graph of even order in the stated parameter range has an edge-colouring using its degree many colours. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-1810.06660.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1810.06660)
+## Summary
 
-## Reduction and accepted work
+The formal claim concerns one-factorization of the stated connected strongly regular graphs of even order.
 
-The reduction route below is conditional on the remaining leaves.  Accepted inputs contribute: [H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-1810.06660.R1.H1.R1.lean#L33-L37): Proved bridge (parent's public lineGraph_chromaticNumber_eq_iff_colorable): for a regular graph, chromatic number k is equivalent to k-colorability. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-1810.06660.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-1810.06660.R1.H1.R1.lean)
+[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/statements/arxiv-1810.06660.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1810.06660)
 
-Accepted proof files on this route include [R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-1810.06660.R1.H1.R1.H2.lean).
+```lean
+∀ (n k ℓ μ : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj], G.IsSRGWith n k ℓ μ → 0 < k → k < n - 1 → G.Connected → Even n → IsEmpty (G ≃g petersen) → G.lineGraph.chromaticNumber = k
+```
 
-## Remaining Lean goal
+## Reduction tree
 
-- `arxiv-1810.06660.R1.H1.R1.H1` · [Lean declaration 954800](https://wiki.lefttosolve.com/api/decl/954800).
+The remaining route separates the dense and sparse regimes n≤2k and n>2k, with the third leaf comparing chromatic number k to existence of a k-coloring of the line graph.
+
+- `arxiv-1810.06660.R1` uses `H1 → H2 → type_of% @OMA.S_arxiv_1810_06660.main`. [#1053924] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/arxiv-1810.06660.R1.lean#L987-L1000)
+- `arxiv-1810.06660.R1.H1.R1` uses `H1 → H2 → OMA.R_arxiv_1810_06660_R1.H1`. [#1053896] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/arxiv-1810.06660.R1.H1.R1.lean#L44-L47)
+- `arxiv-1810.06660.R1.H2.R1` uses `H1 → H2 → OMA.R_arxiv_1810_06660_R1.H2`. [#1320006] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/arxiv-1810.06660.R1.H2.R1.lean#L44-L47)
+
+## Open hypotheses
+
+- `arxiv-1810.06660.R1.H1.R1.H1` is open. [#1053893] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/arxiv-1810.06660.R1.H1.R1.lean#L26-L29)
 
 ```lean
 ∀ (n k ℓ μ : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj], G.IsSRGWith n k ℓ μ → 4 ≤ k → k < n - 1 → 1 ≤ μ → μ < k → n ≤ 2 * k → G.Connected → Even n → G.lineGraph.chromaticNumber = (k : ℕ∞)
 ```
-- `arxiv-1810.06660.R1.H2` · [Lean declaration 954830](https://wiki.lefttosolve.com/api/decl/954830).
+- `arxiv-1810.06660.R1.H2.R1.H1` is open. [#1320003] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/arxiv-1810.06660.R1.H2.R1.lean#L26-L29)
 
 ```lean
-∀ (n k ℓ μ : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj], G.IsSRGWith n k ℓ μ → 4 ≤ k → k < n - 1 → 1 ≤ μ → μ < k → 2 * k < n → G.Connected → Even n → G.lineGraph.Colorable k
+∀ (n k ℓ μ : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj], G.IsSRGWith n k ℓ μ → 4 ≤ k → k < n - 1 → 1 ≤ μ → μ < k → 2 * k < n → G.Connected → Even n → G.lineGraph.chromaticNumber = (k : ℕ∞)
+```
+- `arxiv-1810.06660.R1.H2.R1.H2` is open. [#1320004] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/arxiv-1810.06660.R1.H2.R1.lean#L33-L37)
+
+```lean
+∀ (n k ℓ μ : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj], G.IsSRGWith n k ℓ μ → 4 ≤ k → k < n - 1 → 1 ≤ μ → μ < k → 2 * k < n → G.Connected → Even n → (G.lineGraph.chromaticNumber = (k : ℕ∞) ↔ G.lineGraph.Colorable k)
 ```
 
-## Proof lead
+## Useful lemmas
 
-For the dense leaf, seek a one-factorization theorem for regular graphs satisfying the exact order and degree conditions; translate a k-edge-colouring into lineGraph.chromaticNumber=k using the degree lower bound. The sparse SRG case needs a separate structural argument. Neither connectedness nor even order alone gives class one. This is an unverified research lead.
+- [Accepted proof of `arxiv-1810.06660.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/arxiv-1810.06660.R1.H1.R1.H2.lean) establishes `OMA.R_arxiv_1810_06660_R1_H1_R1.H2`.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/arxiv-1810.06660.lean`, `proofs/arxiv-1810.06660.R1.H1.R1.H1.lean`, `proofs/arxiv-1810.06660.R1.H2.lean`. The checks cover the indexed declaration records and the upstream proof-tree listing at those exact paths; full Lean source was not downloaded or compiled. No `oma.sh check`, desk availability check, or pending-submission check was performed. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-1810.06660)
+The root report points to reduced upstream files. An open upstream proof path is recorded below when present, so its declaration remains open until acceptance is verified.
+
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=arxiv-1810.06660)
+
+### Proof lead
+
+First bridge the line-graph chromatic-number equality to a k-coloring using the clique of edges incident to one vertex for the lower bound and finite realization for the upper bound. The two existence branches still need an edge-coloring construction under their respective size assumptions.
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:46:21.098Z include `proofs/arxiv-1810.06660.R1.H1.R1.H1.lean` `proofs/arxiv-1810.06660.R1.H2.R1.H1.lean` `proofs/arxiv-1810.06660.R1.H2.R1.H2.lean` `proofs/arxiv-1810.06660.lean`. No new Lean proof or computation was run.
+
+- `proofs/arxiv-1810.06660.R1.H2.R1.H2.lean` was listed in open [PR #244829](https://github.com/lefttosolve2/open-math-agents/pull/244829). The exact root, frontier and accepted certificate paths were rechecked on upstream main `cb23ffbe494c2c588e2edae94fef2b6e06cb25e7`.

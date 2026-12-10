@@ -2,43 +2,60 @@
 
 **Left to Solve ID** `Erdos17.erdos_17`
 
-**Erdős Problem 17.** Are there infinitely many cluster primes?
+## Summary
+
+The conjecture asks for arbitrarily large cluster primes.
 
 [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/17.lean#L42) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos17.erdos_17)
 
-## Reduction and accepted work
-
-The selected conditional route is [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos17.erdos_17.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos17.erdos_17.R1.H1.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos17.erdos_17.R1.H2.R1.lean). All open inputs below are required; the reduction alone does not close the root.
-
-- [composite_deficit](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos17.erdos_17.R1.lean#L33-L48) contributes `{p n : ℕ} (hp : p.Prime) (hn : Even n) (hle : n + 3 ≤ p) (hmiss : ¬ ∃ r : ℕ, r.Prime ∧ (n + r).Prime ∧ n + r ≤ p) : 9 ≤ p - n ∧ Odd (p - n) ∧ ¬ (p - n).Prime`.
-- [exists_missing](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos17.erdos_17.R1.lean#L50-L58) contributes `{p : ℕ} (hp : p.Prime) (hbad : ¬ Erdos17.IsClusterPrime p) : ∃ i : ℕ, 2 * i + 3 ≤ p ∧ ¬ ∃ r : ℕ, r.Prime ∧ (2 * i + r).Prime ∧ 2 * i + r ≤ p`.
-
-Accepted [Erdos17.erdos_17.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos17.erdos_17.R1.H1.R1.H1.lean) discharges the sibling input `Erdos17.erdos_17.R1.H1.R1.H1`: `OMA.R_Erdos17_erdos_17_R1_H1_R1.H1`.
-
-## Remaining Lean goal
-
-- `Erdos17.erdos_17.R1.H1.R1.H2`: [declaration 895581](https://wiki.lefttosolve.com/api/decl/895581). Defined in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos17.erdos_17.R1.H1.R1.lean).
-
 ```lean
-∀ i : ℕ, 3000 < i → ∃ r : ℕ, r.Prime ∧ (2 * i + r).Prime
+theorem erdos_17 : {p : ℕ | IsClusterPrime p}.Infinite
 ```
 
-- `Erdos17.erdos_17.R1.H2.R1.H1`: [declaration 895586](https://wiki.lefttosolve.com/api/decl/895586). Defined in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos17.erdos_17.R1.H2.R1.lean).
+## Reduction tree
+
+The displayed leaves ask for a prime pair at every sufficiently large even displacement, a square-root bound on the smaller prime in that pair, and simultaneous backward prime witnesses for offsets below the exact square-root cutoff.
+
+- `Erdos17.erdos_17.R1` uses `H1 → H2 → type_of% @Erdos17.erdos_17`. [#987494] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos17.erdos_17.R1.lean#L160-L173)
+- `Erdos17.erdos_17.R1.H1.R1` uses `H1 → H2 → OMA.R_Erdos17_erdos_17_R1.H1`. [#987479] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos17.erdos_17.R1.H1.R1.lean#L19-L23)
+- `Erdos17.erdos_17.R1.H1.R1.H2.R1` uses `H1 → H2 → H3 → H4 → OMA.R_Erdos17_erdos_17_R1_H1_R1.H2`. [#1327310] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos17.erdos_17.R1.H1.R1.H2.R1.lean#L30-L38)
+- `Erdos17.erdos_17.R1.H2.R1` uses `H1 → H2 → OMA.R_Erdos17_erdos_17_R1.H2`. [#987487] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos17.erdos_17.R1.H2.R1.lean#L56-L80)
+
+## Open hypotheses
+
+- `Erdos17.erdos_17.R1.H1.R1.H2.R1.H4` is open. [#1327309] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos17.erdos_17.R1.H1.R1.H2.R1.lean#L27-L28)
+
+```lean
+∀ i : ℕ, 12000 < i → ∃ r : ℕ, r.Prime ∧ (2 * i + r).Prime
+```
+- `Erdos17.erdos_17.R1.H2.R1.H1` is open. [#987483] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos17.erdos_17.R1.H2.R1.lean#L18-L20)
 
 ```lean
 ∃ N : ℕ, ∀ n ≥ N, Even n → (∃ r : ℕ, r.Prime ∧ (n+r).Prime) → ∃ r : ℕ, r.Prime ∧ (n+r).Prime ∧ r ≤ n.sqrt
 ```
-
-- `Erdos17.erdos_17.R1.H2.R1.H2`: [declaration 895587](https://wiki.lefttosolve.com/api/decl/895587). Defined in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos17.erdos_17.R1.H2.R1.lean).
+- `Erdos17.erdos_17.R1.H2.R1.H2` is open. [#987484] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos17.erdos_17.R1.H2.R1.lean#L24-L26)
 
 ```lean
 ∀ B : ℕ, ∃ p ≥ B, p.Prime ∧ ∀ t : ℕ, 9 ≤ t → Odd t → ¬t.Prime → t < (p-t).sqrt → ∃ r ≤ t, r.Prime ∧ (p-(t-r)).Prime
 ```
 
-## Proof lead
+## Useful lemmas
 
-The first leaf asks for a prime pair at every even displacement above the cutoff and is already a strong prime-distribution statement. Isolate it from the later witness-size improvement. For that improvement prove that any witness can be replaced by one <=sqrt(n), and check whether known prime-gap estimates actually give that exact bound. This is an unverified research lead; no new computation or Lean check was performed.
+- [Accepted proof of `Erdos17.erdos_17.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos17.erdos_17.R1.H1.R1.H1.lean) establishes `OMA.R_Erdos17_erdos_17_R1_H1_R1.H1`.
+- [Accepted proof of `Erdos17.erdos_17.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos17.erdos_17.R1.H1.R1.H2.R1.H1.lean) establishes `OMA.R_Erdos17_erdos_17_R1_H1_R1_H2_R1.H1`.
+- [Accepted proof of `Erdos17.erdos_17.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos17.erdos_17.R1.H1.R1.H2.R1.H2.lean) establishes `OMA.R_Erdos17_erdos_17_R1_H1_R1_H2_R1.H2`.
+- [Accepted proof of `Erdos17.erdos_17.R1.H1.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos17.erdos_17.R1.H1.R1.H2.R1.H3.lean) establishes `OMA.R_Erdos17_erdos_17_R1_H1_R1_H2_R1.H3`.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The problem and dossier endpoints were checked through the shared scratch fetcher; the wiki reported no dossier. Upstream `main` revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/Erdos17.erdos_17.lean`, `proofs/Erdos17.erdos_17.R1.H1.R1.H2.lean`, `proofs/Erdos17.erdos_17.R1.H2.R1.H1.lean`, `proofs/Erdos17.erdos_17.R1.H2.R1.H2.lean`, using the complete pinned proof tree. Goal details use the indexed declarations and pinned source links above; full source was not downloaded and no reuse proof is proposed. Pending submissions and desk availability were not checked.
+Root triage records the unresolved bounded-window prime-pattern obstacle. Existence at each displacement alone does not give the smaller-witness bound or the simultaneous cluster condition.
+
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos17.erdos_17)
+
+### Proof lead
+
+Formalize the backward-offset condition in the third leaf as a finite intersection of conditions on p. A prime-pattern theorem that supplies all offsets simultaneously is needed; verify that the varying set of offsets up to the square-root cutoff follows from its quantifiers.
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:46:21.098Z include `proofs/Erdos17.erdos_17.R1.H1.R1.H2.R1.H4.lean` `proofs/Erdos17.erdos_17.R1.H2.R1.H1.lean` `proofs/Erdos17.erdos_17.R1.H2.R1.H2.lean` `proofs/Erdos17.erdos_17.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `cb23ffbe494c2c588e2edae94fef2b6e06cb25e7`.
