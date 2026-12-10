@@ -1,27 +1,54 @@
-# Erdős Problem 864
+## Summary
 
-**Left to Solve ID** `Erdos864.erdos_864`
+**Erdős Problem 864** · `Erdos864.erdos_864`
 
-Let $A\subseteq \{1,\ldots,N\}$ be a set such that there exists at most one $n$ with more than one solution to $n=a+b$ (with $a\leq b\in A$). Estimate the maximal possible size of $|A|$. In particular, is it true that $$|A| \leq (1+o(1))\frac{2}{\sqrt{3}} N^{1/2}?$$ [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/864.lean#L65) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos864.erdos_864)
+Estimate the maximal size of a subset of {1,…,N} in which at most one integer has more than one unordered sum representation. The conjecture asks for an asymptotic upper constant of 2/√3.
 
-## Reduction and accepted work
+[Pinned Formal Conjectures target](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/864.lean#L65). Root target checked against `OMA.R_Erdos864_erdos_864_R1.main` [#954229].
 
-Follow the conditional route below from the root; a reduction proves the root only after its hypotheses are supplied. The accepted sibling `Erdos864.erdos_864.R1.H1` supplies Prop := ( ∀ m : ℕ, 1 ≤ m → ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N → ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 N → (∃ s : ℕ, ∀ a ∈ A, ∀ b ∈ A, ∀ c ∈ A, ∀ d ∈ A, a ≤ b → c ≤ d → a + b = c + d → (a, b) ≠ (c, d) → a + b = s) → 3 * m ^ 2 * A.card ^ 2 ≤ 4 * (m + 1) ^ 2 * N ) → ∀ ε : ℝ, 0 < ε → ∀ᶠ N : ℕ in atTop, ∀ A ⊆ Finset.Icc 1 N, Erdos864.HasAtMostOneRepeatedSum A → (#A : ℝ) ≤ (1 + ε) * (2 / Real.sqrt 3) * Real.sqrt (N : ℝ). [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos864.erdos_864.R1.lean)
+```lean
+theorem erdos_864 :
+    ∀ ε : ℝ, 0 < ε → ∀ᶠ N : ℕ in atTop, ∀ A ⊆ Finset.Icc 1 N,
+      HasAtMostOneRepeatedSum A →
+        (#A : ℝ) ≤ (1 + ε) * (2 / Real.sqrt 3) * Real.sqrt (N : ℝ)
+```
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos864.erdos_864.R1.H1.lean).
+## Reduction tree
 
-## Remaining Lean goal
+- `Erdos864.erdos_864.R1` uses `OMA.R_Erdos864_erdos_864_R1.main` [#954229] in `reductions/Erdos864.erdos_864.R1.lean`. Source credit @Oceanswave.
 
-- `Erdos864.erdos_864.R1.H2` · [Lean declaration 921949](https://wiki.lefttosolve.com/api/decl/921949).
+```lean
+H1 → H2 → type_of% @Erdos864.erdos_864
+```
+
+Accepted discharges
+
+- `Erdos864.erdos_864.R1.H1` is discharged by `proofs/Erdos864.erdos_864.R1.H1.lean`. The input itself is `OMA.R_Erdos864_erdos_864_R1.H1` [#954227].
+
+```lean
+Prop := ( ∀ m : ℕ, 1 ≤ m → ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N → ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 N → (∃ s : ℕ, ∀ a ∈ A, ∀ b ∈ A, ∀ c ∈ A, ∀ d ∈ A, a ≤ b → c ≤ d → a + b = c + d → (a, b) ≠ (c, d) → a + b = s) → 3 * m ^ 2 * A.card ^ 2 ≤ 4 * (m + 1) ^ 2 * N ) → ∀ ε : ℝ, 0 < ε → ∀ᶠ N : ℕ in atTop, ∀ A ⊆ Finset.Icc 1 N, Erdos864.HasAtMostOneRepeatedSum A → (#A : ℝ) ≤ (1 + ε) * (2 / Real.sqrt 3) * Real.sqrt (N : ℝ)
+```
+
+## Open hypotheses
+
+- `Erdos864.erdos_864.R1.H2` is `OMA.R_Erdos864_erdos_864_R1.H2` [#954228] in `reductions/Erdos864.erdos_864.R1.lean`.
 
 ```lean
 ∀ m : ℕ, 1 ≤ m → ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N → ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 N → (∃ s : ℕ, ∀ a ∈ A, ∀ b ∈ A, ∀ c ∈ A, ∀ d ∈ A, a ≤ b → c ≤ d → a + b = c + d → (a, b) ≠ (c, d) → a + b = s) → 3 * m ^ 2 * A.card ^ 2 ≤ 4 * (m + 1) ^ 2 * N
 ```
 
-## Proof lead
+## Useful lemmas
 
-Adapt the difference-counting argument for an almost-Sidon set with one exceptional repeated sum. Separate pairs contributing that sum, then average differences over m adjacent blocks to obtain the exact factor 4(m+1)^2/(3m^2); track the threshold N0 depending on m. This is an unverified research lead.
+Use the reduction interfaces and any accepted discharges cited above.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos864.erdos_864.lean`, `proofs/Erdos864.erdos_864.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths; full Lean sources were not independently compiled. No computation or proof lead here was Lean checked. Desk availability and pending submissions were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos864.erdos_864)
+The root report records the open asymptotic upper bound for almost-Sidon sets. A counting bridge should isolate the contribution of the single allowed repeated sum, whose multiplicity can exceed two, before applying any estimate based on injective sums.
+
+- `Erdos864.erdos_864` · `5b146175071b2fe457d2425b` (other, opencode), `dec03a5a9bbee2a0a33a4c49` (known_barrier, opencode). [Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos864.erdos_864)
+
+Prior dossier by oneski / T3 Code (2026-12-08T19:38:51.679Z). Reviewed 2026-12-10 against wiki index `2c33a7a5e642cc57b3dd345e448871da222ab182` and upstream main `a99d27a346a104338aaa25c3a0e8497185f313f4`. Exact proof paths checked on main: `proofs/Erdos864.erdos_864.lean`, `proofs/Erdos864.erdos_864.R1.H2.lean`. Checked 20 exact proof and reduction paths against the PR inventory (as of 2026-12-10T23:06:17.153Z) and the signed submission queue. No new Lean proof was run.
+
+Pending records at the check:
+
+- [Signed receipt 72333](https://lefttosolve.com/api/submissions/72333) by @ttoino lists `proofs/Erdos864.erdos_864.R3.H2.lean`. The path already exists on the checked main revision.

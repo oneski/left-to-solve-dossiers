@@ -476,65 +476,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 323 — ii
 
-### [Erdos567.erdos_567.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos567.erdos_567.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 567 (K33)
-
 ### [Erdos65.erdos_65.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos65.erdos_65.parts.ii)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 65 — ii
 
-### [Erdos657.erdos_657](https://wiki.lefttosolve.com/api/task/Erdos657.erdos_657)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 657
-
-### [Erdos683.erdos_683](https://wiki.lefttosolve.com/api/task/Erdos683.erdos_683)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 683
-
-### [Erdos864.erdos_864](https://wiki.lefttosolve.com/api/task/Erdos864.erdos_864)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 864
-
-### [Erdos942.erdos_942](https://wiki.lefttosolve.com/api/task/Erdos942.erdos_942)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 942
-
-### [Erdos985.erdos_985.variants.two_three_five_primitive_root](https://wiki.lefttosolve.com/api/task/Erdos985.erdos_985.variants.two_three_five_primitive_root)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 985 — two three five primitive root
-
 ### [Hilbert5.hilbert_smith_conjecture.variants.dimension_three](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_conjecture.variants.dimension_three)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Pardon's theorem
-
-### [LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three](https://wiki.lefttosolve.com/api/task/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lander, Parkin, and Selfridge Conjecture — five three
-
-### [LatinSquare.oddOrderLatinSquareTransversal](https://wiki.lefttosolve.com/api/task/LatinSquare.oddOrderLatinSquareTransversal)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures about Latin Squares — oddOrderLatinSquareTransversal
 
 ### [mo-136061](https://wiki.lefttosolve.com/api/task/mo-136061)
 
@@ -560,35 +512,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: For n=4, p^k, 2p^k, does there always exist a primitive root that is a prime number?
 
-### [mo-510979](https://wiki.lefttosolve.com/api/task/mo-510979)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Complete all token collections by swapping
-
-### [mo-513120](https://wiki.lefttosolve.com/api/task/mo-513120)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Even losing positions in the subtract-a-prime-divisor game
-
 ### [oeis-a003001](https://wiki.lefttosolve.com/api/task/oeis-a003001)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A003001: reduced numbers of a given multiplicative persistence
-
-### [oeis-a006960](https://wiki.lefttosolve.com/api/task/oeis-a006960)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A006960: Reverse and Add! sequence starting with 196.
-
-### [oeis-a047802](https://wiki.lefttosolve.com/api/task/oeis-a047802)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A047802: Cubefree conjecture for smallest abundant numbers avoiding the first n primes
 
 ### [oeis-a060035](https://wiki.lefttosolve.com/api/task/oeis-a060035)
 
@@ -626,12 +554,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A074766: a(n) = prime(2n) - 2*prime(n) - n.
 
-### [oeis-a077028](https://wiki.lefttosolve.com/api/task/oeis-a077028)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A077028: Primes in every row of the rascal triangle except rows 0, 1, 6, 30, and 54
-
 ### [oeis-a099143](https://wiki.lefttosolve.com/api/task/oeis-a099143)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -656,12 +578,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A273003: Arrange the base 10 digits of the n-th Fibonacci number in descending order.
 
-### [oeis-a279141](https://wiki.lefttosolve.com/api/task/oeis-a279141)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A279141: Binary representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular automaton defined by 'Rule 137', based on the 5-celled von Neumann neighborhood.
-
 ### [oeis-a282290](https://wiki.lefttosolve.com/api/task/oeis-a282290)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -674,23 +590,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A282318: Number of ways of writing n as a sum of a prime and a nonprime squarefree number.
 
-### [oeis-a306459](https://wiki.lefttosolve.com/api/task/oeis-a306459)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A306459: n as a cube plus three tetrahedral numbers
-
 ### [oeis-a338686](https://wiki.lefttosolve.com/api/task/oeis-a338686)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A338686: n = x^5 + y^2 + [z^2/7]
-
-### [oeis-a339185](https://wiki.lefttosolve.com/api/task/oeis-a339185)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A339185: `n` consecutive primes whose sum has exactly `n` prime factors
 
 ### [oeis-a344146](https://wiki.lefttosolve.com/api/task/oeis-a344146)
 
@@ -704,59 +608,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A350034: the 5x+1 map with division by gcd(n, 6)
 
-### [oeis-a350072](https://wiki.lefttosolve.com/api/task/oeis-a350072)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A350072: sigma(n^2) / gcd(sigma(n^2), A003961(n^2)) is never 1 after n = 1
-
 ### [oeis-a351413](https://wiki.lefttosolve.com/api/task/oeis-a351413)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A351413: maximum number of stable matchings in the Latin stable marriage problem
-
-### [oeis-a352629](https://wiki.lefttosolve.com/api/task/oeis-a352629)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A352629: Number of ways to write n as a^2 + 2*b^2 + c^4 + 9*c^4 + 3*c^2*d^2, where a,b,c,d are nonnegative integers.
-
-### [oeis-a354499](https://wiki.lefttosolve.com/api/task/oeis-a354499)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A354499: runs of primes among the odd squares plus `2n`
-
-### [oeis-a362527](https://wiki.lefttosolve.com/api/task/oeis-a362527)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A362527: a(1) = 2 and a(n+1) is the largest prime <= a(n) + n
-
-### [oeis-a363011](https://wiki.lefttosolve.com/api/task/oeis-a363011)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A363011: indices of record highs in A362816
-
-### [oeis-a373617](https://wiki.lefttosolve.com/api/task/oeis-a373617)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A373617: Positive integers that cannot be written as a sum of a practical number and a 14-gonal number
-
-### [oeis-a396456](https://wiki.lefttosolve.com/api/task/oeis-a396456)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A396456: smallest prime greater than the n-th prime-complete number
-
-### [oeis-a398403](https://wiki.lefttosolve.com/api/task/oeis-a398403)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Infinitely many linked runs of three semiprimes
 
 ### [OeisA108129.conjecture](https://wiki.lefttosolve.com/api/task/OeisA108129.conjecture)
 
@@ -765,12 +621,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: Riesel Problem
 
 <!-- Page 6 of 20 -->
-
-### [OeisA232616.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA232616.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Least $m > 0$ such that $\{2^k - k : k = 1, \dots, m\}$ covers all residues modulo $n$ — conjecture 2
 
 ### [OeisA234694.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA234694.conjecture_1)
 

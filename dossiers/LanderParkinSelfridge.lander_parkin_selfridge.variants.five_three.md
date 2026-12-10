@@ -1,27 +1,54 @@
-# Lander, Parkin, and Selfridge Conjecture — five three
+## Summary
 
-**Left to Solve ID** `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three`
+**Lander, Parkin, and Selfridge Conjecture — five three** · `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three`
 
-The target excludes an equality between three positive fifth powers and one positive fifth power. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean#L57) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three)
+The target excludes an equality between three positive fifth powers and one positive fifth power.
 
-## Reduction and accepted work
+[Pinned Formal Conjectures target](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean#L57). Root target checked against `OMA.R_LanderParkinSelfridge_lander_parkin_selfridge_variants_five_three_R1.main` [#964530].
 
-`LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1` has conditional conclusion `H1 → H2 → type_of% @LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three`. The accepted sibling `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H1` proves `OMA.R_LanderParkinSelfridge_lander_parkin_selfridge_variants_five_three_R1.H1`. Its role: Odd divisibility patterns at 5, 11, 41, 71 or 101 give no solution. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.lean)
+```lean
+theorem lander_parkin_selfridge.variants.five_three :
+    ∀ x₁ x₂ x₃ y : ℕ,
+      0 < x₁ → 0 < x₂ → 0 < x₃ → 0 < y →
+      x₁ ^ 5 + x₂ ^ 5 + x₃ ^ 5 ≠ y ^ 5
+```
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H1.lean).
+## Reduction tree
 
-## Remaining Lean goal
+- `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1` uses `OMA.R_LanderParkinSelfridge_lander_parkin_selfridge_variants_five_three_R1.main` [#964530] in `reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.lean`. Source credit @marcusbuffett.
 
-- `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H2` · [Lean declaration 932059](https://wiki.lefttosolve.com/api/decl/932059).
+```lean
+H1 → H2 → type_of% @LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three
+```
+
+Accepted discharges
+
+- `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H1` is discharged by `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H1.lean`. The input itself is `OMA.R_LanderParkinSelfridge_lander_parkin_selfridge_variants_five_three_R1.H1` [#964528].
+
+```lean
+Prop := ∀ p ∈ ({5, 11, 41, 71, 101} : Finset ℕ), ∀ x₁ x₂ x₃ y : ℕ, ¬ ((p ∣ x₁ ↔ p ∣ x₂) ↔ (p ∣ x₃ ↔ p ∣ y)) → x₁ ^ 5 + x₂ ^ 5 + x₃ ^ 5 ≠ y ^ 5
+```
+
+## Open hypotheses
+
+- `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H2` is `OMA.R_LanderParkinSelfridge_lander_parkin_selfridge_variants_five_three_R1.H2` [#964529] in `reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.lean`.
 
 ```lean
 ∀ x₁ x₂ x₃ y : ℕ, 0 < x₁ → 0 < x₂ → 0 < x₃ → 0 < y → (∀ p ∈ ({5, 11, 41, 71, 101} : Finset ℕ), ((p ∣ x₁ ↔ p ∣ x₂) ↔ (p ∣ x₃ ↔ p ∣ y))) → x₁ ^ 5 + x₂ ^ 5 + x₃ ^ 5 ≠ y ^ 5
 ```
 
-## Proof lead
+## Useful lemmas
 
-Reduce a hypothetical solution to primitive coordinates by dividing their common gcd, then enumerate fifth-power residues at the five listed primes. Determine whether the nested divisibility bicondition supplies a genuine descent; modular elimination alone has not been established. This is an unverified research lead.
+Use the reduction interfaces and any accepted discharges cited above.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.lean`, `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three) Full Lean sources were not downloaded or compiled in this pass; the pinned declaration records and indexed solution signatures are the evidence used. No reuse proof was proposed or checked with `oma.sh check`. Pending submissions and desk availability were not checked.
+The remaining obstruction concerns the primitive quintic equation after imposing the listed divisibility parities. A modular argument must provide a certificate eliminating the compatible residue classes with all four variables positive. Otherwise the contribution beyond the existing local tests remains open.
+
+The wiki returned no recorded failures for the root or listed leaves at review time.
+
+Prior dossier by oneski / T3 Code (2026-12-08T19:54:22.185Z). Reviewed 2026-12-10 against wiki index `ca80aa9d4ed46aed36e277243c578a586eee87c6` and upstream main `13881b910c6dc744bd0fa5161110e1c1b4bea0f5`. Exact proof paths checked on main: `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.lean`, `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H2.lean`. Checked 20 exact proof and reduction paths against the PR inventory (as of 2026-12-10T23:21:45.931Z) and the signed submission queue. No new Lean proof was run.
+
+Pending records at the check:
+
+- [Signed receipt 30415](https://lefttosolve.com/api/submissions/30415) by @semyonfox lists `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H1.lean`. The path already exists on the checked main revision.
