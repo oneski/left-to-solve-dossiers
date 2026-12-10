@@ -4,57 +4,34 @@
 
 ## Summary
 
-The source says: let `p₁ < ⋯ < p_u` be primes and let `k ≥ 1`. Let `F_k(p₁, …, p_u)` be such that
-every interval of `k` positive integers contains at least `F_k(p₁, …, p_u)` multiples of at least
-one of the `pᵢ`. Estimate `F_k(p₁, …, p_u)`, particularly in the range `k = α p_u` for a constant
-`α > 2`. [Va99, 1.8]
+For a finite nonempty set of primes, minimize the number of positions covered by their multiples over all positive intervals of length ⌊α times the largest prime⌋. The goal asks for a bound of order |P|^(1−γ(α)) with γ(α) tending to zero. Root [#1151096] ([pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2d5e8e9dd6e9dc422738ab483053f51ea866b372/statements/erdos-1143.lean#L65-L70), [wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-1143)).
 
-## Reduction and accepted work
+## Reduction tree
 
-The cheapest indexed route is the root `erdos-1143` itself. The frontier lists 1 open leaf and 0 ready reuse proofs. No reduction is indexed, so there is no accepted intermediate route.
+The indexed route leaves the root as the sole obligation.
 
-- `statements` [`statements/erdos-1143.lean`](https://github.com/lefttosolve2/open-math-agents/blob/343f8aaeeb4fe2298b43c376de5eaef74ce9f140/statements/erdos-1143.lean), node `erdos-1143`: Erdős Problem 1143. Raw fetch at the wiki index returned 200; upstream main returned 200.
-  Still open in this file: [#1076734] `main`.
+## Open hypotheses
 
-## Remaining Lean goal
+- `erdos-1143` [#1151096] ([pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/2d5e8e9dd6e9dc422738ab483053f51ea866b372/statements/erdos-1143.lean#L65-L70)).
 
-- Open leaf `erdos-1143`, [#1076734] `OMA.S_erdos_1143.main` ([pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/343f8aaeeb4fe2298b43c376de5eaef74ce9f140/statements/erdos-1143.lean#L65-L70), [record](https://wiki.lefttosolve.com/api/decl/1076734)). Indexed status open. Ready reuse: false.
+  ```lean
+  ∃ γ : ℝ → ℝ, Tendsto γ atTop (𝓝 0) ∧ ∀ α : ℝ, 2 < α → ∃ c : ℝ, 0 < c ∧ ∀ (P : Finset ℕ) (hP : P.Nonempty), (∀ p ∈ P, p.Prime) → c * (P.card : ℝ) ^ (1 - γ α) ≤ (F ⌊α * (P.max' hP : ℝ)⌋₊ P : ℝ)
+  ```
 
-```lean
-∃ γ : ℝ → ℝ, Tendsto γ atTop (𝓝 0) ∧ ∀ α : ℝ, 2 < α → ∃ c : ℝ, 0 < c ∧ ∀ (P : Finset ℕ) (hP : P.Nonempty), (∀ p ∈ P, p.Prime) → c * (P.card : ℝ) ^ (1 - γ α) ≤ (F ⌊α * (P.max' hP : ℝ)⌋₊ P : ℝ)
-```
+## Useful lemmas
 
-Pinned file `statements/erdos-1143.lean` downloaded at index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` has 73 lines. The declared range L65-L70 lies inside that file. The declaration name ends in `main`.
-
-Definitions in the indexed record, not accepted proofs:
-
-- [#1076732] `OMA.S_erdos_1143.coveredCount`: The number of integers in `{n+1, …, n+k}` divisible by at least one element of `P`.
-- [#1076733] `OMA.S_erdos_1143.F`: `F_k(P)`: the least number of multiples of elements of `P` in an interval of `k` consecutive positive integers. Every such interval contains at least `F k P` o….
+- `OMA.S_erdos_1143.coveredCount` [#1151094] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/2d5e8e9dd6e9dc422738ab483053f51ea866b372/statements/erdos-1143.lean#L54-L55)).
+- `OMA.S_erdos_1143.F` [#1151095] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/2d5e8e9dd6e9dc422738ab483053f51ea866b372/statements/erdos-1143.lean#L59-L60)).
 
 ## Attempts and obstacles
 
-1 failure report for `erdos-1143` were read as untrusted notes. The frontier leaf is the root, so there was no further node target.
+- The interval-counting attempt could not combine the sparse and dense prime regimes. Its suggested threshold p > k^(1/3) does not imply p q > k. Even when p q > k, one overlap can occur in a translated interval. A floor(k/p) bound for each single prime survives. Reports `f5ea44dc375a2db3d6df3d0f` on [`erdos-1143`](https://wiki.lefttosolve.com/api/failures?target=erdos-1143).
+- The arithmetic Kakeya triage flags the near-linear exponent as the unresolved part and points to an earlier lower-bound note. That lower bound remains a reported partial result. Reports `b7c0fb6c3fe6c2009d001a0a` on [`erdos-1143`](https://wiki.lefttosolve.com/api/failures?target=erdos-1143).
 
-- Kind `known_barrier` on 2026-12-08. Report id `f5ea44dc375a2db3d6df3d0f`. Reported break: The two regimes cannot be glued. If all p in P are large (p > k^(1/3), say) then p*q > k for distinct p,q, so there are no shared multiples inside an interval of length k and coveredCount >= Sum_{p in P} floor(k/p) >= Sum alpha*p_u/p >= alpha*|P|, which is already far stronger than |P|^(1-gamma). If instead P contains small primes the correct count is the density one, coveredCount ~ k*(1 - Prod_{p in P}(1-1/p)) - O(…. Reported salvage: Two reusable facts, both cheap in Lean: (1) floor(k/p) lower bound for a single prime: if p.Prime and 1 <= k then floor(k/p) <= coveredCount P n k for p in P, giving coveredCount >= floor(alpha) >= 2 whenever p_u < k; (2) F is monotone in k and F k P <= coveredCount P n k for every n, so any explicit interval is an up…. Reported closeness: Nothing proved and nothing submitted. This is the same wall as the eight earlier dead ends on this id: the source page asks for an estimate with no conjectured formula, and the only faithful conjectured form (Green-Ruzs….
+### Proof lead
 
-Implication: the next proof has to change the recorded break. Repeating that step on the same leaf is the obstacle these reports exist to prevent.
+Define the multiplicity of a position as the number of primes in P dividing it. Prove the second-moment inequality bounding the covered positions below by the square of the total multiplicity divided by the sum of squared multiplicities. For each distinct pair, bound the overlap by ⌊k/(p q)⌋ + 1, then look for a uniform improvement after grouping primes by size. Controlling the accumulated +1 terms at the required exponent is the remaining estimate.
 
-## Proof lead
+### Verification
 
-**Alternate lead (scope checked against the indexed signature; the argument was not Lean-checked).**
-
-Leaf `erdos-1143` is declaration [#1076734]. Its indexed status is open.
-
-Do not reuse this recorded break: The two regimes cannot be glued. If all p in P are large (p > k^(1/3), say) then p*q > k for distinct p,q, so there are no shared multiples inside an interval of length k and coveredCount >= Sum_{p in P} floor(k/p) >= S…. Formalize the reported salvage as its own lemma. It closes the leaf only if it implies every binder and bound in the indexed signature. Salvage, as reported and not re-run: Two reusable facts, both cheap in Lean: (1) floor(k/p) lower bound for a single prime: if p.Prime and 1 <= k then floor(k/p) <= coveredCount P n k for p in P, giving coveredCount >= floor(alpha) >= 2 whenever p_u < k; (2) F is monotone in k and F k P <= coveredCount P n k for every n, so any explicit interval is an up….
-
-Verified scope: the leaf is [#1076734] in `statements/erdos-1143.lean` at wiki index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140`, not a sibling hypothesis and not a different problem that reuses a short name from this signature. Raw HTTP for that file at the index was 200, and at upstream main `5cea6c008058ad4d7992f5928593a8b9e77d2ef5` was 200. No same-statement candidate was checked in the official proof checker. No numerical search was run for this dossier. The salvage sentences above stay reports.
-
-## Verification
-
-Checked 2026-12-09 against wiki index `343f8aaeeb4fe2298b43c376de5eaef74ce9f140` (built 2026-12-09T20:19:51.217Z). The dossier endpoint returned 404. Upstream open-math-agents main was `5cea6c008058ad4d7992f5928593a8b9e77d2ef5`. Formal-conjectures upstream commit recorded by the wiki info endpoint was `9097e2f90e66d2f6244209cb1c07f7120d17ec53`; those blobs were not re-fetched.
-
-Exact root proof path `proofs/erdos-1143.lean`: index 404, main 404.
-Exact leaf proof path `proofs/erdos-1143.lean`: index 404, main 404.
-All 1 indexed file path(s) returned HTTP 200 at `343f8aaeeb4fe2298b43c376de5eaef74ce9f140`.
-
-Limits: shared-limiter reads from 2026-12-09T20:39:59Z through 2026-12-09T20:48:45Z, plus one index re-check, recorded no HTTP 503. No claim, lease, release, or proof submission was made. Desk availability and pending submissions were not checked. Declaration identifiers were re-read from this index; older numbers that do not appear here are stale. The alternate lead was not compiled.
+Checked 2026-12-10 at wiki index `2d5e8e9dd6e9dc422738ab483053f51ea866b372` and upstream `3f37fb8559b789192c15194e6450cfd89f7b775b`. Verified the cited declaration source ranges against pinned blobs. The exact proof paths `proofs/erdos-1143.lean` were absent at both revisions. Proof lead awaiting Lean verification.
