@@ -6,7 +6,7 @@
 
 The exact formal assertion is reproduced below. It remains an open root statement in the checked wiki snapshot.
 
-[Wiki problem](https://wiki.lefttosolve.com/problem/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem) · [Pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean).
+[Wiki problem](https://wiki.lefttosolve.com/problem/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem) · [Pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean).
 The source description above is context from the statement, not a proof or an independently verified literature claim.
 
 ## Reduction tree
@@ -15,7 +15,7 @@ The checked problem response has one indexed file, `statements/wp-spherical-bern
 
 ## Open hypotheses
 
-The sole open node is `wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem`, declaration `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.main` [#1222801] ([pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L40-L44)). Its complete declaration header is:
+The sole open node is `wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem`, declaration `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.main` [#1306662] ([pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L40-L44)). Its complete declaration header is:
 
 ```lean
 theorem main : ∀ n : ℕ, 4 ≤ n → Even n →
@@ -28,11 +28,11 @@ The names in this header are resolved in its pinned source context; the statemen
 
 ## Useful lemmas
 
-- `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.Space` [#1222796] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L10-L10)): `(n : ℕ)`.
-- `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.unitSphere` [#1222797] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L12-L13)): `(n : ℕ) : Set (Space n)`.
-- `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.imageAcceleration` [#1222798] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L17-L20)): `{n : ℕ} (F : Space n → Space (n + 1)) (x v : Space n) : Space (n + 1)`.
-- `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.HasZeroMeanCurvature` [#1222799] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L24-L32)): `{n : ℕ} (F : Space n → Space (n + 1)) : Prop`.
-- `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.IsEquator` [#1222800] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L34-L36)): `{n : ℕ} (S : Set (Space (n + 1))) : Prop`.
+- `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.Space` [#1306657] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L10-L10)): `(n : ℕ)`.
+- `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.unitSphere` [#1306658] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L12-L13)): `(n : ℕ) : Set (Space n)`.
+- `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.imageAcceleration` [#1306659] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L17-L20)): `{n : ℕ} (F : Space n → Space (n + 1)) (x v : Space n) : Space (n + 1)`.
+- `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.HasZeroMeanCurvature` [#1306660] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L24-L32)): `{n : ℕ} (F : Space n → Space (n + 1)) : Prop`.
+- `OMA.S_wp_spherical_bernstein_s_problem_a_generalization_of_bernstein_s_problem.IsEquator` [#1306661] ([pinned definition](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean#L34-L36)): `{n : ℕ} (S : Set (Space (n + 1))) : Prop`.
 
 These entries describe definitions, not accepted lemmas. No reuse proof was selected, downloaded, or checked; a matching name in another namespace would not establish this goal.
 
@@ -40,12 +40,8 @@ These entries describe definitions, not accepted lemmas. No reuse proof was sele
 
 ## Attempts and obstacles
 
-The failures endpoint returned no recorded attempts for this problem. This is absence of indexed reports, not evidence that no prior work exists.
-
-The proof lead is proposed mathematical work. No Lean proof, computation, or compilation was performed for this dossier, and source-comment numerical checks are not treated as kernel-checked certificates.
+The exact root failure-history query returned no reports.
 
 ### Verification
 
-Checked on 2026-12-08 against wiki index commit `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94` (built 2026-12-08T22:05:03.816Z). Upstream snapshot: `b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6`. The complete local `statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean` was checked against its upstream Git blob hash `d2715bd709b840fea615647f6424c4a691b9895f`. The statement context and exact open declaration were inspected. The upstream proof-tree snapshot has no root `proofs/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean`; no descendant reduction route was present in the checked reduction-tree snapshot. The wiki dossier lookup reported no existing dossier. Problem, dossier, and failure data were obtained through the shared serial GET helper. Desk availability, pending submissions, and competing pull requests were not checked. No claim or submission was made.
-
-Declaration citations rechecked against wiki index `00f0eea3091f06a08d1e755cf318cd79a1cdbd85` after the index rebuild. Each citation retains the same declaration name, file, kind, signature and status.
+Checked 2026-12-10 UTC against wiki index `55cdf5e46e607ff7f35c31900bf03ecd94a84717` and upstream main `3c42523dc146e7e43bd56a91baecd89ee8a73c1e`. The exact pinned statement matches upstream and the previous pinned source by Git blob identity. The upstream tree contains no `proofs/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean` or root reduction. The pending query returned no matches for the following exact paths: `statements/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean`, `proofs/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.lean`, `reductions/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.R1.lean`, `reductions/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.R2.lean`, `reductions/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.R3.lean`, `reductions/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.R4.lean`.
