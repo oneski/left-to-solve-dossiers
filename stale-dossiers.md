@@ -534,30 +534,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Erdős–Ulam problem — solymosi de zeeuw
 
-### [EulerSumOfPowers.eulers_sum_of_powers_conjecture](https://wiki.lefttosolve.com/api/task/EulerSumOfPowers.eulers_sum_of_powers_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Euler's sum of powers conjecture
-
-### [Green26.green_26.variants.open](https://wiki.lefttosolve.com/api/task/Green26.green_26.variants.open)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Green's Open Problem 26
-
-### [Green36.green_36](https://wiki.lefttosolve.com/api/task/Green36.green_36)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Green's Open Problem 36
-
-### [HasseWeil.exists_hasAnalyticContinuation_rat](https://wiki.lefttosolve.com/api/task/HasseWeil.exists_hasAnalyticContinuation_rat)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Hasse--Weil conjecture for elliptic curves — exists hasAnalyticContinuation rat
-
 ### [Hilbert5.hilbert_smith_conjecture.variants.riemannian](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_conjecture.variants.riemannian)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -726,12 +702,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A127329: semiprimes that are the sum of three primes in arithmetic progression
 
-### [oeis-a127441](https://wiki.lefttosolve.com/api/task/oeis-a127441)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A127441: numbers `n` such that between `n` and `n+sqrt(n)` there are no primes
-
 ### [oeis-a131615](https://wiki.lefttosolve.com/api/task/oeis-a131615)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -761,126 +731,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A177800: Record lengths of chains of consecutive odious primes
-
-### [oeis-a179295](https://wiki.lefttosolve.com/api/task/oeis-a179295)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A179295: a(n) is the least prime number such that prime(n)+a(n)+1 is a prime or -1 if no such prime number exists.
-
-### [oeis-a187054](https://wiki.lefttosolve.com/api/task/oeis-a187054)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A187054: Numbers that are not the sum of three powerful numbers (A001694).
-
-### [oeis-a191858](https://wiki.lefttosolve.com/api/task/oeis-a191858)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A191858, comment (1): Legendre's conjecture
-
-### [oeis-a201993](https://wiki.lefttosolve.com/api/task/oeis-a201993)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A201993: Cantrell's conjectured lower bound for packing unit circles in a circle
-
-### [oeis-a227578](https://wiki.lefttosolve.com/api/task/oeis-a227578)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A227578: monotone lattice paths from (n,...,n) to (0,...,0)
-
-### [oeis-a227760](https://wiki.lefttosolve.com/api/task/oeis-a227760)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A227760: numbers n with sigma(sigma(n)) - sigma(n) - n > 0
-
-### [oeis-a235363](https://wiki.lefttosolve.com/api/task/oeis-a235363)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A235363: (1 + Sum_{k=1..m-1} k^(m-1)) (mod m), for m = 1, 3, 5, 7, 9, ...
-
-### [oeis-a247225](https://wiki.lefttosolve.com/api/task/oeis-a247225)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A247225: a(n) = n if n <= 3, a(4)=5, otherwise the smallest number not occurring earlier having at least one common factor with a(n-3), but none with a(n-1)*a(n-2)
-
-### [oeis-a253647](https://wiki.lefttosolve.com/api/task/oeis-a253647)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A253647: Numbers n such that n^k is zeroless for k=0,...,6.
-
-### [oeis-a259788](https://wiki.lefttosolve.com/api/task/oeis-a259788)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Safe primes in (n, 2n) for n ≥ 24 (strengthened Bertrand postulate)
-
-### [oeis-a261302](https://wiki.lefttosolve.com/api/task/oeis-a261302)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A261302: `a(n+1) = |a(n) - gcd(a(n), 2n+1)|`, `a(1) = 1`
-
-### [oeis-a263998](https://wiki.lefttosolve.com/api/task/oeis-a263998)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A263998: Number of ordered ways to write n as x^2 + 2*y^2 + p*(p+d)/2, where x and y are nonnegative integers, d is 1 or -1, and p is prime
-
-### [oeis-a267121](https://wiki.lefttosolve.com/api/task/oeis-a267121)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A267121: Number of ordered ways to write n as x^2 + y^2 + z^2 + w^2 with x*y*z*(x+9*y+11*z+10*w) a square, where x is a positive integer and y,z,w are nonnegative integers.
-
-### [oeis-a269304](https://wiki.lefttosolve.com/api/task/oeis-a269304)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A269304: Coalescence under iteration using the greatest prime factor
-
-### [oeis-a269361](https://wiki.lefttosolve.com/api/task/oeis-a269361)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A269361: lexicographically first injection from a(1) = 1 with fibbinary products
-
-### [oeis-a289194](https://wiki.lefttosolve.com/api/task/oeis-a289194)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A289194: earliest sequence whose consecutive products have no isolated binary 1
-
-### [oeis-a319476](https://wiki.lefttosolve.com/api/task/oeis-a319476)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A319476: Minimum number of distinct distances between n non-attacking rooks
-
-### [oeis-a329263](https://wiki.lefttosolve.com/api/task/oeis-a329263)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A329263: Irregular triangle read by rows in which row n is the result of iterating the operation f(n) = n/8 if n == 0 (mod 8), otherwise f(n) = 8*(floor(n/8) + n + 1), terminating at the first occurrence of 1.
-
-### [oeis-a338094](https://wiki.lefttosolve.com/api/task/oeis-a338094)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A338094: Number of ways to write 2*n + 1 as x^2 + y^2 + z^2 + w^2 with x + y a positive power of two, where x, y, z, w are nonnegative integers with x <= y and z <= w.
-
-### [oeis-a338103](https://wiki.lefttosolve.com/api/task/oeis-a338103)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A338103: Positive integers not congruent to 0 or 2 modulo 8 which cannot be written as x^2 + y^2 + z^2 + w^2 with x + 2*y + 3*z a positive power of 4, where x, y, z, w are nonnegative integers.
 
 ### [oeis-a339676](https://wiki.lefttosolve.com/api/task/oeis-a339676)
 
