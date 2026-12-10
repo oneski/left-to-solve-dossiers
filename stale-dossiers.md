@@ -234,24 +234,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Erdős–Ulam problem — solymosi de zeeuw
 
-### [mo-202008](https://wiki.lefttosolve.com/api/task/mo-202008)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integral identity related with cubic analogue of arithmetic-geometric mean
-
-### [mo-301581](https://wiki.lefttosolve.com/api/task/mo-301581)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is every integer n > 1 the sum of two squares and two central binomial coefficients?
-
-### [mo-397934](https://wiki.lefttosolve.com/api/task/mo-397934)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-397934
-
 ### [mo-438166](https://wiki.lefttosolve.com/api/task/mo-438166)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -288,78 +270,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A005259: Apery (Apéry) numbers: Sum_{k=0..n} (binomial(n,k)*binomial(n+k,k))^2
 
-### [oeis-a007944](https://wiki.lefttosolve.com/api/task/oeis-a007944)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A007944: Largest even k such that 6, 8, ..., k are sums of 2 of the first n odd primes
-
-### [oeis-a014015](https://wiki.lefttosolve.com/api/task/oeis-a014015)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A014015: Denominators of sign-alternating Egyptian fraction expansion of e - 2.
-
-### [oeis-a014085](https://wiki.lefttosolve.com/api/task/oeis-a014085)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A014085: Number of primes between n^2 and (n+1)^2.
-
-### [oeis-a062964](https://wiki.lefttosolve.com/api/task/oeis-a062964)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A062964: Pi in hexadecimal
-
-### [oeis-a065657](https://wiki.lefttosolve.com/api/task/oeis-a065657)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A065657: r-digit minimizers of |k/phi(k) - golden ratio|
-
-### [oeis-a072342](https://wiki.lefttosolve.com/api/task/oeis-a072342)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A072342: Least natural number k such that k*reverse(n) + 1 is prime
-
-### [oeis-a081515](https://wiki.lefttosolve.com/api/task/oeis-a081515)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A081515: Sum of terms in n-th row of A081517.
-
-### [oeis-a085264](https://wiki.lefttosolve.com/api/task/oeis-a085264)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Positive square plus positive squarefree representation levels
-
-### [oeis-a085800](https://wiki.lefttosolve.com/api/task/oeis-a085800)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A085800 — Rows with the most zeros in a symmetric-group character table
-
-### [oeis-a087666](https://wiki.lefttosolve.com/api/task/oeis-a087666)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A087666: Steps to reach an integer under b(0) = n/3, b(k+1) = b(k) * floor(b(k))
-
-### [oeis-a087811](https://wiki.lefttosolve.com/api/task/oeis-a087811)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A087811: Oppermann's prime-interval conjecture
-
-### [oeis-a087952](https://wiki.lefttosolve.com/api/task/oeis-a087952)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A087952: Smallest prime == 1 (mod n) and > n^2.
-
 ### [oeis-a100351](https://wiki.lefttosolve.com/api/task/oeis-a100351)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -371,12 +281,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A109095: Numbers N such that N! is the product of exactly two smaller factorials (larger than 1).
-
-### [oeis-a110074](https://wiki.lefttosolve.com/api/task/oeis-a110074)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A110074: numbers n such that sigma(n) = 2n - 3 phi(phi(n))
 
 ### [oeis-a127329](https://wiki.lefttosolve.com/api/task/oeis-a127329)
 
@@ -390,35 +294,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A131615
 
-### [oeis-a137051](https://wiki.lefttosolve.com/api/task/oeis-a137051)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A137051: Numbers k such that k and k^2 use only the digits 1, 4, 5, 8 and 9
-
 ### [oeis-a154727](https://wiki.lefttosolve.com/api/task/oeis-a154727)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A154727: a pair of primes equidistant from n exists in row n for all n ≥ 4
 
-### [oeis-a159351](https://wiki.lefttosolve.com/api/task/oeis-a159351)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A159351: Smallest prime of the form a^2 + b^2 with 0 < a < b such that a + b = 2n+1.
-
 ### [oeis-a177800](https://wiki.lefttosolve.com/api/task/oeis-a177800)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A177800: Record lengths of chains of consecutive odious primes
-
-### [oeis-a357992](https://wiki.lefttosolve.com/api/task/oeis-a357992)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A357992: least novel multiple of a prime of a(n-2) not dividing a(n-1)
 
 ### [oeis-a397526](https://wiki.lefttosolve.com/api/task/oeis-a397526)
 
@@ -456,18 +342,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Prime quadruplets generated by $p = 3\phi(k) + \phi(n-k) - 1$
 
-### [OeisA236998.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA236998.conjecture_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of $0 < k < n/2$ such that $\phi(k)\phi(n-k)$ is a square — conjecture 1
-
-### [OeisA253187.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA253187.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Representations of $n$ as the sum of two pentagonal and a generalized decagonal number — conjecture 2
-
 ### [OeisA262824.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA262824.conjecture_2)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -498,12 +372,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Pollock's (tetrahedral numbers) conjecture
 
-### [RamseyNumbers.ramsey_number_six_six_upper_bound](https://wiki.lefttosolve.com/api/task/RamseyNumbers.ramsey_number_six_six_upper_bound)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ramsey numbers — ramsey number six six upper bound
-
 ### [SatoTateConjecture.satoTate_conjecture](https://wiki.lefttosolve.com/api/task/SatoTateConjecture.satoTate_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -527,12 +395,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ehrhart's volume conjecture
-
-### [ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii](https://wiki.lefttosolve.com/api/task/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Artin's Conjecture on Primitive Roots — ii
 
 ### [arxiv-1812.05930](https://wiki.lefttosolve.com/api/task/arxiv-1812.05930)
 
@@ -576,12 +438,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2501.07319
 
-### [arxiv-2602.20390](https://wiki.lefttosolve.com/api/task/arxiv-2602.20390)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2602.20390
-
 ### [arxiv-2606.30287](https://wiki.lefttosolve.com/api/task/arxiv-2606.30287)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -611,12 +467,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 167
-
-### [Erdos103.erdos_103](https://wiki.lefttosolve.com/api/task/Erdos103.erdos_103)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 103
 
 <!-- Page 5 of 20 -->
 

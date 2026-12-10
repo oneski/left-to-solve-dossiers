@@ -1,41 +1,88 @@
-# Ramsey numbers — ramsey number six six upper bound
+## Summary
 
-**Left to Solve ID** `RamseyNumbers.ramsey_number_six_six_upper_bound`
+**Ramsey numbers — ramsey number six six upper bound** · `RamseyNumbers.ramsey_number_six_six_upper_bound`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/RamseyNumbers.ramsey_number_six_six_upper_bound)
 
-Prove R(6,6)≤165: every graph on165 vertices has a six-vertex clique or a six-vertex independent set. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/RamseyNumbers.lean#L197) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/RamseyNumbers.ramsey_number_six_six_upper_bound)
-
-## Reduction and accepted work
-
-The selected route splits the root into the following exact open inputs; every reduction remains conditional on its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.lean) · [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.lean)
-
-Accepted proof files on this route include [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H1.lean), [R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H3.lean).
-
-Accepted sibling contributions: `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H1` supplies: **Off-diagonal Ramsey bound $R(3, 6) \le 18$** (Kéry 1964).. `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H3` supplies: **Extremal 165-vertex exclusion** (Mackey 1994 / Angeltveit–McKay): no `(6, 6)`-free simple
-graph on `165` vertices has all degrees in `[80, 84]` and every edge in `G` and `Gᶜ` having at
-most `40` common neighbors in the same color..
-
-## Remaining Lean goal
-
-- `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H1` · [Lean declaration 946706](https://wiki.lefttosolve.com/api/decl/946706).
+The selected route still requires 3 open leaves.  [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/RamseyNumbers.lean#L197). [Wiki problem](https://wiki.lefttosolve.com/api/problem/RamseyNumbers.ramsey_number_six_six_upper_bound).
 
 ```lean
-IsGraphRamsey 85 5 6
+theorem ramsey_number_six_six_upper_bound :
+    IsGraphRamsey 165 6 6
 ```
-- `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H2` · [Lean declaration 946700](https://wiki.lefttosolve.com/api/decl/946700).
+
+[#979645]
+
+## Reduction tree
+
+`OMA.R_RamseyNumbers_ramsey_number_six_six_upper_bound_R1.main` [#979645]
 
 ```lean
-IsGraphRamsey 25 4 5
+H1 → H2 → H3 → type_of% @RamseyNumbers.ramsey_number_six_six_upper_bound
 ```
-- `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H3` · [Lean declaration 946701](https://wiki.lefttosolve.com/api/decl/946701).
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.lean#L175-L201)
+
+`OMA.R_RamseyNumbers_ramsey_number_six_six_upper_bound_R1_H2_R1.main` [#979638]
 
 ```lean
-∀ (G : SimpleGraph (Fin 41)) [DecidableRel G.Adj], (∀ v, 16 ≤ G.degree v ∧ G.degree v ≤ 17) → (∃ v, G.degree v = 16) → (∀ u v, G.Adj u v → (G.neighborFinset u ∩ G.neighborFinset v).card ≤ 5) → G.CliqueFree 4 → Gᶜ.CliqueFree 6 → False
+H1 → H2 → H3 → OMA.R_RamseyNumbers_ramsey_number_six_six_upper_bound_R1.H2
 ```
 
-## Proof lead
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.lean#L175-L211)
 
-The final leaf is a finite nonexistence certificate for 41-vertex graphs with degrees 16 or 17 and bounded common neighborhoods. Encode those exact constraints in SAT and replay an unsatisfiability certificate in Lean. The other leaves require certificates for IsGraphRamsey 85 5 6 and 25 4 5; a graph search without a verified completeness argument is insufficient. This is an unverified research lead.
+`OMA.R_RamseyNumbers_ramsey_number_six_six_upper_bound_R1_H2_R1_H3_R1.main` [#1296511]
 
-## Verification
+```lean
+H1 → H2 → OMA.R_RamseyNumbers_ramsey_number_six_six_upper_bound_R1_H2_R1.H3
+```
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.lean`, `proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H1.lean`, `proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H2.lean`, `proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H3.lean`. The checks cover the indexed declarations and exact proof paths. Pending submissions and desk availability were not checked; no proof was compiled or submitted. [Frontier](https://wiki.lefttosolve.com/api/frontier/RamseyNumbers.ramsey_number_six_six_upper_bound)
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H3.R1.lean#L41-L45)
+
+The index marks `OMA.R_RamseyNumbers_ramsey_number_six_six_upper_bound_R1.H3` as discharged. [#979644] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H3.lean) credited to @akhtyamovpavel.
+
+The index marks `OMA.R_RamseyNumbers_ramsey_number_six_six_upper_bound_R1_H2_R1.H1` as discharged. [#979635] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H1.lean) credited to @fullstackzach.
+
+The index marks `OMA.R_RamseyNumbers_ramsey_number_six_six_upper_bound_R1_H2_R1_H3_R1.H1` as discharged. [#1296509] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H3.R1.H1.lean) credited to @damred.
+
+## Open hypotheses
+
+### `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H1`
+
+`OMA.R_RamseyNumbers_ramsey_number_six_six_upper_bound_R1.H1` [#979642]
+
+```lean
+Prop := IsGraphRamsey 85 5 6
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.lean#L158-L159)
+
+### `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H2`
+
+`OMA.R_RamseyNumbers_ramsey_number_six_six_upper_bound_R1_H2_R1.H2` [#979636]
+
+```lean
+Prop := IsGraphRamsey 25 4 5
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.lean#L160-L161)
+
+### `RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H3.R1.H2`
+
+`OMA.R_RamseyNumbers_ramsey_number_six_six_upper_bound_R1_H2_R1_H3_R1.H2` [#1296510]
+
+```lean
+Prop := ∀ (G : SimpleGraph (Fin 41)) [DecidableRel G.Adj], (∀ v, 16 ≤ G.degree v ∧ G.degree v ≤ 17) → (∃ v, G.degree v = 16) → (∀ u v, G.Adj u v → (G.neighborFinset u ∩ G.neighborFinset v).card ≤ 5) → G.CliqueFree 4 → Gᶜ.CliqueFree 6 → ∀ v : Fin 41, (if G.degree v = 16 then 224 else 204) < ∑ x : Fin 41, ∑ y : Fin 41, if G.Adj x y ∧ ¬ G.Adj v x ∧ ¬ G.Adj v y ∧ x ≠ v ∧ y ≠ v then (1 : ℤ) else 0
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/reductions/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H3.R1.lean#L30-L39)
+
+## Useful lemmas
+
+The selected reduction signatures and the discharged inputs above give the interfaces used by this route.
+
+## Attempts and obstacles
+
+**Proof lead.** Keep both smaller Ramsey inputs at their exact argument order. For the structural branch, the double sum counts ordered adjacencies amongst nonneighbors of v with v excluded. A counting proof or checked finite certificate must preserve the clique-free and degree hypotheses and establish the strict bound for both degree cases.
+
+The root and current leaf failure endpoints returned no reports.
+
+Verified 2026-12-10 against wiki index `2c33a7a5e642cc57b3dd345e448871da222ab182` and upstream `2c33a7a5e642cc57b3dd345e448871da222ab182`. The exact paths checked include `proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.lean` and `proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H1.lean`, `proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H2.lean`, `proofs/RamseyNumbers.ramsey_number_six_six_upper_bound.R1.H2.R1.H3.R1.H2.lean`. Reviewed the prior public dossier attributed to oneski / T3 Code. The evidence is the hash-pinned Lean declarations and upstream file inventory.
