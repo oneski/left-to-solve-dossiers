@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10415 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10417 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10423,3 +10423,5 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a401478`](dossiers/oeis-a401478.md) | Accepted | 2026-12-10T05:01:57.480Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401478) |
 | [`wp-birch-tate-conjecture`](dossiers/wp-birch-tate-conjecture.md) | Accepted | 2026-12-10T05:02:29.186Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-birch-tate-conjecture) |
 | [`wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem`](dossiers/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.md) | Accepted | 2026-12-10T05:02:31.284Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem) |
+| [`opg-ptas-for-feedback-arc-set-in-tournaments`](dossiers/opg-ptas-for-feedback-arc-set-in-tournaments.md) | Accepted | 2026-12-10T05:03:24.843Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-ptas-for-feedback-arc-set-in-tournaments) |
+| [`wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon`](dossiers/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.md) | Accepted | 2026-12-10T05:03:27.032Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon) |

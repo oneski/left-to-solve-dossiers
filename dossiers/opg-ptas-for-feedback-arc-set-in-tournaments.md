@@ -1,37 +1,30 @@
-# opg-ptas-for-feedback-arc-set-in-tournaments
+# A polynomial-time approximation scheme for tournament feedback arc sets
 
 **Left to Solve ID** `opg-ptas-for-feedback-arc-set-in-tournaments`
 
-Construct a polynomial-time approximation scheme for feedback arc set in tournaments with an explicit machine and encoding. The route separates local optimization, additive approximation, and their combination. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-ptas-for-feedback-arc-set-in-tournaments.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-ptas-for-feedback-arc-set-in-tournaments)
+## Summary
 
-## Reduction and accepted work
+Construct one encoded Turing machine that returns a tournament ranking with the required multiplicative approximation guarantee. The time bound may use a different polynomial for each fixed positive tolerance. [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/statements/opg-ptas-for-feedback-arc-set-in-tournaments.lean) · [Wiki problem](https://wiki.lefttosolve.com/problem/opg-ptas-for-feedback-arc-set-in-tournaments)
 
-The selected frontier route is conditional: the linked reductions close the root only after all listed open inputs are supplied. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-ptas-for-feedback-arc-set-in-tournaments.R1.lean)
+## Reduction tree
 
-The selected route lists its open inputs below.
+R1 combines a local ranking, a dense-instance approximation and a machine that composes them while certifying the required interval costs. [Pinned R1](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/reductions/opg-ptas-for-feedback-arc-set-in-tournaments.R1.lean) [#1132316].
 
-## Remaining Lean goal
+- The [accepted H1 proof](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/proofs/opg-ptas-for-feedback-arc-set-in-tournaments.R1.H1.lean) [#1132313] supplies the local ranking and machine, its polynomial running-time bound and the local-optimality specification.
+- The [accepted H2 proof](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/proofs/opg-ptas-for-feedback-arc-set-in-tournaments.R1.H2.lean) [#1132314] supplies the additive dense ranking and the machine theorem with a polynomial depending on the tolerance.
 
-- `opg-ptas-for-feedback-arc-set-in-tournaments.R1.H1` · [Lean declaration 1020258](https://wiki.lefttosolve.com/api/decl/1020258). The declaration requires the following exact proposition.
+## Open hypotheses
 
-```lean
-∃ (M₁ : TM2ComputableAux Γ' Γ') (locRank : Input → List ℕ) (P₁ : Polynomial ℕ), ∀ (ε : Tolerance) (input : Input), let w := encodeInput ε input let r := (locRank input).flatMap encodeNatural Nonempty (TM2OutputsInTime M₁.tm (w.map M₁.inputAlphabet.symm) (some (r.map M₁.outputAlphabet.symm)) (P₁.eval w.length)) ∧ (IsTournament input → ∃ π_loc π_deg : Perm (Fin input.1), locRank input = List.ofFn (fun v : Fin input.1 => (π_loc v).val) ∧ cost input.2 π_loc ≤ cost input.2 π_deg ∧ (∀ u v : Fin input.1, π_deg u < π_deg v → (Finset.univ.filter (fun x : Fin input.1 => input.2 x u = true)).card ≤ (Finset.univ.filter (fun x : Fin input.1 => input.2 x v = true)).card) ∧ ∀ (u : Fin input.1) (π' : Perm (Fin input.1)), (∀ x y : Fin input.1, x ≠ u → y ≠ u → (π' x < π' y ↔ π_loc x < π_loc y)) → cost input.2 π_loc ≤ cost input.2 π')
-```
-- `opg-ptas-for-feedback-arc-set-in-tournaments.R1.H2` · [Lean declaration 1020259](https://wiki.lefttosolve.com/api/decl/1020259). The declaration requires the following exact proposition.
+`opg-ptas-for-feedback-arc-set-in-tournaments.R1.H3` [#1132315] takes the two supplied `TM2OutputsInTime` assumptions and asks for a single combined machine and answer function. For every tolerance ε it needs a polynomial bound in the encoded input length. Whenever the first output encodes a permutation π, the answer must be the composition with a full-interval permutation. For every interval the chosen permutation must beat the dense routine’s output in the dense case and every permitted pair of recursively chosen blocks at a balanced cut in the sparse case. [Full pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/reductions/opg-ptas-for-feedback-arc-set-in-tournaments.R1.lean#L2671-L2701).
 
-```lean
-∃ (M₂ : TM2ComputableAux Γ' Γ') (denseRank : Tolerance → Input → List ℕ), ∀ δ : Tolerance, ∃ P₂ : Polynomial ℕ, ∀ input : Input, let w := encodeInput δ input let r := (denseRank δ input).flatMap encodeNatural Nonempty (TM2OutputsInTime M₂.tm (w.map M₂.inputAlphabet.symm) (some (r.map M₂.outputAlphabet.symm)) (P₂.eval w.length)) ∧ (IsTournament input → ∃ π_d : Perm (Fin input.1), denseRank δ input = List.ofFn (fun v : Fin input.1 => (π_d v).val) ∧ ∀ opt : Perm (Fin input.1), (cost input.2 π_d : ℚ) ≤ (cost input.2 opt : ℚ) + δ.val * (input.1 : ℚ) ^ 2)
-```
-- `opg-ptas-for-feedback-arc-set-in-tournaments.R1.H3` · [Lean declaration 1020260](https://wiki.lefttosolve.com/api/decl/1020260). The declaration requires the following exact proposition.
+## Useful lemmas
 
-```lean
-∀ (M₁ : TM2ComputableAux Γ' Γ') (f₁ : Input → List ℕ) (P₁ : Polynomial ℕ) (M₂ : TM2ComputableAux Γ' Γ') (f₂ : Tolerance → Input → List ℕ), (∀ ε x, let w := encodeInput ε x; let r := (f₁ x).flatMap encodeNatural Nonempty (TM2OutputsInTime M₁.tm (w.map M₁.inputAlphabet.symm) (some (r.map M₁.outputAlphabet.symm)) (P₁.eval w.length))) → (∀ δ, ∃ P₂ : Polynomial ℕ, ∀ x, let w := encodeInput δ x; let r := (f₂ δ x).flatMap encodeNatural Nonempty (TM2OutputsInTime M₂.tm (w.map M₂.inputAlphabet.symm) (some (r.map M₂.outputAlphabet.symm)) (P₂.eval w.length))) → ∃ (M : TM2ComputableAux Γ' Γ') (ans : Tolerance → Input → List ℕ), ∀ ε, ∃ B : Polynomial ℕ, ∀ x, let w := encodeInput ε x; let r := (ans ε x).flatMap encodeNatural Nonempty (TM2OutputsInTime M.tm (w.map M.inputAlphabet.symm) (some (r.map M.outputAlphabet.symm)) (B.eval w.length)) ∧ ∀ π : Perm (Fin x.1), f₁ x = List.ofFn (fun v => (π v).val) → let A : Fin x.1 → Fin x.1 → Bool := fun i j => x.2 (π.symm i) (π.symm j) let κ : ℚ := (ε.val / 5)
-```
+An unverified proof lead is a bottom-up interval table indexed by start and length. Establish by induction that its entries meet the H3 cost comparisons, preserving the precise relabeling by π and the balanced-cut bounds. Then compile the table routine to the encoded machine model, accounting for input translation, interval subroutine calls, permutation decoding and the output encoding. The polynomial bound must hold on every encoded input, including inputs on which the first routine fails the permutation premise.
 
-## Proof lead
+## Attempts and obstacles
 
-Implement insertion-based local search starting from degree order and show integer cost decreases at every move, giving a polynomial iteration bound. For H2 formalize an additive dense-instance approximation with tolerance-dependent polynomial time. H3 must compile the combined ranking into TM2OutputsInTime on the exact encoded input, not merely provide an abstract algorithm. This is an unverified research lead.
+The exact root and open-leaf failure queries returned no reports.
 
-## Verification
+### Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/opg-ptas-for-feedback-arc-set-in-tournaments.lean`, `proofs/opg-ptas-for-feedback-arc-set-in-tournaments.R1.H1.lean`, `proofs/opg-ptas-for-feedback-arc-set-in-tournaments.R1.H2.lean`, `proofs/opg-ptas-for-feedback-arc-set-in-tournaments.R1.H3.lean`. The checks cover the indexed declarations and exact proof paths. Full reduction source was not downloaded; the pinned declaration records are the goal evidence. Pending submissions and desk availability were not checked. No computation or `oma.sh check` was run. [Frontier](https://wiki.lefttosolve.com/api/frontier/opg-ptas-for-feedback-arc-set-in-tournaments)
+Checked 2026-12-10 UTC against wiki index `55cdf5e46e607ff7f35c31900bf03ecd94a84717` and upstream main `cdc697ffb50c3a88eae457d95adce09ebf60ea0e`. The indexed root, reduction and accepted proof blobs match upstream. Neither `proofs/opg-ptas-for-feedback-arc-set-in-tournaments.lean` nor `proofs/opg-ptas-for-feedback-arc-set-in-tournaments.R1.H3.lean` is present in the upstream tree. The exact pending-path lookup returned no competing statement, proof or reduction.
