@@ -1,21 +1,25 @@
-# Local Langlands for general reductive groups (axiomatized via LocalLanglandsModel)
+# Local Langlands conjecture for general reductive groups
 
 **Left to Solve ID** `wpc-local-langlands`
 
-For every `LocalLanglandsModel` (an abstract structure packaging representations, parameters, component characters and L/epsilon factors), the parameter map is finite-to-one on irreducible smooth reps, lands in L-parameters, each L-parameter's fibre matches its component characters, and L/epsilon factors transfer. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/db8e14c76273a10ba83031a530acc7013d906632/statements/wpc-local-langlands.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-local-langlands)
+## Summary
 
-## Reduction and accepted work
+The root asserts the listed correspondence properties for every registered LocalLanglandsModel. [#1307199] [Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-local-langlands)
 
-The checked wiki record contains the root statement and no reduction or accepted proof file. The open goal is the root declaration itself.
+## Reduction tree
 
-## Remaining Lean goal
+The accepted root certificate `OMA.disproof` refutes the exact registered root. [Pinned root](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/statements/wpc-local-langlands.lean#L50-L65) [#1307199] and [pinned disproof](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/proofs/wpc-local-langlands.lean#L3-L6) [#885556] identify the statement and the decisive declaration.
 
-- `wpc-local-langlands` · [Lean declaration 1192641](https://wiki.lefttosolve.com/api/decl/1192641) (`OMA.S_wpc_local_langlands.main`). The full goal is in the [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/db8e14c76273a10ba83031a530acc7013d906632/statements/wpc-local-langlands.lean).
+## Open hypotheses
 
-## Proof lead
+The indexed frontier is settled with zero open leaves. The root is closed by disproof. [#1307199] [#885556]
 
-The statement is axiomatic: `LocalLanglandsModel` has no field conditions, so the theorem as written asserts the conclusions for *every* such model, regardless of whether it models the real conjecture; i.e. the theorem is a universally-quantified proposition with no premises, making it false for most trivial models (e.g. take `Representation = Unit`, `parameterMap` constant, `isLParameter` false — then `isLParameter (parameterMap r)` fails). The theorem is vacuously too strong and almost certainly **false as stated**; a proof is impossible. The correct formalization would add hypotheses tying the model to actual reductive-group data, or state it conditionally. Flag: `main` is likely a stub placeholder; a counterexample exists via `LocalLanglandsModel` with `Representation := Unit, isIrreducibleSmooth := fun _ => True, parameterMap := fun _ => default, isLParameter := fun _ => False`; then `isLParameter (parameterMap r) = False` but `isIrreducibleSmooth r = True`, breaking the second conjunct. The dossier should note this Lean statement does not match the actual conjecture. This is an unverified research lead.
+## Useful lemmas
 
-## Verification
+The certificate instantiates the universal statement with a Unit-based model whose representation predicate is True and whose parameter predicate is False. The required implication immediately gives False. [#885556]
 
-Checked 2026-12-07 against wiki index `db8e14c76273a10ba83031a530acc7013d906632`. The wiki reported no existing dossier. Upstream revision `d3b1933a9c2d34036bcfd130ce02211b57c31ed1` has no file at `proofs/wpc-local-langlands.lean`. The checks cover the indexed declarations and exact proof paths. The proposed lead was not Lean-checked. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/wpc-local-langlands)
+## Attempts and obstacles
+
+The exact-target failure list was empty when checked.
+
+Checked 2026-12-10 UTC against wiki index `cbca7557de8ea4239ee3de83b0393f888fadec57` and upstream main `abf22e25de523258d8469abdab4feadf2be6c6a8`. Matched the full indexed declarations to the Git-blob-verified sources at `statements/wpc-local-langlands.lean` and `proofs/wpc-local-langlands.lean` and compared both blobs with main. This source audit used the upstream acceptance as its Lean verification evidence.

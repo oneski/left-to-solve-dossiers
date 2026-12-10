@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**1,148 dossiers to review.**
+**1,143 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -36,7 +36,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | reduction route changed | 10 |
 | upstream and index differ | 9 |
 | root declaration needs editorial review | 7 |
-| root now closed | 7 |
 | wiki catalogue ID unavailable | 7 |
 | dossier sections need mapping | 6 |
 | catalogue statement link missing | 4 |
@@ -46,6 +45,7 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | Safety review | 3 |
 | prize exclusion | 2 |
 | Reduction hypothesis needs correction | 2 |
+| root now closed | 2 |
 | upstream source changed | 2 |
 | wiki evidence unavailable | 2 |
 | catalogue target needs exact reduction | 1 |
@@ -296,7 +296,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`mo-175931`](dossiers/mo-175931.md) | Still-to-audit | current failed attempts need comparison | Review recorded attempts for mo-175931 (1). Summarize the failed approach, break point and usable follow-up in Attempts and obstacles. |
 | [`mo-176296`](dossiers/mo-176296.md) | Still-to-audit | pending proof or reduction | Outstanding upstream files include `reductions/mo-176296.R1.H2.R1.lean`, `reductions/mo-176296.R2.lean` ([#191687](https://github.com/lefttosolve2/open-math-agents/pull/191687), [#244699](https://github.com/lefttosolve2/open-math-agents/pull/244699)). Recheck those receipts or PRs and reconcile the goal at `mo-176296.R1.H2` after they land or clear. |
 | [`mo-179898`](dossiers/mo-179898.md) | Original review | Reduction hypothesis needs correction | Check the arbitrary chart-transition quantifier in R1.H2 against orientation-reversing changes of charts. An admissibility hypothesis or an independently verified route is needed. |
-| [`mo-180069`](dossiers/mo-180069.md) | Still-to-audit | root now closed | Check the root settlement or refutation against `proofs/mo-180069.lean` and replace the open-goal section with the verified outcome. |
 | [`mo-181518`](dossiers/mo-181518.md) | Original review | current frontier incomplete | Wiki index `55cdf5e46e60` returned zero open leaves. Compare the accepted child proofs with `reductions/mo-181518.R1.lean`, `reductions/mo-181518.R1.H2.R1.lean`, `reductions/mo-181518.R1.H2.R1.H4.R1.lean`, `reductions/mo-181518.R1.H2.R1.H4.R1.H1.R1.lean` and verify the composed closure. |
 | [`mo-185425`](dossiers/mo-185425.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-185425. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-191593`](dossiers/mo-191593.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-191593. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
@@ -825,7 +824,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`oeis-a339599`](dossiers/oeis-a339599.md) | Original review | current failed attempts need comparison | The root and displayed leaves have 1 recorded failure entries. Compare their break points against `oeis-a339599.R1.H2` and revise the proof lead for the live goal. |
 | [`oeis-a339753`](dossiers/oeis-a339753.md) | Still-to-audit | quoted Lean type needs comparison | Compare each quoted Lean block in the open hypotheses with the complete current declaration, including binders and definitions. |
 | [`oeis-a340230`](dossiers/oeis-a340230.md) | Grok prep | accepted discharge unverified | Check how oeis-a340230.R1.H2.R1.H1 was discharged and cite its exact accepted proof path proofs/oeis-a340230.R1.H2.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`oeis-a340365`](dossiers/oeis-a340365.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`oeis-a340708`](dossiers/oeis-a340708.md) | Original review | current frontier incomplete | Wiki index `55cdf5e46e60` returned zero open leaves. Compare the accepted child proofs with `reductions/oeis-a340708.R2.lean` and verify the composed closure. |
 | [`oeis-a341037`](dossiers/oeis-a341037.md) | Original review | pending proof or reduction | The exact pending-path API returned `reductions/oeis-a341037.R1.lean` ([#167594](https://github.com/lefttosolve2/open-math-agents/pull/167594)). Recheck the receipt and reconcile the frontier after it lands or clears. |
 | [`oeis-a341860`](dossiers/oeis-a341860.md) | Original review | pending proof or reduction | The exact pending-path API returned `reductions/oeis-a341860.R1.lean` ([#153047](https://github.com/lefttosolve2/open-math-agents/pull/153047)). Recheck the receipt and reconcile the frontier after it lands or clears. |
@@ -953,7 +951,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`oeis-a389789`](dossiers/oeis-a389789.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a389789`](https://wiki.lefttosolve.com/api/failures?target=oeis-a389789) with Attempts and obstacles before retrying. |
 | [`oeis-a389926`](dossiers/oeis-a389926.md) | Original review | current failed attempts need comparison | Prove how the exact available set depends on the current prime’s base-b digit string. Then determine what well-founded quantity or finite exhaustion would force the least-choice walk to stop for arbitrary b. |
 | [`oeis-a390118`](dossiers/oeis-a390118.md) | Original review | current failed attempts need comparison | The root and displayed leaves have 1 recorded failure entries. Compare their break points against `oeis-a390118.R1.H2.R1.H2` and revise the proof lead for the live goal. |
-| [`oeis-a390878`](dossiers/oeis-a390878.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`oeis-a392283`](dossiers/oeis-a392283.md) | Original review | reduction route needs editorial review | Trace `oeis-a392283.R1` to `oeis-a392283.R1.H1`, `oeis-a392283.R1.H2`, `oeis-a392283.R1.H3` in the pinned reductions. Check whether each prior attempt targets one of those inputs or the original root before recommending a next step. |
 | [`oeis-a392682`](dossiers/oeis-a392682.md) | Original review | current failed attempts need comparison | Expand the three indexed predicates at a fixed prime and check both directions of the set equality. Match any exponential-sum estimate to the exact prime-index bounds before using it in a uniform implication. |
 | [`oeis-a392732`](dossiers/oeis-a392732.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a392732`](https://wiki.lefttosolve.com/api/failures?target=oeis-a392732) with Attempts and obstacles before retrying. |
@@ -1060,7 +1057,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`opg-even-vs-odd-latin-squares`](dossiers/opg-even-vs-odd-latin-squares.md) | Original review | reduction route needs editorial review | Trace `opg-even-vs-odd-latin-squares.R1`, `opg-even-vs-odd-latin-squares.R1.H3.R1` to `opg-even-vs-odd-latin-squares.R1.H3.R1.H1`, `opg-even-vs-odd-latin-squares.R1.H3.R1.H2`, `opg-even-vs-odd-latin-squares.R1.H3.R1.H3` in the pinned reductions. Check whether each prior attempt targets one of those inputs or the original root before recommending a next step. |
 | [`opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle`](dossiers/opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle.md) | Original review | pending proof or reduction | Outstanding upstream files include `reductions/opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle.R1.lean` ([#225679](https://github.com/lefttosolve2/open-math-agents/pull/225679)). Recheck those receipts or PRs and reconcile the goal at `opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle` after they land or clear. |
 | [`opg-exact-colorings-of-graphs`](dossiers/opg-exact-colorings-of-graphs.md) | Original review | pending proof or reduction | The exact pending-path API returned `proofs/opg-exact-colorings-of-graphs.R2.H1.R1.H1.lean`, `reductions/opg-exact-colorings-of-graphs.R1.lean` ([#110842](https://github.com/lefttosolve2/open-math-agents/pull/110842), [#225977](https://github.com/lefttosolve2/open-math-agents/pull/225977)). Recheck the receipt and reconcile the frontier after it lands or clears. |
-| [`opg-extremal-4-neighbour-bootstrap-percolation-in-the-hypercube`](dossiers/opg-extremal-4-neighbour-bootstrap-percolation-in-the-hypercube.md) | Original review | root now closed | Wiki index `55cdf5e46e60` returned zero open leaves. Verify the root solution in `proofs/opg-extremal-4-neighbour-bootstrap-percolation-in-the-hypercube.lean` before documenting closure. |
 | [`opg-gaos-theorem-for-nonabelian-groups`](dossiers/opg-gaos-theorem-for-nonabelian-groups.md) | Grok prep | open frontier changed | Rebuild the open-goal section for the current frontier. Newly unlisted leaves: opg-gaos-theorem-for-nonabelian-groups.R1.H1, opg-gaos-theorem-for-nonabelian-groups.R1.H2, opg-gaos-theorem-for-nonabelian-groups.R1.H3, opg-gaos-theorem-for-nonabelian-groups.R1.H4. Previously listed but absent: opg-gaos-theorem-for-nonabelian-groups. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`opg-goldbergs-conjecture`](dossiers/opg-goldbergs-conjecture.md) | Still-to-audit | current frontier incomplete | The wiki reports 0 open hypothesis count with 1 usable leaf records. Compare the exact problem and reduction declarations to fill in the missing or inconsistent frontier evidence. |
 | [`opg-grahams-conjecture-on-tree-reconstruction`](dossiers/opg-grahams-conjecture-on-tree-reconstruction.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `opg-grahams-conjecture-on-tree-reconstruction`](https://wiki.lefttosolve.com/api/failures?target=opg-grahams-conjecture-on-tree-reconstruction) with Attempts and obstacles before retrying. |
@@ -1201,7 +1197,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`wpc-hilbert-13-algebraic`](dossiers/wpc-hilbert-13-algebraic.md) | Original review | reduction route needs editorial review | Trace `wpc-hilbert-13-algebraic.R1` to `wpc-hilbert-13-algebraic.R1.H2` in the pinned reductions. Check whether each prior attempt targets one of those inputs or the original root before recommending a next step. |
 | [`wpc-illumination-conjecture`](dossiers/wpc-illumination-conjecture.md) | Original review | reduction route needs editorial review | Trace `wpc-illumination-conjecture.R1`, `wpc-illumination-conjecture.R1.H2.R1` to `wpc-illumination-conjecture.R1.H2.R1.H2` in the pinned reductions. Check whether each prior attempt targets one of those inputs or the original root before recommending a next step. |
 | [`wpc-kalai-3d-conjecture`](dossiers/wpc-kalai-3d-conjecture.md) | Original review | current failed attempts need comparison | The root and displayed leaves have 4 recorded failure entries. Compare their break points against `wpc-kalai-3d-conjecture.R1.H2` and revise the proof lead for the live goal. |
-| [`wpc-local-langlands`](dossiers/wpc-local-langlands.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`wpc-lovasz-woodall-conjecture`](dossiers/wpc-lovasz-woodall-conjecture.md) | Original review | reduction route needs editorial review | Trace `wpc-lovasz-woodall-conjecture.R1` to `wpc-lovasz-woodall-conjecture.R1.H1`, `wpc-lovasz-woodall-conjecture.R1.H2` in the pinned reductions. Check whether each prior attempt targets one of those inputs or the original root before recommending a next step. |
 | [`wpc-new-digraph-reconstruction-conjecture`](dossiers/wpc-new-digraph-reconstruction-conjecture.md) | Still-to-audit | upstream and index differ | Recheck the frontier after reconciling changed upstream paths: reductions/wpc-new-digraph-reconstruction-conjecture.R1.lean. |
 | [`wpc-sha-finite`](dossiers/wpc-sha-finite.md) | Original review | Safety review | Keep this row on hold for safety review. |
