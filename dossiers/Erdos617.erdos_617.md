@@ -1,36 +1,53 @@
-# Erdős Problem 617
+## Summary
 
 **Left to Solve ID** `Erdos617.erdos_617`
 
-The coloring problem asks for an (r+1)-vertex set avoiding one of r edge colors on r²+1 vertices. The remaining branches impose a sparsity bound for color zero and split at r=11. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/617.lean#L42) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos617.erdos_617)
+Erdős Problem 617
 
-## Reduction and accepted work
-
-The selected route is conditional: its main declarations combine the hypotheses below with the accepted inputs described here. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos617.erdos_617.R1.lean) → [R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos617.erdos_617.R1.H3.R1.lean) → [R1.H3.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos617.erdos_617.R1.H3.R1.H2.R1.lean)
-
-Accepted inputs (conclusions from the indexed proof declarations):
-
-- [Erdos617.erdos_617.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos617.erdos_617.R1.H1.lean) discharges `∀ adj : Sym2 (Fin 17) → Bool, ((Finset.univ : Finset (Fin 17 × Fin 17)).filter (fun p => p.1 ≠ p.2 ∧ adj s(p.1, p.2) = true)).card ≤ 68 → ∃ S : Finset (Fin 17), S.card = 5 ∧ ((∀ u ∈ S, ∀ v ∈ S, u ≠ v → adj s(u, v) = false) ∨ ((S ×ˢ S).filter (fun p => p.1 ≠ p.2 ∧ adj s(p.1, p.2) = false)).card < 6)`. This supplies that input only, not the remaining open goal.
-- [Erdos617.erdos_617.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos617.erdos_617.R1.H2.lean) discharges `∀ adj : Sym2 (Fin 26) → Bool, ((Finset.univ : Finset (Fin 26 × Fin 26)).filter (fun p => p.1 ≠ p.2 ∧ adj s(p.1, p.2) = true)).card ≤ 130 → ∃ S : Finset (Fin 26), S.card = 6 ∧ ((∀ u ∈ S, ∀ v ∈ S, u ≠ v → adj s(u, v) = false) ∨ ((S ×ˢ S).filter (fun p => p.1 ≠ p.2 ∧ adj s(p.1, p.2) = false)).card < 8)`. This supplies that input only, not the remaining open goal.
-- [Erdos617.erdos_617.R1.H3.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos617.erdos_617.R1.H3.R1.H1.lean) discharges `∀ adj : Sym2 (Fin 37) → Bool, ((Finset.univ : Finset (Fin 37 × Fin 37)).filter (fun p => p.1 ≠ p.2 ∧ adj s(p.1, p.2) = true)).card ≤ 222 → ∃ S : Finset (Fin 37), S.card = 7 ∧ ((∀ u ∈ S, ∀ v ∈ S, u ≠ v → adj s(u, v) = false) ∨ ((S ×ˢ S).filter (fun p => p.1 ≠ p.2 ∧ adj s(p.1, p.2) = false)).card < 10)`. This supplies that input only, not the remaining open goal.
-
-## Remaining Lean goal
-
-- `Erdos617.erdos_617.R1.H3.R1.H2.R1.H1` · [Pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos617.erdos_617.R1.H3.R1.H2.R1.lean#L24-L30) · [Lean declaration 912537](https://wiki.lefttosolve.com/api/decl/912537).
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos617.erdos_617). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/617.lean#L42).
 
 ```lean
-∀ (r : ℕ) (_ : r ≥ 7) (_ : r ≤ 10) (coloring : Sym2 (Fin (r ^ 2 + 1)) → Fin r), ((Finset.univ : Finset (Fin (r ^ 2 + 1) × Fin (r ^ 2 + 1))).filter (fun p => p.1 ≠ p.2 ∧ coloring s(p.1, p.2) = ⟨0, by omega⟩)).card ≤ r * (r ^ 2 + 1) → ∃ (S : Finset (Fin (r ^ 2 + 1))) (k : Fin r), S.card = r + 1 ∧ ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, v) ≠ k
+theorem erdos_617 (r : ℕ) (hr : r ≥ 3) {V : Type} [Fintype V] [DecidableEq V]
+    (hV : Fintype.card V = r^2 + 1) (coloring : Sym2 V → Fin r) :
+    ∃ (S : Finset V) (k : Fin r),
+      S.card = r + 1 ∧
+      ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, v) ≠ k
 ```
-- `Erdos617.erdos_617.R1.H3.R1.H2.R1.H2` · [Pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos617.erdos_617.R1.H3.R1.H2.R1.lean#L32-L38) · [Lean declaration 912538](https://wiki.lefttosolve.com/api/decl/912538).
+
+## Reduction tree
+
+- `Erdos617.erdos_617.R3` uses the conditional theorem `OMA.R_Erdos617_erdos_617_R3.main` [#1008713] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos617.erdos_617.R3.lean#L99-L174).
 
 ```lean
-∀ (r : ℕ) (_ : r ≥ 11) (coloring : Sym2 (Fin (r ^ 2 + 1)) → Fin r), ((Finset.univ : Finset (Fin (r ^ 2 + 1) × Fin (r ^ 2 + 1))).filter (fun p => p.1 ≠ p.2 ∧ coloring s(p.1, p.2) = ⟨0, by omega⟩)).card ≤ r * (r ^ 2 + 1) → ∃ (S : Finset (Fin (r ^ 2 + 1))) (k : Fin r), S.card = r + 1 ∧ ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, v) ≠ k
+H1 → H2 → type_of% @Erdos617.erdos_617
 ```
 
-## Proof lead
+## Open hypotheses
 
-Translate the ordered-pair bound on color zero into an undirected edge bound, accounting for the factor two. Seek a color-avoiding (r+1)-set via independence estimates and the other colors; retain a separate finite certificate route for 7≤r≤10 and an inequality argument for r≥11. This is an unverified research lead.
+### `Erdos617.erdos_617.R3.H2`
 
-## Verification
+`OMA.R_Erdos617_erdos_617_R3.H2` [#1008709] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos617.erdos_617.R3.lean#L24-L36).
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos617.erdos_617.lean`, `proofs/Erdos617.erdos_617.R1.H3.R1.H2.R1.H1.lean`, `proofs/Erdos617.erdos_617.R1.H3.R1.H2.R1.H2.lean`. Source checks used the cached wiki problem records (including pinned declaration signatures and accepted `OMA.solution` conclusions) and the complete upstream proof-path tree; full Lean source bodies were not downloaded or compiled. No reuse proof is proposed or checked with `oma.sh check`. No new computation was run or Lean-checked. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos617.erdos_617)
+```lean
+∀ (r : ℕ), 3 ≤ r → ∀ {V : Type} [DecidableEq V] (A : Finset V), A.card = r ^ 2 → ∀ (c : Sym2 V → Fin r) (h : Fin r) (B : Fin r → Finset V), let free := fun (k : Fin r) (S : Finset V) => ∀ u ∈ S, ∀ v ∈ S, u ≠ v → c s(u, v) ≠ k let test := fun k (S : Finset V) => S ⊆ A ∧ S.card = r ∧ free k S (∀ S ⊆ A, S.card = r + 1 → ∀ k, ¬ free k S) → B h = ∅ → (∀ i, B i ⊆ A) → (∀ i j, i ≠ j → Disjoint (B i) (B j)) → (∃ i ≠ h, (B i).card < r) → (Finset.univ.biUnion B).card + (r + 1) ≤ A.card → (∀ k, k ≠ h → ∀ S, test k S → ∃ v ∈ S, v ∈ B k) → (∀ k, k ≠ h → ∀ v ∈ B k, ∃ S, test k S ∧ S ∩ B k = {v}) → ∃ S, test h S ∧ S ⊆ Finset.univ.biUnion B
+```
+
+## Useful lemmas
+
+- `Erdos617.erdos_617.R3.H1` is discharged by `OMA.solution` [#200016] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos617.erdos_617.R3.H1.lean#L1291-L1291).
+
+```lean
+OMA.R_Erdos617_erdos_617_R3.H1
+```
+
+## Attempts and obstacles
+
+- `Erdos617.erdos_617` (other). R1 tree on main; PRs #155893+ Break point reported as Work on step leaves.
+
+[Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos617.erdos_617)
+
+**Proof lead (unverified).** Translate the ordered-pair color bound into an edge count on the unordered type `Sym2 V`, justifying the factor two. An independence estimate must produce the specified color-avoiding subset under the remaining assumptions on the color-indexed family.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Erdos617.erdos_617.lean`, `proofs/Erdos617.erdos_617.R3.H2.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.

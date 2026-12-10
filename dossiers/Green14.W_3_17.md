@@ -1,48 +1,46 @@
-# Ben Green's Open Problem 14 — W 3 17
+## Summary
 
 **Left to Solve ID** `Green14.W_3_17`
 
-The mixed van der Waerden number W(3,17) is 279: every two-coloring of an interval of length 279 has either a three-term progression in one color or a seventeen-term progression in the other, and the threshold is sharp.
+Ben Green's Open Problem 14 — W 3 17
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Green14.W_3_17) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Green14.W_3_17) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Green14.W_3_17)
-
-Original statement location: `FormalConjectures/GreensOpenProblems/14.lean:222`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
-
-## Reduction and accepted work
-
-Selected frontier route: [`Green14.W_3_17.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green14.W_3_17.R2.lean). Each reduction closes its parent only after its hypotheses are proved; the remaining selected leaf is below.
-
-- [OMA.R_Green14_W_3_17_R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green14.W_3_17.R2.lean#L46-L49) (solved): Complete spectrum of reflection-symmetric avoiding colorings at odd lengths.
-
-- [OMA.R_Green14_W_3_17_R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green14.W_3_17.R2.lean#L52-L55) (solved): Complete spectrum of reflection-symmetric avoiding colorings at even lengths.
-
-- [OMA.R_Green14_W_3_17_R2.main](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green14.W_3_17.R2.lean#L301-L334) (proved): `H1 → H2 → H3 → type_of% @Green14.W_3_17`
-
-- Accepted proof [`Green14.W_3_17.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green14.W_3_17.R2.H1.lean): closes this named sibling hypothesis on the route; full proof source is linked (its solution declaration is not in the first declaration page).
-
-- Accepted proof [`Green14.W_3_17.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green14.W_3_17.R2.H2.lean): closes this named sibling hypothesis on the route; full proof source is linked (its solution declaration is not in the first declaration page).
-
-## Remaining Lean goal
-
-Every coloring satisfying the two specified folded-window crossing conditions must have a monochromatic progression of length 3 in color true or length 17 in color false before 279.
-
-Open leaf **`Green14.W_3_17.R2.H3`**: [OMA.R_Green14_W_3_17_R2.H3](https://wiki.lefttosolve.com/api/decl/928034) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green14.W_3_17.R2.lean).
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Green14.W_3_17). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/14.lean#L222).
 
 ```lean
-Prop := ∀ c : Nat → Bool, (∀ n h o : Nat, ((n=257 ∧ h=129) ∨ (n=280 ∧ h=140)) → o+h ≤ 279 → ∃ (b : Bool) (a d : Nat), 0<d ∧ a<h ∧ h≤a+(if b then 2 else 16)*d ∧ a+(if b then 2 else 16)*d<n ∧ ∀ t≤(if b then 2 else 16), c (o+min (a+t*d) (n-1-(a+t*d)))=b) → ∃ (b : Bool) (a d : Nat), 0<d ∧ a+(if b then 2 else 16)*d<279 ∧ ∀ t≤(if b then 2 else 16), c (a+t*d)=b
+theorem W_3_17 : W 3 17 = 279
 ```
 
-Every relevant window of an avoiding coloring would have a progression
-crossing the reflection axis of its extension.
+## Reduction tree
 
-The selected frontier reports no ready reuse proof. No adapted `OMA.solution` is proposed here, and `oma.sh check` was not run. Shared short names must be resolved in the linked declaration namespace before copying any helper.
+- `Green14.W_3_17.R2` uses the conditional theorem `OMA.R_Green14_W_3_17_R2.main` [#1024977] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Green14.W_3_17.R2.lean#L301-L334).
 
-## Proof lead
+```lean
+H1 → H2 → H3 → type_of% @Green14.W_3_17
+```
 
-Encode the negation as a Boolean SAT instance on c(0),…,c(278), including the two folded windows (257,129) and (280,140). A certificate must show that the assumed crossing progressions force a monochromatic length-3 or length-17 progression in the unfurled interval. Verify the min/reflection indexing in Lean before using any SAT certificate. This lead is unverified; no new computation or Lean proof was performed for this dossier.
+## Open hypotheses
 
-## Verification
+### `Green14.W_3_17.R2.H3`
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The batch frontier supplies the selected route; the problem API supplies the statement, file inventory, and indexed declarations. Only the first 64 of 64 declarations were returned; linked declaration records identify leaves absent from that page.
+`OMA.R_Green14_W_3_17_R2.H3` [#1024966] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Green14.W_3_17.R2.lean#L59-L65).
 
-Upstream main snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact root path `proofs/Green14.W_3_17.lean` and `proofs/Green14.W_3_17.R2.H3.lean`. None is present in the supplied complete proofs-tree inventory. This is a path-presence check, not compilation or a pending-submission audit. Wiki and repository dossier checks found no existing dossier for this target. Desk availability and pending submissions were not checked; no claim or submission was made.
+```lean
+∀ c : Nat → Bool, (∀ n h o : Nat, ((n=257 ∧ h=129) ∨ (n=280 ∧ h=140)) → o+h ≤ 279 → ∃ (b : Bool) (a d : Nat), 0<d ∧ a<h ∧ h≤a+(if b then 2 else 16)*d ∧ a+(if b then 2 else 16)*d<n ∧ ∀ t≤(if b then 2 else 16), c (o+min (a+t*d) (n-1-(a+t*d)))=b) → ∃ (b : Bool) (a d : Nat), 0<d ∧ a+(if b then 2 else 16)*d<279 ∧ ∀ t≤(if b then 2 else 16), c (a+t*d)=b
+```
+
+## Useful lemmas
+
+- The index marks `OMA.R_Green14_W_3_17_R2.H1` [#1024964] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Green14.W_3_17.R2.lean#L46-L49) solved. [Exact proof file](https://github.com/lefttosolve2/open-math-agents/blob/fa0ae2353c75a8236c214f266e73297a6c40fe60/proofs/Green14.W_3_17.R2.H1.lean).
+- The index marks `OMA.R_Green14_W_3_17_R2.H2` [#1024965] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Green14.W_3_17.R2.lean#L52-L55) solved. [Exact proof file](https://github.com/lefttosolve2/open-math-agents/blob/fa0ae2353c75a8236c214f266e73297a6c40fe60/proofs/Green14.W_3_17.R2.H2.lean).
+
+## Attempts and obstacles
+
+The failure endpoint returned no reports for the root or the displayed leaves at this check.
+
+[Failure records](https://wiki.lefttosolve.com/api/failures?target=Green14.W_3_17)
+
+**Proof lead (unverified).** Encode the negation with Boolean variables for the 279 colors, including both folded windows. Verify the min/reflection indexing and the exact progression bounds before trusting any SAT certificate.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Green14.W_3_17.lean`, `proofs/Green14.W_3_17.R2.H3.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
