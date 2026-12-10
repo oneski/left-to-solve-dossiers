@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**1,163 dossiers to review.**
+**1,158 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -27,10 +27,10 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | pending upstream proof | 31 |
 | proof lead misstates Lean goal | 29 |
 | pinned source changed | 28 |
-| root now closed | 22 |
 | accepted discharge unverified | 21 |
 | declaration inventory too large | 21 |
 | pending upstream reduction | 19 |
+| root now closed | 17 |
 | exact proof path now present | 15 |
 | source identity | 15 |
 | quoted Lean type needs comparison | 11 |
@@ -105,7 +105,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`arxiv-2507.12737`](dossiers/arxiv-2507.12737.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for arxiv-2507.12737. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`arxiv-2508.16152`](dossiers/arxiv-2508.16152.md) | Failure history review | pending upstream proof | Recheck [#195178](https://github.com/lefttosolve2/open-math-agents/pull/195178) after resolution. Compare `proofs/arxiv-2508.16152.R1.H1.lean`, `reductions/arxiv-2508.16152.R1.lean` with the live frontier and revise the proof route. |
 | [`arxiv-2510.13650`](dossiers/arxiv-2510.13650.md) | Still-to-audit | exact proof path now present | Reconcile the open-goal text with the accepted work in proofs/arxiv-2510.13650.lean. |
-| [`arxiv-2511.07557`](dossiers/arxiv-2511.07557.md) | Grok submission | root now closed | Review the [closed frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2511.07557) and replace the open-goal draft with the accepted proof route. |
 | [`arxiv-2603.00007`](dossiers/arxiv-2603.00007.md) | Grok submission | open frontier changed | Recheck the [live frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2603.00007) and update the reduction route, open leaves and declaration citations before retrying. Current leaves are `arxiv-2603.00007.R1.H1`, `arxiv-2603.00007.R1.H2`. |
 | [`arxiv-2604.14639`](dossiers/arxiv-2604.14639.md) | Still-to-audit | accepted discharge unverified | Check how arxiv-2604.14639.R1.H1 was discharged and cite its exact accepted proof path proofs/arxiv-2604.14639.R1.H1.lean. |
 | [`arxiv-2605.13567`](dossiers/arxiv-2605.13567.md) | Failure history review | pending upstream reduction | Recheck [#161230](https://github.com/lefttosolve2/open-math-agents/pull/161230) after resolution. Compare `reductions/arxiv-2605.13567.R1.lean` with the live frontier and revise the proof route. |
@@ -324,14 +323,12 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`mo-275675`](dossiers/mo-275675.md) | Still-to-audit | current failed attempts need comparison | Review recorded attempts for mo-275675 (1). Summarize the failed approach, break point and usable follow-up in Attempts and obstacles. |
 | [`mo-279592`](dossiers/mo-279592.md) | Still-to-audit | pending proof or reduction | Outstanding upstream files include `proofs/mo-279592.lean`, `statements/mo-279592.lean` ([#223735](https://github.com/lefttosolve2/open-math-agents/pull/223735)). Recheck those receipts or PRs and reconcile the goal at `mo-279592` after they land or clear. |
 | [`mo-289113`](dossiers/mo-289113.md) | Still-to-audit | quoted Lean type needs comparison | Compare each quoted Lean block in the open hypotheses with the complete current declaration, including binders and definitions. |
-| [`mo-289686`](dossiers/mo-289686.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`mo-293968`](dossiers/mo-293968.md) | Still-to-audit | pending proof or reduction | Outstanding upstream files include `proofs/mo-293968.lean`, `statements/mo-293968.lean` ([#208616](https://github.com/lefttosolve2/open-math-agents/pull/208616)). Recheck those receipts or PRs and reconcile the goal at `mo-293968` after they land or clear. |
 | [`mo-302507`](dossiers/mo-302507.md) | Failure history review | pending upstream proof | Recheck [#184541](https://github.com/lefttosolve2/open-math-agents/pull/184541), [#184762](https://github.com/lefttosolve2/open-math-agents/pull/184762), [#187218](https://github.com/lefttosolve2/open-math-agents/pull/187218), [#190637](https://github.com/lefttosolve2/open-math-agents/pull/190637) after resolution. Compare `proofs/mo-302507.R1.H1.lean`, `proofs/mo-302507.R1.H2.R1.H1.lean`, `proofs/mo-302507.R1.H2.lean`, `proofs/mo-302507.R2.H1.lean` and 5 additional exact paths with the live frontier and revise the proof route. |
 | [`mo-303312`](dossiers/mo-303312.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-303312. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-303500`](dossiers/mo-303500.md) | Failure history review | pending upstream reduction | Recheck [#160907](https://github.com/lefttosolve2/open-math-agents/pull/160907) after resolution. Compare `reductions/mo-303500.R1.lean` with the live frontier and revise the proof route. |
 | [`mo-304687`](dossiers/mo-304687.md) | Still-to-audit | current failed attempts need comparison | Review recorded attempts for mo-304687 (1). Summarize the failed approach, break point and usable follow-up in Attempts and obstacles. |
 | [`mo-306039`](dossiers/mo-306039.md) | Grok prep | exact proof path now present | Reconcile the open status with accepted source at proofs/mo-306039.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-314142`](dossiers/mo-314142.md) | Grok submission | root now closed | Review the [closed frontier](https://wiki.lefttosolve.com/api/frontier/mo-314142) and replace the open-goal draft with the accepted proof route. |
 | [`mo-314703`](dossiers/mo-314703.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-314703. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-317210`](dossiers/mo-317210.md) | Still-to-audit | root now closed | Check the root settlement or refutation against `proofs/mo-317210.lean` and replace the open-goal section with the verified outcome. |
 | [`mo-318811`](dossiers/mo-318811.md) | Still-to-audit | quoted Lean type needs comparison | Compare each quoted Lean block in the open hypotheses with the complete current declaration, including binders and definitions. |
@@ -418,9 +415,7 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`mo-504306`](dossiers/mo-504306.md) | Grok prep | proof lead misstates Lean goal | Rewrite the generated proof lead for mo-504306. Its implication split moves a binder or local definition into the hypotheses. Use the complete quoted Lean type. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`mo-506354`](dossiers/mo-506354.md) | Still-to-audit | unresolved live citation | Find the original identity behind declaration 1103203 and tie it to the live declaration by exact name, type and source span. |
 | [`mo-507347`](dossiers/mo-507347.md) | Grok prep | accepted discharge unverified | Check how mo-507347.R1.H1 was discharged and cite its exact accepted proof path proofs/mo-507347.R1.H1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`mo-508770`](dossiers/mo-508770.md) | Grok submission | root now closed | Review the [closed frontier](https://wiki.lefttosolve.com/api/frontier/mo-508770) and replace the open-goal draft with the accepted proof route. |
 | [`mo-509919`](dossiers/mo-509919.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |
-| [`mo-511466`](dossiers/mo-511466.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`mo-512630`](dossiers/mo-512630.md) | Grok submission | open frontier changed | Recheck the [live frontier](https://wiki.lefttosolve.com/api/frontier/mo-512630) and update the reduction route, open leaves and declaration citations before retrying. Current leaves are `mo-512630.R1.H1`, `mo-512630.R1.H2`. |
 | [`mo-51367`](dossiers/mo-51367.md) | Still-to-audit | root now closed | Describe the accepted closure or disproof and cite the exact proof or composed reduction route. |
 | [`mo-514243`](dossiers/mo-514243.md) | Still-to-audit | root link needs a pinned source | Link the exact indexed root statement and compare its full type with the dossier summary. |

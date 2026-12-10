@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10,684 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10,689 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10692,3 +10692,8 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`arxiv-2206.06167`](dossiers/arxiv-2206.06167.md) | Accepted | 2026-12-10T10:11:45.768Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2206.06167) |
 | [`arxiv-2303.07691`](dossiers/arxiv-2303.07691.md) | Accepted | 2026-12-10T10:11:48.933Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2303.07691) |
 | [`arxiv-2503.05311`](dossiers/arxiv-2503.05311.md) | Accepted | 2026-12-10T10:11:52.176Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2503.05311) |
+| [`arxiv-2511.07557`](dossiers/arxiv-2511.07557.md) | Accepted | 2026-12-10T10:12:01.301Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2511.07557) |
+| [`mo-289686`](dossiers/mo-289686.md) | Accepted | 2026-12-10T10:12:04.773Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-289686) |
+| [`mo-314142`](dossiers/mo-314142.md) | Accepted | 2026-12-10T10:12:08.106Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-314142) |
+| [`mo-508770`](dossiers/mo-508770.md) | Accepted | 2026-12-10T10:12:11.259Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-508770) |
+| [`mo-511466`](dossiers/mo-511466.md) | Accepted | 2026-12-10T10:12:16.504Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-511466) |
