@@ -1,46 +1,63 @@
-# Relative consistency of strongly compact and supercompact cardinals
+# wp-consistency
 
 **Left to Solve ID** `wp-consistency`
 
 ## Summary
 
-The root asks for relative consistency of the encoded supercompact-cardinal theory from the encoded strongly compact-cardinal theory. This describes the formal target, not an accepted proof. See the [wiki problem](https://wiki.lefttosolve.com/problem/wp-consistency) and [pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b56f7b7c224a079c0d7aa4a41e2985628bc5e8bb/statements/wp-consistency.lean#L140-L141).
+The root asks for relative consistency of the encoded supercompact-cardinal theory from the encoded strongly compact-cardinal theory. This describes the formal target, not an accepted proof.
+
+[Wiki problem](https://wiki.lefttosolve.com/problem/wp-consistency) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/statements/wp-consistency.lean#L140-L141)
 
 ## Reduction tree
 
-The current problem index contains only `statements/wp-consistency.lean`, with one public open theorem and no indexed reduction or accepted proof. The route is therefore the root `wp-consistency` itself [#1219236]; there are no distinct reduced leaves or accepted intermediate claims on this indexed route.
+The indexed route is the root `wp-consistency`. The indexed and upstream trees contain the same statement file and no proof or reduction for this root.
 
 ## Open hypotheses
 
-The sole open node is `wp-consistency`, declaration `OMA.S_wp_consistency.main` [#1219236]. Its exact signature is:
+- `wp-consistency`, `OMA.S_wp_consistency.main` [#1305530], is open.
 
 ```lean
 HasModel false → HasModel true
 ```
 
-This is an obligation to prove, not a usable lemma. The [declaration record](https://wiki.lefttosolve.com/api/decl/1219236) and pinned source specify its namespace and surrounding definitions.
-
 ## Useful lemmas
 
-- `OMA.S_wp_consistency.IsSmallPowerset` [#1219230]: definition with signature `(S κ target : ℕ) : Prop`.
-- `OMA.S_wp_consistency.IsCompleteUltrafilter` [#1219231]: A proper internal ultrafilter closed under the internally small intersections.
-- `OMA.S_wp_consistency.IsFine` [#1219232]: definition with signature `(U S target : ℕ) : Prop`.
-- `OMA.S_wp_consistency.IsNormal` [#1219233]: Normality is closure under diagonal intersections of internal families.
-- `OMA.S_wp_consistency.HasLargeCardinal` [#1219234]: definition with signature `(requireNormal : Bool) : Prop`.
-- `OMA.S_wp_consistency.HasModel` [#1219235]: A countable model of the theory witnesses consistency by first-order completeness.
-
-These are definitions, not proved auxiliary lemmas. Names are local to the namespace shown; no cross-problem `OMA.solution` match has been established.
-
-**Unverified proof lead.** Audit HasModel and the normality Boolean first. A substantive next lemma would construct a model with normal fine complete ultrafilters from an assumed model without normality. Merely forgetting normality proves the reverse implication, so it cannot close this root.
+- `OMA.S_wp_consistency.Membership` [#1305501]
+- `OMA.S_wp_consistency.MembershipSymbol` [#1305502]
+- `OMA.S_wp_consistency.setLanguage` [#1305503]
+- `OMA.S_wp_consistency.setStructure` [#1305504]
+- `OMA.S_wp_consistency.Satisfies` [#1305505]
+- `OMA.S_wp_consistency.IsEmptySet` [#1305506]
+- `OMA.S_wp_consistency.IsSubset` [#1305507]
+- `OMA.S_wp_consistency.IsPair` [#1305508]
+- `OMA.S_wp_consistency.IsUnion` [#1305509]
+- `OMA.S_wp_consistency.IsSuccessor` [#1305510]
+- `OMA.S_wp_consistency.IsInductive` [#1305511]
+- `OMA.S_wp_consistency.IsOrderedPair` [#1305512]
+- `OMA.S_wp_consistency.GraphValue` [#1305513]
+- `OMA.S_wp_consistency.IsFunction` [#1305514]
+- `OMA.S_wp_consistency.HasBijection` [#1305515]
+- `OMA.S_wp_consistency.SatisfiesSeparation` [#1305516]
+- `OMA.S_wp_consistency.SatisfiesReplacement` [#1305517]
+- `OMA.S_wp_consistency.ModelsZFC` [#1305518]
+- `OMA.S_wp_consistency.IsTransitiveSet` [#1305519]
+- `OMA.S_wp_consistency.IsOrdinal` [#1305520]
+- `OMA.S_wp_consistency.IsCardinal` [#1305521]
+- `OMA.S_wp_consistency.IsOmega` [#1305522]
+- `OMA.S_wp_consistency.SmallerThan` [#1305523]
+- `OMA.S_wp_consistency.IsSmallPowerset` [#1305524]
+- `OMA.S_wp_consistency.IsCompleteUltrafilter` [#1305525]
+- `OMA.S_wp_consistency.IsFine` [#1305526]
+- `OMA.S_wp_consistency.IsNormal` [#1305527]
+- `OMA.S_wp_consistency.HasLargeCardinal` [#1305528]
+- `OMA.S_wp_consistency.HasModel` [#1305529]
 
 ## Attempts and obstacles
 
-The read-only failure lookup returned no reported attempts for this problem. This is an empty report list, not evidence that the problem has never been attempted.
+The reports identify the consistency-strength implication as the obstacle. A correspondence between terminology for the two kinds of large cardinal does not give the desired model. [Indexed failure history](https://wiki.lefttosolve.com/api/failures?target=wp-consistency)
 
-The proof lead above has not been implemented or compiled in Lean. No new numerical range was tested, no certificate was checked, and no the official Lean proof checker result is claimed. The missing bridge named in that lead is the obstacle to closing the exact root.
+**Proof lead.** Unfold the Boolean argument of HasModel and verify the exact direction. A proposed transfer must construct the target model from a source model and preserve the model axioms in the formal encoding.
 
 ### Verification
 
-Checked 2026-12-08 against wiki index commit `b56f7b7c224a079c0d7aa4a41e2985628bc5e8bb` (index build `2026-12-08T21:02:27.338Z`). Read-only problem, dossier and failure responses were inspected; the dossier endpoint reports no existing dossier. The declaration list is complete and the root remains indexed open.
-
-Pinned upstream `main` revision: `8cd13c46b8e7a359dd0fcc51d7afb2a378f0f8b3`. The local bytes of `statements/wp-consistency.lean` have Git blob SHA `300ce757cd70d3770f2b19b952f49c641af895e8`, matching the entry in the nontruncated statement tree at that revision. The complete pinned proof tree was checked for `proofs/wp-consistency.lean` and descendant `proofs/wp-consistency.*` paths; none is present. The pinned reduction tree likewise has no root or descendant reduction path for this ID. This checks the indexed route and pinned repository state, not pending submissions or desk availability; neither was queried. No claim or submission was made.
+Checked 2026-12-10 UTC against wiki index `cbca7557de8ea4239ee3de83b0393f888fadec57` and upstream `main` `cbca7557de8ea4239ee3de83b0393f888fadec57`. The pinned statement and upstream statement match by Git blob ID. The exact paths checked for pending work were `proofs/wp-consistency.lean`, `reductions/wp-consistency.R1.lean`, `reductions/wp-consistency.R2.lean`, `reductions/wp-consistency.R3.lean`, `reductions/wp-consistency.R4.lean`, `statements/wp-consistency.lean`. The pending API returned no matches for those paths.

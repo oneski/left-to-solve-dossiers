@@ -1,25 +1,35 @@
-# Decidability of the abstract isomorphism problem for finite-rank Coxeter groups
+# wp-isomorphism-problem-of-coxeter-groups
 
 **Left to Solve ID** `wp-isomorphism-problem-of-coxeter-groups`
 
-There is a total computable Boolean function on pairs of encoded Coxeter matrices that returns true iff the associated abstract Coxeter groups are isomorphic. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/db8e14c76273a10ba83031a530acc7013d906632/statements/wp-isomorphism-problem-of-coxeter-groups.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-isomorphism-problem-of-coxeter-groups)
+## Summary
 
-## Reduction and accepted work
+There is a total computable Boolean function on pairs of encoded Coxeter matrices that returns true iff the associated abstract Coxeter groups are isomorphic.
 
-The checked wiki record contains the root statement and no reduction or accepted proof file. The open goal is the root declaration itself.
+[Wiki problem](https://wiki.lefttosolve.com/problem/wp-isomorphism-problem-of-coxeter-groups) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/statements/wp-isomorphism-problem-of-coxeter-groups.lean#L10-L15)
 
-## Remaining Lean goal
+## Reduction tree
 
-- `wp-isomorphism-problem-of-coxeter-groups` · [Lean declaration 1191637](https://wiki.lefttosolve.com/api/decl/1191637) (`OMA.S_wp_isomorphism_problem_of_coxeter_groups.main`).
+The indexed route is the root `wp-isomorphism-problem-of-coxeter-groups`. The indexed and upstream trees contain the same statement file and no proof or reduction for this root.
+
+## Open hypotheses
+
+- `wp-isomorphism-problem-of-coxeter-groups`, `OMA.S_wp_isomorphism_problem_of_coxeter_groups.main` [#1306174], is open.
 
 ```lean
 ∃ decision : (List (List ℕ) × List (List ℕ)) → Bool, Computable decision ∧ ∀ (m n : ℕ) (A : CoxeterMatrix (Fin m)) (B : CoxeterMatrix (Fin n)), decision (encode A, encode B) = true ↔ Nonempty (A.Group ≃* B.Group)
 ```
 
-## Proof lead
+## Useful lemmas
 
-Open problem of Bahls–Mihalik and others; known decidable in several subcases (right-angled, 2-dimensional, even Coxeter groups — Mühlherr, Caprace–Przytycki) but open in general. For a Lean formalization: `Computable` is Mathlib's `Nat.Partrec`-based predicate over an `Encodable` input. Key hurdle: no explicit algorithm is known, so the theorem asserts existence of a decider, which means showing the isomorphism relation on finite Coxeter matrices is (classically) decidable — equivalent to showing it is Σ⁰₁ ∩ Π⁰₁. The Π⁰₁ side (no isomorphism) is the hard half: it requires an effective procedure recognizing non-isomorphism, which is the open problem. Without that, the only proof is classical `Classical.dec` on a decidable predicate — but `Computable` requires an actual Turing-machine construction. Research-level; mark unproved. This is an unverified research lead.
+- `OMA.S_wp_isomorphism_problem_of_coxeter_groups.encode` [#1306173]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `db8e14c76273a10ba83031a530acc7013d906632`. The wiki reported no existing dossier. Upstream revision `d3b1933a9c2d34036bcfd130ce02211b57c31ed1` has no file at `proofs/wp-isomorphism-problem-of-coxeter-groups.lean`. The checks cover the indexed declarations and exact proof paths. The proposed lead was not Lean-checked. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/wp-isomorphism-problem-of-coxeter-groups)
+The history identifies incomplete reflection rigidity as a barrier to deciding arbitrary group isomorphism by inspecting Coxeter matrices. [Indexed failure history](https://wiki.lefttosolve.com/api/failures?target=wp-isomorphism-problem-of-coxeter-groups)
+
+**Proof lead.** Verify that the encoded input decodes to the exact finite Coxeter matrices. Formalize a decision procedure on a class with a proved rigidity theorem before trying to extend it to the unrestricted Lean target.
+
+### Verification
+
+Checked 2026-12-10 UTC against wiki index `cbca7557de8ea4239ee3de83b0393f888fadec57` and upstream `main` `cbca7557de8ea4239ee3de83b0393f888fadec57`. The pinned statement and upstream statement match by Git blob ID. The exact paths checked for pending work were `proofs/wp-isomorphism-problem-of-coxeter-groups.lean`, `reductions/wp-isomorphism-problem-of-coxeter-groups.R1.lean`, `reductions/wp-isomorphism-problem-of-coxeter-groups.R2.lean`, `reductions/wp-isomorphism-problem-of-coxeter-groups.R3.lean`, `reductions/wp-isomorphism-problem-of-coxeter-groups.R4.lean`, `statements/wp-isomorphism-problem-of-coxeter-groups.lean`. The pending API returned no matches for those paths.

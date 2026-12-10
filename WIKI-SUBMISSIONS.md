@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10,517 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10,536 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10525,3 +10525,22 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a361314`](dossiers/oeis-a361314.md) | Accepted | 2026-12-10T09:36:13.649Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a361314) |
 | [`oeis-a361904`](dossiers/oeis-a361904.md) | Accepted | 2026-12-10T09:37:02.925Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a361904) |
 | [`oeis-a374167`](dossiers/oeis-a374167.md) | Accepted | 2026-12-10T09:39:05.326Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a374167) |
+| [`oeis-a379854`](dossiers/oeis-a379854.md) | Accepted | 2026-12-10T09:39:15.143Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a379854) |
+| [`oeis-a381044`](dossiers/oeis-a381044.md) | Accepted | 2026-12-10T09:39:19.897Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a381044) |
+| [`oeis-a384618`](dossiers/oeis-a384618.md) | Accepted | 2026-12-10T09:39:24.643Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a384618) |
+| [`oeis-a387049`](dossiers/oeis-a387049.md) | Accepted | 2026-12-10T09:39:29.762Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a387049) |
+| [`oeis-a387852`](dossiers/oeis-a387852.md) | Accepted | 2026-12-10T09:39:34.681Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a387852) |
+| [`oeis-a392184`](dossiers/oeis-a392184.md) | Accepted | 2026-12-10T09:39:39.370Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392184) |
+| [`oeis-a393273`](dossiers/oeis-a393273.md) | Accepted | 2026-12-10T09:39:45.266Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a393273) |
+| [`oeis-a397051`](dossiers/oeis-a397051.md) | Accepted | 2026-12-10T09:40:34.925Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a397051) |
+| [`oeis-a397219`](dossiers/oeis-a397219.md) | Accepted | 2026-12-10T09:39:49.874Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a397219) |
+| [`oeis-a399292`](dossiers/oeis-a399292.md) | Accepted | 2026-12-10T09:39:54.614Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399292) |
+| [`opg-double-critical-graph-conjecture`](dossiers/opg-double-critical-graph-conjecture.md) | Accepted | 2026-12-10T09:39:59.419Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-double-critical-graph-conjecture) |
+| [`opg-seymours-self-minor-conjecture`](dossiers/opg-seymours-self-minor-conjecture.md) | Accepted | 2026-12-10T09:40:03.321Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-seymours-self-minor-conjecture) |
+| [`wp-categorical`](dossiers/wp-categorical.md) | Accepted | 2026-12-10T09:40:07.995Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-categorical) |
+| [`wp-consistency`](dossiers/wp-consistency.md) | Accepted | 2026-12-10T09:40:13.545Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-consistency) |
+| [`wp-do-any-2-5-perfect-numbers-exist`](dossiers/wp-do-any-2-5-perfect-numbers-exist.md) | Accepted | 2026-12-10T09:40:18.129Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-do-any-2-5-perfect-numbers-exist) |
+| [`wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs`](dossiers/wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs.md) | Accepted | 2026-12-10T09:40:39.632Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs) |
+| [`wp-is-oca-the-open-coloring-axiom-consistent-with-2-aleph-0-aleph-2`](dossiers/wp-is-oca-the-open-coloring-axiom-consistent-with-2-aleph-0-aleph-2.md) | Accepted | 2026-12-10T09:40:21.985Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-is-oca-the-open-coloring-axiom-consistent-with-2-aleph-0-aleph-2) |
+| [`wp-isomorphism-problem-of-coxeter-groups`](dossiers/wp-isomorphism-problem-of-coxeter-groups.md) | Accepted | 2026-12-10T09:40:26.498Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-isomorphism-problem-of-coxeter-groups) |
+| [`wp-n-conjecture`](dossiers/wp-n-conjecture.md) | Accepted | 2026-12-10T09:40:30.421Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-n-conjecture) |
