@@ -1,44 +1,62 @@
-# Erdős Problem 1049
-
-**Left to Solve ID** `Erdos1049.erdos_1049`
-
 ## Summary
 
-The Lambert series at any rational parameter greater than one should be irrational. The residual branch concerns reciprocal arguments b/a with 1<b<a. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1049.lean#L43) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1049.erdos_1049)
+**Erdős Problem 1049** · `Erdos1049.erdos_1049`
+
+The conjecture asserts irrationality of the specified Lambert series at each rational parameter greater than one.
 
 ```lean
 theorem erdos_1049 :
     ∀ t : ℚ, t > 1 → Irrational (∑' n : ℕ+, 1 / ((t : ℝ) ^ (n : ℕ) - 1))
 ```
 
+[#851477]
+
 ## Reduction tree
 
-- `Erdos1049.erdos_1049.R1` derives `Erdos1049.erdos_1049` from its inputs. [#852213] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1049.erdos_1049.R1.lean#L30-L41)
-- `Erdos1049.erdos_1049.R1.H2.R1` derives `Erdos1049.erdos_1049.R1.H2` from its inputs. [#852210] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1049.erdos_1049.R1.H2.R1.lean#L43-L119)
+`OMA.R_Erdos1049_erdos_1049_R1.main` [#851477]
+
+```lean
+H1 → H2 → type_of% @Erdos1049.erdos_1049
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/ca80aa9d4ed46aed36e277243c578a586eee87c6/reductions/Erdos1049.erdos_1049.R1.lean#L30-L41)
+
+`OMA.R_Erdos1049_erdos_1049_R1_H2_R1.main` [#851474]
+
+```lean
+H1 → H2 → OMA.R_Erdos1049_erdos_1049_R1.H2
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/ca80aa9d4ed46aed36e277243c578a586eee87c6/reductions/Erdos1049.erdos_1049.R1.H2.R1.lean#L43-L119)
+
+The index marks `OMA.R_Erdos1049_erdos_1049_R1.H1` as discharged. [#851475] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a99d27a346a104338aaa25c3a0e8497185f313f4/proofs/Erdos1049.erdos_1049.R1.H1.lean)
+
+The index marks `OMA.R_Erdos1049_erdos_1049_R1_H2_R1.H1` as discharged. [#851470] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a99d27a346a104338aaa25c3a0e8497185f313f4/proofs/Erdos1049.erdos_1049.R1.H2.R1.H1.lean)
 
 ## Open hypotheses
 
-[Current frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1049.erdos_1049)
+### `Erdos1049.erdos_1049.R1.H2.R1.H2`
 
-- `Erdos1049.erdos_1049.R1.H2.R1.H2` is indexed open. [#852208] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1049.erdos_1049.R1.H2.R1.lean#L24-L28) A finite residue certificate for each candidate denominator `d`.
+`OMA.R_Erdos1049_erdos_1049_R1_H2_R1.H2` [#851472]
 
 ```lean
-∀ a b : ℤ, 1 < b → b < a → a.natAbs.Coprime b.natAbs → ∀ d : ℤ, 0 < d → ∃ N : ℕ, d * (N + 1 : ℤ) * b ^ (N + 1) * a < (a - b) ^ 2 * ((-(d * scaledPartial a b N)) % a ^ N)
+Prop := ∀ a b : ℤ, 1 < b → b < a → a.natAbs.Coprime b.natAbs → ∀ d : ℤ, 0 < d → ∃ N : ℕ, d * (N + 1 : ℤ) * b ^ (N + 1) * a < (a - b) ^ 2 * ((-(d * scaledPartial a b N)) % a ^ N)
 ```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/ca80aa9d4ed46aed36e277243c578a586eee87c6/reductions/Erdos1049.erdos_1049.R1.H2.R1.lean#L24-L28)
 
 ## Useful lemmas
 
-- Accepted proof for `Erdos1049.erdos_1049.R1.H1`. [#43165] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Erdos1049.erdos_1049.R1.H1.lean#L1150-L1153) Erdős (1948): the integer case.
-- Accepted proof for `Erdos1049.erdos_1049.R1.H2.R1.H1`. [#1273742] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Erdos1049.erdos_1049.R1.H2.R1.H1.lean#L14-L89) A uniform one-sided tail estimate for the divisor generating series.
+The selected reduction signatures and the discharged inputs above give the interfaces used by this route.
 
 ## Attempts and obstacles
 
-The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos1049.erdos_1049)
+The root and current leaf failure endpoints returned no reports.
 
-### Proof lead
+Earlier oneski / T3 Code proof lead, still unverified. Prove the integer recurrence for scaledPartial a b (N+1) from its definition and use it to track the residue of −d times the partial sum modulo a^N. The missing lemma must find some N with the residue exceeding the indexed geometric tail after scaling. The accepted tail estimate lets this arithmetic question be treated without redoing the real series bound. This is a proposed approach.
 
-Prove the integer recurrence for scaledPartial a b (N+1) from its definition and use it to track the residue of −d times the partial sum modulo a^N. The missing lemma must find some N with the residue exceeding the indexed geometric tail after scaling. The accepted tail estimate lets this arithmetic question be treated without redoing the real series bound. This is a proposed approach.
+The upstream pending view lists PR #160578 by `hafidh561` for `proofs/Erdos1049.erdos_1049.R1.H1.lean`.
 
-### Verification
+The upstream pending view lists PR #228923 by `lennyRug` for `proofs/Erdos1049.erdos_1049.R1.H2.R1.H1.lean`.
 
-Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Erdos1049.erdos_1049.lean`, `proofs/Erdos1049.erdos_1049.R1.H2.R1.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
+Verified 2026-12-10 against wiki index `ca80aa9d4ed46aed36e277243c578a586eee87c6` and upstream `a99d27a346a104338aaa25c3a0e8497185f313f4`. The exact paths checked include `proofs/Erdos1049.erdos_1049.lean` and `proofs/Erdos1049.erdos_1049.R1.H2.R1.H2.lean`. Reviewed the prior public dossier attributed to oneski / T3 Code. The evidence is the hash-pinned Lean declarations and upstream file inventory.

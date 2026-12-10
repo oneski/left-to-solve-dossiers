@@ -1,36 +1,69 @@
-# Erdős Problem 1210
+## Summary
 
-**Left to Solve ID** `Erdos1210.erdos_1210`
+**Erdős Problem 1210** · `Erdos1210.erdos_1210`
 
-Let $A\subseteq [1,n)$ be a set of integers such that $(a,b)=1$ for all distinct $a,b\in A$.
-Is it true that $\sum_{a\in A}\frac{1}{n-a}\leq \sum_{p < n}\frac{1}{p}+O(1)$?
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1210.erdos_1210) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos1210.erdos_1210.lean)
-
-## Reduction and accepted work
-
-Selected frontier route: [Erdos1210.erdos_1210.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1210.erdos_1210.R1.lean) → [Erdos1210.erdos_1210.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1210.erdos_1210.R1.H2.R1.lean). These reductions derive their parent targets conditional on their hypotheses.
-
-- [Erdos1210.erdos_1210.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1210.erdos_1210.R1.H1.lean): Bridge: reflection `b = n - a`, splitting off `b = 1`, and `ℚ ↪ ℝ` order embedding reduce
-`Erdos1210.erdos_1210` to a pure-`ℚ` reciprocal-sum bound on `B ⊆ [2, n)`.. Indexed conclusion: `Prop := (∃ C : ℕ, ∀ n : ℕ, ∀ B : Finset ℕ, (∀ b ∈ B, 2 ≤ b ∧ b < n) → (∀ x ∈ B, ∀ y ∈ B, x ≠ y → (n - x).Coprime (n - y)) → ∑ b ∈ B, (1 : ℚ) / (b : ℚ) ≤ (∑ p ∈ (range n).filter Nat.Prime, (1 : ℚ) / (p : ℚ)) + (C : ℚ)) → ∃ C : ℝ, ∀ n : ℕ, ∀ A : Finset ℕ, (∀ a ∈ A, 1 ≤ a ∧ a < n) → (∀ a ∈ A, ∀ b ∈ A, a ≠ b → a.Coprime b) → ∑ a ∈ A, (1 / ((n : ℝ) - a)) ≤ (∑ p ∈ (range n).filter Prime, (1 / (p : ℝ))) + C`.
-- [Erdos1210.erdos_1210.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1210.erdos_1210.R1.H2.R1.H1.lean): Erdos1210.erdos_1210.R1.H2.R1.H1. Indexed conclusion: `Prop := (∃ C : ℕ, ∀ n : ℕ, ∀ B : Finset ℕ, (∀ b ∈ B, 2 ≤ b ∧ b < n) → (∀ x ∈ B, ∀ y ∈ B, x ≠ y → (n - x).Coprime (n - y)) → let S : Finset ℕ := (Finset.range n).filter Nat.Prime let P : ℕ := ∏ b ∈ B, b let Q : ℕ := ∏ p ∈ S, p Q * (∑ b ∈ B, P / b) ≤ P * (∑ p ∈ S, Q / p) + C * P * Q) → ( ∃ C : ℕ, ∀ n : ℕ, ∀ B : Finset ℕ, (∀ b ∈ B, 2 ≤ b ∧ b < n) → (∀ x ∈ B, ∀ y ∈ B, x ≠ y → (n - x).Coprime (n - y)) → ∑ b ∈ B, (1 : ℚ) / (b : ℚ) ≤ (∑ p ∈ (range n).filter Nat.Prime, (1 : ℚ) / (p : ℚ)) + (C : ℚ) )`.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/883812)
-
-Open leaf: [`Erdos1210.erdos_1210.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1210.erdos_1210.R1.H2.R1.lean#L36-L43) (`OMA.R_Erdos1210_erdos_1210_R1_H2_R1.H2`).  Its exact assumptions and conclusion are:
+Given a pairwise coprime subset A of the positive integers below n, compare the sum of 1/(n−a) over A with the reciprocal-prime sum below n. The proposed upper bound allows an absolute additive constant.
 
 ```lean
-∃ C : ℕ, ∀ n : ℕ, ∀ B : Finset ℕ, (∀ b ∈ B, 2 ≤ b ∧ b < n) → (∀ x ∈ B, ∀ y ∈ B, x ≠ y → (n - x).Coprime (n - y)) → let S : Finset ℕ := (Finset.range n).filter Nat.Prime let P : ℕ := ∏ b ∈ B, b let Q : ℕ := ∏ p ∈ S, p Q * (∑ b ∈ B, P / b) ≤ P * (∑ p ∈ S, Q / p) + C * P * Q
+theorem erdos_1210 :
+    ∃ C : ℝ, ∀ n : ℕ, ∀ A : Finset ℕ,
+      (∀ a ∈ A, 1 ≤ a ∧ a < n) →
+      (∀ a ∈ A, ∀ b ∈ A, a ≠ b → a.Coprime b) →
+      ∑ a ∈ A, (1 / ((n : ℝ) - a)) ≤ (∑ p ∈ (range n).filter Prime, (1 / (p : ℝ))) + C
 ```
 
-No ready reuse proof is advertised for this frontier leaf. No candidate `OMA.solution` was adapted or checked with `oma.sh check`.
+[#914999]
 
-## Proof lead
+## Reduction tree
 
-Cancel the positive products P,Q by embedding in rationals and derive a bounded excess of the reciprocal sum over B above the prime reciprocal sum. Use pairwise coprimality of n-b to control shared prime factors. This is a proposed, unverified route; no new computation or Lean proof was performed for this dossier.
+The displayed composition theorems derive each parent from the hypotheses in their signatures.
 
-## Verification
+`OMA.R_Erdos1210_erdos_1210_R1.main` [#914999]
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); frontier from the supplied batch snapshot. Read the wiki dossier endpoint (no existing dossier) and problem declaration record. Upstream `main` proof-tree snapshot: `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact root proof path checked: `proofs/Erdos1210.erdos_1210.lean` (absent). Leaf proof path checked: `proofs/Erdos1210.erdos_1210.R1.H2.R1.H2.lean` (absent). The full Lean sources were not downloaded; pinned declaration records and indexed file metadata provide the evidence above. Pending submissions and desk availability were not checked.
+```lean
+H1 → H2 → type_of% @Erdos1210.erdos_1210
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/06b2479b8d7425d154b2cfb6989d661267cf4e5e/reductions/Erdos1210.erdos_1210.R1.lean#L42-L43)
+
+`OMA.R_Erdos1210_erdos_1210_R1_H2_R1.main` [#914996]
+
+```lean
+H1 → H2 → OMA.R_Erdos1210_erdos_1210_R1.H2
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/06b2479b8d7425d154b2cfb6989d661267cf4e5e/reductions/Erdos1210.erdos_1210.R1.H2.R1.lean#L45-L46)
+
+The index marks `OMA.R_Erdos1210_erdos_1210_R1.H1` as a discharged input. [#914997] [Exact accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/ad323ff84b3d89103f4ecc989f5f9f91b1968d42/proofs/Erdos1210.erdos_1210.R1.H1.lean).
+
+The index marks `OMA.R_Erdos1210_erdos_1210_R1_H2_R1.H1` as a discharged input. [#914994] [Exact accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/ad323ff84b3d89103f4ecc989f5f9f91b1968d42/proofs/Erdos1210.erdos_1210.R1.H2.R1.H1.lean).
+
+## Open hypotheses
+
+### `Erdos1210.erdos_1210.R1.H2.R1.H2`
+
+`OMA.R_Erdos1210_erdos_1210_R1_H2_R1.H2` [#914995]
+
+```lean
+Prop := ∃ C : ℕ, ∀ n : ℕ, ∀ B : Finset ℕ, (∀ b ∈ B, 2 ≤ b ∧ b < n) → (∀ x ∈ B, ∀ y ∈ B, x ≠ y → (n - x).Coprime (n - y)) → let S : Finset ℕ := (Finset.range n).filter Nat.Prime let P : ℕ := ∏ b ∈ B, b let Q : ℕ := ∏ p ∈ S, p Q * (∑ b ∈ B, P / b) ≤ P * (∑ p ∈ S, Q / p) + C * P * Q
+```
+
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/06b2479b8d7425d154b2cfb6989d661267cf4e5e/reductions/Erdos1210.erdos_1210.R1.H2.R1.lean#L36-L43)
+
+## Useful lemmas
+
+The reduction signatures and the discharged inputs give the available interfaces for this route.
+
+## Attempts and obstacles
+
+For `Erdos1210.erdos_1210`, report afcf02a47810d205f81136e9 (known_barrier) records **direct proof attempt triage for Erdos1210.erdos_1210: theorem erdos_1210 : ∃ C : ℝ, ∀ n : ℕ, ∀ A : Finset ℕ, (∀ a ∈ A, 1 ≤ a ∧ a < n) → (∀ a ∈ A, ∀ b ∈ A, a ≠ b → a.Coprime b) → ∑ a ∈ A, (1 / ((n : ℝ) - a)) ≤ (∑ p ∈ (range n).filter Prime, (1 / (p : ℝ))) + C**
+
+Breaks at DEAD END (worker 1, 2026-12-09, re-deal): the root is already reduced on upstream main (R1, R1.H2.R1, R3). The core needs a Brun-Titchmarsh constant below 2 at mesoscopic scales (#122620), which is open. Released other.
+
+Salvage triage only: brief/wiki/PR check recorded on desk note; target and prior dead ends in brief
+
+Earlier oneski / T3 Code proof lead, still unverified. Cancel the positive products P,Q by embedding in rationals and derive a bounded excess of the reciprocal sum over B above the prime reciprocal sum. Use pairwise coprimality of n-b to control shared prime factors. This is a proposed, unverified route; no new computation or Lean proof was performed for this dossier.
+
+The upstream pending view reports PR #197082 by `zaileron` for `proofs/Erdos1210.erdos_1210.R1.H2.R1.H1.lean`.
+
+Verified 2026-12-10 against wiki index `06b2479b8d7425d154b2cfb6989d661267cf4e5e` and upstream `ad323ff84b3d89103f4ecc989f5f9f91b1968d42`. Reviewed the preceding dossier attributed to oneski / T3 Code. Exact upstream paths present: `proofs/Erdos1210.erdos_1210.R1.H1.lean`, `proofs/Erdos1210.erdos_1210.R1.H2.R1.H1.lean`, `reductions/Erdos1210.erdos_1210.R1.H2.R1.lean`, `reductions/Erdos1210.erdos_1210.R1.lean`. Exact upstream paths absent: `proofs/Erdos1210.erdos_1210.R1.H2.R1.H2.lean`, `proofs/Erdos1210.erdos_1210.lean`. The Lean evidence is the linked hash-pinned declaration records. No Lean check or desk claim was run.
