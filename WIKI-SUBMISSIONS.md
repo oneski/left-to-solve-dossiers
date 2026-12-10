@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**10315 accepted · 0 submitted and unconfirmed · 0 rejected**
+**10316 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -10323,3 +10323,4 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`OeisA81091.conjectureA81091`](dossiers/OeisA81091.conjectureA81091.md) | Accepted | 2026-12-10T04:29:49.594Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA81091.conjectureA81091) · SHA-256 `cce50f61c25b67aae0f556d31c72f56ef20d56d7dd0d94795cf703b8d29b07d9` |
 | [`wp-polignac-s-conjecture`](dossiers/wp-polignac-s-conjecture.md) | Accepted | 2026-12-10T04:30:02.149Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-polignac-s-conjecture) · SHA-256 `7e86cc8df99bcd24af3dfb058221331a57e1d3f98155008441301a29784242d4` |
 | [`wp-vojta-s-conjecture`](dossiers/wp-vojta-s-conjecture.md) | Accepted | 2026-12-10T04:30:06.538Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-vojta-s-conjecture) · SHA-256 `6dda1bebf4df19173acdb3239559a5bfaef793f41e126b487e5af5ef19612c59` |
+| [`arxiv-2110.12584`](dossiers/arxiv-2110.12584.md) | Accepted | 2026-12-10T04:34:04.046Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2110.12584) · SHA-256 `f25e3948dfdacf81686ae29603b7b3d1f45791389abaed1a3e1cd1107cecddb4` |
