@@ -1,37 +1,30 @@
-# X + Y sorting
+## Summary
 
-**Left to Solve ID** `wpc-x-plus-y-sorting`
-
-The problem asks for sorting all pairwise sums faster than quadratic times log n. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wpc-x-plus-y-sorting.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-x-plus-y-sorting)
-
-The indexed root statement is:
+**Left to Solve ID** `wpc-x-plus-y-sorting`. The problem asks for an asymptotically faster algorithm in the indexed machine model for sorting the sums of two sorted lists. [#1307326]
 
 ```lean
 ∃ (P : List Instr) (c : ℕ) (T : ℕ → ℕ), SortsXY P c T ∧ (fun n : ℕ => (T n : ℝ)) =o[Filter.atTop] (fun n : ℕ => (n : ℝ) ^ 2 * Real.log n)
 ```
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route reduces the root to the exact inputs below; every listed open input is still required. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wpc-x-plus-y-sorting.R1.lean)
+- `wpc-x-plus-y-sorting.R1` derives the root from `H1` [#1136991] and `H2` [#1136992]. [#1136993]
+- The accepted `OMA.solution` for `wpc-x-plus-y-sorting.R1.H1` in `proofs/wpc-x-plus-y-sorting.R1.H1.lean` has type `OMA.R_wpc_x_plus_y_sorting_R1.H1`. [#1136991] [#886611]
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wpc-x-plus-y-sorting.R1.H1.lean).
+## Open hypotheses
 
-The indexed accepted contributions are:
-
-- `wpc-x-plus-y-sorting.R1.H1` discharges `OMA.R_wpc_x_plus_y_sorting_R1.H1`. Its indexed conclusion is: Prop := ∀ (P : List Instr) (c : ℕ) (T : ℕ → ℕ), (∀ (n : ℕ) (X Y : Fin n → ℝ), Monotone X → Monotone Y → ∃ s : State, run P (c * (Nat.log 2 n + 1)) X Y (T n) (init n) = some s ∧ s.out.Perm (List.product (List.range n) (List.range n)) ∧ s.out.Pairwise (fun p q => readIn X p.1 + readIn Y p.2 ≤ readIn X q.1 + readIn Y q.2)) → ∃ (Q : List Instr) (c' A B D : ℕ), SortsXY Q c' (fun n => A * n ^ 2 + B * T n + D). [Accepted declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wpc-x-plus-y-sorting.R1.H1.lean#L2384-L2485)
-
-## Remaining Lean goal
-
-- `wpc-x-plus-y-sorting.R1.H2` · [Lean declaration 1024473](https://wiki.lefttosolve.com/api/decl/1024473).
+- `wpc-x-plus-y-sorting.R1.H2` [#1136992]
 
 ```lean
 ∃ (P : List Instr) (c : ℕ) (T : ℕ → ℕ), (∀ (n : ℕ) (X Y : Fin n → ℝ), Monotone X → Monotone Y → ∃ s : State, run P (c * (Nat.log 2 n + 1)) X Y (T n) (init n) = some s ∧ s.out.Perm (List.product (List.range n) (List.range n)) ∧ s.out.Pairwise (fun p q => readIn X p.1 + readIn Y p.2 ≤ readIn X q.1 + readIn Y q.2)) ∧ (fun n : ℕ => (T n : ℝ)) =o[Filter.atTop] (fun n : ℕ => (n : ℝ) ^ 2 * Real.log n)
 ```
 
-## Proof lead
+## Useful lemmas
 
-Formalize a comparison schedule exploiting monotonicity of X and Y, then compile it into the exact Instr and State machine. Bound both instruction count T n and the c*(log₂ n+1) resource parameter; an O(n² log n) merge procedure does not give the required little-o bound. This is an unverified research lead.
+Represent the merge of the monotone rows as an explicit instruction sequence and prove the permutation and ordering invariants against the interpreter. The remaining issue is bounding the execution by T(n)=o(n² log n), including word-level access and output costs in the exact instruction model. This is a proposed proof route. [#1136992]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wpc-x-plus-y-sorting.lean`, `proofs/wpc-x-plus-y-sorting.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths in the cached upstream tree, not a fresh checkout build. Full reduction sources were not downloaded; the linked pinned declaration records are the statement evidence. No reuse proof was proposed or checked with `oma.sh check`. No computation was performed or Lean-checked. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/wpc-x-plus-y-sorting)
+- Report `8fd642fd384b7a6bb3e06f73` on `wpc-x-plus-y-sorting`: The machine-model audit checked word truncation and load/store behavior and found no shortcut. The unresolved requirement is the subquadratic-logarithmic time bound with correct output under that model. [#1136992]
+
+Checked 2026-12-10 against wiki index `cfa750bce968b6cda228a86a84b8e414d77839a1` and upstream main `bf6001ed4897f9780f831c32e28784894ec10787`. Compared the hash-verified tracked sources and checked these absent proof paths: `proofs/wpc-x-plus-y-sorting.lean`, `proofs/wpc-x-plus-y-sorting.R1.H2.lean`. No independent Lean build was run.
