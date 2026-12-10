@@ -2,38 +2,48 @@
 
 **Left to Solve ID** `Erdos470.erdos_470.parts.ii`
 
-Are there infinitely many primitive weird numbers?
+## Summary
+
+The target asserts that there are infinitely many primitive weird numbers.
 
 [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/470.lean#L51) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos470.erdos_470.parts.ii)
 
-## Reduction and accepted work
+```lean
+theorem erdos_470.parts.ii : Set.Infinite PrimitiveWeird
+```
 
-The batch frontier selects the following reduction route (each reduction is conditional on its hypotheses):
+## Reduction tree
 
-- [`Erdos470.erdos_470.parts.ii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos470.erdos_470.parts.ii.R1.lean): `H1 → H2 → type_of% @Erdos470.erdos_470.parts.ii`.
-- [`Erdos470.erdos_470.parts.ii.R1.H2.R3`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean): `H1 → H2 → OMA.R_Erdos470_erdos_470_parts_ii_R1.H2`.
+The displayed leaf is an eventual bound for consecutive primes p and q, requiring 6(q−p)(q−p−2) ≤ p in natural-number arithmetic.
 
-Accepted sibling proof files on this route:
+- `Erdos470.erdos_470.parts.ii.R1` uses `H1 → H2 → type_of% @Erdos470.erdos_470.parts.ii`. [#1002827] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos470.erdos_470.parts.ii.R1.lean#L43-L56)
+- `Erdos470.erdos_470.parts.ii.R1.H2.R3` uses `H1 → H2 → OMA.R_Erdos470_erdos_470_parts_ii_R1.H2`. [#1002816] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean#L88-L153)
 
-- [`Erdos470.erdos_470.parts.ii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos470.erdos_470.parts.ii.R1.H1.lean) discharges this sibling obligation: `Prop := ∀ k a b : ℕ, b + 3 < a → a * (a + b) < 2 ^ (k + 2) → (2 ^ (k + 2) - a).Prime → (2 ^ (k + 2) + b).Prime → Erdos470.PrimitiveWeird (2 ^ k * (2 ^ (k + 2) - a) * (2 ^ (k + 2) + b))`.
-- [`Erdos470.erdos_470.parts.ii.R1.H2.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos470.erdos_470.parts.ii.R1.H2.R3.H2.lean) discharges this sibling obligation: `Prop := ∀ B : ℕ, ∃ j K : ℕ, B ≤ j ∧ Even K ∧ 6 * K^2 + 6*K + 2 ≤ 4^j ∧ 4^j ≤ 6*K*(K+2)`.
+## Open hypotheses
 
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/909185)
-
-Open leaf: [`Erdos470.erdos_470.parts.ii.R1.H2.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean#L35-L37), declaration `OMA.R_Erdos470_erdos_470_parts_ii_R1_H2_R3.H1`. Its exact assumptions and conclusion are:
+- `Erdos470.erdos_470.parts.ii.R1.H2.R3.H1` is open. [#1002813] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean#L35-L37)
 
 ```lean
 ∃ M : ℕ, ∀ p q : ℕ, p.Prime → q.Prime → M ≤ p → p < q → (∀ r : ℕ, p < r → r < q → ¬ r.Prime) → 6 * (q-p) * (q-p-2) ≤ p
 ```
 
-The batch reports no ready reuse proof for this leaf. No adapted `OMA.solution` was downloaded or checked, and no namespace or sibling-goal equivalence is asserted.
+## Useful lemmas
 
-## Proof lead
+- [Accepted proof of `Erdos470.erdos_470.parts.ii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos470.erdos_470.parts.ii.R1.H1.lean) establishes `OMA.R_Erdos470_erdos_470_parts_ii_R1.H1`.
+- [Accepted proof of `Erdos470.erdos_470.parts.ii.R1.H2.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos470.erdos_470.parts.ii.R1.H2.R3.H2.lean) establishes `OMA.R_Erdos470_erdos_470_parts_ii_R1_H2_R3.H2`.
 
-First establish an eventual consecutive-prime gap bound strong enough to imply 6g(g−2) ≤ p. This requires essentially a square-root-scale uniform bound; do not infer it from weaker known prime-gap estimates. The gap bound is the substantive unverified step. This is a proposed route; no new computation or Lean check was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+Reports on the parent step identify the need for square-root-scale prime gap control around sparse dyadic points. The cited larger error bounds and almost-all estimates do not provide that exact uniform ingredient.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The wiki dossier endpoint returned no dossier, and the shared local destination was absent before writing. Upstream `main` proof-tree snapshot: `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked: `proofs/Erdos470.erdos_470.parts.ii.lean`, `proofs/Erdos470.erdos_470.parts.ii.R1.H2.R3.H1.lean`. All were absent in that snapshot. The problem record and batch frontier supply the declaration evidence; full Lean sources were not compiled. The problem response is paginated; the linked exact leaf declaration is the fallback for omitted source context. Pending submissions and live desk availability were not checked. No claim or submission was made.
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos470.erdos_470.parts.ii)
+
+### Proof lead
+
+For R1.H2.R3.H1, formalize the elementary implication from an eventual bound 6(q−p)² ≤ p for consecutive primes to the required inequality. The latter uses a slightly weaker quadratic condition, so the choice of a number-theoretic input still matters. The needed eventual gap bound is unproved here.
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:15:37.876Z include `proofs/Erdos470.erdos_470.parts.ii.R1.H2.R3.H1.lean` `proofs/Erdos470.erdos_470.parts.ii.lean`. No new Lean proof or computation was run.
+
+At resubmission, the wiki index was `df2f84311089e48341b6b83fdcdb3197eba3479e`. The displayed frontier and cited declaration identities and statuses were rechecked against that revision. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.

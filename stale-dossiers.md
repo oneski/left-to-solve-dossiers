@@ -12,24 +12,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 470 — odd weird 10 pow 21
 
-### [Green14.W_3_15](https://wiki.lefttosolve.com/api/task/Green14.W_3_15)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 14 — W 3 15
-
-### [RamseyNumbers.ramsey_number_four_five](https://wiki.lefttosolve.com/api/task/RamseyNumbers.ramsey_number_four_five)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ramsey numbers — ramsey number four five
-
-### [WeierstrassCurve.Affine.NumberField.weakBSD](https://wiki.lefttosolve.com/api/task/WeierstrassCurve.Affine.NumberField.weakBSD)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD
-
 ### [Erdos19.erdos_19](https://wiki.lefttosolve.com/api/task/Erdos19.erdos_19)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -54,24 +36,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The even case (Bryant–Horsley–Pettersson 2014).
 
-### [Erdos687.erdos_687.variants.maier_pomerance](https://wiki.lefttosolve.com/api/task/Erdos687.erdos_687.variants.maier_pomerance)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 687 — maier pomerance
-
-### [Erdos151.erdos_151.variants.cliqueFree_four](https://wiki.lefttosolve.com/api/task/Erdos151.erdos_151.variants.cliqueFree_four)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 151 — cliqueFree four
-
-### [PoincareConjecture.poincare_conjecture](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture
-
 ### [Erdos128.erdos_128](https://wiki.lefttosolve.com/api/task/Erdos128.erdos_128)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -90,29 +54,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 132
 
-### [Arxiv.1601.03081.crystals_components_unique](https://wiki.lefttosolve.com/api/task/Arxiv.1601.03081.crystals_components_unique)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Unique Crystal Components
-
-### [Green14.W_3_19](https://wiki.lefttosolve.com/api/task/Green14.W_3_19)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 14 — W 3 19
-
 ### [Erdos827.erdos_827.variants.n_five_le](https://wiki.lefttosolve.com/api/task/Erdos827.erdos_827.variants.n_five_le)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 827 — n five le
-
-### [OeisA245212.conjecture](https://wiki.lefttosolve.com/api/task/OeisA245212.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Difference between $n \tau(n)$ and $\sum_{d \mid n, d < n} d \tau(d)$
 
 ### [OeisA247824.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA247824.conjecture_2)
 
@@ -126,24 +72,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1029
 
-### [Erdos1082.erdos_1082.parts.i](https://wiki.lefttosolve.com/api/task/Erdos1082.erdos_1082.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1082 — i
-
-### [Erdos713.erdos_713.parts.i](https://wiki.lefttosolve.com/api/task/Erdos713.erdos_713.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 713 — i
-
-### [PoincareConjecture.poincare_conjecture.variants.dimension_ge_five](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.dimension_ge_five)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture — dimension ge five
-
 ### [Arxiv.2610.08796.exists_isPolyTime_bayesNash](https://wiki.lefttosolve.com/api/task/Arxiv.2610.08796.exists_isPolyTime_bayesNash)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -156,35 +84,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 30
 
-### [ComplexityTheory.P_ne_NP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.P_ne_NP)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: P ≠ NP
-
 ### [OeisA63880.mod_216_of_a](https://wiki.lefttosolve.com/api/task/OeisA63880.mod_216_of_a)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Conjectures associated with A063880 — mod 216 of a
-
-### [Erdos287.erdos_287.variants.prime_conjecture](https://wiki.lefttosolve.com/api/task/Erdos287.erdos_287.variants.prime_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 287 — prime conjecture
-
-### [Erdos366.erdos_366.variants.weaker](https://wiki.lefttosolve.com/api/task/Erdos366.erdos_366.variants.weaker)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 366 — weaker
-
-### [Erdos89.erdos_89](https://wiki.lefttosolve.com/api/task/Erdos89.erdos_89)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 89
 
 ### [Erdos13.erdos_13.variants.general](https://wiki.lefttosolve.com/api/task/Erdos13.erdos_13.variants.general)
 
@@ -192,23 +96,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 13 — general
 
-### [Erdos151.erdos_151](https://wiki.lefttosolve.com/api/task/Erdos151.erdos_151)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 151
-
 ### [OeisA287616.conjecture](https://wiki.lefttosolve.com/api/task/OeisA287616.conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Zhi-Wei Sun's Conjecture (A287616)
-
-### [wp-1-factorization-conjecture](https://wiki.lefttosolve.com/api/task/wp-1-factorization-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 1-factorization conjecture
 
 ### [Arxiv.2607.06396.alon_tarsi_short_cycle_cover](https://wiki.lefttosolve.com/api/task/Arxiv.2607.06396.alon_tarsi_short_cycle_cover)
 
@@ -216,53 +108,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Conjecture 4 (Alon-Tarsi, 1985), simple-graph specialization.
 
-### [Erdos1160.erdos_1160](https://wiki.lefttosolve.com/api/task/Erdos1160.erdos_1160)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1160
-
-### [GoldbachConjecture.goldbach](https://wiki.lefttosolve.com/api/task/GoldbachConjecture.goldbach)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Goldbach's conjecture
-
-### [oeis-a217157](https://wiki.lefttosolve.com/api/task/oeis-a217157)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A217157: least k such that the decimal expansion of n^k contains two consecutive identical digits
-
-### [opg-refuting-random-3sat-instances-on-o-n-clauses-weak-form](https://wiki.lefttosolve.com/api/task/opg-refuting-random-3sat-instances-on-o-n-clauses-weak-form)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Refuting random 3SAT-instances on O(n) clauses (weak form)
-
-### [arxiv-1811.10503](https://wiki.lefttosolve.com/api/task/arxiv-1811.10503)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sun's conjecture on distinct powers a₁, a₂², …, aₙⁿ
-
 ### [Green14.W_3_16](https://wiki.lefttosolve.com/api/task/Green14.W_3_16)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ben Green's Open Problem 14 — W 3 16
-
-### [Erdos470.erdos_470.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos470.erdos_470.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 470 — ii
-
-### [Erdos7.erdos_7](https://wiki.lefttosolve.com/api/task/Erdos7.erdos_7)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 7
 
 ### [Hilbert5.hilbert_fifth_problem](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_fifth_problem)
 

@@ -2,40 +2,51 @@
 
 **Left to Solve ID** `Erdos287.erdos_287.variants.prime_conjecture`
 
-For every sufficiently large N, find a prime p between N and 2N such that (p+1)/2 is also prime.
+## Summary
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos287.erdos_287.variants.prime_conjecture) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos287.erdos_287.variants.prime_conjecture).
+The conjecture asks for a prime p in every sufficiently large interval [N,2N] with (p+1)/2 also prime.
 
-## Reduction and accepted work
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/287.lean#L92) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos287.erdos_287.variants.prime_conjecture)
 
-- [Erdos287.erdos_287.variants.prime_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos287.erdos_287.variants.prime_conjecture.R1.lean): conditional reduction; H1 → H2 → type_of% @Erdos287.erdos_287.variants.prime_conjecture.
-- [Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.lean): conditional reduction; H1 → H2 → H3 → OMA.R_Erdos287_erdos_287_variants_prime_conjecture_R1.H2.
-- [Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H2.R1.lean): Cleared-Denominator Upper-Half Prime-Sum Reduction of Erdős Problem 287 (`R1.H2.R1.H2.R1`).
-- [Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.lean): conditional reduction; H1 → H2 → OMA.R_Erdos287_erdos_287_variants_prime_conjecture_R1_H2_R1.H3.
-- [proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H1.lean) supplies `Erdos287.erdos_287.variants.prime_conjecture.R1.H1`. Indexed contribution: Abel summation compared directly with the continuous density..
-- [proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H1.lean) supplies `Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H1`. This is an accepted proof of that node.
-- [proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H2.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H2.R1.H1.lean) supplies `Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H2.R1.H1`. This is an accepted proof of that node.
-- [proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H2.R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H2.R1.H2.lean) supplies `Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H2.R1.H2`. This is an accepted proof of that node.
-- [proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.H1.lean) supplies `Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.H1`. This is an accepted proof of that node.
+```lean
+theorem erdos_287.variants.prime_conjecture :
+    ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N →
+      ∃ p : ℕ, Nat.Prime p ∧ N ≤ p ∧ p ≤ 2 * N ∧ Nat.Prime ((p + 1) / 2)
+```
 
-These reductions prove implications from their hypotheses; they do not establish the remaining leaf. The frontier selects this route rather than asserting that every alternative route is closed.
+## Reduction tree
 
-## Remaining Lean goal
+The selected leaf is an eventual lower bound N/3 on the log-weighted count of prime pairs with p+1=2q, under the exact finite interval restrictions for p and q.
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/898602)
+- `Erdos287.erdos_287.variants.prime_conjecture.R1` uses `H1 → H2 → type_of% @Erdos287.erdos_287.variants.prime_conjecture`. [#991520] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos287.erdos_287.variants.prime_conjecture.R1.lean#L87-L127)
+- `Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1` uses `H1 → H2 → H3 → OMA.R_Erdos287_erdos_287_variants_prime_conjecture_R1.H2`. [#991505] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.lean#L130-L157)
+- `Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1` uses `H1 → H2 → OMA.R_Erdos287_erdos_287_variants_prime_conjecture_R1_H2_R1.H3`. [#991490] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.lean#L49-L56)
 
-`Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.H2` — [exact declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.lean#L24-L28).
+## Open hypotheses
+
+- `Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.H2` is open. [#991488] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.lean#L24-L28)
 
 ```lean
 ∀ᶠ N : ℕ in atTop, (N : ℝ) / 3 ≤ ∑ p ∈ (Finset.Icc N (2 * N)).filter Nat.Prime, ∑ q ∈ (Finset.Icc 1 N).filter Nat.Prime, if p + 1 = 2 * q then Real.log p * Real.log q else 0
 ```
 
-The displayed quantifiers and side conditions are part of the target. No adapted reuse proof is proposed or checked here; `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+- [Accepted proof of `Erdos287.erdos_287.variants.prime_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H1.lean) establishes `OMA.R_Erdos287_erdos_287_variants_prime_conjecture_R1.H1`.
+- [Accepted proof of `Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H1.lean) establishes `OMA.R_Erdos287_erdos_287_variants_prime_conjecture_R1_H2_R1.H1`.
+- [Accepted proof of `Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H2.lean) establishes `OMA.R_Erdos287_erdos_287_variants_prime_conjecture_R1_H2_R1.H2`.
+- [Accepted proof of `Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.H1.lean) establishes `OMA.R_Erdos287_erdos_287_variants_prime_conjecture_R1_H2_R1_H3_R1.H1`.
 
-First isolate the weighted Sophie-Germain-type correlation `p+1=2*q` in the exact dyadic intervals. An eventual lower bound of size `N/3` is the substantive analytic input; a prime number theorem for either individual sum does not establish this correlation. Formalize the indicator-to-single-sum identity first, then seek a source proving this exact lower bound. This route remains conditional.
+## Attempts and obstacles
 
-## Verification
+The queried exact histories contained no failure report for this weighted lower bound.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Queried both the wiki dossier and problem records through the shared rate-limited fetcher; no existing wiki or local dossier was found when writing. Compared the supplied upstream `main` proof tree at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: `proofs/Erdos287.erdos_287.variants.prime_conjecture.lean`, `proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.H2.lean` are absent. The pinned wiki declarations and indexed file records, rather than downloaded full Lean sources, support the route above. The tree comparison establishes file absence at that revision, not pending-submission availability. No desk or pending-submission check was made. No computation or Lean proof was executed.
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos287.erdos_287.variants.prime_conjecture)
+
+### Proof lead
+
+Translate the equality test into a single reduced prime-pair sum indexed by q. A sufficient analytic input must produce a pointwise lower bound for that exact pair of linear forms and its cutoffs, with both prime restrictions retained.
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:30:56.938Z include `proofs/Erdos287.erdos_287.variants.prime_conjecture.R1.H2.R1.H3.R1.H2.lean` `proofs/Erdos287.erdos_287.variants.prime_conjecture.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.

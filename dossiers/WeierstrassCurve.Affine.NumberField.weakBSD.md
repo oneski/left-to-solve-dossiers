@@ -1,91 +1,55 @@
-# The Birch and Swinnerton-Dyer (BSD) Conjecture — Weak BSD
+# The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD
 
 **Left to Solve ID** `WeierstrassCurve.Affine.NumberField.weakBSD`
 
-## Statement
+## Summary
 
-The **weak Birch and Swinnerton-Dyer conjecture** states that for an elliptic curve $E$ over a number field $K$, the rank of $E(K)$ equals the order of vanishing of the $L$-function $\lambda_E(s)$ at $s=1$. Specifically, if we define:
-- $\lambda_E(1) = \frac{L'(E/K, 1)}{\Omega_{E/K}}$ as the analytic rank
-- $I(E/K)[2]$ and $S^\infty_2(E/K)$ as the 2-primary torsion and Selmer groups
+The weak Birch and Swinnerton-Dyer statement equates the analytic order of vanishing at 1 with the Mordell–Weil rank for the elliptic curve.
 
-Then: $\operatorname{rank} E(K) = \operatorname{ord}_{s=1} \lambda_E(1)$ [Link: Full Lean statement](https://github.com/lefttosolve2/FormalConjectures/blob/main/Millennium/BSD.lean#L91), [Wiki page](https://wiki.lefttosolve.com/problem/WeierstrassCurve.Affine.NumberField.weakBSD)
-
-## Reduction and accepted work
-
-The problem is reduced through the following chain:
-- **R1**: Weak BSD statement as a theorem over number fields
-- **H2.R2**: 2-primary torsion finiteness reformulation of $\operatorname{Ш}(E/K)[2^\infty]$ stabilization
-- **H3.R2**: Analytic rank via Tate–Shafarevich group control
-- **H4.R1**: Descent equations solvability (Weil descent, 2-descent)
-
-The reduction hierarchy shows:
-```
-R1 (weak BSD: rank = analytic rank)
-├── H2.R2 (torsion finiteness → stabilizes)
-│   ├── R3.50 (2-torsion finiteness over number fields)
-│   └── R4.75 (finite 2-primary component of Ш)
-├── H3.R2 (analytic rank ↔ Tate–Shafarevich size)
-└── H4.R1 (descent equations → has principal divisor)
-```
-
-The most active area is **R2** (torsion finiteness), which reformulates the BSD conjecture in terms of:
-- 2-primary torsion points stabilizing over extensions
-- Finite 2-part of the Tate–Shafarevich group $\operatorname{Ш}(E/K)[2^\infty]$
-
-[Link: Full Lean statement](https://github.com/lefttosolve2/FormalConjectures/blob/main/Millennium/BSD.lean)
-
-## Remaining Lean goal
-
-The open leaf is **WeierstrassCurve.Affine.NumberField.weakBSD.R1**:
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/BSD.lean#L91) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/WeierstrassCurve.Affine.NumberField.weakBSD)
 
 ```lean
 theorem weakBSD [E.IsElliptic] : WeakBSD E
 ```
 
-**Summary of assumptions and conclusion:**
-- Assumption: $E$ is an elliptic curve over a number field $K$.
-- Conclusion: $\operatorname{rank} E(K) = \operatorname{ord}_{s=1} L(E/K, s)$
+## Reduction tree
 
-The main reduction path shows that weak BSD is equivalent to several statements about:
-1. The finiteness of 2-primary torsion in the Tate–Shafarevich group over extensions.
-2. The control of analytic rank via algebraic rank (via descent equations).
-3. Solvability of descent equations implying principal divisors exist.
+The remaining leaves ask for finiteness of the 2-primary Tate–Shafarevich subgroup and an analytic continuation and order formula with the displayed correction term.
 
-**Critical open declarations:**
-- **R_Erdos107_erdos_107_R1.H2**: $f(n) \ge 2^{n-2} + 1$ — proven (lower bound).
-- **R_Erdos107_erdos_107_R1_H1_R1.H2**: Finite, coordinate-free search on parity tests.
+- `WeierstrassCurve.Affine.NumberField.weakBSD.R1` uses `H1 → H2 → H3 → type_of% @WeierstrassCurve.Affine.NumberField.weakBSD`. [#1048454] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/WeierstrassCurve.Affine.NumberField.weakBSD.R1.lean#L1298-L1336)
+- `WeierstrassCurve.Affine.NumberField.weakBSD.R1.H2.R2` uses `H1 → H2 → OMA.R_WeierstrassCurve_Affine_NumberField_weakBSD_R1.H2`. [#1048314] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H2.R2.lean#L33-L34)
+- `WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2` uses `H1 → H2 → H3 → OMA.R_WeierstrassCurve_Affine_NumberField_weakBSD_R1.H3`. [#1048377] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.lean#L163-L185)
 
-**Gap:** The proofs within these reductions may be incomplete. Some nodes show `title: null`, suggesting missing lemmas or unverified claims.
+## Open hypotheses
 
-[Link: Full Lean statement](https://github.com/lefttosolve2/FormalConjectures/blob/main/Millennium/BSD.lean)
+- `WeierstrassCurve.Affine.NumberField.weakBSD.R1.H2.R2.H2` is open. [#1048313] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H2.R2.lean#L28-L31)
 
-## Proof lead
+```lean
+∀ (K : Type) [Field K] [NumberField K] [DecidableEq K] (E : WeierstrassCurve.Affine K) [E.IsElliptic], Finite {x : E.tateShafarevich // ∃ n : ℕ, (2 ^ n : ℕ) • x = 0}
+```
+- `WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.H3` is open. [#1048376] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.lean#L154-L161)
 
-**Primary task:** Prove weak BSD via the 2-primary descent and Tate–Shafarevich control path.
+```lean
+∀ (K : Type) [Field K] [NumberField K] [DecidableEq K] (E : WeierstrassCurve.Affine K) [E.IsElliptic], let V := {x : E.tateShafarevich // (2 : ℕ) • x = 0 ∧ ∀ j : ℕ, ∃ y : E.tateShafarevich, (2 ^ j : ℕ) • y = x} ∃ L : ℂ → ℂ, HasseWeil.HasMeromorphicContinuation E L ∧ meromorphicOrderAt L 1 = ((Module.finrank ℤ E.Point + Nat.log 2 (Nat.card V) : ℕ) : WithTop ℤ)
+```
 
-### Approach through R2:
+## Useful lemmas
 
-**Step 1: Verify torsion finiteness (R2.R3)**
-- The reduction **R_Erdos107_erdos_107_R1_H1_R1.H2** (declaration ID 904763) involves a finite search on parity tests.
-- Formalize the "packet" and "even" conditions that characterize valid descent configurations.
-- Use computational verification for small fields to confirm the search is bounded.
+- [Accepted proof of `WeierstrassCurve.Affine.NumberField.weakBSD.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H1.lean) establishes `OMA.R_WeierstrassCurve_Affine_NumberField_weakBSD_R1.H1`.
+- [Accepted proof of `WeierstrassCurve.Affine.NumberField.weakBSD.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H2.R2.H1.lean) establishes `OMA.R_WeierstrassCurve_Affine_NumberField_weakBSD_R1_H2_R2.H1`.
+- [Accepted proof of `WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.H1.lean) establishes `OMA.R_WeierstrassCurve_Affine_NumberField_weakBSD_R1_H3_R2.H1`.
+- [Accepted proof of `WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.H2.lean) establishes `OMA.R_WeierstrassCurve_Affine_NumberField_weakBSD_R1_H3_R2.H2`.
 
-**Step 2: Control Tate–Shafarevich group (R2.R4)**
-- Show that if torsion stabilizes over extensions, then $\operatorname{Ш}(E/K)$ is finite.
-- This requires proving that $L'(E/K, 1) \neq 0$ implies finiteness of the Selmer group.
+## Attempts and obstacles
 
-**Step 3: Descent equations (R2.R5)**
-- Use Weil's descent to relate points on $E(K)$ to solutions of quadratic/congruence equations.
-- Principal divisor solvability follows from non-trivial kernel elements.
+The root reports describe accepted algebraic reductions and identify the remaining arithmetic and analytic assertions as open.
 
-**Next concrete step:**
-1. **Run `oma.sh check`** on all reduction files for WeierstrassCurve.Affine.NumberField.weakBSD to identify which claims are complete vs. need filling.
-2. **Verify R_Erdos107_erdos_107_R1_H1_R1.H2**: The "finite, coordinate-free search" requires only ten anchored parity tests on Fin 17 → Bool configurations. Verify this is computationally tractable.
-3. **Formalize torsion–rank connection**: Prove that stabilizing torsion over $\mathbb{Q}(\mu_{2^\infty})$ implies the Tate–Shafarevich group has finite 2-primary component.
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=WeierstrassCurve.Affine.NumberField.weakBSD)
 
-**Verification strategy:**
-- Cross-reference with [Koblitz's 1978 thesis](https://www.math.harvard.edu/~mlev/theses/ks78.pdf) and *Casselman, Hida, Rubin* work on BSD over number fields.
-- Verify the reduction matches the formalization in [FormalConjectures/Millennium/BSD.lean](https://github.com/lefttosolve2/FormalConjectures/blob/main/Millennium/BSD.lean#L91-L95).
-- Test with explicit elliptic curves (e.g., $E: y^2 = x^3 - x$ over $\mathbb{Q}$) to ensure the reduction produces valid instances.
+### Proof lead
 
-[Link: Full Lean statement](https://github.com/lefttosolve2/FormalConjectures/blob/main/Millennium/BSD.lean)
+For the first leaf, isolate the bounded-exponent statement for the entire 2-primary subgroup and combine it with a finite-level result if one is available. For the analytic leaf, identify the divisible 2-primary subgroup V precisely and match its correction term together with the meromorphic continuation hypothesis.
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:30:56.938Z include `proofs/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H2.R2.H2.lean` `proofs/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.H3.lean` `proofs/WeierstrassCurve.Affine.NumberField.weakBSD.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.

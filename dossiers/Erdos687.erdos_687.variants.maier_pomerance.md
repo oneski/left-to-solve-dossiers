@@ -2,38 +2,48 @@
 
 **Left to Solve ID** `Erdos687.erdos_687.variants.maier_pomerance`
 
-Maier and Pomerance [MaPo90] conjectured that $Y(x) \ll x(\log x)^{2+o(1)}$ (in this form it is
-stated in [FGKMT18]).
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos687.erdos_687.variants.maier_pomerance) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/687.lean#L219).
+The conjecture bounds the covering function `Y(x)` by a constant times `x (log x)^(2+ε)` for every positive `ε`.
 
-## Reduction and accepted work
-
-- [Erdos687.erdos_687.variants.maier_pomerance.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.lean) — Splitting the Maier–Pomerance bound for Jacobsthal's function. Its checked implication is `H1 → H2 → type_of% @Erdos687.erdos_687.variants.maier_pomerance`; it composes hypotheses and is not a proof of the open input.
-- Accepted sibling [Erdos687.erdos_687.variants.maier_pomerance.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos687.erdos_687.variants.maier_pomerance.R1.H2.lean): Analytic comparison: any fixed power of `log log x` is eventually dominated
-by an arbitrary fixed extra power of `log x`.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/915822)
-
-**`Erdos687.erdos_687.variants.maier_pomerance.R1.H1`** — [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.lean#L18-L21) (`OMA.R_Erdos687_erdos_687_variants_maier_pomerance_R1.H1`).
-
-A stronger arithmetic estimate: `Y` is bounded by `x log² x (log log x)^C`
-for some fixed nonnegative real exponent `C`.
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/687.lean#L219) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos687.erdos_687.variants.maier_pomerance)
 
 ```lean
-∃ C : ℝ, 0 ≤ C ∧ (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop] (fun x : ℕ ↦ (x : ℝ) * Real.log x ^ (2 : ℝ) * Real.log (Real.log x) ^ C)
+theorem erdos_687.variants.maier_pomerance :
+    ∀ ε > (0 : ℝ), (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop]
+      (fun x : ℕ ↦ (x : ℝ) * Real.log x ^ (2 + ε))
 ```
 
-The supplied frontier reports no ready reuse proof for this leaf. No adapted `OMA.solution` was proposed or downloaded, and `oma.sh check` was not run.
+## Reduction tree
 
-## Proof lead
+The accepted first input transfers the integer estimates to the real asymptotic formulation. The open second input asks for a family of eventual moment bounds in terms of `Nat.log 2`.
 
-Formalize the stronger uniform Jacobsthal bound with a fixed log-log exponent C; the accepted analytic comparison only absorbs that exponent into log(x)^ε. A sieve bound with an exponent depending on x will not suffice. This arithmetic estimate is unverified and should not be inferred from the conjecture's name. This is a proposed route, not a verified proof or a checked published-result match.
+- `Erdos687.erdos_687.variants.maier_pomerance.R3` uses `H1 → H2 → type_of% @Erdos687.erdos_687.variants.maier_pomerance`. [#1012468] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos687.erdos_687.variants.maier_pomerance.R3.lean#L31-L32)
 
-## Verification
+## Open hypotheses
 
-Checked 2026-12-07. Wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); formal-conjectures source revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The wiki dossier endpoint returned no dossier; no local dossier existed when this file was created. Used the shared throttled `get.py` for dossier and problem records.
+- `Erdos687.erdos_687.variants.maier_pomerance.R3.H2` is open. [#1012467] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos687.erdos_687.variants.maier_pomerance.R3.lean#L27-L29)
 
-Upstream main snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact paths `proofs/Erdos687.erdos_687.variants.maier_pomerance.lean`, `proofs/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.lean` against the supplied proofs-tree listing; none was present. This is a path-presence check, not a source compilation or a pending-submission audit. Problem record returned 100 of 1157 declarations; pinned declaration records above are the evidence used where full Lean sources were not downloaded. Desk availability and pending submissions were not checked.
+```lean
+∀ k : ℕ, 0 < k → ∃ C N : ℕ, ∀ x : ℕ, N ≤ x → Erdos687.Y x ^ k ≤ C ^ k * x ^ k * Nat.log 2 x ^ (2 * k + 1)
+```
+
+## Useful lemmas
+
+- [Accepted proof of `Erdos687.erdos_687.variants.maier_pomerance.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos687.erdos_687.variants.maier_pomerance.R3.H1.lean) establishes `OMA.R_Erdos687_erdos_687_variants_maier_pomerance_R3.H1`.
+
+## Attempts and obstacles
+
+Root reports point to intermediate bounds along the R2 and R3 routes without supplying an exact discharge of R3.H2. A deep R2 report concerns Lean layout failures during file compression. Its target is on a different route.
+
+[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos687.erdos_687.variants.maier_pomerance)
+
+### Proof lead
+
+For `R3.H2`, prove the eventual inequality for each fixed positive integer `k`, with `C` and `N` allowed to depend on `k`. An equivalent starting target is an eventual bound with a coefficient `A` in place of `C^k`: choose `C ≥ max 1 A` and use `k > 0` to absorb `A`. The covering estimate that gives the exponent `2*k+1` remains open.
+
+### Verification
+
+Checked on 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:15:37.876Z include `proofs/Erdos687.erdos_687.variants.maier_pomerance.R3.H2.lean` `proofs/Erdos687.erdos_687.variants.maier_pomerance.lean`. No new Lean proof or computation was run.
+
+At resubmission, the wiki index was `df2f84311089e48341b6b83fdcdb3197eba3479e`. The displayed frontier and cited declaration identities and statuses were rechecked against that revision. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.
