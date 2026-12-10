@@ -2,28 +2,56 @@
 
 **Left to Solve ID** `arxiv-2411.07234`
 
-Study when ordinary mixing forces higher order mixing, through a finite observable with zero entropy rate. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-2411.07234.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2411.07234)
+## Summary
 
-## Reduction and accepted work
+Study when ordinary mixing forces higher order mixing, through a finite observable with zero entropy rate.
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2411.07234.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2411.07234.R1.H2.R1.lean) → [R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2411.07234.R1.H2.R1.H2.R1.lean)
+Formal target `OMA.S_arxiv_2411_07234.main`. [#1145658] [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/statements/arxiv-2411.07234.lean#L24-L37) [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2411.07234)
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2411.07234.R1.H1.lean), [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2411.07234.R1.H2.R1.H1.lean), [R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2411.07234.R1.H2.R1.H2.R1.H1.lean).
+## Reduction tree
 
-These accepted inputs discharge the following parts of the route:
+- `arxiv-2411.07234.R1` gives the conditional theorem `OMA.R_arxiv_2411_07234_R1.main`. [#1056235] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/arxiv-2411.07234.R1.lean#L99-L104)
 
-- [arxiv-2411.07234.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2411.07234.R1.H1.lean): Its accepted target is `∀ (X : Type) [MeasurableSpace X] (μ : Measure X) [IsProbabilityMeasure μ] (T : X ≃ᵐ X), MeasurePreserving T μ μ → (∀ s t : Set X, MeasurableSet s → MeasurableSet t → Tendsto (fun n : ℕ => μ (s ∩ (T^[n]) ⁻¹' t)) atTop (𝓝 (μ s*μ t))) → ∀ k, k < 3 → (∀ d : ℕ → Fin k → ℕ, (∀ r i j, i < j → d r i+r < d r j) → ∀ A : Fin k → Set X, (∀ i, MeasurableSet (A i)) → Tendsto (fun r => μ (⋂ i, (T^[d r i]) ⁻¹' A i)) atTop (𝓝 (∏ i, μ (A i))))`.
-- [arxiv-2411.07234.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2411.07234.R1.H2.R1.H1.lean): Backward conditional-expectation convergence paired with a bounded observable from the corresponding level. The tail uses relative completion inside the ambient measure space.
-- [arxiv-2411.07234.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2411.07234.R1.H2.R1.H2.R1.H1.lean): A finite-valued observable of the completed remote past has zero entropy rate.
+  - The accepted solution supplies the input `arxiv-2411.07234.R1.H1`. [#324291] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/arxiv-2411.07234.R1.H1.lean#L18-L58)
 
-## Remaining Lean goal
+  - The selected route reduces `arxiv-2411.07234.R1.H2` further. [#1056228]
 
-- `arxiv-2411.07234.R1.H2.R1.H2.R1.H2` · [Lean declaration 956669](https://wiki.lefttosolve.com/api/decl/956669). The long goal is linked in full via the declaration record; the frontier excerpt is not a complete Lean type.
+- `arxiv-2411.07234.R1.H2.R1` gives the conditional theorem `OMA.R_arxiv_2411_07234_R1_H2_R1.main`. [#1056226] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/arxiv-2411.07234.R1.H2.R1.lean#L357-L442)
 
-## Proof lead
+  - The accepted solution supplies the input `arxiv-2411.07234.R1.H2.R1.H1`. [#324307] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/arxiv-2411.07234.R1.H2.R1.H1.lean#L224-L226)
 
-Formalize a zero entropy factor correlation lemma: approximate the distinguished mean zero observable by its finite block process and use proper-subset mixing to remove every lower order term. The entropy assumption must control the remaining full correlation; the displayed frontier statement is truncated, so read the declaration before choosing the limit. This is an unverified research lead.
+  - The selected route reduces `arxiv-2411.07234.R1.H2.R1.H2` further. [#1056213]
 
-## Verification
+- `arxiv-2411.07234.R1.H2.R1.H2.R1` gives the conditional theorem `OMA.R_arxiv_2411_07234_R1_H2_R1_H2_R1.main`. [#1056188] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/arxiv-2411.07234.R1.H2.R1.H2.R1.lean#L194-L213)
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/arxiv-2411.07234.lean`, `proofs/arxiv-2411.07234.R1.H2.R1.H2.R1.H2.lean`. The checks cover the indexed declaration records and exact proof paths; full Lean sources were not compiled. No `oma.sh check`, computation, desk lease, or pending-submission check was performed. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2411.07234)
+  - The accepted solution supplies the input `arxiv-2411.07234.R1.H2.R1.H2.R1.H1`. [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/arxiv-2411.07234.R1.H2.R1.H2.R1.H1.lean#L1359)
+
+  - Input `arxiv-2411.07234.R1.H2.R1.H2.R1.H2` stays open on this route. [#1056180]
+
+## Open hypotheses
+
+- `arxiv-2411.07234.R1.H2.R1.H2.R1.H2` requests `OMA.R_arxiv_2411_07234_R1_H2_R1_H2_R1.H2`. [#1056180] [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/arxiv-2411.07234.R1.H2.R1.H2.R1.lean#L14-L14)
+
+```lean
+∀ (Ω I : Type) [MeasurableSpace Ω] [Fintype I] [DecidableEq I] (μ : Measure Ω) [IsProbabilityMeasure μ] (T : Ω ≃ᵐ Ω), MeasurePreserving T μ μ → (∀ s t : Set Ω, MeasurableSet s → MeasurableSet t → Tendsto (fun n : ℕ => μ (s ∩ (T^[n]) ⁻¹' t)) atTop (𝓝 (μ s * μ t))) → 3 ≤ Fintype.card I → ∀ d : ℕ → I → ℕ, (∀ J : Finset I, J ≠ Finset.univ → ∀ s : J → Set Ω, (∀ j, MeasurableSet (s j)) → Tendsto (fun r => μ (⋂ j : J, (T^[d r j]) ⁻¹' s j)) atTop (𝓝 (∏ j, μ (s j)))) → ∀ (A B : Type) [Fintype A] [Nonempty A] [MeasurableSpace A] [MeasurableSingletonClass A] [TopologicalSpace A] [DiscreteTopology A] [BorelSpace A] [Fintype B] [MeasurableSpace B] [MeasurableSingletonClass B] (a : Ω → A), Measurable a → ∀ (b : A → B) (v : B → ℝ), (∫ x, v (b (a x)) ∂μ) = 0 → Tendsto (fun n : ℕ => (∑ w : Fin n → B, let p := μ.real {x | (fun i : Fin n => b (a ((T^[i.val]) x))) = w}; -p * Real.log p) / n) atTop (𝓝 0) → ∀ (i : I) (f : I → A → ℝ), (∀ j z, |f j z| ≤ 1) → (∀ z, f i z = v (b z)) → Tendsto (fun r => ∫ x,
+```
+
+## Useful lemmas
+
+- The exact discharge of `arxiv-2411.07234.R1.H1` fixes one input of the conditional chain. [#324291] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/arxiv-2411.07234.R1.H1.lean#L18-L58)
+
+- The exact discharge of `arxiv-2411.07234.R1.H2.R1.H1` fixes one input of the conditional chain. [#324307] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/arxiv-2411.07234.R1.H2.R1.H1.lean#L224-L226)
+
+- The exact discharge of `arxiv-2411.07234.R1.H2.R1.H2.R1.H1` fixes one input of the conditional chain. [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/arxiv-2411.07234.R1.H2.R1.H2.R1.H1.lean#L1359)
+
+### Proof lead
+
+Unverified. Formalize a zero entropy factor correlation lemma: approximate the distinguished mean zero observable by its finite block process and use proper-subset mixing to remove every lower order term. The entropy assumption must control the remaining full correlation; the displayed frontier statement is truncated, so read the declaration before choosing the limit. This is an unverified research lead.
+
+## Attempts and obstacles
+
+The indexed failure queries returned no reports for the root or selected leaves.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `a278c3a6f51bc06190a84b9e6ea65183bf1d69de`. The tree comparison included the exact root and selected leaf proof paths. The linked Lean declarations are pinned.
