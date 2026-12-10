@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**917 dossiers to review.**
+**914 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -21,7 +21,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | accepted discharge unverified | 11 |
 | root now closed | 8 |
 | live declaration or brief changed | 4 |
-| disallowed source link | 3 |
 | prize exclusion | 2 |
 | upstream and index differ | 2 |
 | upstream source changed | 2 |
@@ -165,7 +164,6 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a005250`](dossiers/oeis-a005250.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a005250`](https://wiki.lefttosolve.com/api/failures?target=oeis-a005250) with Attempts and obstacles before retrying. |
 | [`oeis-a007377`](dossiers/oeis-a007377.md) | Grok prep | unresolved live citation | Resolve old citation [#1008549] by exact declaration name in reductions/oeis-a007377.R1.H2.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a008848`](dossiers/oeis-a008848.md) | Grok prep | unresolved live citation | Resolve old citation [#1008879] by exact declaration name in reductions/oeis-a008848.R1.H2.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
-| [`oeis-a016054`](dossiers/oeis-a016054.md) | Grok submission | disallowed source link | The wiki rejected `https://listserv.nodak.edu/cgi-bin/wa.exe?A2=NMBRTHRY;417ab0d6.0906`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`oeis-a016069`](dossiers/oeis-a016069.md) | Grok prep | accepted discharge unverified | Check how oeis-a016069.R1.H1.R1.H2 was discharged and cite its exact accepted proof path proofs/oeis-a016069.R1.H1.R1.H2.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
 | [`oeis-a052999`](dossiers/oeis-a052999.md) | Grok submission | upstream source changed | Recheck the relevant Lean files `proofs/oeis-a052999.R1.H2.lean` on current upstream main and refresh the affected reduction or proof citations. |
 | [`oeis-a064237`](dossiers/oeis-a064237.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a064237`](https://wiki.lefttosolve.com/api/failures?target=oeis-a064237) with Attempts and obstacles before retrying. |
@@ -175,9 +173,7 @@ This queue combines the original dossier review and the Grok prep findings. Rech
 | [`oeis-a090075`](dossiers/oeis-a090075.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a090075`](https://wiki.lefttosolve.com/api/failures?target=oeis-a090075) with Attempts and obstacles before retrying. |
 | [`oeis-a093504`](dossiers/oeis-a093504.md) | Original review | Open goal or reduction route differs | Compare the current declaration or frontier with the dossier and update the proof route before retrying. [Wiki record](https://wiki.lefttosolve.com/api/problem/oeis-a093504) Latest batch finding: R1.H2.R1.H1 is contradicted at x=2. Its upper endpoint is 2+(log 2)^2<3, so the interval contains no natural prime. The wiki-selected route needs a corrected threshold or a different verified reduction. |
 | [`oeis-a096136`](dossiers/oeis-a096136.md) | Grok submission | root now closed | Review the [closed frontier](https://wiki.lefttosolve.com/api/frontier/oeis-a096136) and replace the open-goal draft with the accepted proof route. |
-| [`oeis-a110076`](dossiers/oeis-a110076.md) | Grok submission | disallowed source link | The wiki rejected `https://raw.[redacted].[redacted].seq`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`oeis-a117054`](dossiers/oeis-a117054.md) | Grok submission | open frontier changed | Recheck the [live frontier](https://wiki.lefttosolve.com/api/frontier/oeis-a117054) and update the reduction route, open leaves and declaration citations before retrying. Current leaves are `oeis-a117054.R1.H1`, `oeis-a117054.R1.H2`. |
-| [`oeis-a120334`](dossiers/oeis-a120334.md) | Grok submission | disallowed source link | The wiki rejected `https://t5k.[redacted].html`. Use an accepted source link for the same evidence and revalidate the Markdown. |
 | [`oeis-a120561`](dossiers/oeis-a120561.md) | Grok submission | open frontier changed | Recheck the [live frontier](https://wiki.lefttosolve.com/api/frontier/oeis-a120561) and update the reduction route, open leaves and declaration citations before retrying. Current leaves are `oeis-a120561.R1.H1`, `oeis-a120561.R1.H2`. |
 | [`oeis-a126193`](dossiers/oeis-a126193.md) | Grok submission | failure history changed | Reconcile new or changed [failure reports for `oeis-a126193`](https://wiki.lefttosolve.com/api/failures?target=oeis-a126193) with Attempts and obstacles before retrying. |
 | [`oeis-a131614`](dossiers/oeis-a131614.md) | Grok prep | unresolved live citation | Resolve old citation [#1022247] by exact declaration name in reductions/oeis-a131614.R1.H1.R1.H3.R1.lean. Wiki index `83251062880d8f1cc36de07b8b51e7ed4f53f169`. |
