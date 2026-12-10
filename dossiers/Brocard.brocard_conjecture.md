@@ -1,32 +1,66 @@
-# Brocard's Conjecture
+## Summary
 
 **Left to Solve ID** `Brocard.brocard_conjecture`
 
-Brocard's Conjecture. The root asks for `theorem brocard_conjecture (n : ℕ) (hn : 1 ≤ n) :     letI prev := n.nth Nat.Prime;     letI next := (n+1).nth Nat.Prime;     4 ≤ ((Ioo (prev^2) (next^2)).filter Nat.Prime).card`. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BrocardConjecture.lean#L40) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Brocard.brocard_conjecture)
+Brocard's Conjecture
 
-## Reduction and accepted work
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Brocard.brocard_conjecture). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BrocardConjecture.lean#L40).
 
-Follow the root through the pinned reduction chain below. Each reduction proves its parent only assuming its hypotheses; accepted sibling proofs discharge only their own branches. `Brocard.brocard_conjecture.R2.H1` discharges The indices below 40. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Brocard.brocard_conjecture.R2.lean) → [R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Brocard.brocard_conjecture.R2.H2.R1.lean)
+```lean
+theorem brocard_conjecture (n : ℕ) (hn : 1 ≤ n) :
+    letI prev := n.nth Nat.Prime;
+    letI next := (n+1).nth Nat.Prime;
+    4 ≤ ((Ioo (prev^2) (next^2)).filter Nat.Prime).card
+```
 
-Accepted proof files on this route include [R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Brocard.brocard_conjecture.R2.H1.lean).
+## Reduction tree
 
-## Remaining Lean goal
+- `Brocard.brocard_conjecture.R2` uses the conditional theorem `OMA.R_Brocard_brocard_conjecture_R2.main` [#894578] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Brocard.brocard_conjecture.R2.lean#L29-L33).
 
-- `Brocard.brocard_conjecture.R2.H2.R1.H1` · [Lean declaration 805833](https://wiki.lefttosolve.com/api/decl/805833).
+```lean
+H1 → H2 → type_of% @Brocard.brocard_conjecture
+```
+
+- `Brocard.brocard_conjecture.R2.H2.R1` uses the conditional theorem `OMA.R_Brocard_brocard_conjecture_R2_H2_R1.main` [#894575] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Brocard.brocard_conjecture.R2.H2.R1.lean#L31-L66).
+
+```lean
+H1 → H2 → OMA.R_Brocard_brocard_conjecture_R2.H2
+```
+
+## Open hypotheses
+
+### `Brocard.brocard_conjecture.R2.H2.R1.H1`
+
+`OMA.R_Brocard_brocard_conjecture_R2_H2_R1.H1` [#894573] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Brocard.brocard_conjecture.R2.H2.R1.lean#L22-L26).
 
 ```lean
 ∀ n : ℕ, 40 ≤ n → letI prev := n.nth Nat.Prime; letI next := (n+1).nth Nat.Prime; next = prev + 2 → 4 ≤ ((Finset.Ioo (prev^2) (next^2)).filter Nat.Prime).card
 ```
-- `Brocard.brocard_conjecture.R2.H2.R1.H2` · [Lean declaration 805834](https://wiki.lefttosolve.com/api/decl/805834).
+
+### `Brocard.brocard_conjecture.R2.H2.R1.H2`
+
+`OMA.R_Brocard_brocard_conjecture_R2_H2_R1.H2` [#894574] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Brocard.brocard_conjecture.R2.H2.R1.lean#L29-L29).
 
 ```lean
 ∀ m : ℕ, 40 ≤ m → ∃ r : ℕ, r.Prime ∧ m ^ 2 < r ∧ r < (m + 1) ^ 2
 ```
 
-## Proof lead
+## Useful lemmas
 
-H1 asks for four primes in the interval between squares of twin primes; H2 is a Legendre-type prime-between-consecutive-squares assertion for m≥40. H2 alone supplies one prime per unit-square interval and needs careful counting for H1. Neither universal tail follows from checking a large range. No Lean proof or computation was executed for this dossier. This is an unverified research lead.
+- `Brocard.brocard_conjecture.R2.H1` is discharged by `OMA.solution` [#1375091] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Brocard.brocard_conjecture.R2.H1.lean#L24-L68).
 
-## Verification
+```lean
+OMA.R_Brocard_brocard_conjecture_R2.H1
+```
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Brocard.brocard_conjecture.lean`, `proofs/Brocard.brocard_conjecture.R2.H2.R1.H1.lean`, `proofs/Brocard.brocard_conjecture.R2.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths in the supplied upstream tree snapshot. Full Lean source was not downloaded; the wiki declaration records are the source evidence. No reuse candidate was downloaded or checked with `oma.sh check`. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Brocard.brocard_conjecture)
+## Attempts and obstacles
+
+The failure endpoint returned no reports for the root or the displayed leaves at this check.
+
+[Failure records](https://wiki.lefttosolve.com/api/failures?target=Brocard.brocard_conjecture)
+
+**Proof lead (unverified).** In the twin-prime case, split the gap between the outer squares at the intermediate integer square. The ordinary one-prime-per-square-interval statement can provide at most the two guaranteed witnesses directly, so the four-prime leaf needs an additional count.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Brocard.brocard_conjecture.lean`, `proofs/Brocard.brocard_conjecture.R2.H2.R1.H1.lean`, `proofs/Brocard.brocard_conjecture.R2.H2.R1.H2.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.

@@ -98,91 +98,13 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A083382: Schinzel's conjecture on prime counts in rows
 
-### [oeis-a229110](https://wiki.lefttosolve.com/api/task/oeis-a229110)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A229110: Sum of non-divisors of n reduced modulo n.
-
-### [oeis-a237588](https://wiki.lefttosolve.com/api/task/oeis-a237588)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237588: sigma(n) - 2n + 1 vanishes exactly at the powers of 2 (almost perfect numbers)
-
-### [oeis-a237721](https://wiki.lefttosolve.com/api/task/oeis-a237721)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237721: primes p ≤ n with floor(sqrt(n - p)) a square
-
-### [oeis-a249902](https://wiki.lefttosolve.com/api/task/oeis-a249902)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A249902: Numbers n such that 2n-1 and sigma(n) are both primes
-
-### [oeis-a391791](https://wiki.lefttosolve.com/api/task/oeis-a391791)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A391791: optimal first coin in the two-basket game
-
 ### [OeisA117545.conjecture](https://wiki.lefttosolve.com/api/task/OeisA117545.conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Least $k$ such that cyclotomic polynomial $\Phi_k(n)$ is prime
 
-### [PoincareConjecture.poincare_conjecture.variants.dimension_four](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.dimension_four)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture — dimension four
-
-### [SierpinskiNumber.extended_sierpinski_problem](https://wiki.lefttosolve.com/api/task/SierpinskiNumber.extended_sierpinski_problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The extended Sierpiński problem.
-
-### [Brocard.brocard_conjecture](https://wiki.lefttosolve.com/api/task/Brocard.brocard_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Brocard's Conjecture
-
-### [ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point](https://wiki.lefttosolve.com/api/task/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Logarithmically Averaged Two-Point Chowla Theorem
-
-### [EquationalTheories_677_255.Finite.Equation677_implies_Equation255](https://wiki.lefttosolve.com/api/task/EquationalTheories_677_255.Finite.Equation677_implies_Equation255)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Equational Theories, Problem 8.1.
-
-### [Erdos208.erdos_208.variants.log_bound](https://wiki.lefttosolve.com/api/task/Erdos208.erdos_208.variants.log_bound)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 208 — log bound
-
-### [Erdos398.erdos_398](https://wiki.lefttosolve.com/api/task/Erdos398.erdos_398)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Brocard's Problem
-
 <!-- Page 3 of 20 -->
-
-### [Erdos949.erdos_949](https://wiki.lefttosolve.com/api/task/Erdos949.erdos_949)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 949
 
 ### [Green17.green_17.variants.bklm](https://wiki.lefttosolve.com/api/task/Green17.green_17.variants.bklm)
 

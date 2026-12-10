@@ -1,39 +1,61 @@
-# Erdős Problem 208 — log bound
+## Summary
 
 **Left to Solve ID** `Erdos208.erdos_208.variants.log_bound`
 
-Bound the number of integers hit by large prime squares in a logarithmic interval. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/208.lean#L59) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos208.erdos_208.variants.log_bound)
+Erdős Problem 208 — log bound
 
-The catalogue root is:
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos208.erdos_208.variants.log_bound). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/208.lean#L59).
 
 ```lean
 theorem erdos_208.variants.log_bound :
     (fun n ↦ (s (n + 1) - s n : ℝ)) =O[atTop] fun n ↦ log (s n)
 ```
 
-## Reduction and accepted work
+## Reduction tree
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos208.erdos_208.variants.log_bound.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos208.erdos_208.variants.log_bound.R1.H2.R1.lean)
+- `Erdos208.erdos_208.variants.log_bound.R1` uses the conditional theorem `OMA.R_Erdos208_erdos_208_variants_log_bound_R1.main` [#989170] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos208.erdos_208.variants.log_bound.R1.lean#L56-L82).
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos208.erdos_208.variants.log_bound.R1.H1.lean), [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos208.erdos_208.variants.log_bound.R1.H2.R1.H1.lean).
+```lean
+H1 → H2 → type_of% @Erdos208.erdos_208.variants.log_bound
+```
 
-The indexed accepted contributions are:
+- `Erdos208.erdos_208.variants.log_bound.R1.H2.R1` uses the conditional theorem `OMA.R_Erdos208_erdos_208_variants_log_bound_R1_H2_R1.main` [#989165] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos208.erdos_208.variants.log_bound.R1.H2.R1.lean#L37-L38).
 
-- [Erdos208.erdos_208.variants.log_bound.R1.H1 ](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos208.erdos_208.variants.log_bound.R1.H1.lean#L67-L141) establishes `Prop := ∀ x L : ℕ, #{y ∈ Finset.Ioc x (x + 8 * L) | ∃ d ∈ Finset.Icc 2 L, d * d ∣ y} ≤ 7 * L`.
-- [Erdos208.erdos_208.variants.log_bound.R1.H2.R1.H1 ](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos208.erdos_208.variants.log_bound.R1.H2.R1.H1.lean#L10-L18) establishes `Prop := (∃ m X : ℕ, 1 ≤ m ∧ ∀ x : ℕ, X ≤ x → let L := Nat.ceil (Real.log (x : ℝ) / (m : ℝ)) ((Finset.Ioc x (x + 8 * L)).filter (fun y => ∃ p ∈ Finset.Ioc L (Nat.sqrt (x + 8 * L)), p.Prime ∧ p * p ∣ y)).card < L) → ( ∃ c : ℝ, 0 < c ∧ ∀ᶠ x : ℕ in atTop, (let L := Nat.ceil (c * Real.log x) ((Finset.Ioc x (x + 8 * L)).filter (fun y => ∃ p ∈ Finset.Ioc L (Nat.sqrt (x + 8 * L)), p.Prime ∧ p * p ∣ y)).card < L) )`.
+```lean
+H1 → H2 → OMA.R_Erdos208_erdos_208_variants_log_bound_R1.H2
+```
 
-## Remaining Lean goal
+## Open hypotheses
 
-- `Erdos208.erdos_208.variants.log_bound.R1.H2.R1.H2` · [Lean declaration 896709](https://wiki.lefttosolve.com/api/decl/896709).
+### `Erdos208.erdos_208.variants.log_bound.R1.H2.R1.H2`
+
+`OMA.R_Erdos208_erdos_208_variants_log_bound_R1_H2_R1.H2` [#989164] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos208.erdos_208.variants.log_bound.R1.H2.R1.lean#L31-L35).
 
 ```lean
 ∃ m X : ℕ, 1 ≤ m ∧ ∀ x : ℕ, X ≤ x → let L := Nat.ceil (Real.log (x : ℝ) / (m : ℝ)) ((Finset.Ioc x (x + 8 * L)).filter (fun y => ∃ p ∈ Finset.Ioc L (Nat.sqrt (x + 8 * L)), p.Prime ∧ p * p ∣ y)).card < L
 ```
 
-## Proof lead
+## Useful lemmas
 
-Prove a uniform large-square-divisor sieve bound for (x,x+8L], separating primes just above L from primes near sqrt(x). A union bound needs an explicit error estimate for the number of primes; choosing m and X must make the total strictly smaller than L. This is an unverified research lead.
+- `Erdos208.erdos_208.variants.log_bound.R1.H1` is discharged by `OMA.solution` [#165847] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos208.erdos_208.variants.log_bound.R1.H1.lean#L67-L141).
 
-## Verification
+```lean
+OMA.R_Erdos208_erdos_208_variants_log_bound_R1.H1
+```
+- `Erdos208.erdos_208.variants.log_bound.R1.H2.R1.H1` is discharged by `OMA.solution` [#165848] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos208.erdos_208.variants.log_bound.R1.H2.R1.H1.lean#L10-L18).
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos208.erdos_208.variants.log_bound.lean`, `proofs/Erdos208.erdos_208.variants.log_bound.R1.H2.R1.H2.lean`. Source evidence is the pinned declaration records and indexed accepted signatures above; full source bodies were not downloaded. The main check used the shared recursive proof-tree snapshot and exact proof paths. No candidate reuse proof was submitted or checked with `oma.sh check`; no computation or Lean verification was performed for the proposed leads. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos208.erdos_208.variants.log_bound)
+```lean
+OMA.R_Erdos208_erdos_208_variants_log_bound_R1_H2_R1.H1
+```
+
+## Attempts and obstacles
+
+The failure endpoint returned no reports for the root or the displayed leaves at this check.
+
+[Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos208.erdos_208.variants.log_bound)
+
+**Proof lead (unverified).** Count integers in `(x,x+8*L]` with a prime-square divisor whose prime exceeds L. Split the primes into a bounded range near L and the tail nearer √x, and track the ceiling in L when making the total strictly less than L.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Erdos208.erdos_208.variants.log_bound.lean`, `proofs/Erdos208.erdos_208.variants.log_bound.R1.H2.R1.H2.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.

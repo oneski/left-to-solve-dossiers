@@ -1,33 +1,61 @@
-# Erdős Problem 949
+## Summary
 
 **Left to Solve ID** `Erdos949.erdos_949`
 
-Find a continuum-sized subset of a maximal sum-free set complement whose sums remain outside the set. The root asks: `theorem erdos_949 :
-    ∀ S : Set ℝ, (∀ a ∈ S, ∀ b ∈ S, a + b ∉ S) → ∃ A ⊆ Sᶜ, #A = 𝔠 ∧ A + A ⊆ Sᶜ`. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/949.lean#L40) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos949.erdos_949)
+Erdős Problem 949
 
-## Reduction and accepted work
-
-The selected route is conditional: its reduction theorems derive the root only after the following open inputs are supplied. Accepted `Erdos949.erdos_949.R1.H1` supplies `∀ S : Set ℝ, Maximal (fun T : Set ℝ => ∀ a ∈ T, ∀ b ∈ T, a + b ∉ T) S → MeasureTheory.volume S = 0 → (∀ u v : ℝ, 0 ≤ u → 2 * u < v → #(S ∩ Set.Ioo u v : Set ℝ) = 𝔠) → (∀ u v : ℝ, 0 ≤ u → 2 * u < v → #(S ∩ Set.Ioo (-v) (-u) : Set ℝ) = 𝔠) → ∃ A ⊆ Sᶜ, #A = 𝔠 ∧ A + A ⊆ Sᶜ` ([declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos949.erdos_949.R1.lean#L36-L41)). [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos949.erdos_949.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos949.erdos_949.R1.H2.R1.lean)
-
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos949.erdos_949.R1.H1.lean).
-
-## Remaining Lean goal
-
-- `Erdos949.erdos_949.R1.H2.R1.H1` · [Lean declaration 924096](https://wiki.lefttosolve.com/api/decl/924096). [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos949.erdos_949.R1.H2.R1.lean#L26-L32).
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos949.erdos_949). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/949.lean#L40).
 
 ```lean
-∀ S : Set ℝ, Maximal (fun T : Set ℝ => ∀ a ∈ T, ∀ b ∈ T, a + b ∉ T) S → ¬ MeasureTheory.NullMeasurableSet S MeasureTheory.volume → (∀ u v : ℝ, 0 ≤ u → 2 * u < v → #(S ∩ Set.Ioo u v : Set ℝ) = 𝔠) → (∀ u v : ℝ, 0 ≤ u → 2 * u < v → #(S ∩ Set.Ioo (-v) (-u) : Set ℝ) = 𝔠) → #((S - S - S)ᶜ : Set ℝ) = 𝔠 → ∃ A ⊆ Sᶜ, #A = 𝔠 ∧ A + A ⊆ Sᶜ
+theorem erdos_949 :
+    ∀ S : Set ℝ, (∀ a ∈ S, ∀ b ∈ S, a + b ∉ S) → ∃ A ⊆ Sᶜ, #A = 𝔠 ∧ A + A ⊆ Sᶜ
 ```
-- `Erdos949.erdos_949.R1.H2.R1.H2` · [Lean declaration 924097](https://wiki.lefttosolve.com/api/decl/924097). [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos949.erdos_949.R1.H2.R1.lean#L35-L41).
+
+## Reduction tree
+
+- `Erdos949.erdos_949.R1` uses the conditional theorem `OMA.R_Erdos949_erdos_949_R1.main` [#1020901] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos949.erdos_949.R1.lean#L178-L236).
+
+```lean
+H1 → H2 → type_of% @Erdos949.erdos_949
+```
+
+- `Erdos949.erdos_949.R1.H2.R1` uses the conditional theorem `OMA.R_Erdos949_erdos_949_R1_H2_R1.main` [#1020895] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos949.erdos_949.R1.H2.R1.lean#L43-L49).
+
+```lean
+H1 → H2 → OMA.R_Erdos949_erdos_949_R1.H2
+```
+
+## Open hypotheses
+
+### `Erdos949.erdos_949.R1.H2.R1.H2`
+
+`OMA.R_Erdos949_erdos_949_R1_H2_R1.H2` [#1020894] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos949.erdos_949.R1.H2.R1.lean#L35-L41).
 
 ```lean
 ∀ S : Set ℝ, Maximal (fun T : Set ℝ => ∀ a ∈ T, ∀ b ∈ T, a + b ∉ T) S → ¬ MeasureTheory.NullMeasurableSet S MeasureTheory.volume → (∀ u v : ℝ, 0 ≤ u → 2 * u < v → #(S ∩ Set.Ioo u v : Set ℝ) = 𝔠) → (∀ u v : ℝ, 0 ≤ u → 2 * u < v → #(S ∩ Set.Ioo (-v) (-u) : Set ℝ) = 𝔠) → #((S - S - S)ᶜ : Set ℝ) < 𝔠 → ∃ A ⊆ Sᶜ, #A = 𝔠 ∧ A + A ⊆ Sᶜ
 ```
 
-## Proof lead
+## Useful lemmas
 
-Attempt a transfinite recursion selecting points outside S and avoiding sums entering S. Split according to the continuum size of the complement of S-S-S, as the leaves do. Prove forbidden-choice sets remain small at each stage without silently assuming continuum is regular. This is an unverified research lead.
+- `Erdos949.erdos_949.R1.H1` is discharged by `OMA.solution` [#233294] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos949.erdos_949.R1.H1.lean#L512-L523).
 
-## Verification
+```lean
+OMA.R_Erdos949_erdos_949_R1.H1
+```
+- `Erdos949.erdos_949.R1.H2.R1.H1` is discharged by `OMA.solution` [#233300] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos949.erdos_949.R1.H2.R1.H1.lean#L65-L115).
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos949.erdos_949.lean`, `proofs/Erdos949.erdos_949.R1.H2.R1.H1.lean`, `proofs/Erdos949.erdos_949.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and the supplied upstream proof-tree snapshot, not a compilation of full sources. No reuse proof is recommended here; no `oma.sh check` or new computation was run. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos949.erdos_949)
+```lean
+OMA.R_Erdos949_erdos_949_R1_H2_R1.H1
+```
+
+## Attempts and obstacles
+
+The failure endpoint returned no reports for the root or the displayed leaves at this check.
+
+[Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos949.erdos_949)
+
+**Proof lead (unverified).** In the nonmeasurable maximal sum-free setting, characterize the forbidden choices in a transfinite extension step using the stated cardinality conditions. Verify the bound on each forbidden set without assuming regularity of the continuum.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Erdos949.erdos_949.lean`, `proofs/Erdos949.erdos_949.R1.H2.R1.H2.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.

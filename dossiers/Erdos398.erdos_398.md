@@ -1,33 +1,79 @@
-# Brocard's Problem
+## Summary
 
 **Left to Solve ID** `Erdos398.erdos_398`
 
-Prove Brocard's factorial-square assertion through a radical inequality and a finite modular obstruction range. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/398.lean#L39) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos398.erdos_398)
+Brocard's Problem
 
-## Reduction and accepted work
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos398.erdos_398). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/398.lean#L39).
 
-The selected route is `Erdos398.erdos_398.R1` (conditional reduction) → `Erdos398.erdos_398.R1.H3.R1` (Brocard's problem: a verified range, and the open tail) → `Erdos398.erdos_398.R1.H3.R1.H2.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `Erdos398.erdos_398.R1.H1` supplies Prop := ∀ n : ℕ, 4 ≤ n → ((∃ m : ℕ, n.factorial + 1 = m ^ 2) ↔ ∃ x : ℕ, x * (x + 1) = n.factorial / 4); `Erdos398.erdos_398.R1.H2` supplies Prop := ∀ n : ℕ, n < 128 → ((∃ m : ℕ, n.factorial + 1 = m ^ 2) ↔ n ∈ ({4, 5, 7} : Set ℕ)); `Erdos398.erdos_398.R1.H3.R1.H1` supplies No solution for `128 ≤ n < 10000` . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.lean) → [R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.H3.R1.lean) → [R1.H3.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.H3.R1.H2.R1.lean)
+```lean
+theorem erdos_398 : {n | ∃ m, n ! + 1 = m ^ 2} = {4, 5, 7}
+```
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos398.erdos_398.R1.H1.lean), [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos398.erdos_398.R1.H2.lean), [R1.H3.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos398.erdos_398.R1.H3.R1.H1.lean).
+## Reduction tree
 
-## Remaining Lean goal
+- `Erdos398.erdos_398.R1` uses the conditional theorem `OMA.R_Erdos398_erdos_398_R1.main` [#1000746] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos398.erdos_398.R1.lean#L25-L39).
 
-- `Erdos398.erdos_398.R1.H3.R1.H2.R1.H1` · [Lean declaration 907478](https://wiki.lefttosolve.com/api/decl/907478) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.H3.R1.H2.R1.lean#L54-L55).
+```lean
+H1 → H2 → H3 → type_of% @Erdos398.erdos_398
+```
+
+- `Erdos398.erdos_398.R1.H3.R1` uses the conditional theorem `OMA.R_Erdos398_erdos_398_R1_H3_R1.main` [#1000742] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos398.erdos_398.R1.H3.R1.lean#L30-L34).
+
+```lean
+H1 → H2 → OMA.R_Erdos398_erdos_398_R1.H3
+```
+
+- `Erdos398.erdos_398.R1.H3.R1.H2.R1` uses the conditional theorem `OMA.R_Erdos398_erdos_398_R1_H3_R1_H2_R1.main` [#1000731] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos398.erdos_398.R1.H3.R1.H2.R1.lean#L91-L103).
+
+```lean
+H1 → H2 → OMA.R_Erdos398_erdos_398_R1_H3_R1.H2
+```
+
+## Open hypotheses
+
+### `Erdos398.erdos_398.R1.H3.R1.H2.R1.H1`
+
+`OMA.R_Erdos398_erdos_398_R1_H3_R1_H2_R1.H1` [#1000728] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos398.erdos_398.R1.H3.R1.H2.R1.lean#L54-L55).
 
 ```lean
 ∀ a b : ℕ, 0<a → 0<b → a.Coprime b → (a+b)^10 ≤ (radical (a*b*(a+b)))^17
 ```
 
-- `Erdos398.erdos_398.R1.H3.R1.H2.R1.H2` · [Lean declaration 907479](https://wiki.lefttosolve.com/api/decl/907479) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos398.erdos_398.R1.H3.R1.H2.R1.lean#L58-L59).
+### `Erdos398.erdos_398.R1.H3.R1.H2.R1.H2`
+
+`OMA.R_Erdos398_erdos_398_R1_H3_R1_H2_R1.H2` [#1000729] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos398.erdos_398.R1.H3.R1.H2.R1.lean#L58-L59).
 
 ```lean
 ∀ n : ℕ, 10000≤n → n<2^25 → ∃ p : ℕ, p.Prime ∧ ¬IsSquare (((n.factorial+1 : ℕ) : ZMod p))
 ```
 
-## Proof lead
+## Useful lemmas
 
-H1 is an explicit radical inequality for all coprime a,b, so verify its constants and small cases before treating it as an abc-type input. H2 admits a finite certificate: for every 10000≤n<2^25 choose a prime modulus obstructing factorial(n)+1 being square, with Lean-checked modular recurrence. This is an unverified research lead.
+- `Erdos398.erdos_398.R1.H1` is discharged by `OMA.solution` [#182736] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos398.erdos_398.R1.H1.lean#L3-L12).
 
-## Verification
+```lean
+OMA.R_Erdos398_erdos_398_R1.H1
+```
+- `Erdos398.erdos_398.R1.H2` is discharged by `OMA.solution` [#182737] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos398.erdos_398.R1.H2.lean#L3-L6).
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos398.erdos_398.lean`, `proofs/Erdos398.erdos_398.R1.H3.R1.H2.R1.H1.lean`, `proofs/Erdos398.erdos_398.R1.H3.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths, using the shared upstream tree snapshot. Full Lean files were not downloaded or compiled; pinned declaration records are the source evidence. No computation was run in Lean, and pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos398.erdos_398)
+```lean
+OMA.R_Erdos398_erdos_398_R1.H2
+```
+- `Erdos398.erdos_398.R1.H3.R1.H1` is discharged by `OMA.solution` [#182768] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos398.erdos_398.R1.H3.R1.H1.lean#L202-L204).
+
+```lean
+OMA.R_Erdos398_erdos_398_R1_H3_R1.H1
+```
+
+## Attempts and obstacles
+
+- `Erdos398.erdos_398` (other). R1 reduction on main Break point reported as Work on R1.H3 etc.
+
+[Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos398.erdos_398)
+
+**Proof lead (unverified).** For the bounded factorial branch, seek a certified family of prime moduli that catches every `10000≤n<2^25` via modular factorial recurrence. The other leaf needs the exact coprime radical bound with exponents 10 and 17, including an explicit audit of constants.
+
+### Verification
+
+Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Erdos398.erdos_398.lean`, `proofs/Erdos398.erdos_398.R1.H3.R1.H2.R1.H1.lean`, `proofs/Erdos398.erdos_398.R1.H3.R1.H2.R1.H2.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
