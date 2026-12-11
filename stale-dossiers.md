@@ -720,12 +720,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A092878: the smallest number in each class of the iterated phi function is odd
 
-### [oeis-a094739](https://wiki.lefttosolve.com/api/task/oeis-a094739)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A094739: numbers with a unique partition into three squares, not divisible by 4
-
 ### [oeis-a097588](https://wiki.lefttosolve.com/api/task/oeis-a097588)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -737,24 +731,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A128280: least unused number with a(n) + a(n-1) prime, a(0) = 0
-
-### [oeis-a131939](https://wiki.lefttosolve.com/api/task/oeis-a131939)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A131939: Least k such that the difference between consecutive 3-almost primes A014612(k) equals n, or 0 if no such k exists.
-
-### [oeis-a132399](https://wiki.lefttosolve.com/api/task/oeis-a132399)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A132399: Number of ordered ways of writing n = i + j, where i is 0 or a prime and j is a triangular number (A000217) >= 0.
-
-### [oeis-a139394](https://wiki.lefttosolve.com/api/task/oeis-a139394)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A139394: A024899(n) - A024898(n)
 
 ### [oeis-a143224](https://wiki.lefttosolve.com/api/task/oeis-a143224)
 
@@ -780,59 +756,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A155114: odd prime plus a Fibonacci number plus twice a Fibonacci number
 
-### [oeis-a157996](https://wiki.lefttosolve.com/api/task/oeis-a157996)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A157996: primes of the form `1 + p₁ + p₂` with `p₁, p₂` nonconsecutive primes
-
-### [oeis-a168568](https://wiki.lefttosolve.com/api/task/oeis-a168568)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A168568: Primes p such that the concatenation p||29 is a squared prime
-
 ### [oeis-a180493](https://wiki.lefttosolve.com/api/task/oeis-a180493)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A180493: n such that prime(n)! is divisible by A180491(prime(n))
 
-### [oeis-a182750](https://wiki.lefttosolve.com/api/task/oeis-a182750)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A182750: a(n) = the largest multiple of n with n digits and exactly n divisors; a(n) = 0 if no such number exists.
-
-### [oeis-a196935](https://wiki.lefttosolve.com/api/task/oeis-a196935)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A196935: number of 3-term APs of primes with middle term prime(n) and gap 6k.
-
 ### [oeis-a201251](https://wiki.lefttosolve.com/api/task/oeis-a201251)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A201251: record gaps between prime septuplets (p, p+2, p+8, p+12, p+14, p+18, p+20)
-
-### [oeis-a202274](https://wiki.lefttosolve.com/api/task/oeis-a202274)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A202274: Numbers k for which sigma(k) = 2^m - 1 for some m.
-
-### [oeis-a202275](https://wiki.lefttosolve.com/api/task/oeis-a202275)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A202275: A074753(n) - A202276(n)
-
-### [oeis-a203529](https://wiki.lefttosolve.com/api/task/oeis-a203529)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A203529: a(n) = A203527(n)/A000178(n-1); A000178 = (superfactorials).
 
 ### [oeis-a203533](https://wiki.lefttosolve.com/api/task/oeis-a203533)
 
@@ -936,12 +870,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A262700: Primes p such that pi(p^2)*pi(q^2) is a square for some prime q < p, where pi(x) denotes the number of primes not exceeding x.
 
-### [oeis-a267824](https://wiki.lefttosolve.com/api/task/oeis-a267824)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A267824: composite n with C(2n-1, n-1) ≡ 1 (mod n^2) are squares of Wolstenholme primes
-
 ### [oeis-a268597](https://wiki.lefttosolve.com/api/task/oeis-a268597)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -959,12 +887,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A275598: Primes p such that the number of odd divisors of p-1 is a prime q which is equal to the number of odd divisors of p+1.
-
-### [oeis-a275648](https://wiki.lefttosolve.com/api/task/oeis-a275648)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A275648: Number of ordered ways to write n as x^2*(1+y^2+z^2)+w^2, where x is a positive integer and y,z,w are nonnegative integers with y <= z <= w.
 
 ### [oeis-a279884](https://wiki.lefttosolve.com/api/task/oeis-a279884)
 
@@ -1170,12 +1092,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A401194: Missing largest incircle tangent lengths of Heronian triangles
 
-### [OeisA109909.conjecture](https://wiki.lefttosolve.com/api/task/OeisA109909.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures associated with A109909
-
 ### [OeisA120424.conjecture1](https://wiki.lefttosolve.com/api/task/OeisA120424.conjecture1)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1187,36 +1103,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Partitions $n = x + y$ with $x^2 + xy + y^2$ prime — conjecture 2
-
-### [OeisA236998.conjecture_3](https://wiki.lefttosolve.com/api/task/OeisA236998.conjecture_3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of $0 < k < n/2$ such that $\phi(k)\phi(n-k)$ is a square — conjecture 3
-
-### [OeisA237720.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA237720.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of primes $p \le (n+1)/2$ with $\lfloor\sqrt{n-p}\rfloor$ prime — conjecture 2
-
-### [OeisA238568.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA238568.conjecture_4)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of positive integers $k < n$ such that $n^2 - \pi(k n)$ is prime — conjecture 4
-
-### [OeisA238585.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA238585.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of primes $p < n$ with $\text{prime}(p)^2 + (\text{prime}(n) - 1)^2$ prime — conjecture 2
-
-### [OeisA24356.conjecture](https://wiki.lefttosolve.com/api/task/OeisA24356.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Determinant of Hankel matrix of the first $2n-1$ prime numbers
 
 ### [OeisA247824.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA247824.conjecture_1)
 
@@ -1236,35 +1122,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Euclid–Fortunate prime coverage
 
-### [OeisA72200.conjecture](https://wiki.lefttosolve.com/api/task/OeisA72200.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest factorial containing exactly $n$ 6's
-
 ### [OeisA83753.conjecture](https://wiki.lefttosolve.com/api/task/OeisA83753.conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Smallest palindrome with exactly $n$ divisors
-
-### [OpenQuantumProblem35.ame_8_10_open](https://wiki.lefttosolve.com/api/task/OpenQuantumProblem35.ame_8_10_open)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Open Quantum Problem 35: existence of absolutely maximally entangled pure states — ame 8 10 open
-
-### [opg-a-generalization-of-vizings-theorem](https://wiki.lefttosolve.com/api/task/opg-a-generalization-of-vizings-theorem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A generalization of Vizing's Theorem?
-
-### [opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles](https://wiki.lefttosolve.com/api/task/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hamilton decomposition of prisms over 3-connected cubic planar graphs
 
 ### [opg-m-n-cycle-covers](https://wiki.lefttosolve.com/api/task/opg-m-n-cycle-covers)
 
@@ -1272,23 +1134,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: (m,n)-cycle covers
 
-### [opg-multicolour-erdos-hajnal-conjecture](https://wiki.lefttosolve.com/api/task/opg-multicolour-erdos-hajnal-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Multicolour Erdős–Hajnal Conjecture
-
 ### [opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2](https://wiki.lefttosolve.com/api/task/opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Partition of a cubic 3-connected graphs into paths of length 2.
-
-### [opg-the-crossing-number-of-the-complete-bipartite-graph](https://wiki.lefttosolve.com/api/task/opg-the-crossing-number-of-the-complete-bipartite-graph)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Crossing Number of the Complete Bipartite Graph (Zarankiewicz / Turán brickyard)
 
 ### [opg-the-permanent-conjecture](https://wiki.lefttosolve.com/api/task/opg-the-permanent-conjecture)
 
