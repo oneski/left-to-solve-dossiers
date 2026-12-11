@@ -1,48 +1,52 @@
-# Pollock's (tetrahedral numbers) conjecture
+## Summary
 
-**Left to Solve ID** `PollocksConjecture.pollock_tetrahedral`
+**Pollock's (tetrahedral numbers) conjecture** · `PollocksConjecture.pollock_tetrahedral`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral)
 
-Pollock's (tetrahedral numbers) conjecture:
-every integer is the sum of at most $5$ tetrahedral numbers.
+The selected route still requires 1 open leaf.  [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/PollocksConjecture.lean#L59). [Wiki problem](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral).
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral)
+```lean
+theorem pollock_tetrahedral (N : ℕ) :
+    ∃ f : Fin 5 → ℕ, N = ∑ i, tetrahedral (f i)
+```
 
-Original statement location: `FormalConjectures/Wikipedia/PollocksConjecture.lean:59`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
+[#978551]
 
-## Reduction and accepted work
+## Reduction tree
 
-Selected frontier route: [`PollocksConjecture.pollock_tetrahedral.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PollocksConjecture.pollock_tetrahedral.R1.lean). Each reduction closes its parent only after its hypotheses are proved; the remaining selected leaf is below.
+`OMA.R_PollocksConjecture_pollock_tetrahedral_R1.main` [#978551]
 
-- [OMA.R_PollocksConjecture_pollock_tetrahedral_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PollocksConjecture.pollock_tetrahedral.R1.lean#L29-L30) (solved): Every integer up to the largest four-term exception is a sum of at most five tetrahedral numbers (a finite, kernel-checkable range).
+```lean
+H1 → H2 → type_of% @PollocksConjecture.pollock_tetrahedral
+```
 
-- [OMA.R_PollocksConjecture_pollock_tetrahedral_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PollocksConjecture.pollock_tetrahedral.R1.lean#L32-L52) (proved): `H1 → H2 → type_of% @PollocksConjecture.pollock_tetrahedral`
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e064b7bd2606381de9aef72aa9f5a3fa2e8f5ab2/reductions/PollocksConjecture.pollock_tetrahedral.R1.lean#L32-L52)
 
-- Accepted proof [`PollocksConjecture.pollock_tetrahedral.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/PollocksConjecture.pollock_tetrahedral.R1.H2.lean): `OMA.R_PollocksConjecture_pollock_tetrahedral_R1.H2`.
+The index marks `OMA.R_PollocksConjecture_pollock_tetrahedral_R1.H2` as discharged. [#978550] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/5b244f1d4553311c80a7cf31432a84eb34bf7377/proofs/PollocksConjecture.pollock_tetrahedral.R1.H2.lean)
 
-## Remaining Lean goal
+## Open hypotheses
 
-Prove that 343867 is the greatest natural number not representable by four tetrahedral numbers.
+### `PollocksConjecture.pollock_tetrahedral.R1.H1`
 
-Open leaf **`PollocksConjecture.pollock_tetrahedral.R1.H1`**: [OMA.R_PollocksConjecture_pollock_tetrahedral_R1.H1](https://wiki.lefttosolve.com/api/decl/945625) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PollocksConjecture.pollock_tetrahedral.R1.lean).
+`OMA.R_PollocksConjecture_pollock_tetrahedral_R1.H1` [#978549]
 
 ```lean
 Prop := IsGreatest NotSumOfFourTetrahedral 343867
 ```
 
-Salzer--Levine: the set of integers that are not a sum of four tetrahedral numbers
-has greatest element 343867.  This is a finite classification, not the infinite
-five-term claim.
+[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e064b7bd2606381de9aef72aa9f5a3fa2e8f5ab2/reductions/PollocksConjecture.pollock_tetrahedral.R1.lean#L24-L25)
 
-Indexed same-statement nodes: `PollocksConjecture.pollock_tetrahedral.salzer_levine`. These are not marked ready proofs.
+## Useful lemmas
 
-The selected frontier reports no ready reuse proof. No adapted `OMA.solution` is proposed here, and `oma.sh check` was not run. Shared short names must be resolved in the linked declaration namespace before copying any helper.
+The selected reduction signatures and the discharged inputs above give the interfaces used by this route.
 
-## Proof lead
+## Attempts and obstacles
 
-Split IsGreatest into a certificate that 343867 is not a sum of four tetrahedral numbers and a uniform representation theorem for every larger integer. A finite certificate handles only the first part and a bounded prefix of the second. The frontier names the same-statement Salzer–Levine sibling, but marks no ready proof; that sibling is not evidence of a usable solution. This lead is unverified; no new computation or Lean proof was performed for this dossier.
+Report 63db0b9f255a6be49ee0f8cd on `PollocksConjecture.pollock_tetrahedral` records manual session4: brief contains multiple prior DEAD ENDs (fleet4/5/7) agreeing conjecture open, verified only computationally (Lean n<=343867),_R1/R2 finite steps on main, frontier leaf IsGreatest NotSumOfFourTetrahedral 343867; check0 prs=4 onmain=no
 
-## Verification
+asymptotic proof for all large N missing; finite verification does not close forall N
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The batch frontier supplies the selected route; the problem API supplies the statement, file inventory, and indexed declarations. Only the first 35 of 35 declarations were returned; linked declaration records identify leaves absent from that page.
+finite-range proofs and Salzer-Levine trees on main per brief notes
 
-Upstream main snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact root path `proofs/PollocksConjecture.pollock_tetrahedral.lean` and `proofs/PollocksConjecture.pollock_tetrahedral.R1.H1.lean`. None is present in the supplied complete proofs-tree inventory. This is a path-presence check, not compilation or a pending-submission audit. Wiki and repository dossier checks found no existing dossier for this target. Desk availability and pending submissions were not checked; no claim or submission was made.
+**Proof lead.** Prove nonrepresentation at the specified number with a bounded enumeration and a completeness bound on each index. The greatest-element condition also requires representation for every larger natural. A finite prefix of positive cases must be paired with a uniform construction or an effective theorem for the remaining range.
+
+Verified 2026-12-10 against wiki index `e064b7bd2606381de9aef72aa9f5a3fa2e8f5ab2` and upstream `5b244f1d4553311c80a7cf31432a84eb34bf7377`. The exact paths checked include `proofs/PollocksConjecture.pollock_tetrahedral.lean` and `proofs/PollocksConjecture.pollock_tetrahedral.R1.H1.lean`. Reviewed the prior public dossier attributed to oneski / T3 Code. The evidence is the hash-pinned Lean declarations and upstream file inventory.
