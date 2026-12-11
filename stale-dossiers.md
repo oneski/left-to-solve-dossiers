@@ -432,47 +432,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Numerator of $\sum_{k=1}^n 2^k/k$.
 
-### [OeisA153330.conjecture3](https://wiki.lefttosolve.com/api/task/OeisA153330.conjecture3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Collatz step differences — conjecture3
-
-### [OeisA167918.conjecture1](https://wiki.lefttosolve.com/api/task/OeisA167918.conjecture1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest index $k > n$ such that $(p_k+p_{k+1})/(p_n+p_{n+1})$ is an integer $\ge 2$ — conjecture1
-
-### [OeisA228425.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA228425.conjecture_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Partitions of $n$ into $x + y$ with $x(x+1)/2 + y^2$ prime — conjecture 1
-
-### [OeisA228591.conjecture](https://wiki.lefttosolve.com/api/task/OeisA228591.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Determinant of odd composite sum indicator matrix
-
 ### [OeisA228624.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA228624.conjecture_1)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Determinant of square/cube sum matrix — conjecture 1
-
-### [OeisA232194.conjecture_3](https://wiki.lefttosolve.com/api/task/OeisA232194.conjecture_3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ways to write $n = x + y$ with $nx + y$ and $ny - x$ both prime — conjecture 3
-
-### [OeisA234246.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA234246.conjecture_4)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of integers $0 < k < n$ such that $k \phi(n - k) + 1$ is a square — conjecture 4
 
 ### [OeisA238585.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA238585.conjecture_4)
 
@@ -497,48 +461,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Binary representation of primes that divide a number, in decimal
-
-### [opg-cube-simplex-conjecture](https://wiki.lefttosolve.com/api/task/opg-cube-simplex-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cube-Simplex conjecture
-
-### [opg-diagonal-ramsey-numbers](https://wiki.lefttosolve.com/api/task/opg-diagonal-ramsey-numbers)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Diagonal Ramsey numbers
-
-### [opg-mapping-planar-graphs-to-odd-cycles](https://wiki.lefttosolve.com/api/task/opg-mapping-planar-graphs-to-odd-cycles)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mapping planar graphs to odd cycles
-
-### [opg-packing-t-joins](https://wiki.lefttosolve.com/api/task/opg-packing-t-joins)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Packing T-joins
-
-### [opg-weak-saturation-of-the-cube-in-the-clique](https://wiki.lefttosolve.com/api/task/opg-weak-saturation-of-the-cube-in-the-clique)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Weak saturation of the cube in the clique
-
-### [PartitionParity.subbarao.odd](https://wiki.lefttosolve.com/api/task/PartitionParity.subbarao.odd)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Parities of partition numbers — odd
-
-### [RiemannZetaMoments.moment_isEquiv-109](https://wiki.lefttosolve.com/api/task/RiemannZetaMoments.moment_isEquiv-109)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Moments of the Riemann zeta function on the critical line — moment isEquiv₃
 
 ### [wp-spectral-gap-conjecture](https://wiki.lefttosolve.com/api/task/wp-spectral-gap-conjecture)
 
