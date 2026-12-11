@@ -1,32 +1,54 @@
-# Asymptotic density of powerful numbers — error term improvement
+## Summary
 
-**Left to Solve ID** `PowerfulNumbersDensity.error_term_improvement`
+**Asymptotic density of powerful numbers — error term improvement** · `PowerfulNumbersDensity.error_term_improvement`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/PowerfulNumbersDensity.error_term_improvement)
 
-Improve the error term in counting powerful numbers through a zero-free region for the zeta function. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L88) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/PowerfulNumbersDensity.error_term_improvement)
+Improve the error term in counting powerful numbers through a zero-free region for the zeta function.
 
-## Reduction and accepted work
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean#L88)
 
-The linked reductions are conditional implications: supplying all remaining leaves on this route closes the root. At `PowerfulNumbersDensity.error_term_improvement.R1`, accepted input [H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PowerfulNumbersDensity.error_term_improvement.R1.lean#L24-L30) supplies `let S (n : ℕ) := #{p ∈ Icc 1 n ×ˢ Icc 1 n | p.1 ^ 2 * p.2 ^ 3 ≤ n} let L (x t : ℝ) := ∑ d ∈ Icc 1 ⌊x ^ t⌋₊, (μ d : ℝ) * (S (⌊x⌋₊ / d ^ 6) : ℝ) ∀ a C t : ℝ, 0 ≤ a → a < 1 → 0 ≤ C → 0 < t → t < 1 / 6 → (∀ n : ℕ, |∑ k ∈ Ioc 0 n, (μ k : ℝ)| ≤ C * (n : ℝ) ^ a) → ∃ K : ℝ, 0 ≤ K ∧ ∀ x : ℝ, 1 ≤ x → |(Q x : ℝ) - L x t| ≤ K * x ^ (1 / 2 + (a - 3) * t)`. At `PowerfulNumbersDensity.error_term_improvement.R1`, accepted input [H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PowerfulNumbersDensity.error_term_improvement.R1.lean#L34-L41) supplies `let S (n : ℕ) := #{p ∈ Icc 1 n ×ˢ Icc 1 n | p.1 ^ 2 * p.2 ^ 3 ≤ n} let L (x t : ℝ) := ∑ d ∈ Icc 1 ⌊x ^ t⌋₊, (μ d : ℝ) * (S (⌊x⌋₊ / d ^ 6) : ℝ) ∀ a C t : ℝ, 0 ≤ a → a < 1 → 0 ≤ C → 0 < t → t < 1 / 6 → (∀ n : ℕ, |∑ k ∈ Ioc 0 n, (μ k : ℝ)| ≤ C * (n : ℝ) ^ a) → ∃ K : ℝ, 0 ≤ K ∧ ∀ x : ℝ, 1 ≤ x → |L x t - A * x ^ ((1 : ℝ) / 2) - B * x ^ ((1 : ℝ) / 3)| ≤ K * (x ^ ((1 + t) / 7) + x ^ (1 / 2 + (a - 3) * t) + x ^ (1 / 3 + (a - 2) * t))`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PowerfulNumbersDensity.error_term_improvement.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.lean)
+```lean
+theorem error_term_improvement :
+    ∃ δ > (0 : ℝ),
+      (fun x : ℝ => (Q x : ℝ) - A * x ^ ((1 : ℝ) / 2) - B * x ^ ((1 : ℝ) / 3)) =O[atTop]
+        fun x => x ^ ((1 : ℝ) / 6 - δ)
+```
 
-Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/PowerfulNumbersDensity.error_term_improvement.R1.H2.lean), [R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/PowerfulNumbersDensity.error_term_improvement.R1.H3.lean).
+## Reduction tree
 
-## Remaining Lean goal
+- `OMA.R_PowerfulNumbersDensity_error_term_improvement_R1.main` [#978622]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/PowerfulNumbersDensity.error_term_improvement.R1.lean#L45-L75)
 
-- `PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.H1` · [Lean declaration 945686](https://wiki.lefttosolve.com/api/decl/945686).
+  `H1 → H2 → H3 → type_of% @PowerfulNumbersDensity.error_term_improvement`
+
+- `OMA.R_PowerfulNumbersDensity_error_term_improvement_R1_H1_R1.main` [#978618]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.lean#L111-L116)
+
+  `H1 → H2 → OMA.R_PowerfulNumbersDensity_error_term_improvement_R1.H1`
+
+- `OMA.R_PowerfulNumbersDensity_error_term_improvement_R1.H2` [#978620]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/PowerfulNumbersDensity.error_term_improvement.R1.lean#L24-L30) Bound the discarded divisors after truncating the Möbius convolution at x^t. Interchange the divisor sum with the count of pairs and use cancellation on intervals. [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/b96aea6db813266323190fe00338c2273a7f3711/proofs/PowerfulNumbersDensity.error_term_improvement.R1.H2.lean)
+
+- `OMA.R_PowerfulNumbersDensity_error_term_improvement_R1.H3` [#978621]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/PowerfulNumbersDensity.error_term_improvement.R1.lean#L34-L41) Expand the retained divisor sum. The lattice-point error gives the first power, and the tails of the two Möbius Dirichlet sums give the other two. [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/b96aea6db813266323190fe00338c2273a7f3711/proofs/PowerfulNumbersDensity.error_term_improvement.R1.H3.lean)
+
+- `OMA.R_PowerfulNumbersDensity_error_term_improvement_R1_H1_R1.H2` [#978614]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.lean#L22-L26) [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/b96aea6db813266323190fe00338c2273a7f3711/proofs/PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.H2.lean)
+
+## Open hypotheses
+
+### `PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.H1`
+
+- `OMA.R_PowerfulNumbersDensity_error_term_improvement_R1_H1_R1.H1` [#978613]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.lean#L18-L20)
 
 ```lean
 ∃ σ : ℝ, 0 < σ ∧ σ < 1 ∧ ∀ s : ℂ, σ < s.re → s ≠ 1 → riemannZeta s ≠ 0
 ```
-- `PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.H2` · [Lean declaration 945687](https://wiki.lefttosolve.com/api/decl/945687).
 
-```lean
-∀ σ : ℝ, 0 < σ → σ < 1 → (∀ s : ℂ, σ < s.re → s ≠ 1 → riemannZeta s ≠ 0) → ∃ b C : ℝ, 0 ≤ b ∧ b < 2 ∧ 0 ≤ C ∧ ∀ n : ℕ, |∑ j ∈ Ioc 0 n, ∑ k ∈ Ioc 0 j, (μ k : ℝ)| ≤ C * (n : ℝ) ^ b
-```
+## Useful lemmas
 
-## Proof lead
+The declarations and accepted inputs above specify the interfaces for the selected route.
 
-The first leaf posits a fixed zero-free half-plane sigma<Re(s), strictly left of one; ordinary narrowing zero-free regions do not imply it. Conditional on that leaf, develop a Perron or contour-shift bound for the twice-summed Möbius function with exponent b<2, tracking sigma and the pole exclusion s≠1. This is an unverified research lead.
+## Attempts and obstacles
 
-## Verification
+The wiki failure history returned no reports for the root and selected leaves.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/PowerfulNumbersDensity.error_term_improvement.lean`, `proofs/PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.H1.lean`, `proofs/PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.H2.lean`. The checks cover the wiki problem/declaration records and the supplied upstream proof-tree snapshot; full Lean source bodies were not downloaded. No Lean computation or `oma.sh check` was run. Desk availability and pending submissions were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/PowerfulNumbersDensity.error_term_improvement)
+The upstream pending endpoint returned no match for the exact paths checked.
+
+Earlier repository proof lead for the same frontier, still unverified. The first leaf posits a fixed zero-free half-plane sigma<Re(s), strictly left of one; ordinary narrowing zero-free regions do not imply it. Conditional on that leaf, develop a Perron or contour-shift bound for the twice-summed Möbius function with exponent b<2, tracking sigma and the pole exclusion s≠1. This is an unverified research lead.
+
+Checked 2026-12-11 against wiki index `4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2` and upstream main `b96aea6db813266323190fe00338c2273a7f3711`. Exact proof paths checked include `proofs/PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.H1.lean`, `proofs/PowerfulNumbersDensity.error_term_improvement.R1.H1.R1.H2.lean`, `proofs/PowerfulNumbersDensity.error_term_improvement.R1.H2.lean`, `proofs/PowerfulNumbersDensity.error_term_improvement.R1.H3.lean`, `proofs/PowerfulNumbersDensity.error_term_improvement.lean`. Prior wiki dossier by oneski / T3 Code. Earlier repository notes are recorded at commit `d01c21fae750ede452137e64d908c50b0938cacd`.

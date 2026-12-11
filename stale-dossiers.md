@@ -118,12 +118,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 6 of 20 -->
 
-### [PowerfulNumbersDensity.error_term_improvement](https://wiki.lefttosolve.com/api/task/PowerfulNumbersDensity.error_term_improvement)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Asymptotic density of powerful numbers — error term improvement
-
 ### [wp-can-a-discrete-logarithm-be-computed-in-polynomial-time](https://wiki.lefttosolve.com/api/task/wp-can-a-discrete-logarithm-be-computed-in-polynomial-time)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -141,30 +135,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wpc-one-way-functions
-
-### [arxiv-2502.13411](https://wiki.lefttosolve.com/api/task/arxiv-2502.13411)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Concentration phenomena to a chemotaxis system with indirect signal production
-
-### [arxiv-2505.23152](https://wiki.lefttosolve.com/api/task/arxiv-2505.23152)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2505.23152
-
-### [arxiv-2506.01830](https://wiki.lefttosolve.com/api/task/arxiv-2506.01830)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Divisor-Sum Analogue of the Collatz Map
-
-### [arxiv-2604.01061](https://wiki.lefttosolve.com/api/task/arxiv-2604.01061)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2604.01061
 
 ### [arxiv-2609.28509](https://wiki.lefttosolve.com/api/task/arxiv-2609.28509)
 
@@ -243,18 +213,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 457 — one sub
-
-### [Erdos5.erdos_5.variants.banks_freiberg_maynard_measure](https://wiki.lefttosolve.com/api/task/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 5 — banks freiberg maynard measure
-
-### [Erdos544.erdos_544.parts.i](https://wiki.lefttosolve.com/api/task/Erdos544.erdos_544.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 544 — i
 
 ### [Erdos554.erdos_554.variants.n_eq_two](https://wiki.lefttosolve.com/api/task/Erdos554.erdos_554.variants.n_eq_two)
 
@@ -358,18 +316,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Even row sums vs even column sums for 0/1 matrices
 
-### [mo-425944](https://wiki.lefttosolve.com/api/task/mo-425944)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-425944
-
-### [mo-490214](https://wiki.lefttosolve.com/api/task/mo-490214)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-490214
-
 ### [mo-503999](https://wiki.lefttosolve.com/api/task/mo-503999)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -394,71 +340,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Secretary problem extensions (MathOverflow 81423)
 
-### [mse-1148543](https://wiki.lefttosolve.com/api/task/mse-1148543)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is every sum of twin primes greater than 12 also a sum of two other distinct primes?
-
-### [mse-1264972](https://wiki.lefttosolve.com/api/task/mse-1264972)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rationality of the series $\sum_{n=0}^{\infty} \frac{1}{n^2 + 2an + b}$
-
-### [mse-1854187](https://wiki.lefttosolve.com/api/task/mse-1854187)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: For every x is there m with 2x + 1 + 2m and 2x + 1 + 4m both prime?
-
-### [mse-3206134](https://wiki.lefttosolve.com/api/task/mse-3206134)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can the product of `n > 5` positive integers in A.P. be a palindrome?
-
-### [mse-5038841](https://wiki.lefttosolve.com/api/task/mse-5038841)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Collatz process with an optional division by 5
-
-### [oeis-a000926](https://wiki.lefttosolve.com/api/task/oeis-a000926)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A000926: Euler's "numerus idoneus" (or "numeri idonei", or idoneal, or suitable, or convenient numbers).
-
 ### [oeis-a001043](https://wiki.lefttosolve.com/api/task/oeis-a001043)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A001043: Unit fractions from sums of consecutive primes
-
-### [oeis-a007366](https://wiki.lefttosolve.com/api/task/oeis-a007366)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A007366: Numbers k such that phi(x) = k has exactly 2 solutions
-
-### [oeis-a024451](https://wiki.lefttosolve.com/api/task/oeis-a024451)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A024451: numerator of the sum of reciprocals of the first n primes
-
-### [oeis-a036559](https://wiki.lefttosolve.com/api/task/oeis-a036559)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A036559 — Missing squared distances in Barlow packings
-
-### [oeis-a037065](https://wiki.lefttosolve.com/api/task/oeis-a037065)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A037065: Smallest Prime Containing Exactly n 6's
 
 ### [oeis-a048820](https://wiki.lefttosolve.com/api/task/oeis-a048820)
 
@@ -478,18 +364,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A054978: Gilbreath transform of the lucky numbers (A000959).
 
-### [oeis-a056777](https://wiki.lefttosolve.com/api/task/oeis-a056777)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A056777: `φ(k+12) = φ(k)+12` and `σ(k+12) = σ(k)+12`
-
-### [oeis-a057905](https://wiki.lefttosolve.com/api/task/oeis-a057905)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A057905: Positive integers that are not the sum of exactly four positive cubes.
-
 ### [oeis-a060464](https://wiki.lefttosolve.com/api/task/oeis-a060464)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -508,12 +382,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A069748: Classification of multi-digit palindromes whose cubes are palindromes
 
-### [oeis-a076870](https://wiki.lefttosolve.com/api/task/oeis-a076870)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A076870: a(n) = smallest m such that a spherical n-design with m points exists in four dimensions.
-
 ### [oeis-a077391](https://wiki.lefttosolve.com/api/task/oeis-a077391)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -525,24 +393,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A078615: a(n) = rad(n)^2, where rad is the squarefree kernel of n (A007947).
-
-### [oeis-a081978](https://wiki.lefttosolve.com/api/task/oeis-a081978)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A081978: smallest triangular number with exactly n divisors
-
-### [oeis-a082467](https://wiki.lefttosolve.com/api/task/oeis-a082467)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A082467: Least k>0 such that n-k and n+k are both primes.
-
-### [oeis-a085574](https://wiki.lefttosolve.com/api/task/oeis-a085574)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A085574: Least k such that n*(n+1)*(n+2) + k is palindromic.
 
 ### [oeis-a086753](https://wiki.lefttosolve.com/api/task/oeis-a086753)
 
