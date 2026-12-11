@@ -6,12 +6,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 1 of 20 -->
 
-### [mo-234062](https://wiki.lefttosolve.com/api/task/mo-234062)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Vanishing elementary symmetric polynomials from a system of complex equations
-
 ### [erdos-132](https://wiki.lefttosolve.com/api/task/erdos-132)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -520,12 +514,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A091592: numbers `n` such that there are no twin primes between `n^2` and `(n+1)^2`
 
-### [oeis-a092131](https://wiki.lefttosolve.com/api/task/oeis-a092131)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A092131: Distance from 2^n to the next prime.
-
 ### [oeis-a095811](https://wiki.lefttosolve.com/api/task/oeis-a095811)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -627,24 +615,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A181487: S-abundant numbers
-
-### [oeis-a182580](https://wiki.lefttosolve.com/api/task/oeis-a182580)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A182580: position of first occurrence of n in A182576
-
-### [oeis-a186267](https://wiki.lefttosolve.com/api/task/oeis-a186267)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A186267: zeros of a gcd-subtraction process with 3-periodic shift [-1, 1, 5]
-
-### [oeis-a187785](https://wiki.lefttosolve.com/api/task/oeis-a187785)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A187785: Number of ways to write n=x+y (x,y>=0) with {6x-1,6x+1} a twin prime pair and y a triangular number.
 
 ### [oeis-a205649](https://wiki.lefttosolve.com/api/task/oeis-a205649)
 
@@ -754,12 +724,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A229609: prime array where each prime p is followed by the greatest prime < 3p
 
-### [oeis-a230224](https://wiki.lefttosolve.com/api/task/oeis-a230224)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A230224: Number of ways to write 2*n = p + q + r + s with p <= q <= r <= s such that p, q, r, s are primes in A230223.
-
 ### [oeis-a230514](https://wiki.lefttosolve.com/api/task/oeis-a230514)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -844,35 +808,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A237130: Number of ordered ways to write n = k + m with k > 0 and m > 0 such that both {3*k - 1, 3*k + 1} and {phi(m) - 1, phi(m) + 1} are twin prime pairs, where phi(.) is Euler's totient function.
 
-### [oeis-a237168](https://wiki.lefttosolve.com/api/task/oeis-a237168)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237168: Number of ways to write 2*n - 1 = 2*p + q with p, q, phi(p+1) - 1 and phi(p+1) + 1 all prime, where phi(.) is Euler's totient function.
-
-### [oeis-a237517](https://wiki.lefttosolve.com/api/task/oeis-a237517)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237517: Pisano period of n^2 divided by Pisano period of n.
-
 ### [oeis-a237643](https://wiki.lefttosolve.com/api/task/oeis-a237643)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A237643: Least positive integer m such that {A000720(k*n): k = 1, ..., m} contains a complete system of residues modulo n, or 0 if such a number m does not exist.
-
-### [oeis-a239617](https://wiki.lefttosolve.com/api/task/oeis-a239617)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A239617: Number of ways to write 2*n = p + q with p, q and pi(2*p) - pi(p) all prime, where pi(x) denotes the number of primes not exceeding x.
-
-### [oeis-a240545](https://wiki.lefttosolve.com/api/task/oeis-a240545)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A240545: Least k > 0 such that n + p(k) is prime, where p(k) is the number of partitions of k.
 
 ### [oeis-a241844](https://wiki.lefttosolve.com/api/task/oeis-a241844)
 
@@ -880,101 +820,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A241844: Number of ordered ways to write n = k + m with k > 0 and m > 0 such that L(k) + m is prime, where L(k) is the k-th Lucas number.
 
-### [oeis-a242444](https://wiki.lefttosolve.com/api/task/oeis-a242444)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A242444: Number of squares k^2 < n with k^2*p == 1 (mod n) for some prime p < n.
-
 ### [oeis-a242748](https://wiki.lefttosolve.com/api/task/oeis-a242748)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A242748: Number of ordered ways to write n = k + m with 0 < k <= m such that k is a primitive root modulo prime(k) and m is a primitive root modulo prime(m).
-
-### [oeis-a242976](https://wiki.lefttosolve.com/api/task/oeis-a242976)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A242976: Number of ways to write n = i + j + k with 0 < i <= j <= k such that prime(i) mod i, prime(j) mod j and prime(k) mod k are all triangular numbers, where prime(m) mod m denotes the least nonnegative residue of prime(m) modulo m.
-
-### [oeis-a244041](https://wiki.lefttosolve.com/api/task/oeis-a244041)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A244041: sum of digits of n in base 4/3
-
-### [oeis-a245944](https://wiki.lefttosolve.com/api/task/oeis-a245944)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A245944: Irregular triangle read by rows of a variation of the Collatz iteration with signature (2,4)
-
-### [oeis-a247791](https://wiki.lefttosolve.com/api/task/oeis-a247791)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A247791: Primes p such that there is a prime q for which sigma(sigma(2*q-1)) = p.
-
-### [oeis-a249669](https://wiki.lefttosolve.com/api/task/oeis-a249669)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A249669: a(n) = floor(prime(n)^(1+1/n)).
-
-### [oeis-a250204](https://wiki.lefttosolve.com/api/task/oeis-a250204)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Sierpiński problem in base 6
-
-### [oeis-a251411](https://wiki.lefttosolve.com/api/task/oeis-a251411)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A251411: Fixed points of the Yellowstone permutation A098550
-
-### [oeis-a252487](https://wiki.lefttosolve.com/api/task/oeis-a252487)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A252487: Smallest k such that n^7 = a_1^7 + ... + a_k^7 with 0 < a_i < n
-
-### [oeis-a254680](https://wiki.lefttosolve.com/api/task/oeis-a254680)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A254680: Least positive integer m with A254661(m) = n.
-
-### [oeis-a255370](https://wiki.lefttosolve.com/api/task/oeis-a255370)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A255370: positions of the primes in the coprime spiral A257112
-
-### [oeis-a256908](https://wiki.lefttosolve.com/api/task/oeis-a256908)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A256908: infinitely many n with a(n) = n
-
-### [oeis-a257231](https://wiki.lefttosolve.com/api/task/oeis-a257231)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A257231: a(n) = n^2 mod p where p is the least prime greater than n
-
-### [oeis-a259488](https://wiki.lefttosolve.com/api/task/oeis-a259488)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A259488: Positive integers k with prime(k)+2 and prime(prime(k))+2 both prime.
-
-### [oeis-a260121](https://wiki.lefttosolve.com/api/task/oeis-a260121)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A260121: Least positive integer k such that prime(k*n)^2 - 2 = prime(j*n) for some j > 0.
 
 ### [oeis-a261525](https://wiki.lefttosolve.com/api/task/oeis-a261525)
 
