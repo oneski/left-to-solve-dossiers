@@ -1022,131 +1022,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: GNRS conjecture
 
-### [wp-lenstra-pomerance-wagstaff-conjecture](https://wiki.lefttosolve.com/api/task/wp-lenstra-pomerance-wagstaff-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lenstra–Pomerance–Wagstaff conjecture
-
-### [wp-triangular-billiards-does-every-triangle-have-a-periodic-billiards-path](https://wiki.lefttosolve.com/api/task/wp-triangular-billiards-does-every-triangle-have-a-periodic-billiards-path)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Triangular billiards: does every triangle have a periodic billiard path?
-
-### [arxiv-1911.12345](https://wiki.lefttosolve.com/api/task/arxiv-1911.12345)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Perfectly contractile graphs and quadratic toric rings
-
-### [arxiv-2008.13232](https://wiki.lefttosolve.com/api/task/arxiv-2008.13232)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2008.13232
-
-### [arxiv-2009.06565](https://wiki.lefttosolve.com/api/task/arxiv-2009.06565)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Linkless score sequences of tournaments
-
-### [arxiv-2107.03197](https://wiki.lefttosolve.com/api/task/arxiv-2107.03197)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: There is no perfect triangle
-
-### [arxiv-2302.05784](https://wiki.lefttosolve.com/api/task/arxiv-2302.05784)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cyclic groups minimise the number of edges of the cyclic subgroup graph
-
-### [arxiv-2403.17783](https://wiki.lefttosolve.com/api/task/arxiv-2403.17783)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Intersecting subsets of quasiprimitive permutation groups
-
-### [arxiv-2405.01166](https://wiki.lefttosolve.com/api/task/arxiv-2405.01166)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The e-positivity conjecture for theta graphs (D.G.L. Wang)
-
-### [arxiv-2406.01778](https://wiki.lefttosolve.com/api/task/arxiv-2406.01778)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2406.01778
-
-### [arxiv-2501.17383](https://wiki.lefttosolve.com/api/task/arxiv-2501.17383)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2501.17383
-
-### [arxiv-2602.07331](https://wiki.lefttosolve.com/api/task/arxiv-2602.07331)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Classification of cycle-conformal braces
-
-### [arxiv-2603.18802](https://wiki.lefttosolve.com/api/task/arxiv-2603.18802)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The simplest cubic fields with class number one
-
-### [arxiv-2608.27718](https://wiki.lefttosolve.com/api/task/arxiv-2608.27718)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2608.27718
-
-### [arxiv-2609.07551](https://wiki.lefttosolve.com/api/task/arxiv-2609.07551)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rigidity of Euclidean dual connections with invariant midpoints
-
 ### [arxiv-2609.11072](https://wiki.lefttosolve.com/api/task/arxiv-2609.11072)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2609.11072
-
-### [arxiv-2611.27863](https://wiki.lefttosolve.com/api/task/arxiv-2611.27863)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2611.27863
-
-### [BetrothedNumbers.infinitely_many_betrothed](https://wiki.lefttosolve.com/api/task/BetrothedNumbers.infinitely_many_betrothed)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Infinitude of betrothed numbers conjecture.
-
-### [Bugeaud08.problem_10_8](https://wiki.lefttosolve.com/api/task/Bugeaud08.problem_10_8)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bugeaud Collection of Conjectures and Open Questions: $p$-adic Littlewood Conjecture
-
-### [burdzy-percolation-dimension-planar-brownian-trace](https://wiki.lefttosolve.com/api/task/burdzy-percolation-dimension-planar-brownian-trace)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Percolation dimension of the planar Brownian trace
-
-### [Constant14.c14_le_7910](https://wiki.lefttosolve.com/api/task/Constant14.c14_le_7910)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tao's Optimization Constant 14 / Smallest $n$ for which the value of $BB(n)$ is undecidable — c14 le 7910
 
 ### [Dickson.dickson_conjecture](https://wiki.lefttosolve.com/api/task/Dickson.dickson_conjecture)
 
@@ -1304,29 +1184,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-169046
 
-### [mo-196609](https://wiki.lefttosolve.com/api/task/mo-196609)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures on perfect squares (Proposition 3)
-
 ### [mo-203696](https://wiki.lefttosolve.com/api/task/mo-203696)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Polynomially small multiples with base-p digits in {0, 1}
-
-### [mo-216198](https://wiki.lefttosolve.com/api/task/mo-216198)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Counting prime divisors in a residue class modulo a power of two
-
-### [mo-249258](https://wiki.lefttosolve.com/api/task/mo-249258)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finite groups acting on uniquely geodesic spaces
 
 ### [mo-250128](https://wiki.lefttosolve.com/api/task/mo-250128)
 
@@ -1610,19 +1472,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A078496: Smallest prime p such that p > n and 2*n-p is also prime.
 
-### [oeis-a079098](https://wiki.lefttosolve.com/api/task/oeis-a079098)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A079098: greatest k forcing sqrt(q') - sqrt(q) < 1/n on primes ≥ k
-
 <!-- Page 9 of 20 -->
-
-### [oeis-a082613](https://wiki.lefttosolve.com/api/task/oeis-a082613)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A082613: Smallest palindrome divisible by an n-th power.
 
 ### [oeis-a082615](https://wiki.lefttosolve.com/api/task/oeis-a082615)
 
