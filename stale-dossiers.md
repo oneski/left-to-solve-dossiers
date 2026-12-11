@@ -310,18 +310,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A087201: a(n) is the smallest m such that m > A055211(n) and A002110(n)-m is prime.
 
-### [oeis-a087319](https://wiki.lefttosolve.com/api/task/oeis-a087319)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A087319: smallest n^k + 1 with the same number of divisors as n
-
-### [oeis-a088618](https://wiki.lefttosolve.com/api/task/oeis-a088618)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A088618: odd numbers arranged so that every concatenation of consecutive terms is composite
-
 ### [oeis-a090738](https://wiki.lefttosolve.com/api/task/oeis-a090738)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -334,12 +322,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A090920: n followed by the least k ≡ 1 (mod n)
 
-### [oeis-a091592](https://wiki.lefttosolve.com/api/task/oeis-a091592)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A091592: numbers `n` such that there are no twin primes between `n^2` and `(n+1)^2`
-
 ### [oeis-a095811](https://wiki.lefttosolve.com/api/task/oeis-a095811)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -351,12 +333,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Fortunate numbers are less than 8 p_n (OEIS A097587)
-
-### [oeis-a103469](https://wiki.lefttosolve.com/api/task/oeis-a103469)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A103469: Number of polyominoes consisting of 3 regular unit n-gons.
 
 ### [oeis-a103674](https://wiki.lefttosolve.com/api/task/oeis-a103674)
 
@@ -376,48 +352,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A110772: Beginning with 2, least number not occurring earlier such that every partial concatenation is prime.
 
-### [oeis-a111151](https://wiki.lefttosolve.com/api/task/oeis-a111151)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A111151: Numbers not of the form a^2 + b^3 + c^4 + d^5 for a,b,c,d >= 0.
-
-### [oeis-a121861](https://wiki.lefttosolve.com/api/task/oeis-a121861)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A121861: least unused positive integer such that the partial sum plus one is prime.
-
-### [oeis-a122707](https://wiki.lefttosolve.com/api/task/oeis-a122707)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A122707: Smallest prime equal to the sum of squares of 8 consecutive primes divided by 2^n, or 1 if such a prime does not exist.
-
-### [oeis-a127208](https://wiki.lefttosolve.com/api/task/oeis-a127208)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A127208: union of all n-step Lucas sequences
-
-### [oeis-a129011](https://wiki.lefttosolve.com/api/task/oeis-a129011)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A129011: a(n) = floor(n^(4/3))
-
-### [oeis-a151800](https://wiki.lefttosolve.com/api/task/oeis-a151800)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A bound for the next prime in OEIS A151800
-
-### [oeis-a160325](https://wiki.lefttosolve.com/api/task/oeis-a160325)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A160325: Number of ways to express n=0,1,2,... as the sum of a triangular number, an even square and a pentagonal number.
-
 ### [oeis-a208249](https://wiki.lefttosolve.com/api/task/oeis-a208249)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -430,101 +364,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A216468: primes p with p - k*d prime for k = 1..6 for some d > 0
 
-### [oeis-a219604](https://wiki.lefttosolve.com/api/task/oeis-a219604)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A219604: Smallest prime p such that 2n+1 = 4q + p for some odd prime q, or 0 if no such prime exists.
-
-### [oeis-a220095](https://wiki.lefttosolve.com/api/task/oeis-a220095)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A220095: Numbers k such that there are no primes between k - sqrt(k) and k.
-
-### [oeis-a220492](https://wiki.lefttosolve.com/api/task/oeis-a220492)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A220492: primes between consecutive quarter-squares
-
 ### [oeis-a229609](https://wiki.lefttosolve.com/api/task/oeis-a229609)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A229609: prime array where each prime p is followed by the greatest prime < 3p
 
-### [oeis-a232463](https://wiki.lefttosolve.com/api/task/oeis-a232463)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A232463: Number of ways to write n = p + q - pi(q), where p and q are odd primes not exceeding n.
-
-### [oeis-a235187](https://wiki.lefttosolve.com/api/task/oeis-a235187)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A235187: Number of ordered ways to write 2*n = p + q with p, q and prime(p) + q - 1 all prime.
-
-### [oeis-a235508](https://wiki.lefttosolve.com/api/task/oeis-a235508)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A235508: Number of ways to write 2*n = p + q with q > 0 such that p, p*(p+1) - prime(p) and prime(q) - q + 1 are all prime.
-
-### [oeis-a236241](https://wiki.lefttosolve.com/api/task/oeis-a236241)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A236241: a(n) = |{0 < k < n: m = phi(k) + phi(n-k)/8 is an integer with C(2*m, m) + prime(m) prime}|
-
-### [oeis-a236243](https://wiki.lefttosolve.com/api/task/oeis-a236243)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A236243: positions of n in A235598 (Pythagorean-triple chain)
-
-### [oeis-a236358](https://wiki.lefttosolve.com/api/task/oeis-a236358)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A236358: a(n) = |{0 < k < n: m = phi(k)/2 + phi(n-k)/12 is an integer with 2*3^m + 1 prime}|, where phi(.) is Euler's totient function.
-
-### [oeis-a236481](https://wiki.lefttosolve.com/api/task/oeis-a236481)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A236481: Primes p with p + 2, prime(p) + 2 and prime(prime(p)) + 2 all prime.
-
-### [oeis-a236569](https://wiki.lefttosolve.com/api/task/oeis-a236569)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A236569: least term p of A236568 with 2n - p prime
-
 ### [oeis-a236831](https://wiki.lefttosolve.com/api/task/oeis-a236831)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A236831: Ordered ways to write n = p + q with q > 0 such that p, p + 2 and p + prime(q) + 1 are all prime
-
-### [oeis-a237130](https://wiki.lefttosolve.com/api/task/oeis-a237130)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237130: Number of ordered ways to write n = k + m with k > 0 and m > 0 such that both {3*k - 1, 3*k + 1} and {phi(m) - 1, phi(m) + 1} are twin prime pairs, where phi(.) is Euler's totient function.
-
-### [oeis-a237643](https://wiki.lefttosolve.com/api/task/oeis-a237643)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237643: Least positive integer m such that {A000720(k*n): k = 1, ..., m} contains a complete system of residues modulo n, or 0 if such a number m does not exist.
-
-### [oeis-a241844](https://wiki.lefttosolve.com/api/task/oeis-a241844)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A241844: Number of ordered ways to write n = k + m with k > 0 and m > 0 such that L(k) + m is prime, where L(k) is the k-th Lucas number.
 
 ### [oeis-a242748](https://wiki.lefttosolve.com/api/task/oeis-a242748)
 
