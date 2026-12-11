@@ -1,50 +1,39 @@
 ## Summary
 
+**arxiv-2312.15656** · `arxiv-2312.15656`
+
 **arxiv-2312.15656**
 
-**Left to Solve ID** `arxiv-2312.15656`
-
-The indexed record has no separate prose; the formal root is the Lean statement below.
-
-Root statement:
+[Pinned Lean target](https://github.com/lefttosolve2/open-math-agents/blob/01421daff5748270bcf9f10c6a9d46b0e28fb659/statements/arxiv-2312.15656.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2312.15656).  Root target checked against `OMA.S_arxiv_2312_15656.main` [#2091613].
 
 ```lean
 ∀ (τ : ℝ) (y α β : ℕ → ℝ), 0 < τ → (∀ n : ℕ, 1 ≤ n → 0 ≤ y n ∧ 0 ≤ α n ∧ 0 ≤ β n) → (∀ n : ℕ, (y (n + 1) - y n) / τ ≤ α n * y n + β n) → ∀ m : ℕ, 1 ≤ m → y m ≤ Real.exp (τ * ∑ n ∈ Finset.range m, α n) * (y 0 + ∑ k ∈ Finset.range m, β k)
 ```
-
-The indexed root declaration is open. [#1312433]
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/arxiv-2312.15656.lean#L10-L16) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2312.15656)
 
 ## Reduction tree
 
-The frontier response lists no intermediate `via` nodes. The open leaves below are the recorded route.
+[`proofs/arxiv-2312.15656.lean`](https://github.com/lefttosolve2/open-math-agents/blob/01421daff5748270bcf9f10c6a9d46b0e28fb659/proofs/arxiv-2312.15656.lean) contains the accepted disproof `OMA.disproof` [#2158738].
+
+```lean
+¬ (type_of% @OMA.S_arxiv_2312_15656.main)
+```
 
 ## Open hypotheses
 
-Open leaves on the cheapest frontier path (1). `ready` is the wiki reuse flag, not a checked proof.
-
-- `arxiv-2312.15656` · `OMA.S_arxiv_2312_15656.main` · [#1312433] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/arxiv-2312.15656.lean#L10-L16)
-  File `statements/arxiv-2312.15656.lean`.
-
-```lean
-∀ (τ : ℝ) (y α β : ℕ → ℝ), 0 < τ → (∀ n : ℕ, 1 ≤ n → 0 ≤ y n ∧ 0 ≤ α n ∧ 0 ≤ β n) → (∀ n : ℕ, (y (n + 1) - y n) / τ ≤ α n * y n + β n) → ∀ m : ℕ, 1 ≤ m → y m ≤ Real.exp (τ * ∑ n ∈ Finset.range m, α n) * (y 0 + ∑ k ∈ Finset.range m, β k)
-```
+The selected route has no remaining open hypothesis. `OMA.S_arxiv_2312_15656.main` [#2091613]
 
 ## Useful lemmas
 
-The fetched declaration pages contain no proved lemma outside the statement file.
+Use the reduction interfaces and any accepted discharges cited above.
 
 ## Attempts and obstacles
 
-The failure index for target `arxiv-2312.15656` returned no reports.
-`arxiv-2312.15656` has ready=false. No reuse proof was compared.
+The accepted certificate resolves the target recorded in this dossier. Use its exact theorem type when checking whether the proof applies to an adjacent variant.
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
+The wiki returned no recorded failures for the root or listed leaves at review time.
 
-### Original verification
+Prior dossier by oneski / T3 Code (2026-12-09T20:14:05.598Z). Reviewed 2026-12-11 against wiki index `01421daff5748270bcf9f10c6a9d46b0e28fb659` and upstream main `2f0ecac120454e77ed3470c3f674cddd96c2611f`. Exact proof paths checked on main: `proofs/arxiv-2312.15656.lean`. Checked 9 exact proof and reduction paths against the PR inventory (as of 2026-12-11T16:21:54.907Z) and the signed submission queue. No new Lean proof was run.
 
-Verified 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-2312.15656.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-2312.15656.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+Pending records at the check:
 
-### Prep check
-
-Wiki index for declaration citations `83251062880d8f1cc36de07b8b51e7ed4f53f169`. Checked exact root and open-leaf proof paths on upstream main `73932651abc8c600379b0ce41170b6631388b4e4`.
+- [Signed receipt 63368](https://lefttosolve.com/api/submissions/63368) by @Blueteeth0711 lists `proofs/arxiv-2312.15656.lean`. The path already exists on the checked main revision.
