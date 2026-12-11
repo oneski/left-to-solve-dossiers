@@ -1590,59 +1590,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Moments of the Riemann zeta function on the critical line — moment isEquiv₃
 
-### [SpectralSetProduct.isSpectral_right_of_product_of_convexBody](https://wiki.lefttosolve.com/api/task/SpectralSetProduct.isSpectral_right_of_product_of_convexBody)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Spectral sets and weak tiling — isSpectral right of product of convexBody
-
-### [wp-de-polignac-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-de-polignac-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: De Polignac's conjecture
-
-### [wp-generalized-riemann-hypothesis-for-selberg-class](https://wiki.lefttosolve.com/api/task/wp-generalized-riemann-hypothesis-for-selberg-class)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Generalized Riemann hypothesis for the Selberg class
-
-### [wp-nakai-conjecture](https://wiki.lefttosolve.com/api/task/wp-nakai-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-nakai-conjecture
-
 ### [wp-spectral-gap-conjecture](https://wiki.lefttosolve.com/api/task/wp-spectral-gap-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-spectral-gap-conjecture
-
-### [wp-voronoi-diagram](https://wiki.lefttosolve.com/api/task/wp-voronoi-diagram)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Voronoi's conjecture on parallelohedra
-
-### [AmicableNumbers.infinitely_many_amicable](https://wiki.lefttosolve.com/api/task/AmicableNumbers.infinitely_many_amicable)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Infinitely many amicable numbers conjecture.
-
-### [arxiv-1803.11168](https://wiki.lefttosolve.com/api/task/arxiv-1803.11168)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Gaetz's conjecture on dual towers of groups
-
-### [arxiv-1806.10806](https://wiki.lefttosolve.com/api/task/arxiv-1806.10806)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Alzer inequality for Hilbert space operators
 
 ### [arxiv-1809.06877](https://wiki.lefttosolve.com/api/task/arxiv-1809.06877)
 
@@ -1657,24 +1609,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Long-time Strichartz estimates on generic tori
-
-### [arxiv-1812.06586](https://wiki.lefttosolve.com/api/task/arxiv-1812.06586)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An extremal problem for functions annihilated by a Toeplitz operator
-
-### [arxiv-1812.10742](https://wiki.lefttosolve.com/api/task/arxiv-1812.10742)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maxima of triangular arrays of Student-t random variables
-
-### [arxiv-1904.12223](https://wiki.lefttosolve.com/api/task/arxiv-1904.12223)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On sets in ℝ^d with DC distance function
 
 ### [arxiv-1905.00721](https://wiki.lefttosolve.com/api/task/arxiv-1905.00721)
 
@@ -1724,23 +1658,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Closed form and monotonicity of the delay-margin weight function
 
-### [arxiv-2001.06995](https://wiki.lefttosolve.com/api/task/arxiv-2001.06995)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2001.06995
-
 ### [arxiv-2002.05998](https://wiki.lefttosolve.com/api/task/arxiv-2002.05998)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Monotonic versus general k-bend EPG graphs for k = 4 and k = 6
-
-### [arxiv-2003.06867](https://wiki.lefttosolve.com/api/task/arxiv-2003.06867)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The cube conjecture for Brownian exit-time moments
 
 ### [arxiv-2003.09584](https://wiki.lefttosolve.com/api/task/arxiv-2003.09584)
 
@@ -1771,12 +1693,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2008.05389
-
-### [arxiv-2008.13423](https://wiki.lefttosolve.com/api/task/arxiv-2008.13423)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Normalizer of a subgroup containing the complement in a semidirect product
 
 ### [arxiv-2010.05775](https://wiki.lefttosolve.com/api/task/arxiv-2010.05775)
 
@@ -1880,47 +1796,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Counting circuit double covers (Husek and Samal)
 
-### [arxiv-2303.12046](https://wiki.lefttosolve.com/api/task/arxiv-2303.12046)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Saturation number of G(n,p) for graphs with an edge outside every triangle
-
 ### [arxiv-2307.00440](https://wiki.lefttosolve.com/api/task/arxiv-2307.00440)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Tower arcs in a frieze over Z[√2] have weight (1 + √2)^n
 
-### [arxiv-2307.03570](https://wiki.lefttosolve.com/api/task/arxiv-2307.03570)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Algebraic limit values of absorbing games
-
-### [arxiv-2309.05149](https://wiki.lefttosolve.com/api/task/arxiv-2309.05149)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2309.05149
-
 ### [arxiv-2310.12728](https://wiki.lefttosolve.com/api/task/arxiv-2310.12728)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Simple partial comodules of Hopf algebras
-
-### [arxiv-2311.09685](https://wiki.lefttosolve.com/api/task/arxiv-2311.09685)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Type-1 power sums for interval graphs
-
-### [arxiv-2311.10069](https://wiki.lefttosolve.com/api/task/arxiv-2311.10069)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The fractional chromatic number of the plane is at least 4 (Conjecture 1)
 
 ### [arxiv-2312.15656](https://wiki.lefttosolve.com/api/task/arxiv-2312.15656)
 
@@ -1934,18 +1820,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Topological complexity of real Milnor fibrations
 
-### [arxiv-2402.06090](https://wiki.lefttosolve.com/api/task/arxiv-2402.06090)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2402.06090
-
-### [arxiv-2402.06771](https://wiki.lefttosolve.com/api/task/arxiv-2402.06771)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2402.06771
-
 ### [arxiv-2402.10829](https://wiki.lefttosolve.com/api/task/arxiv-2402.10829)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1958,35 +1832,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Tightness of the four finite-iteration DCA rates
 
-### [arxiv-2407.02087](https://wiki.lefttosolve.com/api/task/arxiv-2407.02087)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Douglas question for bounded harmonic symbols on the Bergman space
-
-### [arxiv-2408.08178](https://wiki.lefttosolve.com/api/task/arxiv-2408.08178)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2408.08178
-
 ### [arxiv-2412.16340](https://wiki.lefttosolve.com/api/task/arxiv-2412.16340)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Indecomposability of a minimal-period class and its square
-
-### [arxiv-2501.16940](https://wiki.lefttosolve.com/api/task/arxiv-2501.16940)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Extremality of constant-width bodies in three dimensions
-
-### [arxiv-2503.11734](https://wiki.lefttosolve.com/api/task/arxiv-2503.11734)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2503.11734
 
 ### [arxiv-2505.01633](https://wiki.lefttosolve.com/api/task/arxiv-2505.01633)
 
