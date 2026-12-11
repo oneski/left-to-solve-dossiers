@@ -1279,7 +1279,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`OeisA280831.conjecture`](dossiers/OeisA280831.conjecture.md) | Accepted | 2026-12-08T20:15:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA280831.conjecture) |
 | [`OeisA280864.conjecture`](dossiers/OeisA280864.conjecture.md) | Accepted | 2026-12-08T20:15:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA280864.conjecture) |
 | [`OeisA281976.conjecture`](dossiers/OeisA281976.conjecture.md) | Accepted | 2026-12-08T20:15:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA281976.conjecture) |
-| [`OeisA287616.conjecture`](dossiers/OeisA287616.conjecture.md) | Accepted | 2026-12-10T17:58:01.370Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA287616.conjecture) |
+| [`OeisA287616.conjecture`](dossiers/OeisA287616.conjecture.md) | Accepted | 2026-12-11T18:14:22.809Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA287616.conjecture) |
 | [`OeisA303656.conjecture`](dossiers/OeisA303656.conjecture.md) | Accepted | 2026-12-11T13:52:36.759Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA303656.conjecture) |
 | [`OeisA308734.conjecture`](dossiers/OeisA308734.conjecture.md) | Accepted | 2026-12-08T20:15:50Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA308734.conjecture) |
 | [`OeisA34693.a_isBigO`](dossiers/OeisA34693.a_isBigO.md) | Accepted | 2026-12-08T20:15:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA34693.a_isBigO) |
