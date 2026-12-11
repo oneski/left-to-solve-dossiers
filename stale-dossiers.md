@@ -546,30 +546,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 10 of 20 -->
 
-### [oeis-a280683](https://wiki.lefttosolve.com/api/task/oeis-a280683)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sums of two distinct-prime products
-
-### [oeis-a297995](https://wiki.lefttosolve.com/api/task/oeis-a297995)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A297995: Number of ways to write n as 4*u + v^2 + x^3 + y^4 + 2*z^8, where u is 0 or 1, v is a positive integer and x,y,z are nonnegative integers.
-
-### [oeis-a319506](https://wiki.lefttosolve.com/api/task/oeis-a319506)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A319506: numbers 2p or 3p between consecutive triangular numbers
-
-### [oeis-a321766](https://wiki.lefttosolve.com/api/task/oeis-a321766)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A321766: Number of permutations f of {1,...,n} such that 3^k + 3^(f(k)) - 1 is prime for every k = 1,...,n.
-
 ### [oeis-a323381](https://wiki.lefttosolve.com/api/task/oeis-a323381)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -582,89 +558,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A326410: Minesweeper sequence on the square spiral of positive integers
 
-### [oeis-a330488](https://wiki.lefttosolve.com/api/task/oeis-a330488)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A330488: Primes p with p+2 prime and p + A001414(p+1) + (p+2) prime
-
-### [oeis-a364608](https://wiki.lefttosolve.com/api/task/oeis-a364608)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A364608: Smallest k such that there are as many 0's as 1's in the binary representation of (2*n+1)^k, or -1 if no such k exists.
-
-### [oeis-a364654](https://wiki.lefttosolve.com/api/task/oeis-a364654)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A364654: numbers which are the sum or difference of two seventh powers
-
-### [oeis-a372078](https://wiki.lefttosolve.com/api/task/oeis-a372078)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A372078: primes p introduced in A373390 by 3*p
-
-### [oeis-a372368](https://wiki.lefttosolve.com/api/task/oeis-a372368)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A372368: a primorial-radical driven permutation candidate
-
-### [oeis-a373623](https://wiki.lefttosolve.com/api/task/oeis-a373623)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A373623: share a factor with the most recent term of the opposite parity
-
-### [oeis-a374030](https://wiki.lefttosolve.com/api/task/oeis-a374030)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A374030: decompositions of 2n-1 as prime + primitive practical number
-
-### [oeis-a374404](https://wiki.lefttosolve.com/api/task/oeis-a374404)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A374404: a greedy sequence whose consecutive triples have primorial radical
-
-### [oeis-a374445](https://wiki.lefttosolve.com/api/task/oeis-a374445)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A374445: consecutive terms coprime with primorial squarefree kernel of their product
-
 ### [oeis-a380386](https://wiki.lefttosolve.com/api/task/oeis-a380386)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A380386: least base-n pandigital k with k/(n-1) or 2k/(n-1) prime
-
-### [oeis-a380415](https://wiki.lefttosolve.com/api/task/oeis-a380415)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A380415: `a(n) = φ(1 + φ(3 + φ(5 + ⋯ + φ(2n-1))))`
-
-### [oeis-a387865](https://wiki.lefttosolve.com/api/task/oeis-a387865)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A387865: even numbers as two consecutive primes plus a practical number
-
-### [oeis-a389368](https://wiki.lefttosolve.com/api/task/oeis-a389368)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A389368: iterating a reaches 1
-
-### [oeis-a390642](https://wiki.lefttosolve.com/api/task/oeis-a390642)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A390642: a(n) ~ Pi/8 * n^2
 
 ### [oeis-a391037](https://wiki.lefttosolve.com/api/task/oeis-a391037)
 
@@ -672,65 +570,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A391037: Representations using a scaled fourth power and three squares
 
-### [oeis-a392684](https://wiki.lefttosolve.com/api/task/oeis-a392684)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A392684: Number of ways to write n as x + y + z with x >= y >= z >= 1 such that lcm(x,y,z) is a product of three consecutive integers.
-
-### [oeis-a394258](https://wiki.lefttosolve.com/api/task/oeis-a394258)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A394258: largest prime less than the n-th prime-complete number
-
 ### [oeis-a396527](https://wiki.lefttosolve.com/api/task/oeis-a396527)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A396527: a(n) is the least number that is the sum of two distinct upper twin primes in exactly n ways, or -1 if there is no such number.
 
-### [oeis-a396857](https://wiki.lefttosolve.com/api/task/oeis-a396857)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Initial differences between integer tetrations
-
-### [oeis-a397263](https://wiki.lefttosolve.com/api/task/oeis-a397263)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A397263: a(n) = min {nextprime(n^2)-n^2, (n+1)^2-prevprime((n+1)^2)}: distance of the primes
-
-### [oeis-a398183](https://wiki.lefttosolve.com/api/task/oeis-a398183)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Second Goldbach partitions in OEIS A398183
-
-### [oeis-a398551](https://wiki.lefttosolve.com/api/task/oeis-a398551)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A398551: Even numbers that are not sums of two isolated primes.
-
-### [oeis-a399903](https://wiki.lefttosolve.com/api/task/oeis-a399903)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A399903: Infinitely many missed sums in the greedy grasshopper barrycade
-
 ### [OeisA108866.conjecture](https://wiki.lefttosolve.com/api/task/OeisA108866.conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Numerator of $\sum_{k=1}^n 2^k/k$.
-
-### [OeisA119591.conjecture](https://wiki.lefttosolve.com/api/task/OeisA119591.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Least $k \ge 1$ such that $2 \cdot n^k - 1$ is prime
 
 ### [OeisA153330.conjecture3](https://wiki.lefttosolve.com/api/task/OeisA153330.conjecture3)
 
