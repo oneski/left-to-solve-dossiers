@@ -144,24 +144,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Lesser Fortunate numbers are less than 8 p_n (OEIS A097588)
 
-### [oeis-a128280](https://wiki.lefttosolve.com/api/task/oeis-a128280)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A128280: least unused number with a(n) + a(n-1) prime, a(0) = 0
-
-### [oeis-a143224](https://wiki.lefttosolve.com/api/task/oeis-a143224)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A143224: Numbers n such that (number of primes between n^2 and (n+1)^2) = (number of primes between n and 2n).
-
-### [oeis-a151750](https://wiki.lefttosolve.com/api/task/oeis-a151750)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A151750: Numbers n such that gcd(binomial(2*n, n), 3*5*7*11) = 1
-
 ### [oeis-a154800](https://wiki.lefttosolve.com/api/task/oeis-a154800)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -179,36 +161,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A180493: n such that prime(n)! is divisible by A180491(prime(n))
-
-### [oeis-a201251](https://wiki.lefttosolve.com/api/task/oeis-a201251)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A201251: record gaps between prime septuplets (p, p+2, p+8, p+12, p+14, p+18, p+20)
-
-### [oeis-a203533](https://wiki.lefttosolve.com/api/task/oeis-a203533)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A203533: a(n) = A203530(n)/A000178(n-1); A000178 = (superfactorials).
-
-### [oeis-a209312](https://wiki.lefttosolve.com/api/task/oeis-a209312)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A209312: Number of practical numbers p<n with n-p and n+p both prime or both practical.
-
-### [oeis-a217721](https://wiki.lefttosolve.com/api/task/oeis-a217721)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A217721: Number of primes between n^2 - log_2(n)^2 and n^2 (inclusive).
-
-### [oeis-a222227](https://wiki.lefttosolve.com/api/task/oeis-a222227)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A222227: primes at distance 16 bracketing a power of two
 
 ### [oeis-a230219](https://wiki.lefttosolve.com/api/task/oeis-a230219)
 
@@ -264,36 +216,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A293142: largest nonrepunit base-n circular prime (conjectured)
 
-### [oeis-a300360](https://wiki.lefttosolve.com/api/task/oeis-a300360)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A300360: Number of ways to write n^2 as x^2 + y^2 + z^2 + w^2 with x,y,z,w nonnegative integers and z <= w such that x or y is a power of 2 (including 1) and x + 63*y = 2^(2k+1) for some k = 0,1,2,....
-
-### [oeis-a304822](https://wiki.lefttosolve.com/api/task/oeis-a304822)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A304822: a(n) = A304821(n + 3) / A304821(n) - 1
-
-### [oeis-a307818](https://wiki.lefttosolve.com/api/task/oeis-a307818)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A307818: Numbers k such that A240718(k) = 0
-
-### [oeis-a325638](https://wiki.lefttosolve.com/api/task/oeis-a325638)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A325638: sigma(m) as a base-2 carryless product of 2m and some k
-
-### [oeis-a327859](https://wiki.lefttosolve.com/api/task/oeis-a327859)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A327859: non-squarefree n have a(n) not dividing n
-
 ### [oeis-a337082](https://wiki.lefttosolve.com/api/task/oeis-a337082)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -305,24 +227,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A343950: Number of ways to write n as x + y + z with x^2 + 4*y^2 + 5*z^2 a square, where x,y,z are positive integers with y or z a positive power of two.
-
-### [oeis-a356026](https://wiki.lefttosolve.com/api/task/oeis-a356026)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The left-first variant of Kimberling's expulsion array (OEIS A356026)
-
-### [oeis-a360519](https://wiki.lefttosolve.com/api/task/oeis-a360519)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A360519: permutation conjecture
-
-### [oeis-a361103](https://wiki.lefttosolve.com/api/task/oeis-a361103)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A361103: a(n) = k such that A360519(k) = A361102(n), or -1 if A361102(n) never appears in
 
 ### [oeis-a365339](https://wiki.lefttosolve.com/api/task/oeis-a365339)
 
@@ -341,36 +245,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A386928: algebraic rank of the elliptic curve y^2 = x^3 + n x + n
-
-### [oeis-a390107](https://wiki.lefttosolve.com/api/task/oeis-a390107)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A390107: least m with m*(n-1) + 1 coprime to C(m*n^2, m*n)
-
-### [oeis-a391269](https://wiki.lefttosolve.com/api/task/oeis-a391269)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A391269: a(n) is the number of iterations of x-> gpf(2*x+1) starting at n until the value 3 is reached; a(n)=-1 if 3 is not reached.
-
-### [oeis-a393460](https://wiki.lefttosolve.com/api/task/oeis-a393460)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A393460: least prime `p` such that `n - p` is the reverse of a prime
-
-### [oeis-a394409](https://wiki.lefttosolve.com/api/task/oeis-a394409)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A394409: Every integer greater than one occurs in the alternating greedy triangle
-
-### [oeis-a399492](https://wiki.lefttosolve.com/api/task/oeis-a399492)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A399492: growth of the step-echo sequence
 
 ### [oeis-a401194](https://wiki.lefttosolve.com/api/task/oeis-a401194)
 
@@ -396,12 +270,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Least $m$ such that $m + n$ divides $\mathrm{prime}(m) + \mathrm{prime}(n)$ — conjecture 1
 
-### [OeisA303656.conjecture](https://wiki.lefttosolve.com/api/task/OeisA303656.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zhi-Wei Sun's Conjecture (A303656)
-
 ### [OeisA67836.conjecture](https://wiki.lefttosolve.com/api/task/OeisA67836.conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -413,24 +281,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Smallest palindrome with exactly $n$ divisors
-
-### [opg-m-n-cycle-covers](https://wiki.lefttosolve.com/api/task/opg-m-n-cycle-covers)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: (m,n)-cycle covers
-
-### [PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer](https://wiki.lefttosolve.com/api/task/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Infinitude of primorial primes — composite kummer
-
-### [UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight](https://wiki.lefttosolve.com/api/task/UnionClosed.union_closed.variants.cardinality_even_of_union_closed_tight)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Union-closed sets conjecture — cardinality even of union closed tight
 
 <!-- Page 8 of 20 -->
 
