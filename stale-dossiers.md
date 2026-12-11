@@ -26,12 +26,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 2 of 20 -->
 
-### [oeis-a071636](https://wiki.lefttosolve.com/api/task/oeis-a071636)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A071636: Numbers n=4*k+2 such that there is no pair of primes p and q of form 4*i+1 with p+q=n; A071635(n)=0.
-
 ### [oeis-a366274](https://wiki.lefttosolve.com/api/task/oeis-a366274)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -448,18 +442,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 9 of 20 -->
 
-### [oeis-a082615](https://wiki.lefttosolve.com/api/task/oeis-a082615)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A082615: palindromes with palindromic-prime gcd of successive terms
-
-### [oeis-a083139](https://wiki.lefttosolve.com/api/task/oeis-a083139)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A083139: Primes in A083137.
-
 ### [oeis-a085105](https://wiki.lefttosolve.com/api/task/oeis-a085105)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -490,12 +472,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A088618: odd numbers arranged so that every concatenation of consecutive terms is composite
 
-### [oeis-a090291](https://wiki.lefttosolve.com/api/task/oeis-a090291)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A090291: first occurrences in A090290
-
 ### [oeis-a090738](https://wiki.lefttosolve.com/api/task/oeis-a090738)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -519,12 +495,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A095811: Greatest number not divisible by 4 with exactly n partitions into three squares
-
-### [oeis-a096017](https://wiki.lefttosolve.com/api/task/oeis-a096017)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A096017: numbers whose 4^k multiples have a unique partition into three distinct positive squares
 
 ### [oeis-a097587](https://wiki.lefttosolve.com/api/task/oeis-a097587)
 
@@ -598,65 +568,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A160325: Number of ways to express n=0,1,2,... as the sum of a triangular number, an even square and a pentagonal number.
 
-### [oeis-a161942](https://wiki.lefttosolve.com/api/task/oeis-a161942)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A161942: Odd part of sum of divisors of n.
-
-### [oeis-a167790](https://wiki.lefttosolve.com/api/task/oeis-a167790)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime-prefix sums divisible by each prime
-
-### [oeis-a181487](https://wiki.lefttosolve.com/api/task/oeis-a181487)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A181487: S-abundant numbers
-
-### [oeis-a205649](https://wiki.lefttosolve.com/api/task/oeis-a205649)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A205649: Hamming distance between twin primes.
-
 ### [oeis-a208249](https://wiki.lefttosolve.com/api/task/oeis-a208249)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A208249: primes p with n < p < 2n such that p - 1 and p + 1 are both practical
-
-### [oeis-a210452](https://wiki.lefttosolve.com/api/task/oeis-a210452)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A210452: Number of integers k<n with k-1 and k+1 both prime, and k and k*n both practical.
-
-### [oeis-a211165](https://wiki.lefttosolve.com/api/task/oeis-a211165)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A211165: Number of ways to write n as the sum of a prime p with p-1 and p+1 both practical, a prime q with q+2 also prime, and a Fibonacci number.
-
-### [oeis-a214321](https://wiki.lefttosolve.com/api/task/oeis-a214321)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A214321: A214551 sorted and duplicates removed (conjectured)
-
-### [oeis-a214625](https://wiki.lefttosolve.com/api/task/oeis-a214625)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A214625: iterating `n ↦ n + (number of Fermi-Dirac factors of n) - 1`
-
-### [oeis-a214873](https://wiki.lefttosolve.com/api/task/oeis-a214873)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A214873: primes p with 2p+1 prime and p+1 highly composite
 
 ### [oeis-a216468](https://wiki.lefttosolve.com/api/task/oeis-a216468)
 
@@ -682,77 +598,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A220492: primes between consecutive quarter-squares
 
-### [oeis-a220949](https://wiki.lefttosolve.com/api/task/oeis-a220949)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A220949: least prime p such that Sum_{k=0..n} (2k+1)*x^(n-k) is irreducible modulo p
-
-### [oeis-a221471](https://wiki.lefttosolve.com/api/task/oeis-a221471)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A221471: integers n such that n^2 is the difference of two Lucas numbers
-
-### [oeis-a224962](https://wiki.lefttosolve.com/api/task/oeis-a224962)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A224962: a(n) = number of primes of the form p*q+(p+q) where p = prime(n) and q is any prime < p.
-
-### [oeis-a225868](https://wiki.lefttosolve.com/api/task/oeis-a225868)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A225868: numbers m with max_k #{d > 1 : d | m+k, k | m+d} = 3
-
-### [oeis-a227598](https://wiki.lefttosolve.com/api/task/oeis-a227598)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A227598: Sorted lattice paths from {n}^7 to {0}^7
-
-### [oeis-a228041](https://wiki.lefttosolve.com/api/task/oeis-a228041)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Irrationality of the sums of reciprocals of the rows of the Wythoff array
-
 ### [oeis-a229609](https://wiki.lefttosolve.com/api/task/oeis-a229609)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A229609: prime array where each prime p is followed by the greatest prime < 3p
 
-### [oeis-a230514](https://wiki.lefttosolve.com/api/task/oeis-a230514)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A230514: n = a + b + c with a(a+1)-1, b(b+1)-1, c(c+1)-1 Sophie Germain primes
-
 ### [oeis-a232463](https://wiki.lefttosolve.com/api/task/oeis-a232463)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A232463: Number of ways to write n = p + q - pi(q), where p and q are odd primes not exceeding n.
-
-### [oeis-a232465](https://wiki.lefttosolve.com/api/task/oeis-a232465)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A232465: a(n) = |{0 < k <= n/2: prime(k) + prime(n-k) - 1 is prime}|.
-
-### [oeis-a233359](https://wiki.lefttosolve.com/api/task/oeis-a233359)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A233359: a(n) = |{0 < k < n: L(k) + q(n-k) is prime}|, where L(k) is the k-th Lucas number (A000204), and q(.) is the strict partition function (A000009).
-
-### [oeis-a233439](https://wiki.lefttosolve.com/api/task/oeis-a233439)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A233439: a(n) = |{0 < k < n: prime(k)^2 + 4*prime(n-k)^2 is prime}|.
 
 ### [oeis-a235187](https://wiki.lefttosolve.com/api/task/oeis-a235187)
 
@@ -825,12 +681,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A242748: Number of ordered ways to write n = k + m with 0 < k <= m such that k is a primitive root modulo prime(k) and m is a primitive root modulo prime(m).
-
-### [oeis-a261525](https://wiki.lefttosolve.com/api/task/oeis-a261525)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A261525: Smallest m such that A031131(m) = 2 * n
 
 ### [oeis-a261993](https://wiki.lefttosolve.com/api/task/oeis-a261993)
 
