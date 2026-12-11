@@ -1040,53 +1040,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The generalized twin-prime conjecture
 
-### [Erdos1108.erdos_1108.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos1108.erdos_1108.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1108 — ii
-
 ### [Erdos141.erdos_141.variants.infinite_three](https://wiki.lefttosolve.com/api/task/Erdos141.erdos_141.variants.infinite_three)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 141 — infinite three
-
-### [Erdos251.erdos_251](https://wiki.lefttosolve.com/api/task/Erdos251.erdos_251)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 251
-
-### [Erdos359.erdos_359.variants.isGoodFor_1_asymptotic](https://wiki.lefttosolve.com/api/task/Erdos359.erdos_359.variants.isGoodFor_1_asymptotic)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 359 — isGoodFor 1 asymptotic
-
-### [Erdos400.erdos_400.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos400.erdos_400.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 400 — ii
-
-### [Erdos611.erdos_611.parts.i](https://wiki.lefttosolve.com/api/task/Erdos611.erdos_611.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 611 — i
-
-### [Erdos685.erdos_685.parts.i](https://wiki.lefttosolve.com/api/task/Erdos685.erdos_685.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 685 — i
-
-### [Erdos700.erdos_700.parts.iii](https://wiki.lefttosolve.com/api/task/Erdos700.erdos_700.parts.iii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 700 — iii
 
 ### [Erdos789.erdos_789.variants.sq_isBigO](https://wiki.lefttosolve.com/api/task/Erdos789.erdos_789.variants.sq_isBigO)
 
@@ -1105,12 +1063,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Fermat-Catalan conjecture — darmon granville
-
-### [Green17.green_17.parts.ii](https://wiki.lefttosolve.com/api/task/Green17.green_17.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 17 — ii
 
 ### [Green55.green_55](https://wiki.lefttosolve.com/api/task/Green55.green_55)
 
@@ -1178,18 +1130,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 165093: Is it always optimal to evenly split the search space in the Rényi-Ulam game?
 
-### [mo-169046](https://wiki.lefttosolve.com/api/task/mo-169046)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-169046
-
-### [mo-203696](https://wiki.lefttosolve.com/api/task/mo-203696)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Polynomially small multiples with base-p digits in {0, 1}
-
 ### [mo-250128](https://wiki.lefttosolve.com/api/task/mo-250128)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1208,29 +1148,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Every non-negative integer is the squared operator norm of a 3 × 3 matrix over ℕ
 
-### [mo-314392](https://wiki.lefttosolve.com/api/task/mo-314392)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-314392: integers with a fixed number of prime factors in arithmetic progression
-
-### [mo-328165](https://wiki.lefttosolve.com/api/task/mo-328165)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-328165
-
 ### [mo-330734](https://wiki.lefttosolve.com/api/task/mo-330734)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Two-colouring the edges so that large induced subgraphs are not monochromatic
-
-### [mo-343425](https://wiki.lefttosolve.com/api/task/mo-343425)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Irrational values of the derivative of the Riemann zeta function
 
 ### [mo-346655](https://wiki.lefttosolve.com/api/task/mo-346655)
 
@@ -1244,12 +1166,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Even solutions of 1/(a²-1) + 1/(b²-1) = 1/(c²-1) + 1/(d²-1)
 
-### [mo-368675](https://wiki.lefttosolve.com/api/task/mo-368675)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: If n is a multiperfect number, then necessarily does one of its prime factors p satisfy p || n?
-
 ### [mo-375886](https://wiki.lefttosolve.com/api/task/mo-375886)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1261,36 +1177,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Perfect Kronecker sets generating a dense subgroup
-
-### [mo-389752](https://wiki.lefttosolve.com/api/task/mo-389752)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Winning openings in Hex
-
-### [mo-408125](https://wiki.lefttosolve.com/api/task/mo-408125)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Small inverse powers of 2 modulo powers of 3
-
-### [mo-415812](https://wiki.lefttosolve.com/api/task/mo-415812)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rational points on the Picard curve `y³ = x⁴ + x + 1`
-
-### [mo-417378](https://wiki.lefttosolve.com/api/task/mo-417378)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximum cuts in planar graphs and triangulations
-
-### [mo-429783](https://wiki.lefttosolve.com/api/task/mo-429783)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: How often is the sum of primes up to √n equal to π(n)?
 
 ### [mo-501888](https://wiki.lefttosolve.com/api/task/mo-501888)
 
@@ -1340,24 +1226,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Asymptotic relation $\gamma_{\lfloor \log \Gamma(x) \rfloor} \sim 2\pi x$
 
-### [oeis-a001171](https://wiki.lefttosolve.com/api/task/oeis-a001171)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A001171: a conjectured holonomic recurrence for the pq-coefficient of E tr((XᵀX)^n)
-
-### [oeis-a007691](https://wiki.lefttosolve.com/api/task/oeis-a007691)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A007691: Multiply-perfect numbers
-
-### [oeis-a014120](https://wiki.lefttosolve.com/api/task/oeis-a014120)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A014120: smallest number of persistence n over the product-of-nonzero-digits map
-
 ### [oeis-a015134](https://wiki.lefttosolve.com/api/task/oeis-a015134)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1375,12 +1243,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A027699: Evil primes.
-
-### [oeis-a030173](https://wiki.lefttosolve.com/api/task/oeis-a030173)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A030173: Differences p(i)-p(j) between primes, sorted in numerical order.
 
 ### [oeis-a033933](https://wiki.lefttosolve.com/api/task/oeis-a033933)
 
@@ -1459,18 +1321,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a076980
-
-### [oeis-a077371](https://wiki.lefttosolve.com/api/task/oeis-a077371)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A077371: Fibonacci numbers whose internal digits form a Fibonacci number. Equivalently, Fibonacci numbers from which deleting the MSD and LSD leaves a Fibonacci number.
-
-### [oeis-a078496](https://wiki.lefttosolve.com/api/task/oeis-a078496)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A078496: Smallest prime p such that p > n and 2*n-p is also prime.
 
 <!-- Page 9 of 20 -->
 
