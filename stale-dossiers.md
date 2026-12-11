@@ -222,18 +222,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A222227: primes at distance 16 bracketing a power of two
 
-### [oeis-a228431](https://wiki.lefttosolve.com/api/task/oeis-a228431)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A228431: Number of ordered ways to write n = x + y (x, y > 0) with p(3, x) + p(6, y) prime, where p(3, k) denotes the triangular number k*(k+1)/2 and p(6, k) denotes the hexagonal number k*(2*k-1) = p(3, 2*k-1).
-
-### [oeis-a229607](https://wiki.lefttosolve.com/api/task/oeis-a229607)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A229607: prime array where each prime p is followed by the greatest prime < 2p
-
 ### [oeis-a230219](https://wiki.lefttosolve.com/api/task/oeis-a230219)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -245,18 +233,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A234451: Number of ways to write n = k + m with k > 0 and m > 0 such that 2^(phi(k)/2 + phi(m)/6) + 3 is prime, where phi(.) is Euler's totient function.
-
-### [oeis-a234972](https://wiki.lefttosolve.com/api/task/oeis-a234972)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A234972: Least prime p < prime(n) such that 2^p - 1 is a primitive root modulo prime(n), or 0 if such a prime p does not exist.
-
-### [oeis-a240130](https://wiki.lefttosolve.com/api/task/oeis-a240130)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A240130: Least prime of the form prime(n)^2 + k^2, or 0 if none
 
 ### [oeis-a240568](https://wiki.lefttosolve.com/api/task/oeis-a240568)
 
@@ -270,23 +246,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A240775: residues n mod 840 for which Mordell's formulas give no solution of 4/n
 
-### [oeis-a242170](https://wiki.lefttosolve.com/api/task/oeis-a242170)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A242170: primitive prime divisors of central trinomial coefficients
-
 ### [oeis-a243366](https://wiki.lefttosolve.com/api/task/oeis-a243366)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a243366
-
-### [oeis-a261301](https://wiki.lefttosolve.com/api/task/oeis-a261301)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A261301: a(n+1) = abs(a(n) - gcd(a(n), n)), a(1) = 1.
 
 ### [oeis-a262357](https://wiki.lefttosolve.com/api/task/oeis-a262357)
 
@@ -294,59 +258,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A262357: Number of ordered ways to write n as w^2 + x^2 + y^2 + z^2 with w^2*x^2 + 5*x^2*y^2 + 80*y^2*z^2 + 20*z^2*w^2 a square, where w is a positive integer and x,y,z are nonnegative integers.
 
-### [oeis-a262700](https://wiki.lefttosolve.com/api/task/oeis-a262700)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A262700: Primes p such that pi(p^2)*pi(q^2) is a square for some prime q < p, where pi(x) denotes the number of primes not exceeding x.
-
-### [oeis-a268597](https://wiki.lefttosolve.com/api/task/oeis-a268597)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A268597: every `n` is `(x - 1) mod φ(x)` for some `x ≥ 1`
-
 ### [oeis-a269043](https://wiki.lefttosolve.com/api/task/oeis-a269043)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A269043: sums prime(n+k) + prime(n-k) taken twice
 
-### [oeis-a275598](https://wiki.lefttosolve.com/api/task/oeis-a275598)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A275598: Primes p such that the number of odd divisors of p-1 is a prime q which is equal to the number of odd divisors of p+1.
-
-### [oeis-a279884](https://wiki.lefttosolve.com/api/task/oeis-a279884)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A279884: (prime(n) - 1)^(prime(n) + 1) + 1
-
 ### [oeis-a282161](https://wiki.lefttosolve.com/api/task/oeis-a282161)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A282161: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x and (12*x)^2 + (5*y-10*z)^2 both squares, where x,y,z are nonnegative integers and w is a positive integer.
-
-### [oeis-a284025](https://wiki.lefttosolve.com/api/task/oeis-a284025)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A284025: Binary representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellular automaton defined by 'Rule 782', based on the 5-celled von Neumann neighborhood.
-
-### [oeis-a284815](https://wiki.lefttosolve.com/api/task/oeis-a284815)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A284815: Least number k such that k mod (2, 3, 4, ..., n+1) = (d_n, d_n-1, ..., d_1), where d_1, d_2, ..., d_n are the digits of k, with MSD(k) = d_1 and LSD(k) = d_n. 0 if such a number does not exist.
-
-### [oeis-a290203](https://wiki.lefttosolve.com/api/task/oeis-a290203)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A290203: two primes dividing every nontrivial binomial coefficient of m
 
 ### [oeis-a293142](https://wiki.lefttosolve.com/api/task/oeis-a293142)
 
@@ -384,41 +306,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A327859: non-squarefree n have a(n) not dividing n
 
-### [oeis-a335315](https://wiki.lefttosolve.com/api/task/oeis-a335315)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A335315: distinct sequence where digit sums of adjacent pairs divide their concatenation
-
 ### [oeis-a337082](https://wiki.lefttosolve.com/api/task/oeis-a337082)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A337082: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with 2*x^2 + 4*y^2 - 7*x*y a power of two (including 2^0 = 1), where x, y, z, w are nonnegative integers with z <= w.
-
-### [oeis-a338024](https://wiki.lefttosolve.com/api/task/oeis-a338024)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A338024: cyclic Tower of Hanoi with 4 pegs, final peg one step away
-
-### [oeis-a338423](https://wiki.lefttosolve.com/api/task/oeis-a338423)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A338423: Edges from rays drawn at four equally spaced points
-
-### [oeis-a339709](https://wiki.lefttosolve.com/api/task/oeis-a339709)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A339709: least even number with exactly `n` decompositions as odd prime + semiprime
-
-### [oeis-a340088](https://wiki.lefttosolve.com/api/task/oeis-a340088)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A340088: an infinitary analog of Lehmer's totient conjecture
 
 ### [oeis-a343950](https://wiki.lefttosolve.com/api/task/oeis-a343950)
 
@@ -426,35 +318,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A343950: Number of ways to write n as x + y + z with x^2 + 4*y^2 + 5*z^2 a square, where x,y,z are positive integers with y or z a positive power of two.
 
-### [oeis-a348319](https://wiki.lefttosolve.com/api/task/oeis-a348319)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A348319: Perfect powers m^k, k >= 2 that are palindromes while m is not.
-
-### [oeis-a349459](https://wiki.lefttosolve.com/api/task/oeis-a349459)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A349459: least m making k^2*(k^2-1), k = 1..n, pairwise distinct modulo m
-
-### [oeis-a351327](https://wiki.lefttosolve.com/api/task/oeis-a351327)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A351327: trajectories of the product-of-squares-of-nonzero-digits map that reach 1
-
 ### [oeis-a356026](https://wiki.lefttosolve.com/api/task/oeis-a356026)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The left-first variant of Kimberling's expulsion array (OEIS A356026)
-
-### [oeis-a356295](https://wiki.lefttosolve.com/api/task/oeis-a356295)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A356295: numbers that are not the sum of a nonnegative cube and a prime
 
 ### [oeis-a360519](https://wiki.lefttosolve.com/api/task/oeis-a360519)
 
@@ -563,24 +431,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: (m,n)-cycle covers
-
-### [opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2](https://wiki.lefttosolve.com/api/task/opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Partition of a cubic 3-connected graphs into paths of length 2.
-
-### [opg-the-permanent-conjecture](https://wiki.lefttosolve.com/api/task/opg-the-permanent-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The permanent conjecture
-
-### [PrimeTuplesConjecture.prime_tuples_conjecture](https://wiki.lefttosolve.com/api/task/PrimeTuplesConjecture.prime_tuples_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime Tuples Conjecture
 
 ### [PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer](https://wiki.lefttosolve.com/api/task/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_kummer)
 
