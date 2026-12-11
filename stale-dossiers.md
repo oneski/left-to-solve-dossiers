@@ -98,96 +98,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 5 of 20 -->
 
-### [Erdos65.erdos_65.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos65.erdos_65.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 65 — ii
-
-### [Hilbert5.hilbert_smith_conjecture.variants.dimension_three](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_conjecture.variants.dimension_three)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Pardon's theorem
-
-### [mo-136061](https://wiki.lefttosolve.com/api/task/mo-136061)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Symmetry of planar convex bodies of constant width and minimal area
-
-### [mo-209029](https://wiki.lefttosolve.com/api/task/mo-209029)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Every integer, and every positive integer?
-
-### [mo-242067](https://wiki.lefttosolve.com/api/task/mo-242067)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Characterizing the RSK correspondence
-
-### [mo-495190](https://wiki.lefttosolve.com/api/task/mo-495190)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: For n=4, p^k, 2p^k, does there always exist a primitive root that is a prime number?
-
-### [oeis-a003001](https://wiki.lefttosolve.com/api/task/oeis-a003001)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A003001: reduced numbers of a given multiplicative persistence
-
-### [oeis-a060035](https://wiki.lefttosolve.com/api/task/oeis-a060035)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A060035: Least m >= 0 such that 2^m has n 2's in its base-3 expansion.
-
-### [oeis-a067523](https://wiki.lefttosolve.com/api/task/oeis-a067523)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A067523: The smallest prime with a possible given digit sum.
-
-### [oeis-a069869](https://wiki.lefttosolve.com/api/task/oeis-a069869)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A069869: Existence of a prime formed by concatenating parts of a partition of n
-
-### [oeis-a072341](https://wiki.lefttosolve.com/api/task/oeis-a072341)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A072341: Least natural number k such that k*sigma(n) + 1 is prime
-
-### [oeis-a074063](https://wiki.lefttosolve.com/api/task/oeis-a074063)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A074063: Arrangements with prime sums and prime sums of squares
-
-### [oeis-a074766](https://wiki.lefttosolve.com/api/task/oeis-a074766)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A074766: a(n) = prime(2n) - 2*prime(n) - n.
-
-### [oeis-a099143](https://wiki.lefttosolve.com/api/task/oeis-a099143)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A099143: least k such that S(k) = S(k + n), S the Kempner function
-
-### [oeis-a262730](https://wiki.lefttosolve.com/api/task/oeis-a262730)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A262730: Primes p such that p^2 = pi(x^3) + pi(y^3) for some positive integers x and y, where pi(m) denotes the number of primes not exceeding m.
-
 ### [oeis-a269329](https://wiki.lefttosolve.com/api/task/oeis-a269329)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -200,47 +110,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A273003: Arrange the base 10 digits of the n-th Fibonacci number in descending order.
 
-### [oeis-a282290](https://wiki.lefttosolve.com/api/task/oeis-a282290)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A282290: Expansion of (Sum{p prime, i>=2} x^(p^i))*(Sum{j>=2} mu(j)^2*x^j), where mu() is the Moebius function (A008683).
-
-### [oeis-a282318](https://wiki.lefttosolve.com/api/task/oeis-a282318)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A282318: Number of ways of writing n as a sum of a prime and a nonprime squarefree number.
-
-### [oeis-a338686](https://wiki.lefttosolve.com/api/task/oeis-a338686)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A338686: n = x^5 + y^2 + [z^2/7]
-
 ### [oeis-a344146](https://wiki.lefttosolve.com/api/task/oeis-a344146)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A344146: a(n) is the number of pentanomials x^n + x^a + x^b + x^c + 1 that are irreducible over GF(2) for n > a > b > c > 0.
-
-### [oeis-a350034](https://wiki.lefttosolve.com/api/task/oeis-a350034)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A350034: the 5x+1 map with division by gcd(n, 6)
-
-### [oeis-a351413](https://wiki.lefttosolve.com/api/task/oeis-a351413)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A351413: maximum number of stable matchings in the Latin stable marriage problem
-
-### [OeisA108129.conjecture](https://wiki.lefttosolve.com/api/task/OeisA108129.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Riesel Problem
 
 <!-- Page 6 of 20 -->
 
