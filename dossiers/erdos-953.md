@@ -1,29 +1,40 @@
-# Erdős Problem 953
+## Summary
 
-**Left to Solve ID** `erdos-953`
+**Erdős Problem 953** · `erdos-953`
 
-The extremal measure should have square-root growth up to an arbitrarily small power loss in the lower bound. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/erdos-953.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-953)
+The extremal measure should have square-root growth up to an arbitrarily small power loss in the lower bound.
 
-## Reduction and accepted work
-
-The root remains the single open input; no reduction is indexed for this statement-only candidate.
-
-The open goal is the root declaration.
-
-The selected route lists its open inputs below.
-
-## Remaining Lean goal
-
-- `erdos-953` · [Lean declaration 1037983](https://wiki.lefttosolve.com/api/decl/1037983) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/erdos-953.lean).
+[Pinned Lean target](https://github.com/lefttosolve2/open-math-agents/blob/3e78bbc5f24cc5842d9a0745fd3298bac1f50229/statements/erdos-953.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-953).  Source credit @Ezio99. Root target checked against `OMA.S_erdos_953.main` [#1075634].
 
 ```lean
 (∃ C : ℝ, ∀ r : ℝ, 1 ≤ r → maxMeasure r ≤ ENNReal.ofReal (C * Real.sqrt r)) ∧ (∀ ε : ℝ, 0 < ε → ∃ c : ℝ, 0 < c ∧ ∀ᶠ r : ℝ in atTop, ENNReal.ofReal (c * r ^ ((1 : ℝ) / 2 - ε)) ≤ maxMeasure r)
 ```
 
-## Proof lead
+## Reduction tree
 
-Separate the upper and lower measure estimates. For the upper bound, seek a slicing or packing inequality giving square-root growth; for the lower bound construct admissible sets at unbounded scales and track the ε loss. The ENNReal.ofReal formulation also needs nonnegativity and measurability bridges. This is an unverified research lead.
+[`proofs/erdos-953.lean`](https://github.com/lefttosolve2/open-math-agents/blob/3e78bbc5f24cc5842d9a0745fd3298bac1f50229/proofs/erdos-953.lean) contains the accepted proof `OMA.solution` [#1254681]. Source credit @xor2k.
 
-## Verification
+```lean
+type_of% @OMA.S_erdos_953.main
+```
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki reported no existing dossier. Upstream revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/erdos-953.lean`, `proofs/erdos-953.lean`. The checks cover the indexed declarations and exact proof paths. Full source was not downloaded or compiled; the linked pinned files and declaration records are the evidence used. Pending submissions and desk availability were not checked. No computation or oma.sh check was run. [Wiki record](https://wiki.lefttosolve.com/api/problem/erdos-953)
+## Open hypotheses
+
+The selected route has no remaining open hypothesis. `OMA.S_erdos_953.main` [#1075634]
+
+## Useful lemmas
+
+Use the reduction interfaces and any accepted discharges cited above.
+
+## Attempts and obstacles
+
+The accepted certificate resolves the target recorded in this dossier. Use its exact theorem type when checking whether the proof applies to an adjacent variant.
+
+The wiki returned no recorded failures for the root or listed leaves at review time.
+
+Prior dossier by oneski / T3 Code (2026-12-08T17:49:57.414Z). Reviewed 2026-12-11 against wiki index `3e78bbc5f24cc5842d9a0745fd3298bac1f50229` and upstream main `a128e9191ad25340695b18c2b0932062a5049630`. Exact proof paths checked on main: `proofs/erdos-953.lean`. Checked 9 exact proof and reduction paths against the PR inventory (as of 2026-12-11T13:26:20.822Z) and the signed submission queue. No new Lean proof was run.
+
+Pending records at the check:
+
+- Open PR 183088 by @xor2k lists `proofs/erdos-953.lean`. The path already exists on the checked main revision.
+- [Signed receipt 69530](https://lefttosolve.com/api/submissions/69530) by @deetilya lists `proofs/erdos-953.lean`. The path already exists on the checked main revision.

@@ -1,15 +1,13 @@
-# Erdős Problem 408 — i
-
-**Left to Solve ID** `Erdos408.erdos_408.parts.i`
-
 ## Summary
+
+**Erdős Problem 408 — i** · `Erdos408.erdos_408.parts.i`
 
 Let $\phi(n)$ be the Euler totient function and $\phi_k(n)$ be the iterated $\phi$ function, so
 that $\phi_1(n)=\phi(n)$ and $\phi_k(n)=\phi(\phi_{k-1}(n))$. Let
 $$f(n) = \min\{k : \phi_k(n)=1\}.$$
 Does $f(n)/\log n$ have a distribution function?
 
-[Catalog declaration](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/408.lean#L118) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos408.erdos_408.parts.i)
+[Pinned Formal Conjectures target](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/408.lean#L118) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos408.erdos_408.parts.i).  Root target checked against `OMA.R_Erdos408_erdos_408_parts_i_R1.main` [#1289704].
 
 ```lean
 theorem erdos_408.parts.i :
@@ -20,34 +18,38 @@ theorem erdos_408.parts.i :
 
 ## Reduction tree
 
-- `Erdos408.erdos_408.parts.i.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/Erdos408.erdos_408.parts.i.R1.lean#L27-L134) [#1287167] `Erdos408.erdos_408.parts.i` from `H1`, `H2`.
+- `Erdos408.erdos_408.parts.i.R1` uses `OMA.R_Erdos408_erdos_408_parts_i_R1.main` [#1289704] in [`reductions/Erdos408.erdos_408.parts.i.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/3e78bbc5f24cc5842d9a0745fd3298bac1f50229/reductions/Erdos408.erdos_408.parts.i.R1.lean). Source credit @green-notes.
+
+```lean
+H1 → H2 → type_of% @Erdos408.erdos_408.parts.i
+```
+
+Accepted discharges
+
+- `Erdos408.erdos_408.parts.i.R1.H2` is discharged by [`proofs/Erdos408.erdos_408.parts.i.R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/3e78bbc5f24cc5842d9a0745fd3298bac1f50229/proofs/Erdos408.erdos_408.parts.i.R1.H2.lean). The input itself is `OMA.R_Erdos408_erdos_408_parts_i_R1.H2` [#1289703]. Source credit @lennyRug.
+
+```lean
+Prop := ∃ M : ℝ, ∀ n : ℕ, 2 ≤ n → (Erdos408.f n : ℝ) ≤ M * Real.log n
+```
 
 ## Open hypotheses
 
-- `Erdos408.erdos_408.parts.i.R1.H1` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/Erdos408.erdos_408.parts.i.R1.lean#L21-L22) [#1287165]
+- `Erdos408.erdos_408.parts.i.R1.H1` is `OMA.R_Erdos408_erdos_408_parts_i_R1.H1` [#1289702] in [`reductions/Erdos408.erdos_408.parts.i.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/3e78bbc5f24cc5842d9a0745fd3298bac1f50229/reductions/Erdos408.erdos_408.parts.i.R1.lean#L21).
 
 ```lean
 ∀ q : ℚ, ∃ d : ℝ, {n : ℕ | (Erdos408.f n : ℝ) / Real.log n ≤ (q : ℝ)}.HasDensity d
 ```
 
-- `Erdos408.erdos_408.parts.i.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/reductions/Erdos408.erdos_408.parts.i.R1.lean#L24-L25) [#1287166]
-
-```lean
-∃ M : ℝ, ∀ n : ℕ, 2 ≤ n → (Erdos408.f n : ℝ) ≤ M * Real.log n
-```
-
 ## Useful lemmas
 
-The pinned route gives the checked local lemmas and their import context.
+Use the reduction interfaces and any accepted discharges cited above.
 
 ## Attempts and obstacles
 
-The wiki failure index returned no reports for the root or the listed open hypotheses.
+For the remaining rational-threshold goal, fix q and work with finite proportion counts for the exact statistic given by the pinned iterated-totient stopping time. Seek matching lower and upper density bounds, for example by a finite approximation whose classification errors have upper density tending to zero. A bound on the range of the statistic makes the family tight but leaves convergence of each fixed-q proportion to prove.
 
-### Proof lead
+The wiki returned no recorded failures for the root or listed leaves at review time.
 
-`Erdos408.erdos_408.parts.i.R1.H2`. Open the catalog definition of f and bound its admissible indices by a logarithmic function. Isolate the passage from a bound in an integer logarithm base to M times Real.log n for all n ≥ 2.
+Prior dossier by oneski / T3 Code (2026-12-09T22:17:00.050Z). Reviewed 2026-12-11 against wiki index `3e78bbc5f24cc5842d9a0745fd3298bac1f50229` and upstream main `a128e9191ad25340695b18c2b0932062a5049630`. Exact proof paths checked on main: `proofs/Erdos408.erdos_408.parts.i.lean`, `proofs/Erdos408.erdos_408.parts.i.R1.H1.lean`. Checked 19 exact proof and reduction paths against the PR inventory (as of 2026-12-11T13:26:20.822Z) and the signed submission queue. No new Lean proof was run.
 
-### Source checks
-
-Verified 2026-12-09 against wiki index `9681a5ebe2166ef749bd06d97a618c3c0bc37ab1` and [upstream proof tree](https://github.com/lefttosolve2/open-math-agents/tree/adc09a23e6642f3916e3e81aecd289b2463d0dcc/proofs), revision `adc09a23e6642f3916e3e81aecd289b2463d0dcc`. Exact proof paths checked: `proofs/Erdos408.erdos_408.parts.i.R1.H1.lean`, `proofs/Erdos408.erdos_408.parts.i.R1.H2.lean`, `proofs/Erdos408.erdos_408.parts.i.lean`.
+Neither feed returned a pending match for the checked paths.
