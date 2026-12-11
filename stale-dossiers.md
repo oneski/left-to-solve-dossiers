@@ -846,65 +846,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 10 of 20 -->
 
-### [oeis-a280356](https://wiki.lefttosolve.com/api/task/oeis-a280356)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A280356: Number of ways to write n as x^4 + y^3 + z^2 + 2^k, where x,y,z are nonnegative integers and k is a positive integer.
-
 ### [oeis-a280683](https://wiki.lefttosolve.com/api/task/oeis-a280683)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sums of two distinct-prime products
 
-### [oeis-a285797](https://wiki.lefttosolve.com/api/task/oeis-a285797)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A285797: Number of ways to write n as an ordered sum of two numbers that are the product of an odd number of distinct primes.
-
 ### [oeis-a297995](https://wiki.lefttosolve.com/api/task/oeis-a297995)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A297995: Number of ways to write n as 4*u + v^2 + x^3 + y^4 + 2*z^8, where u is 0 or 1, v is a positive integer and x,y,z are nonnegative integers.
-
-### [oeis-a304523](https://wiki.lefttosolve.com/api/task/oeis-a304523)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A304523: Number of ordered ways to write n as the sum of a Lucas number (A000032) and a positive odd squarefree number.
-
-### [oeis-a305237](https://wiki.lefttosolve.com/api/task/oeis-a305237)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A305237: three consecutive integers that all have primitive roots
-
-### [oeis-a306761](https://wiki.lefttosolve.com/api/task/oeis-a306761)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A306761: Let digsum(k) = A007953(k) denote the digital sum of k. The sequence lists the smallest integer k such that digsum(k) = digsum (k/d(1)) = digsum (k/d(2)) = ... = digsum (k/d(n)) where d(i) are the n distinct prime factors of k.
-
-### [oeis-a308644](https://wiki.lefttosolve.com/api/task/oeis-a308644)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A308644: Number of ways to write n as (3^a*5^b)^2 + c*(3c+1)/2 + d*(7d+1)/2, where a and b are nonnegative integers, and c and d are integers.
-
-### [oeis-a308691](https://wiki.lefttosolve.com/api/task/oeis-a308691)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A308691: record minimum fraction of zeros in 2^k
-
-### [oeis-a309655](https://wiki.lefttosolve.com/api/task/oeis-a309655)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A309655: sum of the first n primes minus the following consecutive primes
 
 ### [oeis-a319506](https://wiki.lefttosolve.com/api/task/oeis-a319506)
 
@@ -936,96 +888,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A330488: Primes p with p+2 prime and p + A001414(p+1) + (p+2) prime
 
-### [oeis-a332018](https://wiki.lefttosolve.com/api/task/oeis-a332018)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A332018: the `5x+1` map with factors `2` and `3` removed
-
-### [oeis-a333820](https://wiki.lefttosolve.com/api/task/oeis-a333820)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A333820: a(n) is the number of pairs (q,r) such that q <= r and phi(q) + phi(r) = 2*n.
-
-### [oeis-a335139](https://wiki.lefttosolve.com/api/task/oeis-a335139)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a335139
-
-### [oeis-a336404](https://wiki.lefttosolve.com/api/task/oeis-a336404)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A336404: floor(n * frac(prime(n)/pi(n)))
-
-### [oeis-a336701](https://wiki.lefttosolve.com/api/task/oeis-a336701)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A336701: k with oddpart(1 + oddpart(sigma(k))) = oddpart(1 + k)
-
-### [oeis-a340420](https://wiki.lefttosolve.com/api/task/oeis-a340420)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A340420: every n reaches 1
-
-### [oeis-a343564](https://wiki.lefttosolve.com/api/task/oeis-a343564)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A343564: a(n) is the sum of 2*n mod p for primes p such that 2*n-p is prime.
-
-### [oeis-a349093](https://wiki.lefttosolve.com/api/task/oeis-a349093)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A349093: a(n) is the smallest nonprime number m (m = A018252(t)) such that n divides the product P(t) of all nonprime numbers up to and including m (P(t) = A036691(t-1)).
-
-### [oeis-a351228](https://wiki.lefttosolve.com/api/task/oeis-a351228)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A351228: numbers k with arithmetic derivative at least the primorial base exp-function
-
-### [oeis-a357961](https://wiki.lefttosolve.com/api/task/oeis-a357961)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A357961: a(n+1) is the k-th unused positive number, k the Hamming weight of a(n)
-
-### [oeis-a358209](https://wiki.lefttosolve.com/api/task/oeis-a358209)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A358209: permutation conjecture
-
-### [oeis-a358617](https://wiki.lefttosolve.com/api/task/oeis-a358617)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A358617: zeros among the first n terms of row n of the Gilbreath array
-
-### [oeis-a360209](https://wiki.lefttosolve.com/api/task/oeis-a360209)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A360209: sharing a factor with a(n-2) + a(n-1) but not with a(n-2)
-
-### [oeis-a361301](https://wiki.lefttosolve.com/api/task/oeis-a361301)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A361301: Odd numbers as a prime plus a primitive practical number
-
-### [oeis-a361321](https://wiki.lefttosolve.com/api/task/oeis-a361321)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A361321: permutation conjecture
-
 ### [oeis-a364608](https://wiki.lefttosolve.com/api/task/oeis-a364608)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1049,18 +911,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A372368: a primorial-radical driven permutation candidate
-
-### [oeis-a372457](https://wiki.lefttosolve.com/api/task/oeis-a372457)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A372457: least k with k^2 + k + 1 divisible by the n-th power of a prime
-
-### [oeis-a372846](https://wiki.lefttosolve.com/api/task/oeis-a372846)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: State bound for Zeckendorf multiplication automata
 
 ### [oeis-a373623](https://wiki.lefttosolve.com/api/task/oeis-a373623)
 
