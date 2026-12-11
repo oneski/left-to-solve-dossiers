@@ -322,18 +322,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A090920: n followed by the least k ≡ 1 (mod n)
 
-### [oeis-a095811](https://wiki.lefttosolve.com/api/task/oeis-a095811)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A095811: Greatest number not divisible by 4 with exactly n partitions into three squares
-
-### [oeis-a097587](https://wiki.lefttosolve.com/api/task/oeis-a097587)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fortunate numbers are less than 8 p_n (OEIS A097587)
-
 ### [oeis-a103674](https://wiki.lefttosolve.com/api/task/oeis-a103674)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
