@@ -1,34 +1,45 @@
-# Erdős Problem 579
+## Summary
 
-**Left to Solve ID** `Erdos579.erdos_579`
+**Erdős Problem 579** · `Erdos579.erdos_579`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos579.erdos_579)
 
 Prove a linear-sized independent-set bound for dense graphs excluding the displayed complete tripartite configuration.
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos579.erdos_579) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos579.erdos_579).
+```lean
+theorem erdos_579 :
+    ∀ δ : ℝ, 0 < δ → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop,
+      ∀ G : SimpleGraph (Fin n), octahedron.Free G →
+        δ * (n : ℝ) ^ 2 ≤ G.edgeFinset.card →
+          c * n ≤ (G.indepNum : ℝ)
+```
 
-## Reduction and accepted work
+## Reduction tree
 
-- [Erdos579.erdos_579.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos579.erdos_579.R1.lean): conditional reduction; H1 → H2 → type_of% @Erdos579.erdos_579.
-- [proofs/Erdos579.erdos_579.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos579.erdos_579.R1.H1.lean) supplies `Erdos579.erdos_579.R1.H1`. Indexed conclusion: `Prop := ( ∀ d : ℕ, 1 ≤ d → ∃ k N : ℕ, 1 ≤ k ∧ ∀ n : ℕ, N ≤ n → ∀ G : SimpleGraph (Fin n), (∀ a₁ a₂ b₁ b₂ c₁ c₂ : Fin n, a₁ ≠ a₂ → b₁ ≠ b₂ → c₁ ≠ c₂ → ¬ (G.Adj a₁ b₁ ∧ G.Adj a₁ b₂ ∧ G.Adj a₂ b₁ ∧ G.Adj a₂ b₂ ∧ G.Adj a₁ c₁ ∧ G.Adj a₁ c₂ ∧ G.Adj a₂ c₁ ∧ G.Adj a₂ c₂ ∧ G.Adj b₁ c₁ ∧ G.Adj b₁ c₂ ∧ G.Adj b₂ c₁ ∧ G.Adj b₂ c₂)) → 2 * n ^ 2 ≤ d * (Finset.univ.filter fun p : Fin n × Fin n => G.Adj p.1 p.2).card → ∃ S : Finset (Fin n), n ≤ k * S.card ∧ ∀ u ∈ S, ∀ v ∈ S, ¬ G.Adj u v ) → ∀ δ : ℝ, 0 < δ → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, ∀ G : SimpleGraph (Fin n), Erdos579.octahedron.Free G → δ * (n : ℝ) ^ 2 ≤ G.edgeFinset.card → c * n ≤ (G.indepNum : ℝ)`.
+- `OMA.R_Erdos579_erdos_579_R1.main` [#943873]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/f59f7d499cd7264b30c006045482df8e6be9e69e/reductions/Erdos579.erdos_579.R1.lean#L38-L39)
 
-These reductions prove implications from their hypotheses; they do not establish the remaining leaf. The frontier selects this route rather than asserting that every alternative route is closed.
+  `H1 → H2 → type_of% @Erdos579.erdos_579`
 
-## Remaining Lean goal
+- `OMA.R_Erdos579_erdos_579_R1.H1` [#943871]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/f59f7d499cd7264b30c006045482df8e6be9e69e/reductions/Erdos579.erdos_579.R1.lean#L12-L26) [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/ed8f86c632551a059412e647b3269cd43b6c4818/proofs/Erdos579.erdos_579.R1.H1.lean)
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/911849)
+## Open hypotheses
 
-`Erdos579.erdos_579.R1.H2` — [exact declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos579.erdos_579.R1.lean#L28-L36).
+### `Erdos579.erdos_579.R1.H2`
+
+- `OMA.R_Erdos579_erdos_579_R1.H2` [#943872]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/f59f7d499cd7264b30c006045482df8e6be9e69e/reductions/Erdos579.erdos_579.R1.lean#L28-L36)
 
 ```lean
 ∀ d : ℕ, 1 ≤ d → ∃ k N : ℕ, 1 ≤ k ∧ ∀ n : ℕ, N ≤ n → ∀ G : SimpleGraph (Fin n), (∀ a₁ a₂ b₁ b₂ c₁ c₂ : Fin n, a₁ ≠ a₂ → b₁ ≠ b₂ → c₁ ≠ c₂ → ¬ (G.Adj a₁ b₁ ∧ G.Adj a₁ b₂ ∧ G.Adj a₂ b₁ ∧ G.Adj a₂ b₂ ∧ G.Adj a₁ c₁ ∧ G.Adj a₁ c₂ ∧ G.Adj a₂ c₁ ∧ G.Adj a₂ c₂ ∧ G.Adj b₁ c₁ ∧ G.Adj b₁ c₂ ∧ G.Adj b₂ c₁ ∧ G.Adj b₂ c₂)) → 2 * n ^ 2 ≤ d * (Finset.univ.filter fun p : Fin n × Fin n => G.Adj p.1 p.2).card → ∃ S : Finset (Fin n), n ≤ k * S.card ∧ ∀ u ∈ S, ∀ v ∈ S, ¬ G.Adj u v
 ```
 
-The displayed quantifiers and side conditions are part of the target. No adapted reuse proof is proposed or checked here; `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+The declarations and accepted inputs above specify the interfaces for the selected route.
 
-First show that the six-variable forbidden configuration is precisely the intended complete tripartite obstruction under the exact cross-distinctness conventions. Then prove a dense forbidden-subgraph lemma producing a linear-sized independent set, with `k,N` depending only on `d`. The ordered adjacency count has a factor of two that must be preserved.
+## Attempts and obstacles
 
-## Verification
+The wiki failure history returned no reports for the root and selected leaves.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Queried both the wiki dossier and problem records through the shared rate-limited fetcher; no existing wiki or local dossier was found when writing. Compared the supplied upstream `main` proof tree at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: `proofs/Erdos579.erdos_579.lean`, `proofs/Erdos579.erdos_579.R1.H2.lean` are absent. The pinned wiki declarations and indexed file records, rather than downloaded full Lean sources, support the route above. The tree comparison establishes file absence at that revision, not pending-submission availability. No desk or pending-submission check was made. No computation or Lean proof was executed.
+Pending upstream PR #103497 by `moyaseenn` lists `proofs/Erdos579.erdos_579.R1.H1.lean` in the exact-path view.
+
+Proposed proof lead. For this leaf, first formalize the equivalence between the prohibited adjacency pattern and an injective copy of K₂,₂,₂. Disjointness across the three pairs follows from irreflexivity. The remaining Ramsey–Turán statement needs a density threshold for K₂,₂,₂-free graphs with sublinear independence, respecting the ordered adjacency count and the leading factor of two.
+
+Checked 2026-12-11 against wiki index `f59f7d499cd7264b30c006045482df8e6be9e69e` and upstream main `ed8f86c632551a059412e647b3269cd43b6c4818`. Exact proof paths checked include `proofs/Erdos579.erdos_579.R1.H1.lean`, `proofs/Erdos579.erdos_579.R1.H2.lean`, `proofs/Erdos579.erdos_579.lean`. Prior wiki dossier by oneski / T3 Code. Earlier repository notes are recorded at commit `d01c21fae750ede452137e64d908c50b0938cacd`.

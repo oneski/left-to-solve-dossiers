@@ -154,95 +154,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 530
 
-### [erdos-870](https://wiki.lefttosolve.com/api/task/erdos-870)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 870
-
-### [Erdos100.erdos_100.variants.strong](https://wiki.lefttosolve.com/api/task/Erdos100.erdos_100.variants.strong)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 100 — strong
-
-### [Erdos1057.erdos_1057.variants.agp_lower_bound](https://wiki.lefttosolve.com/api/task/Erdos1057.erdos_1057.variants.agp_lower_bound)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1057 — agp lower bound
-
-### [Erdos145.erdos_145](https://wiki.lefttosolve.com/api/task/Erdos145.erdos_145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 145
-
 ### [Erdos218.erdos_218.variants.le](https://wiki.lefttosolve.com/api/task/Erdos218.erdos_218.variants.le)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 218
 
-### [Erdos241.erdos_241.variants.generalization](https://wiki.lefttosolve.com/api/task/Erdos241.erdos_241.variants.generalization)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 241 — generalization
-
 ### [Erdos261.erdos_261.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos261.erdos_261.parts.ii)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 261 — ii
-
-### [Erdos313.erdos_313](https://wiki.lefttosolve.com/api/task/Erdos313.erdos_313)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 313
-
-### [Erdos417.erdos_417.parts.i](https://wiki.lefttosolve.com/api/task/Erdos417.erdos_417.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 417 — i
-
-### [Erdos457.erdos_457.variants.one_sub](https://wiki.lefttosolve.com/api/task/Erdos457.erdos_457.variants.one_sub)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 457 — one sub
-
-### [Erdos554.erdos_554.variants.n_eq_two](https://wiki.lefttosolve.com/api/task/Erdos554.erdos_554.variants.n_eq_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 554 — n eq two
-
-### [Erdos579.erdos_579](https://wiki.lefttosolve.com/api/task/Erdos579.erdos_579)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 579
-
-### [Erdos587.erdos_587.variants.nguyen_vu](https://wiki.lefttosolve.com/api/task/Erdos587.erdos_587.variants.nguyen_vu)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 587 — nguyen vu
-
-### [Erdos668.erdos_668.parts.i](https://wiki.lefttosolve.com/api/task/Erdos668.erdos_668.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 668 — i
-
-### [Erdos70.erdos_70](https://wiki.lefttosolve.com/api/task/Erdos70.erdos_70)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 70
 
 ### [Erdos722.erdos_722](https://wiki.lefttosolve.com/api/task/Erdos722.erdos_722)
 
@@ -280,29 +202,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ben Green's Open Problem 60
 
-### [Green70.green_70](https://wiki.lefttosolve.com/api/task/Green70.green_70)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 70
-
 ### [mo-194216](https://wiki.lefttosolve.com/api/task/mo-194216)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is a^2b^2-ab-ap a perfect square for suitable positive integers a,b?
-
-### [mo-199797](https://wiki.lefttosolve.com/api/task/mo-199797)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Estimating the growth rate of nondeterministic finite automata
-
-### [mo-316985](https://wiki.lefttosolve.com/api/task/mo-316985)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An orthogonal basis of symmetric unitary matrices
 
 ### [mo-368734](https://wiki.lefttosolve.com/api/task/mo-368734)
 
@@ -334,18 +238,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Trees in groups of exponential growth
 
-### [mo-81423](https://wiki.lefttosolve.com/api/task/mo-81423)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Secretary problem extensions (MathOverflow 81423)
-
-### [oeis-a001043](https://wiki.lefttosolve.com/api/task/oeis-a001043)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A001043: Unit fractions from sums of consecutive primes
-
 ### [oeis-a048820](https://wiki.lefttosolve.com/api/task/oeis-a048820)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -358,30 +250,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Prime divisibility of the least positive Fibonacci multiple
 
-### [oeis-a054978](https://wiki.lefttosolve.com/api/task/oeis-a054978)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A054978: Gilbreath transform of the lucky numbers (A000959).
-
-### [oeis-a060464](https://wiki.lefttosolve.com/api/task/oeis-a060464)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A060464: Numbers that are not congruent to 4 or 5 mod 9.
-
-### [oeis-a063790](https://wiki.lefttosolve.com/api/task/oeis-a063790)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A063790: smallest prime gap between `n^2` and `(n+1)^2`
-
-### [oeis-a069748](https://wiki.lefttosolve.com/api/task/oeis-a069748)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A069748: Classification of multi-digit palindromes whose cubes are palindromes
-
 ### [oeis-a077391](https://wiki.lefttosolve.com/api/task/oeis-a077391)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -393,24 +261,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A078615: a(n) = rad(n)^2, where rad is the squarefree kernel of n (A007947).
-
-### [oeis-a086753](https://wiki.lefttosolve.com/api/task/oeis-a086753)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A086753: number of distinct trinomial coefficients in a slice of Pascal's tetrahedron
-
-### [oeis-a087713](https://wiki.lefttosolve.com/api/task/oeis-a087713)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A087713: Greatest prime factor of the product of the neighbors of the n-th prime.
-
-### [oeis-a089367](https://wiki.lefttosolve.com/api/task/oeis-a089367)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A089367: smallest prime p with np + 1 prime
 
 ### [oeis-a091666](https://wiki.lefttosolve.com/api/task/oeis-a091666)
 

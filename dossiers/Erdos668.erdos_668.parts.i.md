@@ -1,18 +1,9 @@
 ## Summary
 
-**Erdős Problem 668 — i**
-
-**Left to Solve ID** `Erdos668.erdos_668.parts.i`
+**Erdős Problem 668 — i** · `Erdos668.erdos_668.parts.i`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos668.erdos_668.parts.i)
 
 Is it true that the number of incongruent sets of $n$ points in $\mathbb{R}^2$ which maximise the
 number of unit distances tends to infinity as $n\to\infty$?
-
-The actual maximal number of unit distances is the subject of
-[Erdős Problem 90](https://www.erdosproblems.com/90).
-
-Two sets of points are congruent if an isometry of the plane maps one onto the other.
-
-[Wiki problem page](https://wiki.lefttosolve.com/api/problem/Erdos668.erdos_668.parts.i) · [Indexed Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos668.erdos_668.parts.i)
 
 ```lean
 theorem erdos_668.parts.i :
@@ -21,47 +12,40 @@ theorem erdos_668.parts.i :
       ∀ i j, i ≠ j → ¬ ∃ f : ℝ² ≃ᵢ ℝ², f '' A i = A j
 ```
 
-The [wiki catalogue theorem](https://wiki.lefttosolve.com/api/problem/Erdos668.erdos_668.parts.i) remains open. The selected reduction targets this exact theorem.
-
 ## Reduction tree
 
-[Erdos668.erdos_668.parts.i.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos668.erdos_668.parts.i.R1.lean) reduces its parent to its named hypotheses. `H1` is indexed solved: `Sym2` 2-to-1 fiber identity and `maxUnitDistances` `sSup`-elimination bridge: origin-anchored ordered-pair maximality implies `Erdos668.erdos_668.parts.i`. `H2` is indexed open: Origin-anchored ordered-pair maximality core: for every `m`, eventually there exist `m` pairwise incongruent `n`-point sets `A i ⊂ ℝ²` with `0 ∈ A i` maximizing the number of ordered unit-distance pairs in `offDiag`.
+- `OMA.R_Erdos668_erdos_668_parts_i_R1.main` [#947088]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/f59f7d499cd7264b30c006045482df8e6be9e69e/reductions/Erdos668.erdos_668.parts.i.R1.lean#L52-L54)
 
-[Erdos668.erdos_668.parts.i.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos668.erdos_668.parts.i.R1.H2.R1.lean) reduces its parent to its named hypotheses. `H1` is indexed solved. `H2` is indexed open.
+  `H1 → H2 → type_of% @Erdos668.erdos_668.parts.i`
 
-Accepted proof files on this route: [Erdos668.erdos_668.parts.i.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos668.erdos_668.parts.i.R1.H1.lean), [Erdos668.erdos_668.parts.i.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos668.erdos_668.parts.i.R1.H2.R1.H1.lean). Each discharges its named sibling hypothesis; it does not prove the remaining leaf.
+- `OMA.R_Erdos668_erdos_668_parts_i_R1_H2_R1.main` [#947085]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/f59f7d499cd7264b30c006045482df8e6be9e69e/reductions/Erdos668.erdos_668.parts.i.R1.H2.R1.lean#L52-L53)
 
-- `reductions/Erdos668.erdos_668.parts.i.R1.H2.R1.lean` supplies a conditional reduction. [#1011263]
-- `reductions/Erdos668.erdos_668.parts.i.R1.lean` supplies a conditional reduction. [#1011266]
+  `H1 → H2 → OMA.R_Erdos668_erdos_668_parts_i_R1.H2`
 
-Accepted `OMA.solution` discharges `Erdos668.erdos_668.parts.i.R1.H1`. [#206070]
+- `OMA.R_Erdos668_erdos_668_parts_i_R1.H1` [#947086]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/f59f7d499cd7264b30c006045482df8e6be9e69e/reductions/Erdos668.erdos_668.parts.i.R1.lean#L30-L39) `Sym2` 2-to-1 fiber identity and `maxUnitDistances` `sSup`-elimination bridge: origin-anchored ordered-pair maximality implies `Erdos668.erdos_668.parts.i`. [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/46f17a4de26a04a5acc7ba5286d1806bc61d9117/proofs/Erdos668.erdos_668.parts.i.R1.H1.lean)
 
-Accepted `OMA.solution` discharges `Erdos668.erdos_668.parts.i.R1.H2.R1.H1`. [#206082]
+- `OMA.R_Erdos668_erdos_668_parts_i_R1_H2_R1.H1` [#947083]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/f59f7d499cd7264b30c006045482df8e6be9e69e/reductions/Erdos668.erdos_668.parts.i.R1.H2.R1.lean#L20-L38) [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/46f17a4de26a04a5acc7ba5286d1806bc61d9117/proofs/Erdos668.erdos_668.parts.i.R1.H2.R1.H1.lean)
 
 ## Open hypotheses
 
-**`Erdos668.erdos_668.parts.i.R1.H2.R1.H2`** — [pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos668.erdos_668.parts.i.R1.H2.R1.lean) · [declaration 915001](https://wiki.lefttosolve.com/api/decl/1011262)
+### `Erdos668.erdos_668.parts.i.R1.H2.R1.H2`
+
+- `OMA.R_Erdos668_erdos_668_parts_i_R1_H2_R1.H2` [#947084]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/f59f7d499cd7264b30c006045482df8e6be9e69e/reductions/Erdos668.erdos_668.parts.i.R1.H2.R1.lean#L40-L50)
 
 ```lean
 ∀ m : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ A : Fin m → Finset (ℝ × ℝ), (∀ i, (A i).card = n ∧ ((0 : ℝ), (0 : ℝ)) ∈ A i ∧ ∀ B : Finset (ℝ × ℝ), B.card = n → ((B ×ˢ B).filter (fun pq => (pq.1.1 - pq.2.1) ^ 2 + (pq.1.2 - pq.2.2) ^ 2 = 1)).card ≤ ((A i ×ˢ A i).filter (fun pq => (pq.1.1 - pq.2.1) ^ 2 + (pq.1.2 - pq.2.2) ^ 2 = 1)).card) ∧ ∀ i j, i ≠ j → ¬ ∃ g : ℝ × ℝ → ℝ × ℝ, Set.BijOn g (A i : Set (ℝ × ℝ)) (A j : Set (ℝ × ℝ)) ∧ ∀ p ∈ A i, ∀ q ∈ A i, ((g p).1 - (g q).1) ^ 2 + ((g p).2 - (g q).2) ^ 2 = (p.1 - q.1) ^ 2 + (p.2 - q.2) ^ 2
 ```
 
-The supplied frontier selects 1 open leaf and reports 0 ready reuse proofs. No reuse proof is proposed here, so no downloaded `OMA.solution` match or `oma.sh check` is asserted.
-
-- `Erdos668.erdos_668.parts.i.R1.H2.R1.H2` remains open. [#1011262]
-
 ## Useful lemmas
 
-The checked route and its accepted work are listed above.
+The declarations and accepted inputs above specify the interfaces for the selected route.
 
 ## Attempts and obstacles
 
-The current wiki failure history has no reports for the root or the open leaves.
+The wiki failure history returned no reports for the root and selected leaves.
 
-### Proof lead
+Pending upstream PR #148837 by `moyaseenn` lists `proofs/Erdos668.erdos_668.parts.i.R1.H2.R1.H1.lean` in the exact-path view.
 
-Construct arbitrarily many noncongruent maximizing unit-distance configurations of the same sufficiently large size. Normalize a point to the origin, then exhibit an invariant distinguishing the configurations while preserving the exact maximum edge count. This is an unverified research direction; no numerical range was tested and no Lean proof was checked.
+Proposed proof lead. One conditional construction would prove that every sufficiently large n admits an extremizer whose unit-distance graph has a component that can move rigidly while the other points remain fixed. Exclude new point coincidences and show that some cross-component distances change the full distance multiset. This would give as many inequivalent extremizers as required, after translating each to contain the origin. The movable-component assertion remains open.
 
-### Verification
-
-Wiki index `2d5e8e9dd6e9dc422738ab483053f51ea866b372`. Exact root and leaf proof paths checked on upstream main `66699716ead8aea1aba013a02310239abdef0247`.
+Checked 2026-12-11 against wiki index `f59f7d499cd7264b30c006045482df8e6be9e69e` and upstream main `46f17a4de26a04a5acc7ba5286d1806bc61d9117`. Exact proof paths checked include `proofs/Erdos668.erdos_668.parts.i.R1.H1.lean`, `proofs/Erdos668.erdos_668.parts.i.R1.H2.R1.H1.lean`, `proofs/Erdos668.erdos_668.parts.i.R1.H2.R1.H2.lean`, `proofs/Erdos668.erdos_668.parts.i.lean`. Prior wiki dossier by oneski / T3 Code. Earlier repository notes are recorded at commit `d01c21fae750ede452137e64d908c50b0938cacd`.
