@@ -988,103 +988,13 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A261993: distinct fractional parts of interval sums of 1/(p-1)
 
-### [oeis-a263992](https://wiki.lefttosolve.com/api/task/oeis-a263992)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A263992: Number of ordered ways to write n as x^2 + 2*y^2 + phi(z^2) (x >= 0, y >= 0 and z > 0) such that y or z has the form p-1 with p prime, where phi(.) is Euler's totient function.
-
-### [oeis-a264811](https://wiki.lefttosolve.com/api/task/oeis-a264811)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A264811: Stabilization of the alternating 3x + 1 and 5x + 1 process
-
 ### [oeis-a265416](https://wiki.lefttosolve.com/api/task/oeis-a265416)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A265416: steps to reach 1 or enter a cycle in the sqrt(Pi)*x+1 problem
 
-### [oeis-a268084](https://wiki.lefttosolve.com/api/task/oeis-a268084)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A268084: abelian squares in binary words
-
-### [oeis-a268913](https://wiki.lefttosolve.com/api/task/oeis-a268913)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Magic sums of 3 × 3 semimagic squares of primes (OEIS A268913)
-
-### [oeis-a269234](https://wiki.lefttosolve.com/api/task/oeis-a269234)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A269234: record (maximal) gaps between primes of the form 10k + 3
-
-### [oeis-a270360](https://wiki.lefttosolve.com/api/task/oeis-a270360)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A270360: least positive k with gcd(5^n-1, k^n-1) = 1
-
-### [oeis-a271365](https://wiki.lefttosolve.com/api/task/oeis-a271365)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A271365: Number of ordered ways to write n as u^2 + v^3 + x^4 + y^5 + z^6, where u is a positive integer, and v, x, y, z are nonnegative integers.
-
-### [oeis-a273278](https://wiki.lefttosolve.com/api/task/oeis-a273278)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A273278: Number of ordered ways to write n as x^2 + y^2 + z^2 + w^2 with x,y,z,w nonnegative integers such that x^2*y^2 + 3*y^2*z^2 + 2*z^2*w^2 is a square.
-
-### [oeis-a273286](https://wiki.lefttosolve.com/api/task/oeis-a273286)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A273286: Positive integers n such that n=p+q for some primes p,q with pi(p)*pi(q) = sigma(n).
-
 <!-- Page 10 of 20 -->
-
-### [oeis-a273457](https://wiki.lefttosolve.com/api/task/oeis-a273457)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A273457: Even numbers 2n that do not have a Goldbach partition 2n = p + q (p < q; p, q prime) satisfying sqrt(n) < p <= sqrt(2n).
-
-### [oeis-a275001](https://wiki.lefttosolve.com/api/task/oeis-a275001)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A275001: Expansion of 1/(1 - Sum_{k>=1} x^(prime(k)^2)).
-
-### [oeis-a275603](https://wiki.lefttosolve.com/api/task/oeis-a275603)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A275603: concatenation of a(n) and |a(n)-a(n+1)| is prime
-
-### [oeis-a276096](https://wiki.lefttosolve.com/api/task/oeis-a276096)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A276096: minimum number of convex 5-holes among n points in general position
-
-### [oeis-a276415](https://wiki.lefttosolve.com/api/task/oeis-a276415)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A276415: Number of ways to write n as p + x^3 + y^4, where p is a prime, and x and y are nonnegative integers.
-
-### [oeis-a276830](https://wiki.lefttosolve.com/api/task/oeis-a276830)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A276830: Number of ways to write n as ((p-1)/2)^2 + P_2, where p is an odd prime and P_2 is a product of at most two primes.
 
 ### [oeis-a280356](https://wiki.lefttosolve.com/api/task/oeis-a280356)
 
@@ -1103,30 +1013,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A285797: Number of ways to write n as an ordered sum of two numbers that are the product of an odd number of distinct primes.
-
-### [oeis-a289111](https://wiki.lefttosolve.com/api/task/oeis-a289111)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A289111: a least even value avoiding two shifted powers of two
-
-### [oeis-a289273](https://wiki.lefttosolve.com/api/task/oeis-a289273)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A289273: complement of A242410, conjecture on counts
-
-### [oeis-a293011](https://wiki.lefttosolve.com/api/task/oeis-a293011)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A293011: decimal digit sum equal to n times the binary weight
-
-### [oeis-a295124](https://wiki.lefttosolve.com/api/task/oeis-a295124)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A295124: a(n) = smallest number k with n prime factors such that 2d + k/d is prime for every d | k.
 
 ### [oeis-a297995](https://wiki.lefttosolve.com/api/task/oeis-a297995)
 
@@ -1235,12 +1121,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A340420: every n reaches 1
-
-### [oeis-a341822](https://wiki.lefttosolve.com/api/task/oeis-a341822)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Longest 2-increasing sequences of triples (OEIS A341822)
 
 ### [oeis-a343564](https://wiki.lefttosolve.com/api/task/oeis-a343564)
 
@@ -1439,36 +1319,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A399903: Infinitely many missed sums in the greedy grasshopper barrycade
-
-### [oeis-a401477](https://wiki.lefttosolve.com/api/task/oeis-a401477)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A401477: Numbers that are not the sum of at most six 5-full numbers.
-
-### [oeis-a401609](https://wiki.lefttosolve.com/api/task/oeis-a401609)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A401609: Number of distinct primes of the form P(n)/d - d, where P(n) is the n-th primorial A002110(n) and d<prime(n) is a divisor of P(n).
-
-### [oeis-a401805](https://wiki.lefttosolve.com/api/task/oeis-a401805)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A401805: exceptions with the smaller twin prime as anchor
-
-### [oeis-a402173](https://wiki.lefttosolve.com/api/task/oeis-a402173)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A402173: a four-prime pattern
-
-### [OeisA105210.conjecture](https://wiki.lefttosolve.com/api/task/OeisA105210.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures associated with A105210
 
 ### [OeisA108866.conjecture](https://wiki.lefttosolve.com/api/task/OeisA108866.conjecture)
 
