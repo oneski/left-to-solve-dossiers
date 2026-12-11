@@ -986,29 +986,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Integrality of a Riccati-type recurrence
 
-### [mo-300118](https://wiki.lefttosolve.com/api/task/mo-300118)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 300118: walking to infinity on the primes with finitely many affine steps
-
 ### [mo-314293](https://wiki.lefttosolve.com/api/task/mo-314293)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Every non-negative integer is the squared operator norm of a 3 × 3 matrix over ℕ
-
-### [mo-330734](https://wiki.lefttosolve.com/api/task/mo-330734)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Two-colouring the edges so that large induced subgraphs are not monochromatic
-
-### [mo-346655](https://wiki.lefttosolve.com/api/task/mo-346655)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does a 2-planar graph have chromatic number 8, 9, or 10?
 
 ### [mo-347464](https://wiki.lefttosolve.com/api/task/mo-347464)
 
@@ -1022,36 +1004,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Prove that the real part of this limit converges to 1/2
 
-### [mo-382825](https://wiki.lefttosolve.com/api/task/mo-382825)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Perfect Kronecker sets generating a dense subgroup
-
-### [mo-501888](https://wiki.lefttosolve.com/api/task/mo-501888)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: How to solve Diophantine equations with deleted digits
-
-### [mo-508996](https://wiki.lefttosolve.com/api/task/mo-508996)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-508996
-
-### [mo-509825](https://wiki.lefttosolve.com/api/task/mo-509825)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Do there exist a, b < n with both an + b and bn + a prime?
-
-### [mo-515444](https://wiki.lefttosolve.com/api/task/mo-515444)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Irreducibility for the shifted Pascal matrix
-
 ### [mo-515472](https://wiki.lefttosolve.com/api/task/mo-515472)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1063,108 +1015,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Packing squares of sides 1 through 38 into a square of side 138
-
-### [mse-2490483](https://wiki.lefttosolve.com/api/task/mse-2490483)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The set of numbers of the form `q₁ + q₂² + q₃³ + q₄⁴ + q₅⁵` where all `q_k` are primes
-
-### [mse-922134](https://wiki.lefttosolve.com/api/task/mse-922134)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Asymptotic relation $\gamma_{\lfloor \log \Gamma(x) \rfloor} \sim 2\pi x$
-
-### [oeis-a015134](https://wiki.lefttosolve.com/api/task/oeis-a015134)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A015134: Consider Fibonacci-type sequences b(0)=X, b(1)=Y, b(k)=b(k-1)+b(k-2) mod n; all are periodic; sequence gives number of distinct periods.
-
-### [oeis-a023193](https://wiki.lefttosolve.com/api/task/oeis-a023193)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A023193: a(n) gives the largest number k for which there is at least one admissible k-tuple taken from [0, 1, ..., n-1] if the tuple starts with 0.
-
-### [oeis-a027699](https://wiki.lefttosolve.com/api/task/oeis-a027699)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A027699: Evil primes.
-
-### [oeis-a033933](https://wiki.lefttosolve.com/api/task/oeis-a033933)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A033933: Least nonnegative m such that n! - m is prime
-
-### [oeis-a048799](https://wiki.lefttosolve.com/api/task/oeis-a048799)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A048799: irrationality of `∑ 1/S(n)!` (Kempner numbers)
-
-### [oeis-a054408](https://wiki.lefttosolve.com/api/task/oeis-a054408)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A054408: greedy positive integers whose partial sums are prime.
-
-### [oeis-a055078](https://wiki.lefttosolve.com/api/task/oeis-a055078)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A055078: Write n as a sum of terms of the form (p^2-1)/24 where p is a prime > 4; sequence gives those n which require at least 4 terms.
-
-### [oeis-a057655](https://wiki.lefttosolve.com/api/task/oeis-a057655)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A057655: the circle problem
-
-### [oeis-a060199](https://wiki.lefttosolve.com/api/task/oeis-a060199)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Four primes between consecutive positive cubes
-
-### [oeis-a066435](https://wiki.lefttosolve.com/api/task/oeis-a066435)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A066435: least k with sigma(n+k) = sigma(n) + sigma(k)
-
-### [oeis-a066818](https://wiki.lefttosolve.com/api/task/oeis-a066818)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Primes minus partial sums of Sophie Germain primes (OEIS A066818)
-
-### [oeis-a069581](https://wiki.lefttosolve.com/api/task/oeis-a069581)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A069581: Odd greedy Egyptian fraction expansion termination and parity conjecture
-
-### [oeis-a072532](https://wiki.lefttosolve.com/api/task/oeis-a072532)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A072532: Smallest prime of the form k*a(n-1) - 1 with k > 1
-
-### [oeis-a073761](https://wiki.lefttosolve.com/api/task/oeis-a073761)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A073761: primitive numbers n whose decimal expansion of 1/n is equidistributed
-
-### [oeis-a074636](https://wiki.lefttosolve.com/api/task/oeis-a074636)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A074636: the recursion `b(k+1) = b(k) - ⌊k/b(k)⌋` always reaches `0`
 
 ### [oeis-a076980](https://wiki.lefttosolve.com/api/task/oeis-a076980)
 
