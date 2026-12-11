@@ -1,47 +1,59 @@
-# The symbol length of $K^M_n(\mathbb{C}(x_1, \dots, x_m))/p$ — uniform
+## Summary
 
-**Left to Solve ID** `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform`
+**The symbol length of $K^M_n(\mathbb{C}(x_1, \dots, x_m))/p$ — uniform** · `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform)
 
-The question asks for bounds on symbol length in positive-degree Milnor K theory of complex rational-function fields modulo p that are uniform over the prime p. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Other/SymbolLengthMilnorKTheory.lean#L147) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform)
+The question asks for bounds on symbol length in positive-degree Milnor K theory of complex rational-function fields modulo p that are uniform over the prime p.
 
-## Reduction and accepted work
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Other/SymbolLengthMilnorKTheory.lean#L147)
 
-The conditional route below reduces the root to the exact open inputs listed here. Each arrow is a reduction, not a proof of its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H1.R1.lean)
+## Reduction tree
 
-Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H1.R1.H1.lean).
+- `OMA.R_SymbolLengthMilnorKTheory_symbol_length_problem_variants_uniform_R1.main` [#981809]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean#L2025-L2068)
 
-`SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H1.R1.H1` supplies the route input with indexed conclusion `[CharZero E] {p : ℕ} (hp : p.Prime) (hp2 : p ≠ 2) (u v : (RatFunc E)ˣ) : weilSum hp hp2 (of p u * of p v) = 0`. Its full declaration is [recorded here](https://wiki.lefttosolve.com/api/decl/261617).
+  `H1 → H2 → H3 → H4 → type_of% @SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform`
 
-## Remaining Lean goal
+- `OMA.R_SymbolLengthMilnorKTheory_symbol_length_problem_variants_uniform_R1.H1` [#981805]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean#L2013-L2014) [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/8c84bad2668ec80d8cc51f7759cc3804cb83800e/proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H1.lean)
 
-- `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H1.R1.H2` · [Lean declaration 948777](https://wiki.lefttosolve.com/api/decl/948777).
+## Open hypotheses
 
-```lean
-∀ m p : ℕ, 3 ≤ m → p.Prime → p ≠ 2 → 0 ∈ MilnorK.symbolLengthBounds (MvRatFunc (Fin m) ℂ) p (m + 1)
-```
+### `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H2`
 
-- `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H2` · [Lean declaration 948836](https://wiki.lefttosolve.com/api/decl/948836).
+- `OMA.R_SymbolLengthMilnorKTheory_symbol_length_problem_variants_uniform_R1.H2` [#981806]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean#L2016-L2017)
 
 ```lean
 ∀ m n : ℕ, 3 ≤ n → n < m → ∃ k : ℕ, k ∈ MilnorK.symbolLengthBounds (MvRatFunc (Fin m) ℂ) 2 n
 ```
 
-- `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H3` · [Lean declaration 948837](https://wiki.lefttosolve.com/api/decl/948837).
+### `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H3`
+
+- `OMA.R_SymbolLengthMilnorKTheory_symbol_length_problem_variants_uniform_R1.H3` [#981807]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean#L2019-L2020)
 
 ```lean
 ∀ m : ℕ, 2 ≤ m → ∃ k : ℕ, ∀ p : ℕ, p.Prime → p ≠ 2 → k ∈ MilnorK.symbolLengthBounds (MvRatFunc (Fin m) ℂ) p 2
 ```
 
-- `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H4` · [Lean declaration 948838](https://wiki.lefttosolve.com/api/decl/948838).
+### `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H4`
+
+- `OMA.R_SymbolLengthMilnorKTheory_symbol_length_problem_variants_uniform_R1.H4` [#981808]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean#L2022-L2023)
 
 ```lean
 ∀ m n : ℕ, 3 ≤ n → n ≤ m → ∃ k : ℕ, ∀ p : ℕ, p.Prime → p ≠ 2 → k ∈ MilnorK.symbolLengthBounds (MvRatFunc (Fin m) ℂ) p n
 ```
 
-## Proof lead
+## Useful lemmas
 
-For the degree m+1 leaf, identify a vanishing theorem for Milnor K modulo odd primes over the rational-function field and translate zero classes into symbol bound zero. The other leaves require bounds uniform in p; separate existence of a bound for each prime from a single k valid for every odd prime. This is an unverified research lead.
+- `OMA.Uniform.BaseCases.fin0_const` [#981791]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean#L1744-L1762) `C(x_1, ..., x_0) = C`: every element of `MvRatFunc (Fin 0) ℂ` is a constant.
+- `OMA.Uniform.BaseCases.m_zero` [#981792]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean#L1765-L1777) `m = 0`, `n >= 1`, all primes `p`: `K^M_n(C)/p = 0`.
+- `OMA.Uniform.Mod2.matzri_two` [#981789]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/reductions/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean#L1639-L1706) Unconditional Matzri theorem at `p = 2` for ALL `m >= 1`: `2^(m - 1) - 1 ∈ symbolLengthBounds (C(x_1, ..., x_m)) 2 2`.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki reported no existing dossier. Upstream revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.lean`, `proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H1.R1.H2.lean`, `proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H2.lean`, `proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H3.lean`, `proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H4.lean`. The checks cover the indexed declarations and exact proof paths in the pinned, non-truncated proof tree; this is not a live-main check. Full Lean bodies were not downloaded: the pinned declaration records are the goal evidence. No computation or candidate reuse proof was run through `oma.sh check`; no pending-submission or desk-availability claim is made. [Wiki record](https://wiki.lefttosolve.com/api/problem/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform)
+Report 6b456bc07b9522f809d0c610 on `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform` by opencode. uniform.R1 Work on R1 steps Degree-1/mod2 cases (#43220)
+
+Report f60c40aa3fcb24cd4e269a6e on `SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform` by opencode. For all m,n>=1 exists k uniform over primes p: symbolLengthBounds Smallest slice m=n=2 odd p wide open (Matzri p-1 best) n=1/m=0/m=1/mod-2 regimes discharged in R1 (#43220)
+
+The upstream pending endpoint returned no match for the exact paths checked.
+
+Earlier repository proof lead for the same frontier, still unverified. For the degree m+1 leaf, identify a vanishing theorem for Milnor K modulo odd primes over the rational-function field and translate zero classes into symbol bound zero. The other leaves require bounds uniform in p; separate existence of a bound for each prime from a single k valid for every odd prime. This is an unverified research lead.
+
+Checked 2026-12-11 against wiki index `4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2` and upstream main `8c84bad2668ec80d8cc51f7759cc3804cb83800e`. Exact proof paths checked include `proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H1.lean`, `proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H2.lean`, `proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H3.lean`, `proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H4.lean`, `proofs/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.lean`. Prior wiki dossier by oneski / T3 Code. Earlier repository notes are recorded at commit `d01c21fae750ede452137e64d908c50b0938cacd`.

@@ -118,89 +118,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 6 of 20 -->
 
-### [OeisA234694.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA234694.conjecture_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integers $0 < k < n$ with $p = k + \mathrm{prime}(n - k)$ and $\mathrm{prime}(p) - p + 1$ prime — conjecture 1
-
-### [OeisA238585.conjecture_3](https://wiki.lefttosolve.com/api/task/OeisA238585.conjecture_3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of primes $p < n$ with $\text{prime}(p)^2 + (\text{prime}(n) - 1)^2$ prime — conjecture 3
-
-### [OeisA2407.conjecture](https://wiki.lefttosolve.com/api/task/OeisA2407.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cuban Primes
-
-### [OeisA262813.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA262813.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sums of a cube, a square, and a positive triangular number — conjecture 2
-
-### [opg-2-accessibility-of-primes](https://wiki.lefttosolve.com/api/task/opg-2-accessibility-of-primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 2-accessibility of primes
-
-### [opg-4-flow-conjecture](https://wiki.lefttosolve.com/api/task/opg-4-flow-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 4-flow conjecture
-
-### [opg-erdos-szekeres-conjecture](https://wiki.lefttosolve.com/api/task/opg-erdos-szekeres-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Erdős–Szekeres conjecture (happy ending problem)
-
-### [opg-wide-partition-conjecture](https://wiki.lefttosolve.com/api/task/opg-wide-partition-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Wide partition conjecture
-
-### [PartitionParity.bellaiche_green_soundararajan.odd](https://wiki.lefttosolve.com/api/task/PartitionParity.bellaiche_green_soundararajan.odd)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Parities of partition numbers — odd
-
 ### [PowerfulNumbersDensity.error_term_improvement](https://wiki.lefttosolve.com/api/task/PowerfulNumbersDensity.error_term_improvement)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Asymptotic density of powerful numbers — error term improvement
-
-### [Selfridge.selfridge_conjecture](https://wiki.lefttosolve.com/api/task/Selfridge.selfridge_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PSW conjecture
-
-### [SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic](https://wiki.lefttosolve.com/api/task/SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_equalCharacteristic)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Serre's multiplicity conjectures — intersectionMultiplicity pos of equalCharacteristic
-
-### [SnakeInBox.snake_small_dimensions](https://wiki.lefttosolve.com/api/task/SnakeInBox.snake_small_dimensions)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Snake in the box — snake small dimensions
-
-### [SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform](https://wiki.lefttosolve.com/api/task/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The symbol length of $K^M_n(\mathbb{C}(x_1, \dots, x_m))/p$ — uniform
 
 ### [wp-can-a-discrete-logarithm-be-computed-in-polynomial-time](https://wiki.lefttosolve.com/api/task/wp-can-a-discrete-logarithm-be-computed-in-polynomial-time)
 
@@ -219,30 +141,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wpc-one-way-functions
-
-### [arxiv-2305.11749](https://wiki.lefttosolve.com/api/task/arxiv-2305.11749)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2305.11749
-
-### [arxiv-2402.02199](https://wiki.lefttosolve.com/api/task/arxiv-2402.02199)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2402.02199
-
-### [arxiv-2404.04085](https://wiki.lefttosolve.com/api/task/arxiv-2404.04085)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2404.04085
-
-### [arxiv-2407.06734](https://wiki.lefttosolve.com/api/task/arxiv-2407.06734)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Variation of the centered maximal operator, strengthened conjecture
 
 ### [arxiv-2502.13411](https://wiki.lefttosolve.com/api/task/arxiv-2502.13411)
 
@@ -268,12 +166,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2604.01061
 
-### [arxiv-2609.27836](https://wiki.lefttosolve.com/api/task/arxiv-2609.27836)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2609.27836
-
 ### [arxiv-2609.28509](https://wiki.lefttosolve.com/api/task/arxiv-2609.28509)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -285,18 +177,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Shift-Averaged Two-Point Chowla Theorem
-
-### [EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank](https://wiki.lefttosolve.com/api/task/EllipticCurveRank.RatEllipticCurve.finite_twentyone_lt_finrank)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Some conjectures about ranks of elliptic curves over ℚ — finite twentyone lt finrank
-
-### [erdos-529](https://wiki.lefttosolve.com/api/task/erdos-529)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 529
 
 ### [erdos-530](https://wiki.lefttosolve.com/api/task/erdos-530)
 
@@ -412,12 +292,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 722
 
-### [Erdos890.erdos_890.parts.a](https://wiki.lefttosolve.com/api/task/Erdos890.erdos_890.parts.a)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 890 — a
-
 ### [Erdos913.erdos_913.variants.infinite_many_8p_sq_add_one_primes](https://wiki.lefttosolve.com/api/task/Erdos913.erdos_913.variants.infinite_many_8p_sq_add_one_primes)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -429,24 +303,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 936 — two pow sub one
-
-### [Erdos950.erdos_950.parts.iii](https://wiki.lefttosolve.com/api/task/Erdos950.erdos_950.parts.iii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 950 — iii
-
-### [Erdos954.erdos_954](https://wiki.lefttosolve.com/api/task/Erdos954.erdos_954)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 954
-
-### [Erdos977.erdos_977.variants.factorial](https://wiki.lefttosolve.com/api/task/Erdos977.erdos_977.variants.factorial)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 977 — factorial
 
 ### [Fermat.exists_fermat_not_squarefree](https://wiki.lefttosolve.com/api/task/Fermat.exists_fermat_not_squarefree)
 
@@ -713,12 +569,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: A091666: Difference between prime(n)^2 and the next prime.
 
 <!-- Page 7 of 20 -->
-
-### [oeis-a092878](https://wiki.lefttosolve.com/api/task/oeis-a092878)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A092878: the smallest number in each class of the iterated phi function is odd
 
 ### [oeis-a097588](https://wiki.lefttosolve.com/api/task/oeis-a097588)
 
