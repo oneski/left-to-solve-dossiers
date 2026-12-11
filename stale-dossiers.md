@@ -124,35 +124,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Can a discrete logarithm be computed in polynomial time?
 
-### [wp-quantum-unique-ergodicity-conjecture](https://wiki.lefttosolve.com/api/task/wp-quantum-unique-ergodicity-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-quantum-unique-ergodicity-conjecture
-
 ### [wpc-one-way-functions](https://wiki.lefttosolve.com/api/task/wpc-one-way-functions)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wpc-one-way-functions
-
-### [arxiv-2609.28509](https://wiki.lefttosolve.com/api/task/arxiv-2609.28509)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2609.28509
-
-### [ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point](https://wiki.lefttosolve.com/api/task/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Shift-Averaged Two-Point Chowla Theorem
-
-### [erdos-530](https://wiki.lefttosolve.com/api/task/erdos-530)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 530
 
 ### [Erdos218.erdos_218.variants.le](https://wiki.lefttosolve.com/api/task/Erdos218.erdos_218.variants.le)
 
@@ -166,107 +142,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 261 — ii
 
-### [Erdos722.erdos_722](https://wiki.lefttosolve.com/api/task/Erdos722.erdos_722)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 722
-
-### [Erdos913.erdos_913.variants.infinite_many_8p_sq_add_one_primes](https://wiki.lefttosolve.com/api/task/Erdos913.erdos_913.variants.infinite_many_8p_sq_add_one_primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 913 — infinite many 8p sq add one primes
-
-### [Erdos936.erdos_936.variants.two_pow_sub_one](https://wiki.lefttosolve.com/api/task/Erdos936.erdos_936.variants.two_pow_sub_one)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 936 — two pow sub one
-
-### [Fermat.exists_fermat_not_squarefree](https://wiki.lefttosolve.com/api/task/Fermat.exists_fermat_not_squarefree)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Open questions about Fermat numbers — exists fermat not squarefree
-
-### [Gilbreath.gilbreath_conjecture](https://wiki.lefttosolve.com/api/task/Gilbreath.gilbreath_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Gilbreath's conjecture
-
-### [Green60.green_60](https://wiki.lefttosolve.com/api/task/Green60.green_60)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 60
-
-### [mo-194216](https://wiki.lefttosolve.com/api/task/mo-194216)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is a^2b^2-ab-ap a perfect square for suitable positive integers a,b?
-
 ### [mo-368734](https://wiki.lefttosolve.com/api/task/mo-368734)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Integer polynomial inducing a permutation of order $p$ on $\mathbb{Z}/p\mathbb{Z}$ for infinitely many $p$
-
-### [mo-418507](https://wiki.lefttosolve.com/api/task/mo-418507)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Even row sums vs even column sums for 0/1 matrices
-
-### [mo-503999](https://wiki.lefttosolve.com/api/task/mo-503999)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is 1001 the only palindrome which is a product of three consecutive primes?
-
-### [mo-516513](https://wiki.lefttosolve.com/api/task/mo-516513)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are odd primitive abundant numbers quasi practical?
-
-### [mo-60011](https://wiki.lefttosolve.com/api/task/mo-60011)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Trees in groups of exponential growth
-
-### [oeis-a048820](https://wiki.lefttosolve.com/api/task/oeis-a048820)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A048820: Fixed points of Minkowski's question mark function
-
-### [oeis-a051694](https://wiki.lefttosolve.com/api/task/oeis-a051694)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime divisibility of the least positive Fibonacci multiple
-
-### [oeis-a077391](https://wiki.lefttosolve.com/api/task/oeis-a077391)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A077391: smallest n-digit prime that stays prime when the outer digits are repeatedly deleted
-
-### [oeis-a078615](https://wiki.lefttosolve.com/api/task/oeis-a078615)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A078615: a(n) = rad(n)^2, where rad is the squarefree kernel of n (A007947).
-
-### [oeis-a091666](https://wiki.lefttosolve.com/api/task/oeis-a091666)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A091666: Difference between prime(n)^2 and the next prime.
 
 <!-- Page 7 of 20 -->
 
