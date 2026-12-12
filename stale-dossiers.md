@@ -4626,18 +4626,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A335225: Goldbach decompositions 2n = p + q with 0 ≤ q - p < n
 
-### [oeis-a337066](https://wiki.lefttosolve.com/api/task/oeis-a337066)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A337066: first position of n in the Enots Wolley sequence A336957
-
-### [oeis-a337645](https://wiki.lefttosolve.com/api/task/oeis-a337645)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A337645: smallest number with two distinct prime factors still missing from A336957
-
 ### [oeis-a338378](https://wiki.lefttosolve.com/api/task/oeis-a338378)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4661,12 +4649,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A342348: Smallest number > 3 with only digits 0-3 in all bases 2..n
-
-### [oeis-a342594](https://wiki.lefttosolve.com/api/task/oeis-a342594)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A342594: first occurrences of the width patterns of the symmetric representation of sigma
 
 ### [oeis-a342965](https://wiki.lefttosolve.com/api/task/oeis-a342965)
 
@@ -4704,18 +4686,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A345877: a(1) = 1, a(n) = a(n-1)/2 if a(n-1) is even, otherwise a(n) = n - a(n-1).
 
-### [oeis-a346063](https://wiki.lefttosolve.com/api/task/oeis-a346063)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A346063: a(n) = primepi(A039634(prime(n)^2 - 1))
-
-### [oeis-a346119](https://wiki.lefttosolve.com/api/task/oeis-a346119)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A346119: e.g.f. sqrt(2*x*exp(x) - 2*exp(x) + 3)
-
 ### [oeis-a346979](https://wiki.lefttosolve.com/api/task/oeis-a346979)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4727,12 +4697,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A348348: smallest k such that j*k - 1 and j*k + 1 are prime for 1 <= j <= n
-
-### [oeis-a349325](https://wiki.lefttosolve.com/api/task/oeis-a349325)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A349325: Infinitely many trajectories with each prescribed crossing count
 
 ### [oeis-a349931](https://wiki.lefttosolve.com/api/task/oeis-a349931)
 
@@ -4751,12 +4715,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A350545: least k such that the continued fraction of sqrt(k) has period prime(n)
-
-### [oeis-a350636](https://wiki.lefttosolve.com/api/task/oeis-a350636)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A350636: Andrews's strict inequality for basis partitions
 
 ### [oeis-a350742](https://wiki.lefttosolve.com/api/task/oeis-a350742)
 
@@ -4781,12 +4739,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A354846: first composite k such that exactly n primes are the sum of all but one of the numbers from 1 to k-1 that are coprime to k
-
-### [oeis-a356080](https://wiki.lefttosolve.com/api/task/oeis-a356080)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A356080: The staged Recamán variant continues indefinitely
 
 ### [oeis-a356379](https://wiki.lefttosolve.com/api/task/oeis-a356379)
 
@@ -4817,12 +4769,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A358074: a(n) is the number of distinct ways n can be written as the sum of a perfect square and factorial.
-
-### [oeis-a359008](https://wiki.lefttosolve.com/api/task/oeis-a359008)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A359008: Jane Street's infinite sidewalk's greedy walk inverse mapping
 
 ### [oeis-a359337](https://wiki.lefttosolve.com/api/task/oeis-a359337)
 
@@ -4860,18 +4806,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A367742: Yellowstone-type sequence whose terms also share a factor with the index
 
-### [oeis-a369658](https://wiki.lefttosolve.com/api/task/oeis-a369658)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A369658: n not a multiple of 3 whose arithmetic derivative is a multiple of 3
-
-### [oeis-a369818](https://wiki.lefttosolve.com/api/task/oeis-a369818)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A369818: the sixth term of the greedy B_n set
-
 <!-- Page 20 of 20 -->
 
 ### [oeis-a370662](https://wiki.lefttosolve.com/api/task/oeis-a370662)
@@ -4879,12 +4813,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A370662: Numbers m such that 3 does not divide the m-th Catalan number A000108(m); m such that A067397(m) = 0.
-
-### [oeis-a372224](https://wiki.lefttosolve.com/api/task/oeis-a372224)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A372224: The size of the smallest critical set of hints needed to uniquely solve a generalized n X n Sudoku board.
 
 ### [oeis-a373888](https://wiki.lefttosolve.com/api/task/oeis-a373888)
 
@@ -4897,12 +4825,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a374486
-
-### [oeis-a376839](https://wiki.lefttosolve.com/api/task/oeis-a376839)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A376839: Smallest new prime after primorial-kernel terms, else multiple of least non-divisor prime
 
 ### [oeis-a380333](https://wiki.lefttosolve.com/api/task/oeis-a380333)
 
