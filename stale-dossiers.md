@@ -538,12 +538,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 12 of 20 -->
 
-### [mo-120776](https://wiki.lefttosolve.com/api/task/mo-120776)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Algebraic vector bundles on affine punctured plane
-
 ### [mo-121961](https://wiki.lefttosolve.com/api/task/mo-121961)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -598,12 +592,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The uniform word problem for one-relator residually finite presentations
 
-### [mo-143464](https://wiki.lefttosolve.com/api/task/mo-143464)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Counting points on weighted slices and maximizing the count
-
 ### [mo-145476](https://wiki.lefttosolve.com/api/task/mo-145476)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -639,12 +627,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Decidability of a structured system of integer constraints
-
-### [mo-157894](https://wiki.lefttosolve.com/api/task/mo-157894)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Orientable genus of the complete four-partite graph K(m,2,2,2)
 
 ### [mo-162259](https://wiki.lefttosolve.com/api/task/mo-162259)
 
@@ -742,12 +724,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Generalization of the fundamental theorem of cyclic groups 2
 
-### [mo-206492](https://wiki.lefttosolve.com/api/task/mo-206492)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Polynomial height for rank-one integer matrix combinations
-
 ### [mo-209528](https://wiki.lefttosolve.com/api/task/mo-209528)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -798,23 +774,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Self-adjusting random walk
 
-### [mo-239660](https://wiki.lefttosolve.com/api/task/mo-239660)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: First-order zero-one law for a binomial random graph
-
 ### [mo-243757](https://wiki.lefttosolve.com/api/task/mo-243757)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Recovering a coordinate from uniformly sampled binary sparse vectors
-
-### [mo-256318](https://wiki.lefttosolve.com/api/task/mo-256318)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lazard's theorem and Hopf structures on the polynomial algebra
 
 ### [mo-258097](https://wiki.lefttosolve.com/api/task/mo-258097)
 
@@ -839,12 +803,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Geometry of level sets of a convex function
-
-### [mo-278759](https://wiki.lefttosolve.com/api/task/mo-278759)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Improved dimension subgroups
 
 ### [mo-284101](https://wiki.lefttosolve.com/api/task/mo-284101)
 
@@ -1168,12 +1126,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A local cochain formula for Steenrod squares that commutes with the coboundary
 
-### [mo-416674](https://wiki.lefttosolve.com/api/task/mo-416674)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Non-split indecomposable algebraic torus over a finite field
-
 ### [mo-418927](https://wiki.lefttosolve.com/api/task/mo-418927)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1209,12 +1161,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Extrema of the real analytic Eisenstein series
-
-### [mo-431918](https://wiki.lefttosolve.com/api/task/mo-431918)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mixed moments of zonal spherical harmonics with nearly orthogonal axes
 
 ### [mo-433154](https://wiki.lefttosolve.com/api/task/mo-433154)
 
@@ -1284,12 +1230,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Can a square be partitioned into mutually non-congruent triangles all of same area and perimeter?
 
-### [mo-461304](https://wiki.lefttosolve.com/api/task/mo-461304)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are the automorphisms of the power semigroup of a cancellative semigroup cardinality-preserving?
-
 ### [mo-462093](https://wiki.lefttosolve.com/api/task/mo-462093)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1302,12 +1242,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Zero-one pairings between sets of vectors
 
-### [mo-464215](https://wiki.lefttosolve.com/api/task/mo-464215)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 464215: Proof of McKay correspondence without classifications
-
 ### [mo-46444](https://wiki.lefttosolve.com/api/task/mo-46444)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1319,24 +1253,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Energy quantization for harmonic maps from ℝ² to S²
-
-### [mo-471553](https://wiki.lefttosolve.com/api/task/mo-471553)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Pairing on a Koszul Dual Pair (MathOverflow 471553)
-
-### [mo-472744](https://wiki.lefttosolve.com/api/task/mo-472744)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Compatible local convex combinations on the two-sphere
-
-### [mo-473166](https://wiki.lefttosolve.com/api/task/mo-473166)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-473166
 
 ### [mo-474549](https://wiki.lefttosolve.com/api/task/mo-474549)
 
@@ -1391,12 +1307,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Irrational x with a convergent series of fractional parts of n!·x
-
-### [mo-483107](https://wiki.lefttosolve.com/api/task/mo-483107)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Do there exist strictly contracting eikonal functions on R^n?
 
 ### [mo-487157](https://wiki.lefttosolve.com/api/task/mo-487157)
 
