@@ -3716,18 +3716,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A019347: Primes with primitive root 20
 
-### [oeis-a030179](https://wiki.lefttosolve.com/api/task/oeis-a030179)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A030179: Zarankiewicz's conjecture for the rectilinear crossing number of K_{n,n}
-
-### [oeis-a035319](https://wiki.lefttosolve.com/api/task/oeis-a035319)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a035319
-
 ### [oeis-a045917](https://wiki.lefttosolve.com/api/task/oeis-a045917)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -3866,29 +3854,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A087582: Primes such that successive differences are distinct palindromes
 
-### [oeis-a088519](https://wiki.lefttosolve.com/api/task/oeis-a088519)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A088519: 2-Golomb's sequence G(n,2)
-
 ### [oeis-a090940](https://wiki.lefttosolve.com/api/task/oeis-a090940)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A090940: a(n) = least odd prime distinct from earlier elements such that average of first n elements is prime.
-
-### [oeis-a092671](https://wiki.lefttosolve.com/api/task/oeis-a092671)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A092671: a criterion for the largest denominator of an Egyptian fraction for 1
-
-### [oeis-a093682](https://wiki.lefttosolve.com/api/task/oeis-a093682)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A093682: nonarithmetic-3-progression sequences with simple closed forms
 
 ### [oeis-a095223](https://wiki.lefttosolve.com/api/task/oeis-a095223)
 
@@ -3998,12 +3968,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A128380: A097806^24 * A000594
 
-### [oeis-a129112](https://wiki.lefttosolve.com/api/task/oeis-a129112)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A129112: the constant formed by concatenating the semiprimes
-
 ### [oeis-a130012](https://wiki.lefttosolve.com/api/task/oeis-a130012)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4082,12 +4046,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A178790: The arithmetic mean of (2*k+1)*A_k (k=0,...,n-1), where A_0,A_1,... are Apery numbers given by A005259.
 
-### [oeis-a178811](https://wiki.lefttosolve.com/api/task/oeis-a178811)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A178811: longest runs of consecutive integers with the prime signature of A025487(n)
-
 ### [oeis-a181123](https://wiki.lefttosolve.com/api/task/oeis-a181123)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4099,12 +4057,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A182134: Primes between `prime(n)` and `prime(n)^(1 + 1/n)`.
-
-### [oeis-a182167](https://wiki.lefttosolve.com/api/task/oeis-a182167)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A182167: min(Fibonacci(n) mod n, n - Fibonacci(n) mod n).
 
 <!-- Page 18 of 20 -->
 
@@ -4119,12 +4071,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A189759: numbers pqr such that pq + pr + qr is prime, where p, q, and r are primes
-
-### [oeis-a191928](https://wiki.lefttosolve.com/api/task/oeis-a191928)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A191928: Zarankiewicz's formula and the crossing number of K_{m,n}
 
 ### [oeis-a192628](https://wiki.lefttosolve.com/api/task/oeis-a192628)
 
@@ -4144,29 +4090,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A196934: primes as centres of prime progressions `p - 6k, p, p + 6k`
 
-### [oeis-a202454](https://wiki.lefttosolve.com/api/task/oeis-a202454)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A202454: Asymptotics for binary arrays with ordered three-bit windows
-
-### [oeis-a202941](https://wiki.lefttosolve.com/api/task/oeis-a202941)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A202941: Prime divisibility in the generalized binomial triangle
-
 ### [oeis-a203278](https://wiki.lefttosolve.com/api/task/oeis-a203278)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A203278: Prime congruences for row sums of generalized binomial coefficients
-
-### [oeis-a206622](https://wiki.lefttosolve.com/api/task/oeis-a206622)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A206622: Product_{n>0} ((1+x^n)/(1-x^n))^(n^2), supercongruences
 
 ### [oeis-a208884](https://wiki.lefttosolve.com/api/task/oeis-a208884)
 
