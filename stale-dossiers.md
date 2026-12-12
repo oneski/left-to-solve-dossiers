@@ -562,12 +562,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 12 of 20 -->
 
-### [mo-118260](https://wiki.lefttosolve.com/api/task/mo-118260)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Characteristic zero does not bound the number of étale covers of degree d
-
 ### [mo-118847](https://wiki.lefttosolve.com/api/task/mo-118847)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -604,12 +598,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Multiple Integral (AMM problem 11621 and its generalization)
 
-### [mo-126771](https://wiki.lefttosolve.com/api/task/mo-126771)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: O_q[G] is strictly smaller than the Hopf dual of U_q(g)
-
 ### [mo-126899](https://wiki.lefttosolve.com/api/task/mo-126899)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -634,12 +622,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Amenable groups with cyclic centralizers
 
-### [mo-130352](https://wiki.lefttosolve.com/api/task/mo-130352)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Convexity of a real polylogarithm power
-
 ### [mo-133655](https://wiki.lefttosolve.com/api/task/mo-133655)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -651,12 +633,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Hilbert subspaces of indefinite inner product spaces
-
-### [mo-135439](https://wiki.lefttosolve.com/api/task/mo-135439)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Embedding of the product of two Grassmannians into a Grassmannian
 
 ### [mo-137323](https://wiki.lefttosolve.com/api/task/mo-137323)
 
@@ -712,12 +688,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Eventual periodicity of greedy irreducible polynomial extensions
 
-### [mo-151376](https://wiki.lefttosolve.com/api/task/mo-151376)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Frobenius least squares and covariance likelihood can have different optimizers
-
 ### [mo-151396](https://wiki.lefttosolve.com/api/task/mo-151396)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -759,12 +729,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Consecutive primes mod 3 do not eventually alternate
-
-### [mo-154976](https://wiki.lefttosolve.com/api/task/mo-154976)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Strictly convex renormings making power bounded operators into contractions
 
 ### [mo-155531](https://wiki.lefttosolve.com/api/task/mo-155531)
 
@@ -831,18 +795,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: All solutions to a pair of budget-balanced integral equations
-
-### [mo-176075](https://wiki.lefttosolve.com/api/task/mo-176075)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Separation by conjugation-invariant neighborhoods
-
-### [mo-176634](https://wiki.lefttosolve.com/api/task/mo-176634)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hilbert polynomial of a union of subschemes of projective space
 
 ### [mo-177594](https://wiki.lefttosolve.com/api/task/mo-177594)
 
@@ -934,12 +886,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The L^p maximal correlation is not monotone in p
 
-### [mo-203055](https://wiki.lefttosolve.com/api/task/mo-203055)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The action of G on the unitary group U(H) by multiplication is continuous (strong topology)
-
 ### [mo-203629](https://wiki.lefttosolve.com/api/task/mo-203629)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -964,35 +910,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Polynomial height for rank-one integer matrix combinations
 
-### [mo-207078](https://wiki.lefttosolve.com/api/task/mo-207078)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Unipotent monodromy of a variation of polarized Hodge structure with flat Hodge filtration is trivial
-
 ### [mo-207357](https://wiki.lefttosolve.com/api/task/mo-207357)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Euclidean minimum spanning trees intersecting each unit square
 
-### [mo-209515](https://wiki.lefttosolve.com/api/task/mo-209515)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-209515
-
 ### [mo-209528](https://wiki.lefttosolve.com/api/task/mo-209528)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 209528: Noncommutative fusion categories and based rings
-
-### [mo-209580](https://wiki.lefttosolve.com/api/task/mo-209580)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Binomial matrix determinant evaluation
 
 ### [mo-209608](https://wiki.lefttosolve.com/api/task/mo-209608)
 
@@ -1023,12 +951,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On the Magnus Representation of Free Metabelian Group
-
-### [mo-219943](https://wiki.lefttosolve.com/api/task/mo-219943)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Young-Fibonacci lattice and purely periodic continued fractions
 
 ### [mo-220619](https://wiki.lefttosolve.com/api/task/mo-220619)
 
@@ -1071,12 +993,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The pairing of a mean-zero test function with the heat flow is not monotone
-
-### [mo-227490](https://wiki.lefttosolve.com/api/task/mo-227490)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sigma algebra generated by SOT versus of sigma algebra generated by WOT
 
 ### [mo-230972](https://wiki.lefttosolve.com/api/task/mo-230972)
 
@@ -1140,18 +1056,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: First-order zero-one law for a binomial random graph
 
-### [mo-241640](https://wiki.lefttosolve.com/api/task/mo-241640)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Invariant polynomials on the dual of a Lie algebra: a counterexample
-
-### [mo-242239](https://wiki.lefttosolve.com/api/task/mo-242239)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Holonomy group of a dense, open submanifold
-
 ### [mo-243757](https://wiki.lefttosolve.com/api/task/mo-243757)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1182,12 +1086,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: When is the limit computable in the sense of computable analysis?
 
-### [mo-254598](https://wiki.lefttosolve.com/api/task/mo-254598)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Converting an n-Connected Space into an n-Reduced Simplicial Set
-
 ### [mo-254858](https://wiki.lefttosolve.com/api/task/mo-254858)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1211,12 +1109,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Harmonic numbers with small fractional part
-
-### [mo-258767](https://wiki.lefttosolve.com/api/task/mo-258767)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Topological degree mod 2 and polynomial degree
 
 ### [mo-262174](https://wiki.lefttosolve.com/api/task/mo-262174)
 
@@ -1242,18 +1134,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 263763: Weyl groups of Levi factors and their cosets
 
-### [mo-265902](https://wiki.lefttosolve.com/api/task/mo-265902)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Trace norm of a multiplier composed with a trace class operator
-
-### [mo-267196](https://wiki.lefttosolve.com/api/task/mo-267196)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chain homotopic dg algebra maps need not be homotopic (even for minimal algebras)
-
 ### [mo-268772](https://wiki.lefttosolve.com/api/task/mo-268772)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1277,12 +1157,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Perpendicular imaginary split octonions over a finite field of odd order
-
-### [mo-271098](https://wiki.lefttosolve.com/api/task/mo-271098)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there a star Lindelöf topological group which is not star countable?
 
 ### [mo-271128](https://wiki.lefttosolve.com/api/task/mo-271128)
 
