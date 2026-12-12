@@ -3710,12 +3710,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A002091: records from a strengthened Goldbach conjecture
 
-### [oeis-a016729](https://wiki.lefttosolve.com/api/task/oeis-a016729)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A016729: Highest minimal Hamming distance of any Type 4^H+ Hermitian additive self-dual code over GF(4) of length n.
-
 ### [oeis-a019347](https://wiki.lefttosolve.com/api/task/oeis-a019347)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -3794,12 +3788,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A065026: a(1) = 1; for n>1, a(n) = smallest number that is not a sum or product of any subset of the numbers a(1) to a(n-1).
 
-### [oeis-a065129](https://wiki.lefttosolve.com/api/task/oeis-a065129)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A065129 and the prime factors of an odd period or entry
-
 ### [oeis-a065806](https://wiki.lefttosolve.com/api/task/oeis-a065806)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -3842,12 +3830,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A075594: alternating composite/prime greedy sequence
 
-### [oeis-a076869](https://wiki.lefttosolve.com/api/task/oeis-a076869)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A076869: Largest t such that a spherical t-design with n points exists in four dimensions.
-
 ### [oeis-a078719](https://wiki.lefttosolve.com/api/task/oeis-a078719)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -3878,12 +3860,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A086892
 
-### [oeis-a087481](https://wiki.lefttosolve.com/api/task/oeis-a087481)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Irreducible monic Littlewood polynomials
-
 ### [oeis-a087582](https://wiki.lefttosolve.com/api/task/oeis-a087582)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -3895,12 +3871,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A088519: 2-Golomb's sequence G(n,2)
-
-### [oeis-a090496](https://wiki.lefttosolve.com/api/task/oeis-a090496)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A090496: Bernoulli-numerator quotients; indices yielding a prime form an arithmetic progression
 
 ### [oeis-a090940](https://wiki.lefttosolve.com/api/task/oeis-a090940)
 
@@ -3931,12 +3901,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A096537: E.g.f. exp(x*exp(2*x*exp(3*x*...)))
-
-### [oeis-a106908](https://wiki.lefttosolve.com/api/task/oeis-a106908)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A106908: Primes of the form 4x^2 + 3xy + 4y^2
 
 ### [oeis-a107926](https://wiki.lefttosolve.com/api/task/oeis-a107926)
 
@@ -3992,12 +3956,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A117825: Distance from n-th highly composite number (cf. A002182) to nearest prime.
 
-### [oeis-a119471](https://wiki.lefttosolve.com/api/task/oeis-a119471)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A119471: the infinite composition ... o (x + x^3) o (x + x^2) o x
-
 ### [oeis-a120292](https://wiki.lefttosolve.com/api/task/oeis-a120292)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4015,12 +3973,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Kelly–Ulam Reconstruction Conjecture (from OEIS A124002)
-
-### [oeis-a128277](https://wiki.lefttosolve.com/api/task/oeis-a128277)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A128277: Products m of 4 odd primes with d + 2m/d prime for all d | 2m
 
 ### [oeis-a128318](https://wiki.lefttosolve.com/api/task/oeis-a128318)
 
@@ -4064,12 +4016,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A131389: The d-sequence of Kimberling's Rule 1 with a(1) = 1, d(1) = 0
 
-### [oeis-a135096](https://wiki.lefttosolve.com/api/task/oeis-a135096)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A135096: Decimal expansion of certain constant L.
-
 ### [oeis-a137582](https://wiki.lefttosolve.com/api/task/oeis-a137582)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4094,24 +4040,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Finiteness of bivariate polynomials two degrees below the sharp bound
 
-### [oeis-a143700](https://wiki.lefttosolve.com/api/task/oeis-a143700)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A143700: the least odd `m` minimizing the radical of `m * (2^n - m)`.
-
-### [oeis-a144686](https://wiki.lefttosolve.com/api/task/oeis-a144686)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximum size of a connected acyclic domain of permutations (A144686)
-
-### [oeis-a147642](https://wiki.lefttosolve.com/api/task/oeis-a147642)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A147642: numbers C which generate successive records of the ABC merit function, admitting only C that are powers of 23
-
 ### [oeis-a157656](https://wiki.lefttosolve.com/api/task/oeis-a157656)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4123,12 +4051,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A159803: Number of primes p with (2m+1)^2 - 2m <= p < (2m+1)^2.
-
-### [oeis-a160348](https://wiki.lefttosolve.com/api/task/oeis-a160348)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A160348: Greedy labeling by reduced Collatz orbits
 
 ### [oeis-a162281](https://wiki.lefttosolve.com/api/task/oeis-a162281)
 
@@ -4246,12 +4168,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A206622: Product_{n>0} ((1+x^n)/(1-x^n))^(n^2), supercongruences
 
-### [oeis-a208296](https://wiki.lefttosolve.com/api/task/oeis-a208296)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The multiplicative group Modd (3p) is cyclic
-
 ### [oeis-a208884](https://wiki.lefttosolve.com/api/task/oeis-a208884)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4336,12 +4252,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A216497: Primes p with property that there exists a number d>0 such that numbers p-k*d, k=1...4, are four primes.
 
-### [oeis-a217472](https://wiki.lefttosolve.com/api/task/oeis-a217472)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A217472: Melham's conjecture on odd Fibonacci power sums
-
 ### [oeis-a217606](https://wiki.lefttosolve.com/api/task/oeis-a217606)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4408,12 +4318,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A226502: P(n+1)P(n+3) - P(n)P(n+2)
 
-### [oeis-a227369](https://wiki.lefttosolve.com/api/task/oeis-a227369)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a227369
-
 ### [oeis-a227456](https://wiki.lefttosolve.com/api/task/oeis-a227456)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4432,23 +4336,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A227599: Sorted lattice paths from {n}^8 to {0}^8
 
-### [oeis-a227761](https://wiki.lefttosolve.com/api/task/oeis-a227761)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: No term of A227761 exceeds two
-
 ### [oeis-a228945](https://wiki.lefttosolve.com/api/task/oeis-a228945)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A228945: Number of ways to write highly composite numbers (A002182(n)) as the difference of two primes, both <= 2*A002182(n).
-
-### [oeis-a230000](https://wiki.lefttosolve.com/api/task/oeis-a230000)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A230000: coefficients of the numerator polynomials of the convergents of [1, 1/x, 1/x^2, ...]
 
 ### [oeis-a232269](https://wiki.lefttosolve.com/api/task/oeis-a232269)
 
@@ -4582,12 +4474,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A245329: a(n) = Sum_{k=0..n} C(n,k)^3 (-8)^k
 
-### [oeis-a246786](https://wiki.lefttosolve.com/api/task/oeis-a246786)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A246786: record values of A182134
-
 ### [oeis-a247834](https://wiki.lefttosolve.com/api/task/oeis-a247834)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4630,12 +4516,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A254631: Number of ways to write n as x*(x+1)/2 + y*(3*y+2) + z*(3*z-2) with x,y,z nonnegative integers.
 
-### [oeis-a256414](https://wiki.lefttosolve.com/api/task/oeis-a256414)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A256414: indices of prime terms in A121217
-
 ### [oeis-a256557](https://wiki.lefttosolve.com/api/task/oeis-a256557)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4659,12 +4539,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A257884: Kimberling's algorithm with distinct terms and distinct differences
-
-### [oeis-a259560](https://wiki.lefttosolve.com/api/task/oeis-a259560)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a259560
 
 ### [oeis-a259940](https://wiki.lefttosolve.com/api/task/oeis-a259940)
 
@@ -4788,12 +4662,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 19 of 20 -->
 
-### [oeis-a277623](https://wiki.lefttosolve.com/api/task/oeis-a277623)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A277623: Occurrence of admissible odd terms
-
 ### [oeis-a277640](https://wiki.lefttosolve.com/api/task/oeis-a277640)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4841,12 +4709,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A284672: exponents of powers of 7 that contain all ten decimal digits
-
-### [oeis-a285902](https://wiki.lefttosolve.com/api/task/oeis-a285902)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A285902: Consecutive partitions and equidistant subparts
 
 ### [oeis-a290615](https://wiki.lefttosolve.com/api/task/oeis-a290615)
 
@@ -4926,12 +4788,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A304721: numbers m with A304720(m) = 1
 
-### [oeis-a305677](https://wiki.lefttosolve.com/api/task/oeis-a305677)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A305677: subsets whose product has the same squarefree part as n
-
 ### [oeis-a307368](https://wiki.lefttosolve.com/api/task/oeis-a307368)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4944,23 +4800,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A308021: Start at n=1. Fill in a(n) with a value d > 0 not used earlier such that n-d or n+d is the smallest possible index not visited earlier, then continue with that index.
 
-### [oeis-a308482](https://wiki.lefttosolve.com/api/task/oeis-a308482)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A308482: composites `c` with `T_{c-1} ≡ (c/3)·3^(c-1) (mod c)`
-
 ### [oeis-a309781](https://wiki.lefttosolve.com/api/task/oeis-a309781)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A309781: smallest even number with n odd prime divisors of a special kind
-
-### [oeis-a316589](https://wiki.lefttosolve.com/api/task/oeis-a316589)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A316589: Prime numbers p whose number of steps to reach 1 in Collatz (3x+1) problem is a prime number k and, in addition, the least prime n
 
 ### [oeis-a317851](https://wiki.lefttosolve.com/api/task/oeis-a317851)
 
@@ -4980,23 +4824,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A319045: long runs of consecutive odd numbers with exactly 12 divisors
 
-### [oeis-a320410](https://wiki.lefttosolve.com/api/task/oeis-a320410)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a320410
-
 ### [oeis-a321221](https://wiki.lefttosolve.com/api/task/oeis-a321221)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A321221: Numbers of the form 6n-2 which are not a sum of two numbers that are the lesser of twin primes.
-
-### [oeis-a322004](https://wiki.lefttosolve.com/api/task/oeis-a322004)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A322004: index of the smallest Fibonacci number above `n` whose difference with `n` is prime
 
 ### [oeis-a324385](https://wiki.lefttosolve.com/api/task/oeis-a324385)
 
@@ -5009,12 +4841,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A325237: squarefree k with gpf prime(n) and 1/2 - phi(k)/k positive and minimal
-
-### [oeis-a325819](https://wiki.lefttosolve.com/api/task/oeis-a325819)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a325819
 
 ### [oeis-a328079](https://wiki.lefttosolve.com/api/task/oeis-a328079)
 
@@ -5046,23 +4872,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A329412: Exactly two prime pairwise sums among any four consecutive terms
 
-### [oeis-a329455](https://wiki.lefttosolve.com/api/task/oeis-a329455)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A329455: Infinite sequence with three prime sums in every five-term window
-
 ### [oeis-a329572](https://wiki.lefttosolve.com/api/task/oeis-a329572)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A329572: twelve primes among pairwise sums of any 7 consecutive terms (nonnegative variant)
-
-### [oeis-a330154](https://wiki.lefttosolve.com/api/task/oeis-a330154)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A330154 is a permutation of the positive integers
 
 ### [oeis-a330532](https://wiki.lefttosolve.com/api/task/oeis-a330532)
 
@@ -5087,12 +4901,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A333886: 4 x 4 symmetric matrices with equal line sums up to row/column permutations
-
-### [oeis-a334625](https://wiki.lefttosolve.com/api/task/oeis-a334625)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A334625: cyclic arrangements with every three neighbours in arithmetic progression
 
 ### [oeis-a335080](https://wiki.lefttosolve.com/api/task/oeis-a335080)
 
@@ -5124,23 +4932,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A338378: least new semiprime making the sum with the previous term a brilliant number
 
-### [oeis-a339827](https://wiki.lefttosolve.com/api/task/oeis-a339827)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a339827
-
 ### [oeis-a341659](https://wiki.lefttosolve.com/api/task/oeis-a341659)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Primes whose cube minus one has eight positive divisors
-
-### [oeis-a341920](https://wiki.lefttosolve.com/api/task/oeis-a341920)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A341920: Number of simple strong triangulations of a fixed pentagon with n interior nodes.
 
 ### [oeis-a342067](https://wiki.lefttosolve.com/api/task/oeis-a342067)
 
@@ -5160,12 +4956,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A342594: first occurrences of the width patterns of the symmetric representation of sigma
 
-### [oeis-a342786](https://wiki.lefttosolve.com/api/task/oeis-a342786)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A342786: a(n) = position in A342753 of the base-2 representation of n.
-
 ### [oeis-a342965](https://wiki.lefttosolve.com/api/task/oeis-a342965)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -5177,12 +4967,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A343020: smallest prime `p` with `τ(p+1) = 2^n`
-
-### [oeis-a343052](https://wiki.lefttosolve.com/api/task/oeis-a343052)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A343052: minimum vertex sum of perimeter-magic polygons
 
 ### [oeis-a343376](https://wiki.lefttosolve.com/api/task/oeis-a343376)
 
@@ -5214,12 +4998,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A346063: a(n) = primepi(A039634(prime(n)^2 - 1))
 
-### [oeis-a346115](https://wiki.lefttosolve.com/api/task/oeis-a346115)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a346115
-
 ### [oeis-a346119](https://wiki.lefttosolve.com/api/task/oeis-a346119)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -5243,12 +5021,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A349325: Infinitely many trajectories with each prescribed crossing count
-
-### [oeis-a349827](https://wiki.lefttosolve.com/api/task/oeis-a349827)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a349827
 
 ### [oeis-a349931](https://wiki.lefttosolve.com/api/task/oeis-a349931)
 
@@ -5414,12 +5186,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: oeis-a374486
 
-### [oeis-a374612](https://wiki.lefttosolve.com/api/task/oeis-a374612)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A374612: coprime to the previous term, sharing a factor with an earlier term coprime to it
-
 ### [oeis-a376839](https://wiki.lefttosolve.com/api/task/oeis-a376839)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -5443,12 +5209,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A380609: primes one step away from the cycle of p -> gpf(2p+1)
-
-### [oeis-a380760](https://wiki.lefttosolve.com/api/task/oeis-a380760)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integers with two factorizations matching sums of powers
 
 ### [oeis-a382091](https://wiki.lefttosolve.com/api/task/oeis-a382091)
 
@@ -5486,12 +5246,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A387045: no largest circle enclosing exactly k grid points
 
-### [oeis-a387054](https://wiki.lefttosolve.com/api/task/oeis-a387054)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A387054 is a proper subset of the union of A120944 and A332785
-
 ### [oeis-a387423](https://wiki.lefttosolve.com/api/task/oeis-a387423)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -5504,23 +5258,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A388012: numbers k with sigma(k)/k >= 5/3
 
-### [oeis-a389567](https://wiki.lefttosolve.com/api/task/oeis-a389567)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a389567
-
 ### [oeis-a390352](https://wiki.lefttosolve.com/api/task/oeis-a390352)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ratios of sums of m consecutive primes (conjecture accompanying OEIS A390352)
-
-### [oeis-a392200](https://wiki.lefttosolve.com/api/task/oeis-a392200)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A392200: a(n) = gcd(A381466(n-1), n)
 
 ### [oeis-a392479](https://wiki.lefttosolve.com/api/task/oeis-a392479)
 
@@ -5557,12 +5299,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A401001: Numbers k such that the sum of digits of k in base b is not prime for any base b in the range 2 <= b <= floor(sqrt(k)).
-
-### [oeis-a401355](https://wiki.lefttosolve.com/api/task/oeis-a401355)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A401355: Denominators of convergents to log_2(9).
 
 ### [oeis-a401617](https://wiki.lefttosolve.com/api/task/oeis-a401617)
 
