@@ -4150,24 +4150,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A214883: A016090(n)/2^n: 6-automorphic numbers divided by 2^n
 
-### [oeis-a214981](https://wiki.lefttosolve.com/api/task/oeis-a214981)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A214981: total number of terms in greedy Lucas-and-Fibonacci representations of 1..n
-
-### [oeis-a215041](https://wiki.lefttosolve.com/api/task/oeis-a215041)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A215041: `n ^ degree / discriminant` for the minimal polynomials of `2 cos(π/n)`
-
-### [oeis-a215594](https://wiki.lefttosolve.com/api/task/oeis-a215594)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a215594
-
 ### [oeis-a215970](https://wiki.lefttosolve.com/api/task/oeis-a215970)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4191,12 +4173,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A217671: Shevelev's Conjecture 39
-
-### [oeis-a218576](https://wiki.lefttosolve.com/api/task/oeis-a218576)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A218576: exp of Sum x^n/n * Product (1 + x^(n k) (1 + x^k)^n)
 
 ### [oeis-a219252](https://wiki.lefttosolve.com/api/task/oeis-a219252)
 
@@ -4222,30 +4198,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A224908: Given n-th prime p, a(n)=number of primes of the form p+q+1 where q is any prime < p.
 
-### [oeis-a225554](https://wiki.lefttosolve.com/api/task/oeis-a225554)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A225554: King and empress against king
-
-### [oeis-a225920](https://wiki.lefttosolve.com/api/task/oeis-a225920)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A225920: block sums of 1/(n+5) chained by increasing comparison
-
-### [oeis-a226135](https://wiki.lefttosolve.com/api/task/oeis-a226135)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A226135: Iterations of the alternating power map to reach a single digit
-
-### [oeis-a226502](https://wiki.lefttosolve.com/api/task/oeis-a226502)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A226502: P(n+1)P(n+3) - P(n)P(n+2)
-
 ### [oeis-a227456](https://wiki.lefttosolve.com/api/task/oeis-a227456)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4264,23 +4216,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A227599: Sorted lattice paths from {n}^8 to {0}^8
 
-### [oeis-a228945](https://wiki.lefttosolve.com/api/task/oeis-a228945)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A228945: Number of ways to write highly composite numbers (A002182(n)) as the difference of two primes, both <= 2*A002182(n).
-
 ### [oeis-a232269](https://wiki.lefttosolve.com/api/task/oeis-a232269)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A232269: 2n + 1 = x + y with x^3 + y^2 and x^2 + y^2 both prime
-
-### [oeis-a233293](https://wiki.lefttosolve.com/api/task/oeis-a233293)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A233293: smallest number that is the largest value in exactly `n` Collatz trajectories
 
 ### [oeis-a233417](https://wiki.lefttosolve.com/api/task/oeis-a233417)
 
@@ -4396,12 +4336,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A243958: Primes of the form 2*n^2+86*n+41.
 
-### [oeis-a245329](https://wiki.lefttosolve.com/api/task/oeis-a245329)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A245329: a(n) = Sum_{k=0..n} C(n,k)^3 (-8)^k
-
 ### [oeis-a247834](https://wiki.lefttosolve.com/api/task/oeis-a247834)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4492,12 +4426,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A261541: Least positive integer m such that both m and m*n belong to the set {k>0: prime(k)+2, prime(k)+6, prime(k)+8 are all prime}.
 
-### [oeis-a261593](https://wiki.lefttosolve.com/api/task/oeis-a261593)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Odd n with equal binary digit sums of n and n^2 (OEIS A261593)
-
 ### [oeis-a261725](https://wiki.lefttosolve.com/api/task/oeis-a261725)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4522,23 +4450,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Coprime values of 2ⁿ − 1 and 5ⁿ − 1
 
-### [oeis-a265756](https://wiki.lefttosolve.com/api/task/oeis-a265756)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Permutation conjecture for the greedy decimal quotient sequence
-
 ### [oeis-a266528](https://wiki.lefttosolve.com/api/task/oeis-a266528)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A266528: Least positive integer x such that n + x^5 = y^2 + z^3 for some positive integers y and z, or 0 if no such x exists.
-
-### [oeis-a272397](https://wiki.lefttosolve.com/api/task/oeis-a272397)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A272397: partitions into parts congruent to 1, 3, 6, 8 (mod 9)
 
 ### [oeis-a273302](https://wiki.lefttosolve.com/api/task/oeis-a273302)
 
@@ -4557,18 +4473,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A275083: n ≡ 0, 1 (mod 4) not of the form x^3 + y^2 + z^2
-
-### [oeis-a275885](https://wiki.lefttosolve.com/api/task/oeis-a275885)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A275885: run lengths in A199134 take only the values 1, 2, 3
-
-### [oeis-a275919](https://wiki.lefttosolve.com/api/task/oeis-a275919)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a275919
 
 ### [oeis-a276495](https://wiki.lefttosolve.com/api/task/oeis-a276495)
 
