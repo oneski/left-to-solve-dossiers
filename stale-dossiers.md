@@ -764,12 +764,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Orthogonal Cauchy-like matrices with rational entries
 
-### [mo-371297](https://wiki.lefttosolve.com/api/task/mo-371297)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integers n such that n^d + (n+1)^d is never prime
-
 ### [mo-374788](https://wiki.lefttosolve.com/api/task/mo-374788)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1046,12 +1040,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A046232: cubes which are palindromes in base 4
 
-### [oeis-a053403](https://wiki.lefttosolve.com/api/task/oeis-a053403)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A053403: finitely many missing numbers
-
 ### [oeis-a055171](https://wiki.lefttosolve.com/api/task/oeis-a055171)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1082,23 +1070,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A065026: a(1) = 1; for n>1, a(n) = smallest number that is not a sum or product of any subset of the numbers a(1) to a(n-1).
 
-### [oeis-a066049](https://wiki.lefttosolve.com/api/task/oeis-a066049)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A066049: Numbers k such that 2*k^2 - 1 is a prime.
-
 ### [oeis-a067603](https://wiki.lefttosolve.com/api/task/oeis-a067603)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A067603: Least k with gcd(prime(k) + 1, prime(k + 1) + 1) = 2n
-
-### [oeis-a068405](https://wiki.lefttosolve.com/api/task/oeis-a068405)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A068405: k with k+1 squarefree composite and omega(k) = omega(k+1) + 1
 
 ### [oeis-a075127](https://wiki.lefttosolve.com/api/task/oeis-a075127)
 
@@ -1267,12 +1243,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a181123
-
-### [oeis-a182134](https://wiki.lefttosolve.com/api/task/oeis-a182134)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A182134: Primes between `prime(n)` and `prime(n)^(1 + 1/n)`.
 
 <!-- Page 18 of 20 -->
 
@@ -1480,12 +1450,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A250209: a multiple of n whose index gives a prime value of a cyclotomic polynomial at 2
 
-### [oeis-a251604](https://wiki.lefttosolve.com/api/task/oeis-a251604)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A conjectured permutation of the positive integers (OEIS A251604)
-
 ### [oeis-a253603](https://wiki.lefttosolve.com/api/task/oeis-a253603)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1515,18 +1479,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A257884: Kimberling's algorithm with distinct terms and distinct differences
-
-### [oeis-a260554](https://wiki.lefttosolve.com/api/task/oeis-a260554)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A260554: Primes p of the form q^2 + 4*r^2 with q and r prime
-
-### [oeis-a261541](https://wiki.lefttosolve.com/api/task/oeis-a261541)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A261541: Least positive integer m such that both m and m*n belong to the set {k>0: prime(k)+2, prime(k)+6, prime(k)+8 are all prime}.
 
 ### [oeis-a261725](https://wiki.lefttosolve.com/api/task/oeis-a261725)
 
@@ -1632,23 +1584,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A321221: Numbers of the form 6n-2 which are not a sum of two numbers that are the lesser of twin primes.
 
-### [oeis-a324385](https://wiki.lefttosolve.com/api/task/oeis-a324385)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A324385: distance from the n-th highly composite number to the largest prime ≤ it
-
 ### [oeis-a328538](https://wiki.lefttosolve.com/api/task/oeis-a328538)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ballantine–Merca conjecture on the parity of sums of partition numbers (A328538)
-
-### [oeis-a328825](https://wiki.lefttosolve.com/api/task/oeis-a328825)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A328825: Negative discriminants with form class group isomorphic to C_3 (negated).
 
 ### [oeis-a329412](https://wiki.lefttosolve.com/api/task/oeis-a329412)
 
@@ -1703,12 +1643,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A345005: odd numbers whose arithmetic derivative equals their Dedekind psi
-
-### [oeis-a345877](https://wiki.lefttosolve.com/api/task/oeis-a345877)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A345877: a(1) = 1, a(n) = a(n-1)/2 if a(n-1) is even, otherwise a(n) = n - a(n-1).
 
 ### [oeis-a346979](https://wiki.lefttosolve.com/api/task/oeis-a346979)
 
@@ -1800,12 +1734,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A366908: lexicographically earliest sequence sharing a factor with n but not with a(n-1)
 
-### [oeis-a367742](https://wiki.lefttosolve.com/api/task/oeis-a367742)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A367742: Yellowstone-type sequence whose terms also share a factor with the index
-
 <!-- Page 20 of 20 -->
 
 ### [oeis-a373888](https://wiki.lefttosolve.com/api/task/oeis-a373888)
@@ -1855,12 +1783,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A392479: Pairs of prime numbers (p,q), p minimal, such that prime(n) = p^3 - 2*q, or (0,0) if no such pair exists.
-
-### [oeis-a393030](https://wiki.lefttosolve.com/api/task/oeis-a393030)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A393030: Numbers that can be written in exactly three ways as s_1^x_1 + ... + s_t^x_t, with 0 < s_1 < ... < s_t and x_1 > ... > x_t > 1 for some t > 0, with the restriction that if s_1 = 1 then x_1 is the least possible.
 
 ### [oeis-a393031](https://wiki.lefttosolve.com/api/task/oeis-a393031)
 
