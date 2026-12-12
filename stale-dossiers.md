@@ -894,12 +894,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Harmonic numbers with small fractional part
 
-### [mo-262174](https://wiki.lefttosolve.com/api/task/mo-262174)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Statistics for Galois groups of polynomials of bounded height
-
 ### [mo-26330](https://wiki.lefttosolve.com/api/task/mo-26330)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -978,12 +972,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A proposed characterization of Cauchy filters
 
-### [mo-285978](https://wiki.lefttosolve.com/api/task/mo-285978)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Metric Extension Lemma of Connes, Gromov and Moscovici
-
 ### [mo-286098](https://wiki.lefttosolve.com/api/task/mo-286098)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1007,18 +995,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Discrete vs. finitely generated subgroups of the adèles
-
-### [mo-290213](https://wiki.lefttosolve.com/api/task/mo-290213)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Affine vector fields versus geodesic deviation (Jacobi) fields
-
-### [mo-290250](https://wiki.lefttosolve.com/api/task/mo-290250)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The excess-dimension locus `S_l` need not be Zariski closed
 
 ### [mo-291283](https://wiki.lefttosolve.com/api/task/mo-291283)
 
@@ -1097,12 +1073,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MO 29962: Cartesian-closed categories of algebras
-
-### [mo-30021](https://wiki.lefttosolve.com/api/task/mo-30021)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: About Tarski's axioms A and A' (2): transitive sets
 
 ### [mo-300755](https://wiki.lefttosolve.com/api/task/mo-300755)
 
@@ -1244,12 +1214,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A possible characterization of stratifiable spaces
 
-### [mo-321909](https://wiki.lefttosolve.com/api/task/mo-321909)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Extending monads along dense functors
-
 ### [mo-322045](https://wiki.lefttosolve.com/api/task/mo-322045)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1327,12 +1291,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Schur norm of weighted Cauchy matrix
-
-### [mo-334363](https://wiki.lefttosolve.com/api/task/mo-334363)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The leading-order ODE of mo-334363: general solution, and the asker's `f_1` is not a solution
 
 ### [mo-334687](https://wiki.lefttosolve.com/api/task/mo-334687)
 
@@ -1412,12 +1370,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Fields that are not finite extensions of proper subfields (p-adic numbers)
 
-### [mo-345734](https://wiki.lefttosolve.com/api/task/mo-345734)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fourier-coefficient characterization of the divided-power smooth seminorms
-
 ### [mo-346445](https://wiki.lefttosolve.com/api/task/mo-346445)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1460,12 +1412,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Unbounded L¹ norms of the complete-block kernels on a-adic solenoids
 
-### [mo-351330](https://wiki.lefttosolve.com/api/task/mo-351330)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Testing that a finite group scheme is killed by an integer on Artinian local base changes
-
 ### [mo-354079](https://wiki.lefttosolve.com/api/task/mo-354079)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1478,23 +1424,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Cubic extensions of number fields and their local nature
 
-### [mo-354630](https://wiki.lefttosolve.com/api/task/mo-354630)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjugation in finite simple classical groups
-
 ### [mo-355954](https://wiki.lefttosolve.com/api/task/mo-355954)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Densest safe disk packing
-
-### [mo-357124](https://wiki.lefttosolve.com/api/task/mo-357124)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Isometry-minimized Hausdorff distance between planar sets
 
 ### [mo-357695](https://wiki.lefttosolve.com/api/task/mo-357695)
 
@@ -1592,12 +1526,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Integers n such that n^d + (n+1)^d is never prime
 
-### [mo-372127](https://wiki.lefttosolve.com/api/task/mo-372127)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can Gröbner–Shirshov completion introduce degree-one relations?
-
 ### [mo-372178](https://wiki.lefttosolve.com/api/task/mo-372178)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1615,12 +1543,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Rotation set vs existence of rotation number
-
-### [mo-374240](https://wiki.lefttosolve.com/api/task/mo-374240)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The commutator filtration of the jet groups G(n,k)
 
 ### [mo-374788](https://wiki.lefttosolve.com/api/task/mo-374788)
 
@@ -1708,18 +1630,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Mazur-Ulam bases in finite-dimensional Banach spaces
 
-### [mo-389433](https://wiki.lefttosolve.com/api/task/mo-389433)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Semiconcavity of the squared distance along non-minimizing geodesics
-
-### [mo-389817](https://wiki.lefttosolve.com/api/task/mo-389817)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Counting Reed–Muller evaluations with no consecutive ones
-
 ### [mo-390275](https://wiki.lefttosolve.com/api/task/mo-390275)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1798,12 +1708,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Coherence for Biadjunctions (MathOverflow 396019)
 
-### [mo-401492](https://wiki.lefttosolve.com/api/task/mo-401492)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zeros of a multilinear complex polynomial in a polydisc
-
 ### [mo-401621](https://wiki.lefttosolve.com/api/task/mo-401621)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1833,12 +1737,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: An area-maximizing constant-width body inside a triangle
-
-### [mo-404914](https://wiki.lefttosolve.com/api/task/mo-404914)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does it suffice to use discrete valuation rings in the definition of v-covers?
 
 ### [mo-404972](https://wiki.lefttosolve.com/api/task/mo-404972)
 
@@ -1893,12 +1791,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A local cochain formula for Steenrod squares that commutes with the coboundary
-
-### [mo-414766](https://wiki.lefttosolve.com/api/task/mo-414766)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ring-theoretic characterization of a homeomorphism on prime spectra
 
 ### [mo-415163](https://wiki.lefttosolve.com/api/task/mo-415163)
 
@@ -2031,12 +1923,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Operads whose algebras in every cocartesian monoidal category are just objects
-
-### [mo-437155](https://wiki.lefttosolve.com/api/task/mo-437155)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A single lattice containing the rational-exponent cover
 
 ### [mo-437949](https://wiki.lefttosolve.com/api/task/mo-437949)
 
@@ -2214,12 +2100,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Are the automorphisms of the power semigroup of a cancellative semigroup cardinality-preserving?
 
-### [mo-461691](https://wiki.lefttosolve.com/api/task/mo-461691)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Closed convex norm minimization implies completeness
-
 ### [mo-461875](https://wiki.lefttosolve.com/api/task/mo-461875)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2292,12 +2172,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Compatible local convex combinations on the two-sphere
 
-### [mo-473109](https://wiki.lefttosolve.com/api/task/mo-473109)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hypersurfaces in projective space over F_p containing no line
-
 ### [mo-473166](https://wiki.lefttosolve.com/api/task/mo-473166)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2357,12 +2231,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Are idempotents in a nonnegatively graded algebra conjugate to homogeneous idempotents?
-
-### [mo-480040](https://wiki.lefttosolve.com/api/task/mo-480040)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A global solution of the energy-critical heat equation with infinite space-time L^10 norm
 
 ### [mo-480604](https://wiki.lefttosolve.com/api/task/mo-480604)
 
@@ -2707,12 +2575,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Primality criteria for specific class of Wagstaff numbers ?
-
-### [mo-92685](https://wiki.lefttosolve.com/api/task/mo-92685)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hausdorff distance on algebraic curves
 
 ### [mo-93008](https://wiki.lefttosolve.com/api/task/mo-93008)
 
