@@ -1148,12 +1148,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A075594: alternating composite/prime greedy sequence
 
-### [oeis-a083876](https://wiki.lefttosolve.com/api/task/oeis-a083876)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A083876: Least pseudoprime to base 2 through base prime(n).
-
 ### [oeis-a084824](https://wiki.lefttosolve.com/api/task/oeis-a084824)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1219,12 +1213,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A114379: sums of the `p`-th through `q`-th primes, where `p` and `q` are twin primes.
-
-### [oeis-a117825](https://wiki.lefttosolve.com/api/task/oeis-a117825)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A117825: Distance from n-th highly composite number (cf. A002182) to nearest prime.
 
 ### [oeis-a120292](https://wiki.lefttosolve.com/api/task/oeis-a120292)
 
@@ -1438,12 +1426,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A232269: 2n + 1 = x + y with x^3 + y^2 and x^2 + y^2 both prime
 
-### [oeis-a234337](https://wiki.lefttosolve.com/api/task/oeis-a234337)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A234337: a(n) = |{0 < k < n - 2: 4^k + 2^{phi(n-k)} - 1 is prime}|, where phi(.) is Euler's totient function.
-
 ### [oeis-a234569](https://wiki.lefttosolve.com/api/task/oeis-a234569)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1635,12 +1617,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A273302: existence of the least x (Lagrange four-square refinement)
-
-### [oeis-a274318](https://wiki.lefttosolve.com/api/task/oeis-a274318)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A274318: main diagonal of the infinite Sudoku-type array A269526
 
 ### [oeis-a276495](https://wiki.lefttosolve.com/api/task/oeis-a276495)
 
@@ -1945,12 +1921,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a374486
-
-### [oeis-a380609](https://wiki.lefttosolve.com/api/task/oeis-a380609)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A380609: primes one step away from the cycle of p -> gpf(2p+1)
 
 ### [oeis-a383941](https://wiki.lefttosolve.com/api/task/oeis-a383941)
 
