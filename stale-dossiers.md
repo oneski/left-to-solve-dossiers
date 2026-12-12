@@ -542,12 +542,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-108507
 
-### [mo-116641](https://wiki.lefttosolve.com/api/task/mo-116641)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nonuniqueness of irreducible minimal square tilings
-
 <!-- Page 12 of 20 -->
 
 ### [mo-120776](https://wiki.lefttosolve.com/api/task/mo-120776)
@@ -748,12 +742,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Closed geodesics avoiding finitely many points in a closed hyperbolic surface
 
-### [mo-198442](https://wiki.lefttosolve.com/api/task/mo-198442)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Proof of Pollard's inequality
-
 ### [mo-199861](https://wiki.lefttosolve.com/api/task/mo-199861)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -789,12 +777,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 209528: Noncommutative fusion categories and based rings
-
-### [mo-209608](https://wiki.lefttosolve.com/api/task/mo-209608)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Homeomorphism of the pointwise and weak function spaces on the Hilbert cube
 
 ### [mo-211376](https://wiki.lefttosolve.com/api/task/mo-211376)
 
@@ -906,12 +888,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 263763: Weyl groups of Levi factors and their cosets
 
-### [mo-271128](https://wiki.lefttosolve.com/api/task/mo-271128)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-271128
-
 ### [mo-275215](https://wiki.lefttosolve.com/api/task/mo-275215)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -977,12 +953,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The Szemerédi–Trotter theorem
-
-### [mo-297662](https://wiki.lefttosolve.com/api/task/mo-297662)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Functional Taylor expansion for differential entropy
 
 ### [mo-298268](https://wiki.lefttosolve.com/api/task/mo-298268)
 
@@ -1178,12 +1148,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Conjectures for primes p ≡ 1 (mod 3)
 
-### [mo-355954](https://wiki.lefttosolve.com/api/task/mo-355954)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Densest safe disk packing
-
 ### [mo-358064](https://wiki.lefttosolve.com/api/task/mo-358064)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1201,12 +1165,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The Drinfeld center of an abelian rigid monoidal category
-
-### [mo-360068](https://wiki.lefttosolve.com/api/task/mo-360068)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-360068
 
 ### [mo-361899](https://wiki.lefttosolve.com/api/task/mo-361899)
 
@@ -1468,12 +1426,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Tiling the plane with triangles of fixed inradius and circumradius
 
-### [mo-424418](https://wiki.lefttosolve.com/api/task/mo-424418)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Periodic binary sequences and the algebraic closure of the two-element field
-
 ### [mo-425323](https://wiki.lefttosolve.com/api/task/mo-425323)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1528,12 +1480,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Monge–Ampère equation with polynomials
 
-### [mo-434950](https://wiki.lefttosolve.com/api/task/mo-434950)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Operads whose algebras in every cocartesian monoidal category are just objects
-
 ### [mo-437949](https://wiki.lefttosolve.com/api/task/mo-437949)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1575,12 +1521,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Restricted denominators and exact irrationality exponent
-
-### [mo-449688](https://wiki.lefttosolve.com/api/task/mo-449688)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 449688: partitions with ordered blocks, weights, and unimodular roots
 
 ### [mo-449939](https://wiki.lefttosolve.com/api/task/mo-449939)
 
@@ -1788,12 +1728,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Binary word encoding into double length with circular discrepancy greater than 2
 
-### [mo-489833](https://wiki.lefttosolve.com/api/task/mo-489833)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finite contracting families covering a compact metric space
-
 ### [mo-490031](https://wiki.lefttosolve.com/api/task/mo-490031)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1914,12 +1848,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: How many set partitions on a big cube's boundary arise from cubomino decompositions of the solid cube?
 
-### [mo-61516](https://wiki.lefttosolve.com/api/task/mo-61516)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Real points of the line bundles O(m) on the projective line
-
 ### [mo-62548](https://wiki.lefttosolve.com/api/task/mo-62548)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1939,12 +1867,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Automorphism class group of the category of commutative R-algebras
-
-### [mo-65867](https://wiki.lefttosolve.com/api/task/mo-65867)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Continuous affine extension from a Bauer simplex of probabilities
 
 ### [mo-67673](https://wiki.lefttosolve.com/api/task/mo-67673)
 
