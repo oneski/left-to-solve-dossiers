@@ -1,49 +1,54 @@
-# Erdős Problem 640
+## Summary
 
-**Left to Solve ID** `Erdos640.erdos_640`
+[Left to Solve ID `Erdos640.erdos_640`](https://wiki.lefttosolve.com/api/problem/Erdos640.erdos_640) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/640.lean#L46-L48) [#946627]
 
-Find odd cycles of high chromatic complexity in graphs of sufficiently high chromatic number. The remaining leaf asks for a path whose induced support has high chromatic number inside a highly connected graph with bounded-chromatic neighborhoods.
+Find a path whose vertex set induces a graph of high chromatic number. [#946627]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos640.erdos_640) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos640.erdos_640)
+## Reduction tree
 
-```lean
-theorem erdos_640 :
-    ∀ k : ℕ, 3 ≤ k → ∃ N : ℕ, ∀ n : ℕ, ∀ G : SimpleGraph (Fin n),
-      (N : ℕ∞) ≤ G.chromaticNumber → HasHighChromaticOddCycle G k
-```
+[Erdos640.erdos_640.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos640.erdos_640.R1.lean#L74-L83) supplies the conditional implication `H1 → H2 → type_of% @Erdos640.erdos_640`. Its remaining premises are listed below. [#946627]
 
-Original statement location: `FormalConjectures/ErdosProblems/640.lean:46` (as recorded by the wiki).
-
-## Reduction and accepted work
-
-- [Erdos640.erdos_640.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos640.erdos_640.R1.lean): `H1 → H2 → type_of% @Erdos640.erdos_640`.
-
-- [Erdos640.erdos_640.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos640.erdos_640.R1.H1.R1.lean): `H1 → H2 → OMA.R_Erdos640_erdos_640_R1.H1`.
-
-- Accepted sibling [Erdos640.erdos_640.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos640.erdos_640.R1.H1.R1.H1.lean) discharges the following parent hypothesis: `∀ c M : ℕ, ∃ N : ℕ, ∀ (V : Type) (_ : Finite V) (G : SimpleGraph V), (N : ℕ∞) ≤ G.chromaticNumber → ∃ U : Set V, (c < U.ncard ∧ ∀ X : Set V, X.ncard < c → (G.induce (U \ X)).Connected) ∧ (M : ℕ∞) ≤ (G.induce U).chromaticNumber`.
-
-- Accepted sibling [Erdos640.erdos_640.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos640.erdos_640.R1.H2.lean) discharges the following parent hypothesis: `∀ (V : Type) (G : SimpleGraph V) (r : V) (d m : ℕ), let S := G.induce {x | G.Reachable r x ∧ G.dist r x = d} (∃ u v, ∃ p : S.Walk u v, p.IsPath ∧ ((m+2 : ℕ) : ℕ∞) ≤ (S.induce {x | x ∈ p.support}).chromaticNumber) → Erdos640.HasHighChromaticOddCycle G (m+1)`.
-
-These reductions prove implications from their hypotheses; their `main` declarations are not unconditional proofs of the root.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/914531)
-
-**`Erdos640.erdos_640.R1.H1.R1.H2`** — [OMA.R_Erdos640_erdos_640_R1_H1_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos640.erdos_640.R1.H1.R1.lean#L43-L50).
+The [accepted proof for `Erdos640.erdos_640.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos640.erdos_640.R1.H2.lean) discharges this premise [#946626]
 
 ```lean
-∀ k : ℕ, 3 ≤ k → ∀ a : ℕ, ∃ c M : ℕ, ∀ (V : Type) (_ : Finite V) (G : SimpleGraph V) (U : Set V), (c < U.ncard ∧ ∀ X : Set V, X.ncard < c → (G.induce (U \ X)).Connected) → (M : ℕ∞) ≤ (G.induce U).chromaticNumber → (∀ v ∈ U, (G.induce (U ∩ G.neighborSet v)).chromaticNumber ≤ a) → ∃ u v, ∃ p : G.Walk u v, p.IsPath ∧ (k : ℕ∞) ≤ (G.induce {x | x ∈ p.support}).chromaticNumber
+∀ (V : Type) (G : SimpleGraph V) (r : V) (d m : ℕ),
+    let S := G.induce {x | G.Reachable r x ∧ G.dist r x = d}
+    (∃ u v, ∃ p : S.Walk u v, p.IsPath ∧
+      ((m+2 : ℕ) : ℕ∞) ≤ (S.induce {x | x ∈ p.support}).chromaticNumber) →
+    Erdos640.HasHighChromaticOddCycle G (m+1)
 ```
 
-The quantifiers and side conditions above are part of the remaining obligation. Shared symbols must be interpreted in the linked declaration’s namespace and definitions. No reuse candidate is proposed here; no adapted `OMA.solution` was downloaded or run through `oma.sh check`.
+[Erdos640.erdos_640.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos640.erdos_640.R1.H1.R1.lean#L137-L162) supplies the conditional implication `H1 → H2 → OMA.R_Erdos640_erdos_640_R1.H1`. Its remaining premises are listed below. [#946617]
 
-## Proof lead
+The [accepted proof for `Erdos640.erdos_640.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos640.erdos_640.R1.H1.R1.H1.lean) discharges this premise [#946610]
 
-Build a path-extension lemma inside a highly connected induced graph: bounded chromatic neighborhoods should let one reserve a connected high-chromatic remainder while extending a path. Quantify the chromatic loss to choose c and M as functions of k and a. This is a proposed, unverified route. No new computational range or Lean proof was checked for this dossier.
+```lean
+∀ c M : ℕ, ∃ N : ℕ, ∀ (V : Type) (_ : Finite V) (G : SimpleGraph V),
+    (N : ℕ∞) ≤ G.chromaticNumber →
+    ∃ U : Set V, (c < U.ncard ∧ ∀ X : Set V, X.ncard < c → (G.induce (U \ X)).Connected) ∧
+      (M : ℕ∞) ≤ (G.induce U).chromaticNumber
+```
 
-## Verification
+## Open hypotheses
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The downloaded problem and dossier API records were inspected; no existing wiki dossier was returned.
+[`Erdos640.erdos_640.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos640.erdos_640.R1.H1.R1.lean#L43-L50) remains open. [#946611]
 
-Upstream `main` proof inventory at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact `proofs/Erdos640.erdos_640.lean` and `proofs/Erdos640.erdos_640.R1.H1.R1.H2.lean`; none present. This checks file presence, not compilation or unpublished submissions. Full Lean files were not downloaded; pinned declaration records, frontier statements and indexed signatures are the source evidence. The problem API declaration list may be paginated; no claim of exhaustive alternative-route coverage is made. Pending submissions and desk availability were not checked. No claim or submission was made.
+```lean
+∀ k : ℕ, 3 ≤ k → ∀ a : ℕ, ∃ c M : ℕ,
+    ∀ (V : Type) (_ : Finite V) (G : SimpleGraph V) (U : Set V),
+    (c < U.ncard ∧ ∀ X : Set V, X.ncard < c → (G.induce (U \ X)).Connected) →
+    (M : ℕ∞) ≤ (G.induce U).chromaticNumber →
+    (∀ v ∈ U, (G.induce (U ∩ G.neighborSet v)).chromaticNumber ≤ a) →
+    ∃ u v, ∃ p : G.Walk u v, p.IsPath ∧
+      (k : ℕ∞) ≤ (G.induce {x | x ∈ p.support}).chromaticNumber
+```
+
+## Useful lemmas
+
+Grow a path toward a connected reservoir of large chromatic number. Each removed endpoint neighborhood costs at most a colors. Use resilience to small deletions to obtain return paths to earlier vertices. [#946611]
+
+## Attempts and obstacles
+
+A long induced path alone has low chromatic number. The return connections must create sufficient edges inside the final support without repeating vertices. [#946611]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos640.erdos_640.lean`, `proofs/Erdos640.erdos_640.R1.H1.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#946627]

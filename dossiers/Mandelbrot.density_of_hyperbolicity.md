@@ -1,27 +1,42 @@
-# Conjectures about the Mandelbrot and Multibrot sets — density of hyperbolicity
+## Summary
 
-**Left to Solve ID** `Mandelbrot.density_of_hyperbolicity`
+[Left to Solve ID `Mandelbrot.density_of_hyperbolicity`](https://wiki.lefttosolve.com/api/problem/Mandelbrot.density_of_hyperbolicity) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L147-L148) [#966031]
 
-Parameters for which z↦z²+c has an attracting cycle should be dense in the Mandelbrot set. The remaining leaf treats an upper-half-plane region outside two explicit hyperbolic components. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L147) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Mandelbrot.density_of_hyperbolicity)
+Approximate every Mandelbrot parameter by one with an attracting periodic orbit. [#966031]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route isolates the following remaining assertion(s); its reductions require these inputs and do not by themselves establish the root. `Mandelbrot.density_of_hyperbolicity.R1.H1` supplies: (∀ c : ℂ, c ∈ mandelbrotSet → 0 ≤ c.im → ‖c‖ ≤ 2 → (∀ μ : ℂ, ‖μ‖ < 1 → c ≠ μ / 2 - μ ^ 2 / 4) → ¬ (‖c + 1‖ < 1 / 4) → ∀ ε : ℝ, 0 < ε → ∃ c' : ℂ, ‖c' - c‖ < ε ∧ ∃ m z, IsAttractingCycle (fun w ↦ w ^ 2 + c') m z) → (mandelbrotSet ⊆ closure {c | ∃ m z, IsAttractingCycle (fun z ↦ z ^ 2 + c) m z}) [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Mandelbrot.density_of_hyperbolicity.R1.lean)
+[Mandelbrot.density_of_hyperbolicity.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Mandelbrot.density_of_hyperbolicity.R1.lean#L34-L35) supplies the conditional implication `H1 → H2 → type_of% @Mandelbrot.density_of_hyperbolicity`. Its remaining premises are listed below. [#966031]
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Mandelbrot.density_of_hyperbolicity.R1.H1.lean).
-
-## Remaining Lean goal
-
-- `Mandelbrot.density_of_hyperbolicity.R1.H2` · [Lean declaration 933431](https://wiki.lefttosolve.com/api/decl/933431).
+The [accepted proof for `Mandelbrot.density_of_hyperbolicity.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Mandelbrot.density_of_hyperbolicity.R1.H1.lean) discharges this premise [#966029]
 
 ```lean
-∀ c : ℂ, c ∈ mandelbrotSet → 0 ≤ c.im → ‖c‖ ≤ 2 → (∀ μ : ℂ, ‖μ‖ < 1 → c ≠ μ / 2 - μ ^ 2 / 4) → ¬ (‖c + 1‖ < 1 / 4) → ∀ ε : ℝ, 0 < ε → ∃ c' : ℂ, ‖c' - c‖ < ε ∧ ∃ m z, IsAttractingCycle (fun w ↦ w ^ 2 + c') m z
+(∀ c : ℂ, c ∈ mandelbrotSet → 0 ≤ c.im → ‖c‖ ≤ 2 →
+    (∀ μ : ℂ, ‖μ‖ < 1 → c ≠ μ / 2 - μ ^ 2 / 4) →
+    ¬ (‖c + 1‖ < 1 / 4) →
+    ∀ ε : ℝ, 0 < ε → ∃ c' : ℂ, ‖c' - c‖ < ε ∧
+      ∃ m z, IsAttractingCycle (fun w ↦ w ^ 2 + c') m z) →
+  (mandelbrotSet ⊆ closure {c | ∃ m z, IsAttractingCycle (fun z ↦ z ^ 2 + c) m z})
 ```
 
-## Proof lead
+## Open hypotheses
 
-First isolate the excluded main-cardioid and period-two regions and prove the residual parameter set matches the displayed hypotheses. A sufficient local lemma is density of hyperbolic parameters on that residual set; this is the difficult conjectural content, not a consequence of openness of hyperbolicity. No witness search, Lean compilation, or `oma.sh check` was performed for this dossier. Pending submissions and desk availability were not checked. This is an unverified research lead.
+[`Mandelbrot.density_of_hyperbolicity.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Mandelbrot.density_of_hyperbolicity.R1.lean#L27-L32) remains open. [#966030]
 
-## Verification
+```lean
+∀ c : ℂ, c ∈ mandelbrotSet → 0 ≤ c.im → ‖c‖ ≤ 2 →
+    (∀ μ : ℂ, ‖μ‖ < 1 → c ≠ μ / 2 - μ ^ 2 / 4) →
+    ¬ (‖c + 1‖ < 1 / 4) →
+    ∀ ε : ℝ, 0 < ε → ∃ c' : ℂ, ‖c' - c‖ < ε ∧
+      ∃ m z, IsAttractingCycle (fun w ↦ w ^ 2 + c') m z
+```
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Mandelbrot.density_of_hyperbolicity.lean`, `proofs/Mandelbrot.density_of_hyperbolicity.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Mandelbrot.density_of_hyperbolicity)
+## Useful lemmas
+
+For boundary parameters investigate zeros of the critical iterate at zero as candidate centers. A positive return time gives a cycle with vanishing multiplier by the derivative product formula. Split the residual domain into boundary and interior cases first. [#966030]
+
+## Attempts and obstacles
+
+Density near the boundary would still leave possible interior components outside the excluded cardioid and period-two disk. [#966030]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Mandelbrot.density_of_hyperbolicity.lean`, `proofs/Mandelbrot.density_of_hyperbolicity.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#966031]

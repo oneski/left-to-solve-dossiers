@@ -1,42 +1,54 @@
-# Erdős Problem 626 — h odd conjecture
+## Summary
 
-**Left to Solve ID** `Erdos626.erdos_626.variants.h_odd_conjecture`
+[Left to Solve ID `Erdos626.erdos_626.variants.h_odd_conjecture`](https://wiki.lefttosolve.com/api/problem/Erdos626.erdos_626.variants.h_odd_conjecture) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/626.lean#L160-L162) [#944657]
 
-Erdős conjectured that the bound in `Erdos626.erdos_626.variants.h_upper_odd` is sharp: for
-odd $m$,
-$$\lim_{n\to\infty}\frac{\log h^{(m)}(n)}{\log n} = \frac{2}{m+1}.$$
+Determine the logarithmic growth rate of h for odd m. [#944657]
 
-[Formal Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/626.lean#L160) · [Problem API](https://wiki.lefttosolve.com/api/problem/Erdos626.erdos_626.variants.h_odd_conjecture)
+## Reduction tree
 
-## Reduction and accepted work
+[Erdos626.erdos_626.variants.h_odd_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos626.erdos_626.variants.h_odd_conjecture.R1.lean#L33-L74) supplies the conditional implication `H1 → H2 → H3 → type_of% @Erdos626.erdos_626.variants.h_odd_conjecture`. Its remaining premises are listed below. [#944657]
 
-The selected route is [`Erdos626.erdos_626.variants.h_odd_conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos626.erdos_626.variants.h_odd_conjecture.R1.lean) → [`Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.lean). Its reduction theorems are conditional implications; the open input below is not a proved fact.
-
-- [`OMA.R_Erdos626_erdos_626_variants_h_odd_conjecture_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos626.erdos_626.variants.h_odd_conjecture.R1.lean#L20-L22): The known upper bound: h^(m)(n) <= n^(2/(m+1) + eps) for odd m.
-- [`OMA.R_Erdos626_erdos_626_variants_h_odd_conjecture_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos626.erdos_626.variants.h_odd_conjecture.R1.lean#L30-L31): The known lower bound for triangle-free graphs: n^(1/2 - eps) <= h^(3)(n).
-- [`OMA.R_Erdos626_erdos_626_variants_h_odd_conjecture_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.lean#L19-L25): accepted hypothesis; its exact proposition is recorded in the linked parent source.
-- [`OMA.R_Erdos626_erdos_626_variants_h_odd_conjecture_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos626.erdos_626.variants.h_odd_conjecture.R2.lean#L20-L25): Bridge: two-sided integer power bounds give the logarithmic limit.
-
-Accepted proof files indexed for this problem: [`R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H1.lean), [`R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.H1.lean), [`R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H3.lean), [`R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos626.erdos_626.variants.h_odd_conjecture.R2.H1.lean). These filenames were cross-checked against the supplied upstream exact proofs tree. Acceptance is the wiki's recorded status; these files were not recompiled during this dossier research. LTS proofs must be copied with source credit when reused, rather than imported as a package.
-
-## Exact remaining hypothesis
-
-`Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.H2` ([declaration 912623](https://wiki.lefttosolve.com/api/decl/912623)):
+The [accepted proof for `Erdos626.erdos_626.variants.h_odd_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H1.lean) discharges this premise [#944654]
 
 ```lean
-∀ m : ℕ, Odd m → 5 ≤ m → ∀ r : ℕ, m + 1 ≤ r → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → n ^ (2 * r - (m + 1)) ≤ (Erdos626.h m n) ^ (r * (m + 1))
+∀ m : ℕ, Odd m → ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop,
+    (Erdos626.h m n : ℝ) ≤ (n : ℝ) ^ (2 / ((m : ℝ) + 1) + ε)
 ```
 
-[Parent Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.lean) · [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos626.erdos_626.variants.h_odd_conjecture)
+The [accepted proof for `Erdos626.erdos_626.variants.h_odd_conjecture.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H3.lean) discharges this premise [#944656]
 
-## Concrete mathematical lead
+```lean
+∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (n : ℝ) ^ ((1 : ℝ) / 2 - ε) ≤ (Erdos626.h 3 n : ℝ)
+```
 
-For fixed odd m and r, construct high-girth graphs with chromatic number at least n^(2/(m+1)−1/r). A sufficient intermediate result is a graph on a controlled dyadic order with girth greater than m and independence number at most n^(1−2/(m+1)+δ), followed by χ ≥ n/α and a margin δ < 1/r to absorb scale constants. The accepted triangle-free case and upper bound do not supply these constructions for m ≥ 5. Once a construction exists, natural-power monotonicity and the accepted root bridge handle the analytic formulation.
+[Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.lean#L31-L32) supplies the conditional implication `H1 → H2 → OMA.R_Erdos626_erdos_626_variants_h_odd_conjecture_R1.H2`. Its remaining premises are listed below. [#944653]
 
-## Verification and limits
+The [accepted proof for `Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.H1.lean) discharges this premise [#944651]
 
-Checked 2026-12-07 using the supplied batch6 candidate list and live dossier, problem and frontier APIs. The wiki returned “no dossier for this problem yet”; this local filename was also absent before creation. The frontier reports one open leaf on this selected route, no ready reuse proof, and no closed target. Other routes can have additional open hypotheses.
+```lean
+(∀ m : ℕ, Odd m → 5 ≤ m → ∀ r : ℕ, m + 1 ≤ r → ∃ N : ℕ, ∀ n : ℕ, N ≤ n →
+    n ^ (2 * r - (m + 1)) ≤ (Erdos626.h m n) ^ (r * (m + 1))) →
+  (
+    ∀ m : ℕ, Odd m → 5 ≤ m → ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop,
+      (n : ℝ) ^ (2 / ((m : ℝ) + 1) - ε) ≤ (Erdos626.h m n : ℝ)
+  )
+```
 
-The supplied info.json pins the wiki to `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); upstream-head has the same commit. In the supplied upstream-proofs.json tree, neither `Erdos626.erdos_626.variants.h_odd_conjecture.lean` nor `Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.H2.lean` exists. The listed accepted files occur in that tree. This checks exact filenames, not semantic equivalence across all other problems or pending submissions.
+## Open hypotheses
 
-GitHub rate-limited the raw parent-file request. The pinned hypothesis body, imports and context were inspected through the wiki declaration API instead; full raw parent-file inspection remained unavailable. No desk lease, queue or open-PR availability was checked, and no proof was claimed or submitted. The mathematical lead is a proposed research direction, not a verified proof or a promise of tractability.
+[`Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.lean#L27-L29) remains open. [#944652]
+
+```lean
+∀ m : ℕ, Odd m → 5 ≤ m → ∀ r : ℕ, m + 1 ≤ r → ∃ N : ℕ, ∀ n : ℕ, N ≤ n →
+    n ^ (2 * r - (m + 1)) ≤ (Erdos626.h m n) ^ (r * (m + 1))
+```
+
+## Useful lemmas
+
+For fixed r seek a construction along geometric scales with exponent two over m plus one and a constant loss. Interpolate to intermediate n by a monotonicity lemma and spend the reciprocal-r slack on constants. [#944652]
+
+## Attempts and obstacles
+
+A lower bound along an arbitrarily sparse sequence does not yield the required eventual integer power inequality. [#944652]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos626.erdos_626.variants.h_odd_conjecture.lean`, `proofs/Erdos626.erdos_626.variants.h_odd_conjecture.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#944657]

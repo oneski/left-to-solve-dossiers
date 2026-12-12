@@ -1,29 +1,82 @@
-# Erdős Problem 103 — two le
+## Summary
 
-**Left to Solve ID** `Erdos103.erdos_103.variants.two_le`
+[Left to Solve ID `Erdos103.erdos_103.variants.two_le`](https://wiki.lefttosolve.com/api/problem/Erdos103.erdos_103.variants.two_le) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/103.lean#L68-L68) [#851207]
 
-For all sufficiently large n, produce at least two noncongruent diameter-minimizing separated planar n-point sets. [Problem and indexed statement](https://wiki.lefttosolve.com/api/problem/Erdos103.erdos_103.variants.two_le)
+Find two noncongruent minimizing separated configurations for all sufficiently large sizes. [#851207]
 
-## Reduction and accepted work
+## Reduction tree
 
-The route successively handles movable points, diameter plateaus, supporting-line estimates, and separations of the active-distance graph. The last reduction leaves configurations whose active graph cannot be separated by deleting at most one vertex, together with the previously established rigidity and support assumptions.
+[Erdos103.erdos_103.variants.two_le.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos103.erdos_103.variants.two_le.R1.lean#L167-L186) supplies the conditional implication `H1 → H2 → type_of% @Erdos103.erdos_103.variants.two_le`. Its remaining premises are listed below. [#851207]
 
-Pinned reductions inspected: [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos103.erdos_103.variants.two_le.R1.lean) · [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos103.erdos_103.variants.two_le.R1.H2.R1.lean) · [R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.lean) · [R1.H2.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H2.R1.lean).
-
-Accepted proof files indexed for this problem include . These prove their named hypotheses or special cases. A proved reduction `main` is an implication from its hypotheses; it does not itself settle the original problem.
-
-## Remaining Lean goal
-
-The checked [exact frontier](https://wiki.lefttosolve.com/api/frontier/Erdos103.erdos_103.variants.two_le) selects `Erdos103.erdos_103.variants.two_le.R1 → Erdos103.erdos_103.variants.two_le.R1.H2.R1 → Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1 → Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H2.R1` and leaves **`Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H2.R1.H2`**. It reports `1` open hypothesis and `0` ready reuse proofs. [Hypothesis declaration](https://wiki.lefttosolve.com/api/decl/820492)
+The [accepted proof for `Erdos103.erdos_103.variants.two_le.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos103.erdos_103.variants.two_le.R1.H1.lean) discharges this premise [#851202]
 
 ```lean
-∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², IsMinimiser n A → (∀ B ∈ separatedSets (n + 1), Metric.diam (A : Set ℝ²) < Metric.diam (B : Set ℝ²)) → (∀ X : Finset ℝ², IsMinimiser n X → ∀ p ∈ X, ∀ v : ℝ², v ≠ 0 → (∃ q ∈ X, dist p q = 1 ∧ 0 < inner ℝ v (q - p)) ∨ (∃ r ∈ X, dist p r = Metric.diam (X : Set ℝ²) ∧ inner ℝ v (r - p) ≤ 0)) → (∀ a ∈ A, ∀ b ∈ A, ∀ u : ℝ², ‖u‖ = 1 → (∀ q ∈ A, inner ℝ q u ≤ inner ℝ a u) → inner ℝ b u = inner ℝ a u → dist a b < 2 ∧ (2 < Metric.diam (A : Set ℝ²) → dist a b ^ 2 + ((Metric.diam (A : Set ℝ²))⁻¹) ^ 2 ≤ 4)) → (∀ L R : Finset ℝ², L ∪ R = A → (L ∩ R).card ≤ 1 → (L \ R).Nonempty → (R \ L).Nonempty → ∃ x ∈ L \ R, ∃ y ∈ R \ L, dist x y = 1 ∨ dist x y = Metric.diam (A : Set ℝ²)) → ∃ B : Finset ℝ², IsMinimiser n B ∧ ¬ Congruent A B
+∀ᶠ n : ℕ in atTop, ∃ A : Finset ℝ², IsMinimiser n A
 ```
 
-## Concrete proof lead
+[Erdos103.erdos_103.variants.two_le.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos103.erdos_103.variants.two_le.R1.H2.R1.lean#L315-L348) supplies the conditional implication `H1 → H2 → OMA.R_Erdos103_erdos_103_variants_two_le_R1.H2`. Its remaining premises are listed below. [#851201]
 
-Use the active-distance graph, with edges at distance one or the diameter. The pinned source already translates disconnected parts and isolates the cut-vertex rotation step. For the remaining graph, seek a planar rigidity or stress argument forcing a nontrivial flex or another optimum; every proposed motion must preserve both the minimum-distance lower bound and the diameter upper bound. Connectivity alone is not a flex theorem.
+The [accepted proof for `Erdos103.erdos_103.variants.two_le.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos103.erdos_103.variants.two_le.R1.H2.R1.H1.lean) discharges this premise [#851189]
 
-## Verification and limits
+```lean
+∀ᶠ n : ℕ in atTop, ∃ C ∈ separatedSets n, ∀ B ∈ separatedSets n,
+    (∃ c : ℝ², ∃ R : ℝ, (∀ x ∈ B, dist x c = R) ∧ ∑ x ∈ B, (x - c) = 0) →
+    Metric.diam (C : Set ℝ²) < Metric.diam (B : Set ℝ²)
+```
 
-Checked 2026-12-07: dossier API returned HTTP 404 with `no dossier for this problem yet`; problem and exact frontier APIs returned HTTP 200. The wiki snapshot is `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); the linked route source was read at that commit. The supplied complete live-main proof-directory tree (`eaedd14899456c97fe210c636cf0b90095fd2165`, truncated=false) contains no proof file for the exact remaining leaf. The relevant listed proof paths are present in that main tree. A tree filename comparison cannot establish absence of a differently named proof, an open PR, or a pending desk submission. No Lean compilation, desk availability check, claim, or proof submission was performed; the proposed lead is an unproved research direction.
+[Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.lean#L64-L75) supplies the conditional implication `H1 → H2 → OMA.R_Erdos103_erdos_103_variants_two_le_R1_H2_R1.H2`. Its remaining premises are listed below. [#851188]
+
+The [accepted proof for `Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H1.lean) discharges this premise [#851186]
+
+```lean
+∀ (n : ℕ) (A : Finset ℝ²), 5 ≤ n → IsMinimiser n A → Erdos103.h n ≠ ⊤ →
+    ∀ a ∈ A, ∀ b ∈ A, ∀ u : ℝ², ‖u‖ = 1 →
+      (∀ q ∈ A, inner ℝ q u ≤ inner ℝ a u) → inner ℝ b u = inner ℝ a u →
+      dist a b < 2 ∧ (2 < Metric.diam (A : Set ℝ²) →
+        dist a b ^ 2 + ((Metric.diam (A : Set ℝ²))⁻¹) ^ 2 ≤ 4)
+```
+
+[Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H2.R1.lean#L158-L196) supplies the conditional implication `H1 → H2 → OMA.R_Erdos103_erdos_103_variants_two_le_R1_H2_R1_H2_R1.H2`. Its remaining premises are listed below. [#851183]
+
+The [accepted proof for `Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H2.R1.H1.lean) discharges this premise [#851181]
+
+```lean
+∀ (n : ℕ) (A : Finset ℝ²), IsMinimiser n A →
+    ∀ L R : Finset ℝ², L ∪ R = A → (L ∩ R).card = 1 →
+    (L \ R).Nonempty → (R \ L).Nonempty →
+    (∀ x ∈ L \ R, ∀ y ∈ R \ L,
+      1 < dist x y ∧ dist x y < Metric.diam (A : Set ℝ²)) →
+    ∃ B : Finset ℝ², IsMinimiser n B ∧ ¬ Congruent A B
+```
+
+## Open hypotheses
+
+[`Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H2.R1.lean#L141-L156) remains open. [#851182]
+
+```lean
+∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², IsMinimiser n A →
+    (∀ B ∈ separatedSets (n + 1),
+      Metric.diam (A : Set ℝ²) < Metric.diam (B : Set ℝ²)) →
+    (∀ X : Finset ℝ², IsMinimiser n X → ∀ p ∈ X, ∀ v : ℝ², v ≠ 0 →
+      (∃ q ∈ X, dist p q = 1 ∧ 0 < inner ℝ v (q - p)) ∨
+      (∃ r ∈ X, dist p r = Metric.diam (X : Set ℝ²) ∧ inner ℝ v (r - p) ≤ 0)) →
+    (∀ a ∈ A, ∀ b ∈ A, ∀ u : ℝ², ‖u‖ = 1 →
+      (∀ q ∈ A, inner ℝ q u ≤ inner ℝ a u) → inner ℝ b u = inner ℝ a u →
+      dist a b < 2 ∧ (2 < Metric.diam (A : Set ℝ²) →
+        dist a b ^ 2 + ((Metric.diam (A : Set ℝ²))⁻¹) ^ 2 ≤ 4)) →
+    (∀ L R : Finset ℝ², L ∪ R = A → (L ∩ R).card ≤ 1 →
+      (L \ R).Nonempty → (R \ L).Nonempty →
+      ∃ x ∈ L \ R, ∃ y ∈ R \ L,
+        dist x y = 1 ∨ dist x y = Metric.diam (A : Set ℝ²)) →
+    ∃ B : Finset ℝ², IsMinimiser n B ∧ ¬ Congruent A B
+```
+
+## Useful lemmas
+
+Freeze the diameter and unit-distance constraints at a minimizer. Seek a motion of a point or component preserving all active constraints and changing the distance multiset, using strict slack for the finitely many other pairs. [#851182]
+
+## Attempts and obstacles
+
+A rigid contact configuration may have no local motion. The extra structural assumptions must rule it out or provide a separate global replacement. [#851182]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos103.erdos_103.variants.two_le.lean`, `proofs/Erdos103.erdos_103.variants.two_le.R1.H2.R1.H2.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#851207]

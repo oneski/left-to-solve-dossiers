@@ -1,30 +1,51 @@
-# Erdős Problem 910 — i
+## Summary
 
-**Left to Solve ID** `Erdos910.erdos_910.parts.i`
+[Left to Solve ID `Erdos910.erdos_910.parts.i`](https://wiki.lefttosolve.com/api/problem/Erdos910.erdos_910.parts.i) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/910.lean#L51-L53) [#955285]
 
-The target asks for a connected nontrivial subspace that is not homeomorphic to the given connected Euclidean subspace, under the listed continuum and compactness restrictions. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/910.lean#L51) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos910.erdos_910.parts.i)
+Find a nontrivial connected subspace of a Euclidean connected set that is not homeomorphic to the whole. [#955285]
 
-## Reduction and accepted work
+## Reduction tree
 
-`Erdos910.erdos_910.parts.i.R1` has conditional conclusion `H1 → H2 → type_of% @Erdos910.erdos_910.parts.i`. `Erdos910.erdos_910.parts.i.R1.H2.R1` has conditional conclusion `H1 → H2 → OMA.R_Erdos910_erdos_910_parts_i_R1.H2`. The accepted sibling `Erdos910.erdos_910.parts.i.R1.H1` proves `OMA.R_Erdos910_erdos_910_parts_i_R1.H1`. Its role: Connected sets that contain a nondegenerate line segment. [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos910.erdos_910.parts.i.R1.H2.R1.lean)
+[Erdos910.erdos_910.parts.i.R3](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos910.erdos_910.parts.i.R3.lean#L20-L32) supplies the conditional implication `H1 → H2 → type_of% @Erdos910.erdos_910.parts.i`. Its remaining premises are listed below. [#955285]
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos910.erdos_910.parts.i.R1.H1.lean).
-
-## Remaining Lean goal
-
-Both leaves assume a connected nontrivial Euclidean subspace with no nontrivial compact connected subset and at most continuum many nontrivial connected subsets. They split according to hereditary density and seek a connected nontrivial subset Z not homeomorphic to X.
-
-- `Erdos910.erdos_910.parts.i.R1.H2.R1.H1` · [Lean declaration 922929](https://wiki.lefttosolve.com/api/decl/922929).
+The [accepted proof for `Erdos910.erdos_910.parts.i.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos910.erdos_910.parts.i.R3.H1.lean) discharges this premise [#955283]
 
 ```lean
-∀ (n : ℕ) (X : Set (EuclideanSpace ℝ (Fin n))), IsConnected X → X.Nontrivial → (¬ ∃ K : Set (EuclideanSpace ℝ (Fin n)), K ⊆ X ∧ IsCompact K ∧ IsConnected K ∧ K.Nontrivial) → Cardinal.mk {Y : Set (EuclideanSpace ℝ (Fin n)) | Y ⊆ X ∧ IsConnected Y ∧ Y.Nontrivial} ≤ 𝔠 → (∀ Y : Set (EuclideanSpace ℝ (Fin n)), Y ⊆ X → IsConnected Y → Y.Nontrivial → X ⊆ closure Y) → ∃ Z ⊆ X, IsConnected Z ∧ Z.Nontrivial ∧ ¬ Nonempty (Z ≃ₜ X)
+∀ (n : ℕ) (X : Set (EuclideanSpace ℝ (Fin n))), IsConnected X → X.Nontrivial → IsCompact X →
+    ∃ Y ⊆ X, IsConnected Y ∧ Y.Nontrivial ∧ ¬ Nonempty (Y ≃ₜ X)
 ```
-- `Erdos910.erdos_910.parts.i.R1.H2.R1.H2` · [Lean declaration 922930](https://wiki.lefttosolve.com/api/decl/922930).
 
-## Proof lead
+[Erdos910.erdos_910.parts.i.R3.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos910.erdos_910.parts.i.R3.H2.R1.lean#L208-L236) supplies the conditional implication `H1 → H2 → OMA.R_Erdos910_erdos_910_parts_i_R3.H2`. Its remaining premises are listed below. [#955261]
 
-For the first leaf, exploit the hereditary density condition X⊆closure Y to distinguish a proper connected subspace by a topological invariant. For the second, use the failure of that condition to locate T and reduce to a smaller closure; homeomorphism obstruction remains essential. This is an unverified research lead.
+The [accepted proof for `Erdos910.erdos_910.parts.i.R3.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos910.erdos_910.parts.i.R3.H2.R1.H1.lean) discharges this premise [#955259]
 
-## Verification
+```lean
+∀ (n : ℕ) (X : Set (EuclideanSpace ℝ (Fin n))), IsConnected X → X.Nontrivial →
+    (∀ K ⊆ X, IsCompact K → IsConnected K → K.Subsingleton) →
+    (∀ Z ⊆ X, IsConnected Z → Z.Nontrivial → ∀ f : Z → ℝ, Continuous f → ¬ Injective f) →
+    (∀ Z ⊆ X, IsConnected Z → Z.Nontrivial → ∀ p : Z, ¬ IsPreconnected ({p}ᶜ : Set Z)) →
+    ∃ Y ⊆ X, IsConnected Y ∧ Y.Nontrivial ∧ ¬ Nonempty (Y ≃ₜ X)
+```
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos910.erdos_910.parts.i.lean`, `proofs/Erdos910.erdos_910.parts.i.R1.H2.R1.H1.lean`, `proofs/Erdos910.erdos_910.parts.i.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos910.erdos_910.parts.i) Full Lean sources were not downloaded or compiled in this pass; the pinned declaration records and indexed solution signatures are the evidence used. No reuse proof was proposed or checked with `oma.sh check`. Pending submissions and desk availability were not checked.
+## Open hypotheses
+
+[`Erdos910.erdos_910.parts.i.R3.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos910.erdos_910.parts.i.R3.H2.R1.lean#L200-L206) remains open. [#955260]
+
+```lean
+∀ (n : ℕ) (X : Set (EuclideanSpace ℝ (Fin n))), IsConnected X → X.Nontrivial →
+    (∀ K ⊆ X, IsCompact K → IsConnected K → K.Subsingleton) →
+    (∀ Z ⊆ X, IsConnected Z → Z.Nontrivial → ∀ f : Z → ℝ, Continuous f → ¬ Injective f) →
+    (∀ Z ⊆ X, IsConnected Z → Z.Nontrivial →
+      ({p : Z | IsPreconnected ({p}ᶜ : Set Z)} : Set Z).Infinite) →
+    ∃ Y ⊆ X, IsConnected Y ∧ Y.Nontrivial ∧ ¬ Nonempty (Y ≃ₜ X)
+```
+
+## Useful lemmas
+
+In the residual case use cut points instead of compact arcs. Separate at a cut point, reattach the point to one side, and compare the resulting cut-point structure with that of the original set. [#955260]
+
+## Attempts and obstacles
+
+A proper connected subset can be homeomorphic to the original. A topological invariant must change even when every compact connected subset is trivial. [#955260]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos910.erdos_910.parts.i.lean`, `proofs/Erdos910.erdos_910.parts.i.R3.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#955285]

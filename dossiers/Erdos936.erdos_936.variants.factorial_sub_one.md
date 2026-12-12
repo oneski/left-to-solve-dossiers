@@ -1,52 +1,56 @@
-# Erdős Problem 936 — factorial sub one
+## Summary
 
-**Left to Solve ID** `Erdos936.erdos_936.variants.factorial_sub_one`
+[Left to Solve ID `Erdos936.erdos_936.variants.factorial_sub_one`](https://wiki.lefttosolve.com/api/problem/Erdos936.erdos_936.variants.factorial_sub_one) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/936.lean#L57-L58) [#955714]
 
-The root concerns a factorial-minus-one variant of Erdős Problem 936. Its selected reduction leaves the full abc inequality for coprime positive integers, a substantially stronger general-purpose input.
+Show that sufficiently large factorials minus one are never powerful. [#955714]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos936.erdos_936.variants.factorial_sub_one) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos936.erdos_936.variants.factorial_sub_one)
+## Reduction tree
 
-```lean
-theorem erdos_936.variants.factorial_sub_one :
-   EventuallyNotPowerful (·! - 1)
-```
+[Erdos936.erdos_936.variants.factorial_sub_one.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos936.erdos_936.variants.factorial_sub_one.R1.lean#L47-L69) supplies the conditional implication `H1 → H2 → H3 → type_of% @Erdos936.erdos_936.variants.factorial_sub_one`. Its remaining premises are listed below. [#955714]
 
-Original statement location: `FormalConjectures/ErdosProblems/936.lean:57` (as recorded by the wiki).
-
-## Reduction and accepted work
-
-- [Erdos936.erdos_936.variants.factorial_sub_one.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos936.erdos_936.variants.factorial_sub_one.R1.lean): `H1 → H2 → H3 → type_of% @Erdos936.erdos_936.variants.factorial_sub_one`.
-
-- [Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.lean): `H1 → H2 → H3 → OMA.R_Erdos936_erdos_936_variants_factorial_sub_one_R1.H3`.
-
-- Accepted sibling [Erdos936.erdos_936.variants.factorial_sub_one.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos936.erdos_936.variants.factorial_sub_one.R1.H1.lean) discharges the following parent hypothesis: `∀ c : ℕ, 0 < c → c.Powerful → (∏ p ∈ c.primeFactors, p) ^ 2 ∣ c`.
-
-- Accepted sibling [Erdos936.erdos_936.variants.factorial_sub_one.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos936.erdos_936.variants.factorial_sub_one.R1.H2.lean) discharges the following parent hypothesis: `∀ C e : ℕ, ∀ᶠ n : ℕ in atTop, C * (primorial n) ^ e < n.factorial`.
-
-- Accepted sibling [Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H2.lean) discharges the following parent hypothesis: `∀ x y : ℕ, x ≠ 0 → y ≠ 0 → ∏ p ∈ (x * y).primeFactors, p ≤ (∏ p ∈ x.primeFactors, p) * ∏ p ∈ y.primeFactors, p`.
-
-- Accepted sibling [Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H3.lean) discharges the following parent hypothesis: `∀ n : ℕ, ∏ p ∈ n.factorial.primeFactors, p ≤ primorial n`.
-
-These reductions prove implications from their hypotheses; their `main` declarations are not unconditional proofs of the root.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/923412)
-
-**`Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H1`** — [OMA.R_Erdos936_erdos_936_variants_factorial_sub_one_R1_H3_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.lean#L30-L33).
+The [accepted proof for `Erdos936.erdos_936.variants.factorial_sub_one.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos936.erdos_936.variants.factorial_sub_one.R1.H1.lean) discharges this premise [#955711]
 
 ```lean
-∀ ε : ℝ, 0 < ε → ∃ K : ℝ, ∀ a b c : ℕ, 0 < a → 0 < b → 0 < c → ({a, b, c} : Set ℕ).Pairwise Nat.Coprime → a + b = c → (c : ℝ) < K * ((∏ p ∈ (a * b * c).primeFactors, p : ℕ) : ℝ) ^ (1 + ε)
+∀ c : ℕ, 0 < c → c.Powerful → (∏ p ∈ c.primeFactors, p) ^ 2 ∣ c
 ```
 
-The quantifiers and side conditions above are part of the remaining obligation. Shared symbols must be interpreted in the linked declaration’s namespace and definitions. No reuse candidate is proposed here; no adapted `OMA.solution` was downloaded or run through `oma.sh check`.
+The [accepted proof for `Erdos936.erdos_936.variants.factorial_sub_one.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos936.erdos_936.variants.factorial_sub_one.R1.H2.lean) discharges this premise [#955712]
 
-## Proof lead
+```lean
+∀ C e : ℕ, ∀ᶠ n : ℕ in atTop, C * (primorial n) ^ e < n.factorial
+```
 
-This leaf asks for the full quantitative abc inequality. Isolate a radical-bound theorem for coprime a+b=c with arbitrary positive epsilon and show it yields this statement. The factorial specialization of the root cannot substitute for this stronger universal leaf. This is a proposed, unverified route. No new computational range or Lean proof was checked for this dossier.
+[Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.lean#L56-L105) supplies the conditional implication `H1 → H2 → H3 → OMA.R_Erdos936_erdos_936_variants_factorial_sub_one_R1.H3`. Its remaining premises are listed below. [#955710]
 
-## Verification
+The [accepted proof for `Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H2.lean) discharges this premise [#955707]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The downloaded problem and dossier API records were inspected; no existing wiki dossier was returned.
+```lean
+∀ x y : ℕ, x ≠ 0 → y ≠ 0 →
+    ∏ p ∈ (x * y).primeFactors, p ≤ (∏ p ∈ x.primeFactors, p) * ∏ p ∈ y.primeFactors, p
+```
 
-Upstream `main` proof inventory at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact `proofs/Erdos936.erdos_936.variants.factorial_sub_one.lean` and `proofs/Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H1.lean`; none present. This checks file presence, not compilation or unpublished submissions. Full Lean files were not downloaded; pinned declaration records, frontier statements and indexed signatures are the source evidence. The problem API declaration list may be paginated; no claim of exhaustive alternative-route coverage is made. Pending submissions and desk availability were not checked. No claim or submission was made.
+The [accepted proof for `Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H3.lean) discharges this premise [#955708]
+
+```lean
+∀ n : ℕ, ∏ p ∈ n.factorial.primeFactors, p ≤ primorial n
+```
+
+## Open hypotheses
+
+[`Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.lean#L30-L33) remains open. [#955706]
+
+```lean
+∀ ε : ℝ, 0 < ε → ∃ K : ℝ, ∀ a b c : ℕ, 0 < a → 0 < b → 0 < c →
+    ({a, b, c} : Set ℕ).Pairwise Nat.Coprime → a + b = c →
+    (c : ℝ) < K * ((∏ p ∈ (a * b * c).primeFactors, p : ℕ) : ℝ) ^ (1 + ε)
+```
+
+## Useful lemmas
+
+Specialize the radical inequality to one plus the factorial predecessor. Bound the radical of the factorial by the product of primes through n, and the predecessor radical by its square root under powerfulness. [#955706]
+
+## Attempts and obstacles
+
+This exploits a conditional inequality. Its universal coprime-triple form is the abc conjecture and remains a separate unproved premise. [#955706]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos936.erdos_936.variants.factorial_sub_one.lean`, `proofs/Erdos936.erdos_936.variants.factorial_sub_one.R1.H3.R1.H1.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#955714]

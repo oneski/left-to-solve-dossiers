@@ -1,29 +1,71 @@
-# The Berge–Fulkerson conjecture (Fulkerson 1971).
+## Summary
 
-**Left to Solve ID** `BergeFulkersonConjecture.berge_fulkerson_conjecture`
+[Left to Solve ID `BergeFulkersonConjecture.berge_fulkerson_conjecture`](https://wiki.lefttosolve.com/api/problem/BergeFulkersonConjecture.berge_fulkerson_conjecture) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean#L64-L67) [#836124]
 
-Cover every edge of a bridgeless cubic graph exactly twice using six perfect matchings. [Problem and indexed statement](https://wiki.lefttosolve.com/api/problem/BergeFulkersonConjecture.berge_fulkerson_conjecture)
+Cover every edge of a bridgeless cubic graph exactly twice by six perfect matchings. [#836124]
 
-## Reduction and accepted work
+## Reduction tree
 
-R1 solves 3-edge-colorable cubic graphs by repeating the three color-class matchings. R1.H2.R1 reduces the residual case to connected non-3-edge-colorable graphs on Fin (2*m), with m ≥ 3; its H1 is the component and small-order transfer.
+[BergeFulkersonConjecture.berge_fulkerson_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.lean#L30-L34) supplies the conditional implication `H1 → H2 → type_of% @BergeFulkersonConjecture.berge_fulkerson_conjecture`. Its remaining premises are listed below. [#836124]
 
-Pinned reductions inspected: [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.lean) · [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.lean).
-
-Accepted proof files indexed for this problem include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H1.lean) · [R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H1.lean) · [R1.H2.R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.H1.lean) · [R1.H2.R3.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.H2.R1.H1.lean). These prove their named hypotheses or special cases. A proved reduction `main` is an implication from its hypotheses; it does not itself settle the original problem.
-
-## Remaining Lean goal
-
-The checked [exact frontier](https://wiki.lefttosolve.com/api/frontier/BergeFulkersonConjecture.berge_fulkerson_conjecture) selects `BergeFulkersonConjecture.berge_fulkerson_conjecture.R1 → BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1` and leaves **`BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R1.H2`**. It reports `1` open hypothesis and `0` ready reuse proofs. [Hypothesis declaration](https://wiki.lefttosolve.com/api/decl/805533)
+The [accepted proof for `BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H1.lean) discharges this premise [#836122]
 
 ```lean
-∀ (m : ℕ) (G : SimpleGraph (Fin (2 * m))) [DecidableRel G.Adj], 3 ≤ m → G.Connected → IsCubic G → G.IsBridgeless → ¬ G.lineGraph.Colorable 3 → ∃ M : Fin 6 → G.Subgraph, IsPerfectMatchingCover G 6 2 M
+∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],
+    IsCubic G → G.lineGraph.Colorable 3 →
+      ∃ M : Fin 6 → G.Subgraph, IsPerfectMatchingCover G 6 2 M
 ```
 
-## Concrete proof lead
+[BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.lean#L91-L99) supplies the conditional implication `H1 → H2 → OMA.R_BergeFulkersonConjecture_berge_fulkerson_conjecture_R1.H2`. Its remaining premises are listed below. [#836121]
 
-Develop a gluing lemma for six indexed perfect matchings across a small edge cut. Track the boundary incidence pattern of each matching so each original edge still occurs twice after gluing. This can reduce the core to graphs with stronger cyclic connectivity, but a generic perfect-matching existence theorem does not supply the six compatible matchings.
+The [accepted proof for `BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.H1.lean) discharges this premise [#836118]
 
-## Verification and limits
+```lean
+∃ M : Fin 6 → petersenGraph.Subgraph, IsPerfectMatchingCover petersenGraph 6 2 M
+```
 
-Checked 2026-12-07: dossier API returned HTTP 404 with `no dossier for this problem yet`; problem and exact frontier APIs returned HTTP 200. The wiki snapshot is `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); the linked route source was read at that commit. The supplied complete live-main proof-directory tree (`eaedd14899456c97fe210c636cf0b90095fd2165`, truncated=false) contains no proof file for the exact remaining leaf. The relevant listed proof paths are present in that main tree. A tree filename comparison cannot establish absence of a differently named proof, an open PR, or a pending desk submission. No Lean compilation, desk availability check, claim, or proof submission was performed; the proposed lead is an unproved research direction.
+[BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.H2.R1.lean#L55-L56) supplies the conditional implication `H1 → H2 → OMA.R_BergeFulkersonConjecture_berge_fulkerson_conjecture_R1_H2_R3.H2`. Its remaining premises are listed below. [#836117]
+
+The [accepted proof for `BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.H2.R1.H1.lean) discharges this premise [#836115]
+
+```lean
+(∀ (n : ℕ), 6 ≤ n → Even n → ∀ (G : SimpleGraph (Fin n)) [DecidableRel G.Adj],
+    G.Connected → IsCubic G → G.IsBridgeless →
+    (¬ ∃ c : Sym2 (Fin n) → Fin 3,
+      ∀ v : Fin n, Set.InjOn c (G.incidenceFinset v : Set (Sym2 (Fin n)))) →
+    (¬ ∃ φ : Sym2 (Fin n) → Sym2 PetersenVertex, ∀ v : Fin n, ∃ a : PetersenVertex,
+      (G.incidenceFinset v).image φ = petersenGraph.incidenceFinset a ∧
+      Set.InjOn φ (G.incidenceFinset v : Set (Sym2 (Fin n)))) →
+    ∃ M : Fin 6 → G.Subgraph, IsPerfectMatchingCover G 6 2 M) →
+  (∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],
+    IsCubic G → G.IsBridgeless →
+    (¬ ∃ φ : Sym2 V → Sym2 PetersenVertex, ∀ v : V, ∃ a : PetersenVertex,
+      (G.incidenceFinset v).image φ = petersenGraph.incidenceFinset a ∧
+      Set.InjOn φ (G.incidenceFinset v : Set (Sym2 V))) →
+    ∃ M : Fin 6 → G.Subgraph, IsPerfectMatchingCover G 6 2 M)
+```
+
+## Open hypotheses
+
+[`BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.H2.R1.lean#L45-L53) remains open. [#836116]
+
+```lean
+∀ (n : ℕ), 6 ≤ n → Even n → ∀ (G : SimpleGraph (Fin n)) [DecidableRel G.Adj],
+    G.Connected → IsCubic G → G.IsBridgeless →
+    (¬ ∃ c : Sym2 (Fin n) → Fin 3,
+      ∀ v : Fin n, Set.InjOn c (G.incidenceFinset v : Set (Sym2 (Fin n)))) →
+    (¬ ∃ φ : Sym2 (Fin n) → Sym2 PetersenVertex, ∀ v : Fin n, ∃ a : PetersenVertex,
+      (G.incidenceFinset v).image φ = petersenGraph.incidenceFinset a ∧
+      Set.InjOn φ (G.incidenceFinset v : Set (Sym2 (Fin n)))) →
+    ∃ M : Fin 6 → G.Subgraph, IsPerfectMatchingCover G 6 2 M
+```
+
+## Useful lemmas
+
+Encode a cover as a two-element subset of six labels on each edge, with the three incident pairs partitioning all labels at each vertex. Investigate extending such assignments across small cuts. [#836116]
+
+## Attempts and obstacles
+
+The residual hypotheses remove easy coloring constructions. Label permutations on different sides of a cut must agree simultaneously on all crossing edges. [#836116]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.lean`, `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.R1.H2.R3.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#836124]
