@@ -1,65 +1,101 @@
-# Erdős Problem 687 — iii
+## Summary
 
-**Left to Solve ID** `Erdos687.erdos_687.parts.iii`
+[Left to Solve ID `Erdos687.erdos_687.parts.iii`](https://wiki.lefttosolve.com/api/problem/Erdos687.erdos_687.parts.iii) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/687.lean#L190-L191) [#947697]
 
-Or, even stronger, can one prove that $Y(x)\ll x^{1+o(1)}$?
+Limit how long an interval can be covered by one residue class per small prime. [#947697]
 
-We read $Y(x)\ll x^{1+o(1)}$ as $Y(x) = O(x^{1+\varepsilon})$ for every fixed
-$\varepsilon > 0$.
+## Reduction tree
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/687.lean#L190) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos687.erdos_687.parts.iii) · [Problem record](https://wiki.lefttosolve.com/api/problem/Erdos687.erdos_687.parts.iii)
+[Erdos687.erdos_687.parts.iii.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos687.erdos_687.parts.iii.R1.lean#L579-L684) supplies the conditional implication `H1 → H2 → type_of% @Erdos687.erdos_687.parts.iii`. Its remaining premises are listed below. [#947697]
 
-## Reduction and accepted work
-
-Selected frontier route: `Erdos687.erdos_687.parts.iii.R1` → `Erdos687.erdos_687.parts.iii.R1.H2.R1` → `Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1` → `Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1` → `Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1`. Reduction theorems derive their target conditionally; they do not prove the remaining leaf.
-
-- [Pinned `Erdos687.erdos_687.parts.iii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.lean)
-- [Pinned `Erdos687.erdos_687.parts.iii.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.lean)
-- [Pinned `Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.lean)
-- [Pinned `Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.lean)
-- [Pinned `Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean)
-
-Supporting solved hypothesis [`OMA.R_Erdos687_erdos_687_parts_iii_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.lean#L38-L44): Fundamental lemma of the shifted sieve with super-cubic relative accuracy:
-for every `δ > 0` and `s₀ : ℕ`, there is an integer sifting parameter `s ≥ max s₀ 2` such that
-for all sufficiently large `z`, every `y ≥ z ^ s`, and every residue assignment `a : ℕ → ℕ`,
-at least `(1 - δ / s ^ 3) * y * ∏_{p ≤ z} (1 - 1 / p)` integers in `[1, y]` avoid every
-congruence `a p (mod p)` for primes `p ≤ z`.
-
-Supporting solved hypothesis [`OMA.R_Erdos687_erdos_687_parts_iii_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.lean#L42-L48): Upper fundamental lemma of the shifted sieve with super-cubic relative accuracy,
-uniform for all `s ≥ s₀`: for every `δ > 0`, there is `s₀ ≥ 2` such that for all `s ≥ s₀`,
-all sufficiently large `z`, every `y ≥ z ^ s`, and every residue assignment `a : ℕ → ℕ`,
-at most `(1 + δ / s ^ 3) * y * ∏_{p ≤ z} (1 - 1 / p)` integers in `[1, y]` avoid every
-congruence `a p (mod p)` for primes `p ≤ z`.
-
-Supporting solved hypothesis [`OMA.R_Erdos687_erdos_687_parts_iii_R1_H2_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.lean#L39-L42): Mertens' third theorem lower bound: there exists `c₀ > 0` such that
-`c₀ / log x ≤ ∏_{p ≤ x} (1 - 1 / p)` for all `x ≥ 2`.
-
-Supporting solved hypothesis [`OMA.R_Erdos687_erdos_687_parts_iii_R1_H2_R1_H2_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.lean#L40-L52): Unconditional $L^2$ minor-arc mean-square bound over a full primorial period `Q = ∏_{p ≤ x} p`:
-there exists `C > 0` such that for every `x ≥ 2` and `L ≥ 1` (`D = L / (Nat.log 2 L + 1)`),
-the sum of squares of the minor-arc Ramanujan–Fejér sum over `M ∈ range Q` is at most
-`C * Q * L * log x`.
-
-Supporting solved hypothesis [`OMA.R_Erdos687_erdos_687_parts_iii_R1_H2_R1_H2_R1_H2_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L42-L64): Unconditional CRT fractional-primorial trough expansion:
-there exists `c₁ > 0` such that for every `θ ∈ (0, 1)`, `ε ∈ (0, 1)`, and sufficiently large `x`
-(`L = ⌈x ^ (1 + ε)⌉₊ / 2`, `D = L / (Nat.log 2 L + 1)`, `Q = ∏_{p ≤ x} p`), if some shift `M₀ < Q`
-satisfies `S_min(M₀) < -θ * L`, then at least `Q ^ (c₁ * θ * ε)` shifts `M < Q` satisfy
-`S_min(M) < -(3 * θ / 4) * L`.
-
-Accepted proof files on this route (their node names identify the discharged hypotheses):
-
-- [`proofs/Erdos687.erdos_687.parts.iii.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos687.erdos_687.parts.iii.R1.H1.lean)
-- [`proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H1.lean)
-- [`proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H1.lean)
-- [`proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H1.lean)
-- [`proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean)
-
-## Remaining Lean goal
-
-Open leaf **`Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2`**: [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L70-L93) · [declaration record](https://wiki.lefttosolve.com/api/decl/915521).
+The [accepted proof for `Erdos687.erdos_687.parts.iii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos687.erdos_687.parts.iii.R1.H1.lean) discharges this premise [#947684]
 
 ```lean
-def H2 : Prop :=
-  ∃ θ : ℝ, 0 < θ ∧ θ < 1 ∧ ∀ ε : ℝ, 0 < ε → ε < 1 → ∀ η : ℝ, 0 < η →
+∀ δ : ℝ, 0 < δ → ∀ s₀ : ℕ, ∃ s : ℕ, s₀ ≤ s ∧ 2 ≤ s ∧
+    ∀ᶠ z : ℕ in Filter.atTop, ∀ y : ℕ, z ^ s ≤ y → ∀ a : ℕ → ℕ,
+      (1 - δ / (s : ℝ) ^ 3) * (y : ℝ) *
+        (∏ p ∈ (Finset.range (z + 1)).filter Nat.Prime, (1 - (p : ℝ)⁻¹)) ≤
+      (((Finset.Icc 1 y).filter fun m =>
+        ∀ p ≤ z, p.Prime → ¬ (m ≡ a p [MOD p])).card : ℝ)
+```
+
+[Erdos687.erdos_687.parts.iii.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.lean#L366-L530) supplies the conditional implication `H1 → H2 → OMA.R_Erdos687_erdos_687_parts_iii_R1.H2`. Its remaining premises are listed below. [#947683]
+
+The [accepted proof for `Erdos687.erdos_687.parts.iii.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H1.lean) discharges this premise [#947676]
+
+```lean
+∀ δ : ℝ, 0 < δ → ∃ s₀ : ℕ, 2 ≤ s₀ ∧ ∀ s : ℕ, s₀ ≤ s →
+    ∀ᶠ z : ℕ in Filter.atTop, ∀ y : ℕ, z ^ s ≤ y → ∀ a : ℕ → ℕ,
+      (((Finset.Icc 1 y).filter fun m =>
+        ∀ p ≤ z, p.Prime → ¬ (m ≡ a p [MOD p])).card : ℝ) ≤
+      (1 + δ / (s : ℝ) ^ 3) * (y : ℝ) *
+        (∏ p ∈ (Finset.range (z + 1)).filter Nat.Prime, (1 - (p : ℝ)⁻¹))
+```
+
+[Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.lean#L1118-L1311) supplies the conditional implication `H1 → H2 → OMA.R_Erdos687_erdos_687_parts_iii_R1_H2_R1.H2`. Its remaining premises are listed below. [#947675]
+
+The [accepted proof for `Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H1.lean) discharges this premise [#947662]
+
+```lean
+∃ c₀ : ℝ, 0 < c₀ ∧ ∀ x : ℕ, 2 ≤ x →
+    c₀ / Real.log (x : ℝ) ≤
+      ∏ p ∈ (Finset.range (x + 1)).filter Nat.Prime, (1 - (p : ℝ)⁻¹)
+```
+
+[Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.lean#L263-L381) supplies the conditional implication `H1 → H2 → OMA.R_Erdos687_erdos_687_parts_iii_R1_H2_R1_H2_R1.H2`. Its remaining premises are listed below. [#947661]
+
+The [accepted proof for `Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H1.lean) discharges this premise [#947655]
+
+```lean
+∃ C : ℝ, 0 < C ∧ ∀ x : ℕ, 2 ≤ x → ∀ L : ℕ, 1 ≤ L →
+    let D := L / (Nat.log 2 L + 1)
+    let Q := ∏ p ∈ (Finset.range (x + 1)).filter Nat.Prime, p;
+    (∑ M ∈ Finset.range Q,
+      (∑ d ∈ Q.divisors.filter (fun d => D < d),
+        ((ArithmeticFunction.moebius d : ℝ) / (Nat.totient d : ℝ)) *
+          ∑ r ∈ (Finset.range d).filter (fun r => Nat.Coprime r d),
+            Real.cos (2 * Real.pi * (r : ℝ) * ((M + L : ℕ) : ℝ) / (d : ℝ)) *
+              (‖∑ u ∈ Finset.range L,
+                Complex.exp (((2 * Real.pi * (r : ℝ) * (u : ℝ) / (d : ℝ) : ℝ) : ℂ) * Complex.I)‖ ^ 2 /
+                (L : ℝ))) ^ 2) ≤
+      C * (Q : ℝ) * (L : ℝ) * Real.log (x : ℝ)
+```
+
+[Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L950-L958) supplies the conditional implication `H1 → H2 → OMA.R_Erdos687_erdos_687_parts_iii_R1_H2_R1_H2_R1_H2_R1.H2`. Its remaining premises are listed below. [#947654]
+
+The [accepted proof for `Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean) discharges this premise [#947648]
+
+```lean
+∃ c₁ : ℝ, 0 < c₁ ∧ ∀ θ : ℝ, 0 < θ → θ < 1 → ∀ ε : ℝ, 0 < ε → ε < 1 →
+    ∀ᶠ x : ℕ in Filter.atTop,
+      let L := ⌈(x : ℝ) ^ (1 + ε)⌉₊ / 2
+      let D := L / (Nat.log 2 L + 1)
+      let Q := ∏ p ∈ (Finset.range (x + 1)).filter Nat.Prime, p;
+      (∃ M₀ ∈ Finset.range Q,
+        ∑ d ∈ Q.divisors.filter (fun d => D < d),
+          ((ArithmeticFunction.moebius d : ℝ) / (Nat.totient d : ℝ)) *
+            ∑ r ∈ (Finset.range d).filter (fun r => Nat.Coprime r d),
+              Real.cos (2 * Real.pi * (r : ℝ) * ((M₀ + L : ℕ) : ℝ) / (d : ℝ)) *
+                (‖∑ u ∈ Finset.range L,
+                  Complex.exp (((2 * Real.pi * (r : ℝ) * (u : ℝ) / (d : ℝ) : ℝ) : ℂ) * Complex.I)‖ ^ 2 /
+                  (L : ℝ)) < -(θ * (L : ℝ))) →
+      (Q : ℝ) ^ (c₁ * θ * ε) ≤
+        (((Finset.range Q).filter fun M =>
+          ∑ d ∈ Q.divisors.filter (fun d => D < d),
+            ((ArithmeticFunction.moebius d : ℝ) / (Nat.totient d : ℝ)) *
+              ∑ r ∈ (Finset.range d).filter (fun r => Nat.Coprime r d),
+                Real.cos (2 * Real.pi * (r : ℝ) * ((M + L : ℕ) : ℝ) / (d : ℝ)) *
+                  (‖∑ u ∈ Finset.range L,
+                    Complex.exp (((2 * Real.pi * (r : ℝ) * (u : ℝ) / (d : ℝ) : ℝ) : ℂ) * Complex.I)‖ ^ 2 /
+                    (L : ℝ)) < -((3 * θ / 4) * (L : ℝ))).card : ℝ)
+```
+
+## Open hypotheses
+
+[`Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean#L70-L93) remains open. [#947649]
+
+```lean
+∃ θ : ℝ, 0 < θ ∧ θ < 1 ∧ ∀ ε : ℝ, 0 < ε → ε < 1 → ∀ η : ℝ, 0 < η →
     ∀ᶠ x : ℕ in Filter.atTop,
       let L := ⌈(x : ℝ) ^ (1 + ε)⌉₊ / 2
       let D := L / (Nat.log 2 L + 1)
@@ -84,12 +120,12 @@ def H2 : Prop :=
                     (L : ℝ)) < -((θ / 2) * (L : ℝ))).card : ℝ)
 ```
 
-The frontier marks no ready reuse proof for this leaf. No candidate `OMA.solution` was downloaded or checked with `oma.sh check`.
+## Useful lemmas
 
-## Proof lead
+Expand the squared exponential sum by differences of indices. Pair opposite frequencies to replace the real cosine-weighted sum by a triangularly weighted sum of Ramanujan sums. Estimate the exceptional shifts via a moment bound. [#947649]
 
-Isolate the large-divisor Fourier tail as a real-valued random variable on residues modulo Q. Prove a lower-tail amplification inequality from the displayed Q^η threshold to Q/√L; retain the uniform θ before choosing ε and η. This lead is proposed and unverified; no published theorem is asserted to match the exact goal.
+## Attempts and obstacles
 
-## Verification
+Absolute values before summing destroy the cancellation needed for the negative tail. Keep the cutoff and the order of the small parameters fixed. [#947649]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki dossier endpoint reported no dossier and the local destination was absent. The supplied upstream `main` snapshot is `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`; its proofs tree was checked for exact paths `proofs/Erdos687.erdos_687.parts.iii.lean`, `proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean`, all absent. Leaf wording and solved statuses come from the problem declaration record; full Lean sources were not downloaded. Batch-20 supplies the selected frontier, so this is snapshot evidence rather than a fresh desk or pending-submission check. No claims, submissions, or Lean compilation were performed.
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `8309c06621543cd04453987ec88f7f07ba6420df` for `proofs/Erdos687.erdos_687.parts.iii.lean`, `proofs/Erdos687.erdos_687.parts.iii.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#947697]
