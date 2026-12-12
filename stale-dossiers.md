@@ -514,12 +514,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Maximum fractional chromatic number of a 4-regular triangle-free graph (updated)
 
-### [mo-140261](https://wiki.lefttosolve.com/api/task/mo-140261)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integer-valued power towers
-
 ### [mo-142062](https://wiki.lefttosolve.com/api/task/mo-142062)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -852,12 +846,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Are idempotents in a nonnegatively graded algebra conjugate to homogeneous idempotents?
 
-### [mo-480604](https://wiki.lefttosolve.com/api/task/mo-480604)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Disjoint longest increasing and decreasing subsequences
-
 ### [mo-481047](https://wiki.lefttosolve.com/api/task/mo-481047)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -992,12 +980,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A067603: Least k with gcd(prime(k) + 1, prime(k + 1) + 1) = 2n
 
-### [oeis-a075127](https://wiki.lefttosolve.com/api/task/oeis-a075127)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A075127: Safe perfect powers
-
 ### [oeis-a075594](https://wiki.lefttosolve.com/api/task/oeis-a075594)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1070,29 +1052,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A128318: g.f. 1+x*(1+2x*(1+3x*(...)^2)^2)^2
 
-### [oeis-a128378](https://wiki.lefttosolve.com/api/task/oeis-a128378)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A128378: iterated partial sums of the Ramanujan tau function
-
-### [oeis-a128379](https://wiki.lefttosolve.com/api/task/oeis-a128379)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A128379: A000012^23 * A000594
-
 ### [oeis-a128380](https://wiki.lefttosolve.com/api/task/oeis-a128380)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A128380: A097806^24 * A000594
-
-### [oeis-a131389](https://wiki.lefttosolve.com/api/task/oeis-a131389)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A131389: The d-sequence of Kimberling's Rule 1 with a(1) = 1, d(1) = 0
 
 ### [oeis-a137938](https://wiki.lefttosolve.com/api/task/oeis-a137938)
 
@@ -1111,12 +1075,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Finiteness of bivariate polynomials two degrees below the sharp bound
-
-### [oeis-a162281](https://wiki.lefttosolve.com/api/task/oeis-a162281)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A162281: every composite number appears
 
 ### [oeis-a164901](https://wiki.lefttosolve.com/api/task/oeis-a164901)
 
@@ -1294,12 +1252,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A256557: a(n) = A166133(n)^2 - 1
 
-### [oeis-a257884](https://wiki.lefttosolve.com/api/task/oeis-a257884)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A257884: Kimberling's algorithm with distinct terms and distinct differences
-
 ### [oeis-a261725](https://wiki.lefttosolve.com/api/task/oeis-a261725)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1337,12 +1289,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A283269: Number of ways to write n as x^2 + y^2 + z^2 with x,y,z integers such that x + 3*y + 5*z is a square.
-
-### [oeis-a284672](https://wiki.lefttosolve.com/api/task/oeis-a284672)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A284672: exponents of powers of 7 that contain all ten decimal digits
 
 ### [oeis-a290735](https://wiki.lefttosolve.com/api/task/oeis-a290735)
 
@@ -1416,35 +1362,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A335225: Goldbach decompositions 2n = p + q with 0 ≤ q - p < n
 
-### [oeis-a342067](https://wiki.lefttosolve.com/api/task/oeis-a342067)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A342067: Primes p such that p^11 - 1 has 8 divisors.
-
-### [oeis-a343020](https://wiki.lefttosolve.com/api/task/oeis-a343020)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A343020: smallest prime `p` with `τ(p+1) = 2^n`
-
-### [oeis-a343376](https://wiki.lefttosolve.com/api/task/oeis-a343376)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A343376: divisibility runs by a prime p
-
 ### [oeis-a345005](https://wiki.lefttosolve.com/api/task/oeis-a345005)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A345005: odd numbers whose arithmetic derivative equals their Dedekind psi
-
-### [oeis-a346979](https://wiki.lefttosolve.com/api/task/oeis-a346979)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A346979: count of the prime decimal descendants of n
 
 ### [oeis-a349931](https://wiki.lefttosolve.com/api/task/oeis-a349931)
 
