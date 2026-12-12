@@ -544,12 +544,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Amenable groups with cyclic centralizers
 
-### [mo-139274](https://wiki.lefttosolve.com/api/task/mo-139274)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Generalized flag complex?
-
 ### [mo-139635](https://wiki.lefttosolve.com/api/task/mo-139635)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -567,12 +561,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The uniform word problem for one-relator residually finite presentations
-
-### [mo-145476](https://wiki.lefttosolve.com/api/task/mo-145476)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On infinitesimal deformation of projective varieties
 
 ### [mo-149560](https://wiki.lefttosolve.com/api/task/mo-149560)
 
@@ -598,18 +586,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Homomesy of alignments in perfect matchings
 
-### [mo-156457](https://wiki.lefttosolve.com/api/task/mo-156457)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Decidability of a structured system of integer constraints
-
-### [mo-166272](https://wiki.lefttosolve.com/api/task/mo-166272)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Infinite divisibility of generalized Gaussian distributions
-
 ### [mo-171428](https://wiki.lefttosolve.com/api/task/mo-171428)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -634,12 +610,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Cesàro summation of a Dirichlet series associated with ζ(s)
 
-### [mo-186582](https://wiki.lefttosolve.com/api/task/mo-186582)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Icosahedral rotation of the hyperkähler structures on a K3 surface
-
 ### [mo-188161](https://wiki.lefttosolve.com/api/task/mo-188161)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -651,12 +621,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-191665
-
-### [mo-195094](https://wiki.lefttosolve.com/api/task/mo-195094)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Closed geodesics avoiding finitely many points in a closed hyperbolic surface
 
 ### [mo-199861](https://wiki.lefttosolve.com/api/task/mo-199861)
 
@@ -916,12 +880,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 15 of 20 -->
 
-### [mo-379390](https://wiki.lefttosolve.com/api/task/mo-379390)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Separating a rectangular tiling with at most one cut per input tile
-
 ### [mo-385747](https://wiki.lefttosolve.com/api/task/mo-385747)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -970,12 +928,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-401621
 
-### [mo-403485](https://wiki.lefttosolve.com/api/task/mo-403485)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An area-maximizing constant-width body inside a triangle
-
 ### [mo-407222](https://wiki.lefttosolve.com/api/task/mo-407222)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -999,12 +951,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: When does the totient divide the sum of divisors?
-
-### [mo-421499](https://wiki.lefttosolve.com/api/task/mo-421499)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Fueter residue sum formula for quaternionic functions
 
 ### [mo-425323](https://wiki.lefttosolve.com/api/task/mo-425323)
 
@@ -1074,12 +1020,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: No `n > 1` has exactly `n` groups of order `n`
 
-### [mo-464506](https://wiki.lefttosolve.com/api/task/mo-464506)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Energy quantization for harmonic maps from ℝ² to S²
-
 ### [mo-474549](https://wiki.lefttosolve.com/api/task/mo-474549)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1097,12 +1037,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Continuous maps between Peano continua
-
-### [mo-479376](https://wiki.lefttosolve.com/api/task/mo-479376)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-479376
 
 ### [mo-479788](https://wiki.lefttosolve.com/api/task/mo-479788)
 
@@ -1170,12 +1104,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Quotient via a proper finite map
 
-### [mo-508837](https://wiki.lefttosolve.com/api/task/mo-508837)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Some series related to ζ(2n) II
-
 ### [mo-508919](https://wiki.lefttosolve.com/api/task/mo-508919)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1226,12 +1154,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Connectivity and bridges in a random graph with a fixed edge count
 
-### [mo-76563](https://wiki.lefttosolve.com/api/task/mo-76563)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Question about analytic curves
-
 ### [mo-78486](https://wiki.lefttosolve.com/api/task/mo-78486)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1249,12 +1171,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Area of the triple intersection of convex sets with prescribed pairwise intersections
-
-### [mo-95395](https://wiki.lefttosolve.com/api/task/mo-95395)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is `S^i(S^m(V_m))` cyclically generated by `v_0^i` under `GL(V_m)`?
 
 ### [mse-1065941](https://wiki.lefttosolve.com/api/task/mse-1065941)
 
@@ -2467,12 +2383,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A393031: Numbers that can be written in exactly four ways as s_1^x_1 + ... + s_t^x_t, with 0 < s_1 < ... < s_t and x_1 > ... > x_t > 1 for some t > 0, with the restriction that if s_1 = 1 then x_1 is the least possible.
-
-### [oeis-a396081](https://wiki.lefttosolve.com/api/task/oeis-a396081)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A396081: Primes p such that A381466(2p) < 2p
 
 ### [oeis-a397153](https://wiki.lefttosolve.com/api/task/oeis-a397153)
 
