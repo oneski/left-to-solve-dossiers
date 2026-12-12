@@ -906,12 +906,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Moment ratio problem for a non-negative random variable
 
-### [mo-481321](https://wiki.lefttosolve.com/api/task/mo-481321)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Irrational x with a convergent series of fractional parts of n!·x
-
 ### [mo-487157](https://wiki.lefttosolve.com/api/task/mo-487157)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1324,12 +1318,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A217606: every prime of the form 12k + 1 occurs in this prime-averaging sequence
 
-### [oeis-a222296](https://wiki.lefttosolve.com/api/task/oeis-a222296)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A222296: Fibonacci numbers with exactly n 1's in binary
-
 ### [oeis-a224908](https://wiki.lefttosolve.com/api/task/oeis-a224908)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1572,12 +1560,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A309781: smallest even number with n odd prime divisors of a special kind
 
-### [oeis-a319045](https://wiki.lefttosolve.com/api/task/oeis-a319045)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A319045: long runs of consecutive odd numbers with exactly 12 divisors
-
 ### [oeis-a321221](https://wiki.lefttosolve.com/api/task/oeis-a321221)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1748,29 +1730,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: oeis-a374486
 
-### [oeis-a383941](https://wiki.lefttosolve.com/api/task/oeis-a383941)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A383941: smallest unused number coprime to the previous term and to the sum so far
-
 ### [oeis-a387045](https://wiki.lefttosolve.com/api/task/oeis-a387045)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A387045: no largest circle enclosing exactly k grid points
-
-### [oeis-a387423](https://wiki.lefttosolve.com/api/task/oeis-a387423)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A387423: zeros of (bit length of n) minus (common binary prefix length of n and sigma(n))
-
-### [oeis-a388012](https://wiki.lefttosolve.com/api/task/oeis-a388012)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A388012: numbers k with sigma(k)/k >= 5/3
 
 ### [oeis-a390352](https://wiki.lefttosolve.com/api/task/oeis-a390352)
 
