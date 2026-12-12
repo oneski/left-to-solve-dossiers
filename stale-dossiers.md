@@ -538,12 +538,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Amenable groups with cyclic centralizers
 
-### [mo-139635](https://wiki.lefttosolve.com/api/task/mo-139635)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Singular values of upper-triangular Toeplitz matrices
-
 ### [mo-140261](https://wiki.lefttosolve.com/api/task/mo-140261)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1587,12 +1581,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A227597: Sorted lattice paths from {n}^6 to {0}^6
-
-### [oeis-a227599](https://wiki.lefttosolve.com/api/task/oeis-a227599)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A227599: Sorted lattice paths from {n}^8 to {0}^8
 
 ### [oeis-a232269](https://wiki.lefttosolve.com/api/task/oeis-a232269)
 
