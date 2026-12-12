@@ -936,12 +936,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Improved dimension subgroups
 
-### [mo-283336](https://wiki.lefttosolve.com/api/task/mo-283336)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An infinite chain of proper retracts starting from a finitely presented group
-
 ### [mo-284101](https://wiki.lefttosolve.com/api/task/mo-284101)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -953,12 +947,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Hausdorff dimension of radial limit sets for divergence-type subgroups
-
-### [mo-288615](https://wiki.lefttosolve.com/api/task/mo-288615)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is every weakly Lindelöf Banach space a D-space?
 
 ### [mo-292721](https://wiki.lefttosolve.com/api/task/mo-292721)
 
@@ -1040,12 +1028,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 14 of 20 -->
 
-### [mo-311551](https://wiki.lefttosolve.com/api/task/mo-311551)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Space of change of basis matrices between two similar matrices
-
 ### [mo-312427](https://wiki.lefttosolve.com/api/task/mo-312427)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1076,23 +1058,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Local planar sections of surface are circles then surface is a sphere?
 
-### [mo-315929](https://wiki.lefttosolve.com/api/task/mo-315929)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximal symmetry of affine connections: affine vector fields
-
 ### [mo-319036](https://wiki.lefttosolve.com/api/task/mo-319036)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is the set of power matrices decidable?
-
-### [mo-320200](https://wiki.lefttosolve.com/api/task/mo-320200)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A possible characterization of stratifiable spaces
 
 ### [mo-322045](https://wiki.lefttosolve.com/api/task/mo-322045)
 
@@ -1141,12 +1111,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A prime q < p whose inverse modulo p is an integer square
-
-### [mo-333592](https://wiki.lefttosolve.com/api/task/mo-333592)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Schur norm of weighted Cauchy matrix
 
 ### [mo-334687](https://wiki.lefttosolve.com/api/task/mo-334687)
 
@@ -1274,12 +1238,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is End - {0} = Aut for derivation Lie algebra?
 
-### [mo-368169](https://wiki.lefttosolve.com/api/task/mo-368169)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does the Plücker embedding topology agree with the quotient topology?
-
 ### [mo-368401](https://wiki.lefttosolve.com/api/task/mo-368401)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1321,12 +1279,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Odd Steinhaus problem for finite sets
-
-### [mo-377377](https://wiki.lefttosolve.com/api/task/mo-377377)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can geometric point counting detect prime powers?
 
 <!-- Page 15 of 20 -->
 
@@ -1480,12 +1432,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Does a constant-volume continuous deformation imply the existence of a volume-preserving
 
-### [mo-413633](https://wiki.lefttosolve.com/api/task/mo-413633)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Global convergence of the iterated near-matrix square root
-
 ### [mo-414330](https://wiki.lefttosolve.com/api/task/mo-414330)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1497,12 +1443,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Non-split indecomposable algebraic torus over a finite field
-
-### [mo-418855](https://wiki.lefttosolve.com/api/task/mo-418855)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Stability of successive minima on the space of unimodular lattices
 
 ### [mo-418927](https://wiki.lefttosolve.com/api/task/mo-418927)
 
@@ -1618,12 +1558,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Triangles inscribed in a lobe of a real-rooted polynomial
 
-### [mo-443338](https://wiki.lefttosolve.com/api/task/mo-443338)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Exterior powers of the Cartan matrix and Dyck paths
-
 ### [mo-447083](https://wiki.lefttosolve.com/api/task/mo-447083)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1722,12 +1656,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Linear representations of finite lattices by partitions of a finite set
 
-### [mo-462047](https://wiki.lefttosolve.com/api/task/mo-462047)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Connected Lie-group integrals of simply connected groups
-
 ### [mo-462093](https://wiki.lefttosolve.com/api/task/mo-462093)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1757,12 +1685,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Energy quantization for harmonic maps from ℝ² to S²
-
-### [mo-465870](https://wiki.lefttosolve.com/api/task/mo-465870)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A determinant inequality for an ordered exponential
 
 ### [mo-471553](https://wiki.lefttosolve.com/api/task/mo-471553)
 
@@ -1884,35 +1806,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sampling finite preorders
 
-### [mo-491434](https://wiki.lefttosolve.com/api/task/mo-491434)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Modular forms of weight 24 and level one
-
 ### [mo-491762](https://wiki.lefttosolve.com/api/task/mo-491762)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (II)
 
-### [mo-492041](https://wiki.lefttosolve.com/api/task/mo-492041)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Unit ball and Markov operator
-
 ### [mo-495142](https://wiki.lefttosolve.com/api/task/mo-495142)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Dimensionality of the rational numbers locale
-
-### [mo-496282](https://wiki.lefttosolve.com/api/task/mo-496282)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Douglas' functional equals the Dirichlet energy of the Poisson extension
 
 ### [mo-496999](https://wiki.lefttosolve.com/api/task/mo-496999)
 
@@ -1925,12 +1829,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Closure of Tannakian subcategories under subquotients
-
-### [mo-498659](https://wiki.lefttosolve.com/api/task/mo-498659)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-498659
 
 ### [mo-50243](https://wiki.lefttosolve.com/api/task/mo-50243)
 
@@ -2053,12 +1951,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Connectivity and bridges in a random graph with a fixed edge count
-
-### [mo-68542](https://wiki.lefttosolve.com/api/task/mo-68542)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximization of a quadratic function with a quadratic constraint
 
 ### [mo-76563](https://wiki.lefttosolve.com/api/task/mo-76563)
 
