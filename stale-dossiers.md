@@ -376,12 +376,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A261993: distinct fractional parts of interval sums of 1/(p-1)
 
-### [oeis-a265416](https://wiki.lefttosolve.com/api/task/oeis-a265416)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A265416: steps to reach 1 or enter a cycle in the sqrt(Pi)*x+1 problem
-
 <!-- Page 10 of 20 -->
 
 ### [oeis-a326410](https://wiki.lefttosolve.com/api/task/oeis-a326410)
@@ -728,12 +722,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A prime q < p whose inverse modulo p is an integer square
 
-### [mo-334687](https://wiki.lefttosolve.com/api/task/mo-334687)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number f(x) whose base 3 representation is the binary representation of x
-
 ### [mo-338528](https://wiki.lefttosolve.com/api/task/mo-338528)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1034,12 +1022,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: p^(log_q n) is not an integer
 
-### [oeis-a002091](https://wiki.lefttosolve.com/api/task/oeis-a002091)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A002091: records from a strengthened Goldbach conjecture
-
 ### [oeis-a019347](https://wiki.lefttosolve.com/api/task/oeis-a019347)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1057,12 +1039,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A046040: Numbers that are the sum of 6 but no fewer positive cubes
-
-### [oeis-a046052](https://wiki.lefttosolve.com/api/task/oeis-a046052)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A046052: Number of prime factors of Fermat number F(n)
 
 ### [oeis-a046232](https://wiki.lefttosolve.com/api/task/oeis-a046232)
 
@@ -1118,12 +1094,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A066049: Numbers k such that 2*k^2 - 1 is a prime.
 
-### [oeis-a066674](https://wiki.lefttosolve.com/api/task/oeis-a066674)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A066674: Least number m such that phi(m) is divisible by the n-th prime
-
 ### [oeis-a067603](https://wiki.lefttosolve.com/api/task/oeis-a067603)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1177,12 +1147,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A096537: E.g.f. exp(x*exp(2*x*exp(3*x*...)))
-
-### [oeis-a107926](https://wiki.lefttosolve.com/api/task/oeis-a107926)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A107926: least k = p + q with p - q = 2n for the nearest symmetric prime pair
 
 ### [oeis-a108897](https://wiki.lefttosolve.com/api/task/oeis-a108897)
 
@@ -1291,12 +1255,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A157656: maximal number of distinct reachable sets in an n-room labyrinth
-
-### [oeis-a159803](https://wiki.lefttosolve.com/api/task/oeis-a159803)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A159803: Number of primes p with (2m+1)^2 - 2m <= p < (2m+1)^2.
 
 ### [oeis-a162281](https://wiki.lefttosolve.com/api/task/oeis-a162281)
 
@@ -1455,12 +1413,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A237595: a(n) = |{1 <= k <= n: n + pi(k^2) is prime}|, where pi(.) is given by A000720.
-
-### [oeis-a238267](https://wiki.lefttosolve.com/api/task/oeis-a238267)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A238267: numbers with exactly n representations as 2^k1 p1^k2 + 2^k3 p2^k4
 
 ### [oeis-a239669](https://wiki.lefttosolve.com/api/task/oeis-a239669)
 
@@ -1631,12 +1583,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: OEIS A276522: zero terms of A276520
 
 <!-- Page 19 of 20 -->
-
-### [oeis-a278937](https://wiki.lefttosolve.com/api/task/oeis-a278937)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a278937
 
 ### [oeis-a279027](https://wiki.lefttosolve.com/api/task/oeis-a279027)
 
@@ -1823,12 +1769,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A350545: least k such that the continued fraction of sqrt(k) has period prime(n)
-
-### [oeis-a350742](https://wiki.lefttosolve.com/api/task/oeis-a350742)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A350742: Sisyphus with squares
 
 ### [oeis-a352190](https://wiki.lefttosolve.com/api/task/oeis-a352190)
 
