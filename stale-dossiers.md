@@ -514,12 +514,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Maximum fractional chromatic number of a 4-regular triangle-free graph (updated)
 
-### [mo-128865](https://wiki.lefttosolve.com/api/task/mo-128865)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Amenable groups with cyclic centralizers
-
 ### [mo-140261](https://wiki.lefttosolve.com/api/task/mo-140261)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -549,12 +543,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Unbounded orbits of the "strange arithmetic derivative"
-
-### [mo-171428](https://wiki.lefttosolve.com/api/task/mo-171428)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-171428
 
 ### [mo-177594](https://wiki.lefttosolve.com/api/task/mo-177594)
 
@@ -603,12 +591,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Measure-minimizing simplex with fixed inradius
-
-### [mo-212985](https://wiki.lefttosolve.com/api/task/mo-212985)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A common partial sum of the positive integers, primes, and nonprimes
 
 ### [mo-221720](https://wiki.lefttosolve.com/api/task/mo-221720)
 
@@ -1040,12 +1022,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A087582: Primes such that successive differences are distinct palindromes
 
-### [oeis-a096537](https://wiki.lefttosolve.com/api/task/oeis-a096537)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A096537: E.g.f. exp(x*exp(2*x*exp(3*x*...)))
-
 ### [oeis-a108897](https://wiki.lefttosolve.com/api/task/oeis-a108897)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1136,12 +1112,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Finiteness of bivariate polynomials two degrees below the sharp bound
 
-### [oeis-a157656](https://wiki.lefttosolve.com/api/task/oeis-a157656)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A157656: maximal number of distinct reachable sets in an n-room labyrinth
-
 ### [oeis-a162281](https://wiki.lefttosolve.com/api/task/oeis-a162281)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1185,18 +1155,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A210471: rational Collatz problem starting at 1/(2n+1)
-
-### [oeis-a210484](https://wiki.lefttosolve.com/api/task/oeis-a210484)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A210484: ordered areas of primitive integer Soddyian triangles
-
-### [oeis-a211167](https://wiki.lefttosolve.com/api/task/oeis-a211167)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A211167: Neither a cube nor the sum of a prime and a positive cube.
 
 ### [oeis-a211200](https://wiki.lefttosolve.com/api/task/oeis-a211200)
 
@@ -1317,12 +1275,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A248007: Least positive integer m such that m + n divides phi(m)*phi(n), where phi(.) is Euler's totient function.
-
-### [oeis-a250070](https://wiki.lefttosolve.com/api/task/oeis-a250070)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A250070: Smallest number k such that the symmetric representation of sigma(k) has at least one part of width n.
 
 ### [oeis-a250209](https://wiki.lefttosolve.com/api/task/oeis-a250209)
 
@@ -1469,12 +1421,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A342067: Primes p such that p^11 - 1 has 8 divisors.
-
-### [oeis-a342965](https://wiki.lefttosolve.com/api/task/oeis-a342965)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A342965: a cyclic power sum of a permutation that is a square
 
 ### [oeis-a343020](https://wiki.lefttosolve.com/api/task/oeis-a343020)
 
