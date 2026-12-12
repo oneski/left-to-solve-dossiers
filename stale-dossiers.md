@@ -384,12 +384,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 10 of 20 -->
 
-### [oeis-a323381](https://wiki.lefttosolve.com/api/task/oeis-a323381)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A323381: representations by the ternary form x^2 + 2y^2 + 5z^2 + xz
-
 ### [oeis-a326410](https://wiki.lefttosolve.com/api/task/oeis-a326410)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -636,12 +630,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 13 of 20 -->
 
-### [mo-232009](https://wiki.lefttosolve.com/api/task/mo-232009)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tree-chromatic number versus Hadwiger number
-
 ### [mo-236296](https://wiki.lefttosolve.com/api/task/mo-236296)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -677,12 +665,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A proposed characterization of Cauchy filters
-
-### [mo-292721](https://wiki.lefttosolve.com/api/task/mo-292721)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 292721: Union of the conjugates of maximal subgroups
 
 ### [mo-303516](https://wiki.lefttosolve.com/api/task/mo-303516)
 
@@ -1456,12 +1438,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A214883: A016090(n)/2^n: 6-automorphic numbers divided by 2^n
 
-### [oeis-a215970](https://wiki.lefttosolve.com/api/task/oeis-a215970)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A215970: Number of primes of the form 1 + b^65536 for 1 < b < 10^n.
-
 ### [oeis-a216497](https://wiki.lefttosolve.com/api/task/oeis-a216497)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1949,12 +1925,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A354846: first composite k such that exactly n primes are the sum of all but one of the numbers from 1 to k-1 that are coprime to k
-
-### [oeis-a356379](https://wiki.lefttosolve.com/api/task/oeis-a356379)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The LORI variant of Kimberling's expulsion array (OEIS A356379)
 
 ### [oeis-a356429](https://wiki.lefttosolve.com/api/task/oeis-a356429)
 
