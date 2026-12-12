@@ -506,12 +506,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The hull metric on Coxeter groups
 
-### [arxiv-2302.00343](https://wiki.lefttosolve.com/api/task/arxiv-2302.00343)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Flag accuracy of MAT-free hyperplane arrangements
-
 ### [minkowski-product-linear-forms](https://wiki.lefttosolve.com/api/task/minkowski-product-linear-forms)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1093,12 +1087,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: p^(log_q n) is not an integer
-
-### [mse-3550096](https://wiki.lefttosolve.com/api/task/mse-3550096)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mse-3550096
 
 ### [oeis-a002091](https://wiki.lefttosolve.com/api/task/oeis-a002091)
 
@@ -2389,18 +2377,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-do-siegel-zeros-exist
-
-### [wp-proof-theoretic-ordinal](https://wiki.lefttosolve.com/api/task/wp-proof-theoretic-ordinal)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Proof-theoretic ordinals of second-order arithmetic and ZFC
-
-### [wp-rendezvous-problem](https://wiki.lefttosolve.com/api/task/wp-rendezvous-problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rendezvous problem
 
 ### [wpc-omega-equals-two](https://wiki.lefttosolve.com/api/task/wpc-omega-equals-two)
 
