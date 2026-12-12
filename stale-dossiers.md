@@ -536,23 +536,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Linear ODEs in a locally convex vector space
 
-### [mo-108189](https://wiki.lefttosolve.com/api/task/mo-108189)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hamming balls and edge expansion in the hypercube
-
 ### [mo-108507](https://wiki.lefttosolve.com/api/task/mo-108507)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-108507
-
-### [mo-114079](https://wiki.lefttosolve.com/api/task/mo-114079)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rational viewing points in a polygon
 
 ### [mo-116641](https://wiki.lefttosolve.com/api/task/mo-116641)
 
@@ -580,12 +568,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Maximum fractional chromatic number of a 4-regular triangle-free graph (updated)
 
-### [mo-124856](https://wiki.lefttosolve.com/api/task/mo-124856)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is being a full ring of quotients a Morita invariant property?
-
 ### [mo-125237](https://wiki.lefttosolve.com/api/task/mo-125237)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -598,41 +580,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-126899
 
-### [mo-127151](https://wiki.lefttosolve.com/api/task/mo-127151)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The ordered chain complex computes simplicial homology
-
-### [mo-128433](https://wiki.lefttosolve.com/api/task/mo-128433)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Wolstenholme's theorem in Glaisher's binomial form
-
 ### [mo-128865](https://wiki.lefttosolve.com/api/task/mo-128865)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Amenable groups with cyclic centralizers
 
-### [mo-13437](https://wiki.lefttosolve.com/api/task/mo-13437)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hilbert subspaces of indefinite inner product spaces
-
 ### [mo-137323](https://wiki.lefttosolve.com/api/task/mo-137323)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-137323
-
-### [mo-138830](https://wiki.lefttosolve.com/api/task/mo-138830)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Non-homogeneous modified Helmholtz equation on an infinite cylinder with Robin boundary condition
 
 ### [mo-139274](https://wiki.lefttosolve.com/api/task/mo-139274)
 
@@ -682,12 +640,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-151396
 
-### [mo-152119](https://wiki.lefttosolve.com/api/task/mo-152119)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Orthonormal frames orthogonal to a given frame along a curve
-
 ### [mo-152946](https://wiki.lefttosolve.com/api/task/mo-152946)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -699,12 +651,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Lower-Hölder embeddings of the sphere
-
-### [mo-154739](https://wiki.lefttosolve.com/api/task/mo-154739)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Consecutive primes mod 3 do not eventually alternate
 
 ### [mo-155531](https://wiki.lefttosolve.com/api/task/mo-155531)
 
@@ -784,12 +730,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Icosahedral rotation of the hyperkähler structures on a K3 surface
 
-### [mo-186745](https://wiki.lefttosolve.com/api/task/mo-186745)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Counting orbits of integral matrices under an upper-right congruence subgroup
-
 ### [mo-188161](https://wiki.lefttosolve.com/api/task/mo-188161)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -820,23 +760,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Langton's ant covers every n by 6 gridded torus
 
-### [mo-199981](https://wiki.lefttosolve.com/api/task/mo-199981)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Uniqueness of the quotients `Γ(2)/Γ(2ⁿ)`
-
 ### [mo-200705](https://wiki.lefttosolve.com/api/task/mo-200705)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Rigid fields containing $\mathbb{C}$
-
-### [mo-200708](https://wiki.lefttosolve.com/api/task/mo-200708)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The GIT quotient (L₂ ⊕ L₂ ⊕ L₋₁ ⊕ L₋₃) // 𝔾ₘ is not ℚ-factorial
 
 ### [mo-203629](https://wiki.lefttosolve.com/api/task/mo-203629)
 
@@ -910,12 +838,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Connectivity of invertibles over the two-sphere
 
-### [mo-222716](https://wiki.lefttosolve.com/api/task/mo-222716)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nonclosed range for a polynomial differential operator on Schwartz space
-
 <!-- Page 13 of 20 -->
 
 ### [mo-232009](https://wiki.lefttosolve.com/api/task/mo-232009)
@@ -930,23 +852,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-232980
 
-### [mo-233882](https://wiki.lefttosolve.com/api/task/mo-233882)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Distance to the level sets of an almost linear function
-
 ### [mo-236296](https://wiki.lefttosolve.com/api/task/mo-236296)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Self-adjusting random walk
-
-### [mo-237273](https://wiki.lefttosolve.com/api/task/mo-237273)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zeroes of global sections killed by differential operators
 
 ### [mo-239660](https://wiki.lefttosolve.com/api/task/mo-239660)
 
@@ -960,18 +870,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Recovering a coordinate from uniformly sampled binary sparse vectors
 
-### [mo-249189](https://wiki.lefttosolve.com/api/task/mo-249189)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A tightness construction of abstract Wiener measure
-
-### [mo-250164](https://wiki.lefttosolve.com/api/task/mo-250164)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hadwiger's conjecture in the language of graph homomorphisms, infinite case
-
 ### [mo-252688](https://wiki.lefttosolve.com/api/task/mo-252688)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -983,12 +881,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Dense collapse embeddings into projection posets of non-type-I factors
-
-### [mo-256078](https://wiki.lefttosolve.com/api/task/mo-256078)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A finite group with regular outer automorphism actions on generating pairs
 
 ### [mo-256318](https://wiki.lefttosolve.com/api/task/mo-256318)
 
@@ -1019,18 +911,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 263763: Weyl groups of Levi factors and their cosets
-
-### [mo-270353](https://wiki.lefttosolve.com/api/task/mo-270353)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: complemented ℓ_p subspaces in ℓ_p sums of spaces
-
-### [mo-270781](https://wiki.lefttosolve.com/api/task/mo-270781)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Perpendicular imaginary split octonions over a finite field of odd order
 
 ### [mo-271128](https://wiki.lefttosolve.com/api/task/mo-271128)
 
