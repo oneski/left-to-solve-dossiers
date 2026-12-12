@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**11,532 accepted · 0 submitted and unconfirmed · 0 rejected**
+**11,533 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -22,6 +22,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`ButsonHadamardMatrix.butson_hadamard_fourth_roots_conjecture`](dossiers/ButsonHadamardMatrix.butson_hadamard_fourth_roots_conjecture.md) | Accepted | 2026-12-12T16:57:33.438Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ButsonHadamardMatrix.butson_hadamard_fourth_roots_conjecture) |
 | [`CasasAlvero.casas_alvero_conjecture`](dossiers/CasasAlvero.casas_alvero_conjecture.md) | Accepted | 2026-12-12T16:57:11.064Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CasasAlvero.casas_alvero_conjecture) |
 | [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture`](dossiers/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.md) | Accepted | 2026-12-12T17:10:07.354Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ChowlaLiouvilleConjecture.chowla_liouville_conjecture) |
+| [`CollatzConjecture.collatz_conjecture`](dossiers/CollatzConjecture.collatz_conjecture.md) | Accepted | 2026-12-12T18:11:49.072Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CollatzConjecture.collatz_conjecture) |
 | [`Constant14.c14_le_20`](dossiers/Constant14.c14_le_20.md) | Accepted | 2026-12-12T16:56:11.804Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Constant14.c14_le_20) |
 | [`Constant14.c14_le_432`](dossiers/Constant14.c14_le_432.md) | Accepted | 2026-12-12T16:59:55.934Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Constant14.c14_le_432) |
 | [`DensityHypothesis.density_hypothesis_zeta_zeros`](dossiers/DensityHypothesis.density_hypothesis_zeta_zeros.md) | Accepted | 2026-12-12T16:56:15.825Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/DensityHypothesis.density_hypothesis_zeta_zeros) |

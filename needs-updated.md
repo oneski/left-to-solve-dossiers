@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**76 dossiers to review.**
+**75 dossiers to review.**
 
 This queue combines the original dossier review and the Grok prep findings. Recheck the live problem and dossier records before retrying. A recorded blocker can change as the wiki index advances.
 
@@ -15,7 +15,7 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | Recorded blocker | Dossiers |
 | --- | ---: |
 | pending proof or reduction | 35 |
-| current failed attempts need comparison | 7 |
+| current failed attempts need comparison | 6 |
 | root declaration unverified | 2 |
 | current frontier incomplete | 28 |
 | external root pin needs comparison | 1 |
@@ -32,7 +32,6 @@ The still-to-audit review added 689 dossiers with blockers. The [ready batch](re
 | [`Arxiv.2501.03234.conjecture_4_2`](dossiers/Arxiv.2501.03234.conjecture_4_2.md) | Still-to-audit | current failed attempts need comparison | Review the recorded attempts for Arxiv.2501.03234.conjecture_4_2 (1). Summarize where each approach broke, then verify the exact catalogue root and its pinned reduction before preparing the dossier. |
 | [`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound`](dossiers/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.md) | Still-to-audit | root declaration unverified | The wiki index tree has no standalone root Lean file at the expected problem path. Match the catalogue theorem and its complete type to the indexed source or original Lean declaration, then cite that source. |
 | [`BealConjecture.beal_conjecture`](dossiers/BealConjecture.beal_conjecture.md) | Still-to-audit | pending proof or reduction | Recheck [`reductions/BealConjecture.beal_conjecture.R1.H1.R2.lean` in PR #168749](https://github.com/lefttosolve2/open-math-agents/pull/168749) after the pending work clears. |
-| [`CollatzConjecture.collatz_conjecture`](dossiers/CollatzConjecture.collatz_conjecture.md) | Still-to-audit | current failed attempts need comparison | Review the recorded attempts for CollatzConjecture.collatz_conjecture (13). Summarize where each approach broke, then verify the exact catalogue root and its pinned reduction before preparing the dossier. |
 | [`Erdos101.erdos_101`](dossiers/Erdos101.erdos_101.md) | Still-to-audit | current frontier incomplete | The wiki reports 0 open hypothesis count with 1 usable leaf records. Compare the exact problem and reduction declarations to fill in the missing or inconsistent frontier evidence. |
 | [`Erdos1052.erdos_1052`](dossiers/Erdos1052.erdos_1052.md) | Still-to-audit | pending proof or reduction | Recheck [`reductions/Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R1.H2.R1.H2.R1.lean` in PR #228887](https://github.com/lefttosolve2/open-math-agents/pull/228887), [`reductions/Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R1.H2.R2.lean` in PR #119192](https://github.com/lefttosolve2/open-math-agents/pull/119192), [`proofs/Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R1.H1.lean` in PR #57511](https://github.com/lefttosolve2/open-math-agents/pull/57511), [`reductions/Erdos1052.erdos_1052.R5.lean` in PR #57227](https://github.com/lefttosolve2/open-math-agents/pull/57227) after the pending work clears. |
 | [`Erdos107.erdos_107`](dossiers/Erdos107.erdos_107.md) | Still-to-audit | pending proof or reduction | Recheck [`reductions/Erdos107.erdos_107.R3.lean` in PR #200419](https://github.com/lefttosolve2/open-math-agents/pull/200419), [`proofs/Erdos107.erdos_107.R1.H1.R2.H1.lean` in PR #197206](https://github.com/lefttosolve2/open-math-agents/pull/197206) after the pending work clears. |
