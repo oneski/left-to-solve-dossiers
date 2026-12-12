@@ -918,12 +918,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-271128
 
-### [mo-273697](https://wiki.lefttosolve.com/api/task/mo-273697)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fractional iteration of a variant of the sine function
-
 ### [mo-273746](https://wiki.lefttosolve.com/api/task/mo-273746)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -954,23 +948,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Improved dimension subgroups
 
-### [mo-279281](https://wiki.lefttosolve.com/api/task/mo-279281)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Inverting the cumulative probability function to find roots
-
 ### [mo-279930](https://wiki.lefttosolve.com/api/task/mo-279930)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Existence of an invariant distribution on a punctured p-adic space
-
-### [mo-280381](https://wiki.lefttosolve.com/api/task/mo-280381)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A question about the dimension of a relatively ample divisor
 
 ### [mo-282058](https://wiki.lefttosolve.com/api/task/mo-282058)
 
@@ -989,12 +971,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: An infinite chain of proper retracts starting from a finitely presented group
-
-### [mo-28358](https://wiki.lefttosolve.com/api/task/mo-28358)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Combinatorics of signed oriented graphs/skew-symmetric matrices
 
 ### [mo-284101](https://wiki.lefttosolve.com/api/task/mo-284101)
 
@@ -1080,12 +1056,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Recovering spectra after extension of fields
 
-### [mo-293429](https://wiki.lefttosolve.com/api/task/mo-293429)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Normalisation in fractional integration and Brownian motion
-
 ### [mo-294934](https://wiki.lefttosolve.com/api/task/mo-294934)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1140,12 +1110,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Segment-monotone functions on a probability simplex supporting extreme points
 
-### [mo-298910](https://wiki.lefttosolve.com/api/task/mo-298910)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-298910
-
 ### [mo-29962](https://wiki.lefttosolve.com/api/task/mo-29962)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1163,12 +1127,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Extending projective modules from a principal open subset
-
-### [mo-301594](https://wiki.lefttosolve.com/api/task/mo-301594)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: G-Invariant Differential Operators
 
 ### [mo-303516](https://wiki.lefttosolve.com/api/task/mo-303516)
 
@@ -1261,12 +1219,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 312427
-
-### [mo-312542](https://wiki.lefttosolve.com/api/task/mo-312542)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: von Neumann regular ring homomorphisms: flatness of the restriction says nothing about `M`
 
 ### [mo-313312](https://wiki.lefttosolve.com/api/task/mo-313312)
 
@@ -1592,12 +1544,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Testing that a finite group scheme is killed by an integer on Artinian local base changes
 
-### [mo-352267](https://wiki.lefttosolve.com/api/task/mo-352267)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A full-dimensional polytope in `ℝ^d` has at least `d + 1` vertices
-
 ### [mo-353251](https://wiki.lefttosolve.com/api/task/mo-353251)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1675,12 +1621,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-360068
-
-### [mo-361190](https://wiki.lefttosolve.com/api/task/mo-361190)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjugacy of elements in a parabolic subgroup
 
 ### [mo-361587](https://wiki.lefttosolve.com/api/task/mo-361587)
 
@@ -1802,23 +1742,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Optimal way to group points in the plane into clusters
 
-### [mo-375223](https://wiki.lefttosolve.com/api/task/mo-375223)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Extension of Lipschitz functions preserving the Frobenius norm of the Jacobian
-
 ### [mo-375451](https://wiki.lefttosolve.com/api/task/mo-375451)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Subgroups of infinite solvable groups
-
-### [mo-375622](https://wiki.lefttosolve.com/api/task/mo-375622)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The commutator identities as printed in the question
 
 ### [mo-375627](https://wiki.lefttosolve.com/api/task/mo-375627)
 
@@ -1857,18 +1785,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Separating a rectangular tiling with at most one cut per input tile
-
-### [mo-381258](https://wiki.lefttosolve.com/api/task/mo-381258)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cantor's theorem for cardinals
-
-### [mo-381579](https://wiki.lefttosolve.com/api/task/mo-381579)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Which matrix decompositions feature permutation matrices?
 
 ### [mo-384852](https://wiki.lefttosolve.com/api/task/mo-384852)
 
@@ -1960,23 +1876,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Dimension of the intersection of a tensor orbit closure with a tensor subspace
 
-### [mo-391223](https://wiki.lefttosolve.com/api/task/mo-391223)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: p-adic logarithms with fixed precision
-
 ### [mo-391774](https://wiki.lefttosolve.com/api/task/mo-391774)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Bounded Diophantine sets
-
-### [mo-392236](https://wiki.lefttosolve.com/api/task/mo-392236)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-392236
 
 ### [mo-393324](https://wiki.lefttosolve.com/api/task/mo-393324)
 
@@ -1989,12 +1893,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is the set of approximating sequences for irrationals dominating?
-
-### [mo-393592](https://wiki.lefttosolve.com/api/task/mo-393592)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-393592
 
 ### [mo-394010](https://wiki.lefttosolve.com/api/task/mo-394010)
 
@@ -2073,12 +1971,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Total curvature of real-analytic metrics on planar open surfaces
-
-### [mo-403451](https://wiki.lefttosolve.com/api/task/mo-403451)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Extension of morphism in local fields of positive characterisic
 
 ### [mo-403485](https://wiki.lefttosolve.com/api/task/mo-403485)
 
@@ -2236,12 +2128,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Periodic binary sequences and the algebraic closure of the two-element field
 
-### [mo-424611](https://wiki.lefttosolve.com/api/task/mo-424611)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Impossibility of making a Poisson-growing 1D lattice constant by deterministic time change
-
 ### [mo-425323](https://wiki.lefttosolve.com/api/task/mo-425323)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2325,12 +2211,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Operads whose algebras in every cocartesian monoidal category are just objects
-
-### [mo-436342](https://wiki.lefttosolve.com/api/task/mo-436342)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sharp weight threshold for a weighted half-derivative estimate
 
 ### [mo-437155](https://wiki.lefttosolve.com/api/task/mo-437155)
 
@@ -2604,12 +2484,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Prokhorov's theorem for countably many random measures on a Polish space
 
-### [mo-471145](https://wiki.lefttosolve.com/api/task/mo-471145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The averaging operator `A f (x) = ∑ aₙ f(x+n) + ∑ aₙ f(x-n)` is bounded on `L²` when `(aₙ) ∈ ℓ¹`
-
 ### [mo-471553](https://wiki.lefttosolve.com/api/task/mo-471553)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2633,12 +2507,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-473166
-
-### [mo-473190](https://wiki.lefttosolve.com/api/task/mo-473190)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the volume of the image of the moment map an invariant of a symplectic toric manifold?
 
 ### [mo-473801](https://wiki.lefttosolve.com/api/task/mo-473801)
 
@@ -2705,12 +2573,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A global solution of the energy-critical heat equation with infinite space-time L^10 norm
-
-### [mo-480250](https://wiki.lefttosolve.com/api/task/mo-480250)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-480250
 
 ### [mo-480599](https://wiki.lefttosolve.com/api/task/mo-480599)
 
@@ -3018,12 +2880,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Cotangent complex of a trivial extension
 
-### [mo-61040](https://wiki.lefttosolve.com/api/task/mo-61040)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Computing the Chern class for a flat line bundle using the holonomy group?
-
 ### [mo-61516](https://wiki.lefttosolve.com/api/task/mo-61516)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -3035,12 +2891,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Zero divisor conjecture for finite fields
-
-### [mo-63172](https://wiki.lefttosolve.com/api/task/mo-63172)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simple Question about Category theory
 
 ### [mo-63225](https://wiki.lefttosolve.com/api/task/mo-63225)
 
