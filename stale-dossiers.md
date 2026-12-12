@@ -524,12 +524,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Possible structures for minimal tiling sets
 
-### [mo-101044](https://wiki.lefttosolve.com/api/task/mo-101044)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Comparing the measure of a semialgebraic projection with a rational
-
 <!-- Page 12 of 20 -->
 
 ### [mo-121961](https://wiki.lefttosolve.com/api/task/mo-121961)
@@ -609,24 +603,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Decidability of a structured system of integer constraints
-
-### [mo-162259](https://wiki.lefttosolve.com/api/task/mo-162259)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does there exists a finitely presented group with Dehn function $> n^3$ and all asymptotic cones simply connected
-
-### [mo-163011](https://wiki.lefttosolve.com/api/task/mo-163011)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 163011: Homology of the Fixed Points of the Singular Complex of a G-Space
-
-### [mo-165582](https://wiki.lefttosolve.com/api/task/mo-165582)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are dualizable modules finitely generated?
 
 ### [mo-166272](https://wiki.lefttosolve.com/api/task/mo-166272)
 
@@ -736,12 +712,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Regions of real zeros of Tutte polynomials
 
-### [mo-222417](https://wiki.lefttosolve.com/api/task/mo-222417)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Connectivity of invertibles over the two-sphere
-
 <!-- Page 13 of 20 -->
 
 ### [mo-232009](https://wiki.lefttosolve.com/api/task/mo-232009)
@@ -797,12 +767,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 292721: Union of the conjugates of maximal subgroups
-
-### [mo-293020](https://wiki.lefttosolve.com/api/task/mo-293020)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simulate coin tossing by die tossing
 
 ### [mo-303516](https://wiki.lefttosolve.com/api/task/mo-303516)
 
@@ -890,12 +854,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The first sequence without a collinear triple: does each value appear exactly twice?
 
-### [mo-340031](https://wiki.lefttosolve.com/api/task/mo-340031)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Birational smooth curves
-
 ### [mo-342027](https://wiki.lefttosolve.com/api/task/mo-342027)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -919,12 +877,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The Drinfeld center of an abelian rigid monoidal category
-
-### [mo-365233](https://wiki.lefttosolve.com/api/task/mo-365233)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-365233
 
 ### [mo-365454](https://wiki.lefttosolve.com/api/task/mo-365454)
 
@@ -1012,12 +964,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is almost every number the sum of two numbers with small radicals?
 
-### [mo-396019](https://wiki.lefttosolve.com/api/task/mo-396019)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Coherence for Biadjunctions (MathOverflow 396019)
-
 ### [mo-401621](https://wiki.lefttosolve.com/api/task/mo-401621)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1029,12 +975,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: An area-maximizing constant-width body inside a triangle
-
-### [mo-405524](https://wiki.lefttosolve.com/api/task/mo-405524)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Generation by squares in biquadratic crossed-product presentations
 
 ### [mo-407222](https://wiki.lefttosolve.com/api/task/mo-407222)
 
@@ -1116,18 +1056,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Bounded longest path transversal number
 
-### [mo-456149](https://wiki.lefttosolve.com/api/task/mo-456149)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MO 456149: a Möbius-weighted point count equals the level-11 eta product at squarefree n
-
-### [mo-461054](https://wiki.lefttosolve.com/api/task/mo-461054)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can a square be partitioned into mutually non-congruent triangles all of same area and perimeter?
-
 ### [mo-462093](https://wiki.lefttosolve.com/api/task/mo-462093)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1169,12 +1097,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Continuous maps between Peano continua
-
-### [mo-478794](https://wiki.lefttosolve.com/api/task/mo-478794)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Morita Equivalence for the Hyperoctahedral Group `W_n` (mo-478794)
 
 ### [mo-479376](https://wiki.lefttosolve.com/api/task/mo-479376)
 
@@ -1235,12 +1157,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (II)
-
-### [mo-495142](https://wiki.lefttosolve.com/api/task/mo-495142)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dimensionality of the rational numbers locale
 
 ### [mo-496999](https://wiki.lefttosolve.com/api/task/mo-496999)
 
@@ -1304,12 +1220,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 17 of 20 -->
 
-### [mo-64231](https://wiki.lefttosolve.com/api/task/mo-64231)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Automorphism class group of the category of commutative R-algebras
-
 ### [mo-67673](https://wiki.lefttosolve.com/api/task/mo-67673)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1327,12 +1237,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Largest subset of the sphere without orthogonal pairs (Witsenhausen's problem)
-
-### [mo-82353](https://wiki.lefttosolve.com/api/task/mo-82353)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Permutations, stopping times, Bessel functions, hook formula and Robinson-Schensted
 
 ### [mo-91350](https://wiki.lefttosolve.com/api/task/mo-91350)
 
@@ -2498,12 +2402,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A380333: Where prime race 8m+3 vs. 8m+7 is tied.
 
-### [oeis-a380581](https://wiki.lefttosolve.com/api/task/oeis-a380581)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A380581: a(n) = [x^n] G(x)^n, where G(x) = Product_{k >= 1} 1/(1 - x^k)^(k^4) is the g.f. of A023873.
-
 ### [oeis-a380609](https://wiki.lefttosolve.com/api/task/oeis-a380609)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2522,23 +2420,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A383941: smallest unused number coprime to the previous term and to the sum so far
 
-### [oeis-a384149](https://wiki.lefttosolve.com/api/task/oeis-a384149)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A384149: 2-densely-aggregated composition of sigma(n) and the symmetric representation of sigma(n)
-
 ### [oeis-a386893](https://wiki.lefttosolve.com/api/task/oeis-a386893)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A386893: Farey fractions that are not similarly ordered
-
-### [oeis-a387031](https://wiki.lefttosolve.com/api/task/oeis-a387031)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Charles L. Hohn’s triangular-lattice walks
 
 ### [oeis-a387045](https://wiki.lefttosolve.com/api/task/oeis-a387045)
 
