@@ -1082,12 +1082,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A065026: a(1) = 1; for n>1, a(n) = smallest number that is not a sum or product of any subset of the numbers a(1) to a(n-1).
 
-### [oeis-a065806](https://wiki.lefttosolve.com/api/task/oeis-a065806)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A065806: conjectures on a pseudo-random sequence
-
 ### [oeis-a066049](https://wiki.lefttosolve.com/api/task/oeis-a066049)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1414,12 +1408,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A237595: a(n) = |{1 <= k <= n: n + pi(k^2) is prime}|, where pi(.) is given by A000720.
 
-### [oeis-a239669](https://wiki.lefttosolve.com/api/task/oeis-a239669)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A239669: `Ω(p - 1) + Ω(p + 1)` for the `n`-th prime `p`
-
 ### [oeis-a240809](https://wiki.lefttosolve.com/api/task/oeis-a240809)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1558,18 +1546,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A264946: 3 X n arrays with n copies of each of 0, 1, 2, no equal horizontal neighbors
 
-### [oeis-a266528](https://wiki.lefttosolve.com/api/task/oeis-a266528)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A266528: Least positive integer x such that n + x^5 = y^2 + z^3 for some positive integers y and z, or 0 if no such x exists.
-
-### [oeis-a273302](https://wiki.lefttosolve.com/api/task/oeis-a273302)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A273302: existence of the least x (Lagrange four-square refinement)
-
 ### [oeis-a276495](https://wiki.lefttosolve.com/api/task/oeis-a276495)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1644,12 +1620,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A309781: smallest even number with n odd prime divisors of a special kind
 
-### [oeis-a317851](https://wiki.lefttosolve.com/api/task/oeis-a317851)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A317851: primes p such that A090086(p+1) < p
-
 ### [oeis-a319045](https://wiki.lefttosolve.com/api/task/oeis-a319045)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1709,12 +1679,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A342067: Primes p such that p^11 - 1 has 8 divisors.
-
-### [oeis-a342348](https://wiki.lefttosolve.com/api/task/oeis-a342348)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A342348: Smallest number > 3 with only digits 0-3 in all bases 2..n
 
 ### [oeis-a342965](https://wiki.lefttosolve.com/api/task/oeis-a342965)
 
@@ -1844,12 +1808,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 20 of 20 -->
 
-### [oeis-a370662](https://wiki.lefttosolve.com/api/task/oeis-a370662)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A370662: Numbers m such that 3 does not divide the m-th Catalan number A000108(m); m such that A067397(m) = 0.
-
 ### [oeis-a373888](https://wiki.lefttosolve.com/api/task/oeis-a373888)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1909,18 +1867,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A393031: Numbers that can be written in exactly four ways as s_1^x_1 + ... + s_t^x_t, with 0 < s_1 < ... < s_t and x_1 > ... > x_t > 1 for some t > 0, with the restriction that if s_1 = 1 then x_1 is the least possible.
-
-### [oeis-a401001](https://wiki.lefttosolve.com/api/task/oeis-a401001)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A401001: Numbers k such that the sum of digits of k in base b is not prime for any base b in the range 2 <= b <= floor(sqrt(k)).
-
-### [oeis-a401617](https://wiki.lefttosolve.com/api/task/oeis-a401617)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A401617: Maximum run of equal digits across all bases
 
 ### [OeisA212496.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA212496.conjecture_4)
 
