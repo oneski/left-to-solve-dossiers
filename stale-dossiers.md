@@ -978,12 +978,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A proposed characterization of Cauchy filters
 
-### [mo-285967](https://wiki.lefttosolve.com/api/task/mo-285967)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conservativity and faithfulness of left Kan extensions along fully faithful functors
-
 ### [mo-285978](https://wiki.lefttosolve.com/api/task/mo-285978)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1158,18 +1152,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is the simplicial objects functor a comonad?
 
-### [mo-307649](https://wiki.lefttosolve.com/api/task/mo-307649)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Metrizability of relatively weakly compact Sobolev subsets
-
-### [mo-308040](https://wiki.lefttosolve.com/api/task/mo-308040)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-308040
-
 ### [mo-308087](https://wiki.lefttosolve.com/api/task/mo-308087)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1340,12 +1322,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-327142
 
-### [mo-330176](https://wiki.lefttosolve.com/api/task/mo-330176)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A topological property of Noetherian affine schemes that fails for Noetherian spectral spaces
-
 ### [mo-331567](https://wiki.lefttosolve.com/api/task/mo-331567)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1417,18 +1393,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The first sequence without a collinear triple: does each value appear exactly twice?
-
-### [mo-338621](https://wiki.lefttosolve.com/api/task/mo-338621)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Discrete Fourier Transform for vector outer-product convolution
-
-### [mo-340012](https://wiki.lefttosolve.com/api/task/mo-340012)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Explicit isomorphism E x E^(1) -> Weil restriction of E, and the induced involutions
 
 ### [mo-340031](https://wiki.lefttosolve.com/api/task/mo-340031)
 
@@ -1543,12 +1507,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Testing that a finite group scheme is killed by an integer on Artinian local base changes
-
-### [mo-353251](https://wiki.lefttosolve.com/api/task/mo-353251)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-353251
 
 ### [mo-353484](https://wiki.lefttosolve.com/api/task/mo-353484)
 
@@ -1682,18 +1640,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Orthogonal Cauchy-like matrices with rational entries
 
-### [mo-369233](https://wiki.lefttosolve.com/api/task/mo-369233)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Analysis of solutions to a system of nonlinear ODEs arising from differential geometry
-
-### [mo-369409](https://wiki.lefttosolve.com/api/task/mo-369409)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Riemannian K-theory is ordinary K-theory: algebraic equivalence of projections is
-
 ### [mo-371297](https://wiki.lefttosolve.com/api/task/mo-371297)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1748,12 +1694,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Subgroups of infinite solvable groups
 
-### [mo-375627](https://wiki.lefttosolve.com/api/task/mo-375627)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When adic completion preserves projectives?
-
 ### [mo-375801](https://wiki.lefttosolve.com/api/task/mo-375801)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1803,12 +1743,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Convergence of digital rivers
-
-### [mo-386702](https://wiki.lefttosolve.com/api/task/mo-386702)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-386702
 
 ### [mo-387352](https://wiki.lefttosolve.com/api/task/mo-387352)
 
@@ -1936,23 +1870,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-401621
 
-### [mo-401643](https://wiki.lefttosolve.com/api/task/mo-401643)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rings and semirings do not embed fully faithfully into F₁-algebras
-
 ### [mo-401716](https://wiki.lefttosolve.com/api/task/mo-401716)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On weak Hahn-Banach smoothness
-
-### [mo-401834](https://wiki.lefttosolve.com/api/task/mo-401834)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Set of unit vectors such that among any three there is an orthogonal pair
 
 ### [mo-401903](https://wiki.lefttosolve.com/api/task/mo-401903)
 
@@ -2092,12 +2014,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Gaussian integral with Vandermonde determinant
 
-### [mo-420092](https://wiki.lefttosolve.com/api/task/mo-420092)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Representing invariants by spaces
-
 ### [mo-42030](https://wiki.lefttosolve.com/api/task/mo-42030)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2145,12 +2061,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Topological monoid structures on the closed interval [0,∞]
-
-### [mo-426874](https://wiki.lefttosolve.com/api/task/mo-426874)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: No exponential bound for the short-range diagonal integral
 
 ### [mo-427318](https://wiki.lefttosolve.com/api/task/mo-427318)
 
@@ -2247,12 +2157,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Triangles inscribed in a lobe of a real-rooted polynomial
-
-### [mo-442083](https://wiki.lefttosolve.com/api/task/mo-442083)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mapping cones are functorial under a vanishing condition
 
 ### [mo-442760](https://wiki.lefttosolve.com/api/task/mo-442760)
 
@@ -2430,12 +2334,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The proposed converse of the Lions–Magenes lemma fails
 
-### [mo-462331](https://wiki.lefttosolve.com/api/task/mo-462331)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can any right-continuous martingale be approximated by continuous ones?
-
 ### [mo-463008](https://wiki.lefttosolve.com/api/task/mo-463008)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2574,12 +2472,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A global solution of the energy-critical heat equation with infinite space-time L^10 norm
 
-### [mo-480599](https://wiki.lefttosolve.com/api/task/mo-480599)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-480599
-
 ### [mo-480604](https://wiki.lefttosolve.com/api/task/mo-480604)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2604,12 +2496,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Do there exist strictly contracting eikonal functions on R^n?
 
-### [mo-483286](https://wiki.lefttosolve.com/api/task/mo-483286)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: GL_n, SL_n and PGL_n for n ≥ 3 admit no Shimura datum (axiom SV2 fails)
-
 ### [mo-484620](https://wiki.lefttosolve.com/api/task/mo-484620)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2621,12 +2507,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Surjective trace iff every closed point has a tamely ramified point above it
-
-### [mo-486421](https://wiki.lefttosolve.com/api/task/mo-486421)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Base change of the category fibred in groupoids
 
 ### [mo-487140](https://wiki.lefttosolve.com/api/task/mo-487140)
 
@@ -2868,12 +2748,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: How many set partitions on a big cube's boundary arise from cubomino decompositions of the solid cube?
 
-### [mo-57390](https://wiki.lefttosolve.com/api/task/mo-57390)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Reduced fibres over closed points: the criterion is etaleness
-
 ### [mo-58864](https://wiki.lefttosolve.com/api/task/mo-58864)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2935,12 +2809,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Diagrams of cofibrations over a finite contractible poset: when are they projectively cofibrant?
-
-### [mo-73428](https://wiki.lefttosolve.com/api/task/mo-73428)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When is a compact topological 4-manifold a CW complex?
 
 ### [mo-76563](https://wiki.lefttosolve.com/api/task/mo-76563)
 
