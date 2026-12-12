@@ -800,12 +800,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Integers n such that n^d + (n+1)^d is never prime
 
-### [mo-372572](https://wiki.lefttosolve.com/api/task/mo-372572)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bias of consecutive primes towards being incongruent mod 3
-
 ### [mo-374788](https://wiki.lefttosolve.com/api/task/mo-374788)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -831,12 +825,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Dimension of the intersection of a tensor orbit closure with a tensor subspace
-
-### [mo-391774](https://wiki.lefttosolve.com/api/task/mo-391774)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bounded Diophantine sets
 
 ### [mo-393324](https://wiki.lefttosolve.com/api/task/mo-393324)
 
@@ -903,12 +891,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Triangles inscribed in a lobe of a real-rooted polynomial
-
-### [mo-450483](https://wiki.lefttosolve.com/api/task/mo-450483)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-450483
 
 <!-- Page 16 of 20 -->
 
@@ -1426,12 +1408,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A186265: zeros of a gcd-subtraction process with 2-periodic shift (-1)^k
 
-### [oeis-a189759](https://wiki.lefttosolve.com/api/task/oeis-a189759)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A189759: numbers pqr such that pq + pr + qr is prime, where p, q, and r are primes
-
 ### [oeis-a192628](https://wiki.lefttosolve.com/api/task/oeis-a192628)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1521,12 +1497,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A217606: every prime of the form 12k + 1 occurs in this prime-averaging sequence
-
-### [oeis-a217671](https://wiki.lefttosolve.com/api/task/oeis-a217671)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A217671: Shevelev's Conjecture 39
 
 ### [oeis-a219252](https://wiki.lefttosolve.com/api/task/oeis-a219252)
 
@@ -1708,12 +1678,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A253603: smallest m with A253581(m) = n
 
-### [oeis-a254631](https://wiki.lefttosolve.com/api/task/oeis-a254631)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A254631: Number of ways to write n as x*(x+1)/2 + y*(3*y+2) + z*(3*z-2) with x,y,z nonnegative integers.
-
 ### [oeis-a256557](https://wiki.lefttosolve.com/api/task/oeis-a256557)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1884,12 +1848,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A299924: Number of ways to write n^2 as x^2 + y^2 + z^2 + w^2 with x,y,z,w nonnegative integers such that x + 2*y + 3*z is a power of 4 (including 4^0 = 1).
 
-### [oeis-a304122](https://wiki.lefttosolve.com/api/task/oeis-a304122)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A304122: squarefree numbers of the form 2^k + 5^m
-
 ### [oeis-a304721](https://wiki.lefttosolve.com/api/task/oeis-a304721)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2033,12 +1991,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A346979: count of the prime decimal descendants of n
-
-### [oeis-a348348](https://wiki.lefttosolve.com/api/task/oeis-a348348)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A348348: smallest k such that j*k - 1 and j*k + 1 are prime for 1 <= j <= n
 
 ### [oeis-a349931](https://wiki.lefttosolve.com/api/task/oeis-a349931)
 
