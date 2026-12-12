@@ -530,12 +530,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Comparing the measure of a semialgebraic projection with a rational
 
-### [mo-108507](https://wiki.lefttosolve.com/api/task/mo-108507)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-108507
-
 <!-- Page 12 of 20 -->
 
 ### [mo-121961](https://wiki.lefttosolve.com/api/task/mo-121961)
@@ -549,18 +543,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Maximum fractional chromatic number of a 4-regular triangle-free graph (updated)
-
-### [mo-125237](https://wiki.lefttosolve.com/api/task/mo-125237)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Multiple Integral (AMM problem 11621 and its generalization)
-
-### [mo-126899](https://wiki.lefttosolve.com/api/task/mo-126899)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-126899
 
 ### [mo-128865](https://wiki.lefttosolve.com/api/task/mo-128865)
 
@@ -792,12 +774,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 263763: Weyl groups of Levi factors and their cosets
 
-### [mo-275215](https://wiki.lefttosolve.com/api/task/mo-275215)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 275215
-
 ### [mo-277532](https://wiki.lefttosolve.com/api/task/mo-277532)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -827,18 +803,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Simulate coin tossing by die tossing
-
-### [mo-297505](https://wiki.lefttosolve.com/api/task/mo-297505)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Szemerédi–Trotter theorem
-
-### [mo-29962](https://wiki.lefttosolve.com/api/task/mo-29962)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MO 29962: Cartesian-closed categories of algebras
 
 ### [mo-303516](https://wiki.lefttosolve.com/api/task/mo-303516)
 
@@ -871,18 +835,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 312427
-
-### [mo-313312](https://wiki.lefttosolve.com/api/task/mo-313312)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Product of quadratic residues plus product of quadratic non-residues, modulo p^2
-
-### [mo-314643](https://wiki.lefttosolve.com/api/task/mo-314643)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-314643
 
 ### [mo-319036](https://wiki.lefttosolve.com/api/task/mo-319036)
 
@@ -950,23 +902,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-342027
 
-### [mo-343638](https://wiki.lefttosolve.com/api/task/mo-343638)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Regular rings and finite flat modules
-
 ### [mo-343847](https://wiki.lefttosolve.com/api/task/mo-343847)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Two conjectural congruences for Franel numbers
-
-### [mo-348209](https://wiki.lefttosolve.com/api/task/mo-348209)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 348209
 
 ### [mo-348741](https://wiki.lefttosolve.com/api/task/mo-348741)
 
@@ -1030,12 +970,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Separating a rectangular tiling with at most one cut per input tile
 
-### [mo-385729](https://wiki.lefttosolve.com/api/task/mo-385729)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The existence of n-sided cells in regular polygons
-
 ### [mo-385747](https://wiki.lefttosolve.com/api/task/mo-385747)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1071,12 +1005,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Zariski density for certain subsemigroups
-
-### [mo-394010](https://wiki.lefttosolve.com/api/task/mo-394010)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The homogenized Mehta integral
 
 ### [mo-395035](https://wiki.lefttosolve.com/api/task/mo-395035)
 
@@ -1132,12 +1060,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: When does the totient divide the sum of divisors?
 
-### [mo-42030](https://wiki.lefttosolve.com/api/task/mo-42030)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Weak Colimits of Weak and Strict Presheaves in Groupoids (mo-42030)
-
 ### [mo-421499](https://wiki.lefttosolve.com/api/task/mo-421499)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1150,12 +1072,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A flag variety whose homogeneous coordinate ring is not factorial
 
-### [mo-428421](https://wiki.lefttosolve.com/api/task/mo-428421)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Holomorphic functions of polynomial growth on a linear algebraic group
-
 ### [mo-428494](https://wiki.lefttosolve.com/api/task/mo-428494)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1167,18 +1083,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-433154
-
-### [mo-433201](https://wiki.lefttosolve.com/api/task/mo-433201)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Monge–Ampère equation with polynomials
-
-### [mo-439510](https://wiki.lefttosolve.com/api/task/mo-439510)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An integral of products of integrated Airy functions
 
 ### [mo-439695](https://wiki.lefttosolve.com/api/task/mo-439695)
 
@@ -1205,12 +1109,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: mo-450483
 
 <!-- Page 16 of 20 -->
-
-### [mo-453553](https://wiki.lefttosolve.com/api/task/mo-453553)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A random walk on integer matrices stopped at singularity
 
 ### [mo-453558](https://wiki.lefttosolve.com/api/task/mo-453558)
 
@@ -1435,12 +1333,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Permutations, stopping times, Bessel functions, hook formula and Robinson-Schensted
-
-### [mo-86237](https://wiki.lefttosolve.com/api/task/mo-86237)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Detecting linear dependence on multiplicative groups
 
 ### [mo-91350](https://wiki.lefttosolve.com/api/task/mo-91350)
 
