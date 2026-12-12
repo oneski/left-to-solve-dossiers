@@ -628,12 +628,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Unbounded orbits of the "strange arithmetic derivative"
 
-### [mo-153842](https://wiki.lefttosolve.com/api/task/mo-153842)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lower-Hölder embeddings of the sphere
-
 ### [mo-155531](https://wiki.lefttosolve.com/api/task/mo-155531)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -772,12 +766,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A common partial sum of the positive integers, primes, and nonprimes
 
-### [mo-220619](https://wiki.lefttosolve.com/api/task/mo-220619)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tangential fixed-point embeddings of odd-dimensional spheres
-
 ### [mo-221720](https://wiki.lefttosolve.com/api/task/mo-221720)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -803,12 +791,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Tree-chromatic number versus Hadwiger number
-
-### [mo-232980](https://wiki.lefttosolve.com/api/task/mo-232980)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-232980
 
 ### [mo-236296](https://wiki.lefttosolve.com/api/task/mo-236296)
 
@@ -839,12 +821,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Harmonic numbers with small fractional part
-
-### [mo-26330](https://wiki.lefttosolve.com/api/task/mo-26330)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dissecting trapezoids into triangles of equal area (Stein's conjecture)
 
 ### [mo-263763](https://wiki.lefttosolve.com/api/task/mo-263763)
 
@@ -955,18 +931,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is the set of power matrices decidable?
-
-### [mo-322045](https://wiki.lefttosolve.com/api/task/mo-322045)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Uniformity of vertex- and edge-transitive polytopes
-
-### [mo-323371](https://wiki.lefttosolve.com/api/task/mo-323371)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Periodic modules in Frobenius algebras (MathOverflow 323371)
 
 ### [mo-324939](https://wiki.lefttosolve.com/api/task/mo-324939)
 
@@ -1132,12 +1096,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Mazur-Ulam bases in finite-dimensional Banach spaces
 
-### [mo-390275](https://wiki.lefttosolve.com/api/task/mo-390275)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Global dimension three for an endomorphism algebra of syzygies
-
 ### [mo-391091](https://wiki.lefttosolve.com/api/task/mo-391091)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1180,12 +1138,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-401621
 
-### [mo-402360](https://wiki.lefttosolve.com/api/task/mo-402360)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Completeness of the automorphism group of free metabelian groups
-
 ### [mo-403485](https://wiki.lefttosolve.com/api/task/mo-403485)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1209,12 +1161,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Localization of the injective hull of a commutative non-Noetherian ring
-
-### [mo-410843](https://wiki.lefttosolve.com/api/task/mo-410843)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is a Banach space with a predual of arbitrary order necessarily reflexive?
 
 ### [mo-414330](https://wiki.lefttosolve.com/api/task/mo-414330)
 
@@ -1251,12 +1197,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A flag variety whose homogeneous coordinate ring is not factorial
-
-### [mo-427318](https://wiki.lefttosolve.com/api/task/mo-427318)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Detecting Product-Preserving Functors in the Grothendieck Construction (MO 427318)
 
 ### [mo-428421](https://wiki.lefttosolve.com/api/task/mo-428421)
 
@@ -1312,12 +1252,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Are these continued fractions of integrals known?
 
-### [mo-448890](https://wiki.lefttosolve.com/api/task/mo-448890)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Restricted denominators and exact irrationality exponent
-
 ### [mo-450483](https://wiki.lefttosolve.com/api/task/mo-450483)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1325,12 +1259,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: mo-450483
 
 <!-- Page 16 of 20 -->
-
-### [mo-452872](https://wiki.lefttosolve.com/api/task/mo-452872)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Spatial smoothness for a nonlocal Kuramoto ODE
 
 ### [mo-453553](https://wiki.lefttosolve.com/api/task/mo-453553)
 
@@ -1349,12 +1277,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MO 456149: a Möbius-weighted point count equals the level-11 eta product at squarefree n
-
-### [mo-457683](https://wiki.lefttosolve.com/api/task/mo-457683)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the global solution to this ODE bounded?
 
 ### [mo-461054](https://wiki.lefttosolve.com/api/task/mo-461054)
 
@@ -1518,12 +1440,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: On $q=z+2z^5+15z^9+150z^{13}+\cdots$
 
-### [mo-504499](https://wiki.lefttosolve.com/api/task/mo-504499)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A case of a conjecture of Shalev: SL_n over F_p[[T]] (MathOverflow 504499)
-
 ### [mo-507075](https://wiki.lefttosolve.com/api/task/mo-507075)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1548,23 +1464,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Reconstruction of connected T₂-spaces
 
-### [mo-512428](https://wiki.lefttosolve.com/api/task/mo-512428)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fewer than eighteen signed-edge equilateral triangular prototiles
-
 ### [mo-512896](https://wiki.lefttosolve.com/api/task/mo-512896)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-512896
-
-### [mo-513352](https://wiki.lefttosolve.com/api/task/mo-513352)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximal subgroups of infinite index in ascending HNN extensions of free groups
 
 ### [mo-514640](https://wiki.lefttosolve.com/api/task/mo-514640)
 
