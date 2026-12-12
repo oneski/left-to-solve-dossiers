@@ -1026,12 +1026,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Derived invariance of the dg algebra induced by a dg module map `M → A`
 
-### [mo-295723](https://wiki.lefttosolve.com/api/task/mo-295723)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Forcing the images of a vector into a proper subspace
-
 ### [mo-296645](https://wiki.lefttosolve.com/api/task/mo-296645)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1061,12 +1055,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: General hypersurfaces containing a general member of HilbP^n
-
-### [mo-298732](https://wiki.lefttosolve.com/api/task/mo-298732)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Segment-monotone functions on a probability simplex supporting extreme points
 
 ### [mo-29962](https://wiki.lefttosolve.com/api/task/mo-29962)
 
@@ -1190,12 +1178,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Maximal symmetry of affine connections: affine vector fields
 
-### [mo-317024](https://wiki.lefttosolve.com/api/task/mo-317024)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Accidental degeneracies of Haldane-Shastry motifs exist exactly for N ≥ 7, and grow
-
 ### [mo-317311](https://wiki.lefttosolve.com/api/task/mo-317311)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1268,12 +1250,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Brunnian words in a free-type metabelian group have exponential length
 
-### [mo-331901](https://wiki.lefttosolve.com/api/task/mo-331901)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ramification of holomorphic maps is ramification of the maximal ideals of the stalks
-
 ### [mo-331973](https://wiki.lefttosolve.com/api/task/mo-331973)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1297,12 +1273,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Number f(x) whose base 3 representation is the binary representation of x
-
-### [mo-335027](https://wiki.lefttosolve.com/api/task/mo-335027)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bound on difference of log of unitary matrices
 
 ### [mo-335609](https://wiki.lefttosolve.com/api/task/mo-335609)
 
@@ -1358,18 +1328,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The trace of Fisher information as averaged local KL curvature
 
-### [mo-345308](https://wiki.lefttosolve.com/api/task/mo-345308)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mordell-Weil fails over the perfect closure: constant elliptic curves
-
-### [mo-345518](https://wiki.lefttosolve.com/api/task/mo-345518)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fields that are not finite extensions of proper subfields (p-adic numbers)
-
 ### [mo-346445](https://wiki.lefttosolve.com/api/task/mo-346445)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1399,12 +1357,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On the cellularity of the G_δ-topology
-
-### [mo-350950](https://wiki.lefttosolve.com/api/task/mo-350950)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Index of a Fredholm operator and of a lift of it
 
 ### [mo-351327](https://wiki.lefttosolve.com/api/task/mo-351327)
 
@@ -1526,23 +1478,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Integers n such that n^d + (n+1)^d is never prime
 
-### [mo-372178](https://wiki.lefttosolve.com/api/task/mo-372178)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-372178
-
 ### [mo-372572](https://wiki.lefttosolve.com/api/task/mo-372572)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Bias of consecutive primes towards being incongruent mod 3
-
-### [mo-373717](https://wiki.lefttosolve.com/api/task/mo-373717)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rotation set vs existence of rotation number
 
 ### [mo-374788](https://wiki.lefttosolve.com/api/task/mo-374788)
 
@@ -1714,12 +1654,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-401621
 
-### [mo-401716](https://wiki.lefttosolve.com/api/task/mo-401716)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On weak Hahn-Banach smoothness
-
 ### [mo-401903](https://wiki.lefttosolve.com/api/task/mo-401903)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1737,12 +1671,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: An area-maximizing constant-width body inside a triangle
-
-### [mo-404972](https://wiki.lefttosolve.com/api/task/mo-404972)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Separable algebras over separably closed (strictly Henselian) local rings
 
 ### [mo-405524](https://wiki.lefttosolve.com/api/task/mo-405524)
 
@@ -1858,23 +1786,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Iterated metric ultrapowers
 
-### [mo-426602](https://wiki.lefttosolve.com/api/task/mo-426602)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Topological monoid structures on the closed interval [0,∞]
-
 ### [mo-427318](https://wiki.lefttosolve.com/api/task/mo-427318)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Detecting Product-Preserving Functors in the Grothendieck Construction (MO 427318)
-
-### [mo-427730](https://wiki.lefttosolve.com/api/task/mo-427730)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Left adjoint that preserves acyclic fibrations or weak equivalences
 
 ### [mo-428421](https://wiki.lefttosolve.com/api/task/mo-428421)
 
@@ -1972,18 +1888,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Exterior powers of the Cartan matrix and Dyck paths
 
-### [mo-446683](https://wiki.lefttosolve.com/api/task/mo-446683)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The first Hochschild homology of a path algebra vanishes exactly for acyclic digraphs
-
-### [mo-446963](https://wiki.lefttosolve.com/api/task/mo-446963)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The D-modules `A₁/(xᵐ, x∂+m)` are all isomorphic to `A₁/(x)`
-
 ### [mo-447083](https://wiki.lefttosolve.com/api/task/mo-447083)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2022,12 +1926,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 16 of 20 -->
 
-### [mo-452828](https://wiki.lefttosolve.com/api/task/mo-452828)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The differential normal cone ideal for `I = (x²)` in `ℂ[x]`
-
 ### [mo-452872](https://wiki.lefttosolve.com/api/task/mo-452872)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2051,12 +1949,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Mixed distributive laws for nonempty lists
-
-### [mo-455499](https://wiki.lefttosolve.com/api/task/mo-455499)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The principal sl2-orbit of a highest weight vector is an irreducible sl2-module
 
 ### [mo-455911](https://wiki.lefttosolve.com/api/task/mo-455911)
 
@@ -2190,12 +2082,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-474549
 
-### [mo-476259](https://wiki.lefttosolve.com/api/task/mo-476259)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A differential equation and recurrence related to P-partitions
-
 ### [mo-476650](https://wiki.lefttosolve.com/api/task/mo-476650)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2256,12 +2142,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Do there exist strictly contracting eikonal functions on R^n?
 
-### [mo-484620](https://wiki.lefttosolve.com/api/task/mo-484620)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Orders of the points above `±λⁿ` on a Legendre curve over `\bar F_p` (MathOverflow 484620)
-
 ### [mo-48509](https://wiki.lefttosolve.com/api/task/mo-48509)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2279,12 +2159,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Congruent polyomino tilings of a square of prime side
-
-### [mo-488197](https://wiki.lefttosolve.com/api/task/mo-488197)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Interchanging limits
 
 ### [mo-488814](https://wiki.lefttosolve.com/api/task/mo-488814)
 
@@ -2328,12 +2202,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Unit ball and Markov operator
 
-### [mo-492656](https://wiki.lefttosolve.com/api/task/mo-492656)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A kind of generalization of Doob Dynkin lemma for stochastic processes
-
 ### [mo-492729](https://wiki.lefttosolve.com/api/task/mo-492729)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2351,12 +2219,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Douglas' functional equals the Dirichlet energy of the Poisson extension
-
-### [mo-496436](https://wiki.lefttosolve.com/api/task/mo-496436)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Recurrence under $T$ but not $T^2$ along a sequence in minimal system
 
 ### [mo-496999](https://wiki.lefttosolve.com/api/task/mo-496999)
 
@@ -2405,12 +2267,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A sharp constant for holomorphic functions on the unit disk
-
-### [mo-506862](https://wiki.lefttosolve.com/api/task/mo-506862)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Failure of completed cylindrical measurability for three hulls
 
 ### [mo-507075](https://wiki.lefttosolve.com/api/task/mo-507075)
 
