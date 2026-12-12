@@ -1498,12 +1498,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A217606: every prime of the form 12k + 1 occurs in this prime-averaging sequence
 
-### [oeis-a219252](https://wiki.lefttosolve.com/api/task/oeis-a219252)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A219252: smallest prime `q` with `2n + 1 = p + 4q` for an odd prime `p`
-
 ### [oeis-a222296](https://wiki.lefttosolve.com/api/task/oeis-a222296)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1551,12 +1545,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A235923: least base k > 1 turning the n-th Ramanujan prime into a Ramanujan prime
-
-### [oeis-a236468](https://wiki.lefttosolve.com/api/task/oeis-a236468)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A236468: Number of ordered ways to write n = k + m with k > 0 and m > 0 such that p = phi(k) + phi(m)/2 - 1, p + 2 and prime(p) - 2 are all prime, where phi(.) is Euler's totient function.
 
 ### [oeis-a236673](https://wiki.lefttosolve.com/api/task/oeis-a236673)
 
@@ -1744,12 +1732,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A264946: 3 X n arrays with n copies of each of 0, 1, 2, no equal horizontal neighbors
 
-### [oeis-a265166](https://wiki.lefttosolve.com/api/task/oeis-a265166)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Coprime values of 2ⁿ − 1 and 5ⁿ − 1
-
 ### [oeis-a266528](https://wiki.lefttosolve.com/api/task/oeis-a266528)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1767,12 +1749,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A274318: main diagonal of the infinite Sudoku-type array A269526
-
-### [oeis-a275083](https://wiki.lefttosolve.com/api/task/oeis-a275083)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A275083: n ≡ 0, 1 (mod 4) not of the form x^3 + y^2 + z^2
 
 ### [oeis-a276495](https://wiki.lefttosolve.com/api/task/oeis-a276495)
 
@@ -1799,12 +1775,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Prime summands congruent to three modulo four (OEIS A279027)
-
-### [oeis-a282091](https://wiki.lefttosolve.com/api/task/oeis-a282091)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A282091: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x + y - z a cube of an integer, where x,y,z,w are nonnegative integers with x >= y <= z and x == y (mod 2).
 
 ### [oeis-a283225](https://wiki.lefttosolve.com/api/task/oeis-a283225)
 
@@ -1926,12 +1896,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A335225: Goldbach decompositions 2n = p + q with 0 ≤ q - p < n
 
-### [oeis-a338378](https://wiki.lefttosolve.com/api/task/oeis-a338378)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A338378: least new semiprime making the sum with the previous term a brilliant number
-
 ### [oeis-a341659](https://wiki.lefttosolve.com/api/task/oeis-a341659)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2015,12 +1979,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A350742: Sisyphus with squares
-
-### [oeis-a350856](https://wiki.lefttosolve.com/api/task/oeis-a350856)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A350856: Initial members of prime triples (p, p + 2, p + 14)
 
 ### [oeis-a352190](https://wiki.lefttosolve.com/api/task/oeis-a352190)
 
