@@ -936,12 +936,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Improved dimension subgroups
 
-### [mo-282058](https://wiki.lefttosolve.com/api/task/mo-282058)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-282058
-
 ### [mo-283336](https://wiki.lefttosolve.com/api/task/mo-283336)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -965,18 +959,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is every weakly Lindelöf Banach space a D-space?
-
-### [mo-289013](https://wiki.lefttosolve.com/api/task/mo-289013)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Discrete vs. finitely generated subgroups of the adèles
-
-### [mo-291283](https://wiki.lefttosolve.com/api/task/mo-291283)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Negative plurisubharmonic functions with finite value at the origin
 
 ### [mo-292721](https://wiki.lefttosolve.com/api/task/mo-292721)
 
@@ -1056,19 +1038,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Polychromatic number of the plane
 
-### [mo-310646](https://wiki.lefttosolve.com/api/task/mo-310646)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Eight equal-area pieces from four concurrent lines
-
 <!-- Page 14 of 20 -->
-
-### [mo-311350](https://wiki.lefttosolve.com/api/task/mo-311350)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-311350
 
 ### [mo-311551](https://wiki.lefttosolve.com/api/task/mo-311551)
 
@@ -1214,12 +1184,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-343091
 
-### [mo-343381](https://wiki.lefttosolve.com/api/task/mo-343381)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Drinfeld double algebra of a finite group: Wedderburn decomposition and number of simples
-
 ### [mo-343638](https://wiki.lefttosolve.com/api/task/mo-343638)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1249,12 +1213,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Conjectures for primes p ≡ 1 (mod 3)
-
-### [mo-354598](https://wiki.lefttosolve.com/api/task/mo-354598)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cubic extensions of number fields and their local nature
 
 ### [mo-355954](https://wiki.lefttosolve.com/api/task/mo-355954)
 
@@ -1286,12 +1244,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-360068
 
-### [mo-361587](https://wiki.lefttosolve.com/api/task/mo-361587)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Least Euclidean dimension for snowflaked distances on the line
-
 ### [mo-361899](https://wiki.lefttosolve.com/api/task/mo-361899)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1321,12 +1273,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is End - {0} = Aut for derivation Lie algebra?
-
-### [mo-366816](https://wiki.lefttosolve.com/api/task/mo-366816)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Large-frequency asymptotics of the Fourier transform of exp(−x⁴)
 
 ### [mo-368169](https://wiki.lefttosolve.com/api/task/mo-368169)
 
@@ -1462,23 +1408,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Zariski density for certain subsemigroups
 
-### [mo-393373](https://wiki.lefttosolve.com/api/task/mo-393373)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the set of approximating sequences for irrationals dominating?
-
 ### [mo-394010](https://wiki.lefttosolve.com/api/task/mo-394010)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The homogenized Mehta integral
-
-### [mo-394051](https://wiki.lefttosolve.com/api/task/mo-394051)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Limits of presheaf categories along restriction functors
 
 ### [mo-39474](https://wiki.lefttosolve.com/api/task/mo-39474)
 
@@ -1545,12 +1479,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Does a constant-volume continuous deformation imply the existence of a volume-preserving
-
-### [mo-413331](https://wiki.lefttosolve.com/api/task/mo-413331)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: States on a unital C*-algebra whose kernel contains a given subspace
 
 ### [mo-413633](https://wiki.lefttosolve.com/api/task/mo-413633)
 
@@ -1683,12 +1611,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Real elements of orders pq, qr, rp and an element of order pqr
-
-### [mo-440715](https://wiki.lefttosolve.com/api/task/mo-440715)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integral identity for critical points of the Ginzburg–Landau functional
 
 ### [mo-441947](https://wiki.lefttosolve.com/api/task/mo-441947)
 
@@ -1932,12 +1854,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Do there exist strictly contracting eikonal functions on R^n?
 
-### [mo-48509](https://wiki.lefttosolve.com/api/task/mo-48509)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Surjective trace iff every closed point has a tamely ramified point above it
-
 ### [mo-487157](https://wiki.lefttosolve.com/api/task/mo-487157)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2063,12 +1979,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Subfields of `ℂ` isomorphic to `ℝ` that have the Baire property
-
-### [mo-511453](https://wiki.lefttosolve.com/api/task/mo-511453)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Convergent Lamperti drift-implicit scheme for correlated Wright–Fisher (Jacobi) diffusions
 
 ### [mo-511982](https://wiki.lefttosolve.com/api/task/mo-511982)
 
