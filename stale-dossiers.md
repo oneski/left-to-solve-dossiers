@@ -912,12 +912,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-271128
 
-### [mo-273746](https://wiki.lefttosolve.com/api/task/mo-273746)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Exponential contraction of the projection onto a horosphere fails in Gromov hyperbolic spaces
-
 ### [mo-275215](https://wiki.lefttosolve.com/api/task/mo-275215)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -942,12 +936,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Improved dimension subgroups
 
-### [mo-279930](https://wiki.lefttosolve.com/api/task/mo-279930)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Existence of an invariant distribution on a punctured p-adic space
-
 ### [mo-282058](https://wiki.lefttosolve.com/api/task/mo-282058)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -965,12 +953,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A proposed characterization of Cauchy filters
-
-### [mo-286098](https://wiki.lefttosolve.com/api/task/mo-286098)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Max-plus representations of continuous piecewise linear functions whose complex is a line arrangement
 
 ### [mo-287147](https://wiki.lefttosolve.com/api/task/mo-287147)
 
@@ -1007,12 +989,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Simulate coin tossing by die tossing
-
-### [mo-293120](https://wiki.lefttosolve.com/api/task/mo-293120)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Recovering spectra after extension of fields
 
 ### [mo-294934](https://wiki.lefttosolve.com/api/task/mo-294934)
 
@@ -1136,12 +1112,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Maximal symmetry of affine connections: affine vector fields
 
-### [mo-317311](https://wiki.lefttosolve.com/api/task/mo-317311)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Show the spectral radius of a matrix is smaller than 1
-
 ### [mo-319036](https://wiki.lefttosolve.com/api/task/mo-319036)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1171,18 +1141,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-324939
-
-### [mo-326000](https://wiki.lefttosolve.com/api/task/mo-326000)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bounding the $L^2$ norm of a polynomial from below
-
-### [mo-326228](https://wiki.lefttosolve.com/api/task/mo-326228)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Gram–Schmidt map from GL(n,ℝ) to O(n) is not a Riemannian submersion
 
 ### [mo-326343](https://wiki.lefttosolve.com/api/task/mo-326343)
 
@@ -1279,12 +1237,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The trace of Fisher information as averaged local KL curvature
-
-### [mo-346445](https://wiki.lefttosolve.com/api/task/mo-346445)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Dirichlet eigenfunction expansion of 1/|x| in the unit ball of R^3
 
 ### [mo-348209](https://wiki.lefttosolve.com/api/task/mo-348209)
 
@@ -1492,12 +1444,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Universality in the class of separable Banach algebras
 
-### [mo-390834](https://wiki.lefttosolve.com/api/task/mo-390834)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The archimedean factor of a maximal compact subgroup of a unitary group
-
 ### [mo-391091](https://wiki.lefttosolve.com/api/task/mo-391091)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1557,12 +1503,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-401621
-
-### [mo-401903](https://wiki.lefttosolve.com/api/task/mo-401903)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there a fusion subcategory in sphericalization tensor equivalent to the original one?
 
 ### [mo-402360](https://wiki.lefttosolve.com/api/task/mo-402360)
 
@@ -1720,12 +1660,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Monge–Ampère equation with polynomials
 
-### [mo-434760](https://wiki.lefttosolve.com/api/task/mo-434760)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: (Non-)algebraic groups: regularity of multiplication does not imply regularity of Inversion?
-
 ### [mo-434950](https://wiki.lefttosolve.com/api/task/mo-434950)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1761,12 +1695,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Triangles inscribed in a lobe of a real-rooted polynomial
-
-### [mo-442760](https://wiki.lefttosolve.com/api/task/mo-442760)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The residue field of the ring of integers of Cₚ
 
 ### [mo-443338](https://wiki.lefttosolve.com/api/task/mo-443338)
 
@@ -1854,12 +1782,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is the global solution to this ODE bounded?
 
-### [mo-459972](https://wiki.lefttosolve.com/api/task/mo-459972)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Invariant factors and commuting matrices over a discrete valuation ring
-
 ### [mo-461054](https://wiki.lefttosolve.com/api/task/mo-461054)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1889,12 +1811,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The proposed converse of the Lions–Magenes lemma fails
-
-### [mo-463008](https://wiki.lefttosolve.com/api/task/mo-463008)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are there infinitely many simple integral fusion rings of rank 4?
 
 ### [mo-463222](https://wiki.lefttosolve.com/api/task/mo-463222)
 
@@ -2070,12 +1986,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Unit ball and Markov operator
 
-### [mo-492729](https://wiki.lefttosolve.com/api/task/mo-492729)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maps with differential in a subgroup of GL_n: the rank-one flexibility criterion
-
 ### [mo-495142](https://wiki.lefttosolve.com/api/task/mo-495142)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2148,12 +2058,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Integer solution to (3x-1)y^2 + x z^2 = x^3-2
 
-### [mo-510247](https://wiki.lefttosolve.com/api/task/mo-510247)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Continuous cohomology of a profinite group with rational coefficients vanishes
-
 ### [mo-51085](https://wiki.lefttosolve.com/api/task/mo-51085)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2222,12 +2126,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 17 of 20 -->
 
-### [mo-63626](https://wiki.lefttosolve.com/api/task/mo-63626)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sticking subgroups in different directions - symmetric group
-
 ### [mo-64231](https://wiki.lefttosolve.com/api/task/mo-64231)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2270,12 +2168,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Permutations, stopping times, Bessel functions, hook formula and Robinson-Schensted
 
-### [mo-84224](https://wiki.lefttosolve.com/api/task/mo-84224)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Triple transversal pullback of smooth maps is an embedded submanifold
-
 ### [mo-86237](https://wiki.lefttosolve.com/api/task/mo-86237)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2299,12 +2191,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is `S^i(S^m(V_m))` cyclically generated by `v_0^i` under `GL(V_m)`?
-
-### [mo-99815](https://wiki.lefttosolve.com/api/task/mo-99815)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Closures of left and right invertible elements in a Banach algebra
 
 ### [mse-1065941](https://wiki.lefttosolve.com/api/task/mse-1065941)
 
