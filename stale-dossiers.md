@@ -912,12 +912,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Zero-one pairings between sets of vectors
 
-### [mo-46444](https://wiki.lefttosolve.com/api/task/mo-46444)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: No `n > 1` has exactly `n` groups of order `n`
-
 ### [mo-474549](https://wiki.lefttosolve.com/api/task/mo-474549)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1172,18 +1166,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A075594: alternating composite/prime greedy sequence
 
-### [oeis-a078719](https://wiki.lefttosolve.com/api/task/oeis-a078719)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A078719: number of odd terms in the Collatz trajectory of n
-
-### [oeis-a079321](https://wiki.lefttosolve.com/api/task/oeis-a079321)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A079321: Composite numbers of the form 1^1 * 2^2 * 3^3 * 4^4 * ... * n^n + 1.
-
 ### [oeis-a083876](https://wiki.lefttosolve.com/api/task/oeis-a083876)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1249,12 +1231,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A108957: Values of n such that n - 2^k is deficient for all 1 <= 2^k < n.
-
-### [oeis-a110076](https://wiki.lefttosolve.com/api/task/oeis-a110076)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A110076: largest inverse image of `10 ^ n` under the divisor-sum function
 
 ### [oeis-a110077](https://wiki.lefttosolve.com/api/task/oeis-a110077)
 
@@ -1522,12 +1498,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A232269: 2n + 1 = x + y with x^3 + y^2 and x^2 + y^2 both prime
 
-### [oeis-a233417](https://wiki.lefttosolve.com/api/task/oeis-a233417)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A233417: q(k)·q(n−k) ± 1 prime, with q the strict partition function
-
 ### [oeis-a234337](https://wiki.lefttosolve.com/api/task/oeis-a234337)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1539,12 +1509,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A234569: Primes p with P(p-1) also prime, where P(.) is the partition function (A000041).
-
-### [oeis-a235923](https://wiki.lefttosolve.com/api/task/oeis-a235923)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A235923: least base k > 1 turning the n-th Ramanujan prime into a Ramanujan prime
 
 ### [oeis-a236673](https://wiki.lefttosolve.com/api/task/oeis-a236673)
 
@@ -1896,12 +1860,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A335225: Goldbach decompositions 2n = p + q with 0 ≤ q - p < n
 
-### [oeis-a341659](https://wiki.lefttosolve.com/api/task/oeis-a341659)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Primes whose cube minus one has eight positive divisors
-
 ### [oeis-a342067](https://wiki.lefttosolve.com/api/task/oeis-a342067)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2083,12 +2041,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A380609: primes one step away from the cycle of p -> gpf(2p+1)
-
-### [oeis-a382091](https://wiki.lefttosolve.com/api/task/oeis-a382091)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A382091: an EKG-like sequence with a prime race constraint
 
 ### [oeis-a383941](https://wiki.lefttosolve.com/api/task/oeis-a383941)
 
