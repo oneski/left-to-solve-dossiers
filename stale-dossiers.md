@@ -580,12 +580,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Unbounded orbits of the "strange arithmetic derivative"
 
-### [mo-155531](https://wiki.lefttosolve.com/api/task/mo-155531)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Homomesy of alignments in perfect matchings
-
 ### [mo-171428](https://wiki.lefttosolve.com/api/task/mo-171428)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -713,18 +707,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Comparing two simplicial resolution in a model category
-
-### [mo-306413](https://wiki.lefttosolve.com/api/task/mo-306413)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Uncountably many square classes of rational conic bundles
-
-### [mo-308087](https://wiki.lefttosolve.com/api/task/mo-308087)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Polychromatic number of the plane
 
 <!-- Page 14 of 20 -->
 
@@ -940,12 +922,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Triangles inscribed in a lobe of a real-rooted polynomial
 
-### [mo-448408](https://wiki.lefttosolve.com/api/task/mo-448408)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are these continued fractions of integrals known?
-
 ### [mo-450483](https://wiki.lefttosolve.com/api/task/mo-450483)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -989,12 +965,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On generators of the multiplicative semigroup {r in Q: r>1}
-
-### [mo-477462](https://wiki.lefttosolve.com/api/task/mo-477462)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Continuous maps between Peano continua
 
 ### [mo-479788](https://wiki.lefttosolve.com/api/task/mo-479788)
 
@@ -1106,23 +1076,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 17 of 20 -->
 
-### [mo-78486](https://wiki.lefttosolve.com/api/task/mo-78486)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Largest subset of the sphere without orthogonal pairs (Witsenhausen's problem)
-
 ### [mo-91350](https://wiki.lefttosolve.com/api/task/mo-91350)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Primality criteria for specific class of Wagstaff numbers ?
-
-### [mo-93008](https://wiki.lefttosolve.com/api/task/mo-93008)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Area of the triple intersection of convex sets with prescribed pairwise intersections
 
 ### [mse-1065941](https://wiki.lefttosolve.com/api/task/mse-1065941)
 
@@ -2264,12 +2222,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: oeis-a374486
 
-### [oeis-a380333](https://wiki.lefttosolve.com/api/task/oeis-a380333)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A380333: Where prime race 8m+3 vs. 8m+7 is tied.
-
 ### [oeis-a380609](https://wiki.lefttosolve.com/api/task/oeis-a380609)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2287,12 +2239,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A383941: smallest unused number coprime to the previous term and to the sum so far
-
-### [oeis-a386893](https://wiki.lefttosolve.com/api/task/oeis-a386893)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A386893: Farey fractions that are not similarly ordered
 
 ### [oeis-a387045](https://wiki.lefttosolve.com/api/task/oeis-a387045)
 
@@ -2335,12 +2281,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A393031: Numbers that can be written in exactly four ways as s_1^x_1 + ... + s_t^x_t, with 0 < s_1 < ... < s_t and x_1 > ... > x_t > 1 for some t > 0, with the restriction that if s_1 = 1 then x_1 is the least possible.
-
-### [oeis-a397153](https://wiki.lefttosolve.com/api/task/oeis-a397153)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A397153: maximum length of a snake polyomino in a 12 X n rectangle
 
 ### [oeis-a401001](https://wiki.lefttosolve.com/api/task/oeis-a401001)
 
@@ -2449,18 +2389,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-do-siegel-zeros-exist
-
-### [wp-farrell-jones-conjecture-on-whether-certain-assembly-maps-are-isomorphisms](https://wiki.lefttosolve.com/api/task/wp-farrell-jones-conjecture-on-whether-certain-assembly-maps-are-isomorphisms)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Farrell–Jones conjecture: the assembly maps are isomorphisms
-
-### [wp-lebesgue-s-universal-covering-problem](https://wiki.lefttosolve.com/api/task/wp-lebesgue-s-universal-covering-problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lebesgue’s universal covering problem
 
 ### [wp-proof-theoretic-ordinal](https://wiki.lefttosolve.com/api/task/wp-proof-theoretic-ordinal)
 
