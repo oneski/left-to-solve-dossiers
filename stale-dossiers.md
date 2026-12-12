@@ -530,12 +530,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Comparing the measure of a semialgebraic projection with a rational
 
-### [mo-10125](https://wiki.lefttosolve.com/api/task/mo-10125)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ring-valued points of locally ringed spaces
-
 ### [mo-103950](https://wiki.lefttosolve.com/api/task/mo-103950)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -553,12 +547,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-108507
-
-### [mo-112626](https://wiki.lefttosolve.com/api/task/mo-112626)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-112626
 
 ### [mo-114079](https://wiki.lefttosolve.com/api/task/mo-114079)
 
@@ -598,12 +586,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-121961
 
-### [mo-123661](https://wiki.lefttosolve.com/api/task/mo-123661)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-123661
-
 ### [mo-123918](https://wiki.lefttosolve.com/api/task/mo-123918)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -633,12 +615,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-126899
-
-### [mo-126994](https://wiki.lefttosolve.com/api/task/mo-126994)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Beck–Chevalley for measures?
 
 ### [mo-127151](https://wiki.lefttosolve.com/api/task/mo-127151)
 
@@ -730,12 +706,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: On infinitesimal deformation of projective varieties
 
-### [mo-146719](https://wiki.lefttosolve.com/api/task/mo-146719)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sheaf Ext/Hom of quasi-coherent sheaves on an affine scheme versus Ext/Hom of modules
-
 ### [mo-149560](https://wiki.lefttosolve.com/api/task/mo-149560)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -808,12 +778,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Decidability of a structured system of integer constraints
 
-### [mo-156594](https://wiki.lefttosolve.com/api/task/mo-156594)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A one-parameter family of lines on the Fermat quintic threefold
-
 ### [mo-157894](https://wiki.lefttosolve.com/api/task/mo-157894)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -844,12 +808,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 163011: Homology of the Fixed Points of the Singular Complex of a G-Space
 
-### [mo-16533](https://wiki.lefttosolve.com/api/task/mo-16533)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Slicing the fibres of a meromorphic function with the zero set of a section of an ample line bundle
-
 ### [mo-165582](https://wiki.lefttosolve.com/api/task/mo-165582)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -861,12 +819,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Infinite divisibility of generalized Gaussian distributions
-
-### [mo-168204](https://wiki.lefttosolve.com/api/task/mo-168204)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Euclid's theorem: there are infinitely many primes
 
 ### [mo-171428](https://wiki.lefttosolve.com/api/task/mo-171428)
 
@@ -916,12 +868,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Cesàro summation of a Dirichlet series associated with ζ(s)
 
-### [mo-184205](https://wiki.lefttosolve.com/api/task/mo-184205)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The tension field is not exactly a normalized spherical average of `exp⁻¹`
-
 ### [mo-186582](https://wiki.lefttosolve.com/api/task/mo-186582)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -945,12 +891,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-191665
-
-### [mo-191677](https://wiki.lefttosolve.com/api/task/mo-191677)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A retraction of Yoneda that is not a left adjoint
 
 ### [mo-195094](https://wiki.lefttosolve.com/api/task/mo-195094)
 
@@ -1072,29 +1012,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A common partial sum of the positive integers, primes, and nonprimes
 
-### [mo-215359](https://wiki.lefttosolve.com/api/task/mo-215359)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The ratio φ(m)/m at a prime
-
 ### [mo-216314](https://wiki.lefttosolve.com/api/task/mo-216314)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Does the $D$-property have universal objects?
-
-### [mo-217654](https://wiki.lefttosolve.com/api/task/mo-217654)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Primes with prescribed digits in two bases
-
-### [mo-218543](https://wiki.lefttosolve.com/api/task/mo-218543)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Above/below directed graph on cells of a planar line arrangement
 
 ### [mo-219643](https://wiki.lefttosolve.com/api/task/mo-219643)
 
@@ -1143,12 +1065,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Nonclosed range for a polynomial differential operator on Schwartz space
-
-### [mo-222829](https://wiki.lefttosolve.com/api/task/mo-222829)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Uniform convergence of the best L_1 approximations by polynomials
 
 ### [mo-223745](https://wiki.lefttosolve.com/api/task/mo-223745)
 
@@ -1236,12 +1152,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Holonomy group of a dense, open submanifold
 
-### [mo-243357](https://wiki.lefttosolve.com/api/task/mo-243357)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When two non-equivalent binary forms primitively represent the same infinite subset
-
 ### [mo-243757](https://wiki.lefttosolve.com/api/task/mo-243757)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1266,41 +1176,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 252688: partitions into odd parts vs hooks and symplectic contents
 
-### [mo-253468](https://wiki.lefttosolve.com/api/task/mo-253468)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Stochastic subgradient descent almost sure convergence
-
 ### [mo-253561](https://wiki.lefttosolve.com/api/task/mo-253561)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: When is the limit computable in the sense of computable analysis?
 
-### [mo-253665](https://wiki.lefttosolve.com/api/task/mo-253665)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Property of Lie Algebroid Morphism?
-
-### [mo-253990](https://wiki.lefttosolve.com/api/task/mo-253990)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Boundedness of a linear operator between generalized Orlicz spaces
-
 ### [mo-254598](https://wiki.lefttosolve.com/api/task/mo-254598)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Converting an n-Connected Space into an n-Reduced Simplicial Set
-
-### [mo-254708](https://wiki.lefttosolve.com/api/task/mo-254708)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Amalgamation of a sequence of closed immersions of schemes: the affine case
 
 ### [mo-254858](https://wiki.lefttosolve.com/api/task/mo-254858)
 
@@ -1332,24 +1218,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Topological degree mod 2 and polynomial degree
 
-### [mo-259335](https://wiki.lefttosolve.com/api/task/mo-259335)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A smooth conic in characteristic 2 all of whose tangent lines pass through one point
-
-### [mo-260467](https://wiki.lefttosolve.com/api/task/mo-260467)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Clearing the parameter denominators in Bernstein's equation
-
-### [mo-261723](https://wiki.lefttosolve.com/api/task/mo-261723)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Lie derivative of a mixed (1,1) tensor as a limit of pullbacks
-
 ### [mo-262174](https://wiki.lefttosolve.com/api/task/mo-262174)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1379,18 +1247,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Trace norm of a multiplier composed with a trace class operator
-
-### [mo-266734](https://wiki.lefttosolve.com/api/task/mo-266734)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The sum of linear partial differential operators of equal strength
-
-### [mo-267030](https://wiki.lefttosolve.com/api/task/mo-267030)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Error term in the Euclidean Weyl law
 
 ### [mo-267196](https://wiki.lefttosolve.com/api/task/mo-267196)
 
@@ -1433,12 +1289,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-271128
-
-### [mo-271260](https://wiki.lefttosolve.com/api/task/mo-271260)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Contracted product of torsors
 
 ### [mo-271706](https://wiki.lefttosolve.com/api/task/mo-271706)
 
