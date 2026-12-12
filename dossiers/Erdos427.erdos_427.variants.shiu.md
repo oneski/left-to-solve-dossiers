@@ -1,28 +1,23 @@
-# Shiu’s theorem on strings of congruent primes
+## Summary
 
-**Left to Solve ID** `Erdos427.erdos_427.variants.shiu`
+[`Erdos427.erdos_427.variants.shiu`](https://wiki.lefttosolve.com/api/problem/Erdos427.erdos_427.variants.shiu) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/427.lean#L64) [#940384]
 
-For every `k ≥ 1` and residue class `a mod q` with `(a,q)=1`, Shiu’s theorem says infinitely many runs of `k` consecutive primes lie in that same residue class. The formal statement is the named proposition `ShiuTheorem` in the catalog. · [Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos427.erdos_427.variants.shiu) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos427.erdos_427.variants.shiu)
+Find arbitrarily late blocks of k consecutive primes all in the prescribed reduced residue class. [#940384]
 
-## Reduction and accepted work
+## Reduction tree
 
-The theorem is attributed to Shiu, [“Strings of congruent primes”](https://doi.org/10.1112/S0024610799007863), *J. London Math. Soc.* (2) (2000), 359–373. The indexed [R2 route](https://github.com/lefttosolve2/open-math-agents/blob/115de00ca9634f7d5a5fbbc5855cd5086b5acb6c/reductions/Erdos427.erdos_427.variants.shiu.R2.lean#L425-L436) reduces the target to two inputs; its `R2.H1` branch is further reduced by [R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/115de00ca9634f7d5a5fbbc5855cd5086b5acb6c/reductions/Erdos427.erdos_427.variants.shiu.R2.H1.R1.lean#L163-L177). The subsequent reduction [R2.H1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/115de00ca9634f7d5a5fbbc5855cd5086b5acb6c/reductions/Erdos427.erdos_427.variants.shiu.R2.H1.R1.H2.R1.lean#L104-L592) has a proved composition theorem and one open input; its sibling input is discharged in the indexed proof tree. The wiki also indexes a separate R1 route. These are implications conditional on the named hypotheses, not a completed proof of Shiu’s theorem.
+[`Erdos427.erdos_427.variants.shiu.R1`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/Erdos427.erdos_427.variants.shiu.R1.lean#L22) needs [H1 accepted](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/proofs/Erdos427.erdos_427.variants.shiu.R1.H1.lean), [H2 accepted](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/proofs/Erdos427.erdos_427.variants.shiu.R1.H2.lean). [#940384]
 
-## Remaining Lean goal
+## Open hypotheses
 
-The single open declaration is `Erdos427.erdos_427.variants.shiu.R2.H1.R1.H2.R1.H1` · [declaration 934147](https://wiki.lefttosolve.com/api/decl/934147). It asks for constants `c>0` and, for each `D>0`, `C>0` such that every primitive nonprincipal Dirichlet character modulo `q ≤ (log x)^D` satisfies
+The selected route has 2 direct premise proofs and no exposed leaf. The frontier still marks the root unsettled. Verify closure from the deepest reductions upward before attempting a new proof. [#940384]
 
-```lean
-‖∑ n ∈ range (⌊x⌋₊ + 1), χ (n : ZMod q) * (Λ n : ℂ)‖
-  ≤ C * x * exp (-c * sqrt (log x))
-```
+## Useful lemmas
 
-for all `x ≥ 4`. This is a Siegel–Walfisz type prime-weighted character-sum estimate with logarithmic conductor. The same indexed open type also appears under the separate `Erdos6.erdos_6.variants.decreasing` task (declaration 937906); it is an exact reuse match at the hypothesis level, but neither occurrence is proved.
+Combine the interval estimate for good indices with the run-counting bound. Vary the lower endpoint beyond an arbitrary finite set of starts. [#940384]
 
-## Proof lead
+## Attempts and obstacles
 
-Formalize the classical zero-free-region estimate for primitive nonprincipal Dirichlet `L`-functions with `q` bounded by a fixed power of `log x`, then apply the explicit formula to `Λ`. Track that the constants may depend on `D` while the decay constant `c` is uniform in `D`, as the quantifiers require. This is the mathematical input used by the Shiu argument; no Lean adaptation or `oma.sh check` was performed.
+A single block establishes existence but the conclusion requires infinitely many starting indices. [#940384]
 
-## Verification
-
-Checked 2026-12-08 against wiki index commit `115de00ca9634f7d5a5fbbc5855cd5086b5acb6c` (built 18:13:45Z; pinned FormalConjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`). The live missing list marked this ID missing and unclaimed; its dossier endpoint returned 404. No exact local dossier or submission row exists. The pinned source records identify root `reductions/Erdos427.erdos_427.variants.shiu.R2.lean` and open-leaf file `reductions/Erdos427.erdos_427.variants.shiu.R2.H1.R1.H2.R1.lean`; the declaration link above gives the exact goal lines. The identical open declaration under Erdos6 was checked to avoid treating it as independent proof work. No computation or Lean compilation was performed.
+**Verification** — 2026-12-12. Wiki index `8df6f28cd623aca72b421b19bb423a7ec48b3e2e`. Checked main `17eb7c7b9c1d9d06639a175676aaad3653a6e905` for `proofs/Erdos427.erdos_427.variants.shiu.lean`. All absent. The pending query returned no additional matching paths outside main. Failure history was unavailable (401 endpoint skipped). The suggested steps are unverified. No Lean build was run. [#940384]
