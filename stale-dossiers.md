@@ -784,12 +784,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Zariski density for certain subsemigroups
 
-### [mo-395035](https://wiki.lefttosolve.com/api/task/mo-395035)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is almost every number the sum of two numbers with small radicals?
-
 ### [mo-401621](https://wiki.lefttosolve.com/api/task/mo-401621)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1010,29 +1004,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A046040: Numbers that are the sum of 6 but no fewer positive cubes
 
-### [oeis-a046232](https://wiki.lefttosolve.com/api/task/oeis-a046232)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A046232: cubes which are palindromes in base 4
-
-### [oeis-a055171](https://wiki.lefttosolve.com/api/task/oeis-a055171)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A055171: Cumulative counting sequence: method B (noun,adjective)-pairs with first term 1.
-
 ### [oeis-a057171](https://wiki.lefttosolve.com/api/task/oeis-a057171)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A057171 — conjectured limiting regression slope for base −5
-
-### [oeis-a059928](https://wiki.lefttosolve.com/api/task/oeis-a059928)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A059928: periodic points of the toral automorphism of Lehmer's polynomial
 
 ### [oeis-a062518](https://wiki.lefttosolve.com/api/task/oeis-a062518)
 
@@ -1252,12 +1228,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A211200: indices of records in A207709 are noncomposite
 
-### [oeis-a213187](https://wiki.lefttosolve.com/api/task/oeis-a213187)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A213187: a Goldbach-type map whose iterates reach 4
-
 ### [oeis-a214882](https://wiki.lefttosolve.com/api/task/oeis-a214882)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1305,12 +1275,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A234569: Primes p with P(p-1) also prime, where P(.) is the partition function (A000041).
-
-### [oeis-a236673](https://wiki.lefttosolve.com/api/task/oeis-a236673)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A236673: exponents of powers of 3 that contain all ten decimal digits
 
 ### [oeis-a237253](https://wiki.lefttosolve.com/api/task/oeis-a237253)
 
@@ -1455,12 +1419,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A276495: the smallest de Polignac number n with n + 2^k always composite
-
-### [oeis-a276522](https://wiki.lefttosolve.com/api/task/oeis-a276522)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A276522: zero terms of A276520
 
 <!-- Page 19 of 20 -->
 
@@ -1693,12 +1651,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ratios of sums of m consecutive primes (conjecture accompanying OEIS A390352)
-
-### [oeis-a392479](https://wiki.lefttosolve.com/api/task/oeis-a392479)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A392479: Pairs of prime numbers (p,q), p minimal, such that prime(n) = p^3 - 2*q, or (0,0) if no such pair exists.
 
 ### [OeisA212496.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA212496.conjecture_4)
 
