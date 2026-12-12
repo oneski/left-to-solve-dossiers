@@ -508,12 +508,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 12 of 20 -->
 
-### [mo-121961](https://wiki.lefttosolve.com/api/task/mo-121961)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-121961
-
 ### [mo-123918](https://wiki.lefttosolve.com/api/task/mo-123918)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -659,12 +653,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A proposed characterization of Cauchy filters
-
-### [mo-303516](https://wiki.lefttosolve.com/api/task/mo-303516)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: `φ(m)φ(n) ≡ 0 (mod m + n)`
 
 ### [mo-303854](https://wiki.lefttosolve.com/api/task/mo-303854)
 
@@ -992,12 +980,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 17 of 20 -->
 
-### [mo-91350](https://wiki.lefttosolve.com/api/task/mo-91350)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Primality criteria for specific class of Wagstaff numbers ?
-
 ### [mse-1065941](https://wiki.lefttosolve.com/api/task/mse-1065941)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1100,12 +1082,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A087582: Primes such that successive differences are distinct palindromes
 
-### [oeis-a095223](https://wiki.lefttosolve.com/api/task/oeis-a095223)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A095223: a(n) is the least Fibonacci number such that a(n) - a(n-1) is prime; a(0)=1.
-
 ### [oeis-a096537](https://wiki.lefttosolve.com/api/task/oeis-a096537)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1117,12 +1093,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A108897: `k` such that `60k^2 + 30k - 30 ± 1` is a twin prime pair.
-
-### [oeis-a108957](https://wiki.lefttosolve.com/api/task/oeis-a108957)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A108957: Values of n such that n - 2^k is deficient for all 1 <= 2^k < n.
 
 ### [oeis-a110077](https://wiki.lefttosolve.com/api/task/oeis-a110077)
 
@@ -1189,12 +1159,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A131389: The d-sequence of Kimberling's Rule 1 with a(1) = 1, d(1) = 0
-
-### [oeis-a137582](https://wiki.lefttosolve.com/api/task/oeis-a137582)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A137582: Numbers having no inner zeros in decimal representation of their factorial.
 
 ### [oeis-a137938](https://wiki.lefttosolve.com/api/task/oeis-a137938)
 
@@ -1680,12 +1644,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A356976: Least positive integer m such that the numbers k^3 + 3*k (k = 1..n) are pairwise distinct modulo m.
 
-### [oeis-a358074](https://wiki.lefttosolve.com/api/task/oeis-a358074)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A358074: a(n) is the number of distinct ways n can be written as the sum of a perfect square and factorial.
-
 ### [oeis-a359337](https://wiki.lefttosolve.com/api/task/oeis-a359337)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1697,12 +1655,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A359736: digits of a(n) and of dist(a(n), squares) form the same string
-
-### [oeis-a362434](https://wiki.lefttosolve.com/api/task/oeis-a362434)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A362434: numbers that are Fibonacci(i) + j^2 in exactly 4 ways
 
 ### [oeis-a364615](https://wiki.lefttosolve.com/api/task/oeis-a364615)
 
@@ -1747,12 +1699,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A392479: Pairs of prime numbers (p,q), p minimal, such that prime(n) = p^3 - 2*q, or (0,0) if no such pair exists.
-
-### [oeis-a393031](https://wiki.lefttosolve.com/api/task/oeis-a393031)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A393031: Numbers that can be written in exactly four ways as s_1^x_1 + ... + s_t^x_t, with 0 < s_1 < ... < s_t and x_1 > ... > x_t > 1 for some t > 0, with the restriction that if s_1 = 1 then x_1 is the least possible.
 
 ### [OeisA212496.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA212496.conjecture_4)
 
