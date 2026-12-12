@@ -764,12 +764,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-342027
 
-### [mo-343847](https://wiki.lefttosolve.com/api/task/mo-343847)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Two conjectural congruences for Franel numbers
-
 ### [mo-348741](https://wiki.lefttosolve.com/api/task/mo-348741)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1406,23 +1400,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A164901: no two consecutive primes are missing (except 3, 5)
 
-### [oeis-a165545](https://wiki.lefttosolve.com/api/task/oeis-a165545)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A165545: the g.f. of permutations avoiding 2341 and 3421 is not D-finite
-
 ### [oeis-a168147](https://wiki.lefttosolve.com/api/task/oeis-a168147)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A168147: primes of the form 10*n^3 + 1
-
-### [oeis-a178790](https://wiki.lefttosolve.com/api/task/oeis-a178790)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A178790: The arithmetic mean of (2*k+1)*A_k (k=0,...,n-1), where A_0,A_1,... are Apery numbers given by A005259.
 
 ### [oeis-a181123](https://wiki.lefttosolve.com/api/task/oeis-a181123)
 
@@ -1558,12 +1540,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A222296: Fibonacci numbers with exactly n 1's in binary
 
-### [oeis-a223735](https://wiki.lefttosolve.com/api/task/oeis-a223735)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A223735: Positive numbers that are not a primitive sum of three nonzero squares
-
 ### [oeis-a224908](https://wiki.lefttosolve.com/api/task/oeis-a224908)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1575,12 +1551,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A227456: Number of permutations i_0, i_1, ..., i_n of 0, 1, ..., n with i_0 = 0 and i_n = 1 such that all the n+1 numbers i_0^2+i_1, i_1^2+i_2, ..., i_{n-1}^2+i_n, i_n^2+i_0 are of the form (p+1)/4 with p a prime congruent to 3 modulo 4.
-
-### [oeis-a227597](https://wiki.lefttosolve.com/api/task/oeis-a227597)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A227597: Sorted lattice paths from {n}^6 to {0}^6
 
 ### [oeis-a232269](https://wiki.lefttosolve.com/api/task/oeis-a232269)
 
