@@ -574,12 +574,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Amenable groups with cyclic centralizers
 
-### [mo-137323](https://wiki.lefttosolve.com/api/task/mo-137323)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-137323
-
 ### [mo-139274](https://wiki.lefttosolve.com/api/task/mo-139274)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -846,12 +840,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 252688: partitions into odd parts vs hooks and symplectic contents
 
-### [mo-254858](https://wiki.lefttosolve.com/api/task/mo-254858)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dense collapse embeddings into projection posets of non-type-I factors
-
 ### [mo-256318](https://wiki.lefttosolve.com/api/task/mo-256318)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -924,35 +912,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Derived invariance of the dg algebra induced by a dg module map `M → A`
 
-### [mo-297150](https://wiki.lefttosolve.com/api/task/mo-297150)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Action-preserving isotopies of simple closed curves in ℝ⁴
-
 ### [mo-297505](https://wiki.lefttosolve.com/api/task/mo-297505)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The Szemerédi–Trotter theorem
 
-### [mo-298268](https://wiki.lefttosolve.com/api/task/mo-298268)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: General hypersurfaces containing a general member of HilbP^n
-
 ### [mo-29962](https://wiki.lefttosolve.com/api/task/mo-29962)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MO 29962: Cartesian-closed categories of algebras
-
-### [mo-300755](https://wiki.lefttosolve.com/api/task/mo-300755)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Extending projective modules from a principal open subset
 
 ### [mo-303516](https://wiki.lefttosolve.com/api/task/mo-303516)
 
@@ -1003,12 +973,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Does there exist a continuous path between two sets of oriented basis for a vector space out of a collection of subspaces?
-
-### [mo-315804](https://wiki.lefttosolve.com/api/task/mo-315804)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Local planar sections of surface are circles then surface is a sphere?
 
 ### [mo-319036](https://wiki.lefttosolve.com/api/task/mo-319036)
 
@@ -1070,12 +1034,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Number f(x) whose base 3 representation is the binary representation of x
 
-### [mo-335609](https://wiki.lefttosolve.com/api/task/mo-335609)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Characterisation of representation-directed algebras
-
 ### [mo-338528](https://wiki.lefttosolve.com/api/task/mo-338528)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1093,12 +1051,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-342027
-
-### [mo-343091](https://wiki.lefttosolve.com/api/task/mo-343091)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-343091
 
 ### [mo-343638](https://wiki.lefttosolve.com/api/task/mo-343638)
 
@@ -1123,12 +1075,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Conjectures for primes p ≡ 1 (mod 3)
-
-### [mo-358064](https://wiki.lefttosolve.com/api/task/mo-358064)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Local error of the intrinsic (geodesic) Euler method
 
 ### [mo-359363](https://wiki.lefttosolve.com/api/task/mo-359363)
 
@@ -1190,12 +1136,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 374788: generalized Ordowski conjecture for OEIS A002326
 
-### [mo-375801](https://wiki.lefttosolve.com/api/task/mo-375801)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The vertical curvature of Mok's Kähler metrics on the universal abelian variety
-
 ### [mo-377307](https://wiki.lefttosolve.com/api/task/mo-377307)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1233,12 +1173,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The log-concave distribution with the slowest decay
-
-### [mo-388593](https://wiki.lefttosolve.com/api/task/mo-388593)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 388593
 
 ### [mo-388955](https://wiki.lefttosolve.com/api/task/mo-388955)
 
@@ -1341,12 +1275,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is a Banach space with a predual of arbitrary order necessarily reflexive?
-
-### [mo-412026](https://wiki.lefttosolve.com/api/task/mo-412026)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does a constant-volume continuous deformation imply the existence of a volume-preserving
 
 ### [mo-414330](https://wiki.lefttosolve.com/api/task/mo-414330)
 
@@ -1536,12 +1464,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Are the automorphisms of the power semigroup of a cancellative semigroup cardinality-preserving?
 
-### [mo-461875](https://wiki.lefttosolve.com/api/task/mo-461875)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Linear representations of finite lattices by partitions of a finite set
-
 ### [mo-462093](https://wiki.lefttosolve.com/api/task/mo-462093)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1595,12 +1517,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-474549
-
-### [mo-476650](https://wiki.lefttosolve.com/api/task/mo-476650)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-476650
 
 ### [mo-477262](https://wiki.lefttosolve.com/api/task/mo-477262)
 
@@ -1703,12 +1619,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Closure of Tannakian subcategories under subquotients
-
-### [mo-503862](https://wiki.lefttosolve.com/api/task/mo-503862)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is area controlled by total absolute Gauss curvature?
 
 ### [mo-504499](https://wiki.lefttosolve.com/api/task/mo-504499)
 
