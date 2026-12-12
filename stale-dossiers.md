@@ -530,12 +530,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Comparing the measure of a semialgebraic projection with a rational
 
-### [mo-103950](https://wiki.lefttosolve.com/api/task/mo-103950)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Linear ODEs in a locally convex vector space
-
 ### [mo-108507](https://wiki.lefttosolve.com/api/task/mo-108507)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -663,12 +657,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Orientable genus of the complete four-partite graph K(m,2,2,2)
-
-### [mo-162235](https://wiki.lefttosolve.com/api/task/mo-162235)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Parseval's theorem of operational calculus on the boundary of convergence
 
 ### [mo-162259](https://wiki.lefttosolve.com/api/task/mo-162259)
 
@@ -900,12 +888,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Geometry of level sets of a convex function
 
-### [mo-278736](https://wiki.lefttosolve.com/api/task/mo-278736)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Squares on a chord sliding along a simple closed curve
-
 ### [mo-278759](https://wiki.lefttosolve.com/api/task/mo-278759)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1130,12 +1112,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Two conjectural congruences for Franel numbers
 
-### [mo-344015](https://wiki.lefttosolve.com/api/task/mo-344015)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The trace of Fisher information as averaged local KL curvature
-
 ### [mo-348209](https://wiki.lefttosolve.com/api/task/mo-348209)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1165,12 +1141,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The Drinfeld center of an abelian rigid monoidal category
-
-### [mo-361899](https://wiki.lefttosolve.com/api/task/mo-361899)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Covering vertex-transitive digraphs by few directed paths
 
 ### [mo-362776](https://wiki.lefttosolve.com/api/task/mo-362776)
 
@@ -1219,12 +1189,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 374788: generalized Ordowski conjecture for OEIS A002326
-
-### [mo-375451](https://wiki.lefttosolve.com/api/task/mo-375451)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Subgroups of infinite solvable groups
 
 ### [mo-375801](https://wiki.lefttosolve.com/api/task/mo-375801)
 
@@ -1323,12 +1287,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The homogenized Mehta integral
-
-### [mo-39474](https://wiki.lefttosolve.com/api/task/mo-39474)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The ring of finite algebras over Z/p^n
 
 ### [mo-395035](https://wiki.lefttosolve.com/api/task/mo-395035)
 
@@ -1456,12 +1414,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Extrema of the real analytic Eisenstein series
 
-### [mo-428659](https://wiki.lefttosolve.com/api/task/mo-428659)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Invariant spaces of hypergraphs on the rationals
-
 ### [mo-431918](https://wiki.lefttosolve.com/api/task/mo-431918)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1521,12 +1473,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Restricted denominators and exact irrationality exponent
-
-### [mo-449939](https://wiki.lefttosolve.com/api/task/mo-449939)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integral over quotient of discrete group
 
 ### [mo-450483](https://wiki.lefttosolve.com/api/task/mo-450483)
 
@@ -1644,12 +1590,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-473166
 
-### [mo-473801](https://wiki.lefttosolve.com/api/task/mo-473801)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The isometry group of complex projective space with the Fubini-Study metric
-
 ### [mo-474549](https://wiki.lefttosolve.com/api/task/mo-474549)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1764,12 +1704,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Closure of Tannakian subcategories under subquotients
 
-### [mo-50243](https://wiki.lefttosolve.com/api/task/mo-50243)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Questions on central simple algebras
-
 ### [mo-503862](https://wiki.lefttosolve.com/api/task/mo-503862)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1781,12 +1715,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A case of a conjecture of Shalev: SL_n over F_p[[T]] (MathOverflow 504499)
-
-### [mo-506221](https://wiki.lefttosolve.com/api/task/mo-506221)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A sharp constant for holomorphic functions on the unit disk
 
 ### [mo-507075](https://wiki.lefttosolve.com/api/task/mo-507075)
 
