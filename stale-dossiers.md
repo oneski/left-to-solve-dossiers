@@ -604,12 +604,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-178744
 
-### [mo-182088](https://wiki.lefttosolve.com/api/task/mo-182088)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cesàro summation of a Dirichlet series associated with ζ(s)
-
 ### [mo-188161](https://wiki.lefttosolve.com/api/task/mo-188161)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -628,12 +622,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Langton's ant covers every n by 6 gridded torus
 
-### [mo-200705](https://wiki.lefttosolve.com/api/task/mo-200705)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rigid fields containing $\mathbb{C}$
-
 ### [mo-203629](https://wiki.lefttosolve.com/api/task/mo-203629)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -645,12 +633,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Generalization of the fundamental theorem of cyclic groups 2
-
-### [mo-209528](https://wiki.lefttosolve.com/api/task/mo-209528)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 209528: Noncommutative fusion categories and based rings
 
 ### [mo-211376](https://wiki.lefttosolve.com/api/task/mo-211376)
 
@@ -669,12 +651,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Can one take roots of rank-into-rank embeddings infinitely many times?
-
-### [mo-222201](https://wiki.lefttosolve.com/api/task/mo-222201)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Regions of real zeros of Tutte polynomials
 
 <!-- Page 13 of 20 -->
 
@@ -719,12 +695,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A proposed characterization of Cauchy filters
-
-### [mo-287147](https://wiki.lefttosolve.com/api/task/mo-287147)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hausdorff dimension of radial limit sets for divergence-type subgroups
 
 ### [mo-292721](https://wiki.lefttosolve.com/api/task/mo-292721)
 
@@ -892,12 +862,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The log-concave distribution with the slowest decay
 
-### [mo-388955](https://wiki.lefttosolve.com/api/task/mo-388955)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mazur-Ulam bases in finite-dimensional Banach spaces
-
 ### [mo-391091](https://wiki.lefttosolve.com/api/task/mo-391091)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -957,12 +921,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A flag variety whose homogeneous coordinate ring is not factorial
-
-### [mo-428494](https://wiki.lefttosolve.com/api/task/mo-428494)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Extrema of the real analytic Eisenstein series
 
 ### [mo-433154](https://wiki.lefttosolve.com/api/task/mo-433154)
 
@@ -1147,12 +1105,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: Eigenfunctions of a windowed Gaussian convolution
 
 <!-- Page 17 of 20 -->
-
-### [mo-67673](https://wiki.lefttosolve.com/api/task/mo-67673)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Connectivity and bridges in a random graph with a fixed edge count
 
 ### [mo-78486](https://wiki.lefttosolve.com/api/task/mo-78486)
 
