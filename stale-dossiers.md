@@ -954,12 +954,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-282058
 
-### [mo-283079](https://wiki.lefttosolve.com/api/task/mo-283079)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Instanton size integral in SU(N) Yang-Mills: the divergence is infrared, and the θ-vacuum energy
-
 ### [mo-283336](https://wiki.lefttosolve.com/api/task/mo-283336)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1026,12 +1020,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Derived invariance of the dg algebra induced by a dg module map `M → A`
 
-### [mo-296645](https://wiki.lefttosolve.com/api/task/mo-296645)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hajłasz–Sobolev functions lie in every fractional Sobolev space of lower order
-
 ### [mo-297150](https://wiki.lefttosolve.com/api/task/mo-297150)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1080,41 +1068,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Comparing two simplicial resolution in a model category
 
-### [mo-304640](https://wiki.lefttosolve.com/api/task/mo-304640)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Probability bound involving random, convex sets
-
 ### [mo-306413](https://wiki.lefttosolve.com/api/task/mo-306413)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Uncountably many square classes of rational conic bundles
 
-### [mo-306648](https://wiki.lefttosolve.com/api/task/mo-306648)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the simplicial objects functor a comonad?
-
 ### [mo-308087](https://wiki.lefttosolve.com/api/task/mo-308087)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Polychromatic number of the plane
-
-### [mo-308792](https://wiki.lefttosolve.com/api/task/mo-308792)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Closed geodesics are dense on the modular surface (finite area, non-compact)
-
-### [mo-309159](https://wiki.lefttosolve.com/api/task/mo-309159)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The determinant of the block matrix M_k of MathOverflow 309159
 
 ### [mo-310646](https://wiki.lefttosolve.com/api/task/mo-310646)
 
@@ -1153,12 +1117,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-314643
-
-### [mo-314750](https://wiki.lefttosolve.com/api/task/mo-314750)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Special unitary subgroups with trivial intersection with local gates
 
 ### [mo-315336](https://wiki.lefttosolve.com/api/task/mo-315336)
 
@@ -1213,12 +1171,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-324939
-
-### [mo-325896](https://wiki.lefttosolve.com/api/task/mo-325896)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: What is wrong with the argument that `A^2` is not cancellative in positive characteristic?
 
 ### [mo-326000](https://wiki.lefttosolve.com/api/task/mo-326000)
 
@@ -1340,35 +1292,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 348209
 
-### [mo-348251](https://wiki.lefttosolve.com/api/task/mo-348251)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chebyshev (and Dickson) bases do not get around Abel's impossibility theorem
-
 ### [mo-348741](https://wiki.lefttosolve.com/api/task/mo-348741)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Conjectures for primes p ≡ 1 (mod 3)
-
-### [mo-349151](https://wiki.lefttosolve.com/api/task/mo-349151)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On the cellularity of the G_δ-topology
-
-### [mo-351327](https://wiki.lefttosolve.com/api/task/mo-351327)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Unbounded L¹ norms of the complete-block kernels on a-adic solenoids
-
-### [mo-354079](https://wiki.lefttosolve.com/api/task/mo-354079)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A fusion matrix with a non-cyclotomic eigenvalue (mo-354079)
 
 ### [mo-354598](https://wiki.lefttosolve.com/api/task/mo-354598)
 
@@ -1382,23 +1310,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Densest safe disk packing
 
-### [mo-357695](https://wiki.lefttosolve.com/api/task/mo-357695)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Selecting an almost disjoint family in a given family of sets
-
 ### [mo-358064](https://wiki.lefttosolve.com/api/task/mo-358064)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Local error of the intrinsic (geodesic) Euler method
-
-### [mo-359147](https://wiki.lefttosolve.com/api/task/mo-359147)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-359147
 
 ### [mo-359363](https://wiki.lefttosolve.com/api/task/mo-359363)
 
@@ -1490,12 +1406,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 374788: generalized Ordowski conjecture for OEIS A002326
 
-### [mo-375222](https://wiki.lefttosolve.com/api/task/mo-375222)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Optimal way to group points in the plane into clusters
-
 ### [mo-375451](https://wiki.lefttosolve.com/api/task/mo-375451)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1533,12 +1443,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Separating a rectangular tiling with at most one cut per input tile
-
-### [mo-384852](https://wiki.lefttosolve.com/api/task/mo-384852)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Twisted forms of a point of a stack are classified by nonabelian H^1
 
 ### [mo-385729](https://wiki.lefttosolve.com/api/task/mo-385729)
 
@@ -1720,23 +1624,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A local cochain formula for Steenrod squares that commutes with the coboundary
 
-### [mo-415163](https://wiki.lefttosolve.com/api/task/mo-415163)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simplify multiple sum involving rising factorials
-
 ### [mo-416674](https://wiki.lefttosolve.com/api/task/mo-416674)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Non-split indecomposable algebraic torus over a finite field
-
-### [mo-417087](https://wiki.lefttosolve.com/api/task/mo-417087)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Algebraic characterisation of the end space of a proper geodesic space in terms of non-continuous functions
 
 ### [mo-418855](https://wiki.lefttosolve.com/api/task/mo-418855)
 
@@ -1876,12 +1768,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The residue field of the ring of integers of Cₚ
 
-### [mo-443176](https://wiki.lefttosolve.com/api/task/mo-443176)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: No Hodge decomposition for compactly supported forms on ℝⁿ
-
 ### [mo-443338](https://wiki.lefttosolve.com/api/task/mo-443338)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1943,12 +1829,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Bounded longest path transversal number
-
-### [mo-455373](https://wiki.lefttosolve.com/api/task/mo-455373)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mixed distributive laws for nonempty lists
 
 ### [mo-455911](https://wiki.lefttosolve.com/api/task/mo-455911)
 
@@ -2046,12 +1926,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A determinant inequality for an ordered exponential
 
-### [mo-468905](https://wiki.lefttosolve.com/api/task/mo-468905)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prokhorov's theorem for countably many random measures on a Polish space
-
 ### [mo-471553](https://wiki.lefttosolve.com/api/task/mo-471553)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2147,12 +2021,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Surjective trace iff every closed point has a tamely ramified point above it
-
-### [mo-487140](https://wiki.lefttosolve.com/api/task/mo-487140)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prove or disprove: the Fourier transform of bounded W¹,¹ functions is L¹
 
 ### [mo-487157](https://wiki.lefttosolve.com/api/task/mo-487157)
 
@@ -2255,12 +2123,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A case of a conjecture of Shalev: SL_n over F_p[[T]] (MathOverflow 504499)
-
-### [mo-505906](https://wiki.lefttosolve.com/api/task/mo-505906)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An L^4 Strichartz estimate on the circle for i u_t = (-d_x^2)^j u
 
 ### [mo-506221](https://wiki.lefttosolve.com/api/task/mo-506221)
 
@@ -2389,12 +2251,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Maximization of a quadratic function with a quadratic constraint
-
-### [mo-70612](https://wiki.lefttosolve.com/api/task/mo-70612)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Diagrams of cofibrations over a finite contractible poset: when are they projectively cofibrant?
 
 ### [mo-76563](https://wiki.lefttosolve.com/api/task/mo-76563)
 
