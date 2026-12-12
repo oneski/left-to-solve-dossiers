@@ -1026,12 +1026,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Negative plurisubharmonic functions with finite value at the origin
 
-### [mo-292503](https://wiki.lefttosolve.com/api/task/mo-292503)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A formally unramified algebra whose diagonal is not an open immersion
-
 ### [mo-292721](https://wiki.lefttosolve.com/api/task/mo-292721)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1091,12 +1085,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: General hypersurfaces containing a general member of HilbP^n
-
-### [mo-298478](https://wiki.lefttosolve.com/api/task/mo-298478)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The compact-subset Lipschitz extension property of C(K)
 
 ### [mo-298732](https://wiki.lefttosolve.com/api/task/mo-298732)
 
@@ -1163,12 +1151,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Closed geodesics are dense on the modular surface (finite area, non-compact)
-
-### [mo-308849](https://wiki.lefttosolve.com/api/task/mo-308849)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cardinality of extreme points of finitely additive probabilistic extensions
 
 ### [mo-309159](https://wiki.lefttosolve.com/api/task/mo-309159)
 
@@ -1286,12 +1268,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-324939
 
-### [mo-325425](https://wiki.lefttosolve.com/api/task/mo-325425)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there a T3½ category analogue of the density topology?
-
 ### [mo-325896](https://wiki.lefttosolve.com/api/task/mo-325896)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1346,12 +1322,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A prime q < p whose inverse modulo p is an integer square
 
-### [mo-333375](https://wiki.lefttosolve.com/api/task/mo-333375)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-333375
-
 ### [mo-333592](https://wiki.lefttosolve.com/api/task/mo-333592)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1381,12 +1351,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Characterisation of representation-directed algebras
-
-### [mo-337332](https://wiki.lefttosolve.com/api/task/mo-337332)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Concentration for the exponential of a weighted Bernoulli sum
 
 ### [mo-338528](https://wiki.lefttosolve.com/api/task/mo-338528)
 
@@ -1478,12 +1442,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Conjectures for primes p ≡ 1 (mod 3)
 
-### [mo-349145](https://wiki.lefttosolve.com/api/task/mo-349145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Symmetric normalized adjacency matrix versus random-walk matrix
-
 ### [mo-349151](https://wiki.lefttosolve.com/api/task/mo-349151)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1507,12 +1465,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Testing that a finite group scheme is killed by an integer on Artinian local base changes
-
-### [mo-353484](https://wiki.lefttosolve.com/api/task/mo-353484)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Continuous maps S^2 → R^2 with two-dimensional image whose n-point sets contain no disc
 
 ### [mo-354079](https://wiki.lefttosolve.com/api/task/mo-354079)
 
@@ -1615,12 +1567,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is End - {0} = Aut for derivation Lie algebra?
-
-### [mo-366487](https://wiki.lefttosolve.com/api/task/mo-366487)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-366487
 
 ### [mo-366816](https://wiki.lefttosolve.com/api/task/mo-366816)
 
@@ -1743,12 +1689,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Convergence of digital rivers
-
-### [mo-387352](https://wiki.lefttosolve.com/api/task/mo-387352)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Right derivatives of a contravariant Hom functor versus Ext
 
 ### [mo-387490](https://wiki.lefttosolve.com/api/task/mo-387490)
 
@@ -1888,12 +1828,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Completeness of the automorphism group of free metabelian groups
 
-### [mo-402738](https://wiki.lefttosolve.com/api/task/mo-402738)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Total curvature of real-analytic metrics on planar open surfaces
-
 ### [mo-403485](https://wiki.lefttosolve.com/api/task/mo-403485)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1954,12 +1888,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Global convergence of the iterated near-matrix square root
 
-### [mo-414236](https://wiki.lefttosolve.com/api/task/mo-414236)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Continuous (even holomorphic) extendability does not give algebraic extendability
-
 ### [mo-414330](https://wiki.lefttosolve.com/api/task/mo-414330)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1984,12 +1912,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Non-split indecomposable algebraic torus over a finite field
 
-### [mo-416967](https://wiki.lefttosolve.com/api/task/mo-416967)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-416967
-
 ### [mo-417087](https://wiki.lefttosolve.com/api/task/mo-417087)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2008,23 +1930,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: When does the totient divide the sum of divisors?
 
-### [mo-419174](https://wiki.lefttosolve.com/api/task/mo-419174)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Gaussian integral with Vandermonde determinant
-
 ### [mo-42030](https://wiki.lefttosolve.com/api/task/mo-42030)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Weak Colimits of Weak and Strict Presheaves in Groupoids (mo-42030)
-
-### [mo-420694](https://wiki.lefttosolve.com/api/task/mo-420694)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Distribution of $\frac{(\sin(n))^2}{2^n}$ in dyadic intervals?
 
 ### [mo-421499](https://wiki.lefttosolve.com/api/task/mo-421499)
 
@@ -2175,12 +2085,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Exterior powers of the Cartan matrix and Dyck paths
-
-### [mo-445289](https://wiki.lefttosolve.com/api/task/mo-445289)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-445289
 
 ### [mo-446683](https://wiki.lefttosolve.com/api/task/mo-446683)
 
@@ -2340,12 +2244,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Are there infinitely many simple integral fusion rings of rank 4?
 
-### [mo-463165](https://wiki.lefttosolve.com/api/task/mo-463165)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: First homology of the discrete group GL_2(R) with real coefficients
-
 ### [mo-463222](https://wiki.lefttosolve.com/api/task/mo-463222)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2411,12 +2309,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The isometry group of complex projective space with the Fubini-Study metric
-
-### [mo-473972](https://wiki.lefttosolve.com/api/task/mo-473972)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Estimates for solution to linear elliptic equations
 
 ### [mo-474549](https://wiki.lefttosolve.com/api/task/mo-474549)
 
@@ -2544,12 +2436,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Number of generators of an ideal with an embedded maximal prime
 
-### [mo-490052](https://wiki.lefttosolve.com/api/task/mo-490052)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Difficulty with Monochromatic products and sums in the rationals
-
 ### [mo-491212](https://wiki.lefttosolve.com/api/task/mo-491212)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2567,12 +2453,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (II)
-
-### [mo-491776](https://wiki.lefttosolve.com/api/task/mo-491776)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: How to apply Kolmogorov's continuity criterion to a Karhunen–Loève expansion
 
 ### [mo-492041](https://wiki.lefttosolve.com/api/task/mo-492041)
 
@@ -2682,12 +2562,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Integer solution to (3x-1)y^2 + x z^2 = x^3-2
 
-### [mo-510049](https://wiki.lefttosolve.com/api/task/mo-510049)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An obstruction for the index-k Artin-type condition on (1 - sqrt n)/(1 + sqrt n)
-
 ### [mo-510247](https://wiki.lefttosolve.com/api/task/mo-510247)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2736,23 +2610,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Metric dimension of the Hamming graph H(4,6)
 
-### [mo-51489](https://wiki.lefttosolve.com/api/task/mo-51489)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Arbitrary-angle descriptors of finite disk images
-
 ### [mo-53295](https://wiki.lefttosolve.com/api/task/mo-53295)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: How many set partitions on a big cube's boundary arise from cubomino decompositions of the solid cube?
-
-### [mo-58864](https://wiki.lefttosolve.com/api/task/mo-58864)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cotangent complex of a trivial extension
 
 ### [mo-61516](https://wiki.lefttosolve.com/api/task/mo-61516)
 
