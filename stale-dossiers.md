@@ -1172,12 +1172,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A087582: Primes such that successive differences are distinct palindromes
 
-### [oeis-a090940](https://wiki.lefttosolve.com/api/task/oeis-a090940)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A090940: a(n) = least odd prime distinct from earlier elements such that average of first n elements is prime.
-
 ### [oeis-a095223](https://wiki.lefttosolve.com/api/task/oeis-a095223)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1195,12 +1189,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A107926: least k = p + q with p - q = 2n for the nearest symmetric prime pair
-
-### [oeis-a108144](https://wiki.lefttosolve.com/api/task/oeis-a108144)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A108144: `n` such that `(n-1)/P(n-1)` is a power of two greater than 1.
 
 ### [oeis-a108897](https://wiki.lefttosolve.com/api/task/oeis-a108897)
 
@@ -1280,12 +1268,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A128380: A097806^24 * A000594
 
-### [oeis-a130012](https://wiki.lefttosolve.com/api/task/oeis-a130012)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A130012: Smallest natural number whose cube is the sum of n cubes of distinct natural numbers, or 0 if no such number exists.
-
 ### [oeis-a131389](https://wiki.lefttosolve.com/api/task/oeis-a131389)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1340,12 +1322,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A164901: no two consecutive primes are missing (except 3, 5)
 
-### [oeis-a168147](https://wiki.lefttosolve.com/api/task/oeis-a168147)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A168147: primes of the form 10*n^3 + 1
-
 ### [oeis-a181123](https://wiki.lefttosolve.com/api/task/oeis-a181123)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1371,18 +1347,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A192628: nonvanishing exponents of the reciprocal of the mod-2 sigma generating function
-
-### [oeis-a192789](https://wiki.lefttosolve.com/api/task/oeis-a192789)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A192789: Number of distinct solutions of 4/p = 1/a + 1/b + 1/c in positive integers satisfying 1<=a<=b<=c where p is the n-th prime.
-
-### [oeis-a196934](https://wiki.lefttosolve.com/api/task/oeis-a196934)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A196934: primes as centres of prime progressions `p - 6k, p, p + 6k`
 
 ### [oeis-a208884](https://wiki.lefttosolve.com/api/task/oeis-a208884)
 
@@ -1630,23 +1594,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A257884: Kimberling's algorithm with distinct terms and distinct differences
 
-### [oeis-a259940](https://wiki.lefttosolve.com/api/task/oeis-a259940)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A259940: Goldbach's conjecture on numbers n with n^2+1 prime
-
 ### [oeis-a260554](https://wiki.lefttosolve.com/api/task/oeis-a260554)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A260554: Primes p of the form q^2 + 4*r^2 with q and r prime
-
-### [oeis-a260577](https://wiki.lefttosolve.com/api/task/oeis-a260577)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A260577: Numbers n with d(n + d(n)) < d(n)
 
 ### [oeis-a261541](https://wiki.lefttosolve.com/api/task/oeis-a261541)
 
@@ -1715,12 +1667,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Prime summands congruent to three modulo four (OEIS A279027)
-
-### [oeis-a283225](https://wiki.lefttosolve.com/api/task/oeis-a283225)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A283225: Primes prime(k) such that prime(k)^2 mod prime(k+2) is different from prime(k+2)^2 mod prime(k).
 
 ### [oeis-a283269](https://wiki.lefttosolve.com/api/task/oeis-a283269)
 
@@ -1865,12 +1811,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A343376: divisibility runs by a prime p
-
-### [oeis-a344058](https://wiki.lefttosolve.com/api/task/oeis-a344058)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A344058: Number of ways to write n as x + y + z with x*y + 2*y*z + 3*z*x a square, where x,y,z are positive integers with x or y a power of two (including 2^0 = 1).
 
 ### [oeis-a345005](https://wiki.lefttosolve.com/api/task/oeis-a345005)
 
