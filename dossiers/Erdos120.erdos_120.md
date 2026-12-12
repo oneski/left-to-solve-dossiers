@@ -1,47 +1,44 @@
-# Erdős Problem 120
+## Summary
 
-**Left to Solve ID** `Erdos120.erdos_120`
+[Left to Solve ID `Erdos120.erdos_120`](https://wiki.lefttosolve.com/api/problem/Erdos120.erdos_120) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/120.lean#L48-L48) [#914916]
 
-For every infinite real set A, find a positive-measure set containing no nontrivial affine copy of A. The selected leaf addresses decreasing positive sequences tending to zero whose successive ratios do not tend to one.
+Given an infinite real set, find a measurable set of positive measure containing no nonconstant affine copy. [#914916]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos120.erdos_120) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos120.erdos_120)
+## Reduction tree
 
-```lean
-theorem erdos_120 : ∀ A : Set ℝ, A.Infinite → Erdos120For A
-```
+[Erdos120.erdos_120.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos120.erdos_120.R1.lean#L68-L129) supplies the conditional implication `H1 → H2 → type_of% @Erdos120.erdos_120`. Its remaining premises are listed below. [#914916]
 
-Original statement location: `FormalConjectures/ErdosProblems/120.lean:48` (as recorded by the wiki).
-
-## Reduction and accepted work
-
-- [Erdos120.erdos_120.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos120.erdos_120.R1.lean): `H1 → H2 → type_of% @Erdos120.erdos_120`.
-
-- [Erdos120.erdos_120.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos120.erdos_120.R1.H2.R1.lean): `H1 → H2 → OMA.R_Erdos120_erdos_120_R1.H2`.
-
-- Accepted sibling [Erdos120.erdos_120.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos120.erdos_120.R1.H1.lean) discharges the following parent hypothesis: `∀ a : ℕ → ℝ, StrictAnti a → (∀ n, 0 < a n) → Tendsto a atTop (𝓝 0) → Tendsto (fun n => a (n + 1) / a n) atTop (𝓝 1) → Erdos120For (Set.range a)`.
-
-- Accepted sibling [Erdos120.erdos_120.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos120.erdos_120.R1.H2.R1.H2.lean) discharges the following parent hypothesis: `∀ {A B : Set ℝ}, B ⊆ A → Erdos120For B → Erdos120For A`.
-
-These reductions prove implications from their hypotheses; their `main` declarations are not unconditional proofs of the root.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/883721)
-
-**`Erdos120.erdos_120.R1.H2.R1.H1`** — [OMA.R_Erdos120_erdos_120_R1_H2_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos120.erdos_120.R1.H2.R1.lean#L22-L25).
+The [accepted proof for `Erdos120.erdos_120.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos120.erdos_120.R1.H1.lean) discharges this premise [#914910]
 
 ```lean
-∀ a : ℕ → ℝ, StrictAnti a → (∀ n, 0 < a n) → Tendsto a atTop (𝓝 0) → ¬ Tendsto (fun n => a (n + 1) / a n) atTop (𝓝 1) → ∃ B : Set ℝ, B ⊆ Set.range a ∧ Erdos120For B
+∀ a : ℕ → ℝ, StrictAnti a → (∀ n, 0 < a n) → Tendsto a atTop (𝓝 0) →
+    Tendsto (fun n => a (n + 1) / a n) atTop (𝓝 1) → Erdos120For (Set.range a)
 ```
 
-The quantifiers and side conditions above are part of the remaining obligation. Shared symbols must be interpreted in the linked declaration’s namespace and definitions. No reuse candidate is proposed here; no adapted `OMA.solution` was downloaded or run through `oma.sh check`.
+[Erdos120.erdos_120.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos120.erdos_120.R1.H2.R1.lean#L31-L34) supplies the conditional implication `H1 → H2 → OMA.R_Erdos120_erdos_120_R1.H2`. Its remaining premises are listed below. [#914906]
 
-## Proof lead
+The [accepted proof for `Erdos120.erdos_120.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos120.erdos_120.R1.H2.R1.H2.lean) discharges this premise [#914905]
 
-Extract infinitely many indices with a uniform ratio gap from the failure of ratio convergence, then choose a subsequence with separated scales. Unfold Erdos120For and prove that this chosen range satisfies its exact set condition; the extraction alone does not close the leaf. This is a proposed, unverified route. No new computational range or Lean proof was checked for this dossier.
+```lean
+∀ {A B : Set ℝ}, B ⊆ A → Erdos120For B → Erdos120For A
+```
 
-## Verification
+## Open hypotheses
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The downloaded problem and dossier API records were inspected; no existing wiki dossier was returned.
+[`Erdos120.erdos_120.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos120.erdos_120.R1.H2.R1.lean#L22-L25) remains open. [#914904]
 
-Upstream `main` proof inventory at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact `proofs/Erdos120.erdos_120.lean` and `proofs/Erdos120.erdos_120.R1.H2.R1.H1.lean`; none present. This checks file presence, not compilation or unpublished submissions. Full Lean files were not downloaded; pinned declaration records, frontier statements and indexed signatures are the source evidence. The problem API declaration list may be paginated; no claim of exhaustive alternative-route coverage is made. Pending submissions and desk availability were not checked. No claim or submission was made.
+```lean
+∀ a : ℕ → ℝ, StrictAnti a → (∀ n, 0 < a n) → Tendsto a atTop (𝓝 0) →
+    ¬ Tendsto (fun n => a (n + 1) / a n) atTop (𝓝 1) →
+    ∃ B : Set ℝ, B ⊆ Set.range a ∧ Erdos120For B
+```
+
+## Useful lemmas
+
+Failure of convergence of successive ratios gives infinitely many drops by a fixed factor. Extract a subsequence at those drops and seek a deletion construction uniform over bounded translations and scales. [#914904]
+
+## Attempts and obstacles
+
+The removed intervals must have summable total cost and hit every copy. Restricting the affine parameters to rationals alone loses the target. [#914904]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `8309c06621543cd04453987ec88f7f07ba6420df` for `proofs/Erdos120.erdos_120.lean`, `proofs/Erdos120.erdos_120.R1.H2.R1.H1.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#914916]

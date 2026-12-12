@@ -1,39 +1,45 @@
-# Erdős Problem 28
+## Summary
 
-**Left to Solve ID** `Erdos28.erdos_28`
+[Left to Solve ID `Erdos28.erdos_28`](https://wiki.lefttosolve.com/api/problem/Erdos28.erdos_28) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/28.lean#L39-L40) [#929952]
 
-If $A ⊆ \mathbb{N}$ is such that $A + A$ contains all but finitely many integers then
- $\limsup 1_A ∗ 1_A(n) = \infty$.
+Show that an asymptotic additive basis of order two has unbounded representation counts. [#929952]
 
-[Wiki problem page](https://wiki.lefttosolve.com/api/problem/Erdos28.erdos_28) · [Indexed Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos28.erdos_28)
+## Reduction tree
 
-```lean
-theorem erdos_28 (A : Set ℕ) (h : (A + A)ᶜ.Finite) :
-    limsup (fun (n : ℕ) => (sumRep A n : ℕ∞)) atTop = (⊤ : ℕ∞)
-```
+[Erdos28.erdos_28.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos28.erdos_28.R1.lean#L43-L77) supplies the conditional implication `H1 → H2 → type_of% @Erdos28.erdos_28`. Its remaining premises are listed below. [#929952]
 
-## Reduction and accepted work
-
-[Erdos28.erdos_28.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos28.erdos_28.R1.lean) reduces its parent to its named hypotheses. `H1` is indexed open: For each budget there is a finite interval on which every exact two-sum cover already exceeds that budget at some covered index. `H2` is indexed solved: A single inserted element can create at most two ordered pairs per sum.
-
-[Erdos28.erdos_28.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos28.erdos_28.R1.H1.R1.lean) reduces its parent to its named hypotheses. `H1` is indexed solved: The sharp published endpoint for a cap of five ordered pairs. `H2` is indexed open: Increasing the ordered cap by two preserves bounded length for finite exact bases. Odd caps suffice because they exceed every natural bound in turn.
-
-Accepted proof files on this route: [Erdos28.erdos_28.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos28.erdos_28.R1.H1.R1.H1.lean), [Erdos28.erdos_28.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos28.erdos_28.R1.H2.lean). Each discharges its named sibling hypothesis; it does not prove the remaining leaf.
-
-## Remaining Lean goal
-
-**`Erdos28.erdos_28.R1.H1.R1.H2`** — [pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos28.erdos_28.R1.H1.R1.lean) · [declaration 898229](https://wiki.lefttosolve.com/api/decl/898229)
+The [accepted proof for `Erdos28.erdos_28.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos28.erdos_28.R1.H2.lean) discharges this premise [#929949]
 
 ```lean
-let boundedLength := fun g : ℕ => ∃ K : ℕ, ∀ (d : ℕ) (T : Finset ℕ), d ∈ T → T ⊆ Finset.Iic d → (∀ n ≤ d, ∃ a ∈ T, ∃ b ∈ T, a+b=n) → (∀ n, sumRep (T : Set ℕ) n ≤ g) → T.card ≤ K ∀ r : ℕ, 2 ≤ r → boundedLength (2*r+1) → boundedLength (2*(r+1)+1)
+∀ (A : Set ℕ) (a n : ℕ), sumRep (insert a A) n ≤ sumRep A n + 2
 ```
 
-The supplied frontier selects 1 open leaf and reports 0 ready reuse proofs. No reuse proof is proposed here, so no downloaded `OMA.solution` match or `oma.sh check` is asserted.
+[Erdos28.erdos_28.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos28.erdos_28.R1.H1.R1.lean#L166-L196) supplies the conditional implication `H1 → H2 → OMA.R_Erdos28_erdos_28_R1.H1`. Its remaining premises are listed below. [#929920]
 
-## Proof lead
+The [accepted proof for `Erdos28.erdos_28.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos28.erdos_28.R1.H1.R1.H1.lean) discharges this premise [#929917]
 
-Establish a bounded-representation descent: from a long additive basis with representation bound 2r+3 extract arbitrarily long bases with bound 2r+1. Its contrapositive must preserve coverage of every integer up to the maximum element. This is an unverified research direction; no numerical range was tested and no Lean proof was checked.
+```lean
+∀ S : Finset ℕ, S ⊆ Finset.Iic 70 →
+  (∀ n ≤ 70, ∃ a ∈ S, ∃ b ∈ S, a+b=n) → ∃ n ≤ 70, 5 < sumRep (S : Set ℕ) n
+```
 
-## Verification
+## Open hypotheses
 
-Checked 2026-12-07 against the supplied frontier and fetched dossier/problem records. The wiki dossier record says no dossier exists. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); upstream main revision `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`, proof-directory tree `23bc05e48bed46c868dafa22724d23831f7d4e9e` (truncated=false). Exact proof paths checked: `proofs/Erdos28.erdos_28.lean` (absent), `proofs/Erdos28.erdos_28.R1.H1.R1.H2.lean` (absent). Pinned declaration records above supply goal evidence; full source and all declaration pages were not fetched. Main-tree filename checks do not rule out differently named proofs or pending submissions. Desk availability and pending submissions were not checked; no claim or submission was made.
+[`Erdos28.erdos_28.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos28.erdos_28.R1.H1.R1.lean#L138-L142) remains open. [#929918]
+
+```lean
+let boundedLength := fun g : ℕ => ∃ K : ℕ, ∀ (d : ℕ) (T : Finset ℕ),
+    d ∈ T → T ⊆ Finset.Iic d → (∀ n ≤ d, ∃ a ∈ T, ∃ b ∈ T, a+b=n) →
+    (∀ n, sumRep (T : Set ℕ) n ≤ g) → T.card ≤ K
+  ∀ r : ℕ, 2 ≤ r → boundedLength (2*r+1) → boundedLength (2*(r+1)+1)
+```
+
+## Useful lemmas
+
+In a finite prefix with odd representation cap, isolate saturated sums and seek a smaller prefix basis with two fewer representations allowed. Count ordered off-diagonal pairs together and handle the diagonal separately. [#929918]
+
+## Attempts and obstacles
+
+Deleting an element can destroy unique sums. A descent must preserve interval coverage and leave unbounded size to contradict the previous bound. [#929918]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `8309c06621543cd04453987ec88f7f07ba6420df` for `proofs/Erdos28.erdos_28.lean`, `proofs/Erdos28.erdos_28.R1.H1.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#929952]
