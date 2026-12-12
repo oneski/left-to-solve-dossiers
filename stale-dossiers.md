@@ -562,12 +562,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 12 of 20 -->
 
-### [mo-118847](https://wiki.lefttosolve.com/api/task/mo-118847)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: L² well-posedness of the transport equation `w_t + x/(T-t) w_x = 0` on `[0,1]`
-
 ### [mo-120776](https://wiki.lefttosolve.com/api/task/mo-120776)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -621,12 +615,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Amenable groups with cyclic centralizers
-
-### [mo-133655](https://wiki.lefttosolve.com/api/task/mo-133655)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Regularity of solution of nonlinear equation
 
 ### [mo-13437](https://wiki.lefttosolve.com/api/task/mo-13437)
 
@@ -706,23 +694,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Unbounded orbits of the "strange arithmetic derivative"
 
-### [mo-153474](https://wiki.lefttosolve.com/api/task/mo-153474)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Comparing locally ringed spaces and presheaves on affine schemes
-
 ### [mo-153842](https://wiki.lefttosolve.com/api/task/mo-153842)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Lower-Hölder embeddings of the sphere
-
-### [mo-154152](https://wiki.lefttosolve.com/api/task/mo-154152)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Effective rational points on a diagonal conic (Legendre / Holzer type bound)
 
 ### [mo-154739](https://wiki.lefttosolve.com/api/task/mo-154739)
 
@@ -747,12 +723,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Orientable genus of the complete four-partite graph K(m,2,2,2)
-
-### [mo-160336](https://wiki.lefttosolve.com/api/task/mo-160336)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there an non-finite etale map of varieties in char 0 with constant fiber size?
 
 ### [mo-162235](https://wiki.lefttosolve.com/api/task/mo-162235)
 
@@ -790,12 +760,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-171428
 
-### [mo-172499](https://wiki.lefttosolve.com/api/task/mo-172499)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: All solutions to a pair of budget-balanced integral equations
-
 ### [mo-177594](https://wiki.lefttosolve.com/api/task/mo-177594)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -807,12 +771,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-178744
-
-### [mo-180947](https://wiki.lefttosolve.com/api/task/mo-180947)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Accessible subgroups of free groups
 
 ### [mo-182088](https://wiki.lefttosolve.com/api/task/mo-182088)
 
@@ -880,23 +838,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The GIT quotient (L₂ ⊕ L₂ ⊕ L₋₁ ⊕ L₋₃) // 𝔾ₘ is not ℚ-factorial
 
-### [mo-202933](https://wiki.lefttosolve.com/api/task/mo-202933)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The L^p maximal correlation is not monotone in p
-
 ### [mo-203629](https://wiki.lefttosolve.com/api/task/mo-203629)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Almost-everywhere convergence of Neumann eigenfunction gradient expansions
-
-### [mo-204138](https://wiki.lefttosolve.com/api/task/mo-204138)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest degree of approximating polynomial
 
 ### [mo-206188](https://wiki.lefttosolve.com/api/task/mo-206188)
 
@@ -909,12 +855,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Polynomial height for rank-one integer matrix combinations
-
-### [mo-207357](https://wiki.lefttosolve.com/api/task/mo-207357)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Euclidean minimum spanning trees intersecting each unit square
 
 ### [mo-209528](https://wiki.lefttosolve.com/api/task/mo-209528)
 
@@ -939,18 +879,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A common partial sum of the positive integers, primes, and nonprimes
-
-### [mo-216314](https://wiki.lefttosolve.com/api/task/mo-216314)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does the $D$-property have universal objects?
-
-### [mo-219643](https://wiki.lefttosolve.com/api/task/mo-219643)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On the Magnus Representation of Free Metabelian Group
 
 ### [mo-220619](https://wiki.lefttosolve.com/api/task/mo-220619)
 
@@ -988,24 +916,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Nonclosed range for a polynomial differential operator on Schwartz space
 
-### [mo-223745](https://wiki.lefttosolve.com/api/task/mo-223745)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The pairing of a mean-zero test function with the heat flow is not monotone
-
-### [mo-230972](https://wiki.lefttosolve.com/api/task/mo-230972)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: One-dimensional connected algebraic groups: G_a and G_m are not the only ones over a perfect field
-
-### [mo-231625](https://wiki.lefttosolve.com/api/task/mo-231625)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A critical fixed point in a minimal self-similar structure
-
 <!-- Page 13 of 20 -->
 
 ### [mo-232009](https://wiki.lefttosolve.com/api/task/mo-232009)
@@ -1020,23 +930,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-232980
 
-### [mo-233180](https://wiki.lefttosolve.com/api/task/mo-233180)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 233180: Cocycle condition for 2-groups
-
 ### [mo-233882](https://wiki.lefttosolve.com/api/task/mo-233882)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Distance to the level sets of an almost linear function
-
-### [mo-234401](https://wiki.lefttosolve.com/api/task/mo-234401)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: V-degenerate planes for the Gauss map of the Veronese surface
 
 ### [mo-236296](https://wiki.lefttosolve.com/api/task/mo-236296)
 
@@ -1080,12 +978,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 252688: partitions into odd parts vs hooks and symplectic contents
 
-### [mo-253561](https://wiki.lefttosolve.com/api/task/mo-253561)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When is the limit computable in the sense of computable analysis?
-
 ### [mo-254858](https://wiki.lefttosolve.com/api/task/mo-254858)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1116,12 +1008,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Statistics for Galois groups of polynomials of bounded height
 
-### [mo-262993](https://wiki.lefttosolve.com/api/task/mo-262993)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Free monoid in the rank omega case: the formula I + X ⊗ (I + X ⊗ (I + ...)) can fail
-
 ### [mo-26330](https://wiki.lefttosolve.com/api/task/mo-26330)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1133,18 +1019,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 263763: Weyl groups of Levi factors and their cosets
-
-### [mo-268772](https://wiki.lefttosolve.com/api/task/mo-268772)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Loop space functor and sequential colimits of inclusions
-
-### [mo-269471](https://wiki.lefttosolve.com/api/task/mo-269471)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Looking for a weakly Lindelöf Tychonoff Moore non-ccc space
 
 ### [mo-270353](https://wiki.lefttosolve.com/api/task/mo-270353)
 
@@ -1163,18 +1037,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-271128
-
-### [mo-271706](https://wiki.lefttosolve.com/api/task/mo-271706)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Idelic and Hom-Description of the Locally Free Class Group of a Maximal Order
-
-### [mo-272391](https://wiki.lefttosolve.com/api/task/mo-272391)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can a closed rectifiable curve be 'bad' in all directions?
 
 ### [mo-273697](https://wiki.lefttosolve.com/api/task/mo-273697)
 
