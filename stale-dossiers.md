@@ -778,12 +778,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Tangential fixed-point embeddings of odd-dimensional spheres
 
-### [mo-221409](https://wiki.lefttosolve.com/api/task/mo-221409)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nearly self-distributive Laver-table-like families
-
 ### [mo-221720](https://wiki.lefttosolve.com/api/task/mo-221720)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -833,12 +827,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Recovering a coordinate from uniformly sampled binary sparse vectors
-
-### [mo-252688](https://wiki.lefttosolve.com/api/task/mo-252688)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 252688: partitions into odd parts vs hooks and symplectic contents
 
 ### [mo-256318](https://wiki.lefttosolve.com/api/task/mo-256318)
 
@@ -906,12 +894,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Simulate coin tossing by die tossing
 
-### [mo-294934](https://wiki.lefttosolve.com/api/task/mo-294934)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Derived invariance of the dg algebra induced by a dg module map `M → A`
-
 ### [mo-297505](https://wiki.lefttosolve.com/api/task/mo-297505)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -967,12 +949,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-314643
-
-### [mo-315336](https://wiki.lefttosolve.com/api/task/mo-315336)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does there exist a continuous path between two sets of oriented basis for a vector space out of a collection of subspaces?
 
 ### [mo-319036](https://wiki.lefttosolve.com/api/task/mo-319036)
 
@@ -1076,23 +1052,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Conjectures for primes p ≡ 1 (mod 3)
 
-### [mo-359363](https://wiki.lefttosolve.com/api/task/mo-359363)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nearest positive semidefinite matrix in the entrywise maximum norm
-
 ### [mo-359626](https://wiki.lefttosolve.com/api/task/mo-359626)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The Drinfeld center of an abelian rigid monoidal category
-
-### [mo-362776](https://wiki.lefttosolve.com/api/task/mo-362776)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is `G(D)` a lattice in `G(R)` for a discrete cocompact subring `D ⊂ R`?
 
 ### [mo-365233](https://wiki.lefttosolve.com/api/task/mo-365233)
 
@@ -1136,19 +1100,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 374788: generalized Ordowski conjecture for OEIS A002326
 
-### [mo-377307](https://wiki.lefttosolve.com/api/task/mo-377307)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Odd Steinhaus problem for finite sets
-
 <!-- Page 15 of 20 -->
-
-### [mo-379176](https://wiki.lefttosolve.com/api/task/mo-379176)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Coherence for Monoidal 2-Categories (Gray Monoids) vs Braided Monoidal Categories (MO 379176)
 
 ### [mo-379390](https://wiki.lefttosolve.com/api/task/mo-379390)
 
@@ -1185,18 +1137,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Global dimension three for an endomorphism algebra of syzygies
-
-### [mo-39048](https://wiki.lefttosolve.com/api/task/mo-39048)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Splitting an extension by the additive group of a division ring
-
-### [mo-390619](https://wiki.lefttosolve.com/api/task/mo-390619)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Universality in the class of separable Banach algebras
 
 ### [mo-391091](https://wiki.lefttosolve.com/api/task/mo-391091)
 
@@ -1306,23 +1246,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A Fueter residue sum formula for quaternionic functions
 
-### [mo-423942](https://wiki.lefttosolve.com/api/task/mo-423942)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tiling the plane with triangles of fixed inradius and circumradius
-
 ### [mo-425323](https://wiki.lefttosolve.com/api/task/mo-425323)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A flag variety whose homogeneous coordinate ring is not factorial
-
-### [mo-426077](https://wiki.lefttosolve.com/api/task/mo-426077)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Iterated metric ultrapowers
 
 ### [mo-427318](https://wiki.lefttosolve.com/api/task/mo-427318)
 
@@ -1360,12 +1288,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Monge–Ampère equation with polynomials
 
-### [mo-437949](https://wiki.lefttosolve.com/api/task/mo-437949)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the centroid property equivalent to the middle line property of the triangle?
-
 ### [mo-439510](https://wiki.lefttosolve.com/api/task/mo-439510)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1383,12 +1305,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Triangles inscribed in a lobe of a real-rooted polynomial
-
-### [mo-447083](https://wiki.lefttosolve.com/api/task/mo-447083)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The fixed-volume coffee cup that minimizes average surface area
 
 ### [mo-448408](https://wiki.lefttosolve.com/api/task/mo-448408)
 
@@ -1428,23 +1344,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Bounded longest path transversal number
 
-### [mo-455911](https://wiki.lefttosolve.com/api/task/mo-455911)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is G(4,7) a Coxeter group?
-
 ### [mo-456149](https://wiki.lefttosolve.com/api/task/mo-456149)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MO 456149: a Möbius-weighted point count equals the level-11 eta product at squarefree n
-
-### [mo-45714](https://wiki.lefttosolve.com/api/task/mo-45714)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-45714
 
 ### [mo-457683](https://wiki.lefttosolve.com/api/task/mo-457683)
 
@@ -1614,12 +1518,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: On $q=z+2z^5+15z^9+150z^{13}+\cdots$
 
-### [mo-498029](https://wiki.lefttosolve.com/api/task/mo-498029)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Closure of Tannakian subcategories under subquotients
-
 ### [mo-504499](https://wiki.lefttosolve.com/api/task/mo-504499)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1643,12 +1541,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Integer solution to (3x-1)y^2 + x z^2 = x^3-2
-
-### [mo-51085](https://wiki.lefttosolve.com/api/task/mo-51085)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Subfields of `ℂ` isomorphic to `ℝ` that have the Baire property
 
 ### [mo-511982](https://wiki.lefttosolve.com/api/task/mo-511982)
 
