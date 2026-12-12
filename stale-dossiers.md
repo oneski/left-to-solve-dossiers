@@ -4090,12 +4090,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A196934: primes as centres of prime progressions `p - 6k, p, p + 6k`
 
-### [oeis-a203278](https://wiki.lefttosolve.com/api/task/oeis-a203278)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A203278: Prime congruences for row sums of generalized binomial coefficients
-
 ### [oeis-a208884](https://wiki.lefttosolve.com/api/task/oeis-a208884)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4486,19 +4480,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A276522: zero terms of A276520
 
-### [oeis-a277150](https://wiki.lefttosolve.com/api/task/oeis-a277150)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A277150: lexicographically least sequence of nonnegative integers avoiding 7/6-powers
-
 <!-- Page 19 of 20 -->
-
-### [oeis-a277640](https://wiki.lefttosolve.com/api/task/oeis-a277640)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A277640: congruences for central trinomial coefficients modulo prime powers
 
 ### [oeis-a278937](https://wiki.lefttosolve.com/api/task/oeis-a278937)
 
@@ -4511,12 +4493,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Prime summands congruent to three modulo four (OEIS A279027)
-
-### [oeis-a279613](https://wiki.lefttosolve.com/api/task/oeis-a279613)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Oscillatory asymptotics of the level-seven sequence A279613
 
 ### [oeis-a282091](https://wiki.lefttosolve.com/api/task/oeis-a282091)
 
@@ -4542,12 +4518,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A284672: exponents of powers of 7 that contain all ten decimal digits
 
-### [oeis-a290615](https://wiki.lefttosolve.com/api/task/oeis-a290615)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A290615: maximal independent vertex sets in the triangular honeycomb bishop graph
-
 ### [oeis-a290735](https://wiki.lefttosolve.com/api/task/oeis-a290735)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4566,47 +4536,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A292569: least pandigital number whose sum with the n-th pandigital number is pandigital
 
-### [oeis-a296345](https://wiki.lefttosolve.com/api/task/oeis-a296345)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A296345: spoke of the hexagonal spiral A274820 with slope 120 degrees
-
-### [oeis-a298368](https://wiki.lefttosolve.com/api/task/oeis-a298368)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A298368: Zarankiewicz's conjecture for the crossing number of K_{k,n}
-
-### [oeis-a299896](https://wiki.lefttosolve.com/api/task/oeis-a299896)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The ordinary generating function for the second vertex type of the bar net (OEIS A299896)
-
 ### [oeis-a299924](https://wiki.lefttosolve.com/api/task/oeis-a299924)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A299924: Number of ways to write n^2 as x^2 + y^2 + z^2 + w^2 with x,y,z,w nonnegative integers such that x + 2*y + 3*z is a power of 4 (including 4^0 = 1).
-
-### [oeis-a301981](https://wiki.lefttosolve.com/api/task/oeis-a301981)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A301981: Euler transform of A034448 (unitary sigma), asymptotic conjecture
-
-### [oeis-a301982](https://wiki.lefttosolve.com/api/task/oeis-a301982)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A301982: Expansion of Product_{k>=1} (1 + x^k)^A034448(k)
-
-### [oeis-a303712](https://wiki.lefttosolve.com/api/task/oeis-a303712)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A303712: a(n) is the smallest number such that there are exactly n numbers k (including a(n) itself) such that U(k) is isomorphic to U(a(n)) (or 0 if no such number exists). Here U(k) is the multiplicative group of integers modulo k.
 
 ### [oeis-a304122](https://wiki.lefttosolve.com/api/task/oeis-a304122)
 
@@ -4626,12 +4560,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A307368: Minimal positive a(n) such that 2*a(n)*prime(n)-1 equals another prime
 
-### [oeis-a308021](https://wiki.lefttosolve.com/api/task/oeis-a308021)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A308021: Start at n=1. Fill in a(n) with a value d > 0 not used earlier such that n-d or n+d is the smallest possible index not visited earlier, then continue with that index.
-
 ### [oeis-a309781](https://wiki.lefttosolve.com/api/task/oeis-a309781)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4643,12 +4571,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A317851: primes p such that A090086(p+1) < p
-
-### [oeis-a317993](https://wiki.lefttosolve.com/api/task/oeis-a317993)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A317993: moduli with isomorphic unit groups
 
 ### [oeis-a319045](https://wiki.lefttosolve.com/api/task/oeis-a319045)
 
@@ -4668,18 +4590,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A324385: distance from the n-th highly composite number to the largest prime ≤ it
 
-### [oeis-a325237](https://wiki.lefttosolve.com/api/task/oeis-a325237)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A325237: squarefree k with gpf prime(n) and 1/2 - phi(k)/k positive and minimal
-
-### [oeis-a328079](https://wiki.lefttosolve.com/api/task/oeis-a328079)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: First differences of the Conant gasket region count
-
 ### [oeis-a328538](https://wiki.lefttosolve.com/api/task/oeis-a328538)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -4691,12 +4601,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A328825: Negative discriminants with form class group isomorphic to C_3 (negated).
-
-### [oeis-a329105](https://wiki.lefttosolve.com/api/task/oeis-a329105)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A329105: a(n) = (Sum_{k=0..n-1} (1435*k+113)*3240^(n-1-k)*T_k(7,1)*T_k(10,10)^2)/(n*10^(n-1)), where T_k(b,c) denotes the coefficient of x^k in the expansion of (x^2+b*x+c)^k.
 
 ### [oeis-a329412](https://wiki.lefttosolve.com/api/task/oeis-a329412)
 
@@ -4715,30 +4619,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A330532: triangular multiply-perfect numbers
-
-### [oeis-a332101](https://wiki.lefttosolve.com/api/task/oeis-a332101)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: First power bounded by the sum of its predecessors
-
-### [oeis-a333331](https://wiki.lefttosolve.com/api/task/oeis-a333331)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A333331: integer points in the convex hull of parking functions
-
-### [oeis-a333886](https://wiki.lefttosolve.com/api/task/oeis-a333886)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A333886: 4 x 4 symmetric matrices with equal line sums up to row/column permutations
-
-### [oeis-a335080](https://wiki.lefttosolve.com/api/task/oeis-a335080)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The isospectral chain conjecture
 
 ### [oeis-a335225](https://wiki.lefttosolve.com/api/task/oeis-a335225)
 
