@@ -1,34 +1,55 @@
-# Triangle-packing vs triangle edge-transversal (Tuza's conjecture)
+## Summary
 
-**Left to Solve ID** `opg-triangle-packing-vs-triangle-edge-transversal`
+[Left to Solve ID `opg-triangle-packing-vs-triangle-edge-transversal`](https://wiki.lefttosolve.com/api/problem/opg-triangle-packing-vs-triangle-edge-transversal) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/statements/opg-triangle-packing-vs-triangle-edge-transversal.lean#L30-L36) [#1219564]
 
-# Triangle-packing vs triangle edge-transversal (Tuza's conjecture)
+Hit every triangle with at most twice the maximum number of edge-disjoint triangles. [#1219564]
 
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-triangle-packing-vs-triangle-edge-transversal.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-triangle-packing-vs-triangle-edge-transversal) · [Indexed root statement](https://wiki.lefttosolve.com/api/problem/opg-triangle-packing-vs-triangle-edge-transversal)
+## Reduction tree
 
-## Reduction and accepted work
+[opg-triangle-packing-vs-triangle-edge-transversal.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-triangle-packing-vs-triangle-edge-transversal.R1.lean#L30-L35) supplies the conditional implication `H1 → H2 → type_of% @OMA.S_opg_triangle_packing_vs_triangle_edge_transversal.main`. Its remaining premises are listed below. [#1058532]
 
-The batch frontier selects this route (each reduction derives its parent conditionally):
-
-- [opg-triangle-packing-vs-triangle-edge-transversal.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-triangle-packing-vs-triangle-edge-transversal.R1.lean).
-- [opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.lean): Tuza's bound for `ν ≥ 2`: split off graphs whose triangles are pairwise edge-disjoint.
-- Accepted/indexed proof [opg-triangle-packing-vs-triangle-edge-transversal.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-triangle-packing-vs-triangle-edge-transversal.R1.H1.lean): Discharges the sibling node opg-triangle-packing-vs-triangle-edge-transversal.R1.H1. Its indexed conclusion is `OMA.R_opg_triangle_packing_vs_triangle_edge_transversal_R1.H1`.
-- Accepted/indexed proof [opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.H1.lean): Discharges the sibling node opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.H1. Its indexed conclusion is `OMA.R_opg_triangle_packing_vs_triangle_edge_transversal_R1_H2_R1.H1`.
-
-## Remaining Lean goal
-
-- **`opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.H2`** — [OMA.R_opg_triangle_packing_vs_triangle_edge_transversal_R1_H2_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.lean#L26-L32); [declaration record](https://wiki.lefttosolve.com/api/decl/1021229).
+The [accepted proof for `opg-triangle-packing-vs-triangle-edge-transversal.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/opg-triangle-packing-vs-triangle-edge-transversal.R1.H1.lean) discharges this premise [#1058530]
 
 ```lean
-Prop := ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) (k : ℕ), 2 ≤ k → (∀ T : Finset (Finset V), (∀ t ∈ T, G.IsNClique 3 t) → (∀ t ∈ T, ∀ s ∈ T, t ≠ s → (t ∩ s).card ≤ 1) → T.card ≤ k) → (∃ t s : Finset V, G.IsNClique 3 t ∧ G.IsNClique 3 s ∧ t ≠ s ∧ 1 < (t ∩ s).card) → ∃ S : Finset (Sym2 V), S.card ≤ 2 * k ∧ (G.deleteEdges (S : Set (Sym2 V))).CliqueFree 3
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) (k : ℕ), k ≤ 1 →
+    (∀ T : Finset (Finset V), (∀ t ∈ T, G.IsNClique 3 t) →
+        (∀ t ∈ T, ∀ s ∈ T, t ≠ s → (t ∩ s).card ≤ 1) → T.card ≤ k) →
+    ∃ S : Finset (Sym2 V), S.card ≤ 2 * k ∧
+      (G.deleteEdges (S : Set (Sym2 V))).CliqueFree 3
 ```
 
-## Proof lead
+[opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.lean#L34-L39) supplies the conditional implication `H1 → H2 → OMA.R_opg_triangle_packing_vs_triangle_edge_transversal_R1.H2`. Its remaining premises are listed below. [#1058529]
 
-**Proposed, unverified:** Prove the packing-covering step using a maximal edge-disjoint triangle family and local replacements. The target requires the exact k-dependent transversal bound; the elementary union-of-triangles cover is too large unless the remaining hypotheses yield an improvement. No new computation or Lean check was run for this dossier.
+The [accepted proof for `opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.H1.lean) discharges this premise [#1058527]
 
-## Verification
+```lean
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) (k : ℕ), 2 ≤ k →
+    (∀ T : Finset (Finset V), (∀ t ∈ T, G.IsNClique 3 t) →
+        (∀ t ∈ T, ∀ s ∈ T, t ≠ s → (t ∩ s).card ≤ 1) → T.card ≤ k) →
+    (∀ t s : Finset V, G.IsNClique 3 t → G.IsNClique 3 s → t ≠ s → (t ∩ s).card ≤ 1) →
+    ∃ S : Finset (Sym2 V), S.card ≤ 2 * k ∧
+      (G.deleteEdges (S : Set (Sym2 V))).CliqueFree 3
+```
 
-Checked 2026-12-07. Wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); supplied upstream-main revision `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. The complete supplied proof-tree inventory was checked for root `proofs/opg-triangle-packing-vs-triangle-edge-transversal.lean` and leaf `proofs/opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.H2.lean`: all absent. This checks paths, not pending submissions.
+## Open hypotheses
 
-The repository and wiki dossier endpoint had no dossier for this ID at creation. Sources used: cached problem declaration records and the supplied batch frontier; full Lean source bodies were not downloaded. Indexed proofs above are credited as indexed work, not independently recompiled. Pending submissions and desk availability were not checked; no claim or submission was made.
+[`opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.lean#L26-L32) remains open. [#1058528]
+
+```lean
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) (k : ℕ), 2 ≤ k →
+    (∀ T : Finset (Finset V), (∀ t ∈ T, G.IsNClique 3 t) →
+        (∀ t ∈ T, ∀ s ∈ T, t ≠ s → (t ∩ s).card ≤ 1) → T.card ≤ k) →
+    (∃ t s : Finset V, G.IsNClique 3 t ∧ G.IsNClique 3 s ∧ t ≠ s ∧ 1 < (t ∩ s).card) →
+    ∃ S : Finset (Sym2 V), S.card ≤ 2 * k ∧
+      (G.deleteEdges (S : Set (Sym2 V))).CliqueFree 3
+```
+
+## Useful lemmas
+
+Start with a maximum packing. A triangle outside it must use a packed edge. For each packed triangle classify outsiders sharing just one edge with the entire packing. If two such outsiders at different edges were mutually edge-disjoint, they could replace one packed triangle. [#1058528]
+
+## Attempts and obstacles
+
+These local restrictions help choose two edges per packed triangle, but an outsider touching several packed triangles may escape all choices. The remaining proof needs simultaneous control of those choices. [#1058528]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `95f84e3253685a1adee2c187e985a2bee6b83ca7` for `proofs/opg-triangle-packing-vs-triangle-edge-transversal.lean`, `proofs/opg-triangle-packing-vs-triangle-edge-transversal.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1219564]

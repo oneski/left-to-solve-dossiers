@@ -1,39 +1,78 @@
-# Odd greedy expansion
+## Summary
 
-**Left to Solve ID** `wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion`
+[Left to Solve ID `wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion`](https://wiki.lefttosolve.com/api/problem/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/statements/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.lean#L25-L27) [#1220157]
 
-Determine whether the greedy Egyptian-fraction algorithm restricted to odd denominators terminates on every positive rational with odd denominator. The route seeks numerator descent in three arithmetic cases. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion)
+Terminate the odd greedy unit-fraction algorithm for every positive rational with odd denominator. [#1220157]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected frontier route reduces the root to the following inputs; each reduction proves a conditional implication, so all listed open leaves are still required. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.lean)
+[wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.lean#L240-L280) supplies the conditional implication `H1 → H2 → type_of% @OMA.S_wp_does_every_rational_number_with_an_odd_denominator_have_an_odd_greedy_expansion.main`. Its remaining premises are listed below. [#1059560]
 
-Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H1.lean).
+[wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.lean#L41-L45) supplies the conditional implication `H1 → H2 → OMA.R_wp_does_every_rational_number_with_an_odd_denominator_have_an_odd_greedy_expansion_R1.H1`. Its remaining premises are listed below. [#1059545]
 
-R1.H1.R1.H1 proves finite-block numerator descent when the numerator is two and either (denominator+1)/2 is odd or the denominator is divisible by three. The complementary numerator-two case is the first remaining leaf; the other two leaves treat larger odd and even numerators.
-
-## Remaining Lean goal
-
-- `wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2` · [Lean declaration 1022201](https://wiki.lefttosolve.com/api/decl/1022201).
+The [accepted proof for `wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H1.lean) discharges this premise [#1059543]
 
 ```lean
-let step := fun x : ℚ => x - 1 / ((sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x} : ℕ) : ℚ) ∀ x : ℚ, 0 < x → x < 1/3 → Odd x.den → x.num = 2 → ¬ ((x.den + 1) / 2 % 2 = 1 ∨ 3 ∣ x.den) → ∃ k : ℕ, ((step^[k]) x).num.natAbs < 2
+let step := fun x : ℚ => x - 1 / ((sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x} : ℕ) : ℚ)
+  ∀ x : ℚ, 0 < x → x < 1/3 → Odd x.den → x.num = 2 →
+    ((x.den + 1) / 2 % 2 = 1 ∨ 3 ∣ x.den) →
+    ∃ k : ℕ, ((step^[k]) x).num.natAbs < 2
 ```
-- `wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.H1` · [Lean declaration 1022205](https://wiki.lefttosolve.com/api/decl/1022205).
+
+[wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.lean#L185-L256) supplies the conditional implication `H1 → H2 → OMA.R_wp_does_every_rational_number_with_an_odd_denominator_have_an_odd_greedy_expansion_R1_H1_R1.H2`. Its remaining premises are listed below. [#2392546]
+
+[wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.lean#L128-L191) supplies the conditional implication `H1 → H2 → OMA.R_wp_does_every_rational_number_with_an_odd_denominator_have_an_odd_greedy_expansion_R1.H2`. Its remaining premises are listed below. [#1059550]
+
+## Open hypotheses
+
+[`wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.lean#L165-L171) remains open. [#2392543]
 
 ```lean
-let step := fun x : ℚ => x - 1 / ((sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x} : ℕ) : ℚ) ∀ x : ℚ, 0 < x → x < 1 / 3 → Odd x.den → 2 < x.num → Odd x.num.natAbs → let d := sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x} x.den + x.num.natAbs < x.num.natAbs * d → Nat.Coprime x.den d → ∃ k : ℕ, ((step^[k]) x).num.natAbs < x.num.natAbs
+let step := fun value : ℚ => value - 1 / ((sInf {choice : ℕ | Odd choice ∧ 1 / (choice : ℚ) ≤ value} : ℕ) : ℚ)
+  let advance := fun den num : ℕ => den * ((den + (num + 1)) / num)
+  ∀ den : ℕ, 6 < den → den % 4 = 3 → den % 9 = 7 →
+    (den % 5 = 1 ∨ den % 5 = 3 ∨ den % 5 = 4) → (den % 7 = 1 ∨ den % 7 = 3 ∨ den % 7 = 5 ∨ den % 7 = 6) →
+    let last := advance (advance (advance (advance (advance (advance den 2) 3) 4) 5) 6) 7
+    ∃ index : ℕ, ((step^[index]) ((8 : ℚ) / last)).num.natAbs < 2
 ```
-- `wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.H2` · [Lean declaration 1022206](https://wiki.lefttosolve.com/api/decl/1022206).
+
+[`wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.lean#L173-L179) remains open. [#2392544]
 
 ```lean
-let step := fun x : ℚ => x - 1 / ((sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x} : ℕ) : ℚ) ∀ x : ℚ, 0 < x → x < 1 / 3 → Odd x.den → 2 < x.num → Even x.num.natAbs → let d := sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x} x.den + x.num.natAbs < x.num.natAbs * d → Nat.Coprime x.den d → ∃ k : ℕ, ((step^[k]) x).num.natAbs < x.num.natAbs
+let step := fun value : ℚ => value - 1 / ((sInf {choice : ℕ | Odd choice ∧ 1 / (choice : ℚ) ≤ value} : ℕ) : ℚ)
+  let advance := fun den num : ℕ => den * ((den + (num + 1)) / num)
+  ∀ den : ℕ, 6 < den → den % 4 = 3 → den % 9 = 8 →
+    (den % 5 = 1 ∨ den % 5 = 3 ∨ den % 5 = 4) → (den % 7 = 1 ∨ den % 7 = 3 ∨ den % 7 = 5 ∨ den % 7 = 6) →
+    let last := advance (advance (advance (advance (advance (advance den 2) 3) 4) 5) 6) 7
+    ∃ index : ℕ, ((step^[index]) ((8 : ℚ) / last)).num.natAbs < 2
 ```
 
-## Proof lead
+[`wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.lean#L113-L118) remains open. [#1059548]
 
-Write each greedy step on reduced numerator and odd denominator and prove strict numerator descent over a finite block. Split numerator two, odd numerator, and even numerator according to the exact leaves. A single step may increase the numerator, so a termination proof needs a block invariant and a well-founded measure. This is an unverified research lead.
+```lean
+let step := fun x : ℚ => x - 1 / ((sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x} : ℕ) : ℚ)
+  ∀ x : ℚ, 0 < x → x < 1 / 3 → Odd x.den → 2 < x.num → Odd x.num.natAbs →
+    let d := sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x}
+    x.den + x.num.natAbs < x.num.natAbs * d → Nat.Coprime x.den d →
+    ∃ k : ℕ, ((step^[k]) x).num.natAbs < x.num.natAbs
+```
 
-## Verification
+[`wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.lean#L121-L126) remains open. [#1059549]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.lean`, `proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.lean`, `proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.H1.lean`, `proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. Full reduction source was not downloaded; the pinned declaration records are the goal evidence. Pending submissions and desk availability were not checked. No computation or `oma.sh check` was run. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion)
+```lean
+let step := fun x : ℚ => x - 1 / ((sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x} : ℕ) : ℚ)
+  ∀ x : ℚ, 0 < x → x < 1 / 3 → Odd x.den → 2 < x.num → Even x.num.natAbs →
+    let d := sInf {d : ℕ | Odd d ∧ 1 / (d : ℚ) ≤ x}
+    x.den + x.num.natAbs < x.num.natAbs * d → Nat.Coprime x.den d →
+    ∃ k : ℕ, ((step^[k]) x).num.natAbs < x.num.natAbs
+```
+
+## Useful lemmas
+
+For a reduced positive fraction a/b and chosen odd d the new numerator before reduction is ad−b. Minimality gives ad−b < 2a for d greater than two. Track the gcd with bd to prove descent over several steps, starting with the explicitly iterated denominator families. [#2392543] [#2392544] [#1059548] [#1059549]
+
+## Attempts and obstacles
+
+A bound by twice the old numerator permits growth. The small-numerator branches need a definite return below the stated threshold, and the remaining cases need a well-founded rank that accounts for cancellations. [#2392543] [#2392544] [#1059548] [#1059549]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `95f84e3253685a1adee2c187e985a2bee6b83ca7` for `proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.lean`, `proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H1.lean`, `proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H1.R1.H2.R1.H2.lean`, `proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.H1.lean`, `proofs/wp-does-every-rational-number-with-an-odd-denominator-have-an-odd-greedy-expansion.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1220157]

@@ -1,32 +1,52 @@
-# Switching reconstruction conjecture
+## Summary
 
-**Left to Solve ID** `opg-switching-reconstruction-conjecture`
+[Left to Solve ID `opg-switching-reconstruction-conjecture`](https://wiki.lefttosolve.com/api/problem/opg-switching-reconstruction-conjecture) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/statements/opg-switching-reconstruction-conjecture.lean#L35-L38) [#1219495]
 
-Switching reconstruction asks whether the multiset of graphs obtained by switching one vertex determines a finite graph up to isomorphism. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/opg-switching-reconstruction-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-switching-reconstruction-conjecture)
+Reconstruct a graph of order at least five from the multiset of graphs obtained by switching at single vertices. [#1219495]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route is [R2](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-switching-reconstruction-conjecture.R2.lean). Its reduction theorem composes the hypotheses; the leaves below are the remaining inputs on this route.
+[opg-switching-reconstruction-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-switching-reconstruction-conjecture.R1.lean#L188-L195) supplies the conditional implication `H1 → H2 → type_of% @OMA.S_opg_switching_reconstruction_conjecture.main`. Its remaining premises are listed below. [#1058343]
 
-No accepted sibling proof file on this selected route appears in the checked upstream proof tree. The reduction remains conditional on the listed leaves.
+[opg-switching-reconstruction-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-switching-reconstruction-conjecture.R1.H2.R1.lean#L223-L268) supplies the conditional implication `H1 → H2 → OMA.R_opg_switching_reconstruction_conjecture_R1.H2`. Its remaining premises are listed below. [#1058336]
 
-## Remaining Lean goal
-
-- `opg-switching-reconstruction-conjecture.R2.H1` · [Pinned declaration record 1021072](https://wiki.lefttosolve.com/api/decl/1021072). Boundary values of the possible sum of the extreme degrees.
+The [accepted proof for `opg-switching-reconstruction-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/opg-switching-reconstruction-conjecture.R1.H2.R1.H1.lean) discharges this premise [#1058318]
 
 ```lean
-∀ (V : Type) [Fintype V] [DecidableEq V] (G H : SimpleGraph V) [DecidableRel G.Adj] [DecidableRel H.Adj], 5 ≤ Fintype.card V → (∃ σ : V ≃ V, ∀ v, Nonempty (switch G v ≃g switch H (σ v))) → (let degree := fun v : V => (Nat.card {w : V // G.Adj v w} : ℤ); ∃ lo hi : V, (∀ v : V, degree lo ≤ degree v ∧ degree v ≤ degree hi) ∧ (degree lo + degree hi = (Fintype.card V : ℤ) - 2 ∨ degree lo + degree hi = (Fintype.card V : ℤ))) → (let degree := fun v : V => (Nat.card {w : V // G.Adj v w} : ℤ); ∀ a : V, ∃ b x y : V, a ≠ b ∧ x ≠ a ∧ x ≠ b ∧ y ≠ a ∧ y ≠ b ∧ ¬ G.Adj x a ∧ ¬ G.Adj x b ∧ G.Adj y a ∧ G.Adj y b ∧ degree y = degree x + 2 ∧ degree a + degree b = (Fintype.card V : ℤ) - 2 + 2 * (if G.Adj a b then 1 else 0) ∧ Nonempty (switch (switch G a) b ≃g H)) → Nonempty (G ≃g H)
+∀ (V : Type) [Fintype V] [DecidableEq V] (A : Matrix V V ℚ) (p q : V → ℚ),
+    Irreducible A.charpoly → p ≠ 0 → q ≠ 0 →
+    ∃ r < Fintype.card V, (∑ x, ∑ y, p x * (A^r) x y * q y) ≠ 0
 ```
-- `opg-switching-reconstruction-conjecture.R2.H2` · [Pinned declaration record 1021073](https://wiki.lefttosolve.com/api/decl/1021073). Middle value of the possible sum of the extreme degrees.
+
+## Open hypotheses
+
+[`opg-switching-reconstruction-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-switching-reconstruction-conjecture.R1.lean#L180-L182) remains open. [#1058341]
 
 ```lean
-∀ (V : Type) [Fintype V] [DecidableEq V] (G H : SimpleGraph V) [DecidableRel G.Adj] [DecidableRel H.Adj], 5 ≤ Fintype.card V → (∃ σ : V ≃ V, ∀ v, Nonempty (switch G v ≃g switch H (σ v))) → (let degree := fun v : V => (Nat.card {w : V // G.Adj v w} : ℤ); ∃ lo hi : V, (∀ v : V, degree lo ≤ degree v ∧ degree v ≤ degree hi) ∧ (degree lo + degree hi = (Fintype.card V : ℤ) - 1)) → (let degree := fun v : V => (Nat.card {w : V // G.Adj v w} : ℤ); ∀ a : V, ∃ b x y : V, a ≠ b ∧ x ≠ a ∧ x ≠ b ∧ y ≠ a ∧ y ≠ b ∧ ¬ G.Adj x a ∧ ¬ G.Adj x b ∧ G.Adj y a ∧ G.Adj y b ∧ degree y = degree x + 2 ∧ degree a + degree b = (Fintype.card V : ℤ) - 2 + 2 * (if G.Adj a b then 1 else 0) ∧ Nonempty (switch (switch G a) b ≃g H)) → Nonempty (G ≃g H)
+∀ (V : Type) [Fintype V] [DecidableEq V] (G H : SimpleGraph V)
+    [DecidableRel G.Adj] [DecidableRel H.Adj], 5 ≤ Fintype.card V → Fintype.card V < 16 → Fintype.card V % 4 = 0 →
+    (∃ σ : V ≃ V, ∀ v, Nonempty (switch G v ≃g switch H (σ v))) → Nonempty (G ≃g H)
 ```
 
-## Proof lead
+[`opg-switching-reconstruction-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-switching-reconstruction-conjecture.R1.H2.R1.lean#L40-L48) remains open. [#1058319]
 
-For H1, analyze the extremal-degree cases lo+hi=|V|-2 and |V| using the supplied double-switch witnesses. For H2, separately handle lo+hi=|V|-1. In each case compare how switching changes degrees at a,b,x,y and force a double switch that is already isomorphic to G. A useful first lemma gives the exact degree change for a vertex outside the switched pair, with adjacency indicators represented in integers; this addresses the plus-two witness without truncated natural subtraction. This is an unverified research lead, not a completed Lean proof.
+```lean
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],
+    16 ≤ Fintype.card V → Fintype.card V % 4 = 0 →
+    ∀ (A : Matrix V V ℚ), (∀ x y, A x y = if x=y then 0 else if G.Adj x y then 1 else -1) →
+    ∀ u v : V, u ≠ v → ¬ Irreducible A.charpoly →
+    (∀ r < Fintype.card V, (∑ x, ∑ y, (if x=u ∨ x=v then (1 : ℚ) else 0) * (A^r) x y *
+      (1-(if y=u ∨ y=v then (1 : ℚ) else 0))) = 0) →
+    (∃ σ : V ≃ V, ∀ x, Nonempty (switch G x ≃g switch (switch (switch G u) v) (σ x))) →
+    Nonempty (G ≃g switch (switch G u) v)
+```
 
-## Verification
+## Useful lemmas
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The problem record was open and the wiki reported no existing dossier; the repository had no dossier at this path. Upstream `main` revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/opg-switching-reconstruction-conjecture.lean`, `proofs/opg-switching-reconstruction-conjecture.R2.H1.lean`, `proofs/opg-switching-reconstruction-conjecture.R2.H2.lean`. Accepted proof links above were matched against that revision’s proof tree; their contributions are described from the pinned indexed declarations. Full proof source was not downloaded or rechecked with `oma.sh check`; no reuse proof is proposed. No computation was run or Lean-checked for this dossier. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/opg-switching-reconstruction-conjecture)
+For the small orders classify adjacency matrices up to simultaneous permutation and tabulate canonical switched cards with multiplicities. For the larger double-switch branch compare common-neighbor statistics before and after toggling the cut of the two specified vertices. [#1058341] [#1058319]
+
+## Attempts and obstacles
+
+Card isomorphisms may use different vertex permutations. An invariant must either distinguish the two decks or construct one global isomorphism in the exceptional vanishing case. [#1058341] [#1058319]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `95f84e3253685a1adee2c187e985a2bee6b83ca7` for `proofs/opg-switching-reconstruction-conjecture.lean`, `proofs/opg-switching-reconstruction-conjecture.R1.H1.lean`, `proofs/opg-switching-reconstruction-conjecture.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1219495]

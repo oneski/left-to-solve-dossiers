@@ -1,34 +1,61 @@
-# Friedgut–Kalai entropy–influence conjecture
+## Summary
 
-**Left to Solve ID** `wpc-entropy-influence-conjecture`
+[Left to Solve ID `wpc-entropy-influence-conjecture`](https://wiki.lefttosolve.com/api/problem/wpc-entropy-influence-conjecture) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/statements/wpc-entropy-influence-conjecture.lean#L40-L42) [#1221570]
 
-Source: https://en.wikipedia.org/wiki/Entropy_influence_conjecture Credit: @mgv27 There is an absolute constant C such that every Boolean function f : {−1,1}ⁿ → {−1,1} satisfies H(f̂²) ≤ C · I(f), where H(f̂²) = Σ_S f̂(S)² log₂(1/f̂(S)²) is the entropy of its Fourier spectrum and I(f) = Σ_S |S| f̂(S)² is its total influence. Formalization notes: * The cube `{−1,1}ⁿ` is modelled as `Fin n → Bool`, with `sgn b = if b then -1 else 1`; a Boolean function is `f : (Fin n → Bool) → Bool`, read as `±1`-valued via `sgn`. * `f̂(S) = 2^{-n} Σ_x f(x) ∏_{i ∈ S} x_i` (uniform measure). * Terms with `f̂(S) = 0` contribute `0` to the entropy (Mathlib's `Real.log 0 = 0` makes `0 · log₂(1/0) = 0`, the usual convention). * `C` is a single real constant independent of `n` and `f`.
+Bound the spectral entropy of a Boolean function by an absolute constant times its total influence. [#1221570]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-entropy-influence-conjecture) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wpc-entropy-influence-conjecture.lean)
+## Reduction tree
 
-## Reduction and accepted work
+[wpc-entropy-influence-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wpc-entropy-influence-conjecture.R1.lean#L96-L100) supplies the conditional implication `H1 → H2 → type_of% @OMA.S_wpc_entropy_influence_conjecture.main`. Its remaining premises are listed below. [#1061229]
 
-The selected frontier route is [`wpc-entropy-influence-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wpc-entropy-influence-conjecture.R1.lean) → [`wpc-entropy-influence-conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wpc-entropy-influence-conjecture.R1.H2.R1.lean). Each reduction derives its parent from its hypotheses; these are conditional implications, not proofs of the open leaf.
-
-- Accepted indexed proof [`wpc-entropy-influence-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wpc-entropy-influence-conjecture.R1.H1.lean) closes that named sibling obligation (Level-weight entropy bound (step H1 of the entropy-influence reduction R1)). It does not close the remaining leaf below.
-- Accepted indexed proof [`wpc-entropy-influence-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wpc-entropy-influence-conjecture.R1.H2.R1.H1.lean) closes that named sibling obligation. It does not close the remaining leaf below.
-
-## Remaining Lean goal
-
-A single natural constant K must bound the within-level Fourier entropy of every Boolean function by its total influence.
-
-Open leaf: [`wpc-entropy-influence-conjecture.R1.H2.R1.H2`](https://wiki.lefttosolve.com/api/decl/1023801) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wpc-entropy-influence-conjecture.R1.H2.R1.lean).
+The [accepted proof for `wpc-entropy-influence-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/wpc-entropy-influence-conjecture.R1.H1.lean) discharges this premise [#1061225]
 
 ```lean
-∃ K : ℕ, ∀ n : ℕ, 2 ≤ n → ∀ f : (Fin n → Bool) → Bool, ∑ S ∈ Finset.univ.filter (fun S : Finset (Fin n) => 1 ≤ S.card ∧ S.card < n), fourier f S ^ 2 * Real.log ((∑ T ∈ Finset.univ.filter (fun T : Finset (Fin n) => T.card = S.card), fourier f T ^ 2) / fourier f S ^ 2) ≤ (K : ℝ) * totalInfluence f
+∃ C : ℝ, ∀ n : ℕ, ∀ f : (Fin n → Bool) → Bool,
+    ∑ k ∈ Finset.range (n + 1),
+      (∑ S ∈ Finset.univ.filter (fun S : Finset (Fin n) => S.card = k), fourier f S ^ 2) *
+        Real.logb 2 (1 / ∑ S ∈ Finset.univ.filter (fun S : Finset (Fin n) => S.card = k),
+          fourier f S ^ 2)
+      ≤ C * totalInfluence f
 ```
 
-The displayed quantifiers and side conditions are part of the obligation. Definitions and namespace context must be taken from the linked declaration/source. The frontier marks no ready reuse proof for this leaf; no downloaded `OMA.solution` is proposed and `oma.sh check` was not run.
+[wpc-entropy-influence-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wpc-entropy-influence-conjecture.R1.H2.R1.lean#L41-L42) supplies the conditional implication `H1 → H2 → OMA.R_wpc_entropy_influence_conjecture_R1.H2`. Its remaining premises are listed below. [#1061224]
 
-## Proof lead
+The [accepted proof for `wpc-entropy-influence-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/wpc-entropy-influence-conjecture.R1.H2.R1.H1.lean) discharges this premise [#1061222]
 
-Define the mass on each Fourier level and prove a uniform bound for the conditional entropy within levels by totalInfluence. Handle zero Fourier coefficients using Lean's Real.log convention before summing. This is a proposed, unverified route; no computation or Lean proof was performed for this dossier.
+```lean
+(∃ K : ℕ, ∀ n : ℕ, 2 ≤ n → ∀ f : (Fin n → Bool) → Bool,
+    ∑ S ∈ Finset.univ.filter (fun S : Finset (Fin n) => 1 ≤ S.card ∧ S.card < n),
+      fourier f S ^ 2 *
+        Real.log ((∑ T ∈ Finset.univ.filter (fun T : Finset (Fin n) => T.card = S.card),
+          fourier f T ^ 2) / fourier f S ^ 2)
+      ≤ (K : ℝ) * totalInfluence f) →
+  (∃ C : ℝ, ∀ n : ℕ, ∀ f : (Fin n → Bool) → Bool,
+    ∑ S : Finset (Fin n), fourier f S ^ 2 *
+      Real.logb 2 ((∑ T ∈ Finset.univ.filter (fun T : Finset (Fin n) => T.card = S.card),
+        fourier f T ^ 2) / fourier f S ^ 2)
+      ≤ C * totalInfluence f)
+```
 
-## Verification
+## Open hypotheses
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki problem and dossier endpoints were fetched; no existing wiki dossier was returned. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` was checked for exact paths `proofs/wpc-entropy-influence-conjecture.lean` and `proofs/wpc-entropy-influence-conjecture.R1.H2.R1.H2.lean`: all absent. This is a path-presence check, not a source compilation or an exhaustive search of alternate proof routes. The root catalog statement and pinned leaf declaration above are the statement evidence; full reduction sources were not downloaded. Pending submissions and desk availability were not checked.
+[`wpc-entropy-influence-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wpc-entropy-influence-conjecture.R1.H2.R1.lean#L33-L39) remains open. [#1061223]
+
+```lean
+∃ K : ℕ, ∀ n : ℕ, 2 ≤ n → ∀ f : (Fin n → Bool) → Bool,
+    ∑ S ∈ Finset.univ.filter (fun S : Finset (Fin n) => 1 ≤ S.card ∧ S.card < n),
+      fourier f S ^ 2 *
+        Real.log ((∑ T ∈ Finset.univ.filter (fun T : Finset (Fin n) => T.card = S.card),
+          fourier f T ^ 2) / fourier f S ^ 2)
+      ≤ (K : ℝ) * totalInfluence f
+```
+
+## Useful lemmas
+
+Group squared Fourier coefficients by subset size. Within each positive-mass level normalize by its total mass. The open sum becomes the weighted sum of the resulting conditional entropies. Separate singleton support levels, which contribute zero, and seek a bound using the coordinate derivatives. [#1061223]
+
+## Attempts and obstacles
+
+Bounding each entropy by the logarithm of the level size leaves dimension dependence. A uniform estimate needs to exploit the Boolean constraints on the squared coefficients and handle zero coefficients before taking logarithms. [#1061223]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `95f84e3253685a1adee2c187e985a2bee6b83ca7` for `proofs/wpc-entropy-influence-conjecture.lean`, `proofs/wpc-entropy-influence-conjecture.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1221570]

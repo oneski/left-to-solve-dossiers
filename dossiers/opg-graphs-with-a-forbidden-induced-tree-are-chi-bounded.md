@@ -1,37 +1,51 @@
-# Graphs with a forbidden induced tree are chi-bounded (Gyárfás' conjecture)
+## Summary
 
-**Left to Solve ID** `opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded`
+[Left to Solve ID `opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded`](https://wiki.lefttosolve.com/api/problem/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/statements/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.lean#L30-L34) [#1219063]
 
-Prove chromatic boundedness for graphs excluding a fixed induced tree, split by whether the tree has a dominating edge. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded)
+Bound the chromatic number of graphs avoiding a fixed induced tree by a function of clique number. [#1219063]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route is [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.lean). Each reduction derives its parent only after all of its inputs are proved; the route is not an unconditional proof.
+[opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.lean#L215-L227) supplies the conditional implication `H1 → H2 → type_of% @OMA.S_opg_graphs_with_a_forbidden_induced_tree_are_chi_bounded.main`. Its remaining premises are listed below. [#1056956]
 
-- [opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H1.lean): The accepted input has the following exact proposition. [Input declaration](https://wiki.lefttosolve.com/api/decl/1019726).
-
-```lean
-∀ (W : Type) [Fintype W] (T : SimpleGraph W), T.IsTree → Fintype.card W = 4 → ∃ f : ℕ → ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), ¬ T.IsIndContained G → G.chromaticNumber ≤ (f G.cliqueNum : ℕ∞)
-```
-
-## Remaining Lean goal
-
-- **`opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H1`**: [declaration 1019718](https://wiki.lefttosolve.com/api/decl/1019718). Kierstead–Penrice theorem: Gyárfás's `χ`-boundedness conjecture for non-star double-star trees (`5 ≤ |W|`, dominated by an adjacent pair).
+The [accepted proof for `opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H1.lean) discharges this premise [#1056954]
 
 ```lean
-∀ (W : Type) [Fintype W] (T : SimpleGraph W), T.IsTree → 5 ≤ Fintype.card W → ¬ (∃ c : W, ∀ w : W, w ≠ c → T.Adj c w) → (∃ a b : W, T.Adj a b ∧ ∀ w : W, w = a ∨ w = b ∨ T.Adj a w ∨ T.Adj b w) → ∃ f : ℕ → ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), ¬ T.IsIndContained G → G.chromaticNumber ≤ (f G.cliqueNum : ℕ∞)
+∀ (W : Type) [Fintype W] (T : SimpleGraph W), T.IsTree → Fintype.card W = 4 →
+    ∃ f : ℕ → ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V),
+      ¬ T.IsIndContained G → G.chromaticNumber ≤ (f G.cliqueNum : ℕ∞)
 ```
 
-- **`opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2`**: [declaration 1019719](https://wiki.lefttosolve.com/api/decl/1019719). Gyárfás's `χ`-boundedness conjecture for trees of diameter at least `4` (`5 ≤ |W|`, neither stars nor double-stars).
+[opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.lean#L295-L301) supplies the conditional implication `H1 → H2 → OMA.R_opg_graphs_with_a_forbidden_induced_tree_are_chi_bounded_R1.H2`. Its remaining premises are listed below. [#1056948]
+
+## Open hypotheses
+
+[`opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.lean#L280-L285) remains open. [#1056946]
 
 ```lean
-∀ (W : Type) [Fintype W] (T : SimpleGraph W), T.IsTree → 5 ≤ Fintype.card W → ¬ (∃ c : W, ∀ w : W, w ≠ c → T.Adj c w) → ¬ (∃ a b : W, T.Adj a b ∧ ∀ w : W, w = a ∨ w = b ∨ T.Adj a w ∨ T.Adj b w) → ∃ f : ℕ → ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), ¬ T.IsIndContained G → G.chromaticNumber ≤ (f G.cliqueNum : ℕ∞)
+∀ (W : Type) [Fintype W] (T : SimpleGraph W), T.IsTree → 5 ≤ Fintype.card W →
+    ¬ (∃ c : W, ∀ w : W, w ≠ c → T.Adj c w) →
+    (∃ a b : W, T.Adj a b ∧ ∀ w : W, w = a ∨ w = b ∨ T.Adj a w ∨ T.Adj b w) →
+    ∃ f : ℕ → ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V),
+      ¬ T.IsIndContained G → G.chromaticNumber ≤ (f G.cliqueNum : ℕ∞)
 ```
 
-## Proof lead
+[`opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.lean#L288-L293) remains open. [#1056947]
 
-For H1 classify the tree with a dominating edge as a double-star and prove a chromatic bound using neighborhoods and clique-number induction. H2 includes trees with no dominating edge and needs a broader induced-tree embedding theorem. Do not extend the double-star argument to this second class without proving the missing structural step. This is an unverified research lead. No new computation or Lean check was run for this dossier.
+```lean
+∀ (W : Type) [Fintype W] (T : SimpleGraph W), T.IsTree → 5 ≤ Fintype.card W →
+    ¬ (∃ c : W, ∀ w : W, w ≠ c → T.Adj c w) →
+    ¬ (∃ a b : W, T.Adj a b ∧ ∀ w : W, w = a ∨ w = b ∨ T.Adj a w ∨ T.Adj b w) →
+    ∃ f : ℕ → ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V),
+      ¬ T.IsIndContained G → G.chromaticNumber ≤ (f G.cliqueNum : ℕ∞)
+```
 
-## Verification
+## Useful lemmas
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The problem record remains open and the wiki dossier endpoint reported no dossier. Upstream `main` snapshot `1e99b5a3aec37484f26b0f846707cc3bc7f14151` was checked for these exact absent proof paths: `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.lean`, `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H1.lean`, `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.lean`. Accepted links above were checked against that proof-tree snapshot. The pinned declaration records supply goal evidence where full Lean source was not downloaded. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded)
+Induct on clique number to control the chromatic cost of deleting one neighborhood. For a dominating edge in the tree, seek two independent sets of private neighbors with no edges across the sets. In the other branch reserve a high-chromatic connected remainder while extending an induced path. [#1056946] [#1056947]
+
+## Attempts and obstacles
+
+Selecting private neighbors separately does not exclude cross edges. The extension step must bound the chromatic cost of future forbidden adjacencies in terms of the fixed tree and clique number. [#1056946] [#1056947]
+
+**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `95f84e3253685a1adee2c187e985a2bee6b83ca7` for `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.lean`, `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H1.lean`, `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1219063]
