@@ -1,7 +1,7 @@
 # left-to-solve-dossiers
 
 
-**21,108 dossiers out of 43,907 · 48.1% coverage** · [Browse the collection](dossiers/)
+**21,108 dossiers out of 50,912 · 41.5% coverage** · [Browse the collection](dossiers/)
 
 **20,383 submitted out of 21,108 repo dossiers · 96.6%** · [Wiki submission status](WIKI-SUBMISSIONS.md)
 
