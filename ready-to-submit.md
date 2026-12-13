@@ -1,6 +1,6 @@
 # Ready to submit
 
-**550 dossiers waiting to submit.**
+**525 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -19,31 +19,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 
 | Dossier |
 | --- |
-| [`mse-4934709`](dossiers/mse-4934709.md) |
-| [`mse-4937560`](dossiers/mse-4937560.md) |
-| [`mse-4948667`](dossiers/mse-4948667.md) |
-| [`mse-4948679`](dossiers/mse-4948679.md) |
-| [`mse-4968637`](dossiers/mse-4968637.md) |
-| [`mse-4969667`](dossiers/mse-4969667.md) |
-| [`mse-4989540`](dossiers/mse-4989540.md) |
-| [`mse-5011183`](dossiers/mse-5011183.md) |
-| [`mse-5025318`](dossiers/mse-5025318.md) |
-| [`mse-5042704`](dossiers/mse-5042704.md) |
-| [`mse-5079681`](dossiers/mse-5079681.md) |
-| [`mse-5095518`](dossiers/mse-5095518.md) |
-| [`mse-5099016`](dossiers/mse-5099016.md) |
-| [`mse-5109464`](dossiers/mse-5109464.md) |
-| [`mse-5112273`](dossiers/mse-5112273.md) |
-| [`mse-5120935`](dossiers/mse-5120935.md) |
-| [`mse-5124478`](dossiers/mse-5124478.md) |
-| [`mse-5127397`](dossiers/mse-5127397.md) |
-| [`mse-5129856`](dossiers/mse-5129856.md) |
-| [`mse-537719`](dossiers/mse-537719.md) |
-| [`mse-550021`](dossiers/mse-550021.md) |
-| [`mse-608898`](dossiers/mse-608898.md) |
-| [`mse-622434`](dossiers/mse-622434.md) |
-| [`mse-698186`](dossiers/mse-698186.md) |
-| [`mse-705193`](dossiers/mse-705193.md) |
 | [`mse-74502`](dossiers/mse-74502.md) |
 | [`mse-788687`](dossiers/mse-788687.md) |
 | [`mse-807649`](dossiers/mse-807649.md) |
