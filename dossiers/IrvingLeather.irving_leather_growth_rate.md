@@ -1,34 +1,51 @@
-# The Irving–Leather conjecture on stable matchings — irving leather growth rate
+## Summary
 
-**Left to Solve ID** `IrvingLeather.irving_leather_growth_rate`
+**The Irving–Leather conjecture on stable matchings — irving leather growth rate** · Left to Solve ID `IrvingLeather.irving_leather_growth_rate` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/IrvingLeather.irving_leather_growth_rate) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.lean#L105-L210) [#963845]
 
-Bound stable-matching growth by the Irving–Leather construction's supremum. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/IrvingLeatherStableMatchings.lean#L66) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/IrvingLeather.irving_leather_growth_rate)
+The stable matching question compares the exponential growth of the maximum with the Irving–Leather counts. [#963845]
 
-## Reduction and accepted work
+## Reduction tree
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/IrvingLeather.irving_leather_growth_rate.R1.lean) → [R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/IrvingLeather.irving_leather_growth_rate.R1.H3.R1.lean)
+Frontier route [`IrvingLeather.irving_leather_growth_rate.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.lean#L105-L210) [#963845] derives `IrvingLeather.irving_leather_growth_rate` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.lean#L30-L31) [#963837], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.lean#L35-L36) [#963838], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.lean#L40-L42) [#963839]. [#963845]
+Frontier route [`IrvingLeather.irving_leather_growth_rate.R1.H3.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.H3.R2.lean#L62-L89) [#2312316] derives `IrvingLeather.irving_leather_growth_rate.R1.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.H3.R2.lean#L10-L10) [#2312312], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.H3.R2.lean#L12-L13) [#2312313]. [#963839]
+Additional reduction [`IrvingLeather.irving_leather_growth_rate.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R2.lean#L626-L732) [#2435549] derives `IrvingLeather.irving_leather_growth_rate` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R2.lean#L29-L29) [#2435526], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R2.lean#L32-L32) [#2435527], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R2.lean#L38-L46) [#2435528]. [#963845]
+Additional reduction [`IrvingLeather.irving_leather_growth_rate.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.H3.R1.lean#L390-L403) [#963836] derives `IrvingLeather.irving_leather_growth_rate.R1.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.H3.R1.lean#L372-L376) [#963834], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.H3.R1.lean#L381-L388) [#963835]. [#963839]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/IrvingLeather.irving_leather_growth_rate.R1.H1.lean#L142)  establishes [`IrvingLeather.irving_leather_growth_rate.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.lean#L30-L31) [#963837]. Its target is `∀ m n : ℕ, maxStableMatchings m * maxStableMatchings n ≤ maxStableMatchings (m + n)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/IrvingLeather.irving_leather_growth_rate.R1.H2.lean#L575)  establishes [`IrvingLeather.irving_leather_growth_rate.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.lean#L35-L36) [#963838]. Its target is `∀ k : ℕ, irvingLeatherCount k ≤ maxStableMatchings (2 ^ k)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/IrvingLeather.irving_leather_growth_rate.R2.H1.lean#L147)  establishes [`IrvingLeather.irving_leather_growth_rate.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R2.lean#L29-L29) [#2435526]. Its target is `∀ m n : ℕ, maxStableMatchings m * maxStableMatchings n ≤ maxStableMatchings (m + n)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/IrvingLeather.irving_leather_growth_rate.R2.H2.lean#L577)  establishes [`IrvingLeather.irving_leather_growth_rate.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R2.lean#L32-L32) [#2435527]. Its target is `∀ k : ℕ, irvingLeatherCount k ≤ maxStableMatchings (2 ^ k)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/IrvingLeather.irving_leather_growth_rate.R1.H3.R2.H1.lean#L146)  establishes [`IrvingLeather.irving_leather_growth_rate.R1.H3.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.H3.R2.lean#L10-L10) [#2312312]. Its target is `∀ m n : ℕ, maxStableMatchings m * maxStableMatchings n ≤ maxStableMatchings (m + n)`.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/IrvingLeather.irving_leather_growth_rate.R1.H1.lean), [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/IrvingLeather.irving_leather_growth_rate.R1.H2.lean).
+## Open hypotheses
 
-The pinned [IrvingLeather.irving_leather_growth_rate.R1 composition](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/IrvingLeather.irving_leather_growth_rate.R1.lean#L105-L210) has type `H1 → H2 → H3 → type_of% @IrvingLeather.irving_leather_growth_rate`; its hypotheses remain inputs, rather than consequences of the reduction. The pinned [IrvingLeather.irving_leather_growth_rate.R1.H3.R1 composition](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/IrvingLeather.irving_leather_growth_rate.R1.H3.R1.lean#L390-L403) has type `H1 → H2 → OMA.R_IrvingLeather_irving_leather_growth_rate_R1.H3`; its hypotheses remain inputs, rather than consequences of the reduction. The accepted `IrvingLeather.irving_leather_growth_rate.R1.H1` supplies [Supermultiplicativity of the maximum number of stable matchings: putting two instances side by side (everyone ranks their own block first) multiplies the numbers of stable matchings.](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/IrvingLeather.irving_leather_growth_rate.R1.lean#L30-L31). The accepted `IrvingLeather.irving_leather_growth_rate.R1.H2` supplies [The Irving–Leather construction: at size `2 ^ k` there is a profile with at least `a_k` stable matchings. (This is the inequality half of `irving_leather_pow_two`.)](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/IrvingLeather.irving_leather_growth_rate.R1.lean#L35-L36).
+The selected route has 1 open leaf. [#963845]
 
-## Remaining Lean goal
-
-- `IrvingLeather.irving_leather_growth_rate.R1.H3.R1.H1` · [Lean declaration 931383](https://wiki.lefttosolve.com/api/decl/931383).
+[`IrvingLeather.irving_leather_growth_rate.R1.H3.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/IrvingLeather.irving_leather_growth_rate.R1.H3.R2.lean#L12-L13) [#2312313]
 
 ```lean
-∀ (n : ℕ), 0 < n → ∀ p : Profile n, (∀ m w, p.manRank m w = (p.womanRank w m).rev) → (numStableMatchings p : ℝ) ^ (1/(n : ℝ)) ≤ ⨆ j : ℕ, (irvingLeatherCount j : ℝ) ^ (1/(2 : ℝ)^j)
-```
-- `IrvingLeather.irving_leather_growth_rate.R1.H3.R1.H2` · [Lean declaration 931384](https://wiki.lefttosolve.com/api/decl/931384).
-
-```lean
-∀ (d : ℕ) (ε : ℝ), 0 < ε → ∃ N₀ : ℕ, ∀ (N : ℕ), N₀ ≤ N → 0 < N → ∀ p : Profile N, (∀ m w, ∃ a : Matching N, IsStable p a ∧ a m = w) → (∀ m w, d ≤ (p.manRank m w).val → p.manRank m w = (p.womanRank w m).rev) → ∃ (l : ℕ) (q : Profile l), 0 < l ∧ (∀ m w, q.manRank m w = (q.womanRank w m).rev) ∧ (numStableMatchings p : ℝ) ^ (1/(N : ℝ)) ≤ (numStableMatchings q : ℝ) ^ (1/(l : ℝ)) + ε
+∀ ε : ℝ, 0 < ε → ∀ B : ℕ, ∃ k : ℕ, B ≤ 2^k ∧ Real.log (maxStableMatchings (2^k) : ℝ) ≤ Real.log (irvingLeatherCount k : ℝ) + ε*(2:ℝ)^k
 ```
 
-## Proof lead
+## Useful lemmas
 
-For H1 translate reverse ranks into the associated stable-matching lattice and prove the extremal count bound. For H2 construct a fully reverse-rank profile approximating the growth rate of a profile with a bounded exceptional rank prefix. Track the nth-root error quantitatively in N and ε; counting matchings alone does not yield the required approximation. This is an unverified research lead.
+Proposed approach, unverified in Lean — Normalize the log difference by 2ᵏ and bound the error from recursively splitting a matching instance into halves. Seek a subexponential encoding of the cross-half choices. [#2312313]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/IrvingLeather.irving_leather_growth_rate.lean`, `proofs/IrvingLeather.irving_leather_growth_rate.R1.H3.R1.H1.lean`, `proofs/IrvingLeather.irving_leather_growth_rate.R1.H3.R1.H2.lean`. The checks cover cached wiki declaration records and the exact proof paths in the supplied upstream tree; full Lean source files were not downloaded or compiled. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/IrvingLeather.irving_leather_growth_rate)
+A fixed exponential cost per vertex cannot satisfy the bound for every positive ε. [#2312313]
+
+Checked 2026-12-13 UTC at wiki index `4de0f196667d15271dfa32a2fed3e2dd1e876837`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#963845]
+
+Pending work by proof path
+
+- `proofs/IrvingLeather.irving_leather_growth_rate.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/IrvingLeather.irving_leather_growth_rate.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/IrvingLeather.irving_leather_growth_rate.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/IrvingLeather.irving_leather_growth_rate.R1.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/IrvingLeather.irving_leather_growth_rate.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/IrvingLeather.irving_leather_growth_rate.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/IrvingLeather.irving_leather_growth_rate.R2.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/IrvingLeather.irving_leather_growth_rate.R1.H3.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/IrvingLeather.irving_leather_growth_rate.R1.H3.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/IrvingLeather.irving_leather_growth_rate.R1.H3.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/IrvingLeather.irving_leather_growth_rate.R1.H3.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z

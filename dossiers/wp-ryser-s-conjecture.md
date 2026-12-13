@@ -1,39 +1,47 @@
-# Ryser's conjecture
+## Summary
 
-**Left to Solve ID** `wp-ryser-s-conjecture`
+**Ryser's conjecture** · Left to Solve ID `wp-ryser-s-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-ryser-s-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/statements/wp-ryser-s-conjecture.lean#L23-L29) [#1221100]
 
-Ryser's conjecture bounds the transversal number of an r-partite hypergraph by r-1 times its matching number. The selected leaf includes a pair of intersecting distinct edges.
+Ryser’s bound asks for a transversal of size at most r−1 times a matching size. [#1221100]
 
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-ryser-s-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-ryser-s-conjecture)
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`wp-ryser-s-conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R2.lean#L32-L36) [#1060672] derives `wp-ryser-s-conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R2.lean#L17-L22) [#1060670], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R2.lean#L25-L30) [#1060671]. [#1221100]
+Additional reduction [`wp-ryser-s-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R1.lean#L34-L40) [#1060669] derives `wp-ryser-s-conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R1.lean#L17-L23) [#1060667], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R1.lean#L26-L32) [#1060668]. [#1221100]
+Additional reduction [`wp-ryser-s-conjecture.R3`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R3.lean#L38-L44) [#2283087] derives `wp-ryser-s-conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R3.lean#L22-L27) [#2283085], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R3.lean#L31-L36) [#2283086]. [#1221100]
+Additional reduction [`wp-ryser-s-conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R1.H2.R1.lean#L92-L165) [#2478545] derives `wp-ryser-s-conjecture.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R1.H2.R1.lean#L71-L77) [#2478543], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R1.H2.R1.lean#L81-L90) [#2478544]. [#1060668]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/wp-ryser-s-conjecture.R1.H1.lean#L13)  establishes [`wp-ryser-s-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R1.lean#L17-L23) [#1060667].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/wp-ryser-s-conjecture.R2.H1.lean#L3)  establishes [`wp-ryser-s-conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R2.lean#L17-L22) [#1060670].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/wp-ryser-s-conjecture.R3.H1.lean#L7)  establishes [`wp-ryser-s-conjecture.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R3.lean#L22-L27) [#2283085]. Its target is `∀ (V : Type) [Fintype V] [DecidableEq V] (part : V → Fin 2) (H : Finset (Finset V)), (∀ e ∈ H, ∀ i : Fin 2, ∃! v, v ∈ e ∧ part v = i) → ∃ T : Finset V, (∀ e ∈ H, (e ∩ T).Nonempty) ∧ ∃ M ⊆ H, (∀ e ∈ M, ∀ f ∈ M, e ≠ f → Disjoint e f) ∧ T.card ≤ M.card`.
 
-The supplied frontier selects this route (each reduction is conditional on its hypotheses): [`wp-ryser-s-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-ryser-s-conjecture.R1.lean).
+## Open hypotheses
 
-At `wp-ryser-s-conjecture.R1`, the indexed reduction concludes `H1 → H2 → type_of% @OMA.S_wp_ryser_s_conjecture.main`.
+The selected route has 1 open leaf. [#1221100]
 
-- [Accepted `wp-ryser-s-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-ryser-s-conjecture.R1.H1.lean) discharges The edges are pairwise disjoint.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/1023255)
-
-Open leaf: **`wp-ryser-s-conjecture.R1.H2`**, declaration `OMA.R_wp_ryser_s_conjecture_R1.H2` ([pinned declaration / declaration record](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-ryser-s-conjecture.R1.lean#L26-L32); [full reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-ryser-s-conjecture.R1.lean)).
-
-The exact quantified goal is:
+[`wp-ryser-s-conjecture.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-ryser-s-conjecture.R2.lean#L25-L30) [#1060671]
 
 ```lean
-∀ (r : ℕ), 2 ≤ r → ∀ (V : Type) [Fintype V] [DecidableEq V] (part : V → Fin r) (H : Finset (Finset V)), (∀ e ∈ H, ∀ i : Fin r, ∃! v, v ∈ e ∧ part v = i) → (∃ e ∈ H, ∃ f ∈ H, e ≠ f ∧ ¬ Disjoint e f) → ∃ T : Finset V, (∀ e ∈ H, (e ∩ T).Nonempty) ∧ ∃ M ⊆ H, (∀ e ∈ M, ∀ f ∈ M, e ≠ f → Disjoint e f) ∧ T.card ≤ (r - 1) * M.card
+∀ (r : ℕ), 2 ≤ r → ∀ (V : Type) [Fintype V] [DecidableEq V] (part : V → Fin r) (H : Finset (Finset V)), r ≤ H.card → (∀ e ∈ H, ∀ i : Fin r, ∃! v, v ∈ e ∧ part v = i) → ∃ T : Finset V, (∀ e ∈ H, (e ∩ T).Nonempty) ∧ ∃ M ⊆ H, (∀ e ∈ M, ∀ f ∈ M, e ≠ f → Disjoint e f) ∧ T.card ≤ (r - 1) * M.card
 ```
 
-The frontier reports no ready reuse proof for this leaf. No downloaded `OMA.solution` is proposed as a match, and `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Take a maximum matching and start from its union. Encode each edge meeting that union once as a constraint on which matched vertices can be removed. [#1060671]
 
-Proposed and unverified: Construct a transversal of size at most (r-1) times the maximum matching size for the r-partite hypergraph. First formalize maximum matching existence and the translation from the displayed unique-per-part condition. The presence of intersecting edges is not itself a proof of the required strengthened transversal bound. No new computation or Lean proof was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+Removing one vertex from every matched edge simultaneously may uncover an edge meeting several removed vertices. [#1060671]
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Batch-11 evidence: the supplied frontier, downloaded problem/declaration metadata and wiki dossier lookup; no full Lean source was downloaded or compiled. Some problem declaration lists are paginated; absence from that list is not a proof of absence.
+Checked 2026-12-13 UTC at wiki index `a931025a58f1bbc5088feedef2ac50a763f0ee38`. The statement, reductions and proof paths agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#1221100]
 
-The supplied upstream `main` proof-tree snapshot is at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked, all absent: `proofs/wp-ryser-s-conjecture.lean`, `proofs/wp-ryser-s-conjecture.R1.H2.lean`. Accepted proof links above are pinned to the wiki index, which can lag this snapshot. Pending submissions and desk availability were not checked; no claim was made.
+Pending work by proof path
+
+- `proofs/wp-ryser-s-conjecture.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-ryser-s-conjecture.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-ryser-s-conjecture.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-ryser-s-conjecture.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-ryser-s-conjecture.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-ryser-s-conjecture.R3.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-ryser-s-conjecture.R3.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-ryser-s-conjecture.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-ryser-s-conjecture.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z

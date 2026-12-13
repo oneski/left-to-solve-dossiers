@@ -1,184 +1,87 @@
 ## Summary
 
-**Erdős Problem 49 — primes maximal** · `Erdos49.erdos_49.variants.primes_maximal`
+**Erdős Problem 49 — primes maximal** · Left to Solve ID `Erdos49.erdos_49.variants.primes_maximal` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos49.erdos_49.variants.primes_maximal) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.lean#L71-L88) [#941830]
 
-The variant asserts that the extremal function f(N) equals the prime-counting function for every N ≥ 2.
-
-```lean
-theorem erdos_49.variants.primes_maximal :
-    ∀ N : ℕ, 2 ≤ N → f N = Nat.primeCounting N
-```
-
-[#941830]
+The question is whether the primes give the maximum possible size for the specified extremal family. [#941830]
 
 ## Reduction tree
 
-The displayed composition theorems derive each parent from the hypotheses in their signatures.
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1.main` [#941830]
-
-```lean
-H1 → H2 → type_of% @Erdos49.erdos_49.variants.primes_maximal
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.lean#L71-L88)
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H1_R1.main` [#941804]
-
-```lean
-H1 → H2 → OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1.H1
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.lean#L164-L206)
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H1_R1_H1_R1.main` [#2127913]
-
-```lean
-H1 → H2 → OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H1_R1.H1
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.lean#L63-L89)
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1.main` [#941823]
-
-```lean
-H1 → H2 → OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1.H2
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.lean#L128-L142)
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1_H1_R1.main` [#941816]
-
-```lean
-H1 → H2 → OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1.H1
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.lean#L105-L109)
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1_H1_R1_H1_R1.main` [#941807]
-
-```lean
-H1 → H2 → OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1_H1_R1.H1
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.lean#L15-L35)
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1_H1_R1_H2_R1.main` [#941810]
-
-```lean
-H1 → H2 → OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1_H1_R1.H2
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.lean#L16-L42)
+Frontier route [`Erdos49.erdos_49.variants.primes_maximal.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.lean#L71-L88) [#941830] derives `Erdos49.erdos_49.variants.primes_maximal` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.lean#L6-L9) [#941827], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.lean#L13-L16) [#941828]. [#941830]
+Frontier route [`Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.lean#L164-L206) [#941804] derives `Erdos49.erdos_49.variants.primes_maximal.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.lean#L145-L149) [#941802], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.lean#L153-L162) [#941803]. [#941827]
+Frontier route [`Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.lean#L209-L209) [#2510190] derives `Erdos49.erdos_49.variants.primes_maximal.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.lean#L152-L153) [#2510186], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.lean#L156-L162) [#2510187], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.lean#L165-L169) [#2510188]. [#941828]
+Frontier route [`Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.lean#L63-L89) [#2127913] derives `Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.lean#L51-L53) [#2127911], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.lean#L56-L61) [#2127912]. [#941802]
+Additional reduction [`Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.lean#L128-L142) [#941823] derives `Erdos49.erdos_49.variants.primes_maximal.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.lean#L9-L10) [#941819], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.lean#L14-L21) [#941820]. [#941828]
+Additional reduction [`Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.lean#L105-L109) [#941816] derives `Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.lean#L11-L13) [#941811], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.lean#L16-L18) [#941812]. [#941819]
+Additional reduction [`Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.lean#L15-L35) [#941807] derives `Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.lean#L6-L8) [#941805], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.lean#L11-L13) [#941806]. [#941811]
+Additional reduction [`Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.lean#L16-L42) [#941810] derives `Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.lean#L9-L10) [#941808], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.lean#L13-L14) [#941809]. [#941812]
 
 ## Open hypotheses
 
-### `Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.H1`
+The selected route has 6 open leaves. [#941830]
 
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H1_R1_H1_R1.H1` [#2127911]
-
-```lean
-Prop := ∀ N ≥ 2, (∑ k ∈ Finset.Icc 1 N, ((N / 2 ^ k).primesLE.erase 2).card) + 1 ≤ Nat.primeCounting N + (6 * N / (N.log2 + 1) ^ 2 - 4)
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.lean#L51-L53)
-
-### `Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.H2`
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H1_R1_H1_R1.H2` [#2127912]
+[`Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.lean#L153-L162) [#941803]
 
 ```lean
-Prop := ∀ N ≥ 2, let layers := (Finset.Icc 1 N).sigma fun k => (N / 2 ^ k).primesLE.erase 2 6 * N / (N.log2 + 1) ^ 2 - 4 ≤ (layers.filter fun a => ∃ d ∈ Finset.Ico 1 a.1, ∃ q ∈ (2 ^ d * a.2).primesLE, 2 ^ d * (a.2 - 1) < q ∧ q < 2 ^ d * a.2).card
+∀ N ≥ 2, let D := ((Finset.Icc 1 N).sigma fun k => (N / 2 ^ k).primesLE.erase 2).image (fun a => 2 ^ a.1 * a.2) ∀ E : Finset ℕ, E.Nonempty → E ⊆ Finset.Icc 3 N \ D → (∀ n ∈ E, ¬ n.Prime) → StrictMonoOn Nat.totient (E : Set ℕ) → let C := D.filter (fun x => ∀ y ∈ E, (x < y → x.totient < y.totient) ∧ (y < x → y.totient < x.totient)) E.card + (C.filter fun x => ∀ y ∈ C, y < x → y.totient < x.totient).card + 1 ≤ Nat.primeCounting N
 ```
 
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.lean#L56-L61)
-
-### `Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H2`
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H1_R1.H2` [#941803]
+[`Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.lean#L152-L153) [#2510186]
 
 ```lean
-Prop := ∀ N ≥ 2, let D := ((Finset.Icc 1 N).sigma fun k => (N / 2 ^ k).primesLE.erase 2).image (fun a => 2 ^ a.1 * a.2) ∀ E : Finset ℕ, E.Nonempty → E ⊆ Finset.Icc 3 N \ D → (∀ n ∈ E, ¬ n.Prime) → StrictMonoOn Nat.totient (E : Set ℕ) → let C := D.filter (fun x => ∀ y ∈ E, (x < y → x.totient < y.totient) ∧ (y < x → y.totient < x.totient)) E.card + (C.filter fun x => ∀ y ∈ C, y < x → y.totient < x.totient).card + 1 ≤ Nat.primeCounting N
+∀ q : ℕ, q.Prime → (q^2).totient.primeCounting < (q^2).primeCounting
 ```
 
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.lean#L153-L162)
-
-### `Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.H1`
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1_H1_R1_H1_R1.H1` [#941805]
+[`Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.lean#L156-L162) [#2510187]
 
 ```lean
-Prop := ∀ p : ℕ, p.Prime → Odd p → ∃ q : ℕ, q.Prime ∧ p * (p - 1) < q ∧ q < p ^ 2
+∀ p N : ℕ, 2 < p → p.Prime → p ≤ N → (p < 28 ∨ 4*p ≤ (N-p+1)^2) → (N-p)^3 < p^2 → ∀ A : Finset ℕ, A ⊆ Finset.Ioc p N → (∀ n ∈ A, p ≤ n.totient ∧ ∃ u v : ℕ, u.Prime ∧ v.Prime ∧ u ≤ v ∧ n=u*v ∧ (u<v → (v-u)^2+4*p < (N-p+1)^2)) → StrictMonoOn Nat.totient (A : Set ℕ) → p.primeCounting + A.card ≤ N.primeCounting
 ```
 
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.lean#L6-L8)
-
-### `Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.H2`
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1_H1_R1_H1_R1.H2` [#941806]
+[`Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.lean#L165-L169) [#2510188]
 
 ```lean
-Prop := ∀ p e : ℕ, p.Prime → Odd p → 3 ≤ e → ∃ q : ℕ, q.Prime ∧ q ≤ p ^ e ∧ (p ^ e - q) ^ 3 < (p ^ e) ^ 2
+∀ p N : ℕ, 2 < p → p.Prime → p ≤ N → p^2 ≤ (N-p)^3 → ∀ A : Finset ℕ, A ⊆ Finset.Ioc p N → (∀ n ∈ A, ¬n.Prime ∧ p ≤ n.totient) → StrictMonoOn Nat.totient (A : Set ℕ) → p.primeCounting + A.card ≤ N.primeCounting
 ```
 
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.lean#L11-L13)
-
-### `Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.H1`
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1_H1_R1_H2_R1.H1` [#941808]
+[`Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.lean#L51-L53) [#2127911]
 
 ```lean
-Prop := ∀ n : ℕ, 2 ≤ n → ∃ r : ℕ, r.Prime ∧ n * (n - 1) < r ∧ r < n * n
+∀ N ≥ 2, (∑ k ∈ Finset.Icc 1 N, ((N / 2 ^ k).primesLE.erase 2).card) + 1 ≤ Nat.primeCounting N + (6 * N / (N.log2 + 1) ^ 2 - 4)
 ```
 
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.lean#L9-L10)
-
-### `Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.H2`
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1_H1_R1_H2_R1.H2` [#941809]
+[`Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.lean#L56-L61) [#2127912]
 
 ```lean
-Prop := ∀ n : ℕ, 2 ≤ n → ∃ r : ℕ, r.Prime ∧ n * n < r ∧ r < n * (n + 1)
+∀ N ≥ 2, let layers := (Finset.Icc 1 N).sigma fun k => (N / 2 ^ k).primesLE.erase 2 6 * N / (N.log2 + 1) ^ 2 - 4 ≤ (layers.filter fun a => ∃ d ∈ Finset.Ico 1 a.1, ∃ q ∈ (2 ^ d * a.2).primesLE, 2 ^ d * (a.2 - 1) < q ∧ q < 2 ^ d * a.2).card
 ```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.lean#L13-L14)
-
-### `Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H2`
-
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1.H2` [#941820]
-
-```lean
-Prop := ∀ (A : Finset ℕ) (a b : ℕ), a ∈ A → b ∈ A → (∀ n ∈ A, a ≤ n ∧ n ≤ b) → 2 ≤ A.card → (∀ n ∈ A, ¬ n.Prime) → 3 ≤ a.totient → StrictMonoOn Nat.totient (A : Set ℕ) → a.totient.primeCounting + A.card = b.primeCounting + 1 → (∀ t : ℕ, a ≤ t → t < b → ∃ x ∈ A, ∃ y ∈ A, x ≤ t ∧ t < y ∧ y.totient.primeCounting < x.primeCounting) → False
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.lean#L14-L21)
 
 ## Useful lemmas
 
-`OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1_H1_R1.iff_hypotheses` [#941818]
-
-```lean
-OMA.R_Erdos49_erdos_49_variants_primes_maximal_R1_H2_R1.H1 ↔ H1 ∧ H2
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/104abdef4167c8a272bcd3a108909e3465e81782/reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.lean#L119-L150)
+Proposed approach, unverified in Lean — Group the first leaf’s sum by odd prime and count admissible powers of two by an integer logarithm. Split at powers of two before estimating the error. [#2127911] [#2127912] [#941803] [#2510186] [#2510187] [#2510188]
 
 ## Attempts and obstacles
 
-For `Erdos49.erdos_49.variants.primes_maximal`, report 9d9c70f131da33205370d8ec (other) records **R1 tree on main; PRs #206439/#209985**
+Retain the erased prime two and the natural subtraction by four in the small cases. [#2127911] [#2127912] [#941803] [#2510186] [#2510187] [#2510188]
 
-Breaks at Older PRs go first
+Checked 2026-12-13 UTC at wiki index `4de0f196667d15271dfa32a2fed3e2dd1e876837`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#941830]
 
-Salvage Criterion (#1608781)
+Pending work by proof path
 
-For `Erdos49.erdos_49.variants.primes_maximal`, report ccbb9dc6630e9928d0afd00e (gap) records **Bound long mixed chains in intervals using a factorization split.**
-
-Breaks at Localized factorization estimates leave the case of a composite suffix containing even terms and the case of sparse primes in square-root length intervals.
-
-For `Erdos49.erdos_49.variants.primes_maximal`, report f870c9030208cc218b8d06dd (known_barrier) records **direct proof attempt triage for Erdos49.erdos_49.variants.primes_maximal: theorem erdos_49.variants.primes_maximal : ∀ N : ℕ, 2 ≤ N → f N = Nat.primeCounting N**
-
-Breaks at DEAD END: Compared mixed composite suffixes with prime counts in short intervals. Baker-Harman-Pintz supplies a positive lower density at exponent 0.525. Exceptional intervals near the square-root scale and much wider mixed chains remain open. No complete proof or Lean lemma.
-
-Salvage triage only: brief/wiki/PR check recorded on desk note; target and prior dead ends in brief
-
-Verified 2026-12-10 against wiki index `104abdef4167c8a272bcd3a108909e3465e81782` and upstream `ad323ff84b3d89103f4ecc989f5f9f91b1968d42`. Reviewed the preceding dossier attributed to oneski / T3 Code. Exact upstream paths present: `reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.lean`, `reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.lean`, `reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.lean`, `reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.lean`, `reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.lean`, `reductions/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.lean`, `reductions/Erdos49.erdos_49.variants.primes_maximal.R1.lean`. Exact upstream paths absent: `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.H1.lean`, `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.H2.lean`, `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H2.lean`, `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.H1.lean`, `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.H2.lean`, `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.H1.lean`, `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.H2.lean`, `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H2.lean`, `proofs/Erdos49.erdos_49.variants.primes_maximal.lean`. The upstream earliest-pending view returned no entries for the checked paths. The Lean evidence is the linked hash-pinned declaration records. No Lean check or desk claim was run.
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R2.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos49.erdos_49.variants.primes_maximal.R1.H2.R1.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
