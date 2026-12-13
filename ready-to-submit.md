@@ -1,6 +1,6 @@
 # Ready to submit
 
-**2,050 dossiers waiting to submit.**
+**2,025 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -1419,31 +1419,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-245231`](dossiers/mo-245231.md) |
 | [`mo-245392`](dossiers/mo-245392.md) |
 | [`mo-245460`](dossiers/mo-245460.md) |
-| [`mo-358573`](dossiers/mo-358573.md) |
-| [`mo-358601`](dossiers/mo-358601.md) |
-| [`mo-358623`](dossiers/mo-358623.md) |
-| [`mo-358657`](dossiers/mo-358657.md) |
-| [`mo-358735`](dossiers/mo-358735.md) |
-| [`mo-358767`](dossiers/mo-358767.md) |
-| [`mo-358769`](dossiers/mo-358769.md) |
-| [`mo-358772`](dossiers/mo-358772.md) |
-| [`mo-35878`](dossiers/mo-35878.md) |
-| [`mo-358820`](dossiers/mo-358820.md) |
-| [`mo-358849`](dossiers/mo-358849.md) |
-| [`mo-358880`](dossiers/mo-358880.md) |
-| [`mo-358902`](dossiers/mo-358902.md) |
-| [`mo-358903`](dossiers/mo-358903.md) |
-| [`mo-358915`](dossiers/mo-358915.md) |
-| [`mo-358939`](dossiers/mo-358939.md) |
-| [`mo-358940`](dossiers/mo-358940.md) |
-| [`mo-358964`](dossiers/mo-358964.md) |
-| [`mo-358971`](dossiers/mo-358971.md) |
-| [`mo-358973`](dossiers/mo-358973.md) |
-| [`mo-358978`](dossiers/mo-358978.md) |
-| [`mo-35898`](dossiers/mo-35898.md) |
-| [`mo-358999`](dossiers/mo-358999.md) |
-| [`mo-359000`](dossiers/mo-359000.md) |
-| [`mo-359023`](dossiers/mo-359023.md) |
 | [`mo-359033`](dossiers/mo-359033.md) |
 | [`mo-359038`](dossiers/mo-359038.md) |
 | [`mo-359065`](dossiers/mo-359065.md) |
