@@ -1,99 +1,66 @@
 ## Summary
 
-**PoincareConjecture — smooth dimension four** · `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four)
+**PoincareConjecture — smooth dimension four** · Left to Solve ID `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.lean#L146-L148) [#978372]
 
-The selected route still requires 3 open leaves.  [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Millennium/Poincare.lean#L110). [Wiki problem](https://wiki.lefttosolve.com/api/problem/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four).
-
-```lean
-theorem poincare_conjecture.variants.smooth_dimension_four : SmoothConjectureFor 4
-```
-
-[#978372]
+The punctured four-dimensional homotopy sphere needs a local homeomorphism to Euclidean space in the indicated reduction. [#978372]
 
 ## Reduction tree
 
-`OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1.main` [#978372]
-
-```lean
-H1 → H2 → type_of% @PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e064b7bd2606381de9aef72aa9f5a3fa2e8f5ab2/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.lean#L146-L148)
-
-`OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1_H1_R1.main` [#978362]
-
-```lean
-H1 → H2 → OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1.H1
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e064b7bd2606381de9aef72aa9f5a3fa2e8f5ab2/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.lean#L265-L272)
-
-`OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1_H1_R1_H2_R1.main` [#2220186]
-
-```lean
-H1 → H2 → OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1_H1_R1.H2
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e064b7bd2606381de9aef72aa9f5a3fa2e8f5ab2/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1.lean#L51-L56)
-
-`OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1_H2_R1.main` [#978367]
-
-```lean
-H1 → H2 → H3 → OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1.H2
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e064b7bd2606381de9aef72aa9f5a3fa2e8f5ab2/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.lean#L41-L50)
-
-The index marks `OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1_H1_R1_H2_R1.H1` as discharged. [#2220184] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/5b244f1d4553311c80a7cf31432a84eb34bf7377/proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1.H1.lean)
-
-The index marks `OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1_H2_R1.H1` as discharged. [#978363] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/5b244f1d4553311c80a7cf31432a84eb34bf7377/proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H1.lean)
-
-The index marks `OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1_H2_R1.H2` as discharged. [#978364] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/5b244f1d4553311c80a7cf31432a84eb34bf7377/proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H2.lean)
+Frontier route [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.lean#L146-L148) [#978372] derives `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four` from H1, H2. [#978372]
+Frontier route [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R2.lean#L90-L93) [#2134106] derives `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1` from H1, H2. [#978368]
+Frontier route [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.lean#L41-L50) [#978367] derives `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2` from H1, H2, H3. [#978369]
+Additional reduction [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.lean#L265-L272) [#978362] derives `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1` from H1, H2. [#978368]
+Additional reduction [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H1.R1.lean#L618-L623) [#2306644] derives `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H1` from H1, H2. [#978360]
+Additional reduction [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1.lean#L51-L56) [#2220186] derives `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2` from H1, H2. [#978361]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H1.lean#L34) establishes [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.lean#L13-L19) [#978363].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H2.lean#L6) establishes [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.lean#L23-L26) [#978364]. Its target is `∀ (n : ℕ) (E : Type) [TopologicalSpace E] [T2Space E] [ConnectedSpace E] [CompactSpace E] (p : E → Metric.sphere (0 : EuclideanSpace ℝ (Fin (n+3))) 1), IsLocalHomeomorph p → Bijective p`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1.H1.lean#L16) establishes [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1.lean#L27-L36) [#2220184].
 
 ## Open hypotheses
 
-### `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H1`
+The following route has 3 open leaves. [#978372]
 
-`OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1_H1_R1.H1` [#978360]
-
-```lean
-Prop := ∀ (M : Type) [TopologicalSpace M] [T2Space M] [ChartedSpace (EuclideanSpace ℝ (Fin 4)) M], (M ≃ₕ sphere (0 : EuclideanSpace ℝ (Fin 5)) 1) → ∃ (W : Type) (_ : TopologicalSpace W) (_ : T2Space W) (_ : CompactSpace W) (_ : ChartedSpace (EuclideanHalfSpace 5) W) (i : M → W) (j : sphere (0 : EuclideanSpace ℝ (Fin 5)) 1 → W), IsClosedEmbedding i ∧ IsClosedEmbedding j ∧ Disjoint (range i) (range j) ∧ range i ∪ range j = (𝓡∂ 5).boundary W ∧ (∃ e : M ≃ₕ W, ⇑e.toFun = i) ∧ (∃ e : sphere (0 : EuclideanSpace ℝ (Fin 5)) 1 ≃ₕ W, ⇑e.toFun = j)
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e064b7bd2606381de9aef72aa9f5a3fa2e8f5ab2/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.lean#L240-L249)
-
-### `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1.H2`
-
-`OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1_H1_R1_H2_R1.H2` [#2220185]
+[`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R2.lean#L39-L42) [#2134102]
 
 ```lean
-Prop := ∀ (A B W : Type) [TopologicalSpace A] [TopologicalSpace B] [TopologicalSpace W] [T2Space A] [CompactSpace A] [SimplyConnectedSpace A] [T2Space B] [CompactSpace B] [SimplyConnectedSpace B] [T2Space W] [CompactSpace W] [ChartedSpace (EuclideanHalfSpace 5) W] [SimplyConnectedSpace W] (i : A → W) (j : B → W), IsClosedEmbedding i → IsClosedEmbedding j → Disjoint (range i) (range j) → range i ∪ range j = (𝓡∂ 5).boundary W → (∃ e : A ≃ₕ W, ⇑e.toFun = i) → (∃ e : B ≃ₕ W, ⇑e.toFun = j) → ∃ Ψ : W ≃ₜ A × I, Ψ '' range i = univ ×ˢ {0} ∧ Ψ '' range j = univ ×ˢ {1}
+∀ (M : Type) [TopologicalSpace M] [T2Space M] [ChartedSpace (EuclideanSpace ℝ (Fin 4)) M], (M ≃ₕ Metric.sphere (0 : EuclideanSpace ℝ (Fin 5)) 1) → ∃ (p : M) (f : ↥({p}ᶜ : Set M) → EuclideanSpace ℝ (Fin 4)), IsLocalHomeomorph f
 ```
 
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e064b7bd2606381de9aef72aa9f5a3fa2e8f5ab2/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1.lean#L40-L49)
-
-### `PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H3`
-
-`OMA.R_PoincareConjecture_poincare_conjecture_variants_smooth_dimension_four_R1_H2_R1.H3` [#978365]
+[`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R2.lean#L47-L54) [#2134103]
 
 ```lean
-Prop := ∀ (M : Type) [TopologicalSpace M] [T2Space M] [ChartedSpace (EuclideanSpace ℝ (Fin 4)) M] [IsManifold (𝓡 4) ∞ M] [CompactSpace M] [SecondCountableTopology M], (M ≃ₜ Metric.sphere (0 : EuclideanSpace ℝ (Fin 5)) 1) → ∃ f : M → Metric.sphere (0 : EuclideanSpace ℝ (Fin 5)) 1, ContMDiff (𝓡 4) (𝓡 4) ∞ f ∧ ∀ x, Injective (mfderiv (𝓡 4) (𝓡 4) f x)
+∀ (X : Type) [TopologicalSpace X] [T2Space X] [ChartedSpace (EuclideanSpace ℝ (Fin 4)) X] [IsManifold (𝓡 4) ∞ X] (M : Type) [TopologicalSpace M] [T2Space M] [ChartedSpace (EuclideanSpace ℝ (Fin 4)) M] (p : M), (M ≃ₕ Metric.sphere (0 : EuclideanSpace ℝ (Fin 5)) 1) → (X ≃ₜ ↥({p}ᶜ : Set M)) → Nonempty (M ≃ₜ Metric.sphere (0 : EuclideanSpace ℝ (Fin 5)) 1)
 ```
 
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e064b7bd2606381de9aef72aa9f5a3fa2e8f5ab2/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.lean#L29-L34)
+[`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.lean#L29-L34) [#978365]
+
+```lean
+∀ (M : Type) [TopologicalSpace M] [T2Space M] [ChartedSpace (EuclideanSpace ℝ (Fin 4)) M] [IsManifold (𝓡 4) ∞ M] [CompactSpace M] [SecondCountableTopology M], (M ≃ₜ Metric.sphere (0 : EuclideanSpace ℝ (Fin 5)) 1) → ∃ f : M → Metric.sphere (0 : EuclideanSpace ℝ (Fin 5)) 1, ContMDiff (𝓡 4) (𝓡 4) ∞ f ∧ ∀ x, Injective (mfderiv (𝓡 4) (𝓡 4) f x)
+```
 
 ## Useful lemmas
 
-The selected reduction signatures and the discharged inputs above give the interfaces used by this route.
+Proposed approach, unverified in Lean — Examine the complement of a point via the given homotopy equivalence and local chart structure. Seek a global development map with locally invertible charts, then check the local homeomorphism condition pointwise. [#2134102] [#2134103] [#978365]
 
 ## Attempts and obstacles
 
-**Proof lead.** The accepted coordinate-normalization proof derives compactness, Hausdorffness and simple connectedness for the ends, and fixes the bottom parametrization once a product homeomorphism is supplied. For the remaining relative product leaf, check the exact dimension and boundary hypotheses of a topological h-cobordism theorem before formalizing a bridge. The other leaves need the cobordism construction from the given homotopy equivalence and the construction of a smooth map to the standard sphere with injective derivative everywhere.
+A homotopy equivalence cannot be composed directly with stereographic projection as a homeomorphism. Local injectivity requires additional geometric input. [#2134102] [#2134103] [#978365]
 
-The root and current leaf failure endpoints returned no reports.
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#978372]
 
-The upstream pending view lists PR #162270 by `joaonevess` for `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H1.lean`.
+Pending work by proof path
 
-The upstream pending view lists PR #170830 by `romius` for `reductions/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H1.R1.lean`.
-
-Verified 2026-12-10 against wiki index `e064b7bd2606381de9aef72aa9f5a3fa2e8f5ab2` and upstream `5b244f1d4553311c80a7cf31432a84eb34bf7377`. The exact paths checked include `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.lean` and `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H1.lean`, `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1.H2.lean`, `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H3.lean`. Reviewed the prior public dossier attributed to oneski / T3 Code. The evidence is the hash-pinned Lean declarations and upstream file inventory.
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H1.lean` — pending listing for PR #162270 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H2.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.R1.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

@@ -1,32 +1,108 @@
-# Ramsey numbers — ramsey number three eight
+## Summary
 
-**Left to Solve ID** `RamseyNumbers.ramsey_number_three_eight`
+**Ramsey numbers — ramsey number three eight** · Left to Solve ID `RamseyNumbers.ramsey_number_three_eight` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/RamseyNumbers.ramsey_number_three_eight) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R1.lean#L103-L155) [#979667]
 
-Determine the Ramsey number for a triangle versus an independent set of size eight. The selected route leaves two finite weighted-list obstructions on triangle-free graphs with twenty vertices. The root asks: `theorem ramsey_number_three_eight : R(3, 8) = 28`. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/RamseyNumbers.lean#L155) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/RamseyNumbers.ramsey_number_three_eight)
+Certify cardinality bounds for lists of triangle-free graphs on 27 vertices whose complements avoid eight-cliques. [#979667]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route is RamseyNumbers.ramsey_number_three_eight.R3. No solved input is recorded on this selected route; each listed leaf still needs a proof. [R3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RamseyNumbers.ramsey_number_three_eight.R3.lean)
+Frontier route [`RamseyNumbers.ramsey_number_three_eight.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R1.lean#L103-L155) [#979667] derives `RamseyNumbers.ramsey_number_three_eight` from H1, H2. [#979667]
+Frontier route [`RamseyNumbers.ramsey_number_three_eight.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.lean#L133-L147) [#979660] derives `RamseyNumbers.ramsey_number_three_eight.R1.H2` from H1, H2. [#979666]
+Frontier route [`RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.lean#L79-L104) [#979651] derives `RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2` from H1, H2, H3, H4. [#979659]
+Additional reduction [`RamseyNumbers.ramsey_number_three_eight.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R3.lean#L335-L349) [#979681] derives `RamseyNumbers.ramsey_number_three_eight` from H1, H2. [#979667]
+Additional reduction [`RamseyNumbers.ramsey_number_three_eight.R3.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R3.H1.R1.lean#L272-L282) [#2204776] derives `RamseyNumbers.ramsey_number_three_eight.R3.H1` from H1, H2, H3, H4. [#979668]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/RamseyNumbers.ramsey_number_three_eight.R1.H1.lean#L6927) establishes [`RamseyNumbers.ramsey_number_three_eight.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R1.lean#L95-L95) [#979665]. Its target is `IsGraphRamsey 23 3 7`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/RamseyNumbers.ramsey_number_three_eight.R3.H1.R1.H1.lean#L6931) establishes [`RamseyNumbers.ramsey_number_three_eight.R3.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R3.H1.R1.lean#L29-L29) [#2204768]. Its target is `IsGraphRamsey 23 3 7`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.H1.lean#L72) establishes [`RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.lean#L9-L11) [#979646].
 
-The selected route lists its open inputs below.
+## Open hypotheses
 
-## Remaining Lean goal
+The following route has 4 open leaves. [#979667]
 
-- `RamseyNumbers.ramsey_number_three_eight.R3.H1` · [Lean declaration 946732](https://wiki.lefttosolve.com/api/decl/946732).
+[`RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.lean#L114-L118) [#979658]
 
 ```lean
-∀ (F : SimpleGraph (Fin 20)) (A : Fin 20 → Finset (Fin 7)) (B : Finset (Fin 20)) (D : Finset (Fin 7)), D.card = 1 → F.CliqueFree 3 → Fᶜ.IsClique B → (∀ i j, F.Adj i j → Disjoint (A i) (A j)) → (∀ i ∈ B, Disjoint (A i) D) → (∀ i, 1 ≤ (A i).card) → D.card + (∑ i, (A i).card) ≤ 49 → ∃ J : Finset (Fin 20), Fᶜ.IsClique J ∧ ((J.biUnion A).card < J.card ∨ (Disjoint J B ∧ ((J.biUnion A) ∪ D).card < J.card+1))
+∀ L : List (SimpleGraph (Fin 27)), (∀ G ∈ L, G.CliqueFree 3 ∧ Gᶜ.CliqueFree 8 ∧ ∀ J : SimpleGraph (Fin 27), G ≤ J → J.CliqueFree 3 → J ≤ G) → L.Pairwise (fun G J => ¬Nonempty (G ≃g J)) → L.length ≤ 21798
 ```
-- `RamseyNumbers.ramsey_number_three_eight.R3.H2` · [Lean declaration 946733](https://wiki.lefttosolve.com/api/decl/946733).
+
+[`RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.lean#L13-L26) [#979647]
 
 ```lean
-∀ (F : SimpleGraph (Fin 20)) (A : Fin 20 → Finset (Fin 7)) (B : Finset (Fin 20)) (D : Finset (Fin 7)), D.card = 2 → F.CliqueFree 3 → Fᶜ.IsClique B → (∀ i j, F.Adj i j → Disjoint (A i) (A j)) → (∀ i ∈ B, Disjoint (A i) D) → (∀ i, 2 ≤ (A i).card) → D.card + (∑ i, (A i).card) ≤ 49 → ∃ J : Finset (Fin 20), Fᶜ.IsClique J ∧ ((J.biUnion A).card < J.card ∨ (Disjoint J B ∧ ((J.biUnion A) ∪ D).card < J.card+1))
+∃ L : List (SimpleGraph (Fin 27) × ℕ), L.length = 7400 ∧ (L.map Prod.snd).IsChain (· < ·) ∧
+    ∀ G k, (G, k) ∈ L → 612980466059765598507232049283861049399 ≤ k ∧ k < 170611882502129967814626849626558233702839 ∧
+    (∑ v, ((∑ u ∈ univ.filter (fun u => u ≠ v ∧ ¬ G.Adj v u),
+        2 ^ (5 * (univ.filter fun w => G.Adj v w ∧ G.Adj u w).card)) + 7) *
+      ((∑ u ∈ univ.filter (fun u => G.Adj v u), (∑ t ∈ univ.filter (fun t => t ≠ u ∧ ¬ G.Adj u t),
+          2 ^ (5 * (univ.filter fun w => G.Adj u w ∧ G.Adj t w).card)) ^ 2) + 3) *
+      ((∑ u ∈ univ.filter (fun u => u ≠ v ∧ ¬ G.Adj v u), (∑ t ∈ univ.filter (fun t => t ≠ u ∧ ¬ G.Adj u t),
+          2 ^ (5 * (univ.filter fun w => G.Adj u w ∧ G.Adj t w).card)) ^ 3 *
+        ((univ.filter fun w => G.Adj v w ∧ G.Adj u w).card + 1)) + 1)) = k ∧
+    G.CliqueFree 3 ∧ Gᶜ.CliqueFree 8 ∧ (∀ J : SimpleGraph (Fin 27), G ≤ J → J.CliqueFree 3 → J ≤ G) ∧
+    ∀ B : Finset (Fin 27), B.card ≤ 7 → (∀ S : Finset (Fin 27), Gᶜ.IsNClique 7 S → ¬Disjoint S B) →
+      (∀ x ∈ B, ∃ S : Finset (Fin 27), Gᶜ.IsNClique 7 S ∧ Disjoint S (B.erase x)) →
+      ∃ W : Finset (Fin 27), W.card = 8 ∧ ∀ x ∈ W, ∀ y ∈ W, x ≠ y → G.Adj x y → x ∈ B ∧ y ∈ B
 ```
 
-## Proof lead
+[`RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.lean#L28-L41) [#979648]
 
-Encode triangle-free F, the seven-element colour lists A, and the auxiliary clique B as a finite search. Produce a verified obstruction certificate for each D-cardinality, extracting an independent set J with the exact deficient union. The total list-size bound 49 may permit symmetry reduction, which needs a proved completeness lemma. No new computation or Lean check was run for this dossier. This is an unverified research lead.
+```lean
+∃ L : List (SimpleGraph (Fin 27) × ℕ), L.length = 7200 ∧ (L.map Prod.snd).IsChain (· < ·) ∧
+    ∀ G k, (G, k) ∈ L → 170611882502129967814626849626558233702839 ≤ k ∧ k < 505357416476835620706855775200096301143735 ∧
+    (∑ v, ((∑ u ∈ univ.filter (fun u => u ≠ v ∧ ¬ G.Adj v u),
+        2 ^ (5 * (univ.filter fun w => G.Adj v w ∧ G.Adj u w).card)) + 7) *
+      ((∑ u ∈ univ.filter (fun u => G.Adj v u), (∑ t ∈ univ.filter (fun t => t ≠ u ∧ ¬ G.Adj u t),
+          2 ^ (5 * (univ.filter fun w => G.Adj u w ∧ G.Adj t w).card)) ^ 2) + 3) *
+      ((∑ u ∈ univ.filter (fun u => u ≠ v ∧ ¬ G.Adj v u), (∑ t ∈ univ.filter (fun t => t ≠ u ∧ ¬ G.Adj u t),
+          2 ^ (5 * (univ.filter fun w => G.Adj u w ∧ G.Adj t w).card)) ^ 3 *
+        ((univ.filter fun w => G.Adj v w ∧ G.Adj u w).card + 1)) + 1)) = k ∧
+    G.CliqueFree 3 ∧ Gᶜ.CliqueFree 8 ∧ (∀ J : SimpleGraph (Fin 27), G ≤ J → J.CliqueFree 3 → J ≤ G) ∧
+    ∀ B : Finset (Fin 27), B.card ≤ 7 → (∀ S : Finset (Fin 27), Gᶜ.IsNClique 7 S → ¬Disjoint S B) →
+      (∀ x ∈ B, ∃ S : Finset (Fin 27), Gᶜ.IsNClique 7 S ∧ Disjoint S (B.erase x)) →
+      ∃ W : Finset (Fin 27), W.card = 8 ∧ ∀ x ∈ W, ∀ y ∈ W, x ≠ y → G.Adj x y → x ∈ B ∧ y ∈ B
+```
 
-## Verification
+[`RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.lean#L43-L56) [#979649]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/RamseyNumbers.ramsey_number_three_eight.lean`, `proofs/RamseyNumbers.ramsey_number_three_eight.R3.H1.lean`, `proofs/RamseyNumbers.ramsey_number_three_eight.R3.H2.lean`. The checks cover the indexed declarations and exact proof paths in the shared upstream tree snapshot. Full Lean sources were not downloaded; the pinned wiki declaration records supply the statements. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/RamseyNumbers.ramsey_number_three_eight)
+```lean
+∃ L : List (SimpleGraph (Fin 27) × ℕ), L.length = 7198 ∧ (L.map Prod.snd).IsChain (· < ·) ∧
+    ∀ G k, (G, k) ∈ L → 505357416476835620706855775200096301143735 ≤ k ∧ k < 810933551073326955973014993486195163307602877368 ∧
+    (∑ v, ((∑ u ∈ univ.filter (fun u => u ≠ v ∧ ¬ G.Adj v u),
+        2 ^ (5 * (univ.filter fun w => G.Adj v w ∧ G.Adj u w).card)) + 7) *
+      ((∑ u ∈ univ.filter (fun u => G.Adj v u), (∑ t ∈ univ.filter (fun t => t ≠ u ∧ ¬ G.Adj u t),
+          2 ^ (5 * (univ.filter fun w => G.Adj u w ∧ G.Adj t w).card)) ^ 2) + 3) *
+      ((∑ u ∈ univ.filter (fun u => u ≠ v ∧ ¬ G.Adj v u), (∑ t ∈ univ.filter (fun t => t ≠ u ∧ ¬ G.Adj u t),
+          2 ^ (5 * (univ.filter fun w => G.Adj u w ∧ G.Adj t w).card)) ^ 3 *
+        ((univ.filter fun w => G.Adj v w ∧ G.Adj u w).card + 1)) + 1)) = k ∧
+    G.CliqueFree 3 ∧ Gᶜ.CliqueFree 8 ∧ (∀ J : SimpleGraph (Fin 27), G ≤ J → J.CliqueFree 3 → J ≤ G) ∧
+    ∀ B : Finset (Fin 27), B.card ≤ 7 → (∀ S : Finset (Fin 27), Gᶜ.IsNClique 7 S → ¬Disjoint S B) →
+      (∀ x ∈ B, ∃ S : Finset (Fin 27), Gᶜ.IsNClique 7 S ∧ Disjoint S (B.erase x)) →
+      ∃ W : Finset (Fin 27), W.card = 8 ∧ ∀ x ∈ W, ∀ y ∈ W, x ≠ y → G.Adj x y → x ∈ B ∧ y ∈ B
+```
+
+## Useful lemmas
+
+Proposed approach, unverified in Lean — Generate maximal extensions using a canonical vertex deletion order. Supply checkable isomorphism witnesses for discarded duplicates and a covering argument for the canonical list, then verify the ordered certificate separately. [#979658] [#979647] [#979648] [#979649]
+
+## Attempts and obstacles
+
+Maximality concerns adding any missing edge. A list of pairwise different labeled adjacency matrices may still contain isomorphic graphs. [#979658] [#979647] [#979648] [#979649]
+
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#979667]
+
+Pending work by proof path
+
+- `proofs/RamseyNumbers.ramsey_number_three_eight.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R3.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R3.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R3.H1.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R3.H1.R1.H4.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RamseyNumbers.ramsey_number_three_eight.R1.H2.R1.H2.R1.H4.lean` — no entry at 2026-12-13T04:44:43.894Z

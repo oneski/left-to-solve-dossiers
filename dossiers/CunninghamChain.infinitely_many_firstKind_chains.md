@@ -1,41 +1,27 @@
 ## Summary
 
-**Left to Solve ID** `CunninghamChain.infinitely_many_firstKind_chains`
+**Cunningham chains — Jones's conjecture — infinitely many firstKind chains** · Left to Solve ID `CunninghamChain.infinitely_many_firstKind_chains` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/CunninghamChain.infinitely_many_firstKind_chains) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.lean#L30-L35) [#841166]
 
-Cunningham chains — Jones's conjecture — infinitely many firstKind chains
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/CunninghamChain.infinitely_many_firstKind_chains). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/1104.1579/CunninghamChain.lean#L83).
-
-```lean
-theorem infinitely_many_firstKind_chains (k : ℕ) (hk : 0 < k) :
-    Set.Infinite {p : ℕ | IsFirstKindChainOfLength p k}
-```
+Construct arbitrarily long prime chains consisting of 6k times successive powers of two minus one. [#841166]
 
 ## Reduction tree
 
-- `CunninghamChain.infinitely_many_firstKind_chains.R1` uses the conditional theorem `OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R1.main` [#899453] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.lean#L30-L35).
-
-```lean
-H1 → H2 → type_of% @CunninghamChain.infinitely_many_firstKind_chains
-```
-
-- `CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1` uses the conditional theorem `OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R1_H2_R1.main` [#899442] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.lean#L100-L106).
-
-```lean
-H1 → H2 → OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R1.H2
-```
-
-- `CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1` uses the conditional theorem `OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R1_H2_R1_H1_R1.main` [#899431] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.lean#L26-L27).
-
-```lean
-H1 → H2 → OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R1_H2_R1.H1
-```
+Frontier route [`CunninghamChain.infinitely_many_firstKind_chains.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.lean#L30-L35) [#841166] derives `CunninghamChain.infinitely_many_firstKind_chains` from H1, H2. [#841166]
+Frontier route [`CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.lean#L100-L106) [#841155] derives `CunninghamChain.infinitely_many_firstKind_chains.R1.H2` from H1, H2. [#841165]
+Frontier route [`CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.lean#L26-L27) [#841144] derives `CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1` from H1, H2. [#841149]
+Additional reduction [`CunninghamChain.infinitely_many_firstKind_chains.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R2.lean#L126-L148) [#841176] derives `CunninghamChain.infinitely_many_firstKind_chains` from H1, H2. [#841166]
+Additional reduction [`CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R2.lean#L58-L83) [#841163] derives `CunninghamChain.infinitely_many_firstKind_chains.R1.H2` from H1, H2. [#841165]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H1.lean#L6) establishes [`CunninghamChain.infinitely_many_firstKind_chains.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.lean#L23-L24) [#841164]. Its target is `Set.Infinite {p : ℕ | CunninghamChain.IsFirstKindChainOfLength p 1}`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/CunninghamChain.infinitely_many_firstKind_chains.R2.H2.lean#L36) establishes [`CunninghamChain.infinitely_many_firstKind_chains.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R2.lean#L31-L33) [#841168]. Its target is `∀ r q : ℕ, q.Prime → q ∣ 2^(2^r) + 1 → ∀ i < 2^r, ¬ q ∣ (2^i + 1)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H2.lean#L13) establishes [`CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.lean#L60-L61) [#841150]. Its target is `∀ p : ℕ, ∃ j : ℕ, ¬ (firstKindTerm p j).Prime`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R2.H2.lean#L6) establishes [`CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R2.lean#L15-L16) [#841158]. Its target is `∀ p : ℕ, p.Prime → 2 < p → ∃ j : ℕ, 0 < j ∧ (2 : ℕ) ^ j ≡ 1 [MOD p]`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H1.lean#L17) establishes [`CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.lean#L19-L21) [#841142]. Its target is `(∀ L : ℕ, 1 ≤ L → ∃ k : ℕ, 1 ≤ k ∧ ∀ i < L, (6 * k * 2 ^ i - 1).Prime) → (∀ L : ℕ, ∃ p : ℕ, ∀ i < L, (firstKindTerm p i).Prime)`.
 
 ## Open hypotheses
 
-### `CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H2`
+The following route has 1 open leaf. [#841166]
 
-`OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R1_H2_R1_H1_R1.H2` [#899430] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.lean#L23-L24).
+[`CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.lean#L23-L24) [#841143]
 
 ```lean
 ∀ L : ℕ, 1 ≤ L → ∃ k : ℕ, 1 ≤ k ∧ ∀ i < L, (6 * k * 2 ^ i - 1).Prime
@@ -43,30 +29,24 @@ H1 → H2 → OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R1_H2_R1.H1
 
 ## Useful lemmas
 
-- `CunninghamChain.infinitely_many_firstKind_chains.R1.H1` is discharged by `OMA.solution` [#1340310] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H1.lean#L6-L12).
-
-```lean
-OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R1.H1
-```
-- `CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H2` is discharged by `OMA.solution` [#20289] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H2.lean#L13-L51).
-
-```lean
-OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R1_H2_R1.H2
-```
-- `CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H1` is discharged by `OMA.solution` [#20288] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H1.lean#L17-L22).
-
-```lean
-OMA.R_CunninghamChain_infinitely_many_firstKind_chains_R1_H2_R1_H1_R1.H1
-```
+Proposed approach, unverified in Lean — Check admissibility of the finite family of linear forms by taking k zero modulo each trial prime. A simultaneous prime-values principle for these forms would then produce the desired chain. [#841143]
 
 ## Attempts and obstacles
 
-- `CunninghamChain.infinitely_many_firstKind_chains` (known_barrier). Infinitely many first-kind Cunningham chains of each length k&gt;=2. Break point reported as Dickson prime-tuples type open: prime prefixes of length 2^r for the progression (2^(2^r)+1)(t+1)-2 cannot be forced by sieve methods (parity barrier for fixed patterns). R2.H2 order-of-(-2) argument proved; R2.H1 core remains..
+Local admissibility is elementary but insufficient for simultaneous primality. Keep the positive lower bound on k. [#841143]
 
-[Failure records](https://wiki.lefttosolve.com/api/failures?target=CunninghamChain.infinitely_many_firstKind_chains)
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#841166]
 
-**Proof lead (unverified).** Prove admissibility of the L linear forms `6*2^i*k-1` for i<L, showing a simultaneous nonzero residue exists at every prime. The separate prime-tuples theorem needed to produce a positive k remains conjectural.
+Pending work by proof path
 
-### Verification
-
-Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/CunninghamChain.infinitely_many_firstKind_chains.lean`, `proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H2.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
+- `proofs/CunninghamChain.infinitely_many_firstKind_chains.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CunninghamChain.infinitely_many_firstKind_chains.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CunninghamChain.infinitely_many_firstKind_chains.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

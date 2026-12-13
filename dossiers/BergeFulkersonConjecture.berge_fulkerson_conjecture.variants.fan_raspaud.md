@@ -1,105 +1,59 @@
 ## Summary
 
-**The Fan–Raspaud conjecture (1994).** · Left to Solve ID `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud)
+**The Fan–Raspaud conjecture (1994).** · Left to Solve ID `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.lean#L51-L59) [#836149]
 
-The Fan–Raspaud conjecture asks whether every finite bridgeless cubic graph has three perfect matchings with empty triple intersection.
-
-Every bridgeless cubic graph has three perfect matchings with no edge common to all three.
-This would follow from the Berge–Fulkerson conjecture.
-
-*Reference:* [FR94].
-
-The target is displayed below. The current index/frontier status is **open**. [#836897]
-
-```lean
-theorem berge_fulkerson_conjecture.variants.fan_raspaud :
-    ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],
-      IsCubic G → G.IsBridgeless →
-      ∃ M : Fin 3 → G.Subgraph, (∀ i, (M i).IsPerfectMatching) ∧
-        ∀ e, ¬ (e ∈ (M 0).edgeSet ∧ e ∈ (M 1).edgeSet ∧ e ∈ (M 2).edgeSet)
-```
-
-[Root statement evidence](https://wiki.lefttosolve.com/api/problem/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud)
-
-The root text is the catalogue statement returned by the problem endpoint, rather than a separately indexed root declaration. The citation identifies the reduction that names this target.
+Construct perfect matchings with empty triple intersection in the remaining cubic graph case. [#836149]
 
 ## Reduction tree
 
-The frontier selects the following route. Each reduction theorem is conditional on its displayed inputs; a proved reduction does not establish those inputs.
-
-`OMA.R_BergeFulkersonConjecture_berge_fulkerson_conjecture_variants_fan_raspaud_R2.main` — **proved**, `reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2.lean`. [#836897] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2.lean#L380-L395)
-
-```lean
-H1 → H2 → type_of% @BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud
-```
-
-Accepted proof declarations (their conclusions show exactly what they supply):
-
-`OMA.solution` — **proved**, `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H1.lean`. [#9694] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H1.lean#L3696-L3708)
-
-```lean
-OMA.R_BergeFulkersonConjecture_berge_fulkerson_conjecture_variants_fan_raspaud_R3.H1
-```
+Frontier route [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.lean#L51-L59) [#836149] derives `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud` from H1, H2. [#836149]
+Frontier route [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H1.R1.lean#L560-L568) [#836146] derives `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H1` from H1, H2. [#836147]
+Frontier route [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H2.R1.lean#L40-L57) [#2257487] derives `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H2` from H1, H2. [#836148]
+Additional reduction [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2.lean#L380-L395) [#836166] derives `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud` from H1, H2. [#836149]
+Additional reduction [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.lean#L28-L34) [#836169] derives `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud` from H1, H2. [#836149]
+Additional reduction [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H2.R1.lean#L71-L80) [#1243928] derives `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H2` from H1, H2. [#836168]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H1.lean#L3696) establishes [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.lean#L13-L18) [#836167].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H1.R1.H1.lean#L259) establishes [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H1.R1.lean#L36-L46) [#836128].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H2.R1.H1.lean#L375) establishes [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H2.R1.lean#L17-L25) [#2257485].
 
 ## Open hypotheses
 
-The selected route still requires these exact leaves. They are obligations, not established lemmas.
+The following route has 2 open leaves. [#836149]
 
-### `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2.H1`
-
-`OMA.R_BergeFulkersonConjecture_berge_fulkerson_conjecture_variants_fan_raspaud_R2.H1` — **open**, `reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2.lean`. [#836881] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2.lean#L24-L32)
-
-Fan–Raspaud for oddness-2 snarks in which any two perfect matchings share at least three
-edges.
+[`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H1.R1.lean#L49-L59) [#836129]
 
 ```lean
-Prop := ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], IsCubic G → G.IsBridgeless → ¬ G.lineGraph.Colorable 3 → (∀ M₁ M₂ : G.Subgraph, M₁.IsPerfectMatching → M₂.IsPerfectMatching → 2 < (M₁.edgeSet ∩ M₂.edgeSet).ncard) → (∃ F : G.Subgraph, F.IsPerfectMatching ∧ {c : (G.deleteEdges F.edgeSet).ConnectedComponent | Odd c.supp.ncard}.ncard ≤ 2) → ∃ M : Fin 3 → G.Subgraph, (∀ i, (M i).IsPerfectMatching) ∧ ∀ e, ¬ (e ∈ (M 0).edgeSet ∧ e ∈ (M 1).edgeSet ∧ e ∈ (M 2).edgeSet)
+∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], BergeFulkersonConjecture.IsCubic G → G.IsBridgeless → ∀ N : G.Subgraph, N.IsPerfectMatching → {c : (G.deleteEdges N.edgeSet).ConnectedComponent | Odd c.supp.ncard}.ncard = 2 → ¬ (∃ x y, N.Adj x y ∧ Odd ((G.deleteEdges N.edgeSet).connectedComponentMk x).supp.ncard ∧ Odd ((G.deleteEdges N.edgeSet).connectedComponentMk y).supp.ncard ∧ (G.deleteEdges N.edgeSet).connectedComponentMk x ≠ (G.deleteEdges N.edgeSet).connectedComponentMk y) → ∃ M : Fin 3 → G.Subgraph, (∀ i, (M i).IsPerfectMatching) ∧ ∀ e, ¬ (e ∈ (M 0).edgeSet ∧ e ∈ (M 1).edgeSet ∧ e ∈ (M 2).edgeSet)
 ```
 
-### `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2.H2`
-
-`OMA.R_BergeFulkersonConjecture_berge_fulkerson_conjecture_variants_fan_raspaud_R2.H2` — **open**, `reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2.lean`. [#836882] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2.lean#L36-L44)
-
-Fan–Raspaud for snarks of oddness at least 4 in which any two perfect matchings share at
-least three edges.
+[`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H2.R1.lean#L27-L38) [#2257486]
 
 ```lean
-Prop := ∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], IsCubic G → G.IsBridgeless → ¬ G.lineGraph.Colorable 3 → (∀ M₁ M₂ : G.Subgraph, M₁.IsPerfectMatching → M₂.IsPerfectMatching → 2 < (M₁.edgeSet ∩ M₂.edgeSet).ncard) → (∀ F : G.Subgraph, F.IsPerfectMatching → 2 < {c : (G.deleteEdges F.edgeSet).ConnectedComponent | Odd c.supp.ncard}.ncard) → ∃ M : Fin 3 → G.Subgraph, (∀ i, (M i).IsPerfectMatching) ∧ ∀ e, ¬ (e ∈ (M 0).edgeSet ∧ e ∈ (M 1).edgeSet ∧ e ∈ (M 2).edgeSet)
+∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], IsCubic G → G.IsBridgeless → (∀ N : G.Subgraph, N.IsPerfectMatching → 2 < {c : (G.deleteEdges N.edgeSet).ConnectedComponent | Odd c.supp.ncard}.ncard) → (∀ P Q : G.Subgraph, P.IsPerfectMatching → Q.IsPerfectMatching → (∀ A : Set V, Odd A.ncard → let cut := Finset.univ.filter fun p : V × V => p.1 ∈ A ∧ p.2 ∉ A ∧ G.Adj p.1 p.2 cut.card = 3 → (cut.filter fun p => s(p.1, p.2) ∈ P.edgeSet).card ≤ 1) → 4 < (P.edgeSet ∩ Q.edgeSet).ncard) → ∃ M : Fin 3 → G.Subgraph, (∀ i, (M i).IsPerfectMatching) ∧ ∀ e, ¬ (e ∈ (M 0).edgeSet ∧ e ∈ (M 1).edgeSet ∧ e ∈ (M 2).edgeSet)
 ```
 
 ## Useful lemmas
 
-`OMA.FanRaspaudR3H1.eight_flow_align` — **proved**, `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H1.lean`. [#9685] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H1.lean#L1485-L1535)
-
-Transforming a covering triple of even subgraphs to match a target nonzero bit-vector on one edge.
-
-```lean
-{V E : Type*} [Fintype E] [DecidableEq V] [DecidableEq E] (H : MGraph V E) (C : Fin 3 → Finset E) (heven : ∀ i x, Even (mdeg H (C i) x)) (hcov : ∀ e : E, ∃ i, e ∈ C i) (e₀ : E) (target : Fin 3 → Prop) (htarget : ∃ i, target i) : ∃ C' : Fin 3 → Finset E, (∀ i x, Even (mdeg H (C' i) x)) ∧ (∀ e : E, ∃ i, e ∈ C' i) ∧ (∀ i, e₀ ∈ C' i ↔ target i)
-```
-
-`OMA.FanRaspaudR3H1.jaeger_eight_flow` — **proved**, `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H1.lean`. [#9686] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H1.lean#L1539-L2547)
-
-Jaeger's 8-Flow Theorem: every 2-edge-connected finite multigraph has 3 even subgraphs covering every edge.
-
-```lean
-{V E : Type*} [Fintype V] [DecidableEq V] [Fintype E] [DecidableEq E] (H : MGraph V E) (h2ec : IsTwoEdgeConn H) : ∃ C : Fin 3 → Finset E, (∀ i x, Even (mdeg H (C i) x)) ∧ (∀ e : E, ∃ i, e ∈ C i)
-```
-
-`OMA.FanRaspaudR3H1.tree_parity_repair` — **proved**, `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H1.lean`. [#9684] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H1.lean#L1114-L1482)
-
-Tree Parity Repair: in any spanning tree `T` and any even-sized vertex set `W`,
-there is a subset `A ⊆ T` whose odd-degree vertices are exactly `W`.
-
-```lean
-{V E : Type*} [Fintype V] [DecidableEq V] [Fintype E] [DecidableEq E] (H : MGraph V E) (T : Finset E) : IsForest H T → numComp H T = 1 → ∀ W : Finset V, Even W.card → ∃ A ⊆ T, ∀ x : V, Odd (mdeg H A x) ↔ x ∈ W
-```
+Proposed approach, unverified in Lean — Contract the even components of the complement of the given matching and find a connecting route between its two odd components. Lift the route to alternating segments that allow changing the matching on each side. [#836129] [#2257486]
 
 ## Attempts and obstacles
 
-No recorded failure was returned by the problem's failure endpoint at this check. [Failure records](https://wiki.lefttosolve.com/api/failures?target=BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud)
+The two odd components lack a direct matching edge of the required kind. The lift must preserve saturation of internal vertices. [#836129] [#2257486]
 
-**Earlier parent-route research context (unverified):** Use a triangle-free neighborhood vertex to set up a local matching reduction. Construct three perfect matchings with no common edge and prove that the reduction lifts them without creating a triple-covered edge. This lead is proposed and unverified; no published theorem is asserted to match the exact goal.
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#836149]
 
-This older proposal addresses the parent route. It has not been established for the new leaf statements; any discussion of solved inputs is background, and only the exact open leaves above remain obligations. The new route and exact obligations above supersede the earlier frontier.
+Pending work by proof path
 
-Verified 2026-12-09 against wiki index `9ce0bb038571b8ff573cf09d6765a983ab676c87`. Reviewed the prior public dossier, claim brief, full indexed declarations, frontier and recorded failures. Pinned Lean links above identify the evidence used; upstream main, pending submissions and LTS desk availability were not checked, and `oma.sh check` was not run.
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.R3.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
