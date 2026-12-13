@@ -4,7 +4,7 @@
 
 These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.lefttosolve.com)
 
-<!-- Page 1 of 2 -->
+<!-- Page 1 of 1 -->
 
 ### [Erdos101.erdos_101](https://wiki.lefttosolve.com/api/task/Erdos101.erdos_101)
 
@@ -119,8 +119,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A273003: Arrange the base 10 digits of the n-th Fibonacci number in descending order.
-
-<!-- Page 2 of 2 -->
 
 ### [oeis-a380494](https://wiki.lefttosolve.com/api/task/oeis-a380494)
 
@@ -271,4 +269,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A329572: twelve primes among pairwise sums of any 7 consecutive terms (nonnegative variant)
-
