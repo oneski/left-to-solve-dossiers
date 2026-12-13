@@ -12,12 +12,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 132
 
-### [Erdos827.erdos_827.variants.n_five_le](https://wiki.lefttosolve.com/api/task/Erdos827.erdos_827.variants.n_five_le)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 827 — n five le
-
 ### [Erdos10.erdos_10.variants.gallagher](https://wiki.lefttosolve.com/api/task/Erdos10.erdos_10.variants.gallagher)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A

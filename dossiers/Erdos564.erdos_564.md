@@ -1,27 +1,19 @@
-# Erdős Problem 564
-
-**Left to Solve ID** `Erdos564.erdos_564`
-
 ## Summary
 
-The claim asks for a double-exponential lower bound for the 3-uniform hypergraph Ramsey number for all sufficiently large clique sizes.
+**Erdős Problem 564** · Left to Solve ID `Erdos564.erdos_564` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos564.erdos_564) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/0a59e6ae86ce0a33508aa3042df99402002c59a7/reductions/Erdos564.erdos_564.R3.lean#L28-L28) [#943791]
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/564.lean#L41) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos564.erdos_564)
-
-```lean
-theorem erdos_564 :
-    ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (2 : ℝ) ^ (2 : ℝ) ^ (c * n) ≤ hypergraphRamsey 3 n
-```
+The branch asks for a double-exponential lower bound on the three-uniform Ramsey number. [#943791]
 
 ## Reduction tree
 
-The accepted first input handles the comparison from the integer lower bound to the real-valued asymptotic bound. The open second input is the eventual integer estimate with top exponent `n / c`.
-
-- `Erdos564.erdos_564.R3` uses `H1 → H2 → type_of% @Erdos564.erdos_564`. [#1007832] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos564.erdos_564.R3.lean#L28-L28)
+Frontier route [`Erdos564.erdos_564.R3`](https://github.com/lefttosolve2/open-math-agents/blob/0a59e6ae86ce0a33508aa3042df99402002c59a7/reductions/Erdos564.erdos_564.R3.lean#L28-L28) [#943791] derives `Erdos564.erdos_564` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/0a59e6ae86ce0a33508aa3042df99402002c59a7/reductions/Erdos564.erdos_564.R3.lean#L20-L22) [#943789], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/0a59e6ae86ce0a33508aa3042df99402002c59a7/reductions/Erdos564.erdos_564.R3.lean#L25-L26) [#943790]. [#943791]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/0a59e6ae86ce0a33508aa3042df99402002c59a7/proofs/Erdos564.erdos_564.R3.H1.lean#L5)  establishes [`Erdos564.erdos_564.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/0a59e6ae86ce0a33508aa3042df99402002c59a7/reductions/Erdos564.erdos_564.R3.lean#L20-L22) [#943789]. Its target is `(∃ c : ℕ, 0 < c ∧ ∃ N : ℕ, ∀ n : ℕ, N ≤ n → 2 ^ 2 ^ (n / c) ≤ hypergraphRamsey 3 n) → ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (2 : ℝ) ^ (2 : ℝ) ^ (c * n) ≤ hypergraphRamsey 3 n`.
 
 ## Open hypotheses
 
-- `Erdos564.erdos_564.R3.H2` is open. [#1007831] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos564.erdos_564.R3.lean#L25-L26)
+The selected route has 1 open leaf. [#943791]
+
+[`Erdos564.erdos_564.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/0a59e6ae86ce0a33508aa3042df99402002c59a7/reductions/Erdos564.erdos_564.R3.lean#L25-L26) [#943790]
 
 ```lean
 ∃ c : ℕ, 0 < c ∧ ∃ N : ℕ, ∀ n : ℕ, N ≤ n → 2 ^ 2 ^ (n / c) ≤ hypergraphRamsey 3 n
@@ -29,20 +21,16 @@ The accepted first input handles the comparison from the integer lower bound to 
 
 ## Useful lemmas
 
-- [Accepted proof of `Erdos564.erdos_564.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos564.erdos_564.R3.H1.lean) establishes `OMA.R_Erdos564_erdos_564_R3.H1`.
+Proposed approach, unverified in Lean — Try a coloring of triples of binary strings using the highest differing bits of successive pairs. Prove first that the two bit indices differ for an increasing triple. [#943790]
 
 ## Attempts and obstacles
 
-Root reports record an exclusion for an earlier binary-tree route. A different R2 failure reports that comparing three- and four-colour Ramsey guarantees leaves the necessary constant-factor comparison unresolved. Neither report establishes the exact R3.H2 bound.
+Long monotone index subsequences can transfer a graph obstruction. The hard case is controlling repeated changes of direction while retaining a linear parameter in the inner exponent. [#943790]
 
-[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos564.erdos_564)
+Checked 2026-12-13 UTC at wiki index `0a59e6ae86ce0a33508aa3042df99402002c59a7`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#943791]
 
-### Proof lead
+Pending work by proof path
 
-For `R3.H2`, isolate a finite coloring lemma producing a coloring in the exact color model of `hypergraphRamsey 3 n` with no monochromatic `n`-set on the required number of vertices. Check the color count and off-by-one inequality against the definition before trying to transfer any literature construction. This is a proposed Lean bridge for the open integer core.
-
-### Verification
-
-Checked on 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:15:37.876Z include `proofs/Erdos564.erdos_564.R3.H2.lean` `proofs/Erdos564.erdos_564.lean`. No new Lean proof or computation was run.
-
-At resubmission, the wiki index was `df2f84311089e48341b6b83fdcdb3197eba3479e`. The displayed frontier and cited declaration identities and statuses were rechecked against that revision. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.
+- `proofs/Erdos564.erdos_564.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos564.erdos_564.R3.H1.lean` — pending listing for PR #110111 (unverified, excluded from proof evidence) at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos564.erdos_564.R3.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
