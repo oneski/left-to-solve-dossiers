@@ -436,12 +436,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 18 of 20 -->
 
-### [oeis-a192628](https://wiki.lefttosolve.com/api/task/oeis-a192628)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A192628: nonvanishing exponents of the reciprocal of the mod-2 sigma generating function
-
 ### [oeis-a241658](https://wiki.lefttosolve.com/api/task/oeis-a241658)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -475,12 +469,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a374486
-
-### [oeis-a387045](https://wiki.lefttosolve.com/api/task/oeis-a387045)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A387045: no largest circle enclosing exactly k grid points
 
 ### [OeisA234360.conjecture_3](https://wiki.lefttosolve.com/api/task/OeisA234360.conjecture_3)
 

@@ -1,36 +1,44 @@
-# Hall's conjecture — weak hall conjecture
+## Summary
 
-**Left to Solve ID** `Hall.weak_hall_conjecture`
+**Hall's conjecture — weak hall conjecture** · Left to Solve ID `Hall.weak_hall_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Hall.weak_hall_conjecture) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R1.lean#L24-L24) [#962709]
 
-Prove the weak Hall conjecture at exponent one half, using the exact normalization in HallConjectureExp.
+The weak Hall conjecture concerns lower bounds for nonzero differences between a square and a cube. [#962709]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Hall.weak_hall_conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Hall.weak_hall_conjecture.lean).
+## Reduction tree
 
-```lean
-theorem weak_hall_conjecture (ε : ℝ) (hε : ε > 0) : HallConjectureExp (2⁻¹ - ε)
-```
+Frontier route [`Hall.weak_hall_conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R1.lean#L24-L24) [#962709] derives `Hall.weak_hall_conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R1.lean#L17-L18) [#962707], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R1.lean#L21-L22) [#962708]. [#962709]
+Additional reduction [`Hall.weak_hall_conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R2.lean#L151-L227) [#962714] derives `Hall.weak_hall_conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R2.lean#L34-L37) [#962710], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R2.lean#L41-L45) [#962711]. [#962709]
+Additional reduction [`Hall.weak_hall_conjecture.R3`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R3.lean#L168-L266) [#2283376] derives `Hall.weak_hall_conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R3.lean#L54-L60) [#2283373], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R3.lean#L63-L70) [#2283374]. [#962709]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/Hall.weak_hall_conjecture.R1.H1.lean#L3)  establishes [`Hall.weak_hall_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R1.lean#L17-L18) [#962707]. Its target is `Hall.HallConjectureExp 2⁻¹ → ∀ ε : ℝ, ε > 0 → Hall.HallConjectureExp (2⁻¹ - ε)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/Hall.weak_hall_conjecture.R2.H2.lean#L95)  establishes [`Hall.weak_hall_conjecture.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R2.lean#L41-L45) [#962711]. Its target is `∀ x y : ℕ, 0 < x → 0 < y → y ^ 2 ≠ x ^ 3 → ∃ a b c g : ℕ, 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < g ∧ ({a, b, c} : Set ℕ).Pairwise Nat.Coprime ∧ a + b = c ∧ x ^ 3 ≤ g * c ∧ g * ∏ p ∈ (a * b * c).primeFactors, p ≤ x * y * ((y : ℤ) ^ 2 - (x : ℤ) ^ 3).natAbs`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/Hall.weak_hall_conjecture.R3.H1.lean#L3)  establishes [`Hall.weak_hall_conjecture.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R3.lean#L54-L60) [#2283373]. Its target is `∀ t r y : ℤ, 1 ≤ t → 0 ≤ r → r ≤ 2*t → 0 ≤ y → y^2 ≠ (t^2+r)^3 → let k := 2*y - 2*t^3 - 3*t*r let a := 3*r^2 - 4*t*k (k ≤ 0 ∨ a ≤ 0 ∨ 4*t ≤ a ∨ 8*r^3 ≤ t^2) → t ≤ |8*(y^2 - (t^2+r)^3)|`.
 
-## Reduction and accepted work
+## Open hypotheses
 
-The supplied cheapest frontier route is `Hall.weak_hall_conjecture` → `Hall.weak_hall_conjecture.R1`. These reductions are conditional implications, not proofs of their remaining hypotheses.
+The selected route has 1 open leaf. [#962709]
 
-- [reductions/Hall.weak_hall_conjecture.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Hall.weak_hall_conjecture.R1.lean) reduces `Hall.weak_hall_conjecture` to its declared hypotheses.
-  - [proofs/Hall.weak_hall_conjecture.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Hall.weak_hall_conjecture.R1.H1.lean): proves `Prop := Hall.HallConjectureExp 2⁻¹ → ∀ ε : ℝ, ε > 0 → Hall.HallConjectureExp (2⁻¹ - ε)`.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/930260)
-
-Open leaf **`Hall.weak_hall_conjecture.R1.H2`**, declaration [`OMA.R_Hall_weak_hall_conjecture_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Hall.weak_hall_conjecture.R1.lean#L21-L22), in [reductions/Hall.weak_hall_conjecture.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Hall.weak_hall_conjecture.R1.lean). Its exact assumptions and conclusion are:
+[`Hall.weak_hall_conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Hall.weak_hall_conjecture.R1.lean#L21-L22) [#962708]
 
 ```lean
 Hall.HallConjectureExp 2⁻¹
 ```
 
-## Proof lead
+## Useful lemmas
 
-Unfold HallConjectureExp and isolate the exact lower bound relating |x³−y²| to exponent 1/2. This is a Hall-type Diophantine approximation assertion; an abc-based argument must be explicitly conditional and retain the required exponent. This is a proposed route; no Lean proof or computation was run for this dossier.
+Proposed approach, unverified in Lean — The chosen route asks for exponent one half. Try converting it to a uniform bound on x divided by the square of the nonzero difference and separate differences already exceeding x. [#962708]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). Read the problem and existing-dossier API records through the shared throttled fetcher; no existing wiki dossier was returned. The full Lean files were not downloaded; the frontier statement and linked pinned declaration records are the evidence used. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` contains neither `proofs/Hall.weak_hall_conjecture.lean` nor `proofs/Hall.weak_hall_conjecture.R1.H2.lean`. This checks exact proof paths only, not every descendant or pending submission. The frontier lists no ready reuse proof; no adapted `OMA.solution` was proposed or checked with `oma.sh check`. Desk availability and pending submissions were not checked; no claim or submission was made.
+The endpoint is stronger than bounds with an exponent loss. A constant deteriorating as the exponent approaches one half would not establish H2. [#962708]
+
+Checked 2026-12-13 UTC at wiki index `57889e416bae2215a96fde189ed823321b3e04f6`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `8a09ceef84cc87ee50184d31f2040722aae0f690`. Source review only, without a local Lean run. [#962709]
+
+Pending work by proof path
+
+- `proofs/Hall.weak_hall_conjecture.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/Hall.weak_hall_conjecture.R1.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/Hall.weak_hall_conjecture.R1.H2.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/Hall.weak_hall_conjecture.R2.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/Hall.weak_hall_conjecture.R2.H2.lean` — pending listing for PR #207123 on a path already present on main, excluded from the proof evidence at 2026-12-13T12:27:25.493Z
+- `proofs/Hall.weak_hall_conjecture.R3.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/Hall.weak_hall_conjecture.R3.H2.lean` — no entry at 2026-12-13T12:27:25.493Z
