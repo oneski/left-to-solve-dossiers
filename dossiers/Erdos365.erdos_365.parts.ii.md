@@ -1,35 +1,44 @@
-# Erdős Problem 365 — ii
+## Summary
 
-**Left to Solve ID** `Erdos365.erdos_365.parts.ii`
+**Erdős Problem 365 — ii** · Left to Solve ID `Erdos365.erdos_365.parts.ii` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos365.erdos_365.parts.ii) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R1.lean#L42-L44) [#932223]
 
-Bound the number of consecutive powerful pairs n,n+1 below x by a fixed power of log x.
+The target is a polylogarithmic bound on consecutive powerful numbers. [#932223]
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos365.erdos_365.parts.ii) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos365.erdos_365.parts.ii).
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`Erdos365.erdos_365.parts.ii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R1.lean#L42-L44) [#932223] derives `Erdos365.erdos_365.parts.ii` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R1.lean#L27-L33) [#932221], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R1.lean#L37-L40) [#932222]. [#932223]
+Additional reduction [`Erdos365.erdos_365.parts.ii.R2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R2.lean#L34-L35) [#932226] derives `Erdos365.erdos_365.parts.ii` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R2.lean#L20-L26) [#932224], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R2.lean#L29-L32) [#932225]. [#932223]
+Additional reduction [`Erdos365.erdos_365.parts.ii.R3`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R3.lean#L17-L58) [#932229] derives `Erdos365.erdos_365.parts.ii` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R3.lean#L8-L9) [#932227], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R3.lean#L11-L15) [#932228]. [#932223]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/Erdos365.erdos_365.parts.ii.R1.H1.lean#L3)  establishes [`Erdos365.erdos_365.parts.ii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R1.lean#L27-L33) [#932221].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/Erdos365.erdos_365.parts.ii.R2.H1.lean#L57)  establishes [`Erdos365.erdos_365.parts.ii.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R2.lean#L20-L26) [#932224].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/Erdos365.erdos_365.parts.ii.R3.H1.lean#L7)  establishes [`Erdos365.erdos_365.parts.ii.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R3.lean#L8-L9) [#932227]. Its target is `∀ n m : ℕ, 0 < n → n < m → m ≤ 5*n → ∀ z : ℕ, n*(n+1)*m*(m+1) ≠ z^2`.
 
-- [Erdos365.erdos_365.parts.ii.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos365.erdos_365.parts.ii.R1.lean): Pure-`ℕ` Dyadic `Finset` Reduction of Erdős Problem 365 (Part ii).
-- [proofs/Erdos365.erdos_365.parts.ii.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos365.erdos_365.parts.ii.R1.H1.lean) supplies `Erdos365.erdos_365.parts.ii.R1.H1`. Indexed conclusion: `Monotone dyadic-scale, `Set.ncard`-to-`Finset.card`, and log bridge: a pure-`ℕ` polynomial-in-`m`
-bound on consecutive powerful pairs up to `2 ^ m` implies `Erdos365.erdos_365.parts.ii`.`.
+## Open hypotheses
 
-These reductions prove implications from their hypotheses; they do not establish the remaining leaf. The frontier selects this route rather than asserting that every alternative route is closed.
+The selected route has 1 open leaf. [#932223]
 
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/900512)
-
-`Erdos365.erdos_365.parts.ii.R1.H2` — [exact declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos365.erdos_365.parts.ii.R1.lean#L37-L40).
+[`Erdos365.erdos_365.parts.ii.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos365.erdos_365.parts.ii.R1.lean#L37-L40) [#932222]
 
 ```lean
 ∃ k M : ℕ, ∀ m : ℕ, M ≤ m → ((Finset.Icc 1 (2 ^ m)).filter (fun n => Nat.Powerful n ∧ Nat.Powerful (n + 1))).card ≤ m ^ k
 ```
 
-The displayed quantifiers and side conditions are part of the target. No adapted reuse proof is proposed or checked here; `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Write each powerful number as a square times a squarefree cube. For each pair of cube factors estimate solutions of the resulting Pell-type equation through 2ᵐ, then sum over factors. [#932222]
 
-Parameterize consecutive powerful pairs by squarefull factorizations, then bound the number of resulting solutions below `2^m` by a fixed power of `m`. First prove an injective encoding of each pair into the chosen Diophantine data. A bound polynomial in `2^m` is far weaker than the requested bound.
+## Attempts and obstacles
 
-## Verification
+A logarithmic bound for a fixed pair can still be too large after summation. Control of the number of contributing pairs is essential. [#932222]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Queried both the wiki dossier and problem records through the shared rate-limited fetcher; no existing wiki or local dossier was found when writing. Compared the supplied upstream `main` proof tree at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: `proofs/Erdos365.erdos_365.parts.ii.lean`, `proofs/Erdos365.erdos_365.parts.ii.R1.H2.lean` are absent. The pinned wiki declarations and indexed file records, rather than downloaded full Lean sources, support the route above. The tree comparison establishes file absence at that revision, not pending-submission availability. No desk or pending-submission check was made. No computation or Lean proof was executed.
+Checked 2026-12-13 UTC at wiki index `57889e416bae2215a96fde189ed823321b3e04f6`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `8a09ceef84cc87ee50184d31f2040722aae0f690`. Source review only, without a local Lean run. [#932223]
+
+Pending work by proof path
+
+- `proofs/Erdos365.erdos_365.parts.ii.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/Erdos365.erdos_365.parts.ii.R1.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/Erdos365.erdos_365.parts.ii.R1.H2.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/Erdos365.erdos_365.parts.ii.R2.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/Erdos365.erdos_365.parts.ii.R2.H2.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/Erdos365.erdos_365.parts.ii.R3.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/Erdos365.erdos_365.parts.ii.R3.H2.lean` — no entry at 2026-12-13T12:27:25.493Z
