@@ -1,35 +1,36 @@
-# Babai–Seress Conjecture (Conjecture 1.5)
+## Summary
 
-**Left to Solve ID** `BabaiSeressConjectures.babai_seress_conjecture_alternating`
+**Babai–Seress Conjecture (Conjecture 1.5)** · Left to Solve ID `BabaiSeressConjectures.babai_seress_conjecture_alternating` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BabaiSeressConjectures.babai_seress_conjecture_alternating) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.lean#L895-L980) [#834052]
 
-**Babai–Seress Conjecture (Conjecture 1.5)**: There exists an absolute constant $C$ such
-that the diameter of the alternating group $A_n$ satisfies
-$$\operatorname{diam}(A_n) \leq n^C.$$ [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean#L156) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BabaiSeressConjectures.babai_seress_conjecture_alternating)
+The alternating-group diameter reduction needs a short nonidentity word moving at most a third of the points. [#834052]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route is listed below. Proved local lemmas include [OMA.R_BabaiSeressConjectures_babai_seress_conjecture_alternating_R1.word_insert_subst](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.lean#L100-L115): Generator-substitution lemma: if `g₀` can be written as a symmetric word of length `≤ L₀` in `S` (with `1 ≤ L₀`), then any symmetric word of length `≤ L₁` in `insert g₀ S` expands to a symmetric word of length `≤ L₁ * L₀` in `S` . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.lean)
+Frontier route [`BabaiSeressConjectures.babai_seress_conjecture_alternating.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.lean#L895-L980) [#834052] derives `BabaiSeressConjectures.babai_seress_conjecture_alternating` from H1, H2. [#834052]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.H2.lean#L3105) establishes [`BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.lean#L887-L893) [#834051].
 
-The selected route lists its open inputs below.
+## Open hypotheses
 
-## Remaining Lean goal
+The following route has 1 open leaf. [#834052]
 
-- `BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.H1` · [Lean declaration 804315](https://wiki.lefttosolve.com/api/decl/804315).
+[`BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.lean#L875-L880) [#834050]
 
 ```lean
 ∃ C₁ N₁ : ℕ, ∀ n : ℕ, N₁ ≤ n → ∀ S : Set (alternatingGroup (Fin n)), Subgroup.closure S = ⊤ → ∃ l : List (alternatingGroup (Fin n)), (∀ s ∈ l, s ∈ S ∨ s⁻¹ ∈ S) ∧ l.length ≤ n ^ C₁ ∧ l.prod ≠ 1 ∧ 3 * (l.prod : Equiv.Perm (Fin n)).support.card ≤ n
 ```
 
-- `BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.H2` · [Lean declaration 804316](https://wiki.lefttosolve.com/api/decl/804316).
+## Useful lemmas
 
-```lean
-∃ K C₂ N₂ : ℕ, 1 ≤ K ∧ ∀ n : ℕ, N₂ ≤ n → ∀ S' : Set (alternatingGroup (Fin n)), Subgroup.closure S' = ⊤ → (∃ g₀ ∈ S', g₀ ≠ 1 ∧ 3 * (g₀ : Equiv.Perm (Fin n)).support.card ≤ n) → ∃ l : List (alternatingGroup (Fin n)), (∀ s ∈ l, s ∈ S' ∨ s⁻¹ ∈ S') ∧ l.length ≤ n ^ C₂ ∧ l.prod ≠ 1 ∧ (l.prod : Equiv.Perm (Fin n)).support.card ≤ K
-```
+Proposed approach, unverified in Lean — Try commutators of conjugates whose supports have small overlap. Bound the commutator support by three times the overlap and track the word lengths under conjugation. [#834050]
 
-## Proof lead
+## Attempts and obstacles
 
-For H1 seek a polynomial-length word producing a nonidentity element supported on at most n/3 points, with constants independent of the generating set. For H2 iterate support-reducing commutators from the supplied small-support element and prove a uniform polynomial word-length bound until support is bounded by K. This is an unverified research lead.
+Small overlap alone allows commuting conjugates. Force a moved point while keeping every letter in the allowed generating set. [#834050]
 
-## Verification
+Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#834052]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/BabaiSeressConjectures.babai_seress_conjecture_alternating.lean`, `proofs/BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.H1.lean`, `proofs/BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.H2.lean`. The checks use the indexed declarations and exact proof paths in the supplied upstream tree snapshot; full source files were not downloaded. Pending submissions and desk availability were not checked. No reuse proof is proposed and oma.sh check was not run. [Frontier](https://wiki.lefttosolve.com/api/frontier/BabaiSeressConjectures.babai_seress_conjecture_alternating)
+Pending work by proof path
+
+- `proofs/BabaiSeressConjectures.babai_seress_conjecture_alternating.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/BabaiSeressConjectures.babai_seress_conjecture_alternating.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

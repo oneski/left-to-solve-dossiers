@@ -612,12 +612,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Number of generators of an ideal with an embedded maximal prime
 
-### [mo-491212](https://wiki.lefttosolve.com/api/task/mo-491212)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sampling finite preorders
-
 ### [mo-491762](https://wiki.lefttosolve.com/api/task/mo-491762)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -668,12 +662,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A045917: two conjectures on Goldbach decompositions
 
-### [oeis-a046040](https://wiki.lefttosolve.com/api/task/oeis-a046040)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A046040: Numbers that are the sum of 6 but no fewer positive cubes
-
 ### [oeis-a065026](https://wiki.lefttosolve.com/api/task/oeis-a065026)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -691,12 +679,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A086892
-
-### [oeis-a087582](https://wiki.lefttosolve.com/api/task/oeis-a087582)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A087582: Primes such that successive differences are distinct palindromes
 
 ### [oeis-a108897](https://wiki.lefttosolve.com/api/task/oeis-a108897)
 
@@ -742,12 +724,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A192628: nonvanishing exponents of the reciprocal of the mod-2 sigma generating function
 
-### [oeis-a232269](https://wiki.lefttosolve.com/api/task/oeis-a232269)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A232269: 2n + 1 = x + y with x^3 + y^2 and x^2 + y^2 both prime
-
 ### [oeis-a234569](https://wiki.lefttosolve.com/api/task/oeis-a234569)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -759,12 +735,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A241658: Smallest semiprime, sp, such that n - sp is a semiprime, or a(n)=0 if there is no such sp.
-
-### [oeis-a242180](https://wiki.lefttosolve.com/api/task/oeis-a242180)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A242180: Least prime divisor of q(n) which does not divide any q(k) with k < n, or 1 if such a primitive prime divisor does not exist, where q(.) is the strict partition function given by A000009.
 
 <!-- Page 19 of 20 -->
 
