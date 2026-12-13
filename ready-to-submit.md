@@ -1,6 +1,6 @@
 # Ready to submit
 
-**5,025 dossiers waiting to submit.**
+**5,000 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -19,31 +19,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 
 | Dossier |
 | --- |
-| [`mo-261999`](dossiers/mo-261999.md) |
-| [`mo-262018`](dossiers/mo-262018.md) |
-| [`mo-262061`](dossiers/mo-262061.md) |
-| [`mo-262106`](dossiers/mo-262106.md) |
-| [`mo-262130`](dossiers/mo-262130.md) |
-| [`mo-262133`](dossiers/mo-262133.md) |
-| [`mo-262185`](dossiers/mo-262185.md) |
-| [`mo-262189`](dossiers/mo-262189.md) |
-| [`mo-262194`](dossiers/mo-262194.md) |
-| [`mo-262248`](dossiers/mo-262248.md) |
-| [`mo-262250`](dossiers/mo-262250.md) |
-| [`mo-262258`](dossiers/mo-262258.md) |
-| [`mo-262264`](dossiers/mo-262264.md) |
-| [`mo-262268`](dossiers/mo-262268.md) |
-| [`mo-262273`](dossiers/mo-262273.md) |
-| [`mo-262278`](dossiers/mo-262278.md) |
-| [`mo-262295`](dossiers/mo-262295.md) |
-| [`mo-262336`](dossiers/mo-262336.md) |
-| [`mo-262337`](dossiers/mo-262337.md) |
-| [`mo-262346`](dossiers/mo-262346.md) |
-| [`mo-262348`](dossiers/mo-262348.md) |
-| [`mo-262377`](dossiers/mo-262377.md) |
-| [`mo-262378`](dossiers/mo-262378.md) |
-| [`mo-262432`](dossiers/mo-262432.md) |
-| [`mo-262433`](dossiers/mo-262433.md) |
 | [`mo-262444`](dossiers/mo-262444.md) |
 | [`mo-262455`](dossiers/mo-262455.md) |
 | [`mo-262462`](dossiers/mo-262462.md) |
