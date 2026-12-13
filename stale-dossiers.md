@@ -780,12 +780,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Quotient via a proper finite map
 
-### [mo-511982](https://wiki.lefttosolve.com/api/task/mo-511982)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Reconstruction of connected T₂-spaces
-
 ### [mo-514640](https://wiki.lefttosolve.com/api/task/mo-514640)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -866,35 +860,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A111081: Lengths of alternating Kolakoski generations
 
-### [oeis-a114379](https://wiki.lefttosolve.com/api/task/oeis-a114379)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A114379: sums of the `p`-th through `q`-th primes, where `p` and `q` are twin primes.
-
 ### [oeis-a120292](https://wiki.lefttosolve.com/api/task/oeis-a120292)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A120292: numerator of the determinant of the matrix with prime(i)/(1+prime(i)) on the diagonal
 
-### [oeis-a123078](https://wiki.lefttosolve.com/api/task/oeis-a123078)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A123078: Integers that are the arithmetic mean of 1000 consecutive primes
-
 ### [oeis-a124002](https://wiki.lefttosolve.com/api/task/oeis-a124002)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Kelly–Ulam Reconstruction Conjecture (from OEIS A124002)
-
-### [oeis-a137938](https://wiki.lefttosolve.com/api/task/oeis-a137938)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A137938: Number of 4-way intersections in the interior of a regular 6n-gon.
 
 ### [oeis-a143109](https://wiki.lefttosolve.com/api/task/oeis-a143109)
 
@@ -927,12 +903,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A211200: indices of records in A207709 are noncomposite
-
-### [oeis-a224908](https://wiki.lefttosolve.com/api/task/oeis-a224908)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A224908: Given n-th prime p, a(n)=number of primes of the form p+q+1 where q is any prime < p.
 
 ### [oeis-a232269](https://wiki.lefttosolve.com/api/task/oeis-a232269)
 
