@@ -472,23 +472,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 12 of 20 -->
 
-### [mo-177594](https://wiki.lefttosolve.com/api/task/mo-177594)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Comonads and the category of Sets (MathOverflow #177594)
-
 ### [mo-178744](https://wiki.lefttosolve.com/api/task/mo-178744)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-178744
-
-### [mo-191665](https://wiki.lefttosolve.com/api/task/mo-191665)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-191665
 
 ### [mo-199861](https://wiki.lefttosolve.com/api/task/mo-199861)
 
@@ -502,12 +490,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Generalization of the fundamental theorem of cyclic groups 2
 
-### [mo-221720](https://wiki.lefttosolve.com/api/task/mo-221720)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can one take roots of rank-into-rank embeddings infinitely many times?
-
 <!-- Page 13 of 20 -->
 
 ### [mo-243757](https://wiki.lefttosolve.com/api/task/mo-243757)
@@ -516,23 +498,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Recovering a coordinate from uniformly sampled binary sparse vectors
 
-### [mo-263763](https://wiki.lefttosolve.com/api/task/mo-263763)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 263763: Weyl groups of Levi factors and their cosets
-
 ### [mo-277532](https://wiki.lefttosolve.com/api/task/mo-277532)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Geometry of level sets of a convex function
-
-### [mo-303854](https://wiki.lefttosolve.com/api/task/mo-303854)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Comparing two simplicial resolution in a model category
 
 <!-- Page 14 of 20 -->
 
@@ -542,59 +512,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 312427
 
-### [mo-324939](https://wiki.lefttosolve.com/api/task/mo-324939)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-324939
-
-### [mo-326343](https://wiki.lefttosolve.com/api/task/mo-326343)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-326343
-
 ### [mo-327142](https://wiki.lefttosolve.com/api/task/mo-327142)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-327142
 
-### [mo-331567](https://wiki.lefttosolve.com/api/task/mo-331567)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Brunnian words in a free-type metabelian group have exponential length
-
-### [mo-331973](https://wiki.lefttosolve.com/api/task/mo-331973)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-331973
-
 ### [mo-342027](https://wiki.lefttosolve.com/api/task/mo-342027)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-342027
-
-### [mo-359626](https://wiki.lefttosolve.com/api/task/mo-359626)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Drinfeld center of an abelian rigid monoidal category
-
-### [mo-365454](https://wiki.lefttosolve.com/api/task/mo-365454)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 365454
-
-### [mo-366436](https://wiki.lefttosolve.com/api/task/mo-366436)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is End - {0} = Aut for derivation Lie algebra?
 
 <!-- Page 15 of 20 -->
 
@@ -609,12 +537,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Zariski density for certain subsemigroups
-
-### [mo-401621](https://wiki.lefttosolve.com/api/task/mo-401621)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-401621
 
 ### [mo-407222](https://wiki.lefttosolve.com/api/task/mo-407222)
 
@@ -659,12 +581,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The proposed converse of the Lions–Magenes lemma fails
-
-### [mo-463222](https://wiki.lefttosolve.com/api/task/mo-463222)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zero-one pairings between sets of vectors
 
 ### [mo-474549](https://wiki.lefttosolve.com/api/task/mo-474549)
 
