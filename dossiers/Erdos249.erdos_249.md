@@ -1,44 +1,40 @@
-# Erdős Problem 249
+## Summary
 
-**Left to Solve ID** `Erdos249.erdos_249`
+**Erdős Problem 249** · Left to Solve ID `Erdos249.erdos_249` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos249.erdos_249) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.lean#L42-L44) [#929583]
 
-Is
-$$\sum_{n} \frac{\phi(n)}{2^n}$$
-irrational? Here $\phi$ is the Euler totient function.
+The totient series irrationality route compares weighted partial sums with candidate rational values. [#929583]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos249.erdos_249) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/249.lean#L38).
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`Erdos249.erdos_249.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.lean#L42-L44) [#929583] derives `Erdos249.erdos_249` from H1, H2. [#929583]
+Frontier route [`Erdos249.erdos_249.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.H2.R1.lean#L31-L32) [#929580] derives `Erdos249.erdos_249.R1.H2` from H1, H2. [#929582]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos249.erdos_249.R1.H1.lean#L154) establishes [`Erdos249.erdos_249.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.lean#L28-L32) [#929581]. Its target is `(∀ p q : ℕ, 1 ≤ q → ∃ M : ℕ, p * 2 ^ M ≤ q * (∑ n ∈ Finset.range (M + 1), φ n * 2 ^ (M - n)) ∨ q * (∑ n ∈ Finset.range (M + 1), φ n * 2 ^ (M - n)) + q * (M + 2) < p * 2 ^ M) → Irrational (∑' n : ℕ, (φ n : ℝ) / (2 ^ n : ℝ))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos249.erdos_249.R1.H2.R1.H1.lean#L7) establishes [`Erdos249.erdos_249.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.H2.R1.lean#L14-L23) [#929578].
 
-- [Erdos249.erdos_249.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos249.erdos_249.R1.lean) — Exact Dyadic Tail-Bound & Pure-`ℕ` Finite-Sum Irrationality Reduction of Erdős Problem 249. Its checked implication is `H1 → H2 → type_of% @Erdos249.erdos_249`; it composes hypotheses and is not a proof of the open input.
-- [Erdos249.erdos_249.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos249.erdos_249.R1.H2.R1.lean). Its checked implication is `H1 → H2 → OMA.R_Erdos249_erdos_249_R1.H2`; it composes hypotheses and is not a proof of the open input.
-- Accepted sibling [Erdos249.erdos_249.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos249.erdos_249.R1.H1.lean): Summability, exact dyadic tail bounds (`0 < R(M) ≤ M + 2`), and rational-exclusion bridge:
-pure-`ℕ` dyadic exclusion of `p * 2^M` from `(q * P(M), q * P(M) + q * (M + 2)]` implies
-`Erdos249.erdos_249`.
-- Accepted sibling [Erdos249.erdos_249.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos249.erdos_249.R1.H2.R1.H1.lean): Reduces the Pure-`ℕ` Dyadic Rational-Exclusion Core `OMA.R_Erdos249_erdos_249_R1.H2` by:
-1. dividing out `gcd p q` to restrict to coprime pairs `Nat.Coprime p q`;
-2. discharging all rationals `p / q ≤ 1` directly at `M = 4` (where `P(4) = 18 > 16 = 2^4`) and all
-rationals `p / q ≥ 3 / 2` directly at `M = 5` (where `P(5) + 7 = 47 < 48 = (3 / 2) * 2^5`),
-narrowing `H2` to coprime pairs in `(1, 3 / 2)` (which also forces `3 ≤ q`).
+## Open hypotheses
 
-## Remaining Lean goal
+The following route has 1 open leaf. [#929583]
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/897950)
-
-**`Erdos249.erdos_249.R1.H2.R1.H2`** — [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos249.erdos_249.R1.H2.R1.lean#L25-L29) (`OMA.R_Erdos249_erdos_249_R1_H2_R1.H2`).
+[`Erdos249.erdos_249.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.H2.R1.lean#L25-L29) [#929579]
 
 ```lean
 ∀ p q : ℕ, 3 ≤ q → Nat.Coprime p q → q < p → 2 * p < 3 * q → ∃ M : ℕ, p * 2 ^ M ≤ q * (∑ n ∈ Finset.range (M + 1), φ n * 2 ^ (M - n)) ∨ q * (∑ n ∈ Finset.range (M + 1), φ n * 2 ^ (M - n)) + q * (M + 2) < p * 2 ^ M
 ```
 
-The supplied frontier reports no ready reuse proof for this leaf. No adapted `OMA.solution` was proposed or downloaded, and `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Clear the denominator and multiply by 2ᴹ. Bound the rescaled tail by summing (M + j)/2ʲ for j ≥ 1, which gives M + 2. Seek an index where the integer residual exceeds this allowance. [#929579]
 
-Construct a rational-separation certificate by bounding the tail after M of the φ-weighted binary series by (M+2)/2^M. Then show no rational in the specified interval can remain between all these bounds. First inspect φ's recurrence: the tail estimate and rational exclusion are separate obligations. This is a proposed route, not a verified proof or a checked published-result match.
+## Attempts and obstacles
 
-## Verification
+The crude tail estimate only bounds the allowable residual. The strict inequality excluding each proposed rational value still needs an arithmetic construction. [#929579]
 
-Checked 2026-12-07. Wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); formal-conjectures source revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The wiki dossier endpoint returned no dossier; no local dossier existed when this file was created. Used the shared throttled `get.py` for dossier and problem records.
+Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#929583]
 
-Upstream main snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact paths `proofs/Erdos249.erdos_249.lean`, `proofs/Erdos249.erdos_249.R1.H2.R1.H2.lean` against the supplied proofs-tree listing; none was present. This is a path-presence check, not a source compilation or a pending-submission audit. Problem record returned 19 of 19 declarations; pinned declaration records above are the evidence used where full Lean sources were not downloaded. Desk availability and pending submissions were not checked.
+Pending work by proof path
+
+- `proofs/Erdos249.erdos_249.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos249.erdos_249.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos249.erdos_249.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos249.erdos_249.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos249.erdos_249.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

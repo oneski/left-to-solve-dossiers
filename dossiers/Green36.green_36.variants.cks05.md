@@ -1,27 +1,40 @@
-# Green's Open Problem 36 — cks05
+## Summary
 
-**Left to Solve ID** `Green36.green_36.variants.cks05`
+**Green's Open Problem 36 — cks05** · Left to Solve ID `Green36.green_36.variants.cks05` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green36.green_36.variants.cks05) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green36.green_36.variants.cks05.R1.lean#L41-L41) [#961252]
 
-Construct finite abelian groups and simultaneous double-product families with the prescribed size exponents. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/36.lean#L70) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green36.green_36.variants.cks05)
+The construction seeks several pairs of sets satisfying the simultaneous double product condition and the displayed size constraint. [#961252]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route reduces the root to the exact open inputs below; accepted sibling proofs, where listed, discharge only their own hypotheses. [H1 declaration](https://wiki.lefttosolve.com/api/decl/928859): Bridge: the integer bounds for every `j` give the real `ε` statement. Its exact accepted input is `Prop := (∀ j : ℕ, 0 < j → ∃ᶠ n in atTop, ∃ (H : Type) (_ : AddCommGroup H) (_ : Finite H) (A B : Fin n → Finset H), n ^ (2 * j) ≤ Nat.card H ^ j * n ∧ Nat.card H ^ j ≤ n ^ (2 * j + 1) ∧ (∀ i, n ^ (2 * j) ≤ ((A i).card * (B i).card) ^ j * n) ∧ Green36.SimultaneousDoubleProduct A B) → ∀ ε > (0 : ℝ), ∃ᶠ n in atTop, ∃ (H : Type) (_ : AddCommGroup H) (_ : Finite H) (A B : Fin n → Finset H), (n : ℝ) ^ (2 - ε) ≤ Nat.card H ∧ Nat.card H ≤ (n : ℝ) ^ (2 + ε) ∧ (∀ i, (n : ℝ) ^ (2 - ε) ≤ (A i).card * (B i).card) ∧ Green36.SimultaneousDoubleProduct A B`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green36.green_36.variants.cks05.R1.lean)
+Frontier route [`Green36.green_36.variants.cks05.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green36.green_36.variants.cks05.R1.lean#L41-L41) [#961252] derives `Green36.green_36.variants.cks05` from H1, H2. [#961252]
+Additional reduction [`Green36.green_36.variants.cks05.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green36.green_36.variants.cks05.R2.lean#L77-L118) [#2367906] derives `Green36.green_36.variants.cks05` from H1, H2. [#961252]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Green36.green_36.variants.cks05.R1.H1.lean#L5) establishes [`Green36.green_36.variants.cks05.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green36.green_36.variants.cks05.R1.lean#L21-L31) [#961250].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Green36.green_36.variants.cks05.R2.H1.lean#L3) establishes [`Green36.green_36.variants.cks05.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green36.green_36.variants.cks05.R2.lean#L17-L21) [#2367903]. Its target is `∀ m : ℕ, 2 ≤ m → ∃ (A B : Fin (m ^ 2) → Finset (ZMod (m ^ 2) × ZMod m × ZMod (m ^ 2))), (∀ i, (A i).card = m ∧ (B i).card = m ^ 2) ∧ Green36.SimultaneousDoubleProduct A B`.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green36.green_36.variants.cks05.R1.H1.lean).
+## Open hypotheses
 
-## Remaining Lean goal
+The following route has 1 open leaf. [#961252]
 
-- `Green36.green_36.variants.cks05.R1.H2` · [Lean declaration 928860](https://wiki.lefttosolve.com/api/decl/928860).
+[`Green36.green_36.variants.cks05.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green36.green_36.variants.cks05.R1.lean#L34-L39) [#961251]
 
 ```lean
 ∀ j : ℕ, 0 < j → ∃ᶠ n in atTop, ∃ (H : Type) (_ : AddCommGroup H) (_ : Finite H) (A B : Fin n → Finset H), n ^ (2 * j) ≤ Nat.card H ^ j * n ∧ Nat.card H ^ j ≤ n ^ (2 * j + 1) ∧ (∀ i, n ^ (2 * j) ≤ ((A i).card * (B i).card) ^ j * n) ∧ Green36.SimultaneousDoubleProduct A B
 ```
 
-## Proof lead
+## Useful lemmas
 
-Unfold SimultaneousDoubleProduct and search for a product construction whose cardinality and set sizes multiply. Prove a tensor-power closure lemma first, then test whether a base construction meets both bounds on |H|^j and the lower bound for every |Ai||Bi|. The same n indexes all families, so independent pair constructions need a cross-index compatibility proof. This is an unverified research lead.
+Proposed approach, unverified in Lean — Rewrite a potential collision as an equation between differences from the selected pairs. Construct disjoint coordinate supports for forbidden differences and compute the resulting size product before choosing the parameters. [#961251]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Green36.green_36.variants.cks05.lean`, `proofs/Green36.green_36.variants.cks05.R1.H2.lean`. Full Lean source bodies were not downloaded or compiled for this dossier; the pinned indexed declaration records supply the goal and accepted-input evidence. No computation or proposed proof was checked by Lean, and no reuse candidate was submitted to oma.sh check. Pending submissions and desk availability were not checked. The upstream check covers only the exact proof paths, not an exhaustive search for overlapping work. [Frontier](https://wiki.lefttosolve.com/api/frontier/Green36.green_36.variants.cks05)
+Avoiding collisions within each pair is insufficient. Mixed choices of indices also enter the simultaneous condition. [#961251]
+
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#961252]
+
+Pending work by proof path
+
+- `proofs/Green36.green_36.variants.cks05.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green36.green_36.variants.cks05.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green36.green_36.variants.cks05.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green36.green_36.variants.cks05.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green36.green_36.variants.cks05.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

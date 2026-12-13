@@ -1,30 +1,21 @@
 ## Summary
 
-**Erdős Problem 5 — banks freiberg maynard measure** · `Erdos5.erdos_5.variants.banks_freiberg_maynard_measure`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure)
+**Erdős Problem 5 — banks freiberg maynard measure** · Left to Solve ID `Erdos5.erdos_5.variants.banks_freiberg_maynard_measure` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.lean#L81-L106) [#941917]
 
-The assertion gives an asymptotic lower bound of one eighth for the measure of normalized prime-gap limit points inside [0,T]. The constant is approached as T tends to infinity.
-
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/5.lean#L165)
+The prime-gap measure route asks for primes at two differently colored shifts of a common integer under the specified local conditions. [#941917]
 
 ## Reduction tree
 
-- `OMA.R_Erdos5_erdos_5_variants_banks_freiberg_maynard_measure_R1.main` [#941917]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/592a2e915689f465b0a366d30890359af80b1766/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.lean#L81-L106)
-
-  `H1 → H2 → type_of% @Erdos5.erdos_5.variants.banks_freiberg_maynard_measure`
-
-- `OMA.R_Erdos5_erdos_5_variants_banks_freiberg_maynard_measure_R1_H1_R1.main` [#941912]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/592a2e915689f465b0a366d30890359af80b1766/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.lean#L410-L412)
-
-  `H1 → H2 → OMA.R_Erdos5_erdos_5_variants_banks_freiberg_maynard_measure_R1.H1`
-
-- `OMA.R_Erdos5_erdos_5_variants_banks_freiberg_maynard_measure_R1.H2` [#941916]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/592a2e915689f465b0a366d30890359af80b1766/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.lean#L79-L79) Passing from prime normalization to index normalization. [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/e22adb86b8c5631f6d6e5aac6fe9b3eee5677c72/proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H2.lean)
-
-- `OMA.R_Erdos5_erdos_5_variants_banks_freiberg_maynard_measure_R1_H1_R1.H2` [#941908]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/592a2e915689f465b0a366d30890359af80b1766/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.lean#L55-L67) Banks-Freiberg-Maynard, Lemma 5.2 (Erdos-Rankin type construction). [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/e22adb86b8c5631f6d6e5aac6fe9b3eee5677c72/proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.H2.lean)
+Frontier route [`Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.lean#L81-L106) [#941917] derives `Erdos5.erdos_5.variants.banks_freiberg_maynard_measure` from H1, H2. [#941917]
+Frontier route [`Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.lean#L410-L412) [#941912] derives `Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1` from H1, H2. [#941915]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H2.lean#L48) establishes [`Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.lean#L79-L79) [#941916]. Its target is `Tendsto (fun n : ℕ => log (Nat.nth Nat.Prime n) / log n) atTop (𝓝 1)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.H2.lean#L4432) establishes [`Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.lean#L55-L67) [#941908].
 
 ## Open hypotheses
 
-### `Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.H1`
+The following route has 1 open leaf. [#941917]
 
-- `OMA.R_Erdos5_erdos_5_variants_banks_freiberg_maynard_measure_R1_H1_R1.H1` [#941907]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/592a2e915689f465b0a366d30890359af80b1766/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.lean#L38-L52) Banks-Freiberg-Maynard, Theorem 4.3 (i) with m = 1 (Maynard-Tao sieve in a residue class).
+[`Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.lean#L38-L52) [#941907]
 
 ```lean
 ∃ c : ℝ, 0 < c ∧ ∃ k₀ : ℕ, ∀ k : ℕ, k₀ ≤ k → 144 ∣ k → ∃ ε₀ : ℝ, 0 < ε₀ ∧ ∀ ε : ℝ, 0 < ε → ε < ε₀ → ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N → ∃ Z : ℕ, (Z = 1 ∨ (Z.Prime ∧ c * log (log (N : ℝ)) ≤ (Z : ℝ))) ∧ ∀ (h : Fin k → ℕ) (col : Fin k → Fin 9) (b : ℕ), Function.Injective h → (∀ i, h i ≤ N) → (∀ p : ℕ, p.Prime → ∃ r : ℕ, ∀ i, ¬ p ∣ h i + r) → (∀ i j, i < j → ∀ p : ℕ, p.Prime → (p : ℤ) ∣ (h j : ℤ) - (h i : ℤ) → (p : ℝ) ≤ ε * log (N : ℝ)) → (∀ a : Fin 9, 9 * (Finset.univ.filter fun i => col i = a).card = k) → (∀ p : ℕ, p.Prime → (p : ℝ) ≤ ε * log (N : ℝ) → p ≠ Z → ∀ i, ¬ p ∣ b + h i) → ∃ n : ℕ, N < n ∧ n ≤ 2 * N ∧ (∀ p : ℕ, p.Prime → (p : ℝ) ≤ ε * log (N : ℝ) → p ≠ Z → n ≡ b [MOD p]) ∧ ∃ i j, col i ≠ col j ∧ (n + h i).Prime ∧ (n + h j).Prime
@@ -32,14 +23,18 @@ The assertion gives an asymptotic lower bound of one eighth for the measure of n
 
 ## Useful lemmas
 
-The declarations and accepted inputs above specify the interfaces for the selected route.
+Proposed approach, unverified in Lean — In a weighted sieve count occupied colors rather than only prime shifts. Subtract a bound for pairs lying in one color class before extracting two distinct colors. [#941907]
 
 ## Attempts and obstacles
 
-The wiki failure history returned no reports for the root and selected leaves.
+Many prime shifts can all have one color. The local residue restrictions must also be compatible with the common translate used in the sieve. [#941907]
 
-The upstream pending endpoint returned no match for the exact paths checked.
+Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#941917]
 
-Earlier repository proof lead for the same frontier, still unverified. Split the analytic work into the colored prime-tuple lemma H1 and the smooth-difference admissible tuple construction H2. First build a bridge from finite indexed tuples and their admissibility to the exact congruence conditions involving the exceptional prime Z. The uniform choices of c and k₀ precede ε and N, so a theorem with tuple-dependent constants may be insufficient. This is an unverified research lead, not a Lean proof or a confirmed published-theorem match.
+Pending work by proof path
 
-Checked 2026-12-11 against wiki index `592a2e915689f465b0a366d30890359af80b1766` and upstream main `e22adb86b8c5631f6d6e5aac6fe9b3eee5677c72`. Exact proof paths checked include `proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.H1.lean`, `proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.H2.lean`, `proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H2.lean`, `proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.lean`. Prior wiki dossier by oneski / T3 Code. Earlier repository notes are recorded at commit `d01c21fae750ede452137e64d908c50b0938cacd`.
+- `proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos5.erdos_5.variants.banks_freiberg_maynard_measure.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

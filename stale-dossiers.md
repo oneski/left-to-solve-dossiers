@@ -540,12 +540,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Quotient via a proper finite map
 
-### [mo-514640](https://wiki.lefttosolve.com/api/task/mo-514640)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Metric dimension of the Hamming graph H(4,6)
-
 ### [mo-62548](https://wiki.lefttosolve.com/api/task/mo-62548)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A

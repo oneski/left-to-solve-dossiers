@@ -1,33 +1,54 @@
-# Erdős Problem 162
+## Summary
 
-**Left to Solve ID** `Erdos162.erdos_162`
+**Erdős Problem 162** · Left to Solve ID `Erdos162.erdos_162` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos162.erdos_162) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos162.erdos_162.R1.lean#L31-L48) [#926784]
 
-Ask for limiting exponential growth of diagonal Ramsey numbers and a related logarithmically normalized extremal function. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/162.lean#L65) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos162.erdos_162)
+The Ramsey growth route studies the normalized logarithm along scales formed by multiplying powers of two and three. [#926784]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route is [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos162.erdos_162.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos162.erdos_162.R1.H2.R1.lean). Each reduction derives its parent only after all its hypotheses are supplied.
+Frontier route [`Erdos162.erdos_162.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos162.erdos_162.R1.lean#L31-L48) [#926784] derives `Erdos162.erdos_162` from H1, H2. [#926784]
+Frontier route [`Erdos162.erdos_162.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos162.erdos_162.R1.H2.R1.lean#L226-L233) [#926780] derives `Erdos162.erdos_162.R1.H2` from H1, H2. [#926782]
+Frontier route [`Erdos162.erdos_162.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos162.erdos_162.R1.H2.R1.H1.R1.lean#L400-L407) [#2434238] derives `Erdos162.erdos_162.R1.H2.R1.H1` from H1, H2. [#926778]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos162.erdos_162.R1.H1.lean#L316) establishes [`Erdos162.erdos_162.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos162.erdos_162.R1.lean#L18-L20) [#926781]. Its target is `∀ α : ℝ, 0 ≤ α → α < 1 / 2 → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, c * Real.log n ≤ (Erdos162.F n α : ℝ)`.
 
-- Accepted [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/Erdos162.erdos_162.R1.H1.lean): supplies the sibling input identified below. Its indexed input is `Prop := ∀ α : ℝ, 0 ≤ α → α < 1 / 2 → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, c * Real.log n ≤ (Erdos162.F n α : ℝ)`.
+## Open hypotheses
 
-## Remaining Lean goal
+The following route has 3 open leaves. [#926784]
 
-- `Erdos162.erdos_162.R1.H2.R1.H1` — [declaration 895533](https://wiki.lefttosolve.com/api/decl/895533). Existence of the diagonal Ramsey growth limit asked for in Erdős Problem 77.
-
-```lean
-∃ r : ℝ, 1 < r ∧ Tendsto (fun k : ℕ => (SimpleGraph.diagonalRamsey k : ℝ) ^ (1 / (k : ℝ))) atTop (𝓝 r)
-```
-
-- `Erdos162.erdos_162.R1.H2.R1.H2` — [declaration 895534](https://wiki.lefttosolve.com/api/decl/895534). Convergence for each strictly positive density below one half.
+[`Erdos162.erdos_162.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos162.erdos_162.R1.H2.R1.lean#L222-L224) [#926779]
 
 ```lean
 ∀ α : ℝ, 0 < α → α < 1 / 2 → ∃ L : ℝ, Tendsto (fun n : ℕ => (Erdos162.F n α : ℝ) / Real.log n) atTop (𝓝 L)
 ```
 
-## Proof lead
+[`Erdos162.erdos_162.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos162.erdos_162.R1.H2.R1.H1.R1.lean#L25-L27) [#2434216]
 
-For H1, seek a genuine limit theorem for the kth roots of diagonal Ramsey numbers, including a limit greater than one. For H2, establish convergence of F(n,alpha)/log(n) for every 0<alpha<1/2. Exponential upper and lower Ramsey bounds alone do not establish existence of either limit. This is a proposed, unverified route; no computation or Lean check was performed for this dossier.
+```lean
+∀ b : ℕ, ∃ l : ℝ, Tendsto (fun a : ℕ => Real.log (diagonalRamsey (3^b * 2^a)) / ((3:ℝ)^b * 2^a)) atTop (𝓝 l)
+```
 
-## Verification
+[`Erdos162.erdos_162.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos162.erdos_162.R1.H2.R1.H1.R1.lean#L31-L34) [#2434217]
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The problem endpoint reported the root open and the dossier endpoint reported no existing dossier. Upstream `main` tree at `1e99b5a3aec37484f26b0f846707cc3bc7f14151` contains no file at `proofs/Erdos162.erdos_162.lean`, `proofs/Erdos162.erdos_162.R1.H2.R1.H1.lean`, `proofs/Erdos162.erdos_162.R1.H2.R1.H2.lean`. Accepted links above were checked against that tree. Goal and sibling-input descriptions use pinned wiki declaration records; full Lean source was not downloaded. No reuse proof is proposed. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos162.erdos_162)
+```lean
+∀ b : ℕ, ∀ ε : ℝ, 0 < ε → ∃ᶠ a : ℕ in atTop, Real.log (diagonalRamsey (3^b * 2^a)) / ((3:ℝ)^b * 2^a) ≤ Real.log (diagonalRamsey (3^(b+1) * 2^a)) / ((3:ℝ)^(b+1) * 2^a) + ε
+```
+
+## Useful lemmas
+
+Proposed approach, unverified in Lean — For fixed b first isolate convergence on the dyadic sequence. Then use the comparison between neighboring b values to identify a common limiting value and control intermediate scales. [#2434216] [#2434217] [#926779]
+
+## Attempts and obstacles
+
+Convergence for each fixed b gives no automatic uniformity in b. A diagonal argument needs explicit finite-scale control. [#2434216] [#2434217] [#926779]
+
+Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#926784]
+
+Pending work by proof path
+
+- `proofs/Erdos162.erdos_162.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos162.erdos_162.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos162.erdos_162.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos162.erdos_162.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos162.erdos_162.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos162.erdos_162.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos162.erdos_162.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
