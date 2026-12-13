@@ -1,33 +1,40 @@
 ## Summary
 
-**arxiv-2402.02199** · `arxiv-2402.02199`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2402.02199)
+**arxiv-2402.02199** · Left to Solve ID `arxiv-2402.02199` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2402.02199) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/arxiv-2402.02199.lean#L34-L36) [#1069136]
 
-The problem asks for the largest size of a family of partially specified binary words whose pairwise distances lie between one and two. The leaf is a coordinate-cover lemma for a family one word above the proposed maximum.
-
-- `OMA.S_arxiv_2402_02199.main` [#1069136]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/statements/arxiv-2402.02199.lean#L34-L36) Conjecture 3 on the maximum size of a pairwise 2-neighborly box family, using the equivalent normalized-box encoding of Section 1.2.
-
-```lean
-∀ d : ℕ, 2 ≤ d → IsGreatest (codeSizes d) (proposedMaximum d)
-```
-
-The indexed frontier records a disproof.
+The proposed universal code-size maximum fails at dimension sixteen. [#1069136]
 
 ## Reduction tree
 
-- `OMA.disproof` [#1265068]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2/proofs/arxiv-2402.02199.lean#L155-L160)
+Additional reduction [`arxiv-2402.02199.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2402.02199.R1.lean#L124-L156) [#989695] derives `arxiv-2402.02199` from H1, H2. [#1069136]
+Additional reduction [`arxiv-2402.02199.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2402.02199.R1.H2.R1.lean#L100-L123) [#2389673] derives `arxiv-2402.02199.R1.H2` from H1, H2, H3, H4. [#989694]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2402.02199.lean#L155-L160) refutes [`arxiv-2402.02199`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/arxiv-2402.02199.lean#L34-L36) [#1069136].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2402.02199.R1.H1.lean#L462) establishes [`arxiv-2402.02199.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2402.02199.R1.lean#L107-L107) [#989693]. Its target is `∀ d : ℕ, 2 ≤ d → proposedMaximum d ∈ codeSizes d`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2402.02199.R1.H2.R1.H1.lean#L339) establishes [`arxiv-2402.02199.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2402.02199.R1.H2.R1.lean#L76-L77) [#2389669]. Its target is `(∀ m ∈ codeSizes 3, m ≤ 6) ∧ (∀ m ∈ codeSizes 4, m ≤ 9)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2402.02199.R1.H2.R1.H2.lean#L3891) establishes [`arxiv-2402.02199.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2402.02199.R1.H2.R1.lean#L80-L81) [#2389670]. Its target is `∀ m ∈ codeSizes 5, m ≤ 12`.
 
 ## Open hypotheses
 
-The selected frontier has no open hypotheses.
+The frontier is settled. [#1069136]
+
+The root has an accepted disproof. [#1069136]
 
 ## Useful lemmas
 
-The declarations and accepted inputs above specify the interfaces for the selected route.
+The proof uses refute_from_rows with counterRows and counterPairwise to give an admissible code. The independent estimate proposedMaximum_sixteen_le lets arithmetic compare that witness to the suggested upper bound. [#1069136]
 
 ## Attempts and obstacles
 
-The wiki failure history returned no reports for the root and selected leaves.
+A larger achievable size refutes greatestness. The counterexample does not need to determine the true optimum at dimension sixteen. [#1069136]
 
-The upstream pending endpoint returned no match for the exact paths checked.
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1069136]
 
-Checked 2026-12-11 against wiki index `4e5dcc79231e1d5cd916d08ed4c0a4d2895554b2` and upstream main `8c84bad2668ec80d8cc51f7759cc3804cb83800e`. Exact proof paths checked include `proofs/arxiv-2402.02199.lean`. Prior wiki dossier by oneski / T3 Code. Earlier repository notes are recorded at commit `d01c21fae750ede452137e64d908c50b0938cacd`.
+Pending work by proof path
+
+- `proofs/arxiv-2402.02199.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-2402.02199.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-2402.02199.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-2402.02199.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-2402.02199.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-2402.02199.R1.H2.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-2402.02199.R1.H2.R1.H4.lean` — no entry at 2026-12-13T04:44:43.894Z
