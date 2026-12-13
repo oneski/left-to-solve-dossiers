@@ -608,12 +608,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-331973
 
-### [mo-332255](https://wiki.lefttosolve.com/api/task/mo-332255)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A prime q < p whose inverse modulo p is an integer square
-
 ### [mo-338528](https://wiki.lefttosolve.com/api/task/mo-338528)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -817,12 +811,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: Eigenfunctions of a windowed Gaussian convolution
 
 <!-- Page 17 of 20 -->
-
-### [mse-1065941](https://wiki.lefttosolve.com/api/task/mse-1065941)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Two conjectures regarding `φ(n)`
 
 ### [mse-1088563](https://wiki.lefttosolve.com/api/task/mse-1088563)
 
@@ -1130,30 +1118,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Open Quantum Problem 23: SIC-POVMs — hasSICPOVM 60
 
-### [opg-approximation-ratio-for-k-outerplanar-graphs](https://wiki.lefttosolve.com/api/task/opg-approximation-ratio-for-k-outerplanar-graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: opg-approximation-ratio-for-k-outerplanar-graphs
-
-### [opg-asymptotic-distribution-of-form-of-polyhedra](https://wiki.lefttosolve.com/api/task/opg-asymptotic-distribution-of-form-of-polyhedra)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Asymptotic distribution of the form of polyhedra
-
-### [opg-circular-chromatic-number-of-triangle-free-planar-graphs](https://wiki.lefttosolve.com/api/task/opg-circular-chromatic-number-of-triangle-free-planar-graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Circular coloring triangle-free subcubic planar graphs
-
-### [opg-divisibility-of-central-binomial-coefficients](https://wiki.lefttosolve.com/api/task/opg-divisibility-of-central-binomial-coefficients)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Divisibility of central binomial coefficients
-
 ### [opg-kriesells-conjecture](https://wiki.lefttosolve.com/api/task/opg-kriesells-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1189,12 +1153,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Decidability of two fields
-
-### [wp-do-siegel-zeros-exist](https://wiki.lefttosolve.com/api/task/wp-do-siegel-zeros-exist)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-do-siegel-zeros-exist
 
 ### [wpc-omega-equals-two](https://wiki.lefttosolve.com/api/task/wpc-omega-equals-two)
 

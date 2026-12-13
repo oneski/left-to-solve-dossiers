@@ -1,59 +1,41 @@
-# Asymptotic distribution of the form of polyhedra
-
-**Left to Solve ID** `opg-asymptotic-distribution-of-form-of-polyhedra`
-
 ## Summary
 
-Source https://www.openproblemgarden.org/op/asymptotic_distribution_of_form_of_polyhedra
+**Asymptotic distribution of the form of polyhedra** · Left to Solve ID `opg-asymptotic-distribution-of-form-of-polyhedra` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-asymptotic-distribution-of-form-of-polyhedra) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/opg-asymptotic-distribution-of-form-of-polyhedra.lean#L55-L62) [#1218546]
 
-[Wiki problem](https://wiki.lefttosolve.com/problem/opg-asymptotic-distribution-of-form-of-polyhedra) · [Pinned full Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/statements/opg-asymptotic-distribution-of-form-of-polyhedra.lean). Source commentary is background; the exact open declaration below governs the task.
+The polyhedron statistic should concentrate near one half and exhibit Gaussian fluctuations after normalization. [#1218546]
 
 ## Reduction tree
 
-The current record contains one statement file and one open theorem, the root `opg-asymptotic-distribution-of-form-of-polyhedra`. There is no indexed reduction or accepted child proof in this record. The route is therefore the root itself; no conditional reduction has been treated as a proof. Open declaration [#1220169] is the complete remaining obligation.
+Frontier route [`opg-asymptotic-distribution-of-form-of-polyhedra.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.lean#L216-L219) [#2190598] derives `opg-asymptotic-distribution-of-form-of-polyhedra` from H1, H2. [#1218546]
 
 ## Open hypotheses
 
-- Exact open node: `opg-asymptotic-distribution-of-form-of-polyhedra`; declaration [#1220169] `OMA.S_opg_asymptotic_distribution_of_form_of_polyhedra.main` ([indexed pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/opg-asymptotic-distribution-of-form-of-polyhedra.lean#L55-L62)). Its status is open.
+The following route has 2 open leaves. [#1218546]
+
+[`opg-asymptotic-distribution-of-form-of-polyhedra.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.lean#L19-L21) [#2190586]
 
 ```lean
-∀ f : BoundedContinuousFunction ℝ ℝ, Tendsto (fun e => uniformAverage e (fun v => f (form e v))) admissibleEdgeLimit (𝓝 (f (1 / 2))) ∧ Tendsto (fun e => uniformAverage e (fun v => f (Real.sqrt e * (form e v - 1 / 2)))) admissibleEdgeLimit (𝓝 (∫ x, f x ∂(gaussianReal 0 ((1 : ℝ≥0) / 32))))
+Tendsto (fun e => uniformAverage e (fun v => (form e v - 1 / 2) ^ 2)) admissibleEdgeLimit (𝓝 0)
 ```
 
-This is the complete root signature, with its quantifiers and boundary conditions preserved. Definitions and namespace context are in the full pinned source; similarly named sequences from other problems are not interchangeable.
+[`opg-asymptotic-distribution-of-form-of-polyhedra.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.lean#L23-L29) [#2190587]
+
+```lean
+∀ t : ℝ, Tendsto (fun e => ((totalCount e : ℝ)⁻¹) • ∑ v ∈ Finset.range (e + 1), (polyhedraCount e v : ℝ) • Complex.exp ((t : ℂ) * (Real.sqrt e * (form e v - 1 / 2) : ℝ) * Complex.I)) admissibleEdgeLimit (𝓝 (charFun (gaussianReal 0 ((1 : ℝ≥0) / 32)) t))
+```
 
 ## Useful lemmas
 
-- Definition [#1220160] `OMA.S_opg_asymptotic_distribution_of_form_of_polyhedra.Plane`: .
-
-- Definition [#1220161] `OMA.S_opg_asymptotic_distribution_of_form_of_polyhedra.HasStraightLineDrawing`: {v : ℕ} (G : SimpleGraph (Fin v)) : Prop.
-
-- Definition [#1220162] `OMA.S_opg_asymptotic_distribution_of_form_of_polyhedra.IsPolyhedralGraph`: The graph characterization of convex three-dimensional polyhedra..
-
-- Definition [#1220163] `OMA.S_opg_asymptotic_distribution_of_form_of_polyhedra.GraphsWithCounts`: (e v : ℕ).
-
-- Definition [#1220164] `OMA.S_opg_asymptotic_distribution_of_form_of_polyhedra.polyhedraCount`: Each isomorphism class is counted once..
-
-- Definition [#1220165] `OMA.S_opg_asymptotic_distribution_of_form_of_polyhedra.totalCount`: (e : ℕ) : ℕ.
-
-- Definition [#1220166] `OMA.S_opg_asymptotic_distribution_of_form_of_polyhedra.uniformAverage`: (e : ℕ) (test : ℕ → ℝ) : ℝ.
-
-- Definition [#1220167] `OMA.S_opg_asymptotic_distribution_of_form_of_polyhedra.form`: (e v : ℕ) : ℝ.
-
-Unverified proof lead: Derive a local asymptotic formula for the enumerating weights near form=1/2 and control its tails along admissibleEdgeLimit. The Gaussian scaling needs variance 1/32 and convergence against every bounded continuous test function, beyond concentration at one half.
-
-No accepted helper theorem or exact reuse proof is present in this problem record. No cross-problem candidate has been checked with the official Lean proof checker; the lead above is a proposed argument, not an established result.
+Proposed approach, unverified in Lean — For H1 express the centered second moment through the first two weighted counts. For H2 encode the centered statistic as a complex exponential in the counting series and estimate it for fixed frequency. [#2190586] [#2190587]
 
 ## Attempts and obstacles
 
-The failures endpoint returned no recorded attempts for this target. This is an absence of reports, not evidence that any strategy succeeds. No Lean compilation or numerical experiment was performed for this dossier.
+The concentration scale does not identify the limiting variance. Track the quadratic term needed for variance one over 32. [#2190586] [#2190587]
 
-The main obstacle for the proposed route is the missing lemma or construction identified above. The statement's `sorry` is not reusable evidence. Any computational remarks in the source remain source-reported, without a new tested range or kernel-checked certificate here.
+Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1218546]
 
-### Verification
+Pending work by proof path
 
-Checked 2026-12-08. Batch 14 source audit for `opg-asymptotic-distribution-of-form-of-polyhedra`. Wiki declaration source commit `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94`, taken from this problem record's pinned declaration URLs. Shared initial index snapshot: commit `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94`, built `2026-12-08T22:05:03.816Z`. Serial cached GET records cover the problem, dossier absence, and reported failures. The record has 1 file and 10 declarations, with no omitted declaration page.
-
-The complete local `statements/opg-asymptotic-distribution-of-form-of-polyhedra.lean` was Git-blob hash matched (`83253e42d46ecbac36571ee2b9abb33e4ff70ebf`) to the untruncated statements tree at upstream revision `b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6`. [Root and leaf source](https://github.com/lefttosolve2/open-math-agents/blob/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/statements/opg-asymptotic-distribution-of-form-of-polyhedra.lean) are the same file and node. The complete pinned proof tree has no `proofs/opg-asymptotic-distribution-of-form-of-polyhedra.lean`; the reduction tree has no root reduction for this ID. This is a pinned-tree check, not a claim about later submissions. The wiki dossier endpoint reports no dossier, and the shared local destination was absent before this atomic write. Pending submissions and desk availability were not checked. No claim or submission was made.
-
-Declaration citations rechecked against wiki index `00f0eea3091f06a08d1e755cf318cd79a1cdbd85` after the index rebuild. Each citation retains the same declaration name, file, kind, signature and status.
+- `proofs/opg-asymptotic-distribution-of-form-of-polyhedra.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/opg-asymptotic-distribution-of-form-of-polyhedra.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/opg-asymptotic-distribution-of-form-of-polyhedra.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z

@@ -1,37 +1,48 @@
-# Strongly invertible Legendrian knots
-
-**Left to Solve ID** `arxiv-2311.07974`
-
 ## Summary
 
-The first conjunct compares the maximal Thurston–Bennequin numbers for ordinary and strongly invertible Legendrian representatives of 9_42. The second concerns reversed-mirror isotopy and the absence of a strongly invertible Legendrian representative for mirror 10_125 at Thurston–Bennequin number −6. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/9681a5ebe2166ef749bd06d97a618c3c0bc37ab1/statements/arxiv-2311.07974.lean#L139-L145) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2311.07974)
+**Strongly invertible Legendrian knots** · Left to Solve ID `arxiv-2311.07974` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2311.07974) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/arxiv-2311.07974.lean#L139-L145) [#1236476]
+
+Separate equivariant and ordinary knot invariants and determine the symmetry behavior of a specified Legendrian class. [#1236476]
 
 ## Reduction tree
 
-The indexed frontier is the open root. The indexed and upstream trees contain the same statement blob and have no reduction or accepted proof under this problem ID.
+Frontier route [`arxiv-2311.07974.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-2311.07974.R1.lean#L39-L41) [#2483277] derives `arxiv-2311.07974` from H1, H2, H3. [#1236476]
 
 ## Open hypotheses
 
-`arxiv-2311.07974` is the sole open node, `OMA.S_arxiv_2311_07974.main` [#1238500].
+The following route has 3 open leaves. [#1236476]
+
+[`arxiv-2311.07974.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-2311.07974.R1.lean#L24-L26) [#2483274]
 
 ```lean
-(∃ equivariant usual : ℤ, IsGreatest equivariantTB942 equivariant ∧
-  IsGreatest ordinaryTB942 usual ∧ equivariant < usual) ∧
-(∀ K : Curve, IsLegendrian K → IsMirror10125 K → HasTB K (-6) →
-  LegendrianIsotopic K (reverseMirror K) ∧
-  ¬ ∃ J : Curve, IsStronglyInvertible J ∧ LegendrianIsotopic K J)
+∃ equivariant usual : ℤ, IsGreatest equivariantTB942 equivariant ∧ IsGreatest ordinaryTB942 usual ∧ equivariant < usual
+```
+
+[`arxiv-2311.07974.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-2311.07974.R1.lean#L29-L31) [#2483275]
+
+```lean
+∀ K : Curve, IsLegendrian K → IsMirror10125 K → HasTB K (-6) → LegendrianIsotopic K (reverseMirror K)
+```
+
+[`arxiv-2311.07974.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-2311.07974.R1.lean#L35-L37) [#2483276]
+
+```lean
+∀ K : Curve, IsLegendrian K → IsMirror10125 K → HasTB K (-6) → ¬ ∃ J : Curve, IsStronglyInvertible J ∧ LegendrianIsotopic K J
 ```
 
 ## Useful lemmas
 
-Definitions in the statement file include `ordinaryTB942` [#1238498], `equivariantTB942` [#1238499], `reverseMirror` [#1238481], `HasTB` [#1238497]. The live frontier supplies no ready reuse proof.
+Proposed approach, unverified in Lean — For H1 seek a representative attaining each proposed maximum and a matching upper bound. For H2 construct an isotopy to the reversed mirror. For H3 look for an obstruction invariant under that isotopy. [#2483274] [#2483275] [#2483276]
 
 ## Attempts and obstacles
 
-The previous work stopped at a reported statement skeleton. The current pinned file supplies both conjuncts and concrete predicates. The report produced no isotopy or numerical bound, so the earlier missing-statement obstacle has changed.
+Isotopy to a transformed curve need not produce a single strongly invertible representative. Keep these two assertions separate. [#2483274] [#2483275] [#2483276]
 
-Indexed failure reports for the root and sole leaf (1) are `ad406ae3ad200abacfe28f2f`. [Failure records](https://wiki.lefttosolve.com/api/failures?target=arxiv-2311.07974)
+Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1236476]
 
-**Unverified proof lead.** Work on the first conjunct independently. An upper-bound lemma for membership in the equivariant set can use an invariant of equivariant fronts only after a bridge identifies those fronts with the half-turn symmetry in the source. Prove attainment separately by relating an explicit front to the source's knot-type and linking-number definitions.
+Pending work by proof path
 
-Checked 2026-12-09 at wiki index `9681a5ebe2166ef749bd06d97a618c3c0bc37ab1` and upstream `e84555acd2eb8902b5d93558c979fb408928303e`. Exact root and sole leaf proof path checked is `proofs/arxiv-2311.07974.lean`. The proposed next step has no Lean check.
+- `proofs/arxiv-2311.07974.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/arxiv-2311.07974.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/arxiv-2311.07974.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/arxiv-2311.07974.R1.H3.lean` — no entry at 2026-12-13T00:40:49.818Z
