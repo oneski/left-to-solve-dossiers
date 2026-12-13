@@ -48,12 +48,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 114
 
-### [WeierstrassCurve.Affine.Rat.weakBSD](https://wiki.lefttosolve.com/api/task/WeierstrassCurve.Affine.Rat.weakBSD)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD
-
 ### [Green14.W_3_15](https://wiki.lefttosolve.com/api/task/Green14.W_3_15)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -72,23 +66,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ramsey numbers — ramsey number four five
 
-### [Erdos1160.erdos_1160.variants.sum](https://wiki.lefttosolve.com/api/task/Erdos1160.erdos_1160.variants.sum)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1160 — sum
-
 ### [Erdos19.erdos_19](https://wiki.lefttosolve.com/api/task/Erdos19.erdos_19)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 19
-
-### [WeierstrassCurve.Affine.NumberField.weakBSD](https://wiki.lefttosolve.com/api/task/WeierstrassCurve.Affine.NumberField.weakBSD)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Birch and Swinnerton-Dyer (BSD) Conjecture — weakBSD
 
 ### [BealConjecture.beal_conjecture](https://wiki.lefttosolve.com/api/task/BealConjecture.beal_conjecture)
 
@@ -102,12 +84,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 64
 
-### [CollatzConjecture.collatz_conjecture](https://wiki.lefttosolve.com/api/task/CollatzConjecture.collatz_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Collatz conjecture
-
 ### [AlspachConjecture.alspach_conjecture.variants.even](https://wiki.lefttosolve.com/api/task/AlspachConjecture.alspach_conjecture.variants.even)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -120,23 +96,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 132
 
-### [oeis-a344146](https://wiki.lefttosolve.com/api/task/oeis-a344146)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A344146: a(n) is the number of pentanomials x^n + x^a + x^b + x^c + 1 that are irreducible over GF(2) for n > a > b > c > 0.
-
 ### [ComplexityTheory.P_ne_NP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.P_ne_NP)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: P ≠ NP
-
-### [wp-regularity-of-solutions-of-vlasov-maxwell-equations](https://wiki.lefttosolve.com/api/task/wp-regularity-of-solutions-of-vlasov-maxwell-equations)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Regularity of solutions of Vlasov–Maxwell equations
 
 ### [Arxiv.1601.03081.crystals_components_unique](https://wiki.lefttosolve.com/api/task/Arxiv.1601.03081.crystals_components_unique)
 
@@ -149,18 +113,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 1082 — i
-
-### [TwinPrimes.twin_primes](https://wiki.lefttosolve.com/api/task/TwinPrimes.twin_primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Twin prime conjecture
-
-### [oeis-a087707](https://wiki.lefttosolve.com/api/task/oeis-a087707)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A087707: Number of steps for iteration of map x -> (5/3)*ceiling(x) to reach an integer > n when started at n, or -1 if no such integer is ever reached.
 
 ### [oeis-a349500](https://wiki.lefttosolve.com/api/task/oeis-a349500)
 
@@ -185,12 +137,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The Erdős discrepancy problem
-
-### [oeis-a087666](https://wiki.lefttosolve.com/api/task/oeis-a087666)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A087666: Steps to reach an integer under b(0) = n/3, b(k+1) = b(k) * floor(b(k))
 
 ### [NLSCritical.NLS_apriori](https://wiki.lefttosolve.com/api/task/NLSCritical.NLS_apriori)
 
@@ -529,24 +475,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Digraphs with excess one do not exist
-
-### [mo-129414](https://wiki.lefttosolve.com/api/task/mo-129414)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 129414
-
-### [mo-179002](https://wiki.lefttosolve.com/api/task/mo-179002)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-179002
-
-### [mo-222716](https://wiki.lefttosolve.com/api/task/mo-222716)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nonclosed range for a polynomial differential operator on Schwartz space
 
 ### [mo-267508](https://wiki.lefttosolve.com/api/task/mo-267508)
 
