@@ -246,12 +246,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A386928: algebraic rank of the elliptic curve y^2 = x^3 + n x + n
 
-### [oeis-a401194](https://wiki.lefttosolve.com/api/task/oeis-a401194)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A401194: Missing largest incircle tangent lengths of Heronian triangles
-
 ### [OeisA120424.conjecture1](https://wiki.lefttosolve.com/api/task/OeisA120424.conjecture1)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -409,12 +403,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The hull metric on Coxeter groups
-
-### [minkowski-product-linear-forms](https://wiki.lefttosolve.com/api/task/minkowski-product-linear-forms)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Minkowski's conjecture on products of inhomogeneous linear forms
 
 <!-- Page 12 of 20 -->
 
@@ -595,12 +583,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: $\gcd(\mathrm{numerator}(H_n), n!)$
-
-### [opg-seagull-problem](https://wiki.lefttosolve.com/api/task/opg-seagull-problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Seagull problem
 
 ### [PrimeTriplets.prime_triplets](https://wiki.lefttosolve.com/api/task/PrimeTriplets.prime_triplets)
 

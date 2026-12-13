@@ -1,27 +1,40 @@
-# Minkowski's inhomogeneous product-of-linear-forms bound
+## Summary
 
-**Left to Solve ID** `minkowski-product-linear-forms`
+**Minkowski's conjecture on products of inhomogeneous linear forms** · Left to Solve ID `minkowski-product-linear-forms` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/minkowski-product-linear-forms) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/minkowski-product-linear-forms.lean#L21-L24) [#1075720]
 
-Every invertible real n-by-n matrix and real target vector should admit an integer vector whose product of coordinate errors is at most |det A|/2^n. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/minkowski-product-linear-forms.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/minkowski-product-linear-forms)
+The remaining Minkowski product bound concerns determinant-one-in-absolute-value matrices outside the rational scaling case. [#1075720]
 
-## Reduction and accepted work
+## Reduction tree
 
-The wiki record contains only `statements/minkowski-product-linear-forms.lean`: no indexed reduction or accepted proof contributes an intermediate result. The root itself remains open.
+Frontier route [`minkowski-product-linear-forms.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/minkowski-product-linear-forms.R2.lean#L815-L909) [#2406443] derives `minkowski-product-linear-forms` from H1, H2. [#1075720]
+Additional reduction [`minkowski-product-linear-forms.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/minkowski-product-linear-forms.R1.lean#L122-L133) [#2179673] derives `minkowski-product-linear-forms` from H1, H2, H3. [#1075720]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/minkowski-product-linear-forms.R2.H1.lean#L3) establishes [`minkowski-product-linear-forms.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/minkowski-product-linear-forms.R2.lean#L31-L34) [#2406417]. Its target is `∀ (n : ℕ) (A : Matrix (Fin n) (Fin n) ℤ), A.det ≠ 0 → ∀ c : Fin n → ℝ, ∃ x : Fin n → ℤ, ∏ i, |(∑ j, (A i j : ℝ) * (x j : ℝ)) - c i| ≤ |(A.det : ℝ)| / 2 ^ n`.
 
-## Remaining Lean goal
+## Open hypotheses
 
-- `minkowski-product-linear-forms` · [exact Lean declaration](https://wiki.lefttosolve.com/api/decl/1038069).
+The following route has 1 open leaf. [#1075720]
+
+[`minkowski-product-linear-forms.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/minkowski-product-linear-forms.R2.lean#L803-L808) [#2406442]
 
 ```lean
-∀ (n : ℕ), 1 ≤ n → ∀ (A : Matrix (Fin n) (Fin n) ℝ), A.det ≠ 0 → ∀ c : Fin n → ℝ, ∃ x : Fin n → ℤ, ∏ i, |(∑ j, A i j * (x j : ℝ)) - c i| ≤ |A.det| / 2 ^ n
+∀ (n : ℕ), 2 ≤ n → ∀ (A : Matrix (Fin n) (Fin n) ℝ), |A.det| = 1 → (¬ ∃ (m : ℕ), 0 < m ∧ ∃ C : Matrix (Fin n) (Fin n) ℤ, ∀ i j, (C i j : ℝ) = (m : ℝ) * A i j) → ∀ c : Fin n → ℝ, ∃ x : Fin n → ℤ, ∏ i, |(∑ j, A i j * (x j : ℝ)) - c i| ≤ 1 / 2 ^ n
 ```
 
-This statement uses the standard objects displayed in its signature.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Approximate the matrix by normalized rational data and try to bound the chosen lattice witnesses uniformly. A common finite witness set would give a constant subsequence and allow passage to the limit. [#2406442]
 
-View the rows of A as lattice coordinates and reformulate the claim as a covering statement for the multiplicative star body. First formalize n=1 by nearest-integer rounding, then seek a lattice reduction argument preserving determinant and controlling the product in higher dimensions. The product body is unbounded and nonconvex, so the convex-body theorem cannot be applied directly without a bridge. This is an unverified research lead; no numerical range or Lean proof was checked, and no reuse proof is asserted.
+## Attempts and obstacles
 
-## Verification
+A bounded product allows one coordinate to grow while another tends to zero. Compactness of the witness vectors cannot be inferred from the product estimate alone. [#2406442]
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki dossier endpoint reported no existing dossier and the problem endpoint reported an open root. In the complete pinned upstream `main` proof tree at `480c335ac5c68105c151e2b5664104e475baa8d5`, the exact root and leaf path `proofs/minkowski-product-linear-forms.lean` is absent (root and leaf coincide). Statement and definition details above use indexed declaration records; full source bodies were not independently checked. Pending submissions and desk availability were not checked.
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1075720]
+
+Pending work by proof path
+
+- `proofs/minkowski-product-linear-forms.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/minkowski-product-linear-forms.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/minkowski-product-linear-forms.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/minkowski-product-linear-forms.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/minkowski-product-linear-forms.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/minkowski-product-linear-forms.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
