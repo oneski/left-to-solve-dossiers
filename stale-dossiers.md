@@ -106,12 +106,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 6 of 20 -->
 
-### [wp-can-a-discrete-logarithm-be-computed-in-polynomial-time](https://wiki.lefttosolve.com/api/task/wp-can-a-discrete-logarithm-be-computed-in-polynomial-time)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can a discrete logarithm be computed in polynomial time?
-
 ### [wpc-one-way-functions](https://wiki.lefttosolve.com/api/task/wpc-one-way-functions)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -204,12 +198,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A293142: largest nonrepunit base-n circular prime (conjectured)
 
-### [oeis-a337082](https://wiki.lefttosolve.com/api/task/oeis-a337082)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A337082: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with 2*x^2 + 4*y^2 - 7*x*y a power of two (including 2^0 = 1), where x, y, z, w are nonnegative integers with z <= w.
-
 ### [oeis-a343950](https://wiki.lefttosolve.com/api/task/oeis-a343950)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -253,12 +241,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: Smallest palindrome with exactly $n$ divisors
 
 <!-- Page 8 of 20 -->
-
-### [wp-gnrs-conjecture](https://wiki.lefttosolve.com/api/task/wp-gnrs-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: GNRS conjecture
 
 <!-- Page 9 of 20 -->
 

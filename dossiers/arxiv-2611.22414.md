@@ -1,27 +1,41 @@
-# arxiv-2611.22414
+## Summary
 
-**Left to Solve ID** `arxiv-2611.22414`
+**arxiv-2611.22414** · Left to Solve ID `arxiv-2611.22414` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2611.22414) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/arxiv-2611.22414.lean#L65-L83) [#1075075]
 
-Establish a precise Gaussian matrix-integral asymptotic with its power, logarithmic exponent and leading constant. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-2611.22414.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2611.22414)
+The Gaussian matrix-product Laplace transform must equal a multiple integral of complex Gamma factors. [#1075075]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected route is `arxiv-2611.22414.R1` (conditional reduction). These reductions derive their targets from the open inputs below. Accepted inputs: `arxiv-2611.22414.R1.H3` supplies Karamata–Feller at the origin for a probability distribution, specialized
-to a power and a nonnegative integer logarithmic exponent. For a zero limit,
-the elementary bound on the interval CDF by `exp 1` times its Laplace transform
-at the reciprocal endpoint suffices. See Feller, Vol. II, XIII.5, Theorem 3 . [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2611.22414.R1.lean)
+Frontier route [`arxiv-2611.22414.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2611.22414.R2.lean#L1203-L1275) [#992395] derives `arxiv-2611.22414` from H1, H2. [#1075075]
+Additional reduction [`arxiv-2611.22414.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2611.22414.R1.lean#L264-L295) [#992365] derives `arxiv-2611.22414` from H1, H2, H3. [#1075075]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2611.22414.R1.H3.lean#L443) establishes [`arxiv-2611.22414.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2611.22414.R1.lean#L254-L262) [#992364].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2611.22414.R2.H2.lean#L7019) establishes [`arxiv-2611.22414.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2611.22414.R2.lean#L1170-L1201) [#992394].
 
-Accepted proof files on this route include [R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2611.22414.R1.H3.lean).
+## Open hypotheses
 
-## Remaining Lean goal
+The following route has 1 open leaf. [#1075075]
 
-- `arxiv-2611.22414.R1.H1` · [Lean declaration 958959](https://wiki.lefttosolve.com/api/decl/958959) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2611.22414.R1.lean#L203-L223). The Laplace coefficients for shells with at most one logarithm and for vector chains. These are the closed forms in Tian's Theorems C and D.
-- `arxiv-2611.22414.R1.H2` · [Lean declaration 958960](https://wiki.lefttosolve.com/api/decl/958960) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2611.22414.R1.lean#L228-L248). The Laplace coefficient for the remaining real Gaussian matrix products. A logarithmic change of variables in the Bartlett integral treats the square width-two family, including shells with arbitrarily many logarithms.
+[`arxiv-2611.22414.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2611.22414.R2.lean#L1148-L1166) [#992393]
 
-## Proof lead
+```lean
+∀ (N : ℕ) (_hN : 2 ≤ N) (d : Fin (N+1) → ℕ) (_hd : ∀ i, 0 < d i) (m : Fin (N+1)) (_hm : ∀ i, d m ≤ d i) (t : ℝ) (_ht : 0 < t), let n := d m let ν : Fin N → ℕ := fun j => d (m.succAbove j) - n (∫ v, Real.exp (-t * squaredFrobenius (d := d) v) ∂(Measure.pi (fun _ : MatrixEntry d => ProbabilityTheory.gaussianReal 0 1))) = let x := (2 : ℝ)^N * t let z (w : Fin n → ℝ) (i : Fin n) : ℂ := 1/8 + Complex.I * (w i : ℂ) let integrand (w : Fin n → ℝ) : ℂ := (∏ i, (x : ℂ) ^ z w i * Complex.Gamma (1/2-z w i) * ∏ j, Complex.Gamma ((ν j : ℂ)/2 + z w i)) * ∏ i, ∏ k ∈ Finset.univ.filter (fun k : Fin n => i < k), (Complex.Gamma ((z w i - z w k) + 1/2) / Complex.Gamma (z w i - z w k)) * (Complex.Gamma (-(z w i - z w k) + 1/2) / Complex.Gamma (-(z w i - z w k))) Real.Gamma (1/2)^n / ((n.factorial : ℝ) * gammaSuperfactorial n) * x ^ (-((n : ℝ) * (n+1) / 4)) / ((∏ j, ∏ v ∈ Finset.Icc 1 n, Real.Gamma (((ν j : ℝ) + v) / 2)) * (2*Real.pi)^n) * (∫ w, integrand w).re
+```
 
-Prove a local Laplace asymptotic for the Gaussian matrix integral with exponent C/2 and logarithmic multiplicity h(μ−h). Handle q≤1 or n=1 separately from q>1,n>1, then identify the shell-volume constant. Full statements are needed to track minimizer and level assumptions. This is an unverified research lead.
+## Useful lemmas
 
-## Verification
+Proposed approach, unverified in Lean — Begin with the minimal dimension n=1. The pairwise product is empty, so condition successively on the Gaussian layers and compare the resulting scalar Mellin factors with the contour at real part one eighth. [#992393]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/arxiv-2611.22414.lean`, `proofs/arxiv-2611.22414.R1.H1.lean`, `proofs/arxiv-2611.22414.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths, using the shared upstream tree snapshot. Full Lean files were not downloaded or compiled; pinned declaration records are the source evidence. No computation was run in Lean, and pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2611.22414)
+## Attempts and obstacles
+
+For larger n the interacting Gamma ratios require integrability and normalization before exchanging the Gaussian and contour integrations. [#992393]
+
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1075075]
+
+Pending work by proof path
+
+- `proofs/arxiv-2611.22414.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-2611.22414.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-2611.22414.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-2611.22414.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-2611.22414.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-2611.22414.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
