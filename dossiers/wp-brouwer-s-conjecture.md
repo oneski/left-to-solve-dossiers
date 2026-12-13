@@ -1,29 +1,36 @@
-# Brouwer's conjecture
-
-**Left to Solve ID** `wp-brouwer-s-conjecture`
-
 ## Summary
 
-For each finite simple graph, the sum of the t largest Laplacian eigenvalues is at most the number of edges plus t(t+1)/2, for 1 ≤ t ≤ the number of vertices. The Left to Solve index records an accepted root proof. [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/wp-brouwer-s-conjecture.lean#L24-L29) [#1221567] [Wiki problem](https://wiki.lefttosolve.com/p/wp-brouwer-s-conjecture)
+**Brouwer's conjecture** · Left to Solve ID `wp-brouwer-s-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-brouwer-s-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/wp-brouwer-s-conjecture.lean#L24-L29) [#1219944]
+
+Brouwer’s bound controls the first t graph Laplacian eigenvalues by the edge count plus t(t+1)/2. [#1219944]
 
 ## Reduction tree
 
-The indexed root certificate is `OMA.solution` in `proofs/wp-brouwer-s-conjecture.lean`. [Pinned Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/proofs/wp-brouwer-s-conjecture.lean#L3762-L3763) [#823918] This direct certificate settles the root independently of the alternative reduction.
-
-[Alternate R1 reduction](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/wp-brouwer-s-conjecture.R1.lean)
+Additional reduction [`wp-brouwer-s-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-brouwer-s-conjecture.R1.lean#L101-L139) [#1059301] derives `wp-brouwer-s-conjecture` from H1, H2, H3. [#1219944]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/wp-brouwer-s-conjecture.lean#L3762-L3763) establishes [`wp-brouwer-s-conjecture`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/wp-brouwer-s-conjecture.lean#L24-L29) [#1219944].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/wp-brouwer-s-conjecture.R1.H1.lean#L130) establishes [`wp-brouwer-s-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-brouwer-s-conjecture.R1.lean#L19-L23) [#1059295]. Its target is `∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] (hV : 3 ≤ Fintype.card V), 2 ≤ G.edgeFinset.card → (G.isHermitian_lapMatrix (R := ℝ)).eigenvalues₀ ⟨0, by omega⟩ ≤ (G.edgeFinset.card : ℝ) + 1`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/wp-brouwer-s-conjecture.R1.H2.lean#L3342) establishes [`wp-brouwer-s-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-brouwer-s-conjecture.R1.lean#L25-L30) [#1059296].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/wp-brouwer-s-conjecture.R1.H3.lean#L3762) establishes [`wp-brouwer-s-conjecture.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-brouwer-s-conjecture.R1.lean#L32-L38) [#1059297].
 
 ## Open hypotheses
 
-The live frontier lists zero remaining hypotheses for this root. [#823918]
+The frontier is settled. [#1219944]
+
+The root has an accepted proof. [#1219944]
 
 ## Useful lemmas
 
-The theorem `BrouwerFull.brouwer_main` proves the exact finite-graph inequality. It takes the positive eigenvalues among the first t, expresses their sum through an orthonormal eigenvector family, and bounds the excess over the edge count by the quadratic estimate for that family. [#823918]
+The accepted theorem passes directly to BrouwerFull.brouwer_main. Its closing calculation rewrites the eigenvalue sum and the quadratic sum, then compares the auxiliary index to t in real arithmetic. [#1219944]
 
 ## Attempts and obstacles
 
-The wiki returned no recorded failed attempts for this problem. [Failure history](https://wiki.lefttosolve.com/api/failures?target=wp-brouwer-s-conjecture)
+Use the ordering supplied by eigenvalues₀ and the cast from Fin t. An unordered choice of eigenvalues is a different interface. [#1219944]
 
-### Verification
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1219944]
 
-Checked on 2026-12-09 against wiki index commit `2833412018b05ee918168e6fb62de938663c18a3` and upstream main `5f4875fc64527c55764bf81bf3989cddffb6ac46`. Checked `proofs/wp-brouwer-s-conjecture.lean`, `reductions/wp-brouwer-s-conjecture.R1.lean`. The accepted root proof was read at the indexed revision and matched the upstream file byte for byte. Verification here used the accepted index and source, without a fresh Lean build.
+Pending work by proof path
+
+- `proofs/wp-brouwer-s-conjecture.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-brouwer-s-conjecture.R1.H1.lean` — pending listing for PR #152254 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/wp-brouwer-s-conjecture.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-brouwer-s-conjecture.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
