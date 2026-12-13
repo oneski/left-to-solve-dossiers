@@ -544,12 +544,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-178744
 
-### [mo-188161](https://wiki.lefttosolve.com/api/task/mo-188161)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Almost-equilateral sets in Banach spaces of logarithmic dimension
-
 ### [mo-191665](https://wiki.lefttosolve.com/api/task/mo-191665)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -561,12 +555,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Langton's ant covers every n by 6 gridded torus
-
-### [mo-203629](https://wiki.lefttosolve.com/api/task/mo-203629)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Almost-everywhere convergence of Neumann eigenfunction gradient expansions
 
 ### [mo-206188](https://wiki.lefttosolve.com/api/task/mo-206188)
 
@@ -754,12 +742,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A local cochain formula for Steenrod squares that commutes with the coboundary
 
-### [mo-418927](https://wiki.lefttosolve.com/api/task/mo-418927)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When does the totient divide the sum of divisors?
-
 ### [mo-425323](https://wiki.lefttosolve.com/api/task/mo-425323)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -863,12 +845,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Quotient via a proper finite map
-
-### [mo-508919](https://wiki.lefttosolve.com/api/task/mo-508919)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integer solution to (3x-1)y^2 + x z^2 = x^3-2
 
 ### [mo-511982](https://wiki.lefttosolve.com/api/task/mo-511982)
 
@@ -1004,23 +980,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Kelly–Ulam Reconstruction Conjecture (from OEIS A124002)
 
-### [oeis-a128318](https://wiki.lefttosolve.com/api/task/oeis-a128318)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A128318: g.f. 1+x*(1+2x*(1+3x*(...)^2)^2)^2
-
 ### [oeis-a137938](https://wiki.lefttosolve.com/api/task/oeis-a137938)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A137938: Number of 4-way intersections in the interior of a regular 6n-gon.
-
-### [oeis-a141229](https://wiki.lefttosolve.com/api/task/oeis-a141229)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A141229: odd numbers k for which A006694((k-1)/2) = 3
 
 ### [oeis-a143109](https://wiki.lefttosolve.com/api/task/oeis-a143109)
 
@@ -1065,12 +1029,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A211200: indices of records in A207709 are noncomposite
-
-### [oeis-a214883](https://wiki.lefttosolve.com/api/task/oeis-a214883)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A214883: A016090(n)/2^n: 6-automorphic numbers divided by 2^n
 
 ### [oeis-a216497](https://wiki.lefttosolve.com/api/task/oeis-a216497)
 
@@ -1174,29 +1132,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A248007: Least positive integer m such that m + n divides phi(m)*phi(n), where phi(.) is Euler's totient function.
 
-### [oeis-a250209](https://wiki.lefttosolve.com/api/task/oeis-a250209)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A250209: a multiple of n whose index gives a prime value of a cyclotomic polynomial at 2
-
 ### [oeis-a253603](https://wiki.lefttosolve.com/api/task/oeis-a253603)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A253603: smallest m with A253581(m) = n
-
-### [oeis-a256557](https://wiki.lefttosolve.com/api/task/oeis-a256557)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A256557: a(n) = A166133(n)^2 - 1
-
-### [oeis-a261725](https://wiki.lefttosolve.com/api/task/oeis-a261725)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A261725: successive terms differ by a power of 10 without carry
 
 ### [oeis-a262536](https://wiki.lefttosolve.com/api/task/oeis-a262536)
 
@@ -1259,12 +1199,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A304721: numbers m with A304720(m) = 1
-
-### [oeis-a307368](https://wiki.lefttosolve.com/api/task/oeis-a307368)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A307368: Minimal positive a(n) such that 2*a(n)*prime(n)-1 equals another prime
 
 ### [oeis-a328538](https://wiki.lefttosolve.com/api/task/oeis-a328538)
 
