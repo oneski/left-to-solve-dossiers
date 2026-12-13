@@ -366,12 +366,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 16 of 20 -->
 
-### [mo-491762](https://wiki.lefttosolve.com/api/task/mo-491762)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (II)
-
 ### [mo-507075](https://wiki.lefttosolve.com/api/task/mo-507075)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
