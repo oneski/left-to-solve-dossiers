@@ -168,12 +168,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A269043: sums prime(n+k) + prime(n-k) taken twice
 
-### [oeis-a293142](https://wiki.lefttosolve.com/api/task/oeis-a293142)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A293142: largest nonrepunit base-n circular prime (conjectured)
-
 ### [oeis-a343950](https://wiki.lefttosolve.com/api/task/oeis-a343950)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -380,12 +374,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A108897: `k` such that `60k^2 + 30k - 30 ± 1` is a twin prime pair.
 
-### [oeis-a143109](https://wiki.lefttosolve.com/api/task/oeis-a143109)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finiteness of bivariate polynomials two degrees below the sharp bound
-
 ### [oeis-a181123](https://wiki.lefttosolve.com/api/task/oeis-a181123)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -421,10 +409,4 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a374486
-
-### [OeisA234360.conjecture_3](https://wiki.lefttosolve.com/api/task/OeisA234360.conjecture_3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of integers $0 < k < n$ such that $(k + 1)^{\phi(n - k)} + k$ is prime — conjecture 3
 

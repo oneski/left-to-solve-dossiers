@@ -1,40 +1,66 @@
-# Dissection into orthoschemes: is it possible for simplices of every dimension?
+## Summary
 
-**Left to Solve ID** `wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension`
+**Dissection into orthoschemes: is it possible for simplices of every dimension?** · Left to Solve ID `wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/statements/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.lean#L31-L36) [#1220132]
 
-Dissect every simplex into finitely many orthoschemes with pairwise disjoint interiors. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension)
+Seek finite dissections of simplices into orthoschemes with disjoint interiors. [#1220132]
 
-Indexed root goal: `∀ (d : ℕ) (v : Fin (d + 1) → EuclideanSpace ℝ (Fin d)), AffineIndependent ℝ v → ∃ (k : ℕ) (T : Fin k → Set (EuclideanSpace ℝ (Fin d))), (∀ i, IsOrthoscheme (T i)) ∧ (⋃ i, T i) = convexHull ℝ (Set.range v) ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))`.
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.lean#L641-L652) [#1059542] derives `wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.lean#L626-L631) [#1059540], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.lean#L634-L639) [#1059541]. [#1220132]
+Frontier route [`wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.lean#L564-L579) [#2512638] derives `wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.lean#L527-L535) [#2512635], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.lean#L539-L548) [#2512636], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.lean#L552-L562) [#2512637]. [#1059540]
+Frontier route [`wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.R1.lean#L312-L321) [#2512645] derives `wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.R1.lean#L293-L299) [#2512643], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.R1.lean#L302-L310) [#2512644]. [#1059541]
 
-The linked reductions are conditional implications, not proofs of the root. Follow the branch labels below to the exact remaining inputs; solving all listed leaves would close this selected route. [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.lean)
+## Open hypotheses
 
-The selected route lists its open inputs below.
+The selected route has 5 open leaves. [#1220132]
 
-Indexed proved bridges on this route: [disjoint_interior_altitude_split](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.lean#L371-L448): Open interiors of the two altitude-split right triangles `conv{w₀, p, w₁}` and `conv{w₂, p, w₁}`
-are disjoint, separated by the hyperplane `{z | inner ℝ (z - p) (w₂ - w₀) = 0}`. [orthoscheme_dissection_two](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.lean#L452-L622): Complete unconditional proof of Hadwiger's conjecture in dimension `d = 2`: every planar
-triangle dissects into `1` or `2` right triangles (`2`-orthoschemes). These helpers do not discharge the open leaves.
-
-## Remaining Lean goal
-
-- `wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1` · [Lean declaration 1022197](https://wiki.lefttosolve.com/api/decl/1022197).
+[`wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.lean#L527-L535) [#2512635]
 
 ```lean
-∀ (d : ℕ), 3 ≤ d → d ≤ 5 → ∀ (v : Fin (d + 1) → EuclideanSpace ℝ (Fin d)), AffineIndependent ℝ v → ∃ (k : ℕ) (T : Fin k → Set (EuclideanSpace ℝ (Fin d))), (∀ i, IsOrthoscheme (T i)) ∧ (⋃ i, T i) = convexHull ℝ (Set.range v) ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))
+∀ (d : ℕ), 3 ≤ d → d ≤ 5 → ∀ (v : Fin (d + 1) → EuclideanSpace ℝ (Fin d)), AffineIndependent ℝ v → ((∃ r : ℝ, 0 < r ∧ ∀ i j : Fin (d + 1), i ≠ j → ‖v i - v j‖ = r) ∨ (∃ i₀ : Fin (d + 1), ∀ j k : Fin (d + 1), j ≠ i₀ → k ≠ i₀ → j ≠ k → inner ℝ (v j - v i₀) (v k - v i₀) = 0)) → ∃ (k : ℕ) (T : Fin k → Set (EuclideanSpace ℝ (Fin d))), (∀ i, IsOrthoscheme (T i)) ∧ (⋃ i, T i) = convexHull ℝ (Set.range v) ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))
 ```
-- `wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2` · [Lean declaration 1022198](https://wiki.lefttosolve.com/api/decl/1022198).
+
+[`wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.lean#L539-L548) [#2512636]
 
 ```lean
-∀ (d : ℕ), 6 ≤ d → ∀ (v : Fin (d + 1) → EuclideanSpace ℝ (Fin d)), AffineIndependent ℝ v → ∃ (k : ℕ) (T : Fin k → Set (EuclideanSpace ℝ (Fin d))), (∀ i, IsOrthoscheme (T i)) ∧ (⋃ i, T i) = convexHull ℝ (Set.range v) ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))
+∀ (v : Fin 4 → EuclideanSpace ℝ (Fin 3)), AffineIndependent ℝ v → ¬ (∃ σ : Equiv.Perm (Fin 4), ∀ i j : Fin 3, i ≠ j → inner ℝ (v (σ i.succ) - v (σ i.castSucc)) (v (σ j.succ) - v (σ j.castSucc)) = 0) → ¬ ((∃ r : ℝ, 0 < r ∧ ∀ i j : Fin 4, i ≠ j → ‖v i - v j‖ = r) ∨ (∃ i₀ : Fin 4, ∀ j k : Fin 4, j ≠ i₀ → k ≠ i₀ → j ≠ k → inner ℝ (v j - v i₀) (v k - v i₀) = 0)) → ∃ (k : ℕ) (T : Fin k → Set (EuclideanSpace ℝ (Fin 3))), (∀ i, IsOrthoscheme (T i)) ∧ (⋃ i, T i) = convexHull ℝ (Set.range v) ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))
 ```
 
-## Proof lead
+[`wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.lean#L552-L562) [#2512637]
 
-Try an inductive construction by projecting a vertex onto the affine span of each face and coning a face dissection. The obstruction is that the projection can lie outside the face, producing signed pieces instead of a genuine dissection. Prove containment, exact union and interior disjointness for each step before claiming the d=3..5 or d≥6 leaves; an orthogonal flag alone does not prove a tiling. This is an unverified research lead.
+```lean
+∀ (d : ℕ), 4 ≤ d → d ≤ 5 → ∀ (v : Fin (d + 1) → EuclideanSpace ℝ (Fin d)), AffineIndependent ℝ v → ¬ (∃ σ : Equiv.Perm (Fin (d + 1)), ∀ i j : Fin d, i ≠ j → inner ℝ (v (σ i.succ) - v (σ i.castSucc)) (v (σ j.succ) - v (σ j.castSucc)) = 0) → ¬ ((∃ r : ℝ, 0 < r ∧ ∀ i j : Fin (d + 1), i ≠ j → ‖v i - v j‖ = r) ∨ (∃ i₀ : Fin (d + 1), ∀ j k : Fin (d + 1), j ≠ i₀ → k ≠ i₀ → j ≠ k → inner ℝ (v j - v i₀) (v k - v i₀) = 0)) → ∃ (k : ℕ) (T : Fin k → Set (EuclideanSpace ℝ (Fin d))), (∀ i, IsOrthoscheme (T i)) ∧ (⋃ i, T i) = convexHull ℝ (Set.range v) ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))
+```
 
-## Verification
+[`wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.R1.lean#L293-L299) [#2512643]
 
-Checked 2026-12-07. Batch index baseline: `5f302851fdad06232e043f894cce5cc07b09bb80`; the fetched declaration records pin source revision(s) `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.lean`, `proofs/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.lean`, `proofs/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension)
+```lean
+∀ (d : ℕ), 6 ≤ d → ∀ (v : Fin (d + 1) → EuclideanSpace ℝ (Fin d)), AffineIndependent ℝ v → (∃ r : ℝ, 0 < r ∧ ∀ i j : Fin (d + 1), i ≠ j → ‖v i - v j‖ = r) → ∃ (k : ℕ) (T : Fin k → Set (EuclideanSpace ℝ (Fin d))), (∀ i, IsOrthoscheme (T i)) ∧ (⋃ i, T i) = convexHull ℝ (Set.range v) ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))
+```
 
-The declaration records and cached problem metadata were inspected; full Lean sources were not downloaded for this dossier. No Lean proof was run, no reuse proof is recommended, and pending submissions and desk availability were not checked. No computational range in the proof lead is claimed as tested.
+[`wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.R1.lean#L302-L310) [#2512644]
+
+```lean
+∀ (d : ℕ), 6 ≤ d → ∀ (v : Fin (d + 1) → EuclideanSpace ℝ (Fin d)), AffineIndependent ℝ v → ¬ (∃ σ : Equiv.Perm (Fin (d + 1)), ∀ i j : Fin d, i ≠ j → inner ℝ (v (σ i.succ) - v (σ i.castSucc)) (v (σ j.succ) - v (σ j.castSucc)) = 0) → ¬ (∃ r : ℝ, 0 < r ∧ ∀ i j : Fin (d + 1), i ≠ j → ‖v i - v j‖ = r) → ∃ (k : ℕ) (T : Fin k → Set (EuclideanSpace ℝ (Fin d))), (∀ i, IsOrthoscheme (T i)) ∧ (⋃ i, T i) = convexHull ℝ (Set.range v) ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))
+```
+
+## Useful lemmas
+
+Proposed approach, unverified in Lean — For the regular case of the low-dimensional leaf use flags of faces and the corresponding chains of barycenters. Derive perpendicularity of successive increments by expanding the common squared edge lengths. [#2512635] [#2512636] [#2512637] [#2512643] [#2512644]
+
+## Attempts and obstacles
+
+A simplex with orthogonal edges at one vertex need not be regular. That alternative requires its own subdivision and coverage proof. [#2512635] [#2512636] [#2512637] [#2512643] [#2512644]
+
+Checked 2026-12-13 UTC at wiki index `4319239f09d2499aaa81331b11d374c910a8baeb`. The statement, reductions and proof paths agree with upstream main `26db5bf966c9114340e144ca5bf0225aa1a229e0`. Source review only, without a local Lean run. [#1220132]
+
+Pending work by proof path
+
+- `proofs/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.H1.lean` — pending listing for PR #277398 (unverified, excluded from proof evidence) at 2026-12-13T14:58:17.387Z
+- `proofs/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H1.R1.H3.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.R1.H1.lean` — pending listing for PR #277406 (unverified, excluded from proof evidence) at 2026-12-13T14:58:17.387Z
+- `proofs/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension.R1.H2.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
