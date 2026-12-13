@@ -352,12 +352,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A216468: primes p with p - k*d prime for k = 1..6 for some d > 0
 
-### [oeis-a229609](https://wiki.lefttosolve.com/api/task/oeis-a229609)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A229609: prime array where each prime p is followed by the greatest prime < 3p
-
 ### [oeis-a236831](https://wiki.lefttosolve.com/api/task/oeis-a236831)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -594,23 +588,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 13 of 20 -->
 
-### [mo-236296](https://wiki.lefttosolve.com/api/task/mo-236296)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Self-adjusting random walk
-
 ### [mo-243757](https://wiki.lefttosolve.com/api/task/mo-243757)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Recovering a coordinate from uniformly sampled binary sparse vectors
-
-### [mo-258097](https://wiki.lefttosolve.com/api/task/mo-258097)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Harmonic numbers with small fractional part
 
 ### [mo-263763](https://wiki.lefttosolve.com/api/task/mo-263763)
 
@@ -643,12 +625,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 312427
-
-### [mo-319036](https://wiki.lefttosolve.com/api/task/mo-319036)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the set of power matrices decidable?
 
 ### [mo-324939](https://wiki.lefttosolve.com/api/task/mo-324939)
 
@@ -789,12 +765,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A flag variety whose homogeneous coordinate ring is not factorial
-
-### [mo-433154](https://wiki.lefttosolve.com/api/task/mo-433154)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-433154
 
 ### [mo-439695](https://wiki.lefttosolve.com/api/task/mo-439695)
 
@@ -962,23 +932,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A046040: Numbers that are the sum of 6 but no fewer positive cubes
 
-### [oeis-a057171](https://wiki.lefttosolve.com/api/task/oeis-a057171)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A057171 — conjectured limiting regression slope for base −5
-
 ### [oeis-a065026](https://wiki.lefttosolve.com/api/task/oeis-a065026)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A065026: a(1) = 1; for n>1, a(n) = smallest number that is not a sum or product of any subset of the numbers a(1) to a(n-1).
-
-### [oeis-a067603](https://wiki.lefttosolve.com/api/task/oeis-a067603)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A067603: Least k with gcd(prime(k) + 1, prime(k + 1) + 1) = 2n
 
 ### [oeis-a075594](https://wiki.lefttosolve.com/api/task/oeis-a075594)
 
@@ -1052,12 +1010,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A128318: g.f. 1+x*(1+2x*(1+3x*(...)^2)^2)^2
 
-### [oeis-a128380](https://wiki.lefttosolve.com/api/task/oeis-a128380)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A128380: A097806^24 * A000594
-
 ### [oeis-a137938](https://wiki.lefttosolve.com/api/task/oeis-a137938)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1108,23 +1060,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A208884: a(n) is the odd part of a(n-1) + n
 
-### [oeis-a210471](https://wiki.lefttosolve.com/api/task/oeis-a210471)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A210471: rational Collatz problem starting at 1/(2n+1)
-
 ### [oeis-a211200](https://wiki.lefttosolve.com/api/task/oeis-a211200)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A211200: indices of records in A207709 are noncomposite
-
-### [oeis-a214882](https://wiki.lefttosolve.com/api/task/oeis-a214882)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A214882: A007185(n)/5^n: 5-automorphic numbers divided by 5^n
 
 ### [oeis-a214883](https://wiki.lefttosolve.com/api/task/oeis-a214883)
 
@@ -1325,12 +1265,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A307368: Minimal positive a(n) such that 2*a(n)*prime(n)-1 equals another prime
-
-### [oeis-a309781](https://wiki.lefttosolve.com/api/task/oeis-a309781)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A309781: smallest even number with n odd prime divisors of a special kind
 
 ### [oeis-a328538](https://wiki.lefttosolve.com/api/task/oeis-a328538)
 
