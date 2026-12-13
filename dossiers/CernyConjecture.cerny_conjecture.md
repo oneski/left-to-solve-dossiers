@@ -1,33 +1,36 @@
-# Černý Conjecture
+## Summary
 
-**Left to Solve ID** `CernyConjecture.cerny_conjecture`
+**Černý Conjecture** · Left to Solve ID `CernyConjecture.cerny_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/CernyConjecture.cerny_conjecture) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/CernyConjecture.cerny_conjecture.R2.lean#L76-L81) [#837332]
 
-**Černý Conjecture**: Every synchronizing DFA with $n$ states admits a synchronizing word of length at most $(n - 1)^2$.
+The conjecture bounds the shortest reset word of a synchronizing automaton by the square of the number of states minus one, with the subtraction inside the square. [#837332]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/CernyConjecture.cerny_conjecture) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/CernyConjecture.cerny_conjecture.lean)
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`CernyConjecture.cerny_conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/CernyConjecture.cerny_conjecture.R2.lean#L76-L81) [#837332] derives `CernyConjecture.cerny_conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/CernyConjecture.cerny_conjecture.R2.lean#L27-L30) [#837329], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/CernyConjecture.cerny_conjecture.R2.lean#L34-L37) [#837330]. [#837332]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/CernyConjecture.cerny_conjecture.R2.H1.lean#L312)  establishes [`CernyConjecture.cerny_conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/CernyConjecture.cerny_conjecture.R2.lean#L27-L30) [#837329]. Its target is `∀ {α σ : Type} [Fintype α] [Fintype σ] (M : DFA α σ), M.IsSynchronizing → (∀ q : σ, Nat.card {t : σ × α // M.step t.1 t.2 = q} = Fintype.card α) → ∃ w : List α, M.IsSynchronizingWord w ∧ w.length ≤ (Fintype.card σ - 1)^2`.
 
-The selected frontier route is [`CernyConjecture.cerny_conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CernyConjecture.cerny_conjecture.R2.lean). Each reduction derives its parent from its hypotheses; these are conditional implications, not proofs of the open leaf.
+## Open hypotheses
 
-- Accepted indexed proof [`CernyConjecture.cerny_conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/CernyConjecture.cerny_conjecture.R2.H1.lean) closes that named sibling obligation (Proof of Kari's theorem (Cerny conjecture for Eulerian automata)). It does not close the remaining leaf below.
+The selected route has 1 open leaf. [#837332]
 
-## Remaining Lean goal
-
-A finite synchronizing automaton whose incoming transition counts are not all equal must admit a reset word of quadratic length.
-
-Open leaf: [`CernyConjecture.cerny_conjecture.R2.H2`](https://wiki.lefttosolve.com/api/decl/806744) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/CernyConjecture.cerny_conjecture.R2.lean).
+[`CernyConjecture.cerny_conjecture.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/CernyConjecture.cerny_conjecture.R2.lean#L34-L37) [#837330]
 
 ```lean
 ∀ {α σ : Type} [Fintype α] [Fintype σ] (M : DFA α σ), M.IsSynchronizing → (¬ ∀ q : σ, Nat.card {t : σ × α // M.step t.1 t.2 = q} = Fintype.card α) → ∃ w : List α, M.IsSynchronizingWord w ∧ w.length ≤ (Fintype.card σ - 1)^2
 ```
 
-The displayed quantifiers and side conditions are part of the obligation. Definitions and namespace context must be taken from the linked declaration/source. The frontier marks no ready reuse proof for this leaf; no downloaded `OMA.solution` is proposed and `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Work backwards from a singleton. For each proper reachable subset seek a short word whose preimage is strictly larger. Track the total length over all increases. [#837330]
 
-Prove an extension lemma for synchronizing subsets in the non-Eulerian case, with total word-length cost at most (card σ-1)^2. The imbalance assumption must be used; the usual cubic bound is insufficient. This is a proposed, unverified route; no computation or Lean proof was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+Counting incoming edges uniformly is unavailable in the non-Eulerian case. A weighted argument must still control the ordinary number of states. [#837330]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki problem and dossier endpoints were fetched; no existing wiki dossier was returned. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` was checked for exact paths `proofs/CernyConjecture.cerny_conjecture.lean` and `proofs/CernyConjecture.cerny_conjecture.R2.H2.lean`: all absent. This is a path-presence check, not a source compilation or an exhaustive search of alternate proof routes. The root catalog statement and pinned leaf declaration above are the statement evidence; full reduction sources were not downloaded. Pending submissions and desk availability were not checked.
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#837332]
+
+Pending work by proof path
+
+- `proofs/CernyConjecture.cerny_conjecture.lean` — no entry at 2026-12-13T16:50:58.592Z
+- `proofs/CernyConjecture.cerny_conjecture.R2.H1.lean` — no entry at 2026-12-13T16:50:58.592Z
+- `proofs/CernyConjecture.cerny_conjecture.R2.H2.lean` — no entry at 2026-12-13T16:50:58.592Z

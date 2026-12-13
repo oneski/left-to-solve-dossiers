@@ -1,46 +1,40 @@
-# Twin prime conjecture
-
-**Left to Solve ID** `TwinPrimes.twin_primes`
-
 ## Summary
 
-The conjecture asserts infinitely many primes p for which p+2 is also prime.
+**Twin prime conjecture** · Left to Solve ID `TwinPrimes.twin_primes` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/TwinPrimes.twin_primes) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/TwinPrimes.twin_primes.R1.lean#L78-L160) [#982449]
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/TwinPrimes.lean#L37) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/TwinPrimes.twin_primes)
-
-```lean
-theorem twin_primes :
-    {p : ℕ | Prime p ∧ Prime (p + 2)}.Infinite
-```
+The twin-prime route seeks a weighted surplus for the two shifted prime indicators. [#982449]
 
 ## Reduction tree
 
-The open leaf asks for an excess above S2 by a fixed positive amount in a prime-weighted sum, on arbitrarily large intervals (N,2N]. The weight is the squared truncated Möbius sum with cutoff Nʳ and r strictly between 0 and 1/4.
-
-- `TwinPrimes.twin_primes.R1` uses `H1 → H2 → type_of% @TwinPrimes.twin_primes`. [#1047994] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/TwinPrimes.twin_primes.R1.lean#L78-L160)
-- `TwinPrimes.twin_primes.R1.H2.R1` uses `H1 → H2 → OMA.R_TwinPrimes_twin_primes_R1.H2`. [#1047990] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/TwinPrimes.twin_primes.R1.H2.R1.lean#L67-L68)
+Frontier route [`TwinPrimes.twin_primes.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/TwinPrimes.twin_primes.R1.lean#L78-L160) [#982449] derives `TwinPrimes.twin_primes` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/TwinPrimes.twin_primes.R1.lean#L32-L43) [#982446], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/TwinPrimes.twin_primes.R1.lean#L47-L62) [#982447]. [#982449]
+Frontier route [`TwinPrimes.twin_primes.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/TwinPrimes.twin_primes.R1.H2.R1.lean#L67-L68) [#982445] derives `TwinPrimes.twin_primes.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/TwinPrimes.twin_primes.R1.H2.R1.lean#L20-L49) [#982443], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/TwinPrimes.twin_primes.R1.H2.R1.lean#L51-L65) [#982444]. [#982447]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/TwinPrimes.twin_primes.R1.H1.lean#L5457)  establishes [`TwinPrimes.twin_primes.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/TwinPrimes.twin_primes.R1.lean#L32-L43) [#982446].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/TwinPrimes.twin_primes.R1.H2.R1.H1.lean#L40)  establishes [`TwinPrimes.twin_primes.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/TwinPrimes.twin_primes.R1.H2.R1.lean#L20-L49) [#982443].
 
 ## Open hypotheses
 
-- `TwinPrimes.twin_primes.R1.H2.R1.H2` is open. [#1047989] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/TwinPrimes.twin_primes.R1.H2.R1.lean#L51-L65)
+The selected route has 1 open leaf. [#982449]
+
+[`TwinPrimes.twin_primes.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/TwinPrimes.twin_primes.R1.H2.R1.lean#L51-L65) [#982444]
+
+```lean
+∃ r : ℝ, 0 < r ∧ r < 1 / 4 ∧ ∃ l k : ℕ, 0 < l ∧ let R (N : ℕ) : ℝ := (N : ℝ) ^ r let w (N n : ℕ) : ℝ := ((∑ d ∈ (Icc 1 ⌊R N⌋₊).filter (fun d => d ∣ n * (n + 2)), (μ d : ℝ) * (log (R N / d)) ^ (2 + l)) / (Nat.factorial (2 + l) : ℝ)) ^ 2 let C (N : ℕ) : ℝ := (N : ℝ) * (log (R N)) ^ (2 + 2 * l) * (Nat.choose (2 * l) l : ℝ) / (Nat.factorial (2 + 2 * l) : ℝ) let S2 : ℝ := ∏' p : Nat.Primes, (1 - (if (p : ℕ) = 2 then (1 : ℝ) else 2) / (p : ℝ)) / (1 - 1 / (p : ℝ)) ^ 2 ∀ M : ℕ, ∃ N : ℕ, max M 2 ≤ N ∧ (S2 + 1 / ((k : ℝ) + 1)) * C N * log (N : ℝ) ≤ ∑ n ∈ (Ioc N (2 * N)).filter (fun n => n % 2 = 1), ((if n.Prime then log (n : ℝ) else 0) + (if (n + 2).Prime then log ((n + 2 : ℕ) : ℝ) else 0)) * w N n
+```
 
 ## Useful lemmas
 
-- [Accepted proof of `TwinPrimes.twin_primes.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/TwinPrimes.twin_primes.R1.H1.lean) establishes `OMA.R_TwinPrimes_twin_primes_R1.H1`.
-- [Accepted proof of `TwinPrimes.twin_primes.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/TwinPrimes.twin_primes.R1.H2.R1.H1.lean) establishes `OMA.R_TwinPrimes_twin_primes_R1_H2_R1.H1`.
+Proposed approach, unverified in Lean — Bound the contribution of each odd n when at most one of n and n+2 is prime. Sum with the prescribed weights and compare the resulting ceiling with the target lower bound. [#982444]
 
 ## Attempts and obstacles
 
-The root failure records identify the parity barrier. The checked leaf is a specific weighted lower bound, and the reports offer no estimate with the required positive excess.
+The hard part is a strict surplus with nonnegative weights. Independent estimates of the two marginal counts do not guarantee it. [#982444]
 
-[Failure history](https://wiki.lefttosolve.com/api/failures?target=TwinPrimes.twin_primes)
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#982449]
 
-### Proof lead
+Pending work by proof path
 
-Separate the two prime-indicator contributions and show exactly what lower bounds on their weighted sums combine to exceed the displayed S2 threshold. Any proposed analytic input must keep the same fixed r, l and k across arbitrarily large N. No such estimate is verified here.
-
-### Verification
-
-Checked on 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:30:56.938Z include `proofs/TwinPrimes.twin_primes.R1.H2.R1.H2.lean` `proofs/TwinPrimes.twin_primes.lean`. No new Lean proof or computation was run.
-
-At resubmission, the wiki index was `df2f84311089e48341b6b83fdcdb3197eba3479e`. The displayed frontier and cited declaration identities and statuses were rechecked against that revision. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.
+- `proofs/TwinPrimes.twin_primes.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/TwinPrimes.twin_primes.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/TwinPrimes.twin_primes.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/TwinPrimes.twin_primes.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/TwinPrimes.twin_primes.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z

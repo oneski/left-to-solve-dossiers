@@ -1,50 +1,110 @@
-# Ben Green's Open Problem 14 — W 3 16
-
-**Left to Solve ID** `Green14.W_3_16`
-
 ## Summary
 
-The target determines the asymmetric van der Waerden number W(3,16) as 238.
+**Ben Green's Open Problem 14 — W 3 16** · Left to Solve ID `Green14.W_3_16` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green14.W_3_16) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.lean#L286-L319) [#960379]
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/14.lean#L218) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green14.W_3_16)
-
-```lean
-theorem W_3_16 : W 3 16 = 238
-```
+The proposed asymmetric van der Waerden number W(3,16) is 238. [#960379]
 
 ## Reduction tree
 
-The open inputs separate the first red position in the central interval into the four displayed ranges. Each assumes avoidance of red 3-progressions and blue 16-progressions and imposes the stated 233- and 238-window conditions.
-
-- `Green14.W_3_16.R2` uses `H1 → H2 → H3 → type_of% @Green14.W_3_16`. [#1024924] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Green14.W_3_16.R2.lean#L286-L319)
-- `Green14.W_3_16.R2.H3.R1` uses `H1 → H2 → H3 → H4 → OMA.R_Green14_W_3_16_R2.H3`. [#1024912] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Green14.W_3_16.R2.H3.R1.lean#L64-L97)
+Frontier route [`Green14.W_3_16.R2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.lean#L286-L319) [#960379] derives `Green14.W_3_16` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.lean#L46-L49) [#960368], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.lean#L52-L55) [#960369], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.lean#L57-L65) [#960370]. [#960379]
+Frontier route [`Green14.W_3_16.R2.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H3.R1.lean#L64-L97) [#1291974] derives `Green14.W_3_16.R2.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H3.R1.lean#L14-L23) [#1291970], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H3.R1.lean#L26-L36) [#1291971], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H3.R1.lean#L39-L49) [#1291972], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H3.R1.lean#L52-L62) [#1291973]. [#960370]
+Additional reduction [`Green14.W_3_16.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.lean#L216-L284) [#960343] derives `Green14.W_3_16` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.lean#L43-L50) [#960336], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.lean#L53-L60) [#960337]. [#960379]
+Additional reduction [`Green14.W_3_16.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.lean#L244-L277) [#960335] derives `Green14.W_3_16.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.lean#L18-L31) [#960325], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.lean#L35-L47) [#960326], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.lean#L51-L63) [#960327], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.lean#L67-L79) [#960328]. [#960336]
+Additional reduction [`Green14.W_3_16.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.lean#L31-L42) [#960354] derives `Green14.W_3_16.R2.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.lean#L27-L27) [#960352], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.lean#L29-L29) [#960353]. [#960368]
+Additional reduction [`Green14.W_3_16.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.lean#L31-L42) [#960367] derives `Green14.W_3_16.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.lean#L27-L27) [#960365], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.lean#L29-L29) [#960366]. [#960369]
+Additional reduction [`Green14.W_3_16.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H1.R1.lean#L62-L75) [#2538207] derives `Green14.W_3_16.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H1.R1.lean#L26-L41) [#2538205], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H1.R1.lean#L43-L60) [#2538206]. [#960325]
+Additional reduction [`Green14.W_3_16.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H2.R1.lean#L89-L106) [#2539577] derives `Green14.W_3_16.R1.H1.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H2.R1.lean#L36-L46) [#2539573], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H2.R1.lean#L49-L60) [#2539574], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H2.R1.lean#L63-L74) [#2539575], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H2.R1.lean#L77-L87) [#2539576]. [#960326]
+Additional reduction [`Green14.W_3_16.R1.H1.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H3.R1.lean#L97-L113) [#2539584] derives `Green14.W_3_16.R1.H1.R1.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H3.R1.lean#L35-L47) [#2539580], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H3.R1.lean#L49-L63) [#2539581], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H3.R1.lean#L65-L80) [#2539582], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R1.H1.R1.H3.R1.lean#L82-L95) [#2539583]. [#960327]
+Additional reduction [`Green14.W_3_16.R2.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.H2.R1.lean#L25-L33) [#960349] derives `Green14.W_3_16.R2.H1.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.H2.R1.lean#L13-L14) [#960345], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.H2.R1.lean#L16-L17) [#960346], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.H2.R1.lean#L19-L20) [#960347], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.H2.R1.lean#L22-L23) [#960348]. [#960353]
+Additional reduction [`Green14.W_3_16.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.H2.R1.lean#L65-L75) [#960362] derives `Green14.W_3_16.R2.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.H2.R1.lean#L54-L55) [#960358], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.H2.R1.lean#L57-L57) [#960359], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.H2.R1.lean#L59-L60) [#960360], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.H2.R1.lean#L62-L63) [#960361]. [#960366]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H1.lean#L897)  establishes [`Green14.W_3_16.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.lean#L46-L49) [#960368]. Its target is `∀ (n : Nat) (_ : n % 2 = 1), (∃ c : Nat → Bool, (∀ x < n, c (n-1-x)=c x) ∧ ∀ (b : Bool) (a d : Nat), 0 < d → a+((if b then 16 else 3)-1)*d<n → ∃ t < (if b then 16 else 3), c (a+t*d)=b) ↔ n ≤ 231`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H2.lean#L1273)  establishes [`Green14.W_3_16.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.lean#L52-L55) [#960369]. Its target is `∀ (n : Nat) (_ : n % 2 = 0), (∃ c : Nat → Bool, (∀ x < n, c (n-1-x)=c x) ∧ ∀ (b : Bool) (a d : Nat), 0 < d → a+((if b then 16 else 3)-1)*d<n → ∃ t < (if b then 16 else 3), c (a+t*d)=b) ↔ n ≤ 236`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H1.R1.H1.lean#L12)  establishes [`Green14.W_3_16.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.lean#L27-L27) [#960352]. Its target is `∃ c, Good 231 c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H1.R1.H2.lean#L773)  establishes [`Green14.W_3_16.R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.lean#L29-L29) [#960353]. Its target is `∀ c, ¬ Good 233 c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H2.R1.H1.lean#L10)  establishes [`Green14.W_3_16.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.lean#L27-L27) [#960365]. Its target is `∃ c, Good 236 c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H2.R1.H2.lean#L1093)  establishes [`Green14.W_3_16.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.lean#L29-L29) [#960366]. Its target is `∀ c, ¬ Good 238 c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H1.R1.H2.R1.H1.lean#L966)  establishes [`Green14.W_3_16.R2.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.H2.R1.lean#L13-L14) [#960345]. Its target is `∀ c : Nat → Bool, c 92 = false → c 98 = false → c 86 = false → ¬ Admissible c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H1.R1.H2.R1.H2.lean#L820)  establishes [`Green14.W_3_16.R2.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.H2.R1.lean#L16-L17) [#960346]. Its target is `∀ c : Nat → Bool, c 92 = false → c 98 = false → c 86 = true → ¬ Admissible c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H1.R1.H2.R1.H3.lean#L772)  establishes [`Green14.W_3_16.R2.H1.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.H2.R1.lean#L19-L20) [#960347]. Its target is `∀ c : Nat → Bool, c 92 = false → c 98 = true → ¬ Admissible c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H1.R1.H2.R1.H4.lean#L761)  establishes [`Green14.W_3_16.R2.H1.R1.H2.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H1.R1.H2.R1.lean#L22-L23) [#960348]. Its target is `∀ c : Nat → Bool, c 92 = true → ¬ Admissible c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H2.R1.H2.R1.H1.lean#L614)  establishes [`Green14.W_3_16.R2.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.H2.R1.lean#L54-L55) [#960358]. Its target is `∀ (c : Nat → Bool) (r : Nat), 111 ≤ r → r ≤ 112 → c r = true → TailBlue c r → ¬ Admissible c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H2.R1.H2.R1.H2.lean#L475)  establishes [`Green14.W_3_16.R2.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.H2.R1.lean#L57-L57) [#960359]. Its target is `∀ c : Nat → Bool, c 113 = true → TailBlue c 113 → ¬ Admissible c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H2.R1.H2.R1.H3.lean#L686)  establishes [`Green14.W_3_16.R2.H2.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.H2.R1.lean#L59-L60) [#960360]. Its target is `∀ (c : Nat → Bool) (r : Nat), 114 ≤ r → r ≤ 116 → c r = true → TailBlue c r → ¬ Admissible c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green14.W_3_16.R2.H2.R1.H2.R1.H4.lean#L656)  establishes [`Green14.W_3_16.R2.H2.R1.H2.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H2.R1.H2.R1.lean#L62-L63) [#960361]. Its target is `∀ (c : Nat → Bool) (r : Nat), 117 ≤ r → r ≤ 118 → c r = true → TailBlue c r → ¬ Admissible c`.
 
 ## Open hypotheses
 
-- `Green14.W_3_16.R2.H3.R1.H1` is open. [#1024908] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Green14.W_3_16.R2.H3.R1.lean#L14-L23)
+The selected route has 4 open leaves. [#960379]
+
+[`Green14.W_3_16.R2.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H3.R1.lean#L14-L23) [#1291970]
 
 ```lean
 ∀ c : ℕ → Bool, c 111 = true → (∀ a d : ℕ, 0 < d → a + 2 * d < 238 → ¬ ∀ t ≤ 2, c (a + t * d) = true) → (∀ a d : ℕ, 0 < d → a + 15 * d < 238 → ¬ ∀ t ≤ 15, c (a + t * d) = false) → (∀ n o : ℕ, n = 233 ∨ n = 238 → o + n ≤ 238 → (∃ a d : ℕ, 0 < d ∧ a + 2 * d < n ∧ ∀ t ≤ 2, c (o + (a + t * d)) = true ∨ c (o + (n - 1 - (a + t * d))) = true) ∧ (∃ a d : ℕ, 0 < d ∧ a + 15 * d < n ∧ ∀ t ≤ 15, c (o + (a + t * d)) = false ∨ c (o + (n - 1 - (a + t * d))) = false)) → False
 ```
-- `Green14.W_3_16.R2.H3.R1.H2` is open. [#1024909] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Green14.W_3_16.R2.H3.R1.lean#L26-L36)
-- `Green14.W_3_16.R2.H3.R1.H3` is open. [#1024910] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Green14.W_3_16.R2.H3.R1.lean#L39-L49)
-- `Green14.W_3_16.R2.H3.R1.H4` is open. [#1024911] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Green14.W_3_16.R2.H3.R1.lean#L52-L62)
+
+[`Green14.W_3_16.R2.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H3.R1.lean#L26-L36) [#1291971]
+
+```lean
+∀ (c : ℕ → Bool) (i : ℕ), 112 ≤ i → i ≤ 113 → c i = true → (∀ j, 111 ≤ j → j < i → c j = false) → (∀ a d : ℕ, 0 < d → a + 2 * d < 238 → ¬ ∀ t ≤ 2, c (a + t * d) = true) → (∀ a d : ℕ, 0 < d → a + 15 * d < 238 → ¬ ∀ t ≤ 15, c (a + t * d) = false) → (∀ n o : ℕ, n = 233 ∨ n = 238 → o + n ≤ 238 → (∃ a d : ℕ, 0 < d ∧ a + 2 * d < n ∧ ∀ t ≤ 2, c (o + (a + t * d)) = true ∨ c (o + (n - 1 - (a + t * d))) = true) ∧ (∃ a d : ℕ, 0 < d ∧ a + 15 * d < n ∧ ∀ t ≤ 15, c (o + (a + t * d)) = false ∨ c (o + (n - 1 - (a + t * d))) = false)) → False
+```
+
+[`Green14.W_3_16.R2.H3.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H3.R1.lean#L39-L49) [#1291972]
+
+```lean
+∀ (c : ℕ → Bool) (i : ℕ), 114 ≤ i → i ≤ 116 → c i = true → (∀ j, 111 ≤ j → j < i → c j = false) → (∀ a d : ℕ, 0 < d → a + 2 * d < 238 → ¬ ∀ t ≤ 2, c (a + t * d) = true) → (∀ a d : ℕ, 0 < d → a + 15 * d < 238 → ¬ ∀ t ≤ 15, c (a + t * d) = false) → (∀ n o : ℕ, n = 233 ∨ n = 238 → o + n ≤ 238 → (∃ a d : ℕ, 0 < d ∧ a + 2 * d < n ∧ ∀ t ≤ 2, c (o + (a + t * d)) = true ∨ c (o + (n - 1 - (a + t * d))) = true) ∧ (∃ a d : ℕ, 0 < d ∧ a + 15 * d < n ∧ ∀ t ≤ 15, c (o + (a + t * d)) = false ∨ c (o + (n - 1 - (a + t * d))) = false)) → False
+```
+
+[`Green14.W_3_16.R2.H3.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green14.W_3_16.R2.H3.R1.lean#L52-L62) [#1291973]
+
+```lean
+∀ (c : ℕ → Bool) (i : ℕ), 117 ≤ i → i ≤ 126 → c i = true → (∀ j, 111 ≤ j → j < i → c j = false) → (∀ a d : ℕ, 0 < d → a + 2 * d < 238 → ¬ ∀ t ≤ 2, c (a + t * d) = true) → (∀ a d : ℕ, 0 < d → a + 15 * d < 238 → ¬ ∀ t ≤ 15, c (a + t * d) = false) → (∀ n o : ℕ, n = 233 ∨ n = 238 → o + n ≤ 238 → (∃ a d : ℕ, 0 < d ∧ a + 2 * d < n ∧ ∀ t ≤ 2, c (o + (a + t * d)) = true ∨ c (o + (n - 1 - (a + t * d))) = true) ∧ (∃ a d : ℕ, 0 < d ∧ a + 15 * d < n ∧ ∀ t ≤ 15, c (o + (a + t * d)) = false ∨ c (o + (n - 1 - (a + t * d))) = false)) → False
+```
 
 ## Useful lemmas
 
-- [Accepted proof of `Green14.W_3_16.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Green14.W_3_16.R2.H1.lean) establishes `OMA.R_Green14_W_3_16_R2.H1`.
-- [Accepted proof of `Green14.W_3_16.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Green14.W_3_16.R2.H2.lean) establishes `OMA.R_Green14_W_3_16_R2.H2`.
+Proposed approach, unverified in Lean — Encode every three-term progression as forbidding one monochromatic color and every sixteen-term progression as forbidding the other. Identify reflected positions by the exact offset transformation of each branch. [#1291970] [#1291971] [#1291972] [#1291973]
 
 ## Attempts and obstacles
 
-The parent report records a 25-second solver run ending unknown after about 1.57 million conflicts, with an incomplete LRAT trace of about 491 MB. It gives no certificate for the exact split leaves.
+A lower-bound coloring and an upper-bound unsatisfiability certificate have opposite roles. Verify the endpoint convention and each reflected clause in Lean. [#1291970] [#1291971] [#1291972] [#1291973]
 
-[Failure history](https://wiki.lefttosolve.com/api/failures?target=Green14.W_3_16)
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#960379]
 
-### Proof lead
+Pending work by proof path
 
-Try proving propagation lemmas for a fixed first red position before generating a replay certificate for the residual clauses. The bridge must retain both reflected-window constraints and the exact progression bounds for each range.
-
-### Verification
-
-Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:46:21.098Z include `proofs/Green14.W_3_16.R2.H3.R1.H1.lean` `proofs/Green14.W_3_16.R2.H3.R1.H2.lean` `proofs/Green14.W_3_16.R2.H3.R1.H3.lean` `proofs/Green14.W_3_16.R2.H3.R1.H4.lean` `proofs/Green14.W_3_16.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `cb23ffbe494c2c588e2edae94fef2b6e06cb25e7`.
+- `proofs/Green14.W_3_16.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H1.lean` — pending listing for PR #17453 (unverified, excluded from proof evidence) at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H2.lean` — pending listing for PR #17461 (unverified, excluded from proof evidence) at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H4.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H3.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H3.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H3.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H3.R1.H4.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H2.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H2.R1.H4.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H3.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H3.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H3.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R1.H1.R1.H3.R1.H4.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H1.R1.H2.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H1.R1.H2.R1.H4.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H2.R1.H2.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green14.W_3_16.R2.H2.R1.H2.R1.H4.lean` — no entry at 2026-12-13T16:18:47.498Z

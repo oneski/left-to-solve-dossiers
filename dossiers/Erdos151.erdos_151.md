@@ -1,29 +1,51 @@
-# Erdős Problem 151
-
-**Left to Solve ID** `Erdos151.erdos_151`
-
 ## Summary
 
-The conjecture bounds the minimum clique transversal by n−H(n) for every graph on n vertices.
+**Erdős Problem 151** · Left to Solve ID `Erdos151.erdos_151` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos151.erdos_151) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.lean#L1090-L1155) [#925896]
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/151.lean#L52) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos151.erdos_151)
-
-```lean
-theorem erdos_151 :
-    ∀ (n : ℕ) (G : SimpleGraph (Fin n)), cliqueTransversalNumber G ≤ n - H n
-```
+The target bounds the minimum clique transversal in terms of H(n). [#925896]
 
 ## Reduction tree
 
-The R3.H2 branch asks for the transversal under an exact local neighborhood configuration and a jump in H. The second displayed branch asks for H(m)≥8 from m≥28.
-
-- `Erdos151.erdos_151.R3` uses `H1 → H2 → H3 → H4 → type_of% @Erdos151.erdos_151`. [#986548] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos151.erdos_151.R3.lean#L1090-L1155)
-- `Erdos151.erdos_151.R3.H4.R1` uses `H1 → H2 → H3 → OMA.R_Erdos151_erdos_151_R3.H4`. [#986512] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos151.erdos_151.R3.H4.R1.lean#L20-L22)
+Frontier route [`Erdos151.erdos_151.R3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.lean#L1090-L1155) [#925896] derives `Erdos151.erdos_151` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.lean#L19-L24) [#925861], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.lean#L31-L53) [#925862], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.lean#L58-L88) [#925863], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.lean#L94-L95) [#925864]. [#925896]
+Frontier route [`Erdos151.erdos_151.R3.H4.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.H4.R1.lean#L20-L22) [#925860] derives `Erdos151.erdos_151.R3.H4` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.H4.R1.lean#L9-L10) [#925857], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.H4.R1.lean#L13-L14) [#925858], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.H4.R1.lean#L17-L18) [#925859]. [#925864]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos151.erdos_151.R3.H1.lean#L1028)  establishes [`Erdos151.erdos_151.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.lean#L19-L24) [#925861].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos151.erdos_151.R3.H3.lean#L3003)  establishes [`Erdos151.erdos_151.R3.H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.lean#L58-L88) [#925863].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos151.erdos_151.R3.H4.R1.H2.lean#L1548)  establishes [`Erdos151.erdos_151.R3.H4.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.H4.R1.lean#L13-L14) [#925858]. Its target is `∀ m, Erdos151.H m = 10 → 40 ≤ m`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos151.erdos_151.R3.H4.R1.H3.lean#L156)  establishes [`Erdos151.erdos_151.R3.H4.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.H4.R1.lean#L17-L18) [#925859]. Its target is `∀ m, Erdos151.H m = 11 → 47 ≤ m`.
 
 ## Open hypotheses
 
-- `Erdos151.erdos_151.R3.H2` is open. [#986514] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos151.erdos_151.R3.lean#L31-L53)
-- `Erdos151.erdos_151.R3.H4.R1.H1` is open. [#986509] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos151.erdos_151.R3.H4.R1.lean#L9-L10)
+The selected route has 2 open leaves. [#925896]
+
+[`Erdos151.erdos_151.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.lean#L31-L53) [#925862]
+
+```lean
+∀ (m : ℕ) (G : SimpleGraph (Fin (m+1))),
+  (∀ u v, u ≠ v → ¬ G.Adj u v → ∃ w, G.Adj u w ∧ G.Adj v w) →
+  (∀ (u v : Fin (m+1)) (C : Finset (Fin (m+1))),
+    (∀ x y, G.Adj u x → ¬ G.Adj v x → G.Adj v y → ¬ G.Adj u y →
+      G.Adj x y → x ∈ C ∨ y ∈ C) →
+    (univ.filter (fun x => (G.Adj u x ∨ G.Adj v x) ∧ x ∉ C)).card < Erdos151.H (m+1)) →
+  Erdos151.H (m+1) ≠ 10 → Erdos151.H (m+1) ≠ 11 →
+  Erdos151.H m < Erdos151.H (m+1) →
+  (∀ v, (univ.filter (G.Adj v)).card < Erdos151.H (m+1)) →
+  (∀ A B : Finset (Fin (m+1)), B.Nonempty → A ⊆ B →
+    (∀ t, G.IsBigMaximalClique t → (∃ x ∈ t, x ∈ A) → ∃ y ∈ t, y ∈ B \ A) →
+    A.card + Erdos151.H (m+1 - B.card) < Erdos151.H (m+1)) →
+  (∃ U : Finset (Fin (m+1)), U.Nonempty ∧ ∀ v ∈ U,
+    let N := U.filter (G.Adj v)
+    8 ≤ (N.filter fun x => ∃ y ∈ N, G.Adj x y).card ∧
+    (2 ≤ ∑ x ∈ N, ((N.filter (G.Adj x)).card - 2)) ∧
+    ∃ R : SimpleGraph (Fin (m+1)), R ≤ G ∧ R.CliqueFree 3 ∧
+      ¬ ∃ A ⊆ N, R.IsIndepSet (A : Set (Fin (m+1))) ∧
+        ∀ q : Finset (Fin (m+1)), q.Nonempty →
+          Maximal (fun t : Finset (Fin (m+1)) =>
+            t ⊆ N ∧ G.IsClique (t : Set (Fin (m+1)))) q →
+          (∃ x ∈ q, x ∈ A) ∨ ∃ x ∈ q, ∃ y ∈ q, R.Adj x y) →
+  G.cliqueTransversalNumber ≤ (m+1) - Erdos151.H (m+1)
+```
+
+[`Erdos151.erdos_151.R3.H4.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos151.erdos_151.R3.H4.R1.lean#L9-L10) [#925857]
 
 ```lean
 ∀ m, 28 ≤ m → 8 ≤ Erdos151.H m
@@ -31,21 +53,21 @@ The R3.H2 branch asks for the transversal under an exact local neighborhood conf
 
 ## Useful lemmas
 
-- [Accepted proof of `Erdos151.erdos_151.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos151.erdos_151.R3.H1.lean) establishes `OMA.R_Erdos151_erdos_151_R3.H1`.
-- [Accepted proof of `Erdos151.erdos_151.R3.H3`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos151.erdos_151.R3.H3.lean) establishes `OMA.R_Erdos151_erdos_151_R3.H3`.
-- [Accepted proof of `Erdos151.erdos_151.R3.H4.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos151.erdos_151.R3.H4.R1.H2.lean) establishes `OMA.R_Erdos151_erdos_151_R3_H4_R1.H2`.
-- [Accepted proof of `Erdos151.erdos_151.R3.H4.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos151.erdos_151.R3.H4.R1.H3.lean) establishes `OMA.R_Erdos151_erdos_151_R3_H4_R1.H3`.
+Proposed approach, unverified in Lean — For the finite obstruction enumerate independent candidates and test a maximal clique missed by each. For the eventual H bound try extending a witness from order 28 while preserving its defining property. [#925862] [#925857]
 
 ## Attempts and obstacles
 
-The root record reports that an earlier reduced route left its clique-transversal core open. It gives no exact discharge of either displayed R3 leaf.
+Maximality is by inclusion. Checking maximum-size cliques alone misses smaller maximal cliques. [#925862] [#925857]
 
-[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos151.erdos_151)
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#925896]
 
-### Proof lead
+Pending work by proof path
 
-For the numerical branch, reduce monotonicity of H to the exact base bound H(28)≥8. Any finite proof needs a verified witness or finite exclusion matching the definition of H. The other branch still needs a transversal construction inside the specified local configuration.
-
-### Verification
-
-Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:30:56.938Z include `proofs/Erdos151.erdos_151.R3.H2.lean` `proofs/Erdos151.erdos_151.R3.H4.R1.H1.lean` `proofs/Erdos151.erdos_151.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.
+- `proofs/Erdos151.erdos_151.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos151.erdos_151.R3.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos151.erdos_151.R3.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos151.erdos_151.R3.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos151.erdos_151.R3.H4.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos151.erdos_151.R3.H4.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos151.erdos_151.R3.H4.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos151.erdos_151.R3.H4.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z

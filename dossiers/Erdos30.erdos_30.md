@@ -1,59 +1,58 @@
-# Erdős Problem 30
-
-**Left to Solve ID** `Erdos30.erdos_30`
-
 ## Summary
 
-The target bounds the difference between the extremal Sidon-set size and √N by N^ε for every positive ε.
+**Erdős Problem 30** · Left to Solve ID `Erdos30.erdos_30` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos30.erdos_30) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.lean#L778-L818) [#931077]
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/30.lean#L59) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos30.erdos_30)
-
-```lean
-theorem erdos_30 :
-    ∀ᵉ (ε > 0), (fun N => h N - (N : Real).sqrt) =O[atTop] fun N => (N : ℝ)^(ε : ℝ)
-```
+The problem asks for subpower error in the extremal Sidon-set size relative to the square root. [#931077]
 
 ## Reduction tree
 
-The selected leaves separate short-interval Chebyshev ψ estimates for the lower bound from a Sidon diameter estimate outside the displayed modular near-model.
-
-- `Erdos30.erdos_30.R1` uses `H1 → H2 → type_of% @Erdos30.erdos_30`. [#992227] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos30.erdos_30.R1.lean#L379-L387)
-- `Erdos30.erdos_30.R1.H1.R2` uses `H1 → H2 → OMA.R_Erdos30_erdos_30_R1.H1`. [#992154] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos30.erdos_30.R1.H1.R2.lean#L167-L182)
-- `Erdos30.erdos_30.R1.H2.R1` uses `H1 → H2 → H3 → OMA.R_Erdos30_erdos_30_R1.H2`. [#992194] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos30.erdos_30.R1.H2.R1.lean#L47-L116)
+Frontier route [`Erdos30.erdos_30.R3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.lean#L778-L818) [#931077] derives `Erdos30.erdos_30` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.lean#L32-L34) [#931057], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.lean#L37-L39) [#931058]. [#931077]
+Frontier route [`Erdos30.erdos_30.R3.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H1.R1.lean#L27-L29) [#930996] derives `Erdos30.erdos_30.R3.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H1.R1.lean#L10-L12) [#930993], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H1.R1.lean#L14-L18) [#930994]. [#931057]
+Frontier route [`Erdos30.erdos_30.R3.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H2.R1.lean#L140-L165) [#931041] derives `Erdos30.erdos_30.R3.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H2.R1.lean#L36-L39) [#931034], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H2.R1.lean#L43-L47) [#931035]. [#931058]
+Frontier route [`Erdos30.erdos_30.R3.H2.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H2.R1.H2.R2.lean#L32-L40) [#931033] derives `Erdos30.erdos_30.R3.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H2.R1.H2.R2.lean#L16-L21) [#931031], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H2.R1.H2.R2.lean#L24-L30) [#931032]. [#931035]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos30.erdos_30.R3.H1.R1.H2.lean#L5)  establishes [`Erdos30.erdos_30.R3.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H1.R1.lean#L14-L18) [#930994]. Its target is `(∀ δ : ℝ, 0 < δ → ∃ K : ℕ, ∀ m : ℕ, K ≤ m → 2 * (Erdos30.h (m ^ 2) : ℝ) ≤ Erdos30.h ((2 * m) ^ 2)) → ∀ δ : ℝ, 0 < δ → ∃ K : ℕ, ∀ m : ℕ, K ≤ m → 2 * (Erdos30.h (m ^ 2) : ℝ) ≤ Erdos30.h ((2 * m) ^ 2) + (m : ℝ) ^ δ`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos30.erdos_30.R3.H2.R1.H2.R2.H1.lean#L18)  establishes [`Erdos30.erdos_30.R3.H2.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H2.R1.H2.R2.lean#L16-L21) [#931031].
 
 ## Open hypotheses
 
-- `Erdos30.erdos_30.R1.H1.R2.H1` is open. [#992146] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos30.erdos_30.R1.H1.R2.lean#L40-L43)
+The selected route has 3 open leaves. [#931077]
+
+[`Erdos30.erdos_30.R3.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H1.R1.lean#L10-L12) [#930993]
 
 ```lean
-∀ᶠ n : ℕ in Filter.atTop, (n : ℝ) ^ ((21 : ℝ) / 40) / 2 ≤ Chebyshev.psi (n : ℝ) - Chebyshev.psi ((n : ℝ) - (n : ℝ) ^ ((21 : ℝ) / 40))
+∀ δ : ℝ, 0 < δ → ∃ K : ℕ, ∀ m : ℕ, K ≤ m → 2 * (Erdos30.h (m ^ 2) : ℝ) ≤ Erdos30.h ((2 * m) ^ 2)
 ```
-- `Erdos30.erdos_30.R1.H1.R2.H2` is open. [#992147] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos30.erdos_30.R1.H1.R2.lean#L46-L48)
+
+[`Erdos30.erdos_30.R3.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H2.R1.lean#L36-L39) [#931034]
 
 ```lean
-∀ ε : ℝ, 0 < ε → ε < (21 : ℝ) / 40 → ∀ᶠ n : ℕ in Filter.atTop, Chebyshev.psi ((n : ℝ) - (n : ℝ) ^ ε) < Chebyshev.psi (n : ℝ)
+∀ ε : ℝ, 0 < ε → ∃ M : ℕ, ∀ N : ℕ, M ≤ N → ∀ A : Finset ℕ, IsSidon (A : Set ℕ) → A ⊆ Finset.range (N + 1) → ((A + A).card : ℝ) ≤ (N : ℝ) / 2 + (N : ℝ) ^ ((1 : ℝ) / 2 + ε)
 ```
-- `Erdos30.erdos_30.R1.H2.R1.H3` is open. [#992193] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos30.erdos_30.R1.H2.R1.lean#L37-L43)
+
+[`Erdos30.erdos_30.R3.H2.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos30.erdos_30.R3.H2.R1.H2.R2.lean#L24-L30) [#931032]
 
 ```lean
-∀ ε : ℝ, 0 < ε → ∃ K : ℕ, ∀ A : Finset ℕ, IsSidon (A : Set ℕ) → K ≤ A.card → (¬ ∃ (s m : ℕ) (_ : NeZero m) (D : Finset (ZMod m)), s ∈ A ∧ (∀ a ∈ A, s ≤ a) ∧ D.card+1=A.card ∧ A.card^2 ≤ m+3*A.card ∧ IsSidon (D : Set (ZMod m)) ∧ (∀ z : ZMod m, z ≠ 0 → ∃ b ∈ D, ∃ c ∈ D, b-c=z) ∧ 64*(D.filter (fun d => s+d.val ∉ A)).card < D.card) → ∃ a ∈ A, ∃ b ∈ A, (A.card : ℝ)^2-(A.card : ℝ)^(1+ε) ≤ (b : ℝ)-a
+∀ ε : ℝ, 0 < ε → ∃ K : ℕ, ∀ m : ℕ, K ≤ m → ∃ M : ℕ, 0 < M ∧ M ≤ m ^ 2 ∧ ∃ (A : Finset ℕ) (F : Finset (ℕ × ℕ)), (∀ a ∈ A, a < M) ∧ IsSidon (A : Set ℕ) ∧ (∀ a ∈ A, ∀ b ∈ A, ∀ c ∈ A, ∀ d ∈ A, b < a → d < c → a - b ≤ c - d → (a - b) + (c - d) = M → (a, b) ∈ F) ∧ (m : ℝ) - (m : ℝ) ^ ε ≤ (A.card : ℝ) - (F.card : ℝ)
 ```
 
 ## Useful lemmas
 
-- [Accepted proof of `Erdos30.erdos_30.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos30.erdos_30.R1.H2.R1.H1.lean) establishes `OMA.R_Erdos30_erdos_30_R1_H2_R1.H1`.
-- [Accepted proof of `Erdos30.erdos_30.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos30.erdos_30.R1.H2.R1.H2.lean) establishes `OMA.R_Erdos30_erdos_30_R1_H2_R1.H2`.
+Proposed approach, unverified in Lean — For the sumset leaf count unordered pairs using Sidon uniqueness, retaining the diagonal term. For the construction leaf mark pairs of differences adding to M and remove representatives hitting all such conflicts. [#930993] [#931034] [#931032]
 
 ## Attempts and obstacles
 
-The root reports identify constructions at all scales as an obstacle and point to existing split routes. The short-interval statements and the diameter estimate still require their exact hypotheses.
+A crude deletion per conflict can exceed the allowed loss. The doubling leaf also requires an eventual inequality at every large square. [#930993] [#931034] [#931032]
 
-[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos30.erdos_30)
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#931077]
 
-### Proof lead
+Pending work by proof path
 
-For the lower-bound route, separate the unconditional-scale ψ estimate from positivity in arbitrarily shorter power intervals. A ψ increase counts prime powers, so prove the exact bridge to the construction before using a prime-gap assertion. For the upper bound, keep the modular near-model exclusion in the diameter argument.
-
-### Verification
-
-Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:46:21.098Z include `proofs/Erdos30.erdos_30.R1.H1.R2.H1.lean` `proofs/Erdos30.erdos_30.R1.H1.R2.H2.lean` `proofs/Erdos30.erdos_30.R1.H2.R1.H3.lean` `proofs/Erdos30.erdos_30.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `cb23ffbe494c2c588e2edae94fef2b6e06cb25e7`.
+- `proofs/Erdos30.erdos_30.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos30.erdos_30.R3.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos30.erdos_30.R3.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos30.erdos_30.R3.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos30.erdos_30.R3.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos30.erdos_30.R3.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos30.erdos_30.R3.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos30.erdos_30.R3.H2.R1.H2.R2.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos30.erdos_30.R3.H2.R1.H2.R2.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
