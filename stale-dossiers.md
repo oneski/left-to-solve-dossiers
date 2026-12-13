@@ -210,12 +210,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Least $m$ such that $m + n$ divides $\mathrm{prime}(m) + \mathrm{prime}(n)$ — conjecture 1
 
-### [OeisA83753.conjecture](https://wiki.lefttosolve.com/api/task/OeisA83753.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest palindrome with exactly $n$ divisors
-
 <!-- Page 8 of 20 -->
 
 <!-- Page 9 of 20 -->

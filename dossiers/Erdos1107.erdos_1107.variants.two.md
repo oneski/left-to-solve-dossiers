@@ -1,26 +1,29 @@
-# Erdős Problem 1107 — two
-
-**Left to Solve ID** `Erdos1107.erdos_1107.variants.two`
-
 ## Summary
 
-Prove that all sufficiently large integers are sums of two squareful numbers. The remaining analytic input is a representation estimate for p³x²+y²+z² in the primitive locally soluble branch. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1107.lean#L51) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1107.erdos_1107.variants.two)
+**Erdős Problem 1107 — two** · Left to Solve ID `Erdos1107.erdos_1107.variants.two` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1107.erdos_1107.variants.two) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R3.lean#L112-L164) [#911704]
 
-```lean
-theorem erdos_1107.variants.two : ∀ᶠ n in atTop, SumOfRPowerful 2 n
-```
+Lower-bound representations by a ternary form with coefficient p³ subject to primitive local solvability. [#911704]
 
 ## Reduction tree
 
-- `Erdos1107.erdos_1107.variants.two.R3` derives `Erdos1107.erdos_1107.variants.two` from its inputs. [#912440] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1107.erdos_1107.variants.two.R3.lean#L112-L164)
-- `Erdos1107.erdos_1107.variants.two.R3.H2.R1` derives `Erdos1107.erdos_1107.variants.two.R3.H2` from its inputs. [#912430] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1107.erdos_1107.variants.two.R3.H2.R1.lean#L236-L282)
+Frontier route [`Erdos1107.erdos_1107.variants.two.R3`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R3.lean#L112-L164) [#911704] derives `Erdos1107.erdos_1107.variants.two` from H1, H2. [#911704]
+Frontier route [`Erdos1107.erdos_1107.variants.two.R3.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R3.H2.R1.lean#L236-L282) [#911694] derives `Erdos1107.erdos_1107.variants.two.R3.H2` from H1, H2. [#911696]
+Additional reduction [`Erdos1107.erdos_1107.variants.two.R1`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R1.lean#L92-L107) [#911646] derives `Erdos1107.erdos_1107.variants.two` from H1, H2. [#911704]
+Additional reduction [`Erdos1107.erdos_1107.variants.two.R2`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R2.lean#L73-L124) [#911686] derives `Erdos1107.erdos_1107.variants.two` from H1, H2. [#911704]
+Additional reduction [`Erdos1107.erdos_1107.variants.two.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R1.H2.R1.lean#L313-L334) [#911638] derives `Erdos1107.erdos_1107.variants.two.R1.H2` from H1, H2. [#911645]
+Additional reduction [`Erdos1107.erdos_1107.variants.two.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R2.H2.R1.lean#L708-L715) [#911667] derives `Erdos1107.erdos_1107.variants.two.R2.H2` from H1, H2. [#911680]
+Additional reduction [`Erdos1107.erdos_1107.variants.two.R2.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R2.H2.R2.lean#L186-L198) [#911678] derives `Erdos1107.erdos_1107.variants.two.R2.H2` from H1, H2, H3. [#911680]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/proofs/Erdos1107.erdos_1107.variants.two.R1.H1.lean#L2274) establishes [`Erdos1107.erdos_1107.variants.two.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R1.lean#L79-L80) [#911644]. Its target is `∀ᶠ x : ℝ in atTop, x / 8 ≤ ∑ p ∈ ((Icc 1 ⌊x⌋₊).filter fun p => p.Prime ∧ p % 8 = 7), log p`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/proofs/Erdos1107.erdos_1107.variants.two.R2.H1.lean#L577) establishes [`Erdos1107.erdos_1107.variants.two.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R2.lean#L15-L16) [#911679]. Its target is `∀ n : ℕ, (∀ a b : ℕ, n ≠ 4 ^ a * (8 * b + 7)) → ∃ x y z : ℕ, x ^ 2 + y ^ 2 + z ^ 2 = n`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/proofs/Erdos1107.erdos_1107.variants.two.R3.H1.lean#L580) establishes [`Erdos1107.erdos_1107.variants.two.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R3.lean#L19-L20) [#911695]. Its target is `∀ n : ℕ, (∀ a b : ℕ, n ≠ 4 ^ a * (8 * b + 7)) → ∃ x y z : ℕ, x ^ 2 + y ^ 2 + z ^ 2 = n`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/proofs/Erdos1107.erdos_1107.variants.two.R2.H2.R2.H3.lean#L1172) establishes [`Erdos1107.erdos_1107.variants.two.R2.H2.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R2.H2.R2.lean#L38-L41) [#911670]. Its target is `∀ s p : ℕ, Squarefree s → s % 8 = 7 → p % 2 = 1 → p.Prime → ∃ k a b c : ℕ, Nat.Full 2 a ∧ Nat.Full 2 b ∧ Nat.Full 2 c ∧ a + b + c = (p ^ k) ^ 2 * s`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/proofs/Erdos1107.erdos_1107.variants.two.R3.H2.R1.H1.lean#L194) establishes [`Erdos1107.erdos_1107.variants.two.R3.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R3.H2.R1.lean#L218-L220) [#911692]. Its target is `∀ d : ℕ, ∀ᶠ n : ℕ in atTop, ∀ k ≤ Nat.log 2 n, (Nat.nth (fun p => p.Prime ∧ p % 8 = 7) k) ^ d ≤ n`.
 
 ## Open hypotheses
 
-[Current frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1107.erdos_1107.variants.two)
+The following route has 1 open leaf. [#911704]
 
-- `Erdos1107.erdos_1107.variants.two.R3.H2.R1.H2` is indexed open. [#912429] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1107.erdos_1107.variants.two.R3.H2.R1.lean#L224-L234) A uniform lower estimate from the genus main term and the spinor-genus error.
-The displayed inequality is scaled by p² / n^(53/112).
+[`Erdos1107.erdos_1107.variants.two.R3.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/def358bb3db8c28dc9028de48515d807386a2597/reductions/Erdos1107.erdos_1107.variants.two.R3.H2.R1.lean#L224-L234) [#911693]
 
 ```lean
 ∃ A : ℕ, ∃ C : ℝ, 0 < C ∧ ∀ᶠ n : ℕ in atTop, n % 8 = 7 → ∀ p : ℕ, p.Prime → p % 8 = 7 → ¬ p ∣ n → p ^ 8 ≤ n → (∀ m : ℕ, 0 < m → ∃ x y z : ℤ, ((p : ℤ) ^ 3 * x ^ 2 + y ^ 2 + z ^ 2 ≡ (n : ℤ) [ZMOD (m : ℤ)]) ∧ ∀ q : ℕ, q.Prime → q ∣ m → ¬ (q : ℤ) ∣ x ∨ ¬ (q : ℤ) ∣ y ∨ ¬ (q : ℤ) ∣ z) → let box := (Finset.range (n + 1)) ×ˢ ((Finset.range (n + 1)) ×ˢ (Finset.range (n + 1))) let reps := box.filter (fun t => p ^ 3 * t.1 ^ 2 + t.2.1 ^ 2 + t.2.2 ^ 2 = n) C⁻¹ * (n : ℝ) ^ (1 / 56 : ℝ) ≤ (p : ℝ) ^ 2 * ((reps.card : ℝ) / (n : ℝ) ^ (53 / 112 : ℝ)) + C * (p : ℝ) ^ A
@@ -28,17 +31,29 @@ The displayed inequality is scaled by p² / n^(53/112).
 
 ## Useful lemmas
 
-- Accepted proof for `Erdos1107.erdos_1107.variants.two.R3.H1`. [#107578] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Erdos1107.erdos_1107.variants.two.R3.H1.lean#L580-L581) Legendre's three-square theorem (sufficiency direction).
-- Accepted proof for `Erdos1107.erdos_1107.variants.two.R3.H2.R1.H1`. [#107588] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Erdos1107.erdos_1107.variants.two.R3.H2.R1.H1.lean#L194-L195) The primes in the progression grow subpolynomially in the input at the required indices.
+Proposed approach, unverified in Lean — Sum two-square representation counts over allowed first coordinates. Separate the local densities at two and p and seek a uniform remainder whose p dependence is absorbed by the additive polynomial term. [#911693]
 
 ## Attempts and obstacles
 
-The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos1107.erdos_1107.variants.two)
+Local witnesses may depend on the modulus. They do not directly give a global point, and signed counts must be converted to the natural box. [#911693]
 
-### Proof lead
+Checked 2026-12-13 UTC at wiki index `def358bb3db8c28dc9028de48515d807386a2597`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#911704]
 
-Translate primitive local solutions modulo every m into lower bounds for the relevant local densities, keeping the p≡7 mod 8 and p∤n hypotheses explicit. Then isolate the uniform ternary quadratic-form estimate with constants A and C for p^8≤n. For the bridge to Lean, prove that signed integral representations and nonnegative box representatives differ by a bounded multiplicity and use the exact exponents 1/56 and 53/112. This is a proposed approach.
+Pending work by proof path
 
-### Verification
-
-Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Erdos1107.erdos_1107.variants.two.lean`, `proofs/Erdos1107.erdos_1107.variants.two.R3.H2.R1.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
+- `proofs/Erdos1107.erdos_1107.variants.two.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R2.H1.lean` — pending listing for PR #273320 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R3.H1.lean` — pending listing for PR #273336 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R2.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R2.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R2.H2.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R2.H2.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R2.H2.R2.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R3.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1107.erdos_1107.variants.two.R3.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
