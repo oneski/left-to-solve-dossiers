@@ -572,12 +572,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-331973
 
-### [mo-338528](https://wiki.lefttosolve.com/api/task/mo-338528)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The first sequence without a collinear triple: does each value appear exactly twice?
-
 ### [mo-342027](https://wiki.lefttosolve.com/api/task/mo-342027)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -601,12 +595,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is End - {0} = Aut for derivation Lie algebra?
-
-### [mo-368401](https://wiki.lefttosolve.com/api/task/mo-368401)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Orthogonal Cauchy-like matrices with rational entries
 
 <!-- Page 15 of 20 -->
 
