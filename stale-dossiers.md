@@ -258,23 +258,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Half-Fibonacci sequence — conjecture1
 
-### [OeisA218585.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA218585.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Partitions $n = x + y$ with $x^2 + xy + y^2$ prime — conjecture 2
-
 ### [OeisA247824.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA247824.conjecture_1)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Least $m$ such that $m + n$ divides $\mathrm{prime}(m) + \mathrm{prime}(n)$ — conjecture 1
-
-### [OeisA67836.conjecture](https://wiki.lefttosolve.com/api/task/OeisA67836.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Euclid–Fortunate prime coverage
 
 ### [OeisA83753.conjecture](https://wiki.lefttosolve.com/api/task/OeisA83753.conjecture)
 
@@ -365,18 +353,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A380386: least base-n pandigital k with k/(n-1) or 2k/(n-1) prime
-
-### [OeisA108866.conjecture](https://wiki.lefttosolve.com/api/task/OeisA108866.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Numerator of $\sum_{k=1}^n 2^k/k$.
-
-### [OeisA38552.largestEven_lt_largestOdd_negFundDisc](https://wiki.lefttosolve.com/api/task/OeisA38552.largestEven_lt_largestOdd_negFundDisc)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures associated with A038552 — largestEven lt largestOdd negFundDisc
 
 ### [OeisA87207.conjecture](https://wiki.lefttosolve.com/api/task/OeisA87207.conjecture)
 
