@@ -1,25 +1,38 @@
-# Erdős Problem 40 — weaker
-
-**Left to Solve ID** `Erdos40.erdos_40.variants.weaker`
-
 ## Summary
 
-The weaker variant asks for a diverging density-loss function that still forces unbounded ordered two-sum multiplicity. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/40.lean#L67) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos40.erdos_40.variants.weaker)
+**Erdős Problem 40 — weaker** · Left to Solve ID `Erdos40.erdos_40.variants.weaker` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos40.erdos_40.variants.weaker) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R4.lean#L31-L32) [#939414]
 
-```lean
-theorem erdos_40.variants.weaker :
-    ∃ g : ℕ → ℝ, Tendsto g atTop atTop ∧ Erdos40For g
-```
+The weaker density assertion seeks a single diverging loss function that still forces unbounded representation counts. [#939414]
 
 ## Reduction tree
 
-- `Erdos40.erdos_40.variants.weaker.R4` derives `Erdos40.erdos_40.variants.weaker` from its inputs. [#940214] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos40.erdos_40.variants.weaker.R4.lean#L31-L32)
+Frontier route [`Erdos40.erdos_40.variants.weaker.R4`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R4.lean#L31-L32) [#939414] derives `Erdos40.erdos_40.variants.weaker` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R4.lean#L15-L21) [#939412], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R4.lean#L24-L29) [#939413]. [#939414]
+Additional reduction [`Erdos40.erdos_40.variants.weaker.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.lean#L365-L385) [#939292] derives `Erdos40.erdos_40.variants.weaker` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.lean#L333-L337) [#939289], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.lean#L341-L347) [#939290]. [#939414]
+Additional reduction [`Erdos40.erdos_40.variants.weaker.R2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R2.lean#L3422-L3444) [#939378] derives `Erdos40.erdos_40.variants.weaker` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R2.lean#L3385-L3404) [#939376], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R2.lean#L3406-L3420) [#939377]. [#939414]
+Additional reduction [`Erdos40.erdos_40.variants.weaker.R3`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.lean#L613-L651) [#939411] derives `Erdos40.erdos_40.variants.weaker` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.lean#L598-L601) [#939409], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.lean#L605-L611) [#939410]. [#939414]
+Additional reduction [`Erdos40.erdos_40.variants.weaker.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H1.R2.lean#L42-L49) [#939259] derives `Erdos40.erdos_40.variants.weaker.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H1.R2.lean#L30-L34) [#939257], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H1.R2.lean#L38-L40) [#939258]. [#939289]
+Additional reduction [`Erdos40.erdos_40.variants.weaker.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H2.R1.lean#L119-L141) [#939272] derives `Erdos40.erdos_40.variants.weaker.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H2.R1.lean#L101-L104) [#939270], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H2.R1.lean#L108-L117) [#939271]. [#939290]
+Additional reduction [`Erdos40.erdos_40.variants.weaker.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R2.H1.R1.lean#L55-L63) [#939295] derives `Erdos40.erdos_40.variants.weaker.R2.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R2.H1.R1.lean#L33-L47) [#939293], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R2.H1.R1.lean#L51-L53) [#939294]. [#939376]
+Additional reduction [`Erdos40.erdos_40.variants.weaker.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R2.H2.R1.lean#L52-L58) [#939298] derives `Erdos40.erdos_40.variants.weaker.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R2.H2.R1.lean#L30-L43) [#939296], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R2.H2.R1.lean#L47-L50) [#939297]. [#939377]
+Additional reduction [`Erdos40.erdos_40.variants.weaker.R3.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.H1.R1.lean#L20-L37) [#939381] derives `Erdos40.erdos_40.variants.weaker.R3.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.H1.R1.lean#L11-L12) [#939379], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.H1.R1.lean#L15-L18) [#939380]. [#939409]
+Additional reduction [`Erdos40.erdos_40.variants.weaker.R3.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.H2.R1.lean#L56-L60) [#939385] derives `Erdos40.erdos_40.variants.weaker.R3.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.H2.R1.lean#L34-L36) [#939382], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.H2.R1.lean#L41-L48) [#939383], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.H2.R1.lean#L52-L54) [#939384]. [#939410]
+Additional reduction [`Erdos40.erdos_40.variants.weaker.R1.H1.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H1.R2.H1.R1.lean#L490-L519) [#939252] derives `Erdos40.erdos_40.variants.weaker.R1.H1.R2.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H1.R2.H1.R1.lean#L426-L430) [#939247], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H1.R2.H1.R1.lean#L434-L442) [#939248]. [#939257]
+Additional reduction [`Erdos40.erdos_40.variants.weaker.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H2.R1.H2.R1.lean#L147-L181) [#939266] derives `Erdos40.erdos_40.variants.weaker.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H2.R1.H2.R1.lean#L12-L22) [#939260], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H2.R1.H2.R1.lean#L25-L35) [#939261]. [#939271]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos40.erdos_40.variants.weaker.R4.H1.lean#L8)  establishes [`Erdos40.erdos_40.variants.weaker.R4.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R4.lean#L15-L21) [#939412].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos40.erdos_40.variants.weaker.R1.H1.R2.H2.lean#L4)  establishes [`Erdos40.erdos_40.variants.weaker.R1.H1.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H1.R2.lean#L38-L40) [#939258]. Its target is `∀ (B : Finset ℕ) (n : ℕ), ((B : Set ℕ) ∩ Icc 1 n).ncard = (B.filter (fun x ↦ 1 ≤ x ∧ x ≤ n)).card`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos40.erdos_40.variants.weaker.R1.H2.R1.H1.lean#L136)  establishes [`Erdos40.erdos_40.variants.weaker.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H2.R1.lean#L101-L104) [#939270]. Its target is `∀ h : ℕ, 2 ≤ h → ∀ A : Set ℕ, (∀ n, sumRep A n ≤ 2 * h + 1) → ∃ B : Set ℕ, B ⊆ A ∧ (∀ n, sumRep B n ≤ 2 * h) ∧ ∀ n : ℕ, (A ∩ Icc 1 n).ncard ≤ 2 * (B ∩ Icc 1 n).ncard`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos40.erdos_40.variants.weaker.R2.H1.R1.H2.lean#L3)  establishes [`Erdos40.erdos_40.variants.weaker.R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R2.H1.R1.lean#L51-L53) [#939294]. Its target is `∀ (B : Set ℕ) (N : ℕ), ((Finset.Icc 1 N).filter (fun n ↦ n ∈ B)).card = (B ∩ Icc 1 N).ncard`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos40.erdos_40.variants.weaker.R2.H2.R1.H2.lean#L7)  establishes [`Erdos40.erdos_40.variants.weaker.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R2.H2.R1.lean#L47-L50) [#939297]. Its target is `∀ (A : Set ℕ) (N : ℕ), ((id (@Finset.filter ℕ (· ∈ (A : Set ℕ)) (fun x ↦ Classical.propDecidable _) (Finset.Icc 1 N))).card) = (A ∩ Icc 1 N).ncard`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos40.erdos_40.variants.weaker.R3.H1.R1.H1.lean#L12)  establishes [`Erdos40.erdos_40.variants.weaker.R3.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.H1.R1.lean#L11-L12) [#939379]. Its target is `∀ (F : ℕ → ℕ) (C J : ℕ), (∀ j ≥ J, 2 ^ j ≤ C * F j) → ∃ D : ℕ, 0 < D ∧ ∀ t : ℕ, ∃ j ≥ t, 2 ^ j ≤ D * (F (j+1) - F j)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos40.erdos_40.variants.weaker.R3.H2.R1.H1.lean#L69)  establishes [`Erdos40.erdos_40.variants.weaker.R3.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.H2.R1.lean#L34-L36) [#939382]. Its target is `∀ (j : ℕ) (A : Set ℕ), 0 ∈ A → A.IsAddBasisOfOrder (j + 4) → ∀ n : ℕ, ∃ m : ℕ, m ≤ n ∧ m ∈ (j + 3) • A ∧ (j + 4) * (n - m) ≤ n`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos40.erdos_40.variants.weaker.R3.H2.R1.H3.lean#L24)  establishes [`Erdos40.erdos_40.variants.weaker.R3.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R3.H2.R1.lean#L52-L54) [#939384]. Its target is `∀ (B : Set ℕ) (d : ℕ), 0 ∈ B → (∀ n : ℕ, ∃ m ≤ n, m ∈ 3 • B ∧ n ≤ m + d) → ∀ (k : ℕ) (_ : 3 ≤ k) (n : ℕ), ∃ m ≤ n, m ∈ k • B ∧ n ≤ m + d`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos40.erdos_40.variants.weaker.R1.H1.R2.H1.R1.H1.lean#L3)  establishes [`Erdos40.erdos_40.variants.weaker.R1.H1.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R1.H1.R2.H1.R1.lean#L426-L430) [#939247].
 
 ## Open hypotheses
 
-[Current frontier](https://wiki.lefttosolve.com/api/frontier/Erdos40.erdos_40.variants.weaker)
+The selected route has 1 open leaf. [#939414]
 
-- `Erdos40.erdos_40.variants.weaker.R4.H2` is indexed open. [#940213] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/Erdos40.erdos_40.variants.weaker.R4.lean#L24-L29) Pure-`ℕ` diverging-weight additive representation conjecture.
+[`Erdos40.erdos_40.variants.weaker.R4.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos40.erdos_40.variants.weaker.R4.lean#L24-L29) [#939413]
 
 ```lean
 ∃ g : ℕ → ℕ, (∀ n, 1 ≤ g n) ∧ (∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, M ≤ g n) ∧ ∀ A : Set ℕ, (∃ C N₀ : ℕ, 1 ≤ C ∧ ∀ N ≥ N₀, N ≤ (C * g N * ((Finset.Icc 1 N).filter (· ∈ A)).card) ^ 2) → ∀ K : ℕ, ∃ n : ℕ, K ≤ ((Finset.range (n + 1)).filter fun a => a ∈ A ∧ n - a ∈ A).card
@@ -27,20 +40,39 @@ theorem erdos_40.variants.weaker :
 
 ## Useful lemmas
 
-- Accepted proof for `Erdos40.erdos_40.variants.weaker.R4.H1`. [#165778] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/proofs/Erdos40.erdos_40.variants.weaker.R4.H1.lean#L8-L65) Lossless pure-`ℕ` reduction of Erdős Problem #40 (weaker variant):
-replaces the real diverging weight `g : ℕ → ℝ`, `Tendsto g atTop atTop`, `=O[atTop]`, `Real.sqrt`,
-`Set.ncard`, `sumRep`, `Filter.limsup`, and `ℕ∞` with an unbounded positive sequence `g : ℕ → ℕ`
-such that any `A : Set ℕ` satisfying `N ≤ (C * g N * |A ∩ [1, N]|)^2` eventually has unbounded
-ordered pair representations `a + (n - a) = n` in `A`.
+Proposed approach, unverified in Lean — Prove a finite-scale bound for sets whose representation counts are bounded by a fixed K. Choose increasing thresholds for successive K and define g as a staircase between thresholds. [#939413]
 
 ## Attempts and obstacles
 
-- 2026-12-09 known barrier. The reported direct triage produced no partial proof and links the density question to the open additive-bases problem. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos40.erdos_40.variants.weaker)
+The thresholds must be independent of the particular set. A set-dependent choice reverses the quantifiers of the goal. [#939413]
 
-### Proof lead
+Checked 2026-12-13 UTC at wiki index `92899a75162ce1db450d1b43fbf884174655018d`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#939414]
 
-Try deriving a uniform finite-window obstruction for bounded ordered representation counts, then diagonalize to construct the integer-valued g. The assumed lower bound on the counting function is eventually uniform in N. This is a proposed approach.
+Pending work by proof path
 
-### Verification
-
-Checked 2026-12-09 against wiki index `2833412018b05ee918168e6fb62de938663c18a3` and upstream main `b04b7a8b1b564f8146e6bd8e199099665e9dc611`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Erdos40.erdos_40.variants.weaker.lean`, `proofs/Erdos40.erdos_40.variants.weaker.R4.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
+- `proofs/Erdos40.erdos_40.variants.weaker.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R2.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R2.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R3.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R3.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R4.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R4.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R1.H1.R2.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R1.H1.R2.H2.lean` — pending listing for PR #150107 (unverified, excluded from proof evidence) at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R2.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R2.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R2.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R2.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R3.H1.R1.H1.lean` — pending listing for PR #181203 (unverified, excluded from proof evidence) at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R3.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R3.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R3.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R3.H2.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R1.H1.R2.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R1.H1.R2.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos40.erdos_40.variants.weaker.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z

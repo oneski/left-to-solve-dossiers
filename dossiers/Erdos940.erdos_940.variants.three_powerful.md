@@ -1,35 +1,34 @@
 ## Summary
 
-**Left to Solve ID** `Erdos940.erdos_940.variants.three_powerful`
+**Erdős Problem 940 — three powerful** · Left to Solve ID `Erdos940.erdos_940.variants.three_powerful` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos940.erdos_940.variants.three_powerful) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.lean#L146-L181) [#956213]
 
-Erdős Problem 940 — three powerful
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos940.erdos_940.variants.three_powerful). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/940.lean#L88).
-
-```lean
-theorem erdos_940.variants.three_powerful :
-    ∀ᶠ x in atTop, ∃ (S : Multiset ℕ), S.card ≤ 3 ∧ (∀ s ∈ S, (2).Full s) ∧ x = S.sum
-```
+The three-powerful-numbers route needs a lower bound for representations of 5n by three squares with one coordinate divisible by 25. [#956213]
 
 ## Reduction tree
 
-- `Erdos940.erdos_940.variants.three_powerful.R1` uses the conditional theorem `OMA.R_Erdos940_erdos_940_variants_three_powerful_R1.main` [#1020706] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos940.erdos_940.variants.three_powerful.R1.lean#L146-L181).
-
-```lean
-H1 → H2 → type_of% @Erdos940.erdos_940.variants.three_powerful
-```
-
-- `Erdos940.erdos_940.variants.three_powerful.R1.H2.R1` uses the conditional theorem `OMA.R_Erdos940_erdos_940_variants_three_powerful_R1_H2_R1.main` [#1020520] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.lean#L81-L116).
-
-```lean
-H1 → H2 → OMA.R_Erdos940_erdos_940_variants_three_powerful_R1.H2
-```
+Frontier route [`Erdos940.erdos_940.variants.three_powerful.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.lean#L146-L181) [#956213] derives `Erdos940.erdos_940.variants.three_powerful` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.lean#L26-L27) [#956203], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.lean#L30-L32) [#956204]. [#956213]
+Frontier route [`Erdos940.erdos_940.variants.three_powerful.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.lean#L81-L116) [#956027] derives `Erdos940.erdos_940.variants.three_powerful.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.lean#L67-L70) [#956025], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.lean#L75-L79) [#956026]. [#956204]
+Additional reduction [`Erdos940.erdos_940.variants.three_powerful.R2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.lean#L95-L125) [#956226] derives `Erdos940.erdos_940.variants.three_powerful` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.lean#L18-L19) [#956219], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.lean#L22-L24) [#956220], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.lean#L27-L29) [#956221]. [#956213]
+Additional reduction [`Erdos940.erdos_940.variants.three_powerful.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.lean#L1432-L1444) [#956202] derives `Erdos940.erdos_940.variants.three_powerful.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.lean#L298-L300) [#956149], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.lean#L303-L305) [#956150]. [#956204]
+Additional reduction [`Erdos940.erdos_940.variants.three_powerful.R2.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.lean#L43-L111) [#956218] derives `Erdos940.erdos_940.variants.three_powerful.R2.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.lean#L16-L17) [#956214], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.lean#L20-L23) [#956215]. [#956221]
+Additional reduction [`Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H1.R1.lean#L424-L456) [#956081] derives `Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H1.R1.lean#L378-L382) [#956075], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H1.R1.lean#L385-L393) [#956076]. [#956149]
+Additional reduction [`Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H2.R1.lean#L328-L350) [#956131] derives `Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H2.R1.lean#L279-L283) [#956126], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H2.R1.lean#L286-L294) [#956127]. [#956150]
+Additional reduction [`Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1.lean#L38-L40) [#2146420] derives `Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1.lean#L19-L29) [#2146418], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1.lean#L31-L36) [#2146419]. [#956215]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos940.erdos_940.variants.three_powerful.R1.H1.lean#L850)  establishes [`Erdos940.erdos_940.variants.three_powerful.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.lean#L26-L27) [#956203]. Its target is `∀ n : ℕ, (∀ a b : ℕ, n ≠ 4 ^ a * (8 * b + 7)) → ∃ x y z : ℕ, n = x ^ 2 + y ^ 2 + z ^ 2`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos940.erdos_940.variants.three_powerful.R2.H2.lean#L933)  establishes [`Erdos940.erdos_940.variants.three_powerful.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.lean#L22-L24) [#956220]. Its target is `let R (x : ℕ) := ∃ S : Multiset ℕ, S.card ≤ 3 ∧ (∀ t ∈ S, Nat.Full 2 t) ∧ x = S.sum ∀ s : ℕ, Squarefree s → ¬ R s → ∀ᶠ p : ℕ in atTop, p.Prime → R (s*p^2)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.H1.lean#L8378)  establishes [`Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.lean#L67-L70) [#956025]. Its target is `let S := fun n:ℕ => ((range (5*n+1)) ×ˢ ((range (5*n+1)) ×ˢ (range (5*n+1)))).filter (fun v:ℕ×ℕ×ℕ => 5*n=v.1^2+v.2.1^2+v.2.2^2) ∀ᶠ n:ℕ in atTop,n%8=7 → (n:ℝ)^(49/100:ℝ)≤(S n).card`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H1.lean#L850)  establishes [`Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.lean#L16-L17) [#956214]. Its target is `∀ n : ℕ, (∀ a b : ℕ, n ≠ 4 ^ a * (8 * b + 7)) → ∃ x y z : ℕ, n = x ^ 2 + y ^ 2 + z ^ 2`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.lean#L5322)  establishes [`Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.lean#L20-L23) [#956215]. Its target is `let R (x : ℕ) := ∃ S : Multiset ℕ, S.card ≤ 3 ∧ (∀ t ∈ S, Nat.Full 2 t) ∧ x = S.sum ∀ s p : ℕ, Squarefree s → p.Prime → s % 8 = 7 → p % 8 = 1 → ¬ R (s*p^2) → ∃ e : ℕ, R (s*(p^e)^2)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H1.R1.H1.lean#L7981)  establishes [`Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H1.R1.lean#L378-L382) [#956075]. Its target is `∀ ε : ℝ, 0 < ε → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, Odd n → n % 8 ≠ 7 → c * (n : ℝ) ^ ((1 : ℝ) / 2 - ε) ≤ (Nat.card {v : ℤ × ℤ × ℤ // v.1 ^ 2 + v.2.1 ^ 2 + v.2.2 ^ 2 = (n : ℤ)} : ℝ)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H2.R1.H1.lean#L7981)  establishes [`Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H2.R1.lean#L279-L283) [#956126]. Its target is `∀ ε : ℝ, 0 < ε → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, Odd n → n % 8 ≠ 7 → c * (n : ℝ) ^ ((1 : ℝ) / 2 - ε) ≤ (Nat.card {v : ℤ × ℤ × ℤ // v.1 ^ 2 + v.2.1 ^ 2 + v.2.2 ^ 2 = (n : ℤ)} : ℝ)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1.H1.lean#L34)  establishes [`Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1.lean#L19-L29) [#2146418].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1.H2.lean#L1417)  establishes [`Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1.lean#L31-L36) [#2146419]. Its target is `∀ s p : ℕ, Squarefree s → p.Prime → s % 8 = 7 → p % 8 = 1 → (∀ a₁ b₁ a₂ b₂ a₃ b₃ : ℕ, a₁ ^ 2 * b₁ ^ 3 + a₂ ^ 2 * b₂ ^ 3 + a₃ ^ 2 * b₃ ^ 3 ≠ s * p ^ 2) → ∃ e a₁ b₁ a₂ b₂ a₃ b₃ : ℕ, a₁ ^ 2 * b₁ ^ 3 + a₂ ^ 2 * b₂ ^ 3 + a₃ ^ 2 * b₃ ^ 3 = s * (p ^ e) ^ 2`.
 
 ## Open hypotheses
 
-### `Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.H2`
+The selected route has 1 open leaf. [#956213]
 
-`OMA.R_Erdos940_erdos_940_variants_three_powerful_R1_H2_R1.H2` [#1020519] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.lean#L75-L79).
+[`Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.lean#L75-L79) [#956026]
 
 ```lean
 let S := fun n:ℕ => ((range (5*n+1)) ×ˢ ((range (5*n+1)) ×ˢ (range (5*n+1)))).filter (fun v:ℕ×ℕ×ℕ => 5*n=v.1^2+v.2.1^2+v.2.2^2) ∃ c C:ℝ, 0<c ∧ 0<C ∧ ∀ᶠ n:ℕ in atTop, n%8=7 → ¬25∣n → c*((S n).card:ℝ) ≤ (((S n).filter (fun v => 25∣v.2.2)).card:ℝ)+C*(n:ℝ)^(47/100:ℝ)
@@ -37,21 +36,31 @@ let S := fun n:ℕ => ((range (5*n+1)) ×ˢ ((range (5*n+1)) ×ˢ (range (5*n+1)
 
 ## Useful lemmas
 
-- `Erdos940.erdos_940.variants.three_powerful.R1.H1` is discharged by `OMA.solution` [#232561] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos940.erdos_940.variants.three_powerful.R1.H1.lean#L850-L850).
-
-```lean
-OMA.R_Erdos940_erdos_940_variants_three_powerful_R1.H1
-```
-- The index marks `OMA.R_Erdos940_erdos_940_variants_three_powerful_R1_H2_R1.H1` [#1020518] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.lean#L67-L70) solved. [Exact proof file](https://github.com/lefttosolve2/open-math-agents/blob/fa0ae2353c75a8236c214f266e73297a6c40fe60/proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.H1.lean).
+Proposed approach, unverified in Lean — Separate residue classes of the ternary form modulo 25 and compare local densities on the allowed n. Track the multiplicity of signs when converting integer triples to the nonnegative box. [#956026]
 
 ## Attempts and obstacles
 
-The failure endpoint returned no reports for the root or the displayed leaves at this check.
+A positive local density needs a global error estimate uniform in the specified residue classes, of order at most n to the power 47/100. [#956026]
 
-[Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos940.erdos_940.variants.three_powerful)
+Checked 2026-12-13 UTC at wiki index `92899a75162ce1db450d1b43fbf884174655018d`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#956213]
 
-**Proof lead (unverified).** Express the three-square counts as theta-series coefficients, separating the third-coordinate divisibility condition in the filtered count. First prove the finite coefficient/count identity with exactly the same ordered nonnegative triples. The positive-proportion estimate and its uniform error term remain analytic obligations.
+Pending work by proof path
 
-### Verification
-
-Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Erdos940.erdos_940.variants.three_powerful.lean`, `proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.H2.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
+- `proofs/Erdos940.erdos_940.variants.three_powerful.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R2.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R2.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R2.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R1.H2.R2.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos940.erdos_940.variants.three_powerful.R2.H3.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
