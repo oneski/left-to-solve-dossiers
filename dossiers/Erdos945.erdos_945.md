@@ -1,43 +1,45 @@
-# Erdős Problem 945
+## Summary
 
-**Left to Solve ID** `Erdos945.erdos_945`
+**Erdős Problem 945** · Left to Solve ID `Erdos945.erdos_945` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos945.erdos_945) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos945.erdos_945.R1.lean#L101-L131) [#956324]
 
-Is it true that $F(x) \leq (\log x)^{O(1)}$?
+Few entries in each short interval should contain a square of a prime exceeding H/8. [#956324]
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/945.lean#L51) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos945.erdos_945) · [Problem record](https://wiki.lefttosolve.com/api/problem/Erdos945.erdos_945)
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`Erdos945.erdos_945.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos945.erdos_945.R1.lean#L101-L131) [#956324] derives `Erdos945.erdos_945` from H1, H2. [#956324]
+Frontier route [`Erdos945.erdos_945.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos945.erdos_945.R1.H1.R1.lean#L47-L53) [#956303] derives `Erdos945.erdos_945.R1.H1` from H1, H2. [#956321]
+Additional reduction [`Erdos945.erdos_945.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos945.erdos_945.R1.H1.R2.lean#L29-L78) [#956315] derives `Erdos945.erdos_945.R1.H1` from H1, H2, H3. [#956321]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos945.erdos_945.R1.H2.lean#L5) establishes [`Erdos945.erdos_945.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos945.erdos_945.R1.lean#L62-L62) [#956322]. Its target is `∀ n : ℕ, Squarefree n → τ n = 2^n.primeFactors.card`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos945.erdos_945.R1.H1.R1.H1.lean#L6) establishes [`Erdos945.erdos_945.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos945.erdos_945.R1.H1.R1.lean#L12-L14) [#956300]. Its target is `∀ n H : ℕ, 64 ≤ H → ((Ioc n (n + H)).filter fun q => ∃ p : ℕ, p.Prime ∧ p ≤ H / 8 ∧ p * p ∣ q).card ≤ 7 * H / 8`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos945.erdos_945.R1.H1.R2.H1.lean#L98) establishes [`Erdos945.erdos_945.R1.H1.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos945.erdos_945.R1.H1.R2.lean#L12-L15) [#956312]. Its target is `∀ n L : ℕ, 64 ≤ L → ((Ioc n (n + L)).filter fun q => ∃ p : ℕ, p.Prime ∧ p ≤ L / 8 ∧ p * p ∣ q).card ≤ 7 * L / 8`.
 
-Selected frontier route: `Erdos945.erdos_945.R1` → `Erdos945.erdos_945.R1.H1.R1`. Reduction theorems derive their target conditionally; they do not prove the remaining leaf.
+## Open hypotheses
 
-- [Pinned `Erdos945.erdos_945.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos945.erdos_945.R1.lean)
-- [Pinned `Erdos945.erdos_945.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos945.erdos_945.R1.H1.R1.lean)
+The following route has 1 open leaf. [#956324]
 
-Supporting solved hypothesis [`OMA.R_Erdos945_erdos_945_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos945.erdos_945.R1.lean#L62-L62): The exact divisor count of a squarefree integer.
-
-Supporting solved hypothesis [`OMA.R_Erdos945_erdos_945_R1_H1_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos945.erdos_945.R1.H1.R1.lean#L12-L14): Multiples of small prime squares occupy at most seven eighths of the interval.
-
-Accepted proof files on this route (their node names identify the discharged hypotheses):
-
-- [`proofs/Erdos945.erdos_945.R1.H1.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos945.erdos_945.R1.H1.R1.H1.lean)
-- [`proofs/Erdos945.erdos_945.R1.H1.R2.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos945.erdos_945.R1.H1.R2.H1.lean)
-- [`proofs/Erdos945.erdos_945.R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos945.erdos_945.R1.H2.lean)
-
-## Remaining Lean goal
-
-Open leaf **`Erdos945.erdos_945.R1.H1.R1.H2`**: [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos945.erdos_945.R1.H1.R1.lean#L18-L21) · [declaration record](https://wiki.lefttosolve.com/api/decl/924007).
+[`Erdos945.erdos_945.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos945.erdos_945.R1.H1.R1.lean#L18-L21) [#956301]
 
 ```lean
-Prop := ∃ A D : ℕ, ∀ m n : ℕ, n ≤ 2^m → let H := D * (m + 1)^A 64 ≤ H ∧ ((Ioc n (n + H)).filter fun q => ∃ p : ℕ, p.Prime ∧ H / 8 < p ∧ p * p ∣ q).card < H - 7 * H / 8
+∃ A D : ℕ, ∀ m n : ℕ, n ≤ 2^m → let H := D * (m + 1)^A 64 ≤ H ∧ ((Ioc n (n + H)).filter fun q => ∃ p : ℕ, p.Prime ∧ H / 8 < p ∧ p * p ∣ q).card < H - 7 * H / 8
 ```
 
-The frontier marks no ready reuse proof for this leaf. No candidate `OMA.solution` was downloaded or checked with `oma.sh check`.
-Same-statement index hits: `Erdos945.erdos_945.variants.constant.R1.H1.R1.H2`. These are pointers for comparison, not checked reusable proofs.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Show each large prime square hits at most one entry once H exceeds the small boundary cases. Count possible pairs of cofactors and primes by splitting at a second scale and spacing the corresponding square roots. [#956301]
 
-Bound the union of multiples of p² in an interval of length H by separating p≤√H and larger p. The required uniformity extends to n≤2^m with polynomial H, so the large-prime contribution is the unresolved estimate. This lead is proposed and unverified; no published theorem is asserted to match the exact goal.
+## Attempts and obstacles
 
-## Verification
+Summing a unit rounding error per prime up to √n swamps a polylogarithmic interval. Uniform control of the sparse large-prime range is needed. [#956301]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki dossier endpoint reported no dossier and the local destination was absent. The supplied upstream `main` snapshot is `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`; its proofs tree was checked for exact paths `proofs/Erdos945.erdos_945.lean`, `proofs/Erdos945.erdos_945.R1.H1.R1.H2.lean`, all absent. Leaf wording and solved statuses come from the problem declaration record; full Lean sources were not downloaded. Batch-20 supplies the selected frontier, so this is snapshot evidence rather than a fresh desk or pending-submission check. No claims, submissions, or Lean compilation were performed.
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#956324]
+
+Pending work by proof path
+
+- `proofs/Erdos945.erdos_945.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos945.erdos_945.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos945.erdos_945.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos945.erdos_945.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos945.erdos_945.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos945.erdos_945.R1.H1.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos945.erdos_945.R1.H1.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos945.erdos_945.R1.H1.R2.H3.lean` — no entry at 2026-12-13T04:44:43.894Z

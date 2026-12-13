@@ -1,37 +1,46 @@
-# Erdős Problem 770 — ii
+## Summary
 
-**Left to Solve ID** `Erdos770.erdos_770.parts.ii`
+**Erdős Problem 770 — ii** · Left to Solve ID `Erdos770.erdos_770.parts.ii` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos770.erdos_770.parts.ii) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R1.lean#L22-L23) [#952719]
 
-Does `liminf h n = ∞`?
+Every sufficiently large exponent should admit one prime above M making every small base an n-th root of unity. [#952719]
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/770.lean#L62) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos770.erdos_770.parts.ii) · [Problem record](https://wiki.lefttosolve.com/api/problem/Erdos770.erdos_770.parts.ii)
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`Erdos770.erdos_770.parts.ii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R1.lean#L22-L23) [#952719] derives `Erdos770.erdos_770.parts.ii` from H1, H2. [#952719]
+Additional reduction [`Erdos770.erdos_770.parts.ii.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R2.lean#L29-L30) [#952722] derives `Erdos770.erdos_770.parts.ii` from H1, H2. [#952719]
+Additional reduction [`Erdos770.erdos_770.parts.ii.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R3.lean#L220-L236) [#952733] derives `Erdos770.erdos_770.parts.ii` from H1, H2. [#952719]
+Additional reduction [`Erdos770.erdos_770.parts.ii.R3.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R3.H1.R1.lean#L233-L240) [#2281614] derives `Erdos770.erdos_770.parts.ii.R3.H1` from H1, H2. [#952723]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos770.erdos_770.parts.ii.R1.H1.lean#L4) establishes [`Erdos770.erdos_770.parts.ii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R1.lean#L11-L16) [#952717]. Its target is `( ∀ M : ℕ, 2 ≤ M → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ p : ℕ, p.Prime ∧ M < p ∧ ∀ i : ℕ, 2 ≤ i → i ≤ M → i ^ n % p = 1 ) → liminf Erdos770.h atTop = ⊤`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos770.erdos_770.parts.ii.R2.H1.lean#L12) establishes [`Erdos770.erdos_770.parts.ii.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R2.lean#L19-L22) [#952720]. Its target is `(∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, ∀ m : ℕ, 2 < m → m ≤ M → ((Finset.Icc 2 m).image fun i => (i ^ n - 1)).gcd id ≠ 1) → liminf Erdos770.h atTop = ⊤`.
 
-Selected frontier route: `Erdos770.erdos_770.parts.ii.R1`. Reduction theorems derive their target conditionally; they do not prove the remaining leaf.
+## Open hypotheses
 
-- [Pinned `Erdos770.erdos_770.parts.ii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos770.erdos_770.parts.ii.R1.lean)
+The following route has 1 open leaf. [#952719]
 
-Supporting solved hypothesis [`OMA.R_Erdos770_erdos_770_parts_ii_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos770.erdos_770.parts.ii.R1.lean#L11-L16): Prop := ( ∀ M : ℕ, 2 ≤ M → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ p : ℕ, p.Prime ∧ M < p ∧ ∀ i : ℕ, 2 ≤ i → i ≤ M → i ^ n % p = 1 ) → liminf Erdos770.h atTop = ⊤
-
-Accepted proof files on this route (their node names identify the discharged hypotheses):
-
-- [`proofs/Erdos770.erdos_770.parts.ii.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos770.erdos_770.parts.ii.R1.H1.lean)
-
-## Remaining Lean goal
-
-Open leaf **`Erdos770.erdos_770.parts.ii.R1.H2`**: [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos770.erdos_770.parts.ii.R1.lean#L18-L20) · [declaration record](https://wiki.lefttosolve.com/api/decl/920453).
+[`Erdos770.erdos_770.parts.ii.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R1.lean#L18-L20) [#952718]
 
 ```lean
-Prop := ∀ M : ℕ, 2 ≤ M → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ p : ℕ, p.Prime ∧ M < p ∧ ∀ i : ℕ, 2 ≤ i → i ≤ M → i ^ n % p = 1
+∀ M : ℕ, 2 ≤ M → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ p : ℕ, p.Prime ∧ M < p ∧ ∀ i : ℕ, 2 ≤ i → i ≤ M → i ^ n % p = 1
 ```
 
-The frontier marks no ready reuse proof for this leaf. No candidate `OMA.solution` was downloaded or checked with `oma.sh check`.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Recast the condition as a large prime divisor of the gcd of i^n−1 over the indicated bases. First handle exponents divisible by q−1 for some prime q above M and isolate the exceptional exponents. [#952718]
 
-Interpret the congruences as a common prime divisor of gcd(2^n-1,…,M^n-1) exceeding M. Prove eventual existence of such a divisor; individual primitive-divisor results do not ensure one common divisor. This lead is proposed and unverified; no published theorem is asserted to match the exact goal.
+## Attempts and obstacles
 
-## Verification
+Separate prime divisors for individual bases are insufficient. The same q must divide the whole gcd. [#952718]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki dossier endpoint reported no dossier and the local destination was absent. The supplied upstream `main` snapshot is `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`; its proofs tree was checked for exact paths `proofs/Erdos770.erdos_770.parts.ii.lean`, `proofs/Erdos770.erdos_770.parts.ii.R1.H2.lean`, all absent. Leaf wording and solved statuses come from the problem declaration record; full Lean sources were not downloaded. Batch-20 supplies the selected frontier, so this is snapshot evidence rather than a fresh desk or pending-submission check. No claims, submissions, or Lean compilation were performed.
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#952719]
+
+Pending work by proof path
+
+- `proofs/Erdos770.erdos_770.parts.ii.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos770.erdos_770.parts.ii.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos770.erdos_770.parts.ii.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos770.erdos_770.parts.ii.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos770.erdos_770.parts.ii.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos770.erdos_770.parts.ii.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos770.erdos_770.parts.ii.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos770.erdos_770.parts.ii.R3.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos770.erdos_770.parts.ii.R3.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

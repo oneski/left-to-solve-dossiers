@@ -1,44 +1,53 @@
-# Ben Green's Open Problem 21 — fox kleitman modular
+## Summary
 
-**Left to Solve ID** `Green21.green_21.variants.fox_kleitman_modular`
+**Ben Green's Open Problem 21 — fox kleitman modular** · Left to Solve ID `Green21.green_21.variants.fox_kleitman_modular` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green21.green_21.variants.fox_kleitman_modular) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green21.green_21.variants.fox_kleitman_modular.R1.lean#L423-L463) [#960917]
 
-Under subset-sum and dilation restrictions on modular unit coefficients, a bounded coloring should avoid monochromatic solutions of the associated linear equation. The route separates three variables from all k≥4. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/21.lean#L121) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green21.green_21.variants.fox_kleitman_modular)
+Color nonzero residues with boundedly many colors to avoid monochromatic weighted zero sums. [#960917]
 
-The indexed root statement is:
+## Reduction tree
 
-```lean
-theorem green_21.variants.fox_kleitman_modular : ∃ f : ℕ → ℕ,
-    ∀ (k p : ℕ), 0 < k → p.Prime → ∀ a : Fin k → ℤ,
-      (∀ I : Finset (Fin k), (p : ℤ) ∣ ∑ i ∈ I, a i → I = ∅) →
-      ∃ col : (ZMod p)ˣ → Fin (f k), ∀ x : Fin k → (ZMod p)ˣ,
-        (∀ i j, col (x i) = col (x j)) → ∑ i, (a i : ZMod p) * (x i : ZMod p) ≠ 0
-```
+Frontier route [`Green21.green_21.variants.fox_kleitman_modular.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green21.green_21.variants.fox_kleitman_modular.R1.lean#L423-L463) [#960917] derives `Green21.green_21.variants.fox_kleitman_modular` from H1, H2. [#960917]
+Additional reduction [`Green21.green_21.variants.fox_kleitman_modular.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green21.green_21.variants.fox_kleitman_modular.R2.lean#L1443-L1585) [#960940] derives `Green21.green_21.variants.fox_kleitman_modular` from H1, H2, H3. [#960917]
+Additional reduction [`Green21.green_21.variants.fox_kleitman_modular.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green21.green_21.variants.fox_kleitman_modular.R2.H1.R1.lean#L30-L61) [#2435497] derives `Green21.green_21.variants.fox_kleitman_modular.R2.H1` from H1, H2. [#960922]
+Additional reduction [`Green21.green_21.variants.fox_kleitman_modular.R2.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green21.green_21.variants.fox_kleitman_modular.R2.H3.R1.lean#L44-L75) [#960921] derives `Green21.green_21.variants.fox_kleitman_modular.R2.H3` from H1, H2. [#960924]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Green21.green_21.variants.fox_kleitman_modular.R2.H1.R1.H1.lean#L58) establishes [`Green21.green_21.variants.fox_kleitman_modular.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green21.green_21.variants.fox_kleitman_modular.R2.H1.R1.lean#L7-L16) [#2435495].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Green21.green_21.variants.fox_kleitman_modular.R2.H3.R1.H1.lean#L46) establishes [`Green21.green_21.variants.fox_kleitman_modular.R2.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green21.green_21.variants.fox_kleitman_modular.R2.H3.R1.lean#L17-L22) [#960918].
 
-## Reduction and accepted work
+## Open hypotheses
 
-Follow the selected conditional route from the root; each reduction closes its target only after all its hypotheses are supplied. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green21.green_21.variants.fox_kleitman_modular.R1.lean)
+The following route has 2 open leaves. [#960917]
 
-The selected route lists its open inputs below.
-
-The pinned [Green21.green_21.variants.fox_kleitman_modular.R1 reduction theorem](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green21.green_21.variants.fox_kleitman_modular.R1.lean#L423-L463) has type `H1 → H2 → type_of% @Green21.green_21.variants.fox_kleitman_modular`.
-
-## Remaining Lean goal
-
-- `Green21.green_21.variants.fox_kleitman_modular.R1.H1` · [Lean declaration 928518](https://wiki.lefttosolve.com/api/decl/928518).
+[`Green21.green_21.variants.fox_kleitman_modular.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green21.green_21.variants.fox_kleitman_modular.R1.lean#L30-L36) [#960905]
 
 ```lean
 ∃ C : ℕ, ∀ (p : ℕ), p.Prime → 9 < p → ∀ u : Fin 3 → (ZMod p)ˣ, u 0 = 1 → (∀ I : Finset (Fin 3), I.Nonempty → ∑ i ∈ I, (u i : ZMod p) ≠ 0) → (∀ m : (ZMod p)ˣ, 9 < ∑ i : Fin 3, ((m * u i : (ZMod p)ˣ) : ZMod p).val) → ∃ col : (ZMod p)ˣ → Fin C, ∀ x : Fin 3 → (ZMod p)ˣ, (∀ i j, col (x i) = col (x j)) → ∑ i, (u i : ZMod p) * (x i : ZMod p) ≠ 0
 ```
-- `Green21.green_21.variants.fox_kleitman_modular.R1.H2` · [Lean declaration 928519](https://wiki.lefttosolve.com/api/decl/928519).
+
+[`Green21.green_21.variants.fox_kleitman_modular.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green21.green_21.variants.fox_kleitman_modular.R1.lean#L38-L44) [#960906]
 
 ```lean
 ∃ f : ℕ → ℕ, ∀ (k p : ℕ) (hk : 4 ≤ k), p.Prime → k ^ 2 < p → ∀ u : Fin k → (ZMod p)ˣ, u ⟨0, Nat.lt_of_lt_of_le (by norm_num) hk⟩ = 1 → (∀ I : Finset (Fin k), I.Nonempty → ∑ i ∈ I, (u i : ZMod p) ≠ 0) → (∀ m : (ZMod p)ˣ, k ^ 2 < ∑ i : Fin k, ((m * u i : (ZMod p)ˣ) : ZMod p).val) → ∃ col : (ZMod p)ˣ → Fin (f k), ∀ x : Fin k → (ZMod p)ˣ, (∀ i j, col (x i) = col (x j)) → ∑ i, (u i : ZMod p) * (x i : ZMod p) ≠ 0
 ```
 
-## Proof lead
+## Useful lemmas
 
-Normalize the coefficients u by multiplicative scaling and analyze residue-sum avoidance for monochromatic tuples. Construct a coloring from a bounded partition of the cyclic group, proving the color count depends only on k. The hypotheses on all nonempty subset sums and all dilates must enter the construction; an arbitrary p-dependent coloring does not match. This is an unverified research lead.
+Proposed approach, unverified in Lean — Try dilating coefficients by a common unit and partitioning residues by magnitude and leading digits. Use absence of vanishing subset sums to rule out cancellation among the largest terms. [#960905] [#960906]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Green21.green_21.variants.fox_kleitman_modular.lean`, `proofs/Green21.green_21.variants.fox_kleitman_modular.R1.H1.lean`, `proofs/Green21.green_21.variants.fox_kleitman_modular.R1.H2.lean`. The checks cover indexed declaration records and the upstream tree at these exact proof paths; full Lean sources were not downloaded and no `oma.sh check` was run. No reuse proof is proposed. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Green21.green_21.variants.fox_kleitman_modular)
+The number of colors must be independent of the prime. The hypothesis explicitly excludes a dilation making the total of the representatives very small. [#960905] [#960906]
+
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#960917]
+
+Pending work by proof path
+
+- `proofs/Green21.green_21.variants.fox_kleitman_modular.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green21.green_21.variants.fox_kleitman_modular.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green21.green_21.variants.fox_kleitman_modular.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green21.green_21.variants.fox_kleitman_modular.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green21.green_21.variants.fox_kleitman_modular.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green21.green_21.variants.fox_kleitman_modular.R2.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green21.green_21.variants.fox_kleitman_modular.R2.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green21.green_21.variants.fox_kleitman_modular.R2.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green21.green_21.variants.fox_kleitman_modular.R2.H3.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green21.green_21.variants.fox_kleitman_modular.R2.H3.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

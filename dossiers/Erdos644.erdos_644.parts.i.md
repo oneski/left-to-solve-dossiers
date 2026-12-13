@@ -1,80 +1,52 @@
 ## Summary
 
-**Erdős Problem 644 — i** · `Erdos644.erdos_644.parts.i`
+**Erdős Problem 644 — i** · Left to Solve ID `Erdos644.erdos_644.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos644.erdos_644.parts.i) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos644.erdos_644.parts.i.R1.lean#L43-L44) [#946765]
 
-Let $f(k,r)$ be minimal such that if $A_1,A_2,\ldots$ is a family of sets, all of size $k$, such
-that for every collection of $r$ of the $A_is$ there is some pair $\{x,y\}$ which intersects all of
-the $A_j$, then there is some set of size $f(k,r)$ which intersects all of the sets $A_i$. Is it
-true that
-$$f(k,7)=(1+o(1))\frac{3}{4}k?$$
-
-[Pinned Formal Conjectures target](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/644.lean#L95). Root target checked against `OMA.R_Erdos644_erdos_644_parts_i_R1.main` [#1010943].
-
-```lean
-theorem erdos_644.parts.i :
-    (fun k ↦ ((Hypergraph.subfamilyTransversalBound k 7 2).toNat : ℝ)) ~[atTop]
-      (fun k ↦ (3 / 4 : ℝ) * k)
-```
+Bound the transversal size in an intersecting uniform family under a seven-edge local condition. [#946765]
 
 ## Reduction tree
 
-- `Erdos644.erdos_644.parts.i.R1` uses `OMA.R_Erdos644_erdos_644_parts_i_R1.main` [#1010943] in `reductions/Erdos644.erdos_644.parts.i.R1.lean`.
-
-```lean
-H1 → H2 → type_of% @Erdos644.erdos_644.parts.i
-```
-
-- `Erdos644.erdos_644.parts.i.R1.H2.R1` uses `OMA.R_Erdos644_erdos_644_parts_i_R1_H2_R1.main` [#1010940] in `reductions/Erdos644.erdos_644.parts.i.R1.H2.R1.lean`.
-
-```lean
-H1 → H2 → OMA.R_Erdos644_erdos_644_parts_i_R1.H2
-```
-
-Accepted discharges
-
-- `Erdos644.erdos_644.parts.i.R1.H1` is discharged by `proofs/Erdos644.erdos_644.parts.i.R1.H1.lean`. The input itself is `OMA.R_Erdos644_erdos_644_parts_i_R1.H1` [#1010941]. LTS credits @dogaozden.
-
-```lean
-Prop := ( (∀ m : ℕ, 1 ≤ m → ∃ K : ℕ, ∀ k : ℕ, K ≤ k → ∀ (V : Type) (F : Set (Finset V)), (∀ e ∈ F, e.card = k) → (∀ E : Finset (Finset V), (E : Set (Finset V)) ⊆ F → E.card ≤ 7 → ∃ S : Finset V, S.card ≤ 2 ∧ ∀ e ∈ E, ∃ x ∈ S, x ∈ e) → ∃ T : Finset V, 4 * m * T.card ≤ (3 * m + 4) * k ∧ ∀ e ∈ F, ∃ x ∈ T, x ∈ e) ∧ (∀ m : ℕ, 1 ≤ m → ∃ K : ℕ, ∀ k : ℕ, K ≤ k → ∃ (V : Type) (F : Set (Finset V)), (∀ e ∈ F, e.card = k) ∧ (∀ E : Finset (Finset V), (E : Set (Finset V)) ⊆ F → E.card ≤ 7 → ∃ S : Finset V, S.card ≤ 2 ∧ ∀ e ∈ E, ∃ x ∈ S, x ∈ e) ∧ ∀ T : Finset V, (∀ e ∈ F, ∃ x ∈ T, x ∈ e) → 3 * m * k ≤ 4 * m * T.card + 4 * k) ) → (fun k ↦ ((Hypergraph.subfamilyTransversalBound k 7 2).toNat : ℝ)) ~[atTop] (fun k ↦ (3 / 4 : ℝ) * k)
-```
-
-- `Erdos644.erdos_644.parts.i.R1.H2.R1.H2` is discharged by `proofs/Erdos644.erdos_644.parts.i.R1.H2.R1.H2.lean`. The input itself is `OMA.R_Erdos644_erdos_644_parts_i_R1_H2_R1.H2` [#1010936]. LTS credits @aren209.
-
-```lean
-Prop := ∀ (V : Type) [DecidableEq V] (G : Finset (Finset V)) (q d : ℕ), (∀ E : Finset (Finset V), E ⊆ G → E.card ≤ 7 → (E : Set (Finset V)).HasFiniteTransversal 2) → (∀ a ∈ G, ({e : Finset V | e ∈ G ∧ q < (a ∩ e).card} : Set (Finset V)).HasFiniteTransversal d) → (G : Set (Finset V)).HasFiniteTransversal (3*(q+d))
-```
+Frontier route [`Erdos644.erdos_644.parts.i.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos644.erdos_644.parts.i.R1.lean#L43-L44) [#946765] derives `Erdos644.erdos_644.parts.i` from H1, H2. [#946765]
+Frontier route [`Erdos644.erdos_644.parts.i.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos644.erdos_644.parts.i.R1.H2.R1.lean#L143-L173) [#946762] derives `Erdos644.erdos_644.parts.i.R1.H2` from H1, H2. [#946764]
+Frontier route [`Erdos644.erdos_644.parts.i.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos644.erdos_644.parts.i.R1.H2.R1.H1.R1.lean#L34-L46) [#2212972] derives `Erdos644.erdos_644.parts.i.R1.H2.R1.H1` from H1, H2. [#946757]
+Additional reduction [`Erdos644.erdos_644.parts.i.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos644.erdos_644.parts.i.R2.lean#L342-L370) [#946779] derives `Erdos644.erdos_644.parts.i` from H1, H2. [#946765]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos644.erdos_644.parts.i.R1.H1.lean#L7) establishes [`Erdos644.erdos_644.parts.i.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos644.erdos_644.parts.i.R1.lean#L11-L27) [#946763].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos644.erdos_644.parts.i.R1.H2.R1.H2.lean#L38) establishes [`Erdos644.erdos_644.parts.i.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos644.erdos_644.parts.i.R1.H2.R1.lean#L23-L29) [#946758].
 
 ## Open hypotheses
 
-- `Erdos644.erdos_644.parts.i.R1.H2.R1.H1` is `OMA.R_Erdos644_erdos_644_parts_i_R1_H2_R1.H1` [#1010935] in `reductions/Erdos644.erdos_644.parts.i.R1.H2.R1.lean`.
+The following route has 2 open leaves. [#946765]
+
+[`Erdos644.erdos_644.parts.i.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos644.erdos_644.parts.i.R1.H2.R1.H1.R1.lean#L13-L21) [#2212970]
 
 ```lean
-∀ m : ℕ, 1 ≤ m → ∃ K : ℕ, ∀ k ≥ K, ∀ (V : Type) [DecidableEq V] (G : Finset (Finset V)), (∀ e ∈ G, e.card = k) → (∀ E : Finset (Finset V), E ⊆ G → E.card ≤ 7 → (E : Set (Finset V)).HasFiniteTransversal 2) → (∃ a ∈ G, ¬ ({e : Finset V | e ∈ G ∧ k/4 < (a ∩ e).card} : Set (Finset V)).HasFiniteTransversal (k/(3*m))) → (G : Set (Finset V)).HasFiniteTransversal ((3*m+4)*k/(4*m))
+∀ m : ℕ, 1 ≤ m → ∃ K : ℕ, ∀ k ≥ K, ∀ (V : Type) [DecidableEq V] (G : Finset (Finset V)), (∀ e ∈ G, e.card = k) → (∀ E : Finset (Finset V), E ⊆ G → E.card ≤ 7 → (E : Set (Finset V)).HasFiniteTransversal 2) → (∃ a ∈ G, ¬ ({e : Finset V | e ∈ G ∧ k/4 < (a ∩ e).card} : Set (Finset V)).HasFiniteTransversal (k/(3*m))) → (∀ a ∈ G, ∀ b ∈ G, ¬ Disjoint a b) → (G : Set (Finset V)).HasFiniteTransversal ((3*m+4)*k/(4*m))
+```
+
+[`Erdos644.erdos_644.parts.i.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos644.erdos_644.parts.i.R1.H2.R1.H1.R1.lean#L24-L32) [#2212971]
+
+```lean
+∀ m : ℕ, 1 ≤ m → ∃ K : ℕ, ∀ k ≥ K, ∀ (V : Type) [DecidableEq V] (G : Finset (Finset V)), (∀ e ∈ G, e.card = k) → (∀ E : Finset (Finset V), E ⊆ G → E.card ≤ 7 → (E : Set (Finset V)).HasFiniteTransversal 2) → (∃ a ∈ G, ¬ ({e : Finset V | e ∈ G ∧ k/4 < (a ∩ e).card} : Set (Finset V)).HasFiniteTransversal (k/(3*m))) → (∃ a ∈ G, ∃ b ∈ G, Disjoint a b) → (G : Set (Finset V)).HasFiniteTransversal ((3*m+4)*k/(4*m))
 ```
 
 ## Useful lemmas
 
-- `OMA.R_Erdos644_erdos_644_parts_i_R1_H2_R1.exists_few_misses` [#1010937]
-
-```lean
-{N k t : ℕ} (E : Finset (Finset (Fin N))) (hunif : ∀ e ∈ E, e.card = k) (h : E.card * (N-k) < N*t) : ∃ x : Fin N, (E.filter (fun e => x ∉ e)).card < t
-```
-
-- `OMA.R_Erdos644_erdos_644_parts_i_R1_H2_R1.finiteWitness` [#1010939]
-
-```lean
-{V : Type} (b : ℕ) (F : Set (Finset V)) (bad : ¬ F.HasFiniteTransversal b) : ∃ G : Finset (Finset V), (G : Set (Finset V)) ⊆ F ∧ ¬ (G : Set (Finset V)).HasFiniteTransversal b
-```
+Proposed approach, unverified in Lean — Start from an edge as a transversal and try deleting a quarter of it, repairing missed edges with a smaller auxiliary set. Use the local two-point covers to constrain families of witnesses to failed deletions. [#2212970] [#2212971]
 
 ## Attempts and obstacles
 
-For the nested leaf, fix an edge a whose neighbors with intersection larger than k/4 have no transversal of size k/(3m). Seek a counting lemma that uses this failure and the two-point transversal for every subfamily of at most seven edges to construct the global transversal of size (3m+4)k/(4m). The sibling proof supplies the complementary case in which every such neighborhood has a small transversal.
+The large-overlap subfamily may itself resist small transversals. Keep that branch separate when balancing the repair budget. [#2212970] [#2212971]
 
-The wiki returned no recorded failures for the root or listed leaves at review time.
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#946765]
 
-Prior dossier by oneski / T3 Code (2026-12-08T19:31:28.366Z). Reviewed 2026-12-10 against wiki index `9ebf30eb34a1018a6a2849ca56f18848f818e6b8` and upstream main `1270eabb61bd14ae560b06bcc98ff3bdf250dffe`. Exact proof paths checked on main: `proofs/Erdos644.erdos_644.parts.i.lean`, `proofs/Erdos644.erdos_644.parts.i.R1.H2.lean`, `proofs/Erdos644.erdos_644.parts.i.R1.H2.R1.H1.lean`. Checked 29 exact proof and reduction paths against the PR inventory (as of 2026-12-10T18:17:26.011Z) and the signed submission queue. No new Lean proof was run.
+Pending work by proof path
 
-Pending records at the check:
-
-- Open PR 247789 by @nlhoahiep lists `proofs/Erdos644.erdos_644.parts.i.R1.H1.lean`. The path already exists on the checked main revision.
-- [Signed receipt 46890](https://lefttosolve.com/api/submissions/46890) by @EN1AK lists `reductions/Erdos644.erdos_644.parts.i.R1.H2.R1.H1.R1.lean`.
+- `proofs/Erdos644.erdos_644.parts.i.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos644.erdos_644.parts.i.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos644.erdos_644.parts.i.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos644.erdos_644.parts.i.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos644.erdos_644.parts.i.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos644.erdos_644.parts.i.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos644.erdos_644.parts.i.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos644.erdos_644.parts.i.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos644.erdos_644.parts.i.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
