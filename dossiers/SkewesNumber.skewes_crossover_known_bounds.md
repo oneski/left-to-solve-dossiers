@@ -1,36 +1,51 @@
-# Skewes's Number and Sign Changes of $\pi(x) - \operatorname{li}(x)$ — skewes crossover known bounds
+## Summary
 
-**Left to Solve ID** `SkewesNumber.skewes_crossover_known_bounds`
+**Skewes's Number and Sign Changes of $\pi(x) - \operatorname{li}(x)$ — skewes crossover known bounds** · Left to Solve ID `SkewesNumber.skewes_crossover_known_bounds` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SkewesNumber.skewes_crossover_known_bounds) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R1.lean#L27-L29) [#981014]
 
-The problem asks for rigorous lower and upper bounds on the first crossover between the prime-counting function and the logarithmic integral. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/SkewesNumber.lean#L75) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SkewesNumber.skewes_crossover_known_bounds)
+The sign-change problem compares prime counting and the logarithmic integral over an initial range and at a large witness. [#981014]
 
-## Reduction and accepted work
+## Reduction tree
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/SkewesNumber.skewes_crossover_known_bounds.R1.lean)
+Frontier route [`SkewesNumber.skewes_crossover_known_bounds.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R1.lean#L27-L29) [#981014] derives `SkewesNumber.skewes_crossover_known_bounds` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R1.lean#L19-L20) [#981012], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R1.lean#L23-L25) [#981013]. [#981014]
+Additional reduction [`SkewesNumber.skewes_crossover_known_bounds.R2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R2.lean#L548-L550) [#981047] derives `SkewesNumber.skewes_crossover_known_bounds` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R2.lean#L33-L34) [#981021], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R2.lean#L38-L44) [#981022]. [#981014]
+Additional reduction [`SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.lean#L16-L20) [#981020] derives `SkewesNumber.skewes_crossover_known_bounds.R2.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.lean#L10-L11) [#981018], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.lean#L13-L14) [#981019]. [#981021]
+Additional reduction [`SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H1.R1.lean#L21-L25) [#981017] derives `SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H1.R1.lean#L14-L15) [#981015], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H1.R1.lean#L18-L19) [#981016]. [#981018]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H1.R1.H1.lean#L1680)  establishes [`SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H1.R1.lean#L14-L15) [#981015]. Its target is `∀ p : ℕ, p.Prime → 100000 < p → p ≤ 10 ^ 7 → Chebyshev.theta p ≤ p`.
 
-The selected route lists its open inputs below.
+## Open hypotheses
 
-## Remaining Lean goal
+The selected route has 2 open leaves. [#981014]
 
-- `SkewesNumber.skewes_crossover_known_bounds.R1.H1` · [Lean declaration 948042](https://wiki.lefttosolve.com/api/decl/948042).
+[`SkewesNumber.skewes_crossover_known_bounds.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R1.lean#L19-L20) [#981012]
 
 ```lean
 ∀ n : ℕ, 2 ≤ n → n ≤ 10 ^ 19 → (Nat.primeCounting n : ℝ) < Real.logIntegral (n : ℝ)
 ```
-- `SkewesNumber.skewes_crossover_known_bounds.R1.H2` · [Lean declaration 948043](https://wiki.lefttosolve.com/api/decl/948043).
+
+[`SkewesNumber.skewes_crossover_known_bounds.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SkewesNumber.skewes_crossover_known_bounds.R1.lean#L23-L25) [#981013]
 
 ```lean
 ∃ n : ℕ, 2 ≤ n ∧ (n : ℝ) < Real.exp (72795134 / 100000) ∧ Real.logIntegral (n : ℝ) < (Nat.primeCounting n : ℝ)
 ```
 
-`SkewesNumber.skewes_crossover_known_bounds.R1.H1`: The verified range: no crossover below `10 ^ 19`. [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/SkewesNumber.skewes_crossover_known_bounds.R1.lean#L19-L20).
+## Useful lemmas
 
-`SkewesNumber.skewes_crossover_known_bounds.R1.H2`: Skewes' existence bound: some `n` below `exp(727.95134)` has the reversed inequality. [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/SkewesNumber.skewes_crossover_known_bounds.R1.lean#L23-L25).
+Proposed approach, unverified in Lean — For the finite leaf partition into intervals between primes. Use monotonicity of the logarithmic integral and certify lower enclosures at each left endpoint, checking two separately. [#981012] [#981013]
 
-## Proof lead
+## Attempts and obstacles
 
-The first leaf needs a certified bound for π(n) below li(n) through 10^19; the second needs an explicit reversed inequality below exp(727.95134). Use interval arithmetic and a rigorous prime-count or explicit-formula certificate, keeping strict inequalities and the logIntegral normalization. This is an unverified research lead.
+The bound extends to 10¹⁹. A practical certificate needs larger blocks with rigorous bounds on prime counts. [#981012] [#981013]
 
-## Verification
+Checked 2026-12-13 UTC at wiki index `a931025a58f1bbc5088feedef2ac50a763f0ee38`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#981014]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/SkewesNumber.skewes_crossover_known_bounds.lean`, `proofs/SkewesNumber.skewes_crossover_known_bounds.R1.H1.lean`, `proofs/SkewesNumber.skewes_crossover_known_bounds.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. Full Lean sources were not compiled in this dossier pass; long or truncated frontier statements must be read at their linked declaration records. Pending submissions and desk availability were not checked. No `oma.sh check` was run. [Frontier](https://wiki.lefttosolve.com/api/frontier/SkewesNumber.skewes_crossover_known_bounds)
+Pending work by proof path
+
+- `proofs/SkewesNumber.skewes_crossover_known_bounds.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SkewesNumber.skewes_crossover_known_bounds.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SkewesNumber.skewes_crossover_known_bounds.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SkewesNumber.skewes_crossover_known_bounds.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SkewesNumber.skewes_crossover_known_bounds.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SkewesNumber.skewes_crossover_known_bounds.R2.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z

@@ -1,41 +1,42 @@
-# Bochner–Riesz conjecture
+## Summary
 
-**Left to Solve ID** `wp-bochner-riesz-conjecture`
+**Bochner–Riesz conjecture** · Left to Solve ID `wp-bochner-riesz-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-bochner-riesz-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/statements/wp-bochner-riesz-conjecture.lean#L27-L32) [#1219916]
 
-The Euclidean unit-radius multiplier formulation in the Bochner–Riesz
-conjecture section of https://en.wikipedia.org/wiki/Bochner–Riesz_mean.
-We take positive real order, as in the strict critical-index formulation.
-For finite p, boundedness is the uniform estimate on Schwartz test functions,
-which are dense in Lᵖ. Dilation gives the same operator bound at every radius.
+The Bochner–Riesz problem asks for the precise range of multiplier boundedness in terms of dimension, p and δ. [#1219916]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-bochner-riesz-conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-bochner-riesz-conjecture.lean)
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`wp-bochner-riesz-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-bochner-riesz-conjecture.R1.lean#L85-L98) [#1059280] derives `wp-bochner-riesz-conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-bochner-riesz-conjecture.R1.lean#L23-L29) [#1059273], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-bochner-riesz-conjecture.R1.lean#L33-L40) [#1059274], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-bochner-riesz-conjecture.R1.lean#L44-L51) [#1059275]. [#1219916]
+Frontier route [`wp-bochner-riesz-conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-bochner-riesz-conjecture.R1.H2.R1.lean#L46-L47) [#1059272] derives `wp-bochner-riesz-conjecture.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-bochner-riesz-conjecture.R1.H2.R1.lean#L21-L35) [#1059270], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-bochner-riesz-conjecture.R1.H2.R1.lean#L37-L44) [#1059271]. [#1059274]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/wp-bochner-riesz-conjecture.R1.H1.lean#L604)  establishes [`wp-bochner-riesz-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-bochner-riesz-conjecture.R1.lean#L23-L29) [#1059273].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/wp-bochner-riesz-conjecture.R1.H3.lean#L1630)  establishes [`wp-bochner-riesz-conjecture.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-bochner-riesz-conjecture.R1.lean#L44-L51) [#1059275].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/wp-bochner-riesz-conjecture.R1.H2.R1.H1.lean#L36)  establishes [`wp-bochner-riesz-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-bochner-riesz-conjecture.R1.H2.R1.lean#L21-L35) [#1059270].
 
-Selected frontier route: [wp-bochner-riesz-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-bochner-riesz-conjecture.R1.lean) → [wp-bochner-riesz-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-bochner-riesz-conjecture.R1.H2.R1.lean). These reductions derive their parent targets conditional on their hypotheses.
+## Open hypotheses
 
-- [wp-bochner-riesz-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-bochner-riesz-conjecture.R1.H1.lean): Dimension one: the unit Bochner-Riesz multiplier of any positive order is bounded on
-`L^p` for every `1 < p`.. Indexed conclusion: `Prop := ∀ p δ : ℝ, 1 < p → 0 < δ → ∃ C : ℝ≥0, ∀ f : SchwartzMap (EuclideanSpace ℝ (Fin 1)) ℂ, eLpNorm (𝓕⁻ (fun ξ : EuclideanSpace ℝ (Fin 1) => (((max (1 - ‖ξ‖ ^ 2) 0) ^ δ : ℝ) : ℂ) * 𝓕 (f : EuclideanSpace ℝ (Fin 1) → ℂ) ξ)) (ENNReal.ofReal p) volume ≤ (C : ℝ≥0∞) * eLpNorm (f : EuclideanSpace ℝ (Fin 1) → ℂ) (ENNReal.ofReal p) volume`.
-- [wp-bochner-riesz-conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-bochner-riesz-conjecture.R1.H2.R1.H1.lean): discharges the sibling obligation wp-bochner-riesz-conjecture.R1.H2.R1.H1.
-- [wp-bochner-riesz-conjecture.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-bochner-riesz-conjecture.R1.H3.lean): Dimension at least two, necessity: at or below the unclipped critical index
-`n |1/p - 1/2| - 1/2` no uniform `L^p` bound holds.. Indexed conclusion: `Prop := ∀ n : ℕ, 2 ≤ n → ∀ p δ : ℝ, 1 < p → 0 < δ → δ ≤ (n : ℝ) * |1 / p - 1 / 2| - 1 / 2 → ¬ ∃ C : ℝ≥0, ∀ f : SchwartzMap (EuclideanSpace ℝ (Fin n)) ℂ, eLpNorm (𝓕⁻ (fun ξ : EuclideanSpace ℝ (Fin n) => (((max (1 - ‖ξ‖ ^ 2) 0) ^ δ : ℝ) : ℂ) * 𝓕 (f : EuclideanSpace ℝ (Fin n) → ℂ) ξ)) (ENNReal.ofReal p) volume ≤ (C : ℝ≥0∞) * eLpNorm (f : EuclideanSpace ℝ (Fin n) → ℂ) (ENNReal.ofReal p) volume`.
+The selected route has 1 open leaf. [#1219916]
 
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/1021942)
-
-Open leaf: [`wp-bochner-riesz-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-bochner-riesz-conjecture.R1.H2.R1.lean#L37-L44) (`OMA.R_wp_bochner_riesz_conjecture_R1_H2_R1.H2`).  Its exact assumptions and conclusion are:
+[`wp-bochner-riesz-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/wp-bochner-riesz-conjecture.R1.H2.R1.lean#L37-L44) [#1059271]
 
 ```lean
 ∀ n : ℕ, 2 ≤ n → ∀ p δ : ℝ, 1 < p → 0 < δ → (n : ℝ) * |1 / p - 1 / 2| - 1 / 2 < δ → ∃ C : ℕ, ∀ f : SchwartzMap (EuclideanSpace ℝ (Fin n)) ℂ, eLpNorm (f : EuclideanSpace ℝ (Fin n) → ℂ) (ENNReal.ofReal p) volume = 1 → eLpNorm (𝓕⁻ (fun ξ : EuclideanSpace ℝ (Fin n) => (((max (1 - ‖ξ‖ ^ 2) 0) ^ δ : ℝ) : ℂ) * 𝓕 (f : EuclideanSpace ℝ (Fin n) → ℂ) ξ)) (ENNReal.ofReal p) volume ≤ (C : ℝ≥0∞)
 ```
 
-No ready reuse proof is advertised for this frontier leaf. No candidate `OMA.solution` was adapted or checked with `oma.sh check`.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Start with p=2 and use Plancherel plus the pointwise bound on the multiplier. Normalize the Fourier transform and extended norm before interpolating. [#1059271]
 
-Prove a multiplier estimate for the Bochner–Riesz symbol on normalized Schwartz functions at the stated full exponent range. First identify an analytic theorem with exactly this range; no general bound is supplied by the reduction. This is a proposed, unverified route; no new computation or Lean proof was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+Interpolation from the Hilbert space case alone will not cover the full proposed range. [#1059271]
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); frontier from the supplied batch snapshot. Read the wiki dossier endpoint (no existing dossier) and problem declaration record. Upstream `main` proof-tree snapshot: `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact root proof path checked: `proofs/wp-bochner-riesz-conjecture.lean` (absent). Leaf proof path checked: `proofs/wp-bochner-riesz-conjecture.R1.H2.R1.H2.lean` (absent). The full Lean sources were not downloaded; pinned declaration records and indexed file metadata provide the evidence above. Pending submissions and desk availability were not checked.
+Checked 2026-12-13 UTC at wiki index `a931025a58f1bbc5088feedef2ac50a763f0ee38`. The statement, reductions and proof paths agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#1219916]
+
+Pending work by proof path
+
+- `proofs/wp-bochner-riesz-conjecture.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bochner-riesz-conjecture.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bochner-riesz-conjecture.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bochner-riesz-conjecture.R1.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bochner-riesz-conjecture.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bochner-riesz-conjecture.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z

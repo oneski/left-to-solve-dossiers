@@ -276,12 +276,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A380386: least base-n pandigital k with k/(n-1) or 2k/(n-1) prime
 
-### [OeisA87207.conjecture](https://wiki.lefttosolve.com/api/task/OeisA87207.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Binary representation of primes that divide a number, in decimal
-
 <!-- Page 11 of 20 -->
 
 ### [arxiv-1905.00721](https://wiki.lefttosolve.com/api/task/arxiv-1905.00721)
