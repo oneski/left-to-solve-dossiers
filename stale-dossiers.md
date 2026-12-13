@@ -38,12 +38,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Number of integers $0 < k < n$ such that $p = k + \phi(n - k)$ and $2(n - p) + 1$ are both prime
 
-### [Superperfect.twoFivePerfect](https://wiki.lefttosolve.com/api/task/Superperfect.twoFivePerfect)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: (m,k)-perfect numbers
-
 ### [NLSCritical.NLS_apriori](https://wiki.lefttosolve.com/api/task/NLSCritical.NLS_apriori)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A

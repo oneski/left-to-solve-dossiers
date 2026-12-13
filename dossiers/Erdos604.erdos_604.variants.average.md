@@ -1,44 +1,59 @@
-# Erdős Problem 604 — average
+## Summary
 
-**Left to Solve ID** `Erdos604.erdos_604.variants.average`
+**Erdős Problem 604 — average** · Left to Solve ID `Erdos604.erdos_604.variants.average` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos604.erdos_604.variants.average) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.lean#L317-L319) [#944475]
 
-Let $d(x)$ be the number of distinct distances from $x$ to the other points of $A$. Erdős [Er75f]
-conjectured that
-$$\sum_{x\in A}d(x) \gg \frac{n^2}{\sqrt{\log n}}$$
-for every set $A\subset\mathbb{R}^2$ of $n$ points.
+The distance problem seeks a point determining at least a constant times n divided by the square root of log n distances. [#944475]
 
-The sum is at most $n$ times the largest $d(x)$, so this conjecture implies a positive answer to
-`Erdos604.erdos_604.variants.sqrt_log`.
+## Reduction tree
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/604.lean#L133) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos604.erdos_604.variants.average)
+Frontier route [`Erdos604.erdos_604.variants.average.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.lean#L317-L319) [#944475] derives `Erdos604.erdos_604.variants.average` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.lean#L252-L255) [#944471], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.lean#L259-L262) [#944472], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.lean#L266-L273) [#944473]. [#944475]
+Additional reduction [`Erdos604.erdos_604.variants.average.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R1.lean#L281-L328) [#944450] derives `Erdos604.erdos_604.variants.average` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R1.lean#L271-L274) [#944448], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R1.lean#L276-L279) [#944449]. [#944475]
+Additional reduction [`Erdos604.erdos_604.variants.average.R3`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R3.lean#L129-L146) [#2269971] derives `Erdos604.erdos_604.variants.average` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R3.lean#L30-L32) [#2269965], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R3.lean#L36-L40) [#2269966]. [#944475]
+Additional reduction [`Erdos604.erdos_604.variants.average.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R1.H2.R1.lean#L39-L40) [#944436] derives `Erdos604.erdos_604.variants.average.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R1.H2.R1.lean#L21-L31) [#944434], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R1.H2.R1.lean#L33-L37) [#944435]. [#944449]
+Additional reduction [`Erdos604.erdos_604.variants.average.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.H2.R1.lean#L199-L223) [#944461] derives `Erdos604.erdos_604.variants.average.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.H2.R1.lean#L25-L31) [#944455], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.H2.R1.lean#L34-L36) [#944456]. [#944472]
+Additional reduction [`Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1.lean#L74-L80) [#944454] derives `Erdos604.erdos_604.variants.average.R2.H2.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1.lean#L21-L32) [#944451], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1.lean#L36-L52) [#944452]. [#944455]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/Erdos604.erdos_604.variants.average.R2.H1.lean#L1930)  establishes [`Erdos604.erdos_604.variants.average.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.lean#L252-L255) [#944471]. Its target is `∃ c : ℝ, 0 < c ∧ ∀ (A B : Finset ℝ²), B ⊆ A → 2 ≤ #B → Collinear ℝ (B : Set ℝ²) → ∃ x ∈ B, c * Real.sqrt ((#A : ℝ) * (#B : ℝ)) ≤ (distinctDistancesFrom A x : ℝ)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/Erdos604.erdos_604.variants.average.R2.H2.lean#L3833)  establishes [`Erdos604.erdos_604.variants.average.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.lean#L259-L262) [#944472]. Its target is `∃ c : ℝ, 0 < c ∧ ∀ (A B : Finset ℝ²), B ⊆ A → 2 ≤ #B → (∀ y ∈ A, ∀ z ∈ A, y ≠ z → #(B.filter fun x => dist x y = dist x z) ≤ 2) → ∃ x ∈ B, c * Real.sqrt ((#A : ℝ) * (#B : ℝ)) ≤ (distinctDistancesFrom A x : ℝ)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/Erdos604.erdos_604.variants.average.R3.H1.lean#L135)  establishes [`Erdos604.erdos_604.variants.average.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R3.lean#L30-L32) [#2269965]. Its target is `∀ B : Finset ℝ², EuclideanGeometry.NonTrilinear (B : Set ℝ²) → #B * (#B - 1) ≤ 3 * ∑ x ∈ B, distinctDistancesFrom B x`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/Erdos604.erdos_604.variants.average.R1.H2.R1.H1.lean#L11)  establishes [`Erdos604.erdos_604.variants.average.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R1.H2.R1.lean#L21-L31) [#944434].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/Erdos604.erdos_604.variants.average.R2.H2.R1.H1.lean#L6376)  establishes [`Erdos604.erdos_604.variants.average.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.H2.R1.lean#L25-L31) [#944455].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/Erdos604.erdos_604.variants.average.R2.H2.R1.H2.lean#L7)  establishes [`Erdos604.erdos_604.variants.average.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.H2.R1.lean#L34-L36) [#944456]. Its target is `∀ (A : Finset ℝ²) (u v : ℝ²), u ≠ v → A.card ≤ 2 * (A.image fun p => (dist p u, dist p v)).card`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1.H1.lean#L5802)  establishes [`Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1.lean#L21-L32) [#944451].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1.H2.lean#L220)  establishes [`Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1.lean#L36-L52) [#944452].
 
-## Reduction and accepted work
+## Open hypotheses
 
-The batch frontier selects the following reduction route (each reduction is conditional on its hypotheses):
+The selected route has 1 open leaf. [#944475]
 
-- [`Erdos604.erdos_604.variants.average.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos604.erdos_604.variants.average.R2.lean): `H1 → H2 → H3 → type_of% @Erdos604.erdos_604.variants.average`.
-
-Accepted sibling proof files on this route:
-
-- [`Erdos604.erdos_604.variants.average.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos604.erdos_604.variants.average.R2.H1.lean) discharges this sibling obligation: `Prop := ∃ c : ℝ, 0 < c ∧ ∀ (A B : Finset ℝ²), B ⊆ A → 2 ≤ #B → Collinear ℝ (B : Set ℝ²) → ∃ x ∈ B, c * Real.sqrt ((#A : ℝ) * (#B : ℝ)) ≤ (distinctDistancesFrom A x : ℝ)`.
-- [`Erdos604.erdos_604.variants.average.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos604.erdos_604.variants.average.R2.H2.lean) discharges this sibling obligation: `Prop := ∃ c : ℝ, 0 < c ∧ ∀ (A B : Finset ℝ²), B ⊆ A → 2 ≤ #B → (∀ y ∈ A, ∀ z ∈ A, y ≠ z → #(B.filter fun x => dist x y = dist x z) ≤ 2) → ∃ x ∈ B, c * Real.sqrt ((#A : ℝ) * (#B : ℝ)) ≤ (distinctDistancesFrom A x : ℝ)`.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/912450)
-
-Open leaf: [`Erdos604.erdos_604.variants.average.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos604.erdos_604.variants.average.R2.lean#L266-L273), declaration `OMA.R_Erdos604_erdos_604_variants_average_R2.H3`. Its exact assumptions and conclusion are:
+[`Erdos604.erdos_604.variants.average.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/Erdos604.erdos_604.variants.average.R2.lean#L266-L273) [#944473]
 
 ```lean
 ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → (∀ B ⊆ A, Collinear ℝ (B : Set ℝ²) → (#B : ℝ) * Real.log n < n) → (∀ B ⊆ A, (∀ y ∈ A, ∀ z ∈ A, y ≠ z → #(B.filter fun x => dist x y = dist x z) ≤ 2) → (#B : ℝ) * Real.log n < n) → (∀ x ∈ A, ((n : ℝ) - 1) * Real.sqrt (Real.log n) < (#(A.offDiag.filter fun p => dist x p.1 = dist x p.2) : ℝ)) → ∃ x ∈ A, c * (n : ℝ) / Real.sqrt (Real.log n) ≤ (distinctDistancesFrom A x : ℝ)
 ```
 
-The batch reports no ready reuse proof for this leaf. No adapted `OMA.solution` was downloaded or checked, and no namespace or sibling-goal equivalence is asserted.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Sum the squared distance multiplicities at each possible center. Double count equal distances via perpendicular bisectors, then apply Cauchy–Schwarz at a center of low energy. [#944473]
 
-Prove an incidence bound for the perpendicular-bisector multiplicities of A under both excluded concentration hypotheses. Combine it with Cauchy–Schwarz on the distance fibres to obtain the displayed square-root-logarithmic lower bound; the incidence estimate is unverified. This is a proposed route; no new computation or Lean check was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+The residual assumptions exclude large collinear and low-bisector-incidence subsets. The energy bound must exploit both exclusions. [#944473]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The wiki dossier endpoint returned no dossier, and the shared local destination was absent before writing. Upstream `main` proof-tree snapshot: `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked: `proofs/Erdos604.erdos_604.variants.average.lean`, `proofs/Erdos604.erdos_604.variants.average.R2.H3.lean`. All were absent in that snapshot. The problem record and batch frontier supply the declaration evidence; full Lean sources were not compiled. The problem response is paginated; the linked exact leaf declaration is the fallback for omitted source context. Pending submissions and live desk availability were not checked. No claim or submission was made.
+Checked 2026-12-13 UTC at wiki index `4de0f196667d15271dfa32a2fed3e2dd1e876837`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#944475]
+
+Pending work by proof path
+
+- `proofs/Erdos604.erdos_604.variants.average.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R2.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R3.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R3.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R2.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R2.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos604.erdos_604.variants.average.R2.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
