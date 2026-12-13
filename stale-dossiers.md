@@ -924,12 +924,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A356751: Positive integers m such that x^2 - x + m contains more than m/2 prime numbers for x = 1, 2, ..., m.
 
-### [oeis-a359337](https://wiki.lefttosolve.com/api/task/oeis-a359337)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A359337: exponents of the maximal coefficient of a product of prime-exponent polynomials
-
 ### [oeis-a359736](https://wiki.lefttosolve.com/api/task/oeis-a359736)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -985,12 +979,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Open Quantum Problem 23: SIC-POVMs — hasSICPOVM 60
-
-### [opg-kriesells-conjecture](https://wiki.lefttosolve.com/api/task/opg-kriesells-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kriesell's Conjecture
 
 ### [opg-seagull-problem](https://wiki.lefttosolve.com/api/task/opg-seagull-problem)
 

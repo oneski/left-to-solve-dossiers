@@ -1,41 +1,50 @@
-# Kriesell's Conjecture
-
-**Left to Solve ID** `opg-kriesells-conjecture`
-
 ## Summary
 
-Pairwise terminal edge-connectivity of at least 2*k is conjectured to force k edge-disjoint trees spanning the terminal set. Trees may include vertices outside that set.
+**Kriesell's Conjecture** · Left to Solve ID `opg-kriesells-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-kriesells-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/opg-kriesells-conjecture.lean#L39-L43) [#1219164]
 
-[Wiki problem](https://wiki.lefttosolve.com/problem/opg-kriesells-conjecture) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/opg-kriesells-conjecture.lean#L39-L43). The source commentary describes the intended mathematics; the Lean goal below fixes the actual scope.
+Use edge connectivity between terminals to construct disjoint connecting structures. [#1219164]
 
 ## Reduction tree
 
-The complete current problem response contains one statement file and an open root `opg-kriesells-conjecture` [#1220787]. Its progress record is not closed. There is no indexed reduction edge or accepted proof in this response, so the route is the root itself; no subsidiary hypothesis has already discharged any part of it.
+Frontier route [`opg-kriesells-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-kriesells-conjecture.R1.lean#L82-L90) [#2108951] derives `opg-kriesells-conjecture` from H1, H2. [#1219164]
+Frontier route [`opg-kriesells-conjecture.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-kriesells-conjecture.R1.H1.R1.lean#L72-L84) [#2437440] derives `opg-kriesells-conjecture.R1.H1` from H1, H2. [#2108949]
 
 ## Open hypotheses
 
-- `opg-kriesells-conjecture` — [#1220787] [`OMA.S_opg_kriesells_conjecture.main`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/opg-kriesells-conjecture.lean#L39-L43), status **open**.
+The following route has 3 open leaves. [#1219164]
+
+[`opg-kriesells-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-kriesells-conjecture.R1.lean#L76-L80) [#2108950]
 
 ```lean
-∀ (V : Type) [Fintype V] (G : SimpleGraph V) (T : Set V) (k : ℕ), T.Nonempty → (∀ u ∈ T, ∀ v ∈ T, HasEdgeDisjointPaths G u v (2 * k)) → ∃ H : Fin k → G.Subgraph, (∀ i, (H i).coe.IsTree ∧ T ⊆ (H i).verts) ∧ ∀ i j, i ≠ j → Disjoint (H i).edgeSet (H j).edgeSet
+∀ (V : Type) [Fintype V] (G : SimpleGraph V) (T : Set V) (k : ℕ), 3 ≤ k → T.Nonempty → (∀ u ∈ T, ∀ v ∈ T, HasEdgeDisjointPaths G u v (2 * k)) → ∃ H : Fin k → G.Subgraph, (∀ i, (H i).coe.IsTree ∧ T ⊆ (H i).verts) ∧ ∀ i j, i ≠ j → Disjoint (H i).edgeSet (H j).edgeSet
 ```
 
-This is the complete root signature, including every conjunct, side condition and bound. Local names in this signature use the namespace of the pinned file; equally named sequences in other problems are not interchangeable.
+[`opg-kriesells-conjecture.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-kriesells-conjecture.R1.H1.R1.lean#L60-L64) [#2437438]
+
+```lean
+∀ (V : Type) [Fintype V] (G : SimpleGraph V), (Set.univ : Set V).Nonempty → (∀ u ∈ (Set.univ : Set V), ∀ v ∈ (Set.univ : Set V), HasEdgeDisjointPaths G u v 4) → ∃ c : Sym2 V → Fin 2, CoversCuts G Set.univ c
+```
+
+[`opg-kriesells-conjecture.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-kriesells-conjecture.R1.H1.R1.lean#L67-L70) [#2437439]
+
+```lean
+∀ (V : Type) [Fintype V] (G : SimpleGraph V) (T : Set V), T ≠ Set.univ → T.Nonempty → (∀ u ∈ T, ∀ v ∈ T, HasEdgeDisjointPaths G u v 4) → ∃ c : Sym2 V → Fin 2, CoversCuts G T c
+```
 
 ## Useful lemmas
 
-- [#1220786] [`OMA.S_opg_kriesells_conjecture.HasEdgeDisjointPaths`](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/opg-kriesells-conjecture.lean#L34-L36): There are `m` pairwise edge-disjoint paths from `u` to `v` in `G`. Type: `{V : Type} (G : SimpleGraph V) (u v : V) (m : ℕ) : Prop`. Status: definition, not an established theorem.
-
-Concrete next step (unverified): Develop a splitting-off lemma preserving terminal edge-connectivity, then reconstruct k pairwise edge-disjoint terminal-spanning trees; arbitrary pairwise path witnesses do not themselves provide the packing. This is a proposed proof route, not a checked reduction or a Lean proof. No reuse solution was selected or checked, and no computation or Lean compilation was performed for this dossier.
+Proposed approach, unverified in Lean — For the cut-coloring premises try splitting off pairs of edges at nonterminals while retaining the required connectivity. Lift a coloring back along the paired paths and test each separating cut. [#2437438] [#2437439] [#2108950]
 
 ## Attempts and obstacles
 
-The [failure lookup](https://wiki.lefttosolve.com/api/failures?target=opg-kriesells-conjecture) returned an empty `items` list. Thus this dossier has no recorded failed attempt to attribute; this does not establish that every strategy is new. The substantive obstacle in the proposed route is the uniform lemma or construction described above, beyond merely restating the target or testing initial examples.
+A family of paths for one terminal pair need not cover all terminal cuts. The same two color classes must work simultaneously. [#2437438] [#2437439] [#2108950]
 
-### Verification
+Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1219164]
 
-Checked on 2026-12-08 for `opg-kriesells-conjecture`. Wiki declaration-source index revision: `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94`. The complete problem, absent-dossier response, and failure response were read serially. The dossier endpoint reported no dossier for this problem. Root declaration [#1220787] is linked above at its pinned revision.
+Pending work by proof path
 
-The local `statements/opg-kriesells-conjecture.lean` Git-blob SHA-1 `9848b8819f13c525c649f61b8adc95b66123efdb` matches the statement tree pinned by upstream revision `b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6`. The complete upstream proofs tree at that revision contains no `proofs/opg-kriesells-conjecture.lean`; this is the exact root/leaf proof path checked because root and leaf coincide. The complete pinned reduction tree also has no reduction file for this root. [Pinned root source](https://github.com/lefttosolve2/open-math-agents/blob/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/statements/opg-kriesells-conjecture.lean). No claim, lease, submission, pending-receipt audit, or desk-availability check was made.
-
-Declaration citations rechecked against wiki index `00f0eea3091f06a08d1e755cf318cd79a1cdbd85` after the index rebuild. Each citation retains the same declaration name, file, kind, signature and status.
+- `proofs/opg-kriesells-conjecture.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/opg-kriesells-conjecture.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/opg-kriesells-conjecture.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/opg-kriesells-conjecture.R1.H1.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/opg-kriesells-conjecture.R1.H1.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
