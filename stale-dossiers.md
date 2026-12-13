@@ -42,12 +42,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The even case (Bryant–Horsley–Pettersson 2014).
 
-### [erdos-132](https://wiki.lefttosolve.com/api/task/erdos-132)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 132
-
 ### [ComplexityTheory.P_ne_NP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.P_ne_NP)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -314,12 +308,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 452181
 
-### [oeis-a177356](https://wiki.lefttosolve.com/api/task/oeis-a177356)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a177356
-
 ### [oeis-a217621](https://wiki.lefttosolve.com/api/task/oeis-a217621)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -373,48 +361,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Digraphs with excess one do not exist
-
-### [mo-267508](https://wiki.lefttosolve.com/api/task/mo-267508)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-267508
-
-### [mo-267527](https://wiki.lefttosolve.com/api/task/mo-267527)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fractional Sobolev spaces
-
-### [mo-267651](https://wiki.lefttosolve.com/api/task/mo-267651)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime pairs and finite prime counts in arithmetic progressions
-
-### [mo-267858](https://wiki.lefttosolve.com/api/task/mo-267858)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A symmetric Laplacian can obstruct simultaneous triangularization
-
-### [mo-268857](https://wiki.lefttosolve.com/api/task/mo-268857)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-268857
-
-### [mo-269499](https://wiki.lefttosolve.com/api/task/mo-269499)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Comparison of principal diagonals of two positive definite matrix
-
-### [mo-269929](https://wiki.lefttosolve.com/api/task/mo-269929)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Independence of elements of a finite field over a subfield
 
 ### [oeis-a275386](https://wiki.lefttosolve.com/api/task/oeis-a275386)
 
