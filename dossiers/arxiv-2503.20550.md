@@ -1,50 +1,34 @@
 ## Summary
 
-**arxiv-2503.20550**
+**arxiv-2503.20550** · Left to Solve ID `arxiv-2503.20550` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2503.20550) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/statements/arxiv-2503.20550.lean#L32-L44) [#1070705]
 
-**Left to Solve ID** `arxiv-2503.20550`
-
-The indexed record has no separate prose; the formal root is the Lean statement below.
-
-Root statement:
-
-```lean
-∀ (N n : ℕ → ℕ) (G : (k : ℕ) → SimpleGraph (Fin (N k))), Tendsto N atTop atTop → (∀ᶠ k in atTop, n k + 2 ≤ N k ∧ (G k).Connected ∧ ¬ Nonempty (G k ≃g SimpleGraph.cycleGraph (N k)) ∧ (moveGraph (G k) (n k)).Connected) → (∃ c C : ℝ, 0 < c ∧ 0 < C ∧ ∀ᶠ k in atTop, c * (N k : ℝ) ^ 3 ≤ ((moveGraph (G k) (n k)).diam : ℝ) ∧ ((moveGraph (G k) (n k)).diam : ℝ) ≤ C * (N k : ℝ) ^ 3) → ∃ K : ℕ, ∀ᶠ k in atTop, HasAmalgamation (G k) K
-```
-
-The indexed root declaration is open. [#1072116]
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/arxiv-2503.20550.lean#L32-L44) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2503.20550)
+For the specified growing graph family, cubic move-graph diameter forces eventual amalgamation with a uniform parameter. [#1070705]
 
 ## Reduction tree
 
-The frontier response lists no intermediate `via` nodes. The open leaves below are the recorded route.
+Additional reduction [`arxiv-2503.20550.R1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/arxiv-2503.20550.R1.lean#L113-L140) [#2281674] derives `arxiv-2503.20550` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/arxiv-2503.20550.R1.lean#L38-L44) [#2281671], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/arxiv-2503.20550.R1.lean#L48-L77) [#2281672]. [#1070705]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/arxiv-2503.20550.lean#L7636-L7642) [#2524015] establishes [`arxiv-2503.20550`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/statements/arxiv-2503.20550.lean#L32-L44) [#1070705].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/arxiv-2503.20550.R1.H1.lean#L458)  establishes [`arxiv-2503.20550.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/arxiv-2503.20550.R1.lean#L38-L44) [#2281671]. Its target is `∀ (N n : ℕ) (G : SimpleGraph (Fin N)), n + 2 ≤ N → (∀ u v : Fin N, u ≠ v → ¬ G.Adj u v → N ≤ (G.neighborSet u).ncard + (G.neighborSet v).ncard) → (SimpleGraph.fromRel fun (f g : Fin n ↪ Fin N) => ∃ p, G.Adj (f p) (g p) ∧ ∀ q ≠ p, f q = g q).diam ≤ 12 * n`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/arxiv-2503.20550.R1.H2.lean#L7701)  establishes [`arxiv-2503.20550.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/arxiv-2503.20550.R1.lean#L48-L77) [#2281672].
 
 ## Open hypotheses
 
-Open leaves on the cheapest frontier path (1). `ready` is the wiki reuse flag, not a checked proof.
+The frontier is settled. [#1070705]
 
-- `arxiv-2503.20550` · `OMA.S_arxiv_2503_20550.main` · [#1072116] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/arxiv-2503.20550.lean#L32-L44)
-  File `statements/arxiv-2503.20550.lean`.
-  Statement (truncated): `∀ (N n : ℕ → ℕ) (G : (k : ℕ) → SimpleGraph (Fin (N k))), Tendsto N atTop atTop → (∀ᶠ k in atTop, n k + 2 ≤ N k ∧ (G k).Connected ∧ ¬ Nonempty (G k ≃g SimpleGraph.cycleGraph (N k)) ∧ (moveGraph (G k) (n k)).Connected) → (∃ c C : ℝ, 0 < c ∧ 0 < C ∧ ∀ᶠ k in atTop, c * (N k : ℝ) ^ 3…`
+The root has an accepted proof. [#1070705]
 
 ## Useful lemmas
 
-The fetched declaration pages contain no proved lemma outside the statement file.
+The call to `PMP.family` extracts the positive lower cubic bound and retains the two connectivity conditions and the two-vacancy inequality. [#1070705]
 
 ## Attempts and obstacles
 
-Indexed failure reports for `arxiv-2503.20550` (1 fetched):
+K is chosen before the eventual quantifier. Finding separate amalgamation bounds for each graph would be weaker. [#1070705]
 
-- kind `known_barrier`. Strategy: Theta(N^3) move-graph diameter eventually => HasAmalgamation (G k) K eventually for some fixed K Breaks at: Characterization conjectural; paper proves upper bounds/tree o(N^3) but not converse characterization
+Checked 2026-12-13 UTC at wiki index `57889e416bae2215a96fde189ed823321b3e04f6`. The statement, reductions and proof paths agree with upstream main `8a09ceef84cc87ee50184d31f2040722aae0f690`. Source review only, without a local Lean run. [#1070705]
 
-`arxiv-2503.20550` has ready=false. No reuse proof was compared.
+Pending work by proof path
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
-
-### Original verification
-
-Verified 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-2503.20550.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-2503.20550.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
-
-### Prep check
-
-Wiki index for declaration citations `83251062880d8f1cc36de07b8b51e7ed4f53f169`. Checked exact root and open-leaf proof paths on upstream main `73932651abc8c600379b0ce41170b6631388b4e4`.
+- `proofs/arxiv-2503.20550.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/arxiv-2503.20550.R1.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/arxiv-2503.20550.R1.H2.lean` — no entry at 2026-12-13T12:27:25.493Z
