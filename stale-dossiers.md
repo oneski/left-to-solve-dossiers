@@ -366,12 +366,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A380386: least base-n pandigital k with k/(n-1) or 2k/(n-1) prime
 
-### [oeis-a396527](https://wiki.lefttosolve.com/api/task/oeis-a396527)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A396527: a(n) is the least number that is the sum of two distinct upper twin primes in exactly n ways, or -1 if there is no such number.
-
 ### [OeisA108866.conjecture](https://wiki.lefttosolve.com/api/task/OeisA108866.conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -478,12 +472,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-178744
 
-### [mo-199861](https://wiki.lefttosolve.com/api/task/mo-199861)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Langton's ant covers every n by 6 gridded torus
-
 ### [mo-206188](https://wiki.lefttosolve.com/api/task/mo-206188)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -584,12 +572,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 17 of 20 -->
 
-### [oeis-a045917](https://wiki.lefttosolve.com/api/task/oeis-a045917)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A045917: two conjectures on Goldbach decompositions
-
 ### [oeis-a065026](https://wiki.lefttosolve.com/api/task/oeis-a065026)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -629,12 +611,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: A241658: Smallest semiprime, sp, such that n - sp is a semiprime, or a(n)=0 if there is no such sp.
 
 <!-- Page 19 of 20 -->
-
-### [oeis-a283269](https://wiki.lefttosolve.com/api/task/oeis-a283269)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A283269: Number of ways to write n as x^2 + y^2 + z^2 with x,y,z integers such that x + 3*y + 5*z is a square.
 
 ### [oeis-a292569](https://wiki.lefttosolve.com/api/task/oeis-a292569)
 
