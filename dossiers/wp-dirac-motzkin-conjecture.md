@@ -1,33 +1,43 @@
-# Dirac–Motzkin ordinary-line bounds
+## Summary
 
-**Left to Solve ID** `wp-dirac-motzkin-conjecture`
+**wp-dirac-motzkin-conjecture** · Left to Solve ID `wp-dirac-motzkin-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-dirac-motzkin-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/wp-dirac-motzkin-conjecture.lean#L34-L36) [#1220127]
 
-Give lower bounds for ordinary lines determined by a finite noncollinear planar point set, including the half-cardinality bound in the stated large range. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/wp-dirac-motzkin-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-dirac-motzkin-conjecture)
+Give lower bounds for ordinary lines in the stated finite point sets. [#1220127]
 
-## Reduction and accepted work
+## Reduction tree
 
-The conditional route is [wp-dirac-motzkin-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-dirac-motzkin-conjecture.R1.lean). Each reduction derives its parent from its hypotheses; it does not establish the open inputs.
+Frontier route [`wp-dirac-motzkin-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-dirac-motzkin-conjecture.R1.lean#L51-L58) [#1059528] derives `wp-dirac-motzkin-conjecture` from H1, H2, H3. [#1220127]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/wp-dirac-motzkin-conjecture.R1.H2.lean#L382) establishes [`wp-dirac-motzkin-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-dirac-motzkin-conjecture.R1.lean#L36-L39) [#1059525]. Its target is `∀ S : Finset (EuclideanSpace ℝ (Fin 2)), ¬ Collinear ℝ (S : Set (EuclideanSpace ℝ (Fin 2))) → S.card = 7 → 3 ≤ ordinaryLines S`.
 
-- [wp-dirac-motzkin-conjecture.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/wp-dirac-motzkin-conjecture.R1.H2.lean) — Seven non-collinear points have at least three ordinary lines.
+## Open hypotheses
 
-## Remaining Lean goal
+The following route has 2 open leaves. [#1220127]
 
-- `wp-dirac-motzkin-conjecture.R1.H1` · [declaration 1022181](https://wiki.lefttosolve.com/api/decl/1022181). The bound `6 n / 13` on the number of ordinary lines, for `n ≠ 7`.
+[`wp-dirac-motzkin-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-dirac-motzkin-conjecture.R1.lean#L30-L33) [#1059524]
 
 ```lean
 ∀ S : Finset (EuclideanSpace ℝ (Fin 2)), ¬ Collinear ℝ (S : Set (EuclideanSpace ℝ (Fin 2))) → S.card ≠ 7 → 6 * S.card ≤ 13 * ordinaryLines S
 ```
 
-- `wp-dirac-motzkin-conjecture.R1.H3` · [declaration 1022183](https://wiki.lefttosolve.com/api/decl/1022183). The conjectured bound for at least 26 points.
+[`wp-dirac-motzkin-conjecture.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-dirac-motzkin-conjecture.R1.lean#L42-L45) [#1059526]
 
 ```lean
 ∀ S : Finset (EuclideanSpace ℝ (Fin 2)), ¬ Collinear ℝ (S : Set (EuclideanSpace ℝ (Fin 2))) → 26 ≤ S.card → S.card / 2 ≤ ordinaryLines S
 ```
 
-## Proof lead
+## Useful lemmas
 
-Formalize ordinary-line incidence counting with the exact ordinaryLines convention. H1 needs 6*|S|<=13*ordinaryLines except |S|=7; H3 needs the sharper half-cardinality bound for |S|>=26. Seek a quantitative structure theorem or a certified treatment of finite configurations with a matching large-set theorem; do not replace natural division by an unjustified real bound. This is an unverified research lead; no new Lean proof or computation was checked for this dossier.
+Proposed approach, unverified in Lean — Dualize to counts of double intersections and apply incidence inequalities for H1. For H3 seek a structural classification of configurations with few double intersections and count the extremal families. [#1059524] [#1059526]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier. Upstream `main` revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/wp-dirac-motzkin-conjecture.lean`, `proofs/wp-dirac-motzkin-conjecture.R1.H1.lean`, `proofs/wp-dirac-motzkin-conjecture.R1.H3.lean`. Accepted-file presence was checked in that revision’s proof tree; the linked statements and reductions are pinned to the wiki index. This dossier uses indexed declaration records rather than a local compilation of full sources. Pending submissions and desk availability were not checked. No reuse proof is proposed, and `oma.sh check` was not run. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-dirac-motzkin-conjecture)
+The first constant is below one half. It cannot alone prove the sharper bound starting at 26 points. [#1059524] [#1059526]
+
+Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1220127]
+
+Pending work by proof path
+
+- `proofs/wp-dirac-motzkin-conjecture.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/wp-dirac-motzkin-conjecture.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/wp-dirac-motzkin-conjecture.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/wp-dirac-motzkin-conjecture.R1.H3.lean` — no entry at 2026-12-13T00:40:49.818Z

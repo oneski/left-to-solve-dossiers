@@ -800,12 +800,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 17 of 20 -->
 
-### [mse-1088563](https://wiki.lefttosolve.com/api/task/mse-1088563)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: p^(log_q n) is not an integer
-
 ### [oeis-a045917](https://wiki.lefttosolve.com/api/task/oeis-a045917)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A

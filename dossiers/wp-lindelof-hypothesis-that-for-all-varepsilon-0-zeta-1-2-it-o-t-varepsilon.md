@@ -1,29 +1,36 @@
-# Lindelöf hypothesis on the critical line
-
-**Left to Solve ID** `wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon`
-
 ## Summary
 
-For each real ε > 0, the norm of ζ(1/2 + it) divided by t^ε tends to zero as t tends to positive infinity. [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/statements/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.lean) · [Wiki problem](https://wiki.lefttosolve.com/problem/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon)
+**Lindelöf hypothesis** · Left to Solve ID `wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.lean#L29-L33) [#1220752]
+
+The remaining premise of this route to Lindelöf is the Riemann hypothesis. [#1220752]
 
 ## Reduction tree
 
-R1 derives the critical-line limit from the Riemann hypothesis and two unconditional analytic estimates. [Pinned R1](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/reductions/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.lean) [#1135314].
-
-- The [accepted H2 proof](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/proofs/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.H2.lean) [#1135313] proves polynomial vertical growth in the right half-plane and a uniform functional-equation comparison on the strip.
+Frontier route [`wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.lean#L625-L895) [#1060334] derives `wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon` from H1, H2. [#1220752]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.H2.lean#L527) establishes [`wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.lean#L619-L623) [#1060333]. Its target is `(∃ A C : ℝ, 0 < C ∧ ∀ s : ℂ, 1 / 2 ≤ s.re → 2 ≤ |s.im| → ‖riemannZeta s‖ ≤ C * |s.im| ^ A) ∧ (∃ C : ℝ, 0 < C ∧ ∀ s : ℂ, 1 / 2 ≤ s.re → s.re ≤ 1 → 2 ≤ |s.im| → ‖riemannZeta (1 - s)‖ ≤ C * |s.im| ^ (s.re - 1 / 2) * ‖riemannZeta s‖)`.
 
 ## Open hypotheses
 
-`wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.H1` [#1135312] is exactly `RiemannHypothesis`. [Full pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/55cdf5e46e607ff7f35c31900bf03ecd94a84717/reductions/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.lean#L615-L615).
+The following route has 1 open leaf. [#1220752]
+
+[`wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.lean#L615-L615) [#1060332]
+
+```lean
+RiemannHypothesis
+```
 
 ## Useful lemmas
 
-An approach through this reduction needs the full Mathlib proposition `RiemannHypothesis`. H2 already supplies the analytic estimates, so further improvements to their constants would leave H1 open. Check exact statement identity when considering a result on any other Riemann hypothesis variant. A route to unconditional Lindelöf that avoids proving the Riemann hypothesis would need a different reduction.
+Proposed approach, unverified in Lean — Use the accepted implication only after establishing the zero statement. For H1 first reduce by symmetry to excluding nontrivial zeros strictly to the right of the critical line. [#1060332]
 
 ## Attempts and obstacles
 
-The exact root and open-leaf failure queries returned no reports.
+Critical-line growth estimates alone do not rule out zeros elsewhere in the strip. This route asks for a stronger input than the final bound. [#1060332]
 
-### Verification
+Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1220752]
 
-Checked 2026-12-10 UTC against wiki index `55cdf5e46e607ff7f35c31900bf03ecd94a84717` and upstream main `cdc697ffb50c3a88eae457d95adce09ebf60ea0e`. The indexed root, reduction and accepted proof blobs match upstream. Neither `proofs/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.lean` nor `proofs/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.H1.lean` is present in the upstream tree. The exact pending-path lookup returned no competing statement, proof or reduction.
+Pending work by proof path
+
+- `proofs/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
