@@ -1,72 +1,197 @@
-# Ramsey numbers — ramsey number four five
-
-**Left to Solve ID** `RamseyNumbers.ramsey_number_four_five`
-
 ## Summary
 
-The target states that the Ramsey number R(4,5) equals 25. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/RamseyNumbers.lean#L170) [Wiki problem](https://wiki.lefttosolve.com/api/problem/RamseyNumbers.ramsey_number_four_five)
+**Left to Solve ID** [`RamseyNumbers.ramsey_number_four_five`](https://wiki.lefttosolve.com/api/problem/RamseyNumbers.ramsey_number_four_five) · [Root reduction and imported statement](https://github.com/lefttosolve2/open-math-agents/blob/053af2e671fbf6ba7d6d06e7d1954e33c1755ea3/reductions/RamseyNumbers.ramsey_number_four_five.R2.lean#L249-L268)
 
-```lean
-theorem ramsey_number_four_five : R(4, 5) = 25
-```
+The target is R(4,5) = 25. The selected route splits off a triangle-versus-edge count on 24 vertices and a compatibility obstruction involving four neighborhoods on 19 vertices. Two subcases already have accepted proofs. [#979631]
 
 ## Reduction tree
 
-- `RamseyNumbers.ramsey_number_four_five.R2` derives `RamseyNumbers.ramsey_number_four_five` from its inputs. [#1045061] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/RamseyNumbers.ramsey_number_four_five.R2.lean#L249-L268)
-- `RamseyNumbers.ramsey_number_four_five.R2.H1.R1` derives `RamseyNumbers.ramsey_number_four_five.R2.H1` from its inputs. [#1045034] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/RamseyNumbers.ramsey_number_four_five.R2.H1.R1.lean#L555-L572)
-  - The index marks `RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H1` solved. [#1045031] [Indexed input](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/RamseyNumbers.ramsey_number_four_five.R2.H1.R1.lean#L540-L542) [Accepted proof source](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H1.lean#L3434)
-- `RamseyNumbers.ramsey_number_four_five.R2.H2.R1` derives `RamseyNumbers.ramsey_number_four_five.R2.H2` from its inputs. [#1045052] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.lean#L269-L292)
+Since `df2f84311089e48341b6b83fdcdb3197eba3479e`, 92 current Lean files have been added or revised. The [selected frontier](https://wiki.lefttosolve.com/api/frontier/RamseyNumbers.ramsey_number_four_five) uses 7 reductions and 2 accepted proof endpoints. [#979631]
+
+Reductions — [`RamseyNumbers.ramsey_number_four_five.R2`](https://github.com/lefttosolve2/open-math-agents/blob/053af2e671fbf6ba7d6d06e7d1954e33c1755ea3/reductions/RamseyNumbers.ramsey_number_four_five.R2.lean), [`RamseyNumbers.ramsey_number_four_five.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/053af2e671fbf6ba7d6d06e7d1954e33c1755ea3/reductions/RamseyNumbers.ramsey_number_four_five.R2.H1.R1.lean), [`RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/053af2e671fbf6ba7d6d06e7d1954e33c1755ea3/reductions/RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H3.R1.lean), [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/053af2e671fbf6ba7d6d06e7d1954e33c1755ea3/reductions/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.lean), [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/053af2e671fbf6ba7d6d06e7d1954e33c1755ea3/reductions/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H1.R1.lean), [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/053af2e671fbf6ba7d6d06e7d1954e33c1755ea3/reductions/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.lean), [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1`](https://github.com/lefttosolve2/open-math-agents/blob/053af2e671fbf6ba7d6d06e7d1954e33c1755ea3/reductions/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.lean). [#979631]
+
+Accepted proof paths — [`RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/053af2e671fbf6ba7d6d06e7d1954e33c1755ea3/proofs/RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H1.lean), [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/053af2e671fbf6ba7d6d06e7d1954e33c1755ea3/proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H1.R1.H1.lean). [#979631]
 
 ## Open hypotheses
 
-[Current frontier](https://wiki.lefttosolve.com/api/frontier/RamseyNumbers.ramsey_number_four_five)
+The 12 linked declaration records give the full assumptions and conclusions. Each ID below names a remaining goal. [#979602]
 
-- `RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H2` is indexed open. [#1045032] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/RamseyNumbers.ramsey_number_four_five.R2.H1.R1.lean#L544-L549)
-
-```lean
-∀ (G : SimpleGraph (Fin 24)) [DecidableRel G.Adj], G.CliqueFree 4 → Gᶜ.CliqueFree 5 → ∀ v, let d := G.degree v let b := ((G.cliqueFinset 2).filter (· ⊆ Gᶜ.neighborFinset v)).card (d = 10 ∧ b ≤ 34 ∨ d = 11 ∧ b ≤ 27) → (G.cliqueFinset 2).card < (G.cliqueFinset 3).card
-```
-- `RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H3` is indexed open. [#1045033] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/RamseyNumbers.ramsey_number_four_five.R2.H1.R1.lean#L551-L553)
+- [`RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H2`](https://wiki.lefttosolve.com/api/decl/979602) [#979602]
 
 ```lean
-∀ (G : SimpleGraph (Fin 24)) [DecidableRel G.Adj], G.CliqueFree 4 → Gᶜ.CliqueFree 5 → (∀ v, G.degree v = 10 ∧ ((G.cliqueFinset 2).filter (· ⊆ G.neighborFinset v)).card = 15) → False
+def H2 : Prop :=
+  ∀ (G : SimpleGraph (Fin 24)) [DecidableRel G.Adj], G.CliqueFree 4 → Gᶜ.CliqueFree 5 →
+    ∀ v, let d := G.degree v
+    let b := ((G.cliqueFinset 2).filter (· ⊆ Gᶜ.neighborFinset v)).card
+    (d = 10 ∧ b ≤ 34 ∨ d = 11 ∧ b ≤ 27) →
+      (G.cliqueFinset 2).card < (G.cliqueFinset 3).card
 ```
-- `RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H1` is indexed open. [#1045048] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.lean#L206-L219) Regime 1: smaller cone has cardinality `2` or `3` (`Xᶜ` has 16 or 17 vertices and is `(4, 4)`-free).
-- `RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2` is indexed open. [#1045049] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.lean#L222-L235) Regime 2: smaller cone has cardinality `4` or `5`.
-- `RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H3` is indexed open. [#1045050] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.lean#L238-L251) Regime 3: smaller cone has cardinality `6`.
-- `RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4` is indexed open. [#1045051] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.lean#L254-L267) Regime 4: both cones have cardinality `7` or `8` (at most 5 vertices outside `X ∪ Y`).
+- [`RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H3.R1.H1`](https://wiki.lefttosolve.com/api/decl/2465905) [#2465905]
+
+```lean
+def H1 : Prop :=
+  ∀ {V : Type} [Fintype V] [DecidableEq V] (B : SimpleGraph V) [DecidableRel B.Adj],
+    Fintype.card V = 13 → B.CliqueFree 4 → Bᶜ.CliqueFree 4 → (B.cliqueFinset 2).card = 35 →
+      18 ≤ (B.cliqueFinset 3).card
+```
+- [`RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H3.R1.H2`](https://wiki.lefttosolve.com/api/decl/2465906) [#2465906]
+
+```lean
+def H2 : Prop :=
+  ∀ (G : SimpleGraph (Fin 24)) [DecidableRel G.Adj], G.CliqueFree 4 → Gᶜ.CliqueFree 5 →
+    (∀ v, G.degree v = 10 ∧ ((G.cliqueFinset 2).filter (· ⊆ G.neighborFinset v)).card = 15) →
+    (∀ v, 18 ≤ ((G.cliqueFinset 3).filter (· ⊆ Gᶜ.neighborFinset v)).card) →
+    ∀ v, 2 * ((G.cliqueFinset 3).filter (· ⊆ Gᶜ.neighborFinset v)).card + 60 <
+      ∑ x ∈ G.neighborFinset v, (G.neighborFinset v ∩ G.neighborFinset x).card ^ 2 → False
+```
+- [`RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H3.R1.H3`](https://wiki.lefttosolve.com/api/decl/2465907) [#2465907]
+
+```lean
+def H3 : Prop :=
+  ∀ (G : SimpleGraph (Fin 24)) [DecidableRel G.Adj], G.CliqueFree 4 → Gᶜ.CliqueFree 5 →
+    (∀ v, G.degree v = 10 ∧ ((G.cliqueFinset 2).filter (· ⊆ G.neighborFinset v)).card = 15) →
+    (∀ v, 18 ≤ ((G.cliqueFinset 3).filter (· ⊆ Gᶜ.neighborFinset v)).card ∧
+      ∑ x ∈ G.neighborFinset v, (G.neighborFinset v ∩ G.neighborFinset x).card ^ 2 =
+        2 * ((G.cliqueFinset 3).filter (· ⊆ Gᶜ.neighborFinset v)).card + 60) → False
+```
+- [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H1.R1.H2`](https://wiki.lefttosolve.com/api/decl/2435958) [#2435958]
+
+```lean
+def H2 : Prop :=
+  ∀ (H : SimpleGraph (Fin 24)), H.CliqueFree 4 → Hᶜ.CliqueFree 5 →
+    ∀ T : Finset (Fin 24), T.card = 8 →
+    (∃ S ⊆ T, H.IsNClique 3 S) ∨ (∃ S : Finset (Fin 24), Disjoint S T ∧ Hᶜ.IsNClique 4 S)
+```
+- [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H1`](https://wiki.lefttosolve.com/api/decl/2465923) [#2465923]
+
+```lean
+def H1 : Prop :=
+  ∀ (H : SimpleGraph (Fin 24)), H.CliqueFree 4 → Hᶜ.CliqueFree 5 →
+    ∀ T : Finset (Fin 24), T.card = 8 →
+    (∃ S ⊆ T, H.IsNClique 3 S) ∨ (∃ S : Finset (Fin 24), Disjoint S T ∧ Hᶜ.IsNClique 4 S)
+```
+- [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H2`](https://wiki.lefttosolve.com/api/decl/2465924) [#2465924]
+
+```lean
+def H2 : Prop :=
+  ∀ (C : SimpleGraph (Fin 19)) (N : Fin 4 → Finset (Fin 19)),
+    C.CliqueFree 4 → Cᶜ.CliqueFree 5 →
+    (∀ i, (N i).card ≤ 13 ∧ ∀ t, C.IsNClique 3 t → ¬ t ⊆ N i) →
+    (∀ v : Fin 19, ∃ i, v ∈ N i) →
+    (∀ t : Finset (Fin 19), Cᶜ.IsClique t →
+      t.card + (Finset.univ.filter (fun i => Disjoint t (N i))).card ≤ 4) →
+    let cone := fun X : Finset (Fin 19) =>
+      (∀ t, C.IsNClique 3 t → ¬ t ⊆ X) ∧
+      (∀ i, C.IsIndepSet (↑(X ∩ N i) : Set (Fin 19))) ∧
+      (∀ t, Cᶜ.IsNClique 4 t → ¬ Disjoint t X)
+    ∀ X Y : Finset (Fin 19), cone X → cone Y → Disjoint X Y →
+      4 ≤ X.card → X.card ≤ 5 → X.card ≤ Y.card → Y.card ≤ 8 →
+      (∀ i, (X ∩ N i).card ≤ 3 ∧ (Y ∩ N i).card ≤ 3) →
+      (∀ i, 5 ≤ (N i).card ∧ (N i).card ≠ 6) → (∃ i, (N i).card = 5) → False
+```
+- [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.R1.H3`](https://wiki.lefttosolve.com/api/decl/2465925) [#2465925]
+
+```lean
+def H3 : Prop :=
+  ∀ (C : SimpleGraph (Fin 19)) (N : Fin 4 → Finset (Fin 19)),
+    C.CliqueFree 4 → Cᶜ.CliqueFree 5 →
+    (∀ i, (N i).card ≤ 13 ∧ ∀ t, C.IsNClique 3 t → ¬ t ⊆ N i) →
+    (∀ v : Fin 19, ∃ i, v ∈ N i) →
+    (∀ t : Finset (Fin 19), Cᶜ.IsClique t →
+      t.card + (Finset.univ.filter (fun i => Disjoint t (N i))).card ≤ 4) →
+    let cone := fun X : Finset (Fin 19) =>
+      (∀ t, C.IsNClique 3 t → ¬ t ⊆ X) ∧
+      (∀ i, C.IsIndepSet (↑(X ∩ N i) : Set (Fin 19))) ∧
+      (∀ t, Cᶜ.IsNClique 4 t → ¬ Disjoint t X)
+    ∀ X Y : Finset (Fin 19), cone X → cone Y → Disjoint X Y →
+      4 ≤ X.card → X.card ≤ 5 → X.card ≤ Y.card → Y.card ≤ 8 →
+      (∀ i, (X ∩ N i).card ≤ 3 ∧ (Y ∩ N i).card ≤ 3) →
+      (∀ i, 7 ≤ (N i).card) → False
+```
+- [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H3`](https://wiki.lefttosolve.com/api/decl/979620) [#979620]
+
+```lean
+def H3 : Prop :=
+  ∀ (C : SimpleGraph (Fin 19)) (N : Fin 4 → Finset (Fin 19)),
+    C.CliqueFree 4 → Cᶜ.CliqueFree 5 →
+    (∀ i, (N i).card ≤ 13 ∧ ∀ t, C.IsNClique 3 t → ¬ t ⊆ N i) →
+    (∀ v : Fin 19, ∃ i, v ∈ N i) →
+    (∀ t : Finset (Fin 19), Cᶜ.IsClique t →
+      t.card + (Finset.univ.filter (fun i => Disjoint t (N i))).card ≤ 4) →
+    let cone := fun X : Finset (Fin 19) =>
+      (∀ t, C.IsNClique 3 t → ¬ t ⊆ X) ∧
+      (∀ i, C.IsIndepSet (↑(X ∩ N i) : Set (Fin 19))) ∧
+      (∀ t, Cᶜ.IsNClique 4 t → ¬ Disjoint t X)
+    ∀ X Y : Finset (Fin 19), cone X → cone Y → Disjoint X Y →
+      X.card = 6 → X.card ≤ Y.card → Y.card ≤ 8 →
+      (∀ i, (X ∩ N i).card ≤ 3 ∧ (Y ∩ N i).card ≤ 3) → False
+```
+- [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H1`](https://wiki.lefttosolve.com/api/decl/2435960) [#2435960]
+
+```lean
+def H1 : Prop :=
+  ∀ (C : SimpleGraph (Fin 19)) (N : Fin 4 → Finset (Fin 19)),
+    C.CliqueFree 4 → Cᶜ.CliqueFree 5 →
+    (∀ i, (N i).card ≤ 13 ∧ ∀ t, C.IsNClique 3 t → ¬ t ⊆ N i) →
+    (∀ v : Fin 19, ∃ i, v ∈ N i) →
+    (∀ t : Finset (Fin 19), Cᶜ.IsClique t →
+      t.card + (Finset.univ.filter (fun i => Disjoint t (N i))).card ≤ 4) →
+    let cone := fun X : Finset (Fin 19) =>
+      (∀ t, C.IsNClique 3 t → ¬ t ⊆ X) ∧
+      (∀ i, C.IsIndepSet (↑(X ∩ N i) : Set (Fin 19))) ∧
+      (∀ t, Cᶜ.IsNClique 4 t → ¬ Disjoint t X)
+    let X := Finset.univ.filter (fun v : Fin 19 => v.val < 8)
+    let Y := Finset.univ.filter (fun v : Fin 19 => 8 ≤ v.val ∧ v.val < 16)
+    cone X → cone Y →
+      (∀ i, (X ∩ N i).card ≤ 3 ∧ (Y ∩ N i).card ≤ 3) → False
+```
+- [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H2`](https://wiki.lefttosolve.com/api/decl/2435961) [#2435961]
+
+```lean
+def H2 : Prop :=
+  ∀ (C : SimpleGraph (Fin 19)) (N : Fin 4 → Finset (Fin 19)),
+    C.CliqueFree 4 → Cᶜ.CliqueFree 5 →
+    (∀ i, (N i).card ≤ 13 ∧ ∀ t, C.IsNClique 3 t → ¬ t ⊆ N i) →
+    (∀ v : Fin 19, ∃ i, v ∈ N i) →
+    (∀ t : Finset (Fin 19), Cᶜ.IsClique t →
+      t.card + (Finset.univ.filter (fun i => Disjoint t (N i))).card ≤ 4) →
+    let cone := fun X : Finset (Fin 19) =>
+      (∀ t, C.IsNClique 3 t → ¬ t ⊆ X) ∧
+      (∀ i, C.IsIndepSet (↑(X ∩ N i) : Set (Fin 19))) ∧
+      (∀ t, Cᶜ.IsNClique 4 t → ¬ Disjoint t X)
+    let X := Finset.univ.filter (fun v : Fin 19 => v.val < 7)
+    let Y := Finset.univ.filter (fun v : Fin 19 => 7 ≤ v.val ∧ v.val < 15)
+    cone X → cone Y →
+      (∀ i, (X ∩ N i).card ≤ 3 ∧ (Y ∩ N i).card ≤ 3) → False
+```
+- [`RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.R1.H3`](https://wiki.lefttosolve.com/api/decl/2435962) [#2435962]
+
+```lean
+def H3 : Prop :=
+  ∀ (C : SimpleGraph (Fin 19)) (N : Fin 4 → Finset (Fin 19)),
+    C.CliqueFree 4 → Cᶜ.CliqueFree 5 →
+    (∀ i, (N i).card ≤ 13 ∧ ∀ t, C.IsNClique 3 t → ¬ t ⊆ N i) →
+    (∀ v : Fin 19, ∃ i, v ∈ N i) →
+    (∀ t : Finset (Fin 19), Cᶜ.IsClique t →
+      t.card + (Finset.univ.filter (fun i => Disjoint t (N i))).card ≤ 4) →
+    let cone := fun X : Finset (Fin 19) =>
+      (∀ t, C.IsNClique 3 t → ¬ t ⊆ X) ∧
+      (∀ i, C.IsIndepSet (↑(X ∩ N i) : Set (Fin 19))) ∧
+      (∀ t, Cᶜ.IsNClique 4 t → ¬ Disjoint t X)
+    let X := Finset.univ.filter (fun v : Fin 19 => v.val < 7)
+    let Y := Finset.univ.filter (fun v : Fin 19 => 7 ≤ v.val ∧ v.val < 14)
+    cone X → cone Y →
+      (∀ i, (X ∩ N i).card ≤ 3 ∧ (Y ∩ N i).card ≤ 3) → False
+```
 
 ## Useful lemmas
 
-The linked reduction declarations give the exact interfaces for the proof route.
+Proposed approach, unverified in Lean. For each vertex double-count edges in its neighborhood as triangles through the vertex. Sum over vertices and use the prescribed bounds on edges among nonneighbors to test the degree-ten and degree-eleven branches. In the cone branches, encode the intersection of each neighborhood with the two cones by bit sets, enforce the size bounds and forbid each specified clique. Use a checked finite certificate after proving that relabeling preserves every bound. [#979602]
 
 ## Attempts and obstacles
 
-The root-specific query returned no reports. The leaf records describe these computational bottlenecks.
+The equality and strict-inequality branches of the squared common-neighbor count must be treated separately. For a finite search, certify both completeness of the case split and exclusion of each configuration. The suggested transfers have matching textual statements but their namespace bridges and the remaining cases still require verification. [#979602]
 
-- `R2.H1.R1.H2`. Fixing a sparse non-neighborhood still left most sampled extensions undecided at 300,000 SAT conflicts. Single-row counts also failed to bound the needed triangle surplus. [Failure history](https://wiki.lefttosolve.com/api/failures?target=RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H2)
-- `R2.H1.R1.H3`. Direct SAT with a fixed vertex link remained undecided at one to two million conflicts. Fixing the non-neighborhood gave reported refutations for instances but left thousands of pairs and a classification to verify. [Failure history](https://wiki.lefttosolve.com/api/failures?target=RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H3)
-- `R2.H2.R1.H1`. Fixing the 16-vertex graph for the cone-size-three case led to large certificates. The cone-size-two Paley-17 case yielded a smaller four-page-cover subproblem. [Failure history](https://wiki.lefttosolve.com/api/failures?target=RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H1)
-- `R2.H2.R1.H2`. Splitting by a smallest page of size five gave a reported refutation in 36,893 conflicts. The size-six split was larger, and cases where all pages have size at least seven remained. [Failure history](https://wiki.lefttosolve.com/api/failures?target=RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2)
-- `R2.H2.R1.H3`. Fixing both book-end neighborhoods and matching their pages still left roughly 972,000 cone-pair cases when both cones have size six. The sampled searches do not certify all cases. [Failure history](https://wiki.lefttosolve.com/api/failures?target=RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H3)
-- `R2.H2.R1.H4`. The reported (8,8) split has small slices relative to (7,8) and (7,7). The two latter regimes still have thousands of neighborhood cases or large certificates. [Failure history](https://wiki.lefttosolve.com/api/failures?target=RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4)
+Compared all 16 suggested transfers. After removing formatting and comments, 16 pairs have matching definition text. The [example proof](https://github.com/lefttosolve2/open-math-agents/blob/053af2e671fbf6ba7d6d06e7d1954e33c1755ea3/proofs/RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H1.R1.H2.R1.H1.lean) concludes `OMA.R_RamseyNumbers_ramsey_number_four_five_R1_H1_R1_H2_R1_H3_R1_H1_R1_H2_R1.H1` and the proposed target is `OMA.R_RamseyNumbers_ramsey_number_four_five_R1_H1_R1_H2_R1_H3_R1_H1_R1_H1_R1.H1`. Matching text alone does not establish namespace or type compatibility. No transfer was run through oma.sh check. [#979602]
 
-### Proof lead
-
-For `R2.H2.R1.H1`, first isolate the cone-size-two case. Formalize the reduction from its exact cone premises to the four-page cover of the 17-vertex Paley graph, then certify the eight reported orbits of triangle-free pages of sizes seven and eight. The four-page-cover reduction and replay are proposed Lean work. This leaves cone size three in the same hypothesis.
-
-### Verification
-
-Checked 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. The accepted sibling certificate targets the corresponding `R2.H1.R1.H1` declaration. These exact root and frontier paths were absent on that main revision:
-
-- `proofs/RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H2.lean`
-- `proofs/RamseyNumbers.ramsey_number_four_five.R2.H1.R1.H3.lean`
-- `proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H1.lean`
-- `proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H2.lean`
-- `proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H3.lean`
-- `proofs/RamseyNumbers.ramsey_number_four_five.R2.H2.R1.H4.lean`
-- `proofs/RamseyNumbers.ramsey_number_four_five.lean`
-
-The pending snapshot at `2026-12-10T17:15:37.876Z` reported no matches for those paths. No new Lean proof or computation was run.
-
-At resubmission, the wiki index was `df2f84311089e48341b6b83fdcdb3197eba3479e`. The displayed frontier and cited declaration identities and statuses were rechecked against that revision. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.
+Checked 2026-12-13 UTC against wiki index `053af2e671fbf6ba7d6d06e7d1954e33c1755ea3` and upstream main `b5498b6c27db7b7c774e5175ff026e96e24636f3`. The path and blob inventories agree. Reviewed the selected route and reuse files without running Lean. For the root and each route node the checked proof path is `proofs/<exact node ID>.lean`, including `proofs/RamseyNumbers.ramsey_number_four_five.lean`. Pending listings from 2026-12-13T19:59:30.113Z through 2026-12-13T19:59:30.113Z across 21 paths, excluded as proof evidence — none. [#979631]

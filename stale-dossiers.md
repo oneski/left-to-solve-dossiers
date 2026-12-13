@@ -6,18 +6,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 1 of 2 -->
 
-### [Erdos1052.erdos_1052](https://wiki.lefttosolve.com/api/task/Erdos1052.erdos_1052)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1052
-
-### [Erdos142.erdos_142.variants.lower](https://wiki.lefttosolve.com/api/task/Erdos142.erdos_142.variants.lower)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 142 — lower
-
 ### [Erdos101.erdos_101](https://wiki.lefttosolve.com/api/task/Erdos101.erdos_101)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -36,53 +24,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 396
 
-### [Erdos107.erdos_107](https://wiki.lefttosolve.com/api/task/Erdos107.erdos_107)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 107
-
-### [Erdos114.erdos_114](https://wiki.lefttosolve.com/api/task/Erdos114.erdos_114)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 114
-
 ### [Green14.W_3_15](https://wiki.lefttosolve.com/api/task/Green14.W_3_15)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ben Green's Open Problem 14 — W 3 15
 
-### [Erdos723.erdos_723.variants.leq_11](https://wiki.lefttosolve.com/api/task/Erdos723.erdos_723.variants.leq_11)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 723: The prime power conjecture. — leq 11
-
-### [RamseyNumbers.ramsey_number_four_five](https://wiki.lefttosolve.com/api/task/RamseyNumbers.ramsey_number_four_five)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ramsey numbers — ramsey number four five
-
 ### [Erdos19.erdos_19](https://wiki.lefttosolve.com/api/task/Erdos19.erdos_19)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 19
-
-### [BealConjecture.beal_conjecture](https://wiki.lefttosolve.com/api/task/BealConjecture.beal_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Beal conjecture
-
-### [Erdos64.erdos_64](https://wiki.lefttosolve.com/api/task/Erdos64.erdos_64)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 64
 
 ### [AlspachConjecture.alspach_conjecture.variants.even](https://wiki.lefttosolve.com/api/task/AlspachConjecture.alspach_conjecture.variants.even)
 
@@ -108,18 +60,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Unique Crystal Components
 
-### [Erdos1082.erdos_1082.parts.i](https://wiki.lefttosolve.com/api/task/Erdos1082.erdos_1082.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1082 — i
-
-### [oeis-a349500](https://wiki.lefttosolve.com/api/task/oeis-a349500)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A349500: Ore's conjecture, that `1` is the only odd harmonic number
-
 ### [arxiv-1811.10503](https://wiki.lefttosolve.com/api/task/arxiv-1811.10503)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -131,12 +71,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Dales–Żelazko conjecture
-
-### [Erdos67.erdos_67](https://wiki.lefttosolve.com/api/task/Erdos67.erdos_67)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Erdős discrepancy problem
 
 ### [NLSCritical.NLS_apriori](https://wiki.lefttosolve.com/api/task/NLSCritical.NLS_apriori)
 
@@ -168,41 +102,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A230121: Number of ways to write n = x + y + z (0 < x <= y <= z) such that x*(x+1)/2 + y*(y+1)/2 + z*(z+1)/2 is a triangular number.
 
-### [Green17.green_17.variants.bklm](https://wiki.lefttosolve.com/api/task/Green17.green_17.variants.bklm)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bhangale, Khot, Liu and Minzer.
-
 ### [oeis-a081169](https://wiki.lefttosolve.com/api/task/oeis-a081169)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A081169: Trajectories under the `3x - 1` map.
 
-### [OeisA53000.conjecture](https://wiki.lefttosolve.com/api/task/OeisA53000.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: $a(n) = (\text{smallest prime} > n^2) - n^2$
-
 ### [ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point](https://wiki.lefttosolve.com/api/task/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Logarithmically Averaged Two-Point Chowla Theorem
-
-### [Erdos873.erdos_873](https://wiki.lefttosolve.com/api/task/Erdos873.erdos_873)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 873
-
-### [Hilbert5.hilbert_smith_conjecture.variants.riemannian](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_conjecture.variants.riemannian)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hilbert's Fifth Problem and the Hilbert–Smith Conjecture — riemannian
 
 ### [oeis-a269329](https://wiki.lefttosolve.com/api/task/oeis-a269329)
 
@@ -227,12 +137,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A228143: Hankel determinants of the Apery numbers
-
-### [oeis-a269361](https://wiki.lefttosolve.com/api/task/oeis-a269361)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A269361: lexicographically first injection from a(1) = 1 with fibbinary products
 
 ### [oeis-a273003](https://wiki.lefttosolve.com/api/task/oeis-a273003)
 
@@ -301,12 +205,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A287164: Primes having a unique partition into three squares.
-
-### [opg-jones-conjecture](https://wiki.lefttosolve.com/api/task/opg-jones-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Jones' conjecture
 
 ### [oeis-a081391](https://wiki.lefttosolve.com/api/task/oeis-a081391)
 
@@ -517,12 +415,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Independence of elements of a finite field over a subfield
-
-### [oeis-a189760](https://wiki.lefttosolve.com/api/task/oeis-a189760)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A189760: Iterated arithmetic derivatives ending in 5 -> 1 -> 0
 
 ### [oeis-a275386](https://wiki.lefttosolve.com/api/task/oeis-a275386)
 
