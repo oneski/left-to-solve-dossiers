@@ -1,33 +1,49 @@
-# Erdős Problem 59 — big o
+## Summary
 
-**Left to Solve ID** `Erdos59.erdos_59.variants.big_o`
+**Erdős Problem 59 — big o** · Left to Solve ID `Erdos59.erdos_59.variants.big_o` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos59.erdos_59.variants.big_o) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos59.erdos_59.variants.big_o.R2.lean#L33-L33) [#944078]
 
-It is still possible (and conjectured by Morris and Saxton) that the weaker bound of $$2^{O(\mathrm{ex}(n;G))}$$ holds for all $G$ containing a cycle.
+Bound the number of graphs avoiding a fixed cyclic graph exponentially in its extremal number. [#944078]
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos59.erdos_59.variants.big_o); [wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos59.erdos_59.variants.big_o).
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`Erdos59.erdos_59.variants.big_o.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos59.erdos_59.variants.big_o.R2.lean#L33-L33) [#944078] derives `Erdos59.erdos_59.variants.big_o` from H1, H2. [#944078]
+Additional reduction [`Erdos59.erdos_59.variants.big_o.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos59.erdos_59.variants.big_o.R1.lean#L122-L172) [#944075] derives `Erdos59.erdos_59.variants.big_o` from H1, H2. [#944078]
+Additional reduction [`Erdos59.erdos_59.variants.big_o.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos59.erdos_59.variants.big_o.R3.lean#L30-L34) [#2326746] derives `Erdos59.erdos_59.variants.big_o` from H1, H2. [#944078]
+Additional reduction [`Erdos59.erdos_59.variants.big_o.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos59.erdos_59.variants.big_o.R1.H1.R1.lean#L262-L498) [#944067] derives `Erdos59.erdos_59.variants.big_o.R1.H1` from H1, H2, H3. [#944068]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos59.erdos_59.variants.big_o.R2.H1.lean#L7) establishes [`Erdos59.erdos_59.variants.big_o.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos59.erdos_59.variants.big_o.R2.lean#L19-L25) [#944076].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos59.erdos_59.variants.big_o.R3.H1.lean#L15) establishes [`Erdos59.erdos_59.variants.big_o.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos59.erdos_59.variants.big_o.R3.lean#L19-L22) [#2326744]. Its target is `∀ (k : ℕ) (H : SimpleGraph (Fin k)), ¬ H.IsBipartite → ∃ C : ℝ, 0 < C ∧ ∀ᶠ n : ℕ in atTop, (Erdos59.numFree H n : ℝ) ≤ (2 : ℝ) ^ (C * (extremalNumber n H : ℝ))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos59.erdos_59.variants.big_o.R1.H1.R1.H2.lean#L1706) establishes [`Erdos59.erdos_59.variants.big_o.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos59.erdos_59.variants.big_o.R1.H1.R1.lean#L58-L62) [#944059].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos59.erdos_59.variants.big_o.R1.H1.R1.H3.lean#L673) establishes [`Erdos59.erdos_59.variants.big_o.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos59.erdos_59.variants.big_o.R1.H1.R1.lean#L65-L78) [#944060].
 
-The supplied frontier selects this reduction route: [`Erdos59.erdos_59.variants.big_o.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos59.erdos_59.variants.big_o.R2.lean). Each reduction derives its target from its hypotheses; it is not a proof of those hypotheses.
+## Open hypotheses
 
-- [Accepted `Erdos59.erdos_59.variants.big_o.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos59.erdos_59.variants.big_o.R2.H1.lean) supplies `Erdos59.erdos_59.variants.big_o.R2.H1`. This closes that sibling obligation, not the frontier leaf below.
+The following route has 1 open leaf. [#944078]
 
-## Remaining Lean goal
-
-Open leaf: **`Erdos59.erdos_59.variants.big_o.R2.H2`** — [declaration record](https://wiki.lefttosolve.com/api/decl/912054); [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos59.erdos_59.variants.big_o.R2.lean#L28-L31). The exact remaining proposition is:
+[`Erdos59.erdos_59.variants.big_o.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos59.erdos_59.variants.big_o.R2.lean#L28-L31) [#944077]
 
 ```lean
 ∀ (k : ℕ) (H : SimpleGraph (Fin k)), ¬ H.IsAcyclic → ∃ C : ℕ, 0 < C ∧ ∀ᶠ n : ℕ in atTop, Erdos59.numFree H n ≤ 2 ^ (C * SimpleGraph.extremalNumber n H)
 ```
 
-The frontier lists no ready reuse proof or same-statement candidate for this leaf. No reuse submission or `oma.sh check` was attempted.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Build containers from copies of H on the potential edges. Seek a balanced collection of copies for each density scale so the total cost of encoding successive containers is proportional to the extremal number. [#944077]
 
-Develop a graph-container counting lemma giving at most 2^(C*extremalNumber n H) H-free graphs for fixed cyclic H. Check whether the container entropy loses a logarithmic factor; a bound with that extra factor is insufficient for this leaf.
+## Attempts and obstacles
 
-This lead is conditional and unverified; no new Lean proof or computation was checked for this dossier.
+A direct count of edge subsets generally loses a logarithm for sparse extremal functions. The fingerprint costs must be summable. [#944077]
 
-## Verification
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#944078]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Checked the supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: exact paths `proofs/Erdos59.erdos_59.variants.big_o.lean` and `proofs/Erdos59.erdos_59.variants.big_o.R2.H2.lean` are absent. Accepted proof links above were checked against that tree. The problem record exposes 100 of 103 declarations; the batch frontier and pinned declaration record identify the exact leaf independently of pagination. Full Lean sources were not compiled or independently audited. Wiki dossier lookup found no existing dossier, and the local destination was absent before writing. Pending submissions and desk availability were not checked; no claim or submission was made.
+Pending work by proof path
+
+- `proofs/Erdos59.erdos_59.variants.big_o.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos59.erdos_59.variants.big_o.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos59.erdos_59.variants.big_o.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos59.erdos_59.variants.big_o.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos59.erdos_59.variants.big_o.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos59.erdos_59.variants.big_o.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos59.erdos_59.variants.big_o.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos59.erdos_59.variants.big_o.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos59.erdos_59.variants.big_o.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos59.erdos_59.variants.big_o.R1.H1.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z

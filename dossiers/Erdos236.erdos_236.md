@@ -1,26 +1,25 @@
-# Erdős Problem 236
-
-**Left to Solve ID** `Erdos236.erdos_236`
-
 ## Summary
 
-Bound the number of representations n=p+2^k with p prime by o(log n). The leaf asks for the corresponding uniform natural-number multiplier estimate.
+**Erdős Problem 236** · Left to Solve ID `Erdos236.erdos_236` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos236.erdos_236) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R1.lean#L41-L43) [#929303]
 
-Formal target `Erdos236.erdos_236`. [Pinned catalog Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/236.lean#L42)
-
-The root is imported by the checked reduction, which identifies the external declaration with `type_of%`. [#990314] [Pinned Lean reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos236.erdos_236.R1.lean#L41-L43) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos236.erdos_236)
+Only a vanishing fraction of possible exponents should leave a prime after subtracting a power of two from n. [#929303]
 
 ## Reduction tree
 
-- `Erdos236.erdos_236.R1` gives the conditional theorem `OMA.R_Erdos236_erdos_236_R1.main`. [#990314] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos236.erdos_236.R1.lean#L41-L43)
-
-  - The accepted solution supplies the input `Erdos236.erdos_236.R1.H1`. [#168008] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Erdos236.erdos_236.R1.H1.lean#L3-L22)
-
-  - Input `Erdos236.erdos_236.R1.H2` stays open on this route. [#990313]
+Frontier route [`Erdos236.erdos_236.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R1.lean#L41-L43) [#929303] derives `Erdos236.erdos_236` from H1, H2. [#929303]
+Additional reduction [`Erdos236.erdos_236.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R2.lean#L26-L27) [#929306] derives `Erdos236.erdos_236` from H1, H2. [#929303]
+Additional reduction [`Erdos236.erdos_236.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R3.lean#L773-L815) [#929330] derives `Erdos236.erdos_236` from H1, H2. [#929303]
+Additional reduction [`Erdos236.erdos_236.R5`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R5.lean#L756-L798) [#929354] derives `Erdos236.erdos_236` from H1, H2. [#929303]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos236.erdos_236.R1.H1.lean#L4) establishes [`Erdos236.erdos_236.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R1.lean#L27-L31) [#929301]. Its target is `(∀ K : ℕ, 1 ≤ K → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → K * ((Finset.range (Nat.log 2 n + 1)).filter (fun k => ∃ p : ℕ, p.Prime ∧ p + 2 ^ k = n)).card ≤ Nat.log 2 n) → (fun n : ℕ => (Erdos236.f n : ℝ)) =o[atTop] (fun n : ℕ => Real.log (n : ℝ))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos236.erdos_236.R2.H1.lean#L10) establishes [`Erdos236.erdos_236.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R2.lean#L18-L20) [#929304]. Its target is `(∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, M * Erdos236.f n ≤ Nat.log 2 n) → (fun n => (Erdos236.f n : ℝ)) =o[atTop] (fun n => Real.log (n : ℝ))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos236.erdos_236.R3.H1.lean#L10) establishes [`Erdos236.erdos_236.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R3.lean#L756-L760) [#929327]. Its target is `∀ C : ℕ, 1 ≤ C → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → (∀ p : ℕ, p.Prime → p ≤ Nat.log 2 (Nat.log 2 n + 1) / 4 → ∃ a : ℕ, (n : ZMod (Nat.minFac (2 ^ p - 1))) = (2 : ZMod (Nat.minFac (2 ^ p - 1))) ^ a) → C * Erdos236.f n ≤ Nat.log 2 n`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos236.erdos_236.R5.H1.lean#L3) establishes [`Erdos236.erdos_236.R5.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R5.lean#L739-L743) [#929351]. Its target is `∀ C : ℕ, 1 ≤ C → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → (∀ p : ℕ, p.Prime → p ≤ Nat.log 2 (Nat.log 2 n + 1) / 4 → ∃ a : ℕ, (n : ZMod (Nat.minFac (2 ^ p - 1))) = (2 : ZMod (Nat.minFac (2 ^ p - 1))) ^ a) → C * Erdos236.f n ≤ Nat.log 2 n`.
 
 ## Open hypotheses
 
-- `Erdos236.erdos_236.R1.H2` requests `OMA.R_Erdos236_erdos_236_R1.H2`. [#990313] [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos236.erdos_236.R1.lean#L36-L39)
+The following route has 1 open leaf. [#929303]
+
+[`Erdos236.erdos_236.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R1.lean#L36-L39) [#929302]
 
 ```lean
 ∀ K : ℕ, 1 ≤ K → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → K * ((Finset.range (Nat.log 2 n + 1)).filter (fun k => ∃ p : ℕ, p.Prime ∧ p + 2 ^ k = n)).card ≤ Nat.log 2 n
@@ -28,16 +27,22 @@ The root is imported by the checked reduction, which identifies the external dec
 
 ## Useful lemmas
 
-- The exact discharge of `Erdos236.erdos_236.R1.H1` fixes one input of the conditional chain. [#168008] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Erdos236.erdos_236.R1.H1.lean#L3-L22)
-
-### Proof lead
-
-Unverified. Bound the number of prime representations n-2^k by a sieve over residue classes of k. Obtain an arbitrarily small proportion of the log_2(n)+1 candidate exponents, uniformly for all sufficiently large n; a fixed-density saving is insufficient. This is a proposed, unverified route. No new computational range or Lean proof was checked for this dossier.
+Proposed approach, unverified in Lean — For each small odd prime record the exponent class making the difference divisible by it. Combine the available classes on a common period and bound uncovered positions plus the exceptional equalities to the divisor. [#929302]
 
 ## Attempts and obstacles
 
-The indexed failure queries returned no reports for the root or selected leaves.
+Some residues of n are outside the subgroup generated by two. The coverage estimate must hold uniformly over those missing classes. [#929302]
 
-### Verification
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#929303]
 
-Checked 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `1943f8b44af6c034899e5054659bb24f64c910ad`. The tree comparison included the exact root and selected leaf proof paths. The linked Lean declarations are pinned.
+Pending work by proof path
+
+- `proofs/Erdos236.erdos_236.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos236.erdos_236.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos236.erdos_236.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos236.erdos_236.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos236.erdos_236.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos236.erdos_236.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos236.erdos_236.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos236.erdos_236.R5.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos236.erdos_236.R5.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

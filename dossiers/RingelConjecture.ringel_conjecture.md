@@ -1,43 +1,47 @@
-# Ringel's Conjecture
+## Summary
 
-**Left to Solve ID** `RingelConjecture.ringel_conjecture`
+**Ringel's Conjecture** · Left to Solve ID `RingelConjecture.ringel_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/RingelConjecture.ringel_conjecture) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RingelConjecture.ringel_conjecture.R1.lean#L39-L126) [#980260]
 
-Decompose the relevant complete graph into copies of an arbitrary tree. The selected route asks for graceful labels on non-path trees.
+Construct a graceful labeling of nonpath trees in the selected reduction. [#980260]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/RingelConjecture.ringel_conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/RingelConjecture.ringel_conjecture.lean).
+## Reduction tree
 
-```lean
-theorem ringel_conjecture {V : Type} [Finite V]
-    (T : SimpleGraph V) (hT : T.IsTree)
-    (n : ℕ) (hn : T.edgeSet.ncard = n) :
-    ∃ f : Fin (2 * n + 1) → (V ↪ Fin (2 * n + 1)),
-      Pairwise (fun i j => Disjoint (T.map (f i)).edgeSet (T.map (f j)).edgeSet) ∧
-      ⨆ i, T.map (f i) = (⊤ : SimpleGraph (Fin (2 * n + 1)))
-```
+Frontier route [`RingelConjecture.ringel_conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RingelConjecture.ringel_conjecture.R1.lean#L39-L126) [#980260] derives `RingelConjecture.ringel_conjecture` from H1, H2. [#980260]
+Frontier route [`RingelConjecture.ringel_conjecture.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RingelConjecture.ringel_conjecture.R1.H1.R1.lean#L44-L48) [#980256] derives `RingelConjecture.ringel_conjecture.R1.H1` from H1, H2. [#980257]
+Additional reduction [`RingelConjecture.ringel_conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RingelConjecture.ringel_conjecture.R2.lean#L33-L38) [#980263] derives `RingelConjecture.ringel_conjecture` from H1, H2. [#980260]
+Additional reduction [`RingelConjecture.ringel_conjecture.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RingelConjecture.ringel_conjecture.R2.H2.R1.lean#L846-L858) [#2201016] derives `RingelConjecture.ringel_conjecture.R2.H2` from H1, H2. [#980262]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/RingelConjecture.ringel_conjecture.R1.H2.lean#L5) establishes [`RingelConjecture.ringel_conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RingelConjecture.ringel_conjecture.R1.lean#L34-L34) [#980258]. Its target is `∀ n : ℕ, (2 * n + 1) * n = Nat.choose (2 * n + 1) 2`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/RingelConjecture.ringel_conjecture.R2.H1.lean#L38) establishes [`RingelConjecture.ringel_conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RingelConjecture.ringel_conjecture.R2.lean#L16-L22) [#980261].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/RingelConjecture.ringel_conjecture.R1.H1.R1.H1.lean#L21) establishes [`RingelConjecture.ringel_conjecture.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RingelConjecture.ringel_conjecture.R1.H1.R1.lean#L19-L29) [#980254].
 
-## Reduction and accepted work
+## Open hypotheses
 
-The supplied cheapest frontier route is `RingelConjecture.ringel_conjecture` → `RingelConjecture.ringel_conjecture.R1` → `RingelConjecture.ringel_conjecture.R1.H1.R1`. These reductions are conditional implications, not proofs of their remaining hypotheses.
+The following route has 1 open leaf. [#980260]
 
-- [reductions/RingelConjecture.ringel_conjecture.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RingelConjecture.ringel_conjecture.R1.lean) reduces `RingelConjecture.ringel_conjecture` to its declared hypotheses.
-  - [proofs/RingelConjecture.ringel_conjecture.R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RingelConjecture.ringel_conjecture.R1.H2.lean): proves `Prop := ∀ n : ℕ, (2 * n + 1) * n = Nat.choose (2 * n + 1) 2`.
-- [reductions/RingelConjecture.ringel_conjecture.R1.H1.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RingelConjecture.ringel_conjecture.R1.H1.R1.lean) reduces `RingelConjecture.ringel_conjecture.R1.H1` to its declared hypotheses.
-  - [proofs/RingelConjecture.ringel_conjecture.R1.H1.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/RingelConjecture.ringel_conjecture.R1.H1.R1.H1.lean): proves `Prop := ∀ {V : Type} [Fintype V] [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj], T.IsTree → (∃ e : V ≃ Fin (Fintype.card V), ∀ u v, T.Adj u v ↔ (e u : ℕ) + 1 = e v ∨ (e v : ℕ) + 1 = e u) → (∃ f : V → ℕ, Function.Injective f ∧ (∀ v, f v ≤ T.edgeFinset.card) ∧ T.edgeFinset.image (fun e => e.lift ⟨fun u v => Int.natAbs ((f u : ℤ) - (f v : ℤ)), fun u v => by show ((f u : ℤ) - f v).natAbs = ((f v : ℤ) - f u).natAbs rw [← Int.natAbs_neg, neg_sub]⟩) = Finset.Icc 1 T.edgeFinset.card)`.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/947310)
-
-Open leaf **`RingelConjecture.ringel_conjecture.R1.H1.R1.H2`**, declaration [`OMA.R_RingelConjecture_ringel_conjecture_R1_H1_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RingelConjecture.ringel_conjecture.R1.H1.R1.lean#L32-L42), in [reductions/RingelConjecture.ringel_conjecture.R1.H1.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/RingelConjecture.ringel_conjecture.R1.H1.R1.lean). Its exact assumptions and conclusion are:
+[`RingelConjecture.ringel_conjecture.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RingelConjecture.ringel_conjecture.R1.H1.R1.lean#L32-L42) [#980255]
 
 ```lean
 ∀ {V : Type} [Fintype V] [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj], T.IsTree → ¬ (∃ e : V ≃ Fin (Fintype.card V), ∀ u v, T.Adj u v ↔ (e u : ℕ) + 1 = e v ∨ (e v : ℕ) + 1 = e u) → (∃ f : V → ℕ, Function.Injective f ∧ (∀ v, f v ≤ T.edgeFinset.card) ∧ T.edgeFinset.image (fun e => e.lift ⟨fun u v => Int.natAbs ((f u : ℤ) - (f v : ℤ)), fun u v => by show ((f u : ℤ) - f v).natAbs = ((f v : ℤ) - f u).natAbs rw [← Int.natAbs_neg, neg_sub]⟩) = Finset.Icc 1 T.edgeFinset.card)
 ```
 
-## Proof lead
+## Useful lemmas
 
-Construct a graceful labeling for every non-path tree: injective labels in [0,|E|] whose absolute edge differences cover [1,|E|]. This is stronger than merely producing a Ringel decomposition, so a proof of the root by another method does not automatically close this leaf. This is a proposed route; no Lean proof or computation was run for this dossier.
+Proposed approach, unverified in Lean — Root at a branching vertex and assign disjoint label intervals to subtrees, reversing alternating intervals so attachment edges use prescribed missing differences. Prove compatibility when two rooted pieces are joined. [#980255]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). Read the problem and existing-dossier API records through the shared throttled fetcher; no existing wiki dossier was returned. The full Lean files were not downloaded; the frontier statement and linked pinned declaration records are the evidence used. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` contains neither `proofs/RingelConjecture.ringel_conjecture.lean` nor `proofs/RingelConjecture.ringel_conjecture.R1.H1.R1.H2.lean`. This checks exact proof paths only, not every descendant or pending submission. The frontier lists no ready reuse proof; no adapted `OMA.solution` was proposed or checked with `oma.sh check`. Desk availability and pending submissions were not checked; no claim or submission was made.
+Internal injectivity of each subtree does not imply disjoint edge-difference sets. Check the full image after adding the attachment edges. [#980255]
+
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#980260]
+
+Pending work by proof path
+
+- `proofs/RingelConjecture.ringel_conjecture.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RingelConjecture.ringel_conjecture.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RingelConjecture.ringel_conjecture.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RingelConjecture.ringel_conjecture.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RingelConjecture.ringel_conjecture.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RingelConjecture.ringel_conjecture.R1.H1.R1.H1.lean` — pending listing for PR #76522 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/RingelConjecture.ringel_conjecture.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RingelConjecture.ringel_conjecture.R2.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/RingelConjecture.ringel_conjecture.R2.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

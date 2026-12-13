@@ -1,77 +1,48 @@
 ## Summary
 
-**Bugeaud Collection of Conjectures and Open Questions: $p$-adic Littlewood Conjecture — exceptional set dimH zero** · `Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero`
+**Bugeaud Collection of Conjectures and Open Questions: $p$-adic Littlewood Conjecture — exceptional set dimH zero** · Left to Solve ID `Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.lean#L40-L56) [#836562]
 
-For each prime p, the exceptional set where the p-adic Littlewood liminf is nonzero has Hausdorff dimension zero. The earlier dossier credits the result to Einsiedler and Kleinbock.
-
-```lean
-theorem problem_10_8.variants.exceptional_set_dimH_zero (p : ℕ) (hp : p.Prime) :
-    dimH {ξ : ℝ | Filter.atTop.liminf
-      (fun q : ℕ ↦ q * padicNorm p q * distToNearestInt (q * ξ)) ≠ 0} = 0
-```
-
-[#836562]
+Cover the uniformly badly approximable points along prime dilations by very few dyadic intervals. [#836562]
 
 ## Reduction tree
 
-`OMA.R_Bugeaud08_problem_10_8_variants_exceptional_set_dimH_zero_R1.main` [#836562]
-
-```lean
-H1 → H2 → type_of% @Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/f6f4d4031c243f9287e43f5c7a2b182e536bdac2/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.lean#L40-L56)
-
-`OMA.R_Bugeaud08_problem_10_8_variants_exceptional_set_dimH_zero_R1_H1_R1.main` [#836541]
-
-```lean
-H1 → H2 → OMA.R_Bugeaud08_problem_10_8_variants_exceptional_set_dimH_zero_R1.H1
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/f6f4d4031c243f9287e43f5c7a2b182e536bdac2/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.lean#L104-L137)
-
-`OMA.R_Bugeaud08_problem_10_8_variants_exceptional_set_dimH_zero_R1_H1_R1_H1_R1.main` [#2173801]
-
-```lean
-H1 → H2 → OMA.R_Bugeaud08_problem_10_8_variants_exceptional_set_dimH_zero_R1_H1_R1.H1
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/f6f4d4031c243f9287e43f5c7a2b182e536bdac2/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.lean#L29-L53)
-
-The index marks `OMA.R_Bugeaud08_problem_10_8_variants_exceptional_set_dimH_zero_R1.H2` as discharged. [#836561] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/351aabc78a00ee22b1e38656c33133f13c79d591/proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H2.lean)
-
-The index marks `OMA.R_Bugeaud08_problem_10_8_variants_exceptional_set_dimH_zero_R1_H1_R1.H2` as discharged. [#836536] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/351aabc78a00ee22b1e38656c33133f13c79d591/proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H2.lean)
+Frontier route [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.lean#L40-L56) [#836562] derives `Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero` from H1, H2. [#836562]
+Frontier route [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.lean#L104-L137) [#836541] derives `Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1` from H1, H2. [#836560]
+Frontier route [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.lean#L29-L53) [#2173801] derives `Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1` from H1, H2. [#836535]
+Additional reduction [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R2.lean#L304-L313) [#836559] derives `Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1` from H1, H2. [#836560]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H2.lean#L7) establishes [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.lean#L33-L38) [#836561]. Its target is `∀ (p : ℕ), p.Prime → {ξ : ℝ | Filter.atTop.liminf (fun q : ℕ ↦ q * padicNorm p q * distToNearestInt (q * ξ)) ≠ 0} ⊆ ⋃ k : ℕ, {ξ : ℝ | ∃ N : ℕ, ∀ q ≥ N, (1 : ℝ) / (k + 1) ≤ q * padicNorm p q * distToNearestInt (q * ξ)}`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H2.lean#L34) establishes [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.lean#L35-L39) [#836536]. Its target is `∀ A : Set ℝ, (∀ ε : ℝ, 0 < ε → ∃ C : ℝ, ∀ n : ℕ, ∃ J : Finset ℤ, (J.card : ℝ) ≤ C * (2 : ℝ) ^ (ε * n) ∧ ∀ ξ ∈ A, ∃ m ∈ J, (m : ℝ) / 2 ^ n ≤ ξ ∧ ξ ≤ ((m : ℝ) + 1) / 2 ^ n) → dimH A = 0`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R2.H1.lean#L336) establishes [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R2.lean#L291-L295) [#836557]. Its target is `∀ (p : ℕ) [Fact p.Prime] (δ : ℝ), 0 < δ → δ ≤ 1 → ∃ K : Set (OrbitSpace p), IsCompact K ∧ ∀ ξ ∈ Set.Icc (0 : ℝ) 1, ¬ HasShortLocalizedVector p δ ξ → ∀ (m : ℕ) (r : ℝ) (hr : 1 ≤ r), orbitPoint p ξ m r hr ∈ K`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.H2.lean#L4) establishes [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.lean#L20-L27) [#2173800].
 
 ## Open hypotheses
 
-### `Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.H1`
+The following route has 1 open leaf. [#836562]
 
-`OMA.R_Bugeaud08_problem_10_8_variants_exceptional_set_dimH_zero_R1_H1_R1_H1_R1.H1` [#2173799]
-
-```lean
-Prop := ∀ p : ℕ, p.Prime → ∀ c : ℝ, 0 < c → ∀ ε : ℝ, 0 < ε → ∃ (C : ℝ) (N : ℕ), ∀ n : ℕ, N ≤ n → ∃ J : Finset ℤ, (J.card : ℝ) ≤ C * (2 : ℝ) ^ (ε * n) ∧ ∀ ξ : ℝ, 0 ≤ ξ → ξ ≤ 1 → (∀ j q : ℕ, 1 ≤ q → c ≤ q * distToNearestInt ((q * p ^ j : ℕ) * ξ)) → ∃ m ∈ J, (m : ℝ) / 2 ^ n ≤ ξ ∧ ξ ≤ ((m : ℝ) + 1) / 2 ^ n
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/f6f4d4031c243f9287e43f5c7a2b182e536bdac2/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.lean#L10-L16)
-
-### `Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.H2`
-
-`OMA.R_Bugeaud08_problem_10_8_variants_exceptional_set_dimH_zero_R1_H1_R1_H1_R1.H2` [#2173800]
+[`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.lean#L10-L16) [#2173799]
 
 ```lean
-Prop := ∀ A : Set ℝ, A ⊆ Set.Icc 0 1 → (∀ ε : ℝ, 0 < ε → ∃ (C : ℝ) (N : ℕ), ∀ n : ℕ, N ≤ n → ∃ J : Finset ℤ, (J.card : ℝ) ≤ C * (2 : ℝ) ^ (ε * n) ∧ ∀ ξ ∈ A, ∃ m ∈ J, (m : ℝ) / 2 ^ n ≤ ξ ∧ ξ ≤ ((m : ℝ) + 1) / 2 ^ n) → ∀ ε : ℝ, 0 < ε → ∃ C : ℝ, ∀ n : ℕ, ∃ J : Finset ℤ, (J.card : ℝ) ≤ C * (2 : ℝ) ^ (ε * n) ∧ ∀ ξ ∈ A, ∃ m ∈ J, (m : ℝ) / 2 ^ n ≤ ξ ∧ ξ ≤ ((m : ℝ) + 1) / 2 ^ n
+∀ p : ℕ, p.Prime → ∀ c : ℝ, 0 < c → ∀ ε : ℝ, 0 < ε → ∃ (C : ℝ) (N : ℕ), ∀ n : ℕ, N ≤ n → ∃ J : Finset ℤ, (J.card : ℝ) ≤ C * (2 : ℝ) ^ (ε * n) ∧ ∀ ξ : ℝ, 0 ≤ ξ → ξ ≤ 1 → (∀ j q : ℕ, 1 ≤ q → c ≤ q * distToNearestInt ((q * p ^ j : ℕ) * ξ)) → ∃ m ∈ J, (m : ℝ) / 2 ^ n ≤ ξ ∧ ξ ≤ ((m : ℝ) + 1) / 2 ^ n
 ```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/f6f4d4031c243f9287e43f5c7a2b182e536bdac2/reductions/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.lean#L20-L27)
 
 ## Useful lemmas
 
-The selected reduction signatures and the discharged inputs above give the interfaces used by this route.
+Proposed approach, unverified in Lean — Use each pair j,q to delete neighborhoods of rationals with denominator qp^j. Bound the number of surviving child intervals over a block of scales and iterate to obtain the desired exponent epsilon. [#2173799]
 
 ## Attempts and obstacles
 
-The root and current leaf failure endpoints returned no reports.
+The constant must work for all large scales. Count closed interval endpoints consistently when deleting neighborhoods. [#2173799]
 
-The upstream pending view lists PR #248818 by `NickPlaysCrypto` for `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.H2.lean`.
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#836562]
 
-Verified 2026-12-10 against wiki index `f6f4d4031c243f9287e43f5c7a2b182e536bdac2` and upstream `351aabc78a00ee22b1e38656c33133f13c79d591`. The exact paths checked include `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.lean` and `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.H1.lean`, `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.H2.lean`. Reviewed the prior public dossier attributed to oneski / T3 Code. The evidence is the hash-pinned Lean declarations and upstream file inventory.
+Pending work by proof path
+
+- `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

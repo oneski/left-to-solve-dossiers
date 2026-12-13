@@ -1,57 +1,70 @@
-# Erdős Problem 556
+## Summary
 
-**Left to Solve ID** `Erdos556.erdos_556`
+**Erdős Problem 556** · Left to Solve ID `Erdos556.erdos_556` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos556.erdos_556) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.lean#L41-L51) [#943454]
 
-Erdős Problem 556 (Bondy–Erdős): for all $n \ge 4$,
-$$R(C_n; 3) \le 4n - 3.$$
-The case $n = 3$ is excluded since $R(K_3; 3) = 17$. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/556.lean#L60) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos556.erdos_556)
+A covered thirteen-vertex subset should force a monochromatic seven-cycle in one of the graphs. [#943454]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route is [Erdos556.erdos_556.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos556.erdos_556.R1.lean) → [Erdos556.erdos_556.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos556.erdos_556.R1.H2.R1.lean) → [Erdos556.erdos_556.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos556.erdos_556.R1.H3.R1.lean). Each reduction derives its parent from its hypotheses; the open inputs are listed below.
+Frontier route [`Erdos556.erdos_556.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.lean#L41-L51) [#943454] derives `Erdos556.erdos_556` from H1, H2, H3. [#943454]
+Frontier route [`Erdos556.erdos_556.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.H2.R1.lean#L1338-L1344) [#943447] derives `Erdos556.erdos_556.R1.H2` from H1, H2, H3. [#943452]
+Frontier route [`Erdos556.erdos_556.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.H3.R1.lean#L26-L30) [#943450] derives `Erdos556.erdos_556.R1.H3` from H1, H2. [#943453]
+Frontier route [`Erdos556.erdos_556.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.H2.R1.H2.R1.lean#L68-L97) [#2435145] derives `Erdos556.erdos_556.R1.H2.R1.H2` from H1, H2. [#943445]
+Additional reduction [`Erdos556.erdos_556.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.H2.R1.H1.R1.lean#L42-L105) [#2406071] derives `Erdos556.erdos_556.R1.H2.R1.H1` from H1, H2. [#943444]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos556.erdos_556.R1.H1.lean#L272) establishes [`Erdos556.erdos_556.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.lean#L25-L27) [#943451]. Its target is `∀ c : Fin 3 → SimpleGraph (Fin 13), (⊤ : SimpleGraph (Fin 13)).IsEdgeColouring c → ∃ i, cycleGraph 4 ⊑ c i`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos556.erdos_556.R1.H2.R1.H1.lean#L8181) establishes [`Erdos556.erdos_556.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.H2.R1.lean#L1324-L1326) [#943444]. Its target is `∀ c : Fin 3 → SimpleGraph (Fin 17), (⊤ : SimpleGraph (Fin 17)).IsEdgeColouring c → ∃ i, cycleGraph 5 ⊑ c i`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos556.erdos_556.R1.H2.R1.H3.lean#L2423) establishes [`Erdos556.erdos_556.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.H2.R1.lean#L1334-L1336) [#943446]. Its target is `∀ c : Fin 3 → SimpleGraph (Fin 29), (⊤ : SimpleGraph (Fin 29)).IsEdgeColouring c → ∃ i, cycleGraph 8 ⊑ c i`.
 
-Accepted [Erdos556.erdos_556.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos556.erdos_556.R1.H1.lean): OMA.R_Erdos556_erdos_556_R1.H1
+## Open hypotheses
 
-Accepted [Erdos556.erdos_556.R1.H2.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos556.erdos_556.R1.H2.R1.H3.lean): An auxiliary count for the two arcs obtained by cutting a Hamilton cycle.
-Consecutive positions cannot simultaneously satisfy `q` then `p`.
-Only the first position can contribute an unmatched `p`.
+The following route has 4 open leaves. [#943454]
 
-## Remaining Lean goal
-
-- `Erdos556.erdos_556.R1.H2.R1.H1`: [`OMA.R_Erdos556_erdos_556_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos556.erdos_556.R1.H2.R1.lean#L1324-L1326) · [Wiki declaration](https://wiki.lefttosolve.com/api/decl/911443). n = 5: every 3-colouring of the edges of K_17 contains a monochromatic 5-cycle.
-
-```lean
-∀ c : Fin 3 → SimpleGraph (Fin 17), (⊤ : SimpleGraph (Fin 17)).IsEdgeColouring c → ∃ i, cycleGraph 5 ⊑ c i
-```
-
-- `Erdos556.erdos_556.R1.H2.R1.H2`: [`OMA.R_Erdos556_erdos_556_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos556.erdos_556.R1.H2.R1.lean#L1329-L1331) · [Wiki declaration](https://wiki.lefttosolve.com/api/decl/911444). n = 7: every 3-colouring of the edges of K_25 contains a monochromatic 7-cycle.
-
-```lean
-∀ c : Fin 3 → SimpleGraph (Fin 25), (⊤ : SimpleGraph (Fin 25)).IsEdgeColouring c → ∃ i, cycleGraph 7 ⊑ c i
-```
-
-- `Erdos556.erdos_556.R1.H3.R1.H1`: [`OMA.R_Erdos556_erdos_556_R1_H3_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos556.erdos_556.R1.H3.R1.lean#L13-L16) · [Wiki declaration](https://wiki.lefttosolve.com/api/decl/911447). Even n at least 9 (hence at least 10): every 3-edge-colouring of K_{4n-3}
-contains a monochromatic n-cycle. The bound 4n-3 has slack in the even case
-(the actual Ramsey number is eventually 2n).
+[`Erdos556.erdos_556.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.H3.R1.lean#L13-L16) [#943448]
 
 ```lean
 ∀ n : ℕ, 9 ≤ n → Even n → ∀ c : Fin 3 → SimpleGraph (Fin (4 * n - 3)), (⊤ : SimpleGraph (Fin (4 * n - 3))).IsEdgeColouring c → ∃ i, cycleGraph n ⊑ c i
 ```
 
-- `Erdos556.erdos_556.R1.H3.R1.H2`: [`OMA.R_Erdos556_erdos_556_R1_H3_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos556.erdos_556.R1.H3.R1.lean#L21-L24) · [Wiki declaration](https://wiki.lefttosolve.com/api/decl/911448). Odd n at least 9: every 3-edge-colouring of K_{4n-3} contains a monochromatic
-n-cycle. This is the tight case: 4n-3 is best possible for odd n, and n = 9 is
-the first open odd order.
+[`Erdos556.erdos_556.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.H3.R1.lean#L21-L24) [#943449]
 
 ```lean
 ∀ n : ℕ, 9 ≤ n → Odd n → ∀ c : Fin 3 → SimpleGraph (Fin (4 * n - 3)), (⊤ : SimpleGraph (Fin (4 * n - 3))).IsEdgeColouring c → ∃ i, cycleGraph n ⊑ c i
 ```
 
-The displayed quantifiers and side conditions are the exact target. Names in this signature refer to this statement's namespace and definitions; similarly named sequences elsewhere are not identified with them. No reuse proof is proposed or checked with `oma.sh check`.
+[`Erdos556.erdos_556.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.H2.R1.H2.R1.lean#L52-L55) [#2435143]
 
-## Proof lead
+```lean
+∀ (G H : SimpleGraph (Fin 25)) (S : Finset (Fin 25)), S.card = 13 → (∀ x ∈ S, ∀ y ∈ S, x ≠ y → G.Adj x y ∨ H.Adj x y) → cycleGraph 7 ⊑ G ∨ cycleGraph 7 ⊑ H
+```
 
-Prove the finite Ramsey assertion by a structural analysis of three color classes on 17 vertices, or generate an exhaustive certificate for colorings avoiding a monochromatic 5-cycle. Quotient the search by vertex permutations and color permutations only with a proved symmetry-reduction lemma. The relation displayed is graph containment, so verify whether chords are allowed before encoding forbidden configurations. The sibling finite case is a 7-cycle on 25 vertices. The two infinite families need a structural Ramsey theorem for every n>=9, separately for even and odd n; finite enumeration of n=5,7 cannot establish those families. This is an unverified research lead. No computational range or certificate was tested or Lean-checked for this dossier.
+[`Erdos556.erdos_556.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos556.erdos_556.R1.H2.R1.H2.R1.lean#L59-L66) [#2435144]
 
-## Verification
+```lean
+∀ c : Fin 3 → SimpleGraph (Fin 25), (⊤ : SimpleGraph (Fin 25)).IsEdgeColouring c → (∀ i : Fin 3, ∀ S : Finset (Fin 25), S.card = 13 → ∃ x ∈ S, ∃ y ∈ S, (c i).Adj x y) → (∀ f : Fin 21 → Fin 25, Function.Injective f → ∃ i, cycleGraph 6 ⊑ (c i).comap f) → ∃ i, cycleGraph 7 ⊑ c i
+```
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki problem and dossier endpoints were checked; the latter reported no existing dossier. The pinned upstream proof tree at main revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` contains none of the exact root and leaf paths: `proofs/Erdos556.erdos_556.lean`, `proofs/Erdos556.erdos_556.R1.H2.R1.H1.lean`, `proofs/Erdos556.erdos_556.R1.H2.R1.H2.lean`, `proofs/Erdos556.erdos_556.R1.H3.R1.H1.lean`, `proofs/Erdos556.erdos_556.R1.H3.R1.H2.lean`. The full source was not downloaded; the pinned declaration and indexed problem definitions/documentation are the evidence used here. Pending submissions and desk availability were not checked.
+## Useful lemmas
+
+Proposed approach, unverified in Lean — Choose one available color for each edge on the subset and reduce to complete two-colorings. Fix the degree split at a distinguished vertex and certify the remaining cases by symmetry-reduced search. [#2435143] [#2435144] [#943448] [#943449]
+
+## Attempts and obstacles
+
+Edges may occur in both graphs. The chosen coloring must map every found cycle back to edges of the same original graph. [#2435143] [#2435144] [#943448] [#943449]
+
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#943454]
+
+Pending work by proof path
+
+- `proofs/Erdos556.erdos_556.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H1.lean` — pending listing for PR #277940 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H2.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H3.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H3.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos556.erdos_556.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
