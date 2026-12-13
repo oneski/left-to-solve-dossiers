@@ -156,12 +156,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A234451: Number of ways to write n = k + m with k > 0 and m > 0 such that 2^(phi(k)/2 + phi(m)/6) + 3 is prime, where phi(.) is Euler's totient function.
 
-### [oeis-a240568](https://wiki.lefttosolve.com/api/task/oeis-a240568)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A240568: Difference between n times the n-th prime and twice the sum of the first n primes.
-
 ### [oeis-a240775](https://wiki.lefttosolve.com/api/task/oeis-a240775)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -451,10 +445,4 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Number of integers $0 < k < n$ such that $(k + 1)^{\phi(n - k)} + k$ is prime — conjecture 3
-
-### [wp-decidable](https://wiki.lefttosolve.com/api/task/wp-decidable)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Decidability of two fields
 
