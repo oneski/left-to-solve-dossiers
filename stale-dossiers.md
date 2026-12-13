@@ -806,12 +806,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A111081: Lengths of alternating Kolakoski generations
 
-### [oeis-a120292](https://wiki.lefttosolve.com/api/task/oeis-a120292)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A120292: numerator of the determinant of the matrix with prime(i)/(1+prime(i)) on the diagonal
-
 ### [oeis-a124002](https://wiki.lefttosolve.com/api/task/oeis-a124002)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -843,12 +837,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A192628: nonvanishing exponents of the reciprocal of the mod-2 sigma generating function
-
-### [oeis-a211200](https://wiki.lefttosolve.com/api/task/oeis-a211200)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A211200: indices of records in A207709 are noncomposite
 
 ### [oeis-a232269](https://wiki.lefttosolve.com/api/task/oeis-a232269)
 
