@@ -186,12 +186,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A349500: Ore's conjecture, that `1` is the only odd harmonic number
 
-### [oeis-a217157](https://wiki.lefttosolve.com/api/task/oeis-a217157)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A217157: least k such that the decimal expansion of n^k contains two consecutive identical digits
-
 ### [OeisA232616.conjecture_3](https://wiki.lefttosolve.com/api/task/OeisA232616.conjecture_3)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -215,12 +209,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sun's conjecture on distinct powers a₁, a₂², …, aₙⁿ
-
-### [oeis-a002145](https://wiki.lefttosolve.com/api/task/oeis-a002145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A002145: Primes of the form 4*k + 3.
 
 ### [dales-zelazko-conjecture](https://wiki.lefttosolve.com/api/task/dales-zelazko-conjecture)
 
@@ -251,18 +239,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 931 — exists prime
-
-### [Constant14.c14_le_748](https://wiki.lefttosolve.com/api/task/Constant14.c14_le_748)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tao's Optimization Constant 14 / Smallest $n$ for which the value of $BB(n)$ is undecidable — c14 le 748
-
-### [mo-461219](https://wiki.lefttosolve.com/api/task/mo-461219)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A totient divisibility condition for primality
 
 ### [oeis-a002893](https://wiki.lefttosolve.com/api/task/oeis-a002893)
 
@@ -330,29 +306,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ben Green's Open Problem 93 — bskk large
 
-### [oeis-a006960](https://wiki.lefttosolve.com/api/task/oeis-a006960)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A006960: Reverse and Add! sequence starting with 196.
-
-### [oeis-a391205](https://wiki.lefttosolve.com/api/task/oeis-a391205)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A391205: a(n) is the least k for which n^k contains at least one decimal digit 7, or -1 if there is no such k.
-
 ### [ComplexityTheory.NP_ne_coNP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.NP_ne_coNP)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: NP ≠ coNP
-
-### [Erdos273.erdos_273](https://wiki.lefttosolve.com/api/task/Erdos273.erdos_273)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 273
 
 ### [oeis-a230121](https://wiki.lefttosolve.com/api/task/oeis-a230121)
 
@@ -384,29 +342,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A081169: Trajectories under the `3x - 1` map.
 
-### [oeis-a087713](https://wiki.lefttosolve.com/api/task/oeis-a087713)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A087713: Greatest prime factor of the product of the neighbors of the n-th prime.
-
-### [oeis-a279141](https://wiki.lefttosolve.com/api/task/oeis-a279141)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A279141: Binary representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular automaton defined by 'Rule 137', based on the 5-celled von Neumann neighborhood.
-
 ### [OeisA53000.conjecture](https://wiki.lefttosolve.com/api/task/OeisA53000.conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: $a(n) = (\text{smallest prime} > n^2) - n^2$
-
-### [opg-turans-problem-for-hypergraphs](https://wiki.lefttosolve.com/api/task/opg-turans-problem-for-hypergraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Turán's problem for hypergraphs
 
 ### [opg-what-is-the-largest-graph-of-positive-curvature](https://wiki.lefttosolve.com/api/task/opg-what-is-the-largest-graph-of-positive-curvature)
 
@@ -438,23 +378,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: On sums of cubes of four integer valued polynomials
 
-### [oeis-a114784](https://wiki.lefttosolve.com/api/task/oeis-a114784)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A114784: Smallest prime of the form: all twos followed by prime(n), or 0 if no such prime exists
-
 ### [oeis-a237819](https://wiki.lefttosolve.com/api/task/oeis-a237819)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A237819: Number of primes p < n such that floor(sqrt(n-p)) is a Sophie Germain prime.
-
-### [oeis-a289194](https://wiki.lefttosolve.com/api/task/oeis-a289194)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A289194: earliest sequence whose consecutive products have no isolated binary 1
 
 ### [oeis-a400795](https://wiki.lefttosolve.com/api/task/oeis-a400795)
 
@@ -468,35 +396,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Goldberg's conjecture
 
-### [Singmaster.singmaster](https://wiki.lefttosolve.com/api/task/Singmaster.singmaster)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Singmaster's conjecture
-
-### [Green21.green_21](https://wiki.lefttosolve.com/api/task/Green21.green_21)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 21
-
 ### [Hilbert5.hilbert_smith_conjecture.variants.riemannian](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_conjecture.variants.riemannian)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Hilbert's Fifth Problem and the Hilbert–Smith Conjecture — riemannian
-
-### [mo-114646](https://wiki.lefttosolve.com/api/task/mo-114646)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Intersecting family of triangulations
-
-### [mo-153208](https://wiki.lefttosolve.com/api/task/mo-153208)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 153208: is the poset of graphs automorphism-free?
 
 ### [oeis-a234451](https://wiki.lefttosolve.com/api/task/oeis-a234451)
 
@@ -510,41 +414,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: oeis-a243366
 
-### [oeis-a248381](https://wiki.lefttosolve.com/api/task/oeis-a248381)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A248381: multiples of 3 in A247665
-
 ### [oeis-a269329](https://wiki.lefttosolve.com/api/task/oeis-a269329)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Goldbach and Levy with distinct primes (OEIS A269329)
 
-### [oeis-a306227](https://wiki.lefttosolve.com/api/task/oeis-a306227)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A306227: Number of ways to write n as w + x^4 + y*(y+1)/2 + z*(z+1)/2, where w is 0 or 1, and x, y, z are nonnegative integers with x >= w and y < z.
-
-### [oeis-a397445](https://wiki.lefttosolve.com/api/task/oeis-a397445)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A397445: vanishing permanents of Krawtchouk matrices
-
 ### [opg-monochromatoc-reachability-in-arc-colored-digraphs](https://wiki.lefttosolve.com/api/task/opg-monochromatoc-reachability-in-arc-colored-digraphs)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Monochromatic reachability in arc-colored digraphs
-
-### [DirichletCharacter.simple_prop_lt](https://wiki.lefttosolve.com/api/task/DirichletCharacter.simple_prop_lt)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simple zeros of the Riemann zeta function on the critical line — simple prop lt
 
 ### [Erdos657.erdos_657.variants.higher_dim](https://wiki.lefttosolve.com/api/task/Erdos657.erdos_657.variants.higher_dim)
 
@@ -716,12 +596,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A287164: Primes having a unique partition into three squares.
 
-### [oeis-a295344](https://wiki.lefttosolve.com/api/task/oeis-a295344)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A295344: Infinitely many lattice-point maxima divisible by four
-
 ### [opg-jones-conjecture](https://wiki.lefttosolve.com/api/task/opg-jones-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -733,12 +607,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ramsey numbers — ramsey number six six upper bound
-
-### [Erdos976.erdos_976.parts.i](https://wiki.lefttosolve.com/api/task/Erdos976.erdos_976.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 976 — i
 
 ### [oeis-a081391](https://wiki.lefttosolve.com/api/task/oeis-a081391)
 
@@ -848,12 +716,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A348506: numbers k such that sigma(k) is a multiple of usigma(k)
 
-### [oeis-a356376](https://wiki.lefttosolve.com/api/task/oeis-a356376)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The LORO variant of Kimberling's expulsion array (OEIS A356376)
-
 ### [opg-the-circular-embedding-conjecture](https://wiki.lefttosolve.com/api/task/opg-the-circular-embedding-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -890,12 +752,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 936 — two pow sub one
 
-### [Green76.green_76.variants.weak_net](https://wiki.lefttosolve.com/api/task/Green76.green_76.variants.weak_net)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 76 — weak net
-
 ### [mo-452181](https://wiki.lefttosolve.com/api/task/mo-452181)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -919,12 +775,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217621: Primes of the form 2*n^2 + 90*n + 43.
-
-### [oeis-a293011](https://wiki.lefttosolve.com/api/task/oeis-a293011)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A293011: decimal digit sum equal to n times the binary weight
 
 ### [oeis-a358209](https://wiki.lefttosolve.com/api/task/oeis-a358209)
 
