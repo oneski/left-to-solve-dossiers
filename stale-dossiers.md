@@ -738,12 +738,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-474549
 
-### [mo-477262](https://wiki.lefttosolve.com/api/task/mo-477262)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On generators of the multiplicative semigroup {r in Q: r>1}
-
 ### [mo-479788](https://wiki.lefttosolve.com/api/task/mo-479788)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -946,12 +940,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A192628: nonvanishing exponents of the reciprocal of the mod-2 sigma generating function
 
-### [oeis-a208884](https://wiki.lefttosolve.com/api/task/oeis-a208884)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A208884: a(n) is the odd part of a(n-1) + n
-
 ### [oeis-a211200](https://wiki.lefttosolve.com/api/task/oeis-a211200)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1042,12 +1030,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A262536: Sun's conjectures on x^n + y^n - z^n
 
-### [oeis-a264946](https://wiki.lefttosolve.com/api/task/oeis-a264946)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A264946: 3 X n arrays with n copies of each of 0, 1, 2, no equal horizontal neighbors
-
 ### [oeis-a276495](https://wiki.lefttosolve.com/api/task/oeis-a276495)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1116,12 +1098,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A335225: Goldbach decompositions 2n = p + q with 0 ≤ q - p < n
 
-### [oeis-a345005](https://wiki.lefttosolve.com/api/task/oeis-a345005)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A345005: odd numbers whose arithmetic derivative equals their Dedekind psi
-
 ### [oeis-a349931](https://wiki.lefttosolve.com/api/task/oeis-a349931)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1133,12 +1109,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A350088: Number of ways to write n as t^2 + w^4 + 2*x^4 + 4*y^4 + 8*z^4, where t is a positive integer, and w,x,y,z are nonnegative integers.
-
-### [oeis-a354846](https://wiki.lefttosolve.com/api/task/oeis-a354846)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A354846: first composite k such that exactly n primes are the sum of all but one of the numbers from 1 to k-1 that are coprime to k
 
 ### [oeis-a356429](https://wiki.lefttosolve.com/api/task/oeis-a356429)
 
