@@ -1,33 +1,23 @@
 ## Summary
 
-**Digit $2$ in base $3$ representation of $2^n$** · Left to Solve ID `Arxiv.2107.12475.CollatzLike` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2107.12475.CollatzLike) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.lean#L33-L37) [#832676]
+**Digit $2$ in base $3$ representation of $2^n$** · Left to Solve ID `Arxiv.2107.12475.CollatzLike` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2107.12475.CollatzLike) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.lean#L33-L37) [#832676]
 
-Show that the ternary expansion of 2ⁿ contains digit two whenever n exceeds eight. [#832676]
+The remaining classes seek a ternary digit two in 2ⁿ for exponents above 2000. [#832676]
 
 ## Reduction tree
 
-Frontier route [`Arxiv.2107.12475.CollatzLike.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.lean#L33-L37) [#832676] derives `Arxiv.2107.12475.CollatzLike` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.lean#L22-L25) [#832674], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.lean#L28-L31) [#832675]. [#832676]
-Frontier route [`Arxiv.2107.12475.CollatzLike.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.lean#L146-L194) [#832673] derives `Arxiv.2107.12475.CollatzLike.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.lean#L25-L28) [#832659], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.lean#L30-L34) [#832660]. [#832675]
-Frontier route [`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L202-L210) [#2482995] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L15-L18) [#2482967], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L20-L23) [#2482968], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L25-L28) [#2482969], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L30-L33) [#2482970]. [#832659]
-Frontier route [`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L208-L216) [#2483024] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L15-L19) [#2482996], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L21-L25) [#2482997], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L27-L31) [#2482998], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L33-L37) [#2482999]. [#832660]
-Additional reduction [`Arxiv.2107.12475.CollatzLike.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.lean#L131-L169) [#832658] derives `Arxiv.2107.12475.CollatzLike.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.lean#L35-L38) [#832650], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.lean#L41-L44) [#832651]. [#832675]
-Additional reduction [`Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.lean#L144-L169) [#832622] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.lean#L19-L26) [#832612], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.lean#L29-L38) [#832613], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.lean#L41-L50) [#832614], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.lean#L53-L62) [#832615]. [#832650]
-Additional reduction [`Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.lean#L70-L121) [#832649] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.lean#L20-L21) [#832642], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.lean#L24-L26) [#832643]. [#832651]
-Additional reduction [`Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.lean#L64-L83) [#832587] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.lean#L19-L19) [#832580], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.lean#L22-L22) [#832581]. [#832612]
-Additional reduction [`Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H2.R1.lean#L64-L83) [#832595] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H2.R1.lean#L19-L19) [#832588], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H2.R1.lean#L22-L22) [#832589]. [#832613]
-Additional reduction [`Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.lean#L64-L83) [#832603] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.lean#L19-L19) [#832596], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.lean#L22-L22) [#832597]. [#832614]
-Additional reduction [`Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.lean#L64-L83) [#832611] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.lean#L19-L19) [#832604], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.lean#L22-L22) [#832605]. [#832615]
-Additional reduction [`Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1.R1.lean#L186-L206) [#832641] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1.R1.lean#L159-L163) [#832637], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1.R1.lean#L166-L170) [#832638], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1.R1.lean#L173-L177) [#832639], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1.R1.lean#L180-L184) [#832640]. [#832642]
-Additional reduction [`Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L204-L212) [#2482906] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L15-L18) [#2482877], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L20-L23) [#2482878], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L25-L28) [#2482879], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L30-L33) [#2482880]. [#832580]
-Additional reduction [`Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2.R1.lean#L204-L212) [#2482936] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2.R1.lean#L15-L18) [#2482907], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2.R1.lean#L20-L23) [#2482908], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2.R1.lean#L25-L28) [#2482909], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2.R1.lean#L30-L33) [#2482910]. [#832597]
-Additional reduction [`Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1.R1.lean#L204-L212) [#2482966] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1.R1.lean#L15-L18) [#2482937], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1.R1.lean#L20-L23) [#2482938], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1.R1.lean#L25-L28) [#2482939], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1.R1.lean#L30-L33) [#2482940]. [#832604]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Arxiv.2107.12475.CollatzLike.R1.H1.lean#L46)  establishes [`Arxiv.2107.12475.CollatzLike.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.lean#L22-L25) [#832674]. Its target is `∀ n : ℕ, 8 < n → n % 162 ∉ ({0, 2, 8, 20, 24, 26, 54, 56, 62, 72, 74, 78, 80, 96, 126, 150} : Finset ℕ) → 2 ∈ Nat.digits 3 (2 ^ n)`.
+Since the previous review at `4319239f09d2499aaa81331b11d374c910a8baeb`, upstream revised [proof `Arxiv.2107.12475.CollatzLike.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/Arxiv.2107.12475.CollatzLike.R1.H1.lean). [#832676]
+Frontier route [`Arxiv.2107.12475.CollatzLike.R1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.lean#L33-L37) [#832676] derives `Arxiv.2107.12475.CollatzLike` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.lean#L22-L25) [#832674], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.lean#L28-L31) [#832675]. [#832676]
+Frontier route [`Arxiv.2107.12475.CollatzLike.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.lean#L146-L194) [#832673] derives `Arxiv.2107.12475.CollatzLike.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.lean#L25-L28) [#832659], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.lean#L30-L34) [#832660]. [#832675]
+Frontier route [`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L202-L210) [#2482995] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L15-L18) [#2482967], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L20-L23) [#2482968], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L25-L28) [#2482969], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L30-L33) [#2482970]. [#832659]
+Frontier route [`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L208-L216) [#2483024] derives `Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L15-L19) [#2482996], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L21-L25) [#2482997], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L27-L31) [#2482998], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L33-L37) [#2482999]. [#832660]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/Arxiv.2107.12475.CollatzLike.R1.H1.lean#L9)  establishes [`Arxiv.2107.12475.CollatzLike.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.lean#L22-L25) [#832674]. Its target is `∀ n : ℕ, 8 < n → n % 162 ∉ ({0, 2, 8, 20, 24, 26, 54, 56, 62, 72, 74, 78, 80, 96, 126, 150} : Finset ℕ) → 2 ∈ Nat.digits 3 (2 ^ n)`.
 
 ## Open hypotheses
 
 The selected route has 8 open leaves. [#832676]
 
-[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L15-L18) [#2482967]
+[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L15-L18) [#2482967]
 
 ```lean
 ∀ n : ℕ, 2000 < n →
@@ -36,7 +26,7 @@ The selected route has 8 open leaves. [#832676]
   2 ∈ Nat.digits 3 (2 ^ n)
 ```
 
-[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L20-L23) [#2482968]
+[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L20-L23) [#2482968]
 
 ```lean
 ∀ n : ℕ, 2000 < n →
@@ -45,7 +35,7 @@ The selected route has 8 open leaves. [#832676]
   2 ∈ Nat.digits 3 (2 ^ n)
 ```
 
-[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L25-L28) [#2482969]
+[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L25-L28) [#2482969]
 
 ```lean
 ∀ n : ℕ, 2000 < n →
@@ -54,7 +44,7 @@ The selected route has 8 open leaves. [#832676]
   2 ∈ Nat.digits 3 (2 ^ n)
 ```
 
-[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L30-L33) [#2482970]
+[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.lean#L30-L33) [#2482970]
 
 ```lean
 ∀ n : ℕ, 2000 < n →
@@ -63,7 +53,7 @@ The selected route has 8 open leaves. [#832676]
   2 ∈ Nat.digits 3 (2 ^ n)
 ```
 
-[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L15-L19) [#2482996]
+[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L15-L19) [#2482996]
 
 ```lean
 ∀ n : ℕ, 2000 < n →
@@ -73,7 +63,7 @@ The selected route has 8 open leaves. [#832676]
   2 ∈ Nat.digits 3 (2 ^ n)
 ```
 
-[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L21-L25) [#2482997]
+[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L21-L25) [#2482997]
 
 ```lean
 ∀ n : ℕ, 2000 < n →
@@ -83,7 +73,7 @@ The selected route has 8 open leaves. [#832676]
   2 ∈ Nat.digits 3 (2 ^ n)
 ```
 
-[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L27-L31) [#2482998]
+[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L27-L31) [#2482998]
 
 ```lean
 ∀ n : ℕ, 2000 < n →
@@ -93,7 +83,7 @@ The selected route has 8 open leaves. [#832676]
   2 ∈ Nat.digits 3 (2 ^ n)
 ```
 
-[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L33-L37) [#2482999]
+[`Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.lean#L33-L37) [#2482999]
 
 ```lean
 ∀ n : ℕ, 2000 < n →
@@ -105,58 +95,26 @@ The selected route has 8 open leaves. [#832676]
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For the bit-mask leaf split n by its residue modulo 4374 and the quotient modulo 243. For each enabled bit seek a ternary digit certificate using modular exponentiation modulo a suitable power of three. [#2482967] [#2482968] [#2482969] [#2482970] [#2482996] [#2482997] [#2482998] [#2482999]
+Proposed approach, unverified in Lean — Decode each leaf’s bit test using its own ordered residue list. Modulo higher powers of three lift the exponent by the order of two and test the next ternary digit. Store a certificate giving the first successful position for each discarded class. [#2482967] [#2482968] [#2482969] [#2482970] [#2482996] [#2482997] [#2482998] [#2482999]
 
 ## Attempts and obstacles
 
-The list position, not the residue itself, supplies the high part of the bit index. A certificate based on further digits may require refining the progression. [#2482967] [#2482968] [#2482969] [#2482970] [#2482996] [#2482997] [#2482998] [#2482999]
+The quotient digit modulo 243 is indexed after the residue modulo 4374. Mixing the eight tables changes the accepted inputs. An infinite branch with only zeros and ones requires a separate termination argument. [#2482967] [#2482968] [#2482969] [#2482970] [#2482996] [#2482997] [#2482998] [#2482999]
 
-Checked 2026-12-13 UTC at wiki index `4319239f09d2499aaa81331b11d374c910a8baeb`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `26db5bf966c9114340e144ca5bf0225aa1a229e0`. Source review only, without a local Lean run. [#832676]
+Checked 2026-12-13 UTC at wiki index `52405a78d7cd85cbef6b4d33687008fe5301ec9f`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `5fecc7c286ef260e0717edc650216d195be2e1da`. Source review only, without a local Lean run. [#832676]
 
 Pending work by proof path
 
-- `proofs/Arxiv.2107.12475.CollatzLike.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H3.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H4.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H3.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H4.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1.R1.H3.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H2.R1.H1.R1.H4.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1.R1.H3.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H1.R1.H1.R1.H4.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2.R1.H3.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H3.R1.H2.R1.H4.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1.R1.H1.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1.R1.H2.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1.R1.H3.lean` — no entry at 2026-12-13T15:14:44.670Z
-- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R1.H1.R1.H4.R1.H1.R1.H4.lean` — no entry at 2026-12-13T15:14:44.670Z
+- `proofs/Arxiv.2107.12475.CollatzLike.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H2.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H3.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H1.R1.H4.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H2.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H3.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Arxiv.2107.12475.CollatzLike.R1.H2.R2.H2.R1.H4.lean` — no entry at 2026-12-13T19:10:57.530Z

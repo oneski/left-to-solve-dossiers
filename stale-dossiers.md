@@ -168,18 +168,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A349500: Ore's conjecture, that `1` is the only odd harmonic number
 
-### [OeisA287616.conjecture](https://wiki.lefttosolve.com/api/task/OeisA287616.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zhi-Wei Sun's Conjecture (A287616)
-
-### [wpc-local-smoothing-conjecture](https://wiki.lefttosolve.com/api/task/wpc-local-smoothing-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sogge’s local smoothing conjecture
-
 ### [arxiv-1811.10503](https://wiki.lefttosolve.com/api/task/arxiv-1811.10503)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -192,35 +180,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Dales–Żelazko conjecture
 
-### [Arxiv.2107.12475.CollatzLike](https://wiki.lefttosolve.com/api/task/Arxiv.2107.12475.CollatzLike)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Digit $2$ in base $3$ representation of $2^n$
-
 ### [Erdos67.erdos_67](https://wiki.lefttosolve.com/api/task/Erdos67.erdos_67)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The Erdős discrepancy problem
 
-### [Erdos931.erdos_931.variants.exists_prime](https://wiki.lefttosolve.com/api/task/Erdos931.erdos_931.variants.exists_prime)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 931 — exists prime
-
 ### [oeis-a087666](https://wiki.lefttosolve.com/api/task/oeis-a087666)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A087666: Steps to reach an integer under b(0) = n/3, b(k+1) = b(k) * floor(b(k))
-
-### [DensityHypothesis.guth_maynard_zero_density](https://wiki.lefttosolve.com/api/task/DensityHypothesis.guth_maynard_zero_density)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Density hypothesis for Riemann zeta zeros — guth maynard zero density
 
 ### [NLSCritical.NLS_apriori](https://wiki.lefttosolve.com/api/task/NLSCritical.NLS_apriori)
 
@@ -252,12 +222,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A230121: Number of ways to write n = x + y + z (0 < x <= y <= z) such that x*(x+1)/2 + y*(y+1)/2 + z*(z+1)/2 is a triangular number.
 
-### [Goormaghtigh.goormaghtigh_conjecture](https://wiki.lefttosolve.com/api/task/Goormaghtigh.goormaghtigh_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Goormaghtigh conjecture
-
 ### [Green17.green_17.variants.bklm](https://wiki.lefttosolve.com/api/task/Green17.green_17.variants.bklm)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -288,35 +252,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 873
 
-### [opg-goldbergs-conjecture](https://wiki.lefttosolve.com/api/task/opg-goldbergs-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Goldberg's conjecture
-
 ### [Hilbert5.hilbert_smith_conjecture.variants.riemannian](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_conjecture.variants.riemannian)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Hilbert's Fifth Problem and the Hilbert–Smith Conjecture — riemannian
 
-### [oeis-a234451](https://wiki.lefttosolve.com/api/task/oeis-a234451)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A234451: Number of ways to write n = k + m with k > 0 and m > 0 such that 2^(phi(k)/2 + phi(m)/6) + 3 is prime, where phi(.) is Euler's totient function.
-
 ### [oeis-a269329](https://wiki.lefttosolve.com/api/task/oeis-a269329)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Goldbach and Levy with distinct primes (OEIS A269329)
-
-### [Erdos657.erdos_657.variants.higher_dim](https://wiki.lefttosolve.com/api/task/Erdos657.erdos_657.variants.higher_dim)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 657 — higher dim
 
 ### [oeis-a003075](https://wiki.lefttosolve.com/api/task/oeis-a003075)
 
