@@ -174,12 +174,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A386928: algebraic rank of the elliptic curve y^2 = x^3 + n x + n
 
-### [OeisA120424.conjecture1](https://wiki.lefttosolve.com/api/task/OeisA120424.conjecture1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Half-Fibonacci sequence — conjecture1
-
 ### [OeisA247824.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA247824.conjecture_1)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -315,12 +309,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: The hull metric on Coxeter groups
 
 <!-- Page 12 of 20 -->
-
-### [mo-206188](https://wiki.lefttosolve.com/api/task/mo-206188)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Generalization of the fundamental theorem of cyclic groups 2
 
 <!-- Page 13 of 20 -->
 
