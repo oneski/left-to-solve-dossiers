@@ -174,12 +174,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: oeis-a243366
 
-### [oeis-a262357](https://wiki.lefttosolve.com/api/task/oeis-a262357)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A262357: Number of ordered ways to write n as w^2 + x^2 + y^2 + z^2 with w^2*x^2 + 5*x^2*y^2 + 80*y^2*z^2 + 20*z^2*w^2 a square, where w is a positive integer and x,y,z are nonnegative integers.
-
 ### [oeis-a269043](https://wiki.lefttosolve.com/api/task/oeis-a269043)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A

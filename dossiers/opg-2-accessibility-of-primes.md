@@ -1,50 +1,33 @@
 ## Summary
 
-**2-accessibility of primes** · `opg-2-accessibility-of-primes`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-2-accessibility-of-primes)
+**2-accessibility of primes** · Left to Solve ID `opg-2-accessibility-of-primes` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-2-accessibility-of-primes) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/opg-2-accessibility-of-primes.lean#L16-L22) [#1218360]
 
-- `OMA.S_opg_2_accessibility_of_primes.main` [#1218360]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/statements/opg-2-accessibility-of-primes.lean#L16-L22) Every two-colouring of the positive integers admits monochromatic sequences of any length at least two with prime gaps between consecutive terms.
-
-```lean
-∀ (colour : ℕ+ → Fin 2) (k : ℕ), 2 ≤ k → ∃ (x : Fin k → ℕ+) (c : Fin 2), (∀ i, colour (x i) = c) ∧ ∀ (i : ℕ) (hi : i + 1 < k), ((x ⟨i + 1, hi⟩ : ℕ) - (x ⟨i, lt_trans (Nat.lt_succ_self i) hi⟩ : ℕ)).Prime
-```
+The accessibility argument needs prime-supported cosine sums with small negative part at frequencies p−1 and p+1. [#1218360]
 
 ## Reduction tree
 
-- `OMA.R_opg_2_accessibility_of_primes_R1.main` [#1055373]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/reductions/opg-2-accessibility-of-primes.R1.lean#L737-L840)
-
-  `H1 → H2 → type_of% @OMA.S_opg_2_accessibility_of_primes.main`
-
-- `OMA.R_opg_2_accessibility_of_primes_R1_H1_R1.main` [#1055362]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/reductions/opg-2-accessibility-of-primes.R1.H1.R1.lean#L39-L40)
-
-  `H1 → H2 → OMA.R_opg_2_accessibility_of_primes_R1.H1`
-
-- `OMA.R_opg_2_accessibility_of_primes_R1_H2_R1.main` [#2189693]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/reductions/opg-2-accessibility-of-primes.R1.H2.R1.lean#L163-L187)
-
-  `H1 → H2 → OMA.R_opg_2_accessibility_of_primes_R1.H2`
-
-- `OMA.R_opg_2_accessibility_of_primes_R1_H1_R1.H1` [#1055360]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/reductions/opg-2-accessibility-of-primes.R1.H1.R1.lean#L18-L29) [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/3cf3193a8ce8f25bd8ef281c4d3a633761e02f12/proofs/opg-2-accessibility-of-primes.R1.H1.R1.H1.lean)
+Frontier route [`opg-2-accessibility-of-primes.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-2-accessibility-of-primes.R1.lean#L737-L840) [#1055373] derives `opg-2-accessibility-of-primes` from H1, H2. [#1218360]
+Frontier route [`opg-2-accessibility-of-primes.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-2-accessibility-of-primes.R1.H1.R1.lean#L39-L40) [#1055362] derives `opg-2-accessibility-of-primes.R1.H1` from H1, H2. [#1055363]
+Frontier route [`opg-2-accessibility-of-primes.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-2-accessibility-of-primes.R1.H2.R1.lean#L163-L187) [#2189693] derives `opg-2-accessibility-of-primes.R1.H2` from H1, H2. [#1055364]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/opg-2-accessibility-of-primes.R1.H1.R1.H1.lean#L5) establishes [`opg-2-accessibility-of-primes.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-2-accessibility-of-primes.R1.H1.R1.lean#L18-L29) [#1055360].
 
 ## Open hypotheses
 
-### `opg-2-accessibility-of-primes.R1.H1.R1.H2`
+The following route has 3 open leaves. [#1218360]
 
-- `OMA.R_opg_2_accessibility_of_primes_R1_H1_R1.H2` [#1055361]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/reductions/opg-2-accessibility-of-primes.R1.H1.R1.lean#L31-L37)
+[`opg-2-accessibility-of-primes.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-2-accessibility-of-primes.R1.H1.R1.lean#L31-L37) [#1055361]
 
 ```lean
 ∀ k : ℕ, 1 ≤ k → ∃ (F : Finset ℕ) (w : ℕ → ℝ), (∀ p ∈ F, p.Prime) ∧ (∑ p ∈ F, w p = 1) ∧ ∀ θ : ℝ, 0 ≤ θ → θ ≤ 1 / 2 → -1 ≤ (k : ℝ) * ∑ p ∈ F, w p * Real.cos (2 * Real.pi * ((p - 1 : ℕ) : ℝ) * θ)
 ```
 
-### `opg-2-accessibility-of-primes.R1.H2.R1.H1`
-
-- `OMA.R_opg_2_accessibility_of_primes_R1_H2_R1.H1` [#2189691]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/reductions/opg-2-accessibility-of-primes.R1.H2.R1.lean#L148-L153) Shifted-prime `p + 1` non-negative cosine polynomial property at discrete reciprocal thresholds `1 / n` for `6 ≤ n ≤ 100`.
+[`opg-2-accessibility-of-primes.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-2-accessibility-of-primes.R1.H2.R1.lean#L148-L153) [#2189691]
 
 ```lean
 ∀ n : ℕ, 6 ≤ n → n ≤ 100 → ∃ (F : Finset ℕ) (w : ℕ → ℝ), (∀ p ∈ F, p.Prime) ∧ (∑ p ∈ F, w p = 1) ∧ ∀ θ : ℝ, -(1 / (n : ℝ)) ≤ ∑ p ∈ F, w p * Real.cos (2 * Real.pi * ((p + 1 : ℕ) : ℝ) * θ)
 ```
 
-### `opg-2-accessibility-of-primes.R1.H2.R1.H2`
-
-- `OMA.R_opg_2_accessibility_of_primes_R1_H2_R1.H2` [#2189692]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/reductions/opg-2-accessibility-of-primes.R1.H2.R1.lean#L156-L161) Kamae–Mendès France (1978) / Ruzsa (1984) shifted-prime `p + 1` cosine polynomial property at discrete reciprocal thresholds `1 / n` for `100 < n`.
+[`opg-2-accessibility-of-primes.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-2-accessibility-of-primes.R1.H2.R1.lean#L156-L161) [#2189692]
 
 ```lean
 ∀ n : ℕ, 100 < n → ∃ (F : Finset ℕ) (w : ℕ → ℝ), (∀ p ∈ F, p.Prime) ∧ (∑ p ∈ F, w p = 1) ∧ ∀ θ : ℝ, -(1 / (n : ℝ)) ≤ ∑ p ∈ F, w p * Real.cos (2 * Real.pi * ((p + 1 : ℕ) : ℝ) * θ)
@@ -52,12 +35,20 @@
 
 ## Useful lemmas
 
-The declarations and accepted inputs above specify the interfaces for the selected route.
+Proposed approach, unverified in Lean — Replace cos(2πmθ) by a Chebyshev polynomial in cos(2πθ). For the finite plus range try rational weights and a nonnegativity certificate on [−1,1] for the hardest denominator 100. The same weights then handle smaller n. [#1055361] [#2189691] [#2189692]
 
 ## Attempts and obstacles
 
-The wiki failure history returned no reports for the root and selected leaves.
+The two unbounded families require certificates approaching zero error with growing support. Normalization at θ=0 must survive any rescaling. [#1055361] [#2189691] [#2189692]
 
-Pending upstream PR #251898 by `vincentkoc` lists `proofs/opg-2-accessibility-of-primes.R1.H2.R1.H2.lean` in the exact-path view.
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1218360]
 
-Checked 2026-12-11 against wiki index `7cda6cfd8035245d6149bb54f9b72fc3f6f2041f` and upstream main `3cf3193a8ce8f25bd8ef281c4d3a633761e02f12`. Exact proof paths checked include `proofs/opg-2-accessibility-of-primes.R1.H1.R1.H1.lean`, `proofs/opg-2-accessibility-of-primes.R1.H1.R1.H2.lean`, `proofs/opg-2-accessibility-of-primes.R1.H2.R1.H1.lean`, `proofs/opg-2-accessibility-of-primes.R1.H2.R1.H2.lean`, `proofs/opg-2-accessibility-of-primes.lean`. Prior wiki dossier by oneski / T3 Code. Earlier repository notes are recorded at commit `d01c21fae750ede452137e64d908c50b0938cacd`.
+Pending work by proof path
+
+- `proofs/opg-2-accessibility-of-primes.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-2-accessibility-of-primes.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-2-accessibility-of-primes.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-2-accessibility-of-primes.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-2-accessibility-of-primes.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-2-accessibility-of-primes.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-2-accessibility-of-primes.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
