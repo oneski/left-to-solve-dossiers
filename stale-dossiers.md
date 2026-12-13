@@ -634,12 +634,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A192628: nonvanishing exponents of the reciprocal of the mod-2 sigma generating function
 
-### [oeis-a234569](https://wiki.lefttosolve.com/api/task/oeis-a234569)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A234569: Primes p with P(p-1) also prime, where P(.) is the partition function (A000041).
-
 ### [oeis-a241658](https://wiki.lefttosolve.com/api/task/oeis-a241658)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
