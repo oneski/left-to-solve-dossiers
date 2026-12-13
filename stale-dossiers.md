@@ -498,25 +498,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Recovering a coordinate from uniformly sampled binary sparse vectors
 
-### [mo-277532](https://wiki.lefttosolve.com/api/task/mo-277532)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Geometry of level sets of a convex function
-
 <!-- Page 14 of 20 -->
-
-### [mo-312427](https://wiki.lefttosolve.com/api/task/mo-312427)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 312427
-
-### [mo-327142](https://wiki.lefttosolve.com/api/task/mo-327142)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-327142
 
 ### [mo-342027](https://wiki.lefttosolve.com/api/task/mo-342027)
 
@@ -525,18 +507,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: mo-342027
 
 <!-- Page 15 of 20 -->
-
-### [mo-391091](https://wiki.lefttosolve.com/api/task/mo-391091)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dimension of the intersection of a tensor orbit closure with a tensor subspace
-
-### [mo-393324](https://wiki.lefttosolve.com/api/task/mo-393324)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zariski density for certain subsemigroups
 
 ### [mo-407222](https://wiki.lefttosolve.com/api/task/mo-407222)
 
@@ -549,12 +519,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Localization of the injective hull of a commutative non-Noetherian ring
-
-### [mo-414330](https://wiki.lefttosolve.com/api/task/mo-414330)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A local cochain formula for Steenrod squares that commutes with the coboundary
 
 ### [mo-425323](https://wiki.lefttosolve.com/api/task/mo-425323)
 
@@ -588,24 +552,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-474549
 
-### [mo-479788](https://wiki.lefttosolve.com/api/task/mo-479788)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are idempotents in a nonnegatively graded algebra conjugate to homogeneous idempotents?
-
-### [mo-481047](https://wiki.lefttosolve.com/api/task/mo-481047)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Moment ratio problem for a non-negative random variable
-
-### [mo-488814](https://wiki.lefttosolve.com/api/task/mo-488814)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Binary word encoding into double length with circular discrepancy greater than 2
-
 ### [mo-490031](https://wiki.lefttosolve.com/api/task/mo-490031)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -617,12 +563,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (II)
-
-### [mo-496999](https://wiki.lefttosolve.com/api/task/mo-496999)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On $q=z+2z^5+15z^9+150z^{13}+\cdots$
 
 ### [mo-507075](https://wiki.lefttosolve.com/api/task/mo-507075)
 
@@ -636,23 +576,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Metric dimension of the Hamming graph H(4,6)
 
-### [mo-53295](https://wiki.lefttosolve.com/api/task/mo-53295)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: How many set partitions on a big cube's boundary arise from cubomino decompositions of the solid cube?
-
 ### [mo-62548](https://wiki.lefttosolve.com/api/task/mo-62548)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Zero divisor conjecture for finite fields
-
-### [mo-63225](https://wiki.lefttosolve.com/api/task/mo-63225)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Eigenfunctions of a windowed Gaussian convolution
 
 <!-- Page 17 of 20 -->
 
