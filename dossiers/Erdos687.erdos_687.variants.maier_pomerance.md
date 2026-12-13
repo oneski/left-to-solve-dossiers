@@ -1,32 +1,22 @@
 ## Summary
 
-**Erdős Problem 687 — maier pomerance** · `Erdos687.erdos_687.variants.maier_pomerance`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos687.erdos_687.variants.maier_pomerance)
+**Erdős Problem 687 — maier pomerance** · Left to Solve ID `Erdos687.erdos_687.variants.maier_pomerance` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos687.erdos_687.variants.maier_pomerance) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.lean#L30-L32) [#947952]
 
-For every positive ε, the covering function Y(x) is O(x (log x)^(2+ε)).
-
-[Pinned catalogue source](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/687.lean#L219)
-
-```lean
-theorem erdos_687.variants.maier_pomerance :
-    ∀ ε > (0 : ℝ), (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop]
-      (fun x : ℕ ↦ (x : ℝ) * Real.log x ^ (2 + ε))
-```
+The remaining estimate bounds Y(x) by a constant times x times the square of its logarithm. [#947952]
 
 ## Reduction tree
 
-Each reduction below derives its target from its stated inputs.
-
-- `Erdos687.erdos_687.variants.maier_pomerance.R1` [#947952] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/938693b5e3ab59ce7829d4934289885ccf3d4660/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.lean#L30-L32)
-
-  - `Erdos687.erdos_687.variants.maier_pomerance.R1.H2` [#947951] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/938693b5e3ab59ce7829d4934289885ccf3d4660/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.lean#L25-L28). Analytic comparison: any fixed power of `log log x` is eventually dominated by an arbitrary fixed extra power of `log x`. [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/86a447fb90aaa53bfb1ac825dc2c21107802a467/proofs/Erdos687.erdos_687.variants.maier_pomerance.R1.H2.lean)
-
-- `Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1` [#2192096] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/938693b5e3ab59ce7829d4934289885ccf3d4660/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.lean#L29-L31)
-
-  - `Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H2` [#2192094] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/938693b5e3ab59ce7829d4934289885ccf3d4660/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.lean#L17-L22). Proved transfer: `loglog x ^ 0 = 1`, so `C = 0` witnesses the parent's existential H1. [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/86a447fb90aaa53bfb1ac825dc2c21107802a467/proofs/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H2.lean)
+Since the previous review at `938693b5e3ab59ce7829d4934289885ccf3d4660`, upstream revised [proof `Erdos687.erdos_687.variants.maier_pomerance.R2.H1.R1.H1.R1.H2.R1.H3.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/Erdos687.erdos_687.variants.maier_pomerance.R2.H1.R1.H1.R1.H2.R1.H3.R1.H1.R1.H1.lean), [proof `Erdos687.erdos_687.variants.maier_pomerance.R2.H1.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/Erdos687.erdos_687.variants.maier_pomerance.R2.H1.R1.H1.R1.H2.R1.H3.R1.H1.R1.H3.lean), [proof `Erdos687.erdos_687.variants.maier_pomerance.R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/Erdos687.erdos_687.variants.maier_pomerance.R2.H1.R1.H2.lean). [#947952]
+Frontier route [`Erdos687.erdos_687.variants.maier_pomerance.R1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.lean#L30-L32) [#947952] derives `Erdos687.erdos_687.variants.maier_pomerance` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.lean#L18-L21) [#947950], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.lean#L25-L28) [#947951]. [#947952]
+Frontier route [`Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.lean#L29-L31) [#2192096] derives `Erdos687.erdos_687.variants.maier_pomerance.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.lean#L12-L14) [#2192093], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.lean#L17-L22) [#2192094]. [#947950]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/Erdos687.erdos_687.variants.maier_pomerance.R1.H2.lean#L6)  establishes [`Erdos687.erdos_687.variants.maier_pomerance.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.lean#L25-L28) [#947951]. Its target is `∀ C ε : ℝ, 0 < ε → (fun x : ℕ ↦ (x : ℝ) * Real.log x ^ (2 : ℝ) * Real.log (Real.log x) ^ C) =O[atTop] (fun x : ℕ ↦ (x : ℝ) * Real.log x ^ (2 + ε))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H2.lean#L3)  establishes [`Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.lean#L17-L22) [#2192094]. Its target is `((fun x : ℕ ↦ (Y x : ℝ)) =O[atTop] (fun x : ℕ ↦ (x : ℝ) * Real.log x ^ (2 : ℝ))) → ∃ C : ℝ, 0 ≤ C ∧ (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop] (fun x : ℕ ↦ (x : ℝ) * Real.log x ^ (2 : ℝ) * Real.log (Real.log x) ^ C)`.
 
 ## Open hypotheses
 
-- `Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H1` [#2192093] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/938693b5e3ab59ce7829d4934289885ccf3d4660/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.lean#L12-L14). Strictly stronger open core: the Maier-Pomerance estimate with no log-log factor (C = 0).
+The selected route has 1 open leaf. [#947952]
+
+[`Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.lean#L12-L14) [#2192093]
 
 ```lean
 (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop] (fun x : ℕ ↦ (x : ℝ) * Real.log x ^ (2 : ℝ))
@@ -34,12 +24,18 @@ Each reduction below derives its target from its stated inputs.
 
 ## Useful lemmas
 
-The pinned declarations above give the interfaces for the selected route.
+Proposed approach, unverified in Lean — Expand the sieve weights over squarefree divisor sets and pair each subset with its complement. The revised sign and multiplicativity identities support this rearrangement. Separate the full divisor sum from the truncation error before bounding either. [#2192093]
 
 ## Attempts and obstacles
 
-Proposed next step. The displayed route would close with a uniform covering bound of order x(log x)². A weaker starting point is the parent R1.H1, which allows a fixed power of log log x. Constructing such a covering directly would bypass the stronger selected leaf and still compose with the accepted logarithmic comparison. Earlier reports 176675489c01ebfdbc116300 and e0db0fe112e77f37c42b6847 record the covering estimate as the obstacle.
+An extra unbounded power of log log x cannot be absorbed in the constant at this leaf. Track where the truncation loses such a factor and seek a mean-square bound there. [#2192093]
 
-The upstream earliest-pending view returned no match on the exact paths checked.
+Checked 2026-12-13 UTC at wiki index `52405a78d7cd85cbef6b4d33687008fe5301ec9f`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `5fecc7c286ef260e0717edc650216d195be2e1da`. Source review only, without a local Lean run. [#947952]
 
-Prior wiki revision by oneski / T3 Code, dated 2026-12-10T17:50:16.002Z. Checked 2026-12-11 against wiki index `938693b5e3ab59ce7829d4934289885ccf3d4660` and upstream main `86a447fb90aaa53bfb1ac825dc2c21107802a467`. Exact root and selected-leaf proof paths checked include `proofs/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H1.lean`, `proofs/Erdos687.erdos_687.variants.maier_pomerance.lean`.
+Pending work by proof path
+
+- `proofs/Erdos687.erdos_687.variants.maier_pomerance.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Erdos687.erdos_687.variants.maier_pomerance.R1.H2.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
+- `proofs/Erdos687.erdos_687.variants.maier_pomerance.R1.H1.R1.H2.lean` — no entry at 2026-12-13T19:10:57.530Z

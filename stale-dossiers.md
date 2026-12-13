@@ -114,24 +114,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The even case (Bryant–Horsley–Pettersson 2014).
 
-### [Erdos687.erdos_687.variants.maier_pomerance](https://wiki.lefttosolve.com/api/task/Erdos687.erdos_687.variants.maier_pomerance)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 687 — maier pomerance
-
-### [Erdos151.erdos_151.variants.cliqueFree_four](https://wiki.lefttosolve.com/api/task/Erdos151.erdos_151.variants.cliqueFree_four)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 151 — cliqueFree four
-
-### [ERH.extended_riemann_hypothesis](https://wiki.lefttosolve.com/api/task/ERH.extended_riemann_hypothesis)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Riemann Hypothesis and its generalizations
-
 ### [erdos-132](https://wiki.lefttosolve.com/api/task/erdos-132)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -186,12 +168,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A349500: Ore's conjecture, that `1` is the only odd harmonic number
 
-### [OeisA232616.conjecture_3](https://wiki.lefttosolve.com/api/task/OeisA232616.conjecture_3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Least $m > 0$ such that $\{2^k - k : k = 1, \dots, m\}$ covers all residues modulo $n$ — conjecture 3
-
 ### [OeisA287616.conjecture](https://wiki.lefttosolve.com/api/task/OeisA287616.conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -234,12 +210,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 931 — exists prime
 
-### [oeis-a083382](https://wiki.lefttosolve.com/api/task/oeis-a083382)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A083382: Schinzel's conjecture on prime counts in rows
-
 ### [oeis-a087666](https://wiki.lefttosolve.com/api/task/oeis-a087666)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -263,12 +233,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A067843: Least k > n with phi(k - n) + phi(k + n) = phi(2k) Satisfies k ≥ n + 4
-
-### [Erdos1107.erdos_1107.variants.two](https://wiki.lefttosolve.com/api/task/Erdos1107.erdos_1107.variants.two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1107 — two
 
 ### [Green93.green_93.variants.bskk_large](https://wiki.lefttosolve.com/api/task/Green93.green_93.variants.bskk_large)
 
@@ -324,12 +288,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 873
 
-### [mo-446494](https://wiki.lefttosolve.com/api/task/mo-446494)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On sums of cubes of four integer valued polynomials
-
 ### [opg-goldbergs-conjecture](https://wiki.lefttosolve.com/api/task/opg-goldbergs-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -360,18 +318,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 657 — higher dim
 
-### [mo-243771](https://wiki.lefttosolve.com/api/task/mo-243771)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Primes and the factorial
-
-### [oeis-a000928](https://wiki.lefttosolve.com/api/task/oeis-a000928)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A000928: Irregular primes: primes p such that at least one of the numerators of the Bernoulli numbers B2, B4, ..., B_{p-3} (A000367) is div
-
 ### [oeis-a003075](https://wiki.lefttosolve.com/api/task/oeis-a003075)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -383,18 +329,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A085053: Primes of the form `n * k + 1`
-
-### [oeis-a179831](https://wiki.lefttosolve.com/api/task/oeis-a179831)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A179831: the last zero in a tree-sequence quadrisection
-
-### [oeis-a217494](https://wiki.lefttosolve.com/api/task/oeis-a217494)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A217494: Primes of the form 2*n^2 + 34*n + 15.
 
 ### [oeis-a228143](https://wiki.lefttosolve.com/api/task/oeis-a228143)
 
@@ -445,12 +379,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Mean monochromatic cluster size
-
-### [oeis-a047802](https://wiki.lefttosolve.com/api/task/oeis-a047802)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A047802: Cubefree conjecture for smallest abundant numbers avoiding the first n primes
 
 ### [oeis-a092950](https://wiki.lefttosolve.com/api/task/oeis-a092950)
 
@@ -548,12 +476,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A202940: Positive numbers n such that n is not a multiple of 10 and n^3 has at most three different digits.
 
-### [oeis-a217500](https://wiki.lefttosolve.com/api/task/oeis-a217500)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A217500: Primes of the form 2*n^2 + 74*n + 35.
-
 ### [oeis-a218867](https://wiki.lefttosolve.com/api/task/oeis-a218867)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -584,12 +506,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The circular embedding conjecture
 
-### [ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture_for_finite_graphs](https://wiki.lefttosolve.com/api/task/ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture_for_finite_graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Reed's omega, delta, and chi conjecture — reed omega delta chi conjecture for finite graphs
-
 ### [wpc-exponential-closedness](https://wiki.lefttosolve.com/api/task/wpc-exponential-closedness)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -601,18 +517,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 261 — ii
-
-### [Erdos388.erdos_388.variants.general](https://wiki.lefttosolve.com/api/task/Erdos388.erdos_388.variants.general)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 388 — general
-
-### [Erdos936.erdos_936.variants.two_pow_sub_one](https://wiki.lefttosolve.com/api/task/Erdos936.erdos_936.variants.two_pow_sub_one)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 936 — two pow sub one
 
 ### [mo-452181](https://wiki.lefttosolve.com/api/task/mo-452181)
 
@@ -631,12 +535,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217621: Primes of the form 2*n^2 + 90*n + 43.
-
-### [oeis-a358209](https://wiki.lefttosolve.com/api/task/oeis-a358209)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A358209: permutation conjecture
 
 ### [oeis-a359256](https://wiki.lefttosolve.com/api/task/oeis-a359256)
 
@@ -674,23 +572,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A108897: `k` such that `60k^2 + 30k - 30 ± 1` is a twin prime pair.
 
-### [oeis-a208249](https://wiki.lefttosolve.com/api/task/oeis-a208249)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A208249: primes p with n < p < 2n such that p - 1 and p + 1 are both practical
-
 ### [oeis-a329572](https://wiki.lefttosolve.com/api/task/oeis-a329572)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A329572: twelve primes among pairwise sums of any 7 consecutive terms (nonnegative variant)
-
-### [oeis-a380386](https://wiki.lefttosolve.com/api/task/oeis-a380386)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A380386: least base-n pandigital k with k/(n-1) or 2k/(n-1) prime
 
 ### [arxiv-2109.14488](https://wiki.lefttosolve.com/api/task/arxiv-2109.14488)
 
