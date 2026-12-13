@@ -198,12 +198,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A269043: sums prime(n+k) + prime(n-k) taken twice
 
-### [oeis-a282161](https://wiki.lefttosolve.com/api/task/oeis-a282161)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A282161: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x and (12*x)^2 + (5*y-10*z)^2 both squares, where x,y,z are nonnegative integers and w is a positive integer.
-
 ### [oeis-a293142](https://wiki.lefttosolve.com/api/task/oeis-a293142)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
