@@ -514,12 +514,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Generalization of the fundamental theorem of cyclic groups 2
 
-### [mo-211376](https://wiki.lefttosolve.com/api/task/mo-211376)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Measure-minimizing simplex with fixed inradius
-
 ### [mo-221720](https://wiki.lefttosolve.com/api/task/mo-221720)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -904,12 +898,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A242180: Least prime divisor of q(n) which does not divide any q(k) with k < n, or 1 if such a primitive prime divisor does not exist, where q(.) is the strict partition function given by A000009.
 
-### [oeis-a276495](https://wiki.lefttosolve.com/api/task/oeis-a276495)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A276495: the smallest de Polignac number n with n + 2^k always composite
-
 <!-- Page 19 of 20 -->
 
 ### [oeis-a283269](https://wiki.lefttosolve.com/api/task/oeis-a283269)
@@ -923,12 +911,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A292569: least pandigital number whose sum with the n-th pandigital number is pandigital
-
-### [oeis-a299924](https://wiki.lefttosolve.com/api/task/oeis-a299924)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A299924: Number of ways to write n^2 as x^2 + y^2 + z^2 + w^2 with x,y,z,w nonnegative integers such that x + 2*y + 3*z is a power of 4 (including 4^0 = 1).
 
 ### [oeis-a304721](https://wiki.lefttosolve.com/api/task/oeis-a304721)
 
