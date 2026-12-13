@@ -352,12 +352,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A216468: primes p with p - k*d prime for k = 1..6 for some d > 0
 
-### [oeis-a236831](https://wiki.lefttosolve.com/api/task/oeis-a236831)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A236831: Ordered ways to write n = p + q with q > 0 such that p, p + 2 and p + prime(q) + 1 are all prime
-
 ### [oeis-a242748](https://wiki.lefttosolve.com/api/task/oeis-a242748)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -383,12 +377,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A380386: least base-n pandigital k with k/(n-1) or 2k/(n-1) prime
-
-### [oeis-a391037](https://wiki.lefttosolve.com/api/task/oeis-a391037)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A391037: Representations using a scaled fourth power and three squares
 
 ### [oeis-a396527](https://wiki.lefttosolve.com/api/task/oeis-a396527)
 
@@ -514,23 +502,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The uniform word problem for one-relator residually finite presentations
 
-### [mo-149560](https://wiki.lefttosolve.com/api/task/mo-149560)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Eventual periodicity of greedy irreducible polynomial extensions
-
 ### [mo-151396](https://wiki.lefttosolve.com/api/task/mo-151396)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-151396
-
-### [mo-152946](https://wiki.lefttosolve.com/api/task/mo-152946)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Unbounded orbits of the "strange arithmetic derivative"
 
 ### [mo-177594](https://wiki.lefttosolve.com/api/task/mo-177594)
 
@@ -699,12 +675,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Convergence of digital rivers
-
-### [mo-387490](https://wiki.lefttosolve.com/api/task/mo-387490)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The log-concave distribution with the slowest decay
 
 ### [mo-391091](https://wiki.lefttosolve.com/api/task/mo-391091)
 
@@ -908,12 +878,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A065026: a(1) = 1; for n>1, a(n) = smallest number that is not a sum or product of any subset of the numbers a(1) to a(n-1).
 
-### [oeis-a075594](https://wiki.lefttosolve.com/api/task/oeis-a075594)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A075594: alternating composite/prime greedy sequence
-
 ### [oeis-a084824](https://wiki.lefttosolve.com/api/task/oeis-a084824)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -986,12 +950,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Finiteness of bivariate polynomials two degrees below the sharp bound
 
-### [oeis-a164901](https://wiki.lefttosolve.com/api/task/oeis-a164901)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A164901: no two consecutive primes are missing (except 3, 5)
-
 ### [oeis-a181123](https://wiki.lefttosolve.com/api/task/oeis-a181123)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1060,29 +1018,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A234569: Primes p with P(p-1) also prime, where P(.) is the partition function (A000041).
 
-### [oeis-a237253](https://wiki.lefttosolve.com/api/task/oeis-a237253)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237253: Number of ordered ways to write n = k + m with k > 0 and m > 0 such that phi(k) - 1, phi(k) + 1 and prime(prime(prime(m))) - 2 are all prime, where phi(.) is Euler's totient function.
-
-### [oeis-a237594](https://wiki.lefttosolve.com/api/task/oeis-a237594)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237594: a prime q < p/2 with the Bell number B(q) a primitive root modulo p
-
 ### [oeis-a237595](https://wiki.lefttosolve.com/api/task/oeis-a237595)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A237595: a(n) = |{1 <= k <= n: n + pi(k^2) is prime}|, where pi(.) is given by A000720.
-
-### [oeis-a240809](https://wiki.lefttosolve.com/api/task/oeis-a240809)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A240809: `a(n) = a(n - a(n-2)) + a(n - a(n-4))`
 
 ### [oeis-a240827](https://wiki.lefttosolve.com/api/task/oeis-a240827)
 
@@ -1229,18 +1169,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A350088: Number of ways to write n as t^2 + w^4 + 2*x^4 + 4*y^4 + 8*z^4, where t is a positive integer, and w,x,y,z are nonnegative integers.
-
-### [oeis-a350545](https://wiki.lefttosolve.com/api/task/oeis-a350545)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A350545: least k such that the continued fraction of sqrt(k) has period prime(n)
-
-### [oeis-a352190](https://wiki.lefttosolve.com/api/task/oeis-a352190)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A352190: Indices of records in A352188.
 
 ### [oeis-a354846](https://wiki.lefttosolve.com/api/task/oeis-a354846)
 
