@@ -1,30 +1,43 @@
-# Lovász conjecture on Hamiltonian paths in symmetric graphs
+## Summary
 
-**Left to Solve ID** `wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs`
+**Lovász conjecture on Hamiltonian paths in symmetric graphs** · Left to Solve ID `wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.lean#L30-L34) [#1220754]
 
-The Lovász conjecture (1969) says:
+A connected vertex-transitive graph without a translation-invariant abelian group structure still needs a Hamiltonian path. [#1220754]
 
-Every finite connected vertex-transitive graph contains a Hamiltonian path. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs)
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R2.lean#L35-L40) [#2314357] derives `wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs` from H1, H2. [#1220754]
+Additional reduction [`wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.lean#L75-L82) [#1060346] derives `wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs` from H1, H2. [#1220754]
+Additional reduction [`wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H2.R1.lean#L247-L299) [#1060341] derives `wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H2` from H1, H2. [#1060343]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H1.lean#L154) establishes [`wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.lean#L28-L32) [#1060342]. Its target is `∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V), 3 ≤ Fintype.card V → (Fintype.card V).Prime → G.Preconnected → IsVertexTransitive G → ∃ (a b : V) (p : G.Walk a b), p.IsHamiltonian`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R2.H1.lean#L167) establishes [`wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R2.lean#L22-L26) [#2314355]. Its target is `∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V), G.Preconnected → Nonempty V → (∃ _ : AddCommGroup V, ∀ a v w : V, G.Adj v w → G.Adj (v + a) (w + a)) → ∃ (a b : V) (p : G.Walk a b), p.IsHamiltonian`.
 
-The linked reductions derive the root conditionally from their inputs; the open inputs on this route are listed below. The accepted `wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H1` supplies `∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V), 3 ≤ Fintype.card V → (Fintype.card V).Prime → G.Preconnected → IsVertexTransitive G → ∃ (a b : V) (p : G.Walk a b), p.IsHamiltonian`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H2.R1.lean)
+## Open hypotheses
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H1.lean).
+The following route has 1 open leaf. [#1220754]
 
-## Remaining Lean goal
+[`wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R2.lean#L29-L33) [#2314356]
 
-- `wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H2.R1.H1` · [Lean declaration 1022929](https://wiki.lefttosolve.com/api/decl/1022929).
+```lean
+∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V), G.Preconnected → Nonempty V → (∀ v w : V, ∃ e : G ≃g G, e v = w) → ¬ (∃ _ : AddCommGroup V, ∀ a v w : V, G.Adj v w → G.Adj (v + a) (w + a)) → ∃ (a b : V) (p : G.Walk a b), p.IsHamiltonian
+```
 
-Goal excerpt (see declaration for the complete quantifiers): `∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V), 3 ≤ Fintype.card V → ¬ (Fintype.card V).Prime → G.Preconnected → IsVertexTransitive G → ¬ (∃ (W : Type) (_ : Fintype W … {v | π v = w}).Preconnected ∧ IsVertexTransitive (G.induce {v | π v = w})) ∧ (∀ v w, Q.Adj (π v) w → ∃ u, π u = w ∧ G.Adj v u)) → (∃ A : Subgroup (Equiv.Perm V), (∀ σ : A, ∀ v w : V, G.Adj (σ.1 v) (σ.1 w) ↔ G.Adj v w) ∧ (∀ v w : V, ∃! σ : A, σ.1 v = w)) → ∃ a b : V, ∃ p : G.Walk a b, p.IsHamiltonian`
-- `wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H2.R1.H2` · [Lean declaration 1022930](https://wiki.lefttosolve.com/api/decl/1022930).
+## Useful lemmas
 
-Goal excerpt (see declaration for the complete quantifiers): `∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V), 3 ≤ Fintype.card V → ¬ (Fintype.card V).Prime → G.Preconnected → IsVertexTransitive G → ¬ (∃ (W : Type) (_ : Fintype W …  | π v = w}).Preconnected ∧ IsVertexTransitive (G.induce {v | π v = w})) ∧ (∀ v w, Q.Adj (π v) w → ∃ u, π u = w ∧ G.Adj v u)) → ¬ (∃ A : Subgroup (Equiv.Perm V), (∀ σ : A, ∀ v w : V, G.Adj (σ.1 v) (σ.1 w) ↔ G.Adj v w) ∧ (∀ v w : V, ∃! σ : A, σ.1 v = w)) → ∃ a b : V, ∃ p : G.Walk a b, p.IsHamiltonian`
+Proposed approach, unverified in Lean — Consider a longest simple path and close its endpoint set under rotations along chords. Apply graph automorphisms to compare the resulting endpoint sets and seek an extension through an unused vertex. [#2314356]
 
-## Proof lead
+## Attempts and obstacles
 
-Analyze vertex-transitive graphs lacking the quotient structure excluded by these leaves. A route through block systems must show that the proposed quotient and fiber hypotheses match the exact declaration; primitivity or composite order alone does not yield a Hamiltonian path. No new computation or Lean check was run for this dossier. This is an unverified research lead.
+Moving a path by transitivity also moves its vertex set. The extension must preserve the visited vertices or produce a strictly longer replacement. [#2314356]
 
-## Verification
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1220754]
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier. Upstream revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.lean`, `proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H2.R1.H1.lean`, `proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. Full Lean source was not downloaded; the pinned declaration records are the evidence for the goals and accepted inputs. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs)
+Pending work by proof path
+
+- `proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-lovasz-conjecture-on-hamiltonian-paths-in-symmetric-graphs.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

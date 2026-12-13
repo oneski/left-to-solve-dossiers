@@ -1,34 +1,43 @@
-# Erdős–Faber–Lovász conjecture on coloring unions of cliques
+## Summary
 
-**Left to Solve ID** `wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques`
+**Erdős–Faber–Lovász conjecture on coloring unions of cliques** · Left to Solve ID `wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.lean#L35-L40) [#1220222]
 
-A union of k cliques of size k with pairwise intersections of size at most one should be k-colourable. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques)
+The clique-coloring problem is reduced to vertices shared by two or more cliques. [#1220222]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected route is conditional: its accepted inputs do not by themselves close the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R1.lean)
+Frontier route [`wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.lean#L36-L42) [#1059585] derives `wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques` from H1, H2. [#1220222]
+Frontier route [`wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R2.lean#L32-L39) [#2309340] derives `wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2` from H1, H2. [#1059584]
+Additional reduction [`wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R1.lean#L153-L170) [#1059582] derives `wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2` from H1, H2. [#1059584]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H1.lean#L14) establishes [`wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.lean#L19-L25) [#1059583]. Its target is `∀ (V : Type) [DecidableEq V] (k : ℕ) (C : Fin k → Finset V), (∀ i, (C i).card = k) → (∀ i j, i ≠ j → (C i ∩ C j).card ≤ 1) → (∀ v : V, ∃ i, v ∈ C i) → (∀ i j, i ≠ j → Disjoint (C i) (C j)) → (unionGraph C).Colorable k`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R2.H2.lean#L7) establishes [`wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R2.lean#L21-L30) [#2309339].
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H1.lean).
+## Open hypotheses
 
-- Accepted `wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H1` supplies [this input declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.lean#L19-L25): `∀ (V : Type) [DecidableEq V] (k : ℕ) (C : Fin k → Finset V), (∀ i, (C i).card = k) → (∀ i j, i ≠ j → (C i ∩ C j).card ≤ 1) → (∀ v : V, ∃ i, v ∈ C i) → (∀ i j, i ≠ j → Disjoint (C i) (C j)) → (unionGraph C).Colorable k`.
+The following route has 1 open leaf. [#1220222]
 
-## Remaining Lean goal
-
-- `wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R1.H1` · [Lean declaration 1022237](https://wiki.lefttosolve.com/api/decl/1022237).
-
-```lean
-∀ (V : Type) [DecidableEq V] (k : ℕ) (C : Fin k → Finset V), 3 ≤ k → k ≤ 10 → (∀ i, (C i).card = k) → (∀ i j, i ≠ j → (C i ∩ C j).card ≤ 1) → (∀ v : V, ∃ i, v ∈ C i) → (∃ i j, i ≠ j ∧ ¬ Disjoint (C i) (C j)) → ¬ (∃ v₀ : V, ∀ i j : Fin k, i ≠ j → C i ∩ C j ⊆ {v₀}) → (unionGraph C).Colorable k
-```
-- `wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R1.H2` · [Lean declaration 1022238](https://wiki.lefttosolve.com/api/decl/1022238).
+[`wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R2.lean#L10-L17) [#2309338]
 
 ```lean
-∀ (V : Type) [DecidableEq V] (k : ℕ) (C : Fin k → Finset V), 11 ≤ k → (∀ i, (C i).card = k) → (∀ i j, i ≠ j → (C i ∩ C j).card ≤ 1) → (∀ v : V, ∃ i, v ∈ C i) → (∃ i j, i ≠ j ∧ ¬ Disjoint (C i) (C j)) → ¬ (∃ v₀ : V, ∀ i j : Fin k, i ≠ j → C i ∩ C j ⊆ {v₀}) → (unionGraph C).Colorable k
+∀ (V : Type) [DecidableEq V] (k : ℕ) (C : Fin k → Finset V), (∀ i, (C i).card = k) → (∀ i j, i ≠ j → (C i ∩ C j).card ≤ 1) → (∀ v : V, ∃ i, v ∈ C i) → (∃ i j, i ≠ j ∧ ¬ Disjoint (C i) (C j)) → ∃ f : V → Fin k, ∀ i : Fin k, Set.InjOn f {v : V | v ∈ C i ∧ ∃ a b : Fin k, a ≠ b ∧ v ∈ C a ∧ v ∈ C b}
 ```
 
-## Proof lead
+## Useful lemmas
 
-Translate the clique family into a linear hypergraph and formalize a colouring transfer back to unionGraph. H1 isolates 3<=k<=10; H2 starts at 11 and still requires a theorem covering every such k. An asymptotic colouring result would need an explicit finite bridge and cannot alone close that leaf. This is an unverified research lead.
+Proposed approach, unverified in Lean — Dualize a shared vertex to its set of clique indices. Distinct dual edges meet in at most one index, and a proper k-edge-coloring assigns distinct colors to the shared vertices inside each clique. [#2309338]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier. Upstream revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.lean`, `proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R1.H1.lean`, `proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. Full source bodies were not downloaded; the pinned declaration records provide the goal evidence. No reuse proof was proposed or checked with `oma.sh check`. Pending submissions and desk availability were not checked. No computation was run or Lean-checked for this dossier. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques)
+The dual edges can have size above two. A coloring argument for ordinary graph edges alone does not handle a vertex shared by three cliques. [#2309338]
+
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1220222]
+
+Pending work by proof path
+
+- `proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H1.lean` — pending listing for PR #77725 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.R1.H2.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
