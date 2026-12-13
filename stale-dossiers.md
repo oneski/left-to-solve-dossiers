@@ -292,12 +292,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 9 of 20 -->
 
-### [oeis-a085105](https://wiki.lefttosolve.com/api/task/oeis-a085105)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A085105: prime(n) plus smaller primes until the sum is prime
-
 ### [oeis-a085298](https://wiki.lefttosolve.com/api/task/oeis-a085298)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -495,12 +489,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Maximum fractional chromatic number of a 4-regular triangle-free graph (updated)
-
-### [mo-142062](https://wiki.lefttosolve.com/api/task/mo-142062)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The uniform word problem for one-relator residually finite presentations
 
 ### [mo-151396](https://wiki.lefttosolve.com/api/task/mo-151396)
 
@@ -816,12 +804,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Reconstruction of connected T₂-spaces
 
-### [mo-512896](https://wiki.lefttosolve.com/api/task/mo-512896)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-512896
-
 ### [mo-514640](https://wiki.lefttosolve.com/api/task/mo-514640)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -901,12 +883,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A108897: `k` such that `60k^2 + 30k - 30 ± 1` is a twin prime pair.
-
-### [oeis-a110077](https://wiki.lefttosolve.com/api/task/oeis-a110077)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A110077: smallest inverse image of `10 ^ n` under the divisor-sum function
 
 ### [oeis-a111081](https://wiki.lefttosolve.com/api/task/oeis-a111081)
 
@@ -1000,12 +976,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A224908: Given n-th prime p, a(n)=number of primes of the form p+q+1 where q is any prime < p.
 
-### [oeis-a227456](https://wiki.lefttosolve.com/api/task/oeis-a227456)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A227456: Number of permutations i_0, i_1, ..., i_n of 0, 1, ..., n with i_0 = 0 and i_n = 1 such that all the n+1 numbers i_0^2+i_1, i_1^2+i_2, ..., i_{n-1}^2+i_n, i_n^2+i_0 are of the form (p+1)/4 with p a prime congruent to 3 modulo 4.
-
 ### [oeis-a232269](https://wiki.lefttosolve.com/api/task/oeis-a232269)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1085,12 +1055,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: OEIS A276495: the smallest de Polignac number n with n + 2^k always composite
 
 <!-- Page 19 of 20 -->
-
-### [oeis-a279027](https://wiki.lefttosolve.com/api/task/oeis-a279027)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime summands congruent to three modulo four (OEIS A279027)
 
 ### [oeis-a283269](https://wiki.lefttosolve.com/api/task/oeis-a283269)
 
