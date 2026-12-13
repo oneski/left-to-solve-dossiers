@@ -1,31 +1,39 @@
-# Open Quantum Problem 35: existence of absolutely maximally entangled pure states — ame 10 10 open
+## Summary
 
-**Left to Solve ID** `OpenQuantumProblem35.ame_10_10_open`
+**Open Quantum Problem 35: existence of absolutely maximally entangled pure states — ame 10 10 open** · Left to Solve ID `OpenQuantumProblem35.ame_10_10_open` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OpenQuantumProblem35.ame_10_10_open) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L219-L246) [#976982]
 
-Construct an absolutely maximally entangled pure state on ten parties of local dimension ten. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OpenQuantumProblems/35.lean#L846) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OpenQuantumProblem35.ame_10_10_open)
+The remaining ten-party, ten-level construction asks for a normalized vector with vanishing low-weight shift-phase sums. [#976982]
 
-## Reduction and accepted work
+## Reduction tree
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean)
+Frontier route [`OpenQuantumProblem35.ame_10_10_open.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L219-L246) [#976982] derives `OpenQuantumProblem35.ame_10_10_open` from H1, H2. [#976982]
+Additional reduction [`OpenQuantumProblem35.ame_10_10_open.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/OpenQuantumProblem35.ame_10_10_open.R2.lean#L104-L108) [#2465878] derives `OpenQuantumProblem35.ame_10_10_open` from H1, H2. [#976982]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/OpenQuantumProblem35.ame_10_10_open.R1.H2.lean#L171) establishes [`OpenQuantumProblem35.ame_10_10_open.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L42-L56) [#976974].
 
-Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/OpenQuantumProblem35.ame_10_10_open.R1.H2.lean).
+## Open hypotheses
 
-These accepted inputs discharge the following parts of the route:
+The following route has 1 open leaf. [#976982]
 
-- [OpenQuantumProblem35.ame_10_10_open.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/OpenQuantumProblem35.ame_10_10_open.R1.H2.lean): General qudit Heisenberg–Weyl character criterion (Scott 2004, Prop. 2; Huber–Grassl 2020, Thm. 1).
-
-## Remaining Lean goal
-
-- `OpenQuantumProblem35.ame_10_10_open.R1.H1` · [Lean declaration 944125](https://wiki.lefttosolve.com/api/decl/944125).
+[`OpenQuantumProblem35.ame_10_10_open.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L28-L39) [#976973]
 
 ```lean
 ∃ ψ : StateVector 10 10, IsNormalized ψ ∧ ∀ (a b : Config 10 10), let wt := (Finset.univ.filter fun j : Fin 10 => (a j).1 ≠ 0 ∨ (b j).1 ≠ 0).card 1 ≤ wt → wt ≤ 5 → ∑ x : Config 10 10, star (ψ x) * (∏ j : Fin 10, Complex.exp (2 * Real.pi * Complex.I * (((b j).1 * (x j).1 : ℕ) : ℂ) / (10 : ℂ))) * ψ (fun j => ⟨((x j).1 + (a j).1) % 10, Nat.mod_lt _ (by decide)⟩) = 0
 ```
 
-## Proof lead
+## Useful lemmas
 
-Seek a concrete tensor, code, or orthogonal-array construction and derive vanishing generalized Pauli expectations for every support weight one through five. Normalization is a separate finite sum. A numerical tensor must be replaced by exact algebraic entries and checked identities before it certifies the existential statement. This is an unverified research lead.
+Proposed approach, unverified in Lean — For zero shift rewrite the equations as Fourier coefficients of projected squared amplitudes. Use character inversion to force uniform marginals, then look for phases cancelling the nonzero-shift overlap sums. [#976973]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/OpenQuantumProblem35.ame_10_10_open.lean`, `proofs/OpenQuantumProblem35.ame_10_10_open.R1.H1.lean`. The checks cover the indexed declaration records and exact proof paths; full Lean sources were not compiled. No `oma.sh check`, computation, desk lease, or pending-submission check was performed. [Frontier](https://wiki.lefttosolve.com/api/frontier/OpenQuantumProblem35.ame_10_10_open)
+Balanced marginal probabilities do not imply vanishing off-diagonal correlations. Those equations involve products of distinct amplitudes. [#976973]
+
+Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#976982]
+
+Pending work by proof path
+
+- `proofs/OpenQuantumProblem35.ame_10_10_open.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OpenQuantumProblem35.ame_10_10_open.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OpenQuantumProblem35.ame_10_10_open.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OpenQuantumProblem35.ame_10_10_open.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OpenQuantumProblem35.ame_10_10_open.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

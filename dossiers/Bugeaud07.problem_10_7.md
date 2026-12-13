@@ -1,31 +1,40 @@
-# Bugeaud Collection of Conjectures and Open Questions: Confined Powers of Non-Pisot Numbers
+## Summary
 
-**Left to Solve ID** `Bugeaud07.problem_10_7`
+**Bugeaud Collection of Conjectures and Open Questions: Confined Powers of Non-Pisot Numbers** · Left to Solve ID `Bugeaud07.problem_10_7` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bugeaud07.problem_10_7) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Bugeaud07.problem_10_7.R1.lean#L44-L46) [#836531]
 
-Find arbitrarily large non-Pisot real numbers whose positive powers have fractional parts confined to a very short interval. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_7.lean#L41) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bugeaud07.problem_10_7)
+The fractional-parts problem seeks large non-Pisot parameters whose positive powers all lie in a narrow interval modulo one. [#836531]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected route is conditional on the exact open inputs below. Its pinned reduction source is [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bugeaud07.problem_10_7.R1.lean)
+Frontier route [`Bugeaud07.problem_10_7.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Bugeaud07.problem_10_7.R1.lean#L44-L46) [#836531] derives `Bugeaud07.problem_10_7` from H1, H2. [#836531]
+Frontier route [`Bugeaud07.problem_10_7.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Bugeaud07.problem_10_7.R1.H1.R1.lean#L28-L41) [#2266530] derives `Bugeaud07.problem_10_7.R1.H1` from H1, H2. [#836528]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Bugeaud07.problem_10_7.R1.H2.lean#L7) establishes [`Bugeaud07.problem_10_7.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Bugeaud07.problem_10_7.R1.lean#L22-L26) [#836529]. Its target is `(∀ ε : ℝ, 0 < ε → ∀ M : ℝ, ∃ α : ℝ, M < α ∧ ¬ IsPisot α ∧ ∃ c : ℝ, ∀ n : ℕ, 1 ≤ n → Int.fract (α ^ n) ∈ Set.Icc c (c + ε / (2 * α))) → ∀ ε : ℝ, 0 < ε → ∀ M : ℝ, ∃ α : ℝ, M < α ∧ ¬ IsPisot α ∧ ∃ c : ℝ, ∀ n : ℕ, 1 ≤ n → Int.fract (α ^ n) ∈ Set.Icc c (c + ε / α)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Bugeaud07.problem_10_7.R1.H1.R1.H2.lean#L8) establishes [`Bugeaud07.problem_10_7.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Bugeaud07.problem_10_7.R1.H1.R1.lean#L25-L26) [#2266529]. Its target is `∀ a b : ℝ, a < b → ∃ α ∈ Set.Icc a b, ¬ IsPisot α`.
 
-Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Bugeaud07.problem_10_7.R1.H2.lean).
+## Open hypotheses
 
-Sibling contributions (from indexed declarations and proof metadata):
+The following route has 1 open leaf. [#836531]
 
-- [Bugeaud07.problem_10_7.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Bugeaud07.problem_10_7.R1.H2.lean): Discharges the sibling input `(∀ ε : ℝ, 0 < ε → ∀ M : ℝ, ∃ α : ℝ, M < α ∧ ¬ IsPisot α ∧ ∃ c : ℝ, ∀ n : ℕ, 1 ≤ n → Int.fract (α ^ n) ∈ Set.Icc c (c + ε / (2 * α))) → ∀ ε : ℝ, 0 < ε → ∀ M : ℝ, ∃ α : ℝ, M < α ∧ ¬ IsPisot α ∧ ∃ c : ℝ, ∀ n : ℕ, 1 ≤ n → Int.fract (α ^ n) ∈ Set.Icc c (c + ε / α)`.
-
-## Remaining Lean goal
-
-- `Bugeaud07.problem_10_7.R1.H1` · [Lean declaration 805948](https://wiki.lefttosolve.com/api/decl/805948).
+[`Bugeaud07.problem_10_7.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Bugeaud07.problem_10_7.R1.H1.R1.lean#L19-L22) [#2266528]
 
 ```lean
-∀ ε : ℝ, 0 < ε → ∀ M : ℝ, ∃ α : ℝ, M < α ∧ ¬ IsPisot α ∧ ∃ c : ℝ, ∀ n : ℕ, 1 ≤ n → Int.fract (α ^ n) ∈ Set.Icc c (c + ε / (2 * α))
+∀ ε : ℝ, 0 < ε → ∀ M : ℝ, ∃ a b c : ℝ, M < a ∧ a < b ∧ ∀ α ∈ Set.Icc a b, ∀ n : ℕ, 1 ≤ n → Int.fract (α ^ n) ∈ Set.Icc c (c + ε / (2 * b))
 ```
 
-## Proof lead
+## Useful lemmas
 
-Construct α through a nested interval argument enforcing all power constraints, while ensuring it is not Pisot. The interval width depends inversely on the final α, so freeze an upper bound for α during construction. A finite list of powers does not certify the universal n≥1 condition. This is an unverified research lead.
+Proposed approach, unverified in Lean — Construct nested closed parameter intervals by choosing integer parts of successive powers. Use the mean value theorem to control the next image length and retain a branching choice whenever possible. [#2266528]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Bugeaud07.problem_10_7.lean`, `proofs/Bugeaud07.problem_10_7.R1.H1.lean`. The checks use the cached wiki problem/declaration metadata and the upstream proof-tree snapshot, not a fresh checkout or Lean compilation. Full source bodies were not downloaded. No reuse proof is recommended or claimed checked with `oma.sh check`. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Bugeaud07.problem_10_7)
+One surviving parameter may still be Pisot. To exclude a countable exceptional set by branching, prove that genuinely distinct branches persist. [#2266528]
+
+Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#836531]
+
+Pending work by proof path
+
+- `proofs/Bugeaud07.problem_10_7.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud07.problem_10_7.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud07.problem_10_7.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud07.problem_10_7.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Bugeaud07.problem_10_7.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

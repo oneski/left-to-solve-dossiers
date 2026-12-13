@@ -372,24 +372,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Numerator of $\sum_{k=1}^n 2^k/k$.
 
-### [OeisA228624.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA228624.conjecture_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Determinant of square/cube sum matrix — conjecture 1
-
-### [OeisA238585.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA238585.conjecture_4)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of primes $p < n$ with $\text{prime}(p)^2 + (\text{prime}(n) - 1)^2$ prime — conjecture 4
-
-### [OeisA239957.conjecture](https://wiki.lefttosolve.com/api/task/OeisA239957.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zhi-Wei Sun's Conjecture (A239957)
-
 ### [OeisA38552.largestEven_lt_largestOdd_negFundDisc](https://wiki.lefttosolve.com/api/task/OeisA38552.largestEven_lt_largestOdd_negFundDisc)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -673,12 +655,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Prime Triplet Conjecture
-
-### [TarskiExponentialFunctionProblem.tarski_exponential_function_problem](https://wiki.lefttosolve.com/api/task/TarskiExponentialFunctionProblem.tarski_exponential_function_problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tarski's exponential function problem.
 
 ### [wp-algebraically-closed](https://wiki.lefttosolve.com/api/task/wp-algebraically-closed)
 

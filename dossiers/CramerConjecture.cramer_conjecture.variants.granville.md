@@ -1,41 +1,54 @@
-# Cramér–Granville Conjecture
-
-**Left to Solve ID** `CramerConjecture.cramer_conjecture.variants.granville`
-
 ## Summary
 
-The normalized gaps between consecutive primes should exceed any fixed constant below 2 exp(−γ) infinitely often. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CramerConjecture.lean#L121) [Wiki problem](https://wiki.lefttosolve.com/api/problem/CramerConjecture.cramer_conjecture.variants.granville)
+**Cramér–Granville Conjecture** · Left to Solve ID `CramerConjecture.cramer_conjecture.variants.granville` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/CramerConjecture.cramer_conjecture.variants.granville) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.lean#L108-L137) [#841122]
 
-```lean
-theorem cramer_conjecture.variants.granville (c : ℝ)
-    (hc : c < 2 * Real.exp (-Real.eulerMascheroniConstant)) :
-    ∃ᶠ n : ℕ in Filter.atTop, c ≤ cramerRatio n
-```
+The large prime-gap problem asks for arbitrarily late gaps above a fixed normalized threshold. The frontier uses a covering and a counting estimate. [#841122]
 
 ## Reduction tree
 
-- `CramerConjecture.cramer_conjecture.variants.granville.R1` derives `CramerConjecture.cramer_conjecture.variants.granville` from its inputs. [#841853] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.lean#L108-L137)
-- `CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1` derives `CramerConjecture.cramer_conjecture.variants.granville.R1.H2` from its inputs. [#841846] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.lean#L471-L514)
+Frontier route [`CramerConjecture.cramer_conjecture.variants.granville.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.lean#L108-L137) [#841122] derives `CramerConjecture.cramer_conjecture.variants.granville` from H1, H2. [#841122]
+Frontier route [`CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.lean#L471-L514) [#841115] derives `CramerConjecture.cramer_conjecture.variants.granville.R1.H2` from H1, H2. [#841121]
+Frontier route [`CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1.R1.lean#L180-L265) [#2276872] derives `CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1` from H1, H2. [#841113]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/CramerConjecture.cramer_conjecture.variants.granville.R1.H1.lean#L6310) establishes [`CramerConjecture.cramer_conjecture.variants.granville.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.lean#L77-L88) [#841120].
 
 ## Open hypotheses
 
-[Current frontier](https://wiki.lefttosolve.com/api/frontier/CramerConjecture.cramer_conjecture.variants.granville)
+The following route has 3 open leaves. [#841122]
 
-- `CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1` is indexed open. [#841844] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.lean#L431-L448) Upper bound for the deficit of empty prime windows against the random sieve.
-- `CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H2` is indexed open. [#841845] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.lean#L451-L469) Upper bound for the excess weighted tail of overcrowded prime windows.
+[`CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.lean#L451-L469) [#841114]
+
+```lean
+let P (n : ℕ) := (Icc 2 n).filter Nat.Prime let z (t : ℝ) := ((range (Nat.floor t + 1)).filter (fun q => q.Prime ∧ (∏ p ∈ P q, (1-1/(p:ℝ)))⁻¹ ≤ Real.log t)).sup id let A (n : ℕ) := Fintype.piFinset fun p : P n => range p.val let count (y n : ℕ) (w : P n → ℕ) := ((Icc 1 y).filter (fun j => ∀ p : P n, j%p.val ≠ w p)).card let Z (x y : ℕ) := ∫ t in (x:ℝ)..(2*(x:ℝ)), (((A (z t)).filter fun w => count y (z t) w=0).card : ℝ)/(A (z t)).card let V (x y K : ℕ) := ∫ t in (x:ℝ)..(2*(x:ℝ)), (∑ w ∈ A (z t), (((count y (z t) w-1).choose K):ℝ))/(A (z t)).card let p := Nat.nth Nat.Prime let T (x y K : ℕ) : ℝ := ∑ j ∈ range y, (j.choose (K-1):ℝ) * ((∑ n ∈ range (Nat.count Nat.Prime (2*x+1)), (min (2*x+1) (p (n+1)) - max (max (x+1) (p n)) (p (n+(j+1)+1)-y)) : ℕ) : ℝ) ∀ c : ℝ, 0<c → c<2*Real.exp (-Real.eulerMascheroniConstant) → ∀ d : ℝ, 0<d → d<1 → ∀ D : ℕ, 0<D → ∃ N : ℕ, ∀ x y K : ℕ, N≤x → 3≤x → y = Nat.ceil (c*(Real.log (2*(x:ℝ)))^2) → K = 2*Nat.ceil ((D:ℝ)*(y:ℝ)/Real.log (x:ℝ))+1 → (x:ℝ)^d < Z x y -
+```
+
+[`CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1.R1.lean#L149-L167) [#2276870]
+
+```lean
+let P (n : ℕ) := (Icc 2 n).filter Nat.Prime let z (t : ℝ) := ((range (Nat.floor t+1)).filter (fun q => q.Prime ∧ (∏ p ∈ P q, (1-1/(p:ℝ)))⁻¹ ≤ Real.log t)).sup id let Q (n : ℕ) := ∏ p ∈ P n, p let cw (y n a : ℕ) := ((Icc 1 y).filter (fun j => ∀ p : P n, j%p.val ≠ a%p.val)).card let ZW (x y : ℕ) := ∫ t in (x:ℝ)..(2*(x:ℝ)), (((range (Q (z t))).filter fun a => cw y (z t) a=0).card : ℝ)/Q (z t) let J (x y K : ℕ) := ∫ t in (x:ℝ)..(2*(x:ℝ)), ∑ k ∈ range (K+1), (-1:ℝ)^k * ((∏ p ∈ P (z t) \ P y, (1-(k:ℝ)/p)) * ∑ S ∈ (Icc 1 y).powersetCard k, ∏ p ∈ P y, (1-((S.image (fun j => j%p)).card : ℝ)/p)) let p := Nat.nth Nat.Prime let G (x y : ℕ) : ℝ := ((∑ n ∈ range (Nat.count Nat.Prime (2*x+1)), (min (2*x+1) (p (n+1)-y) - max (x+1) (p n)) : ℕ) : ℝ) ∀ c : ℝ, 0<c → c<2*Real.exp (-Real.eulerMascheroniConstant) → ∀ d : ℝ, 0<d → d<1 → ∀ D : ℕ, 0<D → ∃ N : ℕ, ∀ x y K : ℕ, N≤x → 3≤x → y = Nat.ceil (c*(Real.log (2*(x:ℝ)))^2) → K = 2*Nat.ceil ((D:ℝ)*(y:ℝ)/Real.log (x:ℝ))+1 → y ≤ z (x:ℝ) → (x:ℝ)^d < J x y K → ZW
+```
+
+[`CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1.R1.lean#L171-L176) [#2276871]
+
+```lean
+let P (n : ℕ) := (Icc 2 n).filter Nat.Prime let z (t : ℝ) := ((range (Nat.floor t+1)).filter (fun q => q.Prime ∧ (∏ p ∈ P q, (1-1/(p:ℝ)))⁻¹ ≤ Real.log t)).sup id ∀ c : ℝ, 0<c → ∃ N : ℕ, ∀ x : ℕ, N≤x → Nat.ceil (c*(Real.log (2*(x:ℝ)))^2) ≤ z (x:ℝ)
+```
 
 ## Useful lemmas
 
-- Accepted proof for `CramerConjecture.cramer_conjecture.variants.granville.R1.H1`. [#841851] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/62f5512761de50b128033827dc9056b2fbf014c1/proofs/CramerConjecture.cramer_conjecture.variants.granville.R1.H1.lean#L6310) An odd truncated binomial moment in the calibrated random sieve is large enough to tolerate a power-saving error in its transfer to primes.
+Proposed approach, unverified in Lean — Convert a covering by congruence classes into a translate of composite integers using the Chinese remainder theorem. Track the logarithm of the modulus against the required normalized gap length. [#2276870] [#2276871] [#841114]
 
 ## Attempts and obstacles
 
-The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=CramerConjecture.cramer_conjecture.variants.granville)
+A long covered interval can occur at a translate too large for the desired constant. The size of the translate must be controlled alongside coverage. [#2276870] [#2276871] [#841114]
 
-### Proof lead
+Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#841122]
 
-Formalize the translation between windows and consecutive prime endpoints giving G, then isolate an analytic comparison of its count with the averaged residue-model zero count Z. H1 needs an upper bound on Z−G by x^d/2. H2 needs an upper bound on T−V by the same amount for the binomial-weighted upper tail, with the same ceiling choices for y and odd K. The transfer is the missing step even if the model produces many empty windows. This is a proposed approach.
+Pending work by proof path
 
-### Verification
-
-Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/CramerConjecture.cramer_conjecture.variants.granville.lean`, `proofs/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1.lean`, `proofs/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
+- `proofs/CramerConjecture.cramer_conjecture.variants.granville.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CramerConjecture.cramer_conjecture.variants.granville.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/CramerConjecture.cramer_conjecture.variants.granville.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
