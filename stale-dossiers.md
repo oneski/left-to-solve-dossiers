@@ -382,12 +382,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Mean monochromatic cluster size
 
-### [mo-407675](https://wiki.lefttosolve.com/api/task/mo-407675)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Localization of the injective hull of a commutative non-Noetherian ring
-
 ### [mo-425323](https://wiki.lefttosolve.com/api/task/mo-425323)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -395,12 +389,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: A flag variety whose homogeneous coordinate ring is not factorial
 
 <!-- Page 16 of 20 -->
-
-### [mo-462093](https://wiki.lefttosolve.com/api/task/mo-462093)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The proposed converse of the Lions–Magenes lemma fails
 
 ### [mo-474549](https://wiki.lefttosolve.com/api/task/mo-474549)
 
