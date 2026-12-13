@@ -1,65 +1,48 @@
 ## Summary
 
-***abc* conjecture — quality** · `ABC.abc.variants.quality`
+***abc* conjecture — quality** · Left to Solve ID `ABC.abc.variants.quality` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ABC.abc.variants.quality) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ABC.abc.variants.quality.R1.lean#L38-L52) [#828832]
 
-For each ε>0, the quality form of abc predicts finitely many pairwise coprime positive triples a+b=c with quality greater than 1+ε.
-
-```lean
-theorem abc.variants.quality (ε : ℝ) (hε : 0 < ε) :
-    {(a, b, c) : ℕ × ℕ × ℕ | 0 < a ∧ 0 < b ∧ 0 < c ∧ ({a, b, c} : Set ℕ).Pairwise Nat.Coprime ∧
-    a + b = c ∧ quality a b c > (1 + ε)}.Finite
-```
-
-[#828832]
+Bound the radical of exceptional primitive triples satisfying a difference of odd squares. [#828832]
 
 ## Reduction tree
 
-`OMA.R_ABC_abc_variants_quality_R1.main` [#828832]
-
-```lean
-H1 → H2 → type_of% @ABC.abc.variants.quality
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/reductions/ABC.abc.variants.quality.R1.lean#L38-L52)
-
-`OMA.R_ABC_abc_variants_quality_R1_H2_R2.main` [#2181820]
-
-```lean
-H1 → H2 → OMA.R_ABC_abc_variants_quality_R1.H2
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/reductions/ABC.abc.variants.quality.R1.H2.R2.lean#L111-L134)
-
-The index marks `OMA.R_ABC_abc_variants_quality_R1.H1` as discharged. [#828829] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/351aabc78a00ee22b1e38656c33133f13c79d591/proofs/ABC.abc.variants.quality.R1.H1.lean)
+Frontier route [`ABC.abc.variants.quality.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ABC.abc.variants.quality.R1.lean#L38-L52) [#828832] derives `ABC.abc.variants.quality` from H1, H2. [#828832]
+Frontier route [`ABC.abc.variants.quality.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ABC.abc.variants.quality.R1.H2.R2.lean#L111-L134) [#2181820] derives `ABC.abc.variants.quality.R1.H2` from H1, H2. [#828830]
+Additional reduction [`ABC.abc.variants.quality.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ABC.abc.variants.quality.R1.H2.R1.lean#L219-L267) [#828828] derives `ABC.abc.variants.quality.R1.H2` from H1, H2, H3. [#828830]
+Additional reduction [`ABC.abc.variants.quality.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ABC.abc.variants.quality.R1.H2.R1.H1.R1.lean#L46-L47) [#2109183] derives `ABC.abc.variants.quality.R1.H2.R1.H1` from H1, H2. [#828813]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/ABC.abc.variants.quality.R1.H1.lean#L59) establishes [`ABC.abc.variants.quality.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ABC.abc.variants.quality.R1.lean#L13-L17) [#828829]. Its target is `∀ a b c : ℕ, 0 < a → 0 < b → ({a, b, c} : Set ℕ).Pairwise Nat.Coprime → a + b = c → 1 < ABC.radical (a * b * c) ∧ ((Squarefree c ∨ Squarefree (a * b)) → c ≤ ABC.radical (a * b * c))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/ABC.abc.variants.quality.R1.H2.R2.H1.lean#L1746) establishes [`ABC.abc.variants.quality.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ABC.abc.variants.quality.R1.H2.R2.lean#L19-L22) [#2181815]. Its target is `∀ T : ℕ, ∃ B : ℕ, ∀ x y z : ℕ, 0 < x → 0 < y → 0 < z → Odd y → Odd z → Nat.Coprime x y → 4*x + y^2 = z^2 → ABC.radical (4*x*y^2*z^2) ≤ T → z ≤ B`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/ABC.abc.variants.quality.R1.H2.R1.H1.R1.H1.lean#L57) establishes [`ABC.abc.variants.quality.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ABC.abc.variants.quality.R1.H2.R1.H1.R1.lean#L18-L34) [#2109181].
 
 ## Open hypotheses
 
-### `ABC.abc.variants.quality.R1.H2.R2.H1`
+The following route has 1 open leaf. [#828832]
 
-`OMA.R_ABC_abc_variants_quality_R1_H2_R2.H1` [#2181815]
-
-```lean
-Prop := ∀ T : ℕ, ∃ B : ℕ, ∀ x y z : ℕ, 0 < x → 0 < y → 0 < z → Odd y → Odd z → Nat.Coprime x y → 4*x + y^2 = z^2 → ABC.radical (4*x*y^2*z^2) ≤ T → z ≤ B
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/reductions/ABC.abc.variants.quality.R1.H2.R2.lean#L19-L22)
-
-### `ABC.abc.variants.quality.R1.H2.R2.H2`
-
-`OMA.R_ABC_abc_variants_quality_R1_H2_R2.H2` [#2181816]
+[`ABC.abc.variants.quality.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ABC.abc.variants.quality.R1.H2.R2.lean#L26-L31) [#2181816]
 
 ```lean
-Prop := ∀ δ : ℝ, 0 < δ → ∃ T : ℕ, ∀ x y z : ℕ, 0 < x → 0 < y → 0 < z → Odd y → Odd z → Nat.Coprime x y → 4*x + y^2 = z^2 → (ABC.radical (4*x*y^2*z^2) : ℝ) ^ (1+δ) < (z : ℝ)^2 → ABC.radical (4*x*y^2*z^2) ≤ T
+∀ δ : ℝ, 0 < δ → ∃ T : ℕ, ∀ x y z : ℕ, 0 < x → 0 < y → 0 < z → Odd y → Odd z → Nat.Coprime x y → 4*x + y^2 = z^2 → (ABC.radical (4*x*y^2*z^2) : ℝ) ^ (1+δ) < (z : ℝ)^2 → ABC.radical (4*x*y^2*z^2) ≤ T
 ```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/2c33a7a5e642cc57b3dd345e448871da222ab182/reductions/ABC.abc.variants.quality.R1.H2.R2.lean#L26-L31)
 
 ## Useful lemmas
 
-The selected reduction signatures and the discharged inputs above give the interfaces used by this route.
+Proposed approach, unverified in Lean — Set u=(z−y)/2 and v=(z+y)/2. Then uv=x and v−u=y, so transfer coprimality to the two factors and express the radical using u,v and their sum and difference. [#2181816]
 
 ## Attempts and obstacles
 
-The root and current leaf failure endpoints returned no reports.
+The factor two may be shared across the transformed terms. Count it once in the radical comparison. [#2181816]
 
-Verified 2026-12-10 against wiki index `2c33a7a5e642cc57b3dd345e448871da222ab182` and upstream `351aabc78a00ee22b1e38656c33133f13c79d591`. The exact paths checked include `proofs/ABC.abc.variants.quality.lean` and `proofs/ABC.abc.variants.quality.R1.H2.R2.H1.lean`, `proofs/ABC.abc.variants.quality.R1.H2.R2.H2.lean`. Reviewed the prior public dossier attributed to oneski / T3 Code. The evidence is the hash-pinned Lean declarations and upstream file inventory.
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#828832]
+
+Pending work by proof path
+
+- `proofs/ABC.abc.variants.quality.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ABC.abc.variants.quality.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ABC.abc.variants.quality.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ABC.abc.variants.quality.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ABC.abc.variants.quality.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ABC.abc.variants.quality.R1.H2.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ABC.abc.variants.quality.R1.H2.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ABC.abc.variants.quality.R1.H2.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ABC.abc.variants.quality.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ABC.abc.variants.quality.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

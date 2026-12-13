@@ -1,34 +1,47 @@
-# Erdős Problem 32
+## Summary
 
-**Left to Solve ID** `Erdos32.erdos_32`
+**Erdős Problem 32** · Left to Solve ID `Erdos32.erdos_32` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos32.erdos_32) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos32.erdos_32.R2.lean#L46-L63) [#931529]
 
-Does there exist a set $A \subseteq \mathbb{N}$ such that $|A \cap \{1, \ldots, N\}| = o((\log N)^2)$ and every sufficiently large integer can be written as $p + a$ for some prime $p$ and $a \in A$?
+Choose sparse dyadic blocks whose translates by primes cover every sufficiently large composite. [#931529]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos32.erdos_32) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos32.erdos_32.lean)
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`Erdos32.erdos_32.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos32.erdos_32.R2.lean#L46-L63) [#931529] derives `Erdos32.erdos_32` from H1, H2. [#931529]
+Frontier route [`Erdos32.erdos_32.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos32.erdos_32.R2.H2.R1.lean#L40-L41) [#931526] derives `Erdos32.erdos_32.R2.H2` from H1, H2. [#931528]
+Additional reduction [`Erdos32.erdos_32.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos32.erdos_32.R1.lean#L156-L331) [#931523] derives `Erdos32.erdos_32` from H1, H2. [#931529]
+Additional reduction [`Erdos32.erdos_32.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos32.erdos_32.R3.lean#L22-L47) [#931532] derives `Erdos32.erdos_32` from H1, H2. [#931529]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos32.erdos_32.R2.H1.lean#L9) establishes [`Erdos32.erdos_32.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos32.erdos_32.R2.lean#L27-L33) [#931527].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos32.erdos_32.R3.H1.lean#L9) establishes [`Erdos32.erdos_32.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos32.erdos_32.R3.lean#L11-L14) [#931530]. Its target is `∀ A : Set ℕ, (∀ a ∈ A, 1 ≤ a) → ∀ N : ℕ, ((Finset.Icc 1 N).filter (· ∈ A ∪ Nat.succ '' A)).card ≤ 2 * ((Finset.Icc 1 N).filter (· ∈ A)).card`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos32.erdos_32.R2.H2.R1.H1.lean#L6) establishes [`Erdos32.erdos_32.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos32.erdos_32.R2.H2.R1.lean#L16-L30) [#931524].
 
-The selected frontier route is [`Erdos32.erdos_32.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos32.erdos_32.R2.lean) → [`Erdos32.erdos_32.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos32.erdos_32.R2.H2.R1.lean). Each reduction derives its parent from its hypotheses; these are conditional implications, not proofs of the open leaf.
+## Open hypotheses
 
-- Accepted indexed proof [`Erdos32.erdos_32.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos32.erdos_32.R2.H1.lean) closes that named sibling obligation; its indexed conclusion is `Dyadic-shell logarithmic counting transport: disjoint dyadic shells B k ⊆ [2^k, 2^(k+1)) with cumulative cardinality o(k^2) assemble into a set A = {0} ∪ ⋃ k, B k with counting function |A ∩ [1, N]| = o((log N)^2).`. It does not close the remaining leaf below.
-- Accepted indexed proof [`Erdos32.erdos_32.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos32.erdos_32.R2.H2.R1.H1.lean) closes that named sibling obligation; its indexed conclusion is `Reduces the Sparse Dyadic Covering Shells step OMA.R_Erdos32_erdos_32_R2.H2 (d=69) by eliminating Filter.atTop, Asymptotics.IsLittleO, ℝ, Finset.Ico, and the prime case n = p into a purely natural-number formulation: dyadic shells B k ⊆ [2^k, 2^(k+1)) covering every sufficiently large non-prime n ∈ [2^k, 2^(k+1)) as p + a (p prime, a ∈ B j, j ≤ k) with ∀ M ≥ 1, ∃ K, ∀ k ≥ K, M * ∑_{j ≤ k} |B j| ≤ k ^ 2.`. It does not close the remaining leaf below.
+The following route has 1 open leaf. [#931529]
 
-## Remaining Lean goal
-
-Construct dyadic additive complements to the primes covering all sufficiently large composite numbers, with cumulative size smaller than k² by any fixed factor eventually.
-
-Open leaf: [`Erdos32.erdos_32.R2.H2.R1.H2`](https://wiki.lefttosolve.com/api/decl/899820) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos32.erdos_32.R2.H2.R1.lean).
+[`Erdos32.erdos_32.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos32.erdos_32.R2.H2.R1.lean#L32-L38) [#931525]
 
 ```lean
 ∃ B : ℕ → Finset ℕ, (∀ k : ℕ, ∀ a ∈ B k, 2 ^ k ≤ a ∧ a < 2 ^ (k + 1)) ∧ (∃ K₀ : ℕ, ∀ k : ℕ, K₀ ≤ k → ∀ n : ℕ, 2 ^ k ≤ n → n < 2 ^ (k + 1) → ¬ n.Prime → ∃ p : ℕ, p.Prime ∧ ∃ j ≤ k, ∃ a ∈ B j, n = p + a) ∧ (∀ M : ℕ, 1 ≤ M → ∃ K : ℕ, ∀ k : ℕ, K ≤ k → M * (∑ j ∈ Finset.range (k + 1), (B j).card) ≤ k ^ 2)
 ```
 
-The displayed quantifiers and side conditions are part of the obligation. Definitions and namespace context must be taken from the linked declaration/source. The frontier marks no ready reuse proof for this leaf; no downloaded `OMA.solution` is proposed and `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Use a random first pass of shifts in earlier blocks and estimate the expected number of uncovered composites in each new block. Repair the exceptions by individually assigned shifts, tracking cumulative cost. [#931525]
 
-Construct dyadic sets B k by a covering argument for composite integers and prove their cumulative cardinality is o(k²). The little-o bound must hold for every multiplier M. This is a proposed, unverified route; no computation or Lean proof was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+A fixed multiple of k² is too large. Both the initial choices and repairs must have vanishing ratio to k². [#931525]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki problem and dossier endpoints were fetched; no existing wiki dossier was returned. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` was checked for exact paths `proofs/Erdos32.erdos_32.lean` and `proofs/Erdos32.erdos_32.R2.H2.R1.H2.lean`: all absent. This is a path-presence check, not a source compilation or an exhaustive search of alternate proof routes. The root catalog statement and pinned leaf declaration above are the statement evidence; full reduction sources were not downloaded. Pending submissions and desk availability were not checked.
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#931529]
+
+Pending work by proof path
+
+- `proofs/Erdos32.erdos_32.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos32.erdos_32.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos32.erdos_32.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos32.erdos_32.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos32.erdos_32.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos32.erdos_32.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos32.erdos_32.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos32.erdos_32.R2.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos32.erdos_32.R2.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

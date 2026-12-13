@@ -1,34 +1,47 @@
-# Erdős Problem 1192
+## Summary
 
-**Left to Solve ID** `Erdos1192.erdos_1192`
+**Erdős Problem 1192** · Left to Solve ID `Erdos1192.erdos_1192` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1192.erdos_1192) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos1192.erdos_1192.R2.lean#L31-L43) [#914888]
 
-Does there exist, for all $r\geq 2$, a basis $A$ of order $r$ (so that $f_r(n)>0$ for all large $n$) such that $$\sum_{n\leq x}f_r(n)^2 \ll x$$ for all $x$?
+Lift an eventual additive basis with linear second moment of representation counts from order r to order r+1. [#914888]
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos1192.erdos_1192); [wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1192.erdos_1192).
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`Erdos1192.erdos_1192.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos1192.erdos_1192.R2.lean#L31-L43) [#914888] derives `Erdos1192.erdos_1192` from H1, H2. [#914888]
+Additional reduction [`Erdos1192.erdos_1192.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos1192.erdos_1192.R1.lean#L29-L33) [#914885] derives `Erdos1192.erdos_1192` from H1, H2. [#914888]
+Additional reduction [`Erdos1192.erdos_1192.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos1192.erdos_1192.R1.H2.R1.lean#L19-L23) [#914882] derives `Erdos1192.erdos_1192.R1.H2` from H1, H2. [#914884]
+Additional reduction [`Erdos1192.erdos_1192.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos1192.erdos_1192.R1.H2.R1.H2.R1.lean#L496-L503) [#2433535] derives `Erdos1192.erdos_1192.R1.H2.R1.H2` from H1, H2. [#914881]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos1192.erdos_1192.R1.H1.lean#L563) establishes [`Erdos1192.erdos_1192.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos1192.erdos_1192.R1.lean#L17-L21) [#914883]. Its target is `∃ A : Set ℕ, (∀ᶠ n in atTop, f_r A 2 n > 0) ∧ (fun (x : ℕ) ↦ ∑ n ∈ range (x + 1), (f_r A 2 n : ℝ) ^ 2) =O[atTop] (fun (x : ℕ) ↦ (x : ℝ))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos1192.erdos_1192.R2.H1.lean#L567) establishes [`Erdos1192.erdos_1192.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos1192.erdos_1192.R2.lean#L12-L16) [#914886]. Its target is `∃ A : Set ℕ, (∀ᶠ n in atTop, f_r A 2 n > 0) ∧ (fun (x : ℕ) ↦ ∑ n ∈ range (x + 1), (f_r A 2 n : ℝ) ^ 2) =O[atTop] (fun (x : ℕ) ↦ (x : ℝ))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos1192.erdos_1192.R1.H2.R1.H1.lean#L13) establishes [`Erdos1192.erdos_1192.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos1192.erdos_1192.R1.H2.R1.lean#L11-L13) [#914880]. Its target is `∀ a : ℕ → ℕ, ∀ C J : ℕ, (∀ j : ℕ, J ≤ j → ∑ n ∈ range (2 ^ j + 1), a n ≤ C * 2 ^ j) → (fun x : ℕ ↦ ∑ n ∈ range (x + 1), (a n : ℝ)) =O[atTop] (fun x : ℕ ↦ (x : ℝ))`.
 
-The supplied frontier selects this reduction route: [`Erdos1192.erdos_1192.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1192.erdos_1192.R1.lean) → [`Erdos1192.erdos_1192.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1192.erdos_1192.R1.H2.R1.lean). Each reduction derives its target from its hypotheses; it is not a proof of those hypotheses.
+## Open hypotheses
 
-- [Accepted `Erdos1192.erdos_1192.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1192.erdos_1192.R1.H1.lean) supplies `OMA.R_Erdos1192_erdos_1192_R1.H1`. Its indexed hypothesis is `Prop := ∃ A : Set ℕ, (∀ᶠ n in atTop, f_r A 2 n > 0) ∧ (fun (x : ℕ) ↦ ∑ n ∈ range (x + 1), (f_r A 2 n : ℝ) ^ 2) =O[atTop] (fun (x : ℕ) ↦ (x : ℝ))`. This closes that sibling obligation, not the frontier leaf below.
-- [Accepted `Erdos1192.erdos_1192.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1192.erdos_1192.R1.H2.R1.H1.lean) supplies `OMA.R_Erdos1192_erdos_1192_R1_H2_R1.H1`. A dyadic linear bound on any prefix sum of natural numbers interpolates to all large cutoffs. This closes that sibling obligation, not the frontier leaf below.
+The following route has 1 open leaf. [#914888]
 
-## Remaining Lean goal
-
-Open leaf: **`Erdos1192.erdos_1192.R1.H2.R1.H2`** — [declaration record](https://wiki.lefttosolve.com/api/decl/883698); [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1192.erdos_1192.R1.H2.R1.lean#L16-L17). The exact remaining proposition is:
+[`Erdos1192.erdos_1192.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos1192.erdos_1192.R2.lean#L20-L29) [#914887]
 
 ```lean
-∀ r ≥ 3, ∃ A : Set ℕ, (∀ᶠ n in atTop, f_r A r n > 0) ∧ ∃ C J : ℕ, ∀ j : ℕ, J ≤ j → ∑ n ∈ range (2 ^ j + 1), (f_r A r n) ^ 2 ≤ C * 2 ^ j
+∀ r : ℕ, 2 ≤ r → (∃ A : Set ℕ, (∀ᶠ n in atTop, f_r A r n > 0) ∧ (fun (x : ℕ) ↦ ∑ n ∈ range (x + 1), (f_r A r n : ℝ) ^ 2) =O[atTop] (fun (x : ℕ) ↦ (x : ℝ))) → ∃ A : Set ℕ, (∀ᶠ n in atTop, f_r A (r + 1) n > 0) ∧ (fun (x : ℕ) ↦ ∑ n ∈ range (x + 1), (f_r A (r + 1) n : ℝ) ^ 2) =O[atTop] (fun (x : ℕ) ↦ (x : ℝ))
 ```
 
-The frontier lists no ready reuse proof or same-statement candidate for this leaf. No reuse submission or `oma.sh check` was attempted.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Try a digit-block construction separating one additional summand from an encoded old representation. Bound pairs of representations by conditioning on the block carrying the new summand. [#914887]
 
-Construct A probabilistically and prove both eventual positivity of f_r and the dyadic second-moment bound with constants C,J independent of j. The concrete bridge is a summable failure-probability estimate followed by extraction of one set satisfying all sufficiently large scales.
+## Attempts and obstacles
 
-This lead is conditional and unverified; no new Lean proof or computation was checked for this dossier.
+Uncontrolled mixing between blocks can multiply the second moment. Eventual coverage and the energy estimate must hold for the same set. [#914887]
 
-## Verification
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#914888]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Checked the supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: exact paths `proofs/Erdos1192.erdos_1192.lean` and `proofs/Erdos1192.erdos_1192.R1.H2.R1.H2.lean` are absent. Accepted proof links above were checked against that tree. The problem record exposes 100 of 114 declarations; the batch frontier and pinned declaration record identify the exact leaf independently of pagination. Full Lean sources were not compiled or independently audited. Wiki dossier lookup found no existing dossier, and the local destination was absent before writing. Pending submissions and desk availability were not checked; no claim or submission was made.
+Pending work by proof path
+
+- `proofs/Erdos1192.erdos_1192.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1192.erdos_1192.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1192.erdos_1192.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1192.erdos_1192.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1192.erdos_1192.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1192.erdos_1192.R1.H2.R1.H1.lean` — pending listing for PR #167669 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1192.erdos_1192.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1192.erdos_1192.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1192.erdos_1192.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

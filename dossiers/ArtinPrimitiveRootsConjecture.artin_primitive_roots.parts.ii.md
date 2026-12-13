@@ -1,34 +1,46 @@
 ## Summary
 
-The selected Artin reduction leaves a prime-counting upper bound for primes with q distinct roots of `X^q-a`, uniform in prime q up to x. [#2105047]
+**Artin's Conjecture on Primitive Roots — ii** · Left to Solve ID `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.lean#L625-L793) [#830975]
 
-The selected route still requires 1 open leaf. [#830975] [Wiki problem](https://wiki.lefttosolve.com/api/problem/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii).
+Uniformly bound primes where a binomial has q roots using its splitting field. [#830975]
 
 ## Reduction tree
 
-- `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1` applies the conditional reduction `H1 → H2 → H3 → type_of% @ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii`. Substantive Reduction of Artin's Conjecture on Primitive Roots, Part II (`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1`). [#830975]
-- `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1` applies the conditional reduction `H1 → H2 → OMA.R_ArtinPrimitiveRootsConjecture_artin_primitive_roots_parts_ii_R1.H3`. The small-index tail in Artin's primitive root conjecture. [#2105058]
+Frontier route [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.lean#L625-L793) [#830975] derives `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii` from H1, H2, H3. [#830975]
+Frontier route [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.lean#L276-L283) [#2105058] derives `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3` from H1, H2. [#830974]
+Additional reduction [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R2.lean#L36-L39) [#2392463] derives `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii` from H1, H2. [#830975]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H1.lean#L8447) establishes [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.lean#L593-L598) [#830972].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H2.lean#L514) establishes [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.lean#L603-L606) [#830973]. Its target is `∃ C : ℝ, 0 < C ∧ ∀ (q x : ℕ), q.Prime → (q : ℝ) < x → (((Finset.range (x + 1)).filter (fun p => p.Prime ∧ p ≡ 1 [MOD q])).card : ℝ) ≤ C * (x : ℝ) / ((q - 1 : ℝ) * Real.log ((x : ℝ) / q))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R2.H2.lean#L11051) establishes [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R2.lean#L30-L34) [#2392462]. Its target is `∀ (a a_0 b : ℤ), a = a_0 * b ^ 2 → (∀ n m, m ≠ 1 → a ≠ n ^ m) → Squarefree a_0 → ¬a_0 ≡ 1 [ZMOD 4] → HooleyHypothesis a → (S a).HasDensity ArtinConstant {p | p.Prime}`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.H1.lean#L375) establishes [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.lean#L28-L32) [#2105046]. Its target is `∀ a : ℤ, 2 ≤ a.natAbs → ∃ A : ℝ, 0 < A ∧ ∀ᶠ q : ℕ in atTop, q.Prime → let K := (X^q - C (a : ℚ)).SplittingField letI : NumberField K := NumberField.of_module_finite ℚ K Real.log ((NumberField.discr K).natAbs : ℝ) / (Module.finrank ℚ K : ℝ) ≤ A * Real.log (q : ℝ)`.
 
 ## Open hypotheses
 
-- `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.H2`, declaration `OMA.R_ArtinPrimitiveRootsConjecture_artin_primitive_roots_parts_ii_R1_H3_R1.H2`. [#2105047] Effective upper estimate for complete splitting, uniform in the index.
+The following route has 1 open leaf. [#830975]
+
+[`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.lean#L35-L41) [#2105047]
 
 ```lean
-Prop := ∀ a : ℤ, 2 ≤ a.natAbs → ∃ B : ℝ, 0 < B ∧ ∀ᶠ x : ℕ in atTop, ∀ q : ℕ, q.Prime → q ≤ x → let K := (X^q - C (a : ℚ)).SplittingField letI : NumberField K := NumberField.of_module_finite ℚ K let R := Real.log ((NumberField.discr K).natAbs : ℝ) / (Module.finrank ℚ K : ℝ) ((x.primesLE.filter (fun p ↦ Nat.card {z : ZMod p // z^q = (a : ZMod p)} = q)).card : ℝ) ≤ x.primeCounting / (Module.finrank ℚ K : ℝ) + B * Real.sqrt x * Real.log x * (Real.log x + R)
+∀ a : ℤ, 2 ≤ a.natAbs → ∃ B : ℝ, 0 < B ∧ ∀ᶠ x : ℕ in atTop, ∀ q : ℕ, q.Prime → q ≤ x → let K := (X^q - C (a : ℚ)).SplittingField letI : NumberField K := NumberField.of_module_finite ℚ K let R := Real.log ((NumberField.discr K).natAbs : ℝ) / (Module.finrank ℚ K : ℝ) ((x.primesLE.filter (fun p ↦ Nat.card {z : ZMod p // z^q = (a : ZMod p)} = q)).card : ℝ) ≤ x.primeCounting / (Module.finrank ℚ K : ℝ) + B * Real.sqrt x * Real.log x * (Real.log x + R)
 ```
 
 ## Useful lemmas
 
-- Accepted [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/06b2479b8d7425d154b2cfb6989d661267cf4e5e/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H1.lean) by @longvvy. Its declaration has type `Prop := ∀ (a a_0 b : ℤ), a = a_0 * b ^ 2 → (∀ n m, m ≠ 1 → a ≠ n ^ m) → Squarefree a_0 → ¬a_0 ≡ 1 [ZMOD 4] → ∀ Q : Finset Nat.Primes, {p : ℕ | (p.Prime ∧ (a : ZMod p) ≠ 0) ∧ ∀ q ∈ Q, q.val ∣ p - 1 ∧ (a : ZMod p) ^ ((p - 1) / q.val) = 1}.HasDensity (∏ q ∈ Q, (1 / ((q.val : ℝ) * (q.val - 1 : ℝ)))) {p | p.Prime}`. [#830972]
-- Accepted [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/06b2479b8d7425d154b2cfb6989d661267cf4e5e/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H2.lean) by @xor2k. Its declaration has type `Prop := ∃ C : ℝ, 0 < C ∧ ∀ (q x : ℕ), q.Prime → (q : ℝ) < x → (((Finset.range (x + 1)).filter (fun p => p.Prime ∧ p ≡ 1 [MOD q])).card : ℝ) ≤ C * (x : ℝ) / ((q - 1 : ℝ) * Real.log ((x : ℝ) / q))`. [#830973]
-- Accepted [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/06b2479b8d7425d154b2cfb6989d661267cf4e5e/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.H1.lean) by @aleph-rho. Its declaration has type `Prop := ∀ a : ℤ, 2 ≤ a.natAbs → ∃ A : ℝ, 0 < A ∧ ∀ᶠ q : ℕ in atTop, q.Prime → let K := (X^q - C (a : ℚ)).SplittingField letI : NumberField K := NumberField.of_module_finite ℚ K Real.log ((NumberField.discr K).natAbs : ℝ) / (Module.finrank ℚ K : ℝ) ≤ A * Real.log (q : ℝ)`. [#2105046]
+Proposed approach, unverified in Lean — Away from ramification relate q distinct roots to total splitting via Frobenius. Isolate an effective counting estimate with normalized log discriminant and bound excluded primes separately. [#2105047]
 
 ## Attempts and obstacles
 
-- [Reported failure](https://wiki.lefttosolve.com/api/failures?target=ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii) for `ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii` (2026-12-09, `formalization`). Misformalization audit of hypotheses: ha' quantifies n:Int, m:Nat with m != 1, so m=0 forbids a=1, odd m forbids -1, m=2 forbids squares incl. 0. Checked edge witnesses a=-4 (a_0=-1, not 1 mod 4, not a perfect power) and a=-2, a=2: all satisfy the hypotheses and are covered by Hooley's density A, so no vacuity or junk-value disproof. Statement is genuinely Artin's conjecture for e.g. a=2; ArtinConstant is a convergent tprod (positive limit, Multipliable), HasDensity is the standard relative density. No loophole.
+The constant may depend on a but must work for every prime q up to x. A fixed-field asymptotic does not provide that uniformity. [#2105047]
 
-Compare the root-count condition with complete splitting at primes unramified in the splitting field and bound the exceptional primes separately. An effective Chebotarev estimate must match the exact degree, normalized discriminant term and uniformity in q. Check all theorem assumptions against the Lean leaf before using a conditional form. [#2105047]
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#830975]
 
-- Verified on 2026-12-10 against wiki index `06b2479b8d7425d154b2cfb6989d661267cf4e5e` and upstream main `ad323ff84b3d89103f4ecc989f5f9f91b1968d42`. Public stale revision `2026-12-09T18:36:15.477Z` credited to oneski / T3 Code.
-- Exact root and selected leaf proof paths checked on main: `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.lean`, `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.H2.lean`.
-- Exact pending feed match `reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R2.lean` by @prathameshnium in [PR 156537](https://github.com/lefttosolve2/open-math-agents/pull/156537).
+Pending work by proof path
+
+- `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.R1.H3.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

@@ -1,34 +1,59 @@
-# Ben Green's Open Problem 18
+## Summary
 
-**Left to Solve ID** `Green18.green_18`
+**Ben Green's Open Problem 18** · Left to Solve ID `Green18.green_18` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green18.green_18) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green18.green_18.R1.lean#L56-L86) [#960838]
 
-Give cubic lower bounds for naive corners in dense subsets of finite nonabelian groups. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/18.lean#L60) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green18.green_18)
+A dense subset of a finite group square should contain a positive cubic-scale count of naive corners. [#960838]
 
-## Reduction and accepted work
+## Reduction tree
 
-The linked reductions give a conditional route to the root; each remaining input below must be proved. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green18.green_18.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green18.green_18.R1.H1.R1.lean)
+Frontier route [`Green18.green_18.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green18.green_18.R1.lean#L56-L86) [#960838] derives `Green18.green_18` from H1, H2. [#960838]
+Frontier route [`Green18.green_18.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green18.green_18.R1.H1.R1.lean#L36-L50) [#960831] derives `Green18.green_18.R1.H1` from H1, H2. [#960835]
+Frontier route [`Green18.green_18.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green18.green_18.R1.H1.R1.H2.R1.lean#L20-L40) [#2435494] derives `Green18.green_18.R1.H1.R1.H2` from H1, H2. [#960830]
+Additional reduction [`Green18.green_18.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green18.green_18.R1.H2.R1.lean#L36-L50) [#960834] derives `Green18.green_18.R1.H2` from H1, H2. [#960836]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Green18.green_18.R1.H2.lean#L10) establishes [`Green18.green_18.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green18.green_18.R1.lean#L30-L36) [#960836]. Its target is `∀ α > (0 : ℝ), ∃ c > (0 : ℝ), ∃ m₀ : ℕ, ∀ (G : Type) [Group G] [Fintype G] [DecidableEq G] (A : Finset (G × G)), (∀ a b : G, a * b = b * a) → Fintype.card G ≥ m₀ → (A.card : ℝ) ≥ α * (Fintype.card G) ^ 2 → (Green18.numNaiveCorners A : ℝ) ≥ c * (Fintype.card G) ^ 3`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Green18.green_18.R1.H2.R1.H1.lean#L101) establishes [`Green18.green_18.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green18.green_18.R1.H2.R1.lean#L18-L25) [#960832].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Green18.green_18.R1.H2.R1.H2.lean#L101) establishes [`Green18.green_18.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green18.green_18.R1.H2.R1.lean#L27-L34) [#960833].
 
-Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green18.green_18.R1.H2.lean).
+## Open hypotheses
 
-The indexed solved inputs contribute: [OMA.R_Green18_green_18_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green18.green_18.R1.lean#L30-L36): Prop := ∀ α > (0 : ℝ), ∃ c > (0 : ℝ), ∃ m₀ : ℕ, ∀ (G : Type) [Group G] [Fintype G] [DecidableEq G] (A : Finset (G × G)), (∀ a b : G, a * b = b * a) → Fintype.card G ≥ m₀ → (A.card : ℝ) ≥ α * (Fintype.card G) ^ 2 → (Green18.numNaiveCorners A : ℝ) ≥ c * (Fintype.card G) ^ 3
+The following route has 3 open leaves. [#960838]
 
-## Remaining Lean goal
-
-- `Green18.green_18.R1.H1.R1.H1` · [Lean declaration 928442](https://wiki.lefttosolve.com/api/decl/928442) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green18.green_18.R1.H1.R1.lean#L18-L25).
+[`Green18.green_18.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green18.green_18.R1.H1.R1.lean#L18-L25) [#960829]
 
 ```lean
 ∀ α > (0 : ℝ), ∃ c > (0 : ℝ), ∃ m₀ : ℕ, ∀ (G : Type) [Group G] [Fintype G] [DecidableEq G] (A : Finset (G × G)), (∃ a b : G, a * b ≠ b * a) → Even (Fintype.card G) → Fintype.card G ≥ m₀ → (A.card : ℝ) ≥ α * (Fintype.card G) ^ 2 → (Green18.numNaiveCorners A : ℝ) ≥ c * (Fintype.card G) ^ 3
 ```
-- `Green18.green_18.R1.H1.R1.H2` · [Lean declaration 928443](https://wiki.lefttosolve.com/api/decl/928443) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green18.green_18.R1.H1.R1.lean#L27-L34).
+
+[`Green18.green_18.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green18.green_18.R1.H1.R1.H2.R1.lean#L16-L16) [#2435492]
 
 ```lean
-∀ α > (0 : ℝ), ∃ c > (0 : ℝ), ∃ m₀ : ℕ, ∀ (G : Type) [Group G] [Fintype G] [DecidableEq G] (A : Finset (G × G)), (∃ a b : G, a * b ≠ b * a) → Odd (Fintype.card G) → Fintype.card G ≥ m₀ → (A.card : ℝ) ≥ α * (Fintype.card G) ^ 2 → (Green18.numNaiveCorners A : ℝ) ≥ c * (Fintype.card G) ^ 3
+BoundOn (fun n => 3 ∣ n)
 ```
 
-## Proof lead
+[`Green18.green_18.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Green18.green_18.R1.H1.R1.H2.R1.lean#L18-L18) [#2435493]
 
-Unfold numNaiveCorners to fix multiplication order, then formulate a removal or density-increment lemma for that exact noncommutative corner pattern. Both parity leaves need constants uniform over all groups; abelian corners results cannot be transferred by silently commuting factors. This is an unverified research lead.
+```lean
+BoundOn (fun n => Nat.Coprime n 6)
+```
 
-## Verification
+## Useful lemmas
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Green18.green_18.lean`, `proofs/Green18.green_18.R1.H1.R1.H1.lean`, `proofs/Green18.green_18.R1.H1.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths; full Lean sources were not downloaded or compiled for this dossier. No reuse proof is proposed. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Green18.green_18)
+Proposed approach, unverified in Lean — Express the count as an average over the common group increment. Split indicators into structured and balanced parts and control the error by repeated Cauchy–Schwarz respecting the order of multiplication. [#960829] [#2435492] [#2435493]
+
+## Attempts and obstacles
+
+Left and right actions need not commute within a coordinate. A rearrangement valid for abelian groups may change the corner. [#960829] [#2435492] [#2435493]
+
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#960838]
+
+Pending work by proof path
+
+- `proofs/Green18.green_18.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green18.green_18.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green18.green_18.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green18.green_18.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green18.green_18.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green18.green_18.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green18.green_18.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green18.green_18.R1.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Green18.green_18.R1.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

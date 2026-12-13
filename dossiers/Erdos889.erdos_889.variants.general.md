@@ -1,62 +1,47 @@
 ## Summary
 
-**Erdős Problem 889 — general** · `Erdos889.erdos_889.variants.general`
+**Erdős Problem 889 — general** · Left to Solve ID `Erdos889.erdos_889.variants.general` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos889.erdos_889.variants.general) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos889.erdos_889.variants.general.R1.lean#L38-L48) [#954576]
 
-For each fixed cutoff l, the quantity v_l(n), which maximizes v(n,k) over k≥l, is conjectured to tend to infinity.
-
-```lean
-theorem erdos_889.variants.general :
-    ∀ l, Tendsto (v_l l) atTop (𝓝 ⊤)
-```
-
-[#954576]
+Some binomial coefficient starting at n must have many distinct primes relative to its lower index. [#954576]
 
 ## Reduction tree
 
-`OMA.R_Erdos889_erdos_889_variants_general_R1.main` [#954576]
-
-```lean
-H1 → H2 → type_of% @Erdos889.erdos_889.variants.general
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/ca80aa9d4ed46aed36e277243c578a586eee87c6/reductions/Erdos889.erdos_889.variants.general.R1.lean#L38-L48)
-
-`OMA.R_Erdos889_erdos_889_variants_general_R1_H1_R1.main` [#954572]
-
-```lean
-H1 → H2 → OMA.R_Erdos889_erdos_889_variants_general_R1.H1
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/ca80aa9d4ed46aed36e277243c578a586eee87c6/reductions/Erdos889.erdos_889.variants.general.R1.H1.R1.lean#L38-L78)
-
-The index marks `OMA.R_Erdos889_erdos_889_variants_general_R1.H2` as discharged. [#954574] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a99d27a346a104338aaa25c3a0e8497185f313f4/proofs/Erdos889.erdos_889.variants.general.R1.H2.lean)
-
-The index marks `OMA.R_Erdos889_erdos_889_variants_general_R1_H1_R1.H2` as discharged. [#954570] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a99d27a346a104338aaa25c3a0e8497185f313f4/proofs/Erdos889.erdos_889.variants.general.R1.H1.R1.H2.lean)
+Frontier route [`Erdos889.erdos_889.variants.general.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos889.erdos_889.variants.general.R1.lean#L38-L48) [#954576] derives `Erdos889.erdos_889.variants.general` from H1, H2. [#954576]
+Frontier route [`Erdos889.erdos_889.variants.general.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos889.erdos_889.variants.general.R1.H1.R1.lean#L38-L78) [#954572] derives `Erdos889.erdos_889.variants.general.R1.H1` from H1, H2. [#954573]
+Additional reduction [`Erdos889.erdos_889.variants.general.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos889.erdos_889.variants.general.R3.lean#L26-L26) [#954579] derives `Erdos889.erdos_889.variants.general` from H1, H2. [#954576]
+Additional reduction [`Erdos889.erdos_889.variants.general.R3.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos889.erdos_889.variants.general.R3.H2.R1.lean#L664-L692) [#2281624] derives `Erdos889.erdos_889.variants.general.R3.H2` from H1, H2. [#954578]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos889.erdos_889.variants.general.R1.H2.lean#L4) establishes [`Erdos889.erdos_889.variants.general.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos889.erdos_889.variants.general.R1.lean#L27-L27) [#954574]. Its target is `∀ l n k : ℕ, Erdos889.v (n + l) k ≤ Erdos889.v n (l + k) + l`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos889.erdos_889.variants.general.R3.H1.lean#L11) establishes [`Erdos889.erdos_889.variants.general.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos889.erdos_889.variants.general.R3.lean#L18-L20) [#954577]. Its target is `(∀ l M : ℕ, ∀ᶠ n in Filter.atTop, ∃ k ≥ l, M ≤ Erdos889.v n k) → ∀ l, Filter.Tendsto (Erdos889.v_l l) Filter.atTop (nhds ⊤)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos889.erdos_889.variants.general.R1.H1.R1.H2.lean#L7) establishes [`Erdos889.erdos_889.variants.general.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos889.erdos_889.variants.general.R1.H1.R1.lean#L19-L21) [#954570]. Its target is `∀ n K p : ℕ, p ∈ ((n + K).choose K).primeFactors → ∃ k ∈ Finset.Icc 1 K, p ∈ (n + k).primeFactors`.
 
 ## Open hypotheses
 
-### `Erdos889.erdos_889.variants.general.R1.H1.R1.H1`
+The following route has 1 open leaf. [#954576]
 
-`OMA.R_Erdos889_erdos_889_variants_general_R1_H1_R1.H1` [#954569]
+[`Erdos889.erdos_889.variants.general.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos889.erdos_889.variants.general.R1.H1.R1.lean#L14-L16) [#954569]
 
 ```lean
-Prop := ∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, ∃ K : ℕ, K * (M + 1) < ((n + K).choose K).primeFactors.card
+∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, ∃ K : ℕ, K * (M + 1) < ((n + K).choose K).primeFactors.card
 ```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/ca80aa9d4ed46aed36e277243c578a586eee87c6/reductions/Erdos889.erdos_889.variants.general.R1.H1.R1.lean#L14-L16)
 
 ## Useful lemmas
 
-The selected reduction signatures and the discharged inputs above give the interfaces used by this route.
+Proposed approach, unverified in Lean — In the product of n+1 through n+K count primes exceeding K separately. Each divides at most one term and survives cancellation by K factorial, so seek a prefix with many such factors per term. [#954569]
 
 ## Attempts and obstacles
 
-Report 1ae161ebf1eb6eb668aec48f on `Erdos889.erdos_889.variants.general` records Prove v_l(n)->infty pointwise via growing-r variance/sieve, RH prime completion, or moving-offset smooth-hit construction
+A large product can concentrate in high prime powers. Count distinct primes without replacing that count by total multiplicity. [#954569]
 
-Variance method gives almost-all only; RH completion gives almost-all with concentration in 2 values, not pointwise; unconditional Lean bound only on special family n+j=u*x^(3^r)
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#954576]
 
-Almost-all results under RH (prior papers #971619/#972159); unconditional special-family bound #1458345 Lean-checked
+Pending work by proof path
 
-The upstream pending view lists PR #227830 by `MBimrose` for `proofs/Erdos889.erdos_889.variants.general.R1.H1.R1.H2.lean`.
-
-Verified 2026-12-10 against wiki index `ca80aa9d4ed46aed36e277243c578a586eee87c6` and upstream `a99d27a346a104338aaa25c3a0e8497185f313f4`. The exact paths checked include `proofs/Erdos889.erdos_889.variants.general.lean` and `proofs/Erdos889.erdos_889.variants.general.R1.H1.R1.H1.lean`. Reviewed the prior public dossier attributed to oneski / T3 Code. The evidence is the hash-pinned Lean declarations and upstream file inventory.
+- `proofs/Erdos889.erdos_889.variants.general.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos889.erdos_889.variants.general.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos889.erdos_889.variants.general.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos889.erdos_889.variants.general.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos889.erdos_889.variants.general.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos889.erdos_889.variants.general.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos889.erdos_889.variants.general.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos889.erdos_889.variants.general.R3.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos889.erdos_889.variants.general.R3.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

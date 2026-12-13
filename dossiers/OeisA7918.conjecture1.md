@@ -1,60 +1,44 @@
 ## Summary
 
-**Least prime $\ge n$ — conjecture1** · `OeisA7918.conjecture1`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/OeisA7918.conjecture1)
+**Least prime $\ge n$ — conjecture1** · Left to Solve ID `OeisA7918.conjecture1` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OeisA7918.conjecture1) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/OeisA7918.conjecture1.R1.lean#L36-L43) [#976624]
 
-The selected route still requires 1 open leaf.  [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/7918.lean#L82). [Wiki problem](https://wiki.lefttosolve.com/api/problem/OeisA7918.conjecture1).
-
-```lean
-theorem conjecture1 (n : ℕ) (hn : 0 < n) :
-    a n = sInf { p0 : ℕ | ∃ d : ℕ, isApOfNPrimes n p0 d }
-```
-
-[#976624]
+Produce an n-term progression of primes starting at the given sequence value with step divisible by thirty. [#976624]
 
 ## Reduction tree
 
-`OMA.R_OeisA7918_conjecture1_R1.main` [#976624]
-
-```lean
-H1 → H2 → type_of% @OeisA7918.conjecture1
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/59f30a9539d3578090499c455314d70c788c6b7e/reductions/OeisA7918.conjecture1.R1.lean#L36-L43)
-
-`OMA.R_OeisA7918_conjecture1_R1_H2_R1.main` [#976621]
-
-```lean
-H1 → H2 → OMA.R_OeisA7918_conjecture1_R1.H2
-```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/59f30a9539d3578090499c455314d70c788c6b7e/reductions/OeisA7918.conjecture1.R1.H2.R1.lean#L26-L27)
-
-The index marks `OMA.R_OeisA7918_conjecture1_R1.H1` as discharged. [#976622] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/b1e6dec75823abe01f08c6c39be710e39cc2ea5c/proofs/OeisA7918.conjecture1.R1.H1.lean)
-
-The index marks `OMA.R_OeisA7918_conjecture1_R1_H2_R1.H1` as discharged. [#976619] [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/b1e6dec75823abe01f08c6c39be710e39cc2ea5c/proofs/OeisA7918.conjecture1.R1.H2.R1.H1.lean)
+Frontier route [`OeisA7918.conjecture1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/OeisA7918.conjecture1.R1.lean#L36-L43) [#976624] derives `OeisA7918.conjecture1` from H1, H2. [#976624]
+Frontier route [`OeisA7918.conjecture1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/OeisA7918.conjecture1.R1.H2.R1.lean#L26-L27) [#976621] derives `OeisA7918.conjecture1.R1.H2` from H1, H2. [#976623]
+Additional reduction [`OeisA7918.conjecture1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/OeisA7918.conjecture1.R2.lean#L111-L162) [#976629] derives `OeisA7918.conjecture1` from H1, H2. [#976624]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/OeisA7918.conjecture1.R1.H1.lean#L6) establishes [`OeisA7918.conjecture1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/OeisA7918.conjecture1.R1.lean#L28-L29) [#976622]. Its target is `∀ n p0 d : ℕ, 0 < n → isApOfNPrimes n p0 d → a n ≤ p0`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/OeisA7918.conjecture1.R2.H1.lean#L1786) establishes [`OeisA7918.conjecture1.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/OeisA7918.conjecture1.R2.lean#L100-L100) [#976627]. Its target is `∀ n : ℕ, 0 < n → n ≤ 20 → ∃ d, isApOfNPrimes n (a n) d`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/OeisA7918.conjecture1.R1.H2.R1.H1.lean#L23) establishes [`OeisA7918.conjecture1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/OeisA7918.conjecture1.R1.H2.R1.lean#L19-L21) [#976619]. Its target is `(∀ n : ℕ, 6 ≤ n → ∃ m : ℕ, 1 ≤ m ∧ ∀ k < n, (a n + k * (30 * m)).Prime) → (∀ n : ℕ, 0 < n → ∃ d : ℕ, isApOfNPrimes n (a n) d)`.
 
 ## Open hypotheses
 
-### `OeisA7918.conjecture1.R1.H2.R1.H2`
+The following route has 1 open leaf. [#976624]
 
-`OMA.R_OeisA7918_conjecture1_R1_H2_R1.H2` [#976620]
+[`OeisA7918.conjecture1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/OeisA7918.conjecture1.R1.H2.R1.lean#L23-L24) [#976620]
 
 ```lean
-Prop := ∀ n : ℕ, 6 ≤ n → ∃ m : ℕ, 1 ≤ m ∧ ∀ k < n, (a n + k * (30 * m)).Prime
+∀ n : ℕ, 6 ≤ n → ∃ m : ℕ, 1 ≤ m ∧ ∀ k < n, (a n + k * (30 * m)).Prime
 ```
-
-[Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/59f30a9539d3578090499c455314d70c788c6b7e/reductions/OeisA7918.conjecture1.R1.H2.R1.lean#L23-L24)
 
 ## Useful lemmas
 
-The selected reduction signatures and the discharged inputs above give the interfaces used by this route.
+Proposed approach, unverified in Lean — For each small prime list residues of m making a term vanish. Check the exceptional case where that term equals the prime, then formulate simultaneous primality for the surviving affine forms in m. [#976620]
 
 ## Attempts and obstacles
 
-**Proof lead.** First check local admissibility for the exact family `a n + k*(30*m)` for `k < n`, including that the fixed start at k zero is prime. The existence step needs a progression with this prescribed first term. The existence of some prime progression of length n leaves that constraint open.
+The initial term is fixed independently of m. A progression with an arbitrary first prime cannot be substituted. [#976620]
 
-The root and current leaf failure endpoints returned no reports.
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#976624]
 
-The upstream pending view lists PR #189947 by `Value-DD` for `proofs/OeisA7918.conjecture1.R1.H2.R1.H1.lean`.
+Pending work by proof path
 
-Verified 2026-12-10 against wiki index `59f30a9539d3578090499c455314d70c788c6b7e` and upstream `b1e6dec75823abe01f08c6c39be710e39cc2ea5c`. The exact paths checked include `proofs/OeisA7918.conjecture1.lean` and `proofs/OeisA7918.conjecture1.R1.H2.R1.H2.lean`. Reviewed the prior public dossier attributed to oneski / T3 Code. The evidence is the hash-pinned Lean declarations and upstream file inventory.
+- `proofs/OeisA7918.conjecture1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OeisA7918.conjecture1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OeisA7918.conjecture1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OeisA7918.conjecture1.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OeisA7918.conjecture1.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OeisA7918.conjecture1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OeisA7918.conjecture1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

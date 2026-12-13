@@ -1,34 +1,47 @@
-# Erdős Problem 455
+## Summary
 
-**Left to Solve ID** `Erdos455.erdos_455`
+**Erdős Problem 455** · Left to Solve ID `Erdos455.erdos_455` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos455.erdos_455) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos455.erdos_455.R2.lean#L32-L32) [#940688]
 
-Let `q : ℕ → ℕ` be a strictly increasing sequence of primes such that
-`q (n + 2) - q (n + 1) ≥ q (n + 1) - q n`. Must `lim q n / (n ^ 2) = ∞`?
+A strictly increasing sequence of primes with nondecreasing gaps must eventually exceed each quadratic scale. [#940688]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos455.erdos_455) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos455.erdos_455.lean)
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`Erdos455.erdos_455.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos455.erdos_455.R2.lean#L32-L32) [#940688] derives `Erdos455.erdos_455` from H1, H2. [#940688]
+Additional reduction [`Erdos455.erdos_455.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos455.erdos_455.R1.lean#L249-L299) [#940685] derives `Erdos455.erdos_455` from H1, H2. [#940688]
+Additional reduction [`Erdos455.erdos_455.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos455.erdos_455.R1.H1.R1.lean#L20-L23) [#940674] derives `Erdos455.erdos_455.R1.H1` from H1, H2. [#940681]
+Additional reduction [`Erdos455.erdos_455.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos455.erdos_455.R1.H2.R1.lean#L35-L36) [#940677] derives `Erdos455.erdos_455.R1.H2` from H1, H2. [#940682]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos455.erdos_455.R2.H1.lean#L10) establishes [`Erdos455.erdos_455.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos455.erdos_455.R2.lean#L18-L24) [#940686].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos455.erdos_455.R1.H1.R1.H1.lean#L14) establishes [`Erdos455.erdos_455.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos455.erdos_455.R1.H1.R1.lean#L14-L18) [#940673]. Its target is `∀ S : Set ℕ, (∀ m : ℕ, 0 < m → ∀ᶠ k : ℕ in atTop, m * {v : ℕ | v ∈ Set.Ico (2^k) (2^(k+1)) ∧ v ∈ S}.ncard ≤ 2^k) → ∀ ε : ℝ, 0 < ε → ∀ᶠ D : ℕ in atTop, ({v : ℕ | v ≤ D ∧ v ∈ S}.ncard : ℝ) ≤ ε * D`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos455.erdos_455.R1.H2.R1.H1.lean#L11) establishes [`Erdos455.erdos_455.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos455.erdos_455.R1.H2.R1.lean#L19-L28) [#940675].
 
-Selected frontier route: [Erdos455.erdos_455.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos455.erdos_455.R2.lean). These reductions derive their parent targets conditional on their hypotheses.
+## Open hypotheses
 
-- [Erdos455.erdos_455.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos455.erdos_455.R2.H1.lean): Bridge: the integer bounds `K n² ≤ q(n)` for every `K` give `q(n) / n² → ∞`.. Indexed conclusion: `Prop := (∀ q : ℕ → ℕ, StrictMono q → (∀ n, (q n).Prime ∧ q (n + 2) - q (n + 1) ≥ q (n + 1) - q n) → ∀ K : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n → K * n ^ 2 ≤ q n) → ∀ q : ℕ → ℕ, StrictMono q → (∀ n, (q n).Prime ∧ q (n + 2) - q (n + 1) ≥ q (n + 1) - q n) → Tendsto (fun n : ℕ => (q n : ℝ) / n ^ 2) atTop atTop`.
+The following route has 1 open leaf. [#940688]
 
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/908928)
-
-Open leaf: [`Erdos455.erdos_455.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos455.erdos_455.R2.lean#L27-L30) (`OMA.R_Erdos455_erdos_455_R2.H2`). Integer core: for every admissible `q` and every `K`, eventually `K n² ≤ q(n)`. Its exact assumptions and conclusion are:
+[`Erdos455.erdos_455.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos455.erdos_455.R2.lean#L27-L30) [#940687]
 
 ```lean
 ∀ q : ℕ → ℕ, StrictMono q → (∀ n, (q n).Prime ∧ q (n + 2) - q (n + 1) ≥ q (n + 1) - q n) → ∀ K : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n → K * n ^ 2 ≤ q n
 ```
 
-No ready reuse proof is advertised for this frontier leaf. No candidate `OMA.solution` was adapted or checked with `oma.sh check`.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Group equal gaps into maximal arithmetic runs. Bound run length by the first small prime not dividing the gap and exploit the cost of divisibility by many small primes across consecutive gap values. [#940687]
 
-Prove a prime sequence with nondecreasing gaps cannot have quadratic growth with bounded coefficient. Translate a hypothetical q(n)≤K*n² subsequence into a forbidden long structured prime pattern. This is a proposed, unverified route; no new computation or Lean proof was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+A bound on a single run permits many short repeats. The average multiplicity of gaps must be controlled strongly enough for arbitrary K. [#940687]
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); frontier from the supplied batch snapshot. Read the wiki dossier endpoint (no existing dossier) and problem declaration record. Upstream `main` proof-tree snapshot: `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact root proof path checked: `proofs/Erdos455.erdos_455.lean` (absent). Leaf proof path checked: `proofs/Erdos455.erdos_455.R2.H2.lean` (absent). The full Lean sources were not downloaded; pinned declaration records and indexed file metadata provide the evidence above. Pending submissions and desk availability were not checked.
+Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#940688]
+
+Pending work by proof path
+
+- `proofs/Erdos455.erdos_455.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos455.erdos_455.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos455.erdos_455.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos455.erdos_455.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos455.erdos_455.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos455.erdos_455.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos455.erdos_455.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos455.erdos_455.R1.H2.R1.H1.lean` — pending listing for PR #190406 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos455.erdos_455.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
