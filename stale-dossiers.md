@@ -298,12 +298,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A090738: Integers n such that the concatenation of n^2 and (n+1)^2 is prime.
 
-### [oeis-a090920](https://wiki.lefttosolve.com/api/task/oeis-a090920)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A090920: n followed by the least k ≡ 1 (mod n)
-
 ### [oeis-a103674](https://wiki.lefttosolve.com/api/task/oeis-a103674)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -497,12 +491,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-474549
-
-### [mo-490031](https://wiki.lefttosolve.com/api/task/mo-490031)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of generators of an ideal with an embedded maximal prime
 
 ### [mo-491762](https://wiki.lefttosolve.com/api/task/mo-491762)
 
