@@ -78,12 +78,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A067843: Least k > n with phi(k - n) + phi(k + n) = phi(2k) Satisfies k ≥ n + 4
 
-### [Green93.green_93.variants.bskk_large](https://wiki.lefttosolve.com/api/task/Green93.green_93.variants.bskk_large)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 93 — bskk large
-
 ### [ComplexityTheory.NP_ne_coNP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.NP_ne_coNP)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -164,12 +158,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 218
 
-### [mo-407222](https://wiki.lefttosolve.com/api/task/mo-407222)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mean monochromatic cluster size
-
 ### [oeis-a092950](https://wiki.lefttosolve.com/api/task/oeis-a092950)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -193,12 +181,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A220848: `a(n) = Σ_{d ∣ n} Π_{d' ∣ n, d' ≤ d} d'`
-
-### [oeis-a287164](https://wiki.lefttosolve.com/api/task/oeis-a287164)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A287164: Primes having a unique partition into three squares.
 
 ### [oeis-a081391](https://wiki.lefttosolve.com/api/task/oeis-a081391)
 
@@ -284,18 +266,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A260406: numbers n such that (n-1)^2 - 1 divides 2^(n-1) - 1
 
-### [opg-the-circular-embedding-conjecture](https://wiki.lefttosolve.com/api/task/opg-the-circular-embedding-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The circular embedding conjecture
-
-### [wpc-exponential-closedness](https://wiki.lefttosolve.com/api/task/wpc-exponential-closedness)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zilber's Exponential-Algebraic Closedness Conjecture
-
 ### [Erdos261.erdos_261.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos261.erdos_261.parts.ii)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -332,24 +302,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A392155: greedy sequence with a prime suffix sum at every index
 
-### [wpc-prouhet-tarry-escott](https://wiki.lefttosolve.com/api/task/wpc-prouhet-tarry-escott)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ideal solutions of the Prouhet–Tarry–Escott problem
-
-### [mo-468790](https://wiki.lefttosolve.com/api/task/mo-468790)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Exceptional gaps between 5-smooth integers
-
-### [oeis-a108897](https://wiki.lefttosolve.com/api/task/oeis-a108897)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A108897: `k` such that `60k^2 + 30k - 30 ± 1` is a twin prime pair.
-
 ### [oeis-a329572](https://wiki.lefttosolve.com/api/task/oeis-a329572)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -373,12 +325,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A304721: numbers m with A304720(m) = 1
-
-### [oeis-a369228](https://wiki.lefttosolve.com/api/task/oeis-a369228)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A369228: Runs of every length on which i + Ω(i) is constant
 
 ### [oeis-a399861](https://wiki.lefttosolve.com/api/task/oeis-a399861)
 
