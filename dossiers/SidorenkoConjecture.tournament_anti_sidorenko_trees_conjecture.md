@@ -1,44 +1,47 @@
-# Tournament Anti-Sidorenko (TAS) Trees Conjecture.
+## Summary
 
-**Left to Solve ID** `SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture`
+**Tournament Anti-Sidorenko (TAS) Trees Conjecture.** · Left to Solve ID `SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.lean#L202-L244) [#980742]
 
-Orient every tree so that its homomorphism density in any tournament is at most the corresponding power of one half.
+Every tree should admit an orientation whose homomorphism density in any tournament is at most two to the negative edge count. [#980742]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.lean).
+## Reduction tree
 
-```lean
-theorem tournament_anti_sidorenko_trees_conjecture :
-    ∀ {V : Type*} [Fintype V] [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj],
-      T.IsTree →
-      ∃ (D : Digraph V),
-        D.IsOrientation T ∧
-        ∀ {W : Type*} [Fintype W] [DecidableEq W] [Nonempty W]
-          (G : Digraph W) [DecidableRel G.Adj],
-          G.IsTournament →
-          Digraph.homDensity D G ≤ (1 / 2 : ℝ) ^ T.edgeFinset.card
-```
+Frontier route [`SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.lean#L202-L244) [#980742] derives `SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.lean#L138-L143) [#980739], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.lean#L146-L151) [#980740]. [#980742]
+Frontier route [`SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.R1.lean#L839-L849) [#2236294] derives `SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.R1.lean#L817-L827) [#2236292], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.R1.lean#L829-L837) [#2236293]. [#980740]
+Additional reduction [`SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.lean#L93-L123) [#980735] derives `SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.lean#L26-L33) [#980728], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.lean#L35-L42) [#980729]. [#980742]
+Additional reduction [`SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H2.R1.lean#L733-L744) [#2229849] derives `SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H2.R1.lean#L713-L721) [#2229847], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H2.R1.lean#L723-L731) [#2229848]. [#980729]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H1.lean#L110)  establishes [`SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.lean#L26-L33) [#980728].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H1.lean#L613)  establishes [`SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.lean#L138-L143) [#980739].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.R1.H1.lean#L33)  establishes [`SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.R1.lean#L817-L827) [#2236292].
 
-## Reduction and accepted work
+## Open hypotheses
 
-The supplied cheapest frontier route is `SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture` → `SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1`. These reductions are conditional implications, not proofs of their remaining hypotheses.
+The selected route has 1 open leaf. [#980742]
 
-- [reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.lean) reduces `SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture` to its declared hypotheses.
-  - [proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H1.lean): proves `Prop := ∀ {V : Type} [Fintype V] [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj], T.IsTree → (∃ c : V, ∀ u v : V, T.Adj u v → u = c ∨ v = c) → ∃ D : Digraph V, D.IsOrientation T ∧ ∀ {W : Type} [Fintype W] [DecidableEq W] [Nonempty W] (G : Digraph W) [DecidableRel G.Adj], G.IsTournament → Digraph.homDensity D G ≤ (1 / 2 : ℝ) ^ T.edgeFinset.card`.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/947784)
-
-Open leaf **`SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H2`**, declaration [`OMA.R_SidorenkoConjecture_tournament_anti_sidorenko_trees_conjecture_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.lean#L35-L42), in [reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.lean). Its exact assumptions and conclusion are:
+[`SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.R1.lean#L829-L837) [#2236293]
 
 ```lean
-∀ {V : Type} [Fintype V] [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj], T.IsTree → (¬ ∃ c : V, ∀ u v : V, T.Adj u v → u = c ∨ v = c) → ∃ D : Digraph V, D.IsOrientation T ∧ ∀ {W : Type} [Fintype W] [DecidableEq W] [Nonempty W] (G : Digraph W) [DecidableRel G.Adj], G.IsTournament → Digraph.homDensity D G ≤ (1 / 2 : ℝ) ^ T.edgeFinset.card
+∀ {V : Type} [Fintype V] [DecidableEq V] (T : SimpleGraph V) [DecidableRel T.Adj], T.IsTree → 7 ≤ Fintype.card V → (∀ a b c : V, a ≠ b → (∀ x, T.Adj a x ↔ x = c) → ¬ (∀ x, T.Adj b x ↔ x = c)) → (∃ z : V, 3 ≤ T.degree z) → (¬ ∃ c : V, ∀ v : V, T.dist c v ≤ 2) → ∃ D : Digraph V, D.IsOrientation T ∧ ∀ {W : Type} [Fintype W] [DecidableEq W] [Nonempty W] (G : Digraph W) [DecidableRel G.Adj], G.IsTournament → D.homDensity G ≤ (1 / 2 : ℝ) ^ T.edgeFinset.card
 ```
 
-## Proof lead
+## Useful lemmas
 
-Choose an orientation of each non-star tree and bound its homomorphism density in every finite tournament by 2^(-|E|). Start with a leaf-removal density inequality and identify orientations for which the induction preserves the upper bound; star exclusion alone does not prove that inequality. This is a proposed route; no Lean proof or computation was run for this dossier.
+Proposed approach, unverified in Lean — For the remaining branching trees root at a vertex of degree at least three. Express each branch contribution conditionally on the root image and pair oppositely directed branches by a degree inequality. [#2236293]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). Read the problem and existing-dossier API records through the shared throttled fetcher; no existing wiki dossier was returned. The full Lean files were not downloaded; the frontier statement and linked pinned declaration records are the evidence used. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` contains neither `proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.lean` nor `proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H2.lean`. This checks exact proof paths only, not every descendant or pending submission. The frontier lists no ready reuse proof; no adapted `OMA.solution` was proposed or checked with `oma.sh check`. Desk availability and pending submissions were not checked; no claim or submission was made.
+The orientation must be chosen before the tournament. Sister leaves are excluded in this branch. [#2236293]
+
+Checked 2026-12-13 UTC at wiki index `a931025a58f1bbc5088feedef2ac50a763f0ee38`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#980742]
+
+Pending work by proof path
+
+- `proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.R1.H1.lean` — pending listing for PR #280163 on a path already present on main, excluded from the proof evidence at 2026-12-13T13:33:34.270Z
+- `proofs/SidorenkoConjecture.tournament_anti_sidorenko_trees_conjecture.R2.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z

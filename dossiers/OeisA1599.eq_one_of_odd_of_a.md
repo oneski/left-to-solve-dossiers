@@ -1,34 +1,47 @@
-# Ore's harmonic numbers
+## Summary
 
-**Left to Solve ID** `OeisA1599.eq_one_of_odd_of_a`
+**Ore's harmonic numbers** · Left to Solve ID `OeisA1599.eq_one_of_odd_of_a` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OeisA1599.eq_one_of_odd_of_a) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.lean#L29-L33) [#968513]
 
-"Ore conjectured that 1 is the only odd harmonic number."
+One should be the only odd number with integral harmonic mean of its divisors. [#968513]
 
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/OeisA1599.eq_one_of_odd_of_a.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OeisA1599.eq_one_of_odd_of_a) · [Indexed root statement](https://wiki.lefttosolve.com/api/problem/OeisA1599.eq_one_of_odd_of_a)
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`OeisA1599.eq_one_of_odd_of_a.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.lean#L29-L33) [#968513] derives `OeisA1599.eq_one_of_odd_of_a` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.lean#L22-L23) [#968511], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.lean#L26-L27) [#968512]. [#968513]
+Frontier route [`OeisA1599.eq_one_of_odd_of_a.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.lean#L67-L123) [#968510] derives `OeisA1599.eq_one_of_odd_of_a.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.lean#L56-L60) [#968508], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.lean#L63-L65) [#968509]. [#968512]
+Additional reduction [`OeisA1599.eq_one_of_odd_of_a.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.lean#L169-L191) [#968505] derives `OeisA1599.eq_one_of_odd_of_a.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.lean#L161-L162) [#968503], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.lean#L166-L167) [#968504]. [#968512]
+Additional reduction [`OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.R1.lean#L30-L31) [#968498] derives `OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.R1.lean#L20-L24) [#968496], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.R1.lean#L26-L28) [#968497]. [#968503]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/OeisA1599.eq_one_of_odd_of_a.R1.H1.lean#L3)  establishes [`OeisA1599.eq_one_of_odd_of_a.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.lean#L22-L23) [#968511]. Its target is `∀ n : ℕ, IsPrimePow n → ¬ OeisA1599.A n`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.H1.lean#L756)  establishes [`OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.lean#L56-L60) [#968508]. Its target is `∀ p q a b : ℕ, p.Prime → q.Prime → p ≠ q → Odd p → Odd q → 0 < a → 0 < b → (1 < a ∨ 1 < b) → ¬ ((∑ i ∈ Finset.range (a + 1), p ^ i) * (∑ j ∈ Finset.range (b + 1), q ^ j) ∣ p ^ a * q ^ b * ((a + 1) * (b + 1)))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.R1.H1.lean#L3)  establishes [`OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.R1.lean#L20-L24) [#968496]. Its target is `(∀ m : ℕ, 15 ≤ m → Odd m → ¬ IsPrimePow m → ¬ (ArithmeticFunction.sigma 1 (m ^ 2) ∣ m ^ 2 * ArithmeticFunction.sigma 0 (m ^ 2))) → (∀ n : ℕ, OeisA1599.A n → Odd n → ¬ IsPrimePow n → (∀ p : ℕ, p.Prime → p % 4 = 3 → Even (n.factorization p)) → IsSquare n → n = 1)`.
 
-The batch frontier selects this route (each reduction derives its parent conditionally):
+## Open hypotheses
 
-- [OeisA1599.eq_one_of_odd_of_a.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OeisA1599.eq_one_of_odd_of_a.R1.lean): Ore's harmonic numbers: prime powers, and the open rest.
-- [OeisA1599.eq_one_of_odd_of_a.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.lean).
-- Accepted/indexed proof [OeisA1599.eq_one_of_odd_of_a.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/OeisA1599.eq_one_of_odd_of_a.R1.H1.lean): Discharges the sibling node OeisA1599.eq_one_of_odd_of_a.R1.H1. Its indexed conclusion is `OMA.R_OeisA1599_eq_one_of_odd_of_a_R1.H1`.
-- Accepted/indexed proof [OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.H1.lean): No odd harmonic divisor number with two prime factors. Its indexed conclusion is `OMA.R_OeisA1599_eq_one_of_odd_of_a_R1_H2_R2.H1`.
+The selected route has 1 open leaf. [#968513]
 
-## Remaining Lean goal
-
-- **`OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.H2`** — [OMA.R_OeisA1599_eq_one_of_odd_of_a_R1_H2_R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.lean#L63-L65); [declaration record](https://wiki.lefttosolve.com/api/decl/935792).
+[`OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.lean#L63-L65) [#968509]
 
 ```lean
-Prop := ∀ n : ℕ, Odd n → ¬ Squarefree n → 3 ≤ n.primeFactors.card → 1 < (sigma 1 n).gcd n → ¬ (sigma 1 n / (sigma 1 n).gcd n ∣ sigma 0 n)
+∀ n : ℕ, Odd n → ¬ Squarefree n → 3 ≤ n.primeFactors.card → 1 < (sigma 1 n).gcd n → ¬ (sigma 1 n / (sigma 1 n).gcd n ∣ sigma 0 n)
 ```
 
-## Proof lead
+## Useful lemmas
 
-**Proposed, unverified:** Use multiplicativity of sigma and prime-power valuations to rule out the displayed divisibility. Isolate a prime divisor of sigma 1 n/gcd(sigma 1 n,n) whose valuation exceeds that in sigma 0 n, retaining all four hypotheses on odd n. No new computation or Lean check was run for this dossier.
+Proposed approach, unverified in Lean — For the residual divisibility condition choose a prime whose valuation in the divisor sum exceeds the combined valuations in n and the divisor count. Expand both functions multiplicatively. [#968509]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07. Wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); supplied upstream-main revision `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. The complete supplied proof-tree inventory was checked for root `proofs/OeisA1599.eq_one_of_odd_of_a.lean` and leaf `proofs/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.H2.lean`: all absent. This checks paths, not pending submissions.
+Common factors with n must be removed before testing the quotient. A prime dividing the divisor sum alone may cancel. [#968509]
 
-The repository and wiki dossier endpoint had no dossier for this ID at creation. Sources used: cached problem declaration records and the supplied batch frontier; full Lean source bodies were not downloaded. Indexed proofs above are credited as indexed work, not independently recompiled. Pending submissions and desk availability were not checked; no claim or submission was made.
+Checked 2026-12-13 UTC at wiki index `a931025a58f1bbc5088feedef2ac50a763f0ee38`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#968513]
+
+Pending work by proof path
+
+- `proofs/OeisA1599.eq_one_of_odd_of_a.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/OeisA1599.eq_one_of_odd_of_a.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/OeisA1599.eq_one_of_odd_of_a.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/OeisA1599.eq_one_of_odd_of_a.R1.H2.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z

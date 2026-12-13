@@ -1,63 +1,71 @@
 ## Summary
 
-**Hamilton decomposition of prisms over 3-connected cubic planar graphs** · `opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles`
+**Hamilton decomposition of prisms over 3-connected cubic planar graphs** · Left to Solve ID `opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/statements/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.lean#L51-L55) [#1218787]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles)
-
-`OMA.S_opg_decomposing_the_prism_of_a_3_connected_cubic_planar_graphs_in_hamilton_cycles.main` [#1218787]. [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/statements/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.lean#L51-L55)
-
-```lean
-∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], IsKVertexConnected G 3 → G.IsRegularOfDegree 3 → IsPlanar G → HasHamiltonDecomposition (G □ (⊤ : SimpleGraph (Fin 2)))
-```
+The prism over a three-connected cubic planar graph should split into Hamilton cycles. [#1218787]
 
 ## Reduction tree
 
-Conditional reduction. `OMA.R_opg_decomposing_the_prism_of_a_3_connected_cubic_planar_graphs_in_hamilton_cycles_R1.main` [#1056478]. [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.lean#L30-L34)
-
-```lean
-H1 → H2 → type_of% @OMA.S_opg_decomposing_the_prism_of_a_3_connected_cubic_planar_graphs_in_hamilton_cycles.main
-```
+Frontier route [`opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.lean#L30-L34) [#1056478] derives `opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.lean#L17-L20) [#1056476], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.lean#L25-L28) [#1056477]. [#1218787]
+Frontier route [`opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R1.lean#L271-L296) [#2390465] derives `opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R1.lean#L226-L245) [#2390463], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R1.lean#L250-L269) [#2390464]. [#1056476]
+Additional reduction [`opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.lean#L179-L200) [#1056488] derives `opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.lean#L159-L163) [#1056485], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.lean#L165-L170) [#1056486], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.lean#L172-L177) [#1056487]. [#1218787]
+Additional reduction [`opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H2.R1.lean#L351-L364) [#2139675] derives `opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H2.R1.lean#L329-L333) [#2139672], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H2.R1.lean#L336-L341) [#2139673], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H2.R1.lean#L344-L349) [#2139674]. [#1056486]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R1.H1.lean#L1248)  establishes [`opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R1.lean#L226-L245) [#2390463].
 
 ## Open hypotheses
 
-### `opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1`
+The selected route has 2 open leaves. [#1218787]
 
-`OMA.R_opg_decomposing_the_prism_of_a_3_connected_cubic_planar_graphs_in_hamilton_cycles_R1.H1` [#1056476]. [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.lean#L17-L20)
+[`opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.lean#L25-L28) [#1056477]
 
 ```lean
-Prop := ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], IsKVertexConnected G 3 → G.IsRegularOfDegree 3 → IsPlanar G → G.IsHamiltonian → HasHamiltonDecomposition (G □ (⊤ : SimpleGraph (Fin 2)))
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], IsKVertexConnected G 3 → G.IsRegularOfDegree 3 → IsPlanar G → ¬ G.IsHamiltonian → HasHamiltonDecomposition (G □ (⊤ : SimpleGraph (Fin 2)))
 ```
 
-### `opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H2`
-
-`OMA.R_opg_decomposing_the_prism_of_a_3_connected_cubic_planar_graphs_in_hamilton_cycles_R1.H2` [#1056477]. [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/7cda6cfd8035245d6149bb54f9b72fc3f6f2041f/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.lean#L25-L28)
+[`opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R1.lean#L250-L269) [#2390464]
 
 ```lean
-Prop := ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], IsKVertexConnected G 3 → G.IsRegularOfDegree 3 → IsPlanar G → ¬ G.IsHamiltonian → HasHamiltonDecomposition (G □ (⊤ : SimpleGraph (Fin 2)))
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+    (n : ℕ), 3 ≤ n → ∀ (φ : Fin (2 * n) ≃ V) (τ : Fin (2 * n) → Fin (2 * n)),
+    IsKVertexConnected G 3 → G.IsRegularOfDegree 3 → IsPlanar G →
+    (∀ i : Fin (2 * n), G.Adj (φ i) (φ ⟨(i.1 + 1) % (2 * n), Nat.mod_lt _ (Nat.zero_lt_of_lt i.2)⟩)) →
+    (∀ i : Fin (2 * n), τ (τ i) = i ∧ τ i ≠ i ∧
+      (τ i).1 ≠ (i.1 + 1) % (2 * n) ∧ i.1 ≠ ((τ i).1 + 1) % (2 * n) ∧ G.Adj (φ i) (φ (τ i))) →
+    ¬(∃ S : Finset (Fin (2 * n)), (∀ i, i ∈ S ↔ τ i ∈ S) ∧
+      ∀ (b : Bool) (u : Fin (2 * n)), (u ∈ S ↔ b = true) → u < τ u →
+        (∀ c₁ c₂ : Fin (2 * n), (c₁ ∈ S ↔ b = true) → c₁ < τ c₁ →
+          (c₂ ∈ S ↔ b = true) → c₂ < τ c₂ →
+          ((u < c₁ ∧ c₁ < τ u ∧ τ u < τ c₁) ∨ (c₁ < u ∧ u < τ c₁ ∧ τ c₁ < τ u)) →
+          ((u < c₂ ∧ c₂ < τ u ∧ τ u < τ c₂) ∨ (c₂ < u ∧ u < τ c₂ ∧ τ c₂ < τ u)) → c₁ = c₂) ∧
+        ((∀ c : Fin (2 * n), (c ∈ S ↔ b = true) → c < τ c →
+            ¬((u < c ∧ c < τ u ∧ τ u < τ c) ∨ (c < u ∧ u < τ c ∧ τ c < τ u))) →
+          u.1 % 2 = (τ u).1 % 2) ∧
+        (∀ c : Fin (2 * n), (c ∈ S ↔ b = true) → c < τ c →
+          ((u < c ∧ c < τ u ∧ τ u < τ c) ∨ (c < u ∧ u < τ c ∧ τ c < τ u)) →
+          u.1 % 2 ≠ (τ u).1 % 2 ∨ c.1 % 2 ≠ (τ c).1 % 2)) →
+      HasHamiltonDecomposition (G □ (⊤ : SimpleGraph (Fin 2)))
 ```
 
 ## Useful lemmas
 
-Use the pinned Lean declarations above for the exact interfaces.
+Proposed approach, unverified in Lean — For the cyclic-order leaf encode the complementary matching as an involution on the Hamilton cycle. Track parity changes on the arcs between matched endpoints. [#2390464] [#1056477]
 
 ## Attempts and obstacles
 
-Failure report 61a0f3efead6a7ee620edff5 for `opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles`
+The non-Hamiltonian base case has no such cyclic order and requires a separate decomposition. [#2390464] [#1056477]
 
-Hamilton decomposition prisms 3-connected cubic planar
+Checked 2026-12-13 UTC at wiki index `a931025a58f1bbc5088feedef2ac50a763f0ee38`. The statement, reductions and proof paths agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#1218787]
 
-Alspach-Rosenfeld open
+Pending work by proof path
 
-Special classes (prior)
-
-Failure report e6498a31387bd9ac68859e99 for `opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles`
-
-Conjecture open
-
-Definitions faithful
-
-**Proof lead.** Start with H1: express a Hamiltonian cubic graph as a Hamilton cycle plus a perfect matching, and construct two edge-disjoint spanning cycles in its two-layer prism. Check that the construction covers every edge exactly once. H2 requires a separate construction for non-Hamiltonian bases; the case split alone gives no route for that branch. This is an unverified research lead; no new computation or Lean check was performed for this dossier. [#1056476] [#1056477]
-
-Pending path lookup as of 2026-12-11T04:39:46.856Z. No matches for the checked paths.
-
-Verified 2026-12-11 against wiki index `7cda6cfd8035245d6149bb54f9b72fc3f6f2041f` and upstream main `e465c2555eacef2214aa2a2cbf3e3e6ca4781413`. Checked `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.lean` and `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.lean`, `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H2.lean`, `reductions/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.lean`. Prior public dossier credited to oneski / T3 Code. Repository dossier baseline `d01c21fae750ede452137e64d908c50b0938cacd`.
+- `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles.R2.H2.R1.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
