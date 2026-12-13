@@ -1,62 +1,56 @@
 ## Summary
 
-**Left to Solve ID** `Erdos366.erdos_366`
+**Erdős Problem 366** · Left to Solve ID `Erdos366.erdos_366` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos366.erdos_366) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.lean#L172-L187) [#932262]
 
-Erdős Problem 366
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos366.erdos_366). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/366.lean#L34).
-
-```lean
-theorem erdos_366 : ∃ n > 0, (2).Full n ∧ (3).Full (n + 1)
-```
+Seek consecutive integers with the first squarefull and the second cubefull. [#932262]
 
 ## Reduction tree
 
-- `Erdos366.erdos_366.R1` uses the conditional theorem `OMA.R_Erdos366_erdos_366_R1.main` [#993638] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos366.erdos_366.R1.lean#L172-L187).
-
-```lean
-H1 → H2 → type_of% @Erdos366.erdos_366
-```
-
-- `Erdos366.erdos_366.R1.H1.R1` uses the conditional theorem `OMA.R_Erdos366_erdos_366_R1_H1_R1.main` [#993616] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos366.erdos_366.R1.H1.R1.lean#L141-L171).
-
-```lean
-H1 → H2 → OMA.R_Erdos366_erdos_366_R1.H1
-```
+Frontier route [`Erdos366.erdos_366.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.lean#L172-L187) [#932262] derives `Erdos366.erdos_366` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.lean#L17-L21) [#932252], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.lean#L24-L25) [#932253]. [#932262]
+Frontier route [`Erdos366.erdos_366.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R1.lean#L141-L171) [#932240] derives `Erdos366.erdos_366.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R1.lean#L12-L14) [#932230], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R1.lean#L17-L19) [#932231]. [#932252]
+Frontier route [`Erdos366.erdos_366.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R1.H1.R1.lean#L1321-L1339) [#2475927] derives `Erdos366.erdos_366.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R1.H1.R1.lean#L36-L44) [#2475875], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R1.H1.R1.lean#L47-L55) [#2475876]. [#932230]
+Additional reduction [`Erdos366.erdos_366.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R2.lean#L76-L83) [#932266] derives `Erdos366.erdos_366` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R2.lean#L14-L17) [#932263], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R2.lean#L21-L25) [#932264]. [#932262]
+Additional reduction [`Erdos366.erdos_366.R3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R3.lean#L778-L793) [#932297] derives `Erdos366.erdos_366` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R3.lean#L43-L46) [#932267], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R3.lean#L52-L64) [#932268]. [#932262]
+Additional reduction [`Erdos366.erdos_366.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R2.lean#L267-L274) [#932251] derives `Erdos366.erdos_366.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R2.lean#L35-L39) [#932241], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R2.lean#L44-L58) [#932242]. [#932252]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Erdos366.erdos_366.R1.H2.lean#L8)  establishes [`Erdos366.erdos_366.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.lean#L24-L25) [#932253]. Its target is `∀ c d : ℕ, c ≠ 0 → d ≠ 0 → radical c ∣ d → (3 : ℕ).Full (c * d ^ 3)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Erdos366.erdos_366.R2.H2.lean#L3)  establishes [`Erdos366.erdos_366.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R2.lean#L21-L25) [#932264]. Its target is `∀ r s d t : ℕ, r ≠ 0 → s ≠ 0 → d ≠ 0 → t ≠ 0 → r.Coprime s → r * s = d ^ 3 * t ^ 2 → (2 : ℕ).Full r ∧ ((3 : ℕ).Full s ↔ ∀ p : ℕ, p.Prime → t.factorization p = 1 → p ∣ d ∨ p ∣ r)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Erdos366.erdos_366.R3.H1.lean#L7)  establishes [`Erdos366.erdos_366.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R3.lean#L43-L46) [#932267]. Its target is `∀ A B X Y : ℕ, 0 < A → 0 < B → 0 < X → 0 < Y → Nat.Full 2 (B ^ 2 * Y) → Nat.Full 2 (A ^ 3 * X ^ 2) ∧ Nat.Full 3 (B ^ 3 * Y ^ 2)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Erdos366.erdos_366.R1.H1.R1.H2.lean#L84)  establishes [`Erdos366.erdos_366.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R1.lean#L17-L19) [#932231]. Its target is `∀ n b q : ℕ, 0 < n → Squarefree b → q ≠ 0 → n + 1 = b * q ^ 2 → (((2 : ℕ).Full n ∧ (3 : ℕ).Full (n + 1)) ↔ (2 : ℕ).Full (n * (b * q)))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Erdos366.erdos_366.R1.H1.R2.H1.lean#L4)  establishes [`Erdos366.erdos_366.R1.H1.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R2.lean#L35-L39) [#932241]. Its target is `∀ a b c d : ℕ, a ≠ 0 → b ≠ 0 → c ≠ 0 → d ≠ 0 → c * d ^ 3 = b ^ 3 * a ^ 2 + 1 → (b * c * d) ^ 3 = (b ^ 3 * c * a) ^ 2 + b ^ 3 * c ^ 2 ∧ (b * a * d) ^ 6 * (b ^ 3 * c ^ 2) = (b ^ 3 * a ^ 2) ^ 3 * (c * d ^ 3) ^ 2`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Erdos366.erdos_366.R1.H1.R1.H1.R1.H1.lean#L3)  establishes [`Erdos366.erdos_366.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R1.H1.R1.lean#L36-L44) [#2475875].
 
 ## Open hypotheses
 
-### `Erdos366.erdos_366.R1.H1.R1.H1`
+The selected route has 1 open leaf. [#932262]
 
-`OMA.R_Erdos366_erdos_366_R1_H1_R1.H1` [#993606] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos366.erdos_366.R1.H1.R1.lean#L12-L14).
+[`Erdos366.erdos_366.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Erdos366.erdos_366.R1.H1.R1.H1.R1.lean#L47-L55) [#2475876]
 
 ```lean
-∃ b d u v : ℕ, Squarefree b ∧ Squarefree d ∧ 0 < u ∧ 0 < v ∧ b ∣ u ∧ u ^ 3 = b * u + b * d ^ 3 * v ^ 2
+∃ (x s : ℕ) (f : ℕ → ℕ), 1 < x ∧ (∀ b e : ℕ, 2 ≤ e → x ≠ b ^ e) ∧ (s = 1 ∨ s = 4 ∨ s.Prime) ∧ (∀ p ∈ x.primeFactors, 3 ≤ s * x.factorization p) ∧ (x = 2 → s.Prime ∧ 1231 < s ∧ ∀ i, f i = s) ∧ f 0 = s ∧ (∀ p, f (p + 1) = if p.Prime ∧ ¬ p ∣ f p ∧ p ∣ x ^ (f p).gcd (p - 1) - 1 ∧ ¬ p ^ 2 ∣ x ^ (p - 1) - 1 then f p * p else f p) ∧ ∃ B, ∀ i, f i ≤ B
 ```
 
 ## Useful lemmas
 
-- `Erdos366.erdos_366.R1.H2` is discharged by `OMA.solution` [#176566] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos366.erdos_366.R1.H2.lean#L8-L9).
-
-```lean
-OMA.R_Erdos366_erdos_366_R1.H2
-```
-- `Erdos366.erdos_366.R1.H1.R1.H2` is discharged by `OMA.solution` [#176564] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos366.erdos_366.R1.H1.R1.H2.lean#L84-L86).
-
-```lean
-OMA.R_Erdos366_erdos_366_R1_H1_R1.H2
-```
+Proposed approach, unverified in Lean — For the recursive leaf prove f is nondecreasing and each strict update multiplies its value by a prime. Boundedness then forces stabilization. Characterize the eventual exclusion of new prime updates at a proposed final value. [#2475876]
 
 ## Attempts and obstacles
 
-- `Erdos366.erdos_366.R1.H1.R1.H1` (gap). Factor the integral equation after substituting u = b*w. Break point reported as Writing u=b*w forces b*w*(b*w²-1)=d³*v², where bw and bw²-1 are coprime. Thus a squarefree exponent-one factor cannot be absorbed across the two factors. I found no way to force both factors to be powerful simultaneously; the witness remains open..
-- `Erdos366.erdos_366.R1.H1.R1.H1` (resources). Explicit witness search for exists b d u v: Squarefree b, Squarefree d, 0&lt;u, 0&lt;v, b | u, u^3 = b*u + b*d^3*v^2. Break point reported as No witness found: all squarefree b &lt; 400, all multiples u of b with u &lt; 20000, all squarefree d with d^3 &lt;= (u^3 - b*u)/b, testing whether the quotient is a positive square. Zero solutions..
-- `Erdos366.erdos_366.R1.H1.R1.H1` (resources). Find an explicit integer witness for the existential ``exists b d u v, Squarefree b and Squarefree d and 0 &lt; u and 0 &lt; v and b divides u and u^3 = b*u + b*d^3*v^2``, then close the whole tree with norm_num on the witnesses. Break point reported as No witness exists in a wide search. Wrote u = b*k (b squarefree divisor of u, all 2^omega(u) of them), then the equation is d^3*v^2 = b*k*(b*k^2 - 1); searched every u up to 6000, every squarefree divisor b of u, and every squarefree d up to 500 with v^2 = (u^3/b - u)/d^3 a perfect square. Zero solutions. Also no solution with u &lt;= 400, d &lt;= 59, v &lt;= 80 in the raw three-loop form..
+Stabilization still needs a global certificate. The special x = 2 branch imposes a constant sequence and a prime seed above 1231. [#2475876]
 
-[Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos366.erdos_366)
+Checked 2026-12-13 UTC at wiki index `4319239f09d2499aaa81331b11d374c910a8baeb`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `26db5bf966c9114340e144ca5bf0225aa1a229e0`. Source review only, without a local Lean run. [#932262]
 
-**Proof lead (unverified).** Search for an exact positive witness by testing b and d squarefree and b∣u before deciding whether `(u^3-b*u)/(b*d^3)` is a positive square. A certificate then needs to replay the original equality and divisibility in Lean.
+Pending work by proof path
 
-### Verification
-
-Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Erdos366.erdos_366.lean`, `proofs/Erdos366.erdos_366.R1.H1.R1.H1.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
+- `proofs/Erdos366.erdos_366.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R2.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R2.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R3.H1.lean` — pending listing for PR #189977 (unverified, excluded from proof evidence) at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R3.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R1.H1.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R1.H1.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R1.H1.R2.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R1.H1.R2.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Erdos366.erdos_366.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z

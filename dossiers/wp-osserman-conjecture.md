@@ -1,34 +1,45 @@
-# wp-osserman-conjecture
+## Summary
 
-**Left to Solve ID** `wp-osserman-conjecture`
+**wp-osserman-conjecture** · Left to Solve ID `wp-osserman-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-osserman-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/statements/wp-osserman-conjecture.lean#L88-L92) [#1220899]
 
-Relate constant Jacobi spectra to local rank-one symmetry. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-osserman-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-osserman-conjecture)
+Classify Osserman metrics as flat or locally rank-one symmetric. [#1220899]
 
-Root goal, for orientation:
+## Reduction tree
+
+Frontier route [`wp-osserman-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-osserman-conjecture.R1.lean#L353-L365) [#1060489] derives `wp-osserman-conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-osserman-conjecture.R1.lean#L317-L333) [#1060487], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-osserman-conjecture.R1.lean#L337-L351) [#1060488]. [#1220899]
+Additional reduction [`wp-osserman-conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-osserman-conjecture.R2.lean#L57-L67) [#2310251] derives `wp-osserman-conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-osserman-conjecture.R2.lean#L18-L25) [#2310247], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-osserman-conjecture.R2.lean#L29-L37) [#2310248], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-osserman-conjecture.R2.lean#L41-L48) [#2310249]. [#1220899]
+
+## Open hypotheses
+
+The selected route has 2 open leaves. [#1220899]
+
+[`wp-osserman-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-osserman-conjecture.R1.lean#L317-L333) [#1060487]
 
 ```lean
-∀ (n : ℕ) (M : Type) [TopologicalSpace M] [T2Space M] [SecondCountableTopology M] [ConnectedSpace M] [ChartedSpace (Model n) M] [IsManifold (𝓡 n) ∞ M], 2 ≤ n → ∀ g : SmoothMetric n M, IsOsserman g → IsFlat g ∨ LocallyRankOneSymmetric g
+∀ (n : ℕ) (M : Type) [TopologicalSpace M] [T2Space M] [SecondCountableTopology M] [ConnectedSpace M] [ChartedSpace (Model n) M] [IsManifold (𝓡 n) ∞ M], 2 ≤ n → n ≠ 16 → ∀ g : SmoothMetric n M, ¬ IsFlat g → (¬ ∀ p : M, ∀ x ∈ (chartAt (Model n) p).target, ∀ i j b : Fin n, coordinateDerivative i (fun y => chartMetric g p y j b) x = 0) → (∃ P : Polynomial ℝ, P.Monic ∧ P.natDegree = n ∧ P.eval 0 = 0 ∧ ∀ p : M, ∀ x ∈ (chartAt (Model n) p).target, ∀ u : Model n, (∑ i, ∑ j, u i * u j * chartMetric g p x i j) = 1 → (jacobi (chartMetric g p) x u).charpoly = P) → LocallyRankOneSymmetric g
 ```
 
-## Reduction and accepted work
+[`wp-osserman-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/wp-osserman-conjecture.R1.lean#L337-L351) [#1060488]
 
-The selected route uses these conditional reduction records; shared prefixes indicate branches, not a single linear implication: [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-osserman-conjecture.R1.lean)
+```lean
+∀ (M : Type) [TopologicalSpace M] [T2Space M] [SecondCountableTopology M] [ConnectedSpace M] [ChartedSpace (Model 16) M] [IsManifold (𝓡 16) ∞ M], ∀ g : SmoothMetric 16 M, ¬ IsFlat g → (¬ ∀ p : M, ∀ x ∈ (chartAt (Model 16) p).target, ∀ i j b : Fin 16, coordinateDerivative i (fun y => chartMetric g p y j b) x = 0) → (∃ P : Polynomial ℝ, P.Monic ∧ P.natDegree = 16 ∧ P.eval 0 = 0 ∧ ∀ p : M, ∀ x ∈ (chartAt (Model 16) p).target, ∀ u : Model 16, (∑ i, ∑ j, u i * u j * chartMetric g p x i j) = 1 → (jacobi (chartMetric g p) x u).charpoly = P) → LocallyRankOneSymmetric g
+```
 
-The selected route lists its open inputs below.
+## Useful lemmas
 
-Indexed proved ingredients on the selected route (their signatures describe the contribution; they do not close the open inputs):
+Proposed approach, unverified in Lean — Separate the zero Jacobi spectrum by self-adjointness and polarization. For nonzero spectrum construct the spectral projectors by interpolation in the common characteristic roots and compare their ranks across unit directions. [#1060487] [#1060488]
 
-- [OMA.R_wp_osserman_conjecture_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/wp-osserman-conjecture.R1.lean#L353-L365): `H1 → H2 → type_of% @OMA.S_wp_osserman_conjecture.main`.
+## Attempts and obstacles
 
-## Remaining Lean goal
+The exceptional dimension must be treated with its own multiplicity assumptions. Constant eigenvalues alone do not give local symmetry. [#1060487] [#1060488]
 
-- `wp-osserman-conjecture.R1.H1` · [Lean declaration 1023077](https://wiki.lefttosolve.com/api/decl/1023077).
-- `wp-osserman-conjecture.R1.H2` · [Lean declaration 1023078](https://wiki.lefttosolve.com/api/decl/1023078).
+Checked 2026-12-13 UTC at wiki index `4319239f09d2499aaa81331b11d374c910a8baeb`. The statement, reductions and proof paths agree with upstream main `26db5bf966c9114340e144ca5bf0225aa1a229e0`. Source review only, without a local Lean run. [#1220899]
 
-## Proof lead
+Pending work by proof path
 
-First prove coordinate invariance of the Jacobi characteristic polynomial from the exact chartMetric and coordinateDerivative definitions. Separate dimension 16 from other dimensions and identify the algebraic curvature classification needed in each. Any classification theorem must match the global constant-spectrum hypothesis and the precise LocallyRankOneSymmetric predicate; no such theorem is assumed established here. This is an unverified research lead.
-
-## Verification
-
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-osserman-conjecture.lean`, `proofs/wp-osserman-conjecture.R1.H1.lean`, `proofs/wp-osserman-conjecture.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. Full source bodies were not downloaded; the linked declaration records and pinned reductions are the evidence used. No new computation or Lean check was run, and no pending-submission or desk-availability check was made. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-osserman-conjecture)
+- `proofs/wp-osserman-conjecture.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/wp-osserman-conjecture.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/wp-osserman-conjecture.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/wp-osserman-conjecture.R2.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/wp-osserman-conjecture.R2.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/wp-osserman-conjecture.R2.H3.lean` — no entry at 2026-12-13T14:58:17.387Z

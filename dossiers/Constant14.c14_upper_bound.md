@@ -1,46 +1,29 @@
 ## Summary
 
-**Left to Solve ID** `Constant14.c14_upper_bound`
+**Tao's Optimization Constant 14 / Smallest $n$ for which the value of $BB(n)$ is undecidable — c14 upper bound** · Left to Solve ID `Constant14.c14_upper_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Constant14.c14_upper_bound) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.lean#L850-L862) [#840773]
 
-Tao's Optimization Constant 14 / Smallest $n$ for which the value of $BB(n)$ is undecidable — c14 upper bound
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Constant14.c14_upper_bound). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OptimizationConstants/14.lean#L1767).
-
-```lean
-theorem c14_upper_bound : C14 ≤ 230
-```
+Establish the upper bound 230 for Constant 14. [#840773]
 
 ## Reduction tree
 
-- `Constant14.c14_upper_bound.R1` uses the conditional theorem `OMA.R_Constant14_c14_upper_bound_R1.main` [#899060] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Constant14.c14_upper_bound.R1.lean#L850-L862).
-
-```lean
-H1 → H2 → type_of% @Constant14.c14_upper_bound
-```
-
-- `Constant14.c14_upper_bound.R1.H2.R1` uses the conditional theorem `OMA.R_Constant14_c14_upper_bound_R1_H2_R1.main` [#899056] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Constant14.c14_upper_bound.R1.H2.R1.lean#L736-L747).
-
-```lean
-H1 → H2 → OMA.R_Constant14_c14_upper_bound_R1.H2
-```
-
-- `Constant14.c14_upper_bound.R1.H2.R1.H1.R1` uses the conditional theorem `OMA.R_Constant14_c14_upper_bound_R1_H2_R1_H1_R1.main` [#899028] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.lean#L2085-L2107).
-
-```lean
-H1 → H2 → OMA.R_Constant14_c14_upper_bound_R1_H2_R1.H1
-```
-
-- `Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1` uses the conditional theorem `OMA.R_Constant14_c14_upper_bound_R1_H2_R1_H1_R1_H1_R1.main` [#898951] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.lean#L1492-L2353).
-
-```lean
-H1 → H2 → OMA.R_Constant14_c14_upper_bound_R1_H2_R1_H1_R1.H1
-```
+Frontier route [`Constant14.c14_upper_bound.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.lean#L850-L862) [#840773] derives `Constant14.c14_upper_bound` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.lean#L41-L62) [#840770], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.lean#L67-L70) [#840771]. [#840773]
+Frontier route [`Constant14.c14_upper_bound.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.lean#L736-L747) [#840769] derives `Constant14.c14_upper_bound.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.lean#L38-L41) [#840742], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.lean#L47-L55) [#840743]. [#840771]
+Frontier route [`Constant14.c14_upper_bound.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.lean#L2085-L2107) [#840741] derives `Constant14.c14_upper_bound.R1.H2.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.lean#L38-L52) [#840665], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.lean#L55-L71) [#840666]. [#840742]
+Frontier route [`Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.lean#L1492-L2353) [#840664] derives `Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.lean#L52-L81) [#840601], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.lean#L85-L111) [#840602]. [#840665]
+Additional reduction [`Constant14.c14_upper_bound.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R2.lean#L147-L155) [#2521879] derives `Constant14.c14_upper_bound` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R2.lean#L25-L35) [#2521871], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R2.lean#L38-L49) [#2521872]. [#840773]
+Additional reduction [`Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L2449-L2998) [#840600] derives `Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L41-L68) [#840523], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L72-L94) [#840524]. [#840601]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Constant14.c14_upper_bound.R1.H1.lean#L2467)  establishes [`Constant14.c14_upper_bound.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.lean#L41-L62) [#840770].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H2.lean#L3429)  establishes [`Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.lean#L55-L71) [#840666].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.lean#L9540)  establishes [`Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.lean#L52-L81) [#840601].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H2.lean#L2152)  establishes [`Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.lean#L85-L111) [#840602].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.lean#L2288)  establishes [`Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L41-L68) [#840523].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.lean#L3525)  establishes [`Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L72-L94) [#840524].
 
 ## Open hypotheses
 
-### `Constant14.c14_upper_bound.R1.H2.R1.H2`
+The selected route has 1 open leaf. [#840773]
 
-`OMA.R_Constant14_c14_upper_bound_R1_H2_R1.H2` [#899030] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Constant14.c14_upper_bound.R1.H2.R1.lean#L47-L55).
+[`Constant14.c14_upper_bound.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/Constant14.c14_upper_bound.R1.H2.R1.lean#L47-L55) [#840743]
 
 ```lean
 ∃ (M : BusyBeaver.Machine (Fin 2) (Fin 230)) (P : SetTheorySentence → SetTheorySentence), (M.IsHalting → Entailment.Provable 𝗭𝗙 ⊥) ∧ (∀ φ, Entailment.Provable 𝗭𝗙 φ → Entailment.Provable 𝗭𝗙 (P φ)) ∧ (∀ φ ψ, Entailment.Provable 𝗭𝗙 (P (φ 🡒 ψ) 🡒 (P φ 🡒 P ψ))) ∧ (∀ φ, Entailment.Provable 𝗭𝗙 (P φ 🡒 P (P φ))) ∧ (∃ G, Entailment.Provable 𝗭𝗙 (G 🡘 ∼P G)) ∧ Entailment.Provable 𝗭𝗙 (∼Constant14.halts M 🡒 ∼P ⊥)
@@ -48,19 +31,26 @@ H1 → H2 → OMA.R_Constant14_c14_upper_bound_R1_H2_R1_H1_R1.H1
 
 ## Useful lemmas
 
-- The index marks `OMA.R_Constant14_c14_upper_bound_R1.H1` [#899057] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Constant14.c14_upper_bound.R1.lean#L41-L62) solved. [Exact proof file](https://github.com/lefttosolve2/open-math-agents/blob/fa0ae2353c75a8236c214f266e73297a6c40fe60/proofs/Constant14.c14_upper_bound.R1.H1.lean).
-- The index marks `OMA.R_Constant14_c14_upper_bound_R1_H2_R1_H1_R1.H2` [#898953] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.lean#L55-L71) solved. [Exact proof file](https://github.com/lefttosolve2/open-math-agents/blob/fa0ae2353c75a8236c214f266e73297a6c40fe60/proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H2.lean).
-- The index marks `OMA.R_Constant14_c14_upper_bound_R1_H2_R1_H1_R1_H1_R1.H1` [#898888] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.lean#L52-L81) solved. [Exact proof file](https://github.com/lefttosolve2/open-math-agents/blob/fa0ae2353c75a8236c214f266e73297a6c40fe60/proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.lean).
-- The index marks `OMA.R_Constant14_c14_upper_bound_R1_H2_R1_H1_R1_H1_R1.H2` [#898889] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.lean#L85-L111) solved. [Exact proof file](https://github.com/lefttosolve2/open-math-agents/blob/fa0ae2353c75a8236c214f266e73297a6c40fe60/proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H2.lean).
+Proposed approach, unverified in Lean — For the remaining machine leaf separate the derivability conditions for the encoded provability predicate from the diagonal fixed point. Formalize the implication from nonhalting to the internal consistency formula as its own simulation lemma. [#840743]
 
 ## Attempts and obstacles
 
-The failure endpoint returned no reports for the root or the displayed leaves at this check.
+The formal implication must be provable inside the specified theory. External reasoning about the machine alone does not provide that derivation. [#840743]
 
-[Failure records](https://wiki.lefttosolve.com/api/failures?target=Constant14.c14_upper_bound)
+Checked 2026-12-13 UTC at wiki index `4319239f09d2499aaa81331b11d374c910a8baeb`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `26db5bf966c9114340e144ca5bf0225aa1a229e0`. Source review only, without a local Lean run. [#840773]
 
-**Proof lead (unverified).** Develop a checked interpreter bridge from a proposed two-symbol 230-state machine to the chosen ZF sentence transformer. Treat external halting soundness, preservation of provability, and the formal derivability conditions as separate lemmas before proving the internal nonhalting implication.
+Pending work by proof path
 
-### Verification
-
-Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Constant14.c14_upper_bound.lean`, `proofs/Constant14.c14_upper_bound.R1.H2.R1.H2.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
+- `proofs/Constant14.c14_upper_bound.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R2.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R2.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R1.H2.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
+- `proofs/Constant14.c14_upper_bound.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z

@@ -100,12 +100,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 6 of 20 -->
 
-### [wpc-one-way-functions](https://wiki.lefttosolve.com/api/task/wpc-one-way-functions)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wpc-one-way-functions
-
 ### [Erdos218.erdos_218.variants.le](https://wiki.lefttosolve.com/api/task/Erdos218.erdos_218.variants.le)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
