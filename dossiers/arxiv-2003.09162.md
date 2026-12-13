@@ -1,42 +1,41 @@
-# Density of 3-flow-critical graphs
-
-**Left to Solve ID** `arxiv-2003.09162`
-
 ## Summary
 
-As in the paper, graphs are finite and may have parallel edges but no loops. A bridgeless graph G
-is 3-flow-critical if G admits no nowhere-zero 3-flow but G/e has one for every edge e.
-Conventions follow statements/opg-3-flow-conjecture.lean (helpers reused verbatim): a multigraph
-is given by endpoint maps `tail head : E → V`, which also fix a reference orientation. An edge e is
-a bridge when its ends are disconnected after deleting e. The contraction G/e is modelled on the
-same vertex type: e is removed and every end equal to `head e` is redirected to `tail e`, which
-leaves `head e` isolated; edges parallel to e become loops, and neither an isolated vertex nor a
-loop affects the existence of a nowhere-zero flow, so this has a nowhere-zero 3-flow iff G/e does.
+**Density of 3-flow-critical graphs** · Left to Solve ID `arxiv-2003.09162` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2003.09162) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/statements/arxiv-2003.09162.lean#L57-L61) [#1064409]
 
-[Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2003.09162) · [Root Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/statements/arxiv-2003.09162.lean#L57-L61)
+A loopless 3-flow-critical graph on n vertices, n at least seven, is conjectured to have at most 3n−8 edges. [#1064409]
 
 ## Reduction tree
 
-The selected route is the root `arxiv-2003.09162` itself. [Root declaration](https://wiki.lefttosolve.com/api/decl/1139621)
+Frontier route [`arxiv-2003.09162.R2`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/arxiv-2003.09162.R2.lean#L80-L135) [#2518540] derives `arxiv-2003.09162` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/arxiv-2003.09162.R2.lean#L15-L18) [#2518536], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/arxiv-2003.09162.R2.lean#L21-L24) [#2518537]. [#1064409]
 
 ## Open hypotheses
 
-- `arxiv-2003.09162` is open. `OMA.S_arxiv_2003_09162.main` [#1139621] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/statements/arxiv-2003.09162.lean#L57-L61))
+The selected route has 2 open leaves. [#1064409]
+
+[`arxiv-2003.09162.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/arxiv-2003.09162.R2.lean#L15-L18) [#2518536]
 
 ```lean
-∀ (V E : Type) [Fintype V] [Fintype E] [DecidableEq V] [DecidableEq E] (tail head : E → V), (∀ e, tail e ≠ head e) → IsThreeFlowCritical tail head → 7 ≤ Fintype.card V → Fintype.card E ≤ 3 * Fintype.card V - 8
+∀ (n m : ℕ) (tail head : Fin m → Fin n), 7 ≤ n → n ≤ 12 → (∀ e, tail e ≠ head e) → IsThreeFlowCritical tail head → m ≤ 3 * n - 8
+```
+
+[`arxiv-2003.09162.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/arxiv-2003.09162.R2.lean#L21-L24) [#2518537]
+
+```lean
+∀ (n m : ℕ) (tail head : Fin m → Fin n), 13 ≤ n → (∀ e, tail e ≠ head e) → IsThreeFlowCritical tail head → m ≤ 3 * n - 8
 ```
 
 ## Useful lemmas
 
-The selected route has no accepted leaf discharge.
+Proposed approach, unverified in Lean — First exclude redundant parallel edges by lifting a flow after contraction and choosing nonzero residues for the parallel bundle. A multiplicity bound would make H1 finite and constrain H2. [#2518536] [#2518537]
 
 ## Attempts and obstacles
 
-The failure queries returned no reports for the exact root or the displayed open leaves. [`arxiv-2003.09162`](https://wiki.lefttosolve.com/api/failures?target=arxiv-2003.09162)
+The input labels edges separately and excludes loops only. A simple-graph enumeration requires the multiplicity argument first. [#2518536] [#2518537]
 
-**Unverified proof lead.** Use contraction-criticality to obtain a structural decomposition and a discharging inequality for the edge count. Preserve the multigraph representation via tail/head and the n≥7 exception; a simple-graph bound may miss parallel edges permitted by the statement.
+Checked 2026-12-13 UTC at wiki index `9e775e04ec5a193eb51dfaf4bae59673893c1989`. The statement, reductions and proof paths agree with upstream main `8a09ceef84cc87ee50184d31f2040722aae0f690`. Source review only, without a local Lean run. [#1064409]
 
-### Verification
+Pending work by proof path
 
-Checked 2026-12-10 UTC at wiki index `cbca7557de8ea4239ee3de83b0393f888fadec57` and upstream `main` `25c7c39350476f8ebf1d93d0aead22d5ac083934`. Compared the pinned declaration files by Git blob ID. The exact proof and reduction inventory checked for pending work was `proofs/arxiv-2003.09162.lean`, `reductions/arxiv-2003.09162.R1.lean`, `reductions/arxiv-2003.09162.R2.lean`, `reductions/arxiv-2003.09162.R3.lean`, `reductions/arxiv-2003.09162.R4.lean`, `statements/arxiv-2003.09162.lean`. The query returned no matches.
+- `proofs/arxiv-2003.09162.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/arxiv-2003.09162.R2.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/arxiv-2003.09162.R2.H2.lean` — no entry at 2026-12-13T12:27:25.493Z

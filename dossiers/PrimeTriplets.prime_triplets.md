@@ -1,56 +1,36 @@
-# Prime Triplet Conjecture
-
-**Left to Solve ID** `PrimeTriplets.prime_triplets`
-
 ## Summary
 
-Are there infinitely many primes p for which p+6 is prime and at least one of p+2 and p+4 is prime?
+**Prime Triplet Conjecture** · Left to Solve ID `PrimeTriplets.prime_triplets` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/PrimeTriplets.prime_triplets) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/PrimeTriplets.prime_triplets.R1.lean#L23-L74) [#1289828]
 
-[Catalog declaration](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/PrimeTriplets.lean#L34) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/PrimeTriplets.prime_triplets)
-
-```lean
-theorem prime_triplets :
-    {p : ℕ | Prime p ∧ (Prime (p + 2) ∨ Prime (p + 4)) ∧ Prime (p + 6)}.Infinite
-```
+The conjecture asks for infinitely many simultaneous primes at offsets zero, two and six. [#1289828]
 
 ## Reduction tree
 
-- `PrimeTriplets.prime_triplets.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/c985be9ea169f4d23fe7d3dca52f46515f7f3e44/reductions/PrimeTriplets.prime_triplets.R1.lean#L23-L74) [#1287268] `PrimeTriplets.prime_triplets` from `H1`, `H2`.
+Frontier route [`PrimeTriplets.prime_triplets.R1`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/PrimeTriplets.prime_triplets.R1.lean#L23-L74) [#1289828] derives `PrimeTriplets.prime_triplets` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/PrimeTriplets.prime_triplets.R1.lean#L9-L14) [#1289826], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/PrimeTriplets.prime_triplets.R1.lean#L16-L21) [#1289827]. [#1289828]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/proofs/PrimeTriplets.prime_triplets.R1.H2.lean#L26)  establishes [`PrimeTriplets.prime_triplets.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/PrimeTriplets.prime_triplets.R1.lean#L16-L21) [#1289827].
 
 ## Open hypotheses
 
-- `PrimeTriplets.prime_triplets.R1.H1` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/c985be9ea169f4d23fe7d3dca52f46515f7f3e44/reductions/PrimeTriplets.prime_triplets.R1.lean#L9-L14) [#1287266]
+The selected route has 1 open leaf. [#1289828]
+
+[`PrimeTriplets.prime_triplets.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/PrimeTriplets.prime_triplets.R1.lean#L9-L14) [#1289826]
 
 ```lean
-∃ c : ℝ, 0 < c ∧ ∀ᶠ N : ℕ in Filter.atTop,
-    c * (N : ℝ) ≤ ∑ n ∈ Finset.range N,
-      ArithmeticFunction.vonMangoldt n *
-      ArithmeticFunction.vonMangoldt (n + 2) *
-      ArithmeticFunction.vonMangoldt (n + 6)
-```
-
-- `PrimeTriplets.prime_triplets.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/c985be9ea169f4d23fe7d3dca52f46515f7f3e44/reductions/PrimeTriplets.prime_triplets.R1.lean#L16-L21) [#1287267]
-
-```lean
-∀ ε : ℝ, 0 < ε → ∀ᶠ N : ℕ in Filter.atTop,
-    ∑ n ∈ (Finset.range N).filter (fun n : ℕ => ¬ (Nat.Prime n ∧ Nat.Prime (n + 2) ∧ Nat.Prime (n + 6))),
-      ArithmeticFunction.vonMangoldt n *
-      ArithmeticFunction.vonMangoldt (n + 2) *
-      ArithmeticFunction.vonMangoldt (n + 6) ≤ ε * (N : ℝ)
+∃ c : ℝ, 0 < c ∧ ∀ᶠ N : ℕ in Filter.atTop, c * (N : ℝ) ≤ ∑ n ∈ Finset.range N, ArithmeticFunction.vonMangoldt n * ArithmeticFunction.vonMangoldt (n + 2) * ArithmeticFunction.vonMangoldt (n + 6)
 ```
 
 ## Useful lemmas
 
-The pinned route gives the checked local lemmas and their import context.
+Proposed approach, unverified in Lean — Seek an asymptotic for the triple von Mangoldt sum with a positive leading coefficient. Bound the error by half that coefficient times N eventually to obtain H1. [#1289826]
 
 ## Attempts and obstacles
 
-The wiki failure index returned no reports for the root or the listed open hypotheses.
+The accepted estimate removes nonprime contributions. It cannot by itself provide a positive total correlation. [#1289826]
 
-### Proof lead
+Checked 2026-12-13 UTC at wiki index `9e775e04ec5a193eb51dfaf4bae59673893c1989`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `8a09ceef84cc87ee50184d31f2040722aae0f690`. Source review only, without a local Lean run. [#1289828]
 
-`PrimeTriplets.prime_triplets.R1.H2`. Prove that n, n+2 and n+6 which contribute positively but fail the prime-triplet predicate force at least one proper prime power. Bound the exceptional triple sum by the count of such powers up to N+6 times a cubic logarithmic weight, then show it is o(N).
+Pending work by proof path
 
-### Source checks
-
-Verified 2026-12-09 against wiki index `c985be9ea169f4d23fe7d3dca52f46515f7f3e44` and [upstream proof tree](https://github.com/lefttosolve2/open-math-agents/tree/5e76f118c5f710bc6975b7fa95fb9c6c8157e19e/proofs), revision `5e76f118c5f710bc6975b7fa95fb9c6c8157e19e`. Exact proof paths checked: `proofs/PrimeTriplets.prime_triplets.R1.H1.lean`, `proofs/PrimeTriplets.prime_triplets.R1.H2.lean`, `proofs/PrimeTriplets.prime_triplets.lean`.
+- `proofs/PrimeTriplets.prime_triplets.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/PrimeTriplets.prime_triplets.R1.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/PrimeTriplets.prime_triplets.R1.H2.lean` — no entry at 2026-12-13T12:27:25.493Z
