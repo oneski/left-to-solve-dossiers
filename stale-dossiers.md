@@ -360,12 +360,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 10 of 20 -->
 
-### [oeis-a326410](https://wiki.lefttosolve.com/api/task/oeis-a326410)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A326410: Minesweeper sequence on the square spiral of positive integers
-
 ### [oeis-a380386](https://wiki.lefttosolve.com/api/task/oeis-a380386)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -916,12 +910,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A234569: Primes p with P(p-1) also prime, where P(.) is the partition function (A000041).
 
-### [oeis-a240886](https://wiki.lefttosolve.com/api/task/oeis-a240886)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A240886: Primes p equal to the sum in base-3 of the digits of all primes < p.
-
 ### [oeis-a241658](https://wiki.lefttosolve.com/api/task/oeis-a241658)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -933,18 +921,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A242180: Least prime divisor of q(n) which does not divide any q(k) with k < n, or 1 if such a primitive prime divisor does not exist, where q(.) is the strict partition function given by A000009.
-
-### [oeis-a247834](https://wiki.lefttosolve.com/api/task/oeis-a247834)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximal non-semiprime preprimes
-
-### [oeis-a253603](https://wiki.lefttosolve.com/api/task/oeis-a253603)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A253603: smallest m with A253581(m) = n
 
 ### [oeis-a276495](https://wiki.lefttosolve.com/api/task/oeis-a276495)
 
@@ -983,12 +959,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ballantine–Merca conjecture on the parity of sums of partition numbers (A328538)
-
-### [oeis-a329412](https://wiki.lefttosolve.com/api/task/oeis-a329412)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A329412: Exactly two prime pairwise sums among any four consecutive terms
 
 ### [oeis-a329572](https://wiki.lefttosolve.com/api/task/oeis-a329572)
 
