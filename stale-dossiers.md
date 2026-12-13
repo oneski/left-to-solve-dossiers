@@ -748,12 +748,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A flag variety whose homogeneous coordinate ring is not factorial
 
-### [mo-439695](https://wiki.lefttosolve.com/api/task/mo-439695)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Real elements of orders pq, qr, rp and an element of order pqr
-
 ### [mo-441947](https://wiki.lefttosolve.com/api/task/mo-441947)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1090,12 +1084,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A240809: `a(n) = a(n - a(n-2)) + a(n - a(n-4))`
 
-### [oeis-a240825](https://wiki.lefttosolve.com/api/task/oeis-a240825)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A240825: mortality of the meta-Fibonacci sequences f(i) = f(i-f(i-k)) + f(i-f(i-n))
-
 ### [oeis-a240827](https://wiki.lefttosolve.com/api/task/oeis-a240827)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1175,12 +1163,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A290735: Andrews' weighted count of self-conjugate partitions of 4n+1 into odd parts
-
-### [oeis-a292364](https://wiki.lefttosolve.com/api/task/oeis-a292364)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A292364: Composites m such that each prime factor p > m of 2^m - 1 is primitive
 
 ### [oeis-a292569](https://wiki.lefttosolve.com/api/task/oeis-a292569)
 
