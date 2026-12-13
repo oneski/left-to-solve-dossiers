@@ -1,38 +1,57 @@
-# Invariant Subspace Problem
+## Summary
 
-**Left to Solve ID** `InvariantSubspaceProblem.Invariant_subspace_problem`
+**Invariant Subspace Problem** · Left to Solve ID `InvariantSubspaceProblem.Invariant_subspace_problem` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/InvariantSubspaceProblem.Invariant_subspace_problem) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.lean#L98-L112) [#963667]
 
-Prove that every bounded linear operator on a separable complex Hilbert space of dimension at least two has a nonzero proper closed invariant subspace.
+The indexed root is refuted by a bounded operator without a nontrivial closed invariant subspace in the formal setting. [#963667] [#2294628]
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/InvariantSubspaceProblem.Invariant_subspace_problem) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/InvariantSubspaceProblem.Invariant_subspace_problem).
+## Reduction tree
 
-## Reduction and accepted work
+Additional reduction [`InvariantSubspaceProblem.Invariant_subspace_problem.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.lean#L98-L112) [#963667] derives `InvariantSubspaceProblem.Invariant_subspace_problem` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.lean#L16-L20) [#963663], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.lean#L22-L26) [#963664]. [#963667]
+Additional reduction [`InvariantSubspaceProblem.Invariant_subspace_problem.R2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R2.lean#L220-L246) [#963677] derives `InvariantSubspaceProblem.Invariant_subspace_problem` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R2.lean#L21-L25) [#963668], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R2.lean#L29-L34) [#963669]. [#963667]
+Additional reduction [`InvariantSubspaceProblem.Invariant_subspace_problem.R3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R3.lean#L95-L113) [#963682] derives `InvariantSubspaceProblem.Invariant_subspace_problem` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R3.lean#L16-L19) [#963678], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R3.lean#L21-L24) [#963679]. [#963667]
+Additional reduction [`InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.lean#L36-L37) [#963662] derives `InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.lean#L20-L28) [#963660], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.lean#L30-L34) [#963661]. [#963664]
+Additional reduction [`InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.lean#L51-L55) [#963659] derives `InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.lean#L32-L40) [#963657], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.lean#L44-L49) [#963658]. [#963661]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/InvariantSubspaceProblem.Invariant_subspace_problem.lean#L3706-L3742) [#2294628] refutes [`InvariantSubspaceProblem.Invariant_subspace_problem`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.lean#L98-L112) [#963667].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H1.lean#L11)  establishes [`InvariantSubspaceProblem.Invariant_subspace_problem.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.lean#L16-L20) [#963663]. Its target is `∀ (T : ℓ²(ℕ, ℂ) →L[ℂ] ℓ²(ℕ, ℂ)) (z : ℂ), (¬ Function.Injective (T - z • ContinuousLinearMap.id ℂ ℓ²(ℕ, ℂ)) ∨ ¬ DenseRange (T - z • ContinuousLinearMap.id ℂ ℓ²(ℕ, ℂ))) → Nonempty (InvariantSubspaceProblem.ClosedInvariantSubspace T)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R2.H2.lean#L11)  establishes [`InvariantSubspaceProblem.Invariant_subspace_problem.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R2.lean#L29-L34) [#963669]. Its target is `∀ (m : ℕ → ℂ) (d : ℕ), (∀ N : ℕ, ∃ c : Fin (d + 1) → ℂ, c ≠ 0 ∧ ∀ n < N, ∑ j : Fin (d + 1), c j * m (n + j.val) = 0) → ∃ c : Fin (d + 1) → ℂ, c ≠ 0 ∧ ∀ n : ℕ, ∑ j : Fin (d + 1), c j * m (n + j.val) = 0`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R3.H1.lean#L5)  establishes [`InvariantSubspaceProblem.Invariant_subspace_problem.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R3.lean#L16-L19) [#963678]. Its target is `∀ {H : Type} [NormedAddCommGroup H] [NormedSpace ℂ H] (T S : H →L[ℂ] H), S ≠ 0 → (∀ x, S (T x) = T (S x)) → (¬ Function.Injective S ∨ ¬ DenseRange S) → Nonempty (ClosedInvariantSubspace T)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H1.lean#L5)  establishes [`InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.lean#L20-L28) [#963660].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.H1.lean#L115)  establishes [`InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.lean#L32-L40) [#963657].
 
-- [InvariantSubspaceProblem.Invariant_subspace_problem.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.lean): conditional reduction; H1 → H2 → type_of% @InvariantSubspaceProblem.Invariant_subspace_problem.
-- [InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.lean): Unit-Norm Normalization for the Invariant Subspace Problem on `ℓ²(ℕ, ℂ)`.
-- [InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.lean): Polynomial Spectral Factorization & Cyclic-Vector Reduction of the Invariant Subspace Problem.
-- [proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H1.lean) supplies `InvariantSubspaceProblem.Invariant_subspace_problem.R1.H1`. Indexed conclusion: `Prop := ∀ (T : ℓ²(ℕ, ℂ) →L[ℂ] ℓ²(ℕ, ℂ)) (z : ℂ), (¬ Function.Injective (T - z • ContinuousLinearMap.id ℂ ℓ²(ℕ, ℂ)) ∨ ¬ DenseRange (T - z • ContinuousLinearMap.id ℂ ℓ²(ℕ, ℂ))) → Nonempty (InvariantSubspaceProblem.ClosedInvariantSubspace T)`.
-- [proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H1.lean) supplies `InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H1`. Indexed conclusion: `Prop := (∀ T : ℓ²(ℕ, ℂ) →L[ℂ] ℓ²(ℕ, ℂ), ‖T‖ = 1 → (∀ z : ℂ, Function.Injective (T - z • ContinuousLinearMap.id ℂ ℓ²(ℕ, ℂ)) ∧ DenseRange (T - z • ContinuousLinearMap.id ℂ ℓ²(ℕ, ℂ))) → Nonempty (InvariantSubspaceProblem.ClosedInvariantSubspace T)) → (∀ T : ℓ²(ℕ, ℂ) →L[ℂ] ℓ²(ℕ, ℂ), (∀ z : ℂ, Function.Injective (T - z • ContinuousLinearMap.id ℂ ℓ²(ℕ, ℂ)) ∧ DenseRange (T - z • ContinuousLinearMap.id ℂ ℓ²(ℕ, ℂ))) → Nonempty (InvariantSubspaceProblem.ClosedInvariantSubspace T))`.
-- [proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.H1.lean) supplies `InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.H1`. Indexed conclusion: `Polynomial spectral factorization and cyclic-subspace bridge for `T : ℓ²(ℕ, ℂ) →L[ℂ] ℓ²(ℕ, ℂ)`.`.
+## Open hypotheses
 
-These reductions prove implications from their hypotheses; they do not establish the remaining leaf. The frontier selects this route rather than asserting that every alternative route is closed.
+The frontier is settled. [#963667]
 
-## Remaining Lean goal
+The root has an accepted disproof. [#963667]
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/931210)
-
-`InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.H2` — [exact declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.lean#L44-L49).
+Root proposition [#963667]
 
 ```lean
-∀ T : ℓ²(ℕ, ℂ) →L[ℂ] ℓ²(ℕ, ℂ), ‖T‖ = 1 → (∀ p : ℂ[X], p ≠ 0 → Function.Injective (Polynomial.aeval T p) ∧ DenseRange (Polynomial.aeval T p)) → ∃ x : ℓ²(ℕ, ℂ), x ≠ 0 ∧ (Submodule.span ℂ (Set.range fun n : ℕ => (T ^ n) x)).topologicalClosure ≠ ⊤
+theorem Invariant_subspace_problem [InnerProductSpace ℂ H] [TopologicalSpace.SeparableSpace H]
+    [CompleteSpace H] (hdim : 2 ≤ Module.rank ℂ H) (T : H →L[ℂ] H) :
+    Nonempty (ClosedInvariantSubspace T)
 ```
 
-The displayed quantifiers and side conditions are part of the target. No adapted reuse proof is proposed or checked here; `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+Trace the witness used in `OMA.disproof`. Transport a hypothetical invariant subspace through the lifted Hilbert-space model and use the two alternatives that it is zero or the whole space. [#963667] [#2294628]
 
-Use the polynomial injectivity and dense-range hypotheses to exclude all finite polynomial kernels and cokernels, then seek a noncyclic vector for `T`. The exact required lemma is existence of a nonzero vector whose closed orbit span is proper. Constructing such a vector is the unresolved operator-theoretic input; these hypotheses alone do not provide a compactness argument.
+## Attempts and obstacles
 
-## Verification
+Check the universe lift and the closedness condition when reusing this result. This is a source review of the indexed declaration. [#963667] [#2294628]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Queried both the wiki dossier and problem records through the shared rate-limited fetcher; no existing wiki or local dossier was found when writing. Compared the supplied upstream `main` proof tree at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.lean`, `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.H2.lean` are absent. The pinned wiki declarations and indexed file records, rather than downloaded full Lean sources, support the route above. The tree comparison establishes file absence at that revision, not pending-submission availability. No desk or pending-submission check was made. No computation or Lean proof was executed.
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#963667]
+
+Pending work by proof path
+
+- `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R2.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R2.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R3.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R3.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/InvariantSubspaceProblem.Invariant_subspace_problem.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z

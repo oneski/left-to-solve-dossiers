@@ -1,36 +1,39 @@
-# Bunyakovsky conjecture
+## Summary
 
-**Left to Solve ID** `Bunyakovsky.bunyakovsky_conjecture`
+**Bunyakovsky conjecture** · Left to Solve ID `Bunyakovsky.bunyakovsky_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bunyakovsky.bunyakovsky_conjecture) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.lean#L32-L40) [#836626]
 
-**Bunyakovsky conjecture**
-If a polynomial $f$ over integers satisfies both Schinzel and Bunyakovsky conditions,
-there exist infinitely many natural numbers $m$ such that $f(m)$ is prime.
+The Bunyakovsky target asks for arbitrarily late positive prime values of the given polynomial. [#836626]
 
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Bunyakovsky.bunyakovsky_conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bunyakovsky.bunyakovsky_conjecture).
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`Bunyakovsky.bunyakovsky_conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.lean#L32-L40) [#836626] derives `Bunyakovsky.bunyakovsky_conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.lean#L23-L25) [#836624], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.lean#L28-L30) [#836625]. [#836626]
+Frontier route [`Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.lean#L34-L35) [#836615] derives `Bunyakovsky.bunyakovsky_conjecture.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.lean#L20-L26) [#836613], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.lean#L28-L32) [#836614]. [#836625]
+Additional reduction [`Bunyakovsky.bunyakovsky_conjecture.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R2.lean#L105-L131) [#836621] derives `Bunyakovsky.bunyakovsky_conjecture.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R2.lean#L92-L95) [#836619], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R2.lean#L99-L103) [#836620]. [#836625]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Bunyakovsky.bunyakovsky_conjecture.R1.H1.lean#L63)  establishes [`Bunyakovsky.bunyakovsky_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.lean#L23-L25) [#836624].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.H1.lean#L10)  establishes [`Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.lean#L20-L26) [#836613].
 
-- [Bunyakovsky.bunyakovsky_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.lean) reduces its target to its named hypotheses: `H1 → H2 → type_of% @Bunyakovsky.bunyakovsky_conjecture`.
-- [Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.lean) reduces its target to its named hypotheses: `H1 → H2 → OMA.R_Bunyakovsky_bunyakovsky_conjecture_R1.H2`.
-- Accepted sibling [Bunyakovsky.bunyakovsky_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Bunyakovsky.bunyakovsky_conjecture.R1.H1.lean) discharges that branch: `∀ f : ℤ[X], f.natDegree = 1 → BunyakovskyCondition f → SchinzelCondition {f} → Infinite {n : ℕ | (f.eval (n : ℤ)).natAbs.Prime}`. It does not prove the remaining leaf.
-- Accepted sibling [Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.H1.lean) discharges that branch: `(∀ f : ℤ[X], 2 ≤ f.natDegree → Irreducible f → 0 < f.leadingCoeff → f.coeff 0 ≠ 0 → (∀ p : ℕ, p.Prime → ∃ r : ℕ, r < p ∧ ¬ (p : ℤ) ∣ f.eval (r : ℤ)) → (∃ M : ℕ, ∀ n : ℕ, M ≤ n → 0 < f.eval (n : ℤ)) → ∀ N : ℕ, ∃ n : ℕ, N ≤ n ∧ ∃ p : ℕ, p.Prime ∧ f.eval (n : ℤ) = (p : ℤ)) → (∀ f : ℤ[X], 2 ≤ f.natDegree → BunyakovskyCondition f → SchinzelCondition {f} → Infinite {n : ℕ | (f.eval (n : ℤ)).natAbs.Prime})`. It does not prove the remaining leaf.
+## Open hypotheses
 
-## Remaining Lean goal
+The selected route has 1 open leaf. [#836626]
 
-`Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.H2` — [pinned declaration source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.lean) · [declaration record](https://wiki.lefttosolve.com/api/decl/806034).
+[`Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.lean#L28-L32) [#836614] — For every irreducible integer polynomial f of degree at least two, positive leading coefficient and nonzero constant term, assume each prime p admits a residue r<p with f(r) nonzero modulo p. If f is eventually positive, prove that beyond every natural threshold N some n≥N gives a positive prime value. The linked declaration gives the complete Lean formulation.
 
-```lean
-∀ f : ℤ[X], 2 ≤ f.natDegree → Irreducible f → 0 < f.leadingCoeff → f.coeff 0 ≠ 0 → (∀ p : ℕ, p.Prime → ∃ r : ℕ, r < p ∧ ¬ (p : ℤ) ∣ f.eval (r : ℤ)) → (∃ M : ℕ, ∀ n : ℕ, M ≤ n → 0 < f.eval (n : ℤ)) → ∀ N : ℕ, ∃ n : ℕ, N ≤ n ∧ ∃ p : ℕ, p.Prime ∧ f.eval (n : ℤ) = (p : ℤ)
-```
+## Useful lemmas
 
-The frontier reports no ready reuse proof for this leaf. No `OMA.solution` candidate was downloaded or checked, and no `oma.sh check` was run.
+Proposed approach, unverified in Lean — Use the finite root bound to discharge local avoidance for primes exceeding the degree when reduction is nonzero. For smaller primes check residues explicitly. Use eventual positivity to remove the absolute value in the tail. [#836614]
 
-## Proof lead
+## Attempts and obstacles
 
-The leaf is the degree≥2 prime-values case itself. Begin by checking whether a proposed specialization already implies infinitely many primes n²+1; irreducibility and absence of a fixed prime divisor do not currently provide a general proof route. A proof would require a substantive prime-values theorem. This is a proposed, unverified route unless an obstruction is explicitly identified above; no computation or Lean proof was performed for this dossier.
+No fixed prime divisor is a local property. The unresolved global assertion requires prime values for unbounded arguments. [#836614]
 
-## Verification
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#836626]
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). Read the wiki problem and dossier endpoints; the latter reported no dossier. The supplied upstream proof-tree snapshot at main revision `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` contains none of these exact proof paths: `proofs/Bunyakovsky.bunyakovsky_conjecture.lean`, `proofs/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.H2.lean`. This is a path-presence check, not a fresh checkout or proof compilation.
+Pending work by proof path
 
-The leaf statement and route come from the supplied batch frontier; pinned links identify their full sources. The problem response may paginate files/declarations, so no exhaustive claim about all alternative reductions is made. Pending submissions and desk availability were not checked.
+- `proofs/Bunyakovsky.bunyakovsky_conjecture.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/Bunyakovsky.bunyakovsky_conjecture.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/Bunyakovsky.bunyakovsky_conjecture.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R2.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/Bunyakovsky.bunyakovsky_conjecture.R1.H2.R2.H2.lean` — no entry at 2026-12-13T16:34:14.476Z

@@ -168,12 +168,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A386928: algebraic rank of the elliptic curve y^2 = x^3 + n x + n
 
-### [OeisA247824.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA247824.conjecture_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Least $m$ such that $m + n$ divides $\mathrm{prime}(m) + \mathrm{prime}(n)$ — conjecture 1
-
 <!-- Page 8 of 20 -->
 
 <!-- Page 9 of 20 -->
@@ -305,12 +299,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 <!-- Page 12 of 20 -->
 
 <!-- Page 13 of 20 -->
-
-### [mo-243757](https://wiki.lefttosolve.com/api/task/mo-243757)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Recovering a coordinate from uniformly sampled binary sparse vectors
 
 <!-- Page 14 of 20 -->
 
