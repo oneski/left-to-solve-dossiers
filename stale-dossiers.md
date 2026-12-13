@@ -626,12 +626,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-342027
 
-### [mo-348741](https://wiki.lefttosolve.com/api/task/mo-348741)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures for primes p ≡ 1 (mod 3)
-
 ### [mo-359626](https://wiki.lefttosolve.com/api/task/mo-359626)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -946,18 +940,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A211200: indices of records in A207709 are noncomposite
 
-### [oeis-a216497](https://wiki.lefttosolve.com/api/task/oeis-a216497)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A216497: Primes p with property that there exists a number d>0 such that numbers p-k*d, k=1...4, are four primes.
-
-### [oeis-a217606](https://wiki.lefttosolve.com/api/task/oeis-a217606)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A217606: every prime of the form 12k + 1 occurs in this prime-averaging sequence
-
 ### [oeis-a224908](https://wiki.lefttosolve.com/api/task/oeis-a224908)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -975,18 +957,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A234569: Primes p with P(p-1) also prime, where P(.) is the partition function (A000041).
-
-### [oeis-a237595](https://wiki.lefttosolve.com/api/task/oeis-a237595)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237595: a(n) = |{1 <= k <= n: n + pi(k^2) is prime}|, where pi(.) is given by A000720.
-
-### [oeis-a240827](https://wiki.lefttosolve.com/api/task/oeis-a240827)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A240827: `a(n) = a(n - a(n-3)) + a(n - a(n-6))`
 
 ### [oeis-a240886](https://wiki.lefttosolve.com/api/task/oeis-a240886)
 
@@ -1012,23 +982,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Maximal non-semiprime preprimes
 
-### [oeis-a248007](https://wiki.lefttosolve.com/api/task/oeis-a248007)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A248007: Least positive integer m such that m + n divides phi(m)*phi(n), where phi(.) is Euler's totient function.
-
 ### [oeis-a253603](https://wiki.lefttosolve.com/api/task/oeis-a253603)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A253603: smallest m with A253581(m) = n
-
-### [oeis-a262536](https://wiki.lefttosolve.com/api/task/oeis-a262536)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A262536: Sun's conjectures on x^n + y^n - z^n
 
 ### [oeis-a276495](https://wiki.lefttosolve.com/api/task/oeis-a276495)
 
@@ -1043,12 +1001,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A283269: Number of ways to write n as x^2 + y^2 + z^2 with x,y,z integers such that x + 3*y + 5*z is a square.
-
-### [oeis-a290735](https://wiki.lefttosolve.com/api/task/oeis-a290735)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A290735: Andrews' weighted count of self-conjugate partitions of 4n+1 into odd parts
 
 ### [oeis-a292569](https://wiki.lefttosolve.com/api/task/oeis-a292569)
 
@@ -1104,12 +1056,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A349931: Numbers that have an equal number of factorizations of even and odd length in both unordered and ordered manners.
 
-### [oeis-a350088](https://wiki.lefttosolve.com/api/task/oeis-a350088)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A350088: Number of ways to write n as t^2 + w^4 + 2*x^4 + 4*y^4 + 8*z^4, where t is a positive integer, and w,x,y,z are nonnegative integers.
-
 ### [oeis-a356429](https://wiki.lefttosolve.com/api/task/oeis-a356429)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1153,12 +1099,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A387045: no largest circle enclosing exactly k grid points
-
-### [oeis-a390352](https://wiki.lefttosolve.com/api/task/oeis-a390352)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ratios of sums of m consecutive primes (conjecture accompanying OEIS A390352)
 
 ### [OeisA212496.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA212496.conjecture_4)
 

@@ -1,35 +1,41 @@
-# Compact four-dimensional shrinking Ricci solitons: Einstein or Kähler?
-
-**Left to Solve ID** `aist-compact-4d-shrinking-ricci-solitons`
-
 ## Summary
 
-The root asks whether every compact connected smooth four-dimensional gradient shrinking Ricci soliton is Einstein or Kähler. [#1061252] See the [wiki problem](https://wiki.lefttosolve.com/problem/aist-compact-4d-shrinking-ricci-solitons), [catalogue](https://lefttosolve.com/p/aist-compact-4d-shrinking-ricci-solitons), and [pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b56f7b7c224a079c0d7aa4a41e2985628bc5e8bb/statements/aist-compact-4d-shrinking-ricci-solitons.lean#L138-L148). [Mathematical source](https://arxiv.org/abs/2203.14916).
+**Compact four-dimensional shrinking Ricci solitons: Einstein or Kähler?** · Left to Solve ID `aist-compact-4d-shrinking-ricci-solitons` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/aist-compact-4d-shrinking-ricci-solitons) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/aist-compact-4d-shrinking-ricci-solitons.lean#L138-L148) [#1061976]
+
+The soliton argument separates vanishing chart derivatives from a geometric criterion for a Kähler structure. [#1061976]
 
 ## Reduction tree
 
-The indexed route consists solely of the open root `aist-compact-4d-shrinking-ricci-solitons` [#1061252]. There are no indexed reductions or accepted proof files for this root; proving the root directly would close this route. The upstream proof and reduction trees checked below likewise contain no exact-root or descendant file.
+Frontier route [`aist-compact-4d-shrinking-ricci-solitons.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/aist-compact-4d-shrinking-ricci-solitons.R1.lean#L1166-L1212) [#2436055] derives `aist-compact-4d-shrinking-ricci-solitons` from H1, H2. [#1061976]
 
 ## Open hypotheses
 
-The only open leaf is `aist-compact-4d-shrinking-ricci-solitons`, declaration `OMA.S_aist_compact_4d_shrinking_ricci_solitons.main` [#1061252], in `statements/aist-compact-4d-shrinking-ricci-solitons.lean`. Its exact indexed signature is:
+The following route has 2 open leaves. [#1061976]
+
+[`aist-compact-4d-shrinking-ricci-solitons.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/aist-compact-4d-shrinking-ricci-solitons.R1.lean#L1128-L1142) [#2436053]
 
 ```lean
-∀ (M : Type) [TopologicalSpace M] [T2Space M] [SecondCountableTopology M] [CompactSpace M] [ConnectedSpace M] [ChartedSpace Model4 M] [IsManifold (𝓘(ℝ, Model4)) ∞ M] [RiemannianBundle (fun (x : M) ↦ TangentSpace (𝓘(ℝ, Model4)) x)] [IsContMDiffRiemannianBundle (𝓘(ℝ, Model4)) ∞ Model4 (fun (x : M) ↦ TangentSpace (𝓘(ℝ, Model4)) x)], ∀ (f : M → ℝ) (lam : ℝ), IsGradientShrinkingRicciSoliton M f lam → IsEinstein M ∨ IsKahler M
+∀ (M : Type) [TopologicalSpace M] [T2Space M] [SecondCountableTopology M] [CompactSpace M] [ConnectedSpace M] [Nonempty M] [ChartedSpace Model4 M] [IsManifold (𝓘(ℝ, Model4)) ∞ M] [RiemannianBundle (fun (x : M) ↦ TangentSpace (𝓘(ℝ, Model4)) x)] [IsContMDiffRiemannianBundle (𝓘(ℝ, Model4)) ∞ Model4 (fun (x : M) ↦ TangentSpace (𝓘(ℝ, Model4)) x)] (f : M → ℝ), ContMDiff (𝓘(ℝ, Model4)) 𝓘(ℝ, ℝ) ∞ f → (∀ p : M, let y := extChartAt (𝓘(ℝ, Model4)) p p 0 ≤ ∑ j : Fin 4, ∑ k : Fin 4, invMetricInChart M p y j k * hessianInChart M f p j k y) → ∀ (p : M) (i : Fin 4), partialDeriv (funInChart M f p) i (extChartAt (𝓘(ℝ, Model4)) p p) = 0
 ```
 
-All names in this signature belong to the pinned statement's namespace and context; [full declaration and surrounding definitions](https://github.com/lefttosolve2/open-math-agents/blob/b56f7b7c224a079c0d7aa4a41e2985628bc5e8bb/statements/aist-compact-4d-shrinking-ricci-solitons.lean#L138-L148) control the interpretation.
+[`aist-compact-4d-shrinking-ricci-solitons.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/aist-compact-4d-shrinking-ricci-solitons.R1.lean#L1147-L1164) [#2436054]
+
+```lean
+∀ (M : Type) [TopologicalSpace M] [T2Space M] [SecondCountableTopology M] [CompactSpace M] [ConnectedSpace M] [ChartedSpace Model4 M] [IsManifold (𝓘(ℝ, Model4)) ∞ M] [RiemannianBundle (fun (x : M) ↦ TangentSpace (𝓘(ℝ, Model4)) x)] [IsContMDiffRiemannianBundle (𝓘(ℝ, Model4)) ∞ Model4 (fun (x : M) ↦ TangentSpace (𝓘(ℝ, Model4)) x)] (f : M → ℝ) (lam : ℝ), IsGradientShrinkingRicciSoliton M f lam → (∃ p_min p_max : M, (∀ q : M, f p_min ≤ f q) ∧ (∀ q : M, f q ≤ f p_max) ∧ f p_min < f p_max) → (∃ p_pos : M, let y := extChartAt (𝓘(ℝ, Model4)) p_pos p_pos 4 * lam < ∑ j : Fin 4, ∑ k : Fin 4, invMetricInChart M p_pos y j k * ricciInChart M p_pos j k y) → IsKahler M
+```
 
 ## Useful lemmas
 
-No proved helper is indexed for this problem. The local definitions are `Model4` [#1061239], `basisVec` [#1061240], `partialDeriv` [#1061241], `metricInChart` [#1061242], `invMetricInChart` [#1061243], `christoffelInChart` [#1061244], `ricciInChart` [#1061245], `funInChart` [#1061246], `hessianInChart` [#1061247], `IsGradientShrinkingRicciSoliton` [#1061248], `IsEinstein` [#1061249], `endomInChart` [#1061250], `IsKahler` [#1061251]. These are definitions, not proved results. No reuse candidate was proposed or checked with the official Lean proof checker in this audit.
-
-**Proposed proof lead (unverified).** Start with the constant-potential case: show coordinate first and second derivatives of a constant vanish, hence its covariant Hessian vanishes, and use the soliton equation to witness the Einstein constant μ=λ. The remaining nonconstant case requires construction of a smooth orthogonal parallel J with J²=-id; that classification step is not supplied by the coordinate definitions.
+Proposed approach, unverified in Lean — For H1 translate the differential identity into the displayed chart coordinates and try integrating a nonnegative norm on the compact manifold. For H2 seek a parallel compatible complex structure from the Ricci hypotheses. [#2436053] [#2436054]
 
 ## Attempts and obstacles
 
-The wiki failures endpoint returned zero reports for this problem. This is absence of recorded attempts, not evidence that a proposed strategy succeeds. No proof, computation, or Lean compilation was performed for this dossier.
+Pointwise choices of a complex structure have to agree under chart transitions. A scalar identity at one point cannot provide that compatibility. [#2436053] [#2436054]
 
-### Verification
+Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1061976]
 
-Checked 2026-12-08. Wiki index commit `b56f7b7c224a079c0d7aa4a41e2985628bc5e8bb` (built `2026-12-08T21:02:27.338Z`); problem, dossier, and failures endpoints were read through the shared rate-limited reader. The dossier endpoint reported no dossier. `direct.py` verified the unique public open root theorem and statement-only indexed file list. Upstream `main` snapshot `d4e54dc6f77719fb75241a85df0bf12a8d7d4e05`: complete `proofs/` and `reductions/` trees were checked for `proofs/aist-compact-4d-shrinking-ricci-solitons.lean`, `proofs/aist-compact-4d-shrinking-ricci-solitons.*.lean`, `reductions/aist-compact-4d-shrinking-ricci-solitons.lean`, and `reductions/aist-compact-4d-shrinking-ricci-solitons.*.lean`; none were present. The root source evidence is the pinned declaration above, not a local Lean build. No desk availability or pending-submission status was checked; no claim or submission was made.
+Pending work by proof path
+
+- `proofs/aist-compact-4d-shrinking-ricci-solitons.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/aist-compact-4d-shrinking-ricci-solitons.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/aist-compact-4d-shrinking-ricci-solitons.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
