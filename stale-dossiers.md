@@ -18,12 +18,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 470 — odd weird 10 pow 21
 
-### [Erdos396.erdos_396](https://wiki.lefttosolve.com/api/task/Erdos396.erdos_396)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 396
-
 ### [Green14.W_3_15](https://wiki.lefttosolve.com/api/task/Green14.W_3_15)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -108,12 +102,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Goldbach and Levy with distinct primes (OEIS A269329)
 
-### [oeis-a003075](https://wiki.lefttosolve.com/api/task/oeis-a003075)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A003075: minimal sorting networks for 13–16 inputs
-
 ### [oeis-a085053](https://wiki.lefttosolve.com/api/task/oeis-a085053)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -133,12 +121,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: A273003: Arrange the base 10 digits of the n-th Fibonacci number in descending order.
 
 <!-- Page 2 of 2 -->
-
-### [oeis-a370740](https://wiki.lefttosolve.com/api/task/oeis-a370740)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A370740: a primorial-radical greedy sequence
 
 ### [oeis-a380494](https://wiki.lefttosolve.com/api/task/oeis-a380494)
 
@@ -272,12 +254,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 261 — ii
 
-### [mo-452181](https://wiki.lefttosolve.com/api/task/mo-452181)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 452181
-
 ### [oeis-a217621](https://wiki.lefttosolve.com/api/task/oeis-a217621)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -290,45 +266,9 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A359256: least unused m such that every prime factor of a(n-1) + m divides m
 
-### [oeis-a364246](https://wiki.lefttosolve.com/api/task/oeis-a364246)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A364246: least novel multiple of a primorial-driven prime product
-
-### [oeis-a392155](https://wiki.lefttosolve.com/api/task/oeis-a392155)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A392155: greedy sequence with a prime suffix sum at every index
-
 ### [oeis-a329572](https://wiki.lefttosolve.com/api/task/oeis-a329572)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A329572: twelve primes among pairwise sums of any 7 consecutive terms (nonnegative variant)
-
-### [arxiv-2109.14488](https://wiki.lefttosolve.com/api/task/arxiv-2109.14488)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Digraphs with excess one do not exist
-
-### [oeis-a275386](https://wiki.lefttosolve.com/api/task/oeis-a275386)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A275386: concatenating |a(n) - a(n+1)| and a(n+1) gives a prime
-
-### [oeis-a304721](https://wiki.lefttosolve.com/api/task/oeis-a304721)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A304721: numbers m with A304720(m) = 1
-
-### [oeis-a399861](https://wiki.lefttosolve.com/api/task/oeis-a399861)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A399861: a deterministic random Fibonacci sequence
 

@@ -1,25 +1,39 @@
-# Granville-Lumley maximum prime count in short intervals (asymptotic (1))
+## Summary
 
-**Left to Solve ID** `arxiv-2009.05000`
+**Left to Solve ID** `arxiv-2009.05000` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2009.05000) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/f68f59b28932ddf5916b36e9e8d6786e6d0f88b1/statements/arxiv-2009.05000.lean#L16-L23) [#1064988]
 
-If `y(x) ≥ log x` eventually and `y(x) / (log x)^2 → 0`, then `maxPrimeCount x (y x) * log((log x)^2 / y x) / log x → 1`, where `maxPrimeCount x y = sup_{x < a ≤ 2x} #{p prime : a < p ≤ a + y}`. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/db8e14c76273a10ba83031a530acc7013d906632/statements/arxiv-2009.05000.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2009.05000)
+Estimate the maximum number of primes in short intervals with starting point between x and 2x. [#1064988]
 
-## Reduction and accepted work
+## Reduction tree
 
-The checked wiki record contains the root statement and no reduction or accepted proof file. The open goal is the root declaration itself.
+The current route tests the normalized maximum against constants strictly below and above one, with the window length determined by a truncated growth parameter. [#2553607]
 
-## Remaining Lean goal
+- [`arxiv-2009.05000.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f68f59b28932ddf5916b36e9e8d6786e6d0f88b1/reductions/arxiv-2009.05000.R1.lean#L152-L152) [#2553607] derives `arxiv-2009.05000` from H1 [#2553604], H2 [#2553605].
 
-- `arxiv-2009.05000` · [Lean declaration 1038335](https://wiki.lefttosolve.com/api/decl/1038335) (`OMA.S_arxiv_2009_05000.main`).
+## Open hypotheses
+
+[`arxiv-2009.05000.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f68f59b28932ddf5916b36e9e8d6786e6d0f88b1/reductions/arxiv-2009.05000.R1.lean#L109-L113) [#2553604]
 
 ```lean
-∀ y : ℝ → ℝ, (∀ᶠ x in atTop, Real.log x ≤ y x) → Tendsto (fun x => y x / (Real.log x)^2) atTop (𝓝 0) → Tendsto (fun x => (maxPrimeCount x (y x) : ℝ) * Real.log ((Real.log x)^2 / y x) / Real.log x) atTop (𝓝 1)
+∀ n : ℝ → ℕ, Tendsto n atTop atTop → ∀ c : ℝ, c < 1 → ∀ᶠ x in atTop, let z := min (log (log x)) ((n x : ℝ)^2) let y := (log x)^2 / exp z c < (maxPrimeCount x y : ℝ) / log x * z
 ```
 
-## Proof lead
+[`arxiv-2009.05000.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f68f59b28932ddf5916b36e9e8d6786e6d0f88b1/reductions/arxiv-2009.05000.R1.lean#L115-L119) [#2553605]
 
-This is Conjecture 1 of Granville-Lumley on the maximum of `π(a+y) − π(a)`. It is open; a Lean lead is to extract the easier lower bound `maxPrimeCount x y ≥ (1+o(1)) * log x / log((log x)^2/y)` conditional on the Hardy-Littlewood prime `k`-tuples conjecture, formalized as a hypothesis, and the sharper upper bound via Selberg's sieve. Mathlib lacks a `ncard`-friendly short-interval API; a bridge lemma converting `{p | ...}.ncard` to `Nat.primeCounting` differences is needed. Trap: `sSup` on an unbounded `Set ℕ` returns `0`; verify boundedness of `{k | ∃ a, ...}` via `π(3x)` before taking `sSup`. This is an unverified research lead.
+```lean
+∀ n : ℝ → ℕ, Tendsto n atTop atTop → ∀ c : ℝ, 1 < c → ∀ᶠ x in atTop, let z := min (log (log x)) ((n x : ℝ)^2) let y := (log x)^2 / exp z (maxPrimeCount x y : ℝ) / log x * z < c
+```
 
-## Verification
+## Useful lemmas
 
-Checked 2026-12-07 against wiki index `db8e14c76273a10ba83031a530acc7013d906632`. The wiki reported no existing dossier. Upstream revision `d3b1933a9c2d34036bcfd130ce02211b57c31ed1` has no file at `proofs/arxiv-2009.05000.lean`. The checks cover the indexed declarations and exact proof paths. The proposed lead was not Lean-checked. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2009.05000)
+Proposed approach, unverified in Lean. For the upper bound count high factorial moments of the interval counts. For the lower bound study translated admissible tuples that fit in one window and use a second moment to force an occurrence. [#2553604] [#2553605]
+
+## Attempts and obstacles
+
+Both estimates must hold eventually for every allowed growth function. Handle the switch in the minimum defining z explicitly. [#2553604] [#2553605]
+
+Checked 2026-12-13 UTC at wiki index `f68f59b28932ddf5916b36e9e8d6786e6d0f88b1`. The problem’s statement, reduction and proof paths agree with upstream main `717298c763844af948b1145d559fe58469d60dc9`. Source review only, without a local Lean run.
+
+- `proofs/arxiv-2009.05000.lean` — no pending entry at 2026-12-13T20:51:26.357Z
+- `proofs/arxiv-2009.05000.R1.H1.lean` — no pending entry at 2026-12-13T20:51:26.357Z
+- `proofs/arxiv-2009.05000.R1.H2.lean` — no pending entry at 2026-12-13T20:51:26.357Z
