@@ -1,68 +1,90 @@
-# Erdős Problem 19 — large n
-
-**Left to Solve ID** `Erdos19.erdos_19.variants.large_n`
-
 ## Summary
 
-The large-n variant formalizes the eventual Erdős–Faber–Lovász coloring theorem.
+**Erdős Problem 19 — large n** · Left to Solve ID `Erdos19.erdos_19.variants.large_n` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos19.erdos_19.variants.large_n) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.lean#L127-L137) [#928124]
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/19.lean#L248) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos19.erdos_19.variants.large_n)
-
-```lean
-theorem erdos_19.variants.large_n :
-    ∀ᶠ n in atTop, ∀ (V : Type) (C : EFLConfig V n), C.graph.chromaticNumber = n
-```
+The large-order Erdős–Faber–Lovász branch seeks an eventual coloring theorem. [#928124]
 
 ## Reduction tree
 
-The selected leaves ask for exact intersection colorings in bounded-block, intermediate-block and two large-block regimes. Each has its own eventual threshold in n.
-
-- `Erdos19.erdos_19.variants.large_n.R1` uses `H1 → H2 → type_of% @Erdos19.erdos_19.variants.large_n`. [#989004] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.lean#L127-L137)
-- `Erdos19.erdos_19.variants.large_n.R1.H1.R1` uses `H1 → H2 → OMA.R_Erdos19_erdos_19_variants_large_n_R1.H1`. [#988956] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.lean#L412-L459)
-- `Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1` uses `H1 → H2 → OMA.R_Erdos19_erdos_19_variants_large_n_R1_H1_R1.H1`. [#988932] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.lean#L271-L291)
-- `Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1` uses `H1 → H2 → OMA.R_Erdos19_erdos_19_variants_large_n_R1_H1_R1_H1_R1.H2`. [#988922] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.lean#L147-L165)
-- `Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1` uses `H1 → H2 → OMA.R_Erdos19_erdos_19_variants_large_n_R1_H1_R1.H2`. [#988935] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.lean#L49-L56)
-- `Erdos19.erdos_19.variants.large_n.R1.H2.R1` uses `H1 → H2 → OMA.R_Erdos19_erdos_19_variants_large_n_R1.H2`. [#988998] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.lean#L353-L397)
-- `Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1` uses `H1 → H2 → OMA.R_Erdos19_erdos_19_variants_large_n_R1_H2_R1.H1`. [#988984] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.lean#L42-L46)
-- `Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1` uses `H1 → H2 → OMA.R_Erdos19_erdos_19_variants_large_n_R1_H2_R1.H2`. [#988987] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.lean#L44-L48)
+Frontier route [`Erdos19.erdos_19.variants.large_n.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.lean#L127-L137) [#928124] derives `Erdos19.erdos_19.variants.large_n` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.lean#L15-L19) [#928119], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.lean#L21-L25) [#928120]. [#928124]
+Frontier route [`Erdos19.erdos_19.variants.large_n.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.lean#L412-L459) [#928076] derives `Erdos19.erdos_19.variants.large_n.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.lean#L380-L394) [#928074], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.lean#L396-L410) [#928075]. [#928119]
+Frontier route [`Erdos19.erdos_19.variants.large_n.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.lean#L353-L397) [#928118] derives `Erdos19.erdos_19.variants.large_n.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.lean#L335-L342) [#928116], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.lean#L344-L351) [#928117]. [#928120]
+Frontier route [`Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.lean#L271-L291) [#928052] derives `Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.lean#L253-L259) [#928050], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.lean#L261-L268) [#928051]. [#928074]
+Frontier route [`Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.lean#L49-L56) [#928055] derives `Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.lean#L20-L27) [#928053], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.lean#L31-L47) [#928054]. [#928075]
+Frontier route [`Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.lean#L42-L46) [#928104] derives `Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.lean#L20-L30) [#928102], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.lean#L33-L40) [#928103]. [#928116]
+Frontier route [`Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.lean#L44-L48) [#928107] derives `Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.lean#L21-L32) [#928105], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.lean#L35-L42) [#928106]. [#928117]
+Frontier route [`Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.lean#L147-L165) [#928042] derives `Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.lean#L133-L138) [#928040], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.lean#L140-L145) [#928041]. [#928051]
+Additional reduction [`Erdos19.erdos_19.variants.large_n.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R2.lean#L573-L602) [#928101] derives `Erdos19.erdos_19.variants.large_n.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R2.lean#L554-L560) [#928099], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R2.lean#L564-L571) [#928100]. [#928119]
+Additional reduction [`Erdos19.erdos_19.variants.large_n.R1.H1.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R2.H1.R1.lean#L33-L40) [#928079] derives `Erdos19.erdos_19.variants.large_n.R1.H1.R2.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R2.H1.R1.lean#L14-L21) [#928077], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R2.H1.R1.lean#L24-L31) [#928078]. [#928099]
+Additional reduction [`Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R2.lean#L5742-L5869) [#2521944] derives `Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R2.lean#L5684-L5698) [#2521941], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R2.lean#L5704-L5719) [#2521942], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R2.lean#L5725-L5740) [#2521943]. [#928116]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R2.H2.lean#L5526)  establishes [`Erdos19.erdos_19.variants.large_n.R1.H1.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R2.lean#L564-L571) [#928100].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H1.lean#L5110)  establishes [`Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.lean#L253-L259) [#928050].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.H2.lean#L5)  establishes [`Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.lean#L31-L47) [#928054].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.H2.lean#L70)  establishes [`Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.lean#L33-L40) [#928103].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.H2.lean#L12)  establishes [`Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.lean#L35-L42) [#928106].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.H1.lean#L571)  establishes [`Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.lean#L133-L138) [#928040].
 
 ## Open hypotheses
 
-- `Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.H2` is open. [#988921] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.lean#L140-L145)
+The selected route has 4 open leaves. [#928124]
 
-```lean
-∀ R : ℕ, ∃ q : ℕ, 2 ≤ q ∧ ∀ᶠ n in atTop, ∀ L : Finset (Finset (Fin n)), (∀ A ∈ L, 2 ≤ A.card ∧ A.card ≤ R) → (∀ A ∈ L, ∀ B ∈ L, A ≠ B → (A ∩ B).card ≤ 1) → nearFull q L → meetingLarge L → ¬ commonPoint L → ∃ c : Finset (Fin n) → Fin n, ∀ A ∈ L, ∀ B ∈ L, A ≠ B → (A ∩ B).Nonempty → c A ≠ c B
-```
-- `Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.H1` is open. [#988933] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.lean#L20-L27)
+[`Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.lean#L20-L27) [#928053]
 
 ```lean
 ∀ R : ℕ, ∀ᶠ n in Filter.atTop, ∀ K L : Finset (Finset (Fin n)), (∀ A ∈ K, 2 ≤ A.card ∧ A.card * A.card ≤ n) → (∀ i j : Fin n, i ≠ j → ∃! B, B ∈ K ∧ i ∈ B ∧ j ∈ B) → L ⊆ K → (∃ A ∈ L, R < A.card) → (∃ A ∈ L, 3 ≤ A.card) → (∃ A ∈ L, A.card * A.card < n) → ∃ c : Finset (Fin n) → Fin n, ∀ X ∈ L, ∀ Y ∈ L, X ≠ Y → (X ∩ Y).Nonempty → c X ≠ c Y
 ```
-- `Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.H1` is open. [#988982] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.lean#L20-L30)
+
+[`Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.lean#L20-L30) [#928102]
 
 ```lean
 ∀ᶠ n : ℕ in Filter.atTop, ∀ K : Finset (Finset (Fin n)), (∀ A ∈ K, 2 ≤ A.card) → (∃ L ∈ K, n < L.card * L.card ∧ n ≤ 2 * L.card) → (∀ i j : Fin n, i ≠ j → ∃! A, A ∈ K ∧ i ∈ A ∧ j ∈ A) → ∀ S ⊆ K, (∃ A ∈ S, A.card * A.card < n) → (∀ A ∈ S, n ≤ ((S.erase A).filter fun B => (A ∩ B).Nonempty).card) → (∀ A ∈ S, A.card = 2 → 2 ≤ ((S.erase A).filter fun B => (A ∩ B).Nonempty ∧ B.card = 2).card) → ∃ c : Finset (Fin n) → Fin n, ∀ A ∈ S, ∀ B ∈ S, A ≠ B → (A ∩ B).Nonempty → c A ≠ c B
 ```
-- `Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.H1` is open. [#988985] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.lean#L21-L32)
+
+[`Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.lean#L21-L32) [#928105]
+
+```lean
+∀ᶠ n : ℕ in Filter.atTop, ∀ K : Finset (Finset (Fin n)), (∀ A ∈ K, 2 ≤ A.card) → (∃ L ∈ K, n < L.card * L.card) → (∀ L ∈ K, 2 * L.card < n) → (∀ i j : Fin n, i ≠ j → ∃! A, A ∈ K ∧ i ∈ A ∧ j ∈ A) → ∀ S ⊆ K, (∃ A ∈ S, A.card * A.card < n) → (∀ A ∈ S, n ≤ ((S.erase A).filter fun B => (A ∩ B).Nonempty).card) → (∀ A ∈ S, A.card = 2 → 2 ≤ ((S.erase A).filter fun B => (A ∩ B).Nonempty ∧ B.card = 2).card) → ∃ c : Finset (Fin n) → Fin n, ∀ A ∈ S, ∀ B ∈ S, A ≠ B → (A ∩ B).Nonempty → c A ≠ c B
+```
+
+[`Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.lean#L140-L145) [#928041]
+
+```lean
+∀ R : ℕ, ∃ q : ℕ, 2 ≤ q ∧ ∀ᶠ n in atTop, ∀ L : Finset (Finset (Fin n)), (∀ A ∈ L, 2 ≤ A.card ∧ A.card ≤ R) → (∀ A ∈ L, ∀ B ∈ L, A ≠ B → (A ∩ B).card ≤ 1) → nearFull q L → meetingLarge L → ¬ commonPoint L → ∃ c : Finset (Fin n) → Fin n, ∀ A ∈ L, ∀ B ∈ L, A ≠ B → (A ∩ B).Nonempty → c A ≠ c B
+```
 
 ## Useful lemmas
 
-- [Accepted proof of `Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H1.lean) establishes `OMA.R_Erdos19_erdos_19_variants_large_n_R1_H1_R1_H1_R1.H1`.
-- [Accepted proof of `Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.H1.lean) establishes `OMA.R_Erdos19_erdos_19_variants_large_n_R1_H1_R1_H1_R1_H2_R1.H1`.
-- [Accepted proof of `Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.H2.lean) establishes `OMA.R_Erdos19_erdos_19_variants_large_n_R1_H1_R1_H2_R1.H2`.
-- [Accepted proof of `Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.H2.lean) establishes `OMA.R_Erdos19_erdos_19_variants_large_n_R1_H2_R1_H1_R1.H2`.
-- [Accepted proof of `Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.H2.lean) establishes `OMA.R_Erdos19_erdos_19_variants_large_n_R1_H2_R1_H2_R1.H2`.
+Proposed approach, unverified in Lean — Dualize to a linear family of blocks on the color indices. Split by the largest block size. For one large block, assign distinct colors there and list the forbidden colors of every remaining block from its intersection. [#928041] [#928053] [#928102] [#928105]
 
 ## Attempts and obstacles
 
-The queried root and exact selected histories contained no failure report for these branches.
+The bounded-rank cutoff must be chosen before the eventual threshold. Pairwise intersection at most one does not ensure the simultaneous list assignment. [#928041] [#928053] [#928102] [#928105]
 
-[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos19.erdos_19.variants.large_n)
+Checked 2026-12-13 UTC at wiki index `92899a75162ce1db450d1b43fbf884174655018d`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#928124]
 
-### Proof lead
+Pending work by proof path
 
-Kang, Kelly, Kühn, Methuku and Osthus prove that every sufficiently large linear n-vertex hypergraph has chromatic index at most n. Identify the finite block family as a linear hypergraph and build the Lean bridge to a proper coloring of intersecting blocks. For leaf-level adaptation, preserve the exact cardinality constraints in each regime. [A proof of the Erdős–Faber–Lovász conjecture](https://arxiv.org/abs/2101.04698)
-
-### Verification
-
-Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:46:21.098Z include `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.H2.lean` `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.H1.lean` `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.H1.lean` `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.H1.lean` `proofs/Erdos19.erdos_19.variants.large_n.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `8640438361e71381fbbd6eb797d06ba0fa470f5c`.
+- `proofs/Erdos19.erdos_19.variants.large_n.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R2.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R2.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R2.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R2.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R1.H2.lean` — pending listing for PR #228471 (unverified, excluded from proof evidence) at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R2.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R2.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H1.R2.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos19.erdos_19.variants.large_n.R1.H1.R1.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z

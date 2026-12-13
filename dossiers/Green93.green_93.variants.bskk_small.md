@@ -1,45 +1,44 @@
-# Ben Green's Open Problem 93 — bskk small
-
-**Left to Solve ID** `Green93.green_93.variants.bskk_small`
-
 ## Summary
 
-Find a positive eventual lower bound for the irreducibility probability of the indexed small-coefficient random monic polynomials, uniformly for M from one to 33. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/93.lean#L123) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green93.green_93.variants.bskk_small)
+**Ben Green's Open Problem 93 — bskk small** · Left to Solve ID `Green93.green_93.variants.bskk_small` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green93.green_93.variants.bskk_small) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.lean#L1060-L1063) [#962444]
 
-```lean
-theorem green_93.variants.bskk_small :
-    ∃ δ : ℝ, 0 < δ ∧ ∃ n₀ : ℕ, ∀ M n : ℕ, 1 ≤ M → M ≤ 33 → n₀ ≤ n →
-      δ ≤ irreducibleProb M n
-```
+The small-coefficient random polynomial question asks for an eventual positive lower bound on irreducibility probability. [#962444]
 
 ## Reduction tree
 
-- `Green93.green_93.variants.bskk_small.R1` derives `Green93.green_93.variants.bskk_small` from its inputs. [#963386] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Green93.green_93.variants.bskk_small.R1.lean#L1060-L1063)
-- `Green93.green_93.variants.bskk_small.R1.H2.R1` derives `Green93.green_93.variants.bskk_small.R1.H2` from its inputs. [#963366] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean#L98-L136)
+Frontier route [`Green93.green_93.variants.bskk_small.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.lean#L1060-L1063) [#962444] derives `Green93.green_93.variants.bskk_small` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.lean#L19-L25) [#962425], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.lean#L31-L38) [#962426]. [#962444]
+Frontier route [`Green93.green_93.variants.bskk_small.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean#L98-L136) [#962424] derives `Green93.green_93.variants.bskk_small.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean#L36-L41) [#962421], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean#L45-L67) [#962422], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean#L72-L96) [#962423]. [#962426]
+Additional reduction [`Green93.green_93.variants.bskk_small.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H1.R1.lean#L1962-L2048) [#962420] derives `Green93.green_93.variants.bskk_small.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H1.R1.lean#L39-L48) [#962388], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H1.R1.lean#L53-L62) [#962389]. [#962425]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Green93.green_93.variants.bskk_small.R1.H1.lean#L5397)  establishes [`Green93.green_93.variants.bskk_small.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.lean#L19-L25) [#962425].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Green93.green_93.variants.bskk_small.R1.H1.R1.H1.lean#L3015)  establishes [`Green93.green_93.variants.bskk_small.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H1.R1.lean#L39-L48) [#962388].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Green93.green_93.variants.bskk_small.R1.H1.R1.H2.lean#L1700)  establishes [`Green93.green_93.variants.bskk_small.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H1.R1.lean#L53-L62) [#962389].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Green93.green_93.variants.bskk_small.R1.H2.R1.H1.lean#L87)  establishes [`Green93.green_93.variants.bskk_small.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean#L36-L41) [#962421].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Green93.green_93.variants.bskk_small.R1.H2.R1.H2.lean#L3197)  establishes [`Green93.green_93.variants.bskk_small.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean#L45-L67) [#962422].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/Green93.green_93.variants.bskk_small.R1.H2.R1.H3.lean#L5708)  establishes [`Green93.green_93.variants.bskk_small.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean#L72-L96) [#962423].
 
 ## Open hypotheses
 
-[Current frontier](https://wiki.lefttosolve.com/api/frontier/Green93.green_93.variants.bskk_small)
+All endpoints of this route have accepted proofs. The root remains indexed as open. [#962444] [#962444]
 
-- `Green93.green_93.variants.bskk_small.R1.H2.R1.H2` is indexed open. [#963364] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean#L45-L67) BSKK23 Proposition 2.3 for the uniform law on `{0, …, M}` and `𝒫 = {2, 3, 5, 7}`:
-the Fourier condition gives `Δ_𝒫(n; (γ/s)n + n^{0.88}) ≤ n^{-30}` for all large `n`.
-- `Green93.green_93.variants.bskk_small.R1.H2.R1.H3` is indexed open. [#963365] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Green93.green_93.variants.bskk_small.R1.H2.R1.lean#L72-L96) BSKK23 Proposition 2.2 for the uniform law on `{0, …, M}` and `𝒫 = {2, 3, 5, 7}`, restricted
-to divisors of degree in `(√n, θn]`: eventual `Δ_𝒫(n; θn + n^{0.88}) ≤ n^{-30}` gives a
-proportion at most `C n^{-c}` of such polynomials, for all large `n`.
+Check assembly of the reduction from its proved inputs before claiming closure. [#962444]
 
 ## Useful lemmas
 
-- Accepted proof for `Green93.green_93.variants.bskk_small.R1.H1`. [#963367] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/62f5512761de50b128033827dc9056b2fbf014c1/proofs/Green93.green_93.variants.bskk_small.R1.H1.lean#L5397) `∀ M : ℕ, 1 ≤ M → M ≤ 33 → ∀ ε : ℝ, 0 < ε → ∃ n₀ : ℕ, ∀ n : ℕ, n₀ ≤ n → (({a : Fin n → Fin (M + 1) | (Green93.monicPoly fun j ↦ (a j : ℕ)).coeff 0 ≠ 0 ∧ ∃ g : ℤ[X], g.Monic ∧ 1 ≤ g.natDegree ∧ g.natDegree ^ 2 ≤ n ∧ g ∣ Green93.monicPoly fun j ↦ (a j : ℕ)}.ncard : ℝ) ≤ ε * ((M * (M + 1) ^ (n - 1) : ℕ) : ℝ))`
-- Accepted proof for `Green93.green_93.variants.bskk_small.R1.H2.R1.H1`. [#1295531] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Green93.green_93.variants.bskk_small.R1.H2.R1.H1.lean#L87-L111) The Fourier condition of BSKK23 Theorem 1(b) for the uniform law on `{0, …, M}`, `1 ≤ M ≤ 33`, with `P = 210`: `e(k/Q + l/R) = exp(iπ/105)^(kR + lQ)`.
+Use the low-Mahler branch for H1. The second branch combines a finite parameter choice, its conditional estimate and the transfer to irreducibility. [#962444]
 
 ## Attempts and obstacles
 
-The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Green93.green_93.variants.bskk_small)
+The root bound must be uniform over M from one to 33. Take the maximum of the finitely many thresholds before using an eventual estimate. [#962444]
 
-### Proof lead
+Checked 2026-12-13 UTC at wiki index `92899a75162ce1db450d1b43fbf884174655018d`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#962444]
 
-Apply the accepted finite Fourier-norm certificate to H2. There prove joint remainder equidistribution for primes 2, 3, 5 and 7, aggregating the worst-case errors over the tuples of monic moduli and retaining the n^(−30) budget with nonzero constant coefficient. In H3 apply the resulting equidistribution to the sieve for monic integer factors whose degrees exceed √n and are at most θn. Match the conditional sample size M(M+1)^(n−1) exactly. This is a proposed approach.
+Pending work by proof path
 
-### Verification
-
-Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Green93.green_93.variants.bskk_small.lean`, `proofs/Green93.green_93.variants.bskk_small.R1.H2.R1.H2.lean`, `proofs/Green93.green_93.variants.bskk_small.R1.H2.R1.H3.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof was checked.
+- `proofs/Green93.green_93.variants.bskk_small.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green93.green_93.variants.bskk_small.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green93.green_93.variants.bskk_small.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green93.green_93.variants.bskk_small.R1.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green93.green_93.variants.bskk_small.R1.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green93.green_93.variants.bskk_small.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green93.green_93.variants.bskk_small.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Green93.green_93.variants.bskk_small.R1.H2.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
