@@ -1,32 +1,39 @@
-# Erdős Problem 210 — green tao
+## Summary
 
-**Left to Solve ID** `Erdos210.erdos_210.variants.green_tao`
+**Erdős Problem 210 — green tao** · Left to Solve ID `Erdos210.erdos_210.variants.green_tao` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos210.erdos_210.variants.green_tao) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos210.erdos_210.variants.green_tao.R1.lean#L115-L138) [#928339]
 
-Erdős Problem 210 — green tao. Green and Tao [GrTa13] proved $f(n)\geq n/2$ for sufficiently large $n$. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/210.lean#L68) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos210.erdos_210.variants.green_tao)
+The ordinary-line route asks whether sufficiently few ordinary lines force a line containing roughly half the points and an off-line witness. [#928339]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route is listed below; its open hypotheses must be supplied before its conclusion can be used. The indexed solved inputs contribute: `OMA.R_Erdos210_erdos_210_variants_green_tao_R1.H2`: Only the odd case with exactly one more point outside the line than
-on it remains. The odd estimate is the one supplied by Theorem 2.2. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos210.erdos_210.variants.green_tao.R1.lean)
+Frontier route [`Erdos210.erdos_210.variants.green_tao.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos210.erdos_210.variants.green_tao.R1.lean#L115-L138) [#928339] derives `Erdos210.erdos_210.variants.green_tao` from H1, H2. [#928339]
+Additional reduction [`Erdos210.erdos_210.variants.green_tao.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos210.erdos_210.variants.green_tao.R2.lean#L67-L77) [#2207891] derives `Erdos210.erdos_210.variants.green_tao` from H1, H2. [#928339]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Erdos210.erdos_210.variants.green_tao.R1.H2.lean#L926) establishes [`Erdos210.erdos_210.variants.green_tao.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos210.erdos_210.variants.green_tao.R1.lean#L111-L113) [#928338]. Its target is `∃ N : ℕ, ∀ (s : Finset ℝ²) (a b : ℝ²), N ≤ s.card → ¬ Collinear ℝ (s : Set ℝ²) → s.card = 2*(s.filter (· ∈ line[ℝ,a,b])).card+1 → 3*(s.card/4) ≤ (ordinaryLines s).card`.
 
-Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos210.erdos_210.variants.green_tao.R1.H2.lean).
+## Open hypotheses
 
-## Remaining Lean goal
+The following route has 1 open leaf. [#928339]
 
-- `Erdos210.erdos_210.variants.green_tao.R1.H1` · [Lean declaration 896765](https://wiki.lefttosolve.com/api/decl/896765).
+[`Erdos210.erdos_210.variants.green_tao.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos210.erdos_210.variants.green_tao.R1.lean#L105-L107) [#928337]
 
 ```lean
 ∃ C N : ℕ, ∀ s : Finset ℝ², N ≤ s.card → ¬ Collinear ℝ (s : Set ℝ²) → (ordinaryLines s).card+C ≤ s.card → ∃ a b : ℝ², ∃ p ∈ s, p ∉ line[ℝ,a,b] ∧ s.card ≤ 2*(s.filter (· ∈ line[ℝ,a,b])).card+1
 ```
 
-For `Erdos210.erdos_210.variants.green_tao.R1.H1`: In the low-ordinary-line range, the structural classification supplies
-a line containing at least floor(n/2) points. This is the line component
-in the Böröczky families of Green and Tao's Theorem 2.4.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Split the set into points on a richest line and those outside. Count mixed lines, charging a mixed line that is not ordinary to pairs of off-line points, and compare the deficit with the assumed ordinary-line bound. [#928337]
 
-Study sets with at least C fewer ordinary lines than points and derive a line containing at least (|s|-1)/2 points. Formalise the combinatorial classification leading to this concentration; merely bounding ordinary lines for arbitrary sets is insufficient. This is an unverified research lead.
+## Attempts and obstacles
 
-## Verification
+A crude pair count can become vacuous when both parts are large. A structural argument is needed to reach the half-size threshold with an absolute additive constant. [#928337]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos210.erdos_210.variants.green_tao.lean`, `proofs/Erdos210.erdos_210.variants.green_tao.R1.H1.lean`. The checks cover the indexed declarations and exact proof paths using the downloaded upstream tree. Full Lean sources were not compiled locally; no `oma.sh check`, witness computation, desk availability check, or pending-submission check was performed. No reuse proof is asserted to match this leaf. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos210.erdos_210.variants.green_tao)
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#928339]
+
+Pending work by proof path
+
+- `proofs/Erdos210.erdos_210.variants.green_tao.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos210.erdos_210.variants.green_tao.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos210.erdos_210.variants.green_tao.R1.H2.lean` — pending listing for PR #194826 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos210.erdos_210.variants.green_tao.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos210.erdos_210.variants.green_tao.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

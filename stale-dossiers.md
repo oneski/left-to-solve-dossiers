@@ -456,12 +456,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 16 of 20 -->
 
-### [mo-453558](https://wiki.lefttosolve.com/api/task/mo-453558)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bounded longest path transversal number
-
 ### [mo-462093](https://wiki.lefttosolve.com/api/task/mo-462093)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -485,12 +479,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Quotient via a proper finite map
-
-### [mo-62548](https://wiki.lefttosolve.com/api/task/mo-62548)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zero divisor conjecture for finite fields
 
 <!-- Page 17 of 20 -->
 

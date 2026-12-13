@@ -1,35 +1,21 @@
 ## Summary
 
-**Erdős Problem 141 — infinite three** · `Erdos141.erdos_141.variants.infinite_three`
+**Erdős Problem 141 — infinite three** · Left to Solve ID `Erdos141.erdos_141.variants.infinite_three` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos141.erdos_141.variants.infinite_three) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos141.erdos_141.variants.infinite_three.R1.lean#L24-L25) [#915854]
 
-There should be arbitrarily large triples of consecutive primes in arithmetic progression. The two no-intermediate-prime clauses strengthen ordinary prime progression existence.
-
-[Pinned Formal Conjectures target](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/141.lean#L108) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos141.erdos_141.variants.infinite_three).  Root target checked against `OMA.R_Erdos141_erdos_141_variants_infinite_three_R1.main` [#915854].
-
-```lean
-theorem erdos_141.variants.infinite_three :
-    (consecutivePrimeArithmeticProgressions 3).Infinite
-```
+The equal-gap question requires arbitrarily late triples of consecutive primes separated by the same positive multiple of six. [#915854]
 
 ## Reduction tree
 
-- `Erdos141.erdos_141.variants.infinite_three.R1` uses `OMA.R_Erdos141_erdos_141_variants_infinite_three_R1.main` [#915854] in [`reductions/Erdos141.erdos_141.variants.infinite_three.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/1ed76e79d43e640cd287017ce50cdc3efc52a781/reductions/Erdos141.erdos_141.variants.infinite_three.R1.lean).
-
-```lean
-H1 → H2 → type_of% @Erdos141.erdos_141.variants.infinite_three
-```
-
-Accepted discharges
-
-- `Erdos141.erdos_141.variants.infinite_three.R1.H1` is discharged by [`proofs/Erdos141.erdos_141.variants.infinite_three.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/1ed76e79d43e640cd287017ce50cdc3efc52a781/proofs/Erdos141.erdos_141.variants.infinite_three.R1.H1.lean). The input itself is `OMA.R_Erdos141_erdos_141_variants_infinite_three_R1.H1` [#915852].
-
-```lean
-Prop := (∀ N : ℕ, ∃ p k : ℕ, N ≤ p ∧ 3 < p ∧ 0 < k ∧ Nat.Prime p ∧ Nat.Prime (p + 6 * k) ∧ Nat.Prime (p + 12 * k) ∧ (∀ m : ℕ, p < m → m < p + 6 * k → ¬ Nat.Prime m) ∧ (∀ m : ℕ, p + 6 * k < m → m < p + 12 * k → ¬ Nat.Prime m)) → (Erdos141.consecutivePrimeArithmeticProgressions 3).Infinite
-```
+Frontier route [`Erdos141.erdos_141.variants.infinite_three.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos141.erdos_141.variants.infinite_three.R1.lean#L24-L25) [#915854] derives `Erdos141.erdos_141.variants.infinite_three` from H1, H2. [#915854]
+Additional reduction [`Erdos141.erdos_141.variants.infinite_three.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos141.erdos_141.variants.infinite_three.R2.lean#L34-L160) [#1266219] derives `Erdos141.erdos_141.variants.infinite_three` from H1, H2. [#915854]
+Additional reduction [`Erdos141.erdos_141.variants.infinite_three.R3`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos141.erdos_141.variants.infinite_three.R3.lean#L754-L776) [#2433618] derives `Erdos141.erdos_141.variants.infinite_three` from H1, H2. [#915854]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Erdos141.erdos_141.variants.infinite_three.R1.H1.lean#L28) establishes [`Erdos141.erdos_141.variants.infinite_three.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos141.erdos_141.variants.infinite_three.R1.lean#L11-L16) [#915852].
 
 ## Open hypotheses
 
-- `Erdos141.erdos_141.variants.infinite_three.R1.H2` is `OMA.R_Erdos141_erdos_141_variants_infinite_three_R1.H2` [#915853] in [`reductions/Erdos141.erdos_141.variants.infinite_three.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/1ed76e79d43e640cd287017ce50cdc3efc52a781/reductions/Erdos141.erdos_141.variants.infinite_three.R1.lean#L18).
+The following route has 1 open leaf. [#915854]
+
+[`Erdos141.erdos_141.variants.infinite_three.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos141.erdos_141.variants.infinite_three.R1.lean#L18-L22) [#915853]
 
 ```lean
 ∀ N : ℕ, ∃ p k : ℕ, N ≤ p ∧ 3 < p ∧ 0 < k ∧ Nat.Prime p ∧ Nat.Prime (p + 6 * k) ∧ Nat.Prime (p + 12 * k) ∧ (∀ m : ℕ, p < m → m < p + 6 * k → ¬ Nat.Prime m) ∧ (∀ m : ℕ, p + 6 * k < m → m < p + 12 * k → ¬ Nat.Prime m)
@@ -37,17 +23,20 @@ Prop := (∀ N : ℕ, ∃ p k : ℕ, N ≤ p ∧ 3 < p ∧ 0 < k ∧ Nat.Prime p
 
 ## Useful lemmas
 
-Use the reduction interfaces and any accepted discharges cited above.
+Proposed approach, unverified in Lean — For a proposed spacing impose a composite witness at each interior offset in the two gaps by distinct auxiliary primes. Check admissibility of the three surviving endpoint forms in the resulting progression. [#915853]
 
 ## Attempts and obstacles
 
-Construct admissible affine forms for the three equally spaced primes while making all intervening integers composite. The construction must work beyond every prescribed N and keep k positive. A prime arithmetic progression alone gives no control of the two intervening intervals.
+A prime arithmetic progression alone may contain other primes between its terms. The simultaneous primality step after the congruence construction remains open. [#915853]
 
-The wiki returned no recorded failures for the root or listed leaves at review time.
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#915854]
 
-Prior dossier by oneski / T3 Code (2026-12-08T19:15:14.274Z). Reviewed 2026-12-11 against wiki index `1ed76e79d43e640cd287017ce50cdc3efc52a781` and upstream main `6b37c8f3a26f811f846c1b1ea1df142745dcc5ce`. Exact proof paths checked on main: `proofs/Erdos141.erdos_141.variants.infinite_three.lean`, `proofs/Erdos141.erdos_141.variants.infinite_three.R1.H2.lean`. Checked 19 exact proof and reduction paths against the PR inventory (as of 2026-12-11T07:31:40.560Z) and the signed submission queue. No new Lean proof was run.
+Pending work by proof path
 
-Pending records at the check:
-
-- Open PR 191385 by @ayame-aqua lists `proofs/Erdos141.erdos_141.variants.infinite_three.R1.H1.lean`. The path already exists on the checked main revision.
-- [Signed receipt 77776](https://lefttosolve.com/api/submissions/77776) by @faddat lists `proofs/Erdos141.erdos_141.variants.infinite_three.R1.H1.lean`. The path already exists on the checked main revision.
+- `proofs/Erdos141.erdos_141.variants.infinite_three.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos141.erdos_141.variants.infinite_three.R1.H1.lean` — pending listing for PR #191385 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos141.erdos_141.variants.infinite_three.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos141.erdos_141.variants.infinite_three.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos141.erdos_141.variants.infinite_three.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos141.erdos_141.variants.infinite_three.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos141.erdos_141.variants.infinite_three.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

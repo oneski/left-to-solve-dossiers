@@ -1,46 +1,40 @@
-# Erdős Problem 388 — general
+## Summary
 
-**Left to Solve ID** `Erdos388.erdos_388.variants.general`
+**Erdős Problem 388 — general** · Left to Solve ID `Erdos388.erdos_388.variants.general` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos388.erdos_388.variants.general) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos388.erdos_388.variants.general.R1.lean#L31-L46) [#932855]
 
-More generally, if $k_1>2$ then for fixed $a$ and $b$ the equation
-$$a\prod_{1\leq i\leq k_1}(m_1+i)=b\prod_{1\leq j\leq k_2}(m_2+j)$$
-should have only finitely many solutions.
+The product equation asks for finiteness of quadruples involving two runs of consecutive factors with fixed positive multipliers. [#932855]
 
-The source states no condition on $a$, $b$, $k_2$ or the position of the blocks, so this is our
-reading: $a$ and $b$ are positive integers, we keep the condition $m_1+k_1\leq m_2$ of the main
-problem (the $k_1$-block lies below the $k_2$-block), and we assume $k_2 > 2$ as well. Without
-these conditions there are infinite families of solutions:
-- for $k_2 = 1$ and $b = 1$, take $m_2 + 1 = a\prod_{1\leq i\leq k_1}(m_1+i)$;
-- for $k_2 = 2$, $a = 1$ and $b = 4$, the identity $(n+1)(n+2)(n+3)(n+4) = Y(Y+2)$ with
-  $Y = (n+1)(n+4)$ even gives a solution with $m_2 + 1 = Y/2$ for every $n \geq 2$;
-- overlapping blocks give $2\prod_{1\leq i\leq k}(k-1+i)=\prod_{1\leq j\leq k}(k+j)$ for every
-  $k \geq 2$.
+## Reduction tree
 
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos388.erdos_388.variants.general.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos388.erdos_388.variants.general).
+Frontier route [`Erdos388.erdos_388.variants.general.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos388.erdos_388.variants.general.R1.lean#L31-L46) [#932855] derives `Erdos388.erdos_388.variants.general` from H1, H2. [#932855]
+Frontier route [`Erdos388.erdos_388.variants.general.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.lean#L34-L43) [#932852] derives `Erdos388.erdos_388.variants.general.R1.H2` from H1, H2. [#932854]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Erdos388.erdos_388.variants.general.R1.H1.lean#L13) establishes [`Erdos388.erdos_388.variants.general.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos388.erdos_388.variants.general.R1.lean#L15-L20) [#932853]. Its target is `∀ a b m₁ k₁ m₂ k₂ : ℕ, 0 < a → 0 < b → 2 < k₁ → 2 < k₂ → m₁ + k₁ ≤ m₂ → a * (∏ i ∈ Icc 1 k₁, (m₁ + i)) = b * (∏ j ∈ Icc 1 k₂, (m₂ + j)) → (m₂ < a → k₂ ≤ a * a ^ a) ∧ (a ≤ m₂ → k₂ < m₂ ∧ ∀ p ∈ (∏ j ∈ Icc 1 k₂, (m₂ + j)).primeFactors, p ≤ m₂)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Erdos388.erdos_388.variants.general.R1.H2.R1.H1.lean#L7) establishes [`Erdos388.erdos_388.variants.general.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.lean#L22-L24) [#932850]. Its target is `∀ a b m₁ k₁ m₂ k₂ : ℕ, 0 < a → 0 < b → 2 < k₁ → 2 < k₂ → m₁ + k₁ ≤ m₂ → a ≤ m₂ → k₁ < k₂ → a * (∏ i ∈ Icc 1 k₁, (m₁ + i)) ≠ b * (∏ j ∈ Icc 1 k₂, (m₂ + j))`.
 
-## Reduction and accepted work
+## Open hypotheses
 
-- [Erdos388.erdos_388.variants.general.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos388.erdos_388.variants.general.R1.lean) reduces its target to its named hypotheses: `H1 → H2 → type_of% @Erdos388.erdos_388.variants.general`.
-- [Erdos388.erdos_388.variants.general.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.lean) reduces its target to its named hypotheses: `H1 → H2 → OMA.R_Erdos388_erdos_388_variants_general_R1.H2`.
-- Accepted sibling [Erdos388.erdos_388.variants.general.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos388.erdos_388.variants.general.R1.H1.lean) discharges that branch: `∀ a b m₁ k₁ m₂ k₂ : ℕ, 0 < a → 0 < b → 2 < k₁ → 2 < k₂ → m₁ + k₁ ≤ m₂ → a * (∏ i ∈ Icc 1 k₁, (m₁ + i)) = b * (∏ j ∈ Icc 1 k₂, (m₂ + j)) → (m₂ < a → k₂ ≤ a * a ^ a) ∧ (a ≤ m₂ → k₂ < m₂ ∧ ∀ p ∈ (∏ j ∈ Icc 1 k₂, (m₂ + j)).primeFactors, p ≤ m₂)`. It does not prove the remaining leaf.
-- Accepted sibling [Erdos388.erdos_388.variants.general.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos388.erdos_388.variants.general.R1.H2.R1.H1.lean) discharges that branch: `∀ a b m₁ k₁ m₂ k₂ : ℕ, 0 < a → 0 < b → 2 < k₁ → 2 < k₂ → m₁ + k₁ ≤ m₂ → a ≤ m₂ → k₁ < k₂ → a * (∏ i ∈ Icc 1 k₁, (m₁ + i)) ≠ b * (∏ j ∈ Icc 1 k₂, (m₂ + j))`. It does not prove the remaining leaf.
+The following route has 1 open leaf. [#932855]
 
-## Remaining Lean goal
-
-`Erdos388.erdos_388.variants.general.R1.H2.R1.H2` — [pinned declaration source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.lean) · [declaration record](https://wiki.lefttosolve.com/api/decl/901129).
+[`Erdos388.erdos_388.variants.general.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.lean#L27-L32) [#932851]
 
 ```lean
 ∀ a b : ℕ, 0 < a → 0 < b → {(m₁, k₁, m₂, k₂) : ℕ × ℕ × ℕ × ℕ | 2 < k₁ ∧ 2 < k₂ ∧ k₂ ≤ k₁ ∧ m₁ + k₁ ≤ m₂ ∧ a ≤ m₂ ∧ k₂ < m₂ ∧ (∀ p ∈ (∏ j ∈ Icc 1 k₂, (m₂ + j)).primeFactors, p ≤ m₂) ∧ a * (∏ i ∈ Icc 1 k₁, (m₁ + i)) = b * (∏ j ∈ Icc 1 k₂, (m₂ + j))}.Finite
 ```
 
-The frontier reports no ready reuse proof for this leaf. No `OMA.solution` candidate was downloaded or checked, and no `oma.sh check` was run.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Compare prime valuations of each product via differences of factorial valuations. For a prime larger than the two run lengths and avoiding the multipliers, divisibility forces a unique multiple in each run. [#932851]
 
-Prove a height bound for solutions of the equality of two products of consecutive integers under the smoothness restriction on the second block. Convert that height bound into finiteness of the quadruple set; fixed-length finiteness alone does not cover variable k₁,k₂. This is a proposed, unverified route unless an obstruction is explicitly identified above; no computation or Lean proof was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+Finiteness for each fixed pair of lengths is weaker than finiteness of the full quadruple set. A uniform restriction on the lengths is also needed. [#932851]
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). Read the wiki problem and dossier endpoints; the latter reported no dossier. The supplied upstream proof-tree snapshot at main revision `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` contains none of these exact proof paths: `proofs/Erdos388.erdos_388.variants.general.lean`, `proofs/Erdos388.erdos_388.variants.general.R1.H2.R1.H2.lean`. This is a path-presence check, not a fresh checkout or proof compilation.
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#932855]
 
-The leaf statement and route come from the supplied batch frontier; pinned links identify their full sources. The problem response may paginate files/declarations, so no exhaustive claim about all alternative reductions is made. Pending submissions and desk availability were not checked.
+Pending work by proof path
+
+- `proofs/Erdos388.erdos_388.variants.general.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos388.erdos_388.variants.general.R1.H1.lean` — pending listing for PR #276734 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos388.erdos_388.variants.general.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos388.erdos_388.variants.general.R1.H2.R1.H1.lean` — pending listing for PR #276151 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos388.erdos_388.variants.general.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

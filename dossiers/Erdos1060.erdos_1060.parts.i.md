@@ -1,50 +1,43 @@
-# Erdős Problem 1060 — i
+## Summary
 
-**Left to Solve ID** `Erdos1060.erdos_1060.parts.i`
+**Erdős Problem 1060 — i** · Left to Solve ID `Erdos1060.erdos_1060.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1060.erdos_1060.parts.i) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos1060.erdos_1060.parts.i.R1.lean#L44-L46) [#909958]
 
-The conjecture is about the function $f(n)$ which counts the number of solutions to
-$k\sigma(k)=n$, where $\sigma(k)$ is the sum of divisors of $k$. The first bound is that $f(n)$ grows slower
-than any power of $n^(\frac{1}{\log\log n})$. The second bound is that $f(n)$ is at most a power of
-$\log n$.
+The divisor-sum fiber problem seeks a subpower estimate on the count of k satisfying kσ(k) = n. [#909958]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1060.erdos_1060.parts.i) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/Erdos1060.erdos_1060.parts.i) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/Erdos1060.erdos_1060.parts.i)
+## Reduction tree
 
-Original statement location: `FormalConjectures/ErdosProblems/1060.lean:40`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
+Frontier route [`Erdos1060.erdos_1060.parts.i.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos1060.erdos_1060.parts.i.R1.lean#L44-L46) [#909958] derives `Erdos1060.erdos_1060.parts.i` from H1, H2. [#909958]
+Frontier route [`Erdos1060.erdos_1060.parts.i.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos1060.erdos_1060.parts.i.R1.H2.R1.lean#L36-L37) [#909955] derives `Erdos1060.erdos_1060.parts.i.R1.H2` from H1, H2. [#909957]
+Additional reduction [`Erdos1060.erdos_1060.parts.i.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos1060.erdos_1060.parts.i.R2.lean#L824-L851) [#909992] derives `Erdos1060.erdos_1060.parts.i` from H1, H2. [#909958]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Erdos1060.erdos_1060.parts.i.R1.H1.lean#L50) establishes [`Erdos1060.erdos_1060.parts.i.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos1060.erdos_1060.parts.i.R1.lean#L28-L34) [#909956].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Erdos1060.erdos_1060.parts.i.R1.H2.R1.H1.lean#L8) establishes [`Erdos1060.erdos_1060.parts.i.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos1060.erdos_1060.parts.i.R1.H2.R1.lean#L21-L29) [#909953].
 
-## Reduction and accepted work
+## Open hypotheses
 
-Selected frontier route: [`Erdos1060.erdos_1060.parts.i.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1060.erdos_1060.parts.i.R1.lean) → [`Erdos1060.erdos_1060.parts.i.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1060.erdos_1060.parts.i.R1.H2.R1.lean). Each reduction closes its parent only after its hypotheses are proved; the remaining selected leaf is below.
+The following route has 1 open leaf. [#909958]
 
-- [OMA.R_Erdos1060_erdos_1060_parts_i_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1060.erdos_1060.parts.i.R1.lean#L28-L34) (solved): Divisor-`√n` equivalence and `o(1 / log log n)` synthesis bridge: countable reciprocal-exponent bounds on divisors `k ∣ n` with `k ≤ Nat.sqrt n` and `k * σ 1 k = n` imply `Erdos1060.erdos_1060.parts.i`.
-
-- [OMA.R_Erdos1060_erdos_1060_parts_i_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1060.erdos_1060.parts.i.R1.lean#L44-L46) (proved): `H1 → H2 → type_of% @Erdos1060.erdos_1060.parts.i`
-
-- [OMA.R_Erdos1060_erdos_1060_parts_i_R1_H2_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1060.erdos_1060.parts.i.R1.H2.R1.lean#L21-L29) (solved): `Prop := (∀ m : ℕ, 1 ≤ m → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ((n.divisors.filter fun k => 2 ≤ k ∧ k ≤ Nat.sqrt n ∧ k * ∑ d ∈ k.divisors, d = n).card) ^ (m * Nat.log 2 (Nat.log 2 n)) ≤ n) → ( ∀ m : ℕ, 1 ≤ m → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ((n.divisors.filter fun k => k ≤ Nat.sqrt n ∧ k * σ 1 k = n).card : ℝ) ≤ (n : ℝ) ^ (1 / ((m : ℝ) * Real.log (Real.log (n : ℝ)))) )`
-
-- [OMA.R_Erdos1060_erdos_1060_parts_i_R1_H2_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1060.erdos_1060.parts.i.R1.H2.R1.lean#L36-L37) (proved): `H1 → H2 → OMA.R_Erdos1060_erdos_1060_parts_i_R1.H2`
-
-- Accepted proof [`Erdos1060.erdos_1060.parts.i.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1060.erdos_1060.parts.i.R1.H1.lean): `OMA.R_Erdos1060_erdos_1060_parts_i_R1.H1`.
-
-- Accepted proof [`Erdos1060.erdos_1060.parts.i.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1060.erdos_1060.parts.i.R1.H2.R1.H1.lean): `OMA.R_Erdos1060_erdos_1060_parts_i_R1_H2_R1.H1`.
-
-## Remaining Lean goal
-
-For each m≥1, eventually the number of k≤√n satisfying kσ(k)=n, raised to m log₂log₂n, is at most n.
-
-Open leaf **`Erdos1060.erdos_1060.parts.i.R1.H2.R1.H2`**: [OMA.R_Erdos1060_erdos_1060_parts_i_R1_H2_R1.H2](https://wiki.lefttosolve.com/api/decl/879009) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1060.erdos_1060.parts.i.R1.H2.R1.lean).
+[`Erdos1060.erdos_1060.parts.i.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos1060.erdos_1060.parts.i.R1.H2.R1.lean#L31-L34) [#909954]
 
 ```lean
-Prop := ∀ m : ℕ, 1 ≤ m → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ((n.divisors.filter fun k => 2 ≤ k ∧ k ≤ Nat.sqrt n ∧ k * ∑ d ∈ k.divisors, d = n).card) ^ (m * Nat.log 2 (Nat.log 2 n)) ≤ n
+∀ m : ℕ, 1 ≤ m → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ((n.divisors.filter fun k => 2 ≤ k ∧ k ≤ Nat.sqrt n ∧ k * ∑ d ∈ k.divisors, d = n).card) ^ (m * Nat.log 2 (Nat.log 2 n)) ≤ n
 ```
 
-The selected frontier reports no ready reuse proof. No adapted `OMA.solution` is proposed here, and `oma.sh check` was not run. Shared short names must be resolved in the linked declaration namespace before copying any helper.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Write n as a product of the contributions pᵉσ(pᵉ) for prime powers exactly dividing k. Enumerate those dividing n and seek a sparse packing bound for compatible choices. [#909954]
 
-Bound the number of divisors k≤√n with k σ(k)=n by encoding each admissible k through its prime-power factors. The target is a uniform subpolynomial bound with exponent m log₂log₂n, so first formalize an injection/counting inequality strong enough to imply the displayed power estimate. The counting bound is proposed and unverified. This lead is unverified; no new computation or Lean proof was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+A general divisor-count estimate may lose a constant in the exponent. The leaf needs the inequality for every fixed multiplier of the iterated logarithm. [#909954]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The batch frontier supplies the selected route; the problem API supplies the statement, file inventory, and indexed declarations. Only the first 48 of 48 declarations were returned; linked declaration records identify leaves absent from that page.
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#909958]
 
-Upstream main snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact root path `proofs/Erdos1060.erdos_1060.parts.i.lean` and `proofs/Erdos1060.erdos_1060.parts.i.R1.H2.R1.H2.lean`. None is present in the supplied complete proofs-tree inventory. This is a path-presence check, not compilation or a pending-submission audit. Wiki and repository dossier checks found no existing dossier for this target. Desk availability and pending submissions were not checked; no claim or submission was made.
+Pending work by proof path
+
+- `proofs/Erdos1060.erdos_1060.parts.i.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1060.erdos_1060.parts.i.R1.H1.lean` — pending listing for PR #90965 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1060.erdos_1060.parts.i.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1060.erdos_1060.parts.i.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1060.erdos_1060.parts.i.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1060.erdos_1060.parts.i.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/Erdos1060.erdos_1060.parts.i.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

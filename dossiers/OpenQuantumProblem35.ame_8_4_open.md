@@ -1,29 +1,40 @@
-# Open Quantum Problem 35: existence of absolutely maximally entangled pure states — ame 8 4 open
+## Summary
 
-**Left to Solve ID** `OpenQuantumProblem35.ame_8_4_open`
+**Open Quantum Problem 35: existence of absolutely maximally entangled pure states — ame 8 4 open** · Left to Solve ID `OpenQuantumProblem35.ame_8_4_open` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OpenQuantumProblem35.ame_8_4_open) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/OpenQuantumProblem35.ame_8_4_open.R1.lean#L232-L259) [#977044]
 
-The question asks for an absolutely maximally entangled pure state on eight systems of local dimension four. The chosen leaf expresses existence through normalization and low-weight shift/phase correlation equations. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OpenQuantumProblems/35.lean#L794) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OpenQuantumProblem35.ame_8_4_open)
+The eight-party, four-level problem asks for a normalized pure state with all specified low-weight displacement expectations zero. [#977044]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected route is conditional: its main declarations combine the hypotheses below with the accepted inputs described here. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OpenQuantumProblem35.ame_8_4_open.R1.lean)
+Frontier route [`OpenQuantumProblem35.ame_8_4_open.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/OpenQuantumProblem35.ame_8_4_open.R1.lean#L232-L259) [#977044] derives `OpenQuantumProblem35.ame_8_4_open` from H1, H2. [#977044]
+Additional reduction [`OpenQuantumProblem35.ame_8_4_open.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/OpenQuantumProblem35.ame_8_4_open.R2.lean#L42-L108) [#2347745] derives `OpenQuantumProblem35.ame_8_4_open` from H1, H2. [#977044]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/OpenQuantumProblem35.ame_8_4_open.R1.H2.lean#L221) establishes [`OpenQuantumProblem35.ame_8_4_open.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/OpenQuantumProblem35.ame_8_4_open.R1.lean#L55-L69) [#977036].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/OpenQuantumProblem35.ame_8_4_open.R2.H2.lean#L29) establishes [`OpenQuantumProblem35.ame_8_4_open.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/OpenQuantumProblem35.ame_8_4_open.R2.lean#L35-L40) [#2347744]. Its target is `let e := fun x : Config 8 4 => Finsupp.single x (1 : ℤ) ∀ (L : AddSubgroup (Config 8 4 →₀ ℤ)) (g : L →+ ZMod 2), ∃ f : Config 8 4 → ℂ, (∀ x, ‖f x‖ = 1) ∧ ∀ x y u v (h : e x - e y - e u + e v ∈ L), g ⟨_, h⟩ = 1 → f x * star (f y) = -(f u * star (f v))`.
 
-Accepted inputs (conclusions from the indexed proof declarations):
+## Open hypotheses
 
-- [OpenQuantumProblem35.ame_8_4_open.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/OpenQuantumProblem35.ame_8_4_open.R1.H2.lean) discharges `∀ (n d m : ℕ) (hd : 2 ≤ d) (hm : m ≤ n) (ψ : StateVector n d), IsNormalized ψ → (∀ (a b : Config m d), (∃ i : Fin m, (a i).1 ≠ 0 ∨ (b i).1 ≠ 0) → ∑ x : Config n d, star (ψ x) * (∏ i : Fin m, Complex.exp (2 * Real.pi * Complex.I * (((b i).1 * (x (leftIndex hm i)).1 : ℕ) : ℂ) / (d : ℂ))) * ψ (fun j => if hj : j.1 < m then ⟨((x j).1 + (a ⟨j.1, hj⟩).1) % d, Nat.mod_lt _ (by omega)⟩ else x j) = 0) → HasMaximallyMixedFirstReduction (n := n) (d := d) m hm ψ`. This supplies that input only, not the remaining open goal.
+The following route has 1 open leaf. [#977044]
 
-## Remaining Lean goal
-
-- `OpenQuantumProblem35.ame_8_4_open.R1.H1` · [Pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OpenQuantumProblem35.ame_8_4_open.R1.lean#L37-L48) · [Lean declaration 944177](https://wiki.lefttosolve.com/api/decl/944177).
+[`OpenQuantumProblem35.ame_8_4_open.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/OpenQuantumProblem35.ame_8_4_open.R1.lean#L37-L48) [#977035]
 
 ```lean
 ∃ ψ : StateVector 8 4, IsNormalized ψ ∧ ∀ (a b : Config 8 4), let wt := (Finset.univ.filter fun j : Fin 8 => (a j).1 ≠ 0 ∨ (b j).1 ≠ 0).card 1 ≤ wt → wt ≤ 4 → ∑ x : Config 8 4, star (ψ x) * (∏ j : Fin 8, Complex.exp (2 * Real.pi * Complex.I * (((b j).1 * (x j).1 : ℕ) : ℂ) / (4 : ℂ))) * ψ (fun j => ⟨((x j).1 + (a j).1) % 4, Nat.mod_lt _ (by decide)⟩) = 0
 ```
 
-## Proof lead
+## Useful lemmas
 
-Represent the state by exact algebraic amplitudes and reduce the finitely many Weyl expectation equations using symmetry. Any candidate must meet every weight-one-through-four constraint and normalization; modular-four shift/phase operators require checking against the definitions rather than substituting a ququart stabilizer convention silently. This is an unverified research lead.
+Proposed approach, unverified in Lean — Index amplitudes by eight residues modulo four and separate the pure phase constraints by finite Fourier inversion. Then impose shifted autocorrelation equations on the remaining phases. [#977035]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/OpenQuantumProblem35.ame_8_4_open.lean`, `proofs/OpenQuantumProblem35.ame_8_4_open.R1.H1.lean`. Source checks used the cached wiki problem records (including pinned declaration signatures and accepted `OMA.solution` conclusions) and the complete upstream proof-path tree; full Lean source bodies were not downloaded or compiled. No reuse proof is proposed or checked with `oma.sh check`. No new computation was run or Lean-checked. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/OpenQuantumProblem35.ame_8_4_open)
+Arithmetic on the labels uses addition modulo four. A construction over a four-element field must justify its translation to this cyclic displacement basis. [#977035]
+
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#977044]
+
+Pending work by proof path
+
+- `proofs/OpenQuantumProblem35.ame_8_4_open.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OpenQuantumProblem35.ame_8_4_open.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OpenQuantumProblem35.ame_8_4_open.R1.H2.lean` — pending listing for PR #264653 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+- `proofs/OpenQuantumProblem35.ame_8_4_open.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/OpenQuantumProblem35.ame_8_4_open.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
