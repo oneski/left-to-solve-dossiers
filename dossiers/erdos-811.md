@@ -1,53 +1,70 @@
 ## Summary
 
-**Left to Solve ID** `erdos-811`
+**Erdős Problem 811** · Left to Solve ID `erdos-811` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-811) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/statements/erdos-811.lean#L44-L46) [#1075602]
 
-Erdős Problem 811
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-811). Formal statement `OMA.S_erdos_811.main` [#1151375] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/statements/erdos-811.lean#L44-L46).
-
-```lean
-∃ N₀ : ℕ, ∀ n ≥ N₀, n % 6 = 1 → ∀ c : Sym2 (Fin n) → Fin 6, Balanced c → ∃ f : Fin 6 → Fin n, RainbowC6 c f
-```
+Every sufficiently large balanced six-coloring at order one modulo six should contain a rainbow six-cycle. [#1075602]
 
 ## Reduction tree
 
-- `erdos-811.R1` uses the conditional theorem `OMA.R_erdos_811_R1.main` [#1059538] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/erdos-811.R1.lean#L33-L43).
-
-```lean
-H1 → H2 → type_of% @OMA.S_erdos_811.main
-```
-
-- `erdos-811.R1.H2.R1` uses the conditional theorem `OMA.R_erdos_811_R1_H2_R1.main` [#1059535] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/erdos-811.R1.H2.R1.lean#L65-L81).
-
-```lean
-H1 → H2 → H3 → OMA.R_erdos_811_R1.H2
-```
+Frontier route [`erdos-811.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R1.lean#L33-L43) [#993009] derives `erdos-811` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R1.lean#L24-L25) [#993007], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R1.lean#L29-L31) [#993008]. [#1075602]
+Frontier route [`erdos-811.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R1.H2.R1.lean#L65-L81) [#993006] derives `erdos-811.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R1.H2.R1.lean#L8-L13) [#993003], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R1.H2.R1.lean#L15-L40) [#993004], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R1.H2.R1.lean#L42-L63) [#993005]. [#993008]
+Additional reduction [`erdos-811.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R2.lean#L21-L28) [#993012] derives `erdos-811` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R2.lean#L7-L12) [#993010], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R2.lean#L14-L19) [#993011]. [#1075602]
+Additional reduction [`erdos-811.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R2.H2.R1.lean#L565-L637) [#1280859] derives `erdos-811.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R2.H2.R1.lean#L527-L536) [#1280856], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R2.H2.R1.lean#L540-L553) [#1280857]. [#993011]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/erdos-811.R1.H1.lean#L22)  establishes [`erdos-811.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R1.lean#L24-L25) [#993007]. Its target is `∀ n : ℕ, n % 12 = 7 → ∀ c : Sym2 (Fin n) → Fin 6, ¬ Balanced c`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/erdos-811.R2.H1.lean#L2094)  establishes [`erdos-811.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R2.lean#L7-L12) [#993010].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/erdos-811.R1.H2.R1.H1.lean#L2172)  establishes [`erdos-811.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R1.H2.R1.lean#L8-L13) [#993003].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/erdos-811.R1.H2.R1.H2.lean#L1814)  establishes [`erdos-811.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R1.H2.R1.lean#L15-L40) [#993004].
 
 ## Open hypotheses
 
-### `erdos-811.R1.H2.R1.H3`
+The selected route has 1 open leaf. [#1075602]
 
-`OMA.R_erdos_811_R1_H2_R1.H3` [#1059534] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/erdos-811.R1.H2.R1.lean#L42-L63).
+[`erdos-811.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/erdos-811.R1.H2.R1.lean#L42-L63) [#993005]
+
+```lean
+by
+  classical
+  exact
+  let P := fun k : ℕ => (Fin k → Fin 6) → Set.Icc (0:ℝ) 1
+  let M := fun k (p:P k) (b:(Fin k→Fin 6)→Bool) => ∑ q ∈ univ.filter (fun q => b q), (p q:ℝ)
+  let π := fun k (p:P (k+1)) (q:Fin k→Fin 6) => (⟨min 1 (∑ i, (p (Fin.snoc q i):ℝ)),
+    le_min zero_le_one (sum_nonneg fun i _ => (p (Fin.snoc q i)).2.1), min_le_left _ _⟩ : Set.Icc (0:ℝ) 1)
+  let s := fun k (p:P k) (a b:Fin k) => univ.filter fun (i,j) => i<j ∧
+    (0<M k p (fun q => decide (q a=i ∧ q b=j)) ∨ 0<M k p (fun q => decide (q a=j ∧ q b=i)))
+  let C := fun e : Fin 6 × Fin 6 => ({e.1,e.2} : Finset (Fin 6))
+  let D := fun (μ:∀ k, ProbabilityMeasure (P k)) k => (μ k:Measure (P k))
+  ∀ (ε:ℝ) (μ:(k:ℕ) → ProbabilityMeasure (P k)), 0<ε →
+  (∀ k, ∀ᵐ p ∂(D μ k), ∑ q, (p q:ℝ)=1) →
+  (∀ k, ∀ᵐ p ∂(D μ k), ∀ a i, M k p (fun q => decide (q a=i))=1/6) →
+  (∀ k, (D μ (k+1)).map (π k)=D μ k) →
+  (∀ k (σ:Equiv.Perm (Fin k)), (D μ k).map (fun p q => p (q ∘ σ.symm))=D μ k) →
+  (∀ k q i, ((D μ (k+1)).withDensity (fun p => ENNReal.ofReal (p (Fin.snoc q i):ℝ))).map (π k) = (D μ k).withDensity (fun p => ENNReal.ofReal ((p q:ℝ)/6))) →
+  (∀ k (a:Fin k) (J:Finset (Fin 6)), J.card=3 → (D μ k).withDensity (fun _ => ENNReal.ofReal ε) ≤ ((D μ (k+1)).withDensity (fun p => ENNReal.ofReal (min (M _ p (fun q => decide (q a.castSucc∈J) == decide (q (Fin.last k)∈J))) (M _ p (fun q => decide (q a.castSucc∈J) != decide (q (Fin.last k)∈J)))))).map (π k)) →
+  (∀ k q r, (∫ p, (p q:ℝ)*(p r:ℝ) ∂(D μ k)) = ∫ p, ∏ a, (p ![q a,r a]:ℝ) ∂(D μ 2)) →
+  (∀ᵐ p ∂(D μ 3), ∀ e∈s 3 p 1 2, ∀ f∈s 3 p 2 0, ¬∃ g∈s 3 p 0 1, Disjoint (C e) (C f) ∧ Disjoint (C e) (C g) ∧ Disjoint (C f) (C g)) →
+  (∀ i j, (∫ p, (p ![i,j]:ℝ) ∂(D μ 2))=1/36) →
+  ¬ (D μ 2 {p | (∑ i, (p ![i,i]:ℝ))<1/6} ≠ 0)
+```
 
 ## Useful lemmas
 
-- `erdos-811.R1.H1` is discharged by `OMA.solution` [#342189] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/erdos-811.R1.H1.lean#L21-L39).
-
-```lean
-OMA.R_erdos_811_R1.H1
-```
-- The index marks `OMA.R_erdos_811_R1_H2_R1.H1` [#1059532] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/erdos-811.R1.H2.R1.lean#L8-L13) solved. [Exact proof file](https://github.com/lefttosolve2/open-math-agents/blob/fa0ae2353c75a8236c214f266e73297a6c40fe60/proofs/erdos-811.R1.H2.R1.H1.lean).
-- The index marks `OMA.R_erdos_811_R1_H2_R1.H2` [#1059533] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/erdos-811.R1.H2.R1.lean#L15-L40) solved. [Exact proof file](https://github.com/lefttosolve2/open-math-agents/blob/fa0ae2353c75a8236c214f266e73297a6c40fe60/proofs/erdos-811.R1.H2.R1.H2.lean).
+Proposed approach, unverified in Lean — For the measure consistency step test both sides on finite cylinder sets. Expand the extra coordinate by summing the conditional weights and use normalization. [#993005]
 
 ## Attempts and obstacles
 
-- `erdos-811` (known_barrier). direct proof attempt triage for erdos-811: theorem main : ∃ N₀ : ℕ, ∀ n ≥ N₀, n % 6 = 1 → ∀ c : Sym2 (Fin n) → Fin 6, Balanced c → ∃ f : Fin 6 → Fin n, RainbowC6 c f Break point reported as DEAD END: For a balanced six-coloring of K_(q+1), q=6h, keep one special vertex and replace every ordinary vertex i by t clones. Give cross-type edges the base color and within-type edges the color of i's edge to the special vertex. Each vertex now has ht edges of every color. A simple rainbow six-cycle projects to a rainbow walk on types. Conversely, a walk using the special vertex at most once c.
+The limiting model has to preserve all six edge colors along distinct vertices. Marginal balance alone does not yield the cycle. [#993005]
 
-[Failure records](https://wiki.lefttosolve.com/api/failures?target=erdos-811)
+Checked 2026-12-13 UTC at wiki index `4de0f196667d15271dfa32a2fed3e2dd1e876837`. The statement, reductions and proof paths agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#1075602]
 
-**Proof lead (unverified).** Use the full pinned finite-simplex statement to formalize the consistency identity under the projection π. Any diagonal-mass argument must use the support and positive cut-density assumptions alongside permutation invariance.
+Pending work by proof path
 
-### Verification
-
-Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/erdos-811.lean`, `proofs/erdos-811.R1.H2.R1.H3.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
+- `proofs/erdos-811.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/erdos-811.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/erdos-811.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/erdos-811.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/erdos-811.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/erdos-811.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/erdos-811.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/erdos-811.R1.H2.R1.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/erdos-811.R2.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/erdos-811.R2.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z

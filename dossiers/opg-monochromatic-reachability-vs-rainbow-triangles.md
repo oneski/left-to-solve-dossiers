@@ -1,36 +1,27 @@
-# Monochromatic reachability vs rainbow triangles
-
-**Left to Solve ID** `opg-monochromatic-reachability-vs-rainbow-triangles`
-
 ## Summary
 
-In a three-colored finite tournament, find either a rainbow directed triangle or a vertex with monochromatic directed paths to all others.
+**Monochromatic reachability vs rainbow triangles** · Left to Solve ID `opg-monochromatic-reachability-vs-rainbow-triangles` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-monochromatic-reachability-vs-rainbow-triangles) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/statements/opg-monochromatic-reachability-vs-rainbow-triangles.lean#L34-L40) [#1219251]
 
-Formal target `OMA.S_opg_monochromatic_reachability_vs_rainbow_triangles.main`. [#1304731] [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/statements/opg-monochromatic-reachability-vs-rainbow-triangles.lean#L34-L40) [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-monochromatic-reachability-vs-rainbow-triangles)
+A three-colored tournament should contain a rainbow directed triangle or a vertex reaching every other vertex by monochromatic paths. [#1219251]
 
 ## Reduction tree
 
-- `opg-monochromatic-reachability-vs-rainbow-triangles.R1` gives the conditional theorem `OMA.R_opg_monochromatic_reachability_vs_rainbow_triangles_R1.main`. [#1131949] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.lean#L42-L48)
-
-  - The accepted solution supplies the input `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H1`. [#877111] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H1.lean#L230-L245)
-
-  - The selected route reduces `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2` further. [#1131948]
-
-- `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1` gives the conditional theorem `OMA.R_opg_monochromatic_reachability_vs_rainbow_triangles_R1_H2_R1.main`. [#1131946] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.lean#L42-L46)
-
-  - The accepted solution supplies the input `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H1`. [#877112] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H1.lean#L7-L34)
-
-  - The selected route reduces `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2` further. [#1131945]
-
-- `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1` gives the conditional theorem `OMA.R_opg_monochromatic_reachability_vs_rainbow_triangles_R1_H2_R1_H2_R1.main`. [#1131943] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.lean#L52-L60)
-
-  - The accepted solution supplies the input `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H1`. [#877113] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H1.lean#L16-L101)
-
-  - Input `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H2` stays open on this route. [#1131942]
+Frontier route [`opg-monochromatic-reachability-vs-rainbow-triangles.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.lean#L42-L48) [#1057152] derives `opg-monochromatic-reachability-vs-rainbow-triangles` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.lean#L21-L29) [#1057150], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.lean#L32-L40) [#1057151]. [#1219251]
+Frontier route [`opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.lean#L42-L46) [#1057149] derives `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.lean#L19-L28) [#1057147], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.lean#L31-L40) [#1057148]. [#1057151]
+Frontier route [`opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.lean#L52-L60) [#1057146] derives `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.lean#L21-L32) [#1057144], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.lean#L35-L50) [#1057145]. [#1057148]
+Additional reduction [`opg-monochromatic-reachability-vs-rainbow-triangles.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R2.lean#L32-L36) [#1057164] derives `opg-monochromatic-reachability-vs-rainbow-triangles` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R2.lean#L15-L21) [#1057162], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R2.lean#L24-L30) [#1057163]. [#1219251]
+Additional reduction [`opg-monochromatic-reachability-vs-rainbow-triangles.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R2.H2.R1.lean#L208-L222) [#1057161] derives `opg-monochromatic-reachability-vs-rainbow-triangles.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R2.H2.R1.lean#L186-L195) [#1057159], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R2.H2.R1.lean#L198-L206) [#1057160]. [#1057163]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H1.lean#L230)  establishes [`opg-monochromatic-reachability-vs-rainbow-triangles.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.lean#L21-L29) [#1057150].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R2.H1.lean#L9)  establishes [`opg-monochromatic-reachability-vs-rainbow-triangles.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R2.lean#L15-L21) [#1057162].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H1.lean#L9)  establishes [`opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.lean#L19-L28) [#1057147].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R2.H2.R1.H1.lean#L165)  establishes [`opg-monochromatic-reachability-vs-rainbow-triangles.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R2.H2.R1.lean#L186-L195) [#1057159].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H1.lean#L16)  establishes [`opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.lean#L21-L32) [#1057144].
 
 ## Open hypotheses
 
-- `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H2` requests `OMA.R_opg_monochromatic_reachability_vs_rainbow_triangles_R1_H2_R1_H2_R1.H2`. [#1131942] [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.lean#L35-L50)
+The selected route has 1 open leaf. [#1219251]
+
+[`opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.lean#L35-L50) [#1057145]
 
 ```lean
 ∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) (col : V → V → Fin 3), IsTournament G → (∃ v : V, ∀ k : Fin 3, ∃ w : V, (G.Adj v w ∧ col v w = k) ∨ (G.Adj w v ∧ col w v = k)) → (∃ (n : ℕ), 2 ≤ n ∧ ∃ f : Fin (n + 1) → V, Function.Injective f ∧ (∀ i : Fin n, G.Adj (f i.castSucc) (f i.succ)) ∧ G.Adj (f (Fin.last n)) (f 0) ∧ (∀ i : Fin n, ¬ ∃ k : Fin 3, Relation.TransGen (fun x y => G.Adj x y ∧ col x y = k) (f i.succ) (f i.castSucc)) ∧ ¬ ∃ k : Fin 3, Relation.TransGen (fun x y => G.Adj x y ∧ col x y = k) (f 0) (f (Fin.last n))) → (∃ a b c : V, G.Adj a b ∧ G.Adj b c ∧ G.Adj c a ∧ col a b ≠ col b c ∧ col b c ≠ col c a ∧ col a b ≠ col c a) ∨ (∃ v : V, ∀ w : V, w ≠ v → ∃ k : Fin 3, Relation.TransGen (fun x y => G.Adj x y ∧ col x y = k) v w)
@@ -38,28 +29,24 @@ Formal target `OMA.S_opg_monochromatic_reachability_vs_rainbow_triangles.main`. 
 
 ## Useful lemmas
 
-- The exact discharge of `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H1` fixes one input of the conditional chain. [#877111] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H1.lean#L230-L245)
-
-- The exact discharge of `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H1` fixes one input of the conditional chain. [#877112] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H1.lean#L7-L34)
-
-- The exact discharge of `opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H1` fixes one input of the conditional chain. [#877113] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H1.lean#L16-L101)
-
-### Proof lead
-
-Unverified. Work in the closure relation for each color separately, retaining the color through transitivity. Any contradiction from a minimal non-reachable configuration must produce a directed triangle with all three colors distinct.
+Proposed approach, unverified in Lean — Under rainbow exclusion choose a vertex with maximal union of the three reachability sets. Analyze the arcs from an unreachable vertex into each colored set. [#1057145]
 
 ## Attempts and obstacles
 
-### `opg-monochromatic-reachability-vs-rainbow-triangles`
+Reachability concatenates only within a single color. A larger union needs paths preserving those colors. [#1057145]
 
-[Indexed attempts](https://wiki.lefttosolve.com/api/failures?target=opg-monochromatic-reachability-vs-rainbow-triangles)
+Checked 2026-12-13 UTC at wiki index `4de0f196667d15271dfa32a2fed3e2dd1e876837`. The statement, reductions and proof paths agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#1219251]
 
-- Report `34fd568a2cd927792c39aebc` (known barrier). Fleet worker 3 lead re-triage: reductions tracked in shell log. Prior audits #116619/#1839864/#2179020 today: Sands-Sauer-Woodrow Conjecture 1.2 rainbow triangle or monochromatic-dominating vertex in 3-coloured tournament; merged R1/R2 proved leaves (no-vertex-all-colours… Sands-Sauer-Woodrow rainbow/mono-reachability remains open in all-colours case; root already reduced. Releasing other.
+Pending work by proof path
 
-- Report `f046557868f06560e5becb24` (known barrier). 3-coloured tournament: rainbow directed triangle or monochromatic-dominating vertex (Sands-Sauer-Woodrow Conj 1.2). Open when a vertex is incident with all 3 colours; known cases: no vertex with all colours (Galeana-Sanchez/Rojas-Monroy, Georgakopoulos-Sprussel), monochromatic (R2.H1 proved). SAT to order 10 found no counterexample but cannot prove all orders.
-
-- Pending-path lookup returned [PR #240808](https://github.com/lefttosolve2/open-math-agents/pull/240808) for `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H1.lean`. The lookup is separate from the accepted proof chain.
-
-### Verification
-
-Checked 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `ca3e2b6abc740cdcd591064dace6b33e4c102ae2`. The tree comparison included the exact root and selected leaf proof paths. The linked Lean declarations are pinned.
+- `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R2.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R2.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z

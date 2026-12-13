@@ -1,36 +1,58 @@
-# Bass–Quillen conjecture
+## Summary
 
-**Left to Solve ID** `wp-bass-quillen-conjecture`
+**Bass–Quillen conjecture** · Left to Solve ID `wp-bass-quillen-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-bass-quillen-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/statements/wp-bass-quillen-conjecture.lean#L39-L50) [#1219850]
 
-The Bass–Quillen conjecture predicts that finite projective modules over polynomial rings over regular local rings are free. The frontier separates rings containing a field and mixed characteristic. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-bass-quillen-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-bass-quillen-conjecture)
+The Bass–Quillen statements concern extension of projective modules from the base and recovery of their isomorphism classes. [#1219850]
 
-## Reduction and accepted work
+## Reduction tree
 
-`wp-bass-quillen-conjecture.R1` derives its target conditionally: `H1 → H2 → type_of% @OMA.S_wp_bass_quillen_conjecture.main`. `wp-bass-quillen-conjecture.R1.H1.R1` derives its target conditionally: `H1 → H2 → OMA.R_wp_bass_quillen_conjecture_R1.H1`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-bass-quillen-conjecture.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-bass-quillen-conjecture.R1.H1.R1.lean)
+Frontier route [`wp-bass-quillen-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.lean#L443-L484) [#1059240] derives `wp-bass-quillen-conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.lean#L45-L50) [#1059230], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.lean#L55-L64) [#1059231]. [#1219850]
+Frontier route [`wp-bass-quillen-conjecture.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R1.lean#L103-L107) [#1059225] derives `wp-bass-quillen-conjecture.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R1.lean#L31-L37) [#1059222], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R1.lean#L42-L48) [#1059223]. [#1059230]
+Additional reduction [`wp-bass-quillen-conjecture.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.lean#L128-L160) [#1059229] derives `wp-bass-quillen-conjecture.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.lean#L114-L116) [#1059227], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.lean#L120-L126) [#1059228]. [#1059230]
+Additional reduction [`wp-bass-quillen-conjecture.R1.H1.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.H1.R1.lean#L35-L41) [#2202340] derives `wp-bass-quillen-conjecture.R1.H1.R2.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.H1.R1.lean#L25-L27) [#2202338], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.H1.R1.lean#L31-L33) [#2202339]. [#1059227]
+Additional reduction [`wp-bass-quillen-conjecture.R1.H1.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.H2.R1.lean#L75-L81) [#2437540] derives `wp-bass-quillen-conjecture.R1.H1.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.H2.R1.lean#L43-L50) [#2437537], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.H2.R1.lean#L54-L62) [#2437538], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.H2.R1.lean#L66-L73) [#2437539]. [#1059228]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/wp-bass-quillen-conjecture.R1.H2.lean#L2741)  establishes [`wp-bass-quillen-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.lean#L55-L64) [#1059231].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/wp-bass-quillen-conjecture.R1.H1.R2.H1.lean#L1761)  establishes [`wp-bass-quillen-conjecture.R1.H1.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.lean#L114-L116) [#1059227]. Its target is `∀ (R : Type) [CommRing R] [IsRegularLocalRing R], IsDomain R ∧ UniqueFactorizationMonoid R`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/wp-bass-quillen-conjecture.R1.H1.R2.H1.R1.H1.lean#L184)  establishes [`wp-bass-quillen-conjecture.R1.H1.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.H1.R1.lean#L25-L27) [#2202338]. Its target is `∀ (R : Type) [CommRing R] [IsRegularLocalRing R], ringKrullDim R ≠ 0 → IsDomain R`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/wp-bass-quillen-conjecture.R1.H1.R2.H2.R1.H1.lean#L14)  establishes [`wp-bass-quillen-conjecture.R1.H1.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R2.H2.R1.lean#L43-L50) [#2437537].
 
-Accepted work discharges these sibling inputs; the reductions still require the leaves below.
+## Open hypotheses
 
-- [wp-bass-quillen-conjecture.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-bass-quillen-conjecture.R1.H2.lean) supplies the solved input [H2](https://wiki.lefttosolve.com/api/decl/1021902): the full proposition linked here. Univariate Quillen patching theorem (Quillen 1976, Theorem 1): a finitely generated projective
-`R[X]`-module whose localization at every maximal ideal `m` of `R` is free over `Rₘ[X]` is
-extended from a finitely generated projective `R`-module.
+The selected route has 2 open leaves. [#1219850]
 
-## Remaining Lean goal
-
-- `wp-bass-quillen-conjecture.R1.H1.R1.H1` · [Lean declaration 1021893](https://wiki.lefttosolve.com/api/decl/1021893).
+[`wp-bass-quillen-conjecture.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R1.lean#L31-L37) [#1059222]
 
 ```lean
 ∀ (R : Type) [CommRing R] [IsRegularLocalRing R], (∃ (K : Type) (_ : Field K), Nonempty (K →+* R)) → ∀ (n : ℕ) (P : Type) [AddCommGroup P] [Module (MvPolynomial (Fin n) R) P] [Module.Finite (MvPolynomial (Fin n) R) P] [Module.Projective (MvPolynomial (Fin n) R) P], Module.Free (MvPolynomial (Fin n) R) P
 ```
-- `wp-bass-quillen-conjecture.R1.H1.R1.H2` · [Lean declaration 1021894](https://wiki.lefttosolve.com/api/decl/1021894).
+
+[`wp-bass-quillen-conjecture.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-bass-quillen-conjecture.R1.H1.R1.lean#L42-L48) [#1059223]
 
 ```lean
 ∀ (R : Type) [CommRing R] [IsRegularLocalRing R], (∃ p : ℕ, Nat.Prime p ∧ (p : R) ∈ IsLocalRing.maximalIdeal R ∧ (p : R) ≠ 0) → ∀ (n : ℕ) (P : Type) [AddCommGroup P] [Module (MvPolynomial (Fin n) R) P] [Module.Finite (MvPolynomial (Fin n) R) P] [Module.Projective (MvPolynomial (Fin n) R) P], Module.Free (MvPolynomial (Fin n) R) P
 ```
 
-## Proof lead
+## Useful lemmas
 
-Separate the equicharacteristic leaf from the mixed-characteristic leaf. For H1, build a precise bridge from a regular local ring containing a field to the polynomial projective-module freeness theorem. H2 assumes only a nonzero prime in the maximal ideal and lacks an unramified condition; do not silently import a theorem requiring that extra hypothesis. This is an unverified research lead.
+Proposed approach, unverified in Lean — For the local freeness leaves reduce a projective module modulo the variables, lift a basis and locate where the lifted map fails to be an isomorphism. Seek a monic localization eliminating that locus. [#1059222] [#1059223]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-bass-quillen-conjecture.lean`, `proofs/wp-bass-quillen-conjecture.R1.H1.R1.H1.lean`, `proofs/wp-bass-quillen-conjecture.R1.H1.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths in the supplied upstream tree snapshot; full Lean sources were not downloaded or compiled. No reuse proof is proposed, and `oma.sh check` was not run. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-bass-quillen-conjecture)
+Nakayama at the zero section gives no global basis by itself. The ring hypotheses must control patching. [#1059222] [#1059223]
+
+Checked 2026-12-13 UTC at wiki index `4de0f196667d15271dfa32a2fed3e2dd1e876837`. The statement, reductions and proof paths agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#1219850]
+
+Pending work by proof path
+
+- `proofs/wp-bass-quillen-conjecture.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bass-quillen-conjecture.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bass-quillen-conjecture.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bass-quillen-conjecture.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bass-quillen-conjecture.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bass-quillen-conjecture.R1.H1.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bass-quillen-conjecture.R1.H1.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bass-quillen-conjecture.R1.H1.R2.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bass-quillen-conjecture.R1.H1.R2.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bass-quillen-conjecture.R1.H1.R2.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bass-quillen-conjecture.R1.H1.R2.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/wp-bass-quillen-conjecture.R1.H1.R2.H2.R1.H3.lean` — no entry at 2026-12-13T13:33:34.270Z

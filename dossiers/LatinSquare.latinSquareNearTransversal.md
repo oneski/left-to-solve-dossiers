@@ -1,36 +1,53 @@
-# Conjectures about Latin Squares — latinSquareNearTransversal
+## Summary
 
-**Left to Solve ID** `LatinSquare.latinSquareNearTransversal`
+**Conjectures about Latin Squares — latinSquareNearTransversal** · Left to Solve ID `LatinSquare.latinSquareNearTransversal` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/LatinSquare.latinSquareNearTransversal) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.lean#L36-L41) [#964597]
 
-Every Latin square should have a near transversal, with separate even and nongroup odd cases. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/LatinSquare.lean#L94) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/LatinSquare.latinSquareNearTransversal)
+A Latin square of order n should have n−1 cells in distinct rows and columns with distinct symbols. [#964597]
 
-## Reduction and accepted work
+## Reduction tree
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/LatinSquare.latinSquareNearTransversal.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/LatinSquare.latinSquareNearTransversal.R1.H2.R1.lean)
+Frontier route [`LatinSquare.latinSquareNearTransversal.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.lean#L36-L41) [#964597] derives `LatinSquare.latinSquareNearTransversal` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.lean#L24-L27) [#964595], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.lean#L30-L34) [#964596]. [#964597]
+Frontier route [`LatinSquare.latinSquareNearTransversal.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.H2.R2.lean#L44-L51) [#2465510] derives `LatinSquare.latinSquareNearTransversal.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.H2.R2.lean#L10-L12) [#2465507], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.H2.R2.lean#L14-L17) [#2465508]. [#964596]
+Additional reduction [`LatinSquare.latinSquareNearTransversal.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R2.lean#L191-L217) [#964620] derives `LatinSquare.latinSquareNearTransversal` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R2.lean#L172-L173) [#964618], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R2.lean#L180-L189) [#964619]. [#964597]
+Additional reduction [`LatinSquare.latinSquareNearTransversal.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.H2.R1.lean#L150-L166) [#964594] derives `LatinSquare.latinSquareNearTransversal.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.H2.R1.lean#L140-L141) [#964592], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.H2.R1.lean#L145-L148) [#964593]. [#964596]
+Additional reduction [`LatinSquare.latinSquareNearTransversal.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R2.H1.R1.lean#L33-L154) [#2259801] derives `LatinSquare.latinSquareNearTransversal.R2.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R2.H1.R1.lean#L13-L21) [#2259799], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R2.H1.R1.lean#L23-L31) [#2259800]. [#964618]
+Additional reduction [`LatinSquare.latinSquareNearTransversal.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R2.H2.R1.lean#L217-L231) [#964604] derives `LatinSquare.latinSquareNearTransversal.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R2.H2.R1.lean#L182-L194) [#964602], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R2.H2.R1.lean#L198-L215) [#964603]. [#964619]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/LatinSquare.latinSquareNearTransversal.R1.H1.lean#L4)  establishes [`LatinSquare.latinSquareNearTransversal.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.lean#L24-L27) [#964595]. Its target is `∀ (n : ℕ), Odd n → ∀ (L : LatinSquare n), (∃ (G : Type) (_ : Group G) (f g h : Fin n ≃ G), ∀ i j, h (L.mat i j) = f i * g j) → ∃ ρ σ, IsNearTransversal L ρ σ`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/LatinSquare.latinSquareNearTransversal.R1.H2.R2.H1.lean#L3)  establishes [`LatinSquare.latinSquareNearTransversal.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.H2.R2.lean#L10-L12) [#2465507]. Its target is `∀ (n : ℕ) (L : LatinSquare n), (Even n ∧ ∃ f g h : Fin n ≃ Fin n, ∀ i j, (h (L.mat i j)).val = if (f i).val + (g j).val < n then (f i).val + (g j).val else (f i).val + (g j).val - n) → ∃ ρ σ, IsNearTransversal L ρ σ`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/LatinSquare.latinSquareNearTransversal.R2.H1.R1.H1.lean#L7)  establishes [`LatinSquare.latinSquareNearTransversal.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R2.H1.R1.lean#L13-L21) [#2259799].
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/LatinSquare.latinSquareNearTransversal.R1.H1.lean).
+## Open hypotheses
 
-These accepted inputs discharge the following parts of the route:
+The selected route has 1 open leaf. [#964597]
 
-- [LatinSquare.latinSquareNearTransversal.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/LatinSquare.latinSquareNearTransversal.R1.H1.lean): Classical: an odd-order Latin square isotopic to a group Cayley table has a near transversal.
-
-## Remaining Lean goal
-
-- `LatinSquare.latinSquareNearTransversal.R1.H2.R1.H1` · [Lean declaration 932122](https://wiki.lefttosolve.com/api/decl/932122).
+[`LatinSquare.latinSquareNearTransversal.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/LatinSquare.latinSquareNearTransversal.R1.H2.R2.lean#L14-L17) [#2465508]
 
 ```lean
-∀ (n : ℕ), 6 ≤ n → Even n → ∀ (L : LatinSquare n), ∃ ρ σ, IsNearTransversal L ρ σ
-```
-- `LatinSquare.latinSquareNearTransversal.R1.H2.R1.H2` · [Lean declaration 932123](https://wiki.lefttosolve.com/api/decl/932123).
-
-```lean
-∀ (n : ℕ), 5 ≤ n → Odd n → ∀ (L : LatinSquare n), (¬ ∃ (G : Type) (_ : Group G) (f g h : Fin n ≃ G), ∀ i j, h (L.mat i j) = f i * g j) → ∃ ρ σ, IsNearTransversal L ρ σ
+∀ (n : ℕ) (L : LatinSquare n), ¬ (Odd n ∧ ∃ (G : Type) (_ : Group G) (f g h : Fin n ≃ G), ∀ i j, h (L.mat i j) = f i * g j) → ¬ (Even n ∧ ∃ f g h : Fin n ≃ Fin n, ∀ i j, (h (L.mat i j)).val = if (f i).val + (g j).val < n then (f i).val + (g j).val else (f i).val + (g j).val - n) → ∃ ρ σ, IsNearTransversal L ρ σ
 ```
 
-## Proof lead
+## Useful lemmas
 
-Develop a maximal partial-transversal exchange argument and show a deficit of at least two enables augmentation under each leaf’s assumptions. In the odd branch, track exactly how failure forces an isotopy to a group table; a theorem for group tables or a weaker asymptotic deficit does not settle the stated branch. This is an unverified research lead.
+Proposed approach, unverified in Lean — Start from a maximum partial transversal and build alternating exchanges from unused rows and columns. Track a symbol that can be freed without shortening the transversal. [#2465508]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/LatinSquare.latinSquareNearTransversal.lean`, `proofs/LatinSquare.latinSquareNearTransversal.R1.H2.R1.H1.lean`, `proofs/LatinSquare.latinSquareNearTransversal.R1.H2.R1.H2.lean`. The checks cover the indexed declaration records and exact proof paths; full Lean sources were not compiled. No `oma.sh check`, computation, desk lease, or pending-submission check was performed. [Frontier](https://wiki.lefttosolve.com/api/frontier/LatinSquare.latinSquareNearTransversal)
+The residual leaf excludes particular group-table forms. A construction restricted to those tables cannot cover it. [#2465508]
+
+Checked 2026-12-13 UTC at wiki index `4de0f196667d15271dfa32a2fed3e2dd1e876837`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#964597]
+
+Pending work by proof path
+
+- `proofs/LatinSquare.latinSquareNearTransversal.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R1.H2.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R1.H2.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R2.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R2.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R2.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/LatinSquare.latinSquareNearTransversal.R2.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z

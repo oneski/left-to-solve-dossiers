@@ -1,53 +1,64 @@
 ## Summary
 
-[Left to Solve ID `ReconstructionConjecture.reconstruction_conjecture`](https://wiki.lefttosolve.com/api/problem/ReconstructionConjecture.reconstruction_conjecture) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L92-L94) [#979889]
+**The reconstruction conjecture** · Left to Solve ID `ReconstructionConjecture.reconstruction_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ReconstructionConjecture.reconstruction_conjecture) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.lean#L73-L91) [#979869]
 
-Reconstruct a finite graph from the multiset of vertex-deleted cards. [#979889]
+The reconstruction question asks whether matching vertex-deleted cards determine the original graph up to isomorphism. [#979869]
 
 ## Reduction tree
 
-[ReconstructionConjecture.reconstruction_conjecture.R2](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/ReconstructionConjecture.reconstruction_conjecture.R2.lean#L212-L222) supplies the conditional implication `H1 → H2 → type_of% @ReconstructionConjecture.reconstruction_conjecture`. Its remaining premises are listed below. [#979889]
-
-The [accepted proof for `ReconstructionConjecture.reconstruction_conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/ReconstructionConjecture.reconstruction_conjecture.R2.H1.lean) discharges this premise [#979887]
-
-```lean
-∀ {V W : Type} [Fintype V] [Fintype W], 3 ≤ Fintype.card V →
-    ∀ (G : SimpleGraph V) (H : SimpleGraph W), ¬ G.Connected →
-      Hypomorphic G H → Nonempty (G ≃g H)
-```
-
-[ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.lean#L195-L206) supplies the conditional implication `H1 → H2 → OMA.R_ReconstructionConjecture_reconstruction_conjecture_R2.H2`. Its remaining premises are listed below. [#979877]
+Frontier route [`ReconstructionConjecture.reconstruction_conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.lean#L73-L91) [#979869] derives `ReconstructionConjecture.reconstruction_conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.lean#L56-L61) [#979867], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.lean#L64-L71) [#979868]. [#979869]
+Frontier route [`ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.lean#L275-L428) [#979848] derives `ReconstructionConjecture.reconstruction_conjecture.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.lean#L258-L264) [#979846], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.lean#L267-L273) [#979847]. [#979867]
+Frontier route [`ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.lean#L186-L197) [#979862] derives `ReconstructionConjecture.reconstruction_conjecture.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.lean#L174-L178) [#979860], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.lean#L180-L184) [#979861]. [#979868]
+Frontier route [`ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.lean#L41-L58) [#979852] derives `ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.lean#L22-L29) [#979849], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.lean#L32-L34) [#979850]. [#979861]
+Additional reduction [`ReconstructionConjecture.reconstruction_conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R2.lean#L212-L222) [#979889] derives `ReconstructionConjecture.reconstruction_conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R2.lean#L201-L204) [#979887], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R2.lean#L207-L210) [#979888]. [#979869]
+Additional reduction [`ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.lean#L195-L206) [#979877] derives `ReconstructionConjecture.reconstruction_conjecture.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.lean#L178-L184) [#979875], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.lean#L187-L193) [#979876]. [#979888]
+Additional reduction [`ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R2.lean#L142-L153) [#2465942] derives `ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R2.lean#L13-L22) [#2465936], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R2.lean#L24-L38) [#2465937]. [#979861]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/ReconstructionConjecture.reconstruction_conjecture.R2.H1.lean#L552)  establishes [`ReconstructionConjecture.reconstruction_conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R2.lean#L201-L204) [#979887]. Its target is `∀ {V W : Type} [Fintype V] [Fintype W], 3 ≤ Fintype.card V → ∀ (G : SimpleGraph V) (H : SimpleGraph W), ¬ G.Connected → Hypomorphic G H → Nonempty (G ≃g H)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.H1.lean#L454)  establishes [`ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.lean#L258-L264) [#979846].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H1.lean#L454)  establishes [`ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.lean#L174-L178) [#979860].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.H2.lean#L4)  establishes [`ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.lean#L32-L34) [#979850]. Its target is `∀ {V W : Type} [Fintype V] [Fintype W], 3 ≤ Fintype.card V → ∀ (G : SimpleGraph V) (H : SimpleGraph W) (σ : V ≃ W), (∀ v, Nonempty (G.induce {v}ᶜ ≃g H.induce {σ v}ᶜ)) → ∀ v, H.degree (σ v) = G.degree v`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R2.H1.lean#L3)  establishes [`ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R2.lean#L13-L22) [#2465936].
 
 ## Open hypotheses
 
-[`ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.lean#L178-L184) remains open. [#979875]
+The selected route has 2 open leaves. [#979869]
+
+[`ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.lean#L267-L273) [#979847]
 
 ```lean
-∀ {V W : Type} [Fintype V] [Fintype W], 3 ≤ Fintype.card V →
-    ∀ (G : SimpleGraph V) (H : SimpleGraph W), (¬ ∃ d, G.IsRegularOfDegree d) →
-      G.Connected → Gᶜ.Connected → Hypomorphic G H →
-      (∀ v : V, ∃ u w : ({v}ᶜ : Set V),
-        (G.induce {v}ᶜ).degree u = (G.induce {v}ᶜ).degree w ∧
-          G.Adj u v ∧ ¬ G.Adj w v) → (Finset.univ.image (fun v : V => G.degree v)).card ≤ 2 → Nonempty (G ≃g H)
+∀ (n : ℕ), 4 ≤ n → ∀ (G H : SimpleGraph (Fin n)), (∃ left right : Fin n → ℝ, (∀ v, left v ≤ right v) ∧ ∀ x y, G.Adj x y ↔ x ≠ y ∧ left x ≤ right y ∧ left y ≤ right x) → G.Connected → (∀ v : Fin n, (∃ u, G.Adj v u) ∧ (∃ u, u ≠ v ∧ ¬ G.Adj v u)) → Hypomorphic G H → Nonempty (G ≃g H)
 ```
 
-[`ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.lean#L187-L193) remains open. [#979876]
+[`ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.lean#L22-L29) [#979849]
 
 ```lean
-∀ {V W : Type} [Fintype V] [Fintype W], 3 ≤ Fintype.card V →
-    ∀ (G : SimpleGraph V) (H : SimpleGraph W), (¬ ∃ d, G.IsRegularOfDegree d) →
-      G.Connected → Gᶜ.Connected → Hypomorphic G H →
-      (∀ v : V, ∃ u w : ({v}ᶜ : Set V),
-        (G.induce {v}ᶜ).degree u = (G.induce {v}ᶜ).degree w ∧
-          G.Adj u v ∧ ¬ G.Adj w v) → 3 ≤ (Finset.univ.image (fun v : V => G.degree v)).card → Nonempty (G ≃g H)
+∀ {V W : Type} [Fintype V] [Fintype W], 3 ≤ Fintype.card V → ∀ (G : SimpleGraph V) (H : SimpleGraph W), ¬ (∃ l r : V → ℝ, (∀ v, l v ≤ r v) ∧ ∀ x y, G.Adj x y ↔ x ≠ y ∧ l x ≤ r y ∧ l y ≤ r x) → ¬ (∃ l r : V → ℝ, (∀ v, l v ≤ r v) ∧ ∀ x y, Gᶜ.Adj x y ↔ x ≠ y ∧ l x ≤ r y ∧ l y ≤ r x) → ¬ (∃ l r : W → ℝ, (∀ v, l v ≤ r v) ∧ ∀ x y, H.Adj x y ↔ x ≠ y ∧ l x ≤ r y ∧ l y ≤ r x) → ¬ (∃ l r : W → ℝ, (∀ v, l v ≤ r v) ∧ ∀ x y, Hᶜ.Adj x y ↔ x ≠ y ∧ l x ≤ r y ∧ l y ≤ r x) → (∀ w : W, ∃ a b : W, a ≠ w ∧ b ≠ w ∧ H.degree a + 1 = H.degree b) → G.Connected → Gᶜ.Connected → Hypomorphic G H → Nonempty (G ≃g H)
 ```
 
 ## Useful lemmas
 
-In the two-degree case recover degree-class counts from the deck. In each card identify vertices whose degree drop is unambiguous and compare possible attachments among the overlapping classes. [#979875] [#979876]
+Proposed approach, unverified in Lean — In the interval graph leaf order the maximal cliques consecutively and try recovering the two endpoint cliques from the cards. Use the recovered degree multiset to constrain reinsertion. [#979847] [#979849]
 
 ## Attempts and obstacles
 
-Consecutive degree values can conceal whether a vertex was adjacent to the deleted one. Connectivity of both graph and complement must constrain these choices. [#979875] [#979876]
+Endpoint orders may be nonunique. An isomorphism of one card must also preserve the deleted vertex’s neighborhood. [#979847] [#979849]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/ReconstructionConjecture.reconstruction_conjecture.lean`, `proofs/ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.H1.lean`, `proofs/ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#979889]
+Checked 2026-12-13 UTC at wiki index `4de0f196667d15271dfa32a2fed3e2dd1e876837`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#979869]
+
+Pending work by proof path
+
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R2.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
