@@ -1,33 +1,44 @@
-# Bouchet's 6-flow conjecture
+## Summary
 
-**Left to Solve ID** `opg-bouchets-6-flow-conjecture`
+**Bouchet's 6-flow conjecture** · Left to Solve ID `opg-bouchets-6-flow-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-bouchets-6-flow-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/opg-bouchets-6-flow-conjecture.lean#L40-L44) [#1218600]
 
-Bouchet’s conjecture asks for a nowhere-zero 6-flow on every flow-admissible signed graph. [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-bouchets-6-flow-conjecture); [Lean statement](https://wiki.lefttosolve.com/api/problem/opg-bouchets-6-flow-conjecture).
+The signed-graph route needs a nowhere-zero six-flow given a feasible flow with a larger bound. [#1218600]
 
-## Reduction and accepted work
+## Reduction tree
 
-Selected frontier route: [`opg-bouchets-6-flow-conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-bouchets-6-flow-conjecture.R2.lean). Each reduction derives its parent from its hypotheses; it is not an unconditional proof.
+Frontier route [`opg-bouchets-6-flow-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-bouchets-6-flow-conjecture.R1.lean#L239-L250) [#1055925] derives `opg-bouchets-6-flow-conjecture` from H1, H2. [#1218600]
+Frontier route [`opg-bouchets-6-flow-conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-bouchets-6-flow-conjecture.R1.H2.R1.lean#L595-L606) [#1055916] derives `opg-bouchets-6-flow-conjecture.R1.H2` from H1, H2. [#1055924]
+Additional reduction [`opg-bouchets-6-flow-conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-bouchets-6-flow-conjecture.R2.lean#L55-L59) [#1055928] derives `opg-bouchets-6-flow-conjecture` from H1, H2. [#1218600]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/opg-bouchets-6-flow-conjecture.R1.H1.lean#L1500) establishes [`opg-bouchets-6-flow-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-bouchets-6-flow-conjecture.R1.lean#L225-L230) [#1055923].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/opg-bouchets-6-flow-conjecture.R2.H1.lean#L1564) establishes [`opg-bouchets-6-flow-conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-bouchets-6-flow-conjecture.R2.lean#L40-L45) [#1055926].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/opg-bouchets-6-flow-conjecture.R1.H2.R1.H1.lean#L292) establishes [`opg-bouchets-6-flow-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-bouchets-6-flow-conjecture.R1.H2.R1.lean#L576-L583) [#1055914].
 
-At `opg-bouchets-6-flow-conjecture.R2`, the indexed composition theorem has type `H1 → H2 → type_of% @OMA.S_opg_bouchets_6_flow_conjecture.main`.
+## Open hypotheses
 
-- Accepted `opg-bouchets-6-flow-conjecture.R2.H1`: Seymour's 6-flow theorem in the conventions of the statement file: if some switching `s`
-makes every edge ordinary and there is a nowhere-zero `k`-flow for some `k`, then there is a
-nowhere-zero `6`-flow. [Declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-bouchets-6-flow-conjecture.R2.lean#L40-L45); [proof](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-bouchets-6-flow-conjecture.R2.H1.lean).
+The following route has 1 open leaf. [#1218600]
 
-## Remaining Lean goal
-
-Open leaf **`opg-bouchets-6-flow-conjecture.R2.H2`**, declaration `OMA.R_opg_bouchets_6_flow_conjecture_R2.H2` ([pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-bouchets-6-flow-conjecture.R2.lean#L48-L53); [wiki declaration](https://wiki.lefttosolve.com/api/decl/1018789)).
+[`opg-bouchets-6-flow-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-bouchets-6-flow-conjecture.R1.H2.R1.lean#L586-L593) [#1055915]
 
 ```lean
-∀ (V E : Type) [Fintype V] [DecidableEq V] [Fintype E] (src tgt : E → V) (inSrc inTgt : E → Bool), (¬ ∃ s : V → Bool, ∀ e, xor (inSrc e) (s (src e)) ≠ xor (inTgt e) (s (tgt e))) → (∃ (k : ℕ) (φ : E → ℤ), IsNowhereZeroFlow src tgt inSrc inTgt k φ) → ∃ φ : E → ℤ, IsNowhereZeroFlow src tgt inSrc inTgt 6 φ
+∀ (V E : Type) [Fintype V] [DecidableEq V] [Fintype E] (src tgt : E → V) (inSrc inTgt : E → Bool), 4 ≤ Fintype.card V → (∃ e, inSrc e = inTgt e) → (∃ e : E, ∀ e' : E, e' ≠ e → ¬ (src e' = src e ∧ tgt e' = tgt e ∧ inSrc e' = inSrc e ∧ inTgt e' = inTgt e)) → (∃ (k : ℕ) (φ : E → ℤ), 7 ≤ k ∧ IsNowhereZeroFlow src tgt inSrc inTgt k φ) → ∃ φ : E → ℤ, IsNowhereZeroFlow src tgt inSrc inTgt 6 φ
 ```
 
-The frontier lists no ready reuse proof for this leaf. No adapted `OMA.solution` was proposed or downloaded, and `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Choose a feasible integral flow minimizing its maximum absolute edge value and then the number of edges attaining that value. Seek balanced-circuit adjustments reducing this pair while preserving nonzero values. [#1055915]
 
-Use a given nowhere-zero integer flow to derive a signed-circuit covering, then seek a bounded recombination producing values of absolute size below the bound used by IsNowhereZeroFlow 6. Audit that definition’s strictness and switching conventions. The non-switchable orientation hypothesis is part of this remaining case. This is a proposed, unverified route; no new Lean proof or computational range was checked.
+## Attempts and obstacles
 
-## Verification
+Equal endpoint incidence signs occur in the hypotheses. Ordinary directed-cycle updates must be adapted to the signed conservation equations. [#1055915]
 
-Checked 2026-12-07 using wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The wiki dossier endpoint reported no existing dossier; the local destination was absent before writing. Frontier data is the supplied batch snapshot. The supplied upstream `main` proof-tree snapshot is at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked: `proofs/opg-bouchets-6-flow-conjecture.lean` and `proofs/opg-bouchets-6-flow-conjecture.R2.H2.lean`: absent. This checks exact files, not all possible ancestor closures. Full Lean sources were not downloaded; pinned wiki declaration records and their signatures are the evidence used. Pending submissions and desk availability were not checked.
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1218600]
+
+Pending work by proof path
+
+- `proofs/opg-bouchets-6-flow-conjecture.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-bouchets-6-flow-conjecture.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-bouchets-6-flow-conjecture.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-bouchets-6-flow-conjecture.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-bouchets-6-flow-conjecture.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-bouchets-6-flow-conjecture.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/opg-bouchets-6-flow-conjecture.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
