@@ -130,12 +130,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 261 — ii
 
-### [mo-368734](https://wiki.lefttosolve.com/api/task/mo-368734)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integer polynomial inducing a permutation of order $p$ on $\mathbb{Z}/p\mathbb{Z}$ for infinitely many $p$
-
 <!-- Page 7 of 20 -->
 
 ### [oeis-a097588](https://wiki.lefttosolve.com/api/task/oeis-a097588)
@@ -577,12 +571,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Number of integers $0 < k < n$ such that $(k + 1)^{\phi(n - k)} + k$ is prime — conjecture 3
-
-### [OeisA93818.conjecture](https://wiki.lefttosolve.com/api/task/OeisA93818.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: $\gcd(\mathrm{numerator}(H_n), n!)$
 
 ### [PrimeTriplets.prime_triplets](https://wiki.lefttosolve.com/api/task/PrimeTriplets.prime_triplets)
 

@@ -1,29 +1,40 @@
-# The minimal logarithmic signature (MLS) conjecture
+## Summary
 
-**Left to Solve ID** `arxiv-1908.04125`
+**The minimal logarithmic signature (MLS) conjecture** · Left to Solve ID `arxiv-1908.04125` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1908.04125) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/arxiv-1908.04125.lean#L31-L34) [#1063721]
 
-The problem concerns The minimal logarithmic signature (MLS) conjecture. The selected reduction isolates the exact unresolved assertions below. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-1908.04125.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1908.04125)
+The logarithmic signature reduction leaves finite simple groups of nonprime order without the indicated exact two-subgroup factorization. [#1063721]
 
-Indexed root assertion: `∀ (G : Type) [Group G] [Finite G], ∃ α : List (Finset G), IsLogSignature α ∧ (α.map Finset.card).sum = (Nat.card G).factorization.sum (fun p β => β * p)`.
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`arxiv-1908.04125.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-1908.04125.R1.lean#L214-L264) [#988476] derives `arxiv-1908.04125` from H1, H2. [#1063721]
+Additional reduction [`arxiv-1908.04125.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-1908.04125.R2.lean#L32-L36) [#2322143] derives `arxiv-1908.04125` from H1, H2. [#1063721]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-1908.04125.R1.H1.lean#L15) establishes [`arxiv-1908.04125.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-1908.04125.R1.lean#L38-L46) [#988467].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-1908.04125.R2.H1.lean#L190) establishes [`arxiv-1908.04125.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-1908.04125.R2.lean#L22-L25) [#2322141]. Its target is `∀ (G : Type) [Group G] [Finite G], IsSolvable G → ∃ α : List (Finset G), OMA.S_arxiv_1908_04125.IsLogSignature α ∧ (α.map Finset.card).sum = (Nat.card G).factorization.sum (fun p β => β * p)`.
 
-The selected conditional route is listed below; its open inputs must all be proved. Accepted sibling contributions: `arxiv-1908.04125.R1.H1` Exact factorization lemma for minimal logarithmic signatures (`arxiv-1908.04125.R1.H1`). [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-1908.04125.R1.lean)
+## Open hypotheses
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-1908.04125.R1.H1.lean).
+The following route has 1 open leaf. [#1063721]
 
-## Remaining Lean goal
-
-- `arxiv-1908.04125.R1.H2` · [Lean declaration 955353](https://wiki.lefttosolve.com/api/decl/955353).
+[`arxiv-1908.04125.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-1908.04125.R1.lean#L48-L52) [#988468]
 
 ```lean
 ∀ (G : Type) [Group G] [Finite G], IsSimpleGroup G → ¬ (Nat.card G).Prime → (∀ A B : Subgroup G, A ≠ ⊤ → B ≠ ⊤ → A ⊓ B = ⊥ → Nat.card A * Nat.card B ≠ Nat.card G) → ∃ α : List (Finset G), OMA.S_arxiv_1908_04125.IsLogSignature α ∧ (α.map Finset.card).sum = (Nat.card G).factorization.sum (fun p β => β * p)
 ```
 
-## Proof lead
+## Useful lemmas
 
-Work specifically on simple composite-order groups with no exact factorization by proper disjoint subgroups. Construct a logarithmic signature and certify both unique multiplication and the factorization-weight sum. An MLS for factorizable groups addresses the excluded case rather than this leaf. This is an unverified research lead.
+Proposed approach, unverified in Lean — Try a chain of proper stabilizers and choose transversals with unique coordinate products. Factor each transversal into smaller blocks of prime sizes while preserving uniqueness. [#988468]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/arxiv-1908.04125.lean`, `proofs/arxiv-1908.04125.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-1908.04125) Desk leases and pending submissions were not checked; no Lean proof or computation was run for this dossier.
+A transversal of composite index does not automatically attain the required additive cost. The excluded exact factorization prevents the most direct two-block shortcut. [#988468]
+
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1063721]
+
+Pending work by proof path
+
+- `proofs/arxiv-1908.04125.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-1908.04125.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-1908.04125.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-1908.04125.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/arxiv-1908.04125.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

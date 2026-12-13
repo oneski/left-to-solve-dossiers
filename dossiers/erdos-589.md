@@ -1,34 +1,40 @@
-# Erdős Problem 589
+## Summary
 
-**Left to Solve ID** `erdos-589`
+**Erdős Problem 589** · Left to Solve ID `erdos-589` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-589) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/erdos-589.lean#L56-L62) [#1075550]
 
-Let g(n) be the largest guaranteed size of a subset with no three collinear points inside any n-point planar set with no four collinear points. The problem asks for bounds on g(n). [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/erdos-589.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-589)
+The point-set problem seeks a lower bound proportional to √n log n for the guaranteed size of a subset avoiding collinear triples. [#1075550]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected route is conditional: its main declarations combine the hypotheses below with the accepted inputs described here. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-589.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-589.R1.H2.R1.lean)
+Frontier route [`erdos-589.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/erdos-589.R1.lean#L26-L27) [#992887] derives `erdos-589` from H1, H2. [#1075550]
+Frontier route [`erdos-589.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/erdos-589.R1.H2.R1.lean#L37-L37) [#992884] derives `erdos-589.R1.H2` from H1, H2. [#992886]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/erdos-589.R1.H1.lean#L6) establishes [`erdos-589.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/erdos-589.R1.lean#L14-L17) [#992885]. Its target is `(∀ ε : ℝ, 0 < ε → (fun n : ℕ => (g n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ ((5 : ℝ) / 6 + ε))) → (fun n : ℕ => (g n : ℝ)) =o[atTop] (fun n : ℕ => (n : ℝ))`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/erdos-589.R1.H2.R1.H2.lean#L2638) establishes [`erdos-589.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/erdos-589.R1.H2.R1.lean#L34-L35) [#992883]. Its target is `∀ ε : ℝ, 0 < ε → (fun n : ℕ => (g n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ ((5 : ℝ) / 6 + ε))`.
 
-Accepted inputs (conclusions from the indexed proof declarations):
+## Open hypotheses
 
-- [erdos-589.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/erdos-589.R1.H1.lean) discharges `(∀ ε : ℝ, 0 < ε → (fun n : ℕ => (g n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ ((5 : ℝ) / 6 + ε))) → (fun n : ℕ => (g n : ℝ)) =o[atTop] (fun n : ℕ => (n : ℝ))`. This supplies that input only, not the remaining open goal.
+The following route has 1 open leaf. [#1075550]
 
-## Remaining Lean goal
-
-- `erdos-589.R1.H2.R1.H1` · [Pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-589.R1.H2.R1.lean#L29-L30) · [Lean declaration 959439](https://wiki.lefttosolve.com/api/decl/959439).
+[`erdos-589.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/erdos-589.R1.H2.R1.lean#L29-L30) [#992882]
 
 ```lean
 ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, c * Real.sqrt n * Real.log n ≤ (g n : ℝ)
 ```
-- `erdos-589.R1.H2.R1.H2` · [Pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/erdos-589.R1.H2.R1.lean#L34-L35) · [Lean declaration 959440](https://wiki.lefttosolve.com/api/decl/959440).
 
-```lean
-∀ ε : ℝ, 0 < ε → (fun n : ℕ => (g n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ ((5 : ℝ) / 6 + ε))
-```
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Use the hypergraph of collinear triples and estimate its vertex degrees and pair codegrees separately. Try sampling to reduce high codegrees before applying an independence bound. [#992882]
 
-The catalogue attributes the sqrt(n)*log(n) lower bound to Füredi and the n^(5/6+o(1)) upper bound to Balogh–Solymosi. Obtain their full proofs before formalizing. The lower branch must construct a general-position subset in every admissible point set; the upper branch must exhibit adverse point configurations. Bridge these extremal statements to the sSup definition of g, then translate o(1) in the exponent to the exact big-O statement for every epsilon>0. These source attributions were read from the catalogue, not independently checked against the papers. This is an unverified research lead.
+## Attempts and obstacles
 
-## Verification
+A simple random-deletion argument may lose the logarithmic gain. The stated logarithm multiplies the square root rather than appearing under it. [#992882]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/erdos-589.lean`, `proofs/erdos-589.R1.H2.R1.H1.lean`, `proofs/erdos-589.R1.H2.R1.H2.lean`. Source checks used the cached wiki problem records (including pinned declaration signatures and accepted `OMA.solution` conclusions) and the complete upstream proof-path tree; full Lean source bodies were not downloaded or compiled. No reuse proof is proposed or checked with `oma.sh check`. No new computation was run or Lean-checked. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/erdos-589)
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1075550]
+
+Pending work by proof path
+
+- `proofs/erdos-589.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/erdos-589.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/erdos-589.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/erdos-589.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/erdos-589.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
