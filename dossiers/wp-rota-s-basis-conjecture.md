@@ -1,27 +1,36 @@
-# Rota's basis conjecture for matroids
+## Summary
 
-**Left to Solve ID** `wp-rota-s-basis-conjecture`
+**wp-rota-s-basis-conjecture** · Left to Solve ID `wp-rota-s-basis-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-rota-s-basis-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/wp-rota-s-basis-conjecture.lean#L27-L31) [#1221098]
 
-Conventions: * The general (matroid) form is stated, with Mathlib's `Matroid`, `Matroid.IsBase` and `Matroid.eRank`; the vector-space form is the special case of the matroid of a family of vectors. * An `n × n` arrangement is `A : Fin n → Fin n → α`; row `i` is exactly `B i` means `Set.range (A i) = B i`, and column `j` is a basis means `M.IsBase (Set.range fun i => A i j)`. Each basis has exactly `n` elements, so these conditions force the entries of each row and each column to be distinct, and every element of every `B i` appears exactly once. * `n` ranges over all natural numbers (for `n = 0` the statement is trivial). [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/wp-rota-s-basis-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-rota-s-basis-conjecture)
+Arrange the given matroid bases in rows so every column also forms a base. [#1221098]
 
-## Reduction and accepted work
+## Reduction tree
 
-The indexed record contains only `statements/wp-rota-s-basis-conjecture.lean`, with one public open theorem. There is no accepted reduction or proof in this record: the route is the root itself, and the root remains the exact goal.
+Frontier route [`wp-rota-s-basis-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-rota-s-basis-conjecture.R1.lean#L106-L110) [#2316903] derives `wp-rota-s-basis-conjecture` from H1, H2. [#1221098]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/wp-rota-s-basis-conjecture.R1.H1.lean#L31) establishes [`wp-rota-s-basis-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-rota-s-basis-conjecture.R1.lean#L22-L26) [#2316900]. Its target is `∀ (M : Matroid ℕ) (n : ℕ), n ≤ 2 → M.eRank = n → ∀ B : Fin n → Set ℕ, (∀ i, M.IsBase (B i)) → Pairwise (Function.onFun Disjoint B) → ∃ A : Fin n → Fin n → ℕ, (∀ i, Set.range (A i) = B i) ∧ ∀ j, M.IsBase (Set.range fun i => A i j)`.
 
-## Remaining Lean goal
+## Open hypotheses
 
-- `wp-rota-s-basis-conjecture` · [Lean declaration 1180223](https://wiki.lefttosolve.com/api/decl/1180223) · [Pinned statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/wp-rota-s-basis-conjecture.lean#L27-L31).
+The following route has 1 open leaf. [#1221098]
 
-Rota's basis conjecture for matroids.
+[`wp-rota-s-basis-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-rota-s-basis-conjecture.R1.lean#L29-L33) [#2316901]
 
 ```lean
-∀ (α : Type u) (M : Matroid α) (n : ℕ), M.eRank = n → ∀ B : Fin n → Set α, (∀ i, M.IsBase (B i)) → Pairwise (Function.onFun Disjoint B) → ∃ A : Fin n → Fin n → α, (∀ i, Set.range (A i) = B i) ∧ ∀ j, M.IsBase (Set.range fun i => A i j)
+∀ (M : Matroid ℕ) (n : ℕ), 3 ≤ n → M.eRank = n → ∀ B : Fin n → Set ℕ, (∀ i, M.IsBase (B i)) → Pairwise (Function.onFun Disjoint B) → ∃ A : Fin n → Fin n → ℕ, (∀ i, Set.range (A i) = B i) ∧ ∀ j, M.IsBase (Set.range fun i => A i j)
 ```
 
-## Proof lead
+## Useful lemmas
 
-Recast the required array as a partition of n disjoint bases into n transversal bases. Investigate an exchange lemma that increases the number of independent columns while preserving row bases; verify it for arbitrary matroids, since vector-space-only arguments do not cover the declaration. This is an unverified research lead. No computation or Lean check was run for this dossier, and no reuse proof is asserted.
+Proposed approach, unverified in Lean — Start with independent transversals and seek alternating exchanges that increase the sum of column ranks while preserving each row as a permutation of its prescribed base. [#2316901]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The problem and dossier API records identify an open statement-only root and report no existing wiki dossier. The pinned upstream proof tree at `480c335ac5c68105c151e2b5664104e475baa8d5` contains no `proofs/wp-rota-s-basis-conjecture.lean`; root and leaf are the same path. The exact declaration record supplies the goal above; the complete source was not downloaded. Pending submissions and desk availability were not checked.
+Improving one column can lower another. An augmenting argument needs a global progress measure and a proof that a stalled state has full rank everywhere. [#2316901]
+
+Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1221098]
+
+Pending work by proof path
+
+- `proofs/wp-rota-s-basis-conjecture.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/wp-rota-s-basis-conjecture.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/wp-rota-s-basis-conjecture.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z

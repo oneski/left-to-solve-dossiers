@@ -470,12 +470,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Minkowski's conjecture on products of inhomogeneous linear forms
 
-### [mo-100554](https://wiki.lefttosolve.com/api/task/mo-100554)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Possible structures for minimal tiling sets
-
 <!-- Page 12 of 20 -->
 
 ### [mo-123918](https://wiki.lefttosolve.com/api/task/mo-123918)
@@ -551,12 +545,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Geometry of level sets of a convex function
-
-### [mo-284101](https://wiki.lefttosolve.com/api/task/mo-284101)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A proposed characterization of Cauchy filters
 
 ### [mo-303854](https://wiki.lefttosolve.com/api/task/mo-303854)
 
