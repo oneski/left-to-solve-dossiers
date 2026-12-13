@@ -1,125 +1,62 @@
 ## Summary
 
-**Erdős Problem 425 — ii** · Left to Solve ID `Erdos425.erdos_425.parts.ii`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos425.erdos_425.parts.ii)
+**Erdős Problem 425 — ii** · Left to Solve ID `Erdos425.erdos_425.parts.ii` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos425.erdos_425.parts.ii) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.lean#L44-L46) [#940294]
 
-If all products of $r$ distinct elements of $A \subseteq \{1,\ldots,n\}$ are
-distinct, must
-$$|A| \leq \pi(n) + O\bigl(n^{(r+1)/(2r)}\bigr)?$$.
-
-The target is displayed below. The current index/frontier status is **open**. [#941094]
-
-```lean
-theorem erdos_425.parts.ii : ∀ r : ℕ, 1 ≤ r → ∃ C : ℝ, 0 < C ∧
-    ∀ᶠ n in atTop, ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n → RProductsDistinct r A →
-      (A.card : ℝ) ≤ (Nat.primeCounting n : ℝ) +
-        C * (n : ℝ) ^ (((r : ℝ) + 1) / (2 * r))
-```
-
-[Root statement evidence](https://wiki.lefttosolve.com/api/problem/Erdos425.erdos_425.parts.ii)
-
-The root text is the catalogue statement returned by the problem endpoint, rather than a separately indexed root declaration. The citation identifies the reduction that names this target.
+If products of r distinct elements are all different, bound the set size by the prime count plus an error of order n^((r+1)/(2r)). The remaining family is smooth and admits neither of the two prescribed divisor splits. [#940294]
 
 ## Reduction tree
 
-The frontier selects the following route. Each reduction theorem is conditional on its displayed inputs; a proved reduction does not establish those inputs.
-
-`OMA.R_Erdos425_erdos_425_parts_ii_R1.main` — **proved**, `reductions/Erdos425.erdos_425.parts.ii.R1.lean`. [#941094] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/Erdos425.erdos_425.parts.ii.R1.lean#L44-L46)
-
-```lean
-H1 → H2 → type_of% @Erdos425.erdos_425.parts.ii
-```
-
-`OMA.R_Erdos425_erdos_425_parts_ii_R1_H2_R1.main` — **proved**, `reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean`. [#941091] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean#L47-L52)
-
-Main: `r = 1` is proved, `r = 2` is `H1`, `r ≥ 3` is `H2`.
-
-```lean
-H1 → H2 → OMA.R_Erdos425_erdos_425_parts_ii_R1.H2
-```
-
-These inputs on the selected route are now marked **solved** by the index:
-
-`OMA.R_Erdos425_erdos_425_parts_ii_R1.H1` — **solved**, `reductions/Erdos425.erdos_425.parts.ii.R1.lean`. [#941092] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/Erdos425.erdos_425.parts.ii.R1.lean#L27-L34)
-
-Pure-`ℕ` `(2r)`-th power-lifting and excess-cardinality bridge: pure-`ℕ` bounds
-`(A.card - Nat.primeCounting n) ^ (2 * r) ≤ K * n ^ (r + 1)` imply `Erdos425.erdos_425.parts.ii`.
-
-```lean
-Prop := (∀ r : ℕ, 1 ≤ r → ∃ K N : ℕ, ∀ n : ℕ, N ≤ n → ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n → Erdos425.RProductsDistinct r A → (A.card - Nat.primeCounting n) ^ (2 * r) ≤ K * n ^ (r + 1)) → ∀ r : ℕ, 1 ≤ r → ∃ C : ℝ, 0 < C ∧ ∀ᶠ n in atTop, ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n → Erdos425.RProductsDistinct r A → (A.card : ℝ) ≤ (Nat.primeCounting n : ℝ) + C * (n : ℝ) ^ (((r : ℝ) + 1) / (2 * r))
-```
-
-`OMA.R_Erdos425_erdos_425_parts_ii_R1_H2_R1.H1` — **solved**, `reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean`. [#941088] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean#L22-L25)
-
-`r = 2`: Erdős's bound `|A| ≤ π(n) + O(n ^ (3/4))` for distinct pairwise products.
-
-```lean
-Prop := ∃ K N : ℕ, ∀ n : ℕ, N ≤ n → ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n → Erdos425.RProductsDistinct 2 A → (A.card - Nat.primeCounting n) ^ (2 * 2) ≤ K * n ^ (2 + 1)
-```
-
-The solved-input statuses are index evidence; where a large proof was not indexed as an `OMA.solution` declaration, consult its exact proof file rather than infer a new statement from a sibling proof.
-
-Accepted proof declarations (their conclusions show exactly what they supply):
-
-`OMA.solution` — **proved**, `proofs/Erdos425.erdos_425.parts.ii.R1.H1.lean`. [#168141] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/proofs/Erdos425.erdos_425.parts.ii.R1.H1.lean#L10-L50)
-
-```lean
-OMA.R_Erdos425_erdos_425_parts_ii_R1.H1
-```
-
-`OMA.solution` — **proved**, `proofs/Erdos425.erdos_425.parts.ii.R1.H2.R1.H1.lean`. [#168158] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/proofs/Erdos425.erdos_425.parts.ii.R1.H2.R1.H1.lean#L746-L847)
-
-```lean
-OMA.R_Erdos425_erdos_425_parts_ii_R1_H2_R1.H1
-```
+Frontier route [`Erdos425.erdos_425.parts.ii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.lean#L44-L46) [#940294] derives `Erdos425.erdos_425.parts.ii` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.lean#L27-L34) [#940292], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.lean#L39-L42) [#940293]. [#940294]
+Frontier route [`Erdos425.erdos_425.parts.ii.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean#L47-L52) [#940291] derives `Erdos425.erdos_425.parts.ii.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean#L22-L25) [#940288], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean#L28-L31) [#940289]. [#940293]
+Frontier route [`Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.R1.lean#L2927-L2981) [#2405993] derives `Erdos425.erdos_425.parts.ii.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.R1.lean#L39-L48) [#2405915], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.R1.lean#L54-L62) [#2405916]. [#940289]
+Additional reduction [`Erdos425.erdos_425.parts.ii.R2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R2.lean#L34-L34) [#940297] derives `Erdos425.erdos_425.parts.ii` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R2.lean#L19-L26) [#940295], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R2.lean#L29-L32) [#940296]. [#940294]
+Additional reduction [`Erdos425.erdos_425.parts.ii.R3`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R3.lean#L125-L160) [#940303] derives `Erdos425.erdos_425.parts.ii` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R3.lean#L19-L23) [#940298], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R3.lean#L26-L33) [#940299]. [#940294]
+Additional reduction [`Erdos425.erdos_425.parts.ii.R4`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R4.lean#L2855-L2887) [#940381] derives `Erdos425.erdos_425.parts.ii` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R4.lean#L14-L23) [#940304], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R4.lean#L29-L37) [#940305]. [#940294]
+Additional reduction [`Erdos425.erdos_425.parts.ii.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R2.H2.R1.lean#L3684-L3727) [#2330343] derives `Erdos425.erdos_425.parts.ii.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R2.H2.R1.lean#L3653-L3662) [#2330339], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R2.H2.R1.lean#L3667-L3673) [#2330340], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R2.H2.R1.lean#L3676-L3678) [#2330341], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R2.H2.R1.lean#L3681-L3682) [#2330342]. [#940296]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/proofs/Erdos425.erdos_425.parts.ii.R1.H1.lean#L10)  establishes [`Erdos425.erdos_425.parts.ii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.lean#L27-L34) [#940292].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/proofs/Erdos425.erdos_425.parts.ii.R2.H1.lean#L6)  establishes [`Erdos425.erdos_425.parts.ii.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R2.lean#L19-L26) [#940295].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/proofs/Erdos425.erdos_425.parts.ii.R3.H1.lean#L3)  establishes [`Erdos425.erdos_425.parts.ii.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R3.lean#L19-L23) [#940298]. Its target is `∀ (A P : Finset ℕ) (b : ℕ), (∀ p ∈ P, p.Prime ∧ b < p) → Erdos425.RProductsDistinct 2 A → (P.biUnion (fun p => (((Finset.Icc 1 b).filter (fun x => p*x ∈ A)).image (fun x => p*x)))).card ≤ P.card + b.choose 2`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/proofs/Erdos425.erdos_425.parts.ii.R4.H1.lean#L9188)  establishes [`Erdos425.erdos_425.parts.ii.R4.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R4.lean#L14-L23) [#940304].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/proofs/Erdos425.erdos_425.parts.ii.R1.H2.R1.H1.lean#L746)  establishes [`Erdos425.erdos_425.parts.ii.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean#L22-L25) [#940288]. Its target is `∃ K N : ℕ, ∀ n : ℕ, N ≤ n → ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n → Erdos425.RProductsDistinct 2 A → (A.card - Nat.primeCounting n) ^ (2 * 2) ≤ K * n ^ (2 + 1)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/proofs/Erdos425.erdos_425.parts.ii.R2.H2.R1.H1.lean#L9193)  establishes [`Erdos425.erdos_425.parts.ii.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R2.H2.R1.lean#L3653-L3662) [#2330339].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/proofs/Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.R1.H1.lean#L9193)  establishes [`Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.R1.lean#L39-L48) [#2405915].
 
 ## Open hypotheses
 
-The selected route still requires these exact leaves. They are obligations, not established lemmas.
+The selected route has 1 open leaf. [#940294]
 
-### `Erdos425.erdos_425.parts.ii.R1.H2.R1.H2`
-
-`OMA.R_Erdos425_erdos_425_parts_ii_R1_H2_R1.H2` — **open**, `reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean`. [#941089] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean#L28-L31)
-
-`r ≥ 3`.
+[`Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.R1.lean#L54-L62) [#2405916]
 
 ```lean
-Prop := ∀ r : ℕ, 3 ≤ r → ∃ K N : ℕ, ∀ n : ℕ, N ≤ n → ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n → Erdos425.RProductsDistinct r A → (A.card - Nat.primeCounting n) ^ (2 * r) ≤ K * n ^ (r + 1)
+∀ r : ℕ, 4 ≤ r → ∃ C : ℝ, 0 < C ∧ ∀ᶠ n : ℕ in Filter.atTop, ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n → Erdos425.RProductsDistinct r A → (∀ a ∈ A, n / 2 < a ∧ (∀ p : ℕ, p.Prime → p ∣ a → (p : ℝ) ≤ (n : ℝ) ^ (((r : ℝ) + 1) / (2 * r))) ∧ (¬ ∃ d : ℕ, d ∣ a ∧ (d : ℝ) ≤ 2 * (n : ℝ) ^ (((r : ℝ) - 1) / (2 * r)) ∧ ((a / d : ℕ) : ℝ) ≤ 2 * (n : ℝ) ^ (((r : ℝ) + 1) / (2 * r))) ∧ ¬ ∃ f : ℕ, f ∣ a ∧ f ≤ 2 * Nat.sqrt n ∧ a / f ≤ 2 * Nat.sqrt n) → (A.card : ℝ) ≤ C * (n : ℝ) ^ (((r : ℝ) + 1) / (2 * r))
 ```
 
 ## Useful lemmas
 
-`OMA.R_Erdos425_erdos_425_parts_ii_R1_H2_R1.main` — **proved**, `reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean`. [#941091] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean#L47-L52)
-
-Main: `r = 1` is proved, `r = 2` is `H1`, `r ≥ 3` is `H2`.
-
-```lean
-H1 → H2 → OMA.R_Erdos425_erdos_425_parts_ii_R1.H2
-```
-
-`OMA.R_Erdos425_erdos_425_parts_ii_R1_H2_R1.r_one` — **proved**, `reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean`. [#941090] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/Erdos425.erdos_425.parts.ii.R1.H2.R1.lean#L34-L44)
-
-`r = 1`: the trivial bound `|A| ≤ n`.
-
-```lean
-∃ K N : ℕ, ∀ n : ℕ, N ≤ n → ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n → Erdos425.RProductsDistinct 1 A → (A.card - Nat.primeCounting n) ^ (2 * 1) ≤ K * n ^ (1 + 1)
-```
-
-`OMA.R_Erdos425_erdos_425_parts_ii_R4.NL2N.triple` — **proved**, `reductions/Erdos425.erdos_425.parts.ii.R4.lean`. [#941159] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/9ce0bb038571b8ff573cf09d6765a983ab676c87/reductions/Erdos425.erdos_425.parts.ii.R4.lean#L1875-L1895)
-
-Triple version of RPD3.
-
-```lean
-{B : Finset ℕ} (h : RProductsDistinct 3 B) {x y z u v w : ℕ} (hx : x ∈ B) (hy : y ∈ B) (hz : z ∈ B) (hu : u ∈ B) (hv : v ∈ B) (hw : w ∈ B) (hxy : x ≠ y) (hxz : x ≠ z) (hyz : y ≠ z) (huv : u ≠ v) (huw : u ≠ w) (hvw : v ≠ w) (hp : x * y * z = u * v * w) (hxn : x ≠ u ∧ x ≠ v ∧ x ≠ w) : False
-```
+Proposed approach, unverified in Lean — Sort the prime factors and take the first partial product crossing the lower divisor cutoff. The absence of a balanced factorization forces a jump at that prime. Group elements by the products on either side and bound repeated patterns using distinct r-fold products. [#2405916]
 
 ## Attempts and obstacles
 
-No recorded failure was returned by the problem's failure endpoint at this check. [Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos425.erdos_425.parts.ii)
+The leaf assumes r at least four and elements above n/2. A collision argument must produce two different r-element subsets without repetitions inside either subset. [#2405916]
 
-**Earlier mathematical proposal (unverified):** Encode collisions of r-fold products as a multiplicative incidence graph and bound the excess above primeCounting n by a constant times n^((r+1)/(2r)). Prove the integral powered inequality directly to avoid rounding; the uniform combinatorial estimate remains unverified. This is a proposed route; no new computation or Lean check was performed for this dossier.
+Checked 2026-12-13 UTC at wiki index `f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `42978eccbb285b8af3d34de87127fb041f0799a8`. Source review only, without a local Lean run. [#940294]
 
-This remains a proposal; the refresh did not run Lean or establish the missing implication.
+Pending work by proof path
 
-**Current status correction:** `OMA.R_Erdos425_erdos_425_parts_ii_R1.H1`, `OMA.R_Erdos425_erdos_425_parts_ii_R1_H2_R1.H1` are already solved (see the route evidence above). Any steps proposed for those inputs in the earlier route are background. The next proof work is restricted to `Erdos425.erdos_425.parts.ii.R1.H2.R1.H2`.
-
-Verified 2026-12-09 against wiki index `9ce0bb038571b8ff573cf09d6765a983ab676c87`. Reviewed the prior public dossier, claim brief, full indexed declarations, frontier and recorded failures. Pinned Lean links above identify the evidence used; upstream main, pending submissions and LTS desk availability were not checked, and `oma.sh check` was not run.
+- `proofs/Erdos425.erdos_425.parts.ii.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R1.H1.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R1.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R2.H1.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R2.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R3.H1.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R3.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R4.H1.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R4.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R1.H2.R1.H1.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R2.H2.R1.H1.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R2.H2.R1.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R2.H2.R1.H3.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R2.H2.R1.H4.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T17:54:58.243Z
+- `proofs/Erdos425.erdos_425.parts.ii.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
