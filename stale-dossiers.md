@@ -216,12 +216,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Dales–Żelazko conjecture
 
-### [TotalColoringConjecture.total_coloring_conjecture](https://wiki.lefttosolve.com/api/task/TotalColoringConjecture.total_coloring_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The total colouring conjecture (Behzad 1965, Vizing 1968).
-
 ### [Arxiv.2107.12475.CollatzLike](https://wiki.lefttosolve.com/api/task/Arxiv.2107.12475.CollatzLike)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -240,12 +234,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 931 — exists prime
 
-### [oeis-a002893](https://wiki.lefttosolve.com/api/task/oeis-a002893)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A002893: a(n) = Sum_{k=0..n} binomial(n,k)^2 * binomial(2*k,k).
-
 ### [oeis-a083382](https://wiki.lefttosolve.com/api/task/oeis-a083382)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -257,12 +245,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A087666: Steps to reach an integer under b(0) = n/3, b(k+1) = b(k) * floor(b(k))
-
-### [oeis-a246133](https://wiki.lefttosolve.com/api/task/oeis-a246133)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A246133: a(n) = (binomial(2n, n) - 2) mod n^3.
 
 ### [DensityHypothesis.guth_maynard_zero_density](https://wiki.lefttosolve.com/api/task/DensityHypothesis.guth_maynard_zero_density)
 
@@ -281,18 +263,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A067843: Least k > n with phi(k - n) + phi(k + n) = phi(2k) Satisfies k ≥ n + 4
-
-### [oeis-a284027](https://wiki.lefttosolve.com/api/task/oeis-a284027)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A284027: Decimal representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellular automaton defined by 'Rule 782', based on the 5-celled von Neumann neighborhood.
-
-### [Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero](https://wiki.lefttosolve.com/api/task/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bugeaud Collection of Conjectures and Open Questions: $p$-adic Littlewood Conjecture — exceptional set dimH zero
 
 ### [Erdos1107.erdos_1107.variants.two](https://wiki.lefttosolve.com/api/task/Erdos1107.erdos_1107.variants.two)
 
@@ -318,12 +288,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A230121: Number of ways to write n = x + y + z (0 < x <= y <= z) such that x*(x+1)/2 + y*(y+1)/2 + z*(z+1)/2 is a triangular number.
 
-### [opg-monochromatic-reachability-vs-rainbow-triangles](https://wiki.lefttosolve.com/api/task/opg-monochromatic-reachability-vs-rainbow-triangles)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Monochromatic reachability vs rainbow triangles
-
 ### [Goormaghtigh.goormaghtigh_conjecture](https://wiki.lefttosolve.com/api/task/Goormaghtigh.goormaghtigh_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -348,12 +312,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: $a(n) = (\text{smallest prime} > n^2) - n^2$
 
-### [opg-what-is-the-largest-graph-of-positive-curvature](https://wiki.lefttosolve.com/api/task/opg-what-is-the-largest-graph-of-positive-curvature)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: opg-what-is-the-largest-graph-of-positive-curvature
-
 ### [ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point](https://wiki.lefttosolve.com/api/task/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -366,29 +324,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 873
 
-### [LocalUniformization.local_uniformization_of_trdeg_le_three](https://wiki.lefttosolve.com/api/task/LocalUniformization.local_uniformization_of_trdeg_le_three)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Local uniformization
-
 ### [mo-446494](https://wiki.lefttosolve.com/api/task/mo-446494)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On sums of cubes of four integer valued polynomials
-
-### [oeis-a237819](https://wiki.lefttosolve.com/api/task/oeis-a237819)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237819: Number of primes p < n such that floor(sqrt(n-p)) is a Sophie Germain prime.
-
-### [oeis-a400795](https://wiki.lefttosolve.com/api/task/oeis-a400795)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A400795: infinitude and natural density of strongly nontriangular numbers
 
 ### [opg-goldbergs-conjecture](https://wiki.lefttosolve.com/api/task/opg-goldbergs-conjecture)
 
@@ -408,23 +348,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A234451: Number of ways to write n = k + m with k > 0 and m > 0 such that 2^(phi(k)/2 + phi(m)/6) + 3 is prime, where phi(.) is Euler's totient function.
 
-### [oeis-a243366](https://wiki.lefttosolve.com/api/task/oeis-a243366)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a243366
-
 ### [oeis-a269329](https://wiki.lefttosolve.com/api/task/oeis-a269329)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Goldbach and Levy with distinct primes (OEIS A269329)
-
-### [opg-monochromatoc-reachability-in-arc-colored-digraphs](https://wiki.lefttosolve.com/api/task/opg-monochromatoc-reachability-in-arc-colored-digraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Monochromatic reachability in arc-colored digraphs
 
 ### [Erdos657.erdos_657.variants.higher_dim](https://wiki.lefttosolve.com/api/task/Erdos657.erdos_657.variants.higher_dim)
 
@@ -500,53 +428,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A380494: least unused multiple of (digit sum of previous term) + 1
 
-### [opg-triangle-packing-vs-triangle-edge-transversal](https://wiki.lefttosolve.com/api/task/opg-triangle-packing-vs-triangle-edge-transversal)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Triangle-packing vs triangle edge-transversal (Tuza's conjecture)
-
-### [PartitionParity.subbarao.even](https://wiki.lefttosolve.com/api/task/PartitionParity.subbarao.even)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Parities of partition numbers — even
-
 ### [arxiv-2107.09838](https://wiki.lefttosolve.com/api/task/arxiv-2107.09838)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sahi's `n`-function FKG conjecture on the unit cube `[0,1]^k`
 
-### [arxiv-2610.01216](https://wiki.lefttosolve.com/api/task/arxiv-2610.01216)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2610.01216
-
 ### [Erdos218.erdos_218.variants.le](https://wiki.lefttosolve.com/api/task/Erdos218.erdos_218.variants.le)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 218
-
-### [Green65.green_65.variants.prime_minus_one](https://wiki.lefttosolve.com/api/task/Green65.green_65.variants.prime_minus_one)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 65 — prime minus one
-
-### [mo-156324](https://wiki.lefttosolve.com/api/task/mo-156324)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Recognizing cycle permutation graphs
-
-### [mo-199797](https://wiki.lefttosolve.com/api/task/mo-199797)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Estimating the growth rate of nondeterministic finite automata
 
 ### [mo-407222](https://wiki.lefttosolve.com/api/task/mo-407222)
 
@@ -578,12 +470,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A154258: Number of triples <p,s,t> such that p+F_s+(F_t)^2=n, where p is an odd prime, s and t are greater than one and the Fibonacci number F_s or F_t is odd.
 
-### [oeis-a154800](https://wiki.lefttosolve.com/api/task/oeis-a154800)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A154800: the pair of primes equidistant from and nearest to `n`
-
 ### [oeis-a220848](https://wiki.lefttosolve.com/api/task/oeis-a220848)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -601,12 +487,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Jones' conjecture
-
-### [RamseyNumbers.ramsey_number_six_six_upper_bound](https://wiki.lefttosolve.com/api/task/RamseyNumbers.ramsey_number_six_six_upper_bound)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ramsey numbers — ramsey number six six upper bound
 
 ### [oeis-a081391](https://wiki.lefttosolve.com/api/task/oeis-a081391)
 
@@ -656,12 +536,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A154417: Number of ways to express n as the sum of an odd prime, a positive Fibonacci number and half of a positive Fibonacci number.
 
-### [oeis-a180493](https://wiki.lefttosolve.com/api/task/oeis-a180493)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A180493: n such that prime(n)! is divisible by A180491(prime(n))
-
 ### [oeis-a195378](https://wiki.lefttosolve.com/api/task/oeis-a195378)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -704,18 +578,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A260406: numbers n such that (n-1)^2 - 1 divides 2^(n-1) - 1
 
-### [oeis-a343950](https://wiki.lefttosolve.com/api/task/oeis-a343950)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A343950: Number of ways to write n as x + y + z with x^2 + 4*y^2 + 5*z^2 a square, where x,y,z are positive integers with y or z a positive power of two.
-
-### [oeis-a348506](https://wiki.lefttosolve.com/api/task/oeis-a348506)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A348506: numbers k such that sigma(k) is a multiple of usigma(k)
-
 ### [opg-the-circular-embedding-conjecture](https://wiki.lefttosolve.com/api/task/opg-the-circular-embedding-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -757,12 +619,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 452181
-
-### [oeis-a020700](https://wiki.lefttosolve.com/api/task/oeis-a020700)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A020700: Numbers k such that k + sum of its prime factors = (k+1) + sum of its prime factors.
 
 ### [oeis-a177356](https://wiki.lefttosolve.com/api/task/oeis-a177356)
 
@@ -823,12 +679,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A208249: primes p with n < p < 2n such that p - 1 and p + 1 are both practical
-
-### [oeis-a261303](https://wiki.lefttosolve.com/api/task/oeis-a261303)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A261303: a(n+1) = abs(a(n) - gcd(a(n), 3n+2)), a(1) = 1.
 
 ### [oeis-a329572](https://wiki.lefttosolve.com/api/task/oeis-a329572)
 
