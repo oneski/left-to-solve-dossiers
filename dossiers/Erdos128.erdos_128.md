@@ -1,38 +1,33 @@
-# Erdős Problem 128
-
-**Left to Solve ID** `Erdos128.erdos_128`
-
 ## Summary
 
-A graph should contain a triangle if every induced half-size subgraph has more than n²/50 edges.
+**Erdős Problem 128** · Left to Solve ID `Erdos128.erdos_128` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos128.erdos_128) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.lean#L208-L221) [#915154]
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/128.lean#L37) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos128.erdos_128)
-
-```lean
-theorem erdos_128 :
-    ∀ (V : Type) [Fintype V] (G : SimpleGraph V),
-      (∀ V' : Set V, 2 * V'.ncard + 1 ≥ Fintype.card V →
-        50 * (G.induce V').edgeSet.ncard > Fintype.card V ^ 2) → ¬ G.CliqueFree 3
-```
+The contrapositive seeks a sparse half-sized induced subgraph in every triangle-free graph. [#915154]
 
 ## Reduction tree
 
-The selected leaves work in distinct density ranges for triangle-free graphs. Both must exhibit a half-size vertex subset with at most n²/50 induced edges, under the respective degree and independence hypotheses.
-
-- `Erdos128.erdos_128.R1` uses `H1 → H2 → type_of% @Erdos128.erdos_128`. [#975743] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos128.erdos_128.R1.lean#L208-L221)
-- `Erdos128.erdos_128.R1.H2.R1` uses `H1 → H2 → OMA.R_Erdos128_erdos_128_R1.H2`. [#975671] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos128.erdos_128.R1.H2.R1.lean#L395-L402)
-- `Erdos128.erdos_128.R1.H2.R1.H1.R1` uses `H1 → H2 → OMA.R_Erdos128_erdos_128_R1_H2_R1.H1`. [#975630] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos128.erdos_128.R1.H2.R1.H1.R1.lean#L235-L253)
-- `Erdos128.erdos_128.R1.H2.R1.H2.R1` uses `H1 → H2 → H3 → OMA.R_Erdos128_erdos_128_R1_H2_R1.H2`. [#975654] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.lean#L1206-L1230)
-- `Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2` uses `H1 → H2 → OMA.R_Erdos128_erdos_128_R1_H2_R1_H2_R1.H3`. [#975633] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.lean#L48-L55)
+Frontier route [`Erdos128.erdos_128.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.lean#L208-L221) [#915154] derives `Erdos128.erdos_128` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.lean#L23-L27) [#915144], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.lean#L31-L36) [#915145]. [#915154]
+Frontier route [`Erdos128.erdos_128.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.lean#L395-L402) [#915137] derives `Erdos128.erdos_128.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.lean#L21-L26) [#915121], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.lean#L29-L34) [#915122]. [#915145]
+Frontier route [`Erdos128.erdos_128.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H1.R1.lean#L235-L253) [#915096] derives `Erdos128.erdos_128.R1.H2.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H1.R1.lean#L38-L45) [#915089], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H1.R1.lean#L48-L54) [#915090]. [#915121]
+Frontier route [`Erdos128.erdos_128.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.lean#L1206-L1230) [#915120] derives `Erdos128.erdos_128.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.lean#L29-L37) [#915100], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.lean#L40-L48) [#915101], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.lean#L51-L58) [#915102]. [#915122]
+Frontier route [`Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.lean#L48-L55) [#915099] derives `Erdos128.erdos_128.R1.H2.R1.H2.R1.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.lean#L33-L40) [#915097], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.lean#L44-L46) [#915098]. [#915102]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos128.erdos_128.R1.H1.lean#L625)  establishes [`Erdos128.erdos_128.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.lean#L23-L27) [#915144]. Its target is `∀ (V : Type) [Fintype V] (G : SimpleGraph V), G.CliqueFree 3 → Fintype.card V ^ 2 ≤ 5 * G.edgeSet.ncard → ∃ V' : Set V, 2 * V'.ncard + 1 ≥ Fintype.card V ∧ 50 * (G.induce V').edgeSet.ncard ≤ Fintype.card V ^ 2`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos128.erdos_128.R1.H2.R1.H1.R1.H1.lean#L628)  establishes [`Erdos128.erdos_128.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H1.R1.lean#L38-L45) [#915089].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H1.lean#L633)  establishes [`Erdos128.erdos_128.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.lean#L29-L37) [#915100].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H2.lean#L6264)  establishes [`Erdos128.erdos_128.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.lean#L40-L48) [#915101].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.H2.lean#L4)  establishes [`Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.lean#L44-L46) [#915098]. Its target is `∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] (v : V), (G.neighborSet v).ncard = ((Finset.univ : Finset V).filter (G.Adj v)).card`.
 
 ## Open hypotheses
 
-- `Erdos128.erdos_128.R1.H2.R1.H1.R1.H2` is open. [#975624] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos128.erdos_128.R1.H2.R1.H1.R1.lean#L48-L54)
+The selected route has 2 open leaves. [#915154]
+
+[`Erdos128.erdos_128.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H1.R1.lean#L48-L54) [#915090]
 
 ```lean
 ∀ (V : Type) [Fintype V] (G : SimpleGraph V), G.CliqueFree 3 → Fintype.card V ^ 2 < 12 * G.edgeSet.ncard → 20 * G.edgeSet.ncard ≤ 3 * Fintype.card V ^ 2 → (∀ I : Set V, G.IsIndepSet I → 5 * I.ncard < 2 * Fintype.card V) → ∃ V' : Set V, 2 * V'.ncard + 1 ≥ Fintype.card V ∧ 50 * (G.induce V').edgeSet.ncard ≤ Fintype.card V ^ 2
 ```
-- `Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.H1` is open. [#975631] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.lean#L33-L40)
+
+[`Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.lean#L33-L40) [#915097]
 
 ```lean
 ∀ (V : Type) [Fintype V] (G : SimpleGraph V), G.CliqueFree 3 → 3 * Fintype.card V ^ 2 < 20 * G.edgeSet.ncard → 5 * G.edgeSet.ncard < Fintype.card V ^ 2 → (∃ v, 14 * ((Finset.univ : Finset V).filter (G.Adj v)).card < 5 * Fintype.card V) → (∀ I : Set V, G.IsIndepSet I → 5 * I.ncard < 2 * Fintype.card V) → ∃ V' : Set V, 2 * V'.ncard + 1 ≥ Fintype.card V ∧ 50 * (G.induce V').edgeSet.ncard ≤ Fintype.card V ^ 2
@@ -40,22 +35,25 @@ The selected leaves work in distinct density ranges for triangle-free graphs. Bo
 
 ## Useful lemmas
 
-- [Accepted proof of `Erdos128.erdos_128.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos128.erdos_128.R1.H1.lean) establishes `OMA.R_Erdos128_erdos_128_R1.H1`.
-- [Accepted proof of `Erdos128.erdos_128.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos128.erdos_128.R1.H2.R1.H1.R1.H1.lean) establishes `OMA.R_Erdos128_erdos_128_R1_H2_R1_H1_R1.H1`.
-- [Accepted proof of `Erdos128.erdos_128.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H1.lean) establishes `OMA.R_Erdos128_erdos_128_R1_H2_R1_H2_R1.H1`.
-- [Accepted proof of `Erdos128.erdos_128.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H2.lean) establishes `OMA.R_Erdos128_erdos_128_R1_H2_R1_H2_R1.H2`.
-- [Accepted proof of `Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.H2.lean) establishes `OMA.R_Erdos128_erdos_128_R1_H2_R1_H2_R1_H3_R2.H2`.
+Proposed approach, unverified in Lean — Start with an independent neighborhood and add vertices in increasing order of their incidence into it. Average the cost of the added internal edges over fixed-size subsets. [#915090] [#915097]
 
 ## Attempts and obstacles
 
-The queried records did not identify an exact failed approach for either displayed density range.
+An unrestricted random half loses the neighborhood advantage. Optimize the two terms together and account for odd cardinality. [#915090] [#915097]
 
-[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos128.erdos_128)
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#915154]
 
-### Proof lead
+Pending work by proof path
 
-For one density range, choose a half-size induced subset using a neighborhood that is independent by triangle-freeness, then bound edges introduced when extending it to the required cardinality. Check the floor terms in the selected inequality and use the exact degree and density restrictions for the estimate.
-
-### Verification
-
-Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:46:21.098Z include `proofs/Erdos128.erdos_128.R1.H2.R1.H1.R1.H2.lean` `proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.H1.lean` `proofs/Erdos128.erdos_128.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `cb23ffbe494c2c588e2edae94fef2b6e06cb25e7`.
+- `proofs/Erdos128.erdos_128.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos128.erdos_128.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos128.erdos_128.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos128.erdos_128.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos128.erdos_128.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos128.erdos_128.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos128.erdos_128.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.H2.lean` — no entry at 2026-12-13T16:18:47.498Z

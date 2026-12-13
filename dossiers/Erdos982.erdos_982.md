@@ -1,65 +1,69 @@
 ## Summary
 
-[Left to Solve ID `Erdos982.erdos_982`](https://wiki.lefttosolve.com/api/problem/Erdos982.erdos_982) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/982.lean#L37-L39) [#957284]
+**Erdős Problem 982** · Left to Solve ID `Erdos982.erdos_982` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos982.erdos_982) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.lean#L1393-L1401) [#957284]
 
-Force a vertex with many distinct distances in a convex polygon. [#957284]
+The convex polygon problem seeks a vertex determining more than half as many distinct distances as there are vertices. [#957284]
 
 ## Reduction tree
 
-[Erdos982.erdos_982.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos982.erdos_982.R1.lean#L1393-L1401) supplies the conditional implication `H1 → H2 → type_of% @Erdos982.erdos_982`. Its remaining premises are listed below. [#957284]
-
-The [accepted proof for `Erdos982.erdos_982.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos982.erdos_982.R1.H1.lean) discharges this premise [#957282]
-
-```lean
-(gen 8 3).Unsat ∧ (gen 10 4).Unsat
-```
-
-[Erdos982.erdos_982.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos982.erdos_982.R1.H2.R1.lean#L99-L110) supplies the conditional implication `H1 → H2 → OMA.R_Erdos982_erdos_982_R1.H2`. Its remaining premises are listed below. [#957261]
-
-[Erdos982.erdos_982.R1.H2.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos982.erdos_982.R1.H2.R1.H1.R1.lean#L216-L259) supplies the conditional implication `H1 → H2 → H3 → H4 → OMA.R_Erdos982_erdos_982_R1_H2_R1.H1`. Its remaining premises are listed below. [#957256]
-
-The [accepted proof for `Erdos982.erdos_982.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H1.lean) discharges this premise [#957252]
-
-```lean
-∀ p : Fin 12 → ℝ², Function.Injective p → IsCcwConvexPolygon p →
-  ∃ a b c : Fin 12, a < b ∧ b ≤ c ∧ ∀ x : Fin 12,
-    (a < x → x < b → inner ℝ (p a - p x) (p b - p x) ≤ 0) ∧
-    (b < x → x < c → inner ℝ (p b - p x) (p c - p x) ≤ 0) ∧
-    (x < a ∨ c < x → inner ℝ (p c - p x) (p a - p x) ≤ 0)
-```
-
-The [accepted proof for `Erdos982.erdos_982.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H2.lean) discharges this premise [#957253]
-
-```lean
-∀ bc ∈ ([(1,1), (2,2), (3,3), (4,4), (5,5), (6,6), (7,7), (8,8), (9,9), (10,10), (11,11), (1,2),
-    (1,3), (1,4), (1,5), (1,6), (1,7), (1,8), (1,9), (1,10), (2,4), (2,5), (2,6), (2,8), (2,9), (3,6)] :
-    List (Fin 12 × Fin 12)), (caseCnf bc.1 bc.2).Unsat
-```
-
-The [accepted proof for `Erdos982.erdos_982.R1.H2.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H3.lean) discharges this premise [#957254]
-
-```lean
-∀ bc ∈ ([(2,7), (3,7), (3,8)] : List (Fin 12 × Fin 12)), (caseCnf bc.1 bc.2).Unsat
-```
-
-The [accepted proof for `Erdos982.erdos_982.R1.H2.R1.H1.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H4.lean) discharges this premise [#957255]
-
-```lean
-(caseCnf 4 8).Unsat
-```
+Frontier route [`Erdos982.erdos_982.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.lean#L1393-L1401) [#957284] derives `Erdos982.erdos_982` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.lean#L1326-L1326) [#957282], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.lean#L1331-L1334) [#957283]. [#957284]
+Frontier route [`Erdos982.erdos_982.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.lean#L99-L110) [#957261] derives `Erdos982.erdos_982.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.lean#L90-L91) [#957259], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.lean#L94-L97) [#957260]. [#957283]
+Frontier route [`Erdos982.erdos_982.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H1.R1.lean#L216-L259) [#957256] derives `Erdos982.erdos_982.R1.H2.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H1.R1.lean#L199-L203) [#957252], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H1.R1.lean#L206-L208) [#957253], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H1.R1.lean#L211-L211) [#957254], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H1.R1.lean#L214-L214) [#957255]. [#957259]
+Frontier route [`Erdos982.erdos_982.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H2.R1.lean#L838-L860) [#2476248] derives `Erdos982.erdos_982.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H2.R1.lean#L55-L57) [#2476211], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H2.R1.lean#L61-L78) [#2476212]. [#957260]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos982.erdos_982.R1.H1.lean#L5182)  establishes [`Erdos982.erdos_982.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.lean#L1326-L1326) [#957282]. Its target is `(gen 8 3).Unsat ∧ (gen 10 4).Unsat`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H1.lean#L259)  establishes [`Erdos982.erdos_982.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H1.R1.lean#L199-L203) [#957252].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H2.lean#L200)  establishes [`Erdos982.erdos_982.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H1.R1.lean#L206-L208) [#957253]. Its target is `∀ bc ∈ ([(1,1), (2,2), (3,3), (4,4), (5,5), (6,6), (7,7), (8,8), (9,9), (10,10), (11,11), (1,2), (1,3), (1,4), (1,5), (1,6), (1,7), (1,8), (1,9), (1,10), (2,4), (2,5), (2,6), (2,8), (2,9), (3,6)] : List (Fin 12 × Fin 12)), (caseCnf bc.1 bc.2).Unsat`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H3.lean#L1304)  establishes [`Erdos982.erdos_982.R1.H2.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H1.R1.lean#L211-L211) [#957254]. Its target is `∀ bc ∈ ([(2,7), (3,7), (3,8)] : List (Fin 12 × Fin 12)), (caseCnf bc.1 bc.2).Unsat`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H4.lean#L581)  establishes [`Erdos982.erdos_982.R1.H2.R1.H1.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H1.R1.lean#L214-L214) [#957255]. Its target is `(caseCnf 4 8).Unsat`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos982.erdos_982.R1.H2.R1.H2.R1.H1.lean#L3)  establishes [`Erdos982.erdos_982.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H2.R1.lean#L55-L57) [#2476211]. Its target is `∀ {n : ℕ} (p : Fin n → ℝ²), Function.Injective p → IsCcwConvexPolygon p → ∀ x y, x ≠ y → (univ.filter (fun i ↦ dist (p i) (p x) = dist (p i) (p y))).card ≤ 2`.
 
 ## Open hypotheses
 
-[`Erdos982.erdos_982.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos982.erdos_982.R1.H2.R1.lean#L94-L97) remains open. [#957260]
+The selected route has 1 open leaf. [#957284]
 
-See the linked source for the full quantified statement and definitions.
+[`Erdos982.erdos_982.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos982.erdos_982.R1.H2.R1.H2.R1.lean#L61-L78) [#2476212]
+
+```lean
+∀ m : ℕ, 7 ≤ m → ∀ [NeZero (2*m)] (p : Fin (2*m) → ℝ²),
+  Function.Injective p → IsCcwConvexPolygon p → p 0 = 0 →
+  (∀ v, ∃ r : ℝ, 2 < ((univ.erase v).filter (fun j ↦ dist (p v) (p j) = r)).card) →
+  let R := fun (i : Fin (2*m)) (Y : Finset (Fin (2*m))) ↦ Y.image (fun j ↦ dist (p i) (p j))
+  let L := fun (S A B : Finset (Fin (2*m))) ↦ ∑ i ∈ S, (R i A ∩ R i B).card
+  (∀ A B, Disjoint A B → A ∪ B = univ →
+    4 * A.card * B.card + 2 * (2*m) ≤ 2 * L univ A B + (2*m)^2) →
+  (∃ S, S.Nonempty ∧ 2 * (∑ i ∈ S, (R i S).card) ≤ S.card^2 ∧
+    ∀ A B, Disjoint A B → A ∪ B = S → 0 < B.card → B.card ≤ A.card →
+      let s := S.card
+      let a := A.card
+      let b := B.card
+      4 * a * b + 2 * s ≤ 2 * L S A B + s^2 ∧
+      2 * b * s^2 + a * b^2 * (s + 4) < 2 * s^2 * L S A B + s * b^3) →
+  (∀ q : Fin (2*m) → ℝ², Function.Injective q → IsCcwConvexPolygon q →
+    (∀ i x y, dist (p i) (p x) = dist (p i) (p y) → dist (q i) (q x) = dist (q i) (q y)) →
+    3 * (univ.filter (fun i ↦ ∀ j, ∃ r : ℚ, (r : ℝ) = q i j)).card < 2*(2*m)) →
+  ∃ i, m < (R i univ).card
+```
 
 ## Useful lemmas
 
-Encode equal-radius triples around each vertex as perpendicular bisector constraints. Combine their cyclic order with strict convexity to prune the assignments admitted by the Boolean formula. [#957260]
+Proposed approach, unverified in Lean — Partition the other vertices by distance from each center. An equality gives a perpendicular-bisector constraint. Encode these constraints after the prescribed normalization and track rational coordinates. [#2476212]
 
 ## Attempts and obstacles
 
-A search must prove the generated formula evaluates to false for the geometric assignment for every even size in range. [#957260]
+The rationality condition restricts alternative realizations. A proof based only on counting equal pairs would discard that information. [#2476212]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `8309c06621543cd04453987ec88f7f07ba6420df` for `proofs/Erdos982.erdos_982.lean`, `proofs/Erdos982.erdos_982.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Separately, the pending feed flags `reductions/Erdos982.erdos_982.R3.lean` (PR #169313). Recheck the frontier before starting a proof. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#957284]
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#957284]
+
+Pending work by proof path
+
+- `proofs/Erdos982.erdos_982.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos982.erdos_982.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos982.erdos_982.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos982.erdos_982.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos982.erdos_982.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos982.erdos_982.R1.H2.R1.H1.R1.H4.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos982.erdos_982.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Erdos982.erdos_982.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z

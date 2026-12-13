@@ -1,35 +1,33 @@
-# Ben Green's Open Problem 76 — weak net
+## Summary
 
-**Left to Solve ID** `Green76.green_76.variants.weak_net`
+**Ben Green's Open Problem 76 — weak net** · Left to Solve ID `Green76.green_76.variants.weak_net` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green76.green_76.variants.weak_net) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green76.green_76.variants.weak_net.R1.lean#L30-L31) [#962125]
 
-The weak-net problem asks for O(|A|/k) points hitting every sufficiently rich axis-parallel rectangle determined by a finite planar point set A. The linked predicate specifies the exact richness and incidence conventions. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/76.lean#L94) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green76.green_76.variants.weak_net)
+The weak-net claim asks for few points meeting all sufficiently rich axis-parallel ranges. [#962125] [#2488094]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected route reduces the root to the displayed remaining inputs; accepted siblings supply only their own hypotheses, not the unbounded assertions below. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green76.green_76.variants.weak_net.R1.lean)
+Additional reduction [`Green76.green_76.variants.weak_net.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green76.green_76.variants.weak_net.R1.lean#L30-L31) [#962125] derives `Green76.green_76.variants.weak_net` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green76.green_76.variants.weak_net.R1.lean#L19-L23) [#962123], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green76.green_76.variants.weak_net.R1.lean#L26-L28) [#962124]. [#962125]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green76.green_76.variants.weak_net.lean#L4661-L4662) [#2488094] establishes [`Green76.green_76.variants.weak_net`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green76.green_76.variants.weak_net.R1.lean#L30-L31) [#962125].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Green76.green_76.variants.weak_net.R1.H1.lean#L6)  establishes [`Green76.green_76.variants.weak_net.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Green76.green_76.variants.weak_net.R1.lean#L19-L23) [#962123]. Its target is `(∃ C : ℕ, ∀ k : ℕ, 0 < k → ∀ A : Finset (ℝ × ℝ), ∃ A' : Finset (ℝ × ℝ), k * #A' ≤ C * #A ∧ Green76.HitsRichRectangles k A A') → ∃ C : ℝ, ∀ k : ℕ, 0 < k → ∀ A : Finset (ℝ × ℝ), ∃ A', #A' ≤ C * #A / k ∧ Green76.HitsRichRectangles k A A'`.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green76.green_76.variants.weak_net.R1.H1.lean).
+## Open hypotheses
 
-The indexed solved inputs contribute:
+The frontier is settled. [#962125]
 
-- [OMA.R_Green76_green_76_variants_weak_net_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green76.green_76.variants.weak_net.R1.lean#L19-L23): Bridge: `k |A'| ≤ C |A|` with a natural `C` gives `|A'| ≤ C |A| / k`.
+The root has an accepted proof. [#962125]
 
-## Remaining Lean goal
+## Useful lemmas
 
-- `Green76.green_76.variants.weak_net.R1.H2` · [Lean declaration 929681](https://wiki.lefttosolve.com/api/decl/929681).
+The accepted root applies `G76.portions_to_weak_net` to `G76.portion_estimate`. Reuse the latter for the counting step and the former to turn those portions into hits. [#962125] [#2488094]
 
-```lean
-∃ C : ℕ, ∀ k : ℕ, 0 < k → ∀ A : Finset (ℝ × ℝ), ∃ A' : Finset (ℝ × ℝ), k * #A' ≤ C * #A ∧ Green76.HitsRichRectangles k A A'
-```
+## Attempts and obstacles
 
-Leaf interpretation from the indexed declarations:
+The output is a weak net. Restricting the chosen points to the input set would change the conclusion. [#962125] [#2488094]
 
-- `Green76.green_76.variants.weak_net.R1.H2`: Integer core: a natural `C` with nets `A'` satisfying `k |A'| ≤ C |A|`. [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green76.green_76.variants.weak_net.R1.lean#L26-L28).
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#962125]
 
-## Proof lead
+Pending work by proof path
 
-Expand HitsRichRectangles and try a sampling-plus-alteration construction of A′ of size at most C|A|/k. Track whether hitting points may lie outside A and whether rectangle boundaries count. A logarithmic loss in k would not meet the uniform constant C requested by this weak-net leaf. This is an unverified research lead.
-
-## Verification
-
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Green76.green_76.variants.weak_net.lean`, `proofs/Green76.green_76.variants.weak_net.R1.H2.lean`. Source checks used the problem API’s declaration signatures, statuses, and pinned source locations, plus the upstream proof-tree listing; full Lean files were not downloaded or compiled. No new computation or `oma.sh check` was run. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Green76.green_76.variants.weak_net)
+- `proofs/Green76.green_76.variants.weak_net.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/Green76.green_76.variants.weak_net.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
+- `proofs/Green76.green_76.variants.weak_net.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z

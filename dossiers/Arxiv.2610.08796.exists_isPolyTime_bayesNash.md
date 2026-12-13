@@ -1,53 +1,49 @@
-# Computing Bayes–Nash equilibria in Bayesian simple security games
-
-**Left to Solve ID** `Arxiv.2610.08796.exists_isPolyTime_bayesNash`
-
 ## Summary
 
-The paper’s formal target asks for a polynomial-time solver producing a Bayesian Nash equilibrium for every valid game input.
+**Computing Bayes–Nash equilibria in Bayesian simple security games** · Left to Solve ID `Arxiv.2610.08796.exists_isPolyTime_bayesNash` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2610.08796.exists_isPolyTime_bayesNash) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.lean#L159-L178) [#833946]
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2610.08796/BayesianSecurityGames.lean#L113) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2610.08796.exists_isPolyTime_bayesNash)
-
-```lean
-theorem exists_isPolyTime_bayesNash :
-    ∃ solve : GameInput → EquilibriumOutput,
-      IsPolyTime solve ∧ ∀ (g : GameInput), g.Valid → g.IsBayesNash (solve g)
-```
+The formal goal asks for a polynomial-time Bayesian Nash solver under the specified input encoding. [#833946]
 
 ## Reduction tree
 
-One leaf requires a polynomial-time selector for support and slack masks. The other requires a polynomial-time decision procedure equivalent to feasibility of the exact rational equilibrium inequalities at threshold λ.
-
-- `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2` uses `H1 → H2 → H3 → type_of% @Arxiv.«2610.08796».exists_isPolyTime_bayesNash`. [#892055] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.lean#L90-L98)
-- `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1` uses `H1 → H2 → H3 → OMA.R_Arxiv_2610_08796_exists_isPolyTime_bayesNash_R2.H2`. [#892047] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.lean#L97-L103)
-- `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H1.R1` uses `H1 → H2 → H3 → OMA.R_Arxiv_2610_08796_exists_isPolyTime_bayesNash_R2_H2_R1.H1`. [#892035] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H1.R1.lean#L97-L193)
-- `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H3.R1` uses `H1 → H2 → H3 → OMA.R_Arxiv_2610_08796_exists_isPolyTime_bayesNash_R2.H3`. [#892051] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H3.R1.lean#L94-L110)
+Frontier route [`Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.lean#L159-L178) [#833946] derives `Arxiv.2610.08796.exists_isPolyTime_bayesNash` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.lean#L47-L55) [#833942], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.lean#L60-L85) [#833943], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.lean#L91-L120) [#833944], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.lean#L125-L157) [#833945]. [#833946]
+Frontier route [`Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.lean#L93-L103) [#833937] derives `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.lean#L38-L63) [#833934], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.lean#L69-L83) [#833935], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.lean#L86-L91) [#833936]. [#833942]
+Frontier route [`Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.lean#L106-L125) [#833941] derives `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.lean#L39-L59) [#833938], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.lean#L66-L96) [#833939], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.lean#L99-L104) [#833940]. [#833944]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H2.lean#L8388)  establishes [`Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.lean#L60-L85) [#833943].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H4.lean#L6228)  establishes [`Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H4`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.lean#L125-L157) [#833945].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.H1.lean#L8717)  establishes [`Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.lean#L38-L63) [#833934].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.H2.lean#L7654)  establishes [`Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.lean#L69-L83) [#833935].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.H3.lean#L1046)  establishes [`Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.lean#L86-L91) [#833936].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.H1.lean#L9918)  establishes [`Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.lean#L39-L59) [#833938].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.H2.lean#L10123)  establishes [`Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.lean#L66-L96) [#833939].
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.H3.lean#L1047)  establishes [`Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.lean#L99-L104) [#833940].
 
 ## Open hypotheses
 
-- `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H1.R1.H1` is open. [#892029] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H1.R1.lean#L20-L41)
-- `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H3.R1.H1` is open. [#892048] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H3.R1.lean#L31-L49)
+All endpoints of this route have accepted proofs. The root remains indexed as open. [#833946] [#833946]
+
+Check assembly of the reduction from its proved inputs before claiming closure. [#833946]
 
 ## Useful lemmas
 
-- [Accepted proof of `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H1.lean) establishes `OMA.R_Arxiv_2610_08796_exists_isPolyTime_bayesNash_R2.H1`.
-- [Accepted proof of `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H2.lean) establishes `OMA.R_Arxiv_2610_08796_exists_isPolyTime_bayesNash_R2_H2_R1.H2`.
-- [Accepted proof of `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H3.lean) establishes `OMA.R_Arxiv_2610_08796_exists_isPolyTime_bayesNash_R2_H2_R1.H3`.
-- [Accepted proof of `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H1.R1.H2.lean) establishes `OMA.R_Arxiv_2610_08796_exists_isPolyTime_bayesNash_R2_H2_R1_H1_R1.H2`.
-- [Accepted proof of `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H1.R1.H3.lean) establishes `OMA.R_Arxiv_2610_08796_exists_isPolyTime_bayesNash_R2_H2_R1_H1_R1.H3`.
-- [Accepted proof of `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H3.R1.H2.lean) establishes `OMA.R_Arxiv_2610_08796_exists_isPolyTime_bayesNash_R2_H3_R1.H2`.
-- [Accepted proof of `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H3.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H3.R1.H3.lean) establishes `OMA.R_Arxiv_2610_08796_exists_isPolyTime_bayesNash_R2_H3_R1.H3`.
+Follow the third reduction through the perturbation lemma and grid-pattern construction. Feed the same tolerance and pattern linear program to the decoder and sweep certificate. [#833946]
 
 ## Attempts and obstacles
 
-The queried exact histories supplied no recorded discharges for the displayed support-selector and decision interfaces.
+The frontier inputs have proofs. Assembly must preserve both feasibility of the rounded constraints and the bit-length bounds on the output. [#833946]
 
-[Failure history](https://wiki.lefttosolve.com/api/failures?target=Arxiv.2610.08796.exists_isPolyTime_bayesNash)
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#833946]
 
-### Proof lead
+Pending work by proof path
 
-Factor the threshold feasibility check into an exact system of rational constraints and check the soundness and completeness of the support and slack masks before analyzing running time. Avoid enumerating all support subsets unless a polynomial bound follows from the specific input representation.
-
-### Verification
-
-Checked on 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:46:21.098Z include `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H1.R1.H1.lean` `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H3.R1.H1.lean` `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.lean`. No new Lean proof or computation was run. The exact root, frontier and accepted certificate paths were rechecked on upstream main `cb23ffbe494c2c588e2edae94fef2b6e06cb25e7`.
+- `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H4.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H1.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+- `proofs/Arxiv.2610.08796.exists_isPolyTime_bayesNash.R3.H3.R1.H3.lean` — pending listing for PR #158274 (unverified, excluded from proof evidence) at 2026-12-13T16:18:47.498Z

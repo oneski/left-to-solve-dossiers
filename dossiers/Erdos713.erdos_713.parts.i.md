@@ -1,12 +1,20 @@
-# Erdős Problem 713 — i
-
-**Left to Solve ID** `Erdos713.erdos_713.parts.i`
-
 ## Summary
 
-The conjecture predicts an asymptotic power law with positive leading coefficient for the extremal number of any finite bipartite graph with at least two edges.
+**Erdős Problem 713 — i** · Left to Solve ID `Erdos713.erdos_713.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos713.erdos_713.parts.i) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos713.erdos_713.parts.i.R1.lean#L1010-L1112) [#949383]
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/713.lean#L49) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos713.erdos_713.parts.i)
+The proposed positive-leading-coefficient asymptotic is refuted by the accepted root declaration. [#949383] [#2487992]
+
+## Reduction tree
+
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos713.erdos_713.parts.i.lean#L8896-L8897) [#2487992] refutes [`Erdos713.erdos_713.parts.i`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos713.erdos_713.parts.i.R1.lean#L1010-L1112) [#949383].
+
+## Open hypotheses
+
+The frontier is settled. [#949383]
+
+The root has an accepted disproof. [#949383]
+
+Root proposition [#949383]
 
 ```lean
 theorem erdos_713.parts.i :
@@ -17,36 +25,16 @@ theorem erdos_713.parts.i :
           (fun n : ℕ => c * (n : ℝ) ^ α)
 ```
 
-## Reduction tree
-
-The displayed R4 leaf isolates the connected cyclic bipartite case with minimum degree at least two. It asks for convergence of the normalized extremal number to a positive constant.
-
-- `Erdos713.erdos_713.parts.i.R4` uses `H1 → H2 → type_of% @Erdos713.erdos_713.parts.i`. [#1013783] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos713.erdos_713.parts.i.R4.lean#L1265-L1314)
-
-## Open hypotheses
-
-- `Erdos713.erdos_713.parts.i.R4.H2` is open. [#1013782] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos713.erdos_713.parts.i.R4.lean#L1261-L1263)
-
-```lean
-∀ {V : Type} [Fintype V] (J : SimpleGraph V), J.IsBipartite → J.Connected → ¬ J.IsAcyclic → (∀ v, 2 ≤ J.degree v) → ∃ a c : ℝ, 0 < c ∧ Tendsto (fun n : ℕ => (extremalNumber n J : ℝ) / (n : ℝ) ^ a) atTop (𝓝 c)
-```
-
 ## Useful lemmas
 
-- [Accepted proof of `Erdos713.erdos_713.parts.i.R4.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos713.erdos_713.parts.i.R4.H1.lean) establishes `OMA.R_Erdos713_erdos_713_parts_i_R4.H1`.
+Trace `Long713.disproof` through the forcing estimate on orders q²⁰⁰. Restrict any proposed asymptotic to that subsequence and compare its implication with the forced obstruction. [#949383] [#2487992]
 
 ## Attempts and obstacles
 
-Reports on an alternate branch explain why matching upper and lower growth exponents do not settle the leading coefficient. The same issue applies to the positive limit in R4.H2.
+The argument refutes the specified asymptotic. It does not by itself determine a replacement leading term. [#949383] [#2487992]
 
-[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos713.erdos_713.parts.i)
+Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#949383]
 
-### Proof lead
+Pending work by proof path
 
-Separate identification of the growth exponent from convergence of the normalized sequence. For the minimum-degree-two core, a proposed intermediate lemma is that suitable blow-ups or interpolations control the normalized values between a proven subsequence and all sizes. A proof also needs matching subsequence limits or a separate convergence argument.
-
-### Verification
-
-Checked on 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:15:37.876Z include `proofs/Erdos713.erdos_713.parts.i.R4.H2.lean` `proofs/Erdos713.erdos_713.parts.i.lean`. No new Lean proof or computation was run.
-
-At resubmission, the wiki index was `df2f84311089e48341b6b83fdcdb3197eba3479e`. The displayed frontier and cited declaration identities and statuses were rechecked against that revision. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.
+- `proofs/Erdos713.erdos_713.parts.i.lean` — no entry at 2026-12-13T16:18:47.498Z
