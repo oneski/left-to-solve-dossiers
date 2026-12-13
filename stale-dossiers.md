@@ -192,12 +192,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A343950: Number of ways to write n as x + y + z with x^2 + 4*y^2 + 5*z^2 a square, where x,y,z are positive integers with y or z a positive power of two.
 
-### [oeis-a380317](https://wiki.lefttosolve.com/api/task/oeis-a380317)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a380317
-
 ### [oeis-a386928](https://wiki.lefttosolve.com/api/task/oeis-a386928)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
