@@ -1,25 +1,46 @@
-# Matrix multiplication exponent ω equals 2 over every field
+## Summary
 
-**Left to Solve ID** `wpc-omega-equals-two`
+**Is the square matrix multiplication exponent two?** · Left to Solve ID `wpc-omega-equals-two` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-omega-equals-two) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/wpc-omega-equals-two.lean#L53-L54) [#1221753]
 
-For every field `F`, the matrix multiplication exponent `ω(F) := sInf {τ ∈ ℝ | ∃ c > 0, for every n ≥ 1 there is a division-free straight-line program of length ≤ c·n^τ computing the n×n matrix product as polynomials}` equals exactly `2`. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8558497d2b38e06aa2bb677315152456cd50dd7a/statements/wpc-omega-equals-two.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-omega-equals-two)
+The matrix multiplication exponent question separates characteristic zero from each positive prime characteristic. [#1221753]
 
-## Reduction and accepted work
+## Reduction tree
 
-The checked wiki record contains the root statement and no reduction or accepted proof file. The open goal is the root declaration itself.
+Frontier route [`wpc-omega-equals-two.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wpc-omega-equals-two.R1.lean#L368-L380) [#2179691] derives `wpc-omega-equals-two` from H1, H2. [#1221753]
+Additional reduction [`wpc-omega-equals-two.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wpc-omega-equals-two.R2.lean#L249-L258) [#2279661] derives `wpc-omega-equals-two` from H1, H2, H3. [#1221753]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/wpc-omega-equals-two.R2.H1.lean#L284) establishes [`wpc-omega-equals-two.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wpc-omega-equals-two.R2.lean#L236-L237) [#2279658]. Its target is `∀ (K : Type) [Field K], 2 ≤ OMA.S_wpc_omega_equals_two.omega K`.
 
-## Remaining Lean goal
+## Open hypotheses
 
-- `wpc-omega-equals-two` · [Lean declaration 1223376](https://wiki.lefttosolve.com/api/decl/1223376) (`OMA.S_wpc_omega_equals_two.main`).
+The following route has 2 open leaves. [#1221753]
+
+[`wpc-omega-equals-two.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wpc-omega-equals-two.R1.lean#L28-L29) [#2179674]
 
 ```lean
-∀ (F : Type*) [Field F], omega F = 2
+∀ (F : Type) [Field F] [CharZero F], omega F ≤ 2
 ```
 
-## Proof lead
+[`wpc-omega-equals-two.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wpc-omega-equals-two.R1.lean#L31-L32) [#2179675]
 
-The famous open problem. The current (late 2024) best upper bound is `ω ≤ 2.371339` (Williams–Xu–Xu–Zhou); the lower bound `ω ≥ 2` is trivial (the output has `n²` entries). The `ω = 2` conjecture is widely believed. The November 2026 preprint linked in the source claims `ω = 9/4` for this model — if accepted, it refutes the catalog's conjecture. A Lean proof would require (a) the lower bound `ω ≥ 2` (easy: the output has `n²` entries, each requiring at least one gate on average — formalize via `Available` and output-count), and (b) upper bound `ω ≤ 2` (open). The `Wire F n`, `Available`, `ValidProgram`, `Multiplies` definitions are already here; `omega F = sInf {τ | Admissible F τ}` matches the standard definition. Trap: the `Admissible` set may be nonempty only for `τ ≥ 2`, but `sInf` of a bounded-below set that might be unbounded below in ℝ needs `BddBelow`. Verify `Admissible F τ` for large `τ` (e.g. `τ = 3` via the schoolbook algorithm). This is an unverified research lead.
+```lean
+∀ (F : Type) [Field F] (p : ℕ) [Fact p.Prime] [CharP F p], omega F ≤ 2
+```
 
-## Verification
+## Useful lemmas
 
-Checked 2026-12-08 against wiki index `8558497d2b38e06aa2bb677315152456cd50dd7a`. The wiki reported no existing dossier. Upstream revision `d99be8a3b5ab3290c57997f6f5548c7e7b83211e` has no file at `proofs/wpc-omega-equals-two.lean`. The checks cover the indexed declarations and exact proof paths. The proposed lead was not Lean-checked. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/wpc-omega-equals-two)
+Proposed approach, unverified in Lean — For each field aim to construct algorithms of exponent at most 2 + ε for every positive ε, then use the infimum defining the exponent. Track how tensor degenerations and interpolation behave under base change. [#2179674] [#2179675]
+
+## Attempts and obstacles
+
+An identity using division by small integers can fail in positive characteristic. The second branch quantifies over the field as well as its characteristic. [#2179674] [#2179675]
+
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1221753]
+
+Pending work by proof path
+
+- `proofs/wpc-omega-equals-two.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wpc-omega-equals-two.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wpc-omega-equals-two.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wpc-omega-equals-two.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wpc-omega-equals-two.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/wpc-omega-equals-two.R2.H3.lean` — no entry at 2026-12-13T04:44:43.894Z

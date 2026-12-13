@@ -602,9 +602,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Decidability of two fields
 
-### [wpc-omega-equals-two](https://wiki.lefttosolve.com/api/task/wpc-omega-equals-two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the square matrix multiplication exponent two?
-
