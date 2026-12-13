@@ -1,25 +1,40 @@
-# Covering versus matching number for r-segment hypergraphs (r ≥ 3)
+## Summary
 
-**Left to Solve ID** `arxiv-1807.04826`
+**Covering number of r-segment hypergraphs** · Left to Solve ID `arxiv-1807.04826` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1807.04826) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/arxiv-1807.04826.lean#L32-L34) [#1062510]
 
-For every `r ≥ 3` and every finite family `E` of edges, each a set of `r` consecutive lattice points on a line with primitive direction, `τ(E) ≤ (r-1)·ν(E)` where `τ` is the minimum transversal size and `ν` the maximum matching size. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/db8e14c76273a10ba83031a530acc7013d906632/statements/arxiv-1807.04826.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1807.04826)
+Bound the transversal number of a segment family when every permitted direction sum exceeds the desired bound. [#1062510]
 
-## Reduction and accepted work
+## Reduction tree
 
-The checked wiki record contains the root statement and no reduction or accepted proof file. The open goal is the root declaration itself.
+Frontier route [`arxiv-1807.04826.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-1807.04826.R1.lean#L442-L466) [#2311617] derives `arxiv-1807.04826` from H1, H2, H3, H4. [#1062510]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/arxiv-1807.04826.R1.H1.lean#L47) establishes [`arxiv-1807.04826.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-1807.04826.R1.lean#L62-L64) [#2311590]. Its target is `∀ (E : Family), (∀ F ⊆ E, F.Nonempty → GreedyPoint F) → ∃ T M, Covers E T ∧ Matches E M ∧ T.card ≤ M.card`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/arxiv-1807.04826.R1.H2.lean#L4) establishes [`arxiv-1807.04826.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-1807.04826.R1.lean#L67-L69) [#2311591]. Its target is `∀ (r : ℕ) (d : Point) (F : Family), 0 < r → d ≠ 0 → F.Nonempty → FixedDirection r d F → GreedyPoint F`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/arxiv-1807.04826.R1.H3.lean#L1219) establishes [`arxiv-1807.04826.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-1807.04826.R1.lean#L72-L74) [#2311592]. Its target is `∀ (r : ℕ) (E : Family), 3 ≤ r → (∀ e ∈ E, IsSeg r e) → E.Nonempty → Intersecting E → UniqueSupports r E → tau E ≤ r - 1`.
 
-## Remaining Lean goal
+## Open hypotheses
 
-- `arxiv-1807.04826` · [Lean declaration 1035898](https://wiki.lefttosolve.com/api/decl/1035898) (`OMA.S_arxiv_1807_04826.main`).
+The following route has 1 open leaf. [#1062510]
+
+[`arxiv-1807.04826.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-1807.04826.R1.lean#L77-L81) [#2311593]
 
 ```lean
-∀ r : ℕ, 3 ≤ r → ∀ E : Finset (Finset (ℤ × ℤ)), (∀ e ∈ E, IsSeg r e) → tau E ≤ (r - 1) * nu E
+∀ (r : ℕ) (E : Family), 3 ≤ r → (∀ e ∈ E, IsSeg r e) → 2 ≤ nu E → (∀ D : Finset Point, UsesDirections r E D → (r - 1) * nu E < directionSum r E D) → tau E ≤ (r - 1) * nu E
 ```
 
-## Proof lead
+## Useful lemmas
 
-Reduce to the fractional LP and use the paper's integrality argument; the Lean target decouples naturally into (a) `ν(E) = 0 ↔ E = ∅`, trivially giving τ = 0, and (b) the inductive argument on `ν`. A concrete starting lemma: for a single edge (ν = 1) one point of the segment covers it, so τ ≤ 1 ≤ r - 1. Traps: `tau` and `nu` are `sInf`/`sSup` on `ℕ`, so emptiness can produce 0 by Mathlib convention; prove the sets are nonempty (the full vertex set covers, the empty matching matches). Formalizing the primitive-direction hypothesis isn't needed for the inequality, only for `IsSeg`'s canonical form. This is an unverified research lead.
+Proposed approach, unverified in Lean — Use a maximum matching and try omitting one point from each matched segment while retaining a cover. Encode the uncovered segments by their intersections with the matched ones. [#2311593]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `db8e14c76273a10ba83031a530acc7013d906632`. The wiki reported no existing dossier. Upstream revision `d3b1933a9c2d34036bcfd130ce02211b57c31ed1` has no file at `proofs/arxiv-1807.04826.lean`. The checks cover the indexed declarations and exact proof paths. The proposed lead was not Lean-checked. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-1807.04826)
+The usual direction estimate is too large under this premise. A successful saving must use intersections across directions or a matching augmentation. [#2311593]
+
+Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1062510]
+
+Pending work by proof path
+
+- `proofs/arxiv-1807.04826.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/arxiv-1807.04826.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/arxiv-1807.04826.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/arxiv-1807.04826.R1.H3.lean` — no entry at 2026-12-13T00:40:49.818Z
+- `proofs/arxiv-1807.04826.R1.H4.lean` — no entry at 2026-12-13T00:40:49.818Z

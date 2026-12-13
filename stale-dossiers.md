@@ -472,18 +472,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 12 of 20 -->
 
-### [mo-123918](https://wiki.lefttosolve.com/api/task/mo-123918)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximum fractional chromatic number of a 4-regular triangle-free graph (updated)
-
-### [mo-151396](https://wiki.lefttosolve.com/api/task/mo-151396)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-151396
-
 ### [mo-177594](https://wiki.lefttosolve.com/api/task/mo-177594)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -622,12 +610,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 15 of 20 -->
 
-### [mo-385747](https://wiki.lefttosolve.com/api/task/mo-385747)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Convergence of digital rivers
-
 ### [mo-391091](https://wiki.lefttosolve.com/api/task/mo-391091)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -713,12 +695,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Moment ratio problem for a non-negative random variable
-
-### [mo-487157](https://wiki.lefttosolve.com/api/task/mo-487157)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Congruent polyomino tilings of a square of prime side
 
 ### [mo-488814](https://wiki.lefttosolve.com/api/task/mo-488814)
 
