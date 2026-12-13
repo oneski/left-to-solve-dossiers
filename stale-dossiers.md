@@ -126,12 +126,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 7 of 20 -->
 
-### [oeis-a097588](https://wiki.lefttosolve.com/api/task/oeis-a097588)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lesser Fortunate numbers are less than 8 p_n (OEIS A097588)
-
 ### [oeis-a154800](https://wiki.lefttosolve.com/api/task/oeis-a154800)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -203,12 +197,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A343950: Number of ways to write n as x + y + z with x^2 + 4*y^2 + 5*z^2 a square, where x,y,z are positive integers with y or z a positive power of two.
-
-### [oeis-a365339](https://wiki.lefttosolve.com/api/task/oeis-a365339)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A365339: longest subsequence of 1, ..., n on which phi is nondecreasing
 
 ### [oeis-a380317](https://wiki.lefttosolve.com/api/task/oeis-a380317)
 
@@ -423,12 +411,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A flag variety whose homogeneous coordinate ring is not factorial
-
-### [mo-441947](https://wiki.lefttosolve.com/api/task/mo-441947)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Triangles inscribed in a lobe of a real-rooted polynomial
 
 <!-- Page 16 of 20 -->
 
