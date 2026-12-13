@@ -602,12 +602,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A108897: `k` such that `60k^2 + 30k - 30 ± 1` is a twin prime pair.
 
-### [oeis-a111081](https://wiki.lefttosolve.com/api/task/oeis-a111081)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A111081: Lengths of alternating Kolakoski generations
-
 ### [oeis-a143109](https://wiki.lefttosolve.com/api/task/oeis-a143109)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -621,12 +615,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: oeis-a181123
 
 <!-- Page 18 of 20 -->
-
-### [oeis-a186265](https://wiki.lefttosolve.com/api/task/oeis-a186265)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A186265: zeros of a gcd-subtraction process with 2-periodic shift (-1)^k
 
 ### [oeis-a192628](https://wiki.lefttosolve.com/api/task/oeis-a192628)
 
@@ -672,24 +660,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A329572: twelve primes among pairwise sums of any 7 consecutive terms (nonnegative variant)
 
-### [oeis-a335225](https://wiki.lefttosolve.com/api/task/oeis-a335225)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A335225: Goldbach decompositions 2n = p + q with 0 ≤ q - p < n
-
-### [oeis-a356751](https://wiki.lefttosolve.com/api/task/oeis-a356751)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A356751: Positive integers m such that x^2 - x + m contains more than m/2 prime numbers for x = 1, 2, ..., m.
-
-### [oeis-a359736](https://wiki.lefttosolve.com/api/task/oeis-a359736)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A359736: digits of a(n) and of dist(a(n), squares) form the same string
-
 <!-- Page 20 of 20 -->
 
 ### [oeis-a374486](https://wiki.lefttosolve.com/api/task/oeis-a374486)
@@ -704,18 +674,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A387045: no largest circle enclosing exactly k grid points
 
-### [OeisA212496.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA212496.conjecture_4)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Partial sums of $(-1)^{k - \Omega(k)}$ — conjecture 4
-
-### [OeisA229232.conjecture_3](https://wiki.lefttosolve.com/api/task/OeisA229232.conjecture_3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Undirected circular permutations with adjacent products minus one all prime — conjecture 3
-
 ### [OeisA234360.conjecture_3](https://wiki.lefttosolve.com/api/task/OeisA234360.conjecture_3)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -727,12 +685,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: $\gcd(\mathrm{numerator}(H_n), n!)$
-
-### [OpenQuantumProblem23.hasSICPOVM_60](https://wiki.lefttosolve.com/api/task/OpenQuantumProblem23.hasSICPOVM_60)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Open Quantum Problem 23: SIC-POVMs — hasSICPOVM 60
 
 ### [opg-seagull-problem](https://wiki.lefttosolve.com/api/task/opg-seagull-problem)
 
