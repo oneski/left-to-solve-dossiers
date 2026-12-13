@@ -1,34 +1,36 @@
 ## Summary
 
-[Left to Solve ID `opg-linear-hypergraphs-with-dimension-3`](https://wiki.lefttosolve.com/api/problem/opg-linear-hypergraphs-with-dimension-3) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/statements/opg-linear-hypergraphs-with-dimension-3.lean#L53-L59)
+**Linear hypergraphs of incidence dimension at most three** · Left to Solve ID `opg-linear-hypergraphs-with-dimension-3` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-linear-hypergraphs-with-dimension-3) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/statements/opg-linear-hypergraphs-with-dimension-3.lean#L53-L59) [#1219195]
 
-Represent a finite linear hypergraph of incidence dimension at most three by planar segments and filled triangles with exact edge witnesses. [#1219195]
+A finite linear hypergraph with incidence dimension at most three should admit a planar representation by triangles or segments. [#1219195]
 
 ## Reduction tree
 
-The root is the only open node. The indexed brief lists no reduction or accepted proof. Proposed approach (unverified in Lean)
-
-Read the three injective ranks as dominance coordinates. Seek a point for each edge and a convex region per vertex containing precisely its incident witness points. [#1219195]
+Frontier route [`opg-linear-hypergraphs-with-dimension-3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/opg-linear-hypergraphs-with-dimension-3.R1.lean#L154-L164) [#2468179] derives `opg-linear-hypergraphs-with-dimension-3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/opg-linear-hypergraphs-with-dimension-3.R1.lean#L129-L139) [#2468177], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/opg-linear-hypergraphs-with-dimension-3.R1.lean#L142-L152) [#2468178]. [#1219195]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/proofs/opg-linear-hypergraphs-with-dimension-3.R1.H1.lean#L899)  establishes [`opg-linear-hypergraphs-with-dimension-3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/opg-linear-hypergraphs-with-dimension-3.R1.lean#L129-L139) [#2468177].
 
 ## Open hypotheses
 
-`opg-linear-hypergraphs-with-dimension-3` — `OMA.S_opg_linear_hypergraphs_with_dimension_3.main` remains open. Its full target is [#1219195]
+The selected route has 1 open leaf. [#1219195]
+
+[`opg-linear-hypergraphs-with-dimension-3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/opg-linear-hypergraphs-with-dimension-3.R1.lean#L142-L152) [#2468178]
 
 ```lean
-∀ {V : Type*} (H : Hypergraph V),
-    H.vertexSet.Finite →
-    (∀ e ∈ H.edgeSet, e.Nonempty) →
-    ⋃₀ H.edgeSet = H.vertexSet →
-    (∀ e ∈ H.edgeSet, ∀ f ∈ H.edgeSet, e ≠ f → (e ∩ f).Subsingleton) →
-    dimensionAtMostThree H → hasIntersectionRepresentation H
+∀ (V : Type) (H : Hypergraph V), ¬ (∀ c : (SimpleGraph.fromRel (incidenceLT H)).ConnectedComponent, (∃ e : Sym2 c.supp, (c.toSimpleGraph.deleteEdges {e}).IsAcyclic) ∨ {e : H.edgeSet | Sum.inr e ∈ c.supp}.ncard ≤ 4) → H.vertexSet.Finite → (∀ e ∈ H.edgeSet, e.Nonempty) → ⋃₀ H.edgeSet = H.vertexSet → (∀ e ∈ H.edgeSet, ∀ f ∈ H.edgeSet, e ≠ f → (e ∩ f).Subsingleton) → dimensionAtMostThree H → hasIntersectionRepresentation H
 ```
 
 ## Useful lemmas
 
-Use the separating coordinate promised by failure of strict dominance to keep a nonincident witness out. For two vertices in a common edge, linearity makes that edge unique. Thus every additional shape through a point of their intersection must belong to this same edge. [#1219195]
+Proposed approach, unverified in Lean — Use the three orders to assign rank triples. Try projecting suitable coordinate regions to a plane and use linearity to rule out extraneous intersections from distinct edges. [#2468178]
 
 ## Attempts and obstacles
 
-Correct incidence at the selected points leaves possible extra overlaps elsewhere. A construction must constrain the entire intersection of each pair, preserve singleton witnesses and exclude degenerate segments and triangles. [#1219195]
+Each edge requires a point realizing its full incidence pattern. Every additional intersection must also lie within one edge pattern. [#2468178]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. The root and leaf share the path `proofs/opg-linear-hypergraphs-with-dimension-3.lean`, absent from upstream main `ef64575e28027599f213e330bb2b0ac4aefb7e28` and from the pending-path report checked for this file. The failure-history endpoint returned HTTP 401, so earlier attempts could not be assessed. No Lean build was run. [#1219195]
+Checked 2026-12-13 UTC at wiki index `9e775e04ec5a193eb51dfaf4bae59673893c1989`. The statement, reductions and proof paths agree with upstream main `8a09ceef84cc87ee50184d31f2040722aae0f690`. Source review only, without a local Lean run. [#1219195]
+
+Pending work by proof path
+
+- `proofs/opg-linear-hypergraphs-with-dimension-3.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/opg-linear-hypergraphs-with-dimension-3.R1.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
+- `proofs/opg-linear-hypergraphs-with-dimension-3.R1.H2.lean` — no entry at 2026-12-13T12:27:25.493Z

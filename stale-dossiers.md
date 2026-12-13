@@ -488,12 +488,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Number of integers $0 < k < n$ such that $(k + 1)^{\phi(n - k)} + k$ is prime — conjecture 3
 
-### [wp-algebraically-closed](https://wiki.lefttosolve.com/api/task/wp-algebraically-closed)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Algebraically closed
-
 ### [wp-decidable](https://wiki.lefttosolve.com/api/task/wp-decidable)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
