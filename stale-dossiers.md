@@ -346,12 +346,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 12 of 20 -->
 
-### [mo-178744](https://wiki.lefttosolve.com/api/task/mo-178744)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-178744
-
 ### [mo-206188](https://wiki.lefttosolve.com/api/task/mo-206188)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -368,12 +362,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 14 of 20 -->
 
-### [mo-342027](https://wiki.lefttosolve.com/api/task/mo-342027)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-342027
-
 <!-- Page 15 of 20 -->
 
 ### [mo-407222](https://wiki.lefttosolve.com/api/task/mo-407222)
@@ -389,12 +377,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: A flag variety whose homogeneous coordinate ring is not factorial
 
 <!-- Page 16 of 20 -->
-
-### [mo-474549](https://wiki.lefttosolve.com/api/task/mo-474549)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-474549
 
 ### [mo-491762](https://wiki.lefttosolve.com/api/task/mo-491762)
 
@@ -435,12 +417,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: oeis-a181123
 
 <!-- Page 18 of 20 -->
-
-### [oeis-a241658](https://wiki.lefttosolve.com/api/task/oeis-a241658)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A241658: Smallest semiprime, sp, such that n - sp is a semiprime, or a(n)=0 if there is no such sp.
 
 <!-- Page 19 of 20 -->
 

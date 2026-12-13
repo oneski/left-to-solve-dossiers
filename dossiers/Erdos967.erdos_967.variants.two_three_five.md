@@ -1,31 +1,39 @@
-# Erdős Problem 967 — two three five
+## Summary
 
-**Left to Solve ID** `Erdos967.erdos_967.variants.two_three_five`
+**Erdős Problem 967 — two three five** · Left to Solve ID `Erdos967.erdos_967.variants.two_three_five` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos967.erdos_967.variants.two_three_five) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/Erdos967.erdos_967.variants.two_three_five.R1.lean#L322-L337) [#956887]
 
-Prove a six-variable exponential transcendence lower bound. The root asks: `theorem erdos_967.variants.two_three_five :     ∀ t : ℝ, 1 + (∑ n ∈ ({2, 3, 5} : Finset ℕ), summand t n) ≠ 0`. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/967.lean#L84) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos967.erdos_967.variants.two_three_five)
+The sum of one and the three terms with bases 2, 3 and 5 and exponent −1−it should never vanish for real t. [#956887]
 
-## Reduction and accepted work
+## Reduction tree
 
-The indexed route below reduces the root to the displayed remaining input(s). Its reduction theorem is conditional; accepted sibling proofs discharge only their own hypotheses. The indexed solved inputs contribute the following:
+Frontier route [`Erdos967.erdos_967.variants.two_three_five.R1`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/Erdos967.erdos_967.variants.two_three_five.R1.lean#L322-L337) [#956887] derives `Erdos967.erdos_967.variants.two_three_five` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/Erdos967.erdos_967.variants.two_three_five.R1.lean#L38-L41) [#956874], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/Erdos967.erdos_967.variants.two_three_five.R1.lean#L44-L45) [#956875]. [#956887]
+Additional reduction [`Erdos967.erdos_967.variants.two_three_five.R2`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/Erdos967.erdos_967.variants.two_three_five.R2.lean#L4413-L4449) [#2538203] derives `Erdos967.erdos_967.variants.two_three_five` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/Erdos967.erdos_967.variants.two_three_five.R2.lean#L4394-L4397) [#2538201], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/Erdos967.erdos_967.variants.two_three_five.R2.lean#L4401-L4411) [#2538202]. [#956887]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/proofs/Erdos967.erdos_967.variants.two_three_five.R1.H2.lean#L35)  establishes [`Erdos967.erdos_967.variants.two_three_five.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/Erdos967.erdos_967.variants.two_three_five.R1.lean#L44-L45) [#956875]. Its target is `LinearIndependent ℚ ![Real.log 2, Real.log 3, Real.log 5]`.
 
-- [OMA.R_Erdos967_erdos_967_variants_two_three_five_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos967.erdos_967.variants.two_three_five.R1.lean#L44-L45): `log 2, log 3, log 5` are linearly independent over `ℚ`. Exact input: `Prop := LinearIndependent ℚ ![Real.log 2, Real.log 3, Real.log 5]`.
+## Open hypotheses
 
-Route: [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos967.erdos_967.variants.two_three_five.R1.lean)
+The selected route has 1 open leaf. [#956887]
 
-Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos967.erdos_967.variants.two_three_five.R1.H2.lean).
-
-## Remaining Lean goal
-
-- `Erdos967.erdos_967.variants.two_three_five.R1.H1` · [Lean declaration 924567](https://wiki.lefttosolve.com/api/decl/924567).
+[`Erdos967.erdos_967.variants.two_three_five.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/Erdos967.erdos_967.variants.two_three_five.R1.lean#L38-L41) [#956874]
 
 ```lean
 ∀ z : Fin 6 → ℂ, LinearIndependent ℚ z → ((6 : ℕ) : Cardinal) ≤ Algebra.trdeg ℚ (adjoin ℚ (Set.range z ∪ Set.range (Complex.exp ∘ z)))
 ```
 
-## Proof lead
+## Useful lemmas
 
-Unfold the adjoining field and prove that a suitable exponential algebraic-independence principle implies transcendence degree at least six for six rationally independent complex numbers. Linear independence is weaker than algebraic independence; this bridge remains conditional unless its transcendence input is proved. This is an unverified research lead.
+Proposed approach, unverified in Lean — Compare H1 to the six-variable Schanuel statement by identifying the adjoined set with the six inputs and their exponentials. A narrower alternative would restrict the assertion to the logs and their multiples by −it in a new reduction. [#956874]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos967.erdos_967.variants.two_three_five.lean`, `proofs/Erdos967.erdos_967.variants.two_three_five.R1.H1.lean`. The checks cover the indexed declarations and exact proof paths. Full Lean sources were not downloaded; the linked pinned declaration records supply the statement evidence. No new computation or `oma.sh check` was run. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos967.erdos_967.variants.two_three_five)
+The current leaf quantifies over every rationally independent six-tuple. The accepted independence of the three logarithms does not prove that transcendence bound. [#956874]
+
+Checked 2026-12-13 UTC at wiki index `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#956887]
+
+Pending work by proof path
+
+- `proofs/Erdos967.erdos_967.variants.two_three_five.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos967.erdos_967.variants.two_three_five.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos967.erdos_967.variants.two_three_five.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos967.erdos_967.variants.two_three_five.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
+- `proofs/Erdos967.erdos_967.variants.two_three_five.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
