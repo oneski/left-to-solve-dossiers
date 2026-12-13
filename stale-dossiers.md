@@ -596,18 +596,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A065026: a(1) = 1; for n>1, a(n) = smallest number that is not a sum or product of any subset of the numbers a(1) to a(n-1).
 
-### [oeis-a084824](https://wiki.lefttosolve.com/api/task/oeis-a084824)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n
-
-### [oeis-a086892](https://wiki.lefttosolve.com/api/task/oeis-a086892)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A086892
-
 ### [oeis-a108897](https://wiki.lefttosolve.com/api/task/oeis-a108897)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -619,12 +607,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A111081: Lengths of alternating Kolakoski generations
-
-### [oeis-a124002](https://wiki.lefttosolve.com/api/task/oeis-a124002)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kelly–Ulam Reconstruction Conjecture (from OEIS A124002)
 
 ### [oeis-a143109](https://wiki.lefttosolve.com/api/task/oeis-a143109)
 
@@ -696,29 +678,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A329572: twelve primes among pairwise sums of any 7 consecutive terms (nonnegative variant)
 
-### [oeis-a330532](https://wiki.lefttosolve.com/api/task/oeis-a330532)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A330532: triangular multiply-perfect numbers
-
 ### [oeis-a335225](https://wiki.lefttosolve.com/api/task/oeis-a335225)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A335225: Goldbach decompositions 2n = p + q with 0 ≤ q - p < n
-
-### [oeis-a349931](https://wiki.lefttosolve.com/api/task/oeis-a349931)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A349931: Numbers that have an equal number of factorizations of even and odd length in both unordered and ordered manners.
-
-### [oeis-a356429](https://wiki.lefttosolve.com/api/task/oeis-a356429)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A356429: Smallest m with A356428(m) = n, or -1 (never -1)
 
 ### [oeis-a356751](https://wiki.lefttosolve.com/api/task/oeis-a356751)
 
@@ -733,12 +697,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: OEIS A359736: digits of a(n) and of dist(a(n), squares) form the same string
 
 <!-- Page 20 of 20 -->
-
-### [oeis-a373888](https://wiki.lefttosolve.com/api/task/oeis-a373888)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A373888: longest arithmetic progression of primes ending with prime(n)
 
 ### [oeis-a374486](https://wiki.lefttosolve.com/api/task/oeis-a374486)
 
