@@ -1,30 +1,43 @@
-# Alaoglu–Erdős Rational Prime-Powers Conjecture
+## Summary
 
-**Left to Solve ID** `ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture`
+**Alaoglu–Erdős Rational Prime-Powers Conjecture** · Left to Solve ID `ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.lean#L87-L156) [#838422]
 
-If powers of two distinct primes with the same real exponent are rational, that exponent should be an integer. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L181); [wiki problem](https://wiki.lefttosolve.com/api/problem/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture).
+The rational-prime-powers route asks for transcendence among four exponentials obtained from a multiplicative rectangle of exponents. [#838422]
 
-## Reduction and accepted work
+## Reduction tree
 
-Selected frontier route: [ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.lean) → [ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.lean). The reductions close their targets only after their hypotheses are supplied.
+Frontier route [`ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.lean#L87-L156) [#838422] derives `ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture` from H1, H2. [#838422]
+Frontier route [`ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.lean#L42-L77) [#838418] derives `ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1` from H1, H2. [#838419]
+Additional reduction [`ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R2.lean#L58-L90) [#2388277] derives `ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1` from H1, H2. [#838419]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H2.lean#L4) establishes [`ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.lean#L36-L37) [#838420]. Its target is `∀ (p : ℕ) (t : ℚ), p.Prime → (∃ r : ℚ, (p : ℝ) ^ (t : ℝ) = r) → ∃ k : ℤ, t = k`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.H1.lean#L1423) establishes [`ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.lean#L14-L16) [#838415]. Its target is `∀ a z : ℂ, z ≠ 0 → IsAlgebraic ℚ a → (∀ q : ℚ, a ≠ (q : ℂ)) → IsAlgebraic ℚ (Complex.exp z) → Transcendental ℚ (Complex.exp (a * z))`.
 
-- [ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.lean#L36-L37): A rational power of a prime that is rational has an integer exponent. [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H2.lean).
-- [ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.lean#L14-L16): The two logarithms consequence of the Gelfond-Schneider theorem. [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.H1.lean).
+## Open hypotheses
 
-## Remaining Lean goal
+The following route has 1 open leaf. [#838422]
 
-Open selected leaf: **`ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.H2`**, declaration `OMA.R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R1_H1_R1.H2`. [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.lean); [declaration 807801](https://wiki.lefttosolve.com/api/decl/807801).
+[`ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.lean#L19-L24) [#838416]
 
 ```lean
 ∀ a b z : ℂ, z ≠ 0 → Transcendental ℚ a → Transcendental ℚ b → Transcendental ℚ (Complex.exp z) ∨ Transcendental ℚ (Complex.exp (a * z)) ∨ Transcendental ℚ (Complex.exp (b * z)) ∨ Transcendental ℚ (Complex.exp (a * b * z))
 ```
 
-This is the sufficient frontier chosen in the supplied index, not a claim that every alternative branch is listed. No reuse candidate is proposed; no adapted `OMA.solution` was downloaded or checked with `oma.sh check`.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Group the exponents as products of the pairs (1,a) and (z,bz). Transcendence of a and b and nonzero z give rational linear independence of each pair. Compare the resulting input with a four-exponentials statement. [#838416]
 
-First audit the transcendence statement itself: a,b merely transcendental need not have the independence required by standard exponential conjectures. For instance b=a⁻¹ makes ab=1, but still does not settle the four terms. Seek either a counterexample or the precise additional independence hypothesis before investing in a four-exponentials formalization; no published theorem matching this leaf is asserted.
+## Attempts and obstacles
 
-## Verification
+The independence checks only establish the hypotheses of that stronger principle. The required transcendence alternative remains unresolved. [#838416]
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki dossier endpoint returned no existing dossier; the local target was absent. Upstream `main` revision `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: the supplied proofs-directory tree (`23bc05e48bed46c868dafa22724d23831f7d4e9e`) contains neither `proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.lean`, `proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.H2.lean`. This checks exact proof-path absence, not pending submissions or every alternative proof. Evidence here is the cached problem/declaration index and supplied frontier; full reduction/proof bodies were not downloaded, and no new computation or Lean check was run. Pending submissions and desk availability were not checked.
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#838422]
+
+Pending work by proof path
+
+- `proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R1.H1.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

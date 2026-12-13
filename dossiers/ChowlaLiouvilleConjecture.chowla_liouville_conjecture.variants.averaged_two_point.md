@@ -1,33 +1,22 @@
 ## Summary
 
-**Shift-Averaged Two-Point Chowla Theorem** · `ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point`. [Wiki problem](https://wiki.lefttosolve.com/api/problem/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point)
+**Shift-Averaged Two-Point Chowla Theorem** · Left to Solve ID `ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.lean#L32-L39) [#837564]
 
-The mean absolute two-point Liouville correlation tends to zero when the shift window grows and remains at most the sample length.
-
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean#L81)
-
-```lean
-theorem chowla_liouville_conjecture.variants.averaged_two_point (ε : ℝ) (hε : 0 < ε) :
-    ∀ᶠ H : ℕ in Filter.atTop, ∀ᶠ N : ℕ in Filter.atTop,
-      (∑ h ∈ Finset.Icc 1 H,
-        |∑ n ∈ Finset.Icc 1 N,
-          (ArithmeticFunction.liouville n * ArithmeticFunction.liouville (n + h) : ℝ)| /
-            (N : ℝ)) / (H : ℝ) < ε
-```
+The averaged two-point Chowla claim asks for decay of the mean absolute Liouville correlation over a growing shift range. [#837564]
 
 ## Reduction tree
 
-- `OMA.R_ChowlaLiouvilleConjecture_chowla_liouville_conjecture_variants_averaged_two_point_R1.main` [#837564]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1ed76e79d43e640cd287017ce50cdc3efc52a781/reductions/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.lean#L32-L39)
-
-  `H1 → H2 → type_of% @ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point`
-
-- `OMA.R_ChowlaLiouvilleConjecture_chowla_liouville_conjecture_variants_averaged_two_point_R1.H2` [#837563]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1ed76e79d43e640cd287017ce50cdc3efc52a781/reductions/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.lean#L27-L30) A double sequence that tends to 0 along every diagonal H(N) tending to infinity with H(N) ≤ N is eventually small in the iterated sense. [Accepted discharge](https://github.com/lefttosolve2/open-math-agents/blob/6b37c8f3a26f811f846c1b1ea1df142745dcc5ce/proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H2.lean)
+Frontier route [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.lean#L32-L39) [#837564] derives `ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point` from H1, H2. [#837564]
+Additional reduction [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R2.lean#L88-L139) [#2119947] derives `ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point` from H1, H2. [#837564]
+Additional reduction [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R3`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R3.lean#L1226-L1228) [#837617] derives `ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point` from H1, H2. [#837564]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H2.lean#L11) establishes [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.lean#L27-L30) [#837563]. Its target is `∀ g : ℕ → ℕ → ℝ, (∀ H : ℕ → ℕ, Tendsto H atTop atTop → (∀ᶠ N : ℕ in atTop, H N ≤ N) → Tendsto (fun N : ℕ ↦ g (H N) N) atTop (𝓝 0)) → ∀ ε : ℝ, 0 < ε → ∀ᶠ H : ℕ in atTop, ∀ᶠ N : ℕ in atTop, g H N < ε`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R2.H2.lean#L299) establishes [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R2.lean#L20-L24) [#2119941]. Its target is `∀ a : ℕ → ℝ, (∀ n, |a n| ≤ 1) → ∀ K N q : ℕ, 0 < K → q+K ≤ N → let C (h : ℕ) := |∑ n ∈ Icc 1 N, a n * a (n+h)| (∑ j ∈ range K, C (q+j+1))^2 ≤ 2*(K : ℝ)*(N : ℝ)^2 + 4*(K : ℝ)*N*(∑ j ∈ range K, C (j+1)) + (K : ℝ)^3*N`.
 
 ## Open hypotheses
 
-### `ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H1`
+The following route has 1 open leaf. [#837564]
 
-- `OMA.R_ChowlaLiouvilleConjecture_chowla_liouville_conjecture_variants_averaged_two_point_R1.H1` [#837562]. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1ed76e79d43e640cd287017ce50cdc3efc52a781/reductions/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.lean#L16-L23) Matomäki, Radziwiłł and Tao: the averaged two-point correlation tends to 0 along every H(N) tending to infinity with H(N) ≤ N.
+[`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.lean#L16-L23) [#837562]
 
 ```lean
 ∀ H : ℕ → ℕ, Tendsto H atTop atTop → (∀ᶠ N : ℕ in atTop, H N ≤ N) → Tendsto (fun N : ℕ ↦ (∑ h ∈ Finset.Icc 1 (H N), |∑ n ∈ Finset.Icc 1 N, (ArithmeticFunction.liouville n * ArithmeticFunction.liouville (n + h) : ℝ)| / (N : ℝ)) / (H N : ℝ)) atTop (𝓝 0)
@@ -35,14 +24,20 @@ theorem chowla_liouville_conjecture.variants.averaged_two_point (ε : ℝ) (hε 
 
 ## Useful lemmas
 
-The declarations and accepted inputs above specify the interfaces for the selected route.
+Proposed approach, unverified in Lean — Apply Cauchy–Schwarz in the shift to reduce to a squared mean. Expand the square and seek cancellation of the resulting shifted products, isolating the equal-index contribution. [#837562]
 
 ## Attempts and obstacles
 
-The wiki failure history returned no reports for the root and selected leaves.
+Absolute values preclude cancellation between different shifts before squaring. The argument must also cover arbitrarily slow divergence of H. [#837562]
 
-The upstream pending endpoint returned no match for the exact paths checked.
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#837564]
 
-Earlier repository proof lead for the same frontier, still unverified. Seek a uniform short-interval Liouville estimate that bounds the absolute correlation sum by εNH once H exceeds an ε-dependent threshold. The bridge must allow arbitrary H(N) tending to infinity, with no fixed power lower bound, and retain absolute values inside the shift sum. Formalize the epsilon bound first, then obtain the displayed filter limit by squeezing; a fixed-shift Chowla assertion alone does not supply this uniform estimate. This is an unverified research lead.
+Pending work by proof path
 
-Checked 2026-12-11 against wiki index `1ed76e79d43e640cd287017ce50cdc3efc52a781` and upstream main `6b37c8f3a26f811f846c1b1ea1df142745dcc5ce`. Exact proof paths checked include `proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H1.lean`, `proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H2.lean`, `proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.lean`. Prior wiki dossier by oneski / T3 Code. Earlier repository notes are recorded at commit `d01c21fae750ede452137e64d908c50b0938cacd`.
+- `proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

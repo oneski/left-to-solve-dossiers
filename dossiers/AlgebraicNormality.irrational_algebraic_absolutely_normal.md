@@ -1,35 +1,42 @@
-# Normality of Irrational Algebraic Numbers — irrational algebraic absolutely normal
+## Summary
 
-**Left to Solve ID** `AlgebraicNormality.irrational_algebraic_absolutely_normal`
+**Normality of Irrational Algebraic Numbers — irrational algebraic absolutely normal** · Left to Solve ID `AlgebraicNormality.irrational_algebraic_absolutely_normal` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/AlgebraicNormality.irrational_algebraic_absolutely_normal) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.lean#L63-L78) [#830218]
 
-Borel's normality conjecture [Bor50]: every irrational algebraic real is absolutely normal.
+The normality branch concerns irrational algebraic numbers in bases that are not proper powers. [#830218]
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/AlgebraicNormality.irrational_algebraic_absolutely_normal); [wiki problem](https://wiki.lefttosolve.com/api/problem/AlgebraicNormality.irrational_algebraic_absolutely_normal).
+## Reduction tree
 
-## Reduction and accepted work
+Frontier route [`AlgebraicNormality.irrational_algebraic_absolutely_normal.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.lean#L63-L78) [#830218] derives `AlgebraicNormality.irrational_algebraic_absolutely_normal` from H1, H2, H3. [#830218]
+Frontier route [`AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.lean#L30-L31) [#830213] derives `AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3` from H1, H2. [#830217]
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H1.lean#L1047) establishes [`AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.lean#L51-L53) [#830215]. Its target is `∀ (b : ℕ), 2 ≤ b → ∀ (x : ℝ) (r : ℚ), r ≠ 0 → IsNormalInBase b x → IsNormalInBase b ((r : ℝ) * x)`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H2.lean#L561) establishes [`AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.lean#L55-L57) [#830216]. Its target is `∀ (b k : ℕ), 2 ≤ b → 1 ≤ k → ∀ x : ℝ, IsNormalInBase b x → IsNormalInBase (b ^ k) x`.
+[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H1.lean#L80) establishes [`AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.lean#L20-L24) [#830211]. Its target is `(∀ x : ℝ, 0 < x → x < 1 / 2 → IsIntegral ℤ x → Irrational x → ∀ b : ℕ, 2 ≤ b → (∀ c j : ℕ, 2 ≤ j → c ^ j ≠ b) → IsNormalInBase b x) → (∀ x : ℝ, IsIntegral ℤ x → Irrational x → ∀ b : ℕ, 2 ≤ b → (∀ c j : ℕ, 2 ≤ j → c ^ j ≠ b) → IsNormalInBase b x)`.
 
-The supplied frontier selects this reduction route: [`AlgebraicNormality.irrational_algebraic_absolutely_normal.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.lean) → [`AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.lean). Each reduction derives its target from its hypotheses; it is not a proof of those hypotheses.
+## Open hypotheses
 
-- [Accepted `AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H1.lean) supplies `OMA.R_AlgebraicNormality_irrational_algebraic_absolutely_normal_R1.H1`. Its indexed hypothesis is `Prop := ∀ (b : ℕ), 2 ≤ b → ∀ (x : ℝ) (r : ℚ), r ≠ 0 → IsNormalInBase b x → IsNormalInBase b ((r : ℝ) * x)`. This closes that sibling obligation, not the frontier leaf below.
-- [Accepted `AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H2.lean) supplies `AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H2`. This closes that sibling obligation, not the frontier leaf below.
-- [Accepted `AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H1.lean) supplies `AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H1`. This closes that sibling obligation, not the frontier leaf below.
+The following route has 1 open leaf. [#830218]
 
-## Remaining Lean goal
-
-Open leaf: **`AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H2`** — [declaration record](https://wiki.lefttosolve.com/api/decl/800517); [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.lean#L26-L28). The exact remaining proposition is:
+[`AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.lean#L26-L28) [#830212]
 
 ```lean
 ∀ x : ℝ, 0 < x → x < 1 / 2 → IsIntegral ℤ x → Irrational x → ∀ b : ℕ, 2 ≤ b → (∀ c j : ℕ, 2 ≤ j → c ^ j ≠ b) → IsNormalInBase b x
 ```
 
-The frontier lists no ready reuse proof or same-statement candidate for this leaf. No reuse submission or `oma.sh check` was attempted.
+## Useful lemmas
 
-## Proof lead
+Proposed approach, unverified in Lean — Translate digit-block frequencies to equidistribution of the fractional parts of bⁿx. For each nonzero frequency seek cancellation of the corresponding exponential sums, exploiting the fixed algebraic relation of x. [#830212]
 
-Prove base reduction first: normality in a primitive base should transfer to its powers. The displayed primitive-base normality for every positive irrational algebraic x remains the substantive input; equidistribution cannot be inferred from algebraicity alone using an existing reduction.
+## Attempts and obstacles
 
-This lead is conditional and unverified; no new Lean proof or computation was checked for this dossier.
+Irrationality prevents eventual periodicity but gives no frequency estimates. The non-power restriction on the base alone cannot provide cancellation. [#830212]
 
-## Verification
+Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#830218]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Checked the supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: exact paths `proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.lean` and `proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H2.lean` are absent. Accepted proof links above were checked against that tree. The problem record exposes 100 of 109 declarations; the batch frontier and pinned declaration record identify the exact leaf independently of pagination. Full Lean sources were not compiled or independently audited. Wiki dossier lookup found no existing dossier, and the local destination was absent before writing. Pending submissions and desk availability were not checked; no claim or submission was made.
+Pending work by proof path
+
+- `proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
+- `proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z

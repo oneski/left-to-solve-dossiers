@@ -564,12 +564,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 19 of 20 -->
 
-### [oeis-a292569](https://wiki.lefttosolve.com/api/task/oeis-a292569)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A292569: least pandigital number whose sum with the n-th pandigital number is pandigital
-
 ### [oeis-a304721](https://wiki.lefttosolve.com/api/task/oeis-a304721)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
