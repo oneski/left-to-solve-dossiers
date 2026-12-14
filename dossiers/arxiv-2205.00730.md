@@ -8,7 +8,7 @@ Andreasson and Berman's lemma in the finite case: a pointwise finite supremum of
 
 ## Reduction tree
 
-The [accepted `OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/proofs/arxiv-2205.00730.lean#L61-L62) proves the [root `OMA.S_arxiv_2205_00730.main`](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/statements/arxiv-2205.00730.lean#L27-L31) directly. There are no reduction files and no intermediate hypotheses. [#292187] [#1066740]
+The [accepted `OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/proofs/arxiv-2205.00730.lean#L61-L62) proves the [root `OMA.S_arxiv_2205_00730.main`](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/statements/arxiv-2205.00730.lean#L27-L31) directly. There are no reduction files and no intermediate hypotheses. [#292187] [#1066740]
 
 ## Open hypotheses
 
@@ -23,10 +23,10 @@ No open leaves. Proposition proved at the root. [#1066740] [#292187]
 
 ## Useful lemmas
 
-[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/proofs/arxiv-2205.00730.lean#L61) is [`solution_main`](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/proofs/arxiv-2205.00730.lean#L27), built on the squeeze lemma [`cwa_of_bounds`](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/proofs/arxiv-2205.00730.lean#L8): near each point the continuous members of the family bound the supremum from below up to any margin, while a continuous majorant agreeing with the supremum at the point, obtained from convexity, bounds it from above. [#292187]
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/proofs/arxiv-2205.00730.lean#L61) is [`solution_main`](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/proofs/arxiv-2205.00730.lean#L27), built on the squeeze lemma [`cwa_of_bounds`](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/proofs/arxiv-2205.00730.lean#L8): near each point the continuous members of the family bound the supremum from below up to any margin, while a continuous majorant agreeing with the supremum at the point, obtained from convexity, bounds it from above. [#292187]
 
 ## Attempts and obstacles
 
 The finite case is proved, and the formal header records a counterexample to the printed lemma when $f$ takes the value $+\infty$. The next step is to check how the paper applies the lemma and whether finiteness holds there, which is what the height bounds need. [#292187]
 
-**Verification.** 2026-12-14 · Wiki index `5359acd2df8c1d7377554f1d27ce7bd410c0c71d`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/statements/arxiv-2205.00730.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/proofs/arxiv-2205.00730.lean) against upstream main `60d6f05eb428cb80b6deaf13b4294ef375c2184a`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1066740] [#292187]
+**Verification.** 2026-12-14 · Wiki index `1793c063a0ec25f0d0036f7506b61e2cce50dffb`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/statements/arxiv-2205.00730.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/proofs/arxiv-2205.00730.lean) against upstream main `734e9b7280896529eaab1b4d68a68002b0bebaf4`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1066740] [#292187]

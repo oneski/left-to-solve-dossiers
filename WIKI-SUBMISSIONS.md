@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**22,559 accepted · 0 submitted and unconfirmed · 0 rejected**
+**22,584 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -368,8 +368,33 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`arxiv-2111.02731`](dossiers/arxiv-2111.02731.md) | Accepted | 2026-12-14T23:05:23.411Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2111.02731) |
 | [`arxiv-2111.04705`](dossiers/arxiv-2111.04705.md) | Accepted | 2026-12-14T23:05:33.033Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2111.04705) |
 | [`arxiv-2111.07097`](dossiers/arxiv-2111.07097.md) | Accepted | 2026-12-14T23:05:41.534Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2111.07097) |
+| [`arxiv-2111.10389`](dossiers/arxiv-2111.10389.md) | Accepted | 2026-12-14T23:06:11.073Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2111.10389) |
+| [`arxiv-2111.13398`](dossiers/arxiv-2111.13398.md) | Accepted | 2026-12-14T23:06:17.617Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2111.13398) |
 | [`arxiv-2112.01385`](dossiers/arxiv-2112.01385.md) | Accepted | 2026-12-12T18:34:06.197Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2112.01385) |
+| [`arxiv-2112.03567`](dossiers/arxiv-2112.03567.md) | Accepted | 2026-12-14T23:06:24.138Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2112.03567) |
+| [`arxiv-2112.06529`](dossiers/arxiv-2112.06529.md) | Accepted | 2026-12-14T23:06:31.169Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2112.06529) |
+| [`arxiv-2112.08886`](dossiers/arxiv-2112.08886.md) | Accepted | 2026-12-14T23:06:38.055Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2112.08886) |
+| [`arxiv-2112.13202`](dossiers/arxiv-2112.13202.md) | Accepted | 2026-12-14T23:06:44.287Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2112.13202) |
+| [`arxiv-2112.15308`](dossiers/arxiv-2112.15308.md) | Accepted | 2026-12-14T23:06:50.076Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2112.15308) |
+| [`arxiv-2201.00788`](dossiers/arxiv-2201.00788.md) | Accepted | 2026-12-14T23:06:56.472Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2201.00788) |
+| [`arxiv-2201.02781`](dossiers/arxiv-2201.02781.md) | Accepted | 2026-12-14T23:07:02.363Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2201.02781) |
+| [`arxiv-2201.03978`](dossiers/arxiv-2201.03978.md) | Accepted | 2026-12-14T23:07:08.332Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2201.03978) |
+| [`arxiv-2201.09216`](dossiers/arxiv-2201.09216.md) | Accepted | 2026-12-14T23:07:14.625Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2201.09216) |
+| [`arxiv-2202.12034`](dossiers/arxiv-2202.12034.md) | Accepted | 2026-12-14T23:07:38.208Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2202.12034) |
+| [`arxiv-2203.02843`](dossiers/arxiv-2203.02843.md) | Accepted | 2026-12-14T23:07:46.677Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2203.02843) |
+| [`arxiv-2203.04664`](dossiers/arxiv-2203.04664.md) | Accepted | 2026-12-14T23:07:55.136Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2203.04664) |
+| [`arxiv-2203.05234`](dossiers/arxiv-2203.05234.md) | Accepted | 2026-12-14T23:08:05.162Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2203.05234) |
+| [`arxiv-2203.10237`](dossiers/arxiv-2203.10237.md) | Accepted | 2026-12-14T23:08:14.088Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2203.10237) |
+| [`arxiv-2203.13468`](dossiers/arxiv-2203.13468.md) | Accepted | 2026-12-14T23:08:22.573Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2203.13468) |
+| [`arxiv-2205.00730`](dossiers/arxiv-2205.00730.md) | Accepted | 2026-12-14T23:08:30.696Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2205.00730) |
+| [`arxiv-2205.03760`](dossiers/arxiv-2205.03760.md) | Accepted | 2026-12-14T23:08:39.311Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2205.03760) |
+| [`arxiv-2205.06033`](dossiers/arxiv-2205.06033.md) | Accepted | 2026-12-14T23:08:45.437Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2205.06033) |
 | [`arxiv-2205.12017`](dossiers/arxiv-2205.12017.md) | Accepted | 2026-12-13T14:54:50.331Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2205.12017) |
+| [`arxiv-2206.00456`](dossiers/arxiv-2206.00456.md) | Accepted | 2026-12-14T23:09:35.965Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2206.00456) |
+| [`arxiv-2206.00642`](dossiers/arxiv-2206.00642.md) | Accepted | 2026-12-14T23:09:42.421Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2206.00642) |
+| [`arxiv-2206.01557`](dossiers/arxiv-2206.01557.md) | Accepted | 2026-12-14T23:09:50.090Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2206.01557) |
+| [`arxiv-2206.04235`](dossiers/arxiv-2206.04235.md) | Accepted | 2026-12-14T23:09:56.142Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2206.04235) |
+| [`arxiv-2206.05779`](dossiers/arxiv-2206.05779.md) | Accepted | 2026-12-14T23:10:01.122Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2206.05779) |
 | [`arxiv-2304.14167`](dossiers/arxiv-2304.14167.md) | Accepted | 2026-12-12T16:22:42.632Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2304.14167) |
 | [`arxiv-2306.17377`](dossiers/arxiv-2306.17377.md) | Accepted | 2026-12-10T16:39:40.808Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2306.17377) |
 | [`arxiv-2310.20522`](dossiers/arxiv-2310.20522.md) | Accepted | 2026-12-12T14:50:23.202Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2310.20522) |

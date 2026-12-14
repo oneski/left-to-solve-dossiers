@@ -8,7 +8,7 @@ Lemma 3.3 of Meng and Yang on sparse Gaussian processes, in matrix form: for a r
 
 ## Reduction tree
 
-The [accepted `OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/proofs/arxiv-2205.03760.lean#L6-L44) proves the [root `OMA.S_arxiv_2205_03760.main`](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/statements/arxiv-2205.03760.lean#L20-L28) directly. There are no reduction files and no intermediate hypotheses. [#292188] [#1066741]
+The [accepted `OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/proofs/arxiv-2205.03760.lean#L6-L44) proves the [root `OMA.S_arxiv_2205_03760.main`](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/statements/arxiv-2205.03760.lean#L20-L28) directly. There are no reduction files and no intermediate hypotheses. [#292188] [#1066741]
 
 ## Open hypotheses
 
@@ -27,10 +27,10 @@ No open leaves. Proposition proved at the root. [#1066741] [#292188]
 
 ## Useful lemmas
 
-[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/proofs/arxiv-2205.03760.lean#L6) shows $A$ and $B$ are positive definite (a Gram matrix plus $\gamma I$), hence bijective. The identities follow from $S^\top(SS^\top+\gamma I)=(S^\top S+\gamma I)S^\top$ by multiplying with the inverses on each side. [#292188]
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/proofs/arxiv-2205.03760.lean#L6) shows $A$ and $B$ are positive definite (a Gram matrix plus $\gamma I$), hence bijective. The identities follow from $S^\top(SS^\top+\gamma I)=(S^\top S+\gamma I)S^\top$ by multiplying with the inverses on each side. [#292188]
 
 ## Attempts and obstacles
 
 The lemma is proved. The paper's convergence analysis for sparse GP solvers of nonlinear PDEs is not formalized; the next step is the regularized interpolation error bound that these identities are used to derive. [#292188]
 
-**Verification.** 2026-12-14 · Wiki index `5359acd2df8c1d7377554f1d27ce7bd410c0c71d`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/statements/arxiv-2205.03760.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/proofs/arxiv-2205.03760.lean) against upstream main `60d6f05eb428cb80b6deaf13b4294ef375c2184a`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1066741] [#292188]
+**Verification.** 2026-12-14 · Wiki index `1793c063a0ec25f0d0036f7506b61e2cce50dffb`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/statements/arxiv-2205.03760.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/proofs/arxiv-2205.03760.lean) against upstream main `734e9b7280896529eaab1b4d68a68002b0bebaf4`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1066741] [#292188]
