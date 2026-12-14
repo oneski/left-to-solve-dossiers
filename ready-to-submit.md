@@ -1,6 +1,6 @@
 # Ready to submit
 
-**4,125 dossiers waiting to submit.**
+**4,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -4144,3 +4144,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-514107`](dossiers/mo-514107.md) |
 | [`oeis-a233331`](dossiers/oeis-a233331.md) |
 | [`arxiv-2407.21318`](dossiers/arxiv-2407.21318.md) |
+| [`arxiv-1801.02370`](dossiers/arxiv-1801.02370.md) |
+| [`oeis-a396884`](dossiers/oeis-a396884.md) |
+| [`mo-250669`](dossiers/mo-250669.md) |
+| [`wp-representation`](dossiers/wp-representation.md) |
+| [`mse-3506375`](dossiers/mse-3506375.md) |
+| [`arxiv-2306.15300`](dossiers/arxiv-2306.15300.md) |
+| [`oeis-a276817`](dossiers/oeis-a276817.md) |
+| [`mo-504672`](dossiers/mo-504672.md) |
+| [`wp-convex-uniform-5-polytopes-find-and-classify-the-complete-set-of-these-shapes`](dossiers/wp-convex-uniform-5-polytopes-find-and-classify-the-complete-set-of-these-shapes.md) |
+| [`arxiv-2105.04237`](dossiers/arxiv-2105.04237.md) |
+| [`oeis-a007508`](dossiers/oeis-a007508.md) |
+| [`mo-70586`](dossiers/mo-70586.md) |
+| [`arxiv-2311.00200`](dossiers/arxiv-2311.00200.md) |
+| [`oeis-a179108`](dossiers/oeis-a179108.md) |
+| [`mo-496151`](dossiers/mo-496151.md) |
+| [`arxiv-1803.09558`](dossiers/arxiv-1803.09558.md) |
+| [`oeis-a129454`](dossiers/oeis-a129454.md) |
+| [`mo-415854`](dossiers/mo-415854.md) |
+| [`arxiv-2312.02100`](dossiers/arxiv-2312.02100.md) |
+| [`oeis-a076135`](dossiers/oeis-a076135.md) |
+| [`mo-301011`](dossiers/mo-301011.md) |
+| [`arxiv-2008.10597`](dossiers/arxiv-2008.10597.md) |
+| [`oeis-a133787`](dossiers/oeis-a133787.md) |
+| [`mo-441881`](dossiers/mo-441881.md) |
+| [`arxiv-2407.16358`](dossiers/arxiv-2407.16358.md) |
