@@ -1,6 +1,6 @@
 # Ready to submit
 
-**225 dossiers waiting to submit.**
+**200 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -19,31 +19,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 
 | Dossier |
 | --- |
-| [`opg-end-devouring-rays`](dossiers/opg-end-devouring-rays.md) |
-| [`opg-every-metamonovalued-funcoid-is-monovalued`](dossiers/opg-every-metamonovalued-funcoid-is-monovalued.md) |
-| [`opg-every-metamonovalued-reloid-is-monovalued`](dossiers/opg-every-metamonovalued-reloid-is-monovalued.md) |
-| [`opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian`](dossiers/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.md) |
-| [`opg-extremal-problem-on-the-number-of-tree-endomorphism`](dossiers/opg-extremal-problem-on-the-number-of-tree-endomorphism.md) |
-| [`opg-finite-satisfiability-of-positive-horn-logic-entailment`](dossiers/opg-finite-satisfiability-of-positive-horn-logic-entailment.md) |
-| [`opg-fixed-point-logic-with-counting`](dossiers/opg-fixed-point-logic-with-counting.md) |
-| [`opg-funcolidal-products-inside-an-inward-reloid`](dossiers/opg-funcolidal-products-inside-an-inward-reloid.md) |
-| [`opg-generalized-path-connectedness-in-proximity-spaces`](dossiers/opg-generalized-path-connectedness-in-proximity-spaces.md) |
-| [`opg-geodesic-cycles-and-tuttes-theorem`](dossiers/opg-geodesic-cycles-and-tuttes-theorem.md) |
-| [`opg-good-edge-labelings`](dossiers/opg-good-edge-labelings.md) |
-| [`opg-grunbaums-conjecture`](dossiers/opg-grunbaums-conjecture.md) |
-| [`opg-half-integral-flow-polynomial-values`](dossiers/opg-half-integral-flow-polynomial-values.md) |
-| [`opg-hamilton-cycle-in-small-d-diregular-graphs`](dossiers/opg-hamilton-cycle-in-small-d-diregular-graphs.md) |
-| [`opg-highly-arc-transitive-two-ended-digraphs`](dossiers/opg-highly-arc-transitive-two-ended-digraphs.md) |
-| [`opg-inequality-for-square-summable-complex-series`](dossiers/opg-inequality-for-square-summable-complex-series.md) |
-| [`opg-infinite-distributivity-of-meet-over-join-for-a-principal-funcoid`](dossiers/opg-infinite-distributivity-of-meet-over-join-for-a-principal-funcoid.md) |
-| [`opg-infinite-uniquely-hamiltonian-graphs`](dossiers/opg-infinite-uniquely-hamiltonian-graphs.md) |
-| [`opg-inverse-of-an-integer-matrix`](dossiers/opg-inverse-of-an-integer-matrix.md) |
-| [`opg-jaegers-modular-orientation-conjecture`](dossiers/opg-jaegers-modular-orientation-conjecture.md) |
-| [`opg-laplacian-degrees-of-a-graph`](dossiers/opg-laplacian-degrees-of-a-graph.md) |
-| [`opg-large-acyclic-induced-subdigraph-in-a-planar-oriented-graph`](dossiers/opg-large-acyclic-induced-subdigraph-in-a-planar-oriented-graph.md) |
-| [`opg-list-total-colouring-conjecture`](dossiers/opg-list-total-colouring-conjecture.md) |
-| [`opg-monadic-second-order-logic-with-cardinality-predicates`](dossiers/opg-monadic-second-order-logic-with-cardinality-predicates.md) |
-| [`opg-monotone-4-term-arithmetic-progressions`](dossiers/opg-monotone-4-term-arithmetic-progressions.md) |
 | [`mo-112045`](dossiers/mo-112045.md) |
 | [`mo-145278`](dossiers/mo-145278.md) |
 | [`mo-159175`](dossiers/mo-159175.md) |
