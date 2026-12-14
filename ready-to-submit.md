@@ -1,6 +1,6 @@
 # Ready to submit
 
-**275 dossiers waiting to submit.**
+**250 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -19,31 +19,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 
 | Dossier |
 | --- |
-| [`mo-481899`](dossiers/mo-481899.md) |
-| [`mo-500353`](dossiers/mo-500353.md) |
-| [`mo-503638`](dossiers/mo-503638.md) |
-| [`mo-515629`](dossiers/mo-515629.md) |
-| [`mo-77855`](dossiers/mo-77855.md) |
-| [`mo-88900`](dossiers/mo-88900.md) |
-| [`mo-89075`](dossiers/mo-89075.md) |
-| [`mo-91110`](dossiers/mo-91110.md) |
-| [`mse-1558028`](dossiers/mse-1558028.md) |
-| [`opg-3-accessibility-of-fibonacci-numbers`](dossiers/opg-3-accessibility-of-fibonacci-numbers.md) |
-| [`opg-3-decomposition-conjecture`](dossiers/opg-3-decomposition-conjecture.md) |
-| [`opg-a-conjecture-about-direct-product-of-funcoids`](dossiers/opg-a-conjecture-about-direct-product-of-funcoids.md) |
-| [`opg-a-conjecture-on-iterated-circumcentres`](dossiers/opg-a-conjecture-on-iterated-circumcentres.md) |
-| [`opg-a-diagram-about-funcoids-and-reloids`](dossiers/opg-a-diagram-about-funcoids-and-reloids.md) |
-| [`opg-a-funcoid-related-to-directed-topological-spaces`](dossiers/opg-a-funcoid-related-to-directed-topological-spaces.md) |
-| [`opg-a-gold-grabbing-game`](dossiers/opg-a-gold-grabbing-game.md) |
-| [`opg-a-homomorphism-problem-for-flows`](dossiers/opg-a-homomorphism-problem-for-flows.md) |
-| [`opg-a-sequence-defined-on-multisets`](dossiers/opg-a-sequence-defined-on-multisets.md) |
-| [`opg-a-transversal-achievement-game-on-a-square-grid`](dossiers/opg-a-transversal-achievement-game-on-a-square-grid.md) |
-| [`opg-another-conjecture-about-reloids-and-funcoids`](dossiers/opg-another-conjecture-about-reloids-and-funcoids.md) |
-| [`opg-antichains-in-the-cycle-continuous-order`](dossiers/opg-antichains-in-the-cycle-continuous-order.md) |
-| [`opg-are-critical-k-forests-tight`](dossiers/opg-are-critical-k-forests-tight.md) |
-| [`opg-atomicity-of-the-poset-of-multifuncoids`](dossiers/opg-atomicity-of-the-poset-of-multifuncoids.md) |
-| [`opg-atomicity-of-the-poset-of-multifuncoids-0`](dossiers/opg-atomicity-of-the-poset-of-multifuncoids-0.md) |
-| [`opg-bene-conjecture`](dossiers/opg-bene-conjecture.md) |
 | [`opg-bene-conjecture-graph-theoretic-form-0`](dossiers/opg-bene-conjecture-graph-theoretic-form-0.md) |
 | [`opg-blatter-specker-theorem-for-ternary-relations`](dossiers/opg-blatter-specker-theorem-for-ternary-relations.md) |
 | [`opg-book-thickness-of-subdivisions`](dossiers/opg-book-thickness-of-subdivisions.md) |
