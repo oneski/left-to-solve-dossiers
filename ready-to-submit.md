@@ -1,6 +1,6 @@
 # Ready to submit
 
-**250 dossiers waiting to submit.**
+**225 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -19,31 +19,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 
 | Dossier |
 | --- |
-| [`opg-bene-conjecture-graph-theoretic-form-0`](dossiers/opg-bene-conjecture-graph-theoretic-form-0.md) |
-| [`opg-blatter-specker-theorem-for-ternary-relations`](dossiers/opg-blatter-specker-theorem-for-ternary-relations.md) |
-| [`opg-book-thickness-of-subdivisions`](dossiers/opg-book-thickness-of-subdivisions.md) |
-| [`opg-chromatic-number-of-associahedron`](dossiers/opg-chromatic-number-of-associahedron.md) |
-| [`opg-chromatic-number-of-common-graphs`](dossiers/opg-chromatic-number-of-common-graphs.md) |
-| [`opg-circular-colouring-the-orthogonality-graph`](dossiers/opg-circular-colouring-the-orthogonality-graph.md) |
-| [`opg-circular-flow-number-of-regular-class-1-graphs`](dossiers/opg-circular-flow-number-of-regular-class-1-graphs.md) |
-| [`opg-circular-flow-numbers-of-r-graphs`](dossiers/opg-circular-flow-numbers-of-r-graphs.md) |
-| [`opg-coloring-the-odd-distance-graph`](dossiers/opg-coloring-the-odd-distance-graph.md) |
-| [`opg-complete-bipartite-subgraphs-of-perfect-graphs`](dossiers/opg-complete-bipartite-subgraphs-of-perfect-graphs.md) |
-| [`opg-convex-equipartitions-with-extreme-perimeter`](dossiers/opg-convex-equipartitions-with-extreme-perimeter.md) |
-| [`opg-cores-of-strongly-regular-graphs`](dossiers/opg-cores-of-strongly-regular-graphs.md) |
-| [`opg-counting-3-colorings-of-the-hex-lattice`](dossiers/opg-counting-3-colorings-of-the-hex-lattice.md) |
-| [`opg-covering-systems-with-big-moduli`](dossiers/opg-covering-systems-with-big-moduli.md) |
-| [`opg-criterion-for-boundedness-of-power-series`](dossiers/opg-criterion-for-boundedness-of-power-series.md) |
-| [`opg-crossing-numbers-and-coloring`](dossiers/opg-crossing-numbers-and-coloring.md) |
-| [`opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number`](dossiers/opg-cyclic-spanning-subdigraph-with-small-cyclomatic-number.md) |
-| [`opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr`](dossiers/opg-decomposing-an-eulerian-graph-into-cycles-with-no-two-consecutives-edges-on-a-pr.md) |
-| [`opg-decomposition-of-completions-of-reloids`](dossiers/opg-decomposition-of-completions-of-reloids.md) |
-| [`opg-dings-tau-r-vs-tau-conjecture`](dossiers/opg-dings-tau-r-vs-tau-conjecture.md) |
-| [`opg-direct-proof-of-a-theorem-about-compact-funcoids`](dossiers/opg-direct-proof-of-a-theorem-about-compact-funcoids.md) |
-| [`opg-distribution-and-upper-bound-of-mimic-numbers`](dossiers/opg-distribution-and-upper-bound-of-mimic-numbers.md) |
-| [`opg-edge-antipodal-colorings-of-cubes`](dossiers/opg-edge-antipodal-colorings-of-cubes.md) |
-| [`opg-edge-colouring-geometric-complete-graphs`](dossiers/opg-edge-colouring-geometric-complete-graphs.md) |
-| [`opg-edge-disjoint-hamilton-cycles`](dossiers/opg-edge-disjoint-hamilton-cycles.md) |
 | [`opg-end-devouring-rays`](dossiers/opg-end-devouring-rays.md) |
 | [`opg-every-metamonovalued-funcoid-is-monovalued`](dossiers/opg-every-metamonovalued-funcoid-is-monovalued.md) |
 | [`opg-every-metamonovalued-reloid-is-monovalued`](dossiers/opg-every-metamonovalued-reloid-is-monovalued.md) |
