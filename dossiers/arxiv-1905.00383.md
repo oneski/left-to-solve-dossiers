@@ -8,7 +8,7 @@ In the proof of Lemma 4.9 of Gwynne–Miller, equation (4.24) is a conditional-e
 
 ## Reduction tree
 
-The [accepted `OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/proofs/arxiv-1905.00383.lean#L5-L27) proves the [root `OMA.S_arxiv_1905_00383.main`](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/statements/arxiv-1905.00383.lean#L18-L27) directly. There are no reduction files and no intermediate hypotheses. [#285577] [#1063400]
+The [accepted `OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-1905.00383.lean#L5-L27) proves the [root `OMA.S_arxiv_1905_00383.main`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/statements/arxiv-1905.00383.lean#L18-L27) directly. There are no reduction files and no intermediate hypotheses. [#285577] [#1063400]
 
 ## Open hypotheses
 
@@ -28,10 +28,10 @@ No open leaves. Proposition proved at the root. [#1063400] [#285577]
 
 ## Useful lemmas
 
-[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/proofs/arxiv-1905.00383.lean#L5) sets $\mathcal G'=\mathcal G\vee\sigma(E)$. It shows $\mathbb E[f\mid\mathcal G']=\mathbf 1_E\,\mathbb E[f\mid\mathcal G']$ because $f$ vanishes off $E$ and $E$ is $\mathcal G'$-measurable. It then checks the defining integrals: for $S\in\mathcal F$, $S\cap E\in\mathcal G'$, so $\int_S\mathbb E[f\mid\mathcal G']=\int_{S\cap E}\mathbb E[f\mid\mathcal G']=\int_{S\cap E}f=\int_Sf$. Uniqueness of conditional expectation (`ae_eq_condExp_of_forall_setIntegral_eq`) gives equality everywhere, so the restriction to $A$ is not needed. [#285577]
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-1905.00383.lean#L5) sets $\mathcal G'=\mathcal G\vee\sigma(E)$. It shows $\mathbb E[f\mid\mathcal G']=\mathbf 1_E\,\mathbb E[f\mid\mathcal G']$ because $f$ vanishes off $E$ and $E$ is $\mathcal G'$-measurable. It then checks the defining integrals: for $S\in\mathcal F$, $S\cap E\in\mathcal G'$, so $\int_S\mathbb E[f\mid\mathcal G']=\int_{S\cap E}\mathbb E[f\mid\mathcal G']=\int_{S\cap E}f=\int_Sf$. Uniqueness of conditional expectation (`ae_eq_condExp_of_forall_setIntegral_eq`) gives equality everywhere, so the restriction to $A$ is not needed. [#285577]
 
 ## Attempts and obstacles
 
 The identity is closed, and in fact without using the event $A$. The surrounding Lemma 4.9 concerns independence properties of the LQG metric across annuli, which needs the Gaussian free field. A reusable next statement is the general fact that $\mathbb E[\mathbb E[X\mid\mathcal G']\mid\mathcal F]=\mathbb E[X\mid\mathcal F]$ whenever $X$ is supported on $E$ and $\mathcal F\cap E\subseteq\mathcal G'$, extracted as a lemma for later reuse. [#285577]
 
-**Verification.** 2026-12-14 · Wiki index `5359acd2df8c1d7377554f1d27ce7bd410c0c71d`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/statements/arxiv-1905.00383.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/5359acd2df8c1d7377554f1d27ce7bd410c0c71d/proofs/arxiv-1905.00383.lean) against upstream main `60d6f05eb428cb80b6deaf13b4294ef375c2184a`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1063400] [#285577]
+**Verification.** 2026-12-14 · Wiki index `759030d80b0d2ca361af6257bc2ec3bbb92004c0`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/statements/arxiv-1905.00383.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-1905.00383.lean) against upstream main `534fea8328e67b96da45ffd19490f0d0d3f752bb`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1063400] [#285577]
