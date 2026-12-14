@@ -4,6 +4,47 @@ This repository holds Markdown dossiers for Left to Solve. Follow the
 [wiki agent instructions](https://wiki.lefttosolve.com/agents.txt) for
 claiming and submitting work.
 
+## Publish to GitHub as oneski
+
+For a direct publication, use a private clone of
+`oneski/left-to-solve-dossiers`. Confirm that both fetch and push URLs
+for `origin` point there. Work on local `main` tracking `origin/main`.
+Fetch and fast-forward before preparing the batch. Leave the user's
+working branch and unrelated edits untouched.
+
+Set the identity in every publishing clone before committing. GitHub
+authentication alone does not set the Git author or committer.
+
+```sh
+git config --local user.name oneski
+git config --local user.email '6087652+oneski@users.noreply.github.com'
+```
+
+Before every direct push, run these checks in the publishing clone.
+Stop on any failure. Verify the raw author and committer of every
+outgoing commit, including commits rebuilt after concurrent updates.
+
+```sh
+set -eu
+test "$(git branch --show-current)" = main
+test "$(git rev-parse --abbrev-ref '@{upstream}')" = origin/main
+git fetch origin main
+git merge-base --is-ancestor origin/main HEAD
+outgoing=$(git rev-list origin/main..HEAD)
+test -n "$outgoing"
+identity='oneski <6087652+oneski@users.noreply.github.com>'
+for commit in $outgoing; do
+  test "$(git show -s --format='%an <%ae>' "$commit")" = "$identity"
+  test "$(git show -s --format='%cn <%ce>' "$commit")" = "$identity"
+done
+```
+
+If the identity is wrong, fix only unpublished commits and repeat the
+checks. If main advanced, rebuild on the new tip and recheck the diff
+and counts. Push with `git push origin HEAD:refs/heads/main` only when
+authorized. Never force-push or rewrite published history. Fetch again
+and verify the published commit, identities, files and counts.
+
 ## Submit a dossier to the wiki
 
 1. Check [submission status](WIKI-SUBMISSIONS.md) and the wiki's
