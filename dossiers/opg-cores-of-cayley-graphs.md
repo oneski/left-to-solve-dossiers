@@ -1,45 +1,27 @@
+# Cores of Cayley graphs (cube-like case)
+
+**Left to Solve ID** `opg-cores-of-cayley-graphs` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-cores-of-cayley-graphs)
+
 ## Summary
 
-**Cores of Cayley graphs (cube-like case)** · Left to Solve ID `opg-cores-of-cayley-graphs` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-cores-of-cayley-graphs) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/statements/opg-cores-of-cayley-graphs.lean#L32-L37) [#1218705]
-
-Is every core of a binary Cayley graph itself binary Cayley? The new split treats dimensions three through five separately from dimensions at least six. [#1218705]
+Determine whether the specified cores of binary Cayley graphs are themselves binary Cayley graphs. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/statements/opg-cores-of-cayley-graphs.lean#L32-L37) [#1218705]
 
 ## Reduction tree
 
-Since the previous review at `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`, upstream added [reduction `opg-cores-of-cayley-graphs.R2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-cores-of-cayley-graphs.R2.lean). [#1218705]
-Frontier route [`opg-cores-of-cayley-graphs.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-cores-of-cayley-graphs.R1.lean#L732-L803) [#2483673] derives `opg-cores-of-cayley-graphs` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-cores-of-cayley-graphs.R1.lean#L700-L712) [#2483671], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-cores-of-cayley-graphs.R1.lean#L718-L730) [#2483672]. [#1218705]
-Additional reduction [`opg-cores-of-cayley-graphs.R2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-cores-of-cayley-graphs.R2.lean#L457-L508) [#2536998] derives `opg-cores-of-cayley-graphs` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-cores-of-cayley-graphs.R2.lean#L424-L438) [#2536996], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-cores-of-cayley-graphs.R2.lean#L441-L455) [#2536997]. [#1218705]
+The remaining selection problem concerns irreducible label systems with larger fibers. [opg-cores-of-cayley-graphs.R1](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/opg-cores-of-cayley-graphs.R1.lean#L732-L803) [#2483673] derives its target conditionally from `H1 → H2`. [opg-cores-of-cayley-graphs.R2](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/opg-cores-of-cayley-graphs.R2.lean#L457-L508) [#2536998] derives its target conditionally from `H1 → H2`. [Accepted proof of opg-cores-of-cayley-graphs.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/proofs/opg-cores-of-cayley-graphs.R2.H1.lean#L201-L203) [#2536996]
 
 ## Open hypotheses
 
-The selected route has 2 open leaves. [#1218705]
+- [`opg-cores-of-cayley-graphs.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/opg-cores-of-cayley-graphs.R2.lean#L441-L455) [#2536997]
 
-[`opg-cores-of-cayley-graphs.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-cores-of-cayley-graphs.R1.lean#L700-L712) [#2483671]
-
-```lean
-∀ (r j : ℕ) (S₀ : Set (Fin r → ZMod 2)), 3 ≤ j → j ≤ 5 → j < r → (0 : Fin r → ZMod 2) ∉ S₀ → Submodule.span (ZMod 2) S₀ = ⊤ → ∀ (ρ : cay r S₀ →g cay r S₀) [Fintype (Set.range ρ)], (∀ x, ρ (ρ x) = ρ x) → ρ 0 = 0 → Fintype.card (Set.range ρ) = 2 ^ j → (∀ f : (cay r S₀).induce (Set.range ρ) →g (cay r S₀).induce (Set.range ρ), Function.Bijective f) → ∃ T : Set (Fin j → ZMod 2), Nonempty ((cay r S₀).induce (Set.range ρ) ≃g cay j T)
-```
-
-[`opg-cores-of-cayley-graphs.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-cores-of-cayley-graphs.R1.lean#L718-L730) [#2483672]
-
-```lean
-∀ (r j : ℕ) (S₀ : Set (Fin r → ZMod 2)), 6 ≤ j → j < r → (0 : Fin r → ZMod 2) ∉ S₀ → Submodule.span (ZMod 2) S₀ = ⊤ → ∀ (ρ : cay r S₀ →g cay r S₀) [Fintype (Set.range ρ)], (∀ x, ρ (ρ x) = ρ x) → ρ 0 = 0 → Fintype.card (Set.range ρ) = 2 ^ j → (∀ f : (cay r S₀).induce (Set.range ρ) →g (cay r S₀).induce (Set.range ρ), Function.Bijective f) → ∃ T : Set (Fin j → ZMod 2), Nonempty ((cay r S₀).induce (Set.range ρ) ≃g cay j T)
-```
+  `∀ (k : ℕ) (W : Type) [Fintype W] (H : SimpleGraph W), (∀ g : H →g H, Function.Bijective g) → ∀ (i : W → (Fin k → ZMod 2)) (p : (Fin k → ZMod 2) → W), (∀ a, p (i a) = a) → (∀ a b, H.Adj a b → ∀ x, H.Adj (p x) (p (x+(i a+i b)))) → (∀ w, 8 ≤ Fintype.card {z // p z = w}) → (∀ B : Submodule (ZMod 2) (Fin k → ZMod 2), Fintype.card W ≤ Fintype.card B → ∃ z ∈ B, ¬ ∃ a b, i a + i b = z) → (∀ L : (Fin k → ZMod 2) →ₗ[ZMod 2] (Fin k → ZMod 2), ¬ Function.Surjective L → ∃ a b, H.Adj a b ∧ ∃ x ∈ LinearMap.range L, ¬ H.Adj (p x) (p (x + L (i a + i b)))) → (∀ o, ∃ a, a ≠ o ∧ ∃ g h : H →g H, g o = a ∧ g a = o ∧ h o = a ∧ h a = o ∧ ∃ b, g b ≠ h b) → ∃ (o : W) (g : W → (H →g H)), (∀ a, g a o = a) ∧ (∀ a, g a a = o) ∧ ∀ a b x, g a (g b x) = g b (g a x)`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Compose each ambient translation with the retraction on its image. The core property makes the resulting endomorphisms bijective. Seek a commuting family of involutions acting regularly, using finite permutation groups in the small dimensions. [#2483671] [#2483672]
+The selected route uses `opg-cores-of-cayley-graphs.R2`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/opg-cores-of-cayley-graphs.R1.lean#L700-L712) [#2483671], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/opg-cores-of-cayley-graphs.R1.lean#L718-L730) [#2483672], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/opg-cores-of-cayley-graphs.R2.lean#L424-L438) [#2536996]. [#1218705] [#2483673] [#2536998]
 
 ## Attempts and obstacles
 
-Retraction need not commute with translation. The resulting permutations do not automatically form an elementary abelian group, even though the ambient translations do. [#2483671] [#2483672]
+Proposed approach, unverified. Represent choices by permutations between fibers. First derive the square consistency equations for each pair of generators. Show how those equations allow reordering a word without changing its selected endpoint. [#2536997]
 
-Checked 2026-12-13 UTC at wiki index `f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7`. The statement, reductions and proof paths agree with upstream main `42978eccbb285b8af3d34de87127fb041f0799a8`. Source review only, without a local Lean run. [#1218705]
-
-Pending work by proof path
-
-- `proofs/opg-cores-of-cayley-graphs.lean` — no entry at 2026-12-13T17:54:58.243Z
-- `proofs/opg-cores-of-cayley-graphs.R1.H1.lean` — no entry at 2026-12-13T17:54:58.243Z
-- `proofs/opg-cores-of-cayley-graphs.R1.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
-- `proofs/opg-cores-of-cayley-graphs.R2.H1.lean` — pending listing for PR #285491 (unverified, excluded from proof evidence) at 2026-12-13T17:54:58.243Z
-- `proofs/opg-cores-of-cayley-graphs.R2.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
+Reviewed 2026-12-15 UTC at wiki index `43885c27ab565053f384acc175de5dd836a3c983`. The source inventory and Git blobs agree with upstream main `2c37cbee85446ef5222c6693b037c0a76794b07c`. Checked `proofs/opg-cores-of-cayley-graphs.lean`, `proofs/opg-cores-of-cayley-graphs.R2.H2.lean`. No pending match for these paths at 2026-12-15T16:13:08.684Z. Source review only, without local Lean execution.

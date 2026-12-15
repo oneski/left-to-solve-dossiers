@@ -2106,18 +2106,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Do most semigroups have a zero?
 
-### [oeis-a095811](https://wiki.lefttosolve.com/api/task/oeis-a095811)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A095811: Greatest number not divisible by 4 with exactly n partitions into three squares
-
-### [oeis-a160326](https://wiki.lefttosolve.com/api/task/oeis-a160326)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A160326: sums of two squares and a pentagonal number
-
 ### [oeis-a165659](https://wiki.lefttosolve.com/api/task/oeis-a165659)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2135,12 +2123,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A230494: Number of ways to write n = x^2 + y (x, y >= 0) with 2*y^2 - 1 prime.
-
-### [oeis-a247791](https://wiki.lefttosolve.com/api/task/oeis-a247791)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A247791: Primes p such that there is a prime q for which sigma(sigma(2*q-1)) = p.
 
 ### [oeis-a247834](https://wiki.lefttosolve.com/api/task/oeis-a247834)
 
@@ -2166,23 +2148,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A340630: Minimal sum of an n × n grid of nonnegative integers with distinct von Neumann neighborhood sums
 
-### [oeis-a357595](https://wiki.lefttosolve.com/api/task/oeis-a357595)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A permutation sharing a factor with n + a(n) (OEIS A357595)
-
 ### [oeis-a379441](https://wiki.lefttosolve.com/api/task/oeis-a379441)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A379441: smallest unused number sharing a factor, with prime exponents differing by one
-
-### [oeis-a401787](https://wiki.lefttosolve.com/api/task/oeis-a401787)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A401787: a(n) is the number of prime quadruplets (q, q+2, q+6, q+8) with q strictly between p+8 and 2*(p+8), where p = A007530(n).
 
 ### [oeis-a402096](https://wiki.lefttosolve.com/api/task/oeis-a402096)
 
@@ -2196,30 +2166,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: opg-c-r-stability-conjecture
 
-### [opg-complexity-of-square-root-sum](https://wiki.lefttosolve.com/api/task/opg-complexity-of-square-root-sum)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: opg-complexity-of-square-root-sum
-
-### [opg-cores-of-cayley-graphs](https://wiki.lefttosolve.com/api/task/opg-cores-of-cayley-graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cores of Cayley graphs (cube-like case)
-
-### [opg-d-urers-conjecture](https://wiki.lefttosolve.com/api/task/opg-d-urers-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dürer's conjecture
-
-### [opg-drawing-disconnected-graphs-on-surfaces](https://wiki.lefttosolve.com/api/task/opg-drawing-disconnected-graphs-on-surfaces)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: opg-drawing-disconnected-graphs-on-surfaces
-
 ### [opg-simultaneous-partition-of-hypergraphs](https://wiki.lefttosolve.com/api/task/opg-simultaneous-partition-of-hypergraphs)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2232,65 +2178,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Serre's uniformity question over $\mathbb{Q}$
 
-### [wp-apex-graph](https://wiki.lefttosolve.com/api/task/wp-apex-graph)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Apex graph
-
-### [wp-are-there-infinitely-many-cousin-primes](https://wiki.lefttosolve.com/api/task/wp-are-there-infinitely-many-cousin-primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are there infinitely many cousin primes?
-
-### [wp-birkhoff](https://wiki.lefttosolve.com/api/task/wp-birkhoff)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Birkhoff conjecture (billiards)
-
-### [wp-de-polignac-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-de-polignac-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: De Polignac's conjecture
-
-### [wp-finite-lattice-representation-problem](https://wiki.lefttosolve.com/api/task/wp-finite-lattice-representation-problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finite lattice representation problem
-
-### [wp-piltz-divisor-problem-on-bounding-delta-k-x-d-k-x-xp-k-log-x](https://wiki.lefttosolve.com/api/task/wp-piltz-divisor-problem-on-bounding-delta-k-x-d-k-x-xp-k-log-x)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Piltz divisor problem
-
 ### [wpc-berman-hartmanis-conjecture](https://wiki.lefttosolve.com/api/task/wpc-berman-hartmanis-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Berman–Hartmanis conjecture
-
-### [wpc-jones-unknot](https://wiki.lefttosolve.com/api/task/wpc-jones-unknot)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wpc-jones-unknot
-
-### [wpc-log-rank-conjecture](https://wiki.lefttosolve.com/api/task/wpc-log-rank-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Log-rank conjecture
-
-### [wpc-x-plus-y-sorting](https://wiki.lefttosolve.com/api/task/wpc-x-plus-y-sorting)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: X + Y sorting
 
 ### [DeGiorgi.DeGiorgi_seven](https://wiki.lefttosolve.com/api/task/DeGiorgi.DeGiorgi_seven)
 
@@ -2383,12 +2275,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A137938: Number of 4-way intersections in the interior of a regular 6n-gon.
-
-### [oeis-a266003](https://wiki.lefttosolve.com/api/task/oeis-a266003)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A266003: Least nonnegative integer y such that n = x^4 - y^3 + z^2 for some nonnegative integers x and z, or -1 if no such y exists.
 
 ### [OeisA37274.home_prime_conjecture](https://wiki.lefttosolve.com/api/task/OeisA37274.home_prime_conjecture)
 
