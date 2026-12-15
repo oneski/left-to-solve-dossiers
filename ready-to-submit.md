@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,125 dossiers waiting to submit.**
+**14,146 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14144,3 +14144,24 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a188571`](dossiers/oeis-a188571.md) |
 | [`oeis-a188788`](dossiers/oeis-a188788.md) |
 | [`oeis-a205573`](dossiers/oeis-a205573.md) |
+| [`wpc-k-server-conjecture`](dossiers/wpc-k-server-conjecture.md) |
+| [`arxiv-2503.08975`](dossiers/arxiv-2503.08975.md) |
+| [`mo-193713`](dossiers/mo-193713.md) |
+| [`mo-253899`](dossiers/mo-253899.md) |
+| [`mo-361945`](dossiers/mo-361945.md) |
+| [`mo-396509`](dossiers/mo-396509.md) |
+| [`oeis-a183712`](dossiers/oeis-a183712.md) |
+| [`oeis-a227036`](dossiers/oeis-a227036.md) |
+| [`wp-values-of-the-van-der-waerden-numbers`](dossiers/wp-values-of-the-van-der-waerden-numbers.md) |
+| [`arxiv-2011.02611`](dossiers/arxiv-2011.02611.md) |
+| [`mo-452847`](dossiers/mo-452847.md) |
+| [`mo-93454`](dossiers/mo-93454.md) |
+| [`oeis-a045999`](dossiers/oeis-a045999.md) |
+| [`oeis-a401899`](dossiers/oeis-a401899.md) |
+| [`gillibert-geodesic-deletion`](dossiers/gillibert-geodesic-deletion.md) |
+| [`mo-291754`](dossiers/mo-291754.md) |
+| [`mse-4553718`](dossiers/mse-4553718.md) |
+| [`oeis-a134466`](dossiers/oeis-a134466.md) |
+| [`oeis-a217564`](dossiers/oeis-a217564.md) |
+| [`oeis-a243977`](dossiers/oeis-a243977.md) |
+| [`mo-506584`](dossiers/mo-506584.md) |
