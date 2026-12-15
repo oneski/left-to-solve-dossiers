@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,900 dossiers waiting to submit.**
+**16,925 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16919,3 +16919,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-315780`](dossiers/mo-315780.md) |
 | [`mo-283385`](dossiers/mo-283385.md) |
 | [`mo-320652`](dossiers/mo-320652.md) |
+| [`mo-323306`](dossiers/mo-323306.md) |
+| [`Erdos1189.erdos_1189.parts.ii`](dossiers/Erdos1189.erdos_1189.parts.ii.md) |
+| [`mo-206074`](dossiers/mo-206074.md) |
+| [`arxiv-2001.11011`](dossiers/arxiv-2001.11011.md) |
+| [`Erdos285.erdos_285`](dossiers/Erdos285.erdos_285.md) |
+| [`Erdos450.erdos_450`](dossiers/Erdos450.erdos_450.md) |
+| [`Hilbert17.hilbert_17th_problem_poly`](dossiers/Hilbert17.hilbert_17th_problem_poly.md) |
+| [`Erdos636.erdos_636.variants.erdos_faudree_sos`](dossiers/Erdos636.erdos_636.variants.erdos_faudree_sos.md) |
+| [`Erdos860.erdos_860.variants.ruzsa`](dossiers/Erdos860.erdos_860.variants.ruzsa.md) |
+| [`arxiv-2609.05358`](dossiers/arxiv-2609.05358.md) |
+| [`Erdos1199.erdos_1199`](dossiers/Erdos1199.erdos_1199.md) |
+| [`arxiv-2001.09123`](dossiers/arxiv-2001.09123.md) |
+| [`Erdos820.erdos_820.variants.two_pow_upper`](dossiers/Erdos820.erdos_820.variants.two_pow_upper.md) |
+| [`EswarathasanLevineConjecture.eswarathasan_levine_three_elements_subset`](dossiers/EswarathasanLevineConjecture.eswarathasan_levine_three_elements_subset.md) |
+| [`SidorenkoConjecture.sidorenko_even_cycle_graphon`](dossiers/SidorenkoConjecture.sidorenko_even_cycle_graphon.md) |
+| [`arxiv-2507.16984`](dossiers/arxiv-2507.16984.md) |
+| [`OeisA248123.conjecture`](dossiers/OeisA248123.conjecture.md) |
+| [`Erdos311.delta_ge_inv_lcm`](dossiers/Erdos311.delta_ge_inv_lcm.md) |
+| [`mo-220144`](dossiers/mo-220144.md) |
+| [`OeisA396843.a_4`](dossiers/OeisA396843.a_4.md) |
+| [`mo-247154`](dossiers/mo-247154.md) |
+| [`LeinsterGroup.cyclic_of_perfect_is_leinster`](dossiers/LeinsterGroup.cyclic_of_perfect_is_leinster.md) |
+| [`oeis-a350132`](dossiers/oeis-a350132.md) |
+| [`mo-488063`](dossiers/mo-488063.md) |
+| [`mo-153375`](dossiers/mo-153375.md) |
