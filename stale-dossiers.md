@@ -384,12 +384,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Zhi-Wei Sun's Conjecture (A287616)
 
-### [Erdos1191.erdos_1191.parts.i](https://wiki.lefttosolve.com/api/task/Erdos1191.erdos_1191.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1191 — i
-
 ### [Erdos699.erdos_699](https://wiki.lefttosolve.com/api/task/Erdos699.erdos_699)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -456,12 +450,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A117339: Eventual periodicity for a modified Fibonacci recurrence
 
-### [oeis-a347928](https://wiki.lefttosolve.com/api/task/oeis-a347928)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Content of the scaled Mandelbrot-Larsen polynomials (OEIS A347928)
-
 ### [OeisA217785.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA217785.conjecture_4)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -515,12 +503,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Caccetta-Häggkvist Conjecture
-
-### [PoincareConjecture.poincare_conjecture.variants.dimension_two](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.dimension_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture — dimension two
 
 ### [RiemannHypothesis.lagarias_criterion](https://wiki.lefttosolve.com/api/task/RiemannHypothesis.lagarias_criterion)
 
@@ -656,12 +638,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: 3-flow conjecture
 
-### [Andrica.andrica_conjecture](https://wiki.lefttosolve.com/api/task/Andrica.andrica_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Andrica's conjecture
-
 ### [arxiv-2511.19744](https://wiki.lefttosolve.com/api/task/arxiv-2511.19744)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -674,41 +650,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Shiu's theorem
 
-### [Erdos936.erdos_936.variants.two_pow_add_one](https://wiki.lefttosolve.com/api/task/Erdos936.erdos_936.variants.two_pow_add_one)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 936 — two pow add one
-
 ### [NavierStokes.navier_stokes_existence_and_smoothness_periodic](https://wiki.lefttosolve.com/api/task/NavierStokes.navier_stokes_existence_and_smoothness_periodic)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness periodic
 
-### [opg-directed-cycle-of-length-twice-the-minimum-outdegree](https://wiki.lefttosolve.com/api/task/opg-directed-cycle-of-length-twice-the-minimum-outdegree)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Directed path of length twice the minimum outdegree
-
-### [wpc-entropy-influence-conjecture](https://wiki.lefttosolve.com/api/task/wpc-entropy-influence-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Friedgut–Kalai entropy–influence conjecture
-
 ### [arxiv-2309.16252](https://wiki.lefttosolve.com/api/task/arxiv-2309.16252)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A finitely generated perfect group mapping onto all finite d-generated perfect groups
-
-### [Erdos414.erdos_414](https://wiki.lefttosolve.com/api/task/Erdos414.erdos_414)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 414
 
 ### [Erdos940.erdos_940.variants.three_powerful](https://wiki.lefttosolve.com/api/task/Erdos940.erdos_940.variants.three_powerful)
 
@@ -799,12 +751,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Wide partition conjecture
-
-### [wpc-smale-6-central-configurations](https://wiki.lefttosolve.com/api/task/wpc-smale-6-central-configurations)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smale's 6th problem: finiteness of central configurations
 
 ### [Erdos159.erdos_159](https://wiki.lefttosolve.com/api/task/Erdos159.erdos_159)
 
@@ -1402,29 +1348,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere
 
-### [wp-generalized-riemann-hypothesis-for-selberg-class](https://wiki.lefttosolve.com/api/task/wp-generalized-riemann-hypothesis-for-selberg-class)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Generalized Riemann hypothesis for the Selberg class
-
 ### [wp-margulis](https://wiki.lefttosolve.com/api/task/wp-margulis)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-margulis
-
-### [wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers](https://wiki.lefttosolve.com/api/task/wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers
-
-### [wp-singular-cardinals-hypothesis](https://wiki.lefttosolve.com/api/task/wp-singular-cardinals-hypothesis)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Singular cardinals hypothesis: the bound for `2 ^ ℵ_ω`
 
 ### [wp-spectral-gap-conjecture](https://wiki.lefttosolve.com/api/task/wp-spectral-gap-conjecture)
 
@@ -1498,12 +1426,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A392363: smallest polyiamond containing all free n-iamonds
 
-### [OeisA120424.conjecture1](https://wiki.lefttosolve.com/api/task/OeisA120424.conjecture1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Half-Fibonacci sequence — conjecture1
-
 ### [opg-does-the-symmetric-chromatic-function-distinguish-trees](https://wiki.lefttosolve.com/api/task/opg-does-the-symmetric-chromatic-function-distinguish-trees)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1516,23 +1438,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Jorgensen's Conjecture
 
-### [opg-mso-alternation-hierarchy-over-pictures](https://wiki.lefttosolve.com/api/task/opg-mso-alternation-hierarchy-over-pictures)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: opg-mso-alternation-hierarchy-over-pictures
-
 ### [PartitionParity.ahlgren.odd](https://wiki.lefttosolve.com/api/task/PartitionParity.ahlgren.odd)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Parities of partition numbers — odd
-
-### [wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold](https://wiki.lefttosolve.com/api/task/wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-for-which-number-fields-does-hilbert-s-tenth-problem-hold
 
 ### [wp-hilbert-s-third-problem-for-non-euclidean-geometries](https://wiki.lefttosolve.com/api/task/wp-hilbert-s-third-problem-for-non-euclidean-geometries)
 
@@ -1546,23 +1456,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: wp-is-every-finitely-presented-periodic-group-finite
 
-### [Green59.green_59](https://wiki.lefttosolve.com/api/task/Green59.green_59)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 59
-
 ### [Mersenne.new_mersenne_conjecture.variants.prime](https://wiki.lefttosolve.com/api/task/Mersenne.new_mersenne_conjecture.variants.prime)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Conjectures about Mersenne primes
-
-### [mo-487157](https://wiki.lefttosolve.com/api/task/mo-487157)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Congruent polyomino tilings of a square of prime side
 
 ### [oeis-a165659](https://wiki.lefttosolve.com/api/task/oeis-a165659)
 
@@ -1587,12 +1485,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A379441: smallest unused number sharing a factor, with prime exponents differing by one
-
-### [oeis-a398140](https://wiki.lefttosolve.com/api/task/oeis-a398140)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A398140: Numbers m such that the distinct prime factors of the product m*(m+1)*(m+2)*(m+3) are all consecutive primes beginning with 2 (that is, the product is a term of A055932).
 
 ### [oeis-a402096](https://wiki.lefttosolve.com/api/task/oeis-a402096)
 
@@ -1624,25 +1516,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Crossing number: rectilinear crossing number and halving lines
 
-### [wp-keating-snaith-conjecture](https://wiki.lefttosolve.com/api/task/wp-keating-snaith-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-keating-snaith-conjecture
-
-### [wp-osserman-conjecture](https://wiki.lefttosolve.com/api/task/wp-osserman-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-osserman-conjecture
-
 <!-- Page 4 of 5 -->
-
-### [aist-compact-4d-shrinking-ricci-solitons](https://wiki.lefttosolve.com/api/task/aist-compact-4d-shrinking-ricci-solitons)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Compact four-dimensional shrinking Ricci solitons: Einstein or Kähler?
 
 ### [arxiv-2405.03626](https://wiki.lefttosolve.com/api/task/arxiv-2405.03626)
 
@@ -1674,23 +1548,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A sieve-type statement for residues in short initial intervals
 
-### [mo-491880](https://wiki.lefttosolve.com/api/task/mo-491880)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Proving measurability of a subset of R^2
-
 ### [mo-87240](https://wiki.lefttosolve.com/api/task/mo-87240)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Divisibility in products of prime numbers
-
-### [oeis-a088144](https://wiki.lefttosolve.com/api/task/oeis-a088144)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A088144: Distribution of mu(p - 1) over primes p
 
 ### [oeis-a103960](https://wiki.lefttosolve.com/api/task/oeis-a103960)
 
@@ -1703,12 +1565,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A353075: Smallest unused number sharing a factor with a(n-1) a(n-2) + |a(n-1) - a(n-2)|
-
-### [oeis-a369228](https://wiki.lefttosolve.com/api/task/oeis-a369228)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A369228: Runs of every length on which i + Ω(i) is constant
 
 ### [opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle](https://wiki.lefttosolve.com/api/task/opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle)
 

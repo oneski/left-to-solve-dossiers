@@ -1,61 +1,27 @@
+# Friedgut–Kalai entropy–influence conjecture
+
+**Left to Solve ID** `wpc-entropy-influence-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-entropy-influence-conjecture)
+
 ## Summary
 
-[Left to Solve ID `wpc-entropy-influence-conjecture`](https://wiki.lefttosolve.com/api/problem/wpc-entropy-influence-conjecture) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/statements/wpc-entropy-influence-conjecture.lean#L40-L42) [#1221570]
-
-Bound the spectral entropy of a Boolean function by an absolute constant times its total influence. [#1221570]
+Fourier spectral entropy of a Boolean function should be bounded by a universal constant times total influence. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/statements/wpc-entropy-influence-conjecture.lean#L40-L42) [#1221570]
 
 ## Reduction tree
 
-[wpc-entropy-influence-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wpc-entropy-influence-conjecture.R1.lean#L96-L100) supplies the conditional implication `H1 → H2 → type_of% @OMA.S_wpc_entropy_influence_conjecture.main`. Its remaining premises are listed below. [#1061229]
-
-The [accepted proof for `wpc-entropy-influence-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/wpc-entropy-influence-conjecture.R1.H1.lean) discharges this premise [#1061225]
-
-```lean
-∃ C : ℝ, ∀ n : ℕ, ∀ f : (Fin n → Bool) → Bool,
-    ∑ k ∈ Finset.range (n + 1),
-      (∑ S ∈ Finset.univ.filter (fun S : Finset (Fin n) => S.card = k), fourier f S ^ 2) *
-        Real.logb 2 (1 / ∑ S ∈ Finset.univ.filter (fun S : Finset (Fin n) => S.card = k),
-          fourier f S ^ 2)
-      ≤ C * totalInfluence f
-```
-
-[wpc-entropy-influence-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wpc-entropy-influence-conjecture.R1.H2.R1.lean#L41-L42) supplies the conditional implication `H1 → H2 → OMA.R_wpc_entropy_influence_conjecture_R1.H2`. Its remaining premises are listed below. [#1061224]
-
-The [accepted proof for `wpc-entropy-influence-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/wpc-entropy-influence-conjecture.R1.H2.R1.H1.lean) discharges this premise [#1061222]
-
-```lean
-(∃ K : ℕ, ∀ n : ℕ, 2 ≤ n → ∀ f : (Fin n → Bool) → Bool,
-    ∑ S ∈ Finset.univ.filter (fun S : Finset (Fin n) => 1 ≤ S.card ∧ S.card < n),
-      fourier f S ^ 2 *
-        Real.log ((∑ T ∈ Finset.univ.filter (fun T : Finset (Fin n) => T.card = S.card),
-          fourier f T ^ 2) / fourier f S ^ 2)
-      ≤ (K : ℝ) * totalInfluence f) →
-  (∃ C : ℝ, ∀ n : ℕ, ∀ f : (Fin n → Bool) → Bool,
-    ∑ S : Finset (Fin n), fourier f S ^ 2 *
-      Real.logb 2 ((∑ T ∈ Finset.univ.filter (fun T : Finset (Fin n) => T.card = S.card),
-        fourier f T ^ 2) / fourier f S ^ 2)
-      ≤ C * totalInfluence f)
-```
+The outstanding estimate is the weighted entropy within intermediate Fourier levels, excluding the empty and full sets. [wpc-entropy-influence-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R1.lean#L96-L100) [#1061229] derives its target conditionally from `H1 → H2`. [wpc-entropy-influence-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R1.H2.R1.lean#L41-L42) [#1061224] derives its target conditionally from `H1 → H2 → OMA.R_wpc_entropy_influence_conjecture_R1.H2`. [wpc-entropy-influence-conjecture.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R2.lean#L437-L505) [#1061247] derives its target conditionally from `H1 → H2`. [wpc-entropy-influence-conjecture.R3](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R3.lean#L817-L845) [#1061266] derives its target conditionally from `H1 → H2`. [wpc-entropy-influence-conjecture.R4](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R4.lean#L860-L948) [#2565325] derives its target conditionally from `H1 → H2`. [wpc-entropy-influence-conjecture.R5](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R5.lean#L586-L597) [#2565334] derives its target conditionally from `H1 → H2`. [wpc-entropy-influence-conjecture.R6](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R6.lean#L356-L394) [#2565350] derives its target conditionally from `H1 → H2`. [wpc-entropy-influence-conjecture.R7](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R7.lean#L359-L396) [#1061282] derives its target conditionally from `H1 → H2`. [wpc-entropy-influence-conjecture.R8](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R8.lean#L913-L998) [#1061321] derives its target conditionally from `H1 → H2`. [Accepted proof of wpc-entropy-influence-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-entropy-influence-conjecture.R1.H1.lean#L483-L484) [#1061225] [Accepted proof of wpc-entropy-influence-conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-entropy-influence-conjecture.R1.H2.R1.H1.lean#L5-L62) [#1061222] [Accepted proof of wpc-entropy-influence-conjecture.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-entropy-influence-conjecture.R2.H1.lean#L377-L412) [#1061230] [Accepted proof of wpc-entropy-influence-conjecture.R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-entropy-influence-conjecture.R3.H1.lean#L2851-L2852) [#1061248] [Accepted proof of wpc-entropy-influence-conjecture.R4.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-entropy-influence-conjecture.R4.H1.lean#L2263-L2264) [#2565286] [Accepted proof of wpc-entropy-influence-conjecture.R5.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-entropy-influence-conjecture.R5.H1.lean#L694-L695) [#2565326] [Accepted proof of wpc-entropy-influence-conjecture.R6.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-entropy-influence-conjecture.R6.H1.lean#L611-L612) [#2565335] [Accepted proof of wpc-entropy-influence-conjecture.R7.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-entropy-influence-conjecture.R7.H1.lean#L773-L774) [#1061267] [Accepted proof of wpc-entropy-influence-conjecture.R8.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-entropy-influence-conjecture.R8.H1.lean#L336-L337) [#1061283]
 
 ## Open hypotheses
 
-[`wpc-entropy-influence-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/wpc-entropy-influence-conjecture.R1.H2.R1.lean#L33-L39) remains open. [#1061223]
+- [`wpc-entropy-influence-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R1.H2.R1.lean#L33-L39) [#1061223]
 
-```lean
-∃ K : ℕ, ∀ n : ℕ, 2 ≤ n → ∀ f : (Fin n → Bool) → Bool,
-    ∑ S ∈ Finset.univ.filter (fun S : Finset (Fin n) => 1 ≤ S.card ∧ S.card < n),
-      fourier f S ^ 2 *
-        Real.log ((∑ T ∈ Finset.univ.filter (fun T : Finset (Fin n) => T.card = S.card),
-          fourier f T ^ 2) / fourier f S ^ 2)
-      ≤ (K : ℝ) * totalInfluence f
-```
+  `∃ K : ℕ, ∀ n : ℕ, 2 ≤ n → ∀ f : (Fin n → Bool) → Bool, ∑ S ∈ Finset.univ.filter (fun S : Finset (Fin n) => 1 ≤ S.card ∧ S.card < n), fourier f S ^ 2 * Real.log ((∑ T ∈ Finset.univ.filter (fun T : Finset (Fin n) => T.card = S.card), fourier f T ^ 2) / fourier f S ^ 2) ≤ (K : ℝ) * totalInfluence f`
 
 ## Useful lemmas
 
-Group squared Fourier coefficients by subset size. Within each positive-mass level normalize by its total mass. The open sum becomes the weighted sum of the resulting conditional entropies. Separate singleton support levels, which contribute zero, and seek a bound using the coordinate derivatives. [#1061223]
+The selected route uses `wpc-entropy-influence-conjecture.R1`, `wpc-entropy-influence-conjecture.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R1.lean#L44-L49) [#1061226], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R2.lean#L51-L61) [#1061231], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R3.lean#L58-L64) [#1061249], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R4.lean#L51-L58) [#2565287], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R5.lean#L48-L52) [#2565327], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R6.lean#L54-L63) [#2565336], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R7.lean#L57-L66) [#1061268], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R8.lean#L59-L71) [#1061284], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R1.lean#L34-L40) [#1061225], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R1.H2.R1.lean#L20-L31) [#1061222], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R2.lean#L38-L46) [#1061230], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R3.lean#L40-L53) [#1061248], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R4.lean#L40-L46) [#2565286], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R5.lean#L37-L43) [#2565326], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R6.lean#L41-L49) [#2565335], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R7.lean#L43-L52) [#1061267], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-entropy-influence-conjecture.R8.lean#L43-L53) [#1061283]. [#1221570] [#1061229] [#1061224] [#1061247] [#1061266] [#2565325] [#2565334] [#2565350] [#1061282] [#1061321]
 
 ## Attempts and obstacles
 
-Bounding each entropy by the logarithm of the level size leaves dimension dependence. A uniform estimate needs to exploit the Boolean constraints on the squared coefficients and handle zero coefficients before taking logarithms. [#1061223]
+Proposed approach, unverified. Normalize squared coefficients on each level of positive mass and prove the displayed sum is its mass times Shannon entropy. Treat zero levels separately. Bounding by log of the whole level size introduces dimension dependence that must be removed. [#1061223]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `95f84e3253685a1adee2c187e985a2bee6b83ca7` for `proofs/wpc-entropy-influence-conjecture.lean`, `proofs/wpc-entropy-influence-conjecture.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1221570]
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/wpc-entropy-influence-conjecture.lean`, `proofs/wpc-entropy-influence-conjecture.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.

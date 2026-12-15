@@ -1,66 +1,30 @@
+# Smale's 6th problem: finiteness of central configurations
+
+**Left to Solve ID** `wpc-smale-6-central-configurations` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-smale-6-central-configurations)
+
 ## Summary
 
-[Left to Solve ID `wpc-smale-6-central-configurations`](https://wiki.lefttosolve.com/api/problem/wpc-smale-6-central-configurations) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/statements/wpc-smale-6-central-configurations.lean#L42-L45) [#1221792]
-
-Show finiteness of central configurations up to translation and nonzero complex scaling. [#1221792]
+For fixed positive masses there should be finitely many planar central configurations up to translation and complex scaling. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/statements/wpc-smale-6-central-configurations.lean#L42-L45) [#1221792]
 
 ## Reduction tree
 
-[wpc-smale-6-central-configurations.R2](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/wpc-smale-6-central-configurations.R2.lean#L164-L212) supplies the conditional implication `H1 → H2 → type_of% @OMA.S_wpc_smale_6_central_configurations.main`. Its remaining premises are listed below. [#1061873]
-
-The [accepted proof for `wpc-smale-6-central-configurations.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/proofs/wpc-smale-6-central-configurations.R2.H1.lean) discharges this premise [#1061868]
-
-```lean
-∀ (n : ℕ) (m : Fin n → ℝ), (∀ i, 0 < m i) →
-    ∀ x y : Fin n, x ≠ y → ∀ i j : Fin n,
-      let S : Set ℝ := {t | ∃ q, IsCentralConfiguration m q ∧
-        ‖q i - q j‖ / ‖q x - q y‖ = t}
-      S.Infinite → ∃ l r : ℝ, l < r ∧ Set.Ioo l r ⊆ S
-```
-
-[wpc-smale-6-central-configurations.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/wpc-smale-6-central-configurations.R2.H2.R1.lean#L58-L86) supplies the conditional implication `H1 → H2 → OMA.R_wpc_smale_6_central_configurations_R2.H2`. Its remaining premises are listed below. [#1061867]
-
-The [accepted proof for `wpc-smale-6-central-configurations.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/proofs/wpc-smale-6-central-configurations.R2.H2.R1.H1.lean) discharges this premise [#1061865]
-
-```lean
-(∀ (n : ℕ) (m : Fin n → ℝ) (x y : Fin n), x ≠ y →
-    ∀ (p : Fin n → ℂ), Function.Injective p →
-    let d := fun u v => ‖p u - p v‖ / ‖p x - p y‖
-    let U := fun u v => ∑ k ∈ Finset.univ.erase u,
-      m k / d k u ^ 3 * (d k v ^ 2 - d k u ^ 2 - d u v ^ 2)
-    (∀ u v, (U u v + U v u) * d x y ^ 2 = (U x y + U y x) * d u v ^ 2) →
-    ∃ q : Fin n → ℂ, Function.Injective q ∧ q x = 0 ∧ q y = 1 ∧
-      (∀ u v, ‖q u - q v‖ = d u v) ∧
-      let V := fun u v => ∑ k ∈ Finset.univ.erase u,
-        m k / ‖q k - q u‖ ^ 3 * (‖q k - q v‖ ^ 2 - ‖q k - q u‖ ^ 2 - ‖q u - q v‖ ^ 2)
-      ∀ u v, V u v + V v u = (V x y + V y x) * ‖q u - q v‖ ^ 2) ∧
-  (∀ (n : ℕ) (x y i j : Fin n) (l r : ℝ), x ≠ y → l < r →
-    (r ≤ 0 ∨ i = j ∨ (i = x ∧ j = y) ∨ (i = y ∧ j = x)) →
-    ∃ t ∈ Set.Ioo l r, ∀ p : Fin n → ℂ, Function.Injective p →
-      ‖p i - p j‖ / ‖p x - p y‖ ≠ t)
-```
+The remaining normalized noncollinear cases separate four and five bodies from six or more. Positions zero and one are fixed. [wpc-smale-6-central-configurations.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R1.lean#L29-L33) [#1061861] derives its target conditionally from `H1 → H2`. [wpc-smale-6-central-configurations.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R1.H2.R1.lean#L27-L27) [#1061858] derives its target conditionally from `H1 → H2 → OMA.R_wpc_smale_6_central_configurations_R1.H2`. [wpc-smale-6-central-configurations.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R1.H2.R1.H2.R1.lean#L354-L371) [#1061855] derives its target conditionally from `H1 → H2 → OMA.R_wpc_smale_6_central_configurations_R1_H2_R1.H2`. [wpc-smale-6-central-configurations.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.lean#L164-L212) [#1061873] derives its target conditionally from `H1 → H2`. [wpc-smale-6-central-configurations.R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.H1.R1.lean#L53-L143) [#1061864] derives its target conditionally from `H1 → H2 → OMA.R_wpc_smale_6_central_configurations_R2.H1`. [wpc-smale-6-central-configurations.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.H2.R1.lean#L58-L86) [#1061867] derives its target conditionally from `H1 → H2 → OMA.R_wpc_smale_6_central_configurations_R2.H2`. [wpc-smale-6-central-configurations.R2.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.H2.R1.H2.R1.lean#L221-L306) [#2616904] derives its target conditionally from `H1 → H2 → OMA.R_wpc_smale_6_central_configurations_R2_H2_R1.H2`. [wpc-smale-6-central-configurations.R3](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R3.lean#L29-L44) [#1061876] derives its target conditionally from `H1 → H2`. [wpc-smale-6-central-configurations.R3.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R3.H2.R1.lean#L58-L80) [#2615905] derives its target conditionally from `H1 → H2 → OMA.R_wpc_smale_6_central_configurations_R3.H2`. [Accepted proof of wpc-smale-6-central-configurations.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-smale-6-central-configurations.R1.H1.lean#L12-L28) [#1061859] [Accepted proof of wpc-smale-6-central-configurations.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-smale-6-central-configurations.R1.H2.R1.H1.lean#L58-L72) [#1061856] [Accepted proof of wpc-smale-6-central-configurations.R2.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-smale-6-central-configurations.R2.H1.R1.H1.lean#L31-L65) [#1061862] [Accepted proof of wpc-smale-6-central-configurations.R2.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-smale-6-central-configurations.R2.H1.R1.H2.lean#L3063-L3085) [#1061863] [Accepted proof of wpc-smale-6-central-configurations.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-smale-6-central-configurations.R2.H1.lean#L1511-L1512) [#1061868] [Accepted proof of wpc-smale-6-central-configurations.R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-smale-6-central-configurations.R2.H2.R1.H1.lean#L6-L49) [#1061865] [Accepted proof of wpc-smale-6-central-configurations.R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wpc-smale-6-central-configurations.R3.H1.lean#L152-L152) [#1061874]
 
 ## Open hypotheses
 
-[`wpc-smale-6-central-configurations.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/wpc-smale-6-central-configurations.R2.H2.R1.lean#L48-L56) remains open. [#1061866]
+- [`wpc-smale-6-central-configurations.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R1.H2.R1.H2.R1.lean#L341-L345) [#1061853]
 
-```lean
-∀ (n : ℕ), 3 ≤ n → ∀ (m : Fin n → ℝ), (∀ i, 0 < m i) →
-    ∀ x y : Fin n, x ≠ y → ∀ i j : Fin n, i ≠ j →
-      ¬ (i = x ∧ j = y) → ¬ (i = y ∧ j = x) →
-      ∀ l r : ℝ, 0 < l → l < r →
-        ∃ t ∈ Set.Ioo l r, ∀ q : Fin n → ℂ, Function.Injective q → q x = 0 → q y = 1 →
-          let V := fun u v => ∑ k ∈ Finset.univ.erase u,
-            m k / ‖q k - q u‖ ^ 3 * (‖q k - q v‖ ^ 2 - ‖q k - q u‖ ^ 2 - ‖q u - q v‖ ^ 2)
-          ‖q i - q j‖ = t → ¬ ∀ u v, V u v + V v u = (V x y + V y x) * ‖q u - q v‖ ^ 2
-```
+  `∀ (k : ℕ), k = 1 ∨ k = 2 → ∀ (m : Fin (k + 3) → ℝ), (∀ i, 0 < m i) → (∑ i, m i = 1) → ∃ T : Finset (Fin (k + 3) → ℂ), ∀ p, IsCentralConfiguration m p → p 0 = 0 → p 1 = 1 → (∃ i, (p i).im ≠ 0) → p ∈ T`
+- [`wpc-smale-6-central-configurations.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R1.H2.R1.H2.R1.lean#L348-L352) [#1061854]
+
+  `∀ (k : ℕ), 3 ≤ k → ∀ (m : Fin (k + 3) → ℝ), (∀ i, 0 < m i) → (∑ i, m i = 1) → ∃ T : Finset (Fin (k + 3) → ℂ), ∀ p, IsCentralConfiguration m p → p 0 = 0 → p 1 = 1 → (∃ i, (p i).im ≠ 0) → p ∈ T`
 
 ## Useful lemmas
 
-Normalize one pair of distinct positions and introduce positive distance variables for all other pairs. Clear the cubic denominators in the symmetric equations after recording collision exclusions. [#1061866]
+The selected route uses `wpc-smale-6-central-configurations.R1`, `wpc-smale-6-central-configurations.R1.H2.R1`, `wpc-smale-6-central-configurations.R1.H2.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R1.lean#L24-L27) [#1061860], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R1.H2.R1.lean#L22-L25) [#1061857], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.lean#L26-L34) [#1061869], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.H2.R1.lean#L48-L56) [#1061866], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.H2.R1.H2.R1.lean#L197-L206) [#2616902], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.H2.R1.H2.R1.lean#L210-L219) [#2616903], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R3.lean#L21-L27) [#1061875], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R3.H2.R1.lean#L41-L45) [#2615903], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R3.H2.R1.lean#L49-L56) [#2615904], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R1.lean#L18-L21) [#1061859], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R1.H2.R1.lean#L14-L20) [#1061856], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.lean#L15-L20) [#1061868], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.H1.R1.lean#L33-L41) [#1061862], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.H1.R1.lean#L45-L51) [#1061863], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R2.H2.R1.lean#L29-L44) [#1061865], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-smale-6-central-configurations.R3.lean#L13-L18) [#1061874]. [#1221792] [#1061861] [#1061858] [#1061855] [#1061873] [#1061864] [#1061867] [#2616904] [#1061876] [#2615905]
 
 ## Attempts and obstacles
 
-A polynomial system may have positive-dimensional components. The fixed-distance exclusion requires an elimination argument that retains the real positivity constraints. [#1061866]
+Proposed approach, unverified. Introduce inverse-distance variables with positivity and noncollision conditions. Prove finiteness of the normalized real solution set before projecting away auxiliaries. A generic-mass calculation would leave exceptional positive masses untreated. [#1061853] [#1061854]
 
-**Verification** — 2026-12-12, wiki index `8df6f28cd623aca72b421b19bb423a7ec48b3e2e`. Checked upstream main `71fb7fd5b673bc6473f830626d26c6fdad75d0f5` for `proofs/wpc-smale-6-central-configurations.lean`, `proofs/wpc-smale-6-central-configurations.R2.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1221792]
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/wpc-smale-6-central-configurations.lean`, `proofs/wpc-smale-6-central-configurations.R1.H2.R1.H2.R1.H1.lean`, `proofs/wpc-smale-6-central-configurations.R1.H2.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.

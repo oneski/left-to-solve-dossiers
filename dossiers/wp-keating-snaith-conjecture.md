@@ -1,36 +1,33 @@
+# wp-keating-snaith-conjecture
+
+**Left to Solve ID** `wp-keating-snaith-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-keating-snaith-conjecture)
+
 ## Summary
 
-**wp-keating-snaith-conjecture** · Left to Solve ID `wp-keating-snaith-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-keating-snaith-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/wp-keating-snaith-conjecture.lean#L30-L36) [#1220725]
-
-Obtain the specified asymptotic for moments over the entire real parameter range above minus one half. [#1220725]
+The conjecture predicts a normalized moment asymptotic with arithmetic and Barnes factors. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/statements/wp-keating-snaith-conjecture.lean#L30-L36) [#1220725]
 
 ## Reduction tree
 
-Frontier route [`wp-keating-snaith-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-keating-snaith-conjecture.R1.lean#L178-L188) [#1060224] derives `wp-keating-snaith-conjecture` from H1, H2. [#1220725]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/wp-keating-snaith-conjecture.R1.H1.lean#L9373) establishes [`wp-keating-snaith-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-keating-snaith-conjecture.R1.lean#L161-L167) [#1060222].
+The residual ranges separate real parameters below two excluding zero and one, integers at least three, and larger nonintegers. [wp-keating-snaith-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-keating-snaith-conjecture.R1.lean#L178-L188) [#1060224] derives its target conditionally from `H1 → H2`. [wp-keating-snaith-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-keating-snaith-conjecture.R1.H2.R1.lean#L40-L53) [#2632715] derives its target conditionally from `H1 → H2 → H3 → OMA.R_wp_keating_snaith_conjecture_R1.H2`. [Accepted proof of wp-keating-snaith-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/wp-keating-snaith-conjecture.R1.H1.lean#L9373-L9379) [#1060222]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#1220725]
+- [`wp-keating-snaith-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-keating-snaith-conjecture.R1.H2.R1.lean#L16-L21) [#2632712]
 
-[`wp-keating-snaith-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/wp-keating-snaith-conjecture.R1.lean#L171-L176) [#1060223]
+  `∀ k : ℝ, -(1 / 2 : ℝ) < k → k < 2 → k ≠ 0 → k ≠ 1 → 0 ≤ arithmeticFactor k → let C := arithmeticFactor k * Real.exp (2 * logBarnesOnePlus k - logBarnesOnePlus (2 * k)) Tendsto (fun T : ℝ => moment k T / ENNReal.ofReal (T * C * Real.log T ^ (k ^ 2))) atTop (𝓝 1)`
+- [`wp-keating-snaith-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-keating-snaith-conjecture.R1.H2.R1.lean#L24-L30) [#2632713]
 
-```lean
-∀ k : ℝ, -(1 / 2 : ℝ) < k → k ≠ 0 → k ≠ 1 → k ≠ 2 → 0 ≤ arithmeticFactor k → let C := arithmeticFactor k * Real.exp (2 * logBarnesOnePlus k - logBarnesOnePlus (2 * k)) Tendsto (fun T : ℝ => moment k T / ENNReal.ofReal (T * C * Real.log T ^ (k ^ 2))) atTop (𝓝 1)
-```
+  `∀ m : ℕ, 3 ≤ m → 0 ≤ arithmeticFactor (m : ℝ) → let k : ℝ := (m : ℝ) let C := arithmeticFactor k * Real.exp (2 * logBarnesOnePlus k - logBarnesOnePlus (2 * k)) Tendsto (fun T : ℝ => moment k T / ENNReal.ofReal (T * C * Real.log T ^ (k ^ 2))) atTop (𝓝 1)`
+- [`wp-keating-snaith-conjecture.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-keating-snaith-conjecture.R1.H2.R1.lean#L33-L38) [#2632714]
+
+  `∀ k : ℝ, 2 < k → (∀ m : ℕ, (m : ℝ) ≠ k) → 0 ≤ arithmeticFactor k → let C := arithmeticFactor k * Real.exp (2 * logBarnesOnePlus k - logBarnesOnePlus (2 * k)) Tendsto (fun T : ℝ => moment k T / ENNReal.ofReal (T * C * Real.log T ^ (k ^ 2))) atTop (𝓝 1)`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Try a Dirichlet polynomial approximation with separate control near zeros for negative moments. Isolate the main diagonal contribution before estimating the normalized remainder. [#1060223]
+The selected route uses `wp-keating-snaith-conjecture.R1`, `wp-keating-snaith-conjecture.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-keating-snaith-conjecture.R1.lean#L171-L176) [#1060223], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-keating-snaith-conjecture.R1.lean#L161-L167) [#1060222]. [#1220725] [#1060224] [#2632715]
 
 ## Attempts and obstacles
 
-The desired ratio tends to one. Bounds of matching logarithmic order do not determine its leading constant. [#1060223]
+Proposed approach, unverified. Prove strict positivity of the normalizing constant before converting the extended-real quotient to an ordinary asymptotic. For integer moments isolate diagonal and off-diagonal contributions. Fractional and negative moments require additional estimates near zeros. [#2632712] [#2632713] [#2632714]
 
-Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1220725]
-
-Pending work by proof path
-
-- `proofs/wp-keating-snaith-conjecture.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/wp-keating-snaith-conjecture.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/wp-keating-snaith-conjecture.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/wp-keating-snaith-conjecture.lean`, `proofs/wp-keating-snaith-conjecture.R1.H2.R1.H1.lean`, `proofs/wp-keating-snaith-conjecture.R1.H2.R1.H2.lean`, `proofs/wp-keating-snaith-conjecture.R1.H2.R1.H3.lean`. Source review only, without local Lean execution.
