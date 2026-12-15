@@ -2016,42 +2016,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Smith's conjecture on longest cycles in k-connected graphs
 
-### [BingBorsuk.bing_borsuk_conjecture](https://wiki.lefttosolve.com/api/task/BingBorsuk.bing_borsuk_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Bing-Borsuk Conjecture
-
-### [Bugeaud07.problem_10_7](https://wiki.lefttosolve.com/api/task/Bugeaud07.problem_10_7)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bugeaud Collection of Conjectures and Open Questions: Confined Powers of Non-Pisot Numbers
-
-### [Erdos1094.erdos_1094](https://wiki.lefttosolve.com/api/task/Erdos1094.erdos_1094)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1094
-
-### [Erdos203.erdos_203](https://wiki.lefttosolve.com/api/task/Erdos203.erdos_203)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 203
-
-### [Green39.green_39](https://wiki.lefttosolve.com/api/task/Green39.green_39)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Green's Open Problem 39
-
-### [Green43.green_43.variants.alon_peres](https://wiki.lefttosolve.com/api/task/Green43.green_43.variants.alon_peres)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 43 — alon peres
-
 ### [oeis-a165659](https://wiki.lefttosolve.com/api/task/oeis-a165659)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2088,30 +2052,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Serre's uniformity question over $\mathbb{Q}$
 
-### [DeGiorgi.DeGiorgi_seven](https://wiki.lefttosolve.com/api/task/DeGiorgi.DeGiorgi_seven)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: De Giorgi's conjecture — DeGiorgi seven
-
-### [Dickson.infinite_cousin_primes](https://wiki.lefttosolve.com/api/task/Dickson.infinite_cousin_primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The infinitude of cousin primes
-
-### [Erdos1062.erdos_1062.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos1062.erdos_1062.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1062 — ii
-
-### [Green59.green_59.variants.balog](https://wiki.lefttosolve.com/api/task/Green59.green_59.variants.balog)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Balog's theorem.
-
 ### [Hilbert5.hilbert_smith_conjecture](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2132,41 +2072,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Divisibility in products of prime numbers
 
-### [OeisA37274.home_prime_conjecture](https://wiki.lefttosolve.com/api/task/OeisA37274.home_prime_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Home primes (OEIS A037274)
-
 ### [opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle](https://wiki.lefttosolve.com/api/task/opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Every 4-connected toroidal graph has a Hamilton cycle
 
-### [PerfectNumbers.infinitely_many_even_perfect](https://wiki.lefttosolve.com/api/task/PerfectNumbers.infinitely_many_even_perfect)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Infinitely many even perfect numbers conjecture.
-
-### [PolyTime.isPolyTime_squareRootSum](https://wiki.lefttosolve.com/api/task/PolyTime.isPolyTime_squareRootSum)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the square-root sum problem polynomial time (single sum version)?
-
 ### [sierksma-tverberg-partitions-conjecture](https://wiki.lefttosolve.com/api/task/sierksma-tverberg-partitions-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sierksma's conjecture on the number of Tverberg partitions (Dutch cheese problem)
-
-### [SmithNumber.infinite_smith_brothers](https://wiki.lefttosolve.com/api/task/SmithNumber.infinite_smith_brothers)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: McDaniel's Theorem on Smith Numbers and the Smith Brothers Problem
 
 ### [wp-chvatal-s-toughness-conjecture](https://wiki.lefttosolve.com/api/task/wp-chvatal-s-toughness-conjecture)
 

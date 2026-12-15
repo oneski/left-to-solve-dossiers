@@ -1,44 +1,29 @@
+# Erdős Problem 1094
+
+**Left to Solve ID** `Erdos1094.erdos_1094` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1094.erdos_1094)
+
 ## Summary
 
-[Left to Solve ID `Erdos1094.erdos_1094`](https://wiki.lefttosolve.com/api/problem/Erdos1094.erdos_1094) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1094.lean#L38-L39) [#911348]
+Prove finiteness of the exceptional binomial pairs satisfying the stated least-prime-factor condition. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos1094.erdos_1094) and the pinned reduction target below.
 
-Prove finiteness of binomial coefficients whose least prime factor beats both cutoffs in the stated range. [#911348]
+`theorem erdos_1094 : {(n, k) : ℕ × ℕ | 0 < k ∧ 2 * k ≤ n ∧ (n.choose k).minFac > max (n / k) k}.Finite`
 
 ## Reduction tree
 
-[Erdos1094.erdos_1094.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos1094.erdos_1094.R1.lean#L29-L37) supplies the conditional implication `H1 → H2 → type_of% @Erdos1094.erdos_1094`. Its remaining premises are listed below. [#911348]
-
-The [accepted proof for `Erdos1094.erdos_1094.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos1094.erdos_1094.R1.H2.lean) discharges this premise [#911347]
-
-```lean
-{(n, k) : ℕ × ℕ | 0 < k ∧ 2 * k ≤ n ∧ n < k * k ∧
-    (n.choose k).minFac > max (n / k) k}.Finite
-```
-
-[Erdos1094.erdos_1094.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos1094.erdos_1094.R1.H1.R1.lean#L35-L44) supplies the conditional implication `H1 → H2 → OMA.R_Erdos1094_erdos_1094_R1.H1`. Its remaining premises are listed below. [#911345]
-
-The [accepted proof for `Erdos1094.erdos_1094.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos1094.erdos_1094.R1.H1.R1.H2.lean) discharges this premise [#911344]
-
-```lean
-∀ n k : ℕ, 0 < k → 2 * k ≤ n → (n.choose k).minFac > max (n / k) k →
-    n ≤ k.factorial + k
-```
+The outstanding estimate is a uniform bound for k in the regime k² ≤ n. [Erdos1094.erdos_1094.R1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos1094.erdos_1094.R1.lean#L29-L37) [#911348] derives its target conditionally from `H1 → H2`. [Erdos1094.erdos_1094.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos1094.erdos_1094.R1.H1.R1.lean#L35-L44) [#911345] derives its target conditionally from `H1 → H2 → OMA.R_Erdos1094_erdos_1094_R1.H1`. [Accepted proof of Erdos1094.erdos_1094.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos1094.erdos_1094.R1.H1.R1.H2.lean#L5-L18) [#911344] [Accepted proof of Erdos1094.erdos_1094.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos1094.erdos_1094.R1.H2.lean#L11506-L11507) [#911347]
 
 ## Open hypotheses
 
-[`Erdos1094.erdos_1094.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos1094.erdos_1094.R1.H1.R1.lean#L26-L28) remains open. [#911343]
+- [`Erdos1094.erdos_1094.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos1094.erdos_1094.R1.H1.R1.lean#L26-L28) [#911343]
 
-```lean
-∃ K : ℕ, ∀ n k : ℕ, 0 < k → 2 * k ≤ n → k * k ≤ n →
-    (n.choose k).minFac > max (n / k) k → k ≤ K
-```
+  `∃ K : ℕ, ∀ n k : ℕ, 0 < k → 2 * k ≤ n → k * k ≤ n → (n.choose k).minFac > max (n / k) k → k ≤ K`
 
 ## Useful lemmas
 
-For k squared at most n, use the carry criterion at primes through n divided by k. Each such prime larger than k forces the corresponding remainder of n to be at least k. [#911343]
+The selected route uses `Erdos1094.erdos_1094.R1`, `Erdos1094.erdos_1094.R1.H1.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos1094.erdos_1094.R1.lean#L20-L22) [#911346], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos1094.erdos_1094.R1.lean#L25-L27) [#911347], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos1094.erdos_1094.R1.H1.R1.lean#L31-L33) [#911344]. [#911348] [#911345]
 
 ## Attempts and obstacles
 
-These simultaneous restrictions must bound k uniformly even as n grows. A contradiction for one fixed ratio does not give the required absolute constant. [#911343]
+Proposed approach, unverified. For primes above k, at most one factor of the falling factorial is divisible by the prime. Combine this with the exclusion of primes up to n/k to constrain factorizations of each term. The threshold K must be independent of n. [#911343]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos1094.erdos_1094.lean`, `proofs/Erdos1094.erdos_1094.R1.H1.R1.H1.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#911348]
+Reviewed 2026-12-15 UTC at wiki index `dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966`. The cited source files agree with upstream main `e33942f61f8d24ea873d1ba3b7e28ed8ca1962f7`. Checked `proofs/Erdos1094.erdos_1094.lean`, `proofs/Erdos1094.erdos_1094.R1.H1.R1.H1.lean`. Source review only, without local Lean execution.

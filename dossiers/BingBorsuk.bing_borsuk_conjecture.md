@@ -1,36 +1,32 @@
 # The Bing-Borsuk Conjecture
 
-**Left to Solve ID** `BingBorsuk.bing_borsuk_conjecture`
+**Left to Solve ID** `BingBorsuk.bing_borsuk_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BingBorsuk.bing_borsuk_conjecture)
 
-The Bing–Borsuk conjecture asks whether a finite-dimensional homogeneous absolute neighborhood retract is a topological manifold. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BingBorsuk.lean#L51) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BingBorsuk.bing_borsuk_conjecture)
+## Summary
 
-## Reduction and accepted work
+Must a homogeneous absolute neighborhood retract of the stated dimension admit Euclidean charts? The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/BingBorsuk.bing_borsuk_conjecture) and the pinned reduction target below.
 
-The selected conditional route is [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/BingBorsuk.bing_borsuk_conjecture.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/BingBorsuk.bing_borsuk_conjecture.R1.H1.R1.lean). Its reduction theorem composes the hypotheses; the leaves below are the remaining inputs on this route.
+`theorem bing_borsuk_conjecture : ∀ n : ℕ, ∀ (X : Type) [TopologicalSpace X] [MetrizableSpace X] [HomogeneousSpace X] [IsAbsoluteNeighborhoodRetract X], HasLebesgueCoveringDimensionEq X n → Nonempty (ChartedSpace (Fin n → ℝ) X)`
 
-Accepted work contributes:
+## Reduction tree
 
-- [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/BingBorsuk.bing_borsuk_conjecture.R1.H1.R1.H1.lean): The compact-neighborhood step omitted from the parent hypotheses. Its indexed conclusion is `∀ n : ℕ, (n = 1 ∨ n = 2) → ∀ (Y : Type) [TopologicalSpace Y] [ConnectedSpace Y] [MetrizableSpace Y] [HomogeneousSpace Y] [IsAbsoluteNeighborhoodRetract Y], HasLebesgueCoveringDimensionEq Y n → ∃ K : Set Y, IsCompact K ∧ (interior K).Nonempty`.
+The remaining tasks ask for low-dimensional charts and one Euclidean open patch in dimension at least three. [BingBorsuk.bing_borsuk_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/BingBorsuk.bing_borsuk_conjecture.R1.lean#L721-L742) [#836199] derives its target conditionally from `H1 → H2`. [BingBorsuk.bing_borsuk_conjecture.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/BingBorsuk.bing_borsuk_conjecture.R1.H1.R1.lean#L141-L147) [#836182] derives its target conditionally from `H1 → H2 → OMA.R_BingBorsuk_bing_borsuk_conjecture_R1.H1`. [BingBorsuk.bing_borsuk_conjecture.R2](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/BingBorsuk.bing_borsuk_conjecture.R2.lean#L86-L102) [#2606597] derives its target conditionally from `H1 → H2`. [Accepted proof of BingBorsuk.bing_borsuk_conjecture.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/BingBorsuk.bing_borsuk_conjecture.R1.H1.R1.H1.lean#L2901-L2902) [#836175]
 
-## Remaining Lean goal
+## Open hypotheses
 
-- `BingBorsuk.bing_borsuk_conjecture.R1.H1.R1.H2` · [Pinned declaration record 805596](https://wiki.lefttosolve.com/api/decl/805596). The locally compact version of the classical low-dimensional recognition theorem.
+- [`BingBorsuk.bing_borsuk_conjecture.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/BingBorsuk.bing_borsuk_conjecture.R1.H1.R1.lean#L34-L39) [#836176]
 
-```lean
-∀ n : ℕ, (n = 1 ∨ n = 2) → ∀ (Y : Type) [TopologicalSpace Y] [ConnectedSpace Y] [MetrizableSpace Y] [HomogeneousSpace Y] [LocallyCompactSpace Y], LocallyContractibleSpace Y → HasLebesgueCoveringDimensionEq Y n → Nonempty (ChartedSpace (Fin n → ℝ) Y)
-```
-- `BingBorsuk.bing_borsuk_conjecture.R1.H2` · [Pinned declaration record 805618](https://wiki.lefttosolve.com/api/decl/805618). **Higher-dimensional Bing–Borsuk conjecture (`n ≥ 3`, open core)**:
-every connected `n`-dimensional metrizable homogeneous ANR with `3 ≤ n` contains a nonempty
-open subset homeomorphic to `Fin n → ℝ`.
+  `∀ n : ℕ, (n = 1 ∨ n = 2) → ∀ (Y : Type) [TopologicalSpace Y] [ConnectedSpace Y] [MetrizableSpace Y] [HomogeneousSpace Y] [LocallyCompactSpace Y], LocallyContractibleSpace Y → HasLebesgueCoveringDimensionEq Y n → Nonempty (ChartedSpace (Fin n → ℝ) Y)`
+- [`BingBorsuk.bing_borsuk_conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/BingBorsuk.bing_borsuk_conjecture.R1.lean#L714-L719) [#836198]
 
-```lean
-∀ n : ℕ, 3 ≤ n → ∀ (Y : Type) [TopologicalSpace Y] [ConnectedSpace Y] [MetrizableSpace Y] [HomogeneousSpace Y] [IsAbsoluteNeighborhoodRetract Y], HasLebesgueCoveringDimensionEq Y n → ∃ U : Set Y, IsOpen U ∧ U.Nonempty ∧ Nonempty (U ≃ₜ (Fin n → ℝ))
-```
+  `∀ n : ℕ, 3 ≤ n → ∀ (Y : Type) [TopologicalSpace Y] [ConnectedSpace Y] [MetrizableSpace Y] [HomogeneousSpace Y] [IsAbsoluteNeighborhoodRetract Y], HasLebesgueCoveringDimensionEq Y n → ∃ U : Set Y, IsOpen U ∧ U.Nonempty ∧ Nonempty (U ≃ₜ (Fin n → ℝ))`
 
-## Proof lead
+## Useful lemmas
 
-For the low-dimensional H2, construct local Euclidean charts in dimensions 1 and 2 from local contractibility and homogeneity, carefully translating covering dimension. For R1.H2, dimensions n≥3 require at least one nonempty open Euclidean patch; homogeneity can then transport it, but obtaining the first patch is the substantive conjectural step. Formalize the chart-transport lemma first to isolate that obstruction. The ANR hypothesis should supply local contractibility only after its exact metrizable-space formulation is checked. This is an unverified research lead, not a completed Lean proof.
+The selected route uses `BingBorsuk.bing_borsuk_conjecture.R1`, `BingBorsuk.bing_borsuk_conjecture.R1.H1.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/BingBorsuk.bing_borsuk_conjecture.R1.lean#L704-L709) [#836197], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/BingBorsuk.bing_borsuk_conjecture.R2.lean#L10-L13) [#2606593], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/BingBorsuk.bing_borsuk_conjecture.R2.lean#L15-L20) [#2606594], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/BingBorsuk.bing_borsuk_conjecture.R1.H1.R1.lean#L26-L31) [#836175]. [#836199] [#836182] [#2606597]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The problem record was open and the wiki reported no existing dossier; the repository had no dossier at this path. Upstream `main` revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/BingBorsuk.bing_borsuk_conjecture.lean`, `proofs/BingBorsuk.bing_borsuk_conjecture.R1.H1.R1.H2.lean`, `proofs/BingBorsuk.bing_borsuk_conjecture.R1.H2.lean`. Accepted proof links above were matched against that revision’s proof tree; their contributions are described from the pinned indexed declarations. Full proof source was not downloaded or rechecked with `oma.sh check`; no reuse proof is proposed. No computation was run or Lean-checked for this dossier. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/BingBorsuk.bing_borsuk_conjecture)
+Proposed approach, unverified. Given a patch, use homogeneity to transport its center to any chosen point and compose the patch map with the inverse homeomorphism. This separates constructing an atlas from the difficult existence of the first patch. [#836176] [#836198]
+
+Reviewed 2026-12-15 UTC at wiki index `dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966`. The cited source files agree with upstream main `e33942f61f8d24ea873d1ba3b7e28ed8ca1962f7`. Checked `proofs/BingBorsuk.bing_borsuk_conjecture.lean`, `proofs/BingBorsuk.bing_borsuk_conjecture.R1.H1.R1.H2.lean`, `proofs/BingBorsuk.bing_borsuk_conjecture.R1.H2.lean`. Source review only, without local Lean execution.
