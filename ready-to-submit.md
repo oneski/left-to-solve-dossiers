@@ -1,6 +1,6 @@
 # Ready to submit
 
-**13,575 dossiers waiting to submit.**
+**13,589 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -13594,3 +13594,17 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-321968`](dossiers/mo-321968.md) |
 | [`mo-301586`](dossiers/mo-301586.md) |
 | [`mo-300968`](dossiers/mo-300968.md) |
+| [`oeis-a400541`](dossiers/oeis-a400541.md) |
+| [`opg-continous-analogue-of-hirsch-conjecture`](dossiers/opg-continous-analogue-of-hirsch-conjecture.md) |
+| [`opg-general-position-subsets`](dossiers/opg-general-position-subsets.md) |
+| [`opg-long-rainbow-arithemtic-progressions`](dossiers/opg-long-rainbow-arithemtic-progressions.md) |
+| [`opg-stable-set-meeting-all-longest-directed-paths`](dossiers/opg-stable-set-meeting-all-longest-directed-paths.md) |
+| [`mo-181857`](dossiers/mo-181857.md) |
+| [`oeis-a392406`](dossiers/oeis-a392406.md) |
+| [`three-consecutive-integral-fibonacci-means`](dossiers/three-consecutive-integral-fibonacci-means.md) |
+| [`arxiv-1911.08213`](dossiers/arxiv-1911.08213.md) |
+| [`mo-172931`](dossiers/mo-172931.md) |
+| [`mo-212249`](dossiers/mo-212249.md) |
+| [`mo-381139`](dossiers/mo-381139.md) |
+| [`mo-473053`](dossiers/mo-473053.md) |
+| [`oeis-a329107`](dossiers/oeis-a329107.md) |
