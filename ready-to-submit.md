@@ -1,6 +1,6 @@
 # Ready to submit
 
-**9,800 dossiers waiting to submit.**
+**9,825 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -9819,3 +9819,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a209095`](dossiers/oeis-a209095.md) |
 | [`oeis-a344275`](dossiers/oeis-a344275.md) |
 | [`oeis-a250271`](dossiers/oeis-a250271.md) |
+| [`Hadamard.HadamardConjecture.variants.167`](dossiers/Hadamard.HadamardConjecture.variants.167.md) |
+| [`MonochromaticQuantumGraph.eqSystem8_no_solution_d3_real`](dossiers/MonochromaticQuantumGraph.eqSystem8_no_solution_d3_real.md) |
+| [`Erdos971.erdos_971.variants.many_small`](dossiers/Erdos971.erdos_971.variants.many_small.md) |
+| [`Green35.green_35.lower`](dossiers/Green35.green_35.lower.md) |
+| [`Erdos36.minimum_overlap.variants.upper.haugland_2022`](dossiers/Erdos36.minimum_overlap.variants.upper.haugland_2022.md) |
+| [`Erdos202.erdos_202.variants.erdos_szemeredi`](dossiers/Erdos202.erdos_202.variants.erdos_szemeredi.md) |
+| [`Erdos1068.erdos_1068`](dossiers/Erdos1068.erdos_1068.md) |
+| [`Erdos1194.erdos_1194`](dossiers/Erdos1194.erdos_1194.md) |
+| [`Erdos787.erdos_787.variants.choi`](dossiers/Erdos787.erdos_787.variants.choi.md) |
+| [`MeanValueProblem.mean_value_problem_of_roots_same_norm`](dossiers/MeanValueProblem.mean_value_problem_of_roots_same_norm.md) |
+| [`WrittenOnTheWallII.GraphConjecture96.conjecture96`](dossiers/WrittenOnTheWallII.GraphConjecture96.conjecture96.md) |
+| [`Erdos709.erdos_709.variants.ersu_lower`](dossiers/Erdos709.erdos_709.variants.ersu_lower.md) |
+| [`mo-325529`](dossiers/mo-325529.md) |
+| [`arxiv-2602.04383`](dossiers/arxiv-2602.04383.md) |
+| [`mo-125540`](dossiers/mo-125540.md) |
+| [`mo-322474`](dossiers/mo-322474.md) |
+| [`mo-68330`](dossiers/mo-68330.md) |
+| [`mo-267828`](dossiers/mo-267828.md) |
+| [`mo-71455`](dossiers/mo-71455.md) |
+| [`mo-443496`](dossiers/mo-443496.md) |
+| [`mo-500405`](dossiers/mo-500405.md) |
+| [`mo-366521`](dossiers/mo-366521.md) |
+| [`oeis-a289193`](dossiers/oeis-a289193.md) |
+| [`mo-457918`](dossiers/mo-457918.md) |
+| [`OeisA183129.a_2`](dossiers/OeisA183129.a_2.md) |
