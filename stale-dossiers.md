@@ -1848,23 +1848,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Proof that the category of presheaves on a category $C$ is equivalent to the category of presheaves on its Karoubi envelope
 
-### [mo-155224](https://wiki.lefttosolve.com/api/task/mo-155224)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 155224
-
 ### [mo-179002](https://wiki.lefttosolve.com/api/task/mo-179002)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-179002
-
-### [mo-204459](https://wiki.lefttosolve.com/api/task/mo-204459)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the integral `I_{n,p,a} = ∫₀^{∞-} e^{iat} (e^{it} - e^{-it})ⁿ / t^{p+1} dt` always nonzero?
 
 ### [mo-206581](https://wiki.lefttosolve.com/api/task/mo-206581)
 
@@ -1890,29 +1878,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Analysis of the Laplacian of a random bipartite graph
 
-### [mo-212974](https://wiki.lefttosolve.com/api/task/mo-212974)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Standard model structures on $Top$
-
-### [mo-231062](https://wiki.lefttosolve.com/api/task/mo-231062)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Least width of planar unimodal curves with unit diameter
-
 ### [mo-23404](https://wiki.lefttosolve.com/api/task/mo-23404)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-23404
-
-### [mo-238770](https://wiki.lefttosolve.com/api/task/mo-238770)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finite groups inside an infinite group with the same homology
 
 ### [mo-261373](https://wiki.lefttosolve.com/api/task/mo-261373)
 
@@ -1932,18 +1902,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: An obstruction to a convex formulation in the original stochastic matrix
 
-### [mo-273725](https://wiki.lefttosolve.com/api/task/mo-273725)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Contraction semigroup on Hilbert space
-
-### [mo-293020](https://wiki.lefttosolve.com/api/task/mo-293020)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simulate coin tossing by die tossing
-
 ### [mo-303308](https://wiki.lefttosolve.com/api/task/mo-303308)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1961,12 +1919,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-311221
-
-### [mo-312795](https://wiki.lefttosolve.com/api/task/mo-312795)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Two congruences for central binomial sums
 
 ### [mo-315224](https://wiki.lefttosolve.com/api/task/mo-315224)
 
@@ -1986,18 +1938,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A budgeted indexed-walk answer for large multigraph pattern searches
 
-### [mo-324203](https://wiki.lefttosolve.com/api/task/mo-324203)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integrals of power towers
-
-### [mo-327422](https://wiki.lefttosolve.com/api/task/mo-327422)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 327422: Hooks, monomers, dimers and Young diagrams, Part II
-
 ### [mo-336959](https://wiki.lefttosolve.com/api/task/mo-336959)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2010,23 +1950,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Centralizer of a cyclic subgroup within the group algebra ℂ S_N of the symmetric group
 
-### [mo-350697](https://wiki.lefttosolve.com/api/task/mo-350697)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Expanding sin(x / ε) / x in powers of ε
-
 ### [mo-355222](https://wiki.lefttosolve.com/api/task/mo-355222)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 355222: Cardinal numbers and the Bolzano-Weierstrass theorem
-
-### [mo-35695](https://wiki.lefttosolve.com/api/task/mo-35695)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the infimum of the Ky Fan metric achieved?
 
 <!-- Page 5 of 5 -->
 
@@ -2048,12 +1976,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Does the sequence aᵢ hit every positive integer infinitely many times for all i ≥ 1?
 
-### [mo-416674](https://wiki.lefttosolve.com/api/task/mo-416674)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Non-split indecomposable algebraic torus over a finite field
-
 ### [mo-459972](https://wiki.lefttosolve.com/api/task/mo-459972)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2066,12 +1988,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: 100 points contained in every half-density subset of the plane?
 
-### [mo-485166](https://wiki.lefttosolve.com/api/task/mo-485166)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are there infinitely many cubes which are Goldbach numbers?
-
 ### [mo-87240](https://wiki.lefttosolve.com/api/task/mo-87240)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2083,12 +1999,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Binary terminal coincidences between Fibonacci numbers and their indices
-
-### [oeis-a001764](https://wiki.lefttosolve.com/api/task/oeis-a001764)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Permutation counts in OEIS A001764
 
 ### [oeis-a068234](https://wiki.lefttosolve.com/api/task/oeis-a068234)
 
@@ -2114,18 +2024,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A212212: Array read by antidiagonals: pi(n) + pi(k) - pi(n+k), where pi() = A000720.
 
-### [oeis-a213892](https://wiki.lefttosolve.com/api/task/oeis-a213892)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A213892: fixed points of the minimal number of 3's in n*[n,3,...,3,n] = [x,...,x]
-
-### [oeis-a261986](https://wiki.lefttosolve.com/api/task/oeis-a261986)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A261986: counterexamples to equality of addition-chain lengths under multiplication by four
-
 ### [oeis-a280074](https://wiki.lefttosolve.com/api/task/oeis-a280074)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2144,35 +2042,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A296523: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x > 0, y >= 0 and 0 <= z <= w such that 64*x^2 + 65*y^2 = q^2 for some practical number q.
 
-### [oeis-a337300](https://wiki.lefttosolve.com/api/task/oeis-a337300)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A337300: Partial sums of the geometric Connell sequence A049039.
-
-### [oeis-a350636](https://wiki.lefttosolve.com/api/task/oeis-a350636)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A350636: Andrews's strict inequality for basis partitions
-
 ### [oeis-a368609](https://wiki.lefttosolve.com/api/task/oeis-a368609)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a368609
-
-### [oeis-a369272](https://wiki.lefttosolve.com/api/task/oeis-a369272)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A369272: least unused multiple of the least prime not dividing n * a(n-1)
-
-### [oeis-a370237](https://wiki.lefttosolve.com/api/task/oeis-a370237)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A370237: number of genus 3 partitions of the n-set
 
 ### [opg-unit-vector-flows](https://wiki.lefttosolve.com/api/task/opg-unit-vector-flows)
 
