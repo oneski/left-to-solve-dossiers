@@ -1,6 +1,6 @@
 # Ready to submit
 
-**12,500 dossiers waiting to submit.**
+**12,525 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -12519,3 +12519,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a075997`](dossiers/oeis-a075997.md) |
 | [`mo-384114`](dossiers/mo-384114.md) |
 | [`arxiv-2605.16906`](dossiers/arxiv-2605.16906.md) |
+| [`arxiv-1804.07104`](dossiers/arxiv-1804.07104.md) |
+| [`arxiv-2107.08587`](dossiers/arxiv-2107.08587.md) |
+| [`arxiv-2112.02854`](dossiers/arxiv-2112.02854.md) |
+| [`arxiv-2303.16512`](dossiers/arxiv-2303.16512.md) |
+| [`arxiv-2512.10676`](dossiers/arxiv-2512.10676.md) |
+| [`arxiv-2609.30098`](dossiers/arxiv-2609.30098.md) |
+| [`erdos-222`](dossiers/erdos-222.md) |
+| [`arxiv-1806.10184`](dossiers/arxiv-1806.10184.md) |
+| [`arxiv-1808.02329`](dossiers/arxiv-1808.02329.md) |
+| [`arxiv-1909.06914`](dossiers/arxiv-1909.06914.md) |
+| [`arxiv-1912.03534`](dossiers/arxiv-1912.03534.md) |
+| [`arxiv-2001.09137`](dossiers/arxiv-2001.09137.md) |
+| [`arxiv-2005.13765`](dossiers/arxiv-2005.13765.md) |
+| [`arxiv-2103.11433`](dossiers/arxiv-2103.11433.md) |
+| [`arxiv-2206.01697`](dossiers/arxiv-2206.01697.md) |
+| [`arxiv-2209.10203`](dossiers/arxiv-2209.10203.md) |
+| [`arxiv-2306.00274`](dossiers/arxiv-2306.00274.md) |
+| [`arxiv-2406.04132`](dossiers/arxiv-2406.04132.md) |
+| [`arxiv-2406.04139`](dossiers/arxiv-2406.04139.md) |
+| [`arxiv-2509.21274`](dossiers/arxiv-2509.21274.md) |
+| [`arxiv-2512.17524`](dossiers/arxiv-2512.17524.md) |
+| [`erdos-1163`](dossiers/erdos-1163.md) |
+| [`minc-lieb-permanental-dominance-conjecture`](dossiers/minc-lieb-permanental-dominance-conjecture.md) |
+| [`mo-102188`](dossiers/mo-102188.md) |
+| [`arxiv-2402.01471`](dossiers/arxiv-2402.01471.md) |
