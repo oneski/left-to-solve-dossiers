@@ -1,6 +1,6 @@
 # Ready to submit
 
-**10,200 dossiers waiting to submit.**
+**10,225 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -10219,3 +10219,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-381709`](dossiers/mo-381709.md) |
 | [`mo-482810`](dossiers/mo-482810.md) |
 | [`oeis-a330569`](dossiers/oeis-a330569.md) |
+| [`Erdos160.erdos_160.better_lower`](dossiers/Erdos160.erdos_160.better_lower.md) |
+| [`Erdos955.erdos_955.variants.positive_density`](dossiers/Erdos955.erdos_955.variants.positive_density.md) |
+| [`ColossallyAbundantNumber.encard_colossallyAbundant_maximizers_le_four`](dossiers/ColossallyAbundantNumber.encard_colossallyAbundant_maximizers_le_four.md) |
+| [`Green25.green_25.upper`](dossiers/Green25.green_25.upper.md) |
+| [`MultivariableMahlerMeasure.lawton_multivariable_mahler_measure_limit`](dossiers/MultivariableMahlerMeasure.lawton_multivariable_mahler_measure_limit.md) |
+| [`Erdos803.erdos_803.variants.alon`](dossiers/Erdos803.erdos_803.variants.alon.md) |
+| [`Erdos283.erdos_283.variants.alekseyev`](dossiers/Erdos283.erdos_283.variants.alekseyev.md) |
+| [`Green31.green_31.variants.upper_cho25`](dossiers/Green31.green_31.variants.upper_cho25.md) |
+| [`Erdos191.erdos_191.variants.rodl_upper`](dossiers/Erdos191.erdos_191.variants.rodl_upper.md) |
+| [`Erdos629.erdos_629.variants.n_two`](dossiers/Erdos629.erdos_629.variants.n_two.md) |
+| [`Erdos944.erdos_944.variants.dirac_conjecture.k_eq_5`](dossiers/Erdos944.erdos_944.variants.dirac_conjecture.k_eq_5.md) |
+| [`Erdos743.erdos_743.variants.stars_or_paths`](dossiers/Erdos743.erdos_743.variants.stars_or_paths.md) |
+| [`mo-462241`](dossiers/mo-462241.md) |
+| [`oeis-a331020`](dossiers/oeis-a331020.md) |
+| [`oeis-a228803`](dossiers/oeis-a228803.md) |
+| [`mo-270846`](dossiers/mo-270846.md) |
+| [`mo-451709`](dossiers/mo-451709.md) |
+| [`mo-481624`](dossiers/mo-481624.md) |
+| [`mo-177767`](dossiers/mo-177767.md) |
+| [`mo-356154`](dossiers/mo-356154.md) |
+| [`mo-309597`](dossiers/mo-309597.md) |
+| [`mo-56833`](dossiers/mo-56833.md) |
+| [`mo-420545`](dossiers/mo-420545.md) |
+| [`Erdos1171.erdos_1171.variants.mono_k`](dossiers/Erdos1171.erdos_1171.variants.mono_k.md) |
+| [`OeisA183129.a_1`](dossiers/OeisA183129.a_1.md) |
