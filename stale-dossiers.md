@@ -2690,72 +2690,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: More positive pivotal edges than negative ones at critical bond percolation on Z²?
 
-### [mo-111586](https://wiki.lefttosolve.com/api/task/mo-111586)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Error Function limes
-
-### [mo-128611](https://wiki.lefttosolve.com/api/task/mo-128611)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Decompositions of representations of pro-p groups
-
-### [mo-128754](https://wiki.lefttosolve.com/api/task/mo-128754)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Topological dimension of quotient group determined by the inverse limit of discrete free monoids
-
-### [mo-129285](https://wiki.lefttosolve.com/api/task/mo-129285)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: universal enveloping algebras and commutator subalgebras
-
-### [mo-131399](https://wiki.lefttosolve.com/api/task/mo-131399)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Iterated Tangent Category Construction
-
-### [mo-131698](https://wiki.lefttosolve.com/api/task/mo-131698)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Topology of asymmetric symmetric products
-
-### [mo-132405](https://wiki.lefttosolve.com/api/task/mo-132405)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Optimization over Spectral Laplacian in cycles and trees
-
-### [mo-132585](https://wiki.lefttosolve.com/api/task/mo-132585)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Local classical solutions for a continuous reaction term
-
-### [mo-134432](https://wiki.lefttosolve.com/api/task/mo-134432)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Weak compactness of likelihood ratios along a filtration
-
-### [mo-149945](https://wiki.lefttosolve.com/api/task/mo-149945)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximal abelian extension of a quadratic extension of `ℚ_p`
-
-### [mo-150145](https://wiki.lefttosolve.com/api/task/mo-150145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Non-linear state-space model system stability using Lyapunov?
-
 ### [mo-151774](https://wiki.lefttosolve.com/api/task/mo-151774)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2768,41 +2702,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Invariant theory of SL₂: the natural representation
 
-### [mo-162753](https://wiki.lefttosolve.com/api/task/mo-162753)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the L² metric on unit volume surface metrics Kähler?
-
-### [mo-168559](https://wiki.lefttosolve.com/api/task/mo-168559)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is translation by the free group (in two generators) on a certain completion of the group an amenable action?
-
-### [mo-16978](https://wiki.lefttosolve.com/api/task/mo-16978)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ghost-Witt sequences vs. ghost-Polya-Burnside sequences?
-
 ### [mo-177743](https://wiki.lefttosolve.com/api/task/mo-177743)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: How large can a product of gcds at integer points be?
-
-### [mo-198038](https://wiki.lefttosolve.com/api/task/mo-198038)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Selecting a two-valued time for a stochastic integral
-
-### [mo-201564](https://wiki.lefttosolve.com/api/task/mo-201564)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Signed differences of powers are unbounded below
 
 ### [mo-202568](https://wiki.lefttosolve.com/api/task/mo-202568)
 
@@ -2816,35 +2720,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A tensor equation related to an invariant of a diffeomorphism
 
-### [mo-212557](https://wiki.lefttosolve.com/api/task/mo-212557)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The lines a_j X + b_j Y + Z of the curve in MathOverflow 212557 are in general position
-
-### [mo-214591](https://wiki.lefttosolve.com/api/task/mo-214591)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Topological subset take-away on a three-point space
-
-### [mo-234251](https://wiki.lefttosolve.com/api/task/mo-234251)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Metric analogues of bounded variation
-
 ### [mo-259602](https://wiki.lefttosolve.com/api/task/mo-259602)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 259602: Finitistic dimension equal to the dominant dimension
-
-### [mo-264320](https://wiki.lefttosolve.com/api/task/mo-264320)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chord diagrams with the two shortest cyclic distances forbidden
 
 ### [mo-266016](https://wiki.lefttosolve.com/api/task/mo-266016)
 
