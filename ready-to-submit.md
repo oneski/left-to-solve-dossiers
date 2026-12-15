@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,100 dossiers waiting to submit.**
+**16,125 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16119,3 +16119,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-491703`](dossiers/mo-491703.md) |
 | [`oeis-a177181`](dossiers/oeis-a177181.md) |
 | [`mo-22532`](dossiers/mo-22532.md) |
+| [`SnakeInBox.coil_upper_bound`](dossiers/SnakeInBox.coil_upper_bound.md) |
+| [`BeaverMathOlympiad.beaver_math_olympiad_problem_5`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_5.md) |
+| [`RiemannZetaMoments.moment_isEquiv`](dossiers/RiemannZetaMoments.moment_isEquiv.md) |
+| [`Arxiv.1609.08688.maximalLength_pow`](dossiers/Arxiv.1609.08688.maximalLength_pow.md) |
+| [`Erdos1198.erdos_1198`](dossiers/Erdos1198.erdos_1198.md) |
+| [`FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.commutative`](dossiers/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.commutative.md) |
+| [`Erdos753.erdos_753.variants.alon`](dossiers/Erdos753.erdos_753.variants.alon.md) |
+| [`Erdos864.erdos_864.variants.lower_bound`](dossiers/Erdos864.erdos_864.variants.lower_bound.md) |
+| [`Erdos357.erdos_357.parts.ii.bigO_version_symm`](dossiers/Erdos357.erdos_357.parts.ii.bigO_version_symm.md) |
+| [`Erdos174.erdos_174.variants.trapezoid`](dossiers/Erdos174.erdos_174.variants.trapezoid.md) |
+| [`Erdos877.erdos_877.variants.cameron_erdos`](dossiers/Erdos877.erdos_877.variants.cameron_erdos.md) |
+| [`Erdos124.erdos124.melfi_construction`](dossiers/Erdos124.erdos124.melfi_construction.md) |
+| [`Constant1a.c1a_eq`](dossiers/Constant1a.c1a_eq.md) |
+| [`Erdos118.erdos_118`](dossiers/Erdos118.erdos_118.md) |
+| [`Erdos510.erdos_510`](dossiers/Erdos510.erdos_510.md) |
+| [`Erdos18.erdos_18c`](dossiers/Erdos18.erdos_18c.md) |
+| [`Erdos436.erdos_436.variants.seven_two`](dossiers/Erdos436.erdos_436.variants.seven_two.md) |
+| [`EulerBrick.perfect_euler_brick_existence`](dossiers/EulerBrick.perfect_euler_brick_existence.md) |
+| [`Erdos269.erdos_269.variants.infinite`](dossiers/Erdos269.erdos_269.variants.infinite.md) |
+| [`ModularityConjecture.modularity_conjecture`](dossiers/ModularityConjecture.modularity_conjecture.md) |
+| [`Erdos538.erdos_538`](dossiers/Erdos538.erdos_538.md) |
+| [`Erdos656.erdos_656`](dossiers/Erdos656.erdos_656.md) |
+| [`RiemannZetaValues.exists_irrational_of_five_seven_nine_eleven`](dossiers/RiemannZetaValues.exists_irrational_of_five_seven_nine_eleven.md) |
+| [`Mathoverflow10799.mathoverflow_10799.variants.weak_kahn_kalai`](dossiers/Mathoverflow10799.mathoverflow_10799.variants.weak_kahn_kalai.md) |
+| [`EllipticCurveRank.WeierstrassCurve.twentyeight_le_rank_elkies28`](dossiers/EllipticCurveRank.WeierstrassCurve.twentyeight_le_rank_elkies28.md) |
