@@ -1,43 +1,32 @@
+# Mandelbrot.MLC_general_exponent
+
+**Left to Solve ID** `Mandelbrot.MLC_general_exponent` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Mandelbrot.MLC_general_exponent)
+
 ## Summary
 
-**Conjectures about the Mandelbrot and Multibrot sets — MLC general exponent** · Left to Solve ID `Mandelbrot.MLC_general_exponent` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Mandelbrot.MLC_general_exponent) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Mandelbrot.MLC_general_exponent.R1.lean#L25-L29) [#966028]
+Prove local connectivity of the multibrot sets for general degree. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Mandelbrot.MLC_general_exponent) and the pinned reduction target below.
 
-The Multibrot local-connectivity branch asks for connected neighborhoods at arbitrarily small scales for parameters in the specified half-plane. [#966028]
+`Mandelbrot.MLC_general_exponent`
 
 ## Reduction tree
 
-Frontier route [`Mandelbrot.MLC_general_exponent.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Mandelbrot.MLC_general_exponent.R1.lean#L25-L29) [#966028] derives `Mandelbrot.MLC_general_exponent` from H1, H2. [#966028]
-Frontier route [`Mandelbrot.MLC_general_exponent.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Mandelbrot.MLC_general_exponent.R1.H2.R1.lean#L36-L37) [#966025] derives `Mandelbrot.MLC_general_exponent.R1.H2` from H1, H2. [#966027]
-Additional reduction [`Mandelbrot.MLC_general_exponent.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Mandelbrot.MLC_general_exponent.R2.lean#L395-L399) [#2476287] derives `Mandelbrot.MLC_general_exponent` from H1, H2. [#966028]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Mandelbrot.MLC_general_exponent.R1.H1.lean#L15) establishes [`Mandelbrot.MLC_general_exponent.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Mandelbrot.MLC_general_exponent.R1.lean#L18-L19) [#966026]. Its target is `∀ n : ℕ, n ≤ 1 → LocallyConnectedSpace (multibrotSet n)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Mandelbrot.MLC_general_exponent.R1.H2.R1.H1.lean#L35) establishes [`Mandelbrot.MLC_general_exponent.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Mandelbrot.MLC_general_exponent.R1.H2.R1.lean#L21-L27) [#966023].
+Degrees zero and one are handled, and the implication from a basis of small connected neighborhoods is available. The residual splits the quadratic and higher-degree boundaries. [Mandelbrot.MLC_general_exponent.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R1.lean#L25-L29) [#966028] derives its target conditionally from `H1 → H2`. [Mandelbrot.MLC_general_exponent.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R1.H2.R1.lean#L36-L37) [#966025] derives its target conditionally from `H1 → H2 → OMA.R_Mandelbrot_MLC_general_exponent_R1.H2`. [Mandelbrot.MLC_general_exponent.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R1.H2.R1.H2.R1.lean#L220-L239) [#2596655] derives its target conditionally from `H1 → H2 → OMA.R_Mandelbrot_MLC_general_exponent_R1_H2_R1.H2`. [Mandelbrot.MLC_general_exponent.R2](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R2.lean#L395-L399) [#2476287] derives its target conditionally from `H1 → H2`. [Accepted proof of Mandelbrot.MLC_general_exponent.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/Mandelbrot.MLC_general_exponent.R1.H1.lean#L15-L67) [#966026] [Accepted proof of Mandelbrot.MLC_general_exponent.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/Mandelbrot.MLC_general_exponent.R1.H2.R1.H1.lean#L35-L83) [#966023]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#966028]
+- [`Mandelbrot.MLC_general_exponent.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R1.H2.R1.H2.R1.lean#L32-L37) [#2596641]
 
-[`Mandelbrot.MLC_general_exponent.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Mandelbrot.MLC_general_exponent.R1.H2.R1.lean#L29-L34) [#966024]
+  `∀ c : ℂ, c ∈ frontier (Mandelbrot.multibrotSet 2) → 0 ≤ c.im → ∀ m : ℕ, ∃ (U : Set ℂ) (δ : ℝ), 0 < δ ∧ IsPreconnected U ∧ Mandelbrot.multibrotSet 2 ∩ Metric.ball c δ ⊆ U ∧ U ⊆ Mandelbrot.multibrotSet 2 ∩ Metric.ball c (1 / ((m : ℝ) + 1))`
+- [`Mandelbrot.MLC_general_exponent.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R1.H2.R1.H2.R1.lean#L41-L48) [#2596642]
 
-```lean
-∀ n : ℕ, 2 ≤ n → ∀ c : ℂ, c ∈ Mandelbrot.multibrotSet n → 0 ≤ c.im → ∀ m : ℕ, ∃ (U : Set ℂ) (δ : ℝ), 0 < δ ∧ IsPreconnected U ∧ Mandelbrot.multibrotSet n ∩ Metric.ball c δ ⊆ U ∧ U ⊆ Mandelbrot.multibrotSet n ∩ Metric.ball c (1 / ((m : ℝ) + 1))
-```
+  `∀ n : ℕ, 3 ≤ n → ∀ c : ℂ, c ∈ frontier (Mandelbrot.multibrotSet n) → ∀ θ : ℝ, 0 ≤ θ → θ ≤ Real.pi / ((n : ℝ) - 1) → c = (‖c‖ : ℂ) * Complex.exp (θ * Complex.I) → ∀ m : ℕ, ∃ (U : Set ℂ) (δ : ℝ), 0 < δ ∧ IsPreconnected U ∧ Mandelbrot.multibrotSet n ∩ Metric.ball c δ ⊆ U ∧ U ⊆ Mandelbrot.multibrotSet n ∩ Metric.ball c (1 / ((m : ℝ) + 1))`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Use the nested puzzle neighborhoods of a parameter when available. Verify relative openness, containment in the required metric ball and connectivity after intersection with the locus separately. [#966024]
+The selected route uses `Mandelbrot.MLC_general_exponent.R1`, `Mandelbrot.MLC_general_exponent.R1.H2.R1`, `Mandelbrot.MLC_general_exponent.R1.H2.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R1.lean#L22-L23) [#966027], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R1.H2.R1.lean#L29-L34) [#966024], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R2.lean#L26-L28) [#2476270], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R2.lean#L32-L39) [#2476271], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R1.lean#L18-L19) [#966026], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Mandelbrot.MLC_general_exponent.R1.H2.R1.lean#L21-L27) [#966023]. [#966028] [#966025] [#2596655] [#2476287]
 
 ## Attempts and obstacles
 
-Small connected pieces containing a point need not contain a relative neighborhood. The construction must also cover parameters where standard puzzle pieces do not visibly shrink. [#966024]
+Proposed approach, unverified. For a fixed boundary point take the component of the intersection with the prescribed ball that contains the point. It suffices to show that this component contains the intersection with a smaller ball. Failure yields a converging sequence outside the component. Compactness alone does not rule out this accumulation of different components. [#2596641] [#2596642]
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#966028]
-
-Pending work by proof path
-
-- `proofs/Mandelbrot.MLC_general_exponent.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Mandelbrot.MLC_general_exponent.R1.H1.lean` — pending listing for PR #170668 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
-- `proofs/Mandelbrot.MLC_general_exponent.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Mandelbrot.MLC_general_exponent.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Mandelbrot.MLC_general_exponent.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Mandelbrot.MLC_general_exponent.R1.H2.R1.H1.lean` — pending listing for PR #279192 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
-- `proofs/Mandelbrot.MLC_general_exponent.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `b685455f3de84776c1fc04cdcbd19151351a4030`. The source inventory and Git blobs agree with upstream main `1025069b9fd8922c0fd0dcbdf26ab656bee4cfbd`. Checked `proofs/Mandelbrot.MLC_general_exponent.lean`, `proofs/Mandelbrot.MLC_general_exponent.R1.H2.R1.H2.R1.H1.lean`, `proofs/Mandelbrot.MLC_general_exponent.R1.H2.R1.H2.R1.H2.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.

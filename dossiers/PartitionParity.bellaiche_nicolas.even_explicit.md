@@ -1,44 +1,29 @@
+# PartitionParity.bellaiche_nicolas.even_explicit
+
+**Left to Solve ID** `PartitionParity.bellaiche_nicolas.even_explicit` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/PartitionParity.bellaiche_nicolas.even_explicit)
+
 ## Summary
 
-**Parities of partition numbers — even explicit** · Left to Solve ID `PartitionParity.bellaiche_nicolas.even_explicit` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/PartitionParity.bellaiche_nicolas.even_explicit) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.lean#L162-L170) [#977333]
+Prove the explicit lower estimate for the number of even partition values. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/PartitionParity.bellaiche_nicolas.even_explicit) and the pinned reduction target below.
 
-The explicit partition-parity bound requires at least 0.28 times the square root of x log log x even partition numbers through x. [#977333]
+`PartitionParity.bellaiche_nicolas.even_explicit`
 
 ## Reduction tree
 
-Frontier route [`PartitionParity.bellaiche_nicolas.even_explicit.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.lean#L162-L170) [#977333] derives `PartitionParity.bellaiche_nicolas.even_explicit` from H1, H2. [#977333]
-Frontier route [`PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.lean#L2116-L2130) [#2296161] derives `PartitionParity.bellaiche_nicolas.even_explicit.R1.H2` from H1, H2. [#977332]
-Additional reduction [`PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1.lean#L461-L479) [#2367955] derives `PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1` from H1, H2, H3. [#2296159]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.lean#L6218) establishes [`PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.lean#L2103-L2106) [#2296159]. Its target is `∀ m n : ℕ, 1 ≤ m → PowerSeries.coeff n ((PowerSeries.mk fun i : ℕ => if ∃ j : ℕ, Odd j ∧ i = j ^ 2 then (1 : ZMod 2) else 0) ^ ((4 ^ m - 1) / 3)) ≠ 0 → (n.primeFactors.filter fun p => Odd (n.factorization p)).card < 2 ^ (m - 1)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H2.lean#L762) establishes [`PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.lean#L2110-L2114) [#2296160].
+The accepted coefficient-support and counting estimates address the auxiliary large-argument route. The direct inequality with constant 0.28 still needs a proof. [PartitionParity.bellaiche_nicolas.even_explicit.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.lean#L162-L170) [#977333] derives its target conditionally from `H1 → H2`. [PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.lean#L2116-L2130) [#2296161] derives its target conditionally from `H1 → H2 → OMA.R_PartitionParity_bellaiche_nicolas_even_explicit_R1.H2`. [PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1.lean#L461-L479) [#2367955] derives its target conditionally from `H1 → H2 → H3 → OMA.R_PartitionParity_bellaiche_nicolas_even_explicit_R1_H2_R1.H1`. [Accepted proof of PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1.H3.lean#L6127-L6182) [#2367954] [Accepted proof of PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.lean#L6218-L6263) [#2296159] [Accepted proof of PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H2.lean#L762-L764) [#2296160]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#977333]
+- [`PartitionParity.bellaiche_nicolas.even_explicit.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.lean#L140-L142) [#977331]
 
-[`PartitionParity.bellaiche_nicolas.even_explicit.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.lean#L140-L142) [#977331]
-
-```lean
-∀ x : ℝ, 3 ≤ x → 0.28 * sqrt x * sqrt (log (log x)) ≤ ({n : ℕ | n ≤ x ∧ Even (Nat.partitionNumber n)}.ncard : ℝ)
-```
+  `∀ x : ℝ, 3 ≤ x → 0.28 * sqrt x * sqrt (log (log x)) ≤ ({n : ℕ | n ≤ x ∧ Even (Nat.partitionNumber n)}.ncard : ℝ)`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Reduce the partition generating-function identity modulo two and use the generalized pentagonal exponents to count forced even entries. Track the multiplicity of each entry in the resulting count. [#977331]
+The selected route uses `PartitionParity.bellaiche_nicolas.even_explicit.R1`, `PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.lean#L146-L160) [#977332], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1.lean#L429-L436) [#2367952], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1.lean#L440-L448) [#2367953], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.lean#L2103-L2106) [#2296159], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.lean#L2110-L2114) [#2296160], [H3 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1.lean#L453-L459) [#2367954]. [#977333] [#2296161] [#2367955]
 
 ## Attempts and obstacles
 
-An asymptotic with an unspecified constant would not yield 0.28 for every real x ≥ 3. Account for integer cutoffs and the initial range. [#977331]
+Proposed approach, unverified. For a bounded initial interval compare the counting function at each integer with the increasing real lower bound at the next integer. This handles the discontinuity from the real input. Extending beyond any checked interval needs a uniform estimate, with all logarithm domains and the threshold on the iterated logarithm retained. [#977331]
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#977333]
-
-Pending work by proof path
-
-- `proofs/PartitionParity.bellaiche_nicolas.even_explicit.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H2.R1.H1.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `b685455f3de84776c1fc04cdcbd19151351a4030`. The source inventory and Git blobs agree with upstream main `1025069b9fd8922c0fd0dcbdf26ab656bee4cfbd`. Checked `proofs/PartitionParity.bellaiche_nicolas.even_explicit.lean`, `proofs/PartitionParity.bellaiche_nicolas.even_explicit.R1.H1.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.

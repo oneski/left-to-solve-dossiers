@@ -1,63 +1,32 @@
+# VaughtConjecture.vaught_conjecture
+
+**Left to Solve ID** `VaughtConjecture.vaught_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/VaughtConjecture.vaught_conjecture)
+
 ## Summary
 
-[Left to Solve ID `VaughtConjecture.vaught_conjecture`](https://wiki.lefttosolve.com/api/problem/VaughtConjecture.vaught_conjecture) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/VaughtConjecture.lean#L44-L46) [#982618]
+Establish the countable-or-continuum alternative for countable models in the stated language. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/VaughtConjecture.vaught_conjecture) and the pinned reduction target below.
 
-Study the possible numbers of countable models of a complete countable theory. [#982618]
+`VaughtConjecture.vaught_conjecture`
 
 ## Reduction tree
 
-[VaughtConjecture.vaught_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/VaughtConjecture.vaught_conjecture.R1.lean#L252-L263) supplies the conditional implication `H1 → H2 → type_of% @VaughtConjecture.vaught_conjecture`. Its remaining premises are listed below. [#982618]
-
-The [accepted proof for `VaughtConjecture.vaught_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/VaughtConjecture.vaught_conjecture.R1.H1.lean) discharges this premise [#982616]
-
-```lean
-∀ {L : FirstOrder.Language.{0,0}}, Countable L.Symbols → ∀ {T : L.Theory},
-    numberOfCountableModels.{0,0,0} T ≤ Cardinal.aleph 1 ∨
-      numberOfCountableModels.{0,0,0} T = Cardinal.continuum
-```
-
-[VaughtConjecture.vaught_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/VaughtConjecture.vaught_conjecture.R1.H2.R1.lean#L368-L377) supplies the conditional implication `H1 → H2 → H3 → H4 → OMA.R_VaughtConjecture_vaught_conjecture_R1.H2`. Its remaining premises are listed below. [#2333067]
-
-The [accepted proof for `VaughtConjecture.vaught_conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/VaughtConjecture.vaught_conjecture.R1.H2.R1.H1.lean) discharges this premise [#2333063]
-
-```lean
-∀ {L : FirstOrder.Language.{0,0}}, Countable L.Symbols →
-  ∀ (T : L.Theory) (n : ℕ), lift.{1} #(T.CompleteType (Fin n)) ≤ numberOfCountableModels.{0,0,0} T * ℵ₀
-```
-
-The [accepted proof for `VaughtConjecture.vaught_conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/VaughtConjecture.vaught_conjecture.R1.H2.R1.H2.lean) discharges this premise [#2333064]
-
-```lean
-∀ {L : FirstOrder.Language.{0,0}}, Countable L.Symbols →
-  ∀ (T : L.Theory) (n : ℕ), (¬ Countable (T.CompleteType (Fin n)) →
-    continuum.{0} ≤ #(T.CompleteType (Fin n))) ∧
-    (Countable (T.CompleteType (Fin n)) ↔ ScatteredTypes T n)
-```
-
-The [accepted proof for `VaughtConjecture.vaught_conjecture.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/VaughtConjecture.vaught_conjecture.R1.H2.R1.H3.lean) discharges this premise [#2333065]
-
-```lean
-∀ {L : FirstOrder.Language.{0,0}} (T : L.Theory), T.IsComplete →
-  ∀ M N : T.ModelType.{0,0,0}, Countable M → Countable N →
-    Atomic M → Atomic N → Nonempty (M ≃[L] N)
-```
+The Morley bound, type counting, the scatteredness criterion and uniqueness for countable atomic models are available. The remaining dichotomies distinguish the spectrum image from each fiber. [VaughtConjecture.vaught_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/VaughtConjecture.vaught_conjecture.R1.lean#L252-L263) [#982618] derives its target conditionally from `H1 → H2`. [VaughtConjecture.vaught_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/VaughtConjecture.vaught_conjecture.R1.H2.R1.lean#L368-L377) [#2333067] derives its target conditionally from `H1 → H2 → H3 → H4 → OMA.R_VaughtConjecture_vaught_conjecture_R1.H2`. [VaughtConjecture.vaught_conjecture.R1.H2.R1.H4.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/VaughtConjecture.vaught_conjecture.R1.H2.R1.H4.R1.lean#L47-L76) [#2602335] derives its target conditionally from `H1 → H2 → OMA.R_VaughtConjecture_vaught_conjecture_R1_H2_R1.H4`. [Accepted proof of VaughtConjecture.vaught_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/VaughtConjecture.vaught_conjecture.R1.H1.lean#L1404-L1405) [#982616] [Accepted proof of VaughtConjecture.vaught_conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/VaughtConjecture.vaught_conjecture.R1.H2.R1.H1.lean#L102-L104) [#2333063] [Accepted proof of VaughtConjecture.vaught_conjecture.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/VaughtConjecture.vaught_conjecture.R1.H2.R1.H2.lean#L182-L197) [#2333064] [Accepted proof of VaughtConjecture.vaught_conjecture.R1.H2.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/VaughtConjecture.vaught_conjecture.R1.H2.R1.H3.lean#L230-L232) [#2333065]
 
 ## Open hypotheses
 
-[`VaughtConjecture.vaught_conjecture.R1.H2.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/VaughtConjecture.vaught_conjecture.R1.H2.R1.lean#L364-L366) remains open. [#2333066]
+- [`VaughtConjecture.vaught_conjecture.R1.H2.R1.H4.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/VaughtConjecture.vaught_conjecture.R1.H2.R1.H4.R1.lean#L31-L36) [#2602333]
 
-```lean
-∀ {L : FirstOrder.Language.{0,0}}, Countable L.Symbols →
-  ∀ (T : L.Theory), T.IsComplete → ℵ₁ < continuum.{1} → (∀ n, ScatteredTypes T n) →
-    ∀ (n : ℕ) (p : T.CompleteType (Fin n)), ¬ Isolated p → #(fibre p) ≠ ℵ₁
-```
+  `∀ {L : FirstOrder.Language.{0,0}}, Countable L.Symbols → ∀ (T : L.Theory), T.IsComplete → scattered T → ∀ (n : ℕ) (p : T.CompleteType (Fin n)), let A := {q : Models T | p ∈ spectrum q n} (spectrum '' A).Countable ∨ continuum.{0} ≤ #(spectrum '' A)`
+- [`VaughtConjecture.vaught_conjecture.R1.H2.R1.H4.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/VaughtConjecture.vaught_conjecture.R1.H2.R1.H4.R1.lean#L40-L45) [#2602334]
+
+  `∀ {L : FirstOrder.Language.{0,0}}, Countable L.Symbols → ∀ (T : L.Theory), T.IsComplete → scattered T → ∀ s : (k : ℕ) → Set (T.CompleteType (Fin k)), let B := {q : Models T | spectrum q = s} B.Countable ∨ continuum.{1} ≤ #B`
 
 ## Useful lemmas
 
-For a nonisolated type, try to code the fibre by pointed countable models in a fixed countable language. Prove that a perfect family of pairwise inequivalent codes injects the continuum into the fibre. [#2333066]
+The selected route uses `VaughtConjecture.vaught_conjecture.R1`, `VaughtConjecture.vaught_conjecture.R1.H2.R1`, `VaughtConjecture.vaught_conjecture.R1.H2.R1.H4.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/VaughtConjecture.vaught_conjecture.R1.lean#L247-L250) [#982617], [H4 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/VaughtConjecture.vaught_conjecture.R1.H2.R1.lean#L364-L366) [#2333066], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/VaughtConjecture.vaught_conjecture.R1.lean#L241-L244) [#982616], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/VaughtConjecture.vaught_conjecture.R1.H2.R1.lean#L349-L350) [#2333063], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/VaughtConjecture.vaught_conjecture.R1.H2.R1.lean#L353-L356) [#2333064], [H3 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/VaughtConjecture.vaught_conjecture.R1.H2.R1.lean#L359-L361) [#2333065]. [#982618] [#2333067] [#2602335]
 
 ## Attempts and obstacles
 
-Scatteredness of the finite type spaces does not by itself produce a perfect family of inequivalent models. The fibre cardinality is the essential obstruction. [#2333066]
+Proposed approach, unverified. If the spectrum image is countable and every fiber countable, rewrite the model set as the countable union of its fibers. An uncountable family must then have either uncountable image or an uncountable fiber. The missing strengthening to continuum size in each case must respect the universe lifts in the declarations. [#2602333] [#2602334]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/VaughtConjecture.vaught_conjecture.lean`, `proofs/VaughtConjecture.vaught_conjecture.R1.H2.R1.H4.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#982618]
+Reviewed 2026-12-15 UTC at wiki index `dad99f74c9b3876ae37382876748105e89695ea8`. The source inventory and Git blobs agree with upstream main `b30b150eff2ecc2c13fcd3f7ff3f8adbc5df1d82`. Checked `proofs/VaughtConjecture.vaught_conjecture.lean`, `proofs/VaughtConjecture.vaught_conjecture.R1.H2.R1.H4.R1.H1.lean`, `proofs/VaughtConjecture.vaught_conjecture.R1.H2.R1.H4.R1.H2.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.

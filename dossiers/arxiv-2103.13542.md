@@ -1,37 +1,39 @@
-# Moments of the Hurwitz zeta function on the critical line
+# arxiv-2103.13542
 
-**Left to Solve ID** `arxiv-2103.13542`
+**Left to Solve ID** `arxiv-2103.13542` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2103.13542)
 
-Prove fractional and higher moment asymptotics for Hurwitz-zeta character sums. The root asks: `∀ α : ℚ, 0 < α → α ≤ 1 → ∀ k : ℝ, 0 < k → ∃ c : ℝ, 0 < c ∧ Asymptotics.IsEquivalent atTop (fun T : ℝ => hurwitzMoment k (α : ℝ) T) (fun T : ℝ => c * (T * Real.log T ^ (k ^ 2)))`. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-2103.13542.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2103.13542)
+## Summary
 
-## Reduction and accepted work
+Prove the proposed moment asymptotics for the Hurwitz zeta function at rational parameters. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/statements/arxiv-2103.13542.lean#L97-L103) [#1065507]
 
-The indexed route below reduces the root to the displayed remaining input(s). Its reduction theorem is conditional; accepted sibling proofs discharge only their own hypotheses. The indexed solved inputs contribute the following:
+## Reduction tree
 
-- [OMA.R_arxiv_2103_13542_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2103.13542.R1.lean#L7-L11): Prop := ∀ (q : ℕ) [NeZero q] (χ : DirichletCharacter ℂ q), IsEquivalent atTop (fun T : ℝ => ∫ t in T..(2 * T), ‖χ.LFunction (1 / 2 + t * Complex.I)‖ ^ 2) (fun T : ℝ => ((Nat.totient q : ℝ) / q) * (T * Real.log T)) Exact input: `Prop := ∀ (q : ℕ) [NeZero q] (χ : DirichletCharacter ℂ q), IsEquivalent atTop (fun T : ℝ => ∫ t in T..(2 * T), ‖χ.LFunction (1 / 2 + t * Complex.I)‖ ^ 2) (fun T : ℝ => ((Nat.totient q : ℝ) / q) * (T * Real.log T))`.
-- [OMA.R_arxiv_2103_13542_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2103.13542.R1.lean#L13-L17): Prop := ∀ (q : ℕ) [NeZero q] (χ₁ χ₂ : DirichletCharacter ℂ q), χ₁ ≠ χ₂ → (fun T : ℝ => ∫ t in T..(2 * T), χ₁.LFunction (1 / 2 + t * Complex.I) * star (χ₂.LFunction (1 / 2 + t * Complex.I))) =o[atTop] (fun T : ℝ => T * Real.log T) Exact input: `Prop := ∀ (q : ℕ) [NeZero q] (χ₁ χ₂ : DirichletCharacter ℂ q), χ₁ ≠ χ₂ → (fun T : ℝ => ∫ t in T..(2 * T), χ₁.LFunction (1 / 2 + t * Complex.I) * star (χ₂.LFunction (1 / 2 + t * Complex.I))) =o[atTop] (fun T : ℝ => T * Real.log T)`.
+The diagonal second moments and the lower-order mixed terms for distinct characters are supplied. The remaining character-sum moment takes positive k other than one. [arxiv-2103.13542.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.lean#L195-L224) [#988970] derives its target conditionally from `H1 → H2 → H3`. [arxiv-2103.13542.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.H3.R1.lean#L21-L25) [#988953] derives its target conditionally from `H1 → H2 → OMA.R_arxiv_2103_13542_R1.H3`. [arxiv-2103.13542.R1.H3.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.H3.R1.H2.R1.lean#L317-L323) [#2582187] derives its target conditionally from `H1 → H2 → H3 → H4 → OMA.R_arxiv_2103_13542_R1_H3_R1.H2`. [Accepted proof of arxiv-2103.13542.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/arxiv-2103.13542.R1.H1.lean#L1666-L1668) [#988954] [Accepted proof of arxiv-2103.13542.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/arxiv-2103.13542.R1.H2.lean#L1836-L1838) [#988955]
 
-Route: [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2103.13542.R1.lean) → [R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-2103.13542.R1.H3.R1.lean)
+## Open hypotheses
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2103.13542.R1.H1.lean), [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/arxiv-2103.13542.R1.H2.lean).
+- [`arxiv-2103.13542.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.H3.R1.lean#L7-L12) [#988951]
 
-## Remaining Lean goal
+  `∀ (q : ℕ) [NeZero q] (a : ℕ), Nat.Coprime a q → ∀ k : ℝ, 0 < k → k < 1 → ∃ c : ℝ, 0 < c ∧ IsEquivalent atTop (fun T : ℝ => ∫ t in T..(2 * T), ‖∑ χ : DirichletCharacter ℂ q, star (χ a) * χ.LFunction (1 / 2 + t * Complex.I)‖ ^ (2 * k)) (fun T : ℝ => c * (T * Real.log T ^ (k ^ 2)))`
+- [`arxiv-2103.13542.R1.H3.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.H3.R1.H2.R1.lean#L26-L30) [#2582169]
 
-- `arxiv-2103.13542.R1.H3.R1.H1` · [Lean declaration 955753](https://wiki.lefttosolve.com/api/decl/955753).
+  `∀ (q : ℕ) [NeZero q] (χ : DirichletCharacter ℂ q), ∃ c : ℝ, 0 < c ∧ IsEquivalent atTop (fun T : ℝ => ∫ t in T..(2*T), ‖χ.LFunction (1/2+t*Complex.I)‖^4) (fun T : ℝ => c * (T * Real.log T ^ 4))`
+- [`arxiv-2103.13542.R1.H3.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.H3.R1.H2.R1.lean#L33-L37) [#2582170]
 
-```lean
-∀ (q : ℕ) [NeZero q] (a : ℕ), Nat.Coprime a q → ∀ k : ℝ, 0 < k → k < 1 → ∃ c : ℝ, 0 < c ∧ IsEquivalent atTop (fun T : ℝ => ∫ t in T..(2 * T), ‖∑ χ : DirichletCharacter ℂ q, star (χ a) * χ.LFunction (1 / 2 + t * Complex.I)‖ ^ (2 * k)) (fun T : ℝ => c * (T * Real.log T ^ (k ^ 2)))
-```
-- `arxiv-2103.13542.R1.H3.R1.H2` · [Lean declaration 955754](https://wiki.lefttosolve.com/api/decl/955754).
+  `∀ (q : ℕ) [NeZero q] (χ ν : DirichletCharacter ℂ q), χ ≠ ν → (fun T : ℝ => ∫ t in T..(2*T), ‖χ.LFunction (1/2+t*Complex.I) * ν.LFunction (1/2+t*Complex.I)‖ ^ 2) =O[atTop] (fun T : ℝ => T * Real.log T ^ 2)`
+- [`arxiv-2103.13542.R1.H3.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.H3.R1.H2.R1.lean#L40-L44) [#2582171]
 
-```lean
-∀ (q : ℕ) [NeZero q] (a : ℕ), Nat.Coprime a q → ∀ k : ℝ, 1 < k → ∃ c : ℝ, 0 < c ∧ IsEquivalent atTop (fun T : ℝ => ∫ t in T..(2 * T), ‖∑ χ : DirichletCharacter ℂ q, star (χ a) * χ.LFunction (1 / 2 + t * Complex.I)‖ ^ (2 * k)) (fun T : ℝ => c * (T * Real.log T ^ (k ^ 2)))
-```
+  `∀ (q : ℕ) [NeZero q] (χ ν : DirichletCharacter ℂ q), χ ≠ ν → (fun T : ℝ => ∫ t in T..(2*T), χ.LFunction (1/2+t*Complex.I) ^ 2 * star (ν.LFunction (1/2+t*Complex.I) ^ 2)) =O[atTop] (fun T : ℝ => T * Real.log T ^ 2)`
+- [`arxiv-2103.13542.R1.H3.R1.H2.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.H3.R1.H2.R1.lean#L47-L53) [#2582172]
 
-## Proof lead
+  `∀ (q : ℕ) [NeZero q] (a : ℕ), Nat.Coprime a q → ∀ k : ℝ, 1 < k → k ≠ 2 → ∃ c : ℝ, 0 < c ∧ IsEquivalent atTop (fun T : ℝ => ∫ t in T..(2*T), ‖∑ χ : DirichletCharacter ℂ q, star (χ a) * χ.LFunction (1/2+t*Complex.I)‖^(2*k)) (fun T : ℝ => c * (T * Real.log T ^ (k ^ 2)))`
 
-Use character orthogonality to identify the finite L-function combination with the appropriate Hurwitz-zeta expression. The analytic input must give an asymptotic equivalent on [T,2T] with a positive constant, separately for 0<k<1 and k>1; matching upper and lower orders is insufficient. This is an unverified research lead.
+## Useful lemmas
 
-## Verification
+The selected route uses `arxiv-2103.13542.R1`, `arxiv-2103.13542.R1.H3.R1`, `arxiv-2103.13542.R1.H3.R1.H2.R1`. Other indexed declarations include [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.lean#L19-L25) [#988956], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.H3.R1.lean#L14-L19) [#988952], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.lean#L7-L11) [#988954], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/arxiv-2103.13542.R1.lean#L13-L17) [#988955]. [#1065507] [#988970] [#988953] [#2582187]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/arxiv-2103.13542.lean`, `proofs/arxiv-2103.13542.R1.H3.R1.H1.lean`, `proofs/arxiv-2103.13542.R1.H3.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. Full Lean sources were not downloaded; the linked pinned declaration records supply the statement evidence. No new computation or `oma.sh check` was run. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2103.13542)
+## Attempts and obstacles
+
+Proposed approach, unverified. For integral k expand the kth power first and group character tuples by product. Unlike the second moment, equal products need not arise from equal tuples, so the main term needs a new correlation estimate. For nonintegral k a separate approximation with control of large values is required. [#988951] [#2582169] [#2582170] [#2582171] [#2582172]
+
+Reviewed 2026-12-15 UTC at wiki index `b685455f3de84776c1fc04cdcbd19151351a4030`. The source inventory and Git blobs agree with upstream main `1025069b9fd8922c0fd0dcbdf26ab656bee4cfbd`. Checked `proofs/arxiv-2103.13542.lean`, `proofs/arxiv-2103.13542.R1.H3.R1.H1.lean`, `proofs/arxiv-2103.13542.R1.H3.R1.H2.R1.H1.lean`, `proofs/arxiv-2103.13542.R1.H3.R1.H2.R1.H2.lean`, `proofs/arxiv-2103.13542.R1.H3.R1.H2.R1.H3.lean`, `proofs/arxiv-2103.13542.R1.H3.R1.H2.R1.H4.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.

@@ -764,12 +764,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 544 — i
 
-### [Erdos657.erdos_657](https://wiki.lefttosolve.com/api/task/Erdos657.erdos_657)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 657
-
 ### [HasseWeil.exists_hasAnalyticContinuation_rat](https://wiki.lefttosolve.com/api/task/HasseWeil.exists_hasAnalyticContinuation_rat)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -781,18 +775,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Chebyshev-like Problem for Plucker Coordinates
-
-### [mo-481127](https://wiki.lefttosolve.com/api/task/mo-481127)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integer solutions of 2x⁵ + 3y⁵ = 5z⁵
-
-### [mse-2410720](https://wiki.lefttosolve.com/api/task/mse-2410720)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Even numbers as `a + b` with `(a ^ 2 + b ^ 2) / 2` prime
 
 ### [oeis-a001101](https://wiki.lefttosolve.com/api/task/oeis-a001101)
 
@@ -812,35 +794,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A197988, the generating function for symmetric three-pentagon nanocones
 
-### [oeis-a220455](https://wiki.lefttosolve.com/api/task/oeis-a220455)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A220455: Number of ways to write n=x+y (x>0, y>0) with 3x-2, 3x+2 and 2xy+1 all prime
-
-### [oeis-a258140](https://wiki.lefttosolve.com/api/task/oeis-a258140)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A258140: Number of ways to write 6*n + 2 as p^2 + q with p and q both prime.
-
 ### [oeis-a268112](https://wiki.lefttosolve.com/api/task/oeis-a268112)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A268112: Numbers k for which the numerator of the k-th harmonic number H_k is divisible by the third power of a prime less than k.
-
-### [oeis-a276717](https://wiki.lefttosolve.com/api/task/oeis-a276717)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A276717: least prime `p < n^2` such that `n^2 - p` is a perfect power
-
-### [oeis-a290935](https://wiki.lefttosolve.com/api/task/oeis-a290935)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A290935: Number of ways to write 2*n+1 as x^2 + y^2 + z^2 + w^2 with x,y,z,w nonnegative integers such that p = x^2 + 3*y^2 + 5*z^2 + 7*w^2 and p - 2 are twin prime.
 
 ### [oeis-a323016](https://wiki.lefttosolve.com/api/task/oeis-a323016)
 
@@ -896,53 +854,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Voronoi's conjecture on parallelohedra
 
-### [arxiv-2103.13542](https://wiki.lefttosolve.com/api/task/arxiv-2103.13542)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Moments of the Hurwitz zeta function on the critical line
-
-### [Erdos325.erdos_325.variants.weaker](https://wiki.lefttosolve.com/api/task/Erdos325.erdos_325.variants.weaker)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 325 — weaker
-
-### [mse-3925067](https://wiki.lefttosolve.com/api/task/mse-3925067)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there a group $G$ for which $\mathrm{Aut}(G) \simeq (\mathbb{R},+)$?
-
 ### [oeis-a372030](https://wiki.lefttosolve.com/api/task/oeis-a372030)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A372030: earliest distinct sequence with a(2n+1) = a(2n) + a(n)
 
-### [opg-quartic-rationally-derived-polynomials](https://wiki.lefttosolve.com/api/task/opg-quartic-rationally-derived-polynomials)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Quartic rationally derived polynomials
-
-### [PartitionParity.bellaiche_nicolas.even_explicit](https://wiki.lefttosolve.com/api/task/PartitionParity.bellaiche_nicolas.even_explicit)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Parities of partition numbers — even explicit
-
 ### [wp-dade-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-dade-s-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-dade-s-conjecture
-
-### [wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension](https://wiki.lefttosolve.com/api/task/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dissection into orthoschemes: is it possible for simplices of every dimension?
 
 ### [Erdos102.erdos_102](https://wiki.lefttosolve.com/api/task/Erdos102.erdos_102)
 
@@ -955,12 +877,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Conjectures about the Mandelbrot and Multibrot sets — volume frontier multibrotSet eq zero
-
-### [mo-491655](https://wiki.lefttosolve.com/api/task/mo-491655)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (I)
 
 <!-- Page 3 of 5 -->
 

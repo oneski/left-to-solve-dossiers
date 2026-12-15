@@ -1,44 +1,36 @@
+# opg-quartic-rationally-derived-polynomials
+
+**Left to Solve ID** `opg-quartic-rationally-derived-polynomials` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-quartic-rationally-derived-polynomials)
+
 ## Summary
 
-[Left to Solve ID `opg-quartic-rationally-derived-polynomials`](https://wiki.lefttosolve.com/api/problem/opg-quartic-rationally-derived-polynomials) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/statements/opg-quartic-rationally-derived-polynomials.lean#L19-L21) [#1219362]
-
-Exclude quartics with four distinct rational roots whose successive derivatives also split rationally. [#1219362]
+Exclude quartics with four distinct rational roots and the required rational splitting of derivatives. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/statements/opg-quartic-rationally-derived-polynomials.lean#L19-L21) [#1219362]
 
 ## Reduction tree
 
-[opg-quartic-rationally-derived-polynomials.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-quartic-rationally-derived-polynomials.R1.lean#L169-L244) supplies the conditional implication `H1 → H2 → type_of% @OMA.S_opg_quartic_rationally_derived_polynomials.main`. Its remaining premises are listed below. [#1057520]
-
-The [accepted proof for `opg-quartic-rationally-derived-polynomials.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/opg-quartic-rationally-derived-polynomials.R1.H1.lean) discharges this premise [#1057518]
-
-```lean
-¬ ∃ p : ℚ[X], p.Monic ∧ p.natDegree = 4 ∧ p.coeff 3 = 0 ∧ p.coeff 1 ≠ 0 ∧ p.coeff 0 = 0 ∧
-    p.roots.toFinset.card = 4 ∧ RationallyDerived p
-```
-
-[opg-quartic-rationally-derived-polynomials.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.lean#L188-L250) supplies the conditional implication `H1 → H2 → OMA.R_opg_quartic_rationally_derived_polynomials_R1.H2`. Its remaining premises are listed below. [#1057512]
+The depressed monic branch with zero constant term is excluded. The remaining normalized case has both linear and constant coefficients nonzero. [opg-quartic-rationally-derived-polynomials.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.lean#L169-L244) [#1057520] derives its target conditionally from `H1 → H2`. [opg-quartic-rationally-derived-polynomials.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.lean#L188-L250) [#1057512] derives its target conditionally from `H1 → H2 → OMA.R_opg_quartic_rationally_derived_polynomials_R1.H2`. [opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1.R1.lean#L666-L671) [#2583333] derives its target conditionally from `H1 → H2 → OMA.R_opg_quartic_rationally_derived_polynomials_R1_H2_R1.H1`. [opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2.R1.lean#L673-L678) [#2583346] derives its target conditionally from `H1 → H2 → OMA.R_opg_quartic_rationally_derived_polynomials_R1_H2_R1.H2`. [Accepted proof of opg-quartic-rationally-derived-polynomials.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/opg-quartic-rationally-derived-polynomials.R1.H1.lean#L94-L153) [#1057518]
 
 ## Open hypotheses
 
-[`opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.lean#L179-L181) remains open. [#1057510]
+- [`opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1.R1.lean#L658-L659) [#2583331]
 
-```lean
-¬ ∃ p : ℚ[X], p.Monic ∧ p.natDegree = 4 ∧ p.coeff 3 = 0 ∧ p.coeff 2 = -6 ∧
-    p.coeff 1 ≠ 0 ∧ 0 < p.coeff 0 ∧ p.roots.toFinset.card = 4 ∧ RationallyDerived p
-```
+  `¬ ∃ d : ℕ, 3 ∣ d ∧ PosSphereEllipseWitness d`
+- [`opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1.R1.lean#L663-L664) [#2583332]
 
-[`opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.lean#L184-L186) remains open. [#1057511]
+  `¬ ∃ d : ℕ, ¬ 3 ∣ d ∧ PosSphereEllipseWitness d`
+- [`opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2.R1.lean#L665-L666) [#2583344]
 
-```lean
-¬ ∃ p : ℚ[X], p.Monic ∧ p.natDegree = 4 ∧ p.coeff 3 = 0 ∧ p.coeff 2 = -6 ∧
-    p.coeff 1 ≠ 0 ∧ p.coeff 0 < 0 ∧ p.roots.toFinset.card = 4 ∧ RationallyDerived p
-```
+  `¬ ∃ d : ℕ, 3 ∣ d ∧ NegSphereEllipseWitness d`
+- [`opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2.R1.lean#L670-L671) [#2583345]
+
+  `¬ ∃ d : ℕ, ¬ 3 ∣ d ∧ NegSphereEllipseWitness d`
 
 ## Useful lemmas
 
-For the normalized quartic write p = X⁴−6X²+aX+b. A rational root u of its derivative forces a = 12u−4u³. Dividing the derivative by 4(X−u) gives X²+uX+u²−3, so 12−3u² must be a rational square. Impose this alongside the elementary symmetric equations for the four roots. [#1057510] [#1057511]
+The selected route uses `opg-quartic-rationally-derived-polynomials.R1`, `opg-quartic-rationally-derived-polynomials.R1.H2.R1`, `opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1.R1`, `opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.lean#L165-L167) [#1057519], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.lean#L179-L181) [#1057510], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.H2.R1.lean#L184-L186) [#1057511], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-quartic-rationally-derived-polynomials.R1.lean#L161-L163) [#1057518]. [#1219362] [#1057520] [#1057512] [#2583333] [#2583346]
 
 ## Attempts and obstacles
 
-The critical values must permit four distinct crossings. Separate the two signs of b using the product of the roots and retain a nonzero linear coefficient. The conic condition alone only handles the derivative. [#1057510] [#1057511]
+Proposed approach, unverified. Write the quartic as X to the fourth plus A times X squared plus B times X plus C. Splitting its second derivative forces minus A over six to be a rational square. Substitute that parametrization in the first derivative and impose its three rational roots by Vieta. The remaining obstruction couples those constraints to the four original roots. [#2583331] [#2583332] [#2583344] [#2583345]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `95f84e3253685a1adee2c187e985a2bee6b83ca7` for `proofs/opg-quartic-rationally-derived-polynomials.lean`, `proofs/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1.lean`, `proofs/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1219362]
+Reviewed 2026-12-15 UTC at wiki index `b685455f3de84776c1fc04cdcbd19151351a4030`. The source inventory and Git blobs agree with upstream main `1025069b9fd8922c0fd0dcbdf26ab656bee4cfbd`. Checked `proofs/opg-quartic-rationally-derived-polynomials.lean`, `proofs/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1.R1.H1.lean`, `proofs/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1.R1.H2.lean`, `proofs/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2.R1.H1.lean`, `proofs/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2.R1.H2.lean`. Pending entries, unverified: proofs/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H1.R1.H1.lean PR #293905, proofs/opg-quartic-rationally-derived-polynomials.R1.H2.R1.H2.R1.H1.lean PR #293904 at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.
