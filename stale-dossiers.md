@@ -2148,77 +2148,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-29067
 
-### [mo-304405](https://wiki.lefttosolve.com/api/task/mo-304405)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: What is an ambient isotopy categorically?
-
-### [mo-315973](https://wiki.lefttosolve.com/api/task/mo-315973)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Forcing scalar products to avoid prescribed values
-
-### [mo-324135](https://wiki.lefttosolve.com/api/task/mo-324135)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Pairs of J-holomorphic curves
-
-### [mo-326951](https://wiki.lefttosolve.com/api/task/mo-326951)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: NP-hardness of school scheduling with a fixed week
-
-### [mo-328171](https://wiki.lefttosolve.com/api/task/mo-328171)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: About $E(G)$ for a finite $p$-group $G$
-
-### [mo-338589](https://wiki.lefttosolve.com/api/task/mo-338589)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A geometric property of certain Lie groups
-
 ### [mo-341486](https://wiki.lefttosolve.com/api/task/mo-341486)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Do positive-density subgroups intersect nontrivially?
-
-### [mo-342818](https://wiki.lefttosolve.com/api/task/mo-342818)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Connectedness for stacks
-
-### [mo-350314](https://wiki.lefttosolve.com/api/task/mo-350314)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Approximate multivariate Gaussian integration by parts
-
-### [mo-355868](https://wiki.lefttosolve.com/api/task/mo-355868)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Uniquely describing a polytopal complex by prescribing the local structure around its vertices
-
-### [mo-356405](https://wiki.lefttosolve.com/api/task/mo-356405)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Pro-trivial cosimplicial tower of spaces
-
-### [mo-360945](https://wiki.lefttosolve.com/api/task/mo-360945)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A reducible quadratic along a linear recurrence in `F_{2^m}`
 
 ### [mo-368182](https://wiki.lefttosolve.com/api/task/mo-368182)
 
@@ -2231,18 +2165,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-370736
-
-### [mo-371955](https://wiki.lefttosolve.com/api/task/mo-371955)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-371955
-
-### [mo-373219](https://wiki.lefttosolve.com/api/task/mo-373219)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ergodicity of a dynamical system on the n-sphere
 
 ### [mo-381136](https://wiki.lefttosolve.com/api/task/mo-381136)
 
@@ -2276,12 +2198,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-415252
 
-### [mo-434432](https://wiki.lefttosolve.com/api/task/mo-434432)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-434432
-
 ### [mo-44753](https://wiki.lefttosolve.com/api/task/mo-44753)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2300,35 +2216,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Order bounded version of monotone complete C*-algebras
 
-### [mo-485585](https://wiki.lefttosolve.com/api/task/mo-485585)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Monotonic heat mass in large geodesic balls
-
-### [mo-487456](https://wiki.lefttosolve.com/api/task/mo-487456)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finiteness of three-generated Moufang loops with element orders at most three
-
 ### [mo-487945](https://wiki.lefttosolve.com/api/task/mo-487945)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A Lefschetz principle for counting over discrete valuation rings
-
-### [mo-492078](https://wiki.lefttosolve.com/api/task/mo-492078)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is every perfectly normal separable space hereditarily separable?
-
-### [mo-495395](https://wiki.lefttosolve.com/api/task/mo-495395)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Time-smoothing of an isotopy
 
 ### [mo-500304](https://wiki.lefttosolve.com/api/task/mo-500304)
 
@@ -2366,24 +2258,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Two symmetric matrices need not be simultaneously diagonalizable by congruence
 
-### [mo-96858](https://wiki.lefttosolve.com/api/task/mo-96858)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Complexity of equitable partitions
-
-### [mse-4361332](https://wiki.lefttosolve.com/api/task/mse-4361332)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Left endpoints for sums of reciprocal ceilings
-
-### [mse-4507749](https://wiki.lefttosolve.com/api/task/mse-4507749)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The first factorial zeta series as a sum of exponential remainders
-
 ### [oeis-a002791](https://wiki.lefttosolve.com/api/task/oeis-a002791)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2413,12 +2287,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A092967: Largest prime of the form a squarefree number + 1 where the prime divisors of the
-
-### [oeis-a121085](https://wiki.lefttosolve.com/api/task/oeis-a121085)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A121085: primitive Pythagorean-like triples a^2 + b^2 = c^2 - 3
 
 ### [oeis-a126932](https://wiki.lefttosolve.com/api/task/oeis-a126932)
 
@@ -2498,12 +2366,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A247339: some m <= n has gpf(m^2+1) equal to the least prime factor of n^2+1
 
-### [oeis-a261533](https://wiki.lefttosolve.com/api/task/oeis-a261533)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A261533: Primes p such that p+2 is prime with prime(p+2)-prime(p)=6
-
 ### [oeis-a267881](https://wiki.lefttosolve.com/api/task/oeis-a267881)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2569,9 +2431,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A388711: Triangle read by rows where T(n,k) is the number of integer partitions of n into k parts with choosable initial intervals.
-
-### [oeis-a400216](https://wiki.lefttosolve.com/api/task/oeis-a400216)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A400216: Scaled x-coordinates of the vertices of a Boerdijk-Coxeter helix starting at a tetrahedron with vertices (-1,-1,-1), (1, -1, 1), (-1, 1, 1), and (1, 1, -1).
