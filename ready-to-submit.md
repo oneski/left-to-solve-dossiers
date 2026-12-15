@@ -1,6 +1,6 @@
 # Ready to submit
 
-**9,700 dossiers waiting to submit.**
+**9,725 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -9719,3 +9719,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a105871`](dossiers/oeis-a105871.md) |
 | [`mo-301381`](dossiers/mo-301381.md) |
 | [`oeis-a243903`](dossiers/oeis-a243903.md) |
+| [`Erdos867.erdos_867.variants.coppersmith_phillips_upper_bound`](dossiers/Erdos867.erdos_867.variants.coppersmith_phillips_upper_bound.md) |
+| [`MonochromaticQuantumGraph.eqSystem10_no_solution_d4`](dossiers/MonochromaticQuantumGraph.eqSystem10_no_solution_d4.md) |
+| [`ColossallyAbundantNumber.alaoglu_erdos_prime_or_semiprime_ratio`](dossiers/ColossallyAbundantNumber.alaoglu_erdos_prime_or_semiprime_ratio.md) |
+| [`Erdos1154.erdos_1154.variants.analytic_ring`](dossiers/Erdos1154.erdos_1154.variants.analytic_ring.md) |
+| [`Bugeaud61.problem_10_61.variants.almost_every`](dossiers/Bugeaud61.problem_10_61.variants.almost_every.md) |
+| [`Kakeya.kakeya_finite`](dossiers/Kakeya.kakeya_finite.md) |
+| [`Green43.green_43.variants.general_exponent_lt_half`](dossiers/Green43.green_43.variants.general_exponent_lt_half.md) |
+| [`Erdos346.erdos_346.variants.example`](dossiers/Erdos346.erdos_346.variants.example.md) |
+| [`Erdos1141.erdos_1141.variants.mertens_third`](dossiers/Erdos1141.erdos_1141.variants.mertens_third.md) |
+| [`Green38.green_38.variants.best_lower`](dossiers/Green38.green_38.variants.best_lower.md) |
+| [`Erdos1122.erdos_1122.variants.sub_tendsto_zero`](dossiers/Erdos1122.erdos_1122.variants.sub_tendsto_zero.md) |
+| [`NoetherProblem.noether_problem.variants.two`](dossiers/NoetherProblem.noether_problem.variants.two.md) |
+| [`Erdos318.erdos_318.parts.i`](dossiers/Erdos318.erdos_318.parts.i.md) |
+| [`Erdos1000.erdos_1000.variants.not_tendsto_zero`](dossiers/Erdos1000.erdos_1000.variants.not_tendsto_zero.md) |
+| [`mo-511407`](dossiers/mo-511407.md) |
+| [`mo-463905`](dossiers/mo-463905.md) |
+| [`mo-431153`](dossiers/mo-431153.md) |
+| [`mo-70319`](dossiers/mo-70319.md) |
+| [`mo-374779`](dossiers/mo-374779.md) |
+| [`mo-499570`](dossiers/mo-499570.md) |
+| [`mo-154661`](dossiers/mo-154661.md) |
+| [`mo-450502`](dossiers/mo-450502.md) |
+| [`mo-132973`](dossiers/mo-132973.md) |
+| [`mo-426736`](dossiers/mo-426736.md) |
+| [`OeisA181082.a_4`](dossiers/OeisA181082.a_4.md) |
