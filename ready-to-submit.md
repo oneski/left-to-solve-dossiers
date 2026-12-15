@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,025 dossiers waiting to submit.**
+**16,050 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16044,3 +16044,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a092484`](dossiers/oeis-a092484.md) |
 | [`oeis-a239987`](dossiers/oeis-a239987.md) |
 | [`oeis-a332954`](dossiers/oeis-a332954.md) |
+| [`WrittenOnTheWallII.GraphConjecture372.conjecture372`](dossiers/WrittenOnTheWallII.GraphConjecture372.conjecture372.md) |
+| [`Erdos466.erdos_466.variants.graham`](dossiers/Erdos466.erdos_466.variants.graham.md) |
+| [`LeinsterGroup.dihedral_is_leinster_iff_odd_perfect`](dossiers/LeinsterGroup.dihedral_is_leinster_iff_odd_perfect.md) |
+| [`OeisA183128.a_0`](dossiers/OeisA183128.a_0.md) |
+| [`SidorenkoConjecture.sidorenko_completeBipartiteGraph_graphon`](dossiers/SidorenkoConjecture.sidorenko_completeBipartiteGraph_graphon.md) |
+| [`Erdos329.erdos_329.variants.lower_bound`](dossiers/Erdos329.erdos_329.variants.lower_bound.md) |
+| [`Erdos32.erdos_32.variants.log_squared`](dossiers/Erdos32.erdos_32.variants.log_squared.md) |
+| [`Erdos675.erdos_675.variants.brun`](dossiers/Erdos675.erdos_675.variants.brun.md) |
+| [`Erdos604.erdos_604.variants.katz_tardos`](dossiers/Erdos604.erdos_604.variants.katz_tardos.md) |
+| [`Erdos1132.erdos_1132.variants.erdos_max`](dossiers/Erdos1132.erdos_1132.variants.erdos_max.md) |
+| [`LehmerTotient.lehmer_totient`](dossiers/LehmerTotient.lehmer_totient.md) |
+| [`Erdos601.erdos_601.variants.omega_1_omega_plus_2`](dossiers/Erdos601.erdos_601.variants.omega_1_omega_plus_2.md) |
+| [`NoetherProblem.noether_problem`](dossiers/NoetherProblem.noether_problem.md) |
+| [`Erdos1121.erdos_1121.variants.higher_dimension`](dossiers/Erdos1121.erdos_1121.variants.higher_dimension.md) |
+| [`Erdos556.erdos_556.variants.odd_lower_bound`](dossiers/Erdos556.erdos_556.variants.odd_lower_bound.md) |
+| [`Erdos697.density_exists`](dossiers/Erdos697.density_exists.md) |
+| [`Erdos145.erdos_145.variants.le_two`](dossiers/Erdos145.erdos_145.variants.le_two.md) |
+| [`Erdos184.erdos_184.variants.conlon_fox_sudakov`](dossiers/Erdos184.erdos_184.variants.conlon_fox_sudakov.md) |
+| [`Erdos827.erdos_827.variants.martinez_roldan_pensado`](dossiers/Erdos827.erdos_827.variants.martinez_roldan_pensado.md) |
+| [`OhbaConjecture.ohba_conjecture.variants.erdos_rubin_taylor`](dossiers/OhbaConjecture.ohba_conjecture.variants.erdos_rubin_taylor.md) |
+| [`Erdos108.erdos_108`](dossiers/Erdos108.erdos_108.md) |
+| [`Erdos626.erdos_626.variants.h_lower`](dossiers/Erdos626.erdos_626.variants.h_lower.md) |
+| [`Erdos210.erdos_210.variants.csima_sawyer`](dossiers/Erdos210.erdos_210.variants.csima_sawyer.md) |
+| [`Erdos22.erdos_22.variants.bollobas_erdos_lower`](dossiers/Erdos22.erdos_22.variants.bollobas_erdos_lower.md) |
+| [`Erdos999.erdos_999.variants.easy_direction`](dossiers/Erdos999.erdos_999.variants.easy_direction.md) |
