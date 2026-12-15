@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,825 dossiers waiting to submit.**
+**15,850 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15844,3 +15844,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-291645`](dossiers/mo-291645.md) |
 | [`mo-438422`](dossiers/mo-438422.md) |
 | [`mo-365809`](dossiers/mo-365809.md) |
+| [`VCDimConvex.hasAddVCNDimAtMost_two_two_of_convex_r3`](dossiers/VCDimConvex.hasAddVCNDimAtMost_two_two_of_convex_r3.md) |
+| [`Erdos707.erdos_707.variants.small_sidon_sets`](dossiers/Erdos707.erdos_707.variants.small_sidon_sets.md) |
+| [`Erdos111.erdos_111`](dossiers/Erdos111.erdos_111.md) |
+| [`Erdos751.erdos_751.parts.i`](dossiers/Erdos751.erdos_751.parts.i.md) |
+| [`Erdos920.erdos_920.variants.lower_bound_k_ge_5`](dossiers/Erdos920.erdos_920.variants.lower_bound_k_ge_5.md) |
+| [`Constant14.c14_ge_5`](dossiers/Constant14.c14_ge_5.md) |
+| [`TotalColoringConjecture.total_coloring_conjecture.variants.maxDegree_le_five`](dossiers/TotalColoringConjecture.total_coloring_conjecture.variants.maxDegree_le_five.md) |
+| [`HedetniemiConjecture.hedetniemi_conjecture`](dossiers/HedetniemiConjecture.hedetniemi_conjecture.md) |
+| [`Erdos338.erdos_338.variants.same_order_after_finite_removal`](dossiers/Erdos338.erdos_338.variants.same_order_after_finite_removal.md) |
+| [`Hadamard.HadamardConjecture.variants.first_cases`](dossiers/Hadamard.HadamardConjecture.variants.first_cases.md) |
+| [`Erdos264.erdos_264.parts.i`](dossiers/Erdos264.erdos_264.parts.i.md) |
+| [`Erdos939.erdos_939.variants.seven`](dossiers/Erdos939.erdos_939.variants.seven.md) |
+| [`Erdos707.erdos_707.variants.prime`](dossiers/Erdos707.erdos_707.variants.prime.md) |
+| [`RamanujanTau.-_two`](dossiers/RamanujanTau.-_two.md) |
+| [`WrittenOnTheWallII.GraphConjecture13.conjecture13`](dossiers/WrittenOnTheWallII.GraphConjecture13.conjecture13.md) |
+| [`Erdos390.erdos_390.variants.theta`](dossiers/Erdos390.erdos_390.variants.theta.md) |
+| [`Arxiv.0805.3777.isMaxRank_two`](dossiers/Arxiv.0805.3777.isMaxRank_two.md) |
+| [`OeisA179524.conjecture1`](dossiers/OeisA179524.conjecture1.md) |
+| [`Erdos1084.erdos_1084.variants.triangular_optimal_d2`](dossiers/Erdos1084.erdos_1084.variants.triangular_optimal_d2.md) |
+| [`Erdos402.erdos_402.variants.szegedy_zaharescu_weak`](dossiers/Erdos402.erdos_402.variants.szegedy_zaharescu_weak.md) |
+| [`Erdos107.variants.su_bound`](dossiers/Erdos107.variants.su_bound.md) |
+| [`OeisA242174.conjecture_2`](dossiers/OeisA242174.conjecture_2.md) |
+| [`OeisA218585.conjecture_4`](dossiers/OeisA218585.conjecture_4.md) |
+| [`Erdos12.erdos_12.variants.erdos_sarkozy`](dossiers/Erdos12.erdos_12.variants.erdos_sarkozy.md) |
+| [`Erdos709.erdos_709.variants.van_doorn_lower`](dossiers/Erdos709.erdos_709.variants.van_doorn_lower.md) |
