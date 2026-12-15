@@ -1,6 +1,6 @@
 # Ready to submit
 
-**9,250 dossiers waiting to submit.**
+**9,275 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -9269,3 +9269,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-379113`](dossiers/mo-379113.md) |
 | [`MinimalPrime.minimal_primes_finite_in_every_base`](dossiers/MinimalPrime.minimal_primes_finite_in_every_base.md) |
 | [`mo-462876`](dossiers/mo-462876.md) |
+| [`Kaplansky.direct_finiteness_conjecture`](dossiers/Kaplansky.direct_finiteness_conjecture.md) |
+| [`Constant6a.c6a_lower_bound_intermediate`](dossiers/Constant6a.c6a_lower_bound_intermediate.md) |
+| [`Constant1a.mem_Ioc_c1a`](dossiers/Constant1a.mem_Ioc_c1a.md) |
+| [`Erdos838.erdos_838.variants.erdos_bounds`](dossiers/Erdos838.erdos_838.variants.erdos_bounds.md) |
+| [`Constant1a.c1a_lower_bound`](dossiers/Constant1a.c1a_lower_bound.md) |
+| [`Erdos669.erdos_669.variants.burr_grunbaum_sloane_exactly`](dossiers/Erdos669.erdos_669.variants.burr_grunbaum_sloane_exactly.md) |
+| [`Erdos1195.erdos_1195.variants.exists_set`](dossiers/Erdos1195.erdos_1195.variants.exists_set.md) |
+| [`Green40.green_40.variants.arbitrary_subsets_sanity_f_tilde_two`](dossiers/Green40.green_40.variants.arbitrary_subsets_sanity_f_tilde_two.md) |
+| [`Erdos346.erdos_346.variants.f_isAddStronglyCompleteNatSeq`](dossiers/Erdos346.erdos_346.variants.f_isAddStronglyCompleteNatSeq.md) |
+| [`ComplexityTheory.P_subset_BPP`](dossiers/ComplexityTheory.P_subset_BPP.md) |
+| [`Erdos832.erdos_832`](dossiers/Erdos832.erdos_832.md) |
+| [`Erdos1119.erdos_1119.variants.erdos_wetzel_ch`](dossiers/Erdos1119.erdos_1119.variants.erdos_wetzel_ch.md) |
+| [`Green42.green_42.variants.dimension_one`](dossiers/Green42.green_42.variants.dimension_one.md) |
+| [`Erdos1069.erdos_1069.variants.lattice`](dossiers/Erdos1069.erdos_1069.variants.lattice.md) |
+| [`mo-422294`](dossiers/mo-422294.md) |
+| [`mo-402126`](dossiers/mo-402126.md) |
+| [`mo-224470`](dossiers/mo-224470.md) |
+| [`mo-381253`](dossiers/mo-381253.md) |
+| [`mo-364448`](dossiers/mo-364448.md) |
+| [`mo-279903`](dossiers/mo-279903.md) |
+| [`mo-452062`](dossiers/mo-452062.md) |
+| [`mo-253296`](dossiers/mo-253296.md) |
+| [`mo-65724`](dossiers/mo-65724.md) |
+| [`Erdos533.erdos_533.variants.delta_four_eq_zero`](dossiers/Erdos533.erdos_533.variants.delta_four_eq_zero.md) |
+| [`arxiv-2611.03427`](dossiers/arxiv-2611.03427.md) |
