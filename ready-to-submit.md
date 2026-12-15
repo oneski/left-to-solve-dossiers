@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,871 dossiers waiting to submit.**
+**14,896 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14890,3 +14890,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos97.erdos_97.variants.three_unit_distance`](dossiers/Erdos97.erdos_97.variants.three_unit_distance.md) |
 | [`Erdos974.erdos_974.variants.two_tuples`](dossiers/Erdos974.erdos_974.variants.two_tuples.md) |
 | [`Erdos975.erdos_975.variants.lower_bound`](dossiers/Erdos975.erdos_975.variants.lower_bound.md) |
+| [`mo-208442`](dossiers/mo-208442.md) |
+| [`arxiv-2610.13931`](dossiers/arxiv-2610.13931.md) |
+| [`OeisA180017.conjecture`](dossiers/OeisA180017.conjecture.md) |
+| [`Erdos494.erdos_494.variants.product`](dossiers/Erdos494.erdos_494.variants.product.md) |
+| [`Erdos704.erdos_704.variants.raigorodskii`](dossiers/Erdos704.erdos_704.variants.raigorodskii.md) |
+| [`Erdos775.erdos_775.variants.moon_moser`](dossiers/Erdos775.erdos_775.variants.moon_moser.md) |
+| [`SquarePacking.fifteen_circle_packing_in_circle_bound`](dossiers/SquarePacking.fifteen_circle_packing_in_circle_bound.md) |
+| [`ProthPrime.proth_primality_criterion`](dossiers/ProthPrime.proth_primality_criterion.md) |
+| [`mo-350793`](dossiers/mo-350793.md) |
+| [`OeisA183129.a_4`](dossiers/OeisA183129.a_4.md) |
+| [`Erdos376.erdos_376.variants.prime`](dossiers/Erdos376.erdos_376.variants.prime.md) |
+| [`Erdos785.erdos_785.variants.danzer`](dossiers/Erdos785.erdos_785.variants.danzer.md) |
+| [`Arxiv.0805.3777.isGenericRank_of_gt_critical`](dossiers/Arxiv.0805.3777.isGenericRank_of_gt_critical.md) |
+| [`mo-419983`](dossiers/mo-419983.md) |
+| [`mo-213033`](dossiers/mo-213033.md) |
+| [`Erdos142.erdos_142`](dossiers/Erdos142.erdos_142.md) |
+| [`mo-155179`](dossiers/mo-155179.md) |
+| [`Erdos996.erdos_996`](dossiers/Erdos996.erdos_996.md) |
+| [`Erdos308.erdos_308.variants.all_N`](dossiers/Erdos308.erdos_308.variants.all_N.md) |
+| [`mo-218146`](dossiers/mo-218146.md) |
+| [`Erdos1139.erdos_1139`](dossiers/Erdos1139.erdos_1139.md) |
+| [`mo-377534`](dossiers/mo-377534.md) |
+| [`Green82.green_82_upper_bound`](dossiers/Green82.green_82_upper_bound.md) |
+| [`Erdos657.erdos_657.variants.dim_one`](dossiers/Erdos657.erdos_657.variants.dim_one.md) |
+| [`mo-236043`](dossiers/mo-236043.md) |
