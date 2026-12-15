@@ -806,65 +806,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A008839: powers of 5 with no zero digit (5^58 is the last one)
 
-### [oeis-a072341](https://wiki.lefttosolve.com/api/task/oeis-a072341)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A072341: Least natural number k such that k*sigma(n) + 1 is prime
-
-### [oeis-a154257](https://wiki.lefttosolve.com/api/task/oeis-a154257)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A154257: Number of triples <p,s,t> such that p+F_s+F_t=n, where p is an odd prime, s and t are greater than one and the Fibonacci number F_s or F_t is odd.
-
-### [oeis-a154258](https://wiki.lefttosolve.com/api/task/oeis-a154258)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A154258: Number of triples <p,s,t> such that p+F_s+(F_t)^2=n, where p is an odd prime, s and t are greater than one and the Fibonacci number F_s or F_t is odd.
-
-### [oeis-a182049](https://wiki.lefttosolve.com/api/task/oeis-a182049)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A182049: Numbers m such that m! is not pandigital in decimal representation.
-
 ### [oeis-a197988](https://wiki.lefttosolve.com/api/task/oeis-a197988)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A197988, the generating function for symmetric three-pentagon nanocones
 
-### [oeis-a218797](https://wiki.lefttosolve.com/api/task/oeis-a218797)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A218797: 2n - 1 = p + q + r with p, q, r and p^2 + q^2 + r^2 all prime
-
 ### [oeis-a220455](https://wiki.lefttosolve.com/api/task/oeis-a220455)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A220455: Number of ways to write n=x+y (x>0, y>0) with 3x-2, 3x+2 and 2xy+1 all prime
-
-### [oeis-a245203](https://wiki.lefttosolve.com/api/task/oeis-a245203)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A245203: 4n+3 as the mean of two primes of the form 4m+3
-
-### [oeis-a249113](https://wiki.lefttosolve.com/api/task/oeis-a249113)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A249113: Take n and successively add 1, 2, ..., a(n) until reaching a prime for the third time.
-
-### [oeis-a254688](https://wiki.lefttosolve.com/api/task/oeis-a254688)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A254688: Number of decompositions of 2n into sums of two primes p1 < p2 such that p2-p1+1 is also a prime.
 
 ### [oeis-a258140](https://wiki.lefttosolve.com/api/task/oeis-a258140)
 
@@ -950,12 +902,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Moments of the Hurwitz zeta function on the critical line
 
-### [arxiv-2507.01332](https://wiki.lefttosolve.com/api/task/arxiv-2507.01332)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2507.01332
-
 ### [Erdos1206.erdos_1206.parts.i](https://wiki.lefttosolve.com/api/task/Erdos1206.erdos_1206.parts.i)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -974,35 +920,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Lehmer's Mahler measure problem
 
-### [mo-300832](https://wiki.lefttosolve.com/api/task/mo-300832)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Every integer n > 1 is a^2 + b^2 + 3^c + 5^d
-
-### [mo-452181](https://wiki.lefttosolve.com/api/task/mo-452181)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 452181
-
 ### [mse-3925067](https://wiki.lefttosolve.com/api/task/mse-3925067)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is there a group $G$ for which $\mathrm{Aut}(G) \simeq (\mathbb{R},+)$?
-
-### [oeis-a160595](https://wiki.lefttosolve.com/api/task/oeis-a160595)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A160595: Numerator of resilience R(n) = phi(n)/(n-1), with a(1) = 1 by convention.
-
-### [oeis-a232502](https://wiki.lefttosolve.com/api/task/oeis-a232502)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A232502: Number of ways to write n = k + m (0 < k < m) with 2*prime(m) - prime(k) prime.
 
 ### [oeis-a372030](https://wiki.lefttosolve.com/api/task/oeis-a372030)
 
@@ -1033,18 +955,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Dissection into orthoschemes: is it possible for simplices of every dimension?
-
-### [wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow](https://wiki.lefttosolve.com/api/task/wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Every bridgeless graph has a nowhere-zero 5-flow
-
-### [wp-ulam-s-packing-conjecture-about-the-identity-of-the-worst-packing-convex-solid](https://wiki.lefttosolve.com/api/task/wp-ulam-s-packing-conjecture-about-the-identity-of-the-worst-packing-convex-solid)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ulam's packing conjecture
 
 ### [arxiv-2504.16205](https://wiki.lefttosolve.com/api/task/arxiv-2504.16205)
 
@@ -1141,12 +1051,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A164952: non-Ramanujan primes satisfying the interval property
-
-### [oeis-a241492](https://wiki.lefttosolve.com/api/task/oeis-a241492)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A241492: every prime p > 7 has a primitive root below p of the form k*(k+1)
 
 <!-- Page 3 of 5 -->
 
@@ -1252,12 +1156,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Relative Dimension of Blow-Up and Singularities (mo-325174)
 
-### [mo-331984](https://wiki.lefttosolve.com/api/task/mo-331984)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: `φ(m+n) ∣ n` for some positive integer `n`
-
 ### [mo-476254](https://wiki.lefttosolve.com/api/task/mo-476254)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1335,12 +1233,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Bounding the chromatic number of triangle-free graphs with fixed maximum degree
-
-### [opg-diagonal-ramsey-numbers](https://wiki.lefttosolve.com/api/task/opg-diagonal-ramsey-numbers)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Diagonal Ramsey numbers
 
 ### [arxiv-1812.06288](https://wiki.lefttosolve.com/api/task/arxiv-1812.06288)
 

@@ -1,47 +1,33 @@
+# arxiv-2507.01332
+
+**Left to Solve ID** `arxiv-2507.01332` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2507.01332)
+
 ## Summary
 
-**arxiv-2507.01332** · Left to Solve ID `arxiv-2507.01332` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2507.01332) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/arxiv-2507.01332.lean#L46-L52) [#1071274]
-
-The inverse matroid Z coefficients need adjacent log-concavity and persistence of nonvanishing through the lower half. [#1071274]
+Establish the required coefficient inequalities and absence of internal zeros for inverse Z polynomials of finite matroids. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/statements/arxiv-2507.01332.lean#L46-L52) [#1071274]
 
 ## Reduction tree
 
-Frontier route [`arxiv-2507.01332.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2507.01332.R1.lean#L419-L438) [#990240] derives `arxiv-2507.01332` from H1, H2. [#1071274]
-Frontier route [`arxiv-2507.01332.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2507.01332.R1.H2.R1.lean#L969-L1020) [#990207] derives `arxiv-2507.01332.R1.H2` from H1, H2, H3. [#990209]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2507.01332.R1.H1.lean#L1132) establishes [`arxiv-2507.01332.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2507.01332.R1.lean#L39-L40) [#990208]. Its target is `∀ n : ℕ, ∃ Q : FiniteMatroid n → Polynomial ℤ, IsInverseKLFamily Q`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2507.01332.R1.H2.R1.H1.lean#L1741) establishes [`arxiv-2507.01332.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2507.01332.R1.H2.R1.lean#L36-L41) [#990179]. Its target is `∀ (n : ℕ) (Q : FiniteMatroid n → Polynomial ℤ), IsInverseKLFamily Q → ∀ M : FiniteMatroid n, M.Loopless → rankNat M = 4 → let Y := inverseZ Q M 0 < Y.coeff 0 ∧ Y.coeff 1 ≤ Y.coeff 2 ∧ Y.coeff 2 - Y.coeff 1 ≤ Y.coeff 1 - Y.coeff 0`.
+Existence of the inverse family and low-degree inequalities are proved. The residual nonvanishing split isolates degree three from degrees at least four, alongside the adjacent coefficient inequality. [arxiv-2507.01332.R1](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/arxiv-2507.01332.R1.lean#L419-L438) [#990240] derives its target conditionally from `H1 → H2`. [arxiv-2507.01332.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/arxiv-2507.01332.R1.H2.R1.lean#L969-L1020) [#990207] derives its target conditionally from `H1 → H2 → H3 → OMA.R_arxiv_2507_01332_R1.H2`. [arxiv-2507.01332.R1.H2.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/arxiv-2507.01332.R1.H2.R1.H3.R1.lean#L1047-L1058) [#2571097] derives its target conditionally from `H1 → H2 → OMA.R_arxiv_2507_01332_R1_H2_R1.H3`. [Accepted proof of arxiv-2507.01332.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/proofs/arxiv-2507.01332.R1.H1.lean#L1132-L1133) [#990208] [Accepted proof of arxiv-2507.01332.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/proofs/arxiv-2507.01332.R1.H2.R1.H1.lean#L1741-L1755) [#990179]
 
 ## Open hypotheses
 
-The following route has 2 open leaves. [#1071274]
+- [`arxiv-2507.01332.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/arxiv-2507.01332.R1.H2.R1.lean#L44-L48) [#990180]
 
-[`arxiv-2507.01332.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2507.01332.R1.H2.R1.lean#L44-L48) [#990180]
+  `∀ (n : ℕ) (Q : FiniteMatroid n → Polynomial ℤ), IsInverseKLFamily Q → ∀ M : FiniteMatroid n, M.Loopless → 5 ≤ rankNat M → ∀ i : ℕ, 2*(i+1) ≤ rankNat M → (inverseZ Q M).coeff i * (inverseZ Q M).coeff (i+2) ≤ ((inverseZ Q M).coeff (i+1))^2`
+- [`arxiv-2507.01332.R1.H2.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/arxiv-2507.01332.R1.H2.R1.H3.R1.lean#L35-L38) [#2571078]
 
-```lean
-∀ (n : ℕ) (Q : FiniteMatroid n → Polynomial ℤ), IsInverseKLFamily Q → ∀ M : FiniteMatroid n, M.Loopless → 5 ≤ rankNat M → ∀ i : ℕ, 2*(i+1) ≤ rankNat M → (inverseZ Q M).coeff i * (inverseZ Q M).coeff (i+2) ≤ ((inverseZ Q M).coeff (i+1))^2
-```
+  `∀ (n : ℕ) (Q : FiniteMatroid n → Polynomial ℤ), IsInverseKLFamily Q → ∀ M : FiniteMatroid n, M.Loopless → 6 ≤ rankNat M → (inverseZ Q M).coeff 3 ≠ 0`
+- [`arxiv-2507.01332.R1.H2.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/arxiv-2507.01332.R1.H2.R1.H3.R1.lean#L41-L45) [#2571079]
 
-[`arxiv-2507.01332.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2507.01332.R1.H2.R1.lean#L52-L56) [#990181]
-
-```lean
-∀ (n : ℕ) (Q : FiniteMatroid n → Polynomial ℤ), IsInverseKLFamily Q → ∀ M : FiniteMatroid n, M.Loopless → 5 ≤ rankNat M → ∀ i j : ℕ, i < j → 2*j ≤ rankNat M → (inverseZ Q M).coeff i ≠ 0 → (inverseZ Q M).coeff j ≠ 0
-```
+  `∀ (n : ℕ) (Q : FiniteMatroid n → Polynomial ℤ), IsInverseKLFamily Q → ∀ M : FiniteMatroid n, M.Loopless → 8 ≤ rankNat M → ∀ i j : ℕ, i < j → 4 ≤ j → 2 * j ≤ rankNat M → (inverseZ Q M).coeff i ≠ 0 → (inverseZ Q M).coeff j ≠ 0`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Expand the defining family recurrence by flats and group by rank. Seek a model of the lower coefficients as positive dimensions with injections between successive degrees, and a separate mixed-product inequality for adjacent triples. [#990180] [#990181]
+The selected route uses `arxiv-2507.01332.R1`, `arxiv-2507.01332.R1.H2.R1`, `arxiv-2507.01332.R1.H2.R1.H3.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/arxiv-2507.01332.R1.lean#L43-L49) [#990209], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/arxiv-2507.01332.R1.H2.R1.lean#L52-L56) [#990181], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/arxiv-2507.01332.R1.lean#L39-L40) [#990208], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/arxiv-2507.01332.R1.H2.R1.lean#L36-L41) [#990179]. [#1071274] [#990240] [#990207] [#2571097]
 
 ## Attempts and obstacles
 
-Log-concavity alone permits a run of zeros. The second leaf needs propagation up to the inclusive midpoint even when the neighboring product vanishes. [#990180] [#990181]
+Proposed approach, unverified. Expand the coefficient of degree three in the defining sum over flats. Discard terms whose degree shift exceeds three and separate the contribution of each remaining rank. A positive contribution only establishes nonvanishing after controlling cancellation. Adjacent log concavity alone allows a block of consecutive zeros. [#990180] [#2571078] [#2571079]
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1071274]
-
-Pending work by proof path
-
-- `proofs/arxiv-2507.01332.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2507.01332.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2507.01332.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2507.01332.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2507.01332.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2507.01332.R1.H2.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `85ad5ef064f680d956f8441ec44650301c93ee15`. The source inventory and Git blobs agree with upstream main `3b90b9da04dbceff6bc48a8ff40c2a37b89b77c8`. Checked `proofs/arxiv-2507.01332.lean`, `proofs/arxiv-2507.01332.R1.H2.R1.H2.lean`, `proofs/arxiv-2507.01332.R1.H2.R1.H3.R1.H1.lean`, `proofs/arxiv-2507.01332.R1.H2.R1.H3.R1.H2.lean`. No pending match for these paths at 2026-12-15T04:35:57.747Z. Source review only, without local Lean execution.
