@@ -950,23 +950,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Non-Power-of-2 Almost Perfect Numbers Conjecture.
 
-### [ButsonHadamardMatrix.butson_hadamard_fourth_roots_conjecture](https://wiki.lefttosolve.com/api/task/ButsonHadamardMatrix.butson_hadamard_fourth_roots_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Complex Hadamard conjecture for fourth roots of unity
-
 ### [DensityHypothesis.guth_maynard_zero_density](https://wiki.lefttosolve.com/api/task/DensityHypothesis.guth_maynard_zero_density)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Density hypothesis for Riemann zeta zeros — guth maynard zero density
-
-### [Erdos1107.erdos_1107.variants.two](https://wiki.lefttosolve.com/api/task/Erdos1107.erdos_1107.variants.two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1107 — two
 
 ### [Erdos61.erdos_61](https://wiki.lefttosolve.com/api/task/Erdos61.erdos_61)
 
@@ -974,35 +962,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 61 -- Erdős–Hajnal Conjecture
 
-### [Erdos686.erdos_686.variants.square](https://wiki.lefttosolve.com/api/task/Erdos686.erdos_686.variants.square)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 686 — square
-
 ### [MeynielConjecture.meyniel_conjecture](https://wiki.lefttosolve.com/api/task/MeynielConjecture.meyniel_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Meyniel's conjecture (c. 1985).
 
-### [mo-206188](https://wiki.lefttosolve.com/api/task/mo-206188)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Generalization of the fundamental theorem of cyclic groups 2
-
 ### [oeis-a391205](https://wiki.lefttosolve.com/api/task/oeis-a391205)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A391205: a(n) is the least k for which n^k contains at least one decimal digit 7, or -1 if there is no such k.
-
-### [ReconstructionConjecture.reconstruction_conjecture](https://wiki.lefttosolve.com/api/task/ReconstructionConjecture.reconstruction_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The reconstruction conjecture
 
 ### [wp-fujita-conjecture](https://wiki.lefttosolve.com/api/task/wp-fujita-conjecture)
 
@@ -1034,12 +1004,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Rowland-style prime-generating recurrence
 
-### [OeisA53000.conjecture](https://wiki.lefttosolve.com/api/task/OeisA53000.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: $a(n) = (\text{smallest prime} > n^2) - n^2$
-
 ### [opg-seymours-r-graph-conjecture](https://wiki.lefttosolve.com/api/task/opg-seymours-r-graph-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1051,12 +1015,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Turán's problem for hypergraphs
-
-### [CongruentNumber.Tunnell_even_converse](https://wiki.lefttosolve.com/api/task/CongruentNumber.Tunnell_even_converse)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Congruent Number — Tunnell even converse
 
 ### [Erdos561.erdos_561](https://wiki.lefttosolve.com/api/task/Erdos561.erdos_561)
 
@@ -1070,12 +1028,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A197988, the generating function for symmetric three-pentagon nanocones
 
-### [oeis-a219025](https://wiki.lefttosolve.com/api/task/oeis-a219025)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A219025: primes p < n with 6n - p and 6n + p both prime
-
 <!-- Page 3 of 5 -->
 
 ### [opg-p-vs-np](https://wiki.lefttosolve.com/api/task/opg-p-vs-np)
@@ -1084,23 +1036,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: P vs. NP
 
-### [wp-selberg-s-orthogonality-conjecture](https://wiki.lefttosolve.com/api/task/wp-selberg-s-orthogonality-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-selberg-s-orthogonality-conjecture
-
 ### [InscribedSquare.inscribed_square_problem](https://wiki.lefttosolve.com/api/task/InscribedSquare.inscribed_square_problem)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Inscribed square problem
-
-### [riemannZeta.distinct_prop_one_hundred](https://wiki.lefttosolve.com/api/task/riemannZeta.distinct_prop_one_hundred)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simple zeros of the Riemann zeta function on the critical line — distinct prop one hundred
 
 ### [RiemannZetaMoments.moment_isEquiv-83](https://wiki.lefttosolve.com/api/task/RiemannZetaMoments.moment_isEquiv-83)
 
@@ -1108,23 +1048,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Moments of the Riemann zeta function on the critical line — moment isEquiv₂
 
-### [wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24](https://wiki.lefttosolve.com/api/task/wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kissing number problem in dimensions other than 1, 2, 3, 4, 8, and 24
-
 ### [wp-kusner-conjecture](https://wiki.lefttosolve.com/api/task/wp-kusner-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-kusner-conjecture
-
-### [arxiv-2607.27702](https://wiki.lefttosolve.com/api/task/arxiv-2607.27702)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The integral Schur MacMahon spanning conjecture
 
 ### [Erdos41.erdos_41](https://wiki.lefttosolve.com/api/task/Erdos41.erdos_41)
 
@@ -1138,36 +1066,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hilbert's Fifth Problem and the Hilbert–Smith Conjecture — riemannian
 
-### [mo-181683](https://wiki.lefttosolve.com/api/task/mo-181683)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A congruence conjecture regarding (r-s)⁴ - 1 ≡ 0 (mod 4r²s)
-
-### [mo-296166](https://wiki.lefttosolve.com/api/task/mo-296166)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does n and (n-1)/2 being strong probable primes imply n prime?
-
-### [mo-314229](https://wiki.lefttosolve.com/api/task/mo-314229)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tiling squares with oblongs
-
-### [mo-490051](https://wiki.lefttosolve.com/api/task/mo-490051)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-490051
-
-### [mo-491762](https://wiki.lefttosolve.com/api/task/mo-491762)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (II)
-
 ### [oeis-a003075](https://wiki.lefttosolve.com/api/task/oeis-a003075)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1179,18 +1077,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217494: Primes of the form 2*n^2 + 34*n + 15.
-
-### [oeis-a343419](https://wiki.lefttosolve.com/api/task/oeis-a343419)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A343419: Distinct difference sets of permutations.
-
-### [oeis-a373634](https://wiki.lefttosolve.com/api/task/oeis-a373634)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A373634: Positive integers that cannot be written as a sum of a practical number and a 17-gonal number
 
 ### [opg-coloring-and-immersion](https://wiki.lefttosolve.com/api/task/opg-coloring-and-immersion)
 
@@ -1210,23 +1096,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hoàng-Reed Conjecture
 
-### [Transcendental.pi_pow_exp_transcendental](https://wiki.lefttosolve.com/api/task/Transcendental.pi_pow_exp_transcendental)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Open questions on transcendence of numbers — pi pow exp transcendental
-
 ### [wp-dade-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-dade-s-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-dade-s-conjecture
-
-### [wp-sumner-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-sumner-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sumner's conjecture (Sumner's universal tournament conjecture)
 
 ### [Erdos657.erdos_657](https://wiki.lefttosolve.com/api/task/Erdos657.erdos_657)
 
@@ -1251,24 +1125,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Lengths of edges of a triangulated surface
-
-### [oeis-a047802](https://wiki.lefttosolve.com/api/task/oeis-a047802)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A047802: Cubefree conjecture for smallest abundant numbers avoiding the first n primes
-
-### [oeis-a228143](https://wiki.lefttosolve.com/api/task/oeis-a228143)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A228143: Hankel determinants of the Apery numbers
-
-### [oeis-a319476](https://wiki.lefttosolve.com/api/task/oeis-a319476)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A319476: Minimum number of distinct distances between n non-attacking rooks
 
 ### [oeis-a319940](https://wiki.lefttosolve.com/api/task/oeis-a319940)
 
@@ -1311,12 +1167,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wpc-one-way-functions
-
-### [Bunyakovsky.bunyakovsky_conjecture](https://wiki.lefttosolve.com/api/task/Bunyakovsky.bunyakovsky_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bunyakovsky conjecture
 
 ### [mo-330734](https://wiki.lefttosolve.com/api/task/mo-330734)
 

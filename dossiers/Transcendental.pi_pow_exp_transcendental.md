@@ -1,61 +1,32 @@
+# Open questions on transcendence of numbers — pi pow exp transcendental
+
+**Left to Solve ID** `Transcendental.pi_pow_exp_transcendental` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Transcendental.pi_pow_exp_transcendental)
+
 ## Summary
 
-**Open questions on transcendence of numbers — pi pow exp transcendental** · Left to Solve ID `Transcendental.pi_pow_exp_transcendental` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Transcendental.pi_pow_exp_transcendental) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.lean#L409-L418) [#982195]
+The question asks whether pi raised to e is transcendental. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Transcendental.pi_pow_exp_transcendental) and the pinned reduction target below.
 
-The target asks for transcendence of π raised to e. [#982195]
+`theorem pi_pow_exp_transcendental : Transcendental ℚ (π ^ (exp 1))`
 
 ## Reduction tree
 
-Frontier route [`Transcendental.pi_pow_exp_transcendental.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.lean#L409-L418) [#982195] derives `Transcendental.pi_pow_exp_transcendental` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.lean#L31-L34) [#982175], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.lean#L37-L40) [#982176], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.lean#L43-L46) [#982177]. [#982195]
-Frontier route [`Transcendental.pi_pow_exp_transcendental.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.lean#L48-L51) [#982158] derives `Transcendental.pi_pow_exp_transcendental.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.lean#L32-L39) [#982156], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.lean#L42-L46) [#982157]. [#982176]
-Frontier route [`Transcendental.pi_pow_exp_transcendental.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.lean#L62-L75) [#982174] derives `Transcendental.pi_pow_exp_transcendental.R1.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.lean#L34-L45) [#982171], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.lean#L49-L51) [#982172], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.lean#L55-L60) [#982173]. [#982177]
-Additional reduction [`Transcendental.pi_pow_exp_transcendental.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R2.lean#L109-L151) [#982170] derives `Transcendental.pi_pow_exp_transcendental.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R2.lean#L98-L101) [#982168], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R2.lean#L104-L107) [#982169]. [#982176]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.H1.lean#L137)  establishes [`Transcendental.pi_pow_exp_transcendental.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.lean#L32-L39) [#982156].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H1.lean#L152)  establishes [`Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.lean#L34-L45) [#982171].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H2.lean#L896)  establishes [`Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.lean#L49-L51) [#982172]. Its target is `∀ z : Fin 4 → ℂ, LinearIndependent ℚ z → (∀ i : Fin 4, IsAlgebraic ℚ (z i)) → ((4 : ℕ) : Cardinal) ≤ Algebra.trdeg ℚ (adjoin ℚ (Set.range (Complex.exp ∘ z)))`.
+The selected route separates irrationality and exclusion of polynomial relations in the stated normalized class. [Transcendental.pi_pow_exp_transcendental.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.lean#L409-L418) [#982195] derives its target conditionally from `H1 → H2 → H3`. [Transcendental.pi_pow_exp_transcendental.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.lean#L48-L51) [#982158] derives its target conditionally from `H1 → H2 → OMA.R_Transcendental_pi_pow_exp_transcendental_R1.H2`. [Transcendental.pi_pow_exp_transcendental.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R2.lean#L109-L151) [#982170] derives its target conditionally from `H1 → H2 → OMA.R_Transcendental_pi_pow_exp_transcendental_R1.H2`. [Transcendental.pi_pow_exp_transcendental.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.lean#L62-L75) [#982174] derives its target conditionally from `H1 → H2 → H3 → OMA.R_Transcendental_pi_pow_exp_transcendental_R1.H3`. [Transcendental.pi_pow_exp_transcendental.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R2.lean#L120-L133) [#2630661] derives its target conditionally from `H1 → H2`. [Accepted proof of Transcendental.pi_pow_exp_transcendental.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.H1.lean#L137-L138) [#982156] [Accepted proof of Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H1.lean#L152-L153) [#982171] [Accepted proof of Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H2.lean#L896-L1118) [#982172]
 
 ## Open hypotheses
 
-The selected route has 3 open leaves. [#982195]
+- [`Transcendental.pi_pow_exp_transcendental.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R2.lean#L111-L112) [#2630659]
 
-[`Transcendental.pi_pow_exp_transcendental.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.lean#L31-L34) [#982175]
+  `Irrational (π ^ (exp 1))`
+- [`Transcendental.pi_pow_exp_transcendental.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R2.lean#L116-L118) [#2630660]
 
-```lean
-∀ z : Fin 2 → ℂ, LinearIndependent ℚ z → ((2 : ℕ) : Cardinal) ≤ Algebra.trdeg ℚ (adjoin ℚ (Set.range z ∪ Set.range (Complex.exp ∘ z)))
-```
-
-[`Transcendental.pi_pow_exp_transcendental.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.lean#L42-L46) [#982157]
-
-```lean
-∀ z : Fin 3 → ℂ, (∀ c : Fin 3 → ℤ, (∑ i : Fin 3, (c i : ℂ) * z i) = 0 → ∀ i : Fin 3, c i = 0) → ∃ f : Fin 3 → Fin 6, ∀ P : MvPolynomial (Fin 3) ℤ, MvPolynomial.aeval (Fin.append z (Complex.exp ∘ z) ∘ f) P = 0 → P = 0
-```
-
-[`Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.lean#L55-L60) [#982173]
-
-```lean
-∀ z : Fin 4 → ℂ, LinearIndependent ℚ z → (∀ i : Fin 4, z i ≠ 0) → Function.Injective z → (∃ i : Fin 4, ¬ IsAlgebraic ℚ (z i)) → ((4 : ℕ) : Cardinal) ≤ Algebra.trdeg ℚ (adjoin ℚ (Set.range z ∪ Set.range (Complex.exp ∘ z)))
-```
+  `Full polynomial evaluation conditions are in the linked declaration.`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For the polynomial leaf convert a nonzero integer relation on the selected three entries to a drop in transcendence degree. Count the remaining generators separately. [#982175] [#982157] [#982173]
+The selected route uses `Transcendental.pi_pow_exp_transcendental.R2`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.lean#L31-L34) [#982175], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.lean#L37-L40) [#982176], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.lean#L43-L46) [#982177], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.lean#L42-L46) [#982157], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R2.lean#L98-L101) [#982168], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R2.lean#L104-L107) [#982169], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.lean#L55-L60) [#982173], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.lean#L32-L39) [#982156], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.lean#L34-L45) [#982171], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.lean#L49-L51) [#982172]. [#982195] [#982158] [#982170] [#982174] [#2630661]
 
 ## Attempts and obstacles
 
-The other leaf requires an independent lower bound of Schanuel type. It cannot be treated as an available theorem. [#982175] [#982157] [#982173]
+Proposed approach, unverified. Normalize a hypothetical rational polynomial by clearing denominators, removing powers of X and choosing the leading sign. Evaluate at the positive real power to preserve vanishing. The resulting irrationality and higher-degree exclusions remain open. [#2630659] [#2630660]
 
-Checked 2026-12-13 UTC at wiki index `a931025a58f1bbc5088feedef2ac50a763f0ee38`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#982195]
-
-Pending work by proof path
-
-- `proofs/Transcendental.pi_pow_exp_transcendental.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/Transcendental.pi_pow_exp_transcendental.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/Transcendental.pi_pow_exp_transcendental.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/Transcendental.pi_pow_exp_transcendental.R1.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/Transcendental.pi_pow_exp_transcendental.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/Transcendental.pi_pow_exp_transcendental.R1.H2.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/Transcendental.pi_pow_exp_transcendental.R1.H2.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/Transcendental.pi_pow_exp_transcendental.R1.H3.R1.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/Transcendental.pi_pow_exp_transcendental.lean`, `proofs/Transcendental.pi_pow_exp_transcendental.R2.H1.lean`, `proofs/Transcendental.pi_pow_exp_transcendental.R2.H2.lean`. Source review only, without local Lean execution.
