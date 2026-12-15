@@ -2726,131 +2726,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 259602: Finitistic dimension equal to the dominant dimension
 
-### [mo-266016](https://wiki.lefttosolve.com/api/task/mo-266016)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are these convex cones polyhedral?
-
-### [mo-266717](https://wiki.lefttosolve.com/api/task/mo-266717)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Clarke generalized Jacobian of an inverse function
-
 ### [mo-267209](https://wiki.lefttosolve.com/api/task/mo-267209)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-267209
 
-### [mo-271214](https://wiki.lefttosolve.com/api/task/mo-271214)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cardinality at maximal covering-number growth
-
-### [mo-27334](https://wiki.lefttosolve.com/api/task/mo-27334)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Existence of weak limits (MathOverflow 27334)
-
 ### [mo-304711](https://wiki.lefttosolve.com/api/task/mo-304711)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-304711
-
-### [mo-314092](https://wiki.lefttosolve.com/api/task/mo-314092)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Solutions to Δu ≥ u²
-
-### [mo-315121](https://wiki.lefttosolve.com/api/task/mo-315121)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Compact support modulo the intersection upon restriction to the unipotent radical
-
-### [mo-316312](https://wiki.lefttosolve.com/api/task/mo-316312)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-316312
-
-### [mo-316669](https://wiki.lefttosolve.com/api/task/mo-316669)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: What is known about the Hopf map for quadratic field extensions?
-
-### [mo-322495](https://wiki.lefttosolve.com/api/task/mo-322495)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Flatness of modules over dual numbers
-
-### [mo-325460](https://wiki.lefttosolve.com/api/task/mo-325460)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-325460
-
-### [mo-326532](https://wiki.lefttosolve.com/api/task/mo-326532)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Computing several Fourier terms to machine precision
-
-### [mo-3315](https://wiki.lefttosolve.com/api/task/mo-3315)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Total Spaces of Quasicoherent Sheaves
-
-### [mo-334424](https://wiki.lefttosolve.com/api/task/mo-334424)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-334424
-
-### [mo-337425](https://wiki.lefttosolve.com/api/task/mo-337425)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Initial norm in the Kolmogorov-flow estimate
-
-### [mo-352320](https://wiki.lefttosolve.com/api/task/mo-352320)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A parameter-dependent polynomial ideal
-
-### [mo-352518](https://wiki.lefttosolve.com/api/task/mo-352518)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Special irreducible polynomials in $k[x,y]$
-
-### [mo-356194](https://wiki.lefttosolve.com/api/task/mo-356194)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: R-module structures on ℤ
-
-### [mo-358029](https://wiki.lefttosolve.com/api/task/mo-358029)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Failure in numerical experiment of singular integral equation?
-
-### [mo-373545](https://wiki.lefttosolve.com/api/task/mo-373545)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Strong maximum principle for a PDE with coefficient in L^1
 
 ### [mo-389220](https://wiki.lefttosolve.com/api/task/mo-389220)
 
@@ -2863,12 +2749,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The span of powers of a finite field basis
-
-### [mo-404550](https://wiki.lefttosolve.com/api/task/mo-404550)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A finite calculation of the expected inverse compression for a real Gaussian matrix
 
 ### [mo-406914](https://wiki.lefttosolve.com/api/task/mo-406914)
 
