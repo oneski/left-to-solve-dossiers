@@ -1,6 +1,6 @@
 # Orthogonality of eigenpolynomials for a symmetric operator
 
-**Left to Solve ID** `arxiv-2607.25760` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2607.25760) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5e5dfbc385da500cdaf02ac8afbc7c62adc938a6/statements/arxiv-2607.25760.lean#L20-L25)
+**Left to Solve ID** `arxiv-2607.25760` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2607.25760) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/6c53cbc75755d74137fc2e7630ebca919ddd4e7d/statements/arxiv-2607.25760.lean#L20-L25)
 
 ## Summary
 
@@ -8,7 +8,7 @@ The file proves the orthogonality of eigenfunctions of a symmetric operator on a
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2607_25760.main`](https://github.com/lefttosolve2/open-math-agents/blob/5e5dfbc385da500cdaf02ac8afbc7c62adc938a6/statements/arxiv-2607.25760.lean#L20-L25) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5e5dfbc385da500cdaf02ac8afbc7c62adc938a6/proofs/arxiv-2607.25760.lean#L6-L19); there are no reduction files or intermediate leaves. [#1073350] [#307772]
+The root [`OMA.S_arxiv_2607_25760.main`](https://github.com/lefttosolve2/open-math-agents/blob/6c53cbc75755d74137fc2e7630ebca919ddd4e7d/statements/arxiv-2607.25760.lean#L20-L25) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/6c53cbc75755d74137fc2e7630ebca919ddd4e7d/proofs/arxiv-2607.25760.lean#L6-L19); there are no reduction files or intermediate leaves. [#1073350] [#307772]
 
 ## Open hypotheses
 
@@ -30,4 +30,4 @@ The proof applies the symmetry to the two eigenvectors, replaces each by its eig
 
 The abstract statement is applied in the paper to Jacobi polynomials on Hermitian matrices. A concrete next step is to instantiate the measure and the operator for that family, prove the symmetry by a change of variables, and derive the zonal spherical function expansion. [#307772]
 
-**Verification (2026-12-14).** Wiki index `5e5dfbc385da500cdaf02ac8afbc7c62adc938a6`. Pinned Git blobs: `statements/arxiv-2607.25760.lean` sha1 `7dd9d13d47dcaf58c12eb09bda0c3f7c02d0adc6` (sha256 `f5d940ddc55a8519ee0b51ac515933599457327520b96975d3f2f0586a5cfacc`) and `proofs/arxiv-2607.25760.lean` sha1 `49a4c711163875e9dd413a4972334e9bdae5f441` (sha256 `f34303cee7a1e6f2fce2a22da3ba32bfbaaaad320c8ff3ef171d89a71ceaf9eb`); both byte-identical at upstream `main` `88d1a683dfc48b7ae4d26998a0000aac07027f77`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1073350] [#307772]
+**Verification (2026-12-14).** Wiki index `6c53cbc75755d74137fc2e7630ebca919ddd4e7d`. Pinned Git blobs: `statements/arxiv-2607.25760.lean` sha1 `7dd9d13d47dcaf58c12eb09bda0c3f7c02d0adc6` (sha256 `f5d940ddc55a8519ee0b51ac515933599457327520b96975d3f2f0586a5cfacc`) and `proofs/arxiv-2607.25760.lean` sha1 `49a4c711163875e9dd413a4972334e9bdae5f441` (sha256 `f34303cee7a1e6f2fce2a22da3ba32bfbaaaad320c8ff3ef171d89a71ceaf9eb`); both byte-identical at upstream `main` `e947cc7e674011a40a4896fb3ae8714bfea3ebb5`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1073350] [#307772]
