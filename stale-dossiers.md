@@ -1896,18 +1896,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-179002
 
-### [mo-180789](https://wiki.lefttosolve.com/api/task/mo-180789)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-180789
-
-### [mo-202645](https://wiki.lefttosolve.com/api/task/mo-202645)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simultaneously using the real and 2-adic norms
-
 ### [mo-204459](https://wiki.lefttosolve.com/api/task/mo-204459)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1919,12 +1907,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Second differences of a greedy prime sequence: every positive even integer?
-
-### [mo-208039](https://wiki.lefttosolve.com/api/task/mo-208039)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-208039
 
 ### [mo-209995](https://wiki.lefttosolve.com/api/task/mo-209995)
 
@@ -1950,12 +1932,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Standard model structures on $Top$
 
-### [mo-217396](https://wiki.lefttosolve.com/api/task/mo-217396)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Convexity on the cube and submodularity on its vertices
-
 ### [mo-218261](https://wiki.lefttosolve.com/api/task/mo-218261)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1968,23 +1944,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Least width of planar unimodal curves with unit diameter
 
-### [mo-232760](https://wiki.lefttosolve.com/api/task/mo-232760)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-232760
-
 ### [mo-23404](https://wiki.lefttosolve.com/api/task/mo-23404)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-23404
-
-### [mo-236687](https://wiki.lefttosolve.com/api/task/mo-236687)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-236687
 
 ### [mo-238770](https://wiki.lefttosolve.com/api/task/mo-238770)
 
@@ -2076,12 +2040,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: An obstruction to a convex formulation in the original stochastic matrix
 
-### [mo-272554](https://wiki.lefttosolve.com/api/task/mo-272554)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mysterious connection between homotopy and cohomotopy groups in small dimensions
-
 ### [mo-272745](https://wiki.lefttosolve.com/api/task/mo-272745)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2093,12 +2051,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Problem with an integral equation taken from a paper
-
-### [mo-273402](https://wiki.lefttosolve.com/api/task/mo-273402)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Embeddings of the configuration space into the phase space of integrable systems
 
 ### [mo-273725](https://wiki.lefttosolve.com/api/task/mo-273725)
 
@@ -2112,29 +2064,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The dimension of the subspace of flat spin connections
 
-### [mo-275590](https://wiki.lefttosolve.com/api/task/mo-275590)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-275590
-
-### [mo-275941](https://wiki.lefttosolve.com/api/task/mo-275941)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Local invertibility of an iterate-combination map
-
 ### [mo-275954](https://wiki.lefttosolve.com/api/task/mo-275954)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Positivity of Hilbert space martingale quadratic covariation
-
-### [mo-277570](https://wiki.lefttosolve.com/api/task/mo-277570)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Radial and angular signs in the degree-five vector field
 
 ### [mo-277790](https://wiki.lefttosolve.com/api/task/mo-277790)
 
@@ -2160,23 +2094,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Transformation from the Bag monad to the List monad
 
-### [mo-307511](https://wiki.lefttosolve.com/api/task/mo-307511)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When is the Chern class of a principal G-bundle same to the Chern class of the associated complex vector bundle?
-
 ### [mo-307775](https://wiki.lefttosolve.com/api/task/mo-307775)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Must bounded, closed, smooth curves with long straights have sharp bends?
-
-### [mo-309287](https://wiki.lefttosolve.com/api/task/mo-309287)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Linearity of a canonical morphism related to scalar extension and coextension
 
 ### [mo-311221](https://wiki.lefttosolve.com/api/task/mo-311221)
 
@@ -2237,12 +2159,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A budgeted indexed-walk answer for large multigraph pattern searches
-
-### [mo-323880](https://wiki.lefttosolve.com/api/task/mo-323880)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Endpoint compatibility for the wave equation
 
 ### [mo-324203](https://wiki.lefttosolve.com/api/task/mo-324203)
 
@@ -2474,35 +2390,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A098699: Anti-derivative of n (least x with arithmetic derivative x' = n, or 0)
 
-### [oeis-a141353](https://wiki.lefttosolve.com/api/task/oeis-a141353)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A141353: Mathar's recurrence for Catalan(n) + 2^n - 0^n
-
 ### [oeis-a162417](https://wiki.lefttosolve.com/api/task/oeis-a162417)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A162417: Find max {primes such that p < n^2, n = 2,3,...}, then the gap g(n) between that prime and its successor. This sequence is the sequence of differences {2n - g(n)}.
-
-### [oeis-a188486](https://wiki.lefttosolve.com/api/task/oeis-a188486)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A188486 and Kravitz's conjecture on odd square abundance
-
-### [oeis-a192480](https://wiki.lefttosolve.com/api/task/oeis-a192480)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A192480: a(n) = n + A000108(n-1) for n > 1; a(0) = 0, a(1) = 1
-
-### [oeis-a197170](https://wiki.lefttosolve.com/api/task/oeis-a197170)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A197170: existence of a real quadratic field for every n
 
 ### [oeis-a212212](https://wiki.lefttosolve.com/api/task/oeis-a212212)
 
