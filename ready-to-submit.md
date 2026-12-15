@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,175 dossiers waiting to submit.**
+**16,200 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16194,3 +16194,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-69497`](dossiers/mo-69497.md) |
 | [`mo-446499`](dossiers/mo-446499.md) |
 | [`mo-368364`](dossiers/mo-368364.md) |
+| [`Erdos501.erdos_501.variants.erdosHajnal_finite`](dossiers/Erdos501.erdos_501.variants.erdosHajnal_finite.md) |
+| [`OeisA261876.conjecture_2`](dossiers/OeisA261876.conjecture_2.md) |
+| [`Erdos36.erdos_36.variants.lower`](dossiers/Erdos36.erdos_36.variants.lower.md) |
+| [`Erdos448.erdos_448.variants.hall_tenenbaum_distribution`](dossiers/Erdos448.erdos_448.variants.hall_tenenbaum_distribution.md) |
+| [`Erdos95.erdos_95.variants.guth_katz`](dossiers/Erdos95.erdos_95.variants.guth_katz.md) |
+| [`Mathoverflow34145.rectangles_pack_square_501_div_500`](dossiers/Mathoverflow34145.rectangles_pack_square_501_div_500.md) |
+| [`Erdos36.minimum_overlap.variants.lower.white_2022`](dossiers/Erdos36.minimum_overlap.variants.lower.white_2022.md) |
+| [`Erdos455.erdos_455.variants.liminf`](dossiers/Erdos455.erdos_455.variants.liminf.md) |
+| [`Green14.W_3_9`](dossiers/Green14.W_3_9.md) |
+| [`Erdos973.erdos_973.variants.m2_bounds`](dossiers/Erdos973.erdos_973.variants.m2_bounds.md) |
+| [`Erdos399.erdos_399.variants.erdos_oblath`](dossiers/Erdos399.erdos_399.variants.erdos_oblath.md) |
+| [`Erdos302.erdos_302.parts.ii`](dossiers/Erdos302.erdos_302.parts.ii.md) |
+| [`ColossallyAbundantNumber.infinite_colossallyAbundant`](dossiers/ColossallyAbundantNumber.infinite_colossallyAbundant.md) |
+| [`Bloch.blochConstant_lower_bound`](dossiers/Bloch.blochConstant_lower_bound.md) |
+| [`Erdos5.erdos_5.variants.erdos_ricci`](dossiers/Erdos5.erdos_5.variants.erdos_ricci.md) |
+| [`Mathoverflow10799.discrete_isoperimetric_inequality`](dossiers/Mathoverflow10799.discrete_isoperimetric_inequality.md) |
+| [`Erdos917.erdos_917.variants.not_asymptotic`](dossiers/Erdos917.erdos_917.variants.not_asymptotic.md) |
+| [`Erdos377.erdos_377.variants.ub`](dossiers/Erdos377.erdos_377.variants.ub.md) |
+| [`Erdos639.erdos_639.variants.exact`](dossiers/Erdos639.erdos_639.variants.exact.md) |
+| [`Mersenne.sq_dvd_mersenne_iff_isWieferichPrime`](dossiers/Mersenne.sq_dvd_mersenne_iff_isWieferichPrime.md) |
+| [`Erdos1043.erdos_1043.variants.weak`](dossiers/Erdos1043.erdos_1043.variants.weak.md) |
+| [`Erdos321.erdos_321.variants.isTheta`](dossiers/Erdos321.erdos_321.variants.isTheta.md) |
+| [`Erdos890.erdos_890.variants.liminf_lower_bound`](dossiers/Erdos890.erdos_890.variants.liminf_lower_bound.md) |
+| [`Erdos1100.erdos_1100.parts.i`](dossiers/Erdos1100.erdos_1100.parts.i.md) |
+| [`Erdos627.erdos_627.variants.conditional`](dossiers/Erdos627.erdos_627.variants.conditional.md) |
