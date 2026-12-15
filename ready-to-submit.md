@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,675 dossiers waiting to submit.**
+**15,700 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15694,3 +15694,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos1064.erdos_1064`](dossiers/Erdos1064.erdos_1064.md) |
 | [`Erdos40.erdos_40`](dossiers/Erdos40.erdos_40.md) |
 | [`arxiv-1909.04872`](dossiers/arxiv-1909.04872.md) |
+| [`Erdos258.erdos_258.variants.monotone`](dossiers/Erdos258.erdos_258.variants.monotone.md) |
+| [`TuzaConjecture.tuza_conjecture.variants.haxell`](dossiers/TuzaConjecture.tuza_conjecture.variants.haxell.md) |
+| [`Green76.green_76.variants.subset`](dossiers/Green76.green_76.variants.subset.md) |
+| [`Erdos790.erdos_790.variants.upper_bound`](dossiers/Erdos790.erdos_790.variants.upper_bound.md) |
+| [`Erdos214.erdos_214.variants.egmrss`](dossiers/Erdos214.erdos_214.variants.egmrss.md) |
+| [`mo-310338`](dossiers/mo-310338.md) |
+| [`LeinsterGroup.abelian_is_leinster_iff_cyclic_perfect`](dossiers/LeinsterGroup.abelian_is_leinster_iff_cyclic_perfect.md) |
+| [`Erdos229.theorem_1`](dossiers/Erdos229.theorem_1.md) |
+| [`Erdos944.erdos_944`](dossiers/Erdos944.erdos_944.md) |
+| [`Erdos477.erdos_477.variants.degree_two_dvd_condition_b_ne_zero`](dossiers/Erdos477.erdos_477.variants.degree_two_dvd_condition_b_ne_zero.md) |
+| [`Erdos541.erdos_541.variants.large_primes`](dossiers/Erdos541.erdos_541.variants.large_primes.md) |
+| [`mo-378950`](dossiers/mo-378950.md) |
+| [`Erdos785.erdos_785.variants.sarkozy_szemeredi`](dossiers/Erdos785.erdos_785.variants.sarkozy_szemeredi.md) |
+| [`Erdos782.erdos_782.variants.no_four_term_ap`](dossiers/Erdos782.erdos_782.variants.no_four_term_ap.md) |
+| [`Erdos70.erdos_70.variants.omega_one`](dossiers/Erdos70.erdos_70.variants.omega_one.md) |
+| [`Erdos668.erdos_668.parts.ii`](dossiers/Erdos668.erdos_668.parts.ii.md) |
+| [`arxiv-2607.19411`](dossiers/arxiv-2607.19411.md) |
+| [`mo-35683`](dossiers/mo-35683.md) |
+| [`Arxiv.2607.27197.maxwell_conjecture.variants.three_equal_magnitudes`](dossiers/Arxiv.2607.27197.maxwell_conjecture.variants.three_equal_magnitudes.md) |
+| [`mo-220215`](dossiers/mo-220215.md) |
+| [`CramerConjecture.cramer_conjecture.variants.conditional_rh`](dossiers/CramerConjecture.cramer_conjecture.variants.conditional_rh.md) |
+| [`arxiv-1802.04227`](dossiers/arxiv-1802.04227.md) |
+| [`Erdos765.erdos_765.variants.second_term`](dossiers/Erdos765.erdos_765.variants.second_term.md) |
+| [`LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.odd`](dossiers/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.odd.md) |
+| [`Erdos294.erdos_294.variants.erdos_graham_upper`](dossiers/Erdos294.erdos_294.variants.erdos_graham_upper.md) |
