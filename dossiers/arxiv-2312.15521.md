@@ -1,6 +1,6 @@
 # Exact slack penalty for model predictive control
 
-**Left to Solve ID** `arxiv-2312.15521` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2312.15521) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/statements/arxiv-2312.15521.lean#L41-L53)
+**Left to Solve ID** `arxiv-2312.15521` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2312.15521) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/statements/arxiv-2312.15521.lean#L41-L53)
 
 ## Summary
 
@@ -8,7 +8,7 @@ The statement proves that in a model predictive control problem with hard linear
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2312_15521.main`](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/statements/arxiv-2312.15521.lean#L41-L53) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/1793c063a0ec25f0d0036f7506b61e2cce50dffb/proofs/arxiv-2312.15521.lean#L5-L70); there are no reduction files or intermediate leaves. [#1068960] [#296263]
+The root [`OMA.S_arxiv_2312_15521.main`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/statements/arxiv-2312.15521.lean#L41-L53) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/arxiv-2312.15521.lean#L5-L70); there are no reduction files or intermediate leaves. [#1068960] [#296263]
 
 ## Open hypotheses
 
@@ -37,4 +37,4 @@ The proof uses the dual inequality associated with the multipliers to bound the 
 
 The result gives an exact penalty method for the state constraints. A concrete next step is to remove the assumption that the hard problem has an optimizer or that multipliers exist, which requires constraint qualification conditions, and to prove the corresponding approximate statement. A second lead is to extend the analysis to nonlinear dynamics or to constraints that are not affine, where the dual bound is replaced by a local Lipschitz estimate. [#296263]
 
-**Verification (2026-12-14).** Wiki index `1793c063a0ec25f0d0036f7506b61e2cce50dffb`. Pinned Git blobs: `statements/arxiv-2312.15521.lean` sha1 `cf237d166752227c2d1c57c2d6ed04ff429e421c` (sha256 `eb26606a48b5e2caf37361365cfce97745a87b2db27704102a0baecbe6c48ab1`) and `proofs/arxiv-2312.15521.lean` sha1 `91b3ef64ad90311b948914e5e04277bbc3a1661a` (sha256 `207882a389429b1bde60b96603c7fb8df379efa5586d57fd6c84006331444791`); both byte-identical at upstream `main` `0fb2378a7802556daa5e27631ebd99891498866c`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1068960] [#296263]
+**Verification (2026-12-15).** Wiki index `c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5`. Pinned Git blobs: `statements/arxiv-2312.15521.lean` sha1 `cf237d166752227c2d1c57c2d6ed04ff429e421c` (sha256 `eb26606a48b5e2caf37361365cfce97745a87b2db27704102a0baecbe6c48ab1`) and `proofs/arxiv-2312.15521.lean` sha1 `91b3ef64ad90311b948914e5e04277bbc3a1661a` (sha256 `207882a389429b1bde60b96603c7fb8df379efa5586d57fd6c84006331444791`); both byte-identical at upstream `main` `2510987228a65fde01511ffa6bb850961ff9cb20`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1068960] [#296263]
