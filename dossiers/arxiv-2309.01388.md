@@ -1,6 +1,6 @@
 # Lifting orbit limits to the affine line
 
-**Left to Solve ID** `arxiv-2309.01388` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2309.01388) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1/statements/arxiv-2309.01388.lean#L17-L28)
+**Left to Solve ID** `arxiv-2309.01388` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2309.01388) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54/statements/arxiv-2309.01388.lean#L17-L28)
 
 ## Summary
 
@@ -8,7 +8,7 @@ The file formalizes Lemma 7.13 of Alper, Hall and Lim, arXiv 2309.01388, in posi
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2309_01388.main`](https://github.com/lefttosolve2/open-math-agents/blob/06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1/statements/arxiv-2309.01388.lean#L17-L28) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1/proofs/arxiv-2309.01388.lean#L6-L56); there are no reduction files or intermediate leaves. [#1068465] [#2150901]
+The root [`OMA.S_arxiv_2309_01388.main`](https://github.com/lefttosolve2/open-math-agents/blob/bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54/statements/arxiv-2309.01388.lean#L17-L28) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54/proofs/arxiv-2309.01388.lean#L6-L56); there are no reduction files or intermediate leaves. [#1068465] [#2150901]
 
 ## Open hypotheses
 
@@ -36,4 +36,4 @@ The proof fixes a threshold equal to the maximum over generators of the natural 
 
 The argument is algebraic and does not address the stack-theoretic completeness statement that the lemma serves. A concrete next step is to assemble these one-parameter limits into the coherent completion theorem for the stack in positive characteristic; that assembly is proposed and not formalized here. [#2150901]
 
-**Verification (2026-12-14).** Wiki index `06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1`. Pinned Git blobs: `statements/arxiv-2309.01388.lean` sha1 `dbbafcf064f6b2c52ddc5d2d469dd9618fbc76ad` (sha256 `be3bec256e2348ec1aff7efc4401fef7ee4ce909b5599f4d4984252dc3bbce36`) and `proofs/arxiv-2309.01388.lean` sha1 `9c9356f929ec58da9f8b7a2aaa5ab43b4972ab7d` (sha256 `12d6f77079b2859f455f74c19ff03c12b68db8feb5240ff028411b6f18517ba3`); both byte-identical at upstream `main` `dab42d6fa80fc33063be4354b8199fb94dd2575f`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1068465] [#2150901]
+**Verification (2026-12-14).** Wiki index `bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54`. Pinned Git blobs: `statements/arxiv-2309.01388.lean` sha1 `dbbafcf064f6b2c52ddc5d2d469dd9618fbc76ad` (sha256 `be3bec256e2348ec1aff7efc4401fef7ee4ce909b5599f4d4984252dc3bbce36`) and `proofs/arxiv-2309.01388.lean` sha1 `9c9356f929ec58da9f8b7a2aaa5ab43b4972ab7d` (sha256 `12d6f77079b2859f455f74c19ff03c12b68db8feb5240ff028411b6f18517ba3`); both byte-identical at upstream `main` `7556e345edb78ad870e78ac4c93a4c5573407d8b`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1068465] [#2150901]
