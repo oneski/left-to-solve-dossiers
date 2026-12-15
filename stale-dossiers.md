@@ -2240,35 +2240,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Invariant theory of SL₂: the natural representation
 
-### [mo-202568](https://wiki.lefttosolve.com/api/task/mo-202568)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 202568
-
 ### [mo-204080](https://wiki.lefttosolve.com/api/task/mo-204080)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A tensor equation related to an invariant of a diffeomorphism
 
-### [mo-259602](https://wiki.lefttosolve.com/api/task/mo-259602)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 259602: Finitistic dimension equal to the dominant dimension
-
 ### [mo-267209](https://wiki.lefttosolve.com/api/task/mo-267209)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-267209
-
-### [mo-304711](https://wiki.lefttosolve.com/api/task/mo-304711)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-304711
 
 ### [mo-400701](https://wiki.lefttosolve.com/api/task/mo-400701)
 
@@ -2307,18 +2289,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Two symmetric matrices need not be simultaneously diagonalizable by congruence
-
-### [mse-4948679](https://wiki.lefttosolve.com/api/task/mse-4948679)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Log-Sobolev inequality for Lebesgue measure on $[0, 1]$
-
-### [oeis-a062693](https://wiki.lefttosolve.com/api/task/oeis-a062693)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A062693. Congruent-number curves of rank three
 
 ### [oeis-a126932](https://wiki.lefttosolve.com/api/task/oeis-a126932)
 
@@ -2367,9 +2337,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A388711: Triangle read by rows where T(n,k) is the number of integer partitions of n into k parts with choosable initial intervals.
-
-### [opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian](https://wiki.lefttosolve.com/api/task/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Every prism over a 3-connected planar graph is hamiltonian

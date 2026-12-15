@@ -1,31 +1,35 @@
 # A $3$-connected planar graph whose prism is not Hamiltonian
 
-**Left to Solve ID** `opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian)
+**Left to Solve ID** [`opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian`](https://wiki.lefttosolve.com/api/problem/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian)
 
 ## Summary
 
-Kaiser, Král', Rosenfeld, Ryjáček and Voss conjectured that the prism $G\,\square\,K_2$ over a $3$-connected planar graph $G$ always has a Hamilton cycle. The accepted proof refutes the conjecture with an explicit graph on $2+989$ vertices built from $26$ local pieces, whose prism has no Hamilton cycle. [#1218939] [#1249474]
+Kaiser, Král', Rosenfeld, Ryjáček and Voss conjectured that the prism $G\,\square\,K_2$ over a $3$-connected planar graph $G$ always has a Hamilton cycle. The accepted proof refutes the conjecture with an explicit graph on $2+989$ vertices built from $26$ local pieces, whose prism has no Hamilton cycle. [#1218939] [#2610257]
 
 ## Reduction tree
 
-The counterexample is assembled from finite data. [`Vertex`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L20) is $\mathrm{Fin}\,2\oplus\mathrm{Fin}\,989$, [`Line`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L19) indexes the $989$ positions of a long path-like structure, [`Local`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L18) indexes the $39$ local states and [`PairVertex`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L21) indexes the $77$ local configurations used in the degree argument. [`hub`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L23) and [`block`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L25) place the hubs and the local blocks, [`graphOfEdges`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L51) turns an edge list into a simple graph, and [`allEdges`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L69) lists the edges of the $26$ blocks. [`HasStraightLineDrawing`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/statements/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L25) is witnessed by `rational_planarity`, and [`ThreeConnected`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/statements/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L33) by `counterexampleConnected`. The non-Hamiltonicity of the prism is [`counterexample_not_hamiltonian`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L1946), which reduces to a finite local obstruction [`localObstruction`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L1936). [`exact_disproof_of`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L1975) applies the conjecture to [`Vertex`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L20) and the constructed graph, and [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L5099) feeds it [`all_local_cases`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L5091). [#1249474] [#1218939]
+[`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L5099-L5101) refutes the [root statement](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/statements/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L37-L41) directly. The formal target is `¬ (type_of% @OMA.S_opg_every_prism_over_a_3_connected_planar_graph_is_hamiltonian.main)`. [#2610257] [#1218939]
 
 ## Open hypotheses
 
-No open leaves. Proposition refuted at the root. [#1218939] [#1249474]
-
-```lean
-∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V),
-  ThreeConnected G → HasStraightLineDrawing G →
-  (G □ (⊤ : SimpleGraph (Fin 2))).IsHamiltonian
-```
+None. The settled root has no remaining frontier obligations. [#2610257]
 
 ## Useful lemmas
 
-The graph is a long chain of identical gadgets. In any Hamilton cycle of the prism, the cycle must pass through each gadget in one of finitely many local patterns, recorded by `Signature`. The predicate [`checkLine`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L3668) decides whether a proposed sequence of patterns is compatible with the gadget, and the lemmas `lineChunk0` to `lineChunk32` verify all $989$ positions by computation on $33$ chunks. [`line_rejected`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L5070) and [`all_local_cases`](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean#L5091) combine these checks into the global obstruction, using the `comapDegree` counting lemmas to show that a Hamilton cycle would force a rejected pattern at some position. [#1249474]
+The graph is a long chain of identical gadgets. In any Hamilton cycle of the prism, the cycle must pass through each gadget in one of finitely many local patterns, recorded by `Signature`. The predicate `checkLine` decides whether a proposed sequence of patterns is compatible with the gadget, and the lemmas `lineChunk0` to `lineChunk32` verify all $989$ positions by computation on $33$ chunks. `line_rejected` and `all_local_cases` combine these checks into the global obstruction, using the `comapDegree` counting lemmas to show that a Hamilton cycle would force a rejected pattern at some position. [#2610257]
 
 ## Attempts and obstacles
 
-The counterexample is explicit but its size ($991$ vertices in $G$, hence $1982$ in the prism) is far from minimal, and the proof gives no lower bound on the size of a counterexample. A concrete next step is to minimise the gadget chain by testing shorter blocks with the same `checkLine` decision procedure, which is purely computational; this would produce a smaller witness and would make independent verification of the counterexample feasible without replaying the $5101$-line file. [#1249474]
+For reuse, compare the indexed statement excerpt below with the first steps of the accepted argument. [#1218939] [#2610257]
 
-**Verification.** 2026-12-14 · Wiki index `2333b5dad4f08910c6b89fa7639608b59d248a01`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/statements/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/2333b5dad4f08910c6b89fa7639608b59d248a01/proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean) against upstream main `4fb47657c80183c6dc35002957a1de35021af222`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1218939] [#1249474]
+```lean
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V), ThreeConnected G → HasStraightLineDrawing G → (G □ (⊤ : SimpleGraph (Fin 2))).IsHamiltonian
+```
+
+Opening of `OMA.disproof` after `:=` [#2610257]
+
+```lean
+  PrismCounterexample.exact_disproof_of PrismCounterexample.all_local_cases
+```
+
+**Verification.** Reviewed 2026-12-15 UTC at wiki index `dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966`. The source bytes for `statements/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean` and `proofs/opg-every-prism-over-a-3-connected-planar-graph-is-hamiltonian.lean` match upstream main `605f92bf6dc965ed8a2f0fc4bd5198c080e74d6d`. No local Lean run. [#1218939] [#2610257]
