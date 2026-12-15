@@ -1830,35 +1830,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Eisenbud-Green-Harris conjecture.
 
-### [mo-138279](https://wiki.lefttosolve.com/api/task/mo-138279)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-138279
-
-### [mo-179002](https://wiki.lefttosolve.com/api/task/mo-179002)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-179002
-
 ### [mo-206581](https://wiki.lefttosolve.com/api/task/mo-206581)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Second differences of a greedy prime sequence: every positive even integer?
-
-### [mo-212581](https://wiki.lefttosolve.com/api/task/mo-212581)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are smooth solutions to a PDE dense in the space of L^2 solutions to the PDE?
-
-### [mo-212657](https://wiki.lefttosolve.com/api/task/mo-212657)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Analysis of the Laplacian of a random bipartite graph
 
 ### [mo-270661](https://wiki.lefttosolve.com/api/task/mo-270661)
 
@@ -1866,25 +1842,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Four consecutive integers with squarefree part below √n
 
-### [mo-311221](https://wiki.lefttosolve.com/api/task/mo-311221)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-311221
-
-### [mo-322058](https://wiki.lefttosolve.com/api/task/mo-322058)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Counter example to lifting contractibility of a topological space
-
 <!-- Page 5 of 5 -->
-
-### [mo-380555](https://wiki.lefttosolve.com/api/task/mo-380555)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the category of covering spaces always a topos?
 
 ### [mo-380801](https://wiki.lefttosolve.com/api/task/mo-380801)
 
@@ -1898,12 +1856,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Does the sequence aᵢ hit every positive integer infinitely many times for all i ≥ 1?
 
-### [mo-459972](https://wiki.lefttosolve.com/api/task/mo-459972)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Invariant factors and commuting matrices over a discrete valuation ring
-
 ### [mo-460882](https://wiki.lefttosolve.com/api/task/mo-460882)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1915,12 +1867,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Divisibility in products of prime numbers
-
-### [oeis-a068234](https://wiki.lefttosolve.com/api/task/oeis-a068234)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A068234: Smallest prime p such that p and the next n-1 primes are all ≡ 5 (mod 12)
 
 ### [oeis-a098699](https://wiki.lefttosolve.com/api/task/oeis-a098699)
 
