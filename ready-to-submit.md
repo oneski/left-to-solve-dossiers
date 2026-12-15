@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,525 dossiers waiting to submit.**
+**16,550 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16544,3 +16544,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a014865`](dossiers/oeis-a014865.md) |
 | [`mo-248102`](dossiers/mo-248102.md) |
 | [`mo-86546`](dossiers/mo-86546.md) |
+| [`Green51.green_51.one_half`](dossiers/Green51.green_51.one_half.md) |
+| [`OeisA229232.conjecture_5`](dossiers/OeisA229232.conjecture_5.md) |
+| [`Bugeaud06.problem_10_6_variant_1`](dossiers/Bugeaud06.problem_10_6_variant_1.md) |
+| [`Erdos1085.erdos_1085.variants.upper_d2`](dossiers/Erdos1085.erdos_1085.variants.upper_d2.md) |
+| [`Erdos806.erdos_806.variants.alon_bukh_sudakov`](dossiers/Erdos806.erdos_806.variants.alon_bukh_sudakov.md) |
+| [`Erdos533.erdos_533.variants.ehsss_upper`](dossiers/Erdos533.erdos_533.variants.ehsss_upper.md) |
+| [`Bloch.landauConstant_upper_bound`](dossiers/Bloch.landauConstant_upper_bound.md) |
+| [`InverseGalois.inverse_galois_problem.variants.cyclic`](dossiers/InverseGalois.inverse_galois_problem.variants.cyclic.md) |
+| [`SimpleGraph.theorem2`](dossiers/SimpleGraph.theorem2.md) |
+| [`Erdos507.erdos_507.variants.upper_trivial`](dossiers/Erdos507.erdos_507.variants.upper_trivial.md) |
+| [`Erdos792.erdos_792.variants.bourgain`](dossiers/Erdos792.erdos_792.variants.bourgain.md) |
+| [`Erdos876.erdos_876.variants.dem_polynomial`](dossiers/Erdos876.erdos_876.variants.dem_polynomial.md) |
+| [`Erdos559.erdos_559.variants.tikhomirov`](dossiers/Erdos559.erdos_559.variants.tikhomirov.md) |
+| [`Erdos1122.erdos_1122.variants.monotone`](dossiers/Erdos1122.erdos_1122.variants.monotone.md) |
+| [`Erdos942.erdos_942.variants.density`](dossiers/Erdos942.erdos_942.variants.density.md) |
+| [`Erdos400.erdos_400.variants.upper_bound`](dossiers/Erdos400.erdos_400.variants.upper_bound.md) |
+| [`Erdos507.erdos_507.variants.lower_erdos`](dossiers/Erdos507.erdos_507.variants.lower_erdos.md) |
+| [`Erdos482.erdos_482.variants.stoll_explicit`](dossiers/Erdos482.erdos_482.variants.stoll_explicit.md) |
+| [`MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3`](dossiers/MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3.md) |
+| [`SquarePacking.eleven_square_packing_in_square_bound`](dossiers/SquarePacking.eleven_square_packing_in_square_bound.md) |
+| [`BusyBeaver.BB_1`](dossiers/BusyBeaver.BB_1.md) |
+| [`Erdos1014.erdos_1014.variants.upper_bound`](dossiers/Erdos1014.erdos_1014.variants.upper_bound.md) |
+| [`Erdos302.erdos_302.variants.lower_five_eighths`](dossiers/Erdos302.erdos_302.variants.lower_five_eighths.md) |
+| [`Erdos1132.erdos_1132.variants.tao`](dossiers/Erdos1132.erdos_1132.variants.tao.md) |
+| [`OeisA358684.a_7`](dossiers/OeisA358684.a_7.md) |
