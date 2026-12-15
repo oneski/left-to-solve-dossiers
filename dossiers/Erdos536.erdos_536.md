@@ -1,29 +1,32 @@
 # Erdős Problem 536
 
-**Left to Solve ID** `Erdos536.erdos_536`
+**Left to Solve ID** `Erdos536.erdos_536` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos536.erdos_536)
 
-Every positive density subset of an initial interval should contain three distinct integers with equal pairwise least common multiples. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/536.lean#L39); [wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos536.erdos_536).
+## Summary
 
-## Reduction and accepted work
+The indexed Erdős 536 statement follows from a covering construction and a density estimate. The indexed root has a proof at [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Erdos536.erdos_536.lean#L3009-L3011) [#2601769].
 
-Selected frontier route: [Erdos536.erdos_536.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos536.erdos_536.R1.lean). The reductions close their targets only after their hypotheses are supplied.
+## Reduction tree
 
-- [Erdos536.erdos_536.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos536.erdos_536.R1.lean#L32-L35): The addition-table density bound needed in the cube sections. [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos536.erdos_536.R1.H2.lean).
+The root applies the first reduction to E536.cover after feeding second_moment into local_lemma. The other input is roth_bound. This identifies which estimate provides the local choice and which supplies the global density argument.
 
-## Remaining Lean goal
+- Conditional reduction [OMA.R_Erdos536_erdos_536_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos536.erdos_536.R1.lean#L341-L386) [#943110] from `H1 → H2`
+- Conditional reduction [OMA.R_Erdos536_erdos_536_R2.main](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos536.erdos_536.R2.lean#L34-L34) [#943113] from `H1 → H2`
+- Conditional reduction [OMA.R_Erdos536_erdos_536_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Erdos536.erdos_536.lean#L345-L390) [#2601766] from `H1 → H2`
 
-Open selected leaf: **`Erdos536.erdos_536.R1.H1`**, declaration `OMA.R_Erdos536_erdos_536_R1.H1`. [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos536.erdos_536.R1.lean); [declaration 911105](https://wiki.lefttosolve.com/api/decl/911105).
+## Open hypotheses
 
-```lean
-∀ (h : ℕ) (η : ℝ), 0 < η → let W := Fin h → ZMod 3 ∃ (Q : ℕ) (C : Finset (W → ℕ)) (mass : (W → ℕ) → ℝ), 0 < Q ∧ (∀ c ∈ C, Function.Injective c ∧ (∀ w, c w ∣ Q) ∧ (∀ w, c w ≤ 2 * c 0 ∧ c 0 ≤ 2 * c w) ∧ (∀ x y z, x + y = z + z → (c x).lcm (c z) = (c z).lcm (c y) ∧ (c z).lcm (c y) = (c x).lcm (c y))) ∧ (∀ c ∈ C, 0 ≤ mass c) ∧ (∑ c ∈ C, mass c) ≤ 1 ∧ 1 - η ≤ ∑ d ∈ Q.divisors, min (((Icc 1 Q).filter (fun r => r.Coprime Q)).card / ((d : ℝ) * Q)) (∑ c ∈ C, ∑ w : W, if c w = d then mass c / (Fintype.card W : ℝ) else 0)
-```
+The frontier is settled with no open leaves. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Erdos536.erdos_536.lean#L3009-L3011) [#2601769] targets `type_of% @Erdos536.erdos_536`. Any open labels below belong to alternative reductions and do not block the root.
 
-This is the sufficient frontier chosen in the supplied index, not a claim that every alternative branch is listed. No reuse candidate is proposed; no adapted `OMA.solution` was downloaded or checked with `oma.sh check`.
+## Useful lemmas
 
-## Proof lead
+- [OMA.R_Erdos536_erdos_536_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos536.erdos_536.R1.lean#L17-L29) [#943106] — open
+- [OMA.R_Erdos536_erdos_536_R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos536.erdos_536.R2.lean#L29-L32) [#943112] — open
+- [OMA.R_Erdos536_erdos_536_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos536.erdos_536.R1.lean#L32-L35) [#943107] — solved · [proof](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Erdos536.erdos_536.R1.H2.lean#L10-L11)
+- [OMA.R_Erdos536_erdos_536_R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos536.erdos_536.R2.lean#L19-L25) [#943111] — solved · [proof](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Erdos536.erdos_536.R2.H1.lean#L10-L21)
 
-Construct the weighted finite family of divisor embeddings of ternary cubes with the exact common-lcm property and near-total marginal mass in the displayed min-sum. The finite-field density input is accepted, so focus on this arithmetic packing/transport lemma. Mere existence of a single cube does not provide the mass inequality 1−η.
+## Attempts and obstacles
 
-## Verification
+For reuse trace the dependence of the covering scale on the error parameter before fixing the finite set. Interchanging those choices would require a uniform estimate. This is a follow-up for reuse, outside the settled goal. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Erdos536.erdos_536.lean#L3009-L3011) [#2601769]
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki dossier endpoint returned no existing dossier; the local target was absent. Upstream `main` revision `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: the supplied proofs-directory tree (`23bc05e48bed46c868dafa22724d23831f7d4e9e`) contains neither `proofs/Erdos536.erdos_536.lean`, `proofs/Erdos536.erdos_536.R1.H1.lean`. This checks exact proof-path absence, not pending submissions or every alternative proof. Evidence here is the cached problem/declaration index and supplied frontier; full reduction/proof bodies were not downloaded, and no new computation or Lean check was run. Pending submissions and desk availability were not checked.
+Reviewed 2026-12-15 UTC at wiki index `eab84902afcd866070d019049921c006aa2230c9`. The Git blobs agree with upstream main `bdee646fa8e3d15064c5dd28c6c7da758473ae0b`. Checked `proofs/Erdos536.erdos_536.R1.H2.lean`, `proofs/Erdos536.erdos_536.R2.H1.lean`, `proofs/Erdos536.erdos_536.lean`, `proofs/Erdos536.erdos_536.R1.H1.lean`, `proofs/Erdos536.erdos_536.R2.H2.lean`. No pending match for these paths at 2026-12-15T05:08:55.678Z. Source review only, without a local Lean run.

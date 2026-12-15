@@ -1,42 +1,29 @@
 # Erdős Problem 661 — little o distinct distances
 
-**Left to Solve ID** `Erdos661.erdos_661.variants.little_o_distinct_distances`
+**Left to Solve ID** `Erdos661.erdos_661.variants.little_o_distinct_distances` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos661.erdos_661.variants.little_o_distinct_distances)
 
-Let $F(2n)$ be the minimal number of distinct distances $d(x_i, y_j)$ for $2n$ distinct points
-$x_1,\ldots,x_n,y_1,\ldots,y_n\in \mathbb{R}^2$, and $f(2n)$ the minimal number of distinct
-distances determined by any $2n$ points in $\mathbb{R}^2$. Is $F = o(f)$?
+## Summary
 
-Here $F(2n)$ of erdosproblems.com is `minimalCrossDistances ℝ² n` (indexed by $n$ points on each
-side) and $f(2n)$ is `minimalDistinctDistances ℝ² (2 * n)`. See also Erdős Problem 89.
+Make the minimum cross-distance count negligible compared with the ordinary minimum at twice the size. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos661.erdos_661.variants.little_o_distinct_distances) and the pinned reduction target below.
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/661.lean#L125) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos661.erdos_661.variants.little_o_distinct_distances)
+`theorem erdos_661.variants.little_o_distinct_distances : (fun n => (minimalCrossDistances ℝ² n : ℝ)) =o[atTop] (fun n => (minimalDistinctDistances ℝ² (2 * n) : ℝ))`
 
-## Reduction and accepted work
+## Reduction tree
 
-The batch frontier selects the following reduction route (each reduction is conditional on its hypotheses):
+The integer comparison for every multiplier implies little o by an accepted result. Another branch converts a squared integer estimate into a real lower bound for ordinary distances. [Erdos661.erdos_661.variants.little_o_distinct_distances.R1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.lean#L34-L55) [#947043] derives its target conditionally from `H1 → H2`. [Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.lean#L33-L34) [#947040] derives its target conditionally from `H1 → H2 → OMA.R_Erdos661_erdos_661_variants_little_o_distinct_distances_R1.H2`. [Erdos661.erdos_661.variants.little_o_distinct_distances.R2](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.lean#L31-L32) [#947046] derives its target conditionally from `H1 → H2`. [Accepted proof of Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.H1.lean#L13-L43) [#947038] [Accepted proof of Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H1.lean#L6-L27) [#947044]
 
-- [`Erdos661.erdos_661.variants.little_o_distinct_distances.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.lean): `H1 → H2 → type_of% @Erdos661.erdos_661.variants.little_o_distinct_distances`.
+## Open hypotheses
 
-Accepted sibling proof files on this route:
+- [`Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.lean#L27-L29) [#947045]
 
-- [`Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H1.lean) discharges this sibling obligation: `Prop := (∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, M * Erdos661.minimalCrossDistances ℝ² n ≤ minimalDistinctDistances ℝ² (2 * n)) → (fun n => (Erdos661.minimalCrossDistances ℝ² n : ℝ)) =o[atTop] (fun n => (minimalDistinctDistances ℝ² (2 * n) : ℝ))`.
+  `∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, M * Erdos661.minimalCrossDistances ℝ² n ≤ minimalDistinctDistances ℝ² (2 * n)`
 
-## Remaining Lean goal
+## Useful lemmas
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/914962)
+The selected route uses `Erdos661.erdos_661.variants.little_o_distinct_distances.R2`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.lean#L23-L25) [#947041], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.lean#L29-L32) [#947042], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.lean#L29-L31) [#947039], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.lean#L20-L27) [#947038], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.lean#L20-L24) [#947044]. [#947043] [#947040] [#947046]
 
-Open leaf: [`Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.lean#L27-L29), declaration `OMA.R_Erdos661_erdos_661_variants_little_o_distinct_distances_R2.H2`. Its exact assumptions and conclusion are:
+## Attempts and obstacles
 
-```lean
-∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, M * Erdos661.minimalCrossDistances ℝ² n ≤ minimalDistinctDistances ℝ² (2 * n)
-```
+Proposed approach, unverified. For a fixed multiplier M compare a constructed pair of n-point sets with a lower bound valid for every 2n-point set. If the latter scale is n over square root log n, the former must save an arbitrarily small factor at that scale. A constant saving for a single construction does not cover every M. [#947045]
 
-The batch reports no ready reuse proof for this leaf. No adapted `OMA.solution` was downloaded or checked, and no namespace or sibling-goal equivalence is asserted.
-
-## Proof lead
-
-Construct an inequality relating minimalCrossDistances for n points per part to the distinct-distance minimum on 2n points with an arbitrarily large factor M eventually. Check whether partitioning alone yields only a constant factor; the required asymptotic improvement remains unverified. This is a proposed route; no new computation or Lean check was performed for this dossier.
-
-## Verification
-
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The wiki dossier endpoint returned no dossier, and the shared local destination was absent before writing. Upstream `main` proof-tree snapshot: `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked: `proofs/Erdos661.erdos_661.variants.little_o_distinct_distances.lean`, `proofs/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H2.lean`. All were absent in that snapshot. The problem record and batch frontier supply the declaration evidence; full Lean sources were not compiled. Pending submissions and live desk availability were not checked. No claim or submission was made.
+Reviewed 2026-12-15 UTC at wiki index `eab84902afcd866070d019049921c006aa2230c9`. The source inventory and Git blobs agree with upstream main `bdee646fa8e3d15064c5dd28c6c7da758473ae0b`. Checked `proofs/Erdos661.erdos_661.variants.little_o_distinct_distances.lean`, `proofs/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H2.lean`. No pending match for these paths at 2026-12-15T05:08:55.678Z. Source review only, without local Lean execution.

@@ -974,47 +974,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2611.24563
 
-### [Bugeaud01.problem_10_3](https://wiki.lefttosolve.com/api/task/Bugeaud01.problem_10_3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bugeaud Collection of Conjectures and Open Questions: Fractional Parts of Powers — problem 10 3
-
 ### [Erdos102.erdos_102](https://wiki.lefttosolve.com/api/task/Erdos102.erdos_102)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 102
 
-### [Erdos60.erdos_60](https://wiki.lefttosolve.com/api/task/Erdos60.erdos_60)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 60
-
-### [Erdos929.erdos_929.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos929.erdos_929.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 929 — ii
-
-### [LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three](https://wiki.lefttosolve.com/api/task/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lander, Parkin, and Selfridge Conjecture — five three
-
 ### [Mandelbrot.volume_frontier_multibrotSet_eq_zero](https://wiki.lefttosolve.com/api/task/Mandelbrot.volume_frontier_multibrotSet_eq_zero)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Conjectures about the Mandelbrot and Multibrot sets — volume frontier multibrotSet eq zero
-
-### [mo-152889](https://wiki.lefttosolve.com/api/task/mo-152889)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Positive ternary quadratic forms in the same genus that represent the same numbers
 
 ### [mo-491655](https://wiki.lefttosolve.com/api/task/mo-491655)
 
@@ -1040,37 +1010,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A006884: In the '3x+1' problem, these starting value set new records for highest point of trajectory before reaching 1.
 
-### [oeis-a164952](https://wiki.lefttosolve.com/api/task/oeis-a164952)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A164952: non-Ramanujan primes satisfying the interval property
-
 <!-- Page 3 of 5 -->
-
-### [oeis-a292389](https://wiki.lefttosolve.com/api/task/oeis-a292389)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A292389: Infinitely many 2s among greedy partial XOR sums
-
-### [oeis-a354568](https://wiki.lefttosolve.com/api/task/oeis-a354568)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A354568: Hamiltonian cycles in Kneser graphs
-
-### [OeisA261876.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA261876.conjecture_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Refining Lagrange's four-square theorem with $(5x^2 + 7y^2 + 9z^2)yz$ a square — conjecture 1
-
-### [OeisA5153.conjecture](https://wiki.lefttosolve.com/api/task/OeisA5153.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Practical numbers
 
 ### [OeisA80101.conjecture](https://wiki.lefttosolve.com/api/task/OeisA80101.conjecture)
 
@@ -1083,12 +1023,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The e-positivity conjecture for theta graphs (D.G.L. Wang)
-
-### [mo-325174](https://wiki.lefttosolve.com/api/task/mo-325174)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Relative Dimension of Blow-Up and Singularities (mo-325174)
 
 ### [mo-476254](https://wiki.lefttosolve.com/api/task/mo-476254)
 

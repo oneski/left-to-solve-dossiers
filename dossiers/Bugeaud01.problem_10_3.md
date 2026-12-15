@@ -1,33 +1,32 @@
 # Bugeaud Collection of Conjectures and Open Questions: Fractional Parts of Powers — problem 10 3
 
-**Left to Solve ID** `Bugeaud01.problem_10_3`
+**Left to Solve ID** `Bugeaud01.problem_10_3` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bugeaud01.problem_10_3)
 
-Seek a uniform polynomial lower bound on the distance between exp(n) and positive integers. The remaining leaves split positive integer exponents into even and odd cases. The root asks: `theorem problem_10_3 :
-    ∃ c : ℝ, 0 < c ∧ ∀ n : ℕ, 1 ≤ n → Real.exp (-c * n) < distToNearestInt (Real.exp n)`. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Books/BugeaudDistributionModuloOne/IntDistanceDistribution.lean#L71) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bugeaud01.problem_10_3)
+## Summary
 
-## Reduction and accepted work
+Bound the distance from exp n to the nearest integer below by an exponential in negative n. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Bugeaud01.problem_10_3) and the pinned reduction target below.
 
-The selected conditional route is Bugeaud01.problem_10_3.R1 → Bugeaud01.problem_10_3.R1.H1.R1 → Bugeaud01.problem_10_3.R1.H1.R1.H2.R1. Accepted inputs: [H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bugeaud01.problem_10_3.R1.lean#L13-L15) discharges `(∃ c : ℝ, 0 < c ∧ ∀ n : ℕ, 2 ≤ n → (n : ℝ) ^ (-c) < distToNearestInt (Real.exp n)) → (∃ c : ℝ, 0 < c ∧ ∀ n : ℕ, 1 ≤ n → Real.exp (-c * n) < distToNearestInt (Real.exp n))`; [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bugeaud01.problem_10_3.R1.H1.R1.lean#L18-L21) discharges `(∃ k : ℕ, 1 ≤ k ∧ ∀ n : ℕ, 2 ≤ n → ∀ m : ℕ, 1 ≤ m → (1 : ℝ) < (n : ℝ) ^ k * |Real.exp n - (m : ℝ)|) → (∃ c : ℝ, 0 < c ∧ ∀ n : ℕ, 2 ≤ n → (n : ℝ) ^ (-c) < distToNearestInt (Real.exp n))`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bugeaud01.problem_10_3.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bugeaud01.problem_10_3.R1.H1.R1.lean) → [R1.H1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.lean)
+`theorem problem_10_3 : ∃ c : ℝ, 0 < c ∧ ∀ n : ℕ, 1 ≤ n → Real.exp (-c * n) < distToNearestInt (Real.exp n)`
 
-Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Bugeaud01.problem_10_3.R1.H1.R1.H1.lean), [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Bugeaud01.problem_10_3.R1.H2.lean).
+## Reduction tree
 
-## Remaining Lean goal
+An inverse-power lower bound suffices. The accepted conversion from integer comparisons reduces the remaining work to separate uniform exponents on even and odd inputs. [Bugeaud01.problem_10_3.R1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Bugeaud01.problem_10_3.R1.lean#L17-L19) [#836511] derives its target conditionally from `H1 → H2`. [Bugeaud01.problem_10_3.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Bugeaud01.problem_10_3.R1.H1.R1.lean#L27-L28) [#836508] derives its target conditionally from `H1 → H2 → OMA.R_Bugeaud01_problem_10_3_R1.H1`. [Bugeaud01.problem_10_3.R1.H1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.lean#L24-L39) [#836505] derives its target conditionally from `H1 → H2 → OMA.R_Bugeaud01_problem_10_3_R1_H1_R1.H2`. [Accepted proof of Bugeaud01.problem_10_3.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Bugeaud01.problem_10_3.R1.H1.R1.H1.lean#L11-L30) [#836506] [Accepted proof of Bugeaud01.problem_10_3.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Bugeaud01.problem_10_3.R1.H2.lean#L3-L4) [#836510]
 
-- `Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.H1` · [Lean declaration 805923](https://wiki.lefttosolve.com/api/decl/805923).
+## Open hypotheses
 
-```lean
-∃ k : ℕ, 1 ≤ k ∧ ∀ n : ℕ, 2 ≤ n → Even n → ∀ m : ℕ, 1 ≤ m → (1 : ℝ) < (n : ℝ) ^ k * |Real.exp n - (m : ℝ)|
-```
-- `Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.H2` · [Lean declaration 805924](https://wiki.lefttosolve.com/api/decl/805924).
+- [`Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.lean#L16-L18) [#836503]
 
-```lean
-∃ k : ℕ, 1 ≤ k ∧ ∀ n : ℕ, 2 ≤ n → Odd n → ∀ m : ℕ, 1 ≤ m → (1 : ℝ) < (n : ℝ) ^ k * |Real.exp n - (m : ℝ)|
-```
+  `∃ k : ℕ, 1 ≤ k ∧ ∀ n : ℕ, 2 ≤ n → Even n → ∀ m : ℕ, 1 ≤ m → (1 : ℝ) < (n : ℝ) ^ k * |Real.exp n - (m : ℝ)|`
+- [`Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.lean#L20-L22) [#836504]
 
-## Proof lead
+  `∃ k : ℕ, 1 ≤ k ∧ ∀ n : ℕ, 2 ≤ n → Odd n → ∀ m : ℕ, 1 ≤ m → (1 : ℝ) < (n : ℝ) ^ k * |Real.exp n - (m : ℝ)|`
 
-Prove a uniform polynomial lower bound for the distance from exp(n) to positive integers, separately for even and odd n. Qualitative irrationality of exp(n) only gives a nonzero distance for each fixed n and cannot supply one exponent k valid for all n. No new computation or Lean check was run for this dossier. This is an unverified research lead.
+## Useful lemmas
 
-## Verification
+The selected route uses `Bugeaud01.problem_10_3.R1`, `Bugeaud01.problem_10_3.R1.H1.R1`, `Bugeaud01.problem_10_3.R1.H1.R1.H2.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Bugeaud01.problem_10_3.R1.lean#L8-L9) [#836509], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Bugeaud01.problem_10_3.R1.H1.R1.lean#L23-L25) [#836507], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Bugeaud01.problem_10_3.R1.lean#L13-L15) [#836510], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Bugeaud01.problem_10_3.R1.H1.R1.lean#L18-L21) [#836506]. [#836511] [#836508] [#836505]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Bugeaud01.problem_10_3.lean`, `proofs/Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.H1.lean`, `proofs/Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths in the shared upstream tree snapshot. Full Lean sources were not downloaded; the pinned wiki declaration records supply the statements. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Bugeaud01.problem_10_3)
+## Attempts and obstacles
+
+Proposed approach, unverified. On each parity branch it suffices to test the floor and ceiling of exp n by monotonicity on either side. For a finite prefix certify strict separation using rational Taylor bounds and then enlarge the exponent. Taking the larger parity exponent preserves strictness for n at least two, but the uniform tail separation is still missing. [#836503] [#836504]
+
+Reviewed 2026-12-15 UTC at wiki index `eab84902afcd866070d019049921c006aa2230c9`. The source inventory and Git blobs agree with upstream main `bdee646fa8e3d15064c5dd28c6c7da758473ae0b`. Checked `proofs/Bugeaud01.problem_10_3.lean`, `proofs/Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.H1.lean`, `proofs/Bugeaud01.problem_10_3.R1.H1.R1.H2.R1.H2.lean`. No pending match for these paths at 2026-12-15T05:08:55.678Z. Source review only, without local Lean execution.

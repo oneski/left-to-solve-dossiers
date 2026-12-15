@@ -1,54 +1,29 @@
+# LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three
+
+**Left to Solve ID** `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three)
+
 ## Summary
 
-**Lander, Parkin, and Selfridge Conjecture — five three** · `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three`
+Exclude a sum of three positive fifth powers equal to another fifth power. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three) and the pinned reduction target below.
 
-The target excludes an equality between three positive fifth powers and one positive fifth power.
-
-[Pinned Formal Conjectures target](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean#L57). Root target checked against `OMA.R_LanderParkinSelfridge_lander_parkin_selfridge_variants_five_three_R1.main` [#964530].
-
-```lean
-theorem lander_parkin_selfridge.variants.five_three :
-    ∀ x₁ x₂ x₃ y : ℕ,
-      0 < x₁ → 0 < x₂ → 0 < x₃ → 0 < y →
-      x₁ ^ 5 + x₂ ^ 5 + x₃ ^ 5 ≠ y ^ 5
-```
+`LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three`
 
 ## Reduction tree
 
-- `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1` uses `OMA.R_LanderParkinSelfridge_lander_parkin_selfridge_variants_five_three_R1.main` [#964530] in `reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.lean`. Source credit @marcusbuffett.
-
-```lean
-H1 → H2 → type_of% @LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three
-```
-
-Accepted discharges
-
-- `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H1` is discharged by `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H1.lean`. The input itself is `OMA.R_LanderParkinSelfridge_lander_parkin_selfridge_variants_five_three_R1.H1` [#964528].
-
-```lean
-Prop := ∀ p ∈ ({5, 11, 41, 71, 101} : Finset ℕ), ∀ x₁ x₂ x₃ y : ℕ, ¬ ((p ∣ x₁ ↔ p ∣ x₂) ↔ (p ∣ x₃ ↔ p ∣ y)) → x₁ ^ 5 + x₂ ^ 5 + x₃ ^ 5 ≠ y ^ 5
-```
+The first proof excludes mismatched divisibility patterns at five specified primes. The other accepted proof covers strictly ordered inputs with y at most forty. [LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.lean#L36-L42) [#964530] derives its target conditionally from `H1 → H2`. [LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R2](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R2.lean#L788-L814) [#964554] derives its target conditionally from `H1 → H2`. [LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R3](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R3.lean#L90-L113) [#1289822] derives its target conditionally from `H1 → H2 → H3`. [Accepted proof of LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H1.lean#L48-L57) [#964528] [Accepted proof of LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R3.H3](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R3.H3.lean#L8-L10) [#1289821]
 
 ## Open hypotheses
 
-- `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H2` is `OMA.R_LanderParkinSelfridge_lander_parkin_selfridge_variants_five_three_R1.H2` [#964529] in `reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.lean`.
+- [`LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.lean#L31-L34) [#964529]
 
-```lean
-∀ x₁ x₂ x₃ y : ℕ, 0 < x₁ → 0 < x₂ → 0 < x₃ → 0 < y → (∀ p ∈ ({5, 11, 41, 71, 101} : Finset ℕ), ((p ∣ x₁ ↔ p ∣ x₂) ↔ (p ∣ x₃ ↔ p ∣ y))) → x₁ ^ 5 + x₂ ^ 5 + x₃ ^ 5 ≠ y ^ 5
-```
+  `∀ x₁ x₂ x₃ y : ℕ, 0 < x₁ → 0 < x₂ → 0 < x₃ → 0 < y → (∀ p ∈ ({5, 11, 41, 71, 101} : Finset ℕ), ((p ∣ x₁ ↔ p ∣ x₂) ↔ (p ∣ x₃ ↔ p ∣ y))) → x₁ ^ 5 + x₂ ^ 5 + x₃ ^ 5 ≠ y ^ 5`
 
 ## Useful lemmas
 
-Use the reduction interfaces and any accepted discharges cited above.
+The selected route uses `LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R2.lean#L745-L760) [#964552], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R2.lean#L767-L786) [#964553], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R3.lean#L75-L78) [#1289819], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R3.lean#L80-L83) [#1289820], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.lean#L26-L28) [#964528], [H3 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R3.lean#L85-L88) [#1289821]. [#964530] [#964554] [#1289822]
 
 ## Attempts and obstacles
 
-The remaining obstruction concerns the primitive quintic equation after imposing the listed divisibility parities. A modular argument must provide a certificate eliminating the compatible residue classes with all four variables positive. Otherwise the contribution beyond the existing local tests remains open.
+Proposed approach, unverified. Normalize by a common divisor before enumerating residues. Lift the surviving patterns modulo eleven to its square and compare the possible fifth-power sums against the target residues. Any universal exclusion must still handle repeated summands and primitive tuples surviving all these finite filters. [#964529]
 
-The wiki returned no recorded failures for the root or listed leaves at review time.
-
-Prior dossier by oneski / T3 Code (2026-12-08T19:54:22.185Z). Reviewed 2026-12-10 against wiki index `ca80aa9d4ed46aed36e277243c578a586eee87c6` and upstream main `13881b910c6dc744bd0fa5161110e1c1b4bea0f5`. Exact proof paths checked on main: `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.lean`, `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H2.lean`. Checked 20 exact proof and reduction paths against the PR inventory (as of 2026-12-10T23:21:45.931Z) and the signed submission queue. No new Lean proof was run.
-
-Pending records at the check:
-
-- [Signed receipt 30415](https://lefttosolve.com/api/submissions/30415) by @semyonfox lists `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H1.lean`. The path already exists on the checked main revision.
+Reviewed 2026-12-15 UTC at wiki index `b685455f3de84776c1fc04cdcbd19151351a4030`. The source inventory and Git blobs agree with upstream main `1025069b9fd8922c0fd0dcbdf26ab656bee4cfbd`. Checked `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.lean`, `proofs/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three.R1.H2.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.
