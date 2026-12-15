@@ -300,101 +300,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Chowla's Conjecture
 
-### [OeisA245211.conjecture](https://wiki.lefttosolve.com/api/task/OeisA245211.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sum of $d \cdot \tau(d)$ over proper divisors $d$ of $n$
-
-### [PerfectNumbers.odd_perfect_number_conjecture](https://wiki.lefttosolve.com/api/task/PerfectNumbers.odd_perfect_number_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Odd Perfect Number Conjecture.
-
 ### [wpc-yang-mills-existence-and-mass-gap](https://wiki.lefttosolve.com/api/task/wpc-yang-mills-existence-and-mass-gap)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Yang–Mills existence and mass gap
 
-### [opg-strange-series](https://wiki.lefttosolve.com/api/task/opg-strange-series)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The 3n+1 conjecture
-
-### [Erdos99.erdos_99](https://wiki.lefttosolve.com/api/task/Erdos99.erdos_99)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 99
-
-### [oeis-a000215](https://wiki.lefttosolve.com/api/task/oeis-a000215)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a000215
-
-### [CongruentNumber.Tunnell_odd](https://wiki.lefttosolve.com/api/task/CongruentNumber.Tunnell_odd)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Congruent Number — Tunnell odd
-
-### [Erdos89.erdos_89](https://wiki.lefttosolve.com/api/task/Erdos89.erdos_89)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 89
-
-### [GoldbachConjecture.goldbach](https://wiki.lefttosolve.com/api/task/GoldbachConjecture.goldbach)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Goldbach's conjecture
-
 ### [OeisA63880.mod_216_of_a](https://wiki.lefttosolve.com/api/task/OeisA63880.mod_216_of_a)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Conjectures associated with A063880 — mod 216 of a
-
-### [Erdos366.erdos_366.variants.weaker](https://wiki.lefttosolve.com/api/task/Erdos366.erdos_366.variants.weaker)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 366 — weaker
-
-### [wp-1-factorization-conjecture](https://wiki.lefttosolve.com/api/task/wp-1-factorization-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 1-factorization conjecture
-
-### [ComplexityTheory.P_eq_BPP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.P_eq_BPP)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: P = BPP
-
-### [OeisA287616.conjecture](https://wiki.lefttosolve.com/api/task/OeisA287616.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zhi-Wei Sun's Conjecture (A287616)
-
-### [itp-shannon-capacity-c7](https://wiki.lefttosolve.com/api/task/itp-shannon-capacity-c7)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Shannon capacity of the 7-cycle
-
-### [wpc-local-smoothing-conjecture](https://wiki.lefttosolve.com/api/task/wpc-local-smoothing-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sogge’s local smoothing conjecture
 
 ### [oeis-a117339](https://wiki.lefttosolve.com/api/task/oeis-a117339)
 
