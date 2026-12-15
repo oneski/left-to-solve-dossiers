@@ -2648,12 +2648,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The radical of the least common multiple of polynomial values
 
-### [arxiv-2009.04379](https://wiki.lefttosolve.com/api/task/arxiv-2009.04379)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A conjectural series for 1/pi with generalized central trinomial coefficients (Zhi-Wei Sun)
-
 ### [arxiv-2604.22375](https://wiki.lefttosolve.com/api/task/arxiv-2604.22375)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2683,18 +2677,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The Eisenbud-Green-Harris conjecture.
-
-### [mo-109537](https://wiki.lefttosolve.com/api/task/mo-109537)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: More positive pivotal edges than negative ones at critical bond percolation on Z²?
-
-### [mo-151774](https://wiki.lefttosolve.com/api/task/mo-151774)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Stable rank one under finite-kernel group extensions
 
 ### [mo-158677](https://wiki.lefttosolve.com/api/task/mo-158677)
 
@@ -2738,12 +2720,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-304711
 
-### [mo-389220](https://wiki.lefttosolve.com/api/task/mo-389220)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Metric completion of an algebraically closed field is algebraically closed?
-
 ### [mo-400701](https://wiki.lefttosolve.com/api/task/mo-400701)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2755,12 +2731,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-406914
-
-### [mo-419047](https://wiki.lefttosolve.com/api/task/mo-419047)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the VC-dimension of regular convex `k`-gons bounded independently of `k`?
 
 ### [mo-44753](https://wiki.lefttosolve.com/api/task/mo-44753)
 
@@ -2782,47 +2752,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is every geodesic net in a NPC ball a minimizer?
 
-### [mo-511452](https://wiki.lefttosolve.com/api/task/mo-511452)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Large sublevel sets of planar Cantor percolation
-
-### [mo-90923](https://wiki.lefttosolve.com/api/task/mo-90923)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Shortest path in Cayley graphs
-
 ### [mo-93337](https://wiki.lefttosolve.com/api/task/mo-93337)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Two symmetric matrices need not be simultaneously diagonalizable by congruence
 
-### [mse-447334](https://wiki.lefttosolve.com/api/task/mse-447334)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lower approximation of a pair of natural numbers by a coprime pair: `d(n)` is unbounded
-
 ### [mse-4948679](https://wiki.lefttosolve.com/api/task/mse-4948679)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Log-Sobolev inequality for Lebesgue measure on $[0, 1]$
-
-### [oeis-a002312](https://wiki.lefttosolve.com/api/task/oeis-a002312)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A002312 (non-Størmer numbers): asymptotic density conjecture
-
-### [oeis-a054925](https://wiki.lefttosolve.com/api/task/oeis-a054925)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A054925: `a(n) = ceiling(n*(n-1)/4)`.
 
 ### [oeis-a057702](https://wiki.lefttosolve.com/api/task/oeis-a057702)
 
@@ -2836,12 +2776,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A062693. Congruent-number curves of rank three
 
-### [oeis-a082250](https://wiki.lefttosolve.com/api/task/oeis-a082250)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A082250: Divisibility of consecutive blocks of decimal integers
-
 ### [oeis-a098464](https://wiki.lefttosolve.com/api/task/oeis-a098464)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2853,12 +2787,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A126932
-
-### [oeis-a167764](https://wiki.lefttosolve.com/api/task/oeis-a167764)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Divisibility of prime concatenations
 
 ### [oeis-a174989](https://wiki.lefttosolve.com/api/task/oeis-a174989)
 
@@ -2890,23 +2818,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A212212: Array read by antidiagonals: pi(n) + pi(k) - pi(n+k), where pi() = A000720.
 
-### [oeis-a217495](https://wiki.lefttosolve.com/api/task/oeis-a217495)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A217495: Primes of the form 2*n^2 + 46*n + 21.
-
 ### [oeis-a223934](https://wiki.lefttosolve.com/api/task/oeis-a223934)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A223934: Least prime p such that x^n-x-1 is irreducible modulo p.
-
-### [oeis-a227202](https://wiki.lefttosolve.com/api/task/oeis-a227202)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A227202: every prime eventually joins the primitive-root chain started at 2
 
 ### [oeis-a256368](https://wiki.lefttosolve.com/api/task/oeis-a256368)
 
@@ -2920,23 +2836,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A267881: Number of ON (black) cells in the n-th iteration of the Rule 233 elementary cellular
 
-### [oeis-a272930](https://wiki.lefttosolve.com/api/task/oeis-a272930)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A272930: least `k` with `σ(σ(k)) = n k`
-
 ### [oeis-a274261](https://wiki.lefttosolve.com/api/task/oeis-a274261)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A274261: Exhaustion numbers for the greedy prime offset sequence A135311
-
-### [oeis-a283196](https://wiki.lefttosolve.com/api/task/oeis-a283196)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A283196: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with 2*x + y and 2*x + z both squares, where x,y,z are integers with |y| <= |z|, and w is a positive integer.
 
 ### [oeis-a283239](https://wiki.lefttosolve.com/api/task/oeis-a283239)
 
@@ -2962,29 +2866,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A331272: the Collatz-like triangle of the `m = 5` map
 
-### [oeis-a343327](https://wiki.lefttosolve.com/api/task/oeis-a343327)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A343327: a(n+1) = sum of d(a(k)) over k ≤ n with d(a(k)) = d(a(n))
-
-### [oeis-a357127](https://wiki.lefttosolve.com/api/task/oeis-a357127)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A357127: a(n) = A081257(n) if A081257(n) > n, otherwise a(n) = 1.
-
 ### [oeis-a357735](https://wiki.lefttosolve.com/api/task/oeis-a357735)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A357735: Least unused k other than the partial sum s(n) with gcd(k, s(n)) > 1
-
-### [oeis-a371699](https://wiki.lefttosolve.com/api/task/oeis-a371699)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A371699: smallest composite dividing the concatenation of its descending prime factors in base n
 
 ### [oeis-a378143](https://wiki.lefttosolve.com/api/task/oeis-a378143)
 
