@@ -902,23 +902,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Moments of the Hurwitz zeta function on the critical line
 
-### [Erdos1206.erdos_1206.parts.i](https://wiki.lefttosolve.com/api/task/Erdos1206.erdos_1206.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1206 — i
-
 ### [Erdos325.erdos_325.variants.weaker](https://wiki.lefttosolve.com/api/task/Erdos325.erdos_325.variants.weaker)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 325 — weaker
-
-### [LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem](https://wiki.lefttosolve.com/api/task/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lehmer's Mahler measure problem
 
 ### [mse-3925067](https://wiki.lefttosolve.com/api/task/mse-3925067)
 
@@ -956,24 +944,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Dissection into orthoschemes: is it possible for simplices of every dimension?
 
-### [arxiv-2504.16205](https://wiki.lefttosolve.com/api/task/arxiv-2504.16205)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hamiltonicity of connected bicirculants (conjecture)
-
-### [arxiv-2609.06717](https://wiki.lefttosolve.com/api/task/arxiv-2609.06717)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2609.06717
-
-### [arxiv-2611.24563](https://wiki.lefttosolve.com/api/task/arxiv-2611.24563)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2611.24563
-
 ### [Erdos102.erdos_102](https://wiki.lefttosolve.com/api/task/Erdos102.erdos_102)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -992,37 +962,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (I)
 
-### [oeis-a000720](https://wiki.lefttosolve.com/api/task/oeis-a000720)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A000720 — the second Hardy–Littlewood conjecture
-
-### [oeis-a001171](https://wiki.lefttosolve.com/api/task/oeis-a001171)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A001171: a conjectured holonomic recurrence for the pq-coefficient of E tr((XᵀX)^n)
-
-### [oeis-a006884](https://wiki.lefttosolve.com/api/task/oeis-a006884)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A006884: In the '3x+1' problem, these starting value set new records for highest point of trajectory before reaching 1.
-
 <!-- Page 3 of 5 -->
-
-### [OeisA80101.conjecture](https://wiki.lefttosolve.com/api/task/OeisA80101.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of prime powers strictly between $n$-th prime and $(n+1)$-th prime
-
-### [arxiv-2405.01166](https://wiki.lefttosolve.com/api/task/arxiv-2405.01166)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The e-positivity conjecture for theta graphs (D.G.L. Wang)
 
 ### [mo-476254](https://wiki.lefttosolve.com/api/task/mo-476254)
 
@@ -1041,12 +981,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A379441: smallest unused number sharing a factor, with prime exponents differing by one
-
-### [opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree](https://wiki.lefttosolve.com/api/task/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bounding the chromatic number of triangle-free graphs with fixed maximum degree
 
 ### [Green59.green_59.variants.balog](https://wiki.lefttosolve.com/api/task/Green59.green_59.variants.balog)
 

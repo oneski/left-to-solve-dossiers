@@ -1,40 +1,30 @@
+# minkowski-product-linear-forms
+
+**Left to Solve ID** `minkowski-product-linear-forms` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/minkowski-product-linear-forms)
+
 ## Summary
 
-**Minkowski's conjecture on products of inhomogeneous linear forms** · Left to Solve ID `minkowski-product-linear-forms` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/minkowski-product-linear-forms) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/minkowski-product-linear-forms.lean#L21-L24) [#1075720]
-
-The remaining Minkowski product bound concerns determinant-one-in-absolute-value matrices outside the rational scaling case. [#1075720]
+Approximate a real shift by integral inputs so the product of coordinate errors is at most the absolute determinant divided by two to the dimension. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/statements/minkowski-product-linear-forms.lean#L21-L24) [#1075720]
 
 ## Reduction tree
 
-Frontier route [`minkowski-product-linear-forms.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/minkowski-product-linear-forms.R2.lean#L815-L909) [#2406443] derives `minkowski-product-linear-forms` from H1, H2. [#1075720]
-Additional reduction [`minkowski-product-linear-forms.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/minkowski-product-linear-forms.R1.lean#L122-L133) [#2179673] derives `minkowski-product-linear-forms` from H1, H2, H3. [#1075720]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/minkowski-product-linear-forms.R2.H1.lean#L3) establishes [`minkowski-product-linear-forms.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/minkowski-product-linear-forms.R2.lean#L31-L34) [#2406417]. Its target is `∀ (n : ℕ) (A : Matrix (Fin n) (Fin n) ℤ), A.det ≠ 0 → ∀ c : Fin n → ℝ, ∃ x : Fin n → ℤ, ∏ i, |(∑ j, (A i j : ℝ) * (x j : ℝ)) - c i| ≤ |(A.det : ℝ)| / 2 ^ n`.
+The integral matrix result is supplied. Real normalized matrices remain, with a split between dimensions two through nine and larger dimensions. [minkowski-product-linear-forms.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/minkowski-product-linear-forms.R1.lean#L122-L133) [#2179673] derives its target conditionally from `H1 → H2 → H3`. [minkowski-product-linear-forms.R2](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/minkowski-product-linear-forms.R2.lean#L815-L909) [#2406443] derives its target conditionally from `H1 → H2`. [minkowski-product-linear-forms.R2.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/minkowski-product-linear-forms.R2.H2.R2.lean#L132-L143) [#2602351] derives its target conditionally from `H1 → H2 → OMA.R_minkowski_product_linear_forms_R2.H2`. [Accepted proof of minkowski-product-linear-forms.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/minkowski-product-linear-forms.R2.H1.lean#L3-L4) [#2406417]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#1075720]
+- [`minkowski-product-linear-forms.R2.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/minkowski-product-linear-forms.R2.H2.R2.lean#L117-L122) [#2602349]
 
-[`minkowski-product-linear-forms.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/minkowski-product-linear-forms.R2.lean#L803-L808) [#2406442]
+  `∀ (n : ℕ), 2 ≤ n → n ≤ 9 → ∀ (A : Matrix (Fin n) (Fin n) ℝ), A.det = 1 → (¬ ∃ (m : ℕ), 0 < m ∧ ∃ C : Matrix (Fin n) (Fin n) ℤ, ∀ i j, (C i j : ℝ) = (m : ℝ) * A i j) → ∀ c : Fin n → ℝ, (∀ j : Fin n, |(A⁻¹.mulVec c) j| ≤ (1 : ℝ) / 2) → ∃ x : Fin n → ℤ, ∏ i : Fin n, |(∑ j : Fin n, A i j * (x j : ℝ)) - c i| ≤ 1 / 2 ^ n`
+- [`minkowski-product-linear-forms.R2.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/minkowski-product-linear-forms.R2.H2.R2.lean#L125-L130) [#2602350]
 
-```lean
-∀ (n : ℕ), 2 ≤ n → ∀ (A : Matrix (Fin n) (Fin n) ℝ), |A.det| = 1 → (¬ ∃ (m : ℕ), 0 < m ∧ ∃ C : Matrix (Fin n) (Fin n) ℤ, ∀ i j, (C i j : ℝ) = (m : ℝ) * A i j) → ∀ c : Fin n → ℝ, ∃ x : Fin n → ℤ, ∏ i, |(∑ j, A i j * (x j : ℝ)) - c i| ≤ 1 / 2 ^ n
-```
+  `∀ (n : ℕ), 10 ≤ n → ∀ (A : Matrix (Fin n) (Fin n) ℝ), A.det = 1 → (¬ ∃ (m : ℕ), 0 < m ∧ ∃ C : Matrix (Fin n) (Fin n) ℤ, ∀ i j, (C i j : ℝ) = (m : ℝ) * A i j) → ∀ c : Fin n → ℝ, (∀ j : Fin n, |(A⁻¹.mulVec c) j| ≤ (1 : ℝ) / 2) → ∃ x : Fin n → ℤ, ∏ i : Fin n, |(∑ j : Fin n, A i j * (x j : ℝ)) - c i| ≤ 1 / 2 ^ n`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Approximate the matrix by normalized rational data and try to bound the chosen lattice witnesses uniformly. A common finite witness set would give a constant subsequence and allow passage to the limit. [#2406442]
+The selected route uses `minkowski-product-linear-forms.R2`, `minkowski-product-linear-forms.R2.H2.R2`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/minkowski-product-linear-forms.R1.lean#L21-L24) [#2179667], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/minkowski-product-linear-forms.R1.lean#L26-L29) [#2179668], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/minkowski-product-linear-forms.R1.lean#L31-L34) [#2179669], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/minkowski-product-linear-forms.R2.lean#L803-L808) [#2406442], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/minkowski-product-linear-forms.R2.lean#L31-L34) [#2406417]. [#1075720] [#2179673] [#2406443] [#2602351]
 
 ## Attempts and obstacles
 
-A bounded product allows one coordinate to grow while another tends to zero. Compactness of the witness vectors cannot be inferred from the product estimate alone. [#2406442]
+Proposed approach, unverified. For triangular matrices solve from the last row upward, rounding at each step so the new error is at most half the absolute diagonal entry. The product then has exactly the required bound. Right multiplication by an integral unimodular matrix preserves the lattice, but an arbitrary real triangularization need not preserve the coordinate product. [#2602349] [#2602350]
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1075720]
-
-Pending work by proof path
-
-- `proofs/minkowski-product-linear-forms.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/minkowski-product-linear-forms.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/minkowski-product-linear-forms.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/minkowski-product-linear-forms.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/minkowski-product-linear-forms.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/minkowski-product-linear-forms.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `b685455f3de84776c1fc04cdcbd19151351a4030`. The source inventory and Git blobs agree with upstream main `1025069b9fd8922c0fd0dcbdf26ab656bee4cfbd`. Checked `proofs/minkowski-product-linear-forms.lean`, `proofs/minkowski-product-linear-forms.R2.H2.R2.H1.lean`, `proofs/minkowski-product-linear-forms.R2.H2.R2.H2.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.
