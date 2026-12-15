@@ -1,41 +1,32 @@
 # Dubner's conjecture
 
-**Left to Solve ID** `DubnerConjecture.dubner_conjecture`
+**Left to Solve ID** `DubnerConjecture.dubner_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/DubnerConjecture.dubner_conjecture)
 
-Dubner's conjecture says that every even number greater than 4208 is the sum of two twin primes. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/Dubner.lean#L62) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/DubnerConjecture.dubner_conjecture)
+## Summary
 
-## Reduction and accepted work
+Express every even integer above 4208 as a sum of two twin-prime members. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/DubnerConjecture.dubner_conjecture) and the pinned reduction target below.
 
-The conditional route below reduces the root to the exact open inputs listed here. Each arrow is a reduction, not a proof of its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/DubnerConjecture.dubner_conjecture.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/DubnerConjecture.dubner_conjecture.R1.H2.R1.lean)
+`theorem dubner_conjecture (n : ℕ) (hn : 4208 < n) (h : Even n) : ∃ p q : ℕ, IsTwinPrime p ∧ IsTwinPrime q ∧ p + q = n`
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/DubnerConjecture.dubner_conjecture.R1.H1.lean).
+## Reduction tree
 
-`DubnerConjecture.dubner_conjecture.R1.H1` supplies the route input with indexed conclusion `OMA.R_DubnerConjecture_dubner_conjecture_R1.H1`. Its full declaration is [recorded here](https://wiki.lefttosolve.com/api/decl/19256).
+The initial range through 10000 is settled. The selected tail splits multiples of six from the other even residue classes above 30000. [DubnerConjecture.dubner_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/DubnerConjecture.dubner_conjecture.R1.lean#L26-L30) [#841929] derives its target conditionally from `H1 → H2`. [DubnerConjecture.dubner_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/DubnerConjecture.dubner_conjecture.R1.H2.R1.lean#L65-L92) [#841926] derives its target conditionally from `H1 → H2 → H3 → OMA.R_DubnerConjecture_dubner_conjecture_R1.H2`. [DubnerConjecture.dubner_conjecture.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/DubnerConjecture.dubner_conjecture.R1.H2.R2.lean#L668-L675) [#2558071] derives its target conditionally from `H1 → H2 → OMA.R_DubnerConjecture_dubner_conjecture_R1.H2`. [Accepted proof of DubnerConjecture.dubner_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/DubnerConjecture.dubner_conjecture.R1.H1.lean#L93-L94) [#841927]
 
-## Remaining Lean goal
+## Open hypotheses
 
-- `DubnerConjecture.dubner_conjecture.R1.H2.R1.H1` · [Lean declaration 811272](https://wiki.lefttosolve.com/api/decl/811272).
+- [`DubnerConjecture.dubner_conjecture.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/DubnerConjecture.dubner_conjecture.R1.H2.R2.lean#L55-L57) [#2558069]
 
-```lean
-∀ n : ℕ, 10000 < n → n % 6 = 0 → ¬ IsTwinPrime (n - 3) → ¬ IsTwinPrime (n - 5) → ¬ IsTwinPrime (n - 7) → ¬ IsTwinPrime (n - 11) → ¬ IsTwinPrime (n - 13) → ¬ IsTwinPrime (n - 17) → ¬ IsTwinPrime (n - 19) → ∃ p q : ℕ, p.Prime ∧ (p + 2).Prime ∧ q.Prime ∧ (q - 2).Prime ∧ 29 ≤ p ∧ 31 ≤ q ∧ p % 6 = 5 ∧ q % 6 = 1 ∧ p + q = n
-```
+  `∀ n : ℕ, 30000 < n → Even n → n % 6 = 0 → ∃ p q : ℕ, DubnerConjecture.IsTwinPrime p ∧ DubnerConjecture.IsTwinPrime q ∧ p + q = n`
+- [`DubnerConjecture.dubner_conjecture.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/DubnerConjecture.dubner_conjecture.R1.H2.R2.lean#L59-L61) [#2558070]
 
-- `DubnerConjecture.dubner_conjecture.R1.H2.R1.H2` · [Lean declaration 811273](https://wiki.lefttosolve.com/api/decl/811273).
+  `∀ n : ℕ, 30000 < n → Even n → n % 6 ≠ 0 → ∃ p q : ℕ, DubnerConjecture.IsTwinPrime p ∧ DubnerConjecture.IsTwinPrime q ∧ p + q = n`
 
-```lean
-∀ n : ℕ, 10000 < n → n % 6 = 2 → ¬ IsTwinPrime (n - 3) → ¬ IsTwinPrime (n - 5) → ¬ IsTwinPrime (n - 7) → ¬ IsTwinPrime (n - 11) → ¬ IsTwinPrime (n - 13) → ¬ IsTwinPrime (n - 17) → ¬ IsTwinPrime (n - 19) → ∃ p q : ℕ, p.Prime ∧ (p - 2).Prime ∧ q.Prime ∧ (q - 2).Prime ∧ 31 ≤ p ∧ 31 ≤ q ∧ p % 6 = 1 ∧ q % 6 = 1 ∧ p + q = n
-```
+## Useful lemmas
 
-- `DubnerConjecture.dubner_conjecture.R1.H2.R1.H3` · [Lean declaration 811274](https://wiki.lefttosolve.com/api/decl/811274).
+The selected route uses `DubnerConjecture.dubner_conjecture.R1`, `DubnerConjecture.dubner_conjecture.R1.H2.R2`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/DubnerConjecture.dubner_conjecture.R1.lean#L22-L24) [#841928], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/DubnerConjecture.dubner_conjecture.R1.H2.R1.lean#L37-L43) [#841923], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/DubnerConjecture.dubner_conjecture.R1.H2.R1.lean#L47-L53) [#841924], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/DubnerConjecture.dubner_conjecture.R1.H2.R1.lean#L57-L63) [#841925], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/DubnerConjecture.dubner_conjecture.R1.lean#L17-L19) [#841927]. [#841929] [#841926] [#2558071]
 
-```lean
-∀ n : ℕ, 10000 < n → n % 6 = 4 → ¬ IsTwinPrime (n - 3) → ¬ IsTwinPrime (n - 5) → ¬ IsTwinPrime (n - 7) → ¬ IsTwinPrime (n - 11) → ¬ IsTwinPrime (n - 13) → ¬ IsTwinPrime (n - 17) → ¬ IsTwinPrime (n - 19) → ∃ p q : ℕ, p.Prime ∧ (p + 2).Prime ∧ q.Prime ∧ (q + 2).Prime ∧ 29 ≤ p ∧ 29 ≤ q ∧ p % 6 = 5 ∧ q % 6 = 5 ∧ p + q = n
-```
+## Attempts and obstacles
 
-## Proof lead
+Proposed approach, unverified. Parametrize q as n minus p and impose the two twin offsets simultaneously. Away from three the lower twin is five modulo six and the upper is one. Mixed orientations serve residue zero while the other classes require matching orientations. Local compatibility gives no lower bound for the four simultaneous primality tests. [#2558069] [#2558070]
 
-Treat the three residue classes modulo 6 independently and preserve the orientation of each twin pair. A sieve or additive theorem must produce p+q=n after excluding the seven small offsets; testing twin-prime sums up to a finite bound does not close any unbounded leaf. This is an unverified research lead.
-
-## Verification
-
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki reported no existing dossier. Upstream revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/DubnerConjecture.dubner_conjecture.lean`, `proofs/DubnerConjecture.dubner_conjecture.R1.H2.R1.H1.lean`, `proofs/DubnerConjecture.dubner_conjecture.R1.H2.R1.H2.lean`, `proofs/DubnerConjecture.dubner_conjecture.R1.H2.R1.H3.lean`. The checks cover the indexed declarations and exact proof paths in the pinned, non-truncated proof tree; this is not a live-main check. Full Lean bodies were not downloaded: the pinned declaration records are the goal evidence. No computation or candidate reuse proof was run through `oma.sh check`; no pending-submission or desk-availability claim is made. [Wiki record](https://wiki.lefttosolve.com/api/problem/DubnerConjecture.dubner_conjecture)
+Reviewed 2026-12-15 UTC at wiki index `eab84902afcd866070d019049921c006aa2230c9`. The source inventory and Git blobs agree with upstream main `bdee646fa8e3d15064c5dd28c6c7da758473ae0b`. Checked `proofs/DubnerConjecture.dubner_conjecture.lean`, `proofs/DubnerConjecture.dubner_conjecture.R1.H2.R2.H1.lean`, `proofs/DubnerConjecture.dubner_conjecture.R1.H2.R2.H2.lean`. No pending match for these paths at 2026-12-15T05:08:55.678Z. Source review only, without local Lean execution.

@@ -1022,12 +1022,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (I)
 
-### [mo-81423](https://wiki.lefttosolve.com/api/task/mo-81423)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Secretary problem extensions (MathOverflow 81423)
-
 ### [oeis-a000720](https://wiki.lefttosolve.com/api/task/oeis-a000720)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1090,24 +1084,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The e-positivity conjecture for theta graphs (D.G.L. Wang)
 
-### [arxiv-2603.00007](https://wiki.lefttosolve.com/api/task/arxiv-2603.00007)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2603.00007
-
-### [DubnerConjecture.dubner_conjecture](https://wiki.lefttosolve.com/api/task/DubnerConjecture.dubner_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dubner's conjecture
-
-### [Erdos967.erdos_967.variants.two_three_five](https://wiki.lefttosolve.com/api/task/Erdos967.erdos_967.variants.two_three_five)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 967 — two three five
-
 ### [mo-325174](https://wiki.lefttosolve.com/api/task/mo-325174)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1120,41 +1096,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Do most semigroups have a zero?
 
-### [oeis-a000769](https://wiki.lefttosolve.com/api/task/oeis-a000769)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A000769: no-three-in-line placements of `2n` points
-
-### [oeis-a072868](https://wiki.lefttosolve.com/api/task/oeis-a072868)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A072868: Numbers k such that sigma(sigma(k) - k) = k.
-
-### [oeis-a107360](https://wiki.lefttosolve.com/api/task/oeis-a107360)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A107360: Numbers p (necessarily prime) such that 2^p - 1 is a Mersenne prime and (2^p+1)/3 is a Wagstaff prime.
-
 ### [oeis-a217721](https://wiki.lefttosolve.com/api/task/oeis-a217721)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217721: Number of primes between n^2 - log_2(n)^2 and n^2 (inclusive).
-
-### [oeis-a229082](https://wiki.lefttosolve.com/api/task/oeis-a229082)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A229082: circular permutations with `i² + j` of the form `(p - 1)/2`
-
-### [oeis-a269363](https://wiki.lefttosolve.com/api/task/oeis-a269363)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A269363: lexicographically first injection from a(1) = 3 with fibbinary products
 
 ### [oeis-a379441](https://wiki.lefttosolve.com/api/task/oeis-a379441)
 
@@ -1162,29 +1108,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A379441: smallest unused number sharing a factor, with prime exponents differing by one
 
-### [oeis-a388012](https://wiki.lefttosolve.com/api/task/oeis-a388012)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A388012: numbers k with sigma(k)/k >= 5/3
-
-### [OeisA113213.conjecture](https://wiki.lefttosolve.com/api/task/OeisA113213.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest number $m$ such that $2^n - m$ and $2^n + m$ are primes
-
 ### [opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree](https://wiki.lefttosolve.com/api/task/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Bounding the chromatic number of triangle-free graphs with fixed maximum degree
-
-### [arxiv-1812.06288](https://wiki.lefttosolve.com/api/task/arxiv-1812.06288)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Chen–Chvátal conjecture (a De Bruijn–Erdős theorem in metric spaces)
 
 ### [Green59.green_59.variants.balog](https://wiki.lefttosolve.com/api/task/Green59.green_59.variants.balog)
 
@@ -1197,12 +1125,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Are most semigroups nilpotent of degree 3?
-
-### [opg-does-the-symmetric-chromatic-function-distinguish-trees](https://wiki.lefttosolve.com/api/task/opg-does-the-symmetric-chromatic-function-distinguish-trees)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does the chromatic symmetric function distinguish between trees?
 
 ### [wp-do-the-henson-graphs-have-the-finite-model-property](https://wiki.lefttosolve.com/api/task/wp-do-the-henson-graphs-have-the-finite-model-property)
 
