@@ -1,6 +1,6 @@
 # Ready to submit
 
-**9,050 dossiers waiting to submit.**
+**9,075 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -9069,3 +9069,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-405894`](dossiers/mo-405894.md) |
 | [`oeis-a288235`](dossiers/oeis-a288235.md) |
 | [`mo-314920`](dossiers/mo-314920.md) |
+| [`oeis-a127823`](dossiers/oeis-a127823.md) |
+| [`oeis-a358035`](dossiers/oeis-a358035.md) |
+| [`oeis-a114889`](dossiers/oeis-a114889.md) |
+| [`mo-301492`](dossiers/mo-301492.md) |
+| [`oeis-a284773`](dossiers/oeis-a284773.md) |
+| [`mo-249360`](dossiers/mo-249360.md) |
+| [`oeis-a231280`](dossiers/oeis-a231280.md) |
+| [`mo-303045`](dossiers/mo-303045.md) |
+| [`oeis-a290837`](dossiers/oeis-a290837.md) |
+| [`mo-453861`](dossiers/mo-453861.md) |
+| [`oeis-a326579`](dossiers/oeis-a326579.md) |
+| [`mo-187930`](dossiers/mo-187930.md) |
+| [`oeis-a084391`](dossiers/oeis-a084391.md) |
+| [`mo-514842`](dossiers/mo-514842.md) |
+| [`oeis-a343250`](dossiers/oeis-a343250.md) |
+| [`mo-42815`](dossiers/mo-42815.md) |
+| [`oeis-a275667`](dossiers/oeis-a275667.md) |
+| [`mo-83593`](dossiers/mo-83593.md) |
+| [`oeis-a195609`](dossiers/oeis-a195609.md) |
+| [`mo-484027`](dossiers/mo-484027.md) |
+| [`oeis-a235271`](dossiers/oeis-a235271.md) |
+| [`mo-504287`](dossiers/mo-504287.md) |
+| [`oeis-a093585`](dossiers/oeis-a093585.md) |
+| [`mo-89446`](dossiers/mo-89446.md) |
+| [`oeis-a285032`](dossiers/oeis-a285032.md) |
