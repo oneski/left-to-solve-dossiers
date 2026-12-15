@@ -1,6 +1,6 @@
 # Ready to submit
 
-**9,250 dossiers waiting to submit.**
+**9,275 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -9269,3 +9269,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a252814`](dossiers/oeis-a252814.md) |
 | [`mo-434625`](dossiers/mo-434625.md) |
 | [`oeis-a269680`](dossiers/oeis-a269680.md) |
+| [`Erdos507.erdos_507.lower`](dossiers/Erdos507.erdos_507.lower.md) |
+| [`Erdos4.erdos_4`](dossiers/Erdos4.erdos_4.md) |
+| [`Erdos751.erdos_751.parts.ii`](dossiers/Erdos751.erdos_751.parts.ii.md) |
+| [`Erdos1111.erdos_1111`](dossiers/Erdos1111.erdos_1111.md) |
+| [`Arxiv.2604.08040.nilpotent_of_cyc_lt`](dossiers/Arxiv.2604.08040.nilpotent_of_cyc_lt.md) |
+| [`Erdos888.erdos_888.variants.sarkozy`](dossiers/Erdos888.erdos_888.variants.sarkozy.md) |
+| [`Bugeaud53.problem_10_53`](dossiers/Bugeaud53.problem_10_53.md) |
+| [`Erdos794.erdos_794.variants.frankl_furedi`](dossiers/Erdos794.erdos_794.variants.frankl_furedi.md) |
+| [`Green35.variants.c_inf_upper`](dossiers/Green35.variants.c_inf_upper.md) |
+| [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture`](dossiers/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.md) |
+| [`Erdos709.erdos_709.variants.ersu_upper`](dossiers/Erdos709.erdos_709.variants.ersu_upper.md) |
+| [`Erdos30.erdos_30.variants.erdos_turan`](dossiers/Erdos30.erdos_30.variants.erdos_turan.md) |
+| [`HyperperfectNumber.two_hyperperfect_characterization`](dossiers/HyperperfectNumber.two_hyperperfect_characterization.md) |
+| [`Erdos133.erdos_133.variants.lower_bound`](dossiers/Erdos133.erdos_133.variants.lower_bound.md) |
+| [`oeis-a276086`](dossiers/oeis-a276086.md) |
+| [`mo-77183`](dossiers/mo-77183.md) |
+| [`mo-303977`](dossiers/mo-303977.md) |
+| [`mo-357696`](dossiers/mo-357696.md) |
+| [`mo-208591`](dossiers/mo-208591.md) |
+| [`Erdos23.erdos_23.variants.n5_tight`](dossiers/Erdos23.erdos_23.variants.n5_tight.md) |
+| [`mo-320973`](dossiers/mo-320973.md) |
+| [`mo-334211`](dossiers/mo-334211.md) |
+| [`mo-379113`](dossiers/mo-379113.md) |
+| [`MinimalPrime.minimal_primes_finite_in_every_base`](dossiers/MinimalPrime.minimal_primes_finite_in_every_base.md) |
+| [`mo-462876`](dossiers/mo-462876.md) |
