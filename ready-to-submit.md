@@ -1,6 +1,6 @@
 # Ready to submit
 
-**13,925 dossiers waiting to submit.**
+**13,950 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -13944,3 +13944,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-346585`](dossiers/mo-346585.md) |
 | [`mo-352189`](dossiers/mo-352189.md) |
 | [`mo-357028`](dossiers/mo-357028.md) |
+| [`oeis-a337036`](dossiers/oeis-a337036.md) |
+| [`HallRatioConjecture.hall_ratio_conjecture.variants.hallRatio_le_fractionalChromaticNumber`](dossiers/HallRatioConjecture.hall_ratio_conjecture.variants.hallRatio_le_fractionalChromaticNumber.md) |
+| [`mo-300233`](dossiers/mo-300233.md) |
+| [`mo-226619`](dossiers/mo-226619.md) |
+| [`mo-109906`](dossiers/mo-109906.md) |
+| [`mo-413206`](dossiers/mo-413206.md) |
+| [`Erdos359.erdos_359.variants.isGoodFor_1_low_values`](dossiers/Erdos359.erdos_359.variants.isGoodFor_1_low_values.md) |
+| [`mo-320069`](dossiers/mo-320069.md) |
+| [`mo-389920`](dossiers/mo-389920.md) |
+| [`opg-alexas-conjecture-on-primality`](dossiers/opg-alexas-conjecture-on-primality.md) |
+| [`OeisA105751.prime_divides_some_term`](dossiers/OeisA105751.prime_divides_some_term.md) |
+| [`mo-515349`](dossiers/mo-515349.md) |
+| [`mo-306718`](dossiers/mo-306718.md) |
+| [`oeis-a222869`](dossiers/oeis-a222869.md) |
+| [`mo-464544`](dossiers/mo-464544.md) |
+| [`KaplanskyUInvariant.u_invariant_values.variants.not_three`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.not_three.md) |
+| [`mo-271035`](dossiers/mo-271035.md) |
+| [`mo-486532`](dossiers/mo-486532.md) |
+| [`oeis-a245615`](dossiers/oeis-a245615.md) |
+| [`Erdos652.erdos_652.variants.product`](dossiers/Erdos652.erdos_652.variants.product.md) |
+| [`oeis-a178456`](dossiers/oeis-a178456.md) |
+| [`oeis-a281146`](dossiers/oeis-a281146.md) |
+| [`mo-296204`](dossiers/mo-296204.md) |
+| [`mo-506809`](dossiers/mo-506809.md) |
+| [`oeis-a187679`](dossiers/oeis-a187679.md) |
