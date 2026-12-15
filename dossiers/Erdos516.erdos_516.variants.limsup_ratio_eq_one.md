@@ -1,0 +1,25 @@
+# Kővári's gap theorem for lacunary entire functions
+
+**Left to Solve ID** `Erdos516.erdos_516.variants.limsup_ratio_eq_one` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos516.erdos_516.variants.limsup_ratio_eq_one) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos516.erdos_516.variants.limsup_ratio_eq_one.lean#L1154-L1155)
+
+## Summary
+
+For a lacunary power series with Hadamard gaps, the ratio of the maximum modulus to the maximum coefficient term has limsup one; equivalently the `o(sqrt n)`-type gap bound holds. The statement is the variant proving the ratio limit. [#175481]
+
+## Reduction tree
+
+The pinned reduction files `Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.lean` record the alternative derivation nodes `OMA.R_Erdos516_erdos_516_variants_limsup_ratio_eq_one_R1.main`: those nodes derive the statement from the hypotheses [`OMA.R_Erdos516_erdos_516_variants_limsup_ratio_eq_one_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.lean#L38-L43), [`OMA.R_Erdos516_erdos_516_variants_limsup_ratio_eq_one_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.lean#L45-L46). The sibling proof files `Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.H1.lean`, `Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.H2.lean`, `Erdos516.erdos_516.variants.limsup_ratio_eq_one.lean` discharge the solved hypotheses and carry the final assembly. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos516.erdos_516.variants.limsup_ratio_eq_one.lean#L1154-L1155) proves the exact statement. The frontier is settled with no open leaves. [#175481] [#942628] [#175449]
+
+## Open hypotheses
+
+None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.H1.lean#L1153-L1154). [#175481]
+
+## Useful lemmas
+
+The reduction `R1` reduces the entire-function statement to a degree-uniform small-values estimate for finite lacunary polynomials on a bounded radial window. [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.lean#L38-L43) proves the finite-window estimate by finite angular sampling ([`angular`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.H1.lean#L158-L197), `local_bound`, `count`), and [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.lean#L45-L46) transfers it to the whole function by Cauchy's estimate on expanding circles (`main_lemma`). [#175481]
+
+## Attempts and obstacles
+
+The reusable core is the uniform finite-polynomial estimate [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.lean#L38-L43), which is independent of the entire function and holds for arbitrary coefficients under a disk bound. A follow-up target is the sharp error term in Kővári's theorem, where the [`log_loss`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.H1.lean#L200-L234) computation must be refined. [#175481]
+
+**Verification (2026-12-15).** Wiki index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.H1.lean` sha1 `684c29d76bf903ac1dc5e654552e9041bb98a072` (sha256 `8669b138224b35d8577991fc71fdfd397fff0b7abb7920ff592b6f95d3fac343`); `proofs/Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.H2.lean` sha1 `436920816118025e14ed41cbea3dc1769a4471ef` (sha256 `d4352c4b40ac62f999bc39266071ce658d079fbe8da730c7af1e84ab76777fbe`); `proofs/Erdos516.erdos_516.variants.limsup_ratio_eq_one.lean` sha1 `6625768fc74e8127d61e226a30d607242c1e08af` (sha256 `5013d66b4f66ac2a26a8729de8de4236c390cf73dfd99137b9f7958a7481e8bc`); `reductions/Erdos516.erdos_516.variants.limsup_ratio_eq_one.R1.lean` sha1 `adba16dec4866c2532e2d813c849b8321930852a` (sha256 `7d5fd2256b29d906d83a3ff6518c874a171cbbe424309445daa6a35be06dd7af`); byte-identical at upstream `main` `dbe32f24e69beca3ecd6d46b51f5c2af9ab7e6ca`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#175481]

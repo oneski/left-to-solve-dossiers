@@ -1,0 +1,25 @@
+# Chen's conjecture on additive complements below three halves
+
+**Left to Solve ID** `Erdos785.erdos_785.variants.chen_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos785.erdos_785.variants.chen_conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos785.erdos_785.variants.chen_conjecture.lean#L779-L805)
+
+## Summary
+
+For infinite `A, B ⊆ ℕ` with `limsup (A(x) B(x) / x) < 3/2`, every sufficiently large integer is a sum of one element from each set. The statement is Chen's conjecture in the sharp `3/2` form. [#201254]
+
+## Reduction tree
+
+The pinned reduction files `Erdos785.erdos_785.variants.chen_conjecture.R1.lean` record the alternative derivation nodes `OMA.R_Erdos785_erdos_785_variants_chen_conjecture_R1.main`: those nodes derive the statement from the hypotheses [`OMA.R_Erdos785_erdos_785_variants_chen_conjecture_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos785.erdos_785.variants.chen_conjecture.R1.lean#L19-L32), [`OMA.R_Erdos785_erdos_785_variants_chen_conjecture_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos785.erdos_785.variants.chen_conjecture.R1.lean#L34-L40). The sibling proof files `Erdos785.erdos_785.variants.chen_conjecture.R1.H1.lean`, `Erdos785.erdos_785.variants.chen_conjecture.R1.H2.lean`, `Erdos785.erdos_785.variants.chen_conjecture.lean` discharge the solved hypotheses and carry the final assembly. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos785.erdos_785.variants.chen_conjecture.lean#L779-L805) proves the exact statement. The frontier is settled with no open leaves. [#201254] [#952955]
+
+## Open hypotheses
+
+None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos785.erdos_785.variants.chen_conjecture.R1.H2.lean#L780-L830). [#201254]
+
+## Useful lemmas
+
+The reduction `R1` eliminates `EReal`, `Filter.limsup` and pointwise set addition, reducing to a pure `ℕ` statement. [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos785.erdos_785.variants.chen_conjecture.R1.lean#L19-L32) turns the strict gap below `3/2` into a single integer denominator valid eventually, and [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos785.erdos_785.variants.chen_conjecture.R1.lean#L34-L40) follows Zhang's `arXiv:2610.29963` Theorem 1.1: unique-representation counting (`fr_counting_eq`, `fr_identity`), the bounded-excess lemma (`bounded_excess`), and the difference-uniqueness argument ([`diff_unique`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos785.erdos_785.variants.chen_conjecture.lean#L24-L39), [`gt_unique`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos785.erdos_785.variants.chen_conjecture.lean#L280-L288)). [#201254]
+
+## Attempts and obstacles
+
+The reusable core is [`diff_unique`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos785.erdos_785.variants.chen_conjecture.lean#L24-L39) plus `fr_identity`: with unique representations from `n₀` on, two pairs with the same difference involve only small elements. That is the engine for the `3/2` threshold, and it transfers to the almost-perfect complement statement of van Doorn–Liu–Tang with the same counting. [#201254]
+
+**Verification (2026-12-15).** Wiki index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/Erdos785.erdos_785.variants.chen_conjecture.R1.H1.lean` sha1 `b9f3abab201ae5659e4c3b20b62ed12e7628f571` (sha256 `f29b45f5e3fecf586b29f114831c9738cd5c540feeb4ae95b9c861637f777ecd`); `proofs/Erdos785.erdos_785.variants.chen_conjecture.R1.H2.lean` sha1 `b2cdc878b63c6655211c07b6f60b17b8c3aa4a2b` (sha256 `dce03503e2d0b2dfd0484312877d023b8842118b42f99eb5af7a09cbeb2079c4`); `proofs/Erdos785.erdos_785.variants.chen_conjecture.lean` sha1 `a6d5cc422b277eb997f336777993714e983b7986` (sha256 `2da8bde6ad28996049c75914ece642bc07690adfe658f48a2a2b471bfd744643`); `reductions/Erdos785.erdos_785.variants.chen_conjecture.R1.lean` sha1 `3ef53fd1b5e2881313c27d268646d60ae6c3f01b` (sha256 `20d11938dc19113afff99876d02dd9e05afd38e73e25e7ac32404440c07e595d`); byte-identical at upstream `main` `dbe32f24e69beca3ecd6d46b51f5c2af9ab7e6ca`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#201254]
