@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,225 dossiers waiting to submit.**
+**16,250 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16244,3 +16244,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-300479`](dossiers/mo-300479.md) |
 | [`oeis-a174506`](dossiers/oeis-a174506.md) |
 | [`mo-290183`](dossiers/mo-290183.md) |
+| [`OpenQuantumProblem23.hasSICPOVM_three`](dossiers/OpenQuantumProblem23.hasSICPOVM_three.md) |
+| [`Erdos1000.erdos_1000.variants.liminf_eq_zero`](dossiers/Erdos1000.erdos_1000.variants.liminf_eq_zero.md) |
+| [`OeisA241898.conjecture_2`](dossiers/OeisA241898.conjecture_2.md) |
+| [`Erdos902.erdos_902.variants.erdos_upper`](dossiers/Erdos902.erdos_902.variants.erdos_upper.md) |
+| [`TuDengConjecture.tu_deng_conjecture`](dossiers/TuDengConjecture.tu_deng_conjecture.md) |
+| [`Erdos44.sidon_set_lower_bound`](dossiers/Erdos44.sidon_set_lower_bound.md) |
+| [`OeisA109074.conjecture`](dossiers/OeisA109074.conjecture.md) |
+| [`Erdos1221.erdos_1221.parts.ii`](dossiers/Erdos1221.erdos_1221.parts.ii.md) |
+| [`Erdos672.erdos_672.variants.oblath`](dossiers/Erdos672.erdos_672.variants.oblath.md) |
+| [`Transcendental.transcendental_eulerMascheroniConstant_or_gompertzConstant`](dossiers/Transcendental.transcendental_eulerMascheroniConstant_or_gompertzConstant.md) |
+| [`Erdos1.erdos_1.variants.lb`](dossiers/Erdos1.erdos_1.variants.lb.md) |
+| [`Erdos200.erdos_200.variants.upper`](dossiers/Erdos200.erdos_200.variants.upper.md) |
+| [`OeisA181076.a_4`](dossiers/OeisA181076.a_4.md) |
+| [`Erdos151.erdos_151.variants.cliqueFree_three`](dossiers/Erdos151.erdos_151.variants.cliqueFree_three.md) |
+| [`Gerstenhaber.finrank_adjoin_pair_le`](dossiers/Gerstenhaber.finrank_adjoin_pair_le.md) |
+| [`Erdos976.erdos_976.variants.nagell_ricci`](dossiers/Erdos976.erdos_976.variants.nagell_ricci.md) |
+| [`Erdos955.erdos_955.variants.pollack_primes`](dossiers/Erdos955.erdos_955.variants.pollack_primes.md) |
+| [`QuadraticAlgebra.discr_rat_of_not_modEq_one`](dossiers/QuadraticAlgebra.discr_rat_of_not_modEq_one.md) |
+| [`Erdos686.erdos_686.variants.four_three`](dossiers/Erdos686.erdos_686.variants.four_three.md) |
+| [`Green14.W_3_39_lower`](dossiers/Green14.W_3_39_lower.md) |
+| [`Erdos21.erdos_21.variants.small_values`](dossiers/Erdos21.erdos_21.variants.small_values.md) |
+| [`Erdos372.erdos_372`](dossiers/Erdos372.erdos_372.md) |
+| [`Green70.green_70.variants.five_visible`](dossiers/Green70.green_70.variants.five_visible.md) |
+| [`Erdos688.erdos_688.variants.lglglg_over_lglg_is_big_o`](dossiers/Erdos688.erdos_688.variants.lglglg_over_lglg_is_big_o.md) |
+| [`Green76.green_76.variants.subset_log_log`](dossiers/Green76.green_76.variants.subset_log_log.md) |
