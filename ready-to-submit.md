@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,046 dossiers waiting to submit.**
+**15,071 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15065,3 +15065,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-76701`](dossiers/mo-76701.md) |
 | [`oeis-a288798`](dossiers/oeis-a288798.md) |
 | [`oeis-a072780`](dossiers/oeis-a072780.md) |
+| [`Green51.green_51.lower`](dossiers/Green51.green_51.lower.md) |
+| [`Green77.green_77`](dossiers/Green77.green_77.md) |
+| [`Green93.green_93.variants.breuillard_varju`](dossiers/Green93.green_93.variants.breuillard_varju.md) |
+| [`HajosConjecture.hajos_conjecture.variants.catlin`](dossiers/HajosConjecture.hajos_conjecture.variants.catlin.md) |
+| [`HajosConjecture.hajos_conjecture.variants.le_four`](dossiers/HajosConjecture.hajos_conjecture.variants.le_four.md) |
+| [`InverseGalois.inverse_galois_problem.variants.complex_function_field`](dossiers/InverseGalois.inverse_galois_problem.variants.complex_function_field.md) |
+| [`Kaplansky.UnitConjecture.counterexamples.ii`](dossiers/Kaplansky.UnitConjecture.counterexamples.ii.md) |
+| [`Mahler32.mahler_conjecture.variants.flatto_lagarias_pollington`](dossiers/Mahler32.mahler_conjecture.variants.flatto_lagarias_pollington.md) |
+| [`Mathoverflow235893.mathoverflow_235893`](dossiers/Mathoverflow235893.mathoverflow_235893.md) |
+| [`Mathoverflow339137.mathoverflow_339137_probabilistic`](dossiers/Mathoverflow339137.mathoverflow_339137_probabilistic.md) |
+| [`Mathoverflow34145.rectangles_pack_square_133_div_132`](dossiers/Mathoverflow34145.rectangles_pack_square_133_div_132.md) |
+| [`MonochromaticQuantumGraph.eqSystem10_no_solution_d3`](dossiers/MonochromaticQuantumGraph.eqSystem10_no_solution_d3.md) |
+| [`MonochromaticQuantumGraph.eqSystem10_no_solution_d6`](dossiers/MonochromaticQuantumGraph.eqSystem10_no_solution_d6.md) |
+| [`MonochromaticQuantumGraph.eqSystem4_no_solution_nnreal_ge4`](dossiers/MonochromaticQuantumGraph.eqSystem4_no_solution_nnreal_ge4.md) |
+| [`MoserWorm.convex_mosers_worm_problem_bound_attained`](dossiers/MoserWorm.convex_mosers_worm_problem_bound_attained.md) |
+| [`NoetherProblem.noether_problem.variants.forty_seven`](dossiers/NoetherProblem.noether_problem.variants.forty_seven.md) |
+| [`NoetherProblem.noether_problem.variants.four`](dossiers/NoetherProblem.noether_problem.variants.four.md) |
+| [`OeisA110566.conjecture`](dossiers/OeisA110566.conjecture.md) |
+| [`OeisA114216.conjecture`](dossiers/OeisA114216.conjecture.md) |
+| [`OeisA179524.conjecture5`](dossiers/OeisA179524.conjecture5.md) |
+| [`OeisA183128.a_1`](dossiers/OeisA183128.a_1.md) |
+| [`OeisA183128.a_4`](dossiers/OeisA183128.a_4.md) |
+| [`OeisA208425.conjecture_2`](dossiers/OeisA208425.conjecture_2.md) |
+| [`OeisA212334.conjecture_1`](dossiers/OeisA212334.conjecture_1.md) |
+| [`OeisA226163.conjecture`](dossiers/OeisA226163.conjecture.md) |
