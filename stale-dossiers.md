@@ -2450,12 +2450,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A048799: irrationality of `∑ 1/S(n)!` (Kempner numbers)
 
-### [oeis-a095017](https://wiki.lefttosolve.com/api/task/oeis-a095017)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A095017: Number of lesser twin primes (A001359) in range ]2^n, 2^(n+1)].
-
 ### [oeis-a103513](https://wiki.lefttosolve.com/api/task/oeis-a103513)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2467,24 +2461,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A137938: Number of 4-way intersections in the interior of a regular 6n-gon.
-
-### [oeis-a166678](https://wiki.lefttosolve.com/api/task/oeis-a166678)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A166678: primes between the n-th primorial and (sqrt(P(n)) + 1)^2
-
-### [oeis-a186255](https://wiki.lefttosolve.com/api/task/oeis-a186255)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A186255: 3 b(n) + 2 over the zeros b(n) of u(n+1) = |u(n) - gcd(u(n), 3n+2)|
-
-### [oeis-a223088](https://wiki.lefttosolve.com/api/task/oeis-a223088)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A223088: trajectory of 82 under the map n -> A006368(n)
 
 ### [oeis-a231883](https://wiki.lefttosolve.com/api/task/oeis-a231883)
 
@@ -2684,12 +2660,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Invariant theory of SL₂: the natural representation
 
-### [mo-177743](https://wiki.lefttosolve.com/api/task/mo-177743)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: How large can a product of gcds at integer points be?
-
 ### [mo-202568](https://wiki.lefttosolve.com/api/task/mo-202568)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2764,35 +2734,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Log-Sobolev inequality for Lebesgue measure on $[0, 1]$
 
-### [oeis-a057702](https://wiki.lefttosolve.com/api/task/oeis-a057702)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A057702: Even numbers not the sum of a pair of twin lucky numbers
-
 ### [oeis-a062693](https://wiki.lefttosolve.com/api/task/oeis-a062693)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A062693. Congruent-number curves of rank three
 
-### [oeis-a098464](https://wiki.lefttosolve.com/api/task/oeis-a098464)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A098464: Numbers k such that lcm(1,2,3,...,k) equals the denominator of the k-th
-
 ### [oeis-a126932](https://wiki.lefttosolve.com/api/task/oeis-a126932)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A126932
-
-### [oeis-a174989](https://wiki.lefttosolve.com/api/task/oeis-a174989)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A174989: Partial sums of A003602.
 
 ### [oeis-a177199](https://wiki.lefttosolve.com/api/task/oeis-a177199)
 
@@ -2806,59 +2758,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Three-square asymmetric quasi-bishop tours on a square board
 
-### [oeis-a209272](https://wiki.lefttosolve.com/api/task/oeis-a209272)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A209272: greedy continued fraction with squarefree convergents
-
 ### [oeis-a212212](https://wiki.lefttosolve.com/api/task/oeis-a212212)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A212212: Array read by antidiagonals: pi(n) + pi(k) - pi(n+k), where pi() = A000720.
 
-### [oeis-a223934](https://wiki.lefttosolve.com/api/task/oeis-a223934)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A223934: Least prime p such that x^n-x-1 is irreducible modulo p.
-
-### [oeis-a256368](https://wiki.lefttosolve.com/api/task/oeis-a256368)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A256368: smallest prime factor of gcd(A098550(n), A098550(n+2))
-
 ### [oeis-a267881](https://wiki.lefttosolve.com/api/task/oeis-a267881)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A267881: Number of ON (black) cells in the n-th iteration of the Rule 233 elementary cellular
-
-### [oeis-a274261](https://wiki.lefttosolve.com/api/task/oeis-a274261)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A274261: Exhaustion numbers for the greedy prime offset sequence A135311
-
-### [oeis-a283239](https://wiki.lefttosolve.com/api/task/oeis-a283239)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A283239: Number of ways to write n as x^2 + y^2 + z*(3*z-1)/2 with x,y,z integers such that x + 2*y is a square.
-
-### [oeis-a300392](https://wiki.lefttosolve.com/api/task/oeis-a300392)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A300392: the larger of the even- and odd-index sums, mod n
-
-### [oeis-a321616](https://wiki.lefttosolve.com/api/task/oeis-a321616)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A321616: primes p = k^2 + (k-1)^2 with k^p - (k-1)^p prime
 
 ### [oeis-a331272](https://wiki.lefttosolve.com/api/task/oeis-a331272)
 
@@ -2872,23 +2782,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A357735: Least unused k other than the partial sum s(n) with gcd(k, s(n)) > 1
 
-### [oeis-a378143](https://wiki.lefttosolve.com/api/task/oeis-a378143)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A378143: a(n) is the smallest prime of the form (2*p)^(2^n) + 1 for some prime p.
-
 ### [oeis-a386539](https://wiki.lefttosolve.com/api/task/oeis-a386539)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Does moving the center of a axis-aligned ellipse increase the largest lattice polygon?
-
-### [oeis-a386888](https://wiki.lefttosolve.com/api/task/oeis-a386888)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a386888
 
 ### [oeis-a388711](https://wiki.lefttosolve.com/api/task/oeis-a388711)
 
@@ -2931,15 +2829,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: opg-which-homology-3-spheres-bound-homology-4-balls
-
-### [wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients](https://wiki.lefttosolve.com/api/task/wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Give a combinatorial interpretation of the Kronecker coefficients
-
-### [wp-isomorphism-problem-of-coxeter-groups](https://wiki.lefttosolve.com/api/task/wp-isomorphism-problem-of-coxeter-groups)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-isomorphism-problem-of-coxeter-groups

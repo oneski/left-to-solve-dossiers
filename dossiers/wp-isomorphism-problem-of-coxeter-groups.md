@@ -1,35 +1,33 @@
 # wp-isomorphism-problem-of-coxeter-groups
 
-**Left to Solve ID** `wp-isomorphism-problem-of-coxeter-groups`
+**Left to Solve ID** `wp-isomorphism-problem-of-coxeter-groups` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-isomorphism-problem-of-coxeter-groups)
 
 ## Summary
 
-There is a total computable Boolean function on pairs of encoded Coxeter matrices that returns true iff the associated abstract Coxeter groups are isomorphic.
-
-[Wiki problem](https://wiki.lefttosolve.com/problem/wp-isomorphism-problem-of-coxeter-groups) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/statements/wp-isomorphism-problem-of-coxeter-groups.lean#L10-L15)
+Decide abstract isomorphism of Coxeter groups from finite input data. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/afb40598c4ac244daec7f6b5602b7db8f96d583d/statements/wp-isomorphism-problem-of-coxeter-groups.lean#L10-L15) [#1220690]
 
 ## Reduction tree
 
-The indexed route is the root `wp-isomorphism-problem-of-coxeter-groups`. The indexed and upstream trees contain the same statement file and no proof or reduction for this root.
+Positive presentation certificates run alongside finite quotient tests. The rigidity input is needed for completeness of the negative search. [wp-isomorphism-problem-of-coxeter-groups.R1](https://github.com/lefttosolve2/open-math-agents/blob/afb40598c4ac244daec7f6b5602b7db8f96d583d/reductions/wp-isomorphism-problem-of-coxeter-groups.R1.lean#L52-L107) [#2610388] derives its target conditionally from `H1 → H2 → H3`.
 
 ## Open hypotheses
 
-- `wp-isomorphism-problem-of-coxeter-groups`, `OMA.S_wp_isomorphism_problem_of_coxeter_groups.main` [#1306174], is open.
+- [`wp-isomorphism-problem-of-coxeter-groups.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/afb40598c4ac244daec7f6b5602b7db8f96d583d/reductions/wp-isomorphism-problem-of-coxeter-groups.R1.lean#L17-L23) [#2610384]
 
-```lean
-∃ decision : (List (List ℕ) × List (List ℕ)) → Bool, Computable decision ∧ ∀ (m n : ℕ) (A : CoxeterMatrix (Fin m)) (B : CoxeterMatrix (Fin n)), decision (encode A, encode B) = true ↔ Nonempty (A.Group ≃* B.Group)
-```
+  `∃ yes : (List (List ℕ) × List (List ℕ)) × ℕ → Bool, Computable yes ∧ (∀ (m n : ℕ) (A : CoxeterMatrix (Fin m)) (B : CoxeterMatrix (Fin n)), (∃ i, yes ((encode A, encode B), i) = true) ↔ Nonempty (A.Group ≃* B.Group)) ∧ ∀ x : List (List ℕ) × List (List ℕ), (¬ ∃ (m n : ℕ) (A : CoxeterMatrix (Fin m)) (B : CoxeterMatrix (Fin n)), x = (encode A, encode B)) → ∃ i, yes (x, i) = true`
+- [`wp-isomorphism-problem-of-coxeter-groups.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/afb40598c4ac244daec7f6b5602b7db8f96d583d/reductions/wp-isomorphism-problem-of-coxeter-groups.R1.lean#L27-L34) [#2610385]
+
+  `∃ test : List (List ℕ) × ℕ → Bool, Computable test ∧ (∀ i : ℕ, ∃ (G : Type) (_ : Group G) (_ : Finite G), ∀ (m : ℕ) (A : CoxeterMatrix (Fin m)), test (encode A, i) = true ↔ ∃ f : A.Group →* G, Function.Surjective f) ∧ ∀ (G : Type) [Group G] [Finite G], ∃ i : ℕ, ∀ (m : ℕ) (A : CoxeterMatrix (Fin m)), test (encode A, i) = true ↔ ∃ f : A.Group →* G, Function.Surjective f`
+- [`wp-isomorphism-problem-of-coxeter-groups.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/afb40598c4ac244daec7f6b5602b7db8f96d583d/reductions/wp-isomorphism-problem-of-coxeter-groups.R1.lean#L37-L42) [#2610386]
+
+  `∀ (m n : ℕ) (A : CoxeterMatrix (Fin m)) (B : CoxeterMatrix (Fin n)), (∀ (G : Type) [Group G] [Finite G], (∃ f : A.Group →* G, Function.Surjective f) ↔ (∃ f : B.Group →* G, Function.Surjective f)) → Nonempty (A.Group ≃* B.Group)`
 
 ## Useful lemmas
 
-- `OMA.S_wp_isomorphism_problem_of_coxeter_groups.encode` [#1306173]
+The selected route uses `wp-isomorphism-problem-of-coxeter-groups.R1`. The implication still requires the displayed inputs. [#1220690] [#2610388]
 
 ## Attempts and obstacles
 
-The history identifies incomplete reflection rigidity as a barrier to deciding arbitrary group isomorphism by inspecting Coxeter matrices. [Indexed failure history](https://wiki.lefttosolve.com/api/failures?target=wp-isomorphism-problem-of-coxeter-groups)
+Proposed approach, unverified. Enumerate finite multiplication tables independently of presentation rank. Enumerate images of generators, check relations and test generation. A quotient found on just one side certifies nonisomorphism, while termination for all negative instances depends on rigidity. [#2610384] [#2610385] [#2610386]
 
-**Proof lead.** Verify that the encoded input decodes to the exact finite Coxeter matrices. Formalize a decision procedure on a class with a proved rigidity theorem before trying to extend it to the unrestricted Lean target.
-
-### Verification
-
-Checked 2026-12-10 UTC against wiki index `cbca7557de8ea4239ee3de83b0393f888fadec57` and upstream `main` `cbca7557de8ea4239ee3de83b0393f888fadec57`. The pinned statement and upstream statement match by Git blob ID. The exact paths checked for pending work were `proofs/wp-isomorphism-problem-of-coxeter-groups.lean`, `reductions/wp-isomorphism-problem-of-coxeter-groups.R1.lean`, `reductions/wp-isomorphism-problem-of-coxeter-groups.R2.lean`, `reductions/wp-isomorphism-problem-of-coxeter-groups.R3.lean`, `reductions/wp-isomorphism-problem-of-coxeter-groups.R4.lean`, `statements/wp-isomorphism-problem-of-coxeter-groups.lean`. The pending API returned no matches for those paths.
+Reviewed 2026-12-15 UTC at wiki index `afb40598c4ac244daec7f6b5602b7db8f96d583d`. The source inventory and Git blobs agree with upstream main `5cbb86be05388ba976280d6e054da59ec11fdf7d`. Checked `proofs/wp-isomorphism-problem-of-coxeter-groups.lean`, `proofs/wp-isomorphism-problem-of-coxeter-groups.R1.H1.lean`, `proofs/wp-isomorphism-problem-of-coxeter-groups.R1.H2.lean`, `proofs/wp-isomorphism-problem-of-coxeter-groups.R1.H3.lean`. Pending entries, unverified: proofs/wp-isomorphism-problem-of-coxeter-groups.R1.H1.lean PR #297106, proofs/wp-isomorphism-problem-of-coxeter-groups.R1.H2.lean PR #297056 at 2026-12-15T15:56:39.835Z. Source review only, without local Lean execution.
