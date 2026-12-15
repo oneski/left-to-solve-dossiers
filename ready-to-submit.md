@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,925 dossiers waiting to submit.**
+**16,900 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -19,31 +19,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 
 | Dossier |
 | --- |
-| [`mo-89818`](dossiers/mo-89818.md) |
-| [`oeis-a079438`](dossiers/oeis-a079438.md) |
-| [`arxiv-2404.06333`](dossiers/arxiv-2404.06333.md) |
-| [`erdos-149`](dossiers/erdos-149.md) |
-| [`opg-special-primes`](dossiers/opg-special-primes.md) |
-| [`wp-what-is-the-smallest-skewes-s-number`](dossiers/wp-what-is-the-smallest-skewes-s-number.md) |
-| [`orientable-five-cycle-double-cover`](dossiers/orientable-five-cycle-double-cover.md) |
-| [`mo-363110`](dossiers/mo-363110.md) |
-| [`oeis-a019319`](dossiers/oeis-a019319.md) |
-| [`arxiv-2407.01341`](dossiers/arxiv-2407.01341.md) |
-| [`erdos-689`](dossiers/erdos-689.md) |
-| [`opg-signing-a-graph-to-have-small-magnitude-eigenvalues`](dossiers/opg-signing-a-graph-to-have-small-magnitude-eigenvalues.md) |
-| [`wp-characterize-all-algebraic-number-fields-that-have-some-power-basis`](dossiers/wp-characterize-all-algebraic-number-fields-that-have-some-power-basis.md) |
-| [`mo-66353`](dossiers/mo-66353.md) |
-| [`oeis-a147307`](dossiers/oeis-a147307.md) |
-| [`arxiv-2309.13370`](dossiers/arxiv-2309.13370.md) |
-| [`mo-289154`](dossiers/mo-289154.md) |
-| [`oeis-a037109`](dossiers/oeis-a037109.md) |
-| [`arxiv-2310.00209`](dossiers/arxiv-2310.00209.md) |
-| [`mo-446096`](dossiers/mo-446096.md) |
-| [`oeis-a119414`](dossiers/oeis-a119414.md) |
-| [`arxiv-2605.31397`](dossiers/arxiv-2605.31397.md) |
-| [`mo-514107`](dossiers/mo-514107.md) |
-| [`oeis-a233331`](dossiers/oeis-a233331.md) |
-| [`arxiv-2407.21318`](dossiers/arxiv-2407.21318.md) |
 | [`arxiv-1801.02370`](dossiers/arxiv-1801.02370.md) |
 | [`oeis-a396884`](dossiers/oeis-a396884.md) |
 | [`mo-250669`](dossiers/mo-250669.md) |
