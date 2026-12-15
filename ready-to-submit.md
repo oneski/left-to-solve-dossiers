@@ -1,6 +1,6 @@
 # Ready to submit
 
-**17,250 dossiers waiting to submit.**
+**17,275 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -17269,3 +17269,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a320949`](dossiers/oeis-a320949.md) |
 | [`mo-437639`](dossiers/mo-437639.md) |
 | [`mo-81983`](dossiers/mo-81983.md) |
+| [`mo-266636`](dossiers/mo-266636.md) |
+| [`OeisA181084.a_2`](dossiers/OeisA181084.a_2.md) |
+| [`Erdos813.erdos_813.variants.bucic_sudakov`](dossiers/Erdos813.erdos_813.variants.bucic_sudakov.md) |
+| [`mo-155491`](dossiers/mo-155491.md) |
+| [`Constant7a.c7a_le_42`](dossiers/Constant7a.c7a_le_42.md) |
+| [`Erdos955.erdos_955.variants.troupe_sum_of_two_squares`](dossiers/Erdos955.erdos_955.variants.troupe_sum_of_two_squares.md) |
+| [`mo-365478`](dossiers/mo-365478.md) |
+| [`mo-341926`](dossiers/mo-341926.md) |
+| [`Erdos173.erdos_173.variants.equilateral_exception`](dossiers/Erdos173.erdos_173.variants.equilateral_exception.md) |
+| [`OeisA158110.a_0`](dossiers/OeisA158110.a_0.md) |
+| [`Erdos787.erdos_787.variants.integers`](dossiers/Erdos787.erdos_787.variants.integers.md) |
+| [`Erdos78.erdos_78.variants.nonconstructive`](dossiers/Erdos78.erdos_78.variants.nonconstructive.md) |
+| [`mo-187811`](dossiers/mo-187811.md) |
+| [`LinearArboricityConjecture.linear_arboricity_conjecture.variants.alon`](dossiers/LinearArboricityConjecture.linear_arboricity_conjecture.variants.alon.md) |
+| [`Erdos165.erdos_165.variants.lower`](dossiers/Erdos165.erdos_165.variants.lower.md) |
+| [`Green31.green_31.variants.upper_li69`](dossiers/Green31.green_31.variants.upper_li69.md) |
+| [`Arxiv.2607.08630.balister_gyori_schelp_conjecture`](dossiers/Arxiv.2607.08630.balister_gyori_schelp_conjecture.md) |
+| [`Erdos393.erdos_393.variants.berend_osgood`](dossiers/Erdos393.erdos_393.variants.berend_osgood.md) |
+| [`Erdos549.erdos_549`](dossiers/Erdos549.erdos_549.md) |
+| [`Erdos360.erdos_360.variants.alon_erdos`](dossiers/Erdos360.erdos_360.variants.alon_erdos.md) |
+| [`Erdos12.erdos_12.variants.schoen`](dossiers/Erdos12.erdos_12.variants.schoen.md) |
+| [`arxiv-1905.06208`](dossiers/arxiv-1905.06208.md) |
+| [`Arxiv.2607.05349.hasMicroscopicWeighting_iff_of_isUnit`](dossiers/Arxiv.2607.05349.hasMicroscopicWeighting_iff_of_isUnit.md) |
+| [`arxiv-2010.11112`](dossiers/arxiv-2010.11112.md) |
+| [`mo-154163`](dossiers/mo-154163.md) |
