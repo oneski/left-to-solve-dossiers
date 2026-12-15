@@ -1112,12 +1112,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (I)
 
-### [mo-496898](https://wiki.lefttosolve.com/api/task/mo-496898)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A triangular prime pattern in an infinite sumset
-
 ### [mo-81423](https://wiki.lefttosolve.com/api/task/mo-81423)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1384,12 +1378,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A269363: lexicographically first injection from a(1) = 3 with fibbinary products
 
-### [oeis-a365259](https://wiki.lefttosolve.com/api/task/oeis-a365259)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A365259: Permutation conjecture for the greedy forward-gcd sequence
-
 ### [oeis-a379441](https://wiki.lefttosolve.com/api/task/oeis-a379441)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1420,23 +1408,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Number of $0 < k < n$ such that $\pi(kn)$ is prime — conjecture 3
 
-### [opg-57-regular-moore-graph](https://wiki.lefttosolve.com/api/task/opg-57-regular-moore-graph)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 57-regular Moore graph?
-
 ### [opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree](https://wiki.lefttosolve.com/api/task/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Bounding the chromatic number of triangle-free graphs with fixed maximum degree
-
-### [opg-cube-simplex-conjecture](https://wiki.lefttosolve.com/api/task/opg-cube-simplex-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cube-Simplex conjecture
 
 ### [opg-diagonal-ramsey-numbers](https://wiki.lefttosolve.com/api/task/opg-diagonal-ramsey-numbers)
 
@@ -1444,41 +1420,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Diagonal Ramsey numbers
 
-### [opg-kriesells-conjecture](https://wiki.lefttosolve.com/api/task/opg-kriesells-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kriesell's Conjecture
-
-### [opg-linear-hypergraphs-with-dimension-3](https://wiki.lefttosolve.com/api/task/opg-linear-hypergraphs-with-dimension-3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Linear hypergraphs of incidence dimension at most three
-
-### [wp-cartan-hadamard-conjecture](https://wiki.lefttosolve.com/api/task/wp-cartan-hadamard-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-cartan-hadamard-conjecture
-
-### [wp-regularity-of-solutions-of-euler-equations](https://wiki.lefttosolve.com/api/task/wp-regularity-of-solutions-of-euler-equations)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Regularity of solutions of Euler equations
-
 ### [wp-spectral-gap-conjecture](https://wiki.lefttosolve.com/api/task/wp-spectral-gap-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-spectral-gap-conjecture
-
-### [wp-zauner-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-zauner-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-zauner-s-conjecture
 
 ### [arxiv-1812.06288](https://wiki.lefttosolve.com/api/task/arxiv-1812.06288)
 

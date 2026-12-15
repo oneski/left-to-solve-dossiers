@@ -1,36 +1,30 @@
+# P vs. PSPACE
+
+**Left to Solve ID** `opg-p-vs-pspace` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-p-vs-pspace)
+
 ## Summary
 
-**P vs. PSPACE** · Left to Solve ID `opg-p-vs-pspace` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-p-vs-pspace) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/opg-p-vs-pspace.lean#L54-L55) [#1219323]
-
-Find a polynomial-time verifier whose bounded alternating game cannot be evaluated in polynomial time. [#1219323]
+Separate polynomial time from polynomial space using a language of alternating games. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/statements/opg-p-vs-pspace.lean#L54-L55) [#1219323]
 
 ## Reduction tree
 
-Frontier route [`opg-p-vs-pspace.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-p-vs-pspace.R1.lean#L30-L31) [#1057373] derives `opg-p-vs-pspace` from H1, H2. [#1219323]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/opg-p-vs-pspace.R1.H1.lean#L5) establishes [`opg-p-vs-pspace.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-p-vs-pspace.R1.lean#L19-L23) [#1057371]. Its target is `(∃ (d : ℕ) (V : ℕ → Bool), InP V ∧ ¬ InP (fun x : ℕ => gameVal (fun r => V (Nat.pair x r)) (2 * ((encodeNat x).length ^ d + d)) [])) → (∃ L : ℕ → Bool, InPSPACE L ∧ ¬ InP L)`.
+The proved implication turns a hard game with a polynomial verifier into a separation. The new leaves separate the unary 3-CNF verifier from the lower bound on deciding the existence of a winning strategy. [opg-p-vs-pspace.R1](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/opg-p-vs-pspace.R1.lean#L30-L31) [#1057373] derives its target conditionally from `H1 → H2`. [opg-p-vs-pspace.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/opg-p-vs-pspace.R1.H2.R1.lean#L378-L385) [#2585937] derives its target conditionally from `H1 → H2 → OMA.R_opg_p_vs_pspace_R1.H2`. [Accepted proof of opg-p-vs-pspace.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/proofs/opg-p-vs-pspace.R1.H1.lean#L5-L9) [#1057371]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#1219323]
+- [`opg-p-vs-pspace.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/opg-p-vs-pspace.R1.H2.R1.lean#L335-L351) [#2585935]
 
-[`opg-p-vs-pspace.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-p-vs-pspace.R1.lean#L25-L28) [#1057372]
+  `let unary : List Bool → Option (ℕ × List Bool) := List.rec none (fun b rest more => bif b then more.map (fun p => (p.1 + 1, p.2)) else some (0, rest)) let lit : List Bool → Option ((Bool × ℕ) × List Bool) := fun bs => match bs with | [] => none | p :: rest => (unary rest).map (fun a => ((p, a.1), a.2)) let clause : List Bool → Option (((Bool × ℕ) × (Bool × ℕ) × (Bool × ℕ)) × List Bool) := fun bs => (lit bs).bind fun p₁ => (lit p₁.2).bind fun p₂ => (lit p₂.2).map fun p₃ => ((p₁.1, p₂.1, p₃.1), p₃.2) let formula : ℕ → List Bool → List ((Bool × ℕ) × (Bool × ℕ) × (Bool × ℕ)) := Nat.rec (fun _ => []) (fun _ prev bs => match clause bs with | none => [] | some (c, rest) => c :: prev rest) InP (fun z : ℕ => let bits := encodeNat (Nat.unpair z).1 let r := (Nat.unpair z).2 (formula bits.length bits).all fun c => (r.testBit c.1.2 == c.1.1) || (r.testBit c.2.1.2 == c.2.1.1) || (r.testBit c.2.2.2 == c.2.2.1))`
+- [`opg-p-vs-pspace.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/opg-p-vs-pspace.R1.H2.R1.lean#L355-L376) [#2585936]
 
-```lean
-∃ (d : ℕ) (V : ℕ → Bool), InP V ∧ ¬ InP (fun x : ℕ => gameVal (fun r => V (Nat.pair x r)) (2 * ((encodeNat x).length ^ d + d)) [])
-```
+  `let unary : List Bool → Option (ℕ × List Bool) := List.rec none (fun b rest more => bif b then more.map (fun p => (p.1 + 1, p.2)) else some (0, rest)) let lit : List Bool → Option ((Bool × ℕ) × List Bool) := fun bs => match bs with | [] => none | p :: rest => (unary rest).map (fun a => ((p, a.1), a.2)) let clause : List Bool → Option (((Bool × ℕ) × (Bool × ℕ) × (Bool × ℕ)) × List Bool) := fun bs => (lit bs).bind fun p₁ => (lit p₁.2).bind fun p₂ => (lit p₂.2).map fun p₃ => ((p₁.1, p₂.1, p₃.1), p₃.2) let formula : ℕ → List Bool → List ((Bool × ℕ) × (Bool × ℕ) × (Bool × ℕ)) := Nat.rec (fun _ => []) (fun _ prev bs => match clause bs with | none => [] | some (c, rest) => c :: prev rest) let eval : ℕ → Bool := fun z => let bits := encodeNat (Nat.unpair z).1 let r := (Nat.unpair z).2 (formula bits.length bits).all fun c => (r.testBit c.1.2 == c.1.1) || (r.testBit c.2.1.2 == c.2.1.1) || (r.testBit c.2.2.2 == c.2.2.1) ∀ L : ℕ → Bool, (∀ x : ℕ, L x = true ↔ ∃ σ : List Bool → Bool, ∀ opp : List B`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Formalize the simulation of alternating play by recursion on the remaining depth with a fixed input encoding. Then isolate the lower bound required for the induced Boolean function. [#1057372]
+The selected route uses `opg-p-vs-pspace.R1`, `opg-p-vs-pspace.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/opg-p-vs-pspace.R1.lean#L25-L28) [#1057372], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/85ad5ef064f680d956f8441ec44650301c93ee15/reductions/opg-p-vs-pspace.R1.lean#L19-L23) [#1057371]. [#1219323] [#1057373] [#2585937]
 
 ## Attempts and obstacles
 
-The upper simulation cannot establish separation. A proposed diagonal construction must keep the verifier in P with one fixed exponent. [#1057372]
+Proposed approach, unverified. First bound each unary index by the input length and charge one assignment scan per literal, including the malformed input branch. Prove the parser and evaluation cost in the specified machine model. Even a completeness reduction for the game would still need an independent time lower bound. [#2585935] [#2585936]
 
-Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1219323]
-
-Pending work by proof path
-
-- `proofs/opg-p-vs-pspace.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/opg-p-vs-pspace.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/opg-p-vs-pspace.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
+Reviewed 2026-12-15 UTC at wiki index `85ad5ef064f680d956f8441ec44650301c93ee15`. The source inventory and Git blobs agree with upstream main `3b90b9da04dbceff6bc48a8ff40c2a37b89b77c8`. Checked `proofs/opg-p-vs-pspace.lean`, `proofs/opg-p-vs-pspace.R1.H2.R1.H1.lean`, `proofs/opg-p-vs-pspace.R1.H2.R1.H2.lean`. Pending entries, unverified: proofs/opg-p-vs-pspace.R1.H2.R1.H1.lean PR #294697 at 2026-12-15T04:35:57.747Z. Source review only, without local Lean execution.
