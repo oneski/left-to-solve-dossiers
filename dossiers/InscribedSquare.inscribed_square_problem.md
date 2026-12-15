@@ -1,44 +1,29 @@
-# Inscribed square problem
+# InscribedSquare.inscribed_square_problem
 
-**Left to Solve ID** `InscribedSquare.inscribed_square_problem`
+**Left to Solve ID** `InscribedSquare.inscribed_square_problem` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/InscribedSquare.inscribed_square_problem)
 
-The inscribed-square problem asks for a square on a simple closed planar curve. The remaining route seeks grid squares approaching the curve with a uniform positive side-length bound.
+## Summary
 
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/InscribedSquare.inscribed_square_problem.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/InscribedSquare.inscribed_square_problem)
+Find an inscribed square on each embedded circle. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/InscribedSquare.inscribed_square_problem) and the pinned reduction target below.
 
-## Reduction and accepted work
+`InscribedSquare.inscribed_square_problem`
 
-The supplied frontier selects this route (each reduction is conditional on its hypotheses): [`InscribedSquare.inscribed_square_problem.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/InscribedSquare.inscribed_square_problem.R1.lean) → [`InscribedSquare.inscribed_square_problem.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/InscribedSquare.inscribed_square_problem.R1.H2.R1.lean).
+## Reduction tree
 
-At `InscribedSquare.inscribed_square_problem.R1`, the indexed reduction concludes `H1 → H2 → type_of% @InscribedSquare.inscribed_square_problem`.
+The positive-area case and approximation machinery leave a uniform side-length bound for smooth curves enclosing the unit ball inside a fixed larger ball. [InscribedSquare.inscribed_square_problem.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R1.lean#L180-L197) [#963649] derives its target conditionally from `H1 → H2`. [InscribedSquare.inscribed_square_problem.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R1.H2.R1.lean#L57-L58) [#963640] derives its target conditionally from `H1 → H2 → OMA.R_InscribedSquare_inscribed_square_problem_R1.H2`. [InscribedSquare.inscribed_square_problem.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R1.H2.R1.H2.R1.lean#L67-L78) [#2596631] derives its target conditionally from `H1 → H2 → OMA.R_InscribedSquare_inscribed_square_problem_R1_H2_R1.H2`. [InscribedSquare.inscribed_square_problem.R2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R2.lean#L171-L266) [#963656] derives its target conditionally from `H1 → H2 → H3`. [Accepted proof of InscribedSquare.inscribed_square_problem.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/InscribedSquare.inscribed_square_problem.R1.H1.lean#L43-L69) [#963641] [Accepted proof of InscribedSquare.inscribed_square_problem.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/InscribedSquare.inscribed_square_problem.R1.H2.R1.H1.lean#L181-L181) [#963638] [Accepted proof of InscribedSquare.inscribed_square_problem.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/InscribedSquare.inscribed_square_problem.R2.H1.lean#L1989-L2010) [#963650] [Accepted proof of InscribedSquare.inscribed_square_problem.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/InscribedSquare.inscribed_square_problem.R2.H2.lean#L4702-L4899) [#963651]
 
-- [Accepted `InscribedSquare.inscribed_square_problem.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/InscribedSquare.inscribed_square_problem.R1.H1.lean) discharges Four translates of a positive-area compact set have a common point for
-every sufficiently small axis-aligned square pattern.
+## Open hypotheses
 
-At `InscribedSquare.inscribed_square_problem.R1.H2.R1`, the indexed reduction concludes `H1 → H2 → OMA.R_InscribedSquare_inscribed_square_problem_R1.H2`.
+- [`InscribedSquare.inscribed_square_problem.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R2.lean#L53-L66) [#963652]
 
-- [Accepted `InscribedSquare.inscribed_square_problem.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/InscribedSquare.inscribed_square_problem.R1.H2.R1.H1.lean) discharges the sibling `H1`; its full quantified contract is in the linked reduction, and this proof supplies that contract.
+  `∀ R : ℝ, 1 < R → ∃ c : ℝ, 0 < c ∧ ∀ (α : Circle → ℝ²) (V : Set ℝ²), IsSmoothEmbedding (𝓡 1) (𝓡 2) ∞ α → IsOpen V → Bornology.IsBounded V → IsConnected V → frontier V = Set.range α → Metric.ball (0 : ℝ²) 1 ⊆ V → V ⊆ Metric.ball (0 : ℝ²) R → ∃ (a b : ℝ²), c ≤ ‖b‖ ∧ a ∈ Set.range α ∧ a + b ∈ Set.range α ∧ a + b + !₂[-b 1, b 0] ∈ Set.range α ∧ a + !₂[-b 1, b 0] ∈ Set.range α`
 
-## Remaining Lean goal
+## Useful lemmas
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/931191)
+The selected route uses `InscribedSquare.inscribed_square_problem.R2`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R1.lean#L23-L33) [#963642], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R1.H2.R1.lean#L44-L55) [#963639], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R1.H2.R1.H2.R1.lean#L32-L46) [#2596628], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R1.H2.R1.H2.R1.lean#L51-L58) [#2596629], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R1.lean#L15-L18) [#963641], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R1.H2.R1.lean#L21-L42) [#963638], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R2.lean#L29-L32) [#963650], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/InscribedSquare.inscribed_square_problem.R2.lean#L37-L48) [#963651]. [#963649] [#963640] [#2596631] [#963656]
 
-Open leaf: **`InscribedSquare.inscribed_square_problem.R1.H2.R1.H2`**, declaration `OMA.R_InscribedSquare_inscribed_square_problem_R1_H2_R1.H2` ([pinned declaration / declaration record](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/InscribedSquare.inscribed_square_problem.R1.H2.R1.lean#L44-L55); [full reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/InscribedSquare.inscribed_square_problem.R1.H2.R1.lean)).
+## Attempts and obstacles
 
-The exact quantified goal is:
+Proposed approach, unverified. If no common lower bound exists, choose a sequence of such domains with maximal inscribed side tending to zero. Compactness of closed subsets gives possible boundary limits, but an embedding may degenerate and the four vertices may coalesce. Seek a crossing invariant for squares above a fixed scale depending only on the outer radius. [#963652]
 
-```lean
-∀ (γ : Circle → ℝ²), IsEmbedding γ → volume (Set.range γ) = 0 → γ 1 = 0 → dist (γ 1) (γ (-1)) = 1 → ∃ K : ℕ, ∀ N : ℕ, ∃ (m : ℕ) (i j u v : ℤ), let h : ℝ := 1 / ((m : ℝ) + 1) let grid (s t : ℤ) : ℝ² := !₂[(s : ℝ) * h, (t : ℝ) * h] let a := grid i j let b := grid u v let d := grid (-v) u let z : Fin 4 → ℝ² := ![a, a + b, a + b + d, a + d] 4 * h ≤ 1 / ((N : ℝ) + 1) ∧ 1 / ((K : ℝ) + 1) ≤ dist (z 0) (z 1) ∧ ∀ k, ∃ t, dist (z k) (γ t) ≤ 4 * h
-```
-
-The frontier reports no ready reuse proof for this leaf. No downloaded `OMA.solution` is proposed as a match, and `oma.sh check` was not run.
-
-## Proof lead
-
-Proposed and unverified: Construct grid squares whose four vertices approach the embedded curve, with a side length bounded below independently of mesh size. A compactness argument can then use the accepted reductions, but approximation without a uniform noncollapse bound is insufficient. The required grid existence lemma is unverified. No new computation or Lean proof was performed for this dossier.
-
-## Verification
-
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Batch-11 evidence: the supplied frontier, downloaded problem/declaration metadata and wiki dossier lookup; no full Lean source was downloaded or compiled. Some problem declaration lists are paginated; absence from that list is not a proof of absence.
-
-The supplied upstream `main` proof-tree snapshot is at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked, all absent: `proofs/InscribedSquare.inscribed_square_problem.lean`, `proofs/InscribedSquare.inscribed_square_problem.R1.H2.R1.H2.lean`. Accepted proof links above are pinned to the wiki index, which can lag this snapshot. Pending submissions and desk availability were not checked; no claim was made.
+Reviewed 2026-12-15 UTC at wiki index `dad99f74c9b3876ae37382876748105e89695ea8`. The source inventory and Git blobs agree with upstream main `b30b150eff2ecc2c13fcd3f7ff3f8adbc5df1d82`. Checked `proofs/InscribedSquare.inscribed_square_problem.lean`, `proofs/InscribedSquare.inscribed_square_problem.R2.H3.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.

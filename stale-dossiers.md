@@ -650,29 +650,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Snake in the box — coil small dimensions
 
-### [arxiv-2203.16439](https://wiki.lefttosolve.com/api/task/arxiv-2203.16439)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Self-dual Hadamard bent sequences exist in every even perfect square length
-
 ### [arxiv-2307.09736](https://wiki.lefttosolve.com/api/task/arxiv-2307.09736)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Symmetric bracket-Hadamard matrices of all orders
-
-### [arxiv-2503.08406](https://wiki.lefttosolve.com/api/task/arxiv-2503.08406)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximum size of a 2-resilient 3-uniform hypergraph
-
-### [arxiv-2506.00360](https://wiki.lefttosolve.com/api/task/arxiv-2506.00360)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2506.00360
 
 ### [arxiv-2607.27702](https://wiki.lefttosolve.com/api/task/arxiv-2607.27702)
 
@@ -686,12 +668,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 243
 
-### [mo-388795](https://wiki.lefttosolve.com/api/task/mo-388795)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Hardy–Littlewood-type inequality for primes `(n^2 - n + 4)/2`
-
 ### [oeis-a003075](https://wiki.lefttosolve.com/api/task/oeis-a003075)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -703,42 +679,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A007299: Number of Hadamard matrices of order 4n.
-
-### [oeis-a007377](https://wiki.lefttosolve.com/api/task/oeis-a007377)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The largest power of two whose decimal digits are all nonzero (OEIS A007377)
-
-### [oeis-a020735](https://wiki.lefttosolve.com/api/task/oeis-a020735)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A020735: Odd numbers >= 5.
-
-### [oeis-a059965](https://wiki.lefttosolve.com/api/task/oeis-a059965)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A059965: Goldbach's three-prime conjecture
-
-### [oeis-a065382](https://wiki.lefttosolve.com/api/task/oeis-a065382)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a065382
-
-### [oeis-a110673](https://wiki.lefttosolve.com/api/task/oeis-a110673)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A110673: numbers that are neither the sum nor the difference of two primes
-
-### [oeis-a279732](https://wiki.lefttosolve.com/api/task/oeis-a279732)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A279732: partial sums equal to k! - 1 infinitely often
 
 ### [oeis-a343419](https://wiki.lefttosolve.com/api/task/oeis-a343419)
 
@@ -752,35 +692,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Triangle-packing vs triangle edge-transversal (Tuza's conjecture)
 
-### [Erdos270.erdos_270.variants.monotone](https://wiki.lefttosolve.com/api/task/Erdos270.erdos_270.variants.monotone)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 270 — monotone
-
 ### [mo-311964](https://wiki.lefttosolve.com/api/task/mo-311964)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Chebyshev-like Problem for Plucker Coordinates
 
-### [oeis-a008839](https://wiki.lefttosolve.com/api/task/oeis-a008839)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A008839: powers of 5 with no zero digit (5^58 is the last one)
-
 ### [oeis-a351871](https://wiki.lefttosolve.com/api/task/oeis-a351871)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A351871: a(n) = gcd(a(n-1), a(n-2)) + (a(n-1) + a(n-2))/gcd(a(n-1), a(n-2))
-
-### [opg-arc-disjoint-directed-cycles-in-regular-directed-graphs](https://wiki.lefttosolve.com/api/task/opg-arc-disjoint-directed-cycles-in-regular-directed-graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Arc-disjoint directed cycles in regular directed graphs
 
 ### [opg-oriented-trees-in-n-chromatic-digraphs](https://wiki.lefttosolve.com/api/task/opg-oriented-trees-in-n-chromatic-digraphs)
 

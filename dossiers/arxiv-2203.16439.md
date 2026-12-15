@@ -1,44 +1,27 @@
+# Self-dual Hadamard bent sequences exist in every even perfect square length
+
+**Left to Solve ID** `arxiv-2203.16439` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2203.16439)
+
 ## Summary
 
-**Self-dual Hadamard bent sequences exist in every even perfect square length** · Left to Solve ID `arxiv-2203.16439` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2203.16439) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/arxiv-2203.16439.lean#L30-L34) [#1066687]
-
-The residual self-dual Hadamard construction needs a regular matrix of order 4m² and row sum 2m for odd m at least nine. [#1066687]
+Construct a Hadamard matrix of order four times m squared with a sign eigenvector of eigenvalue 2m. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/statements/arxiv-2203.16439.lean#L30-L34) [#1066687]
 
 ## Reduction tree
 
-Frontier route [`arxiv-2203.16439.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2203.16439.R1.lean#L116-L125) [#989163] derives `arxiv-2203.16439` from H1, H2, H3, H4. [#1066687]
-Additional reduction [`arxiv-2203.16439.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2203.16439.R2.lean#L36-L42) [#2319857] derives `arxiv-2203.16439` from H1, H2. [#1066687]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2203.16439.R1.H1.lean#L4) establishes [`arxiv-2203.16439.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2203.16439.R1.lean#L52-L52) [#989154]. Its target is `∀ r : ℕ, SelfDual r ↔ Regular r`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2203.16439.R1.H2.lean#L94) establishes [`arxiv-2203.16439.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2203.16439.R1.lean#L56-L58) [#989155]. Its target is `(∀ a b : ℕ, Regular a → Regular b → Regular (a * b)) ∧ (∀ r : ℕ, (∃ H : Matrix (Fin r) (Fin r) ℤ, IsHadamardMatrix H) → Regular r)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2203.16439.R1.H3.lean#L241) establishes [`arxiv-2203.16439.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2203.16439.R1.lean#L61-L61) [#989156]. Its target is `∀ m : ℕ, m = 3 ∨ m = 5 ∨ m = 7 → Regular (2 * m)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2203.16439.R2.H1.lean#L83) establishes [`arxiv-2203.16439.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2203.16439.R2.lean#L19-L25) [#2319855].
+Powers of two are handled. Other accepted declarations relate the sign-vector problem to regularity, give product closure and supply small odd examples. [arxiv-2203.16439.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/arxiv-2203.16439.R1.lean#L116-L125) [#989163] derives its target conditionally from `H1 → H2 → H3 → H4`. [arxiv-2203.16439.R1.H4.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/arxiv-2203.16439.R1.H4.R1.lean#L521-L534) [#2581817] derives its target conditionally from `H1 → H2 → OMA.R_arxiv_2203_16439_R1.H4`. [arxiv-2203.16439.R2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/arxiv-2203.16439.R2.lean#L36-L42) [#2319857] derives its target conditionally from `H1 → H2`. [Accepted proof of arxiv-2203.16439.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/arxiv-2203.16439.R1.H1.lean#L4-L36) [#989154] [Accepted proof of arxiv-2203.16439.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/arxiv-2203.16439.R1.H2.lean#L94-L94) [#989155] [Accepted proof of arxiv-2203.16439.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/arxiv-2203.16439.R1.H3.lean#L241-L264) [#989156] [Accepted proof of arxiv-2203.16439.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/arxiv-2203.16439.R2.H1.lean#L83-L92) [#2319855]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#1066687]
+- [`arxiv-2203.16439.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/arxiv-2203.16439.R2.lean#L28-L34) [#2319856]
 
-[`arxiv-2203.16439.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2203.16439.R1.lean#L64-L64) [#989157]
-
-```lean
-∀ m : ℕ, 9 ≤ m → Odd m → Regular (2 * m)
-```
+  `∀ m : ℕ, 0 < m → (¬ ∃ k : ℕ, m = 2 ^ k) → ∃ H : Matrix (Fin ((2 * m) ^ 2)) (Fin ((2 * m) ^ 2)) ℤ, ((∀ i j, H i j = 1 ∨ H i j = -1) ∧ H * H.transpose = (((2 * m) ^ 2 : ℕ) : ℤ) • (1 : Matrix (Fin ((2 * m) ^ 2)) (Fin ((2 * m) ^ 2)) ℤ)) ∧ ∃ X : Fin ((2 * m) ^ 2) → ℤ, (∀ i, X i = 1 ∨ X i = -1) ∧ H.mulVec X = (2 * (m : ℤ)) • X`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Represent each row by its negative positions. The required block size is 2m²−m and pairwise intersection m²−m. Construct 4m² such blocks, then verify the row sums and dot products in integers. [#989157]
+The selected route uses `arxiv-2203.16439.R2`. Other indexed declarations include [H4 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/arxiv-2203.16439.R1.lean#L64-L64) [#989157], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/arxiv-2203.16439.R1.H4.R1.lean#L512-L513) [#2581815], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/arxiv-2203.16439.R1.H4.R1.lean#L516-L519) [#2581816], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/arxiv-2203.16439.R1.lean#L52-L52) [#989154], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/arxiv-2203.16439.R1.lean#L56-L58) [#989155], [H3 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/arxiv-2203.16439.R1.lean#L61-L61) [#989156], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/arxiv-2203.16439.R2.lean#L19-L25) [#2319855]. [#1066687] [#989163] [#2581817] [#2319857]
 
 ## Attempts and obstacles
 
-Ordinary orthogonality alone does not fix the row sums. Normalizing one row to all ones destroys the required regularity. [#989157]
+Proposed approach, unverified. Conjugate by the diagonal matrix of signs to turn the witness into the all-ones vector. Then use tensor products to multiply row sums and orders. Combining factors with row sums 2a and 2b gives 4ab, so it covers m equal to 2ab and does not justify cancelling the extra two for odd m. [#2319856]
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1066687]
-
-Pending work by proof path
-
-- `proofs/arxiv-2203.16439.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2203.16439.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2203.16439.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2203.16439.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2203.16439.R1.H4.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2203.16439.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2203.16439.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `dad99f74c9b3876ae37382876748105e89695ea8`. The source inventory and Git blobs agree with upstream main `b30b150eff2ecc2c13fcd3f7ff3f8adbc5df1d82`. Checked `proofs/arxiv-2203.16439.lean`, `proofs/arxiv-2203.16439.R2.H2.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.
