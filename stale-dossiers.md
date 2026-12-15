@@ -564,43 +564,13 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 409 — sigma termination
 
-### [Erdos52.erdos_52](https://wiki.lefttosolve.com/api/task/Erdos52.erdos_52)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 52
-
 ### [Erdos559.erdos_559.variants.draganic_petrova](https://wiki.lefttosolve.com/api/task/Erdos559.erdos_559.variants.draganic_petrova)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 559 — draganic petrova
 
-### [Erdos60.erdos_60.variants.two_copies](https://wiki.lefttosolve.com/api/task/Erdos60.erdos_60.variants.two_copies)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 60 — two copies
-
-### [Erdos67.erdos_67.variants.complex](https://wiki.lefttosolve.com/api/task/Erdos67.erdos_67.variants.complex)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Erdős discrepancy problem (complex variant)
-
 <!-- Page 2 of 5 -->
-
-### [itp-gaussian-interference-channel](https://wiki.lefttosolve.com/api/task/itp-gaussian-interference-channel)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Capacity region of the two-user Gaussian interference channel
-
-### [Mathoverflow339137.mathoverflow_339137](https://wiki.lefttosolve.com/api/task/Mathoverflow339137.mathoverflow_339137)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mathoverflow 339137
 
 ### [oeis-a002145](https://wiki.lefttosolve.com/api/task/oeis-a002145)
 
@@ -650,12 +620,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness periodic
 
-### [JacobianConjecture.jacobian_conjecture_two_variables](https://wiki.lefttosolve.com/api/task/JacobianConjecture.jacobian_conjecture_two_variables)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Jacobian conjecture
-
 ### [Kaplansky.idempotent_conjecture](https://wiki.lefttosolve.com/api/task/Kaplansky.idempotent_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -667,12 +631,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 588
-
-### [mo-491521](https://wiki.lefttosolve.com/api/task/mo-491521)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Volume Inequality in Hamming Ball with Total Variation Constraint
 
 ### [oeis-a016069](https://wiki.lefttosolve.com/api/task/oeis-a016069)
 
@@ -692,12 +650,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ringel's Conjecture and Kotzig's Conjecture for large $n$ — kotzig conjecture large
 
-### [Erdos504.erdos_504.variants.sendov](https://wiki.lefttosolve.com/api/task/Erdos504.erdos_504.variants.sendov)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sendov (1995).
-
 ### [oeis-a072296](https://wiki.lefttosolve.com/api/task/oeis-a072296)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -715,12 +667,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: PoincareConjecture — smooth other cases
-
-### [AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two](https://wiki.lefttosolve.com/api/task/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Non-Power-of-2 Almost Perfect Numbers Conjecture.
 
 ### [oeis-a083514](https://wiki.lefttosolve.com/api/task/oeis-a083514)
 
@@ -849,12 +795,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 657
-
-### [mo-268765](https://wiki.lefttosolve.com/api/task/mo-268765)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Gaussian Decomposition in the Polynomial Loop Group (mo-268765)
 
 ### [mo-311964](https://wiki.lefttosolve.com/api/task/mo-311964)
 
@@ -1005,12 +945,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A256224: permutation conjecture
-
-### [oeis-a392363](https://wiki.lefttosolve.com/api/task/oeis-a392363)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A392363: smallest polyiamond containing all free n-iamonds
 
 ### [opg-does-the-symmetric-chromatic-function-distinguish-trees](https://wiki.lefttosolve.com/api/task/opg-does-the-symmetric-chromatic-function-distinguish-trees)
 
