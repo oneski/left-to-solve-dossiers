@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,600 dossiers waiting to submit.**
+**15,625 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15619,3 +15619,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`arxiv-2610.40076`](dossiers/arxiv-2610.40076.md) |
 | [`mo-398173`](dossiers/mo-398173.md) |
 | [`mo-424999`](dossiers/mo-424999.md) |
+| [`mo-455308`](dossiers/mo-455308.md) |
+| [`BusyBeaver.BB_2`](dossiers/BusyBeaver.BB_2.md) |
+| [`OeisA238281.conjecture_2`](dossiers/OeisA238281.conjecture_2.md) |
+| [`PetersenColoringConjecture.petersen_coloring_conjecture.variants.normal_five_edge_coloring`](dossiers/PetersenColoringConjecture.petersen_coloring_conjecture.variants.normal_five_edge_coloring.md) |
+| [`Erdos1095.erdos_1095.variants.upper_conjecture`](dossiers/Erdos1095.erdos_1095.variants.upper_conjecture.md) |
+| [`Erdos1130.erdos_1130.variants.erdos_inequality`](dossiers/Erdos1130.erdos_1130.variants.erdos_inequality.md) |
+| [`Erdos436.erdos_436.variants.three_two`](dossiers/Erdos436.erdos_436.variants.three_two.md) |
+| [`Erdos627.erdos_627.variants.erdos_1961`](dossiers/Erdos627.erdos_627.variants.erdos_1961.md) |
+| [`Erdos1046.erdos_1046.variants.diameter`](dossiers/Erdos1046.erdos_1046.variants.diameter.md) |
+| [`arxiv-2511.23107`](dossiers/arxiv-2511.23107.md) |
+| [`Erdos1129.erdos_1129`](dossiers/Erdos1129.erdos_1129.md) |
+| [`Erdos1048.erdos_1048.variants.diam_ge_two`](dossiers/Erdos1048.erdos_1048.variants.diam_ge_two.md) |
+| [`Erdos627.erdos_627.variants.limit_bounds`](dossiers/Erdos627.erdos_627.variants.limit_bounds.md) |
+| [`mo-327592`](dossiers/mo-327592.md) |
+| [`mo-114427`](dossiers/mo-114427.md) |
+| [`Erdos533.erdos_533.variants.lrss_lower`](dossiers/Erdos533.erdos_533.variants.lrss_lower.md) |
+| [`Erdos513.erdos_513.variants.upper_bound`](dossiers/Erdos513.erdos_513.variants.upper_bound.md) |
+| [`Green22.green_22.variants.lower_nine`](dossiers/Green22.green_22.variants.lower_nine.md) |
+| [`DescartesNumber.descartes_cubeFree_lt_seven_primeFactors_unique`](dossiers/DescartesNumber.descartes_cubeFree_lt_seven_primeFactors_unique.md) |
+| [`mo-394085`](dossiers/mo-394085.md) |
+| [`OeisA79727.conjecture4`](dossiers/OeisA79727.conjecture4.md) |
+| [`Erdos30.erdos_30.variants.obryant`](dossiers/Erdos30.erdos_30.variants.obryant.md) |
+| [`mo-384363`](dossiers/mo-384363.md) |
+| [`arxiv-2602.05719`](dossiers/arxiv-2602.05719.md) |
+| [`WrittenOnTheWallII.GraphConjecture18.conjecture18`](dossiers/WrittenOnTheWallII.GraphConjecture18.conjecture18.md) |
