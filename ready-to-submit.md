@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,850 dossiers waiting to submit.**
+**16,825 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -19,31 +19,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 
 | Dossier |
 | --- |
-| [`mo-475124`](dossiers/mo-475124.md) |
-| [`arxiv-2608.28484`](dossiers/arxiv-2608.28484.md) |
-| [`mse-3193902`](dossiers/mse-3193902.md) |
-| [`wp-woodin`](dossiers/wp-woodin.md) |
-| [`opg-subdivision-of-a-transitive-tournament-in-digraphs-with-large-outdegree`](dossiers/opg-subdivision-of-a-transitive-tournament-in-digraphs-with-large-outdegree.md) |
-| [`mo-302661`](dossiers/mo-302661.md) |
-| [`arxiv-1911.06580`](dossiers/arxiv-1911.06580.md) |
-| [`mse-2944333`](dossiers/mse-2944333.md) |
-| [`opg-switching-reconstruction-of-digraphs`](dossiers/opg-switching-reconstruction-of-digraphs.md) |
-| [`mo-451828`](dossiers/mo-451828.md) |
-| [`arxiv-2205.07144`](dossiers/arxiv-2205.07144.md) |
-| [`mse-282747`](dossiers/mse-282747.md) |
-| [`wp-bellman-s-lost-in-a-forest-problem`](dossiers/wp-bellman-s-lost-in-a-forest-problem.md) |
-| [`mo-460956`](dossiers/mo-460956.md) |
-| [`arxiv-2509.03544`](dossiers/arxiv-2509.03544.md) |
-| [`mse-1737737`](dossiers/mse-1737737.md) |
-| [`wp-what-is-the-largest-possible-pathwidth-of-an-vertex-cubic-graph`](dossiers/wp-what-is-the-largest-possible-pathwidth-of-an-vertex-cubic-graph.md) |
-| [`mo-282953`](dossiers/mo-282953.md) |
-| [`oeis-a239068`](dossiers/oeis-a239068.md) |
-| [`arxiv-2601.14193`](dossiers/arxiv-2601.14193.md) |
-| [`mse-2077302`](dossiers/mse-2077302.md) |
-| [`mo-80085`](dossiers/mo-80085.md) |
-| [`arxiv-2404.13717`](dossiers/arxiv-2404.13717.md) |
-| [`mse-2722327`](dossiers/mse-2722327.md) |
-| [`oeis-a188789`](dossiers/oeis-a188789.md) |
 | [`mo-89818`](dossiers/mo-89818.md) |
 | [`oeis-a079438`](dossiers/oeis-a079438.md) |
 | [`arxiv-2404.06333`](dossiers/arxiv-2404.06333.md) |
