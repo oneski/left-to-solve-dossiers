@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,771 dossiers waiting to submit.**
+**14,796 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14790,3 +14790,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-456248`](dossiers/mo-456248.md) |
 | [`mo-441071`](dossiers/mo-441071.md) |
 | [`mo-286541`](dossiers/mo-286541.md) |
+| [`mo-417146`](dossiers/mo-417146.md) |
+| [`arxiv-2406.20048`](dossiers/arxiv-2406.20048.md) |
+| [`Erdos1110.erdos_1110`](dossiers/Erdos1110.erdos_1110.md) |
+| [`arxiv-2403.14976`](dossiers/arxiv-2403.14976.md) |
+| [`Arxiv.1609.08688.maximalLength_four`](dossiers/Arxiv.1609.08688.maximalLength_four.md) |
+| [`mo-354074`](dossiers/mo-354074.md) |
+| [`Erdos566.erdos_566`](dossiers/Erdos566.erdos_566.md) |
+| [`mo-159867`](dossiers/mo-159867.md) |
+| [`Erdos81.erdos_81`](dossiers/Erdos81.erdos_81.md) |
+| [`mo-366771`](dossiers/mo-366771.md) |
+| [`Erdos1111.erdos_1111.variants.three_three`](dossiers/Erdos1111.erdos_1111.variants.three_three.md) |
+| [`mo-149880`](dossiers/mo-149880.md) |
+| [`WrittenOnTheWallII.Test.K4_cvetkovic`](dossiers/WrittenOnTheWallII.Test.K4_cvetkovic.md) |
+| [`EisenbudGreenHarris.eisenbud_green_harris.variants.macaulay`](dossiers/EisenbudGreenHarris.eisenbud_green_harris.variants.macaulay.md) |
+| [`mo-345058`](dossiers/mo-345058.md) |
+| [`mo-307481`](dossiers/mo-307481.md) |
+| [`Green14.W_3_32_lower`](dossiers/Green14.W_3_32_lower.md) |
+| [`arxiv-2607.19283`](dossiers/arxiv-2607.19283.md) |
+| [`mo-337943`](dossiers/mo-337943.md) |
+| [`Erdos983.erdos_983.variants.erdos_straus`](dossiers/Erdos983.erdos_983.variants.erdos_straus.md) |
+| [`Erdos1009.erdos_1009.variants.sauer`](dossiers/Erdos1009.erdos_1009.variants.sauer.md) |
+| [`mo-321228`](dossiers/mo-321228.md) |
+| [`oeis-a399821`](dossiers/oeis-a399821.md) |
+| [`Erdos652.erdos_652`](dossiers/Erdos652.erdos_652.md) |
+| [`Erdos413.erdos_413.parts.ii`](dossiers/Erdos413.erdos_413.parts.ii.md) |
