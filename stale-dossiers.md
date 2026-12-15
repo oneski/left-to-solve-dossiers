@@ -1522,29 +1522,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: wp-quantum-unique-ergodicity-conjecture
 
-### [aist-arithmetic-kakeya-conjecture](https://wiki.lefttosolve.com/api/task/aist-arithmetic-kakeya-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The arithmetic Kakeya conjecture
-
 ### [arxiv-2107.09838](https://wiki.lefttosolve.com/api/task/arxiv-2107.09838)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sahi's `n`-function FKG conjecture on the unit cube `[0,1]^k`
-
-### [arxiv-2607.15741](https://wiki.lefttosolve.com/api/task/arxiv-2607.15741)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2607.15741
-
-### [DirichletDivisorProblem.dirichlet_divisor_problem](https://wiki.lefttosolve.com/api/task/DirichletDivisorProblem.dirichlet_divisor_problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dirichlet divisor problem
 
 ### [Erdos11.erdos_11.variants.two_pow_two](https://wiki.lefttosolve.com/api/task/Erdos11.erdos_11.variants.two_pow_two)
 
@@ -1552,29 +1534,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 11 — two pow two
 
-### [Erdos41.erdos_41](https://wiki.lefttosolve.com/api/task/Erdos41.erdos_41)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 41
-
-### [gillibert-fair-traversal](https://wiki.lefttosolve.com/api/task/gillibert-fair-traversal)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fair traversal conjecture (Hamiltonian paths in vertex-transitive graphs)
-
 ### [Green21.green_21.variants.fox_kleitman_modular](https://wiki.lefttosolve.com/api/task/Green21.green_21.variants.fox_kleitman_modular)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ben Green's Open Problem 21 — fox kleitman modular
-
-### [LittlewoodConjecture.littlewood_conjecture](https://wiki.lefttosolve.com/api/task/LittlewoodConjecture.littlewood_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Littlewood conjectures
 
 ### [mo-311964](https://wiki.lefttosolve.com/api/task/mo-311964)
 
@@ -1600,12 +1564,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A178253: least `m > 0` such that the `n`-th evil number raised to the `m` is odious.
 
-### [oeis-a187054](https://wiki.lefttosolve.com/api/task/oeis-a187054)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A187054: Numbers that are not the sum of three powerful numbers (A001694).
-
 ### [oeis-a279143](https://wiki.lefttosolve.com/api/task/oeis-a279143)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1630,18 +1588,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Zhi-Wei Sun's Conjecture (A303656)
 
-### [opg-partitioning-planar-digraphs](https://wiki.lefttosolve.com/api/task/opg-partitioning-planar-digraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Two Color Conjecture
-
-### [wpc-graph-isomorphism-in-p](https://wiki.lefttosolve.com/api/task/wpc-graph-isomorphism-in-p)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is graph isomorphism in P?
-
 ### [wpc-one-way-functions](https://wiki.lefttosolve.com/api/task/wpc-one-way-functions)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1654,59 +1600,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Bunyakovsky conjecture
 
-### [Erdos931.erdos_931](https://wiki.lefttosolve.com/api/task/Erdos931.erdos_931)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 931
-
 ### [oeis-a217500](https://wiki.lefttosolve.com/api/task/oeis-a217500)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217500: Primes of the form 2*n^2 + 74*n + 35.
 
-### [oeis-a290281](https://wiki.lefttosolve.com/api/task/oeis-a290281)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A290281: `(k - 1) mod φ(k) = λ(k)`
-
-### [oeis-a302993](https://wiki.lefttosolve.com/api/task/oeis-a302993)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A302993: number of unitary abundant numbers below 10^n
-
-### [oeis-a330718](https://wiki.lefttosolve.com/api/task/oeis-a330718)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A330718: a(n) = numerator(Sum_{k=1..n} (2^k-2)/k).
-
-### [oeis-a383586](https://wiki.lefttosolve.com/api/task/oeis-a383586)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A383586: last sums with a prescribed four-vessel pouring diameter
-
-### [wp-mckay-conjecture](https://wiki.lefttosolve.com/api/task/wp-mckay-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: McKay conjecture
-
 ### [wp-spectral-gap-conjecture](https://wiki.lefttosolve.com/api/task/wp-spectral-gap-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-spectral-gap-conjecture
-
-### [wpc-heesch-problem](https://wiki.lefttosolve.com/api/task/wpc-heesch-problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wpc-heesch-problem
 
 ### [arxiv-2605.12793](https://wiki.lefttosolve.com/api/task/arxiv-2605.12793)
 
@@ -1769,12 +1673,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Parities of partition numbers — odd
-
-### [smith-longest-cycles-conjecture](https://wiki.lefttosolve.com/api/task/smith-longest-cycles-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smith's conjecture on longest cycles in k-connected graphs
 
 ### [oeis-a165659](https://wiki.lefttosolve.com/api/task/oeis-a165659)
 

@@ -1,41 +1,30 @@
+# McKay conjecture
+
+**Left to Solve ID** `wp-mckay-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-mckay-conjecture)
+
 ## Summary
 
-**McKay conjecture** · Left to Solve ID `wp-mckay-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-mckay-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/wp-mckay-conjecture.lean#L28-L31) [#1220778]
-
-The remaining McKay equality compares prime-to-p character counts for a permutation subgroup and the normalizer of a nonnormal Sylow subgroup. [#1220778]
+Compare the number of irreducible characters of degree prime to p with the corresponding count for a Sylow normalizer. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/statements/wp-mckay-conjecture.lean#L28-L31) [#1220778]
 
 ## Reduction tree
 
-Frontier route [`wp-mckay-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-mckay-conjecture.R1.lean#L32-L33) [#1060371] derives `wp-mckay-conjecture` from H1, H2. [#1220778]
-Additional reduction [`wp-mckay-conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-mckay-conjecture.R2.lean#L212-L237) [#2270179] derives `wp-mckay-conjecture` from H1, H2, H3. [#1220778]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/wp-mckay-conjecture.R1.H1.lean#L109) establishes [`wp-mckay-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-mckay-conjecture.R1.lean#L20-L25) [#1060369].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/wp-mckay-conjecture.R2.H1.lean#L302) establishes [`wp-mckay-conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-mckay-conjecture.R2.lean#L30-L35) [#2270171]. Its target is `∀ (G : Type) [Group G] [Finite G] (p : ℕ) [Fact p.Prime] (P : Sylow p G) (K : Subgroup G), K.Normal → IsMulCommutative (P : Subgroup G) → IsMulCommutative K → K.IsComplement' (P : Subgroup G) → p'Count G p = p'Count (Subgroup.normalizer (P : Set G)) p`.
+The two outstanding cases separate p equal to two from the other primes. [wp-mckay-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/wp-mckay-conjecture.R1.lean#L32-L33) [#1060371] derives its target conditionally from `H1 → H2`. [wp-mckay-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/wp-mckay-conjecture.R1.H2.R1.lean#L113-L143) [#2607544] derives its target conditionally from `H1 → H2 → OMA.R_wp_mckay_conjecture_R1.H2`. [wp-mckay-conjecture.R2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/wp-mckay-conjecture.R2.lean#L212-L237) [#2270179] derives its target conditionally from `H1 → H2 → H3`. [Accepted proof of wp-mckay-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/wp-mckay-conjecture.R1.H1.lean#L109-L109) [#1060369] [Accepted proof of wp-mckay-conjecture.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/wp-mckay-conjecture.R2.H1.lean#L302-L329) [#2270171]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#1220778]
+- [`wp-mckay-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/wp-mckay-conjecture.R1.H2.R1.lean#L10-L15) [#2607538]
 
-[`wp-mckay-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/wp-mckay-conjecture.R1.lean#L27-L30) [#1060370]
+  `∀ (n : ℕ) (H : Subgroup (Equiv.Perm (Fin n))) (P : Sylow 2 H), 3 ≤ n → 6 ≤ Nat.card H → 2 ∣ Nat.card H → ¬ (P : Subgroup H).Normal → 3 ≤ (Subgroup.normalizer (P : Set H)).index → (∃ a b : H, a * b ≠ b * a) → p'Count H 2 = p'Count (Subgroup.normalizer (P : Set H)) 2`
+- [`wp-mckay-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/wp-mckay-conjecture.R1.H2.R1.lean#L20-L26) [#2607539]
 
-```lean
-∀ (n : ℕ) (H : Subgroup (Equiv.Perm (Fin n))) (p : ℕ) [Fact p.Prime] (P : Sylow p H), 3 ≤ n → p ∣ Nat.card H → ¬ (P : Subgroup H).Normal → p'Count H p = p'Count (Subgroup.normalizer (P : Set H)) p
-```
+  `∀ (n : ℕ) (H : Subgroup (Equiv.Perm (Fin n))) (p : ℕ) [Fact p.Prime] (P : Sylow p H), 4 ≤ n → 3 ≤ p → p ≤ n → p * (p + 1) ≤ Nat.card H → p ∣ Nat.card H → ¬ (P : Subgroup H).Normal → p + 1 ≤ (Subgroup.normalizer (P : Set H)).index → (∃ a b : H, a * b ≠ b * a) → p'Count H p = p'Count (Subgroup.normalizer (P : Set H)) p`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — First build a bridge from simple complex representations modulo isomorphism to the character sets used by p'Count, proving degree invariance under isomorphism. Then a prime-to-p character correspondence gives equality via Set.ncard. [#1060370]
+The selected route uses `wp-mckay-conjecture.R1`, `wp-mckay-conjecture.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/wp-mckay-conjecture.R1.lean#L27-L30) [#1060370], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/wp-mckay-conjecture.R2.lean#L39-L45) [#2270172], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/wp-mckay-conjecture.R2.lean#L48-L52) [#2270173], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/wp-mckay-conjecture.R1.lean#L20-L25) [#1060369], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/wp-mckay-conjecture.R2.lean#L30-L35) [#2270171]. [#1220778] [#1060371] [#2607544] [#2270179]
 
 ## Attempts and obstacles
 
-A plain restriction to the normalizer may decompose. A bijection still needs construction for the nonnormal case. [#1060370]
+Proposed approach, unverified. Start with a normal Sylow subgroup. Its normalizer is top, so transport the character count through the top-subgroup equivalence. This removes the trivial normalizer case before addressing proper normalizers. [#2607538] [#2607539]
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1220778]
-
-Pending work by proof path
-
-- `proofs/wp-mckay-conjecture.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/wp-mckay-conjecture.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/wp-mckay-conjecture.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/wp-mckay-conjecture.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/wp-mckay-conjecture.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/wp-mckay-conjecture.R2.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5`. The cited source files agree with upstream main `2a5dfc58728a230912014aef00ddf613d8cc4fb6`. Checked `proofs/wp-mckay-conjecture.lean`, `proofs/wp-mckay-conjecture.R1.H2.R1.H1.lean`, `proofs/wp-mckay-conjecture.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.
