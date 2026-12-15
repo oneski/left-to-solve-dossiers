@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,625 dossiers waiting to submit.**
+**16,650 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16644,3 +16644,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a267234`](dossiers/oeis-a267234.md) |
 | [`mo-419675`](dossiers/mo-419675.md) |
 | [`mo-497373`](dossiers/mo-497373.md) |
+| [`MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval`](dossiers/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.variants.general_interval.md) |
+| [`OeisA100474.conjecture`](dossiers/OeisA100474.conjecture.md) |
+| [`Dickson.infinite_safe_primes`](dossiers/Dickson.infinite_safe_primes.md) |
+| [`Kourovka.8.8.kourovka_8_8b`](dossiers/Kourovka.8.8.kourovka_8_8b.md) |
+| [`Green14.W_3_23_eq`](dossiers/Green14.W_3_23_eq.md) |
+| [`Green45.green_45`](dossiers/Green45.green_45.md) |
+| [`Green100.green_100.variants.higman_isHyperlinear`](dossiers/Green100.green_100.variants.higman_isHyperlinear.md) |
+| [`DiophantineTuple.rational_7_tuple`](dossiers/DiophantineTuple.rational_7_tuple.md) |
+| [`Transcendental.transcendental_gompertzConstant`](dossiers/Transcendental.transcendental_gompertzConstant.md) |
+| [`mo-501090`](dossiers/mo-501090.md) |
+| [`mo-424581`](dossiers/mo-424581.md) |
+| [`mo-439189`](dossiers/mo-439189.md) |
+| [`mo-507073`](dossiers/mo-507073.md) |
+| [`oeis-a072071`](dossiers/oeis-a072071.md) |
+| [`mo-510844`](dossiers/mo-510844.md) |
+| [`mo-446100`](dossiers/mo-446100.md) |
+| [`mo-503829`](dossiers/mo-503829.md) |
+| [`mo-463218`](dossiers/mo-463218.md) |
+| [`mo-256445`](dossiers/mo-256445.md) |
+| [`mo-402240`](dossiers/mo-402240.md) |
+| [`mo-317039`](dossiers/mo-317039.md) |
+| [`mo-510564`](dossiers/mo-510564.md) |
+| [`mo-356444`](dossiers/mo-356444.md) |
+| [`mo-450436`](dossiers/mo-450436.md) |
+| [`mo-288509`](dossiers/mo-288509.md) |
