@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,546 dossiers waiting to submit.**
+**14,571 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14565,3 +14565,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-84152`](dossiers/mo-84152.md) |
 | [`mo-409273`](dossiers/mo-409273.md) |
 | [`mo-463279`](dossiers/mo-463279.md) |
+| [`Erdos367.erdos_367.parts.ii`](dossiers/Erdos367.erdos_367.parts.ii.md) |
+| [`Erdos367.erdos_367.variants.k_le_two`](dossiers/Erdos367.erdos_367.variants.k_le_two.md) |
+| [`Erdos387.erdos_387.variants.schinzel`](dossiers/Erdos387.erdos_387.variants.schinzel.md) |
+| [`Erdos394.erdos_394.variants.hall_bound`](dossiers/Erdos394.erdos_394.variants.hall_bound.md) |
+| [`Erdos394.erdos_394.variants.lower_bound`](dossiers/Erdos394.erdos_394.variants.lower_bound.md) |
+| [`Erdos395.erdos_395.variants.one`](dossiers/Erdos395.erdos_395.variants.one.md) |
+| [`Erdos409.erdos_409.parts.i.isBigO`](dossiers/Erdos409.erdos_409.parts.i.isBigO.md) |
+| [`Erdos409.erdos_409.parts.i.isLittleO`](dossiers/Erdos409.erdos_409.parts.i.isLittleO.md) |
+| [`Erdos418.erdos_418.variants.sigma`](dossiers/Erdos418.erdos_418.variants.sigma.md) |
+| [`Erdos423.erdos_423.variants.infinite_complement`](dossiers/Erdos423.erdos_423.variants.infinite_complement.md) |
+| [`Erdos445.erdos_445.variants.heath_brown`](dossiers/Erdos445.erdos_445.variants.heath_brown.md) |
+| [`Erdos447.erdos_447.parts.i`](dossiers/Erdos447.erdos_447.parts.i.md) |
+| [`Erdos456.erdos_456.variants.m_div_n`](dossiers/Erdos456.erdos_456.variants.m_div_n.md) |
+| [`Erdos480.erdos_480.variants.chung_graham`](dossiers/Erdos480.erdos_480.variants.chung_graham.md) |
+| [`Erdos481.erdos_481`](dossiers/Erdos481.erdos_481.md) |
+| [`Erdos489.erdos_489.variants.squarefree`](dossiers/Erdos489.erdos_489.variants.squarefree.md) |
+| [`Erdos500.erdos_500`](dossiers/Erdos500.erdos_500.md) |
+| [`Erdos500.erdos_500.variants.lower_bound`](dossiers/Erdos500.erdos_500.variants.lower_bound.md) |
+| [`Erdos503.erdos_503.variants.lower_bound`](dossiers/Erdos503.erdos_503.variants.lower_bound.md) |
+| [`Erdos506.erdos_506.variants.small_n`](dossiers/Erdos506.erdos_506.variants.small_n.md) |
+| [`Erdos525.erdos_525.variants.kashin`](dossiers/Erdos525.erdos_525.variants.kashin.md) |
+| [`Erdos539.erdos_539.variants.isBigO_sq_cube_root`](dossiers/Erdos539.erdos_539.variants.isBigO_sq_cube_root.md) |
+| [`Erdos539.erdos_539.variants.sq_isBigO`](dossiers/Erdos539.erdos_539.variants.sq_isBigO.md) |
+| [`Erdos554.erdos_554.variants.acjmr`](dossiers/Erdos554.erdos_554.variants.acjmr.md) |
+| [`Erdos554.erdos_554.variants.lower_bound`](dossiers/Erdos554.erdos_554.variants.lower_bound.md) |
