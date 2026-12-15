@@ -1648,12 +1648,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A006883 and Artin's conjectured density in base ten
 
-### [oeis-a110096](https://wiki.lefttosolve.com/api/task/oeis-a110096)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A110096: Least positive integer which, when added to each of 2^1, ..., 2^n, yields all primes; or 0 if none exists.
-
 ### [oeis-a213187](https://wiki.lefttosolve.com/api/task/oeis-a213187)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1665,36 +1659,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A224487: Least integer b > F(n) such that sum_{k=1}^n F(k)*b^{k-1} is prime, where F = A000045.
-
-### [oeis-a242277](https://wiki.lefttosolve.com/api/task/oeis-a242277)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A242277: Least positive primitive root g < prime(n) mod prime(n) such that g is the sum of the first k primes for some k > 0, or 0 if such a number g does not exist.
-
-### [oeis-a281977](https://wiki.lefttosolve.com/api/task/oeis-a281977)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A281977: n = x^2 + y^2 + z^2 + w^2 with x and -7x - 8y + 8z + 16w both squares
-
-### [oeis-a282355](https://wiki.lefttosolve.com/api/task/oeis-a282355)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A282355: Expansion of (Sum_{i>=1} x^prime(prime(i)))*(Sum_{j = p*q, p prime, q prime} x^j).
-
-### [oeis-a308403](https://wiki.lefttosolve.com/api/task/oeis-a308403)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A308403: Number of ways to write n as 6^i + 3^j + A008347(k), where i, j and k > 0 are nonnegative integers.
-
-### [oeis-a352298](https://wiki.lefttosolve.com/api/task/oeis-a352298)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a352298
 
 ### [oeis-a376562](https://wiki.lefttosolve.com/api/task/oeis-a376562)
 
