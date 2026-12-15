@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,221 dossiers waiting to submit.**
+**14,246 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14240,3 +14240,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`opg-covering-designs`](dossiers/opg-covering-designs.md) |
 | [`wp-turan-s-brick-factory-problem`](dossiers/wp-turan-s-brick-factory-problem.md) |
 | [`wpc-separating-words`](dossiers/wpc-separating-words.md) |
+| [`Erdos367.erdos_367.variants.k_ge_three_lower`](dossiers/Erdos367.erdos_367.variants.k_ge_three_lower.md) |
+| [`mo-8724`](dossiers/mo-8724.md) |
+| [`oeis-a059100`](dossiers/oeis-a059100.md) |
+| [`mo-307380`](dossiers/mo-307380.md) |
+| [`mo-137328`](dossiers/mo-137328.md) |
+| [`Erdos1026.erdos_1026.variants.hanani`](dossiers/Erdos1026.erdos_1026.variants.hanani.md) |
+| [`mo-172386`](dossiers/mo-172386.md) |
+| [`oeis-a117547`](dossiers/oeis-a117547.md) |
+| [`arxiv-2311.02464`](dossiers/arxiv-2311.02464.md) |
+| [`MeynielConjecture.meyniel_conjecture.variants.tree`](dossiers/MeynielConjecture.meyniel_conjecture.variants.tree.md) |
+| [`mo-230165`](dossiers/mo-230165.md) |
+| [`oeis-a123737`](dossiers/oeis-a123737.md) |
+| [`mo-36369`](dossiers/mo-36369.md) |
+| [`oeis-a282802`](dossiers/oeis-a282802.md) |
+| [`mo-489156`](dossiers/mo-489156.md) |
+| [`Erdos1190.erdos_1190.variants.lt_one`](dossiers/Erdos1190.erdos_1190.variants.lt_one.md) |
+| [`mo-313605`](dossiers/mo-313605.md) |
+| [`mo-66384`](dossiers/mo-66384.md) |
+| [`arxiv-1910.00109`](dossiers/arxiv-1910.00109.md) |
+| [`Erdos105.erdos_105.variants.hickerson`](dossiers/Erdos105.erdos_105.variants.hickerson.md) |
+| [`mo-444332`](dossiers/mo-444332.md) |
+| [`oeis-a081053`](dossiers/oeis-a081053.md) |
+| [`oeis-a334168`](dossiers/oeis-a334168.md) |
+| [`mo-325047`](dossiers/mo-325047.md) |
+| [`Erdos1203.erdos_1203.variants.lower_bound`](dossiers/Erdos1203.erdos_1203.variants.lower_bound.md) |
