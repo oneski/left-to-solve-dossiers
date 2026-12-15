@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,650 dossiers waiting to submit.**
+**15,675 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15669,3 +15669,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-298623`](dossiers/mo-298623.md) |
 | [`oeis-a284349`](dossiers/oeis-a284349.md) |
 | [`mo-458039`](dossiers/mo-458039.md) |
+| [`Erdos1085.erdos_1085.variants.upper_d4_erdos`](dossiers/Erdos1085.erdos_1085.variants.upper_d4_erdos.md) |
+| [`Erdos535.erdos_535.variants.lower_bound`](dossiers/Erdos535.erdos_535.variants.lower_bound.md) |
+| [`mo-385252`](dossiers/mo-385252.md) |
+| [`arxiv-2001.07356`](dossiers/arxiv-2001.07356.md) |
+| [`DiophantineTuple.hasUniqueExtension_of_1_3_8`](dossiers/DiophantineTuple.hasUniqueExtension_of_1_3_8.md) |
+| [`Green14.W_3_12`](dossiers/Green14.W_3_12.md) |
+| [`mo-410121`](dossiers/mo-410121.md) |
+| [`Erdos198.baumgartner_strong`](dossiers/Erdos198.baumgartner_strong.md) |
+| [`arxiv-2303.04079`](dossiers/arxiv-2303.04079.md) |
+| [`mo-419570`](dossiers/mo-419570.md) |
+| [`Green1.green_1`](dossiers/Green1.green_1.md) |
+| [`Erdos244.erdos_244.variants.Romanoff`](dossiers/Erdos244.erdos_244.variants.Romanoff.md) |
+| [`mo-109284`](dossiers/mo-109284.md) |
+| [`Erdos750.erdos_750.variants.epsilon`](dossiers/Erdos750.erdos_750.variants.epsilon.md) |
+| [`WrittenOnTheWallII.GraphConjecture24.conjecture24`](dossiers/WrittenOnTheWallII.GraphConjecture24.conjecture24.md) |
+| [`Erdos615.erdos_615.variants.fox_loh_zhao`](dossiers/Erdos615.erdos_615.variants.fox_loh_zhao.md) |
+| [`Erdos405.erdos_405.variants.yu_liu`](dossiers/Erdos405.erdos_405.variants.yu_liu.md) |
+| [`Mathoverflow31809.mathoverflow_31809`](dossiers/Mathoverflow31809.mathoverflow_31809.md) |
+| [`Erdos124.erdos124.ne_zero_three_four_seven`](dossiers/Erdos124.erdos124.ne_zero_three_four_seven.md) |
+| [`mo-323762`](dossiers/mo-323762.md) |
+| [`Erdos710.erdos_710`](dossiers/Erdos710.erdos_710.md) |
+| [`Erdos240.erdos_240.variants.tijdeman_epsilon`](dossiers/Erdos240.erdos_240.variants.tijdeman_epsilon.md) |
+| [`Erdos1064.erdos_1064`](dossiers/Erdos1064.erdos_1064.md) |
+| [`Erdos40.erdos_40`](dossiers/Erdos40.erdos_40.md) |
+| [`arxiv-1909.04872`](dossiers/arxiv-1909.04872.md) |
