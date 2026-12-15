@@ -1,32 +1,30 @@
 # wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0
 
-**Left to Solve ID** `wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0`
+**Left to Solve ID** `wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0)
 
-Relate zero analytic capacity of compact plane sets to vanishing Favard length, separating finite and infinite Hausdorff length. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0)
+## Summary
 
-## Reduction and accepted work
+Prove the remaining implication concerning analytic capacity and projections of compact planar sets. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/statements/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.lean#L27-L29) [#1221333]
 
-The root is conditional on the listed reduction inputs; each further reduction replaces its parent hypothesis by the displayed leaves. Follow the linked route in order. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.lean)
+## Reduction tree
 
-The selected route lists its open inputs below.
+The two inputs differ in whether one-dimensional Hausdorff measure is finite. [wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.lean#L179-L188) [#1061030] derives its target conditionally from `H1 → H2`. [wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R2](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R2.lean#L211-L224) [#2608294] derives its target conditionally from `H1 → H2`.
 
-## Remaining Lean goal
+## Open hypotheses
 
-- `wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.H1` · [Lean declaration 1023606](https://wiki.lefttosolve.com/api/decl/1023606).
+- [`wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.lean#L167-L170) [#1061028]
 
-```lean
-∀ K : Set ℂ, IsCompact K → ZeroAnalyticCapacity K → interior K = ∅ → ¬ K.Countable → favardLength K < ⊤ → μH[1] K < ⊤ → favardLength K = 0
-```
-- `wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.H2` · [Lean declaration 1023607](https://wiki.lefttosolve.com/api/decl/1023607).
+  `∀ K : Set ℂ, IsCompact K → ZeroAnalyticCapacity K → interior K = ∅ → ¬ K.Countable → favardLength K < ⊤ → μH[1] K < ⊤ → favardLength K = 0`
+- [`wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.lean#L174-L177) [#1061029]
 
-```lean
-∀ K : Set ℂ, IsCompact K → ZeroAnalyticCapacity K → interior K = ∅ → ¬ K.Countable → favardLength K < ⊤ → μH[1] K = ⊤ → favardLength K = 0
-```
+  `∀ K : Set ℂ, IsCompact K → ZeroAnalyticCapacity K → interior K = ∅ → ¬ K.Countable → favardLength K < ⊤ → μH[1] K = ⊤ → favardLength K = 0`
 
-## Proof lead
+## Useful lemmas
 
-For H1 reduce finite Hausdorff length to a rectifiability/pure-unrectifiability decomposition and identify the precise analytic-capacity implication needed for projections. H2 has infinite Hausdorff length and cannot use that finite-length decomposition directly. Start by checking the encoded favardLength measure and exceptional projection quantifiers. This is an unverified research lead.
+The selected route uses `wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R2.lean#L187-L195) [#2608292], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R2.lean#L199-L209) [#2608293]. [#1221333] [#1061030] [#2608294]
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.lean`, `proofs/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.H1.lean`, `proofs/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. Full Lean source was not downloaded for this dossier; the pinned index declaration records supply the goals. Pending submissions and desk availability were not checked. No reuse proof was proposed or checked with `oma.sh check`. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0)
+Proposed approach, unverified. In the finite case translate the projection condition into a rectifiability statement with the exact almost-everywhere quantifier. Before exhausting an infinite-measure set by finite pieces, prove that such an exhaustion exists and preserves the capacity conclusion. [#1061028] [#1061029]
+
+Reviewed 2026-12-15 UTC at wiki index `43885c27ab565053f384acc175de5dd836a3c983`. The source inventory and Git blobs agree with upstream main `2c37cbee85446ef5222c6693b037c0a76794b07c`. Checked `proofs/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.lean`, `proofs/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.H1.lean`, `proofs/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0.R1.H2.lean`. No pending match for these paths at 2026-12-15T16:13:08.684Z. Source review only, without local Lean execution.

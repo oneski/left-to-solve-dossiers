@@ -2016,29 +2016,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Smith's conjecture on longest cycles in k-connected graphs
 
-### [aist-alon-random-permutation-universality](https://wiki.lefttosolve.com/api/task/aist-alon-random-permutation-universality)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sharp length for a random permutation to contain every k-pattern (Alon's conjecture)
-
-### [aist-rank-4x4-matrix-multiplication-char0](https://wiki.lefttosolve.com/api/task/aist-rank-4x4-matrix-multiplication-char0)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can 4×4 matrices be multiplied with 47 multiplications in characteristic 0?
-
 ### [aist-real-grothendieck-constant](https://wiki.lefttosolve.com/api/task/aist-real-grothendieck-constant)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Value of the real Grothendieck constant
-
-### [arxiv-1810.12433](https://wiki.lefttosolve.com/api/task/arxiv-1810.12433)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-1810.12433
 
 ### [BingBorsuk.bing_borsuk_conjecture](https://wiki.lefttosolve.com/api/task/BingBorsuk.bing_borsuk_conjecture)
 
@@ -2123,24 +2105,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Do most semigroups have a zero?
-
-### [mo-512244](https://wiki.lefttosolve.com/api/task/mo-512244)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Quadratic orthomorphisms with three prescribed cycle types
-
-### [oeis-a082607](https://wiki.lefttosolve.com/api/task/oeis-a082607)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A082607: a(0)=1; for n > 0, a(n) = least k not included earlier such that k*a(n-1) - 1 is a square.
-
-### [oeis-a085331](https://wiki.lefttosolve.com/api/task/oeis-a085331)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A085331: Numbers k such that phi(rev(k)) = k.
 
 ### [oeis-a095811](https://wiki.lefttosolve.com/api/task/oeis-a095811)
 
@@ -2292,12 +2256,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: De Polignac's conjecture
 
-### [wp-dirac-motzkin-conjecture](https://wiki.lefttosolve.com/api/task/wp-dirac-motzkin-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-dirac-motzkin-conjecture
-
 ### [wp-finite-lattice-representation-problem](https://wiki.lefttosolve.com/api/task/wp-finite-lattice-representation-problem)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2333,18 +2291,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: X + Y sorting
-
-### [aist-zieve-conjecture-three-branch-points](https://wiki.lefttosolve.com/api/task/aist-zieve-conjecture-three-branch-points)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zieve's conjecture for three branch points
-
-### [arxiv-2602.07563](https://wiki.lefttosolve.com/api/task/arxiv-2602.07563)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zero-free disk for the minimum bipartite matching cost
 
 ### [DeGiorgi.DeGiorgi_seven](https://wiki.lefttosolve.com/api/task/DeGiorgi.DeGiorgi_seven)
 
@@ -2438,41 +2384,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A137938: Number of 4-way intersections in the interior of a regular 6n-gon.
 
-### [oeis-a231883](https://wiki.lefttosolve.com/api/task/oeis-a231883)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A231883: Number of ways to write n = x + y (x, y > 0) with x^2 + (n-2)*y^2 prime.
-
 ### [oeis-a266003](https://wiki.lefttosolve.com/api/task/oeis-a266003)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A266003: Least nonnegative integer y such that n = x^4 - y^3 + z^2 for some nonnegative integers x and z, or -1 if no such y exists.
-
-### [oeis-a357039](https://wiki.lefttosolve.com/api/task/oeis-a357039)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A357039: solutions of `x' = 2n` for the arithmetic derivative
-
-### [oeis-a389517](https://wiki.lefttosolve.com/api/task/oeis-a389517)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A389517: Number of ways to write 2*n as an unordered sum of four primes with square indices.
-
-### [oeis-a391118](https://wiki.lefttosolve.com/api/task/oeis-a391118)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Gaps between integers with a divisor in (n, 2n) (OEIS A391118)
-
-### [oeis-a395528](https://wiki.lefttosolve.com/api/task/oeis-a395528)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A395528: unlabeled trees by burning number
 
 ### [OeisA37274.home_prime_conjecture](https://wiki.lefttosolve.com/api/task/OeisA37274.home_prime_conjecture)
 
@@ -2480,23 +2396,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Home primes (OEIS A037274)
 
-### [opg-cycle-double-covers-containing-predefined-2-regular-subgraphs](https://wiki.lefttosolve.com/api/task/opg-cycle-double-covers-containing-predefined-2-regular-subgraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cycle double covers containing predefined 2-regular subgraphs
-
 ### [opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle](https://wiki.lefttosolve.com/api/task/opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Every 4-connected toroidal graph has a Hamilton cycle
-
-### [opg-f-d-versus-f-d-1](https://wiki.lefttosolve.com/api/task/opg-f-d-versus-f-d-1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: F_d versus F_{d+1}
 
 ### [PerfectNumbers.infinitely_many_even_perfect](https://wiki.lefttosolve.com/api/task/PerfectNumbers.infinitely_many_even_perfect)
 
@@ -2522,12 +2426,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: McDaniel's Theorem on Smith Numbers and the Smith Brothers Problem
 
-### [wp-borel-conjecture](https://wiki.lefttosolve.com/api/task/wp-borel-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Borel conjecture
-
 ### [wp-chvatal-s-toughness-conjecture](https://wiki.lefttosolve.com/api/task/wp-chvatal-s-toughness-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2539,30 +2437,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Do the Henson graphs have the finite model property?
-
-### [wp-filling-area-conjecture](https://wiki.lefttosolve.com/api/task/wp-filling-area-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Filling area conjecture
-
-### [wp-quadrisecants-of-wild-knots](https://wiki.lefttosolve.com/api/task/wp-quadrisecants-of-wild-knots)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-quadrisecants-of-wild-knots
-
-### [wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0](https://wiki.lefttosolve.com/api/task/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0
-
-### [wp-volume-conjecture](https://wiki.lefttosolve.com/api/task/wp-volume-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-volume-conjecture
 
 ### [arxiv-2604.22375](https://wiki.lefttosolve.com/api/task/arxiv-2604.22375)
 

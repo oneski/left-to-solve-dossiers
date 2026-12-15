@@ -1,41 +1,33 @@
+# Zieve's conjecture for three branch points
+
+**Left to Solve ID** `aist-zieve-conjecture-three-branch-points` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/aist-zieve-conjecture-three-branch-points)
+
 ## Summary
 
-**Zieve's conjecture for three branch points** · Left to Solve ID `aist-zieve-conjecture-three-branch-points` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/aist-zieve-conjecture-three-branch-points) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/aist-zieve-conjecture-three-branch-points.lean#L28-L34) [#1062040]
-
-Realize three branch profiles by a transitive permutation triple with identity product. [#1062040]
+Construct a transitive permutation triple of prescribed branch types with product one. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/statements/aist-zieve-conjecture-three-branch-points.lean#L28-L34) [#1062040]
 
 ## Reduction tree
 
-Frontier route [`aist-zieve-conjecture-three-branch-points.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/aist-zieve-conjecture-three-branch-points.R1.lean#L610-L655) [#2301604] derives `aist-zieve-conjecture-three-branch-points` from H1, H2. [#1062040]
+The remaining branches distinguish the cycle-count restrictions and the genus of the covering data. [aist-zieve-conjecture-three-branch-points.R1](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-zieve-conjecture-three-branch-points.R1.lean#L610-L655) [#2301604] derives its target conditionally from `H1 → H2`. [aist-zieve-conjecture-three-branch-points.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-zieve-conjecture-three-branch-points.R1.H2.R1.lean#L102-L112) [#2610344] derives its target conditionally from `H1 → H2 → OMA.R_aist_zieve_conjecture_three_branch_points_R1.H2`.
 
 ## Open hypotheses
 
-The following route has 2 open leaves. [#1062040]
+- [`aist-zieve-conjecture-three-branch-points.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-zieve-conjecture-three-branch-points.R1.lean#L36-L49) [#2301584]
 
-[`aist-zieve-conjecture-three-branch-points.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/aist-zieve-conjecture-three-branch-points.R1.lean#L36-L49) [#2301584]
+  `∀ (d : ℕ), 6 ≤ d → ∀ a b c : Multiset ℕ, OMA.S_aist_zieve_conjecture_three_branch_points.Branch d a → OMA.S_aist_zieve_conjecture_three_branch_points.Branch d b → OMA.S_aist_zieve_conjecture_three_branch_points.Branch d c → a.card = 2 → a.card ≤ b.card → b.card ≤ c.card → (∃ h : ℕ, (d - a.card) + (d - b.card) + (d - c.card) = 2 * (d + h - 1)) → ((1 - 1 / (a.lcm : ℚ)) + (1 - 1 / (b.lcm : ℚ)) + (1 - 1 / (c.lcm : ℚ)) ≠ 2) → ∃ x y z : Equiv.Perm (Fin d), OMA.S_aist_zieve_conjecture_three_branch_points.fullCycleType x = a ∧ OMA.S_aist_zieve_conjecture_three_branch_points.fullCycleType y = b ∧ OMA.S_aist_zieve_conjecture_three_branch_points.fullCycleType z = c ∧ x * y * z = 1 ∧ OMA.S_aist_zieve_conjecture_three_branch_points.Transitive x y z`
+- [`aist-zieve-conjecture-three-branch-points.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-zieve-conjecture-three-branch-points.R1.H2.R1.lean#L76-L86) [#2610342]
 
-```lean
-∀ (d : ℕ), 6 ≤ d → ∀ a b c : Multiset ℕ, OMA.S_aist_zieve_conjecture_three_branch_points.Branch d a → OMA.S_aist_zieve_conjecture_three_branch_points.Branch d b → OMA.S_aist_zieve_conjecture_three_branch_points.Branch d c → a.card = 2 → a.card ≤ b.card → b.card ≤ c.card → (∃ h : ℕ, (d - a.card) + (d - b.card) + (d - c.card) = 2 * (d + h - 1)) → ((1 - 1 / (a.lcm : ℚ)) + (1 - 1 / (b.lcm : ℚ)) + (1 - 1 / (c.lcm : ℚ)) ≠ 2) → ∃ x y z : Equiv.Perm (Fin d), OMA.S_aist_zieve_conjecture_three_branch_points.fullCycleType x = a ∧ OMA.S_aist_zieve_conjecture_three_branch_points.fullCycleType y = b ∧ OMA.S_aist_zieve_conjecture_three_branch_points.fullCycleType z = c ∧ x * y * z = 1 ∧ OMA.S_aist_zieve_conjecture_three_branch_points.Transitive x y z
-```
+  `∀ (d : ℕ), 7 ≤ d → ∀ a b c : Multiset ℕ, Branch d a → Branch d b → Branch d c → 3 ≤ a.card → a.card ≤ b.card → b.card ≤ c.card → a.card + b.card + c.card = d + 2 → c.card + 4 ≤ d → 2 ≤ a.lcm → 2 ≤ b.lcm → 2 ≤ c.lcm → ((1 - 1 / (a.lcm : ℚ)) + (1 - 1 / (b.lcm : ℚ)) + (1 - 1 / (c.lcm : ℚ)) ≠ 2) → ∃ x y z : Equiv.Perm (Fin d), fullCycleType x = a ∧ fullCycleType y = b ∧ fullCycleType z = c ∧ x * y * z = 1 ∧ Transitive x y z`
+- [`aist-zieve-conjecture-three-branch-points.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-zieve-conjecture-three-branch-points.R1.H2.R1.lean#L90-L100) [#2610343]
 
-[`aist-zieve-conjecture-three-branch-points.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/aist-zieve-conjecture-three-branch-points.R1.lean#L51-L64) [#2301585]
-
-```lean
-∀ (d : ℕ), 7 ≤ d → ∀ a b c : Multiset ℕ, OMA.S_aist_zieve_conjecture_three_branch_points.Branch d a → OMA.S_aist_zieve_conjecture_three_branch_points.Branch d b → OMA.S_aist_zieve_conjecture_three_branch_points.Branch d c → 3 ≤ a.card → a.card ≤ b.card → b.card ≤ c.card → (∃ h : ℕ, (d - a.card) + (d - b.card) + (d - c.card) = 2 * (d + h - 1)) → ((1 - 1 / (a.lcm : ℚ)) + (1 - 1 / (b.lcm : ℚ)) + (1 - 1 / (c.lcm : ℚ)) ≠ 2) → ∃ x y z : Equiv.Perm (Fin d), OMA.S_aist_zieve_conjecture_three_branch_points.fullCycleType x = a ∧ OMA.S_aist_zieve_conjecture_three_branch_points.fullCycleType y = b ∧ OMA.S_aist_zieve_conjecture_three_branch_points.fullCycleType z = c ∧ x * y * z = 1 ∧ OMA.S_aist_zieve_conjecture_three_branch_points.Transitive x y z
-```
+  `∀ (d h : ℕ), 1 ≤ h → 9 ≤ d → 7 + 2 * h ≤ d → ∀ a b c : Multiset ℕ, Branch d a → Branch d b → Branch d c → 3 ≤ a.card → a.card ≤ b.card → b.card ≤ c.card → a.card + b.card + c.card + 2 * h = d + 2 → a.card + b.card + c.card ≤ d → 2 ≤ a.lcm → 2 ≤ b.lcm → 2 ≤ c.lcm → ((1 - 1 / (a.lcm : ℚ)) + (1 - 1 / (b.lcm : ℚ)) + (1 - 1 / (c.lcm : ℚ)) ≠ 2) → ∃ x y z : Equiv.Perm (Fin d), fullCycleType x = a ∧ fullCycleType y = b ∧ fullCycleType z = c ∧ x * y * z = 1 ∧ Transitive x y z`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — In both degree ranges fix the first permutation in cycle normal form. Search for a second permutation of the required type such that the inverse product has the third type. [#2301584] [#2301585]
+The selected route uses `aist-zieve-conjecture-three-branch-points.R1`, `aist-zieve-conjecture-three-branch-points.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-zieve-conjecture-three-branch-points.R1.lean#L51-L64) [#2301585]. [#1062040] [#2301604] [#2610344]
 
 ## Attempts and obstacles
 
-Include fixed points in the cycle multisets and prove transitivity by connectivity of the graph generated by the first two permutations. [#2301584] [#2301585]
+Proposed approach, unverified. Fix the first permutation in canonical cycle form by conjugation. Search only the second permutation modulo the centralizer of the first, then determine the third by inversion. Check transitivity by connectivity of the graph of the first two actions. [#2301584] [#2610342] [#2610343]
 
-Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1062040]
-
-Pending work by proof path
-
-- `proofs/aist-zieve-conjecture-three-branch-points.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/aist-zieve-conjecture-three-branch-points.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/aist-zieve-conjecture-three-branch-points.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
+Reviewed 2026-12-15 UTC at wiki index `43885c27ab565053f384acc175de5dd836a3c983`. The source inventory and Git blobs agree with upstream main `2c37cbee85446ef5222c6693b037c0a76794b07c`. Checked `proofs/aist-zieve-conjecture-three-branch-points.lean`, `proofs/aist-zieve-conjecture-three-branch-points.R1.H1.lean`, `proofs/aist-zieve-conjecture-three-branch-points.R1.H2.R1.H1.lean`, `proofs/aist-zieve-conjecture-three-branch-points.R1.H2.R1.H2.lean`. No pending match for these paths at 2026-12-15T15:56:39.835Z. Source review only, without local Lean execution.
