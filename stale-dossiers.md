@@ -1836,12 +1836,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Proper normal subgroups act freely on Hurwitz surfaces
 
-### [mo-123348](https://wiki.lefttosolve.com/api/task/mo-123348)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: exactness on pullback of sheaves
-
 ### [mo-138279](https://wiki.lefttosolve.com/api/task/mo-138279)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1932,24 +1926,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Four consecutive integers with squarefree part below √n
 
-### [mo-271255](https://wiki.lefttosolve.com/api/task/mo-271255)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Geodesics on a minimal surface are Torsionless?
-
-### [mo-271415](https://wiki.lefttosolve.com/api/task/mo-271415)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Surjectivity of the divisor pairing
-
-### [mo-272517](https://wiki.lefttosolve.com/api/task/mo-272517)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bombieri–Vinogradov up to smaller moduli?
-
 ### [mo-272552](https://wiki.lefttosolve.com/api/task/mo-272552)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1961,18 +1937,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Contraction semigroup on Hilbert space
-
-### [mo-275156](https://wiki.lefttosolve.com/api/task/mo-275156)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The dimension of the subspace of flat spin connections
-
-### [mo-275954](https://wiki.lefttosolve.com/api/task/mo-275954)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Positivity of Hilbert space martingale quadratic covariation
 
 ### [mo-293020](https://wiki.lefttosolve.com/api/task/mo-293020)
 
@@ -1998,12 +1962,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-311221
 
-### [mo-311332](https://wiki.lefttosolve.com/api/task/mo-311332)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Generators and relations of simplicial sets
-
 ### [mo-312795](https://wiki.lefttosolve.com/api/task/mo-312795)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2016,23 +1974,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-315224
 
-### [mo-319440](https://wiki.lefttosolve.com/api/task/mo-319440)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Complex Riemannian metrics over real manifolds
-
 ### [mo-322058](https://wiki.lefttosolve.com/api/task/mo-322058)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Counter example to lifting contractibility of a topological space
-
-### [mo-323127](https://wiki.lefttosolve.com/api/task/mo-323127)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-323127
 
 ### [mo-323735](https://wiki.lefttosolve.com/api/task/mo-323735)
 
@@ -2051,12 +1997,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 327422: Hooks, monomers, dimers and Young diagrams, Part II
-
-### [mo-333178](https://wiki.lefttosolve.com/api/task/mo-333178)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Quasiconvexity of log determinant on a relaxed Stiefel manifold
 
 ### [mo-336959](https://wiki.lefttosolve.com/api/task/mo-336959)
 
@@ -2089,12 +2029,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: Is the infimum of the Ky Fan metric achieved?
 
 <!-- Page 5 of 5 -->
-
-### [mo-376168](https://wiki.lefttosolve.com/api/task/mo-376168)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Canonical isomorphisms and HoTT
 
 ### [mo-380555](https://wiki.lefttosolve.com/api/task/mo-380555)
 
