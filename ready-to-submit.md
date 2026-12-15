@@ -1,6 +1,6 @@
 # Ready to submit
 
-**13,814 dossiers waiting to submit.**
+**13,839 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -13833,3 +13833,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a248597`](dossiers/oeis-a248597.md) |
 | [`WrittenOnTheWallII.Test.C6_cvetkovic`](dossiers/WrittenOnTheWallII.Test.C6_cvetkovic.md) |
 | [`mo-475232`](dossiers/mo-475232.md) |
+| [`oeis-a053599`](dossiers/oeis-a053599.md) |
+| [`mo-281303`](dossiers/mo-281303.md) |
+| [`mo-158315`](dossiers/mo-158315.md) |
+| [`Erdos1136.erdos_1136.variants.upper_bound`](dossiers/Erdos1136.erdos_1136.variants.upper_bound.md) |
+| [`mo-64565`](dossiers/mo-64565.md) |
+| [`oeis-a214799`](dossiers/oeis-a214799.md) |
+| [`oeis-a247938`](dossiers/oeis-a247938.md) |
+| [`mo-482098`](dossiers/mo-482098.md) |
+| [`ButsonHadamardMatrix.butson_prime_divisibility`](dossiers/ButsonHadamardMatrix.butson_prime_divisibility.md) |
+| [`mo-295675`](dossiers/mo-295675.md) |
+| [`mo-332041`](dossiers/mo-332041.md) |
+| [`oeis-a390761`](dossiers/oeis-a390761.md) |
+| [`mo-59775`](dossiers/mo-59775.md) |
+| [`Erdos120.erdos_120.variants.finite_set`](dossiers/Erdos120.erdos_120.variants.finite_set.md) |
+| [`mo-362493`](dossiers/mo-362493.md) |
+| [`mo-417957`](dossiers/mo-417957.md) |
+| [`mo-321041`](dossiers/mo-321041.md) |
+| [`mo-53996`](dossiers/mo-53996.md) |
+| [`Erdos1074.erdos_1074.variants.PillaiPrimes_init`](dossiers/Erdos1074.erdos_1074.variants.PillaiPrimes_init.md) |
+| [`mo-486734`](dossiers/mo-486734.md) |
+| [`oeis-a131262`](dossiers/oeis-a131262.md) |
+| [`mo-74500`](dossiers/mo-74500.md) |
+| [`Erdos23.blowupC5_tight`](dossiers/Erdos23.blowupC5_tight.md) |
+| [`oeis-a345267`](dossiers/oeis-a345267.md) |
+| [`mo-324112`](dossiers/mo-324112.md) |
