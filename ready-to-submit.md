@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,325 dossiers waiting to submit.**
+**16,350 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16344,3 +16344,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a079953`](dossiers/oeis-a079953.md) |
 | [`mo-462741`](dossiers/mo-462741.md) |
 | [`oeis-a238256`](dossiers/oeis-a238256.md) |
+| [`Erdos1013.erdos_1013.variants.lower`](dossiers/Erdos1013.erdos_1013.variants.lower.md) |
+| [`Erdos1166.erdos_1166.variants.erdos_taylor`](dossiers/Erdos1166.erdos_1166.variants.erdos_taylor.md) |
+| [`SquarePacking.three_square_packing_in_circle_bound`](dossiers/SquarePacking.three_square_packing_in_circle_bound.md) |
+| [`Green51.green_51.upper_ap`](dossiers/Green51.green_51.upper_ap.md) |
+| [`OeisA181076.a_3`](dossiers/OeisA181076.a_3.md) |
+| [`Erdos245.erdos_245.variants.two`](dossiers/Erdos245.erdos_245.variants.two.md) |
+| [`Green17.green_17.variants.symmetric`](dossiers/Green17.green_17.variants.symmetric.md) |
+| [`SidorenkoConjecture.sidorenko_conjecture.variants.complete_bipartite`](dossiers/SidorenkoConjecture.sidorenko_conjecture.variants.complete_bipartite.md) |
+| [`Erdos36.minimum_overlap.variants.upper.haugland_1996`](dossiers/Erdos36.minimum_overlap.variants.upper.haugland_1996.md) |
+| [`Green35.variants.c_inf_upper_ae25`](dossiers/Green35.variants.c_inf_upper_ae25.md) |
+| [`Erdos802.erdos_802.variants.r_eq_three`](dossiers/Erdos802.erdos_802.variants.r_eq_three.md) |
+| [`Erdos834.erdos_834.parts.i`](dossiers/Erdos834.erdos_834.parts.i.md) |
+| [`RiemannHypothesis.beurling_nyman_criterion`](dossiers/RiemannHypothesis.beurling_nyman_criterion.md) |
+| [`Erdos889.erdos_889.variants.v1_eq_1_finite`](dossiers/Erdos889.erdos_889.variants.v1_eq_1_finite.md) |
+| [`Erdos97.erdos_97.variants.three_unit_distance_cut_min`](dossiers/Erdos97.erdos_97.variants.three_unit_distance_cut_min.md) |
+| [`Erdos624.erdos_624`](dossiers/Erdos624.erdos_624.md) |
+| [`Erdos805.erdos_805.variants.alon_sudakov`](dossiers/Erdos805.erdos_805.variants.alon_sudakov.md) |
+| [`Erdos114.erdos_114.variants.two`](dossiers/Erdos114.erdos_114.variants.two.md) |
+| [`Erdos1017.erdos_1017.lower_bound`](dossiers/Erdos1017.erdos_1017.lower_bound.md) |
+| [`Erdos1033.erdos_1033.variants.erdos_laskar`](dossiers/Erdos1033.erdos_1033.variants.erdos_laskar.md) |
+| [`Mersenne.rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne`](dossiers/Mersenne.rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne.md) |
+| [`Erdos264.erdos_264.variants.example`](dossiers/Erdos264.erdos_264.variants.example.md) |
+| [`Erdos1190.erdos_1190.variants.tendsto_zero`](dossiers/Erdos1190.erdos_1190.variants.tendsto_zero.md) |
+| [`Erdos241.erdos_241.variants.r_eq_2`](dossiers/Erdos241.erdos_241.variants.r_eq_2.md) |
+| [`PierceBirkhoff.pierce_birkhoff_conjecture_dim_one`](dossiers/PierceBirkhoff.pierce_birkhoff_conjecture_dim_one.md) |
