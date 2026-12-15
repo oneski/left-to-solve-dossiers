@@ -1,6 +1,6 @@
 # Ready to submit
 
-**6,675 dossiers waiting to submit.**
+**6,700 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -6694,3 +6694,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a255992`](dossiers/oeis-a255992.md) |
 | [`mo-451314`](dossiers/mo-451314.md) |
 | [`oeis-a293312`](dossiers/oeis-a293312.md) |
+| [`mo-498547`](dossiers/mo-498547.md) |
+| [`mo-381585`](dossiers/mo-381585.md) |
+| [`oeis-a348175`](dossiers/oeis-a348175.md) |
+| [`mo-418008`](dossiers/mo-418008.md) |
+| [`oeis-a097155`](dossiers/oeis-a097155.md) |
+| [`oeis-a214813`](dossiers/oeis-a214813.md) |
+| [`mo-302273`](dossiers/mo-302273.md) |
+| [`mo-462371`](dossiers/mo-462371.md) |
+| [`oeis-a270913`](dossiers/oeis-a270913.md) |
+| [`mo-449459`](dossiers/mo-449459.md) |
+| [`mo-441396`](dossiers/mo-441396.md) |
+| [`mo-438626`](dossiers/mo-438626.md) |
+| [`mo-410402`](dossiers/mo-410402.md) |
+| [`mo-460203`](dossiers/mo-460203.md) |
+| [`arxiv-2112.11170`](dossiers/arxiv-2112.11170.md) |
+| [`wp-what-is-the-lowest-number-of-faces-possible-for-a-holyhedron`](dossiers/wp-what-is-the-lowest-number-of-faces-possible-for-a-holyhedron.md) |
+| [`arxiv-2003.12123`](dossiers/arxiv-2003.12123.md) |
+| [`mo-459591`](dossiers/mo-459591.md) |
+| [`mo-447448`](dossiers/mo-447448.md) |
+| [`mo-411862`](dossiers/mo-411862.md) |
+| [`oeis-a203234`](dossiers/oeis-a203234.md) |
+| [`oeis-a175582`](dossiers/oeis-a175582.md) |
+| [`mo-4721`](dossiers/mo-4721.md) |
+| [`mo-466462`](dossiers/mo-466462.md) |
+| [`mo-71077`](dossiers/mo-71077.md) |
