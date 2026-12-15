@@ -1,6 +1,6 @@
 # Ready to submit
 
-**9,400 dossiers waiting to submit.**
+**9,425 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -9419,3 +9419,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a334133`](dossiers/oeis-a334133.md) |
 | [`arxiv-2404.01544`](dossiers/arxiv-2404.01544.md) |
 | [`mo-247198`](dossiers/mo-247198.md) |
+| [`HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite`](dossiers/HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite.md) |
+| [`Erdos1023.erdos_1023.variants.hunter`](dossiers/Erdos1023.erdos_1023.variants.hunter.md) |
+| [`Arxiv.1701.08900.second_moment_one_extra_worker`](dossiers/Arxiv.1701.08900.second_moment_one_extra_worker.md) |
+| [`Erdos755.erdos_755.variants.any_size_cdl`](dossiers/Erdos755.erdos_755.variants.any_size_cdl.md) |
+| [`Erdos32.erdos_32.variants.ruzsa`](dossiers/Erdos32.erdos_32.variants.ruzsa.md) |
+| [`Erdos977.erdos_977.variants.schinzel`](dossiers/Erdos977.erdos_977.variants.schinzel.md) |
+| [`Erdos944.erdos_944.variants.dirac_conjecture.k_ge_five`](dossiers/Erdos944.erdos_944.variants.dirac_conjecture.k_ge_five.md) |
+| [`Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves`](dossiers/Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves.md) |
+| [`Erdos30.erdos_30.variants.balogh_furedi_roy`](dossiers/Erdos30.erdos_30.variants.balogh_furedi_roy.md) |
+| [`Erdos35.erdos_35.variants.plunnecke`](dossiers/Erdos35.erdos_35.variants.plunnecke.md) |
+| [`Erdos944.erdos_944.variants.dirac_conjecture.k_sub_one_not_prime`](dossiers/Erdos944.erdos_944.variants.dirac_conjecture.k_sub_one_not_prime.md) |
+| [`Erdos1182.erdos_1182.variants.befrs_upper`](dossiers/Erdos1182.erdos_1182.variants.befrs_upper.md) |
+| [`Green14.W_3_30_eq`](dossiers/Green14.W_3_30_eq.md) |
+| [`mo-268367`](dossiers/mo-268367.md) |
+| [`Erdos21.erdos_21.variants.lower`](dossiers/Erdos21.erdos_21.variants.lower.md) |
+| [`mo-486843`](dossiers/mo-486843.md) |
+| [`mo-416950`](dossiers/mo-416950.md) |
+| [`mo-76167`](dossiers/mo-76167.md) |
+| [`mo-467223`](dossiers/mo-467223.md) |
+| [`mo-133715`](dossiers/mo-133715.md) |
+| [`mo-401697`](dossiers/mo-401697.md) |
+| [`Erdos1008.erdos_1008.variants.lower_bound`](dossiers/Erdos1008.erdos_1008.variants.lower_bound.md) |
+| [`TotalColoringConjecture.total_coloring_conjecture.variants.complete_graph`](dossiers/TotalColoringConjecture.total_coloring_conjecture.variants.complete_graph.md) |
+| [`Erdos602.erdos_602.variants.countable_index`](dossiers/Erdos602.erdos_602.variants.countable_index.md) |
+| [`Jacobson.jacobson_conjecture_of_comm_ring`](dossiers/Jacobson.jacobson_conjecture_of_comm_ring.md) |
