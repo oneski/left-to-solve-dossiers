@@ -1,6 +1,6 @@
 # Ready to submit
 
-**10,325 dossiers waiting to submit.**
+**10,350 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -10344,3 +10344,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a122536`](dossiers/oeis-a122536.md) |
 | [`oeis-a124380`](dossiers/oeis-a124380.md) |
 | [`oeis-a124496`](dossiers/oeis-a124496.md) |
+| [`Erdos522.erdos_522.variants.number_real_roots`](dossiers/Erdos522.erdos_522.variants.number_real_roots.md) |
+| [`Erdos17.erdos_17.variants.upper_Elsholtz`](dossiers/Erdos17.erdos_17.variants.upper_Elsholtz.md) |
+| [`Arxiv.2606.03696.bondy_conjecture.variants.three`](dossiers/Arxiv.2606.03696.bondy_conjecture.variants.three.md) |
+| [`OeisA79727.conjecture1`](dossiers/OeisA79727.conjecture1.md) |
+| [`Erdos252.erdos_252.variants.schinzel`](dossiers/Erdos252.erdos_252.variants.schinzel.md) |
+| [`Erdos50.erdos_50_schoenberg`](dossiers/Erdos50.erdos_50_schoenberg.md) |
+| [`AgohGiuga.agoh_giuga.variants._1000_le_digits_length_of_isStrongGiuga`](dossiers/AgohGiuga.agoh_giuga.variants._1000_le_digits_length_of_isStrongGiuga.md) |
+| [`Erdos121.erdos_121.variants.three`](dossiers/Erdos121.erdos_121.variants.three.md) |
+| [`Erdos1047.erdos_1047.variants.goodman_simple_roots`](dossiers/Erdos1047.erdos_1047.variants.goodman_simple_roots.md) |
+| [`Erdos111.erdos_111.variants.upper_bound_existence`](dossiers/Erdos111.erdos_111.variants.upper_bound_existence.md) |
+| [`OeisA396843.a_5`](dossiers/OeisA396843.a_5.md) |
+| [`OeisA396843.a_2`](dossiers/OeisA396843.a_2.md) |
+| [`mo-438999`](dossiers/mo-438999.md) |
+| [`Green27.green_27.variants.previous_lower`](dossiers/Green27.green_27.variants.previous_lower.md) |
+| [`mo-511383`](dossiers/mo-511383.md) |
+| [`mo-336462`](dossiers/mo-336462.md) |
+| [`mo-512916`](dossiers/mo-512916.md) |
+| [`mo-438707`](dossiers/mo-438707.md) |
+| [`mo-289038`](dossiers/mo-289038.md) |
+| [`mo-391014`](dossiers/mo-391014.md) |
+| [`mo-495083`](dossiers/mo-495083.md) |
+| [`mo-452467`](dossiers/mo-452467.md) |
+| [`Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version_symm`](dossiers/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version_symm.md) |
+| [`mo-333398`](dossiers/mo-333398.md) |
+| [`OeisA107247.known_prime_and_semiprimes`](dossiers/OeisA107247.known_prime_and_semiprimes.md) |
