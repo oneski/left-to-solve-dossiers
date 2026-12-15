@@ -1,6 +1,6 @@
 # Ready to submit
 
-**17,400 dossiers waiting to submit.**
+**17,425 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -17419,3 +17419,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-369534`](dossiers/mo-369534.md) |
 | [`oeis-a233077`](dossiers/oeis-a233077.md) |
 | [`mo-249626`](dossiers/mo-249626.md) |
+| [`mo-407382`](dossiers/mo-407382.md) |
+| [`mo-199789`](dossiers/mo-199789.md) |
+| [`Erdos1182.erdos_1182.parts.ii`](dossiers/Erdos1182.erdos_1182.parts.ii.md) |
+| [`mo-104268`](dossiers/mo-104268.md) |
+| [`mo-289274`](dossiers/mo-289274.md) |
+| [`Erdos44.greedy_sidon_construction`](dossiers/Erdos44.greedy_sidon_construction.md) |
+| [`Erdos707.erdos_707.variants.singer_construction`](dossiers/Erdos707.erdos_707.variants.singer_construction.md) |
+| [`Erdos661.erdos_661.variants.lenz`](dossiers/Erdos661.erdos_661.variants.lenz.md) |
+| [`AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles`](dossiers/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles.md) |
+| [`mo-426757`](dossiers/mo-426757.md) |
+| [`mo-229415`](dossiers/mo-229415.md) |
+| [`Erdos920.erdos_920.variants.k_eq_3`](dossiers/Erdos920.erdos_920.variants.k_eq_3.md) |
+| [`mo-278179`](dossiers/mo-278179.md) |
+| [`arxiv-1906.09614`](dossiers/arxiv-1906.09614.md) |
+| [`Erdos712.erdos_712.variants.graph_case`](dossiers/Erdos712.erdos_712.variants.graph_case.md) |
+| [`mo-262955`](dossiers/mo-262955.md) |
+| [`mo-311325`](dossiers/mo-311325.md) |
+| [`Koethe.KotheConjecture`](dossiers/Koethe.KotheConjecture.md) |
+| [`OeisA261680.conjecture`](dossiers/OeisA261680.conjecture.md) |
+| [`mo-168131`](dossiers/mo-168131.md) |
+| [`OeisA229232.conjecture_4`](dossiers/OeisA229232.conjecture_4.md) |
+| [`Erdos61.erdos_61.variants.bnss23`](dossiers/Erdos61.erdos_61.variants.bnss23.md) |
+| [`Erdos360.erdos_360.variants.vu`](dossiers/Erdos360.erdos_360.variants.vu.md) |
+| [`mo-415852`](dossiers/mo-415852.md) |
+| [`Bloch.univalentBlochConstant_lower_bound`](dossiers/Bloch.univalentBlochConstant_lower_bound.md) |
