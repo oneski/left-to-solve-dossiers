@@ -1,6 +1,6 @@
 # Ready to submit
 
-**10,075 dossiers waiting to submit.**
+**10,100 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -10094,3 +10094,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a256132`](dossiers/oeis-a256132.md) |
 | [`mo-369109`](dossiers/mo-369109.md) |
 | [`oeis-a091527`](dossiers/oeis-a091527.md) |
+| [`Erdos593.erdos_593`](dossiers/Erdos593.erdos_593.md) |
+| [`Erdos19.erdos_19.variants.lt_ten`](dossiers/Erdos19.erdos_19.variants.lt_ten.md) |
+| [`KaplanskyUInvariant.u_invariant_values.variants.even`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.even.md) |
+| [`Koethe.KotherConjecture.variants.le_KotherRadical`](dossiers/Koethe.KotherConjecture.variants.le_KotherRadical.md) |
+| [`Erdos321.erdos_321.variants.upper`](dossiers/Erdos321.erdos_321.variants.upper.md) |
+| [`Green95.green_95.variants.lower_bound`](dossiers/Green95.green_95.variants.lower_bound.md) |
+| [`Bugeaud06.furstenberg_two_three`](dossiers/Bugeaud06.furstenberg_two_three.md) |
+| [`Erdos210.erdos_210.parts.ii`](dossiers/Erdos210.erdos_210.parts.ii.md) |
+| [`Erdos772.erdos_772.variants.alon_erdos`](dossiers/Erdos772.erdos_772.variants.alon_erdos.md) |
+| [`Erdos1028.erdos_1028.variants.erdos_spencer`](dossiers/Erdos1028.erdos_1028.variants.erdos_spencer.md) |
+| [`Erdos124.erdos124.zero`](dossiers/Erdos124.erdos124.zero.md) |
+| [`Erdos186.erdos_186.variants.bosznay`](dossiers/Erdos186.erdos_186.variants.bosznay.md) |
+| [`Erdos732.erdos_732.parts.i`](dossiers/Erdos732.erdos_732.parts.i.md) |
+| [`mo-453867`](dossiers/mo-453867.md) |
+| [`mo-144285`](dossiers/mo-144285.md) |
+| [`mo-395336`](dossiers/mo-395336.md) |
+| [`mo-421790`](dossiers/mo-421790.md) |
+| [`mo-157686`](dossiers/mo-157686.md) |
+| [`mo-203543`](dossiers/mo-203543.md) |
+| [`mo-512828`](dossiers/mo-512828.md) |
+| [`RowlandSequence.rowland_diff_eq_one_or_prime`](dossiers/RowlandSequence.rowland_diff_eq_one_or_prime.md) |
+| [`mo-503995`](dossiers/mo-503995.md) |
+| [`mo-163318`](dossiers/mo-163318.md) |
+| [`Erdos652.erdos_652.variants.first`](dossiers/Erdos652.erdos_652.variants.first.md) |
+| [`OeisA183129.a_0`](dossiers/OeisA183129.a_0.md) |
