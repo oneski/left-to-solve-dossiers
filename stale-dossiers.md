@@ -638,12 +638,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: 3-flow conjecture
 
-### [arxiv-2511.19744](https://wiki.lefttosolve.com/api/task/arxiv-2511.19744)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Toda primes
-
 ### [Erdos427.erdos_427.variants.shiu](https://wiki.lefttosolve.com/api/task/Erdos427.erdos_427.variants.shiu)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -656,18 +650,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness periodic
 
-### [arxiv-2309.16252](https://wiki.lefttosolve.com/api/task/arxiv-2309.16252)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A finitely generated perfect group mapping onto all finite d-generated perfect groups
-
-### [Erdos940.erdos_940.variants.three_powerful](https://wiki.lefttosolve.com/api/task/Erdos940.erdos_940.variants.three_powerful)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 940 — three powerful
-
 ### [JacobianConjecture.jacobian_conjecture_two_variables](https://wiki.lefttosolve.com/api/task/JacobianConjecture.jacobian_conjecture_two_variables)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -679,108 +661,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The idempotent conjecture
-
-### [oeis-a087665](https://wiki.lefttosolve.com/api/task/oeis-a087665)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A087665: First integer reached by b(0) = n/4, b(k) = b(k-1) * floor(b(k-1))
-
-### [OeisA160324.conjecture2](https://wiki.lefttosolve.com/api/task/OeisA160324.conjecture2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers — conjecture2
-
-### [TotalColoringConjecture.total_coloring_conjecture](https://wiki.lefttosolve.com/api/task/TotalColoringConjecture.total_coloring_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The total colouring conjecture (Behzad 1965, Vizing 1968).
-
-### [Erdos1191.erdos_1191.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos1191.erdos_1191.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1191 — ii
-
-### [Erdos388.erdos_388](https://wiki.lefttosolve.com/api/task/Erdos388.erdos_388)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 388
-
-### [Erdos67.erdos_67](https://wiki.lefttosolve.com/api/task/Erdos67.erdos_67)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Erdős discrepancy problem
-
-### [Erdos86.erdos_86](https://wiki.lefttosolve.com/api/task/Erdos86.erdos_86)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 86
-
-### [Kakeya.kakeya_set_conjecture](https://wiki.lefttosolve.com/api/task/Kakeya.kakeya_set_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kakeya problem — kakeya set conjecture
-
-### [oeis-a223732](https://wiki.lefttosolve.com/api/task/oeis-a223732)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A223732: Positive numbers that are the sum of three nonzero squares with no common factor > 1 in exactly one way.
-
-### [oeis-a387947](https://wiki.lefttosolve.com/api/task/oeis-a387947)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A387947: Number of prime pairs {p, q} with n >= p > q such that (p-1)^2 == (q-1)^2 (mod n).
-
-### [opg-wide-partition-conjecture](https://wiki.lefttosolve.com/api/task/opg-wide-partition-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Wide partition conjecture
-
-### [Erdos159.erdos_159](https://wiki.lefttosolve.com/api/task/Erdos159.erdos_159)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 159
-
-### [Erdos713.erdos_713.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos713.erdos_713.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 713 — ii
-
-### [Erdos78.erdos_78](https://wiki.lefttosolve.com/api/task/Erdos78.erdos_78)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 78
-
-### [oeis-a246133](https://wiki.lefttosolve.com/api/task/oeis-a246133)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A246133: a(n) = (binomial(2n, n) - 2) mod n^3.
-
-### [opg-subgroup-formed-by-elements-of-order-dividing-n](https://wiki.lefttosolve.com/api/task/opg-subgroup-formed-by-elements-of-order-dividing-n)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Frobenius' subgroup conjecture
-
-### [Erdos138.erdos_138.variants.upper](https://wiki.lefttosolve.com/api/task/Erdos138.erdos_138.variants.upper)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 138 — upper
 
 ### [Erdos588.erdos_588](https://wiki.lefttosolve.com/api/task/Erdos588.erdos_588)
 
@@ -812,12 +692,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ringel's Conjecture and Kotzig's Conjecture for large $n$ — kotzig conjecture large
 
-### [Erdos241.erdos_241](https://wiki.lefttosolve.com/api/task/Erdos241.erdos_241)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 241
-
 ### [Erdos504.erdos_504.variants.sendov](https://wiki.lefttosolve.com/api/task/Erdos504.erdos_504.variants.sendov)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -847,12 +721,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Non-Power-of-2 Almost Perfect Numbers Conjecture.
-
-### [Erdos61.erdos_61](https://wiki.lefttosolve.com/api/task/Erdos61.erdos_61)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 61 -- Erdős–Hajnal Conjecture
 
 ### [oeis-a083514](https://wiki.lefttosolve.com/api/task/oeis-a083514)
 
@@ -1029,12 +897,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Every bridgeless graph has a nowhere-zero 5-flow
-
-### [wp-which-transcendental-numbers-are-exponential-periods](https://wiki.lefttosolve.com/api/task/wp-which-transcendental-numbers-are-exponential-periods)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Which transcendental numbers are (exponential) periods?
 
 ### [wpc-one-way-functions](https://wiki.lefttosolve.com/api/task/wpc-one-way-functions)
 
@@ -1215,12 +1077,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Smooth 4-dimensional Poincare conjecture
-
-### [SerreUniformity.serre_uniformity](https://wiki.lefttosolve.com/api/task/SerreUniformity.serre_uniformity)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Serre's uniformity question over $\mathbb{Q}$
 
 ### [wp-crossing-number](https://wiki.lefttosolve.com/api/task/wp-crossing-number)
 
@@ -1483,12 +1339,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Order bounded version of monotone complete C*-algebras
-
-### [mo-487945](https://wiki.lefttosolve.com/api/task/mo-487945)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Lefschetz principle for counting over discrete valuation rings
 
 ### [mo-500304](https://wiki.lefttosolve.com/api/task/mo-500304)
 

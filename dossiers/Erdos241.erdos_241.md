@@ -1,50 +1,29 @@
 # Erdős Problem 241
 
-**Left to Solve ID** `Erdos241.erdos_241`
+**Left to Solve ID** `Erdos241.erdos_241` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos241.erdos_241)
 
 ## Summary
 
-The conjecture predicts that the largest 3-Sidon set in [1,N] has size asymptotic to the cube root of N.
+The target is the cube-root asymptotic for the extremal size of a set with unique unordered triple sums. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos241.erdos_241) and the pinned reduction target below.
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/241.lean#L64) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos241.erdos_241)
-
-```lean
-theorem erdos_241 :
-    (fun N ↦ (f N 3 : ℝ)) ~[atTop] (fun N ↦ (N : ℝ) ^ ((1 : ℝ) / 3))
-```
+`theorem erdos_241 : (fun N ↦ (f N 3 : ℝ)) ~[atTop] (fun N ↦ (N : ℝ) ^ ((1 : ℝ) / 3))`
 
 ## Reduction tree
 
-The leaf fixes the nonconcentrated case, where the set is in no interval of length N/32. Its distinctness condition covers equal sums of three-element multisets, including repeated elements.
-
-- `Erdos241.erdos_241.R1` uses `H1 → H2 → type_of% @Erdos241.erdos_241`. [#990401] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos241.erdos_241.R1.lean#L25-L38)
-- `Erdos241.erdos_241.R1.H2.R1` uses `H1 → H2 → OMA.R_Erdos241_erdos_241_R1.H2`. [#990398] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos241.erdos_241.R1.H2.R1.lean#L22-L49)
+The remaining route links additive collision information to a uniform asymptotic estimate on normalized finite sets. [Erdos241.erdos_241.R1](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R1.lean#L25-L38) [#929390] derives its target conditionally from `H1 → H2`. [Erdos241.erdos_241.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R1.H2.R1.lean#L22-L49) [#929387] derives its target conditionally from `H1 → H2 → OMA.R_Erdos241_erdos_241_R1.H2`. [Erdos241.erdos_241.R1.H2.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R1.H2.R1.H2.R2.lean#L53-L81) [#2633742] derives its target conditionally from `H1 → H2 → OMA.R_Erdos241_erdos_241_R1_H2_R1.H2`. [Erdos241.erdos_241.R2](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R2.lean#L31-L31) [#929401] derives its target conditionally from `H1 → H2`. [Erdos241.erdos_241.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R2.H2.R1.lean#L209-L217) [#929398] derives its target conditionally from `H1 → H2 → OMA.R_Erdos241_erdos_241_R2.H2`. [Erdos241.erdos_241.R3](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R3.lean#L197-L204) [#929413] derives its target conditionally from `H1 → H2 → H3 → H4`. [Erdos241.erdos_241.R3.H4.R1](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R3.H4.R1.lean#L68-L68) [#929404] derives its target conditionally from `H1 → H2 → OMA.R_Erdos241_erdos_241_R3.H4`. [Accepted proof of Erdos241.erdos_241.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/proofs/Erdos241.erdos_241.R1.H1.lean#L2944-L3150) [#929388] [Accepted proof of Erdos241.erdos_241.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/proofs/Erdos241.erdos_241.R1.H2.R1.H1.lean#L9-L50) [#929385] [Accepted proof of Erdos241.erdos_241.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/proofs/Erdos241.erdos_241.R2.H1.lean#L68-L69) [#929399] [Accepted proof of Erdos241.erdos_241.R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/proofs/Erdos241.erdos_241.R3.H1.lean#L172-L173) [#929405] [Accepted proof of Erdos241.erdos_241.R3.H2](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/proofs/Erdos241.erdos_241.R3.H2.lean#L2776-L2776) [#929406] [Accepted proof of Erdos241.erdos_241.R3.H3](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/proofs/Erdos241.erdos_241.R3.H3.lean#L254-L255) [#929407] [Accepted proof of Erdos241.erdos_241.R3.H4.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/proofs/Erdos241.erdos_241.R3.H4.R1.H1.lean#L549-L576) [#929402]
 
 ## Open hypotheses
 
-- `Erdos241.erdos_241.R1.H2.R1.H2` is open. [#990397] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos241.erdos_241.R1.H2.R1.lean#L14-L20)
+- [`Erdos241.erdos_241.R3.H4.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R3.H4.R1.lean#L39-L66) [#929403]
 
-```lean
-∃ ε : ℕ → ℝ, ε =o[atTop] (fun _ ↦ (1 : ℝ)) ∧ (∀ N, 0 ≤ ε N) ∧ ∀ᶠ N : ℕ in atTop, ∀ A : Finset ℕ, A ⊆ Icc 1 N → (∀ u v : Multiset ℕ, u.card = 3 → v.card = 3 → (∀ x ∈ u, x ∈ A) → (∀ x ∈ v, x ∈ A) → u.sum = v.sum → u = v) → (¬ ∃ L : ℕ, A ⊆ Icc L (L + N / 32)) → (A.card : ℝ) ≤ (1 + ε N) * (N : ℝ) ^ ((1 : ℝ) / 3)
-```
+  `(∀ (B : Finset ℕ), (∀ a₁ b₁ c₁ a₂ b₂ c₂ : ℕ, a₁ ∈ B → b₁ ∈ B → c₁ ∈ B → a₂ ∈ B → b₂ ∈ B → c₂ ∈ B → a₁ ≤ b₁ → b₁ ≤ c₁ → a₂ ≤ b₂ → b₂ ≤ c₂ → a₁ + b₁ + c₁ = a₂ + b₂ + c₂ → a₁ = a₂ ∧ b₁ = b₂ ∧ c₁ = c₂) → ((B ×ˢ B ×ˢ B ×ˢ B).filter (fun q ↦ (q.1 : ℤ) + q.2.1 - q.2.2.1 - q.2.2.2 = 0)).card = 2 * B.card ^ 2 - B.card ∧ ∀ S : Finset ℤ, (0 : ℤ) ∉ S → ∑ t ∈ S, ((B ×ˢ B ×ˢ B ×ˢ B).filter (fun q ↦ (q.1 : ℤ) + q.2.1 - q.2.2.1 - q.2.2.2 = t)).card ≤ (4 * B.card - 4) * (S ∩ ((B.image Nat.cast ×ˢ B.image Nat.cast).image (fun p ↦ p.1 - p.2))).card + (2 * B.card - 2) * (S \ ((B.image Nat.cast ×ˢ B.image Nat.cast).image (fun p ↦ p.1 - p.2))).card) → ∃ ε : ℕ → ℝ, ε =o[Filter.atTop] (fun _ ↦ (1 : ℝ)) ∧ (∀ p, 0 ≤ ε p) ∧ ∀ᶠ p : ℕ in Filter.atTop, p.Prime → ∀ B : Finset ℕ, 0 ∈ B → B ⊆ Finset.Icc 0 (p ^ 3) → (∃ d ∈ B, p ^ 3 / 24 < d) → 2 * (∑ x ∈ B, x) ≤ B.card * p ^ 3 → (∀ a₁ b₁ c₁ a₂ b₂ c₂ : ℕ, a₁ ∈ B → b₁ ∈ B → c₁ ∈ B → a₂ ∈ B → b₂ ∈ B → c₂ ∈ B → a₁ ≤ b₁ → b₁ ≤ c₁ → a₂ ≤ b₂ → b₂ ≤ c₂ → a₁ + b₁ + c₁ = a₂ + b₂`
 
 ## Useful lemmas
 
-- [Accepted proof of `Erdos241.erdos_241.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos241.erdos_241.R1.H1.lean) establishes `OMA.R_Erdos241_erdos_241_R1.H1`.
-- [Accepted proof of `Erdos241.erdos_241.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36/proofs/Erdos241.erdos_241.R1.H2.R1.H1.lean) establishes `OMA.R_Erdos241_erdos_241_R1_H2_R1.H1`.
+The selected route uses `Erdos241.erdos_241.R3`, `Erdos241.erdos_241.R3.H4.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R1.lean#L21-L23) [#929389], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R1.H2.R1.lean#L14-L20) [#929386], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R1.H2.R1.H2.R2.lean#L34-L41) [#2633740], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R1.H2.R1.H2.R2.lean#L44-L51) [#2633741], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R2.lean#L27-L29) [#929400], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R2.H2.R1.lean#L199-L201) [#929396], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R2.H2.R1.lean#L205-L207) [#929397], [H4 (open)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R3.lean#L61-L73) [#929408], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R1.lean#L16-L18) [#929388], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R1.H2.R1.lean#L8-L12) [#929385], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R2.lean#L21-L24) [#929399], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R3.lean#L31-L32) [#929405], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R3.lean#L36-L38) [#929406], [H3 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R3.lean#L44-L57) [#929407], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e/reductions/Erdos241.erdos_241.R3.H4.R1.lean#L22-L37) [#929402]. [#929390] [#929387] [#2633742] [#929401] [#929398] [#929413] [#929404]
 
 ## Attempts and obstacles
 
-The surfaced report concerns an earlier exact PR for the separate generalization ID. The exact queries supplied no gap report for the nonconcentrated 3-Sidon branch.
+Proposed approach, unverified. Translate and reflect the finite set to arrange the zero and first-moment conditions. Count ordered quadruples by their integer differences, separating permutations with repeated entries before invoking uniqueness of sorted triples. The error must be uniform over the admissible sets. [#929403]
 
-[Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos241.erdos_241)
-
-### Proof lead
-
-Formalize the exact multiplicity-sensitive injection from multisets of three elements to their sums. Then seek a count with coefficient 1+o(1) using the nonconcentration assumption, since a bound from the entire interval of possible sums only gives a coarser constant.
-
-### Verification
-
-Checked on 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `ddd8b8bc0d07fee29f72a2d32f641b12f38a7c36`. Exact proof paths checked on main and in the pending snapshot at 2026-12-10T17:30:56.938Z include `proofs/Erdos241.erdos_241.R1.H2.R1.H2.lean` `proofs/Erdos241.erdos_241.lean`. No new Lean proof or computation was run.
-
-At resubmission, the wiki index was `df2f84311089e48341b6b83fdcdb3197eba3479e`. The displayed frontier and cited declaration identities and statuses were rechecked against that revision. The exact root, frontier and accepted certificate paths were rechecked on upstream main `4c3793869f50e0401bbda3b51e18e00f26cb6e7f`.
+Reviewed 2026-12-15 UTC at wiki index `a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e`. The cited source files agree with upstream main `0dfa2dc65eec01c7572404a9918df9367999ce1a`. Checked `proofs/Erdos241.erdos_241.lean`, `proofs/Erdos241.erdos_241.R3.H4.R1.H2.lean`. Source review only, without local Lean execution.
