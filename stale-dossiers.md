@@ -1264,36 +1264,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Number of prime powers strictly between $n$-th prime and $(n+1)$-th prime
 
-### [arxiv-2107.05744](https://wiki.lefttosolve.com/api/task/arxiv-2107.05744)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2107.05744
-
-### [arxiv-2108.13277](https://wiki.lefttosolve.com/api/task/arxiv-2108.13277)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hadwiger's covering conjecture (translates of the interior)
-
-### [arxiv-2204.04299](https://wiki.lefttosolve.com/api/task/arxiv-2204.04299)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximally Edge-Connected Realizations and Kundu's $k$-factor Theorem
-
-### [arxiv-2208.00577](https://wiki.lefttosolve.com/api/task/arxiv-2208.00577)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2208.00577
-
-### [arxiv-2403.17783](https://wiki.lefttosolve.com/api/task/arxiv-2403.17783)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Intersecting subsets of quasiprimitive permutation groups
-
 ### [arxiv-2405.01166](https://wiki.lefttosolve.com/api/task/arxiv-2405.01166)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1305,18 +1275,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2603.00007
-
-### [arxiv-2608.30354](https://wiki.lefttosolve.com/api/task/arxiv-2608.30354)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2608.30354
-
-### [arxiv-2610.21210](https://wiki.lefttosolve.com/api/task/arxiv-2610.21210)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Minimum order of a planar hypohamiltonian graph
 
 ### [Constant6a.c6a_eq_half](https://wiki.lefttosolve.com/api/task/Constant6a.c6a_eq_half)
 
@@ -1372,12 +1330,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Open questions on irrationality of numbers — irrational e to e
 
-### [mo-190646](https://wiki.lefttosolve.com/api/task/mo-190646)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Positivity of Hall-Littlewood polynomials at -t for strictly 2-separated weights
-
 ### [mo-325174](https://wiki.lefttosolve.com/api/task/mo-325174)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1402,53 +1354,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A000769: no-three-in-line placements of `2n` points
 
-### [oeis-a003459](https://wiki.lefttosolve.com/api/task/oeis-a003459)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A003459: Absolute primes (or permutable primes): every permutation of the digits is a prime.
-
-### [oeis-a062549](https://wiki.lefttosolve.com/api/task/oeis-a062549)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A062549: a(n) is the smallest number m such that m! is divisible by the left factorial !n (A003422).
-
-### [oeis-a066818](https://wiki.lefttosolve.com/api/task/oeis-a066818)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Primes minus partial sums of Sophie Germain primes (OEIS A066818)
-
-### [oeis-a067129](https://wiki.lefttosolve.com/api/task/oeis-a067129)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A067129: Numbers k such that sigma(k - 3) + sigma(k + 3) = sigma(2 * k)
-
 ### [oeis-a072868](https://wiki.lefttosolve.com/api/task/oeis-a072868)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A072868: Numbers k such that sigma(sigma(k) - k) = k.
-
-### [oeis-a074636](https://wiki.lefttosolve.com/api/task/oeis-a074636)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A074636: the recursion `b(k+1) = b(k) - ⌊k/b(k)⌋` always reaches `0`
-
-### [oeis-a079390](https://wiki.lefttosolve.com/api/task/oeis-a079390)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A079390: records of lpf(n) lpf(n+1) lpf(n+2) and twin primes
-
-### [oeis-a092940](https://wiki.lefttosolve.com/api/task/oeis-a092940)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A092940: a(n) = largest prime p such that 2*prime(n) - p is prime.
 
 ### [oeis-a107360](https://wiki.lefttosolve.com/api/task/oeis-a107360)
 
@@ -1462,35 +1372,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A217721: Number of primes between n^2 - log_2(n)^2 and n^2 (inclusive).
 
-### [oeis-a227908](https://wiki.lefttosolve.com/api/task/oeis-a227908)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A227908: Number of ways to write 2*n = p + q with p, q and (p-1)^2 + q^2 all prime.
-
 ### [oeis-a229082](https://wiki.lefttosolve.com/api/task/oeis-a229082)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A229082: circular permutations with `i² + j` of the form `(p - 1)/2`
 
-### [oeis-a239328](https://wiki.lefttosolve.com/api/task/oeis-a239328)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime counts between consecutive multiples
-
 ### [oeis-a269363](https://wiki.lefttosolve.com/api/task/oeis-a269363)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A269363: lexicographically first injection from a(1) = 3 with fibbinary products
-
-### [oeis-a360821](https://wiki.lefttosolve.com/api/task/oeis-a360821)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A360821: a prime of the form k^2 + 1 between n^2 and 2n^2
 
 ### [oeis-a365259](https://wiki.lefttosolve.com/api/task/oeis-a365259)
 
