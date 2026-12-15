@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,900 dossiers waiting to submit.**
+**15,925 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15919,3 +15919,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a346695`](dossiers/oeis-a346695.md) |
 | [`arxiv-1805.04353`](dossiers/arxiv-1805.04353.md) |
 | [`mo-508521`](dossiers/mo-508521.md) |
+| [`WrittenOnTheWallII.Test.petersen_girth`](dossiers/WrittenOnTheWallII.Test.petersen_girth.md) |
+| [`Erdos1048.erdos_1048.variants.pommerenke_ncard_components`](dossiers/Erdos1048.erdos_1048.variants.pommerenke_ncard_components.md) |
+| [`Erdos929.erdos_929.variants.trivial_upper`](dossiers/Erdos929.erdos_929.variants.trivial_upper.md) |
+| [`Constant7a.two_le_irrationalityExponent`](dossiers/Constant7a.two_le_irrationalityExponent.md) |
+| [`Erdos669.erdos_669.variants.k_two`](dossiers/Erdos669.erdos_669.variants.k_two.md) |
+| [`Bugeaud53.problem_10_53.variants.uncountable`](dossiers/Bugeaud53.problem_10_53.variants.uncountable.md) |
+| [`Mathoverflow17560.mathoverflow_17560.variants.all_nats`](dossiers/Mathoverflow17560.mathoverflow_17560.variants.all_nats.md) |
+| [`Erdos1221.erdos_1221.variants.mu_ge`](dossiers/Erdos1221.erdos_1221.variants.mu_ge.md) |
+| [`OeisA189286.conjecture_3`](dossiers/OeisA189286.conjecture_3.md) |
+| [`Green14.green_14_quadratic`](dossiers/Green14.green_14_quadratic.md) |
+| [`Erdos143.erdos_143.parts.ii`](dossiers/Erdos143.erdos_143.parts.ii.md) |
+| [`Erdos978.erdos_978.parts.i`](dossiers/Erdos978.erdos_978.parts.i.md) |
+| [`RiemannZetaValues.transcendental_three`](dossiers/RiemannZetaValues.transcendental_three.md) |
+| [`RudinsConjecture.rudins_conjecture_strong`](dossiers/RudinsConjecture.rudins_conjecture_strong.md) |
+| [`Erdos213.erdos_213.variants.KK08`](dossiers/Erdos213.erdos_213.variants.KK08.md) |
+| [`Erdos1177.erdos_1177.parts.ii`](dossiers/Erdos1177.erdos_1177.parts.ii.md) |
+| [`Koethe.KotherConjecture.variants.two_by_two_matrix`](dossiers/Koethe.KotherConjecture.variants.two_by_two_matrix.md) |
+| [`Constant6a.c6a_lower_bound`](dossiers/Constant6a.c6a_lower_bound.md) |
+| [`Erdos331.erdos_331.variants.ruzsa`](dossiers/Erdos331.erdos_331.variants.ruzsa.md) |
+| [`Green14.W_3_36_lower`](dossiers/Green14.W_3_36_lower.md) |
+| [`Erdos889.erdos_889.variants.v0_gt_1`](dossiers/Erdos889.erdos_889.variants.v0_gt_1.md) |
+| [`MinimalPrime.base_ten_minimal_primes_card`](dossiers/MinimalPrime.base_ten_minimal_primes_card.md) |
+| [`Erdos506.erdos_506.variants.large_n`](dossiers/Erdos506.erdos_506.variants.large_n.md) |
+| [`Erdos560.erdos_560.variants.lower_bound`](dossiers/Erdos560.erdos_560.variants.lower_bound.md) |
+| [`Bloch.blochConstant_upper_bound`](dossiers/Bloch.blochConstant_upper_bound.md) |
