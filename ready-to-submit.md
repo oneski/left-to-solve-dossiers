@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,996 dossiers waiting to submit.**
+**15,021 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15015,3 +15015,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Green40.green_40.f_two_eq_one`](dossiers/Green40.green_40.f_two_eq_one.md) |
 | [`Green41.green_41.variants.double_exponential_bound`](dossiers/Green41.green_41.variants.double_exponential_bound.md) |
 | [`Green44.green_44.variants.less_than_sqrt`](dossiers/Green44.green_44.variants.less_than_sqrt.md) |
+| [`ClaudesCycles.cube_hamiltonian_arc_decomposition_even`](dossiers/ClaudesCycles.cube_hamiltonian_arc_decomposition_even.md) |
+| [`mo-416886`](dossiers/mo-416886.md) |
+| [`RamseyNumbers.ramsey_number_four_four`](dossiers/RamseyNumbers.ramsey_number_four_four.md) |
+| [`Erdos945.erdos_945.variants.lower_bound`](dossiers/Erdos945.erdos_945.variants.lower_bound.md) |
+| [`OeisA111291.colton_conjecture`](dossiers/OeisA111291.colton_conjecture.md) |
+| [`arxiv-2201.09556`](dossiers/arxiv-2201.09556.md) |
+| [`Erdos1186.erdos_1186.variants.van_der_waerden`](dossiers/Erdos1186.erdos_1186.variants.van_der_waerden.md) |
+| [`arxiv-2202.06455`](dossiers/arxiv-2202.06455.md) |
+| [`Erdos1221.erdos_1221.variants.smallLambda_le`](dossiers/Erdos1221.erdos_1221.variants.smallLambda_le.md) |
+| [`mo-244490`](dossiers/mo-244490.md) |
+| [`Erdos721.erdos_721.lower_bound`](dossiers/Erdos721.erdos_721.lower_bound.md) |
+| [`mo-420992`](dossiers/mo-420992.md) |
+| [`Erdos298.erdos_298.variants.natural_density`](dossiers/Erdos298.erdos_298.variants.natural_density.md) |
+| [`Erdos291.erdos_291.parts.ii`](dossiers/Erdos291.erdos_291.parts.ii.md) |
+| [`Arxiv.2208.14736.zariski_cancellation_problem.variants.false_pos_card`](dossiers/Arxiv.2208.14736.zariski_cancellation_problem.variants.false_pos_card.md) |
+| [`arxiv-1802.04935`](dossiers/arxiv-1802.04935.md) |
+| [`Erdos1169.erdos_1169.variants.hajnal_under_ch`](dossiers/Erdos1169.erdos_1169.variants.hajnal_under_ch.md) |
+| [`Arxiv.2607.27197.maxwell_conjecture.counterexample_morse`](dossiers/Arxiv.2607.27197.maxwell_conjecture.counterexample_morse.md) |
+| [`Erdos1034.erdos_1034.variants.lower_bound`](dossiers/Erdos1034.erdos_1034.variants.lower_bound.md) |
+| [`OeisA234360.conjecture_1`](dossiers/OeisA234360.conjecture_1.md) |
+| [`mo-425985`](dossiers/mo-425985.md) |
+| [`OeisA181076.a_0`](dossiers/OeisA181076.a_0.md) |
+| [`arxiv-2605.15395`](dossiers/arxiv-2605.15395.md) |
+| [`Erdos43.erdos_43.parts.ii`](dossiers/Erdos43.erdos_43.parts.ii.md) |
+| [`Erdos652.erdos_652.variants.elekes`](dossiers/Erdos652.erdos_652.variants.elekes.md) |
