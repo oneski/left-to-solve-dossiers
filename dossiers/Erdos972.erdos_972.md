@@ -1,36 +1,29 @@
 # Erdős problem 972.
 
-**Left to Solve ID** `Erdos972.erdos_972`
+**Left to Solve ID** `Erdos972.erdos_972` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos972.erdos_972)
 
-For each irrational real α>1, prove that infinitely many primes p have floor(αp) prime as well.
+## Summary
 
-[Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos972.erdos_972) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos972.erdos_972).
+For irrational α above one seek infinitely many primes whose product with α has prime integer part. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos972.erdos_972) and the pinned reduction target below.
 
-## Reduction and accepted work
+`theorem erdos_972 : ∀ α > 1, Irrational α → (primeSet α).Infinite`
 
-- [Erdos972.erdos_972.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos972.erdos_972.R1.lean): conditional reduction; H1 → H2 → type_of% @Erdos972.erdos_972.
-- [proofs/Erdos972.erdos_972.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos972.erdos_972.R1.H1.lean) supplies `Erdos972.erdos_972.R1.H1`. Indexed conclusion: `Unpacking `Irrational α`, `Nat.floor (α * p)`, `Erdos972.primeSet`, and `Set.Infinite`
-into explicit prime interval inequalities `q ≤ α * p < q + 1` eliminates `primeSet`,
-`Nat.floor`, `Irrational`, and `Set.Infinite`.`.
+## Reduction tree
 
-These reductions prove implications from their hypotheses; they do not establish the remaining leaf. The frontier selects this route rather than asserting that every alternative route is closed.
+The selected input asks for an infinite set of prime pairs in half-open unit strips. [Erdos972.erdos_972.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos972.erdos_972.R1.lean#L21-L22) [#956976] derives its target conditionally from `H1 → H2`. [Erdos972.erdos_972.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos972.erdos_972.R1.H2.R2.lean#L63-L128) [#2617646] derives its target conditionally from `H1 → H2 → OMA.R_Erdos972_erdos_972_R1.H2`. [Erdos972.erdos_972.R2](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos972.erdos_972.R2.lean#L38-L40) [#956980] derives its target conditionally from `H1 → H2 → H3`. [Accepted proof of Erdos972.erdos_972.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos972.erdos_972.R2.H2.lean#L6-L13) [#956978] [Accepted proof of Erdos972.erdos_972.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos972.erdos_972.R1.H1.lean#L5-L21) [#956974] [Accepted proof of Erdos972.erdos_972.R2.H3](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos972.erdos_972.R2.H3.lean#L7-L17) [#956979]
 
-## Remaining Lean goal
+## Open hypotheses
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/924664)
+- [`Erdos972.erdos_972.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos972.erdos_972.R2.lean#L13-L17) [#956977]
 
-`Erdos972.erdos_972.R1.H2` — [exact declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos972.erdos_972.R1.lean#L16-L19).
+  `∀ α : ℝ, 1 < α → Irrational α → ∃ S : Set (ℕ × ℕ), S.Infinite ∧ ∀ pq ∈ S, pq.1.Prime ∧ pq.2.Prime ∧ (pq.2 : ℝ) ≤ α * pq.1 ∧ α * pq.1 < (pq.2 : ℝ) + 1`
 
-```lean
-∀ α : ℝ, 1 < α → (∀ (a : ℤ) (b : ℕ), 1 ≤ b → α * (b : ℝ) ≠ (a : ℝ)) → ∀ N : ℕ, ∃ p : ℕ, N ≤ p ∧ p.Prime ∧ ∃ q : ℕ, q.Prime ∧ (q : ℝ) ≤ α * (p : ℝ) ∧ α * (p : ℝ) < (q : ℝ) + 1
-```
+## Useful lemmas
 
-The displayed quantifiers and side conditions are part of the target. No adapted reuse proof is proposed or checked here; `oma.sh check` was not run.
+The selected route uses `Erdos972.erdos_972.R2`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos972.erdos_972.R1.lean#L16-L19) [#956975], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos972.erdos_972.R1.H2.R2.lean#L48-L53) [#2617644], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos972.erdos_972.R1.H2.R2.lean#L56-L61) [#2617645], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos972.erdos_972.R1.lean#L8-L12) [#956974], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos972.erdos_972.R2.lean#L21-L28) [#956978], [H3 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos972.erdos_972.R2.lean#L32-L36) [#956979]. [#956976] [#2617646] [#956980]
 
-## Proof lead
+## Attempts and obstacles
 
-Formulate a prime-in-irrational-Beatty-sequence theorem with unbounded prime inputs `p` and prime outputs `floor(α*p)`. The hypothesis is irrationality expressed without division. First bridge it to `Irrational α` and translate the floor condition; ordinary equidistribution without a prime-output estimate is insufficient.
+Proposed approach, unverified. For a fixed first coordinate use the two inequalities to identify the unique second coordinate with the natural floor. This gives injectivity of projection. The remaining challenge is producing infinitely many such pairs without assuming bounded partial quotients. [#956977]
 
-## Verification
-
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Queried both the wiki dossier and problem records through the shared rate-limited fetcher; no existing wiki or local dossier was found when writing. Compared the supplied upstream `main` proof tree at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: `proofs/Erdos972.erdos_972.lean`, `proofs/Erdos972.erdos_972.R1.H2.lean` are absent. The pinned wiki declarations and indexed file records, rather than downloaded full Lean sources, support the route above. The tree comparison establishes file absence at that revision, not pending-submission availability. No desk or pending-submission check was made. No computation or Lean proof was executed.
+Reviewed 2026-12-15 UTC at wiki index `622253ef1fb6e73cbcc272ef038b648e434b5207`. The cited source files agree with upstream main `2aa4b637a90920435038a83e5a8a17f0497f142f`. Checked `proofs/Erdos972.erdos_972.lean`, `proofs/Erdos972.erdos_972.R2.H1.lean`. Source review only, without local Lean execution.

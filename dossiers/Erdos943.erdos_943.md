@@ -1,43 +1,32 @@
+# Erdős Problem 943
+
+**Left to Solve ID** `Erdos943.erdos_943` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos943.erdos_943)
+
 ## Summary
 
-**Erdős Problem 943** · Left to Solve ID `Erdos943.erdos_943` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos943.erdos_943) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos943.erdos_943.R1.lean#L27-L28) [#956249]
+Bound the number of representations as the sum of two powerful numbers by a subpolynomial function. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos943.erdos_943) and the pinned reduction target below.
 
-The powerful-number convolution question reduces in part to representations involving square summands, with an arbitrary subpower exponent. [#956249]
+`theorem erdos_943 : ∃ (o : ℕ → ℝ), o =o[atTop] (1 : ℕ → ℝ) ∧ ∀ᶠ n in atTop, (sumRep Powerful n) ≤ (n : ℝ)^(o n)`
 
 ## Reduction tree
 
-Frontier route [`Erdos943.erdos_943.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos943.erdos_943.R1.lean#L27-L28) [#956249] derives `Erdos943.erdos_943` from H1, H2. [#956249]
-Frontier route [`Erdos943.erdos_943.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos943.erdos_943.R1.H2.R2.lean#L73-L98) [#2207050] derives `Erdos943.erdos_943.R1.H2` from H1, H2. [#956248]
-Additional reduction [`Erdos943.erdos_943.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos943.erdos_943.R1.H2.R1.lean#L296-L327) [#956246] derives `Erdos943.erdos_943.R1.H2` from H1, H2. [#956248]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Erdos943.erdos_943.R1.H1.lean#L35) establishes [`Erdos943.erdos_943.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos943.erdos_943.R1.lean#L12-L19) [#956247].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Erdos943.erdos_943.R1.H2.R2.H1.lean#L339) establishes [`Erdos943.erdos_943.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos943.erdos_943.R1.H2.R2.lean#L34-L39) [#2207047]. Its target is `∀ k : ℕ, 1 ≤ k → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ((Finset.range (n + 1)).filter fun x => (∀ p : ℕ, p.Prime → p ∣ x → p ^ 2 ∣ x) ∧ (∀ p : ℕ, p.Prime → p ∣ (n - x) → p ^ 2 ∣ (n - x)) ∧ (∃ m : ℕ, x = m ^ 2) ∧ (∃ m : ℕ, n - x = m ^ 2)).card ^ k * 2 ^ k ≤ n`.
+The nested inputs distinguish coprime summands from weighted counts with nontrivial coefficients. [Erdos943.erdos_943.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.lean#L27-L28) [#956249] derives its target conditionally from `H1 → H2`. [Erdos943.erdos_943.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.H2.R1.lean#L296-L327) [#956246] derives its target conditionally from `H1 → H2 → OMA.R_Erdos943_erdos_943_R1.H2`. [Erdos943.erdos_943.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.H2.R2.lean#L73-L98) [#2207050] derives its target conditionally from `H1 → H2 → OMA.R_Erdos943_erdos_943_R1.H2`. [Erdos943.erdos_943.R1.H2.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.H2.R2.H2.R1.lean#L148-L211) [#2611936] derives its target conditionally from `H1 → H2 → OMA.R_Erdos943_erdos_943_R1_H2_R2.H2`. [Accepted proof of Erdos943.erdos_943.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos943.erdos_943.R1.H1.lean#L35-L94) [#956247] [Accepted proof of Erdos943.erdos_943.R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos943.erdos_943.R1.H2.R2.H1.lean#L339-L340) [#2207047]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#956249]
+- [`Erdos943.erdos_943.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.H2.R1.lean#L281-L284) [#956244]
 
-[`Erdos943.erdos_943.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos943.erdos_943.R1.H2.R2.lean#L44-L49) [#2207048]
+  `let P (x : ℕ) : Prop := ∀ p : ℕ, p.Prime → p ∣ x → p^2 ∣ x ∀ k : ℕ, 1 ≤ k → ∃ N : ℕ, ∀ n ≥ N, ∀ m ≤ n, ((range (m+1)).filter fun u => u.Coprime (m-u) ∧ P u ∧ P (m-u)).card ^ k ≤ n`
+- [`Erdos943.erdos_943.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.H2.R1.lean#L288-L294) [#956245]
 
-```lean
-∀ k : ℕ, 1 ≤ k → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ((Finset.range (n + 1)).filter fun x => (∀ p : ℕ, p.Prime → p ∣ x → p ^ 2 ∣ x) ∧ (∀ p : ℕ, p.Prime → p ∣ (n - x) → p ^ 2 ∣ (n - x)) ∧ ¬ ((∃ m : ℕ, x = m ^ 2) ∧ (∃ m : ℕ, n - x = m ^ 2))).card ^ k * 2 ^ k ≤ n
-```
+  `let P (x : ℕ) : Prop := ∀ p : ℕ, p.Prime → p ∣ x → p^2 ∣ x let weighted (m a b : ℕ) := (range (m+1)).filter fun u => u.Coprime (m-u) ∧ Squarefree a ∧ Squarefree b ∧ a.Coprime b ∧ ∃ i j : ℕ, u = a*i ∧ m-u = b*j ∧ a.Coprime i ∧ b.Coprime j ∧ P i ∧ P j ∀ k : ℕ, 1 ≤ k → ∃ N : ℕ, ∀ n ≥ N, ∀ m ≤ n, ∀ a b : ℕ, (a ≠ 1 ∨ b ≠ 1) → (weighted m a b).card ^ k ≤ n`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For the square-square contribution embed each decomposition in the integer representations by two squares. Bound these by a divisor sum and use a divisor bound with exponent smaller than 1/k to absorb constants. [#2207048]
+The selected route uses `Erdos943.erdos_943.R1`, `Erdos943.erdos_943.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.lean#L21-L25) [#956248], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.H2.R2.lean#L44-L49) [#2207048], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.H2.R2.H2.R1.lean#L31-L37) [#2611929], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.H2.R2.H2.R1.lean#L40-L44) [#2611930], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.lean#L12-L19) [#956247], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos943.erdos_943.R1.H2.R2.lean#L34-L39) [#2207047]. [#956249] [#956246] [#2207050] [#2611936]
 
 ## Attempts and obstacles
 
-Zero and n are endpoints of the finite range and require explicit handling. The square estimate alone does not count general nonsquare powerful numbers. [#2207048]
+Proposed approach, unverified. Separate the common gcd and record which primes have exponent one after division. Those primes must be handled by the weights. Check that the resulting estimates are uniform in the smaller target m before summing over gcd choices. [#956244] [#956245]
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#956249]
-
-Pending work by proof path
-
-- `proofs/Erdos943.erdos_943.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos943.erdos_943.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos943.erdos_943.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos943.erdos_943.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos943.erdos_943.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos943.erdos_943.R1.H2.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos943.erdos_943.R1.H2.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `622253ef1fb6e73cbcc272ef038b648e434b5207`. The cited source files agree with upstream main `2aa4b637a90920435038a83e5a8a17f0497f142f`. Checked `proofs/Erdos943.erdos_943.lean`, `proofs/Erdos943.erdos_943.R1.H2.R1.H1.lean`, `proofs/Erdos943.erdos_943.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.

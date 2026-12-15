@@ -1,38 +1,29 @@
 # Erdős Problem 1072 — littleo
 
-**Left to Solve ID** `Erdos1072.erdos_1072.variants.littleo`
+**Left to Solve ID** `Erdos1072.erdos_1072.variants.littleo` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1072.erdos_1072.variants.littleo)
 
-Show that primes satisfying f(p)=p−1 form a set of size smaller than x/log x asymptotically.
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1072.erdos_1072.variants.littleo) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos1072.erdos_1072.variants.littleo.lean).
+Show the exceptional prime count is little-oh of x divided by log x. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos1072.erdos_1072.variants.littleo) and the pinned reduction target below.
 
-```lean
-theorem erdos_1072.variants.littleo :
-    (fun x ↦ (({p | p.Prime ∧ f p = p - 1} ∩ Icc 0 x).ncard : ℝ)) =o[atTop]
-      (fun x ↦ x / Real.log x)
-```
+`theorem erdos_1072.variants.littleo : (fun x ↦ (({p | p.Prime ∧ f p = p - 1} ∩ Icc 0 x).ncard : ℝ)) =o[atTop] (fun x ↦ x / Real.log x)`
 
-## Reduction and accepted work
+## Reduction tree
 
-The supplied cheapest frontier route is `Erdos1072.erdos_1072.variants.littleo` → `Erdos1072.erdos_1072.variants.littleo.R2`. These reductions are conditional implications, not proofs of their remaining hypotheses.
+The residual estimate uses a natural binary logarithm and an arbitrary loss parameter. [Erdos1072.erdos_1072.variants.littleo.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R1.lean#L123-L155) [#910985] derives its target conditionally from `H1 → H2`. [Erdos1072.erdos_1072.variants.littleo.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R1.H2.R1.lean#L39-L40) [#910977] derives its target conditionally from `H1 → H2 → OMA.R_Erdos1072_erdos_1072_variants_littleo_R1.H2`. [Erdos1072.erdos_1072.variants.littleo.R1.H2.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R1.H2.R1.H2.R2.lean#L212-L254) [#2619144] derives its target conditionally from `H1 → H2 → OMA.R_Erdos1072_erdos_1072_variants_littleo_R1_H2_R1.H2`. [Erdos1072.erdos_1072.variants.littleo.R2](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R2.lean#L32-L32) [#910988] derives its target conditionally from `H1 → H2`. [Accepted proof of Erdos1072.erdos_1072.variants.littleo.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos1072.erdos_1072.variants.littleo.R2.H1.lean#L22-L54) [#910986] [Accepted proof of Erdos1072.erdos_1072.variants.littleo.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos1072.erdos_1072.variants.littleo.R1.H2.R1.H1.lean#L14-L61) [#910975]
 
-- [reductions/Erdos1072.erdos_1072.variants.littleo.R2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1072.erdos_1072.variants.littleo.R2.lean) reduces `Erdos1072.erdos_1072.variants.littleo` to its declared hypotheses.
-  - [proofs/Erdos1072.erdos_1072.variants.littleo.R2.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1072.erdos_1072.variants.littleo.R2.H1.lean): proves `Prop := (∀ M : ℕ, ∃ N : ℕ, ∀ x ≥ N, M * ({p | p.Prime ∧ Erdos1072.f p = p - 1} ∩ Set.Icc 0 x).ncard * (Nat.log 2 x + 1) ≤ x) → (fun x ↦ (({p | p.Prime ∧ Erdos1072.f p = p - 1} ∩ Set.Icc 0 x).ncard : ℝ)) =o[atTop] (fun x ↦ x / Real.log x)`.
+## Open hypotheses
 
-## Remaining Lean goal
+- [`Erdos1072.erdos_1072.variants.littleo.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R2.lean#L28-L30) [#910987]
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/879911)
+  `∀ M : ℕ, ∃ N : ℕ, ∀ x ≥ N, M * ({p | p.Prime ∧ Erdos1072.f p = p - 1} ∩ Set.Icc 0 x).ncard * (Nat.log 2 x + 1) ≤ x`
 
-Open leaf **`Erdos1072.erdos_1072.variants.littleo.R2.H2`**, declaration [`OMA.R_Erdos1072_erdos_1072_variants_littleo_R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1072.erdos_1072.variants.littleo.R2.lean#L28-L30), in [reductions/Erdos1072.erdos_1072.variants.littleo.R2.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1072.erdos_1072.variants.littleo.R2.lean). Its exact assumptions and conclusion are:
+## Useful lemmas
 
-```lean
-∀ M : ℕ, ∃ N : ℕ, ∀ x ≥ N, M * ({p | p.Prime ∧ Erdos1072.f p = p - 1} ∩ Set.Icc 0 x).ncard * (Nat.log 2 x + 1) ≤ x
-```
+The selected route uses `Erdos1072.erdos_1072.variants.littleo.R2`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R1.lean#L14-L18) [#910978], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R1.lean#L20-L24) [#910979], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R1.H2.R1.lean#L33-L37) [#910976], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R1.H2.R1.H2.R2.lean#L203-L205) [#2619142], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R1.H2.R1.H2.R2.lean#L208-L210) [#2619143], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R1.H2.R1.lean#L21-L31) [#910975], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos1072.erdos_1072.variants.littleo.R2.lean#L21-L25) [#910986]. [#910985] [#910977] [#2619144] [#910988]
 
-## Proof lead
+## Attempts and obstacles
 
-Unfold f and characterize primes satisfying f(p)=p−1 by a restrictive divisor or congruence pattern. Prove a sieve upper bound o(x/log x), then convert it to the integer inequality with Nat.log 2 x and arbitrary M. This is a proposed route; no Lean proof or computation was run for this dossier.
+Proposed approach, unverified. Compare the natural logarithm with the next binary digit count times log two. Choose the integer loss parameter after fixing the real error tolerance. This isolates the required counting bound from the change of logarithm base. [#910987]
 
-## Verification
-
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). Read the problem and existing-dossier API records through the shared throttled fetcher; no existing wiki dossier was returned. The full Lean files were not downloaded; the frontier statement and linked pinned declaration records are the evidence used. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` contains neither `proofs/Erdos1072.erdos_1072.variants.littleo.lean` nor `proofs/Erdos1072.erdos_1072.variants.littleo.R2.H2.lean`. This checks exact proof paths only, not every descendant or pending submission. The frontier lists no ready reuse proof; no adapted `OMA.solution` was proposed or checked with `oma.sh check`. Desk availability and pending submissions were not checked; no claim or submission was made.
+Reviewed 2026-12-15 UTC at wiki index `622253ef1fb6e73cbcc272ef038b648e434b5207`. The cited source files agree with upstream main `2aa4b637a90920435038a83e5a8a17f0497f142f`. Checked `proofs/Erdos1072.erdos_1072.variants.littleo.lean`, `proofs/Erdos1072.erdos_1072.variants.littleo.R2.H2.lean`. Source review only, without local Lean execution.

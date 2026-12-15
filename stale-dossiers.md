@@ -1648,30 +1648,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: wpc-one-way-functions
 
-### [ABC.abc.variants.lt_constant_mul](https://wiki.lefttosolve.com/api/task/ABC.abc.variants.lt_constant_mul)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: *abc* conjecture — lt constant mul
-
-### [aist-rank-3x3-matrix-multiplication](https://wiki.lefttosolve.com/api/task/aist-rank-3x3-matrix-multiplication)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tensor rank of 3×3 matrix multiplication: is it at most 22 over ℂ?
-
-### [aist-three-mols-order-10](https://wiki.lefttosolve.com/api/task/aist-three-mols-order-10)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Three mutually orthogonal Latin squares of order 10
-
-### [AlgebraicNormality.irrational_algebraic_absolutely_normal](https://wiki.lefttosolve.com/api/task/AlgebraicNormality.irrational_algebraic_absolutely_normal)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Normality of Irrational Algebraic Numbers — irrational algebraic absolutely normal
-
 ### [Bunyakovsky.bunyakovsky_conjecture](https://wiki.lefttosolve.com/api/task/Bunyakovsky.bunyakovsky_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1683,24 +1659,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 931
-
-### [Erdos943.erdos_943](https://wiki.lefttosolve.com/api/task/Erdos943.erdos_943)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 943
-
-### [Mandelbrot.volume_frontier_mandelbrotSet_eq_zero](https://wiki.lefttosolve.com/api/task/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures about the Mandelbrot and Multibrot sets — volume frontier mandelbrotSet eq zero
-
-### [oeis-a055180](https://wiki.lefttosolve.com/api/task/oeis-a055180)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A055180: Cumulative counting sequence: method B (noun,adjective)-pairs with first term 4.
 
 ### [oeis-a217500](https://wiki.lefttosolve.com/api/task/oeis-a217500)
 
@@ -1726,47 +1684,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A330718: a(n) = numerator(Sum_{k=1..n} (2^k-2)/k).
 
-### [oeis-a338122](https://wiki.lefttosolve.com/api/task/oeis-a338122)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a338122
-
 ### [oeis-a383586](https://wiki.lefttosolve.com/api/task/oeis-a383586)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A383586: last sums with a prescribed four-vessel pouring diameter
-
-### [opg-3-colourability-of-arrangements-of-great-circles](https://wiki.lefttosolve.com/api/task/opg-3-colourability-of-arrangements-of-great-circles)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 3-Colourability of Arrangements of Great Circles
-
-### [opg-4-flow-conjecture](https://wiki.lefttosolve.com/api/task/opg-4-flow-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 4-flow conjecture
-
-### [opg-are-different-notions-of-the-crossing-number-the-same](https://wiki.lefttosolve.com/api/task/opg-are-different-notions-of-the-crossing-number-the-same)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are different notions of the crossing number the same?
-
-### [PrimeTuplesConjecture.prime_tuples_conjecture](https://wiki.lefttosolve.com/api/task/PrimeTuplesConjecture.prime_tuples_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime Tuples Conjecture
-
-### [SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform](https://wiki.lefttosolve.com/api/task/SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The symbol length of $K^M_n(\mathbb{C}(x_1, \dots, x_m))/p$ — uniform
 
 ### [wp-mckay-conjecture](https://wiki.lefttosolve.com/api/task/wp-mckay-conjecture)
 

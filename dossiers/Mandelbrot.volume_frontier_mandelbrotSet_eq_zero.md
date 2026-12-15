@@ -1,41 +1,32 @@
 # Conjectures about the Mandelbrot and Multibrot sets — volume frontier mandelbrotSet eq zero
 
-**Left to Solve ID** `Mandelbrot.volume_frontier_mandelbrotSet_eq_zero`
+**Left to Solve ID** `Mandelbrot.volume_frontier_mandelbrotSet_eq_zero` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero)
 
-The boundary of the Mandelbrot set is conjectured to have zero area.
+## Summary
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L166) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero) · [Problem record](https://wiki.lefttosolve.com/api/problem/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero)
+Does the boundary of the Mandelbrot set have zero planar measure? The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero) and the pinned reduction target below.
 
-## Reduction and accepted work
+`theorem volume_frontier_mandelbrotSet_eq_zero : volume (frontier mandelbrotSet) = 0`
 
-Selected frontier route: `Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1` → `Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1`. Reduction theorems derive their target conditionally; they do not prove the remaining leaf.
+## Reduction tree
 
-- [Pinned `Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.lean)
-- [Pinned `Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.lean)
+In the upper half-plane the two outstanding sets distinguish recurrence of the critical orbit at zero from its negation. [Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.lean#L35-L36) [#966044] derives its target conditionally from `H1 → H2`. [Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.lean#L52-L71) [#966041] derives its target conditionally from `H1 → H2 → OMA.R_Mandelbrot_volume_frontier_mandelbrotSet_eq_zero_R1.H2`. [Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.lean#L152-L169) [#2611954] derives its target conditionally from `H1 → H2 → OMA.R_Mandelbrot_volume_frontier_mandelbrotSet_eq_zero_R1_H2_R1.H2`. [Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R2.lean#L81-L106) [#2609499] derives its target conditionally from `H1 → H2`. [Accepted proof of Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H1.lean#L37-L117) [#966042] [Accepted proof of Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H1.lean#L55-L56) [#966035]
 
-Supporting solved hypothesis [`OMA.R_Mandelbrot_volume_frontier_mandelbrotSet_eq_zero_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.lean#L20-L26): Prop := (∀ m : ℕ, ∃ (N : ℕ) (z : Fin N → ℂ) (r : Fin N → ℝ), (∀ i : Fin N, 0 ≤ r i) ∧ (frontier Mandelbrot.mandelbrotSet ∩ {c : ℂ | 0 ≤ c.im} ⊆ ⋃ i : Fin N, Metric.closedBall (z i) (r i)) ∧ (∑ i : Fin N, r i ^ 2 ≤ 1 / ((m : ℝ) + 1))) → (MeasureTheory.volume (frontier Mandelbrot.mandelbrotSet) = 0)
+## Open hypotheses
 
-Supporting solved hypothesis [`OMA.R_Mandelbrot_volume_frontier_mandelbrotSet_eq_zero_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.lean#L8-L9): Uniform short disks for the portion of a bounded horizontal strip near the real axis.
+- [`Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.lean#L142-L144) [#2611952]
 
-Accepted proof files on this route (their node names identify the discharged hypotheses):
+  `volume {c : ℂ | c ∈ frontier Mandelbrot.mandelbrotSet ∧ 0 < c.im ∧ ∀ ε : ℝ, 0 < ε → ∀ N : ℕ, ∃ k ≥ N, ‖(fun z : ℂ => z ^ 2 + c)^[k] 0‖ < ε} = 0`
+- [`Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.lean#L148-L150) [#2611953]
 
-- [`proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H1.lean)
-- [`proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H1.lean)
+  `volume {c : ℂ | c ∈ frontier Mandelbrot.mandelbrotSet ∧ 0 < c.im ∧ ¬ ∀ ε : ℝ, 0 < ε → ∀ N : ℕ, ∃ k ≥ N, ‖(fun z : ℂ => z ^ 2 + c)^[k] 0‖ < ε} = 0`
 
-## Remaining Lean goal
+## Useful lemmas
 
-Open leaf **`Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2`**: [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.lean#L13-L14) · [declaration record](https://wiki.lefttosolve.com/api/decl/933437).
+The selected route uses `Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1`, `Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1`, `Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.lean#L28-L33) [#966043], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.lean#L13-L14) [#966036], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R2.lean#L23-L26) [#2609493], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R2.lean#L30-L37) [#2609494], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.lean#L20-L26) [#966042], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.lean#L8-L9) [#966035]. [#966044] [#966041] [#2611954] [#2609499]
 
-```lean
-Prop := ∀ δ : ℝ, 0 < δ → ∀ m : ℕ, (∃ (N : ℕ) (z : Fin N → ℂ) (r : Fin N → ℝ), (∀ i, 0 ≤ r i) ∧ ((frontier Mandelbrot.mandelbrotSet ∩ {z | δ ≤ z.im}) ⊆ ⋃ i, closedBall (z i) (r i)) ∧ (∑ i, (r i)^2) ≤ (1/((m:ℝ)+1)))
-```
+## Attempts and obstacles
 
-The frontier marks no ready reuse proof for this leaf. No candidate `OMA.solution` was downloaded or checked with `oma.sh check`.
+Proposed approach, unverified. For the nonrecurrent branch extract a positive rational radius and a natural cutoff after which the orbit avoids the disk. This reduces nullity to countably many fixed-radius estimates. The recurrent branch requires a separate argument. [#2611952] [#2611953]
 
-## Proof lead
-
-Construct finite closed-ball covers of the upper-half-plane boundary slice with arbitrarily small sum of squared radii. A cover of the whole Mandelbrot set would be too strong; the bridge is a measure estimate specifically on the frontier. This lead is proposed and unverified; no published theorem is asserted to match the exact goal.
-
-## Verification
-
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki dossier endpoint reported no dossier and the local destination was absent. The supplied upstream `main` snapshot is `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`; its proofs tree was checked for exact paths `proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.lean`, `proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.lean`, all absent. Leaf wording and solved statuses come from the problem declaration record; full Lean sources were not downloaded. Batch-20 supplies the selected frontier, so this is snapshot evidence rather than a fresh desk or pending-submission check. No claims, submissions, or Lean compilation were performed.
+Reviewed 2026-12-15 UTC at wiki index `c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5`. The cited source files agree with upstream main `2a5dfc58728a230912014aef00ddf613d8cc4fb6`. Checked `proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.lean`, `proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.H1.lean`, `proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.
