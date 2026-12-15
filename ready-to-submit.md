@@ -1,6 +1,6 @@
 # Ready to submit
 
-**17,425 dossiers waiting to submit.**
+**17,400 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -24,31 +24,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`arxiv-2511.14757`](dossiers/arxiv-2511.14757.md) |
 | [`oeis-a066510`](dossiers/oeis-a066510.md) |
 | [`oeis-a376465`](dossiers/oeis-a376465.md) |
-| [`mo-116544`](dossiers/mo-116544.md) |
-| [`oeis-a288742`](dossiers/oeis-a288742.md) |
-| [`mo-482125`](dossiers/mo-482125.md) |
-| [`oeis-a186740`](dossiers/oeis-a186740.md) |
-| [`mse-123994`](dossiers/mse-123994.md) |
-| [`oeis-a067745`](dossiers/oeis-a067745.md) |
-| [`mo-487112`](dossiers/mo-487112.md) |
-| [`oeis-a267183`](dossiers/oeis-a267183.md) |
-| [`mo-73471`](dossiers/mo-73471.md) |
-| [`mo-461362`](dossiers/mo-461362.md) |
-| [`arxiv-1908.09677`](dossiers/arxiv-1908.09677.md) |
-| [`arxiv-2610.40235`](dossiers/arxiv-2610.40235.md) |
-| [`mo-500441`](dossiers/mo-500441.md) |
-| [`mo-300250`](dossiers/mo-300250.md) |
-| [`oeis-a005559`](dossiers/oeis-a005559.md) |
-| [`oeis-a267515`](dossiers/oeis-a267515.md) |
-| [`mo-446891`](dossiers/mo-446891.md) |
-| [`mo-431828`](dossiers/mo-431828.md) |
-| [`mo-194106`](dossiers/mo-194106.md) |
-| [`mo-405646`](dossiers/mo-405646.md) |
-| [`mo-59192`](dossiers/mo-59192.md) |
-| [`arxiv-2004.12259`](dossiers/arxiv-2004.12259.md) |
-| [`mse-1141526`](dossiers/mse-1141526.md) |
-| [`wp-does-the-converse-of-wolstenholme-s-theorem-hold-for-all-natural-numbers`](dossiers/wp-does-the-converse-of-wolstenholme-s-theorem-hold-for-all-natural-numbers.md) |
-| [`opg-outward-reloid-of-composition-vs-composition-of-outward-reloids`](dossiers/opg-outward-reloid-of-composition-vs-composition-of-outward-reloids.md) |
 | [`antichain-shadow-bounded-vc-dimension`](dossiers/antichain-shadow-bounded-vc-dimension.md) |
 | [`mo-388570`](dossiers/mo-388570.md) |
 | [`oeis-a210377`](dossiers/oeis-a210377.md) |
