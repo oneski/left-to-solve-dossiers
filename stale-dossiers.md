@@ -1830,23 +1830,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Eisenbud-Green-Harris conjecture.
 
-### [mo-122015](https://wiki.lefttosolve.com/api/task/mo-122015)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Proper normal subgroups act freely on Hurwitz surfaces
-
 ### [mo-138279](https://wiki.lefttosolve.com/api/task/mo-138279)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-138279
-
-### [mo-148836](https://wiki.lefttosolve.com/api/task/mo-148836)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Proof that the category of presheaves on a category $C$ is equivalent to the category of presheaves on its Karoubi envelope
 
 ### [mo-179002](https://wiki.lefttosolve.com/api/task/mo-179002)
 
@@ -1860,12 +1848,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Second differences of a greedy prime sequence: every positive even integer?
 
-### [mo-209995](https://wiki.lefttosolve.com/api/task/mo-209995)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-209995
-
 ### [mo-212581](https://wiki.lefttosolve.com/api/task/mo-212581)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1878,41 +1860,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Analysis of the Laplacian of a random bipartite graph
 
-### [mo-23404](https://wiki.lefttosolve.com/api/task/mo-23404)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-23404
-
-### [mo-261373](https://wiki.lefttosolve.com/api/task/mo-261373)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Convex support of an exponential family and its mean parameter space M
-
 ### [mo-270661](https://wiki.lefttosolve.com/api/task/mo-270661)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Four consecutive integers with squarefree part below √n
-
-### [mo-272552](https://wiki.lefttosolve.com/api/task/mo-272552)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An obstruction to a convex formulation in the original stochastic matrix
-
-### [mo-303308](https://wiki.lefttosolve.com/api/task/mo-303308)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: What is the generator of the heat semigroup on non-complete manifolds?
-
-### [mo-307775](https://wiki.lefttosolve.com/api/task/mo-307775)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Must bounded, closed, smooth curves with long straights have sharp bends?
 
 ### [mo-311221](https://wiki.lefttosolve.com/api/task/mo-311221)
 
@@ -1920,41 +1872,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-311221
 
-### [mo-315224](https://wiki.lefttosolve.com/api/task/mo-315224)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-315224
-
 ### [mo-322058](https://wiki.lefttosolve.com/api/task/mo-322058)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Counter example to lifting contractibility of a topological space
-
-### [mo-323735](https://wiki.lefttosolve.com/api/task/mo-323735)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A budgeted indexed-walk answer for large multigraph pattern searches
-
-### [mo-336959](https://wiki.lefttosolve.com/api/task/mo-336959)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-336959
-
-### [mo-348612](https://wiki.lefttosolve.com/api/task/mo-348612)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Centralizer of a cyclic subgroup within the group algebra ℂ S_N of the symmetric group
-
-### [mo-355222](https://wiki.lefttosolve.com/api/task/mo-355222)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 355222: Cardinal numbers and the Bolzano-Weierstrass theorem
 
 <!-- Page 5 of 5 -->
 
@@ -1993,12 +1915,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Divisibility in products of prime numbers
-
-### [oeis-a000350](https://wiki.lefttosolve.com/api/task/oeis-a000350)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Binary terminal coincidences between Fibonacci numbers and their indices
 
 ### [oeis-a068234](https://wiki.lefttosolve.com/api/task/oeis-a068234)
 
@@ -2041,12 +1957,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A296523: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x > 0, y >= 0 and 0 <= z <= w such that 64*x^2 + 65*y^2 = q^2 for some practical number q.
-
-### [oeis-a368609](https://wiki.lefttosolve.com/api/task/oeis-a368609)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a368609
 
 ### [opg-unit-vector-flows](https://wiki.lefttosolve.com/api/task/opg-unit-vector-flows)
 
