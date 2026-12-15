@@ -1,6 +1,6 @@
 # Ready to submit
 
-**9,300 dossiers waiting to submit.**
+**9,325 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -9319,3 +9319,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-435414`](dossiers/mo-435414.md) |
 | [`oeis-a243760`](dossiers/oeis-a243760.md) |
 | [`arxiv-2608.21507`](dossiers/arxiv-2608.21507.md) |
+| [`Erdos43.erdos_43.parts.i`](dossiers/Erdos43.erdos_43.parts.i.md) |
+| [`Green41.minCopies_set_nonempty`](dossiers/Green41.minCopies_set_nonempty.md) |
+| [`Erdos12.erdos_12.variants.example`](dossiers/Erdos12.erdos_12.variants.example.md) |
+| [`Erdos441.erdos_441.variants.chen`](dossiers/Erdos441.erdos_441.variants.chen.md) |
+| [`Erdos852.erdos_852.variants.tendsto_atTop`](dossiers/Erdos852.erdos_852.variants.tendsto_atTop.md) |
+| [`Bugeaud53.problem_10_53.variants.temur`](dossiers/Bugeaud53.problem_10_53.variants.temur.md) |
+| [`Erdos751.erdos_751.variants.bondy_vince`](dossiers/Erdos751.erdos_751.variants.bondy_vince.md) |
+| [`Green95.green_95.variants.zakharov`](dossiers/Green95.green_95.variants.zakharov.md) |
+| [`Borsuk.borsuk_conjecture.four.nine_parts`](dossiers/Borsuk.borsuk_conjecture.four.nine_parts.md) |
+| [`Erdos382.erdos_382.variants.ramachandra`](dossiers/Erdos382.erdos_382.variants.ramachandra.md) |
+| [`Erdos806.erdos_806.variants.erdos_newman`](dossiers/Erdos806.erdos_806.variants.erdos_newman.md) |
+| [`KaplanskyUInvariant.u_invariant_values.variants.not_five`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.not_five.md) |
+| [`Erdos368.erdos_368.variants.subpower`](dossiers/Erdos368.erdos_368.variants.subpower.md) |
+| [`arxiv-2610.26409`](dossiers/arxiv-2610.26409.md) |
+| [`Erdos888.erdos_888.variants.primes`](dossiers/Erdos888.erdos_888.variants.primes.md) |
+| [`Erdos1026.erdos_1026.variants.upper_bound`](dossiers/Erdos1026.erdos_1026.variants.upper_bound.md) |
+| [`mo-188097`](dossiers/mo-188097.md) |
+| [`mo-404113`](dossiers/mo-404113.md) |
+| [`mo-345326`](dossiers/mo-345326.md) |
+| [`mo-453821`](dossiers/mo-453821.md) |
+| [`arxiv-2206.15373`](dossiers/arxiv-2206.15373.md) |
+| [`mo-329902`](dossiers/mo-329902.md) |
+| [`mo-89145`](dossiers/mo-89145.md) |
+| [`Arxiv.2604.08040.cyc_alternatingGroup_five`](dossiers/Arxiv.2604.08040.cyc_alternatingGroup_five.md) |
+| [`Erdos554.multicolourGraphRamsey_one_cycleGraph_five`](dossiers/Erdos554.multicolourGraphRamsey_one_cycleGraph_five.md) |
