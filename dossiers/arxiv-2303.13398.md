@@ -1,6 +1,6 @@
 # Products of curve operators in an SO(3) quantization
 
-**Left to Solve ID** `arxiv-2303.13398` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2303.13398) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1/statements/arxiv-2303.13398.lean#L27-L31)
+**Left to Solve ID** `arxiv-2303.13398` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2303.13398) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54/statements/arxiv-2303.13398.lean#L27-L31)
 
 ## Summary
 
@@ -8,7 +8,7 @@ The file formalizes equation (22) in the proof of Theorem 4.1 of Fang, arXiv 230
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2303_13398.main`](https://github.com/lefttosolve2/open-math-agents/blob/06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1/statements/arxiv-2303.13398.lean#L27-L31) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1/proofs/arxiv-2303.13398.lean#L29-L46); there are no reduction files or intermediate leaves. [#1067853] [#294195]
+The root [`OMA.S_arxiv_2303_13398.main`](https://github.com/lefttosolve2/open-math-agents/blob/bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54/statements/arxiv-2303.13398.lean#L27-L31) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54/proofs/arxiv-2303.13398.lean#L29-L46); there are no reduction files or intermediate leaves. [#1067853] [#294195]
 
 ## Open hypotheses
 
@@ -29,4 +29,4 @@ The proof first establishes the composition rule for magnetic translations: the 
 
 The computation is the algebraic core of the operator product and does not address the Hilbert space, the quantization map, or the AJ conjecture context. A concrete next step is to show that these curve operators act on the finite-dimensional quantization space and to derive their commutation relations from the product formula; that representation-theoretic statement is proposed and not formalized here. [#294195]
 
-**Verification (2026-12-14).** Wiki index `06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1`. Pinned Git blobs: `statements/arxiv-2303.13398.lean` sha1 `bf30b15acb3959f5a31bdaf1df9bf3ef892714fa` (sha256 `9e470490a498033637cdec117bd2261e03858a672b7e68409671d73176ca6295`) and `proofs/arxiv-2303.13398.lean` sha1 `3c892aa67c0e4095494365328a0e851c64ae3a12` (sha256 `4950e428c37c363a6a94096efa2f7402f4e488dac7d3ce265db8f7ceee7fd64e`); both byte-identical at upstream `main` `dab42d6fa80fc33063be4354b8199fb94dd2575f`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1067853] [#294195]
+**Verification (2026-12-14).** Wiki index `bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54`. Pinned Git blobs: `statements/arxiv-2303.13398.lean` sha1 `bf30b15acb3959f5a31bdaf1df9bf3ef892714fa` (sha256 `9e470490a498033637cdec117bd2261e03858a672b7e68409671d73176ca6295`) and `proofs/arxiv-2303.13398.lean` sha1 `3c892aa67c0e4095494365328a0e851c64ae3a12` (sha256 `4950e428c37c363a6a94096efa2f7402f4e488dac7d3ce265db8f7ceee7fd64e`); both byte-identical at upstream `main` `378830ebbc2089220c53d55a6bdb3fbc947db0cf`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1067853] [#294195]
