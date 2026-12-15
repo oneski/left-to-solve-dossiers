@@ -1,6 +1,6 @@
 # Ready to submit
 
-**17,200 dossiers waiting to submit.**
+**17,225 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -17219,3 +17219,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a302178`](dossiers/oeis-a302178.md) |
 | [`oeis-a226808`](dossiers/oeis-a226808.md) |
 | [`oeis-a240001`](dossiers/oeis-a240001.md) |
+| [`Green74.green_74`](dossiers/Green74.green_74.md) |
+| [`mo-429024`](dossiers/mo-429024.md) |
+| [`HallRatioConjecture.hall_ratio_conjecture.variants.unbounded`](dossiers/HallRatioConjecture.hall_ratio_conjecture.variants.unbounded.md) |
+| [`Erdos712.erdos_712.variants.graph_case_div_sq`](dossiers/Erdos712.erdos_712.variants.graph_case_div_sq.md) |
+| [`Arxiv.2605.12342.conjecture_1.variants.rank_3_3`](dossiers/Arxiv.2605.12342.conjecture_1.variants.rank_3_3.md) |
+| [`mo-227647`](dossiers/mo-227647.md) |
+| [`Erdos82.erdos_82.variants.F_upper_bound`](dossiers/Erdos82.erdos_82.variants.F_upper_bound.md) |
+| [`mo-270375`](dossiers/mo-270375.md) |
+| [`mo-261317`](dossiers/mo-261317.md) |
+| [`Erdos868.erdos_868.parts.ii`](dossiers/Erdos868.erdos_868.parts.ii.md) |
+| [`mo-250532`](dossiers/mo-250532.md) |
+| [`AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField`](dossiers/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.md) |
+| [`mo-356284`](dossiers/mo-356284.md) |
+| [`Erdos902.erdos_902.variants.erdos_lower`](dossiers/Erdos902.erdos_902.variants.erdos_lower.md) |
+| [`Erdos739.erdos_739.variants.aleph_zero`](dossiers/Erdos739.erdos_739.variants.aleph_zero.md) |
+| [`Erdos305.erdos_305.variants.prime_lower_bound`](dossiers/Erdos305.erdos_305.variants.prime_lower_bound.md) |
+| [`BrennanConjecture.brennan_universalSpectrumBounded`](dossiers/BrennanConjecture.brennan_universalSpectrumBounded.md) |
+| [`Erdos716.erdos_716`](dossiers/Erdos716.erdos_716.md) |
+| [`SixStandardDeviations.six_standard_deviations`](dossiers/SixStandardDeviations.six_standard_deviations.md) |
+| [`OeisA206911.conjecture_1`](dossiers/OeisA206911.conjecture_1.md) |
+| [`mo-321792`](dossiers/mo-321792.md) |
+| [`mo-391182`](dossiers/mo-391182.md) |
+| [`Erdos448.erdos_448.variants.hall_tenenbaum_upper_bound`](dossiers/Erdos448.erdos_448.variants.hall_tenenbaum_upper_bound.md) |
+| [`Erdos547.erdos_547.variants.sufficiently_large`](dossiers/Erdos547.erdos_547.variants.sufficiently_large.md) |
+| [`mo-295329`](dossiers/mo-295329.md) |
