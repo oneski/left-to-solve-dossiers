@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,146 dossiers waiting to submit.**
+**14,171 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14165,3 +14165,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a217564`](dossiers/oeis-a217564.md) |
 | [`oeis-a243977`](dossiers/oeis-a243977.md) |
 | [`mo-506584`](dossiers/mo-506584.md) |
+| [`mo-369971`](dossiers/mo-369971.md) |
+| [`mse-5113277`](dossiers/mse-5113277.md) |
+| [`ButsonHadamardMatrix.not_forall_odd_prime_mul_exists`](dossiers/ButsonHadamardMatrix.not_forall_odd_prime_mul_exists.md) |
+| [`oeis-a344199`](dossiers/oeis-a344199.md) |
+| [`mo-322052`](dossiers/mo-322052.md) |
+| [`mo-371247`](dossiers/mo-371247.md) |
+| [`Green32.green_32.variants.finite_field`](dossiers/Green32.green_32.variants.finite_field.md) |
+| [`mo-424953`](dossiers/mo-424953.md) |
+| [`oeis-a280814`](dossiers/oeis-a280814.md) |
+| [`mo-393220`](dossiers/mo-393220.md) |
+| [`mo-117631`](dossiers/mo-117631.md) |
+| [`LeinsterGroup.exists_nonabelian_leinster_group`](dossiers/LeinsterGroup.exists_nonabelian_leinster_group.md) |
+| [`oeis-a167675`](dossiers/oeis-a167675.md) |
+| [`mo-312163`](dossiers/mo-312163.md) |
+| [`mo-421980`](dossiers/mo-421980.md) |
+| [`oeis-a282412`](dossiers/oeis-a282412.md) |
+| [`RamseyNumbers.ramsey_number_three_five`](dossiers/RamseyNumbers.ramsey_number_three_five.md) |
+| [`mo-440978`](dossiers/mo-440978.md) |
+| [`oeis-a346958`](dossiers/oeis-a346958.md) |
+| [`oeis-a393840`](dossiers/oeis-a393840.md) |
+| [`mo-214734`](dossiers/mo-214734.md) |
+| [`StrongSensitivityConjecture.nisanExample_sensitivity`](dossiers/StrongSensitivityConjecture.nisanExample_sensitivity.md) |
+| [`mo-275054`](dossiers/mo-275054.md) |
+| [`oeis-a224666`](dossiers/oeis-a224666.md) |
+| [`mo-370941`](dossiers/mo-370941.md) |
