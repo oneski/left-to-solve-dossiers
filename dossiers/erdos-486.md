@@ -16,7 +16,9 @@ None. The exact root proposition is refuted by [`OMA.disproof`](https://github.c
 
 ```lean
 ∀ (A : Set ℕ+) (X : (n : A) → Set (ZMod (n.1 : ℕ))), ∃ d : ℝ, Tendsto (fun x : ℝ => (1 / Real.log x) * ∑ m ∈ Finset.Ico 1 ⌈x⌉₊, (siftedSet A X).indicator (fun k : ℕ => (k : ℝ)⁻¹) m) atTop (𝓝 d)
-``` [#1075495] [#315162]
+```
+
+[#1075495] [#315162]
 
 ## Useful lemmas
 

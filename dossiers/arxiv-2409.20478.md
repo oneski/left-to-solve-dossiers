@@ -16,7 +16,9 @@ None. The exact root proposition is proved by [`OMA.solution`](https://github.co
 
 ```lean
 ∀ (n m : ℕ) (G : SimpleGraph (Fin n)) (H : SimpleGraph (Fin m)), G.IsTree → H.IsTree → (kneserChromatic G = kneserChromatic H ↔ Nonempty (G ≃g H))
-``` [#1069931] [#299568]
+```
+
+[#1069931] [#299568]
 
 ## Useful lemmas
 
