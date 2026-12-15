@@ -1774,23 +1774,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2012.15502
 
-### [arxiv-2204.11472](https://wiki.lefttosolve.com/api/task/arxiv-2204.11472)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2204.11472
-
 ### [arxiv-2207.02509](https://wiki.lefttosolve.com/api/task/arxiv-2207.02509)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Prime congruent numbers p ≡ 1 mod 8 are reflecting congruent (conjecture)
-
-### [arxiv-2310.15909](https://wiki.lefttosolve.com/api/task/arxiv-2310.15909)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2310.15909
 
 ### [arxiv-2311.03249](https://wiki.lefttosolve.com/api/task/arxiv-2311.03249)
 
@@ -1844,12 +1832,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 5 of 5 -->
 
-### [mo-380801](https://wiki.lefttosolve.com/api/task/mo-380801)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 380801: The Cauchy Transform, and the convergence of the Fourier-Stieltjes
-
 ### [mo-396438](https://wiki.lefttosolve.com/api/task/mo-396438)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1862,24 +1844,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: 100 points contained in every half-density subset of the plane?
 
-### [mo-87240](https://wiki.lefttosolve.com/api/task/mo-87240)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Divisibility in products of prime numbers
-
-### [oeis-a098699](https://wiki.lefttosolve.com/api/task/oeis-a098699)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A098699: Anti-derivative of n (least x with arithmetic derivative x' = n, or 0)
-
-### [oeis-a162417](https://wiki.lefttosolve.com/api/task/oeis-a162417)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A162417: Find max {primes such that p < n^2, n = 2,3,...}, then the gap g(n) between that prime and its successor. This sequence is the sequence of differences {2n - g(n)}.
-
 ### [oeis-a212212](https://wiki.lefttosolve.com/api/task/oeis-a212212)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1891,24 +1855,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A280074: numbers k with Sum_{d|k} tau(d) = Sum_{d|k+1} tau(d)
-
-### [oeis-a291437](https://wiki.lefttosolve.com/api/task/oeis-a291437)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A291437: the smallest even `k` for which `k * 3^m + 1` is never prime
-
-### [oeis-a296523](https://wiki.lefttosolve.com/api/task/oeis-a296523)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A296523: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x > 0, y >= 0 and 0 <= z <= w such that 64*x^2 + 65*y^2 = q^2 for some practical number q.
-
-### [opg-unit-vector-flows](https://wiki.lefttosolve.com/api/task/opg-unit-vector-flows)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Unit vector flows
 
 ### [opg-weak-pentagon-problem](https://wiki.lefttosolve.com/api/task/opg-weak-pentagon-problem)
 
@@ -1927,9 +1873,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: UP has no complete language
-
-### [wp-hartmanis-stearns-conjecture](https://wiki.lefttosolve.com/api/task/wp-hartmanis-stearns-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hartmanis–Stearns conjecture

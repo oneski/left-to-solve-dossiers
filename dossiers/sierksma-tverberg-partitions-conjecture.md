@@ -1,50 +1,30 @@
+# Sierksma's conjecture on the number of Tverberg partitions (Dutch cheese problem)
+
+**Left to Solve ID** `sierksma-tverberg-partitions-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/sierksma-tverberg-partitions-conjecture)
+
 ## Summary
 
-**Sierksma's conjecture on the number of Tverberg partitions (Dutch cheese problem)**
-
-**Left to Solve ID** `sierksma-tverberg-partitions-conjecture`
-
-Sierksma (1979). For `1 <= r` and any `d`, every set of `(r - 1) * (d + 1) + 1` points of `R^d` has at least `((r - 1)!)^d` Tverberg partitions, that is, unordered partitions of the point set into `r` nonempty parts whose convex hulls have a common point. Tverberg's theorem guarantees at least one such partition; the bound `((r - 1)!)^d` is attained. The only settled non-trivial case is `d = 2`, `r = 3` (seven points in the plane, four partitions: `((3 - 1)!)^2 = 4`), for which the source gives an elementary proof. Conventions of this statement.
-
-Root statement:
-
-```lean
-∀ (d r : ℕ), 1 ≤ r → ∀ x : Fin ((r - 1) * (d + 1) + 1) → EuclideanSpace ℝ (Fin d), r.factorial * (r - 1).factorial ^ d ≤ Set.ncard (tverbergPartitionSet (d := d) (r := r) x)
-```
-
-The indexed root declaration is open. [#1297595]
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/sierksma-tverberg-partitions-conjecture.lean#L57-L62) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/sierksma-tverberg-partitions-conjecture)
+Lower-bound the number of Tverberg partitions of an indexed point configuration by r! times ((r−1)!)^d. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/statements/sierksma-tverberg-partitions-conjecture.lean#L57-L62) [#1219688]
 
 ## Reduction tree
 
-The frontier response lists no intermediate `via` nodes. The open leaves below are the recorded route.
+For r ≥ 3 the proof handles dimensions zero and one, calls H1 in the plane and H2 in higher dimensions. The factorial prefactor matters when counting labeled blocks. [sierksma-tverberg-partitions-conjecture.R2](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/reductions/sierksma-tverberg-partitions-conjecture.R2.lean#L482-L493) [#2601414] derives its target conditionally from `H1 → H2`.
 
 ## Open hypotheses
 
-Open leaves on the cheapest frontier path (1). `ready` is the wiki reuse flag, not a checked proof.
+- [`sierksma-tverberg-partitions-conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/reductions/sierksma-tverberg-partitions-conjecture.R2.lean#L10-L14) [#2601407]
 
-- `sierksma-tverberg-partitions-conjecture` · `OMA.S_sierksma_tverberg_partitions_conjecture.main` · [#1297595] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/sierksma-tverberg-partitions-conjecture.lean#L57-L62)
-  File `statements/sierksma-tverberg-partitions-conjecture.lean`.
+  `∀ (r : ℕ), 3 ≤ r → ∀ x : Fin ((r - 1) * (2 + 1) + 1) → EuclideanSpace ℝ (Fin 2), r.factorial * (r - 1).factorial ^ 2 ≤ Set.ncard (tverbergPartitionSet (d := 2) (r := r) x)`
+- [`sierksma-tverberg-partitions-conjecture.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/reductions/sierksma-tverberg-partitions-conjecture.R2.lean#L18-L22) [#2601408]
 
-```lean
-∀ (d r : ℕ), 1 ≤ r → ∀ x : Fin ((r - 1) * (d + 1) + 1) → EuclideanSpace ℝ (Fin d), r.factorial * (r - 1).factorial ^ d ≤ Set.ncard (tverbergPartitionSet (d := d) (r := r) x)
-```
+  `∀ (d r : ℕ), 3 ≤ d → 3 ≤ r → ∀ x : Fin ((r - 1) * (d + 1) + 1) → EuclideanSpace ℝ (Fin d), r.factorial * (r - 1).factorial ^ d ≤ Set.ncard (tverbergPartitionSet (d := d) (r := r) x)`
 
 ## Useful lemmas
 
-The fetched declaration pages contain no proved lemma outside the statement file.
+The selected route uses `sierksma-tverberg-partitions-conjecture.R2`. The implication still requires the displayed inputs. [#1219688] [#2601414]
 
 ## Attempts and obstacles
 
-The failure index for target `sierksma-tverberg-partitions-conjecture` returned no reports.
-`sierksma-tverberg-partitions-conjecture` has ready=false. No reuse proof was compared.
+Proposed approach, unverified. Check the relabeling action on the partition set. Show every label occurs using the impossibility of a common point in an empty block’s convex hull. Then a permutation fixing the labeling fixes each label. Free orbits explain r! but still leave the lower bound on the number of orbits. [#2601407] [#2601408]
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove `sierksma-tverberg-partitions-conjecture` exactly as stated, including the quantifiers and bounds in the displayed signatures. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
-
-### Original verification
-
-Verified 2026-12-09. Wiki index commit `6b0658b70e2ecb29d81e8b29ceff156f30b508ba`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Cached upstream proof-tree sha `0aeb40eb020c95aa9f98486094e2c11fe18b1011` was used only as a prefilter; the live problem file list is the root-proof check. Root proof path `proofs/sierksma-tverberg-partitions-conjecture.lean` is not in the indexed file list. Leaf proof paths checked: proofs/sierksma-tverberg-partitions-conjecture.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked. No local Lean run and no `oma.sh check` were performed.
-
-### Prep check
-
-Wiki index for declaration citations `1a6c937364b71edcd74d25f35431fd7518557c19`. Checked exact root and open-leaf proof paths on upstream main `b728401bd0a25637b9b33da3755f01bfb9246bbc`.
+Reviewed 2026-12-15 UTC at wiki index `d1322ab3029b7ec1f142f865d879220837c671f2`. The source inventory and Git blobs agree with upstream main `7afe19557ab18c6eafc02c2c26b9274649dfb533`. Checked `proofs/sierksma-tverberg-partitions-conjecture.lean`, `proofs/sierksma-tverberg-partitions-conjecture.R2.H1.lean`, `proofs/sierksma-tverberg-partitions-conjecture.R2.H2.lean`. No pending match for these paths at 2026-12-15T04:02:49.588Z. Source review only, without local Lean execution.
