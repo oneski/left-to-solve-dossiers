@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,575 dossiers waiting to submit.**
+**16,600 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16594,3 +16594,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-364269`](dossiers/mo-364269.md) |
 | [`oeis-a240395`](dossiers/oeis-a240395.md) |
 | [`mo-75390`](dossiers/mo-75390.md) |
+| [`Erdos466.erdos_466.variants.sarkozy`](dossiers/Erdos466.erdos_466.variants.sarkozy.md) |
+| [`Fuglede.FugledeConjecture.variants.dim_3_or_higher`](dossiers/Fuglede.FugledeConjecture.variants.dim_3_or_higher.md) |
+| [`OeisA79727.conjecture3`](dossiers/OeisA79727.conjecture3.md) |
+| [`mo-324789`](dossiers/mo-324789.md) |
+| [`Erdos267.erdos_267.variants.fibonacci_inverse_sum`](dossiers/Erdos267.erdos_267.variants.fibonacci_inverse_sum.md) |
+| [`mo-271259`](dossiers/mo-271259.md) |
+| [`Green14.green_14_variant_2r2`](dossiers/Green14.green_14_variant_2r2.md) |
+| [`mo-333531`](dossiers/mo-333531.md) |
+| [`Erdos551.erdos_551.variants.sufficiently_large`](dossiers/Erdos551.erdos_551.variants.sufficiently_large.md) |
+| [`Erdos437.erdos_437.variants.tao`](dossiers/Erdos437.erdos_437.variants.tao.md) |
+| [`Erdos766.erdos_766.parts.ii`](dossiers/Erdos766.erdos_766.parts.ii.md) |
+| [`Bugeaud53.problem_10_53.variants.all_bases`](dossiers/Bugeaud53.problem_10_53.variants.all_bases.md) |
+| [`Erdos798.erdos_798.variants.lower_bound`](dossiers/Erdos798.erdos_798.variants.lower_bound.md) |
+| [`Erdos357.erdos_357.variants.monotone.parts.ii.bigO_version_symm`](dossiers/Erdos357.erdos_357.variants.monotone.parts.ii.bigO_version_symm.md) |
+| [`wp-weaire-phelan-structure`](dossiers/wp-weaire-phelan-structure.md) |
+| [`Green49.green_49`](dossiers/Green49.green_49.md) |
+| [`Erdos12.erdos_12.parts.iii`](dossiers/Erdos12.erdos_12.parts.iii.md) |
+| [`Erdos976.erdos_976.variants.erdos`](dossiers/Erdos976.erdos_976.variants.erdos.md) |
+| [`mo-308508`](dossiers/mo-308508.md) |
+| [`WrittenOnTheWallII.GraphConjecture61.conjecture61`](dossiers/WrittenOnTheWallII.GraphConjecture61.conjecture61.md) |
+| [`Erdos818.erdos_818.variants.solymosi`](dossiers/Erdos818.erdos_818.variants.solymosi.md) |
+| [`Erdos696.erdos_696`](dossiers/Erdos696.erdos_696.md) |
+| [`Erdos785.erdos_785.variants.ruzsa_upper_bound`](dossiers/Erdos785.erdos_785.variants.ruzsa_upper_bound.md) |
+| [`Erdos1189.erdos_1189.variants.bbmst`](dossiers/Erdos1189.erdos_1189.variants.bbmst.md) |
+| [`Erdos856.erdos_856.variants.tang_zhang_lower`](dossiers/Erdos856.erdos_856.variants.tang_zhang_lower.md) |
