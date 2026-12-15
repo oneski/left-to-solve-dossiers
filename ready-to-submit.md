@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,221 dossiers waiting to submit.**
+**15,246 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15240,3 +15240,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a273675`](dossiers/oeis-a273675.md) |
 | [`oeis-a078124`](dossiers/oeis-a078124.md) |
 | [`mo-185777`](dossiers/mo-185777.md) |
+| [`mo-113936`](dossiers/mo-113936.md) |
+| [`Erdos860.erdos_860.variants.erdos_selfridge_lower`](dossiers/Erdos860.erdos_860.variants.erdos_selfridge_lower.md) |
+| [`mo-132502`](dossiers/mo-132502.md) |
+| [`wp-sister-beiter-conjecture`](dossiers/wp-sister-beiter-conjecture.md) |
+| [`mo-424255`](dossiers/mo-424255.md) |
+| [`Erdos939.erdos_939.variants.infinite_of_six_le`](dossiers/Erdos939.erdos_939.variants.infinite_of_six_le.md) |
+| [`mo-318960`](dossiers/mo-318960.md) |
+| [`mo-395301`](dossiers/mo-395301.md) |
+| [`mo-476529`](dossiers/mo-476529.md) |
+| [`mo-368909`](dossiers/mo-368909.md) |
+| [`Erdos629.erdos_629.variants.hmt_recursion`](dossiers/Erdos629.erdos_629.variants.hmt_recursion.md) |
+| [`mo-84620`](dossiers/mo-84620.md) |
+| [`oeis-a008978`](dossiers/oeis-a008978.md) |
+| [`mo-510202`](dossiers/mo-510202.md) |
+| [`Erdos890.erdos_890.variants.omega_limsup`](dossiers/Erdos890.erdos_890.variants.omega_limsup.md) |
+| [`mo-308117`](dossiers/mo-308117.md) |
+| [`oeis-a349787`](dossiers/oeis-a349787.md) |
+| [`mo-331303`](dossiers/mo-331303.md) |
+| [`wpc-mahler-conjecture`](dossiers/wpc-mahler-conjecture.md) |
+| [`mo-47690`](dossiers/mo-47690.md) |
+| [`Erdos1079.erdos_1079`](dossiers/Erdos1079.erdos_1079.md) |
+| [`mo-307746`](dossiers/mo-307746.md) |
+| [`mo-303293`](dossiers/mo-303293.md) |
+| [`oeis-a069567`](dossiers/oeis-a069567.md) |
+| [`MeanValueProblem.mean_value_problem_of_real_roots`](dossiers/MeanValueProblem.mean_value_problem_of_real_roots.md) |
