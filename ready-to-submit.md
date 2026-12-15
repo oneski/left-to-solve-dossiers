@@ -1,6 +1,6 @@
 # Ready to submit
 
-**7,075 dossiers waiting to submit.**
+**7,100 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -7094,3 +7094,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a048651`](dossiers/oeis-a048651.md) |
 | [`mo-436641`](dossiers/mo-436641.md) |
 | [`oeis-a176759`](dossiers/oeis-a176759.md) |
+| [`mo-135526`](dossiers/mo-135526.md) |
+| [`oeis-a160420`](dossiers/oeis-a160420.md) |
+| [`arxiv-2208.09060`](dossiers/arxiv-2208.09060.md) |
+| [`mse-2335075`](dossiers/mse-2335075.md) |
+| [`erdos-278`](dossiers/erdos-278.md) |
+| [`wp-manin-conjecture`](dossiers/wp-manin-conjecture.md) |
+| [`opg-three-chromatic-0-2-graphs`](dossiers/opg-three-chromatic-0-2-graphs.md) |
+| [`mo-323430`](dossiers/mo-323430.md) |
+| [`oeis-a362065`](dossiers/oeis-a362065.md) |
+| [`arxiv-2312.16235`](dossiers/arxiv-2312.16235.md) |
+| [`mse-3070332`](dossiers/mse-3070332.md) |
+| [`erdos-531`](dossiers/erdos-531.md) |
+| [`wp-kobon-triangle-problem-on-triangles-in-line-arrangements`](dossiers/wp-kobon-triangle-problem-on-triangles-in-line-arrangements.md) |
+| [`mo-466157`](dossiers/mo-466157.md) |
+| [`oeis-a273743`](dossiers/oeis-a273743.md) |
+| [`arxiv-1905.06692`](dossiers/arxiv-1905.06692.md) |
+| [`erdos-635`](dossiers/erdos-635.md) |
+| [`wp-thomson-problem`](dossiers/wp-thomson-problem.md) |
+| [`mo-405567`](dossiers/mo-405567.md) |
+| [`oeis-a268943`](dossiers/oeis-a268943.md) |
+| [`arxiv-2309.09918`](dossiers/arxiv-2309.09918.md) |
+| [`erdos-684`](dossiers/erdos-684.md) |
+| [`mo-380417`](dossiers/mo-380417.md) |
+| [`oeis-a284004`](dossiers/oeis-a284004.md) |
+| [`arxiv-2503.01537`](dossiers/arxiv-2503.01537.md) |
