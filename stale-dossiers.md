@@ -1450,12 +1450,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A092940: a(n) = largest prime p such that 2*prime(n) - p is prime.
 
-### [oeis-a094739](https://wiki.lefttosolve.com/api/task/oeis-a094739)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A094739: numbers with a unique partition into three squares, not divisible by 4
-
 ### [oeis-a107360](https://wiki.lefttosolve.com/api/task/oeis-a107360)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1576,12 +1570,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: wp-cartan-hadamard-conjecture
 
-### [wp-crossing-number](https://wiki.lefttosolve.com/api/task/wp-crossing-number)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Crossing number: rectilinear crossing number and halving lines
-
 ### [wp-regularity-of-solutions-of-euler-equations](https://wiki.lefttosolve.com/api/task/wp-regularity-of-solutions-of-euler-equations)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1606,30 +1594,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Chen–Chvátal conjecture (a De Bruijn–Erdős theorem in metric spaces)
 
-### [arxiv-2003.09162](https://wiki.lefttosolve.com/api/task/arxiv-2003.09162)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Density of 3-flow-critical graphs
-
-### [arxiv-2108.01888](https://wiki.lefttosolve.com/api/task/arxiv-2108.01888)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Haemers' conjecture: almost all graphs are determined by their spectra
-
-### [arxiv-2509.02841](https://wiki.lefttosolve.com/api/task/arxiv-2509.02841)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2509.02841
-
-### [arxiv-2511.03668](https://wiki.lefttosolve.com/api/task/arxiv-2511.03668)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Borsuk's conjecture for two-distance sets
-
 ### [Green59.green_59.variants.balog](https://wiki.lefttosolve.com/api/task/Green59.green_59.variants.balog)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1642,59 +1606,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Are most semigroups nilpotent of degree 3?
 
-### [oeis-a006883](https://wiki.lefttosolve.com/api/task/oeis-a006883)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A006883 and Artin's conjectured density in base ten
-
-### [oeis-a213187](https://wiki.lefttosolve.com/api/task/oeis-a213187)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A213187: a Goldbach-type map whose iterates reach 4
-
-### [oeis-a224487](https://wiki.lefttosolve.com/api/task/oeis-a224487)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A224487: Least integer b > F(n) such that sum_{k=1}^n F(k)*b^{k-1} is prime, where F = A000045.
-
-### [oeis-a376562](https://wiki.lefttosolve.com/api/task/oeis-a376562)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A376562: Second differences of consecutive non-perfect-powers
-
 ### [opg-does-the-symmetric-chromatic-function-distinguish-trees](https://wiki.lefttosolve.com/api/task/opg-does-the-symmetric-chromatic-function-distinguish-trees)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Does the chromatic symmetric function distinguish between trees?
 
-### [opg-fat-4-polytopes](https://wiki.lefttosolve.com/api/task/opg-fat-4-polytopes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fat 4-polytopes
-
-### [opg-simultaneous-partition-of-hypergraphs](https://wiki.lefttosolve.com/api/task/opg-simultaneous-partition-of-hypergraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simultaneous partition of hypergraphs
-
 ### [wp-do-the-henson-graphs-have-the-finite-model-property](https://wiki.lefttosolve.com/api/task/wp-do-the-henson-graphs-have-the-finite-model-property)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Do the Henson graphs have the finite model property?
-
-### [wp-graham-s-pebbling-conjecture-on-the-pebbling-number-of-cartesian-products-of-gra](https://wiki.lefttosolve.com/api/task/wp-graham-s-pebbling-conjecture-on-the-pebbling-number-of-cartesian-products-of-gra)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Graham's pebbling conjecture on the pebbling number of Cartesian products of graphs
 
 ### [arxiv-1911.00168](https://wiki.lefttosolve.com/api/task/arxiv-1911.00168)
 
