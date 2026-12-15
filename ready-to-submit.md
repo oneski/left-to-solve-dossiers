@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,071 dossiers waiting to submit.**
+**15,096 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15090,3 +15090,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`OeisA208425.conjecture_2`](dossiers/OeisA208425.conjecture_2.md) |
 | [`OeisA212334.conjecture_1`](dossiers/OeisA212334.conjecture_1.md) |
 | [`OeisA226163.conjecture`](dossiers/OeisA226163.conjecture.md) |
+| [`oeis-a279897`](dossiers/oeis-a279897.md) |
+| [`arxiv-2310.14002`](dossiers/arxiv-2310.14002.md) |
+| [`Erdos1182.erdos_1182.variants.F_ge_pred`](dossiers/Erdos1182.erdos_1182.variants.F_ge_pred.md) |
+| [`mo-337275`](dossiers/mo-337275.md) |
+| [`mo-511197`](dossiers/mo-511197.md) |
+| [`mo-115022`](dossiers/mo-115022.md) |
+| [`AgohGiuga.agoh_giuga.variants.le_primeFactors_card_of_isStrongGiuga`](dossiers/AgohGiuga.agoh_giuga.variants.le_primeFactors_card_of_isStrongGiuga.md) |
+| [`mo-147243`](dossiers/mo-147243.md) |
+| [`mo-269771`](dossiers/mo-269771.md) |
+| [`oeis-a306631`](dossiers/oeis-a306631.md) |
+| [`mo-475517`](dossiers/mo-475517.md) |
+| [`OeisA189286.conjecture_2`](dossiers/OeisA189286.conjecture_2.md) |
+| [`mo-316077`](dossiers/mo-316077.md) |
+| [`oeis-a311674`](dossiers/oeis-a311674.md) |
+| [`mo-389731`](dossiers/mo-389731.md) |
+| [`mo-358878`](dossiers/mo-358878.md) |
+| [`Erdos1189.erdos_1189.variants.simpson`](dossiers/Erdos1189.erdos_1189.variants.simpson.md) |
+| [`mo-446921`](dossiers/mo-446921.md) |
+| [`wpc-crouzeix-conjecture`](dossiers/wpc-crouzeix-conjecture.md) |
+| [`oeis-a261862`](dossiers/oeis-a261862.md) |
+| [`mo-433731`](dossiers/mo-433731.md) |
+| [`Erdos150.erdos_150.variants.seymour`](dossiers/Erdos150.erdos_150.variants.seymour.md) |
+| [`mo-152703`](dossiers/mo-152703.md) |
+| [`mo-202177`](dossiers/mo-202177.md) |
+| [`mo-271972`](dossiers/mo-271972.md) |
