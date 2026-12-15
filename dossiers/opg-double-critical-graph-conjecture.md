@@ -1,42 +1,27 @@
+# opg-double-critical-graph-conjecture
+
+**Left to Solve ID** `opg-double-critical-graph-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-double-critical-graph-conjecture)
+
 ## Summary
 
-**Double-critical graph conjecture** · Left to Solve ID `opg-double-critical-graph-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-double-critical-graph-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/opg-double-critical-graph-conjecture.lean#L35-L36) [#1218858]
-
-A double-critical graph of chromatic number at least six should be complete. [#1218858]
+Show that every double-critical graph is complete. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/statements/opg-double-critical-graph-conjecture.lean#L35-L36) [#1218858]
 
 ## Reduction tree
 
-Frontier route [`opg-double-critical-graph-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-double-critical-graph-conjecture.R1.lean#L78-L91) [#1056692] derives `opg-double-critical-graph-conjecture` from H1, H2, H3. [#1218858]
-Additional reduction [`opg-double-critical-graph-conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-double-critical-graph-conjecture.R2.lean#L35-L39) [#2316896] derives `opg-double-critical-graph-conjecture` from H1, H2. [#1218858]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/opg-double-critical-graph-conjecture.R1.H1.lean#L8) establishes [`opg-double-critical-graph-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-double-critical-graph-conjecture.R1.lean#L21-L23) [#1056687]. Its target is `∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsDoubleCritical G → G.chromaticNumber = 3 → G = ⊤`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/opg-double-critical-graph-conjecture.R1.H2.lean#L585) establishes [`opg-double-critical-graph-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-double-critical-graph-conjecture.R1.lean#L26-L28) [#1056688]. Its target is `∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsDoubleCritical G → 4 ≤ G.chromaticNumber → G.chromaticNumber ≤ 5 → G = ⊤`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/opg-double-critical-graph-conjecture.R2.H1.lean#L45) establishes [`opg-double-critical-graph-conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-double-critical-graph-conjecture.R2.lean#L26-L28) [#2316894]. Its target is `∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsDoubleCritical G → G.chromaticNumber ≤ 3 → G = ⊤`.
+The low chromatic cases are settled and the frontier starts at chromatic number six. [opg-double-critical-graph-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-double-critical-graph-conjecture.R1.lean#L78-L91) [#1056692] derives its target conditionally from `H1 → H2 → H3`. [opg-double-critical-graph-conjecture.R2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-double-critical-graph-conjecture.R2.lean#L35-L39) [#2316896] derives its target conditionally from `H1 → H2`. [opg-double-critical-graph-conjecture.R3](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-double-critical-graph-conjecture.R3.lean#L299-L323) [#2563951] derives its target conditionally from `H1 → H2`. [Accepted proof of opg-double-critical-graph-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/opg-double-critical-graph-conjecture.R1.H1.lean#L8-L95) [#1056687] [Accepted proof of opg-double-critical-graph-conjecture.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/opg-double-critical-graph-conjecture.R1.H2.lean#L585-L609) [#1056688] [Accepted proof of opg-double-critical-graph-conjecture.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/opg-double-critical-graph-conjecture.R2.H1.lean#L45-L124) [#2316894]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#1218858]
+- [`opg-double-critical-graph-conjecture.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-double-critical-graph-conjecture.R1.lean#L31-L33) [#1056689]
 
-[`opg-double-critical-graph-conjecture.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-double-critical-graph-conjecture.R1.lean#L31-L33) [#1056689]
-
-```lean
-∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsDoubleCritical G → 6 ≤ G.chromaticNumber → G = ⊤
-```
+  `∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsDoubleCritical G → 6 ≤ G.chromaticNumber → G = ⊤`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Color the graph after deleting adjacent u,v with two fewer colors. For each color examine whether a common neighbor realizes it and use two-color swaps to force paths between the relevant neighborhoods. [#1056689]
+The selected route uses `opg-double-critical-graph-conjecture.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-double-critical-graph-conjecture.R2.lean#L31-L33) [#2316895], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-double-critical-graph-conjecture.R3.lean#L273-L284) [#2563949], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-double-critical-graph-conjecture.R3.lean#L286-L297) [#2563950], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-double-critical-graph-conjecture.R1.lean#L21-L23) [#1056687], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-double-critical-graph-conjecture.R1.lean#L26-L28) [#1056688], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-double-critical-graph-conjecture.R2.lean#L26-L28) [#2316894]. [#1218858] [#1056692] [#2316896] [#2563951]
 
 ## Attempts and obstacles
 
-Common-neighbor counts constrain local degrees. A global argument must still eliminate nonadjacent vertex pairs. [#1056689]
+Proposed approach, unverified. Fix an edge and color the graph with its endpoints removed using two fewer colors. If a color is absent on the common neighborhood, try swapping that class on suitable two-color components to extend the coloring. The aim is to force a common neighbor of each color. Even this local count would still require an argument excluding nonadjacent pairs. [#1056689]
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1218858]
-
-Pending work by proof path
-
-- `proofs/opg-double-critical-graph-conjecture.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-double-critical-graph-conjecture.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-double-critical-graph-conjecture.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-double-critical-graph-conjecture.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-double-critical-graph-conjecture.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-double-critical-graph-conjecture.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `dad99f74c9b3876ae37382876748105e89695ea8`. The source inventory and Git blobs agree with upstream main `b30b150eff2ecc2c13fcd3f7ff3f8adbc5df1d82`. Checked `proofs/opg-double-critical-graph-conjecture.lean`, `proofs/opg-double-critical-graph-conjecture.R1.H3.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.

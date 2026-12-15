@@ -758,29 +758,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 270 — monotone
 
-### [Erdos544.erdos_544.parts.i](https://wiki.lefttosolve.com/api/task/Erdos544.erdos_544.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 544 — i
-
-### [HasseWeil.exists_hasAnalyticContinuation_rat](https://wiki.lefttosolve.com/api/task/HasseWeil.exists_hasAnalyticContinuation_rat)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Hasse--Weil conjecture for elliptic curves — exists hasAnalyticContinuation rat
-
 ### [mo-311964](https://wiki.lefttosolve.com/api/task/mo-311964)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Chebyshev-like Problem for Plucker Coordinates
-
-### [oeis-a001101](https://wiki.lefttosolve.com/api/task/oeis-a001101)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A001101: Moran numbers
 
 ### [oeis-a008839](https://wiki.lefttosolve.com/api/task/oeis-a008839)
 
@@ -788,41 +770,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A008839: powers of 5 with no zero digit (5^58 is the last one)
 
-### [oeis-a197988](https://wiki.lefttosolve.com/api/task/oeis-a197988)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A197988, the generating function for symmetric three-pentagon nanocones
-
-### [oeis-a268112](https://wiki.lefttosolve.com/api/task/oeis-a268112)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A268112: Numbers k for which the numerator of the k-th harmonic number H_k is divisible by the third power of a prime less than k.
-
-### [oeis-a323016](https://wiki.lefttosolve.com/api/task/oeis-a323016)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A323016: ordered partitions of `24 n + 4` into four squares of primes
-
-### [oeis-a338263](https://wiki.lefttosolve.com/api/task/oeis-a338263)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A338263: 2w^2 + x^2 + y^2 + z^2 with w(3x+7y+10z) a square
-
 ### [oeis-a351871](https://wiki.lefttosolve.com/api/task/oeis-a351871)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A351871: a(n) = gcd(a(n-1), a(n-2)) + (a(n-1) + a(n-2))/gcd(a(n-1), a(n-2))
-
-### [OeisA115366.conjecture](https://wiki.lefttosolve.com/api/task/OeisA115366.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: $a(n)$ = the number of values of $k <= 10^n$ such that $\sqrt{k(k+1)(k+2)(k+3)+1}$ is prime
 
 ### [opg-arc-disjoint-directed-cycles-in-regular-directed-graphs](https://wiki.lefttosolve.com/api/task/opg-arc-disjoint-directed-cycles-in-regular-directed-graphs)
 
@@ -830,53 +782,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Arc-disjoint directed cycles in regular directed graphs
 
-### [opg-double-critical-graph-conjecture](https://wiki.lefttosolve.com/api/task/opg-double-critical-graph-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Double-critical graph conjecture
-
-### [opg-hoand-reed-conjecture](https://wiki.lefttosolve.com/api/task/opg-hoand-reed-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hoàng-Reed Conjecture
-
 ### [opg-oriented-trees-in-n-chromatic-digraphs](https://wiki.lefttosolve.com/api/task/opg-oriented-trees-in-n-chromatic-digraphs)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Oriented trees in n-chromatic digraphs
 
-### [wp-voronoi-diagram](https://wiki.lefttosolve.com/api/task/wp-voronoi-diagram)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Voronoi's conjecture on parallelohedra
-
-### [oeis-a372030](https://wiki.lefttosolve.com/api/task/oeis-a372030)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A372030: earliest distinct sequence with a(2n+1) = a(2n) + a(n)
-
-### [wp-dade-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-dade-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-dade-s-conjecture
-
 ### [Erdos102.erdos_102](https://wiki.lefttosolve.com/api/task/Erdos102.erdos_102)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 102
-
-### [Mandelbrot.volume_frontier_multibrotSet_eq_zero](https://wiki.lefttosolve.com/api/task/Mandelbrot.volume_frontier_multibrotSet_eq_zero)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures about the Mandelbrot and Multibrot sets — volume frontier multibrotSet eq zero
 
 <!-- Page 3 of 5 -->
 

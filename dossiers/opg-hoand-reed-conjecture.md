@@ -1,33 +1,27 @@
-# Hoàng-Reed Conjecture
+# opg-hoand-reed-conjecture
 
-**Left to Solve ID** `opg-hoand-reed-conjecture`
+**Left to Solve ID** `opg-hoand-reed-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-hoand-reed-conjecture)
 
-Source: https://www.openproblemgarden.org/op/hoand_reed_conjecture Credit: @LAPRAI Conjecture (Hoàng–Reed): every digraph in which each vertex has outdegree at least `k` contains `k` directed cycles `C₁, …, C_k` such that `C_j` meets `C₁ ∪ ⋯ ∪ C_{j-1}` in at most one vertex, for `2 ≤ j ≤ k`. ## Encoding * Digraphs are finite, nonempty Mathlib `Digraph`s without loops (opposite arcs `u → v`, `v → u` are allowed and form a directed cycle of length `2`). For the empty digraph the degree condition holds vacuously and there is no cycle, so it is excluded. * A directed cycle of length `ℓ ≥ 2` is an injective sequence `c 0, …, c (ℓ-1)` with an arc from each `c i` to `c (i + 1 mod ℓ)`; its vertex set is the range of `c`. * The cycles are indexed by `j : Fin k`; the condition for `j` (vacuous for the first cycle) is that the vertex set of `C_j` shares at most one vertex with the union of those of the `C_i`, `i < j`.
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-hoand-reed-conjecture) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-hoand-reed-conjecture.lean)
+Find the requested number of directed cycles with each new cycle meeting the earlier union in at most one vertex. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/statements/opg-hoand-reed-conjecture.lean#L36-L41) [#1219120]
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected frontier route is [`opg-hoand-reed-conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-hoand-reed-conjecture.R2.lean). Each reduction derives its parent from its hypotheses; these are conditional implications, not proofs of the open leaf.
+The one- and two-cycle constructions are proved. The open induction step assumes a family of k cycles at minimum outdegree at least k+1. [opg-hoand-reed-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R1.lean#L86-L101) [#1057031] derives its target conditionally from `H1 → H2`. [opg-hoand-reed-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R1.H2.R1.lean#L484-L506) [#1057027] derives its target conditionally from `H1 → H2 → OMA.R_opg_hoand_reed_conjecture_R1.H2`. [opg-hoand-reed-conjecture.R2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R2.lean#L50-L64) [#1057034] derives its target conditionally from `H1 → H2`. [opg-hoand-reed-conjecture.R3](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R3.lean#L270-L277) [#2569428] derives its target conditionally from `H1 → H2`. [Accepted proof of opg-hoand-reed-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/opg-hoand-reed-conjecture.R1.H1.lean#L419-L422) [#1057029] [Accepted proof of opg-hoand-reed-conjecture.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/opg-hoand-reed-conjecture.R2.H1.lean#L26-L65) [#1057032]
 
-- Accepted indexed proof [`opg-hoand-reed-conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/opg-hoand-reed-conjecture.R2.H1.lean) closes that named sibling obligation; its indexed conclusion is `Base case: minimum outdegree one already forces a directed cycle.`. It does not close the remaining leaf below.
+## Open hypotheses
 
-## Remaining Lean goal
+- [`opg-hoand-reed-conjecture.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R2.lean#L36-L48) [#1057033]
 
-Augment k directed cycles to k+1 under minimum outdegree k+1 while keeping each new cycle's intersection with all earlier cycles of cardinality at most one.
+  `∀ (k : ℕ), 1 ≤ k → ∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj], (∀ v, ¬ G.Adj v v) → (∀ v, k + 1 ≤ OMA.S_opg_hoand_reed_conjecture.outdegree G v) → (∃ (len : Fin k → ℕ) (C : (j : Fin k) → Fin (len j) → V), (∀ j, OMA.S_opg_hoand_reed_conjecture.IsDirectedCycle G (C j)) ∧ ∀ j : Fin k, (Set.range (C j) ∩ ⋃ (i : Fin k) (_ : i < j), Set.range (C i)).ncard ≤ 1) → (∃ (len : Fin (k + 1) → ℕ) (C : (j : Fin (k + 1)) → Fin (len j) → V), (∀ j, OMA.S_opg_hoand_reed_conjecture.IsDirectedCycle G (C j)) ∧ ∀ j : Fin (k + 1), (Set.range (C j) ∩ ⋃ (i : Fin (k + 1)) (_ : i < j), Set.range (C i)).ncard ≤ 1)`
 
-Open leaf: [`opg-hoand-reed-conjecture.R2.H2`](https://wiki.lefttosolve.com/api/decl/1019805) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-hoand-reed-conjecture.R2.lean).
+## Useful lemmas
 
-```lean
-∀ (k : ℕ), 1 ≤ k → ∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj], (∀ v, ¬ G.Adj v v) → (∀ v, k + 1 ≤ OMA.S_opg_hoand_reed_conjecture.outdegree G v) → (∃ (len : Fin k → ℕ) (C : (j : Fin k) → Fin (len j) → V), (∀ j, OMA.S_opg_hoand_reed_conjecture.IsDirectedCycle G (C j)) ∧ ∀ j : Fin k, (Set.range (C j) ∩ ⋃ (i : Fin k) (_ : i < j), Set.range (C i)).ncard ≤ 1) → (∃ (len : Fin (k + 1) → ℕ) (C : (j : Fin (k + 1)) → Fin (len j) → V), (∀ j, OMA.S_opg_hoand_reed_conjecture.IsDirectedCycle G (C j)) ∧ ∀ j : Fin (k + 1), (Set.range (C j) ∩ ⋃ (i : Fin (k + 1)) (_ : i < j), Set.range (C i)).ncard ≤ 1)
-```
+The selected route uses `opg-hoand-reed-conjecture.R2`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R1.lean#L79-L84) [#1057030], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R1.H2.R1.lean#L469-L472) [#1057025], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R1.H2.R1.lean#L476-L482) [#1057026], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R3.lean#L195-L208) [#2569425], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R3.lean#L210-L223) [#2569426], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R1.lean#L72-L77) [#1057029], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-hoand-reed-conjecture.R2.lean#L26-L33) [#1057032]. [#1219120] [#1057031] [#1057027] [#1057034] [#2569428]
 
-The displayed quantifiers and side conditions are part of the obligation. Definitions and namespace context must be taken from the linked declaration/source. The frontier marks no ready reuse proof for this leaf; no downloaded `OMA.solution` is proposed and `oma.sh check` was not run.
+## Attempts and obstacles
 
-## Proof lead
+Proposed approach, unverified. Delete the used vertices. If the remaining graph has positive minimum outdegree, following successors gives a disjoint cycle. Otherwise examine a terminal acyclic part and its exits to the old union. A return path through one old vertex would suffice. The challenge is preventing every such path from needing two old vertices. [#1057033]
 
-Prove a cycle augmentation lemma preserving the at-most-one-vertex intersection condition when adjoining the (k+1)st directed cycle. Minimum outdegree k+1 must survive any contractions used. This is a proposed, unverified route; no computation or Lean proof was performed for this dossier.
-
-## Verification
-
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki problem and dossier endpoints were fetched; no existing wiki dossier was returned. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` was checked for exact paths `proofs/opg-hoand-reed-conjecture.lean` and `proofs/opg-hoand-reed-conjecture.R2.H2.lean`: all absent. This is a path-presence check, not a source compilation or an exhaustive search of alternate proof routes. The root catalog statement and pinned leaf declaration above are the statement evidence; full reduction sources were not downloaded. Pending submissions and desk availability were not checked.
+Reviewed 2026-12-15 UTC at wiki index `dad99f74c9b3876ae37382876748105e89695ea8`. The source inventory and Git blobs agree with upstream main `b30b150eff2ecc2c13fcd3f7ff3f8adbc5df1d82`. Checked `proofs/opg-hoand-reed-conjecture.lean`, `proofs/opg-hoand-reed-conjecture.R2.H2.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.

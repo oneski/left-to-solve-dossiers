@@ -1,46 +1,29 @@
+# Erdos544.erdos_544.parts.i
+
+**Left to Solve ID** `Erdos544.erdos_544.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos544.erdos_544.parts.i)
+
 ## Summary
 
-**Erdős Problem 544 — i** · Left to Solve ID `Erdos544.erdos_544.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos544.erdos_544.parts.i) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos544.erdos_544.parts.i.R1.lean#L33-L34) [#943332]
+Show the consecutive triangle Ramsey differences grow beyond each fixed bound. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos544.erdos_544.parts.i) and the pinned reduction target below.
 
-Enlarge triangle-free graphs while allowing the independence bound to increase by one. [#943332]
+`Erdos544.erdos_544.parts.i`
 
 ## Reduction tree
 
-Frontier route [`Erdos544.erdos_544.parts.i.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos544.erdos_544.parts.i.R1.lean#L33-L34) [#943332] derives `Erdos544.erdos_544.parts.i` from H1, H2. [#943332]
-Additional reduction [`Erdos544.erdos_544.parts.i.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos544.erdos_544.parts.i.R2.lean#L30-L40) [#943335] derives `Erdos544.erdos_544.parts.i` from H1, H2. [#943332]
-Additional reduction [`Erdos544.erdos_544.parts.i.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos544.erdos_544.parts.i.R3.lean#L228-L247) [#2476014] derives `Erdos544.erdos_544.parts.i` from H1, H2. [#943332]
-Additional reduction [`Erdos544.erdos_544.parts.i.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos544.erdos_544.parts.i.R2.H1.R1.lean#L241-L273) [#2489786] derives `Erdos544.erdos_544.parts.i.R2.H1` from H1, H2. [#943333]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos544.erdos_544.parts.i.R1.H1.lean#L101) establishes [`Erdos544.erdos_544.parts.i.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos544.erdos_544.parts.i.R1.lean#L11-L22) [#943330].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos544.erdos_544.parts.i.R2.H2.lean#L83) establishes [`Erdos544.erdos_544.parts.i.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos544.erdos_544.parts.i.R2.lean#L24-L28) [#943334]. Its target is `∀ (k o r : ℕ) (G : SimpleGraph (Fin o ⊕ Fin r)), G.CliqueFree 3 → Gᶜ.CliqueFree k → (∀ a b : Fin r, ¬ G.Adj (.inr a) (.inr b)) → (∀ (x : Fin o) (a b : Fin r), G.Adj (.inl x) (.inr a) → G.Adj (.inl x) (.inr b) → a = b) → o + 2*r + 2 < classicalRamsey 3 (k+1)`.
+The accepted implication reduces this to extending a triangle-free graph by M vertices while allowing its independence number to rise by at most one. Other accepted lemmas address restricted extensions and coloring constraints. [Erdos544.erdos_544.parts.i.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R1.lean#L33-L34) [#943332] derives its target conditionally from `H1 → H2`. [Erdos544.erdos_544.parts.i.R2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R2.lean#L30-L40) [#943335] derives its target conditionally from `H1 → H2`. [Erdos544.erdos_544.parts.i.R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R2.H1.R1.lean#L241-L273) [#2489786] derives its target conditionally from `H1 → H2 → OMA.R_Erdos544_erdos_544_parts_i_R2.H1`. [Erdos544.erdos_544.parts.i.R3](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R3.lean#L228-L247) [#2476014] derives its target conditionally from `H1 → H2`. [Accepted proof of Erdos544.erdos_544.parts.i.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/Erdos544.erdos_544.parts.i.R1.H1.lean#L101-L117) [#943330] [Accepted proof of Erdos544.erdos_544.parts.i.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/Erdos544.erdos_544.parts.i.R2.H2.lean#L83-L224) [#943334] [Accepted proof of Erdos544.erdos_544.parts.i.R3.H2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/Erdos544.erdos_544.parts.i.R3.H2.lean#L340-L348) [#2476009]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#943332]
+- [`Erdos544.erdos_544.parts.i.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R1.lean#L24-L31) [#943331]
 
-[`Erdos544.erdos_544.parts.i.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos544.erdos_544.parts.i.R1.lean#L24-L31) [#943331]
-
-```lean
-∀ M : ℕ, ∃ K : ℕ, ∀ k : ℕ, K ≤ k → ∀ n : ℕ, (∃ G : SimpleGraph (Fin n), (∀ u v w : Fin n, ¬ (G.Adj u v ∧ G.Adj v w ∧ G.Adj u w)) ∧ (∀ S : Finset (Fin n), S.card = k → ∃ u ∈ S, ∃ v ∈ S, G.Adj u v)) → ∃ H : SimpleGraph (Fin (n + M)), (∀ u v w : Fin (n + M), ¬ (H.Adj u v ∧ H.Adj v w ∧ H.Adj u w)) ∧ (∀ S : Finset (Fin (n + M)), S.card = k + 1 → ∃ u ∈ S, ∃ v ∈ S, H.Adj u v)
-```
+  `∀ M : ℕ, ∃ K : ℕ, ∀ k : ℕ, K ≤ k → ∀ n : ℕ, (∃ G : SimpleGraph (Fin n), (∀ u v w : Fin n, ¬ (G.Adj u v ∧ G.Adj v w ∧ G.Adj u w)) ∧ (∀ S : Finset (Fin n), S.card = k → ∃ u ∈ S, ∃ v ∈ S, G.Adj u v)) → ∃ H : SimpleGraph (Fin (n + M)), (∀ u v w : Fin (n + M), ¬ (H.Adj u v ∧ H.Adj v w ∧ H.Adj u w)) ∧ (∀ S : Finset (Fin (n + M)), S.card = k + 1 → ∃ u ∈ S, ∃ v ∈ S, H.Adj u v)`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Replace a selected independent neighborhood by a controlled cluster and attach new vertices to independent sets. Prove that deleting the new vertices from a putative large independent set leaves a constrained old witness. [#943331]
+The selected route uses `Erdos544.erdos_544.parts.i.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R2.lean#L15-L20) [#943333], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R2.H1.R1.lean#L20-L38) [#2489779], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R2.H1.R1.lean#L42-L52) [#2489780], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R3.lean#L31-L44) [#2476008], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R1.lean#L11-L22) [#943330], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R2.lean#L24-L28) [#943334], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos544.erdos_544.parts.i.R3.lean#L49-L54) [#2476009]. [#943332] [#943335] [#2489786] [#2476014]
 
 ## Attempts and obstacles
 
-Unconnected clones can all enter the independent set. Control simultaneous choices of new vertices as well as triangles. [#943331]
+Proposed approach, unverified. For M equal to one add an isolated vertex. For larger M a triangle-free gadget cannot simply be joined disjointly, since it has an independent pair. Seek independent neighborhoods for the added vertices such that the union of neighborhoods of every new independent pair meets every old maximum independent set. Larger independent subsets require stronger hitting conditions. [#943331]
 
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#943332]
-
-Pending work by proof path
-
-- `proofs/Erdos544.erdos_544.parts.i.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos544.erdos_544.parts.i.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos544.erdos_544.parts.i.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos544.erdos_544.parts.i.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos544.erdos_544.parts.i.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos544.erdos_544.parts.i.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos544.erdos_544.parts.i.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos544.erdos_544.parts.i.R2.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos544.erdos_544.parts.i.R2.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `dad99f74c9b3876ae37382876748105e89695ea8`. The source inventory and Git blobs agree with upstream main `b30b150eff2ecc2c13fcd3f7ff3f8adbc5df1d82`. Checked `proofs/Erdos544.erdos_544.parts.i.lean`, `proofs/Erdos544.erdos_544.parts.i.R1.H2.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.

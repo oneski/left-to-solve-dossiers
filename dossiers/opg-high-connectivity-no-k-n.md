@@ -1,44 +1,27 @@
+# opg-high-connectivity-no-k-n
+
+**Left to Solve ID** `opg-high-connectivity-no-k-n` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-high-connectivity-no-k-n)
+
 ## Summary
 
-**Highly connected graphs with no K_n minor** · Left to Solve ID `opg-high-connectivity-no-k-n` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-high-connectivity-no-k-n) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/opg-high-connectivity-no-k-n.lean#L64-L68) [#1219111]
-
-The sparse branch asks for exactly n−5 deleted vertices leaving a planar graph under n-connectivity and exclusion of a complete minor. [#1219111]
+Obtain a planar induced remainder after deleting exactly n minus five vertices under the stated connectivity and excluded-minor conditions. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/statements/opg-high-connectivity-no-k-n.lean#L64-L68) [#1219111]
 
 ## Reduction tree
 
-Frontier route [`opg-high-connectivity-no-k-n.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-high-connectivity-no-k-n.R2.lean#L153-L164) [#2279637] derives `opg-high-connectivity-no-k-n` from H1, H2. [#1219111]
-Additional reduction [`opg-high-connectivity-no-k-n.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-high-connectivity-no-k-n.R1.lean#L97-L110) [#1056979] derives `opg-high-connectivity-no-k-n` from H1, H2, H3. [#1219111]
-Additional reduction [`opg-high-connectivity-no-k-n.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.lean#L61-L81) [#1056971] derives `opg-high-connectivity-no-k-n.R1.H2` from H1, H2, H3. [#1056973]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/opg-high-connectivity-no-k-n.R2.H1.lean#L629) establishes [`opg-high-connectivity-no-k-n.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-high-connectivity-no-k-n.R2.lean#L31-L35) [#2279629]. Its target is `∀ n : ℕ, 3 ≤ n → ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj], 0 < Fintype.card V → 2 ^ (n - 3) * Fintype.card V ≤ G.edgeFinset.card → IsMinor (⊤ : SimpleGraph (Fin n)) G`.
+The accepted density implication handles dense graphs. The remaining structural assertion is uniform for sufficiently large graphs at each fixed n starting at five. [opg-high-connectivity-no-k-n.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.lean#L97-L110) [#1056979] derives its target conditionally from `H1 → H2 → H3`. [opg-high-connectivity-no-k-n.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.H2.R1.lean#L153-L164) [#2601360] derives its target conditionally from `H1 → H2 → OMA.R_opg_high_connectivity_no_k_n_R1.H2`. [opg-high-connectivity-no-k-n.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.lean#L61-L81) [#1056971] derives its target conditionally from `H1 → H2 → H3 → OMA.R_opg_high_connectivity_no_k_n_R1.H2`. [opg-high-connectivity-no-k-n.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.H3.R1.lean#L151-L160) [#2601365] derives its target conditionally from `H1 → H2 → OMA.R_opg_high_connectivity_no_k_n_R1.H3`. [opg-high-connectivity-no-k-n.R2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R2.lean#L153-L164) [#2279637] derives its target conditionally from `H1 → H2`. [Accepted proof of opg-high-connectivity-no-k-n.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/opg-high-connectivity-no-k-n.R2.H1.lean#L629-L631) [#2279629]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#1219111]
+- [`opg-high-connectivity-no-k-n.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R2.lean#L40-L45) [#2279630]
 
-[`opg-high-connectivity-no-k-n.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-high-connectivity-no-k-n.R2.lean#L40-L45) [#2279630]
-
-```lean
-∀ n : ℕ, 5 ≤ n → ∃ N : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj], N ≤ Fintype.card V → G.edgeFinset.card < 2 ^ (n - 3) * Fintype.card V → IsKVertexConnected G n → ¬ IsMinor (⊤ : SimpleGraph (Fin n)) G → ∃ X : Finset V, X.card = n - 5 ∧ IsPlanar (G.induce ((X : Set V)ᶜ))
-```
+  `∀ n : ℕ, 5 ≤ n → ∃ N : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj], N ≤ Fintype.card V → G.edgeFinset.card < 2 ^ (n - 3) * Fintype.card V → IsKVertexConnected G n → ¬ IsMinor (⊤ : SimpleGraph (Fin n)) G → ∃ X : Finset V, X.card = n - 5 ∧ IsPlanar (G.induce ((X : Set V)ᶜ))`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Use the edge bound to locate a bounded-degree vertex, then analyze how disjoint paths from its neighborhood interact with a nonplanar obstruction in the complement of a proposed deletion set. [#2279630]
+The selected route uses `opg-high-connectivity-no-k-n.R2`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.lean#L31-L35) [#1056972], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.lean#L38-L41) [#1056973], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.lean#L44-L48) [#1056974], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.H2.R1.lean#L135-L143) [#2601358], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.H2.R1.lean#L147-L151) [#2601359], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.lean#L26-L34) [#1056968], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.lean#L37-L48) [#1056969], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.lean#L51-L59) [#1056970], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.H3.R1.lean#L132-L141) [#2601363], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R1.H3.R1.lean#L145-L149) [#2601364], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/opg-high-connectivity-no-k-n.R2.lean#L31-L35) [#2279629]. [#1219111] [#1056979] [#2601360] [#1056971] [#2601365] [#2279637]
 
 ## Attempts and obstacles
 
-A smaller planarizing set can be padded by heredity of planarity on sufficiently large graphs. The difficulty is proving that bound uniformly from connectivity. [#2279630]
+Proposed approach, unverified. First prove the padding lemma. If a deletion set of at most n minus five works and the order is large enough, extend it to exactly that size and restrict the planar embedding. This leaves the central task of finding a small deletion set in the sparse, highly connected case. [#2279630]
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1219111]
-
-Pending work by proof path
-
-- `proofs/opg-high-connectivity-no-k-n.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-high-connectivity-no-k-n.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-high-connectivity-no-k-n.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-high-connectivity-no-k-n.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-high-connectivity-no-k-n.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-high-connectivity-no-k-n.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-high-connectivity-no-k-n.R1.H2.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-high-connectivity-no-k-n.R1.H2.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-high-connectivity-no-k-n.R1.H2.R2.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `dad99f74c9b3876ae37382876748105e89695ea8`. The source inventory and Git blobs agree with upstream main `b30b150eff2ecc2c13fcd3f7ff3f8adbc5df1d82`. Checked `proofs/opg-high-connectivity-no-k-n.lean`, `proofs/opg-high-connectivity-no-k-n.R2.H2.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.

@@ -1,55 +1,29 @@
+# Erdos233.erdos_233.variants.upper_bound_unconditional
+
+**Left to Solve ID** `Erdos233.erdos_233.variants.upper_bound_unconditional` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos233.erdos_233.variants.upper_bound_unconditional)
+
 ## Summary
 
-[Left to Solve ID `Erdos233.erdos_233.variants.upper_bound_unconditional`](https://wiki.lefttosolve.com/api/problem/Erdos233.erdos_233.variants.upper_bound_unconditional) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/233.lean#L58-L59) [#929288]
+Prove the unconditional upper bound for the sum of squared prime gaps. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos233.erdos_233.variants.upper_bound_unconditional) and the pinned reduction target below.
 
-Bound the sum of squared prime gaps through index N by a constant times N times log to the fourth. [#929288]
+`Erdos233.erdos_233.variants.upper_bound_unconditional`
 
 ## Reduction tree
 
-[Erdos233.erdos_233.variants.upper_bound_unconditional.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.lean#L149-L187) supplies the conditional implication `H1 → H2 → type_of% @Erdos233.erdos_233.variants.upper_bound_unconditional`. Its remaining premises are listed below. [#929288]
-
-[Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.lean#L95-L168) supplies the conditional implication `H1 → H2 → OMA.R_Erdos233_erdos_233_variants_upper_bound_unconditional_R1.H2`. Its remaining premises are listed below. [#929280]
-
-The [accepted proof for `Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.H1.lean) discharges this premise [#929278]
-
-```lean
-let W (δ y : ℝ) := ‖∑' ρ : {ρ : ℂ // riemannZeta ρ = 0 ∧ 0 < ρ.re ∧ ρ.re < 1},
-    (analyticOrderNatAt riemannZeta (ρ : ℂ) : ℂ) * ((y : ℂ) ^ ((ρ : ℂ)+1) *
-      ((((1+2*δ : ℝ) : ℂ)^((ρ : ℂ)+1) - 2*((1+δ : ℝ) : ℂ)^((ρ : ℂ)+1) + 1) /
-        ((ρ : ℂ)*((ρ : ℂ)+1))))‖^2
-  ∀ᶠ x : ℕ in atTop, ∀ h : ℝ, 1 ≤ h → 128*(log x)^2 ≤ h → h ≤ x/8 →
-    IntervalIntegrable (W (h/x)) volume x (4*x) →
-    (∑ n ∈ (Ico (Nat.primeCounting' x) (Nat.primeCounting' (2*x))).filter
-      (fun n => 16*h ≤ (primeGap n : ℝ)), (primeGap n : ℝ)) * h^4 ≤
-      8 * ∫ y in (x:ℝ)..4*x, W (h/x) y
-```
-
-The [accepted proof for `Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.H2.lean) discharges this premise [#929279]
-
-```lean
-let W (δ y : ℝ) := ‖∑' ρ : {ρ : ℂ // riemannZeta ρ = 0 ∧ 0 < ρ.re ∧ ρ.re < 1},
-    (analyticOrderNatAt riemannZeta (ρ : ℂ) : ℂ) * ((y : ℂ) ^ ((ρ : ℂ)+1) *
-      ((((1+2*δ : ℝ) : ℂ)^((ρ : ℂ)+1) - 2*((1+δ : ℝ) : ℂ)^((ρ : ℂ)+1) + 1) /
-        ((ρ : ℂ)*((ρ : ℂ)+1))))‖^2
-  RiemannHypothesis → ∃ B > (0:ℝ), ∀ x : ℕ, 2 ≤ x → ∀ h : ℝ, 1 ≤ h → h ≤ x/8 →
-    IntervalIntegrable (W (h/x)) volume x (4*x) ∧
-      ∫ y in (x:ℝ)..4*x, W (h/x) y ≤ B*x*h^3*(log x)^2
-```
+The reductions supply analytic estimates for the zero sum and an integer-to-asymptotic transfer. The selected route still explicitly requires the Riemann hypothesis. [Erdos233.erdos_233.variants.upper_bound_unconditional.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.lean#L149-L187) [#929288] derives its target conditionally from `H1 → H2`. [Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.lean#L95-L168) [#929280] derives its target conditionally from `H1 → H2 → OMA.R_Erdos233_erdos_233_variants_upper_bound_unconditional_R1.H2`. [Erdos233.erdos_233.variants.upper_bound_unconditional.R2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R2.lean#L30-L31) [#929294] derives its target conditionally from `H1 → H2`. [Erdos233.erdos_233.variants.upper_bound_unconditional.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R2.H2.R1.lean#L42-L95) [#929291] derives its target conditionally from `H1 → H2 → OMA.R_Erdos233_erdos_233_variants_upper_bound_unconditional_R2.H2`. [Accepted proof of Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.H1.lean#L9680-L9707) [#929278] [Accepted proof of Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.H2.lean#L8609-L8642) [#929279] [Accepted proof of Erdos233.erdos_233.variants.upper_bound_unconditional.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/proofs/Erdos233.erdos_233.variants.upper_bound_unconditional.R2.H1.lean#L24-L35) [#929292]
 
 ## Open hypotheses
 
-[`Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.lean#L14-L14) remains open. [#929281]
+- [`Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.lean#L14-L14) [#929281]
 
-```lean
-RiemannHypothesis
-```
+  `RiemannHypothesis`
 
 ## Useful lemmas
 
-Isolate the role of the Riemann hypothesis in the conditional proof and seek a direct substitute bounding the number of gaps in each dyadic length range. Weight those counts by the squared upper endpoint. [#929281]
+The selected route uses `Erdos233.erdos_233.variants.upper_bound_unconditional.R1`, `Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.lean#L17-L20) [#929282], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R2.lean#L26-L28) [#929293], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R2.H2.R1.lean#L32-L32) [#929289], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R2.H2.R1.lean#L37-L40) [#929290], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.lean#L74-L83) [#929278], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H2.R1.lean#L86-L93) [#929279], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dad99f74c9b3876ae37382876748105e89695ea8/reductions/Erdos233.erdos_233.variants.upper_bound_unconditional.R2.lean#L19-L23) [#929292]. [#929288] [#929280] [#929294] [#929291]
 
 ## Attempts and obstacles
 
-The displayed leaf asks for the full Riemann hypothesis. A gap estimate would require a different reduction and cannot discharge this leaf by itself. [#929281]
+Proposed approach, unverified. Separate the contribution of zeros off the critical line in the integrated estimate and ask for a bound averaged over the gap scales. This would require a new reduction replacing the hypothesis. Invoking the conditional estimate with an assumed critical-line statement cannot prove the unconditional target. [#929281]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos233.erdos_233.variants.upper_bound_unconditional.lean`, `proofs/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H1.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#929288]
+Reviewed 2026-12-15 UTC at wiki index `dad99f74c9b3876ae37382876748105e89695ea8`. The source inventory and Git blobs agree with upstream main `b30b150eff2ecc2c13fcd3f7ff3f8adbc5df1d82`. Checked `proofs/Erdos233.erdos_233.variants.upper_bound_unconditional.lean`, `proofs/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H1.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.
