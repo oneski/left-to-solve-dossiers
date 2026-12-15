@@ -2016,12 +2016,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Smith's conjecture on longest cycles in k-connected graphs
 
-### [aist-real-grothendieck-constant](https://wiki.lefttosolve.com/api/task/aist-real-grothendieck-constant)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Value of the real Grothendieck constant
-
 ### [BingBorsuk.bing_borsuk_conjecture](https://wiki.lefttosolve.com/api/task/BingBorsuk.bing_borsuk_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2058,89 +2052,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ben Green's Open Problem 43 — alon peres
 
-### [mo-136188](https://wiki.lefttosolve.com/api/task/mo-136188)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bounded generation by cyclic subgroups in every order
-
-### [mo-235589](https://wiki.lefttosolve.com/api/task/mo-235589)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Open (resp., closed) balls homeomorphic to open (resp., closed) discs on the plane
-
-### [mo-272031](https://wiki.lefttosolve.com/api/task/mo-272031)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A cut-off function with controlled gradient
-
-### [mo-337937](https://wiki.lefttosolve.com/api/task/mo-337937)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-337937
-
-### [mo-339013](https://wiki.lefttosolve.com/api/task/mo-339013)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cartan tensor products of unitary Virasoro highest-weight modules
-
-### [mo-405593](https://wiki.lefttosolve.com/api/task/mo-405593)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 405593: are the Erdős polynomials irreducible?
-
-### [mo-415268](https://wiki.lefttosolve.com/api/task/mo-415268)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is it true that `{x^4 + y^3 + z^2 : x, y, z ∈ ℚ_{≥0}} = ℚ_{≥0}`?
-
-### [mo-476254](https://wiki.lefttosolve.com/api/task/mo-476254)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Do most semigroups have a zero?
-
 ### [oeis-a165659](https://wiki.lefttosolve.com/api/task/oeis-a165659)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A165659: Numerators of A007504 divided by A033955, starting from the second term of A033955.
-
-### [oeis-a217721](https://wiki.lefttosolve.com/api/task/oeis-a217721)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A217721: Number of primes between n^2 - log_2(n)^2 and n^2 (inclusive).
-
-### [oeis-a230494](https://wiki.lefttosolve.com/api/task/oeis-a230494)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A230494: Number of ways to write n = x^2 + y (x, y >= 0) with 2*y^2 - 1 prime.
-
-### [oeis-a247834](https://wiki.lefttosolve.com/api/task/oeis-a247834)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximal non-semiprime preprimes
-
-### [oeis-a254661](https://wiki.lefttosolve.com/api/task/oeis-a254661)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A254661: Number of ways to write n as the sum of a triangular number, an even square and a second pentagonal number.
-
-### [oeis-a257230](https://wiki.lefttosolve.com/api/task/oeis-a257230)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A257230: Floor(sqrt(q)-(q-p)), where p and q are consecutive primes
 
 ### [oeis-a340630](https://wiki.lefttosolve.com/api/task/oeis-a340630)
 
@@ -2160,12 +2076,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A402096: the Z[sqrt(2)] moat problem
 
-### [opg-c-r-stability-conjecture](https://wiki.lefttosolve.com/api/task/opg-c-r-stability-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: opg-c-r-stability-conjecture
-
 ### [opg-simultaneous-partition-of-hypergraphs](https://wiki.lefttosolve.com/api/task/opg-simultaneous-partition-of-hypergraphs)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2177,12 +2087,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Serre's uniformity question over $\mathbb{Q}$
-
-### [wpc-berman-hartmanis-conjecture](https://wiki.lefttosolve.com/api/task/wpc-berman-hartmanis-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Berman–Hartmanis conjecture
 
 ### [DeGiorgi.DeGiorgi_seven](https://wiki.lefttosolve.com/api/task/DeGiorgi.DeGiorgi_seven)
 
@@ -2232,18 +2136,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Open questions on irrationality of numbers — irrational e times pi
 
-### [mo-108830](https://wiki.lefttosolve.com/api/task/mo-108830)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 108830: When are k-sectors of a Lie groupoid a manifold?
-
-### [mo-161149](https://wiki.lefttosolve.com/api/task/mo-161149)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Relations between the cohomology of discrete groups and of profinite groups
-
 <!-- Page 5 of 6 -->
 
 ### [mo-357489](https://wiki.lefttosolve.com/api/task/mo-357489)
@@ -2269,12 +2161,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Normality of mathematical constants
-
-### [oeis-a137938](https://wiki.lefttosolve.com/api/task/oeis-a137938)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A137938: Number of 4-way intersections in the interior of a regular 6n-gon.
 
 ### [OeisA37274.home_prime_conjecture](https://wiki.lefttosolve.com/api/task/OeisA37274.home_prime_conjecture)
 
@@ -2317,12 +2203,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Chvátal's toughness conjecture
-
-### [wp-do-the-henson-graphs-have-the-finite-model-property](https://wiki.lefttosolve.com/api/task/wp-do-the-henson-graphs-have-the-finite-model-property)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Do the Henson graphs have the finite model property?
 
 ### [arxiv-2604.22375](https://wiki.lefttosolve.com/api/task/arxiv-2604.22375)
 

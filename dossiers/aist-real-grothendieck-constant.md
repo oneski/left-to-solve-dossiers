@@ -1,37 +1,30 @@
 # Value of the real Grothendieck constant
 
-**Left to Solve ID** `aist-real-grothendieck-constant`
+**Left to Solve ID** `aist-real-grothendieck-constant` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/aist-real-grothendieck-constant)
 
-The route seeks explicit analytic upper certificates and finite witnesses for the real Grothendieck constant. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/aist-real-grothendieck-constant.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/aist-real-grothendieck-constant)
+## Summary
 
-## Reduction and accepted work
+Certify the stated lower and upper bounds on the real Grothendieck constant. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/statements/aist-real-grothendieck-constant.lean#L53-L56) [#1062031]
 
-The selected route is conditional: its accepted inputs do not by themselves close the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/aist-real-grothendieck-constant.R1.lean)
+## Reduction tree
 
-The selected route lists its open inputs below.
+The upper certificate uses a finite expansion with controlled error. The lower input asks for witnesses against smaller constants. [aist-real-grothendieck-constant.R1](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-real-grothendieck-constant.R1.lean#L664-L676) [#987544] derives its target conditionally from `H1 → H2`. [aist-real-grothendieck-constant.R2](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-real-grothendieck-constant.R2.lean#L2039-L2041) [#987570] derives its target conditionally from `H1 → H2`. [aist-real-grothendieck-constant.R3](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-real-grothendieck-constant.R3.lean#L321-L379) [#2615673] derives its target conditionally from `H1 → H2`.
 
-## Remaining Lean goal
+## Open hypotheses
 
-- `aist-real-grothendieck-constant.R1.H1` · [Lean declaration 954430](https://wiki.lefttosolve.com/api/decl/954430).
+- [`aist-real-grothendieck-constant.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-real-grothendieck-constant.R1.lean#L637-L651) [#987542]
 
-<details>
-<summary>Exact indexed goal for aist-real-grothendieck-constant.R1.H1</summary>
+  `∃ (Φ : ℝ → ℝ) (N : ℕ) (b : Fin (N + 1) → ℝ) (α : ℝ) (e : ℕ → ℝ), (∑ r : Fin (N + 1), |b r| ≤ 1) ∧ 0 < α ∧ Summable (fun r => |e r|) ∧ (100000000 : ℝ) / 177987164 < α - ∑' r : ℕ, |e r| ∧ (∀ (m n d : ℕ) (X : Fin m → Fin d → ℝ) (Y : Fin n → Fin d → ℝ), (∀ i, ∑ k, X i k ^ 2 = 1) → (∀ j, ∑ k, Y j k ^ 2 = 1) → ∀ ε : ℝ, 0 < ε → ∃ (L : ℕ) (w : Fin L → ℝ) (u : Fin L → Fin m → ℝ) (v : Fin L → Fin n → ℝ), (∀ ℓ, 0 ≤ w ℓ) ∧ (∑ ℓ, w ℓ = 1) ∧ (∀ ℓ i, |u ℓ i| ≤ 1) ∧ (∀ ℓ j, |v ℓ j| ≤ 1) ∧ ∀ i j, |Φ (∑ k, X i k * Y j k) - ∑ ℓ, w ℓ * u ℓ i * v ℓ j| ≤ ε) ∧ (∀ t : ℝ, |t| ≤ 1 → Φ (∑ r : Fin (N + 1), b r * t ^ (r : ℕ)) = α * t + ∑' r : ℕ, e r * t ^ r)`
+- [`aist-real-grothendieck-constant.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-real-grothendieck-constant.R1.lean#L653-L662) [#987543]
 
-```lean
-∃ (Φ : ℝ → ℝ) (N : ℕ) (b : Fin (N + 1) → ℝ) (α : ℝ) (e : ℕ → ℝ), (∑ r : Fin (N + 1), |b r| ≤ 1) ∧ 0 < α ∧ Summable (fun r => |e r|) ∧ (100000000 : ℝ) / 177987164 < α - ∑' r : ℕ, |e r| ∧ (∀ (m n d : ℕ) (X : Fin m → Fin d → ℝ) (Y : Fin n → Fin d → ℝ), (∀ i, ∑ k, X i k ^ 2 = 1) → (∀ j, ∑ k, Y j k ^ 2 = 1) → ∀ ε : ℝ, 0 < ε → ∃ (L : ℕ) (w : Fin L → ℝ) (u : Fin L → Fin m → ℝ) (v : Fin L → Fin n → ℝ), (∀ ℓ, 0 ≤ w ℓ) ∧ (∑ ℓ, w ℓ = 1) ∧ (∀ ℓ i, |u ℓ i| ≤ 1) ∧ (∀ ℓ j, |v ℓ j| ≤ 1) ∧ ∀ i j, |Φ (∑ k, X i k * Y j k) - ∑ ℓ, w ℓ * u ℓ i * v ℓ j| ≤ ε) ∧ (∀ t : ℝ, |t| ≤ 1 → Φ (∑ r : Fin (N + 1), b r * t ^ (r : ℕ)) = α * t + ∑' r : ℕ, e r * t ^ r)
-```
+  `∀ K : ℝ, Real.sqrt 2 ≤ K → K < 1773 / 1000 → ∃ (m n d : ℕ) (a : Fin m → Fin n → ℝ) (x : Fin m → Fin d → ℝ) (y : Fin n → Fin d → ℝ), (∀ i, ∑ k, x i k ^ 2 ≤ 1) ∧ (∀ j, ∑ k, y j k ^ 2 ≤ 1) ∧ ∀ s : Fin m → ℝ, ∀ t : Fin n → ℝ, (∀ i, s i = 1 ∨ s i = -1) → (∀ j, t j = 1 ∨ t j = -1) → K * |∑ i, ∑ j, a i j * s i * t j| < |∑ i, ∑ j, a i j * ∑ k, x i k * y j k|`
 
-</details>
-- `aist-real-grothendieck-constant.R1.H2` · [Lean declaration 954431](https://wiki.lefttosolve.com/api/decl/954431).
+## Useful lemmas
 
-```lean
-∀ K : ℝ, Real.sqrt 2 ≤ K → K < 1773 / 1000 → ∃ (m n d : ℕ) (a : Fin m → Fin n → ℝ) (x : Fin m → Fin d → ℝ) (y : Fin n → Fin d → ℝ), (∀ i, ∑ k, x i k ^ 2 ≤ 1) ∧ (∀ j, ∑ k, y j k ^ 2 ≤ 1) ∧ ∀ s : Fin m → ℝ, ∀ t : Fin n → ℝ, (∀ i, s i = 1 ∨ s i = -1) → (∀ j, t j = 1 ∨ t j = -1) → K * |∑ i, ∑ j, a i j * s i * t j| < |∑ i, ∑ j, a i j * ∑ k, x i k * y j k|
-```
+The selected route uses `aist-real-grothendieck-constant.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-real-grothendieck-constant.R2.lean#L9-L26) [#987545], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-real-grothendieck-constant.R2.lean#L28-L46) [#987546], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-real-grothendieck-constant.R3.lean#L300-L307) [#2615671], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/43885c27ab565053f384acc175de5dd836a3c983/reductions/aist-real-grothendieck-constant.R3.lean#L311-L319) [#2615672]. [#1062031] [#987544] [#987570] [#2615673]
 
-## Proof lead
+## Attempts and obstacles
 
-For H1 construct Φ and a finite polynomial with a summable error majorant satisfying the exact rational margin; prove the convex sign-kernel approximation separately. For H2 give explicit matrices and vectors with rigorously bounded sign maxima for every K<1.773. Numerical optimization needs certified error bounds before Lean can use it. This is an unverified research lead.
+Proposed approach, unverified. For a rational lower witness maximize over one sign vector by summing absolute column contributions after fixing the other. Certify the remaining finite maximum and compare it with a rigorous lower bound for the vector objective. [#987542] [#987543]
 
-## Verification
-
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier. Upstream revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/aist-real-grothendieck-constant.lean`, `proofs/aist-real-grothendieck-constant.R1.H1.lean`, `proofs/aist-real-grothendieck-constant.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. Full source bodies were not downloaded; the pinned declaration records provide the goal evidence. No reuse proof was proposed or checked with `oma.sh check`. Pending submissions and desk availability were not checked. No computation was run or Lean-checked for this dossier. [Frontier](https://wiki.lefttosolve.com/api/frontier/aist-real-grothendieck-constant)
+Reviewed 2026-12-15 UTC at wiki index `43885c27ab565053f384acc175de5dd836a3c983`. The source inventory and Git blobs agree with upstream main `2c37cbee85446ef5222c6693b037c0a76794b07c`. Checked `proofs/aist-real-grothendieck-constant.lean`, `proofs/aist-real-grothendieck-constant.R1.H1.lean`, `proofs/aist-real-grothendieck-constant.R1.H2.lean`. No pending match for these paths at 2026-12-15T16:13:08.684Z. Source review only, without local Lean execution.
