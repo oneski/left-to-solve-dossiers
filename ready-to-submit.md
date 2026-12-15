@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,950 dossiers waiting to submit.**
+**15,975 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15969,3 +15969,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a385580`](dossiers/oeis-a385580.md) |
 | [`mo-376962`](dossiers/mo-376962.md) |
 | [`oeis-a355585`](dossiers/oeis-a355585.md) |
+| [`GyarfasSumnerConjecture.gyarfas_sumner_conjecture.variants.radius_two`](dossiers/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.variants.radius_two.md) |
+| [`Erdos21.erdos_21.variants.three_n`](dossiers/Erdos21.erdos_21.variants.three_n.md) |
+| [`Erdos1207.erdos_1207`](dossiers/Erdos1207.erdos_1207.md) |
+| [`SteinerSystems.large_steiner_systems`](dossiers/SteinerSystems.large_steiner_systems.md) |
+| [`riemannZeta.distinct_prop_lt`](dossiers/riemannZeta.distinct_prop_lt.md) |
+| [`Erdos762.erdos_762.variants.steiner`](dossiers/Erdos762.erdos_762.variants.steiner.md) |
+| [`WrittenOnTheWallII.Test.Star5_cvetkovic`](dossiers/WrittenOnTheWallII.Test.Star5_cvetkovic.md) |
+| [`PierceBirkhoff.pierce_birkhoff_conjecture`](dossiers/PierceBirkhoff.pierce_birkhoff_conjecture.md) |
+| [`Erdos560.erdos_560.variants.upper_bound`](dossiers/Erdos560.erdos_560.variants.upper_bound.md) |
+| [`Erdos188.erdos_188.variants.nonempty`](dossiers/Erdos188.erdos_188.variants.nonempty.md) |
+| [`Erdos917.erdos_917.parts.i`](dossiers/Erdos917.erdos_917.parts.i.md) |
+| [`OeisA181084.a_3`](dossiers/OeisA181084.a_3.md) |
+| [`Koethe.KotherConjecture.variants.matrixOver_KotherRadical`](dossiers/Koethe.KotherConjecture.variants.matrixOver_KotherRadical.md) |
+| [`Green31.green_31.variants.upper_bfr23`](dossiers/Green31.green_31.variants.upper_bfr23.md) |
+| [`Erdos501.erdos_501.variants.hechler_CH`](dossiers/Erdos501.erdos_501.variants.hechler_CH.md) |
+| [`PartitionParity.classNumber_eq_ncard_reducedForms`](dossiers/PartitionParity.classNumber_eq_ncard_reducedForms.md) |
+| [`Erdos1141.erdos_1141.variants.pollack_1_3`](dossiers/Erdos1141.erdos_1141.variants.pollack_1_3.md) |
+| [`Erdos1101.erdos_1101.parts.ii`](dossiers/Erdos1101.erdos_1101.parts.ii.md) |
+| [`Erdos69.erdos_69`](dossiers/Erdos69.erdos_69.md) |
+| [`Erdos1057.erdos_1057.variants.agp_infinite`](dossiers/Erdos1057.erdos_1057.variants.agp_infinite.md) |
+| [`UnionClosed.union_closed.variants.family_card`](dossiers/UnionClosed.union_closed.variants.family_card.md) |
+| [`MonochromaticQuantumGraph.eqSystem12_no_solution_d3`](dossiers/MonochromaticQuantumGraph.eqSystem12_no_solution_d3.md) |
+| [`Kourovka.20.76.kourovka_20_76`](dossiers/Kourovka.20.76.kourovka_20_76.md) |
+| [`OeisA181082.a_2`](dossiers/OeisA181082.a_2.md) |
+| [`Erdos1047.erdos_1047.variants.goodman`](dossiers/Erdos1047.erdos_1047.variants.goodman.md) |
