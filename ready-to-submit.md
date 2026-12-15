@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,050 dossiers waiting to submit.**
+**14,075 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14069,3 +14069,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-292403`](dossiers/mo-292403.md) |
 | [`mo-393757`](dossiers/mo-393757.md) |
 | [`mo-295949`](dossiers/mo-295949.md) |
+| [`SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp`](dossiers/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.sharp.md) |
+| [`mo-436256`](dossiers/mo-436256.md) |
+| [`mo-279122`](dossiers/mo-279122.md) |
+| [`oeis-a387471`](dossiers/oeis-a387471.md) |
+| [`Erdos318.erdos_318.variants.contain_single_even`](dossiers/Erdos318.erdos_318.variants.contain_single_even.md) |
+| [`mo-359689`](dossiers/mo-359689.md) |
+| [`mo-482247`](dossiers/mo-482247.md) |
+| [`mo-303403`](dossiers/mo-303403.md) |
+| [`Erdos669.erdos_669.variants.upper_bound`](dossiers/Erdos669.erdos_669.variants.upper_bound.md) |
+| [`oeis-a102237`](dossiers/oeis-a102237.md) |
+| [`mo-499928`](dossiers/mo-499928.md) |
+| [`mo-345980`](dossiers/mo-345980.md) |
+| [`Erdos441.erdos_441.variants.erdos_upper_bound`](dossiers/Erdos441.erdos_441.variants.erdos_upper_bound.md) |
+| [`oeis-a120121`](dossiers/oeis-a120121.md) |
+| [`mo-290207`](dossiers/mo-290207.md) |
+| [`mo-238110`](dossiers/mo-238110.md) |
+| [`mo-424416`](dossiers/mo-424416.md) |
+| [`RamseyNumbers.ramsey_number_three_four`](dossiers/RamseyNumbers.ramsey_number_three_four.md) |
+| [`mo-268719`](dossiers/mo-268719.md) |
+| [`oeis-a282871`](dossiers/oeis-a282871.md) |
+| [`mo-458760`](dossiers/mo-458760.md) |
+| [`mo-427280`](dossiers/mo-427280.md) |
+| [`Erdos110.erdos_110.variants.de_bruijn_erdos`](dossiers/Erdos110.erdos_110.variants.de_bruijn_erdos.md) |
+| [`mo-60205`](dossiers/mo-60205.md) |
+| [`oeis-a094913`](dossiers/oeis-a094913.md) |
