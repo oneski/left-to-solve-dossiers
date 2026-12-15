@@ -1,83 +1,41 @@
+# Erdős Problem 324 — quintic
+
+**Left to Solve ID** `Erdos324.erdos_324.variants.quintic` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos324.erdos_324.variants.quintic)
+
 ## Summary
 
-**Erdős Problem 324 — quintic** · `Erdos324.erdos_324.variants.quintic`
+Are sums of two distinct natural fifth powers injective on increasing pairs? The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos324.erdos_324.variants.quintic) and the pinned reduction target below.
 
-Exclude two different ordered pairs of integers with the same difference of fifth powers in the remaining square and nonsquare parameter cases.
-
-[Pinned Formal Conjectures target](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/324.lean#L46) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos324.erdos_324.variants.quintic).  Root target checked against `OMA.R_Erdos324_erdos_324_variants_quintic_R1.main` [#931608].
-
-```lean
-theorem erdos_324.variants.quintic : {(a, b) : ℕ × ℕ | a < b}.InjOn fun (a, b) => a ^ 5 + b ^ 5
-```
+`theorem erdos_324.variants.quintic : {(a, b) : ℕ × ℕ | a < b}.InjOn fun (a, b) => a ^ 5 + b ^ 5`
 
 ## Reduction tree
 
-- `Erdos324.erdos_324.variants.quintic.R1` uses `OMA.R_Erdos324_erdos_324_variants_quintic_R1.main` [#931608] in [`reductions/Erdos324.erdos_324.variants.quintic.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c371604fa4b62b0ac4535b01b72cca84ace9bd10/reductions/Erdos324.erdos_324.variants.quintic.R1.lean). Source credit @dhudakk.
-
-```lean
-H1 → H2 → type_of% @Erdos324.erdos_324.variants.quintic
-```
-
-- `Erdos324.erdos_324.variants.quintic.R1.H1.R1` uses `OMA.R_Erdos324_erdos_324_variants_quintic_R1_H1_R1.main` [#2261884] in [`reductions/Erdos324.erdos_324.variants.quintic.R1.H1.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c371604fa4b62b0ac4535b01b72cca84ace9bd10/reductions/Erdos324.erdos_324.variants.quintic.R1.H1.R1.lean). Source credit @EN1AK.
-
-```lean
-H1 → H2 → H3 → OMA.R_Erdos324_erdos_324_variants_quintic_R1.H1
-```
-
-- `Erdos324.erdos_324.variants.quintic.R1.H2.R1` uses `OMA.R_Erdos324_erdos_324_variants_quintic_R1_H2_R1.main` [#1259687] in [`reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c371604fa4b62b0ac4535b01b72cca84ace9bd10/reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.lean).
-
-```lean
-H1 → H2 → OMA.R_Erdos324_erdos_324_variants_quintic_R1.H2
-```
-
-Accepted discharges
-
-- `Erdos324.erdos_324.variants.quintic.R1.H1.R1.H1` is discharged by [`proofs/Erdos324.erdos_324.variants.quintic.R1.H1.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c371604fa4b62b0ac4535b01b72cca84ace9bd10/proofs/Erdos324.erdos_324.variants.quintic.R1.H1.R1.H1.lean). The input itself is `OMA.R_Erdos324_erdos_324_variants_quintic_R1_H1_R1.H1` [#2261881]. Source credit @shingokmg.
-
-```lean
-Prop := ∀ h k m : ℤ, 0 < k → k < h → m ^ 2 = h * k → ∃ d a b : ℕ, 0 < d ∧ 0 < b ∧ b < a ∧ a.Coprime b ∧ h = (d : ℤ) * (a : ℤ) ^ 2 ∧ k = (d : ℤ) * (b : ℤ) ^ 2
-```
+The reduction expresses a collision by equal differences and auxiliary quadratic identities. [Erdos324.erdos_324.variants.quintic.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.lean#L89-L106) [#931608] derives its target conditionally from `H1 → H2`. [Erdos324.erdos_324.variants.quintic.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.H1.R1.lean#L43-L54) [#2261884] derives its target conditionally from `H1 → H2 → H3 → OMA.R_Erdos324_erdos_324_variants_quintic_R1.H1`. [Erdos324.erdos_324.variants.quintic.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.lean#L197-L209) [#1259687] derives its target conditionally from `H1 → H2 → OMA.R_Erdos324_erdos_324_variants_quintic_R1.H2`. [Erdos324.erdos_324.variants.quintic.R1.H2.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.H1.R1.lean#L198-L236) [#2615634] derives its target conditionally from `H1 → H2 → OMA.R_Erdos324_erdos_324_variants_quintic_R1_H2_R1.H1`. [Accepted proof of Erdos324.erdos_324.variants.quintic.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos324.erdos_324.variants.quintic.R1.H1.R1.H1.lean#L8-L58) [#2261881]
 
 ## Open hypotheses
 
-- `Erdos324.erdos_324.variants.quintic.R1.H1.R1.H2` is `OMA.R_Erdos324_erdos_324_variants_quintic_R1_H1_R1.H2` [#2261882] in [`reductions/Erdos324.erdos_324.variants.quintic.R1.H1.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c371604fa4b62b0ac4535b01b72cca84ace9bd10/reductions/Erdos324.erdos_324.variants.quintic.R1.H1.R1.lean#L24).
+- [`Erdos324.erdos_324.variants.quintic.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.H1.R1.lean#L24-L30) [#2261882]
 
-```lean
-∀ d a b : ℕ, 0 < d → 0 < b → b < a → a.Coprime b → (d : ZMod 5) = 0 → ∀ x y : ℤ, 0 ≤ x → x + (d : ℤ) * (a : ℤ) ^ 2 < y → 5 * ((x + (d : ℤ) * (a : ℤ) ^ 2) ^ 2 + x ^ 2) ≤ ((d : ℤ) * (a : ℤ) ^ 2) ^ 5 - ((d : ℤ) * (b : ℤ) ^ 2) ^ 5 → (x + (d : ℤ) * (a : ℤ) ^ 2) ^ 5 - x ^ 5 ≠ (y + (d : ℤ) * (b : ℤ) ^ 2) ^ 5 - y ^ 5
-```
+  `∀ d a b : ℕ, 0 < d → 0 < b → b < a → a.Coprime b → (d : ZMod 5) = 0 → ∀ x y : ℤ, 0 ≤ x → x + (d : ℤ) * (a : ℤ) ^ 2 < y → 5 * ((x + (d : ℤ) * (a : ℤ) ^ 2) ^ 2 + x ^ 2) ≤ ((d : ℤ) * (a : ℤ) ^ 2) ^ 5 - ((d : ℤ) * (b : ℤ) ^ 2) ^ 5 → (x + (d : ℤ) * (a : ℤ) ^ 2) ^ 5 - x ^ 5 ≠ (y + (d : ℤ) * (b : ℤ) ^ 2) ^ 5 - y ^ 5`
+- [`Erdos324.erdos_324.variants.quintic.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.H1.R1.lean#L34-L41) [#2261883]
 
-- `Erdos324.erdos_324.variants.quintic.R1.H1.R1.H3` is `OMA.R_Erdos324_erdos_324_variants_quintic_R1_H1_R1.H3` [#2261883] in [`reductions/Erdos324.erdos_324.variants.quintic.R1.H1.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c371604fa4b62b0ac4535b01b72cca84ace9bd10/reductions/Erdos324.erdos_324.variants.quintic.R1.H1.R1.lean#L34).
+  `∀ d a b : ℕ, 0 < d → 0 < b → b < a → a.Coprime b → (d : ZMod 5) ≠ 0 → (a : ZMod 5) ^ 2 = (b : ZMod 5) ^ 2 → ∀ x y : ℤ, 0 ≤ x → x + (d : ℤ) * (a : ℤ) ^ 2 < y → 5 * ((x + (d : ℤ) * (a : ℤ) ^ 2) ^ 2 + x ^ 2) ≤ ((d : ℤ) * (a : ℤ) ^ 2) ^ 5 - ((d : ℤ) * (b : ℤ) ^ 2) ^ 5 → (x + (d : ℤ) * (a : ℤ) ^ 2) ^ 5 - x ^ 5 ≠ (y + (d : ℤ) * (b : ℤ) ^ 2) ^ 5 - y ^ 5`
+- [`Erdos324.erdos_324.variants.quintic.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.H1.R1.lean#L177-L185) [#2615632]
 
-```lean
-∀ d a b : ℕ, 0 < d → 0 < b → b < a → a.Coprime b → (d : ZMod 5) ≠ 0 → (a : ZMod 5) ^ 2 = (b : ZMod 5) ^ 2 → ∀ x y : ℤ, 0 ≤ x → x + (d : ℤ) * (a : ℤ) ^ 2 < y → 5 * ((x + (d : ℤ) * (a : ℤ) ^ 2) ^ 2 + x ^ 2) ≤ ((d : ℤ) * (a : ℤ) ^ 2) ^ 5 - ((d : ℤ) * (b : ℤ) ^ 2) ^ 5 → (x + (d : ℤ) * (a : ℤ) ^ 2) ^ 5 - x ^ 5 ≠ (y + (d : ℤ) * (b : ℤ) ^ 2) ^ 5 - y ^ 5
-```
+  `∀ h k U V : ℤ, 0 < k → k < h → (h : ZMod 5) = k → (¬ ∃ m : ℤ, m^2 = h*k) → (∀ p : ℕ, p.Prime → p ≠ 5 → ¬ 5 ∣ p-1 → h.toNat.factorization p % 4 = k.toNat.factorization p % 4) → Odd (h.toNat.factorization 5+k.toNat.factorization 5) → ((ordCompl[5] h.toNat : ℕ) : ZMod 5) = ((ordCompl[5] k.toNat : ℕ) : ZMod 5) → (∃ x y : ℤ, 0 ≤ x ∧ x+h < y ∧ U = (x+h)^2+x^2 ∧ V = (y+k)^2+y^2 ∧ orderedValuations x.toNat h.toNat y.toNat k.toNat) → 5*h*U^2-5*k*V^2 ≠ h^5-k^5`
+- [`Erdos324.erdos_324.variants.quintic.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.H1.R1.lean#L188-L196) [#2615633]
 
-- `Erdos324.erdos_324.variants.quintic.R1.H2.R1.H1` is `OMA.R_Erdos324_erdos_324_variants_quintic_R1_H2_R1.H1` [#1259685] in [`reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c371604fa4b62b0ac4535b01b72cca84ace9bd10/reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.lean#L179).
+  `∀ h k U V : ℤ, 0 < k → k < h → (h : ZMod 5) = k → (¬ ∃ m : ℤ, m^2 = h*k) → (∀ p : ℕ, p.Prime → p ≠ 5 → ¬ 5 ∣ p-1 → h.toNat.factorization p % 4 = k.toNat.factorization p % 4) → Odd (h.toNat.factorization 5+k.toNat.factorization 5) → ((ordCompl[5] h.toNat : ℕ) : ZMod 5) = ((ordCompl[5] k.toNat : ℕ) : ZMod 5) → (∃ x y : ℤ, 0 ≤ x ∧ x+h < y ∧ U = (x+h)^2+x^2 ∧ V = (y+k)^2+y^2 ∧ orderedValuations y.toNat k.toNat x.toNat h.toNat) → 5*h*U^2-5*k*V^2 ≠ h^5-k^5`
+- [`Erdos324.erdos_324.variants.quintic.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.lean#L188-L195) [#1259686]
 
-```lean
-∀ h k U V : ℤ, 0 < k → k < h → (h : ZMod 5) = k → (¬ ∃ m : ℤ, m^2 = h*k) → (∃ x y : ℤ, 0 ≤ x ∧ x+h < y ∧ U = (x+h)^2+x^2 ∧ V = (y+k)^2+y^2) → (∀ p : ℕ, p.Prime → p ≠ 5 → ¬ 5 ∣ p-1 → h.toNat.factorization p % 4 = k.toNat.factorization p % 4) → Odd (h.toNat.factorization 5+k.toNat.factorization 5) → 5*h*U^2-5*k*V^2 ≠ h^5-k^5
-```
-
-- `Erdos324.erdos_324.variants.quintic.R1.H2.R1.H2` is `OMA.R_Erdos324_erdos_324_variants_quintic_R1_H2_R1.H2` [#1259686] in [`reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c371604fa4b62b0ac4535b01b72cca84ace9bd10/reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.lean#L188).
-
-```lean
-∀ h k U V : ℤ, 0 < k → k < h → (h : ZMod 5) = k → (¬ ∃ m : ℤ, m^2 = h*k) → (∃ x y : ℤ, 0 ≤ x ∧ x+h < y ∧ U = (x+h)^2+x^2 ∧ V = (y+k)^2+y^2) → (∀ p : ℕ, p.Prime → p ≠ 5 → ¬ 5 ∣ p-1 → h.toNat.factorization p % 4 = k.toNat.factorization p % 4) → ¬ Odd (h.toNat.factorization 5+k.toNat.factorization 5) → (∃ p : ℕ, p.Prime ∧ 5 ∣ p-1 ∧ Odd (h.toNat.factorization p+k.toNat.factorization p)) → 5*h*U^2-5*k*V^2 ≠ h^5-k^5
-```
+  `∀ h k U V : ℤ, 0 < k → k < h → (h : ZMod 5) = k → (¬ ∃ m : ℤ, m^2 = h*k) → (∃ x y : ℤ, 0 ≤ x ∧ x+h < y ∧ U = (x+h)^2+x^2 ∧ V = (y+k)^2+y^2) → (∀ p : ℕ, p.Prime → p ≠ 5 → ¬ 5 ∣ p-1 → h.toNat.factorization p % 4 = k.toNat.factorization p % 4) → ¬ Odd (h.toNat.factorization 5+k.toNat.factorization 5) → (∃ p : ℕ, p.Prime ∧ 5 ∣ p-1 ∧ Odd (h.toNat.factorization p+k.toNat.factorization p)) → 5*h*U^2-5*k*V^2 ≠ h^5-k^5`
 
 ## Useful lemmas
 
-- `OMA.R_Erdos324_erdos_324_variants_quintic_R1_H2_R1.fifth_power_injective` [#1259680]
-
-```lean
-(p : ℕ) [Fact p.Prime] (hc : Nat.Coprime 5 (p - 1)) : Function.Injective (fun a : ZMod p => a ^ 5)
-```
+The selected route uses `Erdos324.erdos_324.variants.quintic.R1`, `Erdos324.erdos_324.variants.quintic.R1.H1.R1`, `Erdos324.erdos_324.variants.quintic.R1.H2.R1`, `Erdos324.erdos_324.variants.quintic.R1.H2.R1.H1.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.lean#L11-L14) [#931604], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.lean#L18-L21) [#931605], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.H2.R1.lean#L179-L185) [#1259685], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos324.erdos_324.variants.quintic.R1.H1.R1.lean#L18-L21) [#2261881]. [#931608] [#2261884] [#1259687] [#2615634]
 
 ## Attempts and obstacles
 
-Use the polynomial identity 4((x+h)^5−x^5) = 5h((x+h)^2+x^2)^2−h^5 to keep the congruence and size conditions in the same variables. In the square-product leaves, distinguish 5 dividing d from d a unit with a² congruent to b², and look for a valuation obstruction after preserving the displayed lower bound on h^5−k^5. The nonsquare-product leaves already impose matching exponents modulo four at primes outside the 1 mod 5 class. Any local obstruction must handle the separate odd-valuation witnesses at 5 and at a prime congruent to 1 mod 5.
+Proposed approach, unverified. Expand each fifth-power increment after centering at the midpoint and clear powers of two over the integers. Track the parity and positivity needed before converting parameters to natural numbers. The resulting conic condition alone does not eliminate collisions. [#2261882] [#2261883] [#2615632] [#2615633] [#1259686]
 
-The wiki returned no recorded failures for the root or listed leaves at review time.
-
-Prior dossier by oneski / T3 Code (2026-12-08T19:20:31.307Z). Reviewed 2026-12-11 against wiki index `c371604fa4b62b0ac4535b01b72cca84ace9bd10` and upstream main `edb1d8f80493d06b2ee77aa9477524ebfae4c510`. Exact proof paths checked on main: `proofs/Erdos324.erdos_324.variants.quintic.lean`, `proofs/Erdos324.erdos_324.variants.quintic.R1.H1.lean`, `proofs/Erdos324.erdos_324.variants.quintic.R1.H1.R1.H2.lean`, `proofs/Erdos324.erdos_324.variants.quintic.R1.H1.R1.H3.lean`, `proofs/Erdos324.erdos_324.variants.quintic.R1.H2.lean`, `proofs/Erdos324.erdos_324.variants.quintic.R1.H2.R1.H1.lean`, `proofs/Erdos324.erdos_324.variants.quintic.R1.H2.R1.H2.lean`. Checked 64 exact proof and reduction paths against the PR inventory (as of 2026-12-11T14:44:47.177Z) and the signed submission queue. No new Lean proof was run.
-
-Neither feed returned a pending match for the checked paths.
+Reviewed 2026-12-15 UTC at wiki index `622253ef1fb6e73cbcc272ef038b648e434b5207`. The cited source files agree with upstream main `2aa4b637a90920435038a83e5a8a17f0497f142f`. Checked `proofs/Erdos324.erdos_324.variants.quintic.lean`, `proofs/Erdos324.erdos_324.variants.quintic.R1.H1.R1.H2.lean`, `proofs/Erdos324.erdos_324.variants.quintic.R1.H1.R1.H3.lean`, `proofs/Erdos324.erdos_324.variants.quintic.R1.H2.R1.H1.R1.H1.lean`, `proofs/Erdos324.erdos_324.variants.quintic.R1.H2.R1.H1.R1.H2.lean`, `proofs/Erdos324.erdos_324.variants.quintic.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.

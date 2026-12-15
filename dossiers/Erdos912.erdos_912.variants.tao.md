@@ -1,43 +1,29 @@
-# Erdős Problem 912 — tao
+# Erdos912.erdos_912.variants.tao
 
-**Left to Solve ID** `Erdos912.erdos_912.variants.tao`
+**Left to Solve ID** `Erdos912.erdos_912.variants.tao` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos912.erdos_912.variants.tao)
 
 ## Summary
 
-Estimate the number of distinct exponents in the prime factorization of n!. The leaf gives a relative-error form of the proposed square-root asymptotic.
+Obtain the stated square-root asymptotic for h. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos912.erdos_912.variants.tao) and the pinned reduction target below.
 
-Formal target `Erdos912.erdos_912.variants.tao`. [Pinned catalog Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/912.lean#L57)
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos912.erdos_912.variants.tao)
+`Erdos912.erdos_912.variants.tao`
 
 ## Reduction tree
 
-- `Erdos912.erdos_912.variants.tao.R1` gives the conditional theorem `OMA.R_Erdos912_erdos_912_variants_tao_R1.main`. [#1019871] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos912.erdos_912.variants.tao.R1.lean#L29-L30)
-
-  - The accepted solution supplies the input `Erdos912.erdos_912.variants.tao.R1.H1`. [#229236] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Erdos912.erdos_912.variants.tao.R1.H1.lean#L29-L78)
-
-  - Input `Erdos912.erdos_912.variants.tao.R1.H2` stays open on this route. [#1019870]
+The remaining estimate quantifies relative error against 2πn by an arbitrary positive integer M. [Erdos912.erdos_912.variants.tao.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos912.erdos_912.variants.tao.R1.lean#L29-L30) [#955399] derives its target conditionally from `H1 → H2`. [Erdos912.erdos_912.variants.tao.R2](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos912.erdos_912.variants.tao.R2.lean#L37-L39) [#955403] derives its target conditionally from `H1 → H2 → H3`. [Erdos912.erdos_912.variants.tao.R2.H1.R2](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos912.erdos_912.variants.tao.R2.H1.R2.lean#L247-L278) [#2617635] derives its target conditionally from `H1 → H2 → OMA.R_Erdos912_erdos_912_variants_tao_R2.H1`. [Accepted proof of Erdos912.erdos_912.variants.tao.R2.H3](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos912.erdos_912.variants.tao.R2.H3.lean#L24-L25) [#955402] [Accepted proof of Erdos912.erdos_912.variants.tao.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos912.erdos_912.variants.tao.R1.H1.lean#L30-L78) [#955397]
 
 ## Open hypotheses
 
-- `Erdos912.erdos_912.variants.tao.R1.H2` requests `OMA.R_Erdos912_erdos_912_variants_tao_R1.H2`. [#1019870] [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/reductions/Erdos912.erdos_912.variants.tao.R1.lean#L22-L27)
+- [`Erdos912.erdos_912.variants.tao.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos912.erdos_912.variants.tao.R1.lean#L22-L27) [#955398]
 
-```lean
-∀ M : ℕ, 1 ≤ M → ∃ N₀ : ℕ, ∀ n ≥ N₀, |((((((Finset.Icc 1 n).filter Nat.Prime).image (fun p => ∑ k ∈ Finset.Icc 1 (Nat.log p n), n / p ^ k)).card : ℕ) : ℝ) ^ 2 * Real.log (n : ℝ) - 2 * Real.pi * (n : ℝ))| * (M : ℝ) ≤ 2 * Real.pi * (n : ℝ)
-```
+  `∀ M : ℕ, 1 ≤ M → ∃ N₀ : ℕ, ∀ n ≥ N₀, |((((((Finset.Icc 1 n).filter Nat.Prime).image (fun p => ∑ k ∈ Finset.Icc 1 (Nat.log p n), n / p ^ k)).card : ℕ) : ℝ) ^ 2 * Real.log (n : ℝ) - 2 * Real.pi * (n : ℝ))| * (M : ℝ) ≤ 2 * Real.pi * (n : ℝ)`
 
 ## Useful lemmas
 
-- The exact discharge of `Erdos912.erdos_912.variants.tao.R1.H1` fixes one input of the conditional chain. [#229236] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/c3af89f11f062f6a645ce4b08a52d443f2152a0e/proofs/Erdos912.erdos_912.variants.tao.R1.H1.lean#L29-L78)
-
-### Proof lead
-
-Unverified. Express the distinct factorial prime valuations by floor-sum intervals and prove their count has asymptotic sqrt(2*pi*n/log n). Convert a relative-error estimate into the exact all-M formulation, controlling duplicate values from different primes. This is a proposed, unverified route. No new computational range or Lean proof was checked for this dossier.
+The selected route uses `Erdos912.erdos_912.variants.tao.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos912.erdos_912.variants.tao.R2.lean#L13-L16) [#955400], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos912.erdos_912.variants.tao.R2.lean#L20-L23) [#955401], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos912.erdos_912.variants.tao.R2.H1.R2.lean#L238-L240) [#2617633], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos912.erdos_912.variants.tao.R2.H1.R2.lean#L243-L245) [#2617634], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos912.erdos_912.variants.tao.R1.lean#L12-L20) [#955397], [H3 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos912.erdos_912.variants.tao.R2.lean#L27-L35) [#955402]. [#955399] [#955403] [#2617635]
 
 ## Attempts and obstacles
 
-The indexed failure queries returned no reports for the root or selected leaves.
+Proposed approach, unverified. Divide the absolute error by the positive reference term for n at least one and convert to an epsilon limit using reciprocal integers. A proof must control the whole error before taking square roots. [#955398]
 
-### Verification
-
-Checked 2026-12-10 against wiki index `c3af89f11f062f6a645ce4b08a52d443f2152a0e` and upstream main `a278c3a6f51bc06190a84b9e6ea65183bf1d69de`. The tree comparison included the exact root and selected leaf proof paths. The linked Lean declarations are pinned.
+Reviewed 2026-12-15 UTC at wiki index `622253ef1fb6e73cbcc272ef038b648e434b5207`. The cited source files agree with upstream main `2aa4b637a90920435038a83e5a8a17f0497f142f`. Checked `proofs/Erdos912.erdos_912.variants.tao.lean`, `proofs/Erdos912.erdos_912.variants.tao.R1.H2.lean`. Source review only, without local Lean execution.

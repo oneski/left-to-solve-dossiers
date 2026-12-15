@@ -1672,12 +1672,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Normality of Irrational Algebraic Numbers — irrational algebraic absolutely normal
 
-### [Buchi.buchi_problem_M5](https://wiki.lefttosolve.com/api/task/Buchi.buchi_problem_M5)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Büchi's problem (first open case, $M = 5$)
-
 ### [Bunyakovsky.bunyakovsky_conjecture](https://wiki.lefttosolve.com/api/task/Bunyakovsky.bunyakovsky_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1792,23 +1786,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: wpc-heesch-problem
 
-### [AndrewsCurtis.andrews_curtis_conjecture](https://wiki.lefttosolve.com/api/task/AndrewsCurtis.andrews_curtis_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Andrews-Curtis conjecture.
-
 ### [arxiv-2605.12793](https://wiki.lefttosolve.com/api/task/arxiv-2605.12793)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2605.12793
-
-### [arxiv-2611.03096](https://wiki.lefttosolve.com/api/task/arxiv-2611.03096)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The triangle bound for even affine pseudoline arrangements
 
 <!-- Page 4 of 6 -->
 
@@ -1824,18 +1806,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 102
 
-### [Erdos162.erdos_162](https://wiki.lefttosolve.com/api/task/Erdos162.erdos_162)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 162
-
-### [Erdos324.erdos_324.variants.quintic](https://wiki.lefttosolve.com/api/task/Erdos324.erdos_324.variants.quintic)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 324 — quintic
-
 ### [Erdos838.erdos_838.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos838.erdos_838.parts.ii)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1848,53 +1818,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Gaussian Decomposition in the Polynomial Loop Group (mo-268765)
 
-### [MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture](https://wiki.lefttosolve.com/api/task/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Montgomery's GUE pair correlation conjecture for zeta zeros
-
-### [oeis-a119486](https://wiki.lefttosolve.com/api/task/oeis-a119486)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A119486: numbers of children with a subset not obtainable by a counting-out game
-
 ### [oeis-a217621](https://wiki.lefttosolve.com/api/task/oeis-a217621)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217621: Primes of the form 2*n^2 + 90*n + 43.
 
-### [oeis-a240568](https://wiki.lefttosolve.com/api/task/oeis-a240568)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A240568: Difference between n times the n-th prime and twice the sum of the first n primes.
-
 ### [oeis-a256224](https://wiki.lefttosolve.com/api/task/oeis-a256224)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A256224: permutation conjecture
-
-### [oeis-a360589](https://wiki.lefttosolve.com/api/task/oeis-a360589)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A360589: records of A355432
-
-### [oeis-a375345](https://wiki.lefttosolve.com/api/task/oeis-a375345)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A375345: A gcd-recurrence sequence whose terms are conjectured prime.
-
-### [oeis-a387731](https://wiki.lefttosolve.com/api/task/oeis-a387731)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A387731: a Yellowstone-like permutation variant
 
 ### [opg-mso-alternation-hierarchy-over-pictures](https://wiki.lefttosolve.com/api/task/opg-mso-alternation-hierarchy-over-pictures)
 
@@ -1908,29 +1842,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: P vs. PSPACE
 
-### [opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere](https://wiki.lefttosolve.com/api/task/opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere
-
 ### [PartitionParity.ahlgren.odd](https://wiki.lefttosolve.com/api/task/PartitionParity.ahlgren.odd)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Parities of partition numbers — odd
-
-### [PartitionParity.subbarao.odd](https://wiki.lefttosolve.com/api/task/PartitionParity.subbarao.odd)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Parities of partition numbers — odd
-
-### [PerfectNumbers.infinitely_many_perfect](https://wiki.lefttosolve.com/api/task/PerfectNumbers.infinitely_many_perfect)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Infinitely many perfect numbers conjecture.
 
 ### [smith-longest-cycles-conjecture](https://wiki.lefttosolve.com/api/task/smith-longest-cycles-conjecture)
 
