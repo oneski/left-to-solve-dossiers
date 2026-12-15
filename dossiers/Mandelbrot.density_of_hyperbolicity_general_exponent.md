@@ -1,27 +1,32 @@
-# Conjectures about the Mandelbrot and Multibrot sets — density of hyperbolicity general exponent
+# Mandelbrot.density_of_hyperbolicity_general_exponent
 
-**Left to Solve ID** `Mandelbrot.density_of_hyperbolicity_general_exponent`
+**Left to Solve ID** `Mandelbrot.density_of_hyperbolicity_general_exponent` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Mandelbrot.density_of_hyperbolicity_general_exponent)
 
-Show that every bounded critical orbit parameter lies in the closure of attracting-cycle parameters for each exponent. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Mandelbrot.lean#L155) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Mandelbrot.density_of_hyperbolicity_general_exponent)
+## Summary
 
-## Reduction and accepted work
+Approximate every parameter in the multibrot set by parameters having an attracting cycle. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Mandelbrot.density_of_hyperbolicity_general_exponent) and the pinned reduction target below.
 
-The selected conditional route reduces the root to the exact open inputs below; accepted sibling proofs, where listed, discharge only their own hypotheses. [H2 declaration](https://wiki.lefttosolve.com/api/decl/933434): Proved bridge (`Mandelbrot.multibrotSet_eq`, Mandelbrot.lean:54): the multibrot set is exactly the bounded-orbit set. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.lean)
+`Mandelbrot.density_of_hyperbolicity_general_exponent`
 
-Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H2.lean).
+## Reduction tree
 
-## Remaining Lean goal
+The accepted escape-radius equality supplies the orbit criterion. The residual separates approximation on the frontier by periodic critical points from density in the interior. [Mandelbrot.density_of_hyperbolicity_general_exponent.R1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.lean#L33-L35) [#966034] derives its target conditionally from `H1 → H2`. [Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H1.R1.lean#L55-L64) [#2601108] derives its target conditionally from `H1 → H2 → OMA.R_Mandelbrot_density_of_hyperbolicity_general_exponent_R1.H1`. [Accepted proof of Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H2.lean#L4-L4) [#966033]
 
-- `Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H1` · [Lean declaration 933433](https://wiki.lefttosolve.com/api/decl/933433).
+## Open hypotheses
 
-```lean
-∀ n : ℕ, 2 ≤ n → {c : ℂ | ∀ k, ‖(fun z ↦ z ^ n + c)^[k] 0‖ ≤ 2 ^ (n - 1 : ℝ)⁻¹} ⊆ closure {c | ∃ m z, IsAttractingCycle (fun z ↦ z ^ n + c) m z}
-```
+- [`Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H1.R1.lean#L29-L31) [#2601105]
 
-## Proof lead
+  `∀ n : ℕ, 2 ≤ n → ∀ x ∈ frontier (multibrotSet n), ∀ t : ℝ, 0 < t → ∃ (a : ℂ) (p : ℕ), 0 < p ∧ (fun z : ℂ => z ^ n + a)^[p] 0 = 0 ∧ dist a x < t`
+- [`Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H1.R1.lean#L34-L36) [#2601106]
 
-Recast closure membership as existence of an attracting-cycle parameter in every neighbourhood of c. A useful first lemma proves openness of the attracting-cycle locus using the multiplier condition. Density on the entire bounded critical-orbit locus requires a global perturbation theorem; local continuation of existing attracting cycles does not prove it. This is an unverified research lead.
+  `∀ n : ℕ, 2 ≤ n → interior (multibrotSet n) ⊆ closure {c | ∃ m z, IsAttractingCycle (fun z ↦ z ^ n + c) m z}`
 
-## Verification
+## Useful lemmas
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Mandelbrot.density_of_hyperbolicity_general_exponent.lean`, `proofs/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H1.lean`. Full Lean source bodies were not downloaded or compiled for this dossier; the pinned indexed declaration records supply the goal and accepted-input evidence. No computation or proposed proof was checked by Lean, and no reuse candidate was submitted to oma.sh check. Pending submissions and desk availability were not checked. The upstream check covers only the exact proof paths, not an exhaustive search for overlapping work. [Frontier](https://wiki.lefttosolve.com/api/frontier/Mandelbrot.density_of_hyperbolicity_general_exponent)
+The selected route uses `Mandelbrot.density_of_hyperbolicity_general_exponent.R1`, `Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H1.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.lean#L22-L25) [#966032], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.lean#L29-L31) [#966033]. [#966034] [#2601108]
+
+## Attempts and obstacles
+
+Proposed approach, unverified. For a positive return time p at zero, expand the derivative of the iterate as a product along the orbit. Its factor at zero vanishes for degree at least two. Extract the least positive period if required. This converts a center into an attracting parameter but does not establish the existence of centers near each boundary point. [#2601105] [#2601106]
+
+Reviewed 2026-12-15 UTC at wiki index `eab84902afcd866070d019049921c006aa2230c9`. The source inventory and Git blobs agree with upstream main `bdee646fa8e3d15064c5dd28c6c7da758473ae0b`. Checked `proofs/Mandelbrot.density_of_hyperbolicity_general_exponent.lean`, `proofs/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H1.R1.H1.lean`, `proofs/Mandelbrot.density_of_hyperbolicity_general_exponent.R1.H1.R1.H2.lean`. No pending match for these paths at 2026-12-15T05:08:55.678Z. Source review only, without local Lean execution.

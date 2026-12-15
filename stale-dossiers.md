@@ -1096,59 +1096,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2603.00007
 
-### [Constant6a.c6a_eq_half](https://wiki.lefttosolve.com/api/task/Constant6a.c6a_eq_half)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tao's Optimization Constant 6a / The Union-Closed Sets Conjecture — c6a eq half
-
 ### [DubnerConjecture.dubner_conjecture](https://wiki.lefttosolve.com/api/task/DubnerConjecture.dubner_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Dubner's conjecture
 
-### [Erdos276.erdos_276](https://wiki.lefttosolve.com/api/task/Erdos276.erdos_276)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 276
-
-### [Erdos939.erdos_939](https://wiki.lefttosolve.com/api/task/Erdos939.erdos_939)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 939
-
 ### [Erdos967.erdos_967.variants.two_three_five](https://wiki.lefttosolve.com/api/task/Erdos967.erdos_967.variants.two_three_five)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 967 — two three five
-
-### [FortuneConjecture.fortune_conjecture](https://wiki.lefttosolve.com/api/task/FortuneConjecture.fortune_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fortune's Conjecture
-
-### [Green43.green_43.variants.general_exponent](https://wiki.lefttosolve.com/api/task/Green43.green_43.variants.general_exponent)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 43 — general exponent
-
-### [Green43.green_43.variants.range_N051_N052_linear](https://wiki.lefttosolve.com/api/task/Green43.green_43.variants.range_N051_N052_linear)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 43 — range N051 N052 linear
-
-### [Irrational.irrational_e_to_e](https://wiki.lefttosolve.com/api/task/Irrational.irrational_e_to_e)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Open questions on irrationality of numbers — irrational e to e
 
 ### [mo-325174](https://wiki.lefttosolve.com/api/task/mo-325174)
 
@@ -1216,18 +1174,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Smallest number $m$ such that $2^n - m$ and $2^n + m$ are primes
 
-### [OeisA167918.conjecture1](https://wiki.lefttosolve.com/api/task/OeisA167918.conjecture1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest index $k > n$ such that $(p_k+p_{k+1})/(p_n+p_{n+1})$ is an integer $\ge 2$ — conjecture1
-
-### [OeisA237578.conjecture_3](https://wiki.lefttosolve.com/api/task/OeisA237578.conjecture_3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of $0 < k < n$ such that $\pi(kn)$ is prime — conjecture 3
-
 ### [opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree](https://wiki.lefttosolve.com/api/task/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1285,15 +1231,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A212212: Array read by antidiagonals: pi(n) + pi(k) - pi(n+k), where pi() = A000720.
-
-### [PrimesAndPerfectSquares.infinite_prime_sq_add_one](https://wiki.lefttosolve.com/api/task/PrimesAndPerfectSquares.infinite_prime_sq_add_one)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Primes and perfect squares
-
-### [PudlakFiniteDomain.up_no_complete_language](https://wiki.lefttosolve.com/api/task/PudlakFiniteDomain.up_no_complete_language)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: UP has no complete language
