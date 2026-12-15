@@ -1,37 +1,33 @@
+# Sums of four squares of primes (Waring–Goldbach)
+
+**Left to Solve ID** `wpc-four-prime-squares` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-four-prime-squares)
+
 ## Summary
 
-**Left to Solve ID** `wpc-four-prime-squares`. The Waring–Goldbach conjecture here asks for four prime squares representing every sufficiently large integer congruent to 4 modulo 24. [#1307091]
-
-```lean
-∃ N : ℕ, ∀ n : ℕ, N ≤ n → n % 24 = 4 → ∃ p q r s : ℕ, p.Prime ∧ q.Prime ∧ r.Prime ∧ s.Prime ∧ n = p ^ 2 + q ^ 2 + r ^ 2 + s ^ 2
-```
+All sufficiently large integers congruent to four modulo twenty-four should be sums of four prime squares. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/statements/wpc-four-prime-squares.lean#L24-L27) [#1221593]
 
 ## Reduction tree
 
-- `wpc-four-prime-squares.R1` derives the root from `H1` [#1136553] and `H2` [#1136554]. [#1136555]
+The reduction refines the residue classes and requires prime witnesses at least five in the resulting cases. [wpc-four-prime-squares.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-four-prime-squares.R1.lean#L123-L128) [#1061478] derives its target conditionally from `H1 → H2`. [wpc-four-prime-squares.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-four-prime-squares.R1.H2.R1.lean#L27-L36) [#2628884] derives its target conditionally from `H1 → H2 → OMA.R_wpc_four_prime_squares_R1.H2`.
 
 ## Open hypotheses
 
-- `wpc-four-prime-squares.R1.H1` [#1136553]
+- [`wpc-four-prime-squares.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-four-prime-squares.R1.lean#L113-L116) [#1061476]
 
-```lean
-∃ N : ℕ, ∀ n : ℕ, N ≤ n → n % 48 = 4 → ∃ p q r s : ℕ, p.Prime ∧ q.Prime ∧ r.Prime ∧ s.Prime ∧ n = p ^ 2 + q ^ 2 + r ^ 2 + s ^ 2
-```
+  `∃ N : ℕ, ∀ n : ℕ, N ≤ n → n % 48 = 4 → ∃ p q r s : ℕ, p.Prime ∧ q.Prime ∧ r.Prime ∧ s.Prime ∧ n = p ^ 2 + q ^ 2 + r ^ 2 + s ^ 2`
+- [`wpc-four-prime-squares.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-four-prime-squares.R1.H2.R1.lean#L12-L16) [#2628882]
 
-- `wpc-four-prime-squares.R1.H2` [#1136554]
+  `∃ N : ℕ, ∀ n : ℕ, N ≤ n → n % 240 = 220 → ∃ p q r s : ℕ, p.Prime ∧ q.Prime ∧ r.Prime ∧ s.Prime ∧ 5 ≤ p ∧ 5 ≤ q ∧ 5 ≤ r ∧ 5 ≤ s ∧ n = p ^ 2 + q ^ 2 + r ^ 2 + s ^ 2`
+- [`wpc-four-prime-squares.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-four-prime-squares.R1.H2.R1.lean#L20-L25) [#2628883]
 
-```lean
-∃ N : ℕ, ∀ n : ℕ, N ≤ n → n % 48 = 28 → ∃ p q r s : ℕ, p.Prime ∧ q.Prime ∧ r.Prime ∧ s.Prime ∧ n = p ^ 2 + q ^ 2 + r ^ 2 + s ^ 2
-```
+  `∃ N : ℕ, ∀ n : ℕ, N ≤ n → (n % 240 = 28 ∨ n % 240 = 76 ∨ n % 240 = 124 ∨ n % 240 = 172) → ∃ p q r s : ℕ, p.Prime ∧ q.Prime ∧ r.Prime ∧ s.Prime ∧ 5 ≤ p ∧ 5 ≤ q ∧ 5 ≤ r ∧ 5 ≤ s ∧ n = p ^ 2 + q ^ 2 + r ^ 2 + s ^ 2`
 
 ## Useful lemmas
 
-Develop a uniform positive lower bound on the four-prime-square representation count for n in the two separate classes 4 and 28 modulo 48. A circle-method formalization needs explicit major-arc positivity and a pointwise error small enough to preserve it; an exceptional-set cardinality bound leaves the universal target open. This is a proposed proof route. [#1136553] [#1136554]
+The selected route uses `wpc-four-prime-squares.R1`, `wpc-four-prime-squares.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wpc-four-prime-squares.R1.lean#L118-L121) [#1061477]. [#1221593] [#1061478] [#2628884]
 
 ## Attempts and obstacles
 
-- Report `848142df5005e3b6eaae1f70` on `wpc-four-prime-squares`: The earlier analytic triage found a bound on the exceptional set and a five-square analogue. Neither excludes every sufficiently large exception for four squares.
-- Report `32207bfd7c2b1902e6200ee7` on `wpc-four-prime-squares`: The direct uniform-threshold approach stopped at the possibility that the exceptional set is infinite.
-- Report `8c5211d83d5e5dc2cf1bccd4` on `wpc-four-prime-squares`: Root triage deferred to the residue-class split and found no uniform lower bound for all large values. [#1136553] [#1136554]
+Proposed approach, unverified. Enumerate the square residues of units modulo 240 and their fourfold sums to check local feasibility. A global argument must still produce prime rather than arbitrary unit representatives. Combine eventual bounds by taking their maximum. [#1061476] [#2628882] [#2628883]
 
-Checked 2026-12-10 against wiki index `cfa750bce968b6cda228a86a84b8e414d77839a1` and upstream main `bf6001ed4897f9780f831c32e28784894ec10787`. Compared the hash-verified tracked sources and checked these absent proof paths: `proofs/wpc-four-prime-squares.lean`, `proofs/wpc-four-prime-squares.R1.H1.lean`, `proofs/wpc-four-prime-squares.R1.H2.lean`. No independent Lean build was run.
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/wpc-four-prime-squares.lean`, `proofs/wpc-four-prime-squares.R1.H1.lean`, `proofs/wpc-four-prime-squares.R1.H2.R1.H1.lean`, `proofs/wpc-four-prime-squares.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.

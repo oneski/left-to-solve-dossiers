@@ -1,32 +1,33 @@
 # Is the Selberg class equal to the class of automorphic L-functions?
 
-**Left to Solve ID** `wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions`
+**Left to Solve ID** `wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions)
 
-The problem asks whether Dirichlet series satisfying the Selberg axioms are exactly the indicated products of automorphic L-functions. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions)
+## Summary
 
-## Reduction and accepted work
+The question compares Selberg class coefficients with automorphic Euler factors away from finitely many places. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/statements/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.lean#L338-L351) [#1220682]
 
-The selected route reduces the root to the listed inputs; these are conditional implications, not proofs of the open leaves. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.lean)
+## Reduction tree
 
-The selected route lists its open inputs below.
+The reduction separates reconstruction from a Selberg sequence and the converse construction, splitting off the single-factor case. [wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.lean#L152-L164) [#1060140] derives its target conditionally from `H1 → H2`. [wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H2.R1.lean#L26-L32) [#2630750] derives its target conditionally from `H1 → H2 → OMA.R_wp_is_selberg_class_of_dirichlet_series_equal_to_class_of_automorphic_l_functions_R1.H2`.
 
-## Remaining Lean goal
+## Open hypotheses
 
-- `wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H1` · [Lean declaration 1022792](https://wiki.lefttosolve.com/api/decl/1022792).
+- [`wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.lean#L134-L141) [#1060138]
 
-```lean
-∀ a : ℕ → ℂ, IsSelbergClass a → (∃ n : ℕ, 2 ≤ n ∧ a n ≠ 0) → ∃ (m : ℕ) (n : Fin m → ℕ) (φ : (i : Fin m) → GLA ℚ (n i) → ℂ) (ω : Fin m → (Adeles ℚ)ˣ → ℂ) (S : Finset (HeightOneSpectrum (𝓞 ℚ))) (c : Fin m → HeightOneSpectrum (𝓞 ℚ) → ℕ → ℂ), (∀ i, IsAutomorphicFactor (n i) (φ i) (ω i)) ∧ (∀ i v, v ∉ S → IsSphericalHeckeEigenformAt (φ i) v (c i v)) ∧ EulerFactorsAgree a n c S
-```
-- `wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H2` · [Lean declaration 1022793](https://wiki.lefttosolve.com/api/decl/1022793).
+  `∀ a : ℕ → ℂ, IsSelbergClass a → (∃ n : ℕ, 2 ≤ n ∧ a n ≠ 0) → ∃ (m : ℕ) (n : Fin m → ℕ) (φ : (i : Fin m) → GLA ℚ (n i) → ℂ) (ω : Fin m → (Adeles ℚ)ˣ → ℂ) (S : Finset (HeightOneSpectrum (𝓞 ℚ))) (c : Fin m → HeightOneSpectrum (𝓞 ℚ) → ℕ → ℂ), (∀ i, IsAutomorphicFactor (n i) (φ i) (ω i)) ∧ (∀ i v, v ∉ S → IsSphericalHeckeEigenformAt (φ i) v (c i v)) ∧ EulerFactorsAgree a n c S`
+- [`wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H2.R1.lean#L10-L15) [#2630748]
 
-```lean
-∀ (m : ℕ), 1 ≤ m → ∀ (n : Fin m → ℕ) (φ : (i : Fin m) → GLA ℚ (n i) → ℂ) (ω : Fin m → (Adeles ℚ)ˣ → ℂ), (∀ i, IsAutomorphicFactor (n i) (φ i) (ω i)) → ∀ (S : Finset (HeightOneSpectrum (𝓞 ℚ))) (c : Fin m → HeightOneSpectrum (𝓞 ℚ) → ℕ → ℂ), (∀ i v, v ∉ S → IsSphericalHeckeEigenformAt (φ i) v (c i v)) → ∃ a : ℕ → ℂ, IsSelbergClass a ∧ EulerFactorsAgree a n c S
-```
+  `∀ (n : Fin 1 → ℕ) (φ : (i : Fin 1) → GLA ℚ (n i) → ℂ) (ω : Fin 1 → (Adeles ℚ)ˣ → ℂ), (∀ i, IsAutomorphicFactor (n i) (φ i) (ω i)) → ∀ (S : Finset (HeightOneSpectrum (𝓞 ℚ))) (c : Fin 1 → HeightOneSpectrum (𝓞 ℚ) → ℕ → ℂ), (∀ i v, v ∉ S → IsSphericalHeckeEigenformAt (φ i) v (c i v)) → ∃ a : ℕ → ℂ, IsSelbergClass a ∧ EulerFactorsAgree a n c S`
+- [`wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H2.R1.lean#L19-L24) [#2630749]
 
-## Proof lead
+  `∀ (m : ℕ), 2 ≤ m → ∀ (n : Fin m → ℕ) (φ : (i : Fin m) → GLA ℚ (n i) → ℂ) (ω : Fin m → (Adeles ℚ)ˣ → ℂ), (∀ i, IsAutomorphicFactor (n i) (φ i) (ω i)) → ∀ (S : Finset (HeightOneSpectrum (𝓞 ℚ))) (c : Fin m → HeightOneSpectrum (𝓞 ℚ) → ℕ → ℂ), (∀ i v, v ∉ S → IsSphericalHeckeEigenformAt (φ i) v (c i v)) → ∃ a : ℕ → ℂ, IsSelbergClass a ∧ EulerFactorsAgree a n c S`
 
-Formalize a local-to-global bridge from Selberg coefficients to spherical Hecke eigenvalues outside one finite set. The forward leaf needs automorphic existence and the reverse needs all Selberg axioms, including analytic continuation; Euler-factor agreement alone supplies neither direction. This is an unverified research lead.
+## Useful lemmas
 
-## Verification
+The selected route uses `wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1`, `wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.lean#L145-L150) [#1060139]. [#1220682] [#1060140] [#2630750]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.lean`, `proofs/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H1.lean`, `proofs/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths using the supplied upstream tree snapshot. No Lean computation or oma.sh check was run; proposed computations have no tested range. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions)
+## Attempts and obstacles
+
+Proposed approach, unverified. For the converse start with the local coefficient convolution of two factors and prove equality outside the union of exceptional sets. Closure of the analytic axioms and the reverse reconstruction require independent arguments. [#1060138] [#2630748] [#2630749]
+
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.lean`, `proofs/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H1.lean`, `proofs/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H2.R1.H1.lean`, `proofs/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.

@@ -1720,18 +1720,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A340630: Minimal sum of an n × n grid of nonnegative integers with distinct von Neumann neighborhood sums
 
-### [oeis-a344338](https://wiki.lefttosolve.com/api/task/oeis-a344338)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A344338: Smallest number that is the sum of two or more consecutive positive n-th powers in more than one way.
-
-### [oeis-a354255](https://wiki.lefttosolve.com/api/task/oeis-a354255)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A354255: Even numbers in A090252 in order of appearance
-
 ### [oeis-a379441](https://wiki.lefttosolve.com/api/task/oeis-a379441)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1786,23 +1774,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Crossing number: rectilinear crossing number and halving lines
 
-### [wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever](https://wiki.lefttosolve.com/api/task/wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever
-
 ### [wp-keating-snaith-conjecture](https://wiki.lefttosolve.com/api/task/wp-keating-snaith-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-keating-snaith-conjecture
-
-### [wp-nakai-conjecture](https://wiki.lefttosolve.com/api/task/wp-nakai-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-nakai-conjecture
 
 ### [wp-osserman-conjecture](https://wiki.lefttosolve.com/api/task/wp-osserman-conjecture)
 
@@ -1811,12 +1787,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: wp-osserman-conjecture
 
 <!-- Page 4 of 5 -->
-
-### [wp-zeeman-conjecture](https://wiki.lefttosolve.com/api/task/wp-zeeman-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-zeeman-conjecture
 
 ### [aist-compact-4d-shrinking-ricci-solitons](https://wiki.lefttosolve.com/api/task/aist-compact-4d-shrinking-ricci-solitons)
 
@@ -1848,36 +1818,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2603.16658
 
-### [mo-105657](https://wiki.lefttosolve.com/api/task/mo-105657)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-105657
-
-### [mo-110601](https://wiki.lefttosolve.com/api/task/mo-110601)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Completeness for spaces of eventually bounded nets
-
-### [mo-127368](https://wiki.lefttosolve.com/api/task/mo-127368)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Two products over primes
-
-### [mo-177018](https://wiki.lefttosolve.com/api/task/mo-177018)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The lonely molecule in a reflecting cube
-
-### [mo-242129](https://wiki.lefttosolve.com/api/task/mo-242129)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Asymptotics of subgraph densities in graphons
-
 ### [mo-479382](https://wiki.lefttosolve.com/api/task/mo-479382)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1902,41 +1842,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A088144: Distribution of mu(p - 1) over primes p
 
-### [oeis-a095259](https://wiki.lefttosolve.com/api/task/oeis-a095259)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A095259: Smallest m such that A095258(m) = n.
-
-### [oeis-a096369](https://wiki.lefttosolve.com/api/task/oeis-a096369)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A096369: positivity conjecture
-
 ### [oeis-a103960](https://wiki.lefttosolve.com/api/task/oeis-a103960)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A103960: Number of primes p such that prime(n)*p - 2 is prime and p <= prime(n).
-
-### [oeis-a181104](https://wiki.lefttosolve.com/api/task/oeis-a181104)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A181104: Dirichlet inverse of Ramanujan's L-series (A000594).
-
-### [oeis-a272175](https://wiki.lefttosolve.com/api/task/oeis-a272175)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A272175: Least number k such that (k^2+1) mod s = prime(n) where s is the sum of the distinct primes dividing k^2+1, or 0 if no such k exists.
-
-### [oeis-a275168](https://wiki.lefttosolve.com/api/task/oeis-a275168)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A275168: positive integers not of the form x^3 + 3y^2 + z^2
 
 ### [oeis-a353075](https://wiki.lefttosolve.com/api/task/oeis-a353075)
 
@@ -1949,18 +1859,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A369228: Runs of every length on which i + Ω(i) is constant
-
-### [oeis-a381003](https://wiki.lefttosolve.com/api/task/oeis-a381003)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A381003: lexicographically earliest sequence with a(0) = 0 and a(n) = a(n + a(n)) - a(n - a(n)) > 0
-
-### [opg-direct-proof-of-a-theorem-about-compact-funcoids](https://wiki.lefttosolve.com/api/task/opg-direct-proof-of-a-theorem-about-compact-funcoids)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Direct proof of a theorem about compact funcoids
 
 ### [opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle](https://wiki.lefttosolve.com/api/task/opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle)
 
@@ -1998,53 +1896,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Chvátal's toughness conjecture
 
-### [wp-hilbert-s-sixteenth-problem](https://wiki.lefttosolve.com/api/task/wp-hilbert-s-sixteenth-problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hilbert's sixteenth problem
-
-### [wp-hopf-conjecture](https://wiki.lefttosolve.com/api/task/wp-hopf-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-hopf-conjecture
-
 ### [wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem](https://wiki.lefttosolve.com/api/task/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Improving lower and upper bounds for the Heilbronn triangle problem
 
-### [wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions](https://wiki.lefttosolve.com/api/task/wp-is-selberg-class-of-dirichlet-series-equal-to-class-of-automorphic-l-functions)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the Selberg class equal to the class of automorphic L-functions?
-
-### [wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes](https://wiki.lefttosolve.com/api/task/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes
-
-### [wp-parshin-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-parshin-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-parshin-s-conjecture
-
 ### [wp-what-is-the-smallest-skewes-s-number](https://wiki.lefttosolve.com/api/task/wp-what-is-the-smallest-skewes-s-number)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: What is the smallest Skewes's number?
-
-### [wpc-four-prime-squares](https://wiki.lefttosolve.com/api/task/wpc-four-prime-squares)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sums of four squares of primes (Waring–Goldbach)
 
 ### [arxiv-2005.07581](https://wiki.lefttosolve.com/api/task/arxiv-2005.07581)
 

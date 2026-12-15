@@ -1,45 +1,33 @@
+# wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes
+
+**Left to Solve ID** `wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes)
+
 ## Summary
 
-[Left to Solve ID `wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes`](https://wiki.lefttosolve.com/api/problem/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/statements/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.lean#L22-L27) [#1220882]
-
-Lower-bound the length of a countable opaque family of curves by the specified geometric constant. [#1220882]
+The target is the stated lower bound on total curve length for an opaque family. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/statements/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.lean#L22-L27) [#1220882]
 
 ## Reduction tree
 
-[wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.lean#L152-L160) supplies the conditional implication `H1 → H2 → type_of% @OMA.S_wp_opaque_forest_problem_on_finding_opaque_sets_for_various_planar_shapes.main`. Its remaining premises are listed below. [#1060467]
+The nested reduction distinguishes finitely and infinitely many curves with nontrivial image. [wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.lean#L152-L160) [#1060467] derives its target conditionally from `H1 → H2`. [wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.R2.lean#L37-L42) [#2634066] derives its target conditionally from `H1 → H2 → OMA.R_wp_opaque_forest_problem_on_finding_opaque_sets_for_various_planar_shapes_R1.H2`.
 
 ## Open hypotheses
 
-[`wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.lean#L134-L141) remains open. [#1060465]
+- [`wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.lean#L134-L141) [#1060465]
 
-```lean
-∀ curves : ℕ → Arc, (∀ i, Continuous (curves i)) →
-    totalLength curves < ⊤ →
-    (∀ i, BoundedVariationOn (curves i) Set.univ) →
-    Opaque (⋃ i, Set.range (curves i)) →
-    ENNReal.ofReal (Real.sqrt 2) ≤ totalLength curves →
-    IsConnected (⋃ i, Set.range (curves i)) →
-      ENNReal.ofReal (Real.sqrt 2 + Real.sqrt 6 / 2) ≤ totalLength curves
-```
+  `∀ curves : ℕ → Arc, (∀ i, Continuous (curves i)) → totalLength curves < ⊤ → (∀ i, BoundedVariationOn (curves i) Set.univ) → Opaque (⋃ i, Set.range (curves i)) → ENNReal.ofReal (Real.sqrt 2) ≤ totalLength curves → IsConnected (⋃ i, Set.range (curves i)) → ENNReal.ofReal (Real.sqrt 2 + Real.sqrt 6 / 2) ≤ totalLength curves`
+- [`wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.R2.lean#L16-L24) [#2634064]
 
-[`wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.lean#L143-L150) remains open. [#1060466]
+  `∀ curves : ℕ → Arc, (∀ i, Continuous (curves i)) → totalLength curves < ⊤ → (∀ i, BoundedVariationOn (curves i) Set.univ) → Opaque (⋃ i, Set.range (curves i)) → ENNReal.ofReal (Real.sqrt 2) ≤ totalLength curves → ¬ IsConnected (⋃ i, Set.range (curves i)) → {i : ℕ | (Set.range (curves i)).Nontrivial}.Finite → ENNReal.ofReal (Real.sqrt 2 + Real.sqrt 6 / 2) ≤ totalLength curves`
+- [`wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.R2.lean#L27-L35) [#2634065]
 
-```lean
-∀ curves : ℕ → Arc, (∀ i, Continuous (curves i)) →
-    totalLength curves < ⊤ →
-    (∀ i, BoundedVariationOn (curves i) Set.univ) →
-    Opaque (⋃ i, Set.range (curves i)) →
-    ENNReal.ofReal (Real.sqrt 2) ≤ totalLength curves →
-    ¬ IsConnected (⋃ i, Set.range (curves i)) →
-      ENNReal.ofReal (Real.sqrt 2 + Real.sqrt 6 / 2) ≤ totalLength curves
-```
+  `∀ curves : ℕ → Arc, (∀ i, Continuous (curves i)) → totalLength curves < ⊤ → (∀ i, BoundedVariationOn (curves i) Set.univ) → Opaque (⋃ i, Set.range (curves i)) → ENNReal.ofReal (Real.sqrt 2) ≤ totalLength curves → ¬ IsConnected (⋃ i, Set.range (curves i)) → {i : ℕ | (Set.range (curves i)).Nontrivial}.Infinite → ENNReal.ofReal (Real.sqrt 2 + Real.sqrt 6 / 2) ≤ totalLength curves`
 
 ## Useful lemmas
 
-For connected unions compare projected spans with the variation in selected directions. For disconnected unions partition by components and measure the extra projected overlap needed to cover the same lines. [#1060465] [#1060466]
+The selected route uses `wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1`, `wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.R2`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.lean#L143-L150) [#1060466]. [#1220882] [#1060467] [#2634066]
 
 ## Attempts and obstacles
 
-Integrating only the width loses overlap information. Passing to countably many arcs must preserve the length budget and opacity constraints. [#1060465] [#1060466]
+Proposed approach, unverified. Project onto each line direction and bound the length of the union by the sum of projected variations. For infinite families retain a tail-length error before integrating. An averaged projection estimate alone may fall short of the requested constant. [#1060465] [#2634064] [#2634065]
 
-**Verification** — 2026-12-12, wiki index `8df6f28cd623aca72b421b19bb423a7ec48b3e2e`. Checked upstream main `71fb7fd5b673bc6473f830626d26c6fdad75d0f5` for `proofs/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.lean`, `proofs/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H1.lean`, `proofs/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1220882]
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.lean`, `proofs/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H1.lean`, `proofs/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.R2.H1.lean`, `proofs/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.R1.H2.R2.H2.lean`. Source review only, without local Lean execution.
