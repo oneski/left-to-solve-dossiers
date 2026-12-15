@@ -1,6 +1,6 @@
 # Ready to submit
 
-**17,350 dossiers waiting to submit.**
+**17,375 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -17369,3 +17369,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a250880`](dossiers/oeis-a250880.md) |
 | [`mo-97773`](dossiers/mo-97773.md) |
 | [`mo-323635`](dossiers/mo-323635.md) |
+| [`mo-404832`](dossiers/mo-404832.md) |
+| [`Erdos22.erdos_22.variants.fox_loh_zhao`](dossiers/Erdos22.erdos_22.variants.fox_loh_zhao.md) |
+| [`mo-423749`](dossiers/mo-423749.md) |
+| [`Green91.green_91`](dossiers/Green91.green_91.md) |
+| [`Erdos787.erdos_787.variants.sanders`](dossiers/Erdos787.erdos_787.variants.sanders.md) |
+| [`Erdos955.erdos_955.variants.pollack_pomerance_thompson_bound`](dossiers/Erdos955.erdos_955.variants.pollack_pomerance_thompson_bound.md) |
+| [`Erdos377.erdos_377.variants.limit.ii`](dossiers/Erdos377.erdos_377.variants.limit.ii.md) |
+| [`Erdos675.erdos_675.parts.iii`](dossiers/Erdos675.erdos_675.parts.iii.md) |
+| [`mo-347568`](dossiers/mo-347568.md) |
+| [`Erdos541.erdos_541.variants.general_moduli`](dossiers/Erdos541.erdos_541.variants.general_moduli.md) |
+| [`Erdos166.erdos_166.variants.mattheus_verstraete`](dossiers/Erdos166.erdos_166.variants.mattheus_verstraete.md) |
+| [`OeisA228304.conjecture_1`](dossiers/OeisA228304.conjecture_1.md) |
+| [`Green14.W_3_7`](dossiers/Green14.W_3_7.md) |
+| [`RudinsConjecture.rudins_conjecture_unique`](dossiers/RudinsConjecture.rudins_conjecture_unique.md) |
+| [`mo-250781`](dossiers/mo-250781.md) |
+| [`mo-281744`](dossiers/mo-281744.md) |
+| [`Erdos1129.erdos_1129.variants.erdos_lower_bound`](dossiers/Erdos1129.erdos_1129.variants.erdos_lower_bound.md) |
+| [`mo-278158`](dossiers/mo-278158.md) |
+| [`SparseRuler.wichmann_conjecture`](dossiers/SparseRuler.wichmann_conjecture.md) |
+| [`Erdos995.erdos_995`](dossiers/Erdos995.erdos_995.md) |
+| [`Erdos263.erdos_263.variants.sub_doubly_exponential`](dossiers/Erdos263.erdos_263.variants.sub_doubly_exponential.md) |
+| [`Erdos499.erdos_499.variants.one_le`](dossiers/Erdos499.erdos_499.variants.one_le.md) |
+| [`arxiv-2406.01773`](dossiers/arxiv-2406.01773.md) |
+| [`mo-226845`](dossiers/mo-226845.md) |
+| [`LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017`](dossiers/LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017.md) |
