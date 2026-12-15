@@ -1,6 +1,6 @@
 # Affine invariance of moment-based imputation
 
-**Left to Solve ID** `arxiv-2609.00777` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2609.00777) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/21f6cc9441aa428069509c7f500b030f78fd7354/statements/arxiv-2609.00777.lean#L34-L53)
+**Left to Solve ID** `arxiv-2609.00777` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2609.00777) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/515459b03fff89e1eea152b62bd0d2d76acfa2f8/statements/arxiv-2609.00777.lean#L34-L53)
 
 ## Summary
 
@@ -8,7 +8,7 @@ Models data with missing entries as cells that are either observed reals or a un
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2609_00777.main`](https://github.com/lefttosolve2/open-math-agents/blob/21f6cc9441aa428069509c7f500b030f78fd7354/statements/arxiv-2609.00777.lean#L34-L53) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/21f6cc9441aa428069509c7f500b030f78fd7354/proofs/arxiv-2609.00777.lean#L171-L171); there are no reduction files or intermediate leaves. [#1073702] [#310132]
+The root [`OMA.S_arxiv_2609_00777.main`](https://github.com/lefttosolve2/open-math-agents/blob/515459b03fff89e1eea152b62bd0d2d76acfa2f8/statements/arxiv-2609.00777.lean#L34-L53) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/515459b03fff89e1eea152b62bd0d2d76acfa2f8/proofs/arxiv-2609.00777.lean#L171-L171); there are no reduction files or intermediate leaves. [#1073702] [#310132]
 
 ## Open hypotheses
 
@@ -22,4 +22,4 @@ The measurability statement follows because the features are continuous function
 
 The result identifies the minimal sufficient statistics for affine-invariant estimation with missing data. A next step is to extend the invariance to polynomial features of arbitrary degree and to determine when the imputation-based affine span is strictly smaller than the span of all pattern-wise completions. [#310132]
 
-**Verification (2026-12-14).** Wiki index `21f6cc9441aa428069509c7f500b030f78fd7354`. Pinned Git blobs: `statements/arxiv-2609.00777.lean` sha1 `16ea2b5bd31698fbf7cb17a7089167d114dfe1df` (sha256 `f5052477c7aead259470a4181f21f2b9de26bb1525ab6a79b4ab5628567f0e0e`) and `proofs/arxiv-2609.00777.lean` sha1 `4ab91bd39067d059331ebd01a6cc0cfbeac04f44` (sha256 `f7b69516676d1c377e1f47570cea372c520ebd609ca220eeeae70c232698aea4`); both byte-identical at upstream `main` `d8775a2e36baaab145af61b15868dd3abf09ea7e`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1073702] [#310132]
+**Verification (2026-12-15).** Wiki index `515459b03fff89e1eea152b62bd0d2d76acfa2f8`. Pinned Git blobs: `statements/arxiv-2609.00777.lean` sha1 `16ea2b5bd31698fbf7cb17a7089167d114dfe1df` (sha256 `f5052477c7aead259470a4181f21f2b9de26bb1525ab6a79b4ab5628567f0e0e`) and `proofs/arxiv-2609.00777.lean` sha1 `4ab91bd39067d059331ebd01a6cc0cfbeac04f44` (sha256 `f7b69516676d1c377e1f47570cea372c520ebd609ca220eeeae70c232698aea4`); both byte-identical at upstream `main` `51b524533b7fb51e25d588d1c73aaa7790837e29`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1073702] [#310132]
