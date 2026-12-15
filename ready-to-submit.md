@@ -1,6 +1,6 @@
 # Ready to submit
 
-**10,125 dossiers waiting to submit.**
+**10,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -10144,3 +10144,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a235879`](dossiers/oeis-a235879.md) |
 | [`mo-513914`](dossiers/mo-513914.md) |
 | [`mo-453275`](dossiers/mo-453275.md) |
+| [`Arxiv.2605.02731.dean_conjecture.variants.three`](dossiers/Arxiv.2605.02731.dean_conjecture.variants.three.md) |
+| [`Erdos420.erdos_420.variants.rankin_frequently_lt_two`](dossiers/Erdos420.erdos_420.variants.rankin_frequently_lt_two.md) |
+| [`OeisA208425.conjecture_1`](dossiers/OeisA208425.conjecture_1.md) |
+| [`Green35.variants.c_inf_upper_ggtw25`](dossiers/Green35.variants.c_inf_upper_ggtw25.md) |
+| [`LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal`](dossiers/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal.md) |
+| [`KaplanskyUInvariant.u_invariant_values.variants.not_seven`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.not_seven.md) |
+| [`GyarfasSumnerConjecture.gyarfas_sumner_conjecture.variants.path`](dossiers/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.variants.path.md) |
+| [`WrittenOnTheWallII.GraphConjecture16.conjecture16`](dossiers/WrittenOnTheWallII.GraphConjecture16.conjecture16.md) |
+| [`Erdos945.erdos_945.variants.upper_bound`](dossiers/Erdos945.erdos_945.variants.upper_bound.md) |
+| [`WrittenOnTheWallII.GraphConjecture6.conjecture6`](dossiers/WrittenOnTheWallII.GraphConjecture6.conjecture6.md) |
+| [`VizingConjecture.vizing_conjecture.variants.suen_tarr`](dossiers/VizingConjecture.vizing_conjecture.variants.suen_tarr.md) |
+| [`Erdos917.erdos_917.variants.dirac`](dossiers/Erdos917.erdos_917.variants.dirac.md) |
+| [`mo-318996`](dossiers/mo-318996.md) |
+| [`mo-307021`](dossiers/mo-307021.md) |
+| [`mo-347414`](dossiers/mo-347414.md) |
+| [`mo-233747`](dossiers/mo-233747.md) |
+| [`mo-333928`](dossiers/mo-333928.md) |
+| [`mo-250756`](dossiers/mo-250756.md) |
+| [`wp-generalized-riemann-hypothesis`](dossiers/wp-generalized-riemann-hypothesis.md) |
+| [`mo-381384`](dossiers/mo-381384.md) |
+| [`mo-108645`](dossiers/mo-108645.md) |
+| [`mo-444233`](dossiers/mo-444233.md) |
+| [`arxiv-2609.38489`](dossiers/arxiv-2609.38489.md) |
+| [`mo-353561`](dossiers/mo-353561.md) |
+| [`OeisA181084.a_1`](dossiers/OeisA181084.a_1.md) |
