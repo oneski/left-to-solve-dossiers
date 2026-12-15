@@ -408,12 +408,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sogge’s local smoothing conjecture
 
-### [oeis-a203914](https://wiki.lefttosolve.com/api/task/oeis-a203914)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A203914: better than Goemans–Williamson Max Cut approximation under the Unique Games Conjecture
-
 ### [oeis-a262922](https://wiki.lefttosolve.com/api/task/oeis-a262922)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -426,125 +420,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Refuting random 3SAT-instances on O(n) clauses (weak form)
 
-### [Erdos288.erdos_288](https://wiki.lefttosolve.com/api/task/Erdos288.erdos_288)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 288
-
-### [oeis-a085044](https://wiki.lefttosolve.com/api/task/oeis-a085044)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A085044: τ(n) + τ(k) = τ(n + k) always solvable
-
-### [oeis-a093811](https://wiki.lefttosolve.com/api/task/oeis-a093811)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The conjectures on the divisor digit-product sum A093811
-
 ### [oeis-a117339](https://wiki.lefttosolve.com/api/task/oeis-a117339)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A117339: Eventual periodicity for a modified Fibonacci recurrence
 
-### [OeisA217785.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA217785.conjecture_4)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest integer $s > n$ such that $1 + 2s + 3s^2 + \dots + n s^{n-1}$ is prime — conjecture 4
-
-### [Erdos242.erdos_242](https://wiki.lefttosolve.com/api/task/Erdos242.erdos_242)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 242
-
-### [Erdos723.erdos_723.variants.eq_12](https://wiki.lefttosolve.com/api/task/Erdos723.erdos_723.variants.eq_12)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 723: The prime power conjecture. — eq 12
-
-### [Erdos963.erdos_963.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos963.erdos_963.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 963 — ii
-
-### [Erdos985.erdos_985](https://wiki.lefttosolve.com/api/task/Erdos985.erdos_985)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 985
-
 ### [Hilbert5.hilbert_fifth_problem](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_fifth_problem)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Hilbert's fifth problem
-
-### [oeis-a047949](https://wiki.lefttosolve.com/api/task/oeis-a047949)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A047949: Largest m such that n - m and n + m are both primes
-
-### [opg-a-nowhere-zero-point-in-a-linear-mapping](https://wiki.lefttosolve.com/api/task/opg-a-nowhere-zero-point-in-a-linear-mapping)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A nowhere-zero point in a linear mapping
-
-### [opg-caccetta-haggkvist-conjecture](https://wiki.lefttosolve.com/api/task/opg-caccetta-haggkvist-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Caccetta-Häggkvist Conjecture
-
-### [RiemannHypothesis.lagarias_criterion](https://wiki.lefttosolve.com/api/task/RiemannHypothesis.lagarias_criterion)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lagarias' Criterion
-
-### [Erdos677.erdos_677](https://wiki.lefttosolve.com/api/task/Erdos677.erdos_677)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 677
-
-### [Erdos7.erdos_7](https://wiki.lefttosolve.com/api/task/Erdos7.erdos_7)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 7
-
-### [Erdos835.erdos_835.variants.johnson](https://wiki.lefttosolve.com/api/task/Erdos835.erdos_835.variants.johnson)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 835 — johnson
-
-### [oeis-a279144](https://wiki.lefttosolve.com/api/task/oeis-a279144)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A279144: Decimal representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellular automaton defined by 'Rule 137', based on the 5-celled von Neumann neighborhood.
-
-### [oeis-a376337](https://wiki.lefttosolve.com/api/task/oeis-a376337)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A376337: Numbers k such that phi(k)/2 + 1 = phi(k + 1)
-
-### [OeisA259667.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA259667.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Catalan numbers modulo $6$ — conjecture 2
 
 ### [ComplexityTheory.NP_ne_coNP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.NP_ne_coNP)
 
@@ -572,18 +458,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 2 of 5 -->
 
-### [oeis-a002145](https://wiki.lefttosolve.com/api/task/oeis-a002145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A002145: Primes of the form 4*k + 3.
-
-### [oeis-a002893](https://wiki.lefttosolve.com/api/task/oeis-a002893)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A002893: a(n) = Sum_{k=0..n} binomial(n,k)^2 * binomial(2*k,k).
-
 ### [oeis-a254576](https://wiki.lefttosolve.com/api/task/oeis-a254576)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -595,18 +469,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The self-composition counts of OEIS A350520
-
-### [oeis-a381616](https://wiki.lefttosolve.com/api/task/oeis-a381616)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A381616: existence of every run length in A381019
-
-### [opg-3-flow-conjecture](https://wiki.lefttosolve.com/api/task/opg-3-flow-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 3-flow conjecture
 
 ### [Erdos427.erdos_427.variants.shiu](https://wiki.lefttosolve.com/api/task/Erdos427.erdos_427.variants.shiu)
 
@@ -897,12 +759,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Percolation dimension of the planar Brownian trace
-
-### [Dickson.dickson_conjecture](https://wiki.lefttosolve.com/api/task/Dickson.dickson_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dickson's conjecture
 
 ### [Erdos102.erdos_102](https://wiki.lefttosolve.com/api/task/Erdos102.erdos_102)
 
