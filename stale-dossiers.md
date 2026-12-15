@@ -1170,12 +1170,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A Dirichlet (Abel summation) bound on integer intervals
 
-### [arxiv-2103.00102](https://wiki.lefttosolve.com/api/task/arxiv-2103.00102)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Continuity across a closed set with clopen complementary pieces
-
 ### [arxiv-2406.03982](https://wiki.lefttosolve.com/api/task/arxiv-2406.03982)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1194,12 +1188,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Finite groups and regular word problems
 
-### [arxiv-2609.34307](https://wiki.lefttosolve.com/api/task/arxiv-2609.34307)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Generalized linear periods on Jordan–Hölder constituents
-
 ### [mo-204080](https://wiki.lefttosolve.com/api/task/mo-204080)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1212,55 +1200,19 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-267209
 
-### [mo-368182](https://wiki.lefttosolve.com/api/task/mo-368182)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A multivariate Cauchy expansion by colored bipartite graphs
-
-### [mo-370736](https://wiki.lefttosolve.com/api/task/mo-370736)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-370736
-
-### [mo-381136](https://wiki.lefttosolve.com/api/task/mo-381136)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-381136
-
 ### [mo-396775](https://wiki.lefttosolve.com/api/task/mo-396775)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The one-dimensional min-max kernel in logarithmic coordinates
 
-### [mo-400701](https://wiki.lefttosolve.com/api/task/mo-400701)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The span of powers of a finite field basis
-
 <!-- Page 5 of 5 -->
-
-### [mo-44753](https://wiki.lefttosolve.com/api/task/mo-44753)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is evaluating limits with dual numbers sound?
 
 ### [mo-456270](https://wiki.lefttosolve.com/api/task/mo-456270)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A local obstruction for a fixed vector potential
-
-### [mo-458180](https://wiki.lefttosolve.com/api/task/mo-458180)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Order bounded version of monotone complete C*-algebras
 
 ### [mo-507295](https://wiki.lefttosolve.com/api/task/mo-507295)
 
@@ -1298,12 +1250,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A092967: Largest prime of the form a squarefree number + 1 where the prime divisors of the
 
-### [oeis-a126932](https://wiki.lefttosolve.com/api/task/oeis-a126932)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A126932
-
 ### [oeis-a134543](https://wiki.lefttosolve.com/api/task/oeis-a134543)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1322,74 +1268,14 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A138159: counting 321-patterns through the inversion vectors
 
-### [oeis-a187607](https://wiki.lefttosolve.com/api/task/oeis-a187607)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Three-square asymmetric quasi-bishop tours on a square board
-
-### [oeis-a195334](https://wiki.lefttosolve.com/api/task/oeis-a195334)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A195334: Numbers the sum of whose even divisors is 2 times a prime.
-
-### [oeis-a201618](https://wiki.lefttosolve.com/api/task/oeis-a201618)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A201618: Barker's generating function and recurrence
-
-### [oeis-a207451](https://wiki.lefttosolve.com/api/task/oeis-a207451)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A207451: Number of n X 6 0..1 arrays avoiding 0 0 0 and 0 0 1 horizontally and 0 0 1 and 1 0 1 vertically.
-
 ### [oeis-a212212](https://wiki.lefttosolve.com/api/task/oeis-a212212)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A212212: Array read by antidiagonals: pi(n) + pi(k) - pi(n+k), where pi() = A000720.
 
-### [oeis-a267881](https://wiki.lefttosolve.com/api/task/oeis-a267881)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A267881: Number of ON (black) cells in the n-th iteration of the Rule 233 elementary cellular
-
-### [oeis-a306948](https://wiki.lefttosolve.com/api/task/oeis-a306948)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mathar's recurrence for OEIS A306948
-
-### [oeis-a331432](https://wiki.lefttosolve.com/api/task/oeis-a331432)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A331432 and Ser's Table IV
-
-### [oeis-a337868](https://wiki.lefttosolve.com/api/task/oeis-a337868)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A337868: a(n) = phi(n) + 1 exactly for the primes and the squares of primes
-
 ### [oeis-a357735](https://wiki.lefttosolve.com/api/task/oeis-a357735)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A357735: Least unused k other than the partial sum s(n) with gcd(k, s(n)) > 1
-
-### [oeis-a365397](https://wiki.lefttosolve.com/api/task/oeis-a365397)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a365397
-
-### [oeis-a386539](https://wiki.lefttosolve.com/api/task/oeis-a386539)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does moving the center of a axis-aligned ellipse increase the largest lattice polygon?
