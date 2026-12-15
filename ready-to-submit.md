@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,846 dossiers waiting to submit.**
+**14,871 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14865,3 +14865,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-459063`](dossiers/mo-459063.md) |
 | [`mo-44555`](dossiers/mo-44555.md) |
 | [`mo-415003`](dossiers/mo-415003.md) |
+| [`Erdos831.erdos_831.variants.szekeres`](dossiers/Erdos831.erdos_831.variants.szekeres.md) |
+| [`Erdos834.erdos_834.parts.ii`](dossiers/Erdos834.erdos_834.parts.ii.md) |
+| [`Erdos835.chromaticNumber_johnson_2k_k_lower_bound`](dossiers/Erdos835.chromaticNumber_johnson_2k_k_lower_bound.md) |
+| [`Erdos858.erdos_858.variants.positive`](dossiers/Erdos858.erdos_858.variants.positive.md) |
+| [`Erdos859.erdos_859.variants.positive_density`](dossiers/Erdos859.erdos_859.variants.positive_density.md) |
+| [`Erdos867.erdos_867.variants.coppersmith_phillips_lower_bound`](dossiers/Erdos867.erdos_867.variants.coppersmith_phillips_lower_bound.md) |
+| [`Erdos876.erdos_876.variants.recip_sum_lt`](dossiers/Erdos876.erdos_876.variants.recip_sum_lt.md) |
+| [`Erdos882.erdos_882.variants.greedy`](dossiers/Erdos882.erdos_882.variants.greedy.md) |
+| [`Erdos90.sawin_lattice_reduction`](dossiers/Erdos90.sawin_lattice_reduction.md) |
+| [`Erdos917.erdos_917.variants.erdos_three_dvd`](dossiers/Erdos917.erdos_917.variants.erdos_three_dvd.md) |
+| [`Erdos917.erdos_917.variants.luo_ma_yang`](dossiers/Erdos917.erdos_917.variants.luo_ma_yang.md) |
+| [`Erdos917.erdos_917.variants.stiebitz_upper`](dossiers/Erdos917.erdos_917.variants.stiebitz_upper.md) |
+| [`Erdos926.erdos_926.variants.aks`](dossiers/Erdos926.erdos_926.variants.aks.md) |
+| [`Erdos934.erdos_934.variants.ccjk_conjecture_false`](dossiers/Erdos934.erdos_934.variants.ccjk_conjecture_false.md) |
+| [`Erdos934.erdos_934.variants.h_one`](dossiers/Erdos934.erdos_934.variants.h_one.md) |
+| [`Erdos934.erdos_934.variants.kmp_h_three_four`](dossiers/Erdos934.erdos_934.variants.kmp_h_three_four.md) |
+| [`Erdos934.erdos_934.variants.lower_liminf`](dossiers/Erdos934.erdos_934.variants.lower_liminf.md) |
+| [`Erdos94.erdos_94.variants.no_three_on_a_line`](dossiers/Erdos94.erdos_94.variants.no_three_on_a_line.md) |
+| [`Erdos954.erdos_954.variants.lower`](dossiers/Erdos954.erdos_954.variants.lower.md) |
+| [`Erdos955.erdos_955.variants.empty_preimage`](dossiers/Erdos955.erdos_955.variants.empty_preimage.md) |
+| [`Erdos963.erdos_963.parts.i`](dossiers/Erdos963.erdos_963.parts.i.md) |
+| [`Erdos965.erdos_965.variants.generalization`](dossiers/Erdos965.erdos_965.variants.generalization.md) |
+| [`Erdos97.erdos_97.variants.three_unit_distance`](dossiers/Erdos97.erdos_97.variants.three_unit_distance.md) |
+| [`Erdos974.erdos_974.variants.two_tuples`](dossiers/Erdos974.erdos_974.variants.two_tuples.md) |
+| [`Erdos975.erdos_975.variants.lower_bound`](dossiers/Erdos975.erdos_975.variants.lower_bound.md) |
