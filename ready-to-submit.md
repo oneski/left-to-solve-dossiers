@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,050 dossiers waiting to submit.**
+**16,075 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16069,3 +16069,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos210.erdos_210.variants.csima_sawyer`](dossiers/Erdos210.erdos_210.variants.csima_sawyer.md) |
 | [`Erdos22.erdos_22.variants.bollobas_erdos_lower`](dossiers/Erdos22.erdos_22.variants.bollobas_erdos_lower.md) |
 | [`Erdos999.erdos_999.variants.easy_direction`](dossiers/Erdos999.erdos_999.variants.easy_direction.md) |
+| [`Erdos79.erdos_79`](dossiers/Erdos79.erdos_79.md) |
+| [`Erdos413.erdos_413.variants.bigOmega_largest_barrier_lt_100k`](dossiers/Erdos413.erdos_413.variants.bigOmega_largest_barrier_lt_100k.md) |
+| [`Erdos1048.erdos_1048.variants.diam_gt_inv_r`](dossiers/Erdos1048.erdos_1048.variants.diam_gt_inv_r.md) |
+| [`Erdos147.erdos_147.variants.janzer_even`](dossiers/Erdos147.erdos_147.variants.janzer_even.md) |
+| [`mo-423666`](dossiers/mo-423666.md) |
+| [`graham-haggkvist-conjecture`](dossiers/graham-haggkvist-conjecture.md) |
+| [`mo-352072`](dossiers/mo-352072.md) |
+| [`arxiv-2308.01442`](dossiers/arxiv-2308.01442.md) |
+| [`Erdos441.erdos_441.variants.chen_dai_upper_bound`](dossiers/Erdos441.erdos_441.variants.chen_dai_upper_bound.md) |
+| [`Erdos116.erdos_116.variants.upper`](dossiers/Erdos116.erdos_116.variants.upper.md) |
+| [`Koethe.amitsur_conjecture`](dossiers/Koethe.amitsur_conjecture.md) |
+| [`Erdos603.erdos_603`](dossiers/Erdos603.erdos_603.md) |
+| [`mo-120452`](dossiers/mo-120452.md) |
+| [`mo-298302`](dossiers/mo-298302.md) |
+| [`mo-261267`](dossiers/mo-261267.md) |
+| [`Erdos338.erdos_338.variants.bateman`](dossiers/Erdos338.erdos_338.variants.bateman.md) |
+| [`Erdos305.erdos_305.variants.bleicher_erdos`](dossiers/Erdos305.erdos_305.variants.bleicher_erdos.md) |
+| [`Erdos930.erdos_930.variants.consecutive_strong`](dossiers/Erdos930.erdos_930.variants.consecutive_strong.md) |
+| [`MinimalPrime.base_ten_minimal_primes_eq`](dossiers/MinimalPrime.base_ten_minimal_primes_eq.md) |
+| [`arxiv-2206.05800`](dossiers/arxiv-2206.05800.md) |
+| [`LatinSquare.growthRateZn`](dossiers/LatinSquare.growthRateZn.md) |
+| [`mo-304564`](dossiers/mo-304564.md) |
+| [`mo-167768`](dossiers/mo-167768.md) |
+| [`mo-215750`](dossiers/mo-215750.md) |
+| [`SidorenkoConjecture.sidorenko_tree_graphon`](dossiers/SidorenkoConjecture.sidorenko_tree_graphon.md) |
