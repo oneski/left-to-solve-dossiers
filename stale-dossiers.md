@@ -1812,29 +1812,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 4 of 6 -->
 
-### [CramerConjecture.cramer_conjecture.variants.granville](https://wiki.lefttosolve.com/api/task/CramerConjecture.cramer_conjecture.variants.granville)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cramér–Granville Conjecture
-
 ### [Dickson.dickson_conjecture](https://wiki.lefttosolve.com/api/task/Dickson.dickson_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Dickson's conjecture
-
-### [Dickson.generalized_twin_primes](https://wiki.lefttosolve.com/api/task/Dickson.generalized_twin_primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The generalized twin-prime conjecture
-
-### [Erdos1002.erdos_1002](https://wiki.lefttosolve.com/api/task/Erdos1002.erdos_1002)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1002
 
 ### [Erdos102.erdos_102](https://wiki.lefttosolve.com/api/task/Erdos102.erdos_102)
 
@@ -1854,41 +1836,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 324 — quintic
 
-### [Erdos382.erdos_382.parts.i](https://wiki.lefttosolve.com/api/task/Erdos382.erdos_382.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 382 — i
-
-### [Erdos611.erdos_611.parts.i](https://wiki.lefttosolve.com/api/task/Erdos611.erdos_611.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 611 — i
-
 ### [Erdos838.erdos_838.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos838.erdos_838.parts.ii)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 838 — ii
-
-### [Erdos872.erdos_872.parts.i](https://wiki.lefttosolve.com/api/task/Erdos872.erdos_872.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 872 — i
-
-### [EuclidNumbers.euclid_numbers_are_square_free](https://wiki.lefttosolve.com/api/task/EuclidNumbers.euclid_numbers_are_square_free)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Euclid Numbers conjecture — euclid numbers are square free
-
-### [EuclidNumbers.infinite_prime_euclid_numbers](https://wiki.lefttosolve.com/api/task/EuclidNumbers.infinite_prime_euclid_numbers)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Euclid Numbers conjecture — infinite prime euclid numbers
 
 ### [mo-268765](https://wiki.lefttosolve.com/api/task/mo-268765)
 
@@ -1926,24 +1878,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A256224: permutation conjecture
 
-### [oeis-a306459](https://wiki.lefttosolve.com/api/task/oeis-a306459)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A306459: n as a cube plus three tetrahedral numbers
-
-### [oeis-a335315](https://wiki.lefttosolve.com/api/task/oeis-a335315)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A335315: distinct sequence where digit sums of adjacent pairs divide their concatenation
-
-### [oeis-a337476](https://wiki.lefttosolve.com/api/task/oeis-a337476)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A337476: position of the first occurrence of n in A337474
-
 ### [oeis-a360589](https://wiki.lefttosolve.com/api/task/oeis-a360589)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1961,12 +1895,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A387731: a Yellowstone-like permutation variant
-
-### [OeisA945.every_prime_occurs](https://wiki.lefttosolve.com/api/task/OeisA945.every_prime_occurs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Euclid-Mullin sequence
 
 ### [opg-mso-alternation-hierarchy-over-pictures](https://wiki.lefttosolve.com/api/task/opg-mso-alternation-hierarchy-over-pictures)
 
@@ -2003,12 +1931,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Infinitely many perfect numbers conjecture.
-
-### [PoincareConjecture.poincare_conjecture.variants.smooth_implication](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.smooth_implication)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture — smooth implication
 
 ### [smith-longest-cycles-conjecture](https://wiki.lefttosolve.com/api/task/smith-longest-cycles-conjecture)
 
@@ -2051,12 +1973,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Serre's uniformity question over $\mathbb{Q}$
-
-### [Hilbert5.hilbert_smith_conjecture](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hilbert–Smith conjecture
 
 <!-- Page 5 of 6 -->
 

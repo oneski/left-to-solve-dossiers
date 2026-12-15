@@ -1,40 +1,31 @@
+# Erdős Problem 654 — general position
+
+**Left to Solve ID** `Erdos654.erdos_654.variants.general_position` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos654.erdos_654.variants.general_position)
+
 ## Summary
 
-**Erdős Problem 654 — general position** · Left to Solve ID `Erdos654.erdos_654.variants.general_position` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos654.erdos_654.variants.general_position) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos654.erdos_654.variants.general_position.R1.lean#L134-L181) [#946977]
-
-The conditional general-position branch seeks a fixed improvement over one third in a pinned distinct-distance count. [#946977]
+For sets in general position the target improves the one-third lower bound on the number of distinct distances from some point by a fixed positive fraction. The indexed root has a proof at [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos654.erdos_654.variants.general_position.lean#L2247-L2248) [#2621734].
 
 ## Reduction tree
 
-Frontier route [`Erdos654.erdos_654.variants.general_position.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos654.erdos_654.variants.general_position.R1.lean#L134-L181) [#946977] derives `Erdos654.erdos_654.variants.general_position` from H1, H2. [#946977]
-Additional reduction [`Erdos654.erdos_654.variants.general_position.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos654.erdos_654.variants.general_position.R2.lean#L30-L30) [#946980] derives `Erdos654.erdos_654.variants.general_position` from H1, H2. [#946977]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos654.erdos_654.variants.general_position.R1.H2.lean#L19) establishes [`Erdos654.erdos_654.variants.general_position.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos654.erdos_654.variants.general_position.R1.lean#L48-L50) [#946973]. Its target is `∀ A : Finset ℝ², NonTrilinear (A : Set ℝ²) → ∀ y ∈ A, ∀ z ∈ A, y ≠ z → #(A.filter fun x => dist x y = dist x z) ≤ 2`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos654.erdos_654.variants.general_position.R2.H1.lean#L27) establishes [`Erdos654.erdos_654.variants.general_position.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos654.erdos_654.variants.general_position.R2.lean#L19-L23) [#946978].
+The solution applies Erdos654GP.main to near_extremal and apex_bound.
+
+- Conditional reduction [OMA.R_Erdos654_erdos_654_variants_general_position_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos654.erdos_654.variants.general_position.R1.lean#L134-L181) [#946977] from `H1 → H2`
+- Conditional reduction [OMA.R_Erdos654_erdos_654_variants_general_position_R2.main](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos654.erdos_654.variants.general_position.R2.lean#L30-L30) [#946980] from `H1 → H2`
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#946977]
-
-[`Erdos654.erdos_654.variants.general_position.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos654.erdos_654.variants.general_position.R1.lean#L39-L44) [#946972]
-
-```lean
-∃ δ > (0 : ℝ), ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition (A : Set ℝ²) → (#(A.offDiag.filter fun p => #(A.filter fun x => dist x p.1 = dist x p.2) ≤ 1) : ℝ) < δ * (n : ℝ) ^ 2 → ∃ x ∈ A, (1 / 3 + c) * (n : ℝ) < (distinctDistancesFrom A x : ℝ)
-```
+The frontier is settled with no open leaves. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos654.erdos_654.variants.general_position.lean#L2247-L2248) [#2621734] targets `type_of% @Erdos654.erdos_654.variants.general_position`. Any open labels below belong to alternative reductions and do not block the root.
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Translate the displayed exceptional-pair bound into a sum of multiplicities on perpendicular bisectors. Compare the resulting isosceles-triangle count with the lower bound forced by mostly triple distance classes. [#946972]
+- [OMA.R_Erdos654_erdos_654_variants_general_position_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos654.erdos_654.variants.general_position.R1.lean#L39-L44) [#946972] — open
+- [OMA.R_Erdos654_erdos_654_variants_general_position_R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos654.erdos_654.variants.general_position.R2.lean#L26-L28) [#946979] — open
+- [OMA.R_Erdos654_erdos_654_variants_general_position_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos654.erdos_654.variants.general_position.R1.lean#L48-L50) [#946973] — solved · [proof](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos654.erdos_654.variants.general_position.R1.H2.lean#L19-L33)
+- [OMA.R_Erdos654_erdos_654_variants_general_position_R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos654.erdos_654.variants.general_position.R2.lean#L19-L23) [#946978] — solved · [proof](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos654.erdos_654.variants.general_position.R2.H1.lean#L27-L28)
 
 ## Attempts and obstacles
 
-The ordered-pair convention counts a base twice. Keep this factor when solving for a positive improvement independent of the set size. [#946972]
+Separate the uniform gain from the choice of an apex in an individual set. The desired inequality is strict. This is a follow-up for reuse, outside the settled goal. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos654.erdos_654.variants.general_position.lean#L2247-L2248) [#2621734]
 
-Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#946977]
-
-Pending work by proof path
-
-- `proofs/Erdos654.erdos_654.variants.general_position.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos654.erdos_654.variants.general_position.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos654.erdos_654.variants.general_position.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos654.erdos_654.variants.general_position.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos654.erdos_654.variants.general_position.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966`. The Git blobs agree with upstream main `e33942f61f8d24ea873d1ba3b7e28ed8ca1962f7`. Checked `proofs/Erdos654.erdos_654.variants.general_position.R1.H2.lean`, `proofs/Erdos654.erdos_654.variants.general_position.R2.H1.lean`, `proofs/Erdos654.erdos_654.variants.general_position.lean`, `proofs/Erdos654.erdos_654.variants.general_position.R1.H1.lean`, `proofs/Erdos654.erdos_654.variants.general_position.R2.H2.lean`. Source review only, without a local Lean run.

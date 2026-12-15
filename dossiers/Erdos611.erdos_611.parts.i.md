@@ -1,42 +1,29 @@
+# Erdős Problem 611 — i
+
+**Left to Solve ID** `Erdos611.erdos_611.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos611.erdos_611.parts.i)
+
 ## Summary
 
-**Erdős Problem 611 — i** · Left to Solve ID `Erdos611.erdos_611.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos611.erdos_611.parts.i) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R1.lean#L33-L34) [#944554]
+Find a small set meeting every nontrivial maximal clique when all maximal cliques are large. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos611.erdos_611.parts.i) and the pinned reduction target below.
 
-Seek a sublinear transversal when every maximal clique has size linear in the number of vertices. [#944554]
+`theorem erdos_611.parts.i : ∀ c > (0 : ℝ), ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ G : SimpleGraph (Fin n), AllMaximalCliquesAtLeast G (c * (n : ℝ)) → (G.cliqueTransversalNumber : ℝ) ≤ ε * (n : ℝ)`
 
 ## Reduction tree
 
-Frontier route [`Erdos611.erdos_611.parts.i.R1`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R1.lean#L33-L34) [#944554] derives `Erdos611.erdos_611.parts.i` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R1.lean#L13-L22) [#944552], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R1.lean#L25-L31) [#944553]. [#944554]
-Additional reduction [`Erdos611.erdos_611.parts.i.R2`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R2.lean#L611-L625) [#1252285] derives `Erdos611.erdos_611.parts.i` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R2.lean#L551-L554) [#1252282], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R2.lean#L547-L547) [#1252281]. [#944554]
-Additional reduction [`Erdos611.erdos_611.parts.i.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R2.H2.R1.lean#L469-L488) [#2464772] derives `Erdos611.erdos_611.parts.i.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R2.H2.R1.lean#L387-L396) [#2464768], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R2.H2.R1.lean#L401-L412) [#2464769]. [#1252281]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/proofs/Erdos611.erdos_611.parts.i.R1.H1.lean#L36)  establishes [`Erdos611.erdos_611.parts.i.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R1.lean#L13-L22) [#944552].
+The remaining finite statement compares n with k times each maximal clique size and requires m times the transversal size to be at most n. [Erdos611.erdos_611.parts.i.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos611.erdos_611.parts.i.R1.lean#L33-L34) [#944554] derives its target conditionally from `H1 → H2`. [Erdos611.erdos_611.parts.i.R2](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos611.erdos_611.parts.i.R2.lean#L611-L625) [#1252285] derives its target conditionally from `H1 → H2`. [Erdos611.erdos_611.parts.i.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos611.erdos_611.parts.i.R2.H2.R1.lean#L469-L488) [#2464772] derives its target conditionally from `H1 → H2 → OMA.R_Erdos611_erdos_611_parts_i_R2.H2`. [Accepted proof of Erdos611.erdos_611.parts.i.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos611.erdos_611.parts.i.R1.H1.lean#L36-L80) [#944552] [Accepted proof of Erdos611.erdos_611.parts.i.R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos611.erdos_611.parts.i.R2.H2.R1.H1.lean#L3-L4) [#2464768]
 
 ## Open hypotheses
 
-The selected route has 1 open leaf. [#944554]
+- [`Erdos611.erdos_611.parts.i.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos611.erdos_611.parts.i.R1.lean#L25-L31) [#944553]
 
-[`Erdos611.erdos_611.parts.i.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/47583886fc5d1cd6d437f2e13443badd31c0e694/reductions/Erdos611.erdos_611.parts.i.R1.lean#L25-L31) [#944553]
-
-```lean
-∀ k m : ℕ, 1 ≤ k → 1 ≤ m → ∃ N : ℕ, ∀ n ≥ N, ∀ G : SimpleGraph (Fin n), (∀ S : Finset (Fin n), (∀ u ∈ S, ∀ v ∈ S, u ≠ v → G.Adj u v) → (∀ w : Fin n, w ∉ S → ∃ u ∈ S, ¬ G.Adj w u) → n ≤ k * S.card) → ∃ T : Finset (Fin n), m * T.card ≤ n ∧ ∀ S : Finset (Fin n), 2 ≤ S.card → (∀ u ∈ S, ∀ v ∈ S, u ≠ v → G.Adj u v) → (∀ w : Fin n, w ∉ S → ∃ u ∈ S, ¬ G.Adj w u) → (T ∩ S).Nonempty
-```
+  `∀ k m : ℕ, 1 ≤ k → 1 ≤ m → ∃ N : ℕ, ∀ n ≥ N, ∀ G : SimpleGraph (Fin n), (∀ S : Finset (Fin n), (∀ u ∈ S, ∀ v ∈ S, u ≠ v → G.Adj u v) → (∀ w : Fin n, w ∉ S → ∃ u ∈ S, ¬ G.Adj w u) → n ≤ k * S.card) → ∃ T : Finset (Fin n), m * T.card ≤ n ∧ ∀ S : Finset (Fin n), 2 ≤ S.card → (∀ u ∈ S, ∀ v ∈ S, u ≠ v → G.Adj u v) → (∀ w : Fin n, w ∉ S → ∃ u ∈ S, ¬ G.Adj w u) → (T ∩ S).Nonempty`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For H2 first treat graphs with fewer than exp(n/(2km)) maximal cliques by sampling floor(n/m) vertices uniformly and bounding the probability of missing each clique by an exponential. [#944553]
+The selected route uses `Erdos611.erdos_611.parts.i.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos611.erdos_611.parts.i.R2.lean#L551-L554) [#1252282], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos611.erdos_611.parts.i.R2.lean#L547-L547) [#1252281], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos611.erdos_611.parts.i.R2.H2.R1.lean#L401-L412) [#2464769], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos611.erdos_611.parts.i.R1.lean#L13-L22) [#944552], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos611.erdos_611.parts.i.R2.H2.R1.lean#L387-L396) [#2464768]. [#944554] [#1252285] [#2464772]
 
 ## Attempts and obstacles
 
-The hypothesis does not bound the number of maximal cliques. A structural compression or a separate argument is needed for larger families. [#944553]
+Proposed approach, unverified. Sample a fixed-size subset without replacement and bound the probability of missing one clique by a hypergeometric ratio. A union bound would require control of the number of maximal cliques or a smaller family certifying all intersections. [#944553]
 
-Checked 2026-12-13 UTC at wiki index `47583886fc5d1cd6d437f2e13443badd31c0e694`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `26db5bf966c9114340e144ca5bf0225aa1a229e0`. Source review only, without a local Lean run. [#944554]
-
-Pending work by proof path
-
-- `proofs/Erdos611.erdos_611.parts.i.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/Erdos611.erdos_611.parts.i.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/Erdos611.erdos_611.parts.i.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/Erdos611.erdos_611.parts.i.R2.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/Erdos611.erdos_611.parts.i.R2.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/Erdos611.erdos_611.parts.i.R2.H2.R1.H1.lean` — pending listing for PR #269459 (unverified, excluded from proof evidence) at 2026-12-13T14:58:17.387Z
-- `proofs/Erdos611.erdos_611.parts.i.R2.H2.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+Reviewed 2026-12-15 UTC at wiki index `622253ef1fb6e73cbcc272ef038b648e434b5207`. The cited source files agree with upstream main `2aa4b637a90920435038a83e5a8a17f0497f142f`. Checked `proofs/Erdos611.erdos_611.parts.i.lean`, `proofs/Erdos611.erdos_611.parts.i.R1.H2.lean`. Source review only, without local Lean execution.
