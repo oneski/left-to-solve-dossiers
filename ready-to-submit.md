@@ -1,6 +1,6 @@
 # Ready to submit
 
-**9,300 dossiers waiting to submit.**
+**9,325 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -9319,3 +9319,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-474696`](dossiers/mo-474696.md) |
 | [`oeis-a366410`](dossiers/oeis-a366410.md) |
 | [`mo-388694`](dossiers/mo-388694.md) |
+| [`Erdos408.erdos_408.variants.ford_konyagin_luca`](dossiers/Erdos408.erdos_408.variants.ford_konyagin_luca.md) |
+| [`Erdos65.erdos_65.parts.i`](dossiers/Erdos65.erdos_65.parts.i.md) |
+| [`Erdos727.erdos_727.variants.k_1_2`](dossiers/Erdos727.erdos_727.variants.k_1_2.md) |
+| [`Mathoverflow17560.mathoverflow_17560.variants.with_5`](dossiers/Mathoverflow17560.mathoverflow_17560.variants.with_5.md) |
+| [`OeisA179524.conjecture3`](dossiers/OeisA179524.conjecture3.md) |
+| [`SidorenkoConjecture.tournament_anti_sidorenko_single_even_degree_tree`](dossiers/SidorenkoConjecture.tournament_anti_sidorenko_single_even_degree_tree.md) |
+| [`Erdos669.erdos_669.variants.burr_grunbaum_sloane_atLeast`](dossiers/Erdos669.erdos_669.variants.burr_grunbaum_sloane_atLeast.md) |
+| [`Green15.green_15`](dossiers/Green15.green_15.md) |
+| [`Erdos193.erdos_193_z2`](dossiers/Erdos193.erdos_193_z2.md) |
+| [`Arxiv.2507.17780.tx_graffiti_conjecture_2`](dossiers/Arxiv.2507.17780.tx_graffiti_conjecture_2.md) |
+| [`Erdos668.erdos_668.variants.four_points`](dossiers/Erdos668.erdos_668.variants.four_points.md) |
+| [`Erdos1051.erdos_1051.variants.rapid_growth`](dossiers/Erdos1051.erdos_1051.variants.rapid_growth.md) |
+| [`Green16.green_16_lower_bound`](dossiers/Green16.green_16_lower_bound.md) |
+| [`mo-483079`](dossiers/mo-483079.md) |
+| [`mo-182853`](dossiers/mo-182853.md) |
+| [`mo-244635`](dossiers/mo-244635.md) |
+| [`mo-437711`](dossiers/mo-437711.md) |
+| [`mo-351100`](dossiers/mo-351100.md) |
+| [`mo-196022`](dossiers/mo-196022.md) |
+| [`Erdos1074.erdos_1074.variants.EHSNumbers_init`](dossiers/Erdos1074.erdos_1074.variants.EHSNumbers_init.md) |
+| [`mo-245458`](dossiers/mo-245458.md) |
+| [`mo-320518`](dossiers/mo-320518.md) |
+| [`mo-456677`](dossiers/mo-456677.md) |
+| [`Arxiv.2602.05192.finiteAdditiveConvolution_degree`](dossiers/Arxiv.2602.05192.finiteAdditiveConvolution_degree.md) |
+| [`oeis-a309389`](dossiers/oeis-a309389.md) |
