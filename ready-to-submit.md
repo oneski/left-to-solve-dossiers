@@ -1,6 +1,6 @@
 # Ready to submit
 
-**12,700 dossiers waiting to submit.**
+**12,725 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -12719,3 +12719,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-249259`](dossiers/mo-249259.md) |
 | [`mo-256694`](dossiers/mo-256694.md) |
 | [`mo-243358`](dossiers/mo-243358.md) |
+| [`wpc-dixmier-unitarizability`](dossiers/wpc-dixmier-unitarizability.md) |
+| [`wp-universal-point-sets-of-subquadratic-size-for-planar-graphs`](dossiers/wp-universal-point-sets-of-subquadratic-size-for-planar-graphs.md) |
+| [`opg-the-double-cap-conjecture`](dossiers/opg-the-double-cap-conjecture.md) |
+| [`opg-number-of-cliques-in-minor-closed-classes`](dossiers/opg-number-of-cliques-in-minor-closed-classes.md) |
+| [`oeis-a396097`](dossiers/oeis-a396097.md) |
+| [`oeis-a394819`](dossiers/oeis-a394819.md) |
+| [`oeis-a390791`](dossiers/oeis-a390791.md) |
+| [`oeis-a386608`](dossiers/oeis-a386608.md) |
+| [`oeis-a384930`](dossiers/oeis-a384930.md) |
+| [`oeis-a383423`](dossiers/oeis-a383423.md) |
+| [`oeis-a382485`](dossiers/oeis-a382485.md) |
+| [`oeis-a377218`](dossiers/oeis-a377218.md) |
+| [`oeis-a376463`](dossiers/oeis-a376463.md) |
+| [`oeis-a374416`](dossiers/oeis-a374416.md) |
+| [`oeis-a374090`](dossiers/oeis-a374090.md) |
+| [`oeis-a374057`](dossiers/oeis-a374057.md) |
+| [`oeis-a368460`](dossiers/oeis-a368460.md) |
+| [`oeis-a368108`](dossiers/oeis-a368108.md) |
+| [`oeis-a365625`](dossiers/oeis-a365625.md) |
+| [`oeis-a365485`](dossiers/oeis-a365485.md) |
+| [`oeis-a365028`](dossiers/oeis-a365028.md) |
+| [`oeis-a365027`](dossiers/oeis-a365027.md) |
+| [`oeis-a364299`](dossiers/oeis-a364299.md) |
+| [`oeis-a362733`](dossiers/oeis-a362733.md) |
+| [`oeis-a362676`](dossiers/oeis-a362676.md) |
