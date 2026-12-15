@@ -1,6 +1,6 @@
 # Ready to submit
 
-**5,950 dossiers waiting to submit.**
+**5,975 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -5969,3 +5969,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-472503`](dossiers/mo-472503.md) |
 | [`oeis-a222955`](dossiers/oeis-a222955.md) |
 | [`mo-473003`](dossiers/mo-473003.md) |
+| [`mo-444174`](dossiers/mo-444174.md) |
+| [`oeis-a243485`](dossiers/oeis-a243485.md) |
+| [`arxiv-1810.12693`](dossiers/arxiv-1810.12693.md) |
+| [`wp-eden-s-conjecture`](dossiers/wp-eden-s-conjecture.md) |
+| [`erdos-1112`](dossiers/erdos-1112.md) |
+| [`opg-realisation-problem-for-the-space-of-knots-in-the-3-sphere`](dossiers/opg-realisation-problem-for-the-space-of-knots-in-the-3-sphere.md) |
+| [`mo-291531`](dossiers/mo-291531.md) |
+| [`oeis-a178319`](dossiers/oeis-a178319.md) |
+| [`arxiv-2202.11520`](dossiers/arxiv-2202.11520.md) |
+| [`mo-61097`](dossiers/mo-61097.md) |
+| [`oeis-a262826`](dossiers/oeis-a262826.md) |
+| [`arxiv-2003.01415`](dossiers/arxiv-2003.01415.md) |
+| [`mo-251720`](dossiers/mo-251720.md) |
+| [`oeis-a218981`](dossiers/oeis-a218981.md) |
+| [`arxiv-2608.18402`](dossiers/arxiv-2608.18402.md) |
+| [`mo-61848`](dossiers/mo-61848.md) |
+| [`oeis-a053922`](dossiers/oeis-a053922.md) |
+| [`mo-439179`](dossiers/mo-439179.md) |
+| [`oeis-a064386`](dossiers/oeis-a064386.md) |
+| [`mo-366807`](dossiers/mo-366807.md) |
+| [`oeis-a222030`](dossiers/oeis-a222030.md) |
+| [`mo-296403`](dossiers/mo-296403.md) |
+| [`oeis-a262375`](dossiers/oeis-a262375.md) |
+| [`mo-383427`](dossiers/mo-383427.md) |
+| [`oeis-a073591`](dossiers/oeis-a073591.md) |
