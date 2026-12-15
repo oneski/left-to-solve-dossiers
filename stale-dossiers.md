@@ -222,95 +222,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Regularity of solutions of Vlasov–Maxwell equations
 
-### [Green14.W_3_19](https://wiki.lefttosolve.com/api/task/Green14.W_3_19)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 14 — W 3 19
-
-### [OeisA249609.conjecture](https://wiki.lefttosolve.com/api/task/OeisA249609.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest $m \in [1, n]$ such that $\binom{n}{m}$ is evil
-
-### [oeis-a085068](https://wiki.lefttosolve.com/api/task/oeis-a085068)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a085068
-
-### [Arxiv.2607.06396.alon_tarsi_short_cycle_cover](https://wiki.lefttosolve.com/api/task/Arxiv.2607.06396.alon_tarsi_short_cycle_cover)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjecture 4 (Alon-Tarsi, 1985), simple-graph specialization.
-
 ### [WrittenOnTheWallII.GraphConjecture189.conjecture189](https://wiki.lefttosolve.com/api/task/WrittenOnTheWallII.GraphConjecture189.conjecture189)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Written on the Wall II - Conjecture 189
 
-### [Erdos687.erdos_687.parts.iii](https://wiki.lefttosolve.com/api/task/Erdos687.erdos_687.parts.iii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 687 — iii
-
-### [Erdos827.erdos_827.variants.n_five_le](https://wiki.lefttosolve.com/api/task/Erdos827.erdos_827.variants.n_five_le)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 827 — n five le
-
 ### [mo-264127](https://wiki.lefttosolve.com/api/task/mo-264127)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Infection of a neighbor in regular graphs
-
-### [TwinPrimes.twin_primes](https://wiki.lefttosolve.com/api/task/TwinPrimes.twin_primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Twin prime conjecture
-
-### [Erdos30.erdos_30](https://wiki.lefttosolve.com/api/task/Erdos30.erdos_30)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 30
-
-### [Erdos1082.erdos_1082.parts.i](https://wiki.lefttosolve.com/api/task/Erdos1082.erdos_1082.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1082 — i
-
-### [PoincareConjecture.poincare_conjecture.variants.dimension_ge_five](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.dimension_ge_five)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture — dimension ge five
-
-### [ChowlaLiouvilleConjecture.chowla_liouville_conjecture](https://wiki.lefttosolve.com/api/task/ChowlaLiouvilleConjecture.chowla_liouville_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chowla's Conjecture
-
-### [wpc-yang-mills-existence-and-mass-gap](https://wiki.lefttosolve.com/api/task/wpc-yang-mills-existence-and-mass-gap)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Yang–Mills existence and mass gap
-
-### [OeisA63880.mod_216_of_a](https://wiki.lefttosolve.com/api/task/OeisA63880.mod_216_of_a)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures associated with A063880 — mod 216 of a
 
 ### [oeis-a117339](https://wiki.lefttosolve.com/api/task/oeis-a117339)
 
