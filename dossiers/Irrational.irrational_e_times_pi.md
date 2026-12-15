@@ -1,38 +1,32 @@
 # Open questions on irrationality of numbers — irrational e times pi
 
-**Left to Solve ID** `Irrational.irrational_e_times_pi`
+**Left to Solve ID** `Irrational.irrational_e_times_pi` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Irrational.irrational_e_times_pi)
 
-The requested reduction strengthens irrationality of eπ to transcendence. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Irrational.lean#L58) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Irrational.irrational_e_times_pi)
+## Summary
 
-The indexed root statement is:
+Is the product of e and π irrational? The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Irrational.irrational_e_times_pi) and the pinned reduction target below.
 
-```lean
-theorem irrational_e_times_pi :
-    Irrational (e * π)
-```
+`theorem irrational_e_times_pi : Irrational (e * π)`
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route reduces the root to the exact inputs below; every listed open input is still required. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Irrational.irrational_e_times_pi.R1.lean)
+The accepted implication would convert transcendence to irrationality. The nested route requires a return-time bound and a simultaneous separation estimate. [Irrational.irrational_e_times_pi.R1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Irrational.irrational_e_times_pi.R1.lean#L25-L27) [#963771] derives its target conditionally from `H1 → H2`. [Irrational.irrational_e_times_pi.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Irrational.irrational_e_times_pi.R1.H1.R1.lean#L32-L76) [#2609492] derives its target conditionally from `H1 → H2 → OMA.R_Irrational_irrational_e_times_pi_R1.H1`. [Accepted proof of Irrational.irrational_e_times_pi.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Irrational.irrational_e_times_pi.R1.H2.lean#L10-L11) [#963769]
 
-Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Irrational.irrational_e_times_pi.R1.H2.lean).
+## Open hypotheses
 
-The indexed accepted contributions are:
+- [`Irrational.irrational_e_times_pi.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Irrational.irrational_e_times_pi.R1.H1.R1.lean#L23-L25) [#2609490]
 
-- `Irrational.irrational_e_times_pi.R1.H2` discharges `OMA.R_Irrational_irrational_e_times_pi_R1.H2`. Its indexed conclusion is: Prop := Transcendental ℚ (Real.exp 1 * Real.pi) → Irrational (Real.exp 1 * Real.pi). [Accepted declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Irrational.irrational_e_times_pi.R1.H2.lean#L10-L11)
+  `∀ d : ℕ, 0 < d → ∀ᶠ t : ℕ in atTop, ∃ n : ℕ, n < t^(4*(d-1)+1) ∧ returnsAt d n t`
+- [`Irrational.irrational_e_times_pi.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Irrational.irrational_e_times_pi.R1.H1.R1.lean#L27-L30) [#2609491]
 
-## Remaining Lean goal
+  `∀ d : ℕ, 0 < d → ∀ a : ℤ, a ≠ 0 → ∀ᶠ t : ℕ in atTop, ∀ n : ℕ, n < t^(4*(d-1)+1) → returnsAt d n t → ∀ b : ℤ, 1 ≤ (t : ℝ)^2 * |(a : ℝ) * (2^n * x^d) - b|`
 
-- `Irrational.irrational_e_times_pi.R1.H1` · [Lean declaration 931317](https://wiki.lefttosolve.com/api/decl/931317).
+## Useful lemmas
 
-```lean
-Transcendental ℚ (Real.exp 1 * Real.pi)
-```
+The selected route uses `Irrational.irrational_e_times_pi.R1`, `Irrational.irrational_e_times_pi.R1.H1.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Irrational.irrational_e_times_pi.R1.lean#L16-L16) [#963768], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Irrational.irrational_e_times_pi.R1.lean#L18-L19) [#963769]. [#963771] [#2609492]
 
-## Proof lead
+## Attempts and obstacles
 
-The exact leaf asks for Transcendental ℚ (exp 1*pi), which is stronger than irrationality and is not supplied by transcendence of either factor. Investigate whether another reduction avoids this stronger assertion; multiplying known transcendental numbers is not a valid bridge. This is an unverified research lead.
+Proposed approach, unverified. Partition the relevant fractional parts into boxes and count states up to the displayed power of t. Verify that subtracting two visit times really implies returnsAt for the dyadic orbit. The lower bound for every integer b remains independent. [#2609490] [#2609491]
 
-## Verification
-
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Irrational.irrational_e_times_pi.lean`, `proofs/Irrational.irrational_e_times_pi.R1.H1.lean`. The checks cover the indexed declarations and exact proof paths in the cached upstream tree, not a fresh checkout build. Full reduction sources were not downloaded; the linked pinned declaration records are the statement evidence. No reuse proof was proposed or checked with `oma.sh check`. No computation was performed or Lean-checked. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Irrational.irrational_e_times_pi)
+Reviewed 2026-12-15 UTC at wiki index `dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966`. The cited source files agree with upstream main `605f92bf6dc965ed8a2f0fc4bd5198c080e74d6d`. Checked `proofs/Irrational.irrational_e_times_pi.lean`, `proofs/Irrational.irrational_e_times_pi.R1.H1.R1.H1.lean`, `proofs/Irrational.irrational_e_times_pi.R1.H1.R1.H2.lean`. Source review only, without local Lean execution.

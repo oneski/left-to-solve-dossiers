@@ -1,33 +1,32 @@
 # Erdős Problem 938
 
-**Left to Solve ID** `Erdos938.erdos_938`
+**Left to Solve ID** `Erdos938.erdos_938` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos938.erdos_938)
 
-Arithmetic progressions of three consecutive powerful numbers are conjectured to have bounded largest member. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/938.lean#L37) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos938.erdos_938)
+## Summary
 
-## Reduction and accepted work
+Are there only finitely many three-term arithmetic progressions of consecutive powerful numbers? The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos938.erdos_938) and the pinned reduction target below.
 
-The selected conditional reduction tree is:
+`theorem erdos_938 : {P : Finset ℕ | (P : Set ℕ).IsAPOfLength 3 ∧ ∃ k, P = {nth Powerful k, nth Powerful (k + 1), nth Powerful (k + 2)}}.Finite`
 
-- `Erdos938.erdos_938` is reduced by [Erdos938.erdos_938.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos938.erdos_938.R1.lean).
+## Reduction tree
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos938.erdos_938.R1.H1.lean).
+The reduction asks for upper bounds in the general nonsquare cases and a residual parametrized square configuration. [Erdos938.erdos_938.R1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos938.erdos_938.R1.lean#L32-L33) [#955809] derives its target conditionally from `H1 → H2`. [Erdos938.erdos_938.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos938.erdos_938.R1.H2.R2.lean#L144-L185) [#2619918] derives its target conditionally from `H1 → H2 → OMA.R_Erdos938_erdos_938_R1.H2`. [Accepted proof of Erdos938.erdos_938.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos938.erdos_938.R1.H1.lean#L32-L67) [#955807]
 
-The completed inputs contribute:
+## Open hypotheses
 
-- `Erdos938.erdos_938.R1.H1`: Every powerful number admits Golomb's representation `u^2 * v^3`, and `Nat.nth Powerful` is strictly increasing; thus finiteness of 3-term arithmetic progressions of consecutive powerful numbers reduces to a uniform upper bound on triples `a < b < c` of `u^2 * v^3` numbers satisfying `a + c = 2 * b` with no `u^2 * v^3` number strictly between `a` and `c` other than `b`. [Accepted input declaration](https://wiki.lefttosolve.com/api/decl/923513).
+- [`Erdos938.erdos_938.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos938.erdos_938.R1.H2.R2.lean#L132-L136) [#2619916]
 
-## Remaining Lean goal
+  `∃ B : ℕ, ∀ a b c : ℕ, a < b → b < c → a+c = 2*b → golomb a → golomb b → golomb c → noIntervening a b c → ¬ (squareNumber a ∧ squareNumber b) → ¬ (squareNumber a ∧ squareNumber c) → ¬ (squareNumber b ∧ squareNumber c) → c ≤ B`
+- [`Erdos938.erdos_938.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos938.erdos_938.R1.H2.R2.lean#L139-L142) [#2619917]
 
-- `Erdos938.erdos_938.R1.H2` · [Lean declaration 923514](https://wiki.lefttosolve.com/api/decl/923514).
+  `∃ B : ℕ, ∀ t u v : ℕ, 2 ≤ t → Odd t → Squarefree v → v % 8 = 7 → ¬ 3 ∣ v → u^2*v^3+2 = t^2 → noIntervening ((t-2)^2) ((t-1)^2) (t^2-2) → t^2-2 ≤ B`
 
-```lean
-∃ B : ℕ, ∀ a b c : ℕ, a < b → b < c → a + c = 2 * b → (∃ u v : ℕ, u ^ 2 * v ^ 3 = a) → (∃ u v : ℕ, u ^ 2 * v ^ 3 = b) → (∃ u v : ℕ, u ^ 2 * v ^ 3 = c) → (∀ m : ℕ, a < m → m < c → m ≠ b → ∀ u v : ℕ, u ^ 2 * v ^ 3 ≠ m) → c ≤ B
-```
+## Useful lemmas
 
-## Proof lead
+The selected route uses `Erdos938.erdos_938.R1`, `Erdos938.erdos_938.R1.H2.R2`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos938.erdos_938.R1.lean#L24-L30) [#955808], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos938.erdos_938.R1.lean#L12-L20) [#955807]. [#955809] [#2619918]
 
-Translate u²v³ representations into the exact powerful-number predicate, then exploit the condition excluding every other powerful number strictly between a and c. A useful first reduction classifies possible squarefree cubic kernels of the three terms; any finiteness argument must also bound those kernels. Finiteness for fixed kernels alone does not yield a universal B. This is an unverified research lead.
+## Attempts and obstacles
 
-## Verification
+Proposed approach, unverified. For the latter substitute the two consecutive squares and t² − 2 into the progression relation. Try to construct an intervening powerful number for all sufficiently large admissible t. Preserve the strict inequalities in noIntervening. [#2619916] [#2619917]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos938.erdos_938.lean`, `proofs/Erdos938.erdos_938.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos938.erdos_938) Full Lean source files were not downloaded in this pass; source checks use the indexed declarations and their pinned source references. No complete reuse proof is proposed, and `oma.sh check` was not run. Desk availability and pending submissions were not checked.
+Reviewed 2026-12-15 UTC at wiki index `dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966`. The cited source files agree with upstream main `605f92bf6dc965ed8a2f0fc4bd5198c080e74d6d`. Checked `proofs/Erdos938.erdos_938.lean`, `proofs/Erdos938.erdos_938.R1.H2.R2.H1.lean`, `proofs/Erdos938.erdos_938.R1.H2.R2.H2.lean`. Source review only, without local Lean execution.

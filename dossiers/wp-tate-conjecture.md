@@ -1,38 +1,33 @@
 # The rational Tate conjecture
 
-**Left to Solve ID** `wp-tate-conjecture`
+**Left to Solve ID** `wp-tate-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-tate-conjecture)
 
 ## Summary
 
-The rational Tate conjecture predicts that the relevant Galois-invariant étale cohomology classes of a smooth projective variety arise from algebraic cycles.
-
-[Wiki problem](https://wiki.lefttosolve.com/problem/wp-tate-conjecture) · [Root Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/statements/wp-tate-conjecture.lean#L174-L179)
+The goal asks for the Tate condition in every degree for the specified smooth projective varieties. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/statements/wp-tate-conjecture.lean#L174-L179) [#1221243]
 
 ## Reduction tree
 
-The selected route is the root `wp-tate-conjecture` itself. [Root declaration](https://wiki.lefttosolve.com/api/decl/1306727)
+Separate degrees zero and one from higher degrees, then distinguish the characteristics in the higher range. [wp-tate-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/wp-tate-conjecture.R1.lean#L37-L46) [#2624887] derives its target conditionally from `H1 → H2 → H3`.
 
 ## Open hypotheses
 
-- `wp-tate-conjecture` is open. `OMA.S_wp_tate_conjecture.main` [#1306727] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/statements/wp-tate-conjecture.lean#L174-L179))
+- [`wp-tate-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/wp-tate-conjecture.R1.lean#L8-L14) [#2624884]
 
-```lean
-∀ (K : Type) [Field K] [Field.FG K] (X : Scheme.{0}) [IsIntegral X]
-      (f : X ⟶ fieldSpec K) (N : ℕ) (e : X ⟶ Proj (projectiveGrading K N)),
-      Smooth f → IsClosedImmersion e → e ≫ projectiveBase K N = f →
-      ∀ (ℓ : ℕ) [Fact ℓ.Prime], (ℓ : K) ≠ 0 → ∀ i : ℕ, tateInDegree f ℓ i
-```
+  `∀ (K : Type) [Field K] [Field.FG K] (X : Scheme.{0}) [IsIntegral X] (f : X ⟶ fieldSpec K) (N : ℕ), letI : GradedAlgebra (projectiveGrading K N) := MvPolynomial.gradedAlgebra ∀ (e : X ⟶ Proj (projectiveGrading K N)), Smooth f → IsClosedImmersion e → e ≫ projectiveBase K N = f → ∀ (ℓ : ℕ) [Fact ℓ.Prime], (ℓ : K) ≠ 0 → ∀ i : ℕ, i ≤ 1 → tateInDegree f ℓ i`
+- [`wp-tate-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/wp-tate-conjecture.R1.lean#L18-L24) [#2624885]
+
+  `∀ (K : Type) [Field K] [Field.FG K] [CharZero K] (X : Scheme.{0}) [IsIntegral X] (f : X ⟶ fieldSpec K) (N : ℕ), letI : GradedAlgebra (projectiveGrading K N) := MvPolynomial.gradedAlgebra ∀ (e : X ⟶ Proj (projectiveGrading K N)), Smooth f → IsClosedImmersion e → e ≫ projectiveBase K N = f → ∀ (ℓ : ℕ) [Fact ℓ.Prime], (ℓ : K) ≠ 0 → ∀ i : ℕ, 2 ≤ i → tateInDegree f ℓ i`
+- [`wp-tate-conjecture.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/wp-tate-conjecture.R1.lean#L28-L35) [#2624886]
+
+  `∀ (K : Type) [Field K] [Field.FG K] (X : Scheme.{0}) [IsIntegral X] (f : X ⟶ fieldSpec K) (N : ℕ), letI : GradedAlgebra (projectiveGrading K N) := MvPolynomial.gradedAlgebra ∀ (e : X ⟶ Proj (projectiveGrading K N)), ringChar K ≠ 0 → Smooth f → IsClosedImmersion e → e ≫ projectiveBase K N = f → ∀ (ℓ : ℕ) [Fact ℓ.Prime], (ℓ : K) ≠ 0 → ∀ i : ℕ, 2 ≤ i → tateInDegree f ℓ i`
 
 ## Useful lemmas
 
-The selected route has no accepted leaf discharge.
+The selected route uses `wp-tate-conjecture.R1`. The implication still requires the displayed inputs. [#1221243] [#2624887]
 
 ## Attempts and obstacles
 
-The root reports identify two gaps: the general Tate assertion over finitely generated fields and the formal bridge between the support formulation and the intended cohomology classes. A special case over a finite field leaves the general field and variety quantifiers unresolved. [`wp-tate-conjecture`](https://wiki.lefttosolve.com/api/failures?target=wp-tate-conjecture)
+Proposed approach, unverified. Split H1 into the two possible values of i. Start with the image of the fundamental class in degree zero and identify the divisor class map for degree one. Check the actual definition of tateInDegree before importing any comparison theorem. [#2624884] [#2624885] [#2624886]
 
-**Unverified proof lead.** Start by unfolding tateInDegree and proving the degree-zero case using geometric connected components and their finite Galois permutation action. A finite-orbit averaging lemma over rational coefficients can bridge invariant support classes to cycles defined over the base field. This does not resolve arbitrary codimension: the general cycle-generation assertion is the conjectural content, even after localization and purity are available.
-
-### Verification
-
-Checked 2026-12-10 UTC at wiki index `cbca7557de8ea4239ee3de83b0393f888fadec57` and upstream `main` `25c7c39350476f8ebf1d93d0aead22d5ac083934`. Compared the pinned declaration files by Git blob ID. The exact proof and reduction inventory checked for pending work was `proofs/wp-tate-conjecture.lean`, `reductions/wp-tate-conjecture.R1.lean`, `reductions/wp-tate-conjecture.R2.lean`, `reductions/wp-tate-conjecture.R3.lean`, `reductions/wp-tate-conjecture.R4.lean`, `statements/wp-tate-conjecture.lean`. The query returned no matches.
+Reviewed 2026-12-15 UTC at wiki index `dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966`. The cited source files agree with upstream main `605f92bf6dc965ed8a2f0fc4bd5198c080e74d6d`. Checked `proofs/wp-tate-conjecture.lean`, `proofs/wp-tate-conjecture.R1.H1.lean`, `proofs/wp-tate-conjecture.R1.H2.lean`, `proofs/wp-tate-conjecture.R1.H3.lean`. Source review only, without local Lean execution.

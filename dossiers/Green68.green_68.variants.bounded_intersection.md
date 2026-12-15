@@ -1,36 +1,32 @@
 # Ben Green's Open Problem 68 — bounded intersection
 
-**Left to Solve ID** `Green68.green_68.variants.bounded_intersection`
+**Left to Solve ID** `Green68.green_68.variants.bounded_intersection` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green68.green_68.variants.bounded_intersection)
 
-For large prime fields, put all but ε*p points of a set meeting each line at most k times on a nonzero curve of degree bounded only by k. The selected route seeks a dense irreducible component and a uniform bound on the number of such components. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/68.lean#L123) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green68.green_68.variants.bounded_intersection)
+## Summary
 
-## Reduction and accepted work
+Can a nonzero polynomial of degree bounded in terms of k cover all but εp points of a planar set meeting each line in at most k points? The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Green68.green_68.variants.bounded_intersection) and the pinned reduction target below.
 
-The selected conditional route separates the following residual cases; all listed inputs are needed on this route, and the reductions alone do not prove the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green68.green_68.variants.bounded_intersection.R1.lean)
+`theorem green_68.variants.bounded_intersection : ∀ k : ℕ, ∃ d : ℕ, ∀ ε : ℝ, 0 < ε → ∃ p₀ : ℕ, ∀ (p : ℕ) [Fact p.Prime], p₀ ≤ p → ∀ A : Finset (Fin 2 → ZMod p), MeetsLinesInAtMost k A → ∃ F : MvPolynomial (Fin 2) (ZMod p), F ≠ 0 ∧ F.totalDegree ≤ d ∧ (numOffCurve F A : ℝ) ≤ ε * p`
 
-The selected route lists its open inputs below.
+## Reduction tree
 
-Conditional bridge declarations (the H-names are local to each linked reduction):
+R1 separates concentration on an irreducible curve from a uniform bound on the number of such components. [Green68.green_68.variants.bounded_intersection.R1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Green68.green_68.variants.bounded_intersection.R1.lean#L39-L100) [#961975] derives its target conditionally from `H1 → H2`. [Green68.green_68.variants.bounded_intersection.R2](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Green68.green_68.variants.bounded_intersection.R2.lean#L76-L90) [#2617650] derives its target conditionally from `H1 → H2`.
 
-- [reductions/Green68.green_68.variants.bounded_intersection.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Green68.green_68.variants.bounded_intersection.R1.lean#L39-L100): `H1 → H2 → type_of% @Green68.green_68.variants.bounded_intersection`.
+## Open hypotheses
 
-## Remaining Lean goal
+- [`Green68.green_68.variants.bounded_intersection.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Green68.green_68.variants.bounded_intersection.R1.lean#L20-L25) [#961973]
 
-- `Green68.green_68.variants.bounded_intersection.R1.H1` · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Green68.green_68.variants.bounded_intersection.R1.lean#L20-L25) · [Lean declaration 929530](https://wiki.lefttosolve.com/api/decl/929530).
+  `∀ k : ℕ, ∃ d : ℕ, ∀ ε : ℝ, 0 < ε → ∃ δ : ℝ, 0 < δ ∧ ∃ p₀ : ℕ, ∀ (p : ℕ) [Fact p.Prime], p₀ ≤ p → ∀ A : Finset (Fin 2 → ZMod p), MeetsLinesInAtMost k A → ε * p ≤ (A.card : ℝ) → ∃ F : MvPolynomial (Fin 2) (ZMod p), Irreducible F ∧ F.totalDegree ≤ d ∧ ∃ B ⊆ A, δ * p ≤ (B.card : ℝ) ∧ ∀ a ∈ B, MvPolynomial.eval a F = 0`
+- [`Green68.green_68.variants.bounded_intersection.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Green68.green_68.variants.bounded_intersection.R1.lean#L29-L37) [#961974]
 
-```lean
-∀ k : ℕ, ∃ d : ℕ, ∀ ε : ℝ, 0 < ε → ∃ δ : ℝ, 0 < δ ∧ ∃ p₀ : ℕ, ∀ (p : ℕ) [Fact p.Prime], p₀ ≤ p → ∀ A : Finset (Fin 2 → ZMod p), MeetsLinesInAtMost k A → ε * p ≤ (A.card : ℝ) → ∃ F : MvPolynomial (Fin 2) (ZMod p), Irreducible F ∧ F.totalDegree ≤ d ∧ ∃ B ⊆ A, δ * p ≤ (B.card : ℝ) ∧ ∀ a ∈ B, MvPolynomial.eval a F = 0
-```
-- `Green68.green_68.variants.bounded_intersection.R1.H2` · [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Green68.green_68.variants.bounded_intersection.R1.lean#L29-L37) · [Lean declaration 929531](https://wiki.lefttosolve.com/api/decl/929531).
+  `∀ k d : ℕ, ∃ M : ℕ, ∀ δ : ℝ, 0 < δ → ∃ p₀ : ℕ, ∀ (p : ℕ) [Fact p.Prime], p₀ ≤ p → ∀ A : Finset (Fin 2 → ZMod p), MeetsLinesInAtMost k A → ∀ S : Finset (MvPolynomial (Fin 2) (ZMod p)), (S : Set (MvPolynomial (Fin 2) (ZMod p))).Pairwise (fun F G ↦ ¬ Associated F G) → (∀ F ∈ S, Irreducible F ∧ F.totalDegree ≤ d ∧ ∃ B ⊆ A, δ * p ≤ (B.card : ℝ) ∧ ∀ a ∈ B, MvPolynomial.eval a F = 0) → S.card ≤ M`
 
-```lean
-∀ k d : ℕ, ∃ M : ℕ, ∀ δ : ℝ, 0 < δ → ∃ p₀ : ℕ, ∀ (p : ℕ) [Fact p.Prime], p₀ ≤ p → ∀ A : Finset (Fin 2 → ZMod p), MeetsLinesInAtMost k A → ∀ S : Finset (MvPolynomial (Fin 2) (ZMod p)), (S : Set (MvPolynomial (Fin 2) (ZMod p))).Pairwise (fun F G ↦ ¬ Associated F G) → (∀ F ∈ S, Irreducible F ∧ F.totalDegree ≤ d ∧ ∃ B ⊆ A, δ * p ≤ (B.card : ℝ) ∧ ∀ a ∈ B, MvPolynomial.eval a F = 0) → S.card ≤ M
-```
+## Useful lemmas
 
-## Proof lead
+The selected route uses `Green68.green_68.variants.bounded_intersection.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Green68.green_68.variants.bounded_intersection.R2.lean#L10-L15) [#2617647], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Green68.green_68.variants.bounded_intersection.R2.lean#L19-L24) [#2617648]. [#961975] [#2617650]
 
-For the first leaf seek a bounded-degree polynomial containing δ*p points, then extract an irreducible factor while tracking the dependence d(k) and δ(k,ε). For the second use Bézout to bound intersections of distinct irreducible curves and double-count incidences with A. Quantifier order requires M to be independent of δ. This is an unverified research lead.
+## Attempts and obstacles
 
-## Verification
+Proposed approach, unverified. In H1 extract one irreducible factor by averaging over the degree. In H2 bound pairwise intersections using Bézout. Counting points alone risks introducing a dependence on δ, whereas the bound M must precede δ. [#961973] [#961974]
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Green68.green_68.variants.bounded_intersection.lean`, `proofs/Green68.green_68.variants.bounded_intersection.R1.H1.lean`, `proofs/Green68.green_68.variants.bounded_intersection.R1.H2.lean`. Later downloaded declaration records pin sources at `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The checks cover the indexed declarations and exact proof paths. No proof was compiled or submitted, no numerical range was tested here, and pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Green68.green_68.variants.bounded_intersection)
+Reviewed 2026-12-15 UTC at wiki index `dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966`. The cited source files agree with upstream main `605f92bf6dc965ed8a2f0fc4bd5198c080e74d6d`. Checked `proofs/Green68.green_68.variants.bounded_intersection.lean`, `proofs/Green68.green_68.variants.bounded_intersection.R1.H1.lean`, `proofs/Green68.green_68.variants.bounded_intersection.R1.H2.lean`. Source review only, without local Lean execution.

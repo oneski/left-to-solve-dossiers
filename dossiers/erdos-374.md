@@ -1,46 +1,33 @@
 # Erdős Problem 374
 
-**Left to Solve ID** `erdos-374`
+**Left to Solve ID** `erdos-374` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-374)
 
 ## Summary
 
-For any `m ∈ ℕ`, let `F(m)` be the minimal `k ≥ 2` (if it exists) such that there are
-`a₁ < ⋯ < a_k = m` with `a₁! ⋯ a_k!` a square. Let `D_k = {m : F(m) = k}`. What is the order of
-growth of `|D_k ∩ {1, …, n}|` for `3 ≤ k ≤ 6`? For example, is it true that
-`|D_6 ∩ {1, …, n}| ≫ n`?
-
-This file states the explicit yes/no question: `|D_6 ∩ {1, …, n}| ≫ n`.
-
-The formal target is the complete root below; the catalogue title can describe a broader question. [Wiki problem](https://wiki.lefttosolve.com/problem/erdos-374) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/erdos-374.lean#L30-L33).
+The target is a positive lower density of integers m with F(m) equal to six. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/statements/erdos-374.lean#L30-L33) [#1075475]
 
 ## Reduction tree
 
-`erdos-374` → open root [#1076886] `OMA.S_erdos_374.main`. The complete problem response contains only `statements/erdos-374.lean`; it records no accepted reduction or proof. There is no reduced sibling hypothesis to substitute for this root.
+The three inputs concern a square obstruction, a supply of witnesses with controlled prime valuations and an upper bound for exceptional factorial products. [erdos-374.R1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/erdos-374.R1.lean#L115-L171) [#2624832] derives its target conditionally from `H1 → H2 → H3`.
 
 ## Open hypotheses
 
-The only open leaf is the root node `erdos-374`, [#1076886], with exact indexed signature:
+- [`erdos-374.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/erdos-374.R1.lean#L42-L45) [#2624827]
 
-```lean
-∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in Filter.atTop, c * n ≤ (((Finset.Icc 1 n).filter (fun m => F m = 6)).card : ℝ)
-```
+  `∃ κ : ℝ, 0 < κ ∧ ∀ᶠ Z : ℕ in Filter.atTop, κ * (Z : ℝ) ≤ (((Finset.Icc 2 Z).filter fun a => ∀ c t : ℕ, 1 ≤ t → t < a → ¬ IsSquare (a * t * c.factorial)).card : ℝ)`
+- [`erdos-374.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/erdos-374.R1.lean#L51-L61) [#2624828]
 
-The statement uses the definitions and namespace in the [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/erdos-374.lean#L30-L33); all quantifiers and side conditions above remain obligations.
+  `∀ A : Set ℕ, (∀ a ∈ A, 2 ≤ a) → (∃ κ : ℝ, 0 < κ ∧ ∀ᶠ Z : ℕ in Filter.atTop, κ * (Z : ℝ) ≤ (((Finset.Icc 2 Z).filter fun a => a ∈ A).card : ℝ)) → ∃ ε₀ : ℝ, 0 < ε₀ ∧ ∀ ε : ℝ, 0 < ε → ε ≤ ε₀ → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in Filter.atTop, c * (n : ℝ) ≤ (((Finset.Icc 1 n).filter fun m => ∃ a p : ℕ, a ∈ A ∧ p.Prime ∧ m = a * p ∧ a + 1 < p ∧ (n : ℝ) ^ (1 - ε / 2) < (p : ℝ) ∧ ∃ q : ℕ, q.Prime ∧ (n : ℝ) ^ (3 * ε) < (q : ℝ) ∧ Odd (padicValNat q (m - 1))).card : ℝ)`
+- [`erdos-374.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/erdos-374.R1.lean#L67-L78) [#2624829]
+
+  `∃ ε₁ : ℝ, 0 < ε₁ ∧ ∀ ε : ℝ, 0 < ε → ε ≤ ε₁ → ∀ δ : ℝ, 0 < δ → ∀ᶠ n : ℕ in Filter.atTop, (((Finset.Icc 1 n).filter fun m => ∃ a p : ℕ, 2 ≤ a ∧ p.Prime ∧ m = a * p ∧ a + 1 < p ∧ (n : ℝ) ^ (1 - ε / 2) < (p : ℝ) ∧ (∃ q : ℕ, q.Prime ∧ (n : ℝ) ^ (3 * ε) < (q : ℝ) ∧ Odd (padicValNat q (m - 1))) ∧ (∀ c t : ℕ, 1 ≤ t → t < a → ¬ IsSquare (a * t * c.factorial)) ∧ (∃ k : ℕ, 2 ≤ k ∧ k < 6 ∧ ∃ f : Fin k → ℕ, StrictMono f ∧ (∀ i, 0 < f i) ∧ (∃ _ : 0 < k, f ⟨k - 1, by omega⟩ = m) ∧ IsSquare (∏ i, (f i).factorial))).card : ℝ) ≤ δ * (n : ℝ)`
 
 ## Useful lemmas
 
-- [#1076885] `OMA.S_erdos_374.F` (definition): `F m`: the least `k ≥ 2` such that some `0 < a₁ < ⋯ < a_k = m` have `a₁! ⋯ a_k!` a square.. [Source](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/erdos-374.lean#L26-L28).
-
-**Concrete proof lead (unverified).** Construct a positive-density family of m with a six-factor square factorial product, and exclude every admissible shorter tuple for those m. Upper bounds F(m)≤6 alone cannot prove the exact equality F(m)=6 used in the density count. This is a proposed route, not an accepted reduction or a Lean-checked proof.
+The selected route uses `erdos-374.R1`. The implication still requires the displayed inputs. [#1075475] [#2624832]
 
 ## Attempts and obstacles
 
-The failures endpoint returned no recorded attempts for this problem. This is an empty report list, not evidence that every proposed route works.
+Proposed approach, unverified. In H1 encode each factorial by the primes with odd valuation. For fixed a and c, the parity vector of t is then forced if the product is square. Show its least representative is at least a on a positive-density family before applying H2. [#2624827] [#2624828] [#2624829]
 
-No candidate reuse proof was downloaded or checked, and no new computation or Lean compilation was performed for this dossier. Source comments describing computations are background claims rather than checks performed here.
-
-### Verification
-
-Checked 2026-12-08. Wiki declaration-source commit `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94`. The complete root and declaration list were inspected, and the dossier endpoint reported no existing dossier. Local `statements/erdos-374.lean` matches pinned Git blob `9e5b59633530a381208b3c05eb0063a55b7c22c1` byte for byte. Upstream main snapshot `b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6` has complete proof and reduction trees: exact root path `proofs/erdos-374.lean` is absent, and no descendant proof path with prefix `proofs/erdos-374.` appears. The root itself is the leaf, so these are also the leaf paths checked. [Pinned upstream root location](https://github.com/lefttosolve2/open-math-agents/blob/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/statements/erdos-374.lean). Pending submissions and desk availability were not checked. No claim or submission was made.
-
-Declaration citations rechecked against wiki index `00f0eea3091f06a08d1e755cf318cd79a1cdbd85` after the index rebuild. Each citation retains the same declaration name, file, kind, signature and status.
+Reviewed 2026-12-15 UTC at wiki index `dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966`. The cited source files agree with upstream main `605f92bf6dc965ed8a2f0fc4bd5198c080e74d6d`. Checked `proofs/erdos-374.lean`, `proofs/erdos-374.R1.H1.lean`, `proofs/erdos-374.R1.H2.lean`, `proofs/erdos-374.R1.H3.lean`. Source review only, without local Lean execution.

@@ -1,36 +1,32 @@
+# Erdős Problem 893
+
+**Left to Solve ID** `Erdos893.erdos_893` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos893.erdos_893)
+
 ## Summary
 
-**Erdős Problem 893** · Left to Solve ID `Erdos893.erdos_893` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos893.erdos_893) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos893.erdos_893.R1.lean#L24-L25) [#954984]
+Show that the ratio f(2n)/f(n) tends to infinity. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos893.erdos_893) and the pinned reduction target below.
 
-The required divisor-count comparison asks for a later block of Mersenne numbers to dominate the initial block by any fixed factor. [#954984]
+`theorem erdos_893 : Tendsto (fun n : ℕ => (f (2 * n) : ℝ) / (f n : ℝ)) atTop atTop`
 
 ## Reduction tree
 
-Frontier route [`Erdos893.erdos_893.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos893.erdos_893.R1.lean#L24-L25) [#954984] derives `Erdos893.erdos_893` from H1, H2. [#954984]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos893.erdos_893.R1.H1.lean#L11) establishes [`Erdos893.erdos_893.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos893.erdos_893.R1.lean#L11-L15) [#954982].
+The remaining estimates compare the same target at an arbitrary integer threshold M in two weight regimes. [Erdos893.erdos_893.R1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos893.erdos_893.R1.lean#L24-L25) [#954984] derives its target conditionally from `H1 → H2`. [Erdos893.erdos_893.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos893.erdos_893.R1.H2.R2.lean#L215-L233) [#2616649] derives its target conditionally from `H1 → H2 → OMA.R_Erdos893_erdos_893_R1.H2`. [Accepted proof of Erdos893.erdos_893.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos893.erdos_893.R1.H1.lean#L11-L47) [#954982]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#954984]
+- [`Erdos893.erdos_893.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos893.erdos_893.R1.H2.R2.lean#L204-L206) [#2616647]
 
-[`Erdos893.erdos_893.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos893.erdos_893.R1.lean#L19-L22) [#954983]
+  `∀ M : ℕ, 2 ≤ M → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → Erdos893.f n < 4 * dyadicWeight n → (M+1) * Erdos893.f n ≤ Erdos893.f (2*n)`
+- [`Erdos893.erdos_893.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos893.erdos_893.R1.H2.R2.lean#L210-L213) [#2616648]
 
-```lean
-∀ M : ℕ, ∃ N₀ : ℕ, ∀ n : ℕ, N₀ ≤ n → M * (∑ k ∈ Finset.Icc 1 n, ∏ p ∈ (2 ^ k - 1).primeFactors, ((2 ^ k - 1).factorization p + 1)) ≤ ∑ k ∈ Finset.Icc (n + 1) (2 * n), ∏ p ∈ (2 ^ k - 1).primeFactors, ((2 ^ k - 1).factorization p + 1)
-```
+  `∀ M : ℕ, 2 ≤ M → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → 4 * dyadicWeight n ≤ Erdos893.f n → Erdos893.f n < 4 * fewDivisorWeight M n → (M+1) * Erdos893.f n ≤ Erdos893.f (2*n)`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For exponents dividing a later exponent, use divisibility of the corresponding Mersenne numbers. Try grouping the contributions by the multiplicative order of two modulo each odd divisor to control repeated counting. [#954983]
+The selected route uses `Erdos893.erdos_893.R1`, `Erdos893.erdos_893.R1.H2.R2`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos893.erdos_893.R1.lean#L19-L22) [#954983], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos893.erdos_893.R1.lean#L11-L15) [#954982]. [#954984] [#2616649]
 
 ## Attempts and obstacles
 
-Pointwise divisibility yields only a weak comparison. The factor M requires increasing aggregate gain for every sufficiently large cutoff. [#954983]
+Proposed approach, unverified. Rewrite both inequalities with a common dyadic sum and isolate the contribution from numbers with few divisors. Keep M fixed before choosing the large-n threshold, then combine the regimes by taking a maximum. [#2616647] [#2616648]
 
-Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#954984]
-
-Pending work by proof path
-
-- `proofs/Erdos893.erdos_893.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos893.erdos_893.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos893.erdos_893.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966`. The cited source files agree with upstream main `605f92bf6dc965ed8a2f0fc4bd5198c080e74d6d`. Checked `proofs/Erdos893.erdos_893.lean`, `proofs/Erdos893.erdos_893.R1.H2.R2.H1.lean`, `proofs/Erdos893.erdos_893.R1.H2.R2.H2.lean`. Source review only, without local Lean execution.

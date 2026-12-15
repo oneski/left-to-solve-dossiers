@@ -2106,12 +2106,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1062 — ii
 
-### [Erdos706.erdos_706](https://wiki.lefttosolve.com/api/task/Erdos706.erdos_706)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 706
-
 ### [Green59.green_59.variants.balog](https://wiki.lefttosolve.com/api/task/Green59.green_59.variants.balog)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2124,25 +2118,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hilbert–Smith conjecture
 
-### [Irrational.irrational_e_plus_pi](https://wiki.lefttosolve.com/api/task/Irrational.irrational_e_plus_pi)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Open questions on irrationality of numbers — irrational e plus pi
-
-### [Irrational.irrational_e_times_pi](https://wiki.lefttosolve.com/api/task/Irrational.irrational_e_times_pi)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Open questions on irrationality of numbers — irrational e times pi
-
 <!-- Page 5 of 6 -->
-
-### [mo-357489](https://wiki.lefttosolve.com/api/task/mo-357489)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are most semigroups nilpotent of degree 3?
 
 ### [mo-479382](https://wiki.lefttosolve.com/api/task/mo-479382)
 
@@ -2155,12 +2131,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Divisibility in products of prime numbers
-
-### [NormalNumber.pi_normal_base_ten](https://wiki.lefttosolve.com/api/task/NormalNumber.pi_normal_base_ten)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Normality of mathematical constants
 
 ### [OeisA37274.home_prime_conjecture](https://wiki.lefttosolve.com/api/task/OeisA37274.home_prime_conjecture)
 
@@ -2215,24 +2185,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2609.10148
-
-### [DeGiorgi.DeGiorgi_four](https://wiki.lefttosolve.com/api/task/DeGiorgi.DeGiorgi_four)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: De Giorgi's conjecture — DeGiorgi four
-
-### [Dickson.infinite_sexy_primes](https://wiki.lefttosolve.com/api/task/Dickson.infinite_sexy_primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The infinitude of sexy primes
-
-### [EisenbudGreenHarris.eisenbud_green_harris](https://wiki.lefttosolve.com/api/task/EisenbudGreenHarris.eisenbud_green_harris)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Eisenbud-Green-Harris conjecture.
 
 ### [mo-158677](https://wiki.lefttosolve.com/api/task/mo-158677)
 
