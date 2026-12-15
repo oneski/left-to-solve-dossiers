@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,546 dossiers waiting to submit.**
+**15,571 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15565,3 +15565,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a130651`](dossiers/oeis-a130651.md) |
 | [`oeis-a287132`](dossiers/oeis-a287132.md) |
 | [`mo-507835`](dossiers/mo-507835.md) |
+| [`oeis-a313259`](dossiers/oeis-a313259.md) |
+| [`oeis-a376459`](dossiers/oeis-a376459.md) |
+| [`mo-405180`](dossiers/mo-405180.md) |
+| [`mo-294369`](dossiers/mo-294369.md) |
+| [`oeis-a310185`](dossiers/oeis-a310185.md) |
+| [`oeis-a315541`](dossiers/oeis-a315541.md) |
+| [`mo-423166`](dossiers/mo-423166.md) |
+| [`oeis-a221969`](dossiers/oeis-a221969.md) |
+| [`erdos-514`](dossiers/erdos-514.md) |
+| [`mo-403616`](dossiers/mo-403616.md) |
+| [`mo-491586`](dossiers/mo-491586.md) |
+| [`wp-hilbert-polya-conjecture`](dossiers/wp-hilbert-polya-conjecture.md) |
+| [`oeis-a352656`](dossiers/oeis-a352656.md) |
+| [`mo-387546`](dossiers/mo-387546.md) |
+| [`oeis-a223837`](dossiers/oeis-a223837.md) |
+| [`oeis-a283586`](dossiers/oeis-a283586.md) |
+| [`oeis-a307181`](dossiers/oeis-a307181.md) |
+| [`mo-295182`](dossiers/mo-295182.md) |
+| [`oeis-a307316`](dossiers/oeis-a307316.md) |
+| [`oeis-a183984`](dossiers/oeis-a183984.md) |
+| [`mo-254149`](dossiers/mo-254149.md) |
+| [`mo-457525`](dossiers/mo-457525.md) |
+| [`mo-291467`](dossiers/mo-291467.md) |
+| [`mo-68233`](dossiers/mo-68233.md) |
+| [`mo-96308`](dossiers/mo-96308.md) |
