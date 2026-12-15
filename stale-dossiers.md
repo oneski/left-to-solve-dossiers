@@ -1854,12 +1854,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: exactness on pullback of sheaves
 
-### [mo-134577](https://wiki.lefttosolve.com/api/task/mo-134577)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Statistics on partitions equidistributed with number of even parts
-
 ### [mo-138279](https://wiki.lefttosolve.com/api/task/mo-138279)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1871,12 +1865,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-140006
-
-### [mo-148677](https://wiki.lefttosolve.com/api/task/mo-148677)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fully Homomorphic Error Correction?
 
 ### [mo-148836](https://wiki.lefttosolve.com/api/task/mo-148836)
 
@@ -1932,12 +1920,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Standard model structures on $Top$
 
-### [mo-218261](https://wiki.lefttosolve.com/api/task/mo-218261)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Increasing sequences of compactly supported cutoff functions
-
 ### [mo-231062](https://wiki.lefttosolve.com/api/task/mo-231062)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1956,42 +1938,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Finite groups inside an infinite group with the same homology
 
-### [mo-238997](https://wiki.lefttosolve.com/api/task/mo-238997)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Intersections of translated graphs of smooth functions
-
-### [mo-243062](https://wiki.lefttosolve.com/api/task/mo-243062)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Basic Definition and Notations in RWRE
-
-### [mo-257015](https://wiki.lefttosolve.com/api/task/mo-257015)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A decidable open problem: the missing Moore graph
-
-### [mo-258066](https://wiki.lefttosolve.com/api/task/mo-258066)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finitistic dimension of Nakayama algebras
-
-### [mo-258427](https://wiki.lefttosolve.com/api/task/mo-258427)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Biproducts and cancellation in the category of semiring matrices
-
-### [mo-259250](https://wiki.lefttosolve.com/api/task/mo-259250)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Basic calculus on topological fields
-
 ### [mo-261373](https://wiki.lefttosolve.com/api/task/mo-261373)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2003,12 +1949,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Four consecutive integers with squarefree part below √n
-
-### [mo-270722](https://wiki.lefttosolve.com/api/task/mo-270722)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Constructive Central Limit Theorem
 
 ### [mo-271255](https://wiki.lefttosolve.com/api/task/mo-271255)
 
@@ -2022,12 +1962,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Surjectivity of the divisor pairing
 
-### [mo-271621](https://wiki.lefttosolve.com/api/task/mo-271621)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fast computation of cyclic totally real number fields of given degree and conductor
-
 ### [mo-272517](https://wiki.lefttosolve.com/api/task/mo-272517)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2039,18 +1973,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: An obstruction to a convex formulation in the original stochastic matrix
-
-### [mo-272745](https://wiki.lefttosolve.com/api/task/mo-272745)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sharp spectral rate for a preconditioned proximal step
-
-### [mo-273017](https://wiki.lefttosolve.com/api/task/mo-273017)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Problem with an integral equation taken from a paper
 
 ### [mo-273725](https://wiki.lefttosolve.com/api/task/mo-273725)
 
@@ -2070,12 +1992,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Positivity of Hilbert space martingale quadratic covariation
 
-### [mo-277790](https://wiki.lefttosolve.com/api/task/mo-277790)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Strings with all substrings of a given length distinct (binary examples from the question)
-
 ### [mo-293020](https://wiki.lefttosolve.com/api/task/mo-293020)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2087,12 +2003,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: What is the generator of the heat semigroup on non-complete manifolds?
-
-### [mo-306031](https://wiki.lefttosolve.com/api/task/mo-306031)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Transformation from the Bag monad to the List monad
 
 ### [mo-307775](https://wiki.lefttosolve.com/api/task/mo-307775)
 
@@ -2123,12 +2033,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-315224
-
-### [mo-316142](https://wiki.lefttosolve.com/api/task/mo-316142)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A conjectural lower bound for `|{∑ k a_k : a_1, …, a_n distinct elements of A}|`
 
 ### [mo-319440](https://wiki.lefttosolve.com/api/task/mo-319440)
 
@@ -2184,12 +2088,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Mod p reduction of geometrically irreducible bivariate polynomials (Bertini-Noether)
 
-### [mo-327608](https://wiki.lefttosolve.com/api/task/mo-327608)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Measuring how suboptimal control is
-
 ### [mo-333178](https://wiki.lefttosolve.com/api/task/mo-333178)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2208,12 +2106,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Homogeneous regular sequence
 
-### [mo-338023](https://wiki.lefttosolve.com/api/task/mo-338023)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Almost complex structures on real Lie groups
-
 ### [mo-341995](https://wiki.lefttosolve.com/api/task/mo-341995)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2225,12 +2117,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is the inverse of a measurably parametrised family of bijections between standard Borel spaces measurably parametrised?
-
-### [mo-345052](https://wiki.lefttosolve.com/api/task/mo-345052)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lengths of tangles and prime numbers
 
 ### [mo-348612](https://wiki.lefttosolve.com/api/task/mo-348612)
 
