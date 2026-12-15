@@ -1,29 +1,33 @@
 # arxiv-1905.02856
 
-**Left to Solve ID** `arxiv-1905.02856`
+**Left to Solve ID** `arxiv-1905.02856` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1905.02856)
 
-For each fixed forbidden graph H, every nonempty d-degenerate H-free finite graph should have a cut exceeding half its edges by a uniform multiple of 1/√d. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-1905.02856.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1905.02856)
+## Summary
 
-## Reduction and accepted work
+In an H-free d-degenerate graph, seek a cut beating half the edges by a proportion c/√d. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/statements/arxiv-1905.02856.lean#L20-L28) [#1063424]
 
-The root remains the single open input; no reduction is indexed for this statement-only candidate.
+## Reduction tree
 
-The open goal is the root declaration.
+H1 constructs bounded scores with a pair correlation estimate. H2 rounds one score vector to a cut. H3 handles the separate overlap regime with a complete forbidden graph. The final arithmetic counts both orientations of each edge. [arxiv-1905.02856.R2](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/reductions/arxiv-1905.02856.R2.lean#L138-L201) [#2571491] derives its target conditionally from `H1 → H2 → H3`.
 
-The selected route lists its open inputs below.
+## Open hypotheses
 
-## Remaining Lean goal
+- [`arxiv-1905.02856.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/reductions/arxiv-1905.02856.R2.lean#L18-L24) [#2571484]
 
-- `arxiv-1905.02856` · [Lean declaration 1025973](https://wiki.lefttosolve.com/api/decl/1025973) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-1905.02856.lean).
+  `∀ (V : Type) [Fintype V] [DecidableEq V] (B : V → Finset V) (t : ℝ), 0 < t → t ≤ 1 / 4 → (∀ i, 16 * t^2 * (B i).card ≤ 1) → ∃ z : (V → Bool) → V → ℝ, (∀ s i, |z s i| ≤ 2) ∧ ∀ i j, i ≠ j → (i ∈ B j ∨ j ∈ B i) → ∑ s, z s i * z s j ≤ (Fintype.card (V → Bool) : ℝ) * (t^2 * (B i ∩ B j).card - t/2)`
+- [`arxiv-1905.02856.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/reductions/arxiv-1905.02856.R2.lean#L27-L31) [#2571485]
 
-```lean
-∀ (W : Type) [Fintype W] (H : SimpleGraph W), ∃ c : ℝ, 0 < c ∧ ∀ (V : Type) [Fintype V] (G : SimpleGraph V) (d : ℕ), 1 ≤ d → 1 ≤ G.edgeSet.ncard → IsDegenerate G d → ¬ ContainsSubgraph G H → ∃ side : V → Bool, (1 / 2 + c / Real.sqrt (d : ℝ)) * (G.edgeSet.ncard : ℝ) ≤ (cutSize G side : ℝ)
-```
+  `∀ (V : Type) [Fintype V] (E : Finset (V × V)), (∀ e ∈ E, e.1 ≠ e.2) → ∀ z : V → ℝ, (∀ i, |z i| ≤ 2) → ∃ side : V → Bool, 4 * (E.card : ℝ) - 8 * (E.filter (fun e => side e.1 ≠ side e.2)).card ≤ ∑ e ∈ E, z e.1 * z e.2`
+- [`arxiv-1905.02856.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/reductions/arxiv-1905.02856.R2.lean#L36-L48) [#2571486]
 
-## Proof lead
+  `∀ (W : Type) [Fintype W], ∃ c : ℝ, 0 < c ∧ ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] (d : ℕ), 1 ≤ d → 1 ≤ G.edgeSet.ncard → IsDegenerate G d → ¬ ContainsSubgraph G (⊤ : SimpleGraph W) → (∃ B : V → Finset V, (∀ i, (B i).card ≤ d) ∧ (∀ i, ∀ j ∈ B i, G.Adj i j) ∧ (∀ i j, G.Adj i j → (i ∈ B j ↔ j ∉ B i)) ∧ 2 * (G.edgeSet.ncard : ℝ) * Real.sqrt d < ∑ e ∈ Finset.univ.filter (fun e : V × V => G.Adj e.1 e.2), ((B e.1 ∩ B e.2).card : ℝ)) → ∃ side : V → Bool, (1 / 2 + c / Real.sqrt d) * (G.edgeSet.ncard : ℝ) ≤ (cutSize G side : ℝ)`
 
-Use a degeneracy ordering to orient edges with outdegree at most d, then seek a random cut with a positive correlation correction of order d⁻¹ᐟ². The missing structural lemma must exploit exclusion of the fixed H and produce a positive constant depending only on H, uniformly over all d and G. This is an unverified research lead.
+## Useful lemmas
 
-## Verification
+The selected route uses `arxiv-1905.02856.R2`. The implication still requires the displayed inputs. [#1063424] [#2571491]
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki reported no existing dossier. Upstream revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/arxiv-1905.02856.lean`, `proofs/arxiv-1905.02856.lean`. The checks cover the indexed declarations and exact proof paths. Full source was not downloaded or compiled; the linked pinned files and declaration records are the evidence used. Pending submissions and desk availability were not checked. No computation or oma.sh check was run. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-1905.02856)
+## Attempts and obstacles
+
+Proposed approach, unverified. For H2 put independent signs on vertices with probability (2+zᵢ)/4 of plus. The bound on z makes these valid weights. Distinct endpoints give expected sign product zᵢzⱼ/4, so averaging the cut expression yields the desired inequality. Prove the factorization as a finite sum. Loops would invalidate it. [#2571484] [#2571485] [#2571486]
+
+Reviewed 2026-12-15 UTC at wiki index `d1322ab3029b7ec1f142f865d879220837c671f2`. The source inventory and Git blobs agree with upstream main `7afe19557ab18c6eafc02c2c26b9274649dfb533`. Checked `proofs/arxiv-1905.02856.lean`, `proofs/arxiv-1905.02856.R2.H1.lean`, `proofs/arxiv-1905.02856.R2.H2.lean`, `proofs/arxiv-1905.02856.R2.H3.lean`. Pending entries, unverified: proofs/arxiv-1905.02856.R2.H1.lean PR #292597, proofs/arxiv-1905.02856.R2.H2.lean PR #292587 at 2026-12-15T04:02:49.588Z. Source review only, without local Lean execution.

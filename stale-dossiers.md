@@ -1642,35 +1642,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Are most semigroups nilpotent of degree 3?
 
-### [mo-514297](https://wiki.lefttosolve.com/api/task/mo-514297)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Positive solutions of a diagonal quartic equation
-
-### [mo-515540](https://wiki.lefttosolve.com/api/task/mo-515540)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-515540
-
 ### [oeis-a006883](https://wiki.lefttosolve.com/api/task/oeis-a006883)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A006883 and Artin's conjectured density in base ten
-
-### [oeis-a059917](https://wiki.lefttosolve.com/api/task/oeis-a059917)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A059917: a(n) = (3^(2^n) + 1)/2 = A059919(n)/2, n >= 0.
-
-### [oeis-a103673](https://wiki.lefttosolve.com/api/task/oeis-a103673)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A103673: If in binary representation n! contains 5! then 1 else 0.
 
 ### [oeis-a110096](https://wiki.lefttosolve.com/api/task/oeis-a110096)
 
@@ -1756,12 +1732,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Graham's pebbling conjecture on the pebbling number of Cartesian products of graphs
 
-### [arxiv-1905.02856](https://wiki.lefttosolve.com/api/task/arxiv-1905.02856)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-1905.02856
-
 ### [arxiv-1911.00168](https://wiki.lefttosolve.com/api/task/arxiv-1911.00168)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1774,23 +1744,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2012.15502
 
-### [arxiv-2207.02509](https://wiki.lefttosolve.com/api/task/arxiv-2207.02509)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime congruent numbers p ≡ 1 mod 8 are reflecting congruent (conjecture)
-
 ### [arxiv-2311.03249](https://wiki.lefttosolve.com/api/task/arxiv-2311.03249)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2311.03249
-
-### [arxiv-2405.09134](https://wiki.lefttosolve.com/api/task/arxiv-2405.09134)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Contractibility of the integer-lattice Rips complex at scale at least n
 
 ### [arxiv-2503.10504](https://wiki.lefttosolve.com/api/task/arxiv-2503.10504)
 
@@ -1838,23 +1796,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Does the sequence aᵢ hit every positive integer infinitely many times for all i ≥ 1?
 
-### [mo-460882](https://wiki.lefttosolve.com/api/task/mo-460882)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 100 points contained in every half-density subset of the plane?
-
 ### [oeis-a212212](https://wiki.lefttosolve.com/api/task/oeis-a212212)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A212212: Array read by antidiagonals: pi(n) + pi(k) - pi(n+k), where pi() = A000720.
-
-### [oeis-a280074](https://wiki.lefttosolve.com/api/task/oeis-a280074)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A280074: numbers k with Sum_{d|k} tau(d) = Sum_{d|k+1} tau(d)
 
 ### [opg-weak-pentagon-problem](https://wiki.lefttosolve.com/api/task/opg-weak-pentagon-problem)
 

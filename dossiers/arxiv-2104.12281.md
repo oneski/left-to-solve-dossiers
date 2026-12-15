@@ -1,25 +1,27 @@
-# Segal's finite upper rank for finitely generated solvable groups via p-ranks
+# arxiv-2104.12281
 
-**Left to Solve ID** `arxiv-2104.12281`
+**Left to Solve ID** `arxiv-2104.12281` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2104.12281)
 
-Every finitely generated solvable group G with uniformly bounded p-rank in every finite quotient (for each prime p a single bound b_p works) has a single uniform rank bound r across all finite quotients' subgroups. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/db8e14c76273a10ba83031a530acc7013d906632/statements/arxiv-2104.12281.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2104.12281)
+## Summary
 
-## Reduction and accepted work
+For a finitely generated solvable group, turn per-prime bounds on ranks of p-subgroups of finite quotients into one rank bound for all subgroups of those quotients. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/statements/arxiv-2104.12281.lean#L21-L28) [#1065588]
 
-The checked wiki record contains the root statement and no reduction or accepted proof file. The open goal is the root declaration itself.
+## Reduction tree
 
-## Remaining Lean goal
+The nilpotent H1 proof bounds intersections with lower central terms and recovers the whole subgroup at term zero. H2 concerns infinite nonnilpotent groups. Its prime-specific constants need not be uniform. [arxiv-2104.12281.R1](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/reductions/arxiv-2104.12281.R1.lean#L378-L398) [#2585073] derives its target conditionally from `H1 → H2`. [Accepted proof of arxiv-2104.12281.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/proofs/arxiv-2104.12281.R1.H1.lean#L210-L265) [#2585071]
 
-- `arxiv-2104.12281` · [Lean declaration 1038931](https://wiki.lefttosolve.com/api/decl/1038931) (`OMA.S_arxiv_2104_12281.main`).
+## Open hypotheses
 
-```lean
-∀ (G : Type*) [Group G] [Group.FG G] [Group.IsSolvable G], (∀ p : ℕ, p.Prime → ∃ b : ℕ, ∀ (N : Subgroup G) [N.Normal] [Finite (G ⧸ N)] (H : Subgroup (G ⧸ N)), IsPGroup p H → Group.rank H ≤ b) → ∃ r : ℕ, ∀ (N : Subgroup G) [N.Normal] [Finite (G ⧸ N)] (H : Subgroup (G ⧸ N)), Group.rank H ≤ r
-```
+- [`arxiv-2104.12281.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/reductions/arxiv-2104.12281.R1.lean#L368-L375) [#2585072]
 
-## Proof lead
+  `∀ (G : Type) [Group G] [Group.FG G] [Group.IsSolvable G], Infinite G → ¬ Group.IsNilpotent G → (∀ p : ℕ, p.Prime → ∃ b : ℕ, ∀ (N : Subgroup G) [N.Normal] [Finite (G ⧸ N)] (H : Subgroup (G ⧸ N)), IsPGroup p H → Group.rank H ≤ b) → ∃ r : ℕ, ∀ (N : Subgroup G) [N.Normal] [Finite (G ⧸ N)] (H : Subgroup (G ⧸ N)), Group.rank H ≤ r`
 
-This is Conjecture A of Segal (arXiv:2104.12281). The proof strategy in the paper uses the theory of PI-algebras and nilpotent quotients; the key ingredient is that for a FG solvable group, the derived series terminates and each abelian section's Prüfer rank is controlled by sectional p-ranks via Pontryagin duality. Mathlib has `Group.rank`, `Group.FG`, `Group.IsSolvable`, but no infrastructure on sectional p-rank or Zalesskii-style rank lemmas for solvable groups. The Lean bridge: formalize the paper's induction on derived length. Note the hypothesis quantifies over `Normal`+`Finite` quotients N; `Group.rank H` is the minimum generating-set size. Trap: `Group.rank H ≤ b` for every H ≤ G/N with H a p-group is strong — it's the Prüfer p-rank of G/N uniformly in N. Formalize as conditional on Segal's unpublished proof. This is an unverified research lead.
+## Useful lemmas
 
-## Verification
+The selected route uses `arxiv-2104.12281.R1`. Other indexed declarations include [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/reductions/arxiv-2104.12281.R1.lean#L360-L363) [#2585071]. [#1065588] [#2585073]
 
-Checked 2026-12-07 against wiki index `db8e14c76273a10ba83031a530acc7013d906632`. The wiki reported no existing dossier. Upstream revision `d3b1933a9c2d34036bcfd130ce02211b57c31ed1` has no file at `proofs/arxiv-2104.12281.lean`. The checks cover the indexed declarations and exact proof paths. The proposed lead was not Lean-checked. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2104.12281)
+## Attempts and obstacles
+
+Proposed approach, unverified. Try an extension lemma bounding generators by generators of the image plus those of the kernel intersection. Apply it along a derived series in each quotient. The hard part is bounding the abelian sections uniformly over primes, since taking a maximum over the primes of one quotient still depends on that quotient. [#2585072]
+
+Reviewed 2026-12-15 UTC at wiki index `d1322ab3029b7ec1f142f865d879220837c671f2`. The source inventory and Git blobs agree with upstream main `7afe19557ab18c6eafc02c2c26b9274649dfb533`. Checked `proofs/arxiv-2104.12281.lean`, `proofs/arxiv-2104.12281.R1.H2.lean`. No pending match for these paths at 2026-12-15T04:02:49.588Z. Source review only, without local Lean execution.
