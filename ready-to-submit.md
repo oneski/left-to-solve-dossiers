@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,346 dossiers waiting to submit.**
+**14,371 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14365,3 +14365,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos110.erdos_110.variants.lambie_hanson`](dossiers/Erdos110.erdos_110.variants.lambie_hanson.md) |
 | [`Erdos1100.erdos_1100.variants.erdos_hall`](dossiers/Erdos1100.erdos_1100.variants.erdos_hall.md) |
 | [`Erdos1100.erdos_1100.variants.erdos_simonovits`](dossiers/Erdos1100.erdos_1100.variants.erdos_simonovits.md) |
+| [`mo-433449`](dossiers/mo-433449.md) |
+| [`mo-488583`](dossiers/mo-488583.md) |
+| [`mo-355793`](dossiers/mo-355793.md) |
+| [`Erdos1100.erdos_1100.variants.eq_omega`](dossiers/Erdos1100.erdos_1100.variants.eq_omega.md) |
+| [`mo-506915`](dossiers/mo-506915.md) |
+| [`mo-421572`](dossiers/mo-421572.md) |
+| [`oeis-a334502`](dossiers/oeis-a334502.md) |
+| [`mo-451732`](dossiers/mo-451732.md) |
+| [`GaussCircleProblem.error_le`](dossiers/GaussCircleProblem.error_le.md) |
+| [`oeis-a070251`](dossiers/oeis-a070251.md) |
+| [`mo-436206`](dossiers/mo-436206.md) |
+| [`mo-349436`](dossiers/mo-349436.md) |
+| [`oeis-a264752`](dossiers/oeis-a264752.md) |
+| [`Green18.green_18.bmz_corners`](dossiers/Green18.green_18.bmz_corners.md) |
+| [`mo-335535`](dossiers/mo-335535.md) |
+| [`mo-45379`](dossiers/mo-45379.md) |
+| [`oeis-a351510`](dossiers/oeis-a351510.md) |
+| [`mo-144458`](dossiers/mo-144458.md) |
+| [`Erdos876.erdos_876.variants.density_zero`](dossiers/Erdos876.erdos_876.variants.density_zero.md) |
+| [`mo-357508`](dossiers/mo-357508.md) |
+| [`oeis-a104772`](dossiers/oeis-a104772.md) |
+| [`oeis-a265402`](dossiers/oeis-a265402.md) |
+| [`Erdos338.erdos_338.variants.kelly_lowerDensity`](dossiers/Erdos338.erdos_338.variants.kelly_lowerDensity.md) |
+| [`mo-441280`](dossiers/mo-441280.md) |
+| [`mse-3692582`](dossiers/mse-3692582.md) |
