@@ -1,70 +1,30 @@
+# Rokhlin's multiple mixing problem
+
+**Left to Solve ID** `wp-rokhlin-s` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-rokhlin-s)
+
 ## Summary
 
-**Rokhlin's multiple mixing problem** · Left to Solve ID `wp-rokhlin-s` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-rokhlin-s) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/statements/wp-rokhlin-s.lean#L27-L35) [#1221097]
-
-The mixing question asks whether ordinary mixing forces the triple intersection limit at two independently growing gaps. [#1221097]
+Does twofold mixing force the specified threefold mixing limit? [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/statements/wp-rokhlin-s.lean#L27-L35) [#1221097]
 
 ## Reduction tree
 
-Frontier route [`wp-rokhlin-s.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.lean#L78-L83) [#1060666] derives `wp-rokhlin-s` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.lean#L7-L7) [#1060661], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.lean#L9-L9) [#1060662]. [#1221097]
-Frontier route [`wp-rokhlin-s.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.lean#L504-L506) [#1060660] derives `wp-rokhlin-s.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.lean#L11-L11) [#1060639], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.lean#L14-L14) [#1060640], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.lean#L17-L17) [#1060641]. [#1060662]
-Frontier route [`wp-rokhlin-s.R1.H2.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.lean#L41-L107) [#1060638] derives `wp-rokhlin-s.R1.H2.R1.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.lean#L14-L29) [#1060636], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.lean#L33-L39) [#1060637]. [#1060641]
-Frontier route [`wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.lean#L73-L98) [#1232116] derives `wp-rokhlin-s.R1.H2.R1.H3.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.lean#L12-L29) [#1232113], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.lean#L33-L54) [#1232114]. [#1060636]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/wp-rokhlin-s.R1.H1.lean#L18)  establishes [`wp-rokhlin-s.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.lean#L7-L7) [#1060661].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/wp-rokhlin-s.R1.H2.R1.H1.lean#L282)  establishes [`wp-rokhlin-s.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.lean#L11-L11) [#1060639].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/wp-rokhlin-s.R1.H2.R1.H2.lean#L1359)  establishes [`wp-rokhlin-s.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.lean#L14-L14) [#1060640].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H2.lean#L4)  establishes [`wp-rokhlin-s.R1.H2.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.lean#L33-L39) [#1060637].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H1.lean#L426)  establishes [`wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.lean#L12-L29) [#1232113].
+The route uses character observables and estimates on correlations for an auxiliary extension. [wp-rokhlin-s.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.lean#L78-L83) [#1060666] derives its target conditionally from `H1 → H2`. [wp-rokhlin-s.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.lean#L504-L506) [#1060660] derives its target conditionally from `H1 → H2 → H3 → OMA.R_wp_rokhlin_s_R1.H2`. [wp-rokhlin-s.R1.H2.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.lean#L41-L107) [#1060638] derives its target conditionally from `H1 → H2 → OMA.R_wp_rokhlin_s_R1_H2_R1.H3`. [wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.lean#L73-L98) [#1232116] derives its target conditionally from `H1 → H2 → OMA.R_wp_rokhlin_s_R1_H2_R1_H3_R1.H1`. [wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2.R1.lean#L54-L71) [#2613708] derives its target conditionally from `H1 → H2 → OMA.R_wp_rokhlin_s_R1_H2_R1_H3_R1_H1_R1.H2`. [Accepted proof of wp-rokhlin-s.R1.H2.R1.H3.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H2.lean#L4-L41) [#1060637] [Accepted proof of wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H1.lean#L426-L447) [#1232113] [Accepted proof of wp-rokhlin-s.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/wp-rokhlin-s.R1.H2.R1.H2.lean#L1359-L1361) [#1060640] [Accepted proof of wp-rokhlin-s.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/wp-rokhlin-s.R1.H1.lean#L18-L55) [#1060661] [Accepted proof of wp-rokhlin-s.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/wp-rokhlin-s.R1.H2.R1.H1.lean#L282-L286) [#1060639]
 
 ## Open hypotheses
 
-The selected route has 1 open leaf. [#1221097]
+- [`wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2.R1.lean#L11-L32) [#2613706]
 
-[`wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.lean#L33-L54) [#1232114]
+  `∀ (X I : Type) [MeasurableSpace X] [StandardBorelSpace X] [Nonempty X] [Fintype I] [DecidableEq I] (S : X ≃ᵐ X), 3 ≤ Fintype.card I → let plane := fun n (k : Fin (n+1)) (i : I) (y : (Fin (n+1) → I) → X) (v : Fin n → I) => y (k.insertNth i v) ∀ L : (n : ℕ) → ProbabilityMeasure ((Fin n → I) → X), (∀ n, MeasurePreserving (fun y v => S (y v)) (L n).toMeasure (L n).toMeasure) → (∀ n k i, (L (n+1)).toMeasure.map (plane n k i) = (L n).toMeasure) → (∀ n (J : Finset I), J ≠ Finset.univ → (L (n+1)).toMeasure.map (fun y (j : J) => plane n (Fin.last n) j y) = Measure.pi (fun _ : J => (L n).toMeasure)) → ∀ (f : I → X → ℝ), (∀ j, Measurable (f j)) → (∀ j x, |f j x| ≤ 1) → (∫ y, ∏ i, f i (y (fun _ => i)) ∂(L 1).toMeasure) ≠ 0 → ∀ i : I, ∃ (Y K : Type) (_ : MeasurableSpace Y) (_ : AddCommGroup K) (η : Measure Y), IsProbabilityMeasure η ∧ ∃ (p : Y → X) (G : K ≃ₗ[ℤ] K) (χ : K → Y → ℂ) (l : K), MeasurePreserving p η ((L 0).toMeasure.map (fun y => y Fin.elim0)) ∧ (∀ k, AEStronglyMeasurable (χ k) η) ∧ (∀ k`
+- [`wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2.R1.lean#L36-L52) [#2613707]
 
-```lean
-∀ (X I : Type) [TopologicalSpace X] [T2Space X] [MetrizableSpace X] [CompactSpace X]
-    [MeasurableSpace X] [BorelSpace X] [Fintype I] [DecidableEq I]
-    (μ : Measure X) [IsProbabilityMeasure μ] (S : X ≃ₜ X), MeasurePreserving S μ μ →
-    (∀ s t : Set X, MeasurableSet s → MeasurableSet t → Tendsto
-      (fun n : ℕ => μ (s ∩ (S^[n]) ⁻¹' t)) atTop (𝓝 (μ s * μ t))) →
-    3 ≤ Fintype.card I →
-    ∀ (B : Type) [Fintype B] [MeasurableSpace B] [MeasurableSingletonClass B]
-      (α : X → B), Measurable α → ∀ v : B → ℝ, (∫ x, v (α x) ∂μ) = 0 →
-    Tendsto (fun n : ℕ => (∑ w : Fin n → B,
-      let p := μ.real {x | (fun i : Fin n => α ((S^[i.val]) x)) = w}; -p * Real.log p) / n) atTop (𝓝 0) →
-    let plane := fun n (k : Fin (n+1)) (i : I) (y : (Fin (n+1) → I) → X) (v : Fin n → I) =>
-      y (k.insertNth i v)
-    ∀ L : (n : ℕ) → ProbabilityMeasure ((Fin n → I) → X),
-      (L 0).toMeasure.map (fun y => y Fin.elim0) = μ ∧
-      (∀ n, MeasurePreserving (fun y v => S (y v)) (L n).toMeasure (L n).toMeasure) ∧
-      (∀ n k i, (L (n+1)).toMeasure.map (plane n k i) = (L n).toMeasure) ∧
-      (∀ n (J : Finset I), J ≠ Finset.univ →
-        (L (n+1)).toMeasure.map (fun y (j : J) => plane n (Fin.last n) j y) =
-          Measure.pi (fun _ : J => (L n).toMeasure)) →
-      ∀ (i : I) (f : I → C(X,ℝ)), (∀ j x, |f j x| ≤ 1) → (∀ x, f i x = v (α x)) →
-        (∫ y, ∏ i, f i (y (fun _ => i)) ∂(L 1).toMeasure) = 0
-```
+  `∀ (X Y K B : Type) [MeasurableSpace X] [MeasurableSpace Y] [AddCommGroup K] [Fintype B] [MeasurableSpace B] [MeasurableSingletonClass B] (μ : Measure X) [IsProbabilityMeasure μ] (η : Measure Y) [IsProbabilityMeasure η] (p : Y → X), MeasurePreserving p η μ → ∀ (S : X ≃ᵐ X), MeasurePreserving S μ μ → (∀ s t : Set X, MeasurableSet s → MeasurableSet t → Tendsto (fun n : ℕ => μ (s ∩ (S^[n]) ⁻¹' t)) atTop (𝓝 (μ s * μ t))) → ∀ (α : X → B), Measurable α → ∀ v : B → ℝ, (∫ x, v (α x) ∂μ) = 0 → Tendsto (fun n : ℕ => (∑ w : Fin n → B, let q := μ.real {x | (fun i : Fin n => α ((S^[i.val]) x)) = w}; -q * Real.log q) / n) atTop (𝓝 0) → ∀ (G : K ≃ₗ[ℤ] K) (χ : K → Y → ℂ) (l : K), (∀ k, AEStronglyMeasurable (χ k) η) ∧ (∀ k, ∀ᵐ y ∂η, ‖χ k y‖ = 1) ∧ (χ 0 =ᵐ[η] fun _ => 1) ∧ (∀ k l, ∃ c : ℂ, ‖c‖ = 1 ∧ (fun y => χ k y * χ l y) =ᵐ[η] fun y => c * χ (k+l) y) ∧ (∀ k ≠ 0, ∫ y, χ k y ∂η = 0) → Tendsto (fun N : ℕ => (N : ℝ)⁻¹ * ∑ n ∈ Finset.range N, ‖∫ y, (v (α ((S^[n]) (p y))) : ℂ) * conj (χ ((G^n) l) y) ∂η‖)`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For the projective family leaf verify consistency on cylinder events by composing the coordinate maps plane with the finite restrictions. Use uniqueness of measures on a generating family. [#1232114]
+The selected route uses `wp-rokhlin-s.R1`, `wp-rokhlin-s.R1.H2.R1`, `wp-rokhlin-s.R1.H2.R1.H3.R1`, `wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1`, `wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.lean#L9-L9) [#1060662], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.lean#L17-L17) [#1060641], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.lean#L14-L29) [#1060636], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.lean#L33-L54) [#1232114], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.lean#L7-L7) [#1060661], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.lean#L11-L11) [#1060639], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.lean#L14-L14) [#1060640], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.lean#L33-L39) [#1060637], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.lean#L12-L29) [#1232113]. [#1221097] [#1060666] [#1060660] [#1060638] [#1232116] [#2613708]
 
 ## Attempts and obstacles
 
-Pairwise independent marginals can coexist with triple dependence. The transformation constraints have to rule it out. [#1232114]
+Proposed approach, unverified. First expand observables in finite character combinations and isolate the trivial character. To pass to general functions, bound the approximation errors uniformly in both time gaps. Convergence along only one diagonal does not give the product-filter limit. [#2613706] [#2613707]
 
-Checked 2026-12-13 UTC at wiki index `4de0f196667d15271dfa32a2fed3e2dd1e876837`. The statement, reductions and proof paths agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#1221097]
-
-Pending work by proof path
-
-- `proofs/wp-rokhlin-s.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-rokhlin-s.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-rokhlin-s.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-rokhlin-s.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-rokhlin-s.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-rokhlin-s.R1.H2.R1.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+Reviewed 2026-12-15 UTC at wiki index `14643411a09097b5da3c98744031b85ab11b9fab`. The cited source files agree with upstream main `982711ea87e6ea3e5903da96513562a3e9813c32`. Checked `proofs/wp-rokhlin-s.lean`, `proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2.R1.H1.lean`, `proofs/wp-rokhlin-s.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.

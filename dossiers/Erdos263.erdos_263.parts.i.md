@@ -1,49 +1,29 @@
+# Erdős Problem 263 — i
+
+**Left to Solve ID** `Erdos263.erdos_263.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos263.erdos_263.parts.i)
+
 ## Summary
 
-**Left to Solve ID** `Erdos263.erdos_263.parts.i`
+Is the doubly exponential sequence an irrationality sequence? The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos263.erdos_263.parts.i) and the pinned reduction target below.
 
-Erdős Problem 263 — i
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos263.erdos_263.parts.i). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/263.lean#L67).
-
-```lean
-theorem erdos_263.parts.i : IsIrrationalitySequence (fun n : ℕ => 2 ^ 2 ^ n)
-```
+`theorem erdos_263.parts.i : IsIrrationalitySequence (fun n : ℕ => 2 ^ 2 ^ n)`
 
 ## Reduction tree
 
-- `Erdos263.erdos_263.parts.i.R2` uses the conditional theorem `OMA.R_Erdos263_erdos_263_parts_i_R2.main` [#990803] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos263.erdos_263.parts.i.R2.lean#L1143-L1157).
-
-```lean
-H1 → H2 → type_of% @Erdos263.erdos_263.parts.i
-```
+The residual case combines convergence of a ratio with failure of a uniform bound on prefix products. [Erdos263.erdos_263.parts.i.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R1.lean#L56-L58) [#929717] derives its target conditionally from `H1 → H2`. [Erdos263.erdos_263.parts.i.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R1.H2.R1.lean#L688-L766) [#929714] derives its target conditionally from `H1 → H2 → OMA.R_Erdos263_erdos_263_parts_i_R1.H2`. [Erdos263.erdos_263.parts.i.R2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R2.lean#L1143-L1157) [#1255127] derives its target conditionally from `H1 → H2`. [Erdos263.erdos_263.parts.i.R3](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R3.lean#L44-L54) [#1270582] derives its target conditionally from `H1 → H2`. [Erdos263.erdos_263.parts.i.R4](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R4.lean#L1874-L1886) [#929777] derives its target conditionally from `H1 → H2`. [Erdos263.erdos_263.parts.i.R5](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R5.lean#L992-L1004) [#1234336] derives its target conditionally from `H1 → H2`. [Accepted proof of Erdos263.erdos_263.parts.i.R3.H2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/Erdos263.erdos_263.parts.i.R3.H2.lean#L3-L4) [#929749] [Accepted proof of Erdos263.erdos_263.parts.i.R5.H2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/Erdos263.erdos_263.parts.i.R5.H2.lean#L4-L5) [#1234333] [Accepted proof of Erdos263.erdos_263.parts.i.R4.H2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/Erdos263.erdos_263.parts.i.R4.H2.lean#L3-L4) [#929719] [Accepted proof of Erdos263.erdos_263.parts.i.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/Erdos263.erdos_263.parts.i.R1.H1.lean#L94-L94) [#929715] [Accepted proof of Erdos263.erdos_263.parts.i.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/Erdos263.erdos_263.parts.i.R2.H2.lean#L3-L4) [#929721]
 
 ## Open hypotheses
 
-### `Erdos263.erdos_263.parts.i.R2.H1`
+- [`Erdos263.erdos_263.parts.i.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R2.lean#L31-L36) [#1255080]
 
-`OMA.R_Erdos263_erdos_263_parts_i_R2.H1` [#990756] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos263.erdos_263.parts.i.R2.lean#L31-L36).
-
-```lean
-∀ b : ℕ → ℕ, (∀ n : ℕ, 0 < b n) → ¬ (∃ C : ℕ, 1 ≤ C ∧ ∀ M : ℕ, (∏ n ∈ Finset.range M, b n) ≤ C * (∏ n ∈ Finset.range M, 2 ^ 2 ^ n)) → Tendsto (fun n : ℕ => ((2 : ℕ) ^ 2 ^ n : ℝ) / (b n : ℝ)) atTop (𝓝 1) → Irrational (∑' n : ℕ, (1 : ℝ) / (b n : ℝ))
-```
+  `∀ b : ℕ → ℕ, (∀ n : ℕ, 0 < b n) → ¬ (∃ C : ℕ, 1 ≤ C ∧ ∀ M : ℕ, (∏ n ∈ Finset.range M, b n) ≤ C * (∏ n ∈ Finset.range M, 2 ^ 2 ^ n)) → Tendsto (fun n : ℕ => ((2 : ℕ) ^ 2 ^ n : ℝ) / (b n : ℝ)) atTop (𝓝 1) → Irrational (∑' n : ℕ, (1 : ℝ) / (b n : ℝ))`
 
 ## Useful lemmas
 
-- `Erdos263.erdos_263.parts.i.R2.H2` is discharged by `OMA.solution` [#169180] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos263.erdos_263.parts.i.R2.H2.lean#L3-L4).
-
-```lean
-OMA.R_Erdos263_erdos_263_parts_i_R2.H2
-```
+The selected route uses `Erdos263.erdos_263.parts.i.R2`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R1.lean#L46-L54) [#929716], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R1.H2.R1.lean#L664-L673) [#929712], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R1.H2.R1.lean#L676-L686) [#929713], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R4.lean#L90-L95) [#929720], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R4.lean#L1256-L1261) [#929750], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R3.lean#L37-L42) [#1270581], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R4.lean#L39-L46) [#929718], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R5.lean#L979-L983) [#1234334], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R1.lean#L31-L40) [#929715], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R4.lean#L98-L103) [#929721], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R2.lean#L39-L44) [#1255081], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R4.lean#L1248-L1253) [#929749], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R3.lean#L29-L34) [#1270580], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R4.lean#L49-L56) [#929719], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos263.erdos_263.parts.i.R5.lean#L972-L976) [#1234333]. [#929717] [#929714] [#1255127] [#1270582] [#929777] [#1234336]
 
 ## Attempts and obstacles
 
-- `Erdos263.erdos_263.parts.i` (known_barrier). direct proof attempt triage for Erdos263.erdos_263.parts.i: theorem erdos_263.parts.i : IsIrrationalitySequence (fun n : ℕ =&gt; 2 ^ 2 ^ n) Break point reported as DEAD END: fleet worker 4 triage. Root is already reduced on main (reductions/Erdos263.erdos_263.parts.i.R1.H2.R1.lean, reductions/Erdos263.erdos_263.parts.i.R1.lean, reductions/Erdos263.erdos_263.parts.i.R4.lean). Target: theorem erdos_263.parts.i : IsIrrationalitySequence (fun n : ℕ =&gt; 2 ^ 2 ^ n) Reduction steps in brief: Erdos263.erdos_263.parts.i.R4.H1 (open) H1 := ∀ b : ℕ → ℕ, (∀ n : ℕ, 0 &lt; b.
+Proposed approach, unverified. Assume a rational sum and multiply its tail by a common denominator times the prefix product. This gives a positive integer. Estimate the tail relative to the next denominator, checking that the unbounded product ratio has the correct direction for any proposed contradiction. [#1255080]
 
-[Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos263.erdos_263.parts.i)
-
-**Proof lead (unverified).** Keep the negated uniform product bound as a parameter in the rational-remainder argument. Seek an estimate relating each truncated rational sum to the double-exponential normalization, using both the positivity of b and the limit assumption.
-
-### Verification
-
-Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Erdos263.erdos_263.parts.i.lean`, `proofs/Erdos263.erdos_263.parts.i.R2.H1.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
+Reviewed 2026-12-15 UTC at wiki index `14643411a09097b5da3c98744031b85ab11b9fab`. The cited source files agree with upstream main `982711ea87e6ea3e5903da96513562a3e9813c32`. Checked `proofs/Erdos263.erdos_263.parts.i.lean`, `proofs/Erdos263.erdos_263.parts.i.R2.H1.lean`. Source review only, without local Lean execution.

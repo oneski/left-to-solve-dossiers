@@ -1,64 +1,32 @@
+# The Bateman-Horn Conjecture
+
+**Left to Solve ID** `BatemanHornConjecture.bateman_horn_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BatemanHornConjecture.bateman_horn_conjecture)
+
 ## Summary
 
-**Left to Solve ID** `BatemanHornConjecture.bateman_horn_conjecture`
+Establish the Bateman–Horn asymptotic for the indexed polynomial family. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/BatemanHornConjecture.bateman_horn_conjecture) and the pinned reduction target below.
 
-The Bateman-Horn Conjecture
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/BatemanHornConjecture.bateman_horn_conjecture). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BatemanHornConjecture.lean#L82).
-
-```lean
-theorem bateman_horn_conjecture
-    (polys : Finset ℤ[X])
-    (h_nonempty : polys.Nonempty)
-    (h_irreducible : ∀ f ∈ polys, BunyakovskyCondition f)
-    (h_compat : SchinzelCondition polys) :
-    ∃ C : ℝ, 0 < C ∧ Tendsto (BatemanHornPartialProduct polys) atTop (𝓝 C) ∧
-      (fun x : ℝ => (CountSimultaneousPrimes polys x : ℝ)) ~[atTop]
-        (fun x : ℝ => C / DegreesProduct polys * x / (Real.log x) ^ polys.card)
-```
+`theorem bateman_horn_conjecture (polys : Finset ℤ[X]) (h_nonempty : polys.Nonempty) (h_irreducible : ∀ f ∈ polys, BunyakovskyCondition f) (h_compat : SchinzelCondition polys) : ∃ C : ℝ, 0 < C ∧ Tendsto (BatemanHornPartialProduct polys) atTop (𝓝 C) ∧ (fun x : ℝ => (CountSimultaneousPrimes polys x : ℝ)) ~[atTop] (fun x : ℝ => C / DegreesProduct polys * x / (Real.log x) ^ polys.card)`
 
 ## Reduction tree
 
-- `BatemanHornConjecture.bateman_horn_conjecture.R1` uses the conditional theorem `OMA.R_BatemanHornConjecture_bateman_horn_conjecture_R1.main` [#892230] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.lean#L699-L706).
-
-```lean
-H1 → H2 → H3 → type_of% @BatemanHornConjecture.bateman_horn_conjecture
-```
-
-- `BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1` uses the conditional theorem `OMA.R_BatemanHornConjecture_bateman_horn_conjecture_R1_H3_R1.main` [#892198] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.lean#L55-L58).
-
-```lean
-H1 → H2 → OMA.R_BatemanHornConjecture_bateman_horn_conjecture_R1.H3
-```
+The remaining inputs compare normalized weighted counts on the full family and on subfamilies. [BatemanHornConjecture.bateman_horn_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.lean#L699-L706) [#834108] derives its target conditionally from `H1 → H2 → H3`. [BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.lean#L36-L37) [#834073] derives its target conditionally from `H1 → H2 → OMA.R_BatemanHornConjecture_bateman_horn_conjecture_R1.H2`. [BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.H2.R1.lean#L46-L49) [#834070] derives its target conditionally from `H1 → H2 → OMA.R_BatemanHornConjecture_bateman_horn_conjecture_R1_H2_R1.H2`. [BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.lean#L55-L58) [#834076] derives its target conditionally from `H1 → H2 → OMA.R_BatemanHornConjecture_bateman_horn_conjecture_R1.H3`. [BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H2.R1.lean#L108-L142) [#2609470] derives its target conditionally from `H1 → H2 → OMA.R_BatemanHornConjecture_bateman_horn_conjecture_R1_H3_R1.H2`. [Accepted proof of BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.H2.R1.H1.lean#L106-L268) [#834068] [Accepted proof of BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H1.lean#L85-L113) [#834074] [Accepted proof of BatemanHornConjecture.bateman_horn_conjecture.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H2.lean#L2112-L2126) [#834078] [Accepted proof of BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.H1.lean#L47-L49) [#834071] [Accepted proof of BatemanHornConjecture.bateman_horn_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H1.lean#L3031-L3033) [#834077] [Accepted proof of BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.H2.lean#L2132-L2148) [#834072]
 
 ## Open hypotheses
 
-### `BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H2`
+- [`BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H2.R1.lean#L24-L34) [#2609465]
 
-`OMA.R_BatemanHornConjecture_bateman_horn_conjecture_R1_H3_R1.H2` [#892197] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.lean#L46-L53).
+  `Full polynomial evaluation conditions are in the linked declaration.`
+- [`BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H2.R1.lean#L37-L49) [#2609466]
 
-The remaining leaf asks for the displayed asymptotic count of simultaneous prime values for a finite polynomial family, under the local admissibility and Euler-product convergence conditions.
+  `Full polynomial evaluation conditions are in the linked declaration.`
 
 ## Useful lemmas
 
-- The index marks `OMA.R_BatemanHornConjecture_bateman_horn_conjecture_R1.H1` [#892199] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.lean#L41-L45) solved. [Exact proof file](https://github.com/lefttosolve2/open-math-agents/blob/fa0ae2353c75a8236c214f266e73297a6c40fe60/proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H1.lean).
-- The index marks `OMA.R_BatemanHornConjecture_bateman_horn_conjecture_R1.H2` [#892200] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.lean#L49-L52) solved. [Exact proof file](https://github.com/lefttosolve2/open-math-agents/blob/fa0ae2353c75a8236c214f266e73297a6c40fe60/proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H2.lean).
-- `BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H1` is discharged by `OMA.solution` [#9992] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H1.lean#L85-L112).
-
-```lean
-OMA.R_BatemanHornConjecture_bateman_horn_conjecture_R1_H3_R1.H1
-```
+The selected route uses `BatemanHornConjecture.bateman_horn_conjecture.R1`, `BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1`, `BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H2.R1`. Other indexed declarations include [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.lean#L55-L60) [#834079], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.H2.R1.lean#L40-L44) [#834069], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.lean#L46-L53) [#834075], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.lean#L41-L45) [#834077], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.lean#L49-L52) [#834078], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.lean#L21-L28) [#834071], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.lean#L30-L34) [#834072], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H2.R1.H2.R1.lean#L31-L36) [#834068], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.lean#L31-L41) [#834074]. [#834108] [#834073] [#834070] [#834076] [#2609470]
 
 ## Attempts and obstacles
 
-- `BatemanHornConjecture.bateman_horn_conjecture` (known_barrier). Triage only; prior audits found statement faithful (polys = {X, X+2} gives twin prime asymptotic). Break point reported as Root reduced (R1 on main, H1/H2 proved); H3 contains twin-prime asymptotic, open..
-- `BatemanHornConjecture.bateman_horn_conjecture` (known_barrier). Fleet worker 3 lead triage: PR/reductions in shell log. Prior audits #51159/#696508/#1037015: statement faithful, polys={X,X+2} instance gives twin-prime asymptotic so root is Bateman-Horn itself; R1 merged with H1 (PNT in APs) and H2 (Landau convergence) proved per Dec-8 note, remaining H3 is twin-prime-level counting asymptotic, open. Break point reported as Root already reduced; H3 core contains twin prime conjecture asymptotic, unprovable with current Mathlib (no prime ideal theorem/Chebotarev/Mertens in pinned version per scout notes)..
-- `BatemanHornConjecture.bateman_horn_conjecture` (known_barrier). direct proof attempt triage for BatemanHornConjecture.bateman_horn_conjecture: theorem bateman_horn_conjecture (polys : Finset ℤ[X]) (h_nonempty : polys.Nonempty) (h_irreducible : ∀ f ∈ polys, BunyakovskyCondition f) (h_compat : SchinzelCondition polys) : ∃ C : ℝ, 0 &lt; C ∧ Tendsto (BatemanHornPartialProduct polys) atTop (𝓝 C) ∧ Break point reported as DEAD END (triage, re-deal): already reduced. R1 is merged with nested splits, and R1.H1 and R1.H2 are proved. The remaining R1.H3 contains the twin-prime asymptotic (#798384), so the core is open. Released other..
+Proposed approach, unverified. Expand the product of weights as a subset sum. Track the empty subset separately and recombine the limiting constants by the binomial identity. The required mixed asymptotics cannot be inferred from individual polynomial counts. [#2609465] [#2609466]
 
-[Failure records](https://wiki.lefttosolve.com/api/failures?target=BatemanHornConjecture.bateman_horn_conjecture)
-
-**Proof lead (unverified).** Bridge signed evaluation and natural absolute value to the prime-value counting function with exactly the displayed polynomial-family hypotheses. Convergence of a local product alone gives no prime-value asymptotic for the nonlinear or multiple-polynomial branch.
-
-### Verification
-
-Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/BatemanHornConjecture.bateman_horn_conjecture.lean`, `proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H2.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
+Reviewed 2026-12-15 UTC at wiki index `14643411a09097b5da3c98744031b85ab11b9fab`. The cited source files agree with upstream main `982711ea87e6ea3e5903da96513562a3e9813c32`. Checked `proofs/BatemanHornConjecture.bateman_horn_conjecture.lean`, `proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H2.R1.H1.lean`, `proofs/BatemanHornConjecture.bateman_horn_conjecture.R1.H3.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.

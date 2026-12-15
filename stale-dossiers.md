@@ -968,53 +968,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Solutions of (aⁿ − 2)(bⁿ − 2) = x² have n ≤ 6
 
-### [BatemanHornConjecture.bateman_horn_conjecture](https://wiki.lefttosolve.com/api/task/BatemanHornConjecture.bateman_horn_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Bateman-Horn Conjecture
-
-### [CasasAlvero.casas_alvero_conjecture](https://wiki.lefttosolve.com/api/task/CasasAlvero.casas_alvero_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Casas-Alvero Conjecture
-
-### [Erdos263.erdos_263.parts.i](https://wiki.lefttosolve.com/api/task/Erdos263.erdos_263.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 263 — i
-
-### [Erdos912.erdos_912](https://wiki.lefttosolve.com/api/task/Erdos912.erdos_912)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 912
-
-### [Green43.green_43.variants.range_N051_N052](https://wiki.lefttosolve.com/api/task/Green43.green_43.variants.range_N051_N052)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 43 — range N051 N052
-
-### [Mathoverflow75792.complexity_two_pow](https://wiki.lefttosolve.com/api/task/Mathoverflow75792.complexity_two_pow)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mathoverflow 75792 — complexity two pow
-
 ### [mo-258842](https://wiki.lefttosolve.com/api/task/mo-258842)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-258842
-
-### [oeis-a187808](https://wiki.lefttosolve.com/api/task/oeis-a187808)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A187808: k < n with 2k+3, n(n-k)-1 and n(n+k)-1 all prime
 
 ### [oeis-a234308](https://wiki.lefttosolve.com/api/task/oeis-a234308)
 
@@ -1052,23 +1010,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Turán's problem for hypergraphs
 
-### [PartitionParity.zheng.odd](https://wiki.lefttosolve.com/api/task/PartitionParity.zheng.odd)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Parities of partition numbers — odd
-
 ### [PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: PoincareConjecture — smooth dimension four
-
-### [PolyTime.isPolyTime_primeFactorsList](https://wiki.lefttosolve.com/api/task/PolyTime.isPolyTime_primeFactorsList)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The integer factorization problem
 
 ### [wp-1-3-2-3-conjecture](https://wiki.lefttosolve.com/api/task/wp-1-3-2-3-conjecture)
 
@@ -1076,91 +1022,13 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: 1/3–2/3 conjecture
 
-### [wp-rokhlin-s](https://wiki.lefttosolve.com/api/task/wp-rokhlin-s)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rokhlin's multiple mixing problem
-
-### [arxiv-2608.27058](https://wiki.lefttosolve.com/api/task/arxiv-2608.27058)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Preperiods of the Euler zigzag numbers modulo odd prime powers
-
-### [Erdos373.erdos_373.variants.maximal_solution](https://wiki.lefttosolve.com/api/task/Erdos373.erdos_373.variants.maximal_solution)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 373 — maximal solution
-
-### [Erdos402.erdos_402.variants.equality](https://wiki.lefttosolve.com/api/task/Erdos402.erdos_402.variants.equality)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 402 — equality
-
-### [Erdos556.erdos_556](https://wiki.lefttosolve.com/api/task/Erdos556.erdos_556)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 556
-
 ### [Erdos561.erdos_561](https://wiki.lefttosolve.com/api/task/Erdos561.erdos_561)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 561
 
-### [HasseWeil.exists_hasMeromorphicContinuation](https://wiki.lefttosolve.com/api/task/HasseWeil.exists_hasMeromorphicContinuation)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Hasse--Weil conjecture for elliptic curves — exists hasMeromorphicContinuation
-
-### [LatinSquare.latinSquareNearTransversal](https://wiki.lefttosolve.com/api/task/LatinSquare.latinSquareNearTransversal)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures about Latin Squares — latinSquareNearTransversal
-
-### [mo-446494](https://wiki.lefttosolve.com/api/task/mo-446494)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On sums of cubes of four integer valued polynomials
-
-### [mse-468037](https://wiki.lefttosolve.com/api/task/mse-468037)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can an odd perfect number be divisible by 101?
-
-### [oeis-a219842](https://wiki.lefttosolve.com/api/task/oeis-a219842)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A219842: Number of ways to write n as x+y (0<x<=y) with 2x*y+1 prime.
-
-### [oeis-a330073](https://wiki.lefttosolve.com/api/task/oeis-a330073)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A330073: a Collatz-like map with modulus 5
-
 <!-- Page 3 of 6 -->
-
-### [wp-falconer-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-falconer-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-falconer-s-conjecture
-
-### [wp-hodge-conjecture](https://wiki.lefttosolve.com/api/task/wp-hodge-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The rational Hodge conjecture
 
 ### [oeis-a398768](https://wiki.lefttosolve.com/api/task/oeis-a398768)
 
