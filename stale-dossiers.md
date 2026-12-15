@@ -1136,53 +1136,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A006884: In the '3x+1' problem, these starting value set new records for highest point of trajectory before reaching 1.
 
-### [oeis-a037020](https://wiki.lefttosolve.com/api/task/oeis-a037020)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A037020: Numbers whose sum of proper divisors is a prime
-
-### [oeis-a094709](https://wiki.lefttosolve.com/api/task/oeis-a094709)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A094709: Smallest k such that prime(n)# - k and prime(n)# + k are primes, where prime(n)# = A002110(n).
-
 ### [oeis-a164952](https://wiki.lefttosolve.com/api/task/oeis-a164952)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A164952: non-Ramanujan primes satisfying the interval property
-
-### [oeis-a177356](https://wiki.lefttosolve.com/api/task/oeis-a177356)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a177356
-
-### [oeis-a215486](https://wiki.lefttosolve.com/api/task/oeis-a215486)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A215486: n - 1 mod phi(n), where phi(n) is Euler's totient function.
-
-### [oeis-a218007](https://wiki.lefttosolve.com/api/task/oeis-a218007)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A218007: Number of partitions of n into at most three primes (including 1).
-
-### [oeis-a220431](https://wiki.lefttosolve.com/api/task/oeis-a220431)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A220431: Number of ways to write n=x+y (x>0, y>0) with 3x-1, 3x+1 and xy-1 all prime
-
-### [oeis-a229974](https://wiki.lefttosolve.com/api/task/oeis-a229974)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A229974: Number of ways to write n = x + y + z (x, y, z > 0) with the six numbers 2*x-1, 2*x+1, 2*x*y-1, 2*x*y+1, 2*x*y*z-1, 2*x*y*z+1 all prime.
 
 ### [oeis-a241492](https://wiki.lefttosolve.com/api/task/oeis-a241492)
 
@@ -1190,31 +1148,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A241492: every prime p > 7 has a primitive root below p of the form k*(k+1)
 
-### [oeis-a262956](https://wiki.lefttosolve.com/api/task/oeis-a262956)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A262956: n or n + 1 is a fourth power plus a square plus a positive triangular number
-
-### [oeis-a270559](https://wiki.lefttosolve.com/api/task/oeis-a270559)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A270559: n = x^4 + x^3 + y^2 + z(z+1)/2
-
 <!-- Page 3 of 5 -->
-
-### [oeis-a271620](https://wiki.lefttosolve.com/api/task/oeis-a271620)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 3-pile Sharing Nim, first row
-
-### [oeis-a273616](https://wiki.lefttosolve.com/api/task/oeis-a273616)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A273616: Four squares x^2 + y^2 + z^2 + w^2 with (3x^2 + 13y^2) z a square
 
 ### [oeis-a292389](https://wiki.lefttosolve.com/api/task/oeis-a292389)
 
@@ -1222,23 +1156,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A292389: Infinitely many 2s among greedy partial XOR sums
 
-### [oeis-a327468](https://wiki.lefttosolve.com/api/task/oeis-a327468)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A327468: Numbers m that divide 8^m + 7.
-
 ### [oeis-a354568](https://wiki.lefttosolve.com/api/task/oeis-a354568)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A354568: Hamiltonian cycles in Kneser graphs
-
-### [oeis-a387060](https://wiki.lefttosolve.com/api/task/oeis-a387060)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A387060: the only k with both 16*3^k+1 and 16*3^k-1 prime is k = 3
 
 ### [OeisA261876.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA261876.conjecture_1)
 
@@ -1419,12 +1341,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Diagonal Ramsey numbers
-
-### [wp-spectral-gap-conjecture](https://wiki.lefttosolve.com/api/task/wp-spectral-gap-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-spectral-gap-conjecture
 
 ### [arxiv-1812.06288](https://wiki.lefttosolve.com/api/task/arxiv-1812.06288)
 
