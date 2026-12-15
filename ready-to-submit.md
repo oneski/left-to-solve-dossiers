@@ -1,6 +1,6 @@
 # Ready to submit
 
-**9,200 dossiers waiting to submit.**
+**9,225 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -9219,3 +9219,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-452255`](dossiers/mo-452255.md) |
 | [`oeis-a259271`](dossiers/oeis-a259271.md) |
 | [`mo-299915`](dossiers/mo-299915.md) |
+| [`Erdos878.erdos_878.parts.iv`](dossiers/Erdos878.erdos_878.parts.iv.md) |
+| [`Erdos840.erdos_840.variants.erdos_freud_lower`](dossiers/Erdos840.erdos_840.variants.erdos_freud_lower.md) |
+| [`Erdos338.erdos_338.variants.bounded_by_order`](dossiers/Erdos338.erdos_338.variants.bounded_by_order.md) |
+| [`OeisA234360.conjecture_4`](dossiers/OeisA234360.conjecture_4.md) |
+| [`Erdos968.erdos_968.variants.sum_abs_diff_isTheta_log_sq`](dossiers/Erdos968.erdos_968.variants.sum_abs_diff_isTheta_log_sq.md) |
+| [`Erdos743.erdos_743.variants.bollobas`](dossiers/Erdos743.erdos_743.variants.bollobas.md) |
+| [`Erdos895.erdos_895.variants.hindman`](dossiers/Erdos895.erdos_895.variants.hindman.md) |
+| [`LinearArboricityConjecture.linear_arboricity_conjecture.variants.cubic`](dossiers/LinearArboricityConjecture.linear_arboricity_conjecture.variants.cubic.md) |
+| [`CasasAlvero.casas_alvero.double_prime_power`](dossiers/CasasAlvero.casas_alvero.double_prime_power.md) |
+| [`SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_ge`](dossiers/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_ge.md) |
+| [`Erdos11.erdos_11.variants.finite_bound1`](dossiers/Erdos11.erdos_11.variants.finite_bound1.md) |
+| [`Erdos787.erdos_787.variants.klarner`](dossiers/Erdos787.erdos_787.variants.klarner.md) |
+| [`Erdos650.erdos_650.variants.erdos_suranyi`](dossiers/Erdos650.erdos_650.variants.erdos_suranyi.md) |
+| [`mo-161032`](dossiers/mo-161032.md) |
+| [`Erdos195.erdos_195.variants.leq_5_bound`](dossiers/Erdos195.erdos_195.variants.leq_5_bound.md) |
+| [`mo-258134`](dossiers/mo-258134.md) |
+| [`mo-393559`](dossiers/mo-393559.md) |
+| [`mo-289321`](dossiers/mo-289321.md) |
+| [`mo-496227`](dossiers/mo-496227.md) |
+| [`mo-369806`](dossiers/mo-369806.md) |
+| [`mo-24723`](dossiers/mo-24723.md) |
+| [`mo-241665`](dossiers/mo-241665.md) |
+| [`mo-479589`](dossiers/mo-479589.md) |
+| [`mo-296422`](dossiers/mo-296422.md) |
+| [`RefactorableNumber.zelinsky_refactorable_progression_conjecture`](dossiers/RefactorableNumber.zelinsky_refactorable_progression_conjecture.md) |
