@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,375 dossiers waiting to submit.**
+**16,400 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16394,3 +16394,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-402252`](dossiers/mo-402252.md) |
 | [`oeis-a293350`](dossiers/oeis-a293350.md) |
 | [`mo-452881`](dossiers/mo-452881.md) |
+| [`Erdos61.erdos_61.variants.erha89`](dossiers/Erdos61.erdos_61.variants.erha89.md) |
+| [`Erdos184.erdos_184.variants.covering`](dossiers/Erdos184.erdos_184.variants.covering.md) |
+| [`ReconstructionConjecture.reconstruction_conjecture.variants.tree`](dossiers/ReconstructionConjecture.reconstruction_conjecture.variants.tree.md) |
+| [`Erdos384.erdos_384`](dossiers/Erdos384.erdos_384.md) |
+| [`Erdos299.erdos_299.variants.density`](dossiers/Erdos299.erdos_299.variants.density.md) |
+| [`InverseGalois.inverse_galois_problem.variants.abelian`](dossiers/InverseGalois.inverse_galois_problem.variants.abelian.md) |
+| [`OeisA86766.conjecture2`](dossiers/OeisA86766.conjecture2.md) |
+| [`Green22.green_22.variants.green_sawhney_bound`](dossiers/Green22.green_22.variants.green_sawhney_bound.md) |
+| [`Erdos292.erdos_292.variants.two_mul`](dossiers/Erdos292.erdos_292.variants.two_mul.md) |
+| [`Erdos1189.erdos_1189.parts.iii`](dossiers/Erdos1189.erdos_1189.parts.iii.md) |
+| [`Erdos65.erdos_65.variants.liu_montgomery`](dossiers/Erdos65.erdos_65.variants.liu_montgomery.md) |
+| [`WrittenOnTheWallII.GraphConjecture3.conjecture3`](dossiers/WrittenOnTheWallII.GraphConjecture3.conjecture3.md) |
+| [`Erdos174.erdos_174.variants.spherical`](dossiers/Erdos174.erdos_174.variants.spherical.md) |
+| [`Erdos304.erdos_304.variants.upper_1985`](dossiers/Erdos304.erdos_304.variants.upper_1985.md) |
+| [`Erdos617.erdos_617.variants.r2`](dossiers/Erdos617.erdos_617.variants.r2.md) |
+| [`Green87.green_87.variants.order`](dossiers/Green87.green_87.variants.order.md) |
+| [`Erdos748.erdos_748.variants.asymptotic`](dossiers/Erdos748.erdos_748.variants.asymptotic.md) |
+| [`Erdos436.erdos_436.variants.four_two`](dossiers/Erdos436.erdos_436.variants.four_two.md) |
+| [`EllipticCurveRank.RatEllipticCurve.card_heightLE_div_pow_five_div_six_tensto`](dossiers/EllipticCurveRank.RatEllipticCurve.card_heightLE_div_pow_five_div_six_tensto.md) |
+| [`Erdos629.erdos_629.variants.ert_bounds`](dossiers/Erdos629.erdos_629.variants.ert_bounds.md) |
+| [`Erdos814.erdos_814.variants.sauermann`](dossiers/Erdos814.erdos_814.variants.sauermann.md) |
+| [`Erdos1171.erdos_1171.variants.k_one`](dossiers/Erdos1171.erdos_1171.variants.k_one.md) |
+| [`Erdos917.erdos_917.parts.iii`](dossiers/Erdos917.erdos_917.parts.iii.md) |
+| [`LamLitt.lam_litt.variants.eisenstein`](dossiers/LamLitt.lam_litt.variants.eisenstein.md) |
+| [`Erdos349.exists_t_for_k_disjoint_segments`](dossiers/Erdos349.exists_t_for_k_disjoint_segments.md) |
