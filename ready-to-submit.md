@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,971 dossiers waiting to submit.**
+**14,996 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14990,3 +14990,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`arxiv-2611.05532`](dossiers/arxiv-2611.05532.md) |
 | [`mo-368474`](dossiers/mo-368474.md) |
 | [`mo-428600`](dossiers/mo-428600.md) |
+| [`Erdos98.erdos_98.variants.upper_bound`](dossiers/Erdos98.erdos_98.variants.upper_bound.md) |
+| [`Erdos983.erdos_983.parts.i`](dossiers/Erdos983.erdos_983.parts.i.md) |
+| [`Erdos990.erdos_990.variants.counterexample`](dossiers/Erdos990.erdos_990.variants.counterexample.md) |
+| [`Erdos995.erdos_995.variants.erdos_lower_bound`](dossiers/Erdos995.erdos_995.variants.erdos_lower_bound.md) |
+| [`Erdos997.erdos_997.variants.lacunary`](dossiers/Erdos997.erdos_997.variants.lacunary.md) |
+| [`Green100.green_100.variants.helfgott_juschenko`](dossiers/Green100.green_100.variants.helfgott_juschenko.md) |
+| [`Green100.green_100.variants.sofic_isHyperlinear`](dossiers/Green100.green_100.variants.sofic_isHyperlinear.md) |
+| [`Green14.W_3_22_lower`](dossiers/Green14.W_3_22_lower.md) |
+| [`Green14.W_3_26_lower`](dossiers/Green14.W_3_26_lower.md) |
+| [`Green14.W_3_28_lower`](dossiers/Green14.W_3_28_lower.md) |
+| [`Green14.W_3_29_eq`](dossiers/Green14.W_3_29_eq.md) |
+| [`Green14.W_3_33_lower`](dossiers/Green14.W_3_33_lower.md) |
+| [`Green15.green_15_ap4`](dossiers/Green15.green_15_ap4.md) |
+| [`Green2.green_2_upper_bound_choi`](dossiers/Green2.green_2_upper_bound_choi.md) |
+| [`Green2.green_2_upper_bound_erdos`](dossiers/Green2.green_2_upper_bound_erdos.md) |
+| [`Green2.green_2_upper_bound_ruzsa`](dossiers/Green2.green_2_upper_bound_ruzsa.md) |
+| [`Green21.green_21.variants.fox_kleitman`](dossiers/Green21.green_21.variants.fox_kleitman.md) |
+| [`Green31.green_31.variants.sidon_01n_clz01`](dossiers/Green31.green_31.variants.sidon_01n_clz01.md) |
+| [`Green32.green_32.variants.sh20_sqrt`](dossiers/Green32.green_32.variants.sh20_sqrt.md) |
+| [`Green38.green_38.lower`](dossiers/Green38.green_38.lower.md) |
+| [`Green38.green_38.variants.best_upper`](dossiers/Green38.green_38.variants.best_upper.md) |
+| [`Green38.green_38.variants.lower_itty_rosin_carstensen_reichman`](dossiers/Green38.green_38.variants.lower_itty_rosin_carstensen_reichman.md) |
+| [`Green40.green_40.f_two_eq_one`](dossiers/Green40.green_40.f_two_eq_one.md) |
+| [`Green41.green_41.variants.double_exponential_bound`](dossiers/Green41.green_41.variants.double_exponential_bound.md) |
+| [`Green44.green_44.variants.less_than_sqrt`](dossiers/Green44.green_44.variants.less_than_sqrt.md) |
