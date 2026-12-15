@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,125 dossiers waiting to submit.**
+**16,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16144,3 +16144,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`RiemannZetaValues.exists_irrational_of_five_seven_nine_eleven`](dossiers/RiemannZetaValues.exists_irrational_of_five_seven_nine_eleven.md) |
 | [`Mathoverflow10799.mathoverflow_10799.variants.weak_kahn_kalai`](dossiers/Mathoverflow10799.mathoverflow_10799.variants.weak_kahn_kalai.md) |
 | [`EllipticCurveRank.WeierstrassCurve.twentyeight_le_rank_elkies28`](dossiers/EllipticCurveRank.WeierstrassCurve.twentyeight_le_rank_elkies28.md) |
+| [`mo-446317`](dossiers/mo-446317.md) |
+| [`arxiv-2507.06705`](dossiers/arxiv-2507.06705.md) |
+| [`mo-513382`](dossiers/mo-513382.md) |
+| [`oeis-a124435`](dossiers/oeis-a124435.md) |
+| [`oeis-a097356`](dossiers/oeis-a097356.md) |
+| [`oeis-a067590`](dossiers/oeis-a067590.md) |
+| [`oeis-a310025`](dossiers/oeis-a310025.md) |
+| [`oeis-a210527`](dossiers/oeis-a210527.md) |
+| [`oeis-a181564`](dossiers/oeis-a181564.md) |
+| [`oeis-a302179`](dossiers/oeis-a302179.md) |
+| [`mo-439582`](dossiers/mo-439582.md) |
+| [`oeis-a250016`](dossiers/oeis-a250016.md) |
+| [`oeis-a248336`](dossiers/oeis-a248336.md) |
+| [`oeis-a288634`](dossiers/oeis-a288634.md) |
+| [`oeis-a250610`](dossiers/oeis-a250610.md) |
+| [`oeis-a229441`](dossiers/oeis-a229441.md) |
+| [`oeis-a135646`](dossiers/oeis-a135646.md) |
+| [`mo-397092`](dossiers/mo-397092.md) |
+| [`mo-194732`](dossiers/mo-194732.md) |
+| [`oeis-a224354`](dossiers/oeis-a224354.md) |
+| [`oeis-a069994`](dossiers/oeis-a069994.md) |
+| [`arxiv-2507.16399`](dossiers/arxiv-2507.16399.md) |
+| [`mo-408381`](dossiers/mo-408381.md) |
+| [`oeis-a101900`](dossiers/oeis-a101900.md) |
+| [`oeis-a259725`](dossiers/oeis-a259725.md) |
