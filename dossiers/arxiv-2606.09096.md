@@ -1,6 +1,6 @@
 # Fourier transform of interval exponential modes
 
-**Left to Solve ID** `arxiv-2606.09096` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2606.09096) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1/statements/arxiv-2606.09096.lean#L20-L25)
+**Left to Solve ID** `arxiv-2606.09096` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2606.09096) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54/statements/arxiv-2606.09096.lean#L20-L25)
 
 ## Summary
 
@@ -8,7 +8,7 @@ For a > 0, an integer n and complex z, the transform over [−a,a] of exp(iπnx/
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2606_09096.main`](https://github.com/lefttosolve2/open-math-agents/blob/06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1/statements/arxiv-2606.09096.lean#L20-L25) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1/proofs/arxiv-2606.09096.lean#L41-L42); there are no reduction files or intermediate leaves. [#1073023] [#305936]
+The root [`OMA.S_arxiv_2606_09096.main`](https://github.com/lefttosolve2/open-math-agents/blob/bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54/statements/arxiv-2606.09096.lean#L20-L25) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54/proofs/arxiv-2606.09096.lean#L41-L42); there are no reduction files or intermediate leaves. [#1073023] [#305936]
 
 ## Open hypotheses
 
@@ -30,4 +30,4 @@ The proof combines the two exponentials into exp(i(z + nπ/a)x) and integrates e
 
 The result is a one-dimensional interval transform and does not discuss convergence for complex z off the real axis or the extension to several modes. A concrete next step is to sum the identity over n with a coefficient sequence to obtain the Fourier transform of a general exponential polynomial on the interval, and to state the Plancherel identity that the paper's quadratic form needs. That summation is proposed; only the single-mode identity is verified. [#305936]
 
-**Verification (2026-12-14).** Wiki index `06537fe7f765fbcb41d3d5cb7c632e0e80a3d6f1`. Pinned Git blobs: `statements/arxiv-2606.09096.lean` sha1 `81f6ce61476cd307442f253a6732b16f406b3279` (sha256 `98349e0d4f929da861616754c478ff0004284fa906ad50da3e6afad690a36c73`) and `proofs/arxiv-2606.09096.lean` sha1 `13d4596677a35e2d216a644831bb954000193fee` (sha256 `423daf3b7d58b649c31ef906dabea1dc9619833c3582fc03b718b366fa8b3da3`); both byte-identical at upstream `main` `dab42d6fa80fc33063be4354b8199fb94dd2575f`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1073023] [#305936]
+**Verification (2026-12-14).** Wiki index `bb5bcbe32d04b9c46287a0b09d707c2d5cef9c54`. Pinned Git blobs: `statements/arxiv-2606.09096.lean` sha1 `81f6ce61476cd307442f253a6732b16f406b3279` (sha256 `98349e0d4f929da861616754c478ff0004284fa906ad50da3e6afad690a36c73`) and `proofs/arxiv-2606.09096.lean` sha1 `13d4596677a35e2d216a644831bb954000193fee` (sha256 `423daf3b7d58b649c31ef906dabea1dc9619833c3582fc03b718b366fa8b3da3`); both byte-identical at upstream `main` `5c071f5225c78d903c528a590ff30127381b27ec`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1073023] [#305936]
