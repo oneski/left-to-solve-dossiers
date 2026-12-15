@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,146 dossiers waiting to submit.**
+**15,171 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15165,3 +15165,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-396351`](dossiers/mo-396351.md) |
 | [`mo-509689`](dossiers/mo-509689.md) |
 | [`mo-449750`](dossiers/mo-449750.md) |
+| [`OeisA228304.conjecture_2`](dossiers/OeisA228304.conjecture_2.md) |
+| [`OeisA2454.conjecture`](dossiers/OeisA2454.conjecture.md) |
+| [`OeisA260194.conjecture`](dossiers/OeisA260194.conjecture.md) |
+| [`OeisA331631.conjecture`](dossiers/OeisA331631.conjecture.md) |
+| [`OeisA368630.a_2`](dossiers/OeisA368630.a_2.md) |
+| [`OeisA368630.a_3`](dossiers/OeisA368630.a_3.md) |
+| [`OeisA368630.a_4`](dossiers/OeisA368630.a_4.md) |
+| [`OeisA46969.conjecture1`](dossiers/OeisA46969.conjecture1.md) |
+| [`OpenQuantumProblem23.hesseFamily_pairwise`](dossiers/OpenQuantumProblem23.hesseFamily_pairwise.md) |
+| [`PowerfulNumbersDensity.asymptotic_erdos_szekeres`](dossiers/PowerfulNumbersDensity.asymptotic_erdos_szekeres.md) |
+| [`RefactorableNumber.refactorable_hasDensity_zero`](dossiers/RefactorableNumber.refactorable_hasDensity_zero.md) |
+| [`RiemannZetaValues.infinite_irrational_at_odd`](dossiers/RiemannZetaValues.infinite_irrational_at_odd.md) |
+| [`ShelahSpencerZeroOneLaw.zeroOne_irrational`](dossiers/ShelahSpencerZeroOneLaw.zeroOne_irrational.md) |
+| [`SimpleGraph.lemma4`](dossiers/SimpleGraph.lemma4.md) |
+| [`SpectralSetProduct.isSpectral_right_of_product_one_dimensional`](dossiers/SpectralSetProduct.isSpectral_right_of_product_one_dimensional.md) |
+| [`SquarePacking.least_fifteen_circle_packing_in_circle`](dossiers/SquarePacking.least_fifteen_circle_packing_in_circle.md) |
+| [`StrongSensitivityConjecture.nisanExample_blockSensitivity`](dossiers/StrongSensitivityConjecture.nisanExample_blockSensitivity.md) |
+| [`SuffixPrefixAvoidance.suffix_prefix_avoidance_bound`](dossiers/SuffixPrefixAvoidance.suffix_prefix_avoidance_bound.md) |
+| [`SumnerUniversalTournamentConjecture.sumner_conjecture.variants.el_sahili`](dossiers/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.el_sahili.md) |
+| [`Transcendental.transcendental_gamma_one_div_two`](dossiers/Transcendental.transcendental_gamma_one_div_two.md) |
+| [`VizingConjecture.vizing_conjecture.variants.clark_suen`](dossiers/VizingConjecture.vizing_conjecture.variants.clark_suen.md) |
+| [`WolstenholmePrime.wolstenholme_harmonic`](dossiers/WolstenholmePrime.wolstenholme_harmonic.md) |
+| [`WrittenOnTheWallII.GraphConjecture17.conjecture17`](dossiers/WrittenOnTheWallII.GraphConjecture17.conjecture17.md) |
+| [`WrittenOnTheWallII.GraphConjecture33.conjecture33`](dossiers/WrittenOnTheWallII.GraphConjecture33.conjecture33.md) |
+| [`WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths`](dossiers/WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths.md) |
