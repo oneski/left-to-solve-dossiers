@@ -1,6 +1,6 @@
 # Ready to submit
 
-**9,950 dossiers waiting to submit.**
+**9,975 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -9969,3 +9969,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-495058`](dossiers/mo-495058.md) |
 | [`mo-434953`](dossiers/mo-434953.md) |
 | [`oeis-a250364`](dossiers/oeis-a250364.md) |
+| [`EuclideanRamseyCircle.at_most_five_circle_points_ramsey`](dossiers/EuclideanRamseyCircle.at_most_five_circle_points_ramsey.md) |
+| [`MonochromaticQuantumGraph.eqSystem10_no_solution_d3_real`](dossiers/MonochromaticQuantumGraph.eqSystem10_no_solution_d3_real.md) |
+| [`Erdos873.erdos_873.variants.triple_lower_bound_infinitely_often`](dossiers/Erdos873.erdos_873.variants.triple_lower_bound_infinitely_often.md) |
+| [`OeisA79727.conjecture2`](dossiers/OeisA79727.conjecture2.md) |
+| [`BurningNumberConjecture.burning_number_conjecture.variants.norin_turcotte`](dossiers/BurningNumberConjecture.burning_number_conjecture.variants.norin_turcotte.md) |
+| [`Erdos962.erdos_962.variants.tang_lower_bound`](dossiers/Erdos962.erdos_962.variants.tang_lower_bound.md) |
+| [`Green14.W_3_6`](dossiers/Green14.W_3_6.md) |
+| [`Erdos1129.erdos_1129.variants.four_nodes`](dossiers/Erdos1129.erdos_1129.variants.four_nodes.md) |
+| [`AuslanderReiten.auslander_reiten.variants.regular_local`](dossiers/AuslanderReiten.auslander_reiten.variants.regular_local.md) |
+| [`Erdos762.erdos_762.variants.bounded_clique_number`](dossiers/Erdos762.erdos_762.variants.bounded_clique_number.md) |
+| [`Erdos827.erdos_827.variants.n_four_le`](dossiers/Erdos827.erdos_827.variants.n_four_le.md) |
+| [`Erdos357.erdos_357.variants.monotone.parts.ii.bigO_version`](dossiers/Erdos357.erdos_357.variants.monotone.parts.ii.bigO_version.md) |
+| [`Erdos1028.erdos_1028.variants.upper_bound`](dossiers/Erdos1028.erdos_1028.variants.upper_bound.md) |
+| [`mo-397905`](dossiers/mo-397905.md) |
+| [`mo-339809`](dossiers/mo-339809.md) |
+| [`mo-328319`](dossiers/mo-328319.md) |
+| [`mo-119098`](dossiers/mo-119098.md) |
+| [`mo-447599`](dossiers/mo-447599.md) |
+| [`mo-67057`](dossiers/mo-67057.md) |
+| [`mo-151069`](dossiers/mo-151069.md) |
+| [`mo-373803`](dossiers/mo-373803.md) |
+| [`mo-462593`](dossiers/mo-462593.md) |
+| [`Green35.variants.c_inf_lower_young`](dossiers/Green35.variants.c_inf_lower_young.md) |
+| [`mo-380877`](dossiers/mo-380877.md) |
+| [`mo-99300`](dossiers/mo-99300.md) |
