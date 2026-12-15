@@ -1176,23 +1176,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Continuity across a closed set with clopen complementary pieces
 
-### [arxiv-2112.04238](https://wiki.lefttosolve.com/api/task/arxiv-2112.04238)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The marked-variable identity for elementary symmetric polynomials
-
 ### [arxiv-2406.03982](https://wiki.lefttosolve.com/api/task/arxiv-2406.03982)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Pulling back a short exact sequence of Banach spaces
-
-### [arxiv-2410.18776](https://wiki.lefttosolve.com/api/task/arxiv-2410.18776)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cones of a product of closed convex sets
 
 ### [arxiv-2412.13430](https://wiki.lefttosolve.com/api/task/arxiv-2412.13430)
 
@@ -1206,35 +1194,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Finite groups and regular word problems
 
-### [arxiv-2609.10148](https://wiki.lefttosolve.com/api/task/arxiv-2609.10148)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2609.10148
-
-### [arxiv-2609.31910](https://wiki.lefttosolve.com/api/task/arxiv-2609.31910)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Valuation of a polynomial quotient at a pole
-
 ### [arxiv-2609.34307](https://wiki.lefttosolve.com/api/task/arxiv-2609.34307)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Generalized linear periods on Jordan–Hölder constituents
-
-### [arxiv-2611.19679](https://wiki.lefttosolve.com/api/task/arxiv-2611.19679)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The collision-time optimality principle along the prediction
-
-### [mo-158677](https://wiki.lefttosolve.com/api/task/mo-158677)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Invariant theory of SL₂: the natural representation
 
 ### [mo-204080](https://wiki.lefttosolve.com/api/task/mo-204080)
 
@@ -1242,23 +1206,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A tensor equation related to an invariant of a diffeomorphism
 
-### [mo-225395](https://wiki.lefttosolve.com/api/task/mo-225395)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Existence or construction of a sequence of orthogonal matrices with three properties
-
 ### [mo-267209](https://wiki.lefttosolve.com/api/task/mo-267209)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-267209
-
-### [mo-29067](https://wiki.lefttosolve.com/api/task/mo-29067)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-29067
 
 ### [mo-368182](https://wiki.lefttosolve.com/api/task/mo-368182)
 
@@ -1292,18 +1244,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 5 of 5 -->
 
-### [mo-406914](https://wiki.lefttosolve.com/api/task/mo-406914)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-406914
-
-### [mo-415252](https://wiki.lefttosolve.com/api/task/mo-415252)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-415252
-
 ### [mo-44753](https://wiki.lefttosolve.com/api/task/mo-44753)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1321,12 +1261,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Order bounded version of monotone complete C*-algebras
-
-### [mo-500304](https://wiki.lefttosolve.com/api/task/mo-500304)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is every geodesic net in a NPC ball a minimizer?
 
 ### [mo-507295](https://wiki.lefttosolve.com/api/task/mo-507295)
 
@@ -1346,41 +1280,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: An optimal (8, 5, 2) covering design
 
-### [mo-90314](https://wiki.lefttosolve.com/api/task/mo-90314)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Geometric construction of uniform measure on plane partitions in a box
-
-### [mo-93337](https://wiki.lefttosolve.com/api/task/mo-93337)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Two symmetric matrices need not be simultaneously diagonalizable by congruence
-
 ### [oeis-a002791](https://wiki.lefttosolve.com/api/task/oeis-a002791)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A002791: Irvine's formula 4*sigma(n) - f(n mod 6)
 
-### [oeis-a008749](https://wiki.lefttosolve.com/api/task/oeis-a008749)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A008749: Expansion of (1+x^6)/((1-x)*(1-x^2)*(1-x^3))
-
 ### [oeis-a090413](https://wiki.lefttosolve.com/api/task/oeis-a090413)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A090413, the Chebyshev transform of powers of three
-
-### [oeis-a090525](https://wiki.lefttosolve.com/api/task/oeis-a090525)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A090525: Least number k such that floor((n^n)/k) is prime, or 0 if no such number exists.
 
 ### [oeis-a092967](https://wiki.lefttosolve.com/api/task/oeis-a092967)
 
@@ -1412,24 +1322,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A138159: counting 321-patterns through the inversion vectors
 
-### [oeis-a173817](https://wiki.lefttosolve.com/api/task/oeis-a173817)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A173817: Half of a row sum of Gilbreath's triangle (A036262)
-
-### [oeis-a177199](https://wiki.lefttosolve.com/api/task/oeis-a177199)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A177199: Mathar's D-finite recurrence for a convolution-defined sequence
-
-### [oeis-a182129](https://wiki.lefttosolve.com/api/task/oeis-a182129)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A182129: iterations of n -> (sum of the decimal digits of n)^n needed to stabilize.
-
 ### [oeis-a187607](https://wiki.lefttosolve.com/api/task/oeis-a187607)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1460,23 +1352,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A212212: Array read by antidiagonals: pi(n) + pi(k) - pi(n+k), where pi() = A000720.
 
-### [oeis-a247339](https://wiki.lefttosolve.com/api/task/oeis-a247339)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A247339: some m <= n has gpf(m^2+1) equal to the least prime factor of n^2+1
-
 ### [oeis-a267881](https://wiki.lefttosolve.com/api/task/oeis-a267881)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A267881: Number of ON (black) cells in the n-th iteration of the Rule 233 elementary cellular
-
-### [oeis-a288668](https://wiki.lefttosolve.com/api/task/oeis-a288668)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A288668 and the length of a binary replacement word
 
 ### [oeis-a306948](https://wiki.lefttosolve.com/api/task/oeis-a306948)
 
@@ -1496,12 +1376,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A337868: a(n) = phi(n) + 1 exactly for the primes and the squares of primes
 
-### [oeis-a351154](https://wiki.lefttosolve.com/api/task/oeis-a351154)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A351154
-
 ### [oeis-a357735](https://wiki.lefttosolve.com/api/task/oeis-a357735)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1519,15 +1393,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Does moving the center of a axis-aligned ellipse increase the largest lattice polygon?
-
-### [oeis-a388275](https://wiki.lefttosolve.com/api/task/oeis-a388275)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A388275: k and sigma(k) share the largest prime factor with equal exponent
-
-### [oeis-a388711](https://wiki.lefttosolve.com/api/task/oeis-a388711)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A388711: Triangle read by rows where T(n,k) is the number of integer partitions of n into k parts with choosable initial intervals.

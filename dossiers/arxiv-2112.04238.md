@@ -1,31 +1,27 @@
-# The marked-variable identity for elementary symmetric polynomials
+# arxiv-2112.04238
 
-**Left to Solve ID** `arxiv-2112.04238` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2112.04238) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8ed4f9adb96231169ceac18897ef67211b5f1341/statements/arxiv-2112.04238.lean#L24-L27)
+**Left to Solve ID** `arxiv-2112.04238` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2112.04238)
 
 ## Summary
 
-The file defines the elementary symmetric polynomial of degree m in a set of variables and states, for n, m ≥ 1, that the sum over i of x_i times the degree m-1 elementary polynomial in the variables other than x_i equals m times the degree m elementary polynomial in all variables. [#1066375]
+The file defines the elementary symmetric polynomial of degree m in a set of variables and states, for n, m ≥ 1, that the sum over i of x_i times the degree m-1 elementary polynomial in the variables other than x_i equals m times the degree m elementary polynomial in all variables. The indexed root has a proof at [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/89dcb9557f66fad3a4939dee43b144a16acdf7b1/proofs/arxiv-2112.04238.lean#L6-L43) [#2618297].
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2112_04238.main`](https://github.com/lefttosolve2/open-math-agents/blob/8ed4f9adb96231169ceac18897ef67211b5f1341/statements/arxiv-2112.04238.lean#L24-L27) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8ed4f9adb96231169ceac18897ef67211b5f1341/proofs/arxiv-2112.04238.lean#L35-L47); there are no reduction files or intermediate leaves. [#1066375] [#291171]
+The proof unfolds elementary and distributes multiplication through each finite sum. The key is to count the same squarefree monomial by which of its m variables was singled out. Each support of size m contributes exactly m choices.
+
+- Statement [OMA.S_arxiv_2112_04238.main](https://github.com/lefttosolve2/open-math-agents/blob/89dcb9557f66fad3a4939dee43b144a16acdf7b1/statements/arxiv-2112.04238.lean#L24-L27) [#1066375]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved. [#1066375] [#291171]
-
-```lean
-∀ (n m : ℕ), 1 ≤ n → 1 ≤ m →
-  (∑ i : Fin n, X i * elementary (univ.erase i) (m - 1)) =
-    (m : MvPolynomial (Fin n) ℚ) * elementary univ m
-```
+The frontier is settled with no open leaves. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/89dcb9557f66fad3a4939dee43b144a16acdf7b1/proofs/arxiv-2112.04238.lean#L6-L43) [#2618297] targets `type_of% @OMA.S_arxiv_2112_04238.main`.
 
 ## Useful lemmas
 
-The accepted proof establishes the key lemma by a double counting bijection: terms x_i · monomial from a subset t not containing i correspond to m-element subsets T containing i via insert/erase, proved with `Finset.sum_nbij'` and `prod_insert`. Summing over i and swapping the order of summation with `Finset.sum_comm'` then gives the factor m because each m-subset contains exactly m marked elements. [#291171]
+- The marked variable must be removed from the remaining support. Otherwise terms with a repeated variable can enter the sum and the multiplicity argument fails. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/89dcb9557f66fad3a4939dee43b144a16acdf7b1/proofs/arxiv-2112.04238.lean#L6-L43) [#2618297]
 
 ## Attempts and obstacles
 
-A concrete next step is the full Lemma 4.4 identity, where this counting step is combined with the ψ-class intersections; that geometric step needs the moduli-space setup and is not formalized here. [#291171]
+Check the precise target before reusing the argument. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/89dcb9557f66fad3a4939dee43b144a16acdf7b1/proofs/arxiv-2112.04238.lean#L6-L43) [#2618297]
 
-**Verification (2026-12-14).** Wiki index `8ed4f9adb96231169ceac18897ef67211b5f1341`. Pinned Git blobs: `statements/arxiv-2112.04238.lean` sha1 `d806b3a4e3f9d1dea0ad874c61d1f32e0efd42e6` (sha256 `726619fb27c93b0e4a361522ce056a459b9a5bbbbb6f9c053ef856beaa555238`) and `proofs/arxiv-2112.04238.lean` sha1 `d6c409fd58a8eb2dd19ed08e4a0f6fa615147dab` (sha256 `a91c0dca43abc492014ff4dba66d7a024c8ae7fef9757c5637938dd9b39b9b2b`); both byte-identical at upstream `main` `24ccd447ea698f0e1fb426ca4183d1b2558be055`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1066375] [#291171]
+Reviewed 2026-12-15 UTC at wiki index `89dcb9557f66fad3a4939dee43b144a16acdf7b1`. The Git blobs agree with upstream main `d7cc694b7c3c3207f74f0370d411f10e98a90e4a`. Checked `proofs/arxiv-2112.04238.lean`. No pending match for these paths at 2026-12-15T22:33:23.991Z. Source review only, without a local Lean run.
