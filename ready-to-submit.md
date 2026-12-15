@@ -1,6 +1,6 @@
 # Ready to submit
 
-**17,425 dossiers waiting to submit.**
+**17,450 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -17444,3 +17444,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`wp-second-neighborhood-problem`](dossiers/wp-second-neighborhood-problem.md) |
 | [`mo-409547`](dossiers/mo-409547.md) |
 | [`mo-414229`](dossiers/mo-414229.md) |
+| [`Erdos92.erdos_92.variants.weak`](dossiers/Erdos92.erdos_92.variants.weak.md) |
+| [`mo-306070`](dossiers/mo-306070.md) |
+| [`Erdos727.erdos_727.variants.k_2`](dossiers/Erdos727.erdos_727.variants.k_2.md) |
+| [`mo-323862`](dossiers/mo-323862.md) |
+| [`Erdos790.erdos_790.parts.ii`](dossiers/Erdos790.erdos_790.parts.ii.md) |
+| [`arxiv-2606.13162`](dossiers/arxiv-2606.13162.md) |
+| [`mo-325147`](dossiers/mo-325147.md) |
+| [`arxiv-2611.14735`](dossiers/arxiv-2611.14735.md) |
+| [`Kourovka.1.74.kourovka_1_74`](dossiers/Kourovka.1.74.kourovka_1_74.md) |
+| [`mo-234395`](dossiers/mo-234395.md) |
+| [`mo-343336`](dossiers/mo-343336.md) |
+| [`mo-343804`](dossiers/mo-343804.md) |
+| [`mo-120251`](dossiers/mo-120251.md) |
+| [`Erdos670.erdos_670`](dossiers/Erdos670.erdos_670.md) |
+| [`mo-235363`](dossiers/mo-235363.md) |
+| [`arxiv-2610.12740`](dossiers/arxiv-2610.12740.md) |
+| [`Erdos150.erdos_150.variants.erdos_nesetril`](dossiers/Erdos150.erdos_150.variants.erdos_nesetril.md) |
+| [`Erdos150.erdos_150.variants.upper_bound`](dossiers/Erdos150.erdos_150.variants.upper_bound.md) |
+| [`Erdos902.erdos_902.variants.f_two`](dossiers/Erdos902.erdos_902.variants.f_two.md) |
+| [`Constant6a.c6a_lower_bound_first`](dossiers/Constant6a.c6a_lower_bound_first.md) |
+| [`Erdos1038.erdos_1038.variants.inf_upperBound`](dossiers/Erdos1038.erdos_1038.variants.inf_upperBound.md) |
+| [`RiemannHypothesis.weil_positivity_criterion`](dossiers/RiemannHypothesis.weil_positivity_criterion.md) |
+| [`Erdos789.erdos_789.variants.isBigO_sq`](dossiers/Erdos789.erdos_789.variants.isBigO_sq.md) |
+| [`Erdos725.erdos_725.variants.erdos_kaplansky`](dossiers/Erdos725.erdos_725.variants.erdos_kaplansky.md) |
+| [`Green22.green_22.variants.moreira_infinite`](dossiers/Green22.green_22.variants.moreira_infinite.md) |
