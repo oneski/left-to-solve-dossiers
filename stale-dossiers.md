@@ -384,18 +384,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Zhi-Wei Sun's Conjecture (A287616)
 
-### [Erdos699.erdos_699](https://wiki.lefttosolve.com/api/task/Erdos699.erdos_699)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 699.
-
-### [Hadamard.HadamardConjecture](https://wiki.lefttosolve.com/api/task/Hadamard.HadamardConjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hadamard's conjecture
-
 ### [itp-shannon-capacity-c7](https://wiki.lefttosolve.com/api/task/itp-shannon-capacity-c7)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -407,18 +395,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sogge’s local smoothing conjecture
-
-### [oeis-a262922](https://wiki.lefttosolve.com/api/task/oeis-a262922)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A262922: Absence of quasi-periodicity in the gcd recurrence
-
-### [opg-refuting-random-3sat-instances-on-o-n-clauses-weak-form](https://wiki.lefttosolve.com/api/task/opg-refuting-random-3sat-instances-on-o-n-clauses-weak-form)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Refuting random 3SAT-instances on O(n) clauses (weak form)
 
 ### [oeis-a117339](https://wiki.lefttosolve.com/api/task/oeis-a117339)
 
@@ -470,35 +446,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The self-composition counts of OEIS A350520
 
-### [Erdos427.erdos_427.variants.shiu](https://wiki.lefttosolve.com/api/task/Erdos427.erdos_427.variants.shiu)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Shiu's theorem
-
 ### [NavierStokes.navier_stokes_existence_and_smoothness_periodic](https://wiki.lefttosolve.com/api/task/NavierStokes.navier_stokes_existence_and_smoothness_periodic)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness periodic
 
-### [Kaplansky.idempotent_conjecture](https://wiki.lefttosolve.com/api/task/Kaplansky.idempotent_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The idempotent conjecture
-
 ### [Erdos588.erdos_588](https://wiki.lefttosolve.com/api/task/Erdos588.erdos_588)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 588
-
-### [oeis-a016069](https://wiki.lefttosolve.com/api/task/oeis-a016069)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A016069: numbers whose square has exactly two distinct digits
 
 ### [opg-uniquely-hamiltonian-graphs](https://wiki.lefttosolve.com/api/task/opg-uniquely-hamiltonian-graphs)
 
@@ -511,24 +469,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ringel's Conjecture and Kotzig's Conjecture for large $n$ — kotzig conjecture large
-
-### [oeis-a072296](https://wiki.lefttosolve.com/api/task/oeis-a072296)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A072296: Cototient-inverses of odd numbers
-
-### [oeis-a131613](https://wiki.lefttosolve.com/api/task/oeis-a131613)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A131613
-
-### [PoincareConjecture.poincare_conjecture.variants.smooth_other_cases](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture — smooth other cases
 
 ### [oeis-a083514](https://wiki.lefttosolve.com/api/task/oeis-a083514)
 
@@ -565,12 +505,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Turán's problem for hypergraphs
-
-### [Erdos561.erdos_561](https://wiki.lefttosolve.com/api/task/Erdos561.erdos_561)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 561
 
 ### [oeis-a197988](https://wiki.lefttosolve.com/api/task/oeis-a197988)
 
@@ -609,12 +543,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 41
-
-### [Hilbert5.hilbert_smith_conjecture.variants.riemannian](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_conjecture.variants.riemannian)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hilbert's Fifth Problem and the Hilbert–Smith Conjecture — riemannian
 
 ### [oeis-a003075](https://wiki.lefttosolve.com/api/task/oeis-a003075)
 

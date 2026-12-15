@@ -1,45 +1,33 @@
+# opg-degenerate-colorings-of-planar-graphs
+
+**Left to Solve ID** `opg-degenerate-colorings-of-planar-graphs` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-degenerate-colorings-of-planar-graphs)
+
 ## Summary
 
-**Borodin's conjecture on degenerate colorings of planar graphs** · Left to Solve ID `opg-degenerate-colorings-of-planar-graphs` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-degenerate-colorings-of-planar-graphs) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/opg-degenerate-colorings-of-planar-graphs.lean#L39-L43) [#1218798]
-
-The planar graph question seeks five colors so that each selected group of up to four colors induces a graph of degeneracy at most its size minus one. [#1218798]
+Seek a five-color assignment with the specified degeneracy bound on every union of up to four color classes. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/69f23a8d045c7f82970a4b55df4c9b165e0e4b76/statements/opg-degenerate-colorings-of-planar-graphs.lean#L39-L43) [#1218798]
 
 ## Reduction tree
 
-Frontier route [`opg-degenerate-colorings-of-planar-graphs.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-degenerate-colorings-of-planar-graphs.R1.lean#L141-L149) [#1056494] derives `opg-degenerate-colorings-of-planar-graphs` from H1, H2. [#1218798]
-Frontier route [`opg-degenerate-colorings-of-planar-graphs.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.lean#L209-L239) [#2437409] derives `opg-degenerate-colorings-of-planar-graphs.R1.H2` from H1, H2. [#1056493]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.H1.lean#L29) establishes [`opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.lean#L178-L188) [#2437407].
+The triangle-free branch isolates degree-two extension and the case of minimum degree at least three. A separate branch handles the outstanding planar configurations in the general graph. [opg-degenerate-colorings-of-planar-graphs.R1](https://github.com/lefttosolve2/open-math-agents/blob/69f23a8d045c7f82970a4b55df4c9b165e0e4b76/reductions/opg-degenerate-colorings-of-planar-graphs.R1.lean#L141-L149) [#1056494] derives its target conditionally from `H1 → H2`. [opg-degenerate-colorings-of-planar-graphs.R1.H1.R2](https://github.com/lefttosolve2/open-math-agents/blob/69f23a8d045c7f82970a4b55df4c9b165e0e4b76/reductions/opg-degenerate-colorings-of-planar-graphs.R1.H1.R2.lean#L343-L350) [#2635625] derives its target conditionally from `H1 → H2 → OMA.R_opg_degenerate_colorings_of_planar_graphs_R1.H1`. [opg-degenerate-colorings-of-planar-graphs.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/69f23a8d045c7f82970a4b55df4c9b165e0e4b76/reductions/opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.lean#L209-L239) [#2437409] derives its target conditionally from `H1 → H2 → OMA.R_opg_degenerate_colorings_of_planar_graphs_R1.H2`. [Accepted proof of opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/69f23a8d045c7f82970a4b55df4c9b165e0e4b76/proofs/opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.H1.lean#L29-L104) [#2437407]
 
 ## Open hypotheses
 
-The following route has 2 open leaves. [#1218798]
+- [`opg-degenerate-colorings-of-planar-graphs.R1.H1.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/69f23a8d045c7f82970a4b55df4c9b165e0e4b76/reductions/opg-degenerate-colorings-of-planar-graphs.R1.H1.R2.lean#L258-L281) [#2635622]
 
-[`opg-degenerate-colorings-of-planar-graphs.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-degenerate-colorings-of-planar-graphs.R1.lean#L130-L133) [#1056492]
+  `∀ (n : ℕ) (G : SimpleGraph (Fin n)), G.CliqueFree 3 → Planar G → ∀ S : Finset (Fin n), let N := fun (A : Finset (Fin n)) (x : Fin n) => A.filter (G.Adj x) let good := fun (A : Finset (Fin n)) (f : Fin n → Fin 5) => (∀ u ∈ A, ∀ v ∈ A, G.Adj u v → f u ≠ f v) ∧ ∀ K : Finset (Fin 5), 1 ≤ K.card → K.card ≤ 4 → ∀ T ⊆ A, (∀ v ∈ T, f v ∈ K) → T.Nonempty → ∃ v ∈ T, (N T v).card < K.card let crowded := fun (x : Fin n) (f : Fin n → Fin 5) => (∃ u ∈ N S x, ∃ v ∈ N S x, u ≠ v ∧ f u = f v) ∧ ∀ c ∉ (N S x).image f, ∃ K : Finset (Fin 5), c ∈ K ∧ 2 ≤ K.card ∧ K.card ≤ 4 ∧ K.card ≤ ((N S x).filter fun u => f u ∈ K ∧ K.card ≤ ((N (S.erase x) u).filter fun z => f z ∈ K).card + 1).card (S.Nonempty ∧ ∀ x ∈ S, (∃ f, good (S.erase x) f) ∧ ((N S x).card ≤ 4 → ∀ f, good (S.erase x) f → crowded x f)) → (∀ x ∈ S, 2 ≤ (N S x).card) → (∃ x ∈ S, (N S x).card = 2) → (∀ x ∈ S, ∀ a b, a ≠ b → N S x = {a,b} → 5 ≤ (N S a).card ∧ 5 ≤ (N S b).card) → ∃ x ∈ S, ∃ a b, a ≠ b ∧ N S x = {a,b} ∧ ∃ f, good (S.erase x) f ∧ (f a ≠`
+- [`opg-degenerate-colorings-of-planar-graphs.R1.H1.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/69f23a8d045c7f82970a4b55df4c9b165e0e4b76/reductions/opg-degenerate-colorings-of-planar-graphs.R1.H1.R2.lean#L284-L300) [#2635623]
 
-```lean
-∀ (n : ℕ) (G : SimpleGraph (Fin n)), 6 ≤ n → ¬ G.IsAcyclic → G.CliqueFree 3 → Planar G → ∃ C : G.Coloring (Fin 5), ∀ K : Finset (Fin 5), 1 ≤ K.card → K.card ≤ 4 → DegenerateOn G {v | C v ∈ K} (K.card - 1)
-```
+  `∀ (n : ℕ) (G : SimpleGraph (Fin n)), G.CliqueFree 3 → Planar G → ∀ S : Finset (Fin n), let N := fun (A : Finset (Fin n)) (x : Fin n) => A.filter (G.Adj x) let good := fun (A : Finset (Fin n)) (f : Fin n → Fin 5) => (∀ u ∈ A, ∀ v ∈ A, G.Adj u v → f u ≠ f v) ∧ ∀ K : Finset (Fin 5), 1 ≤ K.card → K.card ≤ 4 → ∀ T ⊆ A, (∀ v ∈ T, f v ∈ K) → T.Nonempty → ∃ v ∈ T, (N T v).card < K.card let crowded := fun (x : Fin n) (f : Fin n → Fin 5) => (∃ u ∈ N S x, ∃ v ∈ N S x, u ≠ v ∧ f u = f v) ∧ ∀ c ∉ (N S x).image f, ∃ K : Finset (Fin 5), c ∈ K ∧ 2 ≤ K.card ∧ K.card ≤ 4 ∧ K.card ≤ ((N S x).filter fun u => f u ∈ K ∧ K.card ≤ ((N (S.erase x) u).filter fun z => f z ∈ K).card + 1).card (S.Nonempty ∧ ∀ x ∈ S, (∃ f, good (S.erase x) f) ∧ ((N S x).card ≤ 4 → ∀ f, good (S.erase x) f → crowded x f)) → (∀ x ∈ S, 3 ≤ (N S x).card) → ∃ f, good S f`
+- [`opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/69f23a8d045c7f82970a4b55df4c9b165e0e4b76/reductions/opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.lean#L190-L207) [#2437408]
 
-[`opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.lean#L190-L207) [#2437408]
-
-```lean
-∀ (n : ℕ) (G : SimpleGraph (Fin n)), 6 ≤ n → ¬ G.IsAcyclic → ¬ G.CliqueFree 3 → Planar G → (¬ ∃ (m : ℕ) (H : SimpleGraph (Fin m)) (f : G →g H), (∀ v a b, G.Adj v a → G.Adj v b → f a = f b → a = b) ∧ ((m < n ∧ Planar H) ∨ (∃ (J : SimpleGraph (Fin m)) (rank : Fin m → ℕ), H ≤ J ∧ Function.Injective rank ∧ (∀ v, (Finset.univ.filter (fun w => J.Adj v w ∧ rank w < rank v)).card ≤ 4) ∧ ∀ v a b, J.Adj v a → J.Adj v b → rank a < rank v → rank b < rank v → a ≠ b → J.Adj a b) ∨ (∃ (row col : Fin m → ℕ) (parent depth : ℕ → ℕ), Function.Injective (fun v => (row v, col v)) ∧ ∀ v w, H.Adj v w → (row v = row w ∧ (col v + 1 = col w ∨ col w + 1 = col v)) ∨ (parent (row v) = row w ∧ depth (row v) = depth (row w) + 1 ∧ col v ≤ col w + 1 ∧ col w ≤ col v + 1) ∨ (parent (row w) = row v ∧ depth (row w) = depth (row v) + 1 ∧ col v ≤ col w + 1 ∧ col w ≤ col v + 1)))) → ∃ C : G.Coloring (Fin 5), ∀ K : Finset (Fin 5), 1 ≤ K.card → K.card ≤ 4 → DegenerateOn G {v | C v ∈ K} (K.card - 1)
-```
+  `∀ (n : ℕ) (G : SimpleGraph (Fin n)), 6 ≤ n → ¬ G.IsAcyclic → ¬ G.CliqueFree 3 → Planar G → (¬ ∃ (m : ℕ) (H : SimpleGraph (Fin m)) (f : G →g H), (∀ v a b, G.Adj v a → G.Adj v b → f a = f b → a = b) ∧ ((m < n ∧ Planar H) ∨ (∃ (J : SimpleGraph (Fin m)) (rank : Fin m → ℕ), H ≤ J ∧ Function.Injective rank ∧ (∀ v, (Finset.univ.filter (fun w => J.Adj v w ∧ rank w < rank v)).card ≤ 4) ∧ ∀ v a b, J.Adj v a → J.Adj v b → rank a < rank v → rank b < rank v → a ≠ b → J.Adj a b) ∨ (∃ (row col : Fin m → ℕ) (parent depth : ℕ → ℕ), Function.Injective (fun v => (row v, col v)) ∧ ∀ v w, H.Adj v w → (row v = row w ∧ (col v + 1 = col w ∨ col w + 1 = col v)) ∨ (parent (row v) = row w ∧ depth (row v) = depth (row w) + 1 ∧ col v ≤ col w + 1 ∧ col w ≤ col v + 1) ∨ (parent (row w) = row v ∧ depth (row w) = depth (row v) + 1 ∧ col v ≤ col w + 1 ∧ col w ≤ col v + 1)))) → ∃ C : G.Coloring (Fin 5), ∀ K : Finset (Fin 5), 1 ≤ K.card → K.card ≤ 4 → DegenerateOn G {v | C v ∈ K} (K.card - 1)`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Try removing a low-degree vertex, color the remainder and choose a color for reinsertion. For each subset containing that color verify whether the new vertex can be first in the deletion order. [#1056492] [#2437408]
+The selected route uses `opg-degenerate-colorings-of-planar-graphs.R1`, `opg-degenerate-colorings-of-planar-graphs.R1.H1.R2`, `opg-degenerate-colorings-of-planar-graphs.R1.H2.R2`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/69f23a8d045c7f82970a4b55df4c9b165e0e4b76/reductions/opg-degenerate-colorings-of-planar-graphs.R1.lean#L130-L133) [#1056492], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/69f23a8d045c7f82970a4b55df4c9b165e0e4b76/reductions/opg-degenerate-colorings-of-planar-graphs.R1.lean#L136-L139) [#1056493], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/69f23a8d045c7f82970a4b55df4c9b165e0e4b76/reductions/opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.lean#L178-L188) [#2437407]. [#1218798] [#1056494] [#2635625] [#2437409]
 
 ## Attempts and obstacles
 
-Proper coloring handles the singleton subsets. Simultaneously satisfying the larger subsets may require changing earlier colors or the deletion order. [#1056492] [#2437408]
+Proposed approach, unverified. For a degree-two vertex enumerate the color subsets containing its proposed color. In each such subset test whether that vertex itself is removable at the required degree bound. Only the failing subsets need a new elimination order. The minimum-degree branch needs a recoloring argument when every low-degree deletion is crowded. [#2635622] [#2635623] [#2437408]
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1218798]
-
-Pending work by proof path
-
-- `proofs/opg-degenerate-colorings-of-planar-graphs.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-degenerate-colorings-of-planar-graphs.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-degenerate-colorings-of-planar-graphs.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `69f23a8d045c7f82970a4b55df4c9b165e0e4b76`. The cited source files agree with upstream main `f28850487f9594aed73dff2f57caafb8cc776e76`. Checked `proofs/opg-degenerate-colorings-of-planar-graphs.lean`, `proofs/opg-degenerate-colorings-of-planar-graphs.R1.H1.R2.H1.lean`, `proofs/opg-degenerate-colorings-of-planar-graphs.R1.H1.R2.H2.lean`, `proofs/opg-degenerate-colorings-of-planar-graphs.R1.H2.R2.H2.lean`. Source review only, without local Lean execution.
