@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,621 dossiers waiting to submit.**
+**14,646 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14640,3 +14640,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-506993`](dossiers/mo-506993.md) |
 | [`mo-409505`](dossiers/mo-409505.md) |
 | [`mo-460936`](dossiers/mo-460936.md) |
+| [`Erdos554.erdos_554.variants.upper_bound`](dossiers/Erdos554.erdos_554.variants.upper_bound.md) |
+| [`Erdos578.erdos_578`](dossiers/Erdos578.erdos_578.md) |
+| [`Erdos578.erdos_578.variants.riordan`](dossiers/Erdos578.erdos_578.variants.riordan.md) |
+| [`Erdos588.erdos_588.variants.solymosi_stojakovic`](dossiers/Erdos588.erdos_588.variants.solymosi_stojakovic.md) |
+| [`Erdos590.erdos_590.variants.finite_cardinal`](dossiers/Erdos590.erdos_590.variants.finite_cardinal.md) |
+| [`Erdos590.erdos_590.variants.ge_three_false`](dossiers/Erdos590.erdos_590.variants.ge_three_false.md) |
+| [`Erdos593.erdos_593.variants.two_colorable_implies_obligatory`](dossiers/Erdos593.erdos_593.variants.two_colorable_implies_obligatory.md) |
+| [`Erdos596.erdos_596.variants.C4_C6_finite_ramsey`](dossiers/Erdos596.erdos_596.variants.C4_C6_finite_ramsey.md) |
+| [`Erdos596.erdos_596.variants.C4_free_countable_escape`](dossiers/Erdos596.erdos_596.variants.C4_free_countable_escape.md) |
+| [`Erdos597.erdos_597`](dossiers/Erdos597.erdos_597.md) |
+| [`Erdos602.erdos_602`](dossiers/Erdos602.erdos_602.md) |
+| [`Erdos61.erdos_61.variants.c5`](dossiers/Erdos61.erdos_61.variants.c5.md) |
+| [`Erdos61.erdos_61.variants.p5`](dossiers/Erdos61.erdos_61.variants.p5.md) |
+| [`Erdos611.erdos_611.variants.bollobas_erdos_sharp`](dossiers/Erdos611.erdos_611.variants.bollobas_erdos_sharp.md) |
+| [`Erdos626.erdos_626.variants.h_upper_odd`](dossiers/Erdos626.erdos_626.variants.h_upper_odd.md) |
+| [`Erdos626.erdos_626.variants.kostochka`](dossiers/Erdos626.erdos_626.variants.kostochka.md) |
+| [`Erdos627.erdos_627.variants.theta`](dossiers/Erdos627.erdos_627.variants.theta.md) |
+| [`Erdos627.erdos_627.variants.upper`](dossiers/Erdos627.erdos_627.variants.upper.md) |
+| [`Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five`](dossiers/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five.md) |
+| [`Erdos636.erdos_636.variants.best_possible`](dossiers/Erdos636.erdos_636.variants.best_possible.md) |
+| [`Erdos651.nonempty_cardSet`](dossiers/Erdos651.nonempty_cardSet.md) |
+| [`Erdos670.erdos_670.variants.dim_one`](dossiers/Erdos670.erdos_670.variants.dim_one.md) |
+| [`Erdos673.erdos_673.variants.tao`](dossiers/Erdos673.erdos_673.variants.tao.md) |
+| [`Erdos675.erdos_675.variants.squarefree`](dossiers/Erdos675.erdos_675.variants.squarefree.md) |
+| [`Erdos682.erdos_682.variants.exceptional_count`](dossiers/Erdos682.erdos_682.variants.exceptional_count.md) |
