@@ -1060,12 +1060,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A379441: smallest unused number sharing a factor, with prime exponents differing by one
 
-### [oeis-a402096](https://wiki.lefttosolve.com/api/task/oeis-a402096)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A402096: the Z[sqrt(2)] moat problem
-
 ### [opg-simultaneous-partition-of-hypergraphs](https://wiki.lefttosolve.com/api/task/opg-simultaneous-partition-of-hypergraphs)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1242,12 +1236,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Invariant theory of SL₂: the natural representation
 
-### [mo-190854](https://wiki.lefttosolve.com/api/task/mo-190854)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Moser's iteration for non homogeneous quasilinear elliptic PDE
-
 ### [mo-204080](https://wiki.lefttosolve.com/api/task/mo-204080)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1271,12 +1259,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-29067
-
-### [mo-341486](https://wiki.lefttosolve.com/api/task/mo-341486)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Do positive-density subgroups intersect nontrivially?
 
 ### [mo-368182](https://wiki.lefttosolve.com/api/task/mo-368182)
 
