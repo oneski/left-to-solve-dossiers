@@ -1830,12 +1830,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Eisenbud-Green-Harris conjecture.
 
-### [mo-109611](https://wiki.lefttosolve.com/api/task/mo-109611)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cyclic Sylow $p$-subgroup in finite simple groups
-
 ### [mo-117837](https://wiki.lefttosolve.com/api/task/mo-117837)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1890,18 +1884,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Proof that the category of presheaves on a category $C$ is equivalent to the category of presheaves on its Karoubi envelope
 
-### [mo-150330](https://wiki.lefttosolve.com/api/task/mo-150330)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-150330
-
-### [mo-152194](https://wiki.lefttosolve.com/api/task/mo-152194)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The optimal one-dimensional lattice density
-
 ### [mo-155224](https://wiki.lefttosolve.com/api/task/mo-155224)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1919,12 +1901,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-180789
-
-### [mo-201370](https://wiki.lefttosolve.com/api/task/mo-201370)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-201370
 
 ### [mo-202645](https://wiki.lefttosolve.com/api/task/mo-202645)
 
@@ -2004,12 +1980,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-23404
 
-### [mo-235588](https://wiki.lefttosolve.com/api/task/mo-235588)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-235588
-
 ### [mo-236687](https://wiki.lefttosolve.com/api/task/mo-236687)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2027,12 +1997,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Intersections of translated graphs of smooth functions
-
-### [mo-241944](https://wiki.lefttosolve.com/api/task/mo-241944)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: max-flow at max-cost
 
 ### [mo-243062](https://wiki.lefttosolve.com/api/task/mo-243062)
 
@@ -2316,12 +2280,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Quasiconvexity of log determinant on a relaxed Stiefel manifold
 
-### [mo-334729](https://wiki.lefttosolve.com/api/task/mo-334729)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Point count of pairs of m × m matrices with zero product (Libli's formula, n = 2)
-
 ### [mo-336959](https://wiki.lefttosolve.com/api/task/mo-336959)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2351,12 +2309,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is the inverse of a measurably parametrised family of bijections between standard Borel spaces measurably parametrised?
-
-### [mo-344209](https://wiki.lefttosolve.com/api/task/mo-344209)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Pulling a nodal cubic back along a natural double cover
 
 ### [mo-345052](https://wiki.lefttosolve.com/api/task/mo-345052)
 
@@ -2455,12 +2407,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Does the sequence aᵢ hit every positive integer infinitely many times for all i ≥ 1?
-
-### [mo-409060](https://wiki.lefttosolve.com/api/task/mo-409060)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Internal groups in Set and ordinary groups
 
 ### [mo-416674](https://wiki.lefttosolve.com/api/task/mo-416674)
 
@@ -2563,12 +2509,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A212212: Array read by antidiagonals: pi(n) + pi(k) - pi(n+k), where pi() = A000720.
-
-### [oeis-a213340](https://wiki.lefttosolve.com/api/task/oeis-a213340)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A parametric Erdős–Straus family for `4k+1` values (OEIS A213340)
 
 ### [oeis-a213892](https://wiki.lefttosolve.com/api/task/oeis-a213892)
 
