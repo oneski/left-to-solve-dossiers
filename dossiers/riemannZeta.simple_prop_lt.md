@@ -1,73 +1,29 @@
+# Simple zeros of the Riemann zeta function on the critical line — simple prop lt
+
+**Left to Solve ID** `riemannZeta.simple_prop_lt` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/riemannZeta.simple_prop_lt)
+
 ## Summary
 
-[Left to Solve ID `riemannZeta.simple_prop_lt`](https://wiki.lefttosolve.com/api/problem/riemannZeta.simple_prop_lt) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/RiemannZetaZeros.lean#L125-L127) [#1058790]
+The question seeks a quantitative lower bound for the proportion of simple zeta zeros. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/riemannZeta.simple_prop_lt) and the pinned reduction target below.
 
-Improve the lower proportion of simple zeta zeros on dyadic height intervals. [#1058790]
+`theorem simple_prop_lt : ∃ c > 2 - montgomeryTaylorConst⁻¹, ∃ o : ℝ → ℝ, o =o[atTop] (1 : ℝ → ℝ) ∧ ∀ T > 0, (c - o T) * N riemannZeta T (2 * T) ≤ Ns riemannZeta T (2 * T)`
 
 ## Reduction tree
 
-[riemannZeta.simple_prop_lt.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/riemannZeta.simple_prop_lt.R1.lean#L29-L49) supplies the conditional implication `H1 → H2 → type_of% @riemannZeta.simple_prop_lt`. Its remaining premises are listed below. [#1058790]
-
-The [accepted proof for `riemannZeta.simple_prop_lt.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/riemannZeta.simple_prop_lt.R1.H2.lean) discharges this premise [#1058789]
-
-```lean
-let H : ℝ :=
-    3 / 2 - (Real.sqrt 2)⁻¹ *
-      (Real.cos (Real.sqrt 2)⁻¹ / Real.sin (Real.sqrt 2)⁻¹)
-  H = 2 - montgomeryTaylorConst⁻¹ ∧ (1 / 2 : ℝ) < H
-```
-
-[riemannZeta.simple_prop_lt.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.lean#L35-L42) supplies the conditional implication `H1 → H2 → OMA.R_riemannZeta_simple_prop_lt_R1.H1`. Its remaining premises are listed below. [#1058787]
-
-The [accepted proof for `riemannZeta.simple_prop_lt.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/riemannZeta.simple_prop_lt.R1.H1.R1.H1.lean) discharges this premise [#1058785]
-
-```lean
-let K (x : ℝ) := ∫ t in (-(1 : ℝ) / 2)..(1 / 2),
-    Real.cos (Real.sqrt 2 * t) * Real.cos (2 * Real.pi * x * t)
-  let w (x : ℝ) := (K x / K 0) ^ 2
-  ∀ x y : ℝ, 0 ≤ x → 0 ≤ y →
-    (1345 / 1000000 : ℝ) ≤ (x + y) / 3000 + w x + w y + 2 * w (x + y)
-```
-
-[riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.lean#L47-L56) supplies the conditional implication `H1 → H2 → OMA.R_riemannZeta_simple_prop_lt_R1_H1_R1.H2`. Its remaining premises are listed below. [#1058784]
-
-The [accepted proof for `riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.H1.lean) discharges this premise [#1058782]
-
-```lean
-let K (x : ℝ) := ∫ t in (-(1 : ℝ) / 2)..(1 / 2),
-    Real.cos (Real.sqrt 2 * t) * Real.cos (2 * Real.pi * x * t)
-  ∀ x : ℝ,
-    K x / K 0 =
-      (Real.sinc (Real.pi * x - (Real.sqrt 2)⁻¹) +
-        Real.sinc (Real.pi * x + (Real.sqrt 2)⁻¹)) /
-        (2 * Real.sinc (Real.sqrt 2)⁻¹)
-```
+The last input uses the stated squared shifted-sinc weight to estimate simple zeros in a dyadic interval. [riemannZeta.simple_prop_lt.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.lean#L29-L49) [#1058790] derives its target conditionally from `H1 → H2`. [riemannZeta.simple_prop_lt.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.lean#L35-L42) [#1058787] derives its target conditionally from `H1 → H2 → OMA.R_riemannZeta_simple_prop_lt_R1.H1`. [riemannZeta.simple_prop_lt.R1.H1.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.H1.R1.lean#L46-L78) [#1058781] derives its target conditionally from `H1 → H2 → OMA.R_riemannZeta_simple_prop_lt_R1_H1_R1.H1`. [riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.lean#L47-L56) [#1058784] derives its target conditionally from `H1 → H2 → OMA.R_riemannZeta_simple_prop_lt_R1_H1_R1.H2`. [riemannZeta.simple_prop_lt.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R2.lean#L37-L38) [#1058796] derives its target conditionally from `H1 → H2`. [riemannZeta.simple_prop_lt.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R2.H2.R1.lean#L42-L47) [#1058793] derives its target conditionally from `H1 → H2 → OMA.R_riemannZeta_simple_prop_lt_R2.H2`. [riemannZeta.simple_prop_lt.R2.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R2.H2.R1.H2.R1.lean#L233-L253) [#2630716] derives its target conditionally from `H1 → H2 → OMA.R_riemannZeta_simple_prop_lt_R2_H2_R1.H2`. [Accepted proof of riemannZeta.simple_prop_lt.R1.H1.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/riemannZeta.simple_prop_lt.R1.H1.R1.H1.R1.H1.lean#L188-L189) [#1058779] [Accepted proof of riemannZeta.simple_prop_lt.R1.H1.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/riemannZeta.simple_prop_lt.R1.H1.R1.H1.R1.H2.lean#L1283-L1284) [#1058780] [Accepted proof of riemannZeta.simple_prop_lt.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/riemannZeta.simple_prop_lt.R1.H1.R1.H1.lean#L1553-L1554) [#1058785] [Accepted proof of riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.H1.lean#L60-L63) [#1058782] [Accepted proof of riemannZeta.simple_prop_lt.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/riemannZeta.simple_prop_lt.R1.H2.lean#L9-L57) [#1058789] [Accepted proof of riemannZeta.simple_prop_lt.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/riemannZeta.simple_prop_lt.R2.H1.lean#L5-L48) [#1058794] [Accepted proof of riemannZeta.simple_prop_lt.R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/riemannZeta.simple_prop_lt.R2.H2.R1.H1.lean#L172-L188) [#1058791]
 
 ## Open hypotheses
 
-[`riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.lean#L33-L45) remains open. [#1058783]
+- [`riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.lean#L33-L45) [#1058783]
 
-```lean
-let w (x : ℝ) :=
-    ((Real.sinc (Real.pi * x - (Real.sqrt 2)⁻¹) +
-      Real.sinc (Real.pi * x + (Real.sqrt 2)⁻¹)) /
-      (2 * Real.sinc (Real.sqrt 2)⁻¹)) ^ 2
-  let H : ℝ := 3 / 2 - (Real.sqrt 2)⁻¹ *
-    (Real.cos (Real.sqrt 2)⁻¹ / Real.sin (Real.sqrt 2)⁻¹)
-  ∀ c : ℝ, 0 < c → c * 743 ≤ 1 →
-    (∀ x y : ℝ, 0 ≤ x → 0 ≤ y →
-      c ≤ (x + y) / 3000 + w x + w y + 2 * w (x + y)) →
-    ∀ ε > 0, ∃ T₀ : ℝ, ∀ T ≥ T₀,
-      ((H - 2 * 744 / (3000 * 745)) / (1 - c * 743 / 745) - ε) *
-        (N riemannZeta T (2 * T) : ℝ) ≤ Ns riemannZeta T (2 * T)
-```
+  `let w (x : ℝ) := ((Real.sinc (Real.pi * x - (Real.sqrt 2)⁻¹) + Real.sinc (Real.pi * x + (Real.sqrt 2)⁻¹)) / (2 * Real.sinc (Real.sqrt 2)⁻¹)) ^ 2 let H : ℝ := 3 / 2 - (Real.sqrt 2)⁻¹ * (Real.cos (Real.sqrt 2)⁻¹ / Real.sin (Real.sqrt 2)⁻¹) ∀ c : ℝ, 0 < c → c * 743 ≤ 1 → (∀ x y : ℝ, 0 ≤ x → 0 ≤ y → c ≤ (x + y) / 3000 + w x + w y + 2 * w (x + y)) → ∀ ε > 0, ∃ T₀ : ℝ, ∀ T ≥ T₀, ((H - 2 * 744 / (3000 * 745)) / (1 - c * 743 / 745) - ε) * (N riemannZeta T (2 * T) : ℝ) ≤ Ns riemannZeta T (2 * T)`
 
 ## Useful lemmas
 
-For the paired sinc weight establish evenness, nonnegativity and normalization at zero. Compute its Fourier support via convolution and isolate the diagonal term in the weighted pair sum. [#1058783]
+The selected route uses `riemannZeta.simple_prop_lt.R1`, `riemannZeta.simple_prop_lt.R1.H1.R1`, `riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.lean#L15-L21) [#1058788], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.lean#L22-L33) [#1058786], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R2.lean#L31-L35) [#1058795], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R2.H2.R1.lean#L38-L40) [#1058792], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R2.H2.R1.H2.R1.lean#L213-L220) [#2630714], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R2.H2.R1.H2.R1.lean#L224-L231) [#2630715], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.lean#L23-L27) [#1058789], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.lean#L15-L20) [#1058785], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.H1.R1.lean#L29-L35) [#1058779], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.H1.R1.lean#L39-L44) [#1058780], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.lean#L22-L29) [#1058782], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R2.lean#L22-L28) [#1058794], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/riemannZeta.simple_prop_lt.R2.H2.R1.lean#L29-L35) [#1058791]. [#1058790] [#1058787] [#1058781] [#1058784] [#1058796] [#1058793] [#2630716]
 
 ## Attempts and obstacles
 
-The off-diagonal estimate must retain the explicit numerical gain after normalization. Track multiplicities in the total count separately from simple zeros. [#1058783]
+Proposed approach, unverified. Normalize the weight at zero and separate diagonal contributions by multiplicity before bounding distinct pairs. Track the sign of the denominator involving 743/745 when converting the weighted inequality to a simple-zero proportion. [#1058783]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/riemannZeta.simple_prop_lt.lean`, `proofs/riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1058790]
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/riemannZeta.simple_prop_lt.lean`, `proofs/riemannZeta.simple_prop_lt.R1.H1.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.

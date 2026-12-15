@@ -692,12 +692,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers — conjecture2
 
-### [opg-chords-of-longest-cycles](https://wiki.lefttosolve.com/api/task/opg-chords-of-longest-cycles)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chords of longest cycles
-
 ### [TotalColoringConjecture.total_coloring_conjecture](https://wiki.lefttosolve.com/api/task/TotalColoringConjecture.total_coloring_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -782,12 +776,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Frobenius' subgroup conjecture
 
-### [aist-loebl-komlos-sos-conjecture](https://wiki.lefttosolve.com/api/task/aist-loebl-komlos-sos-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Loebl-Komlos-Sos conjecture
-
 ### [Erdos138.erdos_138.variants.upper](https://wiki.lefttosolve.com/api/task/Erdos138.erdos_138.variants.upper)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -799,12 +787,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 588
-
-### [LovaszPlummerConjecture.sheehan_conjecture](https://wiki.lefttosolve.com/api/task/LovaszPlummerConjecture.sheehan_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sheehan's conjecture (1977).
 
 ### [mo-491521](https://wiki.lefttosolve.com/api/task/mo-491521)
 
@@ -818,47 +800,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A016069: numbers whose square has exactly two distinct digits
 
-### [oeis-a078611](https://wiki.lefttosolve.com/api/task/oeis-a078611)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A078611: Radius of the shortest interval (of positive length) centered at prime(n) that has prime endpoints.
-
-### [oeis-a196660](https://wiki.lefttosolve.com/api/task/oeis-a196660)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A196660: smallest k > 0 such that k*n + (n-1) is prime
-
-### [oeis-a336344](https://wiki.lefttosolve.com/api/task/oeis-a336344)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A336344: Number of k's, 1 <= k <= n where gcd(n,k) = 1, such that the continued fraction for n^2/k^2 has twice as many elements as the continued fraction for n/k.
-
-### [oeis-a376338](https://wiki.lefttosolve.com/api/task/oeis-a376338)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A376338: `φ(k)/2 - 1 = φ(k+1)`
-
-### [OeisA78680.conjecture](https://wiki.lefttosolve.com/api/task/OeisA78680.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest $m > 0$ such that $n \cdot 2^m + 1$ is prime
-
 ### [opg-uniquely-hamiltonian-graphs](https://wiki.lefttosolve.com/api/task/opg-uniquely-hamiltonian-graphs)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: R-regular graphs are not uniquely hamiltonian
-
-### [wpc-mumford-tate-conjecture](https://wiki.lefttosolve.com/api/task/wpc-mumford-tate-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Mumford–Tate conjecture for abelian varieties over number fields
 
 ### [Arxiv.2001.02665.kotzig_conjecture_large](https://wiki.lefttosolve.com/api/task/Arxiv.2001.02665.kotzig_conjecture_large)
 
@@ -866,35 +812,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ringel's Conjecture and Kotzig's Conjecture for large $n$ — kotzig conjecture large
 
-### [CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture](https://wiki.lefttosolve.com/api/task/CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cohen–Lenstra Heuristic (Imaginary Quadratic Case, $u = 0$)
-
 ### [Erdos241.erdos_241](https://wiki.lefttosolve.com/api/task/Erdos241.erdos_241)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 241
 
-### [Erdos425.erdos_425.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos425.erdos_425.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 425 — ii
-
 ### [Erdos504.erdos_504.variants.sendov](https://wiki.lefttosolve.com/api/task/Erdos504.erdos_504.variants.sendov)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sendov (1995).
-
-### [oeis-a000330](https://wiki.lefttosolve.com/api/task/oeis-a000330)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A000330
 
 ### [oeis-a072296](https://wiki.lefttosolve.com/api/task/oeis-a072296)
 
@@ -908,41 +836,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A131613
 
-### [oeis-a171751](https://wiki.lefttosolve.com/api/task/oeis-a171751)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A171751: Maximum k with 1 <= k <= n such that nk + 1 is prime (or 0 if no such prime exists).
-
-### [OeisA231577.conjecture](https://wiki.lefttosolve.com/api/task/OeisA231577.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ways to write $n = x + y$ with $2^x + y(y+1)/2$ prime
-
 ### [PoincareConjecture.poincare_conjecture.variants.smooth_other_cases](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: PoincareConjecture — smooth other cases
-
-### [riemannZeta.simple_prop_lt](https://wiki.lefttosolve.com/api/task/riemannZeta.simple_prop_lt)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simple zeros of the Riemann zeta function on the critical line — simple prop lt
-
-### [wp-sphere-packing](https://wiki.lefttosolve.com/api/task/wp-sphere-packing)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sphere packing
-
-### [wpc-vp-vs-vnp](https://wiki.lefttosolve.com/api/task/wpc-vp-vs-vnp)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: VP versus VNP (Valiant's conjecture)
 
 ### [AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two](https://wiki.lefttosolve.com/api/task/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two)
 
@@ -950,35 +848,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Non-Power-of-2 Almost Perfect Numbers Conjecture.
 
-### [DensityHypothesis.guth_maynard_zero_density](https://wiki.lefttosolve.com/api/task/DensityHypothesis.guth_maynard_zero_density)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Density hypothesis for Riemann zeta zeros — guth maynard zero density
-
 ### [Erdos61.erdos_61](https://wiki.lefttosolve.com/api/task/Erdos61.erdos_61)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 61 -- Erdős–Hajnal Conjecture
-
-### [MeynielConjecture.meyniel_conjecture](https://wiki.lefttosolve.com/api/task/MeynielConjecture.meyniel_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Meyniel's conjecture (c. 1985).
-
-### [oeis-a391205](https://wiki.lefttosolve.com/api/task/oeis-a391205)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A391205: a(n) is the least k for which n^k contains at least one decimal digit 7, or -1 if there is no such k.
-
-### [wp-fujita-conjecture](https://wiki.lefttosolve.com/api/task/wp-fujita-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fujita conjecture
 
 ### [oeis-a083514](https://wiki.lefttosolve.com/api/task/oeis-a083514)
 
@@ -1294,23 +1168,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Parities of partition numbers — odd
 
-### [wp-hilbert-s-third-problem-for-non-euclidean-geometries](https://wiki.lefttosolve.com/api/task/wp-hilbert-s-third-problem-for-non-euclidean-geometries)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-hilbert-s-third-problem-for-non-euclidean-geometries
-
 ### [wp-is-every-finitely-presented-periodic-group-finite](https://wiki.lefttosolve.com/api/task/wp-is-every-finitely-presented-periodic-group-finite)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-is-every-finitely-presented-periodic-group-finite
-
-### [Mersenne.new_mersenne_conjecture.variants.prime](https://wiki.lefttosolve.com/api/task/Mersenne.new_mersenne_conjecture.variants.prime)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures about Mersenne primes
 
 ### [oeis-a165659](https://wiki.lefttosolve.com/api/task/oeis-a165659)
 
@@ -1386,12 +1248,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A polynomially accelerated fixed-point iteration for vector problems
 
-### [arxiv-2603.16658](https://wiki.lefttosolve.com/api/task/arxiv-2603.16658)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2603.16658
-
 ### [mo-479382](https://wiki.lefttosolve.com/api/task/mo-479382)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1451,12 +1307,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Chvátal's toughness conjecture
-
-### [wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem](https://wiki.lefttosolve.com/api/task/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Improving lower and upper bounds for the Heilbronn triangle problem
 
 ### [wp-what-is-the-smallest-skewes-s-number](https://wiki.lefttosolve.com/api/task/wp-what-is-the-smallest-skewes-s-number)
 
