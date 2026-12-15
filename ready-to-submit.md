@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,425 dossiers waiting to submit.**
+**16,450 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16444,3 +16444,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-397334`](dossiers/mo-397334.md) |
 | [`mo-291030`](dossiers/mo-291030.md) |
 | [`oeis-a179504`](dossiers/oeis-a179504.md) |
+| [`Erdos968.erdos_968.variants.decreasing_steps_pos_lower_density`](dossiers/Erdos968.erdos_968.variants.decreasing_steps_pos_lower_density.md) |
+| [`Equidistribution.isEquidistributedModuloOne_transcendental_three_halves_pow`](dossiers/Equidistribution.isEquidistributedModuloOne_transcendental_three_halves_pow.md) |
+| [`SidorenkoConjecture.sidorenko_conjecture.variants.path_blakley_roy`](dossiers/SidorenkoConjecture.sidorenko_conjecture.variants.path_blakley_roy.md) |
+| [`Erdos915.erdos_915.variants.edge_disjoint`](dossiers/Erdos915.erdos_915.variants.edge_disjoint.md) |
+| [`WrittenOnTheWallII.GraphConjecture84.conjecture84`](dossiers/WrittenOnTheWallII.GraphConjecture84.conjecture84.md) |
+| [`InscribedSquare.exists_inscribed_rectangle`](dossiers/InscribedSquare.exists_inscribed_rectangle.md) |
+| [`Erdos147.erdos_147.variants.cubic`](dossiers/Erdos147.erdos_147.variants.cubic.md) |
+| [`Green97.green_97.variants.eberhard_manners_mrazovic`](dossiers/Green97.green_97.variants.eberhard_manners_mrazovic.md) |
+| [`Koethe.KotherConjecture.variants.general_matrix`](dossiers/Koethe.KotherConjecture.variants.general_matrix.md) |
+| [`Erdos22.erdos_22.variants.szemeredi_upper`](dossiers/Erdos22.erdos_22.variants.szemeredi_upper.md) |
+| [`MeanValueProblem.mean_value_problem_leq_4`](dossiers/MeanValueProblem.mean_value_problem_leq_4.md) |
+| [`Erdos878.erdos_878.variants.H_lower_quadruple_log_infinitely_often`](dossiers/Erdos878.erdos_878.variants.H_lower_quadruple_log_infinitely_often.md) |
+| [`HardyLittlewood.not_first_and_secondHardyLittlewoodConjecture`](dossiers/HardyLittlewood.not_first_and_secondHardyLittlewoodConjecture.md) |
+| [`Erdos1142.erdos_1142.variants.mientka_weitzenkamp`](dossiers/Erdos1142.erdos_1142.variants.mientka_weitzenkamp.md) |
+| [`Green16.green_16`](dossiers/Green16.green_16.md) |
+| [`Kakeya.kakeya_2d`](dossiers/Kakeya.kakeya_2d.md) |
+| [`Erdos785.erdos_785.variants.ruzsa_lower_bound`](dossiers/Erdos785.erdos_785.variants.ruzsa_lower_bound.md) |
+| [`Green27.green_27.variants.lower_be23`](dossiers/Green27.green_27.variants.lower_be23.md) |
+| [`Erdos675.erdos_675.parts.ii`](dossiers/Erdos675.erdos_675.parts.ii.md) |
+| [`SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two`](dossiers/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two.md) |
+| [`Arxiv.2607.27197.maxwell_conjecture.variants.three_charges`](dossiers/Arxiv.2607.27197.maxwell_conjecture.variants.three_charges.md) |
+| [`Erdos448.erdos_448.variants.erdos_tenenbaum`](dossiers/Erdos448.erdos_448.variants.erdos_tenenbaum.md) |
+| [`Mahler32.mahler_conjecture.variants.consequence`](dossiers/Mahler32.mahler_conjecture.variants.consequence.md) |
+| [`Erdos902.erdos_902.variants.szekeres_lower`](dossiers/Erdos902.erdos_902.variants.szekeres_lower.md) |
+| [`Erdos91.erdos_91.variants.nine`](dossiers/Erdos91.erdos_91.variants.nine.md) |
