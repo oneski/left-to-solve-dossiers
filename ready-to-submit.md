@@ -1,6 +1,6 @@
 # Ready to submit
 
-**17,400 dossiers waiting to submit.**
+**17,375 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -24,31 +24,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`arxiv-2511.14757`](dossiers/arxiv-2511.14757.md) |
 | [`oeis-a066510`](dossiers/oeis-a066510.md) |
 | [`oeis-a376465`](dossiers/oeis-a376465.md) |
-| [`antichain-shadow-bounded-vc-dimension`](dossiers/antichain-shadow-bounded-vc-dimension.md) |
-| [`mo-388570`](dossiers/mo-388570.md) |
-| [`oeis-a210377`](dossiers/oeis-a210377.md) |
-| [`arxiv-2410.13168`](dossiers/arxiv-2410.13168.md) |
-| [`mse-3142145`](dossiers/mse-3142145.md) |
-| [`wp-lucas-wieferich-prime`](dossiers/wp-lucas-wieferich-prime.md) |
-| [`opg-strict-inequalities-for-products-of-filters`](dossiers/opg-strict-inequalities-for-products-of-filters.md) |
-| [`mo-472517`](dossiers/mo-472517.md) |
-| [`oeis-a138356`](dossiers/oeis-a138356.md) |
-| [`arxiv-2605.16542`](dossiers/arxiv-2605.16542.md) |
-| [`mse-2360165`](dossiers/mse-2360165.md) |
-| [`opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter`](dossiers/opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter.md) |
-| [`mo-420548`](dossiers/mo-420548.md) |
-| [`oeis-a279241`](dossiers/oeis-a279241.md) |
-| [`arxiv-1905.12025`](dossiers/arxiv-1905.12025.md) |
-| [`mse-3563821`](dossiers/mse-3563821.md) |
-| [`mo-74557`](dossiers/mo-74557.md) |
-| [`oeis-a270414`](dossiers/oeis-a270414.md) |
-| [`arxiv-2608.21648`](dossiers/arxiv-2608.21648.md) |
-| [`mo-404249`](dossiers/mo-404249.md) |
-| [`mo-416791`](dossiers/mo-416791.md) |
-| [`oeis-a185095`](dossiers/oeis-a185095.md) |
-| [`arxiv-2610.36841`](dossiers/arxiv-2610.36841.md) |
-| [`mo-420810`](dossiers/mo-420810.md) |
-| [`oeis-a200312`](dossiers/oeis-a200312.md) |
 | [`arxiv-2401.00066`](dossiers/arxiv-2401.00066.md) |
 | [`mo-476290`](dossiers/mo-476290.md) |
 | [`oeis-a196079`](dossiers/oeis-a196079.md) |
