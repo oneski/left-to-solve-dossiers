@@ -758,12 +758,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1191 — ii
 
-### [Erdos120.erdos_120](https://wiki.lefttosolve.com/api/task/Erdos120.erdos_120)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 120
-
 ### [Erdos388.erdos_388](https://wiki.lefttosolve.com/api/task/Erdos388.erdos_388)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -812,23 +806,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Smale's 6th problem: finiteness of central configurations
 
-### [arxiv-2509.07792](https://wiki.lefttosolve.com/api/task/arxiv-2509.07792)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integer moments of mixed derivatives of ζ at its nontrivial zeros
-
 ### [Erdos159.erdos_159](https://wiki.lefttosolve.com/api/task/Erdos159.erdos_159)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 159
-
-### [Erdos28.erdos_28](https://wiki.lefttosolve.com/api/task/Erdos28.erdos_28)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 28
 
 ### [Erdos713.erdos_713.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos713.erdos_713.parts.ii)
 
@@ -854,12 +836,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Frobenius' subgroup conjecture
 
-### [ABC.abc](https://wiki.lefttosolve.com/api/task/ABC.abc)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: *abc* conjecture
-
 ### [aist-loebl-komlos-sos-conjecture](https://wiki.lefttosolve.com/api/task/aist-loebl-komlos-sos-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -871,12 +847,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 138 — upper
-
-### [Erdos39.erdos_39](https://wiki.lefttosolve.com/api/task/Erdos39.erdos_39)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 39
 
 ### [Erdos588.erdos_588](https://wiki.lefttosolve.com/api/task/Erdos588.erdos_588)
 
@@ -914,12 +884,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A196660: smallest k > 0 such that k*n + (n-1) is prime
 
-### [oeis-a227864](https://wiki.lefttosolve.com/api/task/oeis-a227864)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A227864: Smallest base in which n's digital reversal is prime, or 0 if no such base exists
-
 ### [oeis-a336344](https://wiki.lefttosolve.com/api/task/oeis-a336344)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -943,12 +907,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: R-regular graphs are not uniquely hamiltonian
-
-### [TuzaConjecture.tuza_conjecture](https://wiki.lefttosolve.com/api/task/TuzaConjecture.tuza_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tuza's conjecture
 
 ### [wpc-mumford-tate-conjecture](https://wiki.lefttosolve.com/api/task/wpc-mumford-tate-conjecture)
 
@@ -992,12 +950,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A000330
 
-### [oeis-a025064](https://wiki.lefttosolve.com/api/task/oeis-a025064)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Positions of representable numbers of the form 3k² (OEIS A025064)
-
 ### [oeis-a072296](https://wiki.lefttosolve.com/api/task/oeis-a072296)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1021,12 +973,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ways to write $n = x + y$ with $2^x + y(y+1)/2$ prime
-
-### [opg-odd-cycle-transversal-in-triangle-free-graphs](https://wiki.lefttosolve.com/api/task/opg-odd-cycle-transversal-in-triangle-free-graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Odd-cycle transversal in triangle-free graphs
 
 ### [PoincareConjecture.poincare_conjecture.variants.smooth_other_cases](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases)
 
@@ -1076,12 +1022,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1107 — two
 
-### [Erdos595.erdos_595](https://wiki.lefttosolve.com/api/task/Erdos595.erdos_595)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 595 (\$250)
-
 ### [Erdos61.erdos_61](https://wiki.lefttosolve.com/api/task/Erdos61.erdos_61)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1112,12 +1052,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A391205: a(n) is the least k for which n^k contains at least one decimal digit 7, or -1 if there is no such k.
 
-### [opg-coloring-the-union-of-degenerate-graphs](https://wiki.lefttosolve.com/api/task/opg-coloring-the-union-of-degenerate-graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Coloring the union of degenerate graphs
-
 ### [ReconstructionConjecture.reconstruction_conjecture](https://wiki.lefttosolve.com/api/task/ReconstructionConjecture.reconstruction_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1135,12 +1069,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A083514: Number of steps for iteration of map x -> (4/3)*ceiling(x) to reach an integer > 3n+1 when started at 3n+1, or -1 if no such integer is ever reached.
-
-### [oeis-a377224](https://wiki.lefttosolve.com/api/task/oeis-a377224)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A377224: Ways to write n as x*(5*x+1) + y*(5*y+1)/2 + z*(5*z+1)/2
 
 ### [OeisA117545.conjecture](https://wiki.lefttosolve.com/api/task/OeisA117545.conjecture)
 
@@ -1177,12 +1105,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Turán's problem for hypergraphs
-
-### [PoincareConjecture.poincare_conjecture.variants.smooth_known_cases](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.smooth_known_cases)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture — smooth known cases
 
 ### [CongruentNumber.Tunnell_even_converse](https://wiki.lefttosolve.com/api/task/CongruentNumber.Tunnell_even_converse)
 
@@ -1227,12 +1149,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Inscribed square problem
-
-### [oeis-a398768](https://wiki.lefttosolve.com/api/task/oeis-a398768)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A398768: Numbers without digits 0 or 1 divisible by (product of digits) * (sum of digits)
 
 ### [riemannZeta.distinct_prop_one_hundred](https://wiki.lefttosolve.com/api/task/riemannZeta.distinct_prop_one_hundred)
 
@@ -1348,12 +1264,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hoàng-Reed Conjecture
 
-### [Schinzel.schinzel_conjecture](https://wiki.lefttosolve.com/api/task/Schinzel.schinzel_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Schinzel conjecture (H hypothesis)
-
 ### [Transcendental.pi_pow_exp_transcendental](https://wiki.lefttosolve.com/api/task/Transcendental.pi_pow_exp_transcendental)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1468,41 +1378,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Two-colouring the edges so that large induced subgraphs are not monochromatic
 
-### [mo-490214](https://wiki.lefttosolve.com/api/task/mo-490214)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-490214
-
-### [mo-495190](https://wiki.lefttosolve.com/api/task/mo-495190)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: For n=4, p^k, 2p^k, does there always exist a primitive root that is a prime number?
-
-### [oeis-a014015](https://wiki.lefttosolve.com/api/task/oeis-a014015)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A014015: Denominators of sign-alternating Egyptian fraction expansion of e - 2.
-
-### [oeis-a176547](https://wiki.lefttosolve.com/api/task/oeis-a176547)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A176547: Numbers n such that 2*n^2 + 6*n + 1 is prime.
-
 ### [oeis-a217500](https://wiki.lefttosolve.com/api/task/oeis-a217500)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217500: Primes of the form 2*n^2 + 74*n + 35.
-
-### [oeis-a279522](https://wiki.lefttosolve.com/api/task/oeis-a279522)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A279522: Number of ways to write n as w^2 + x^2 + y^2 + z^2 with w + 2*x + 3*y + 5*z a square, where w,x,y,z are nonnegative integers.
 
 ### [opg-diagonal-ramsey-numbers](https://wiki.lefttosolve.com/api/task/opg-diagonal-ramsey-numbers)
 
@@ -1606,12 +1486,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A217621: Primes of the form 2*n^2 + 90*n + 43.
 
-### [oeis-a228431](https://wiki.lefttosolve.com/api/task/oeis-a228431)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A228431: Number of ordered ways to write n = x + y (x, y > 0) with p(3, x) + p(6, y) prime, where p(3, k) denotes the triangular number k*(k+1)/2 and p(6, k) denotes the hexagonal number k*(2*k-1) = p(3, 2*k-1).
-
 ### [oeis-a256224](https://wiki.lefttosolve.com/api/task/oeis-a256224)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1635,12 +1509,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Does the chromatic symmetric function distinguish between trees?
-
-### [opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded](https://wiki.lefttosolve.com/api/task/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Graphs with a forbidden induced tree are chi-bounded (Gyárfás' conjecture)
 
 ### [opg-jorgensens-conjecture](https://wiki.lefttosolve.com/api/task/opg-jorgensens-conjecture)
 
@@ -1696,12 +1564,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Congruent polyomino tilings of a square of prime side
 
-### [oeis-a077038](https://wiki.lefttosolve.com/api/task/oeis-a077038)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A077038
-
 ### [oeis-a165659](https://wiki.lefttosolve.com/api/task/oeis-a165659)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1738,12 +1600,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A402096: the Z[sqrt(2)] moat problem
 
-### [OeisA262403.conjecture_4](https://wiki.lefttosolve.com/api/task/OeisA262403.conjecture_4)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Additive decompositions of $\pi(T(n))$ — conjecture 4
-
 ### [opg-simultaneous-partition-of-hypergraphs](https://wiki.lefttosolve.com/api/task/opg-simultaneous-partition-of-hypergraphs)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1761,12 +1617,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Serre's uniformity question over $\mathbb{Q}$
-
-### [wp-are-there-infinitely-many-prime-quadruplets](https://wiki.lefttosolve.com/api/task/wp-are-there-infinitely-many-prime-quadruplets)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Infinitely many prime quadruplets?
 
 ### [wp-crossing-number](https://wiki.lefttosolve.com/api/task/wp-crossing-number)
 

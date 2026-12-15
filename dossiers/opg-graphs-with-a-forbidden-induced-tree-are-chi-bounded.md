@@ -1,51 +1,33 @@
+# Graphs with a forbidden induced tree are chi-bounded (Gyárfás' conjecture)
+
+**Left to Solve ID** `opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded)
+
 ## Summary
 
-[Left to Solve ID `opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded`](https://wiki.lefttosolve.com/api/problem/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/statements/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.lean#L30-L34) [#1219063]
-
-Bound the chromatic number of graphs avoiding a fixed induced tree by a function of clique number. [#1219063]
+The target is a chromatic bound depending on clique number for graphs excluding the given induced tree. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/statements/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.lean#L30-L34) [#1219063]
 
 ## Reduction tree
 
-[opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.lean#L215-L227) supplies the conditional implication `H1 → H2 → type_of% @OMA.S_opg_graphs_with_a_forbidden_induced_tree_are_chi_bounded.main`. Its remaining premises are listed below. [#1056956]
-
-The [accepted proof for `opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H1.lean) discharges this premise [#1056954]
-
-```lean
-∀ (W : Type) [Fintype W] (T : SimpleGraph W), T.IsTree → Fintype.card W = 4 →
-    ∃ f : ℕ → ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V),
-      ¬ T.IsIndContained G → G.chromaticNumber ≤ (f G.cliqueNum : ℕ∞)
-```
-
-[opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.lean#L295-L301) supplies the conditional implication `H1 → H2 → OMA.R_opg_graphs_with_a_forbidden_induced_tree_are_chi_bounded_R1.H2`. Its remaining premises are listed below. [#1056948]
+The remaining route involves a smaller forbidden-tree assertion, a local coloring estimate for independent neighbor sets and an induced path construction. [opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.lean#L215-L227) [#1056956] derives its target conditionally from `H1 → H2`. [opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.lean#L295-L301) [#1056948] derives its target conditionally from `H1 → H2 → OMA.R_opg_graphs_with_a_forbidden_induced_tree_are_chi_bounded_R1.H2`. [opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.R2.lean#L384-L394) [#2621094] derives its target conditionally from `H1 → H2 → OMA.R_opg_graphs_with_a_forbidden_induced_tree_are_chi_bounded_R1_H2_R1.H2`. [Accepted proof of opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H1.lean#L601-L603) [#1056954]
 
 ## Open hypotheses
 
-[`opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.lean#L280-L285) remains open. [#1056946]
+- [`opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.lean#L280-L285) [#1056946]
 
-```lean
-∀ (W : Type) [Fintype W] (T : SimpleGraph W), T.IsTree → 5 ≤ Fintype.card W →
-    ¬ (∃ c : W, ∀ w : W, w ≠ c → T.Adj c w) →
-    (∃ a b : W, T.Adj a b ∧ ∀ w : W, w = a ∨ w = b ∨ T.Adj a w ∨ T.Adj b w) →
-    ∃ f : ℕ → ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V),
-      ¬ T.IsIndContained G → G.chromaticNumber ≤ (f G.cliqueNum : ℕ∞)
-```
+  `∀ (W : Type) [Fintype W] (T : SimpleGraph W), T.IsTree → 5 ≤ Fintype.card W → ¬ (∃ c : W, ∀ w : W, w ≠ c → T.Adj c w) → (∃ a b : W, T.Adj a b ∧ ∀ w : W, w = a ∨ w = b ∨ T.Adj a w ∨ T.Adj b w) → ∃ f : ℕ → ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), ¬ T.IsIndContained G → G.chromaticNumber ≤ (f G.cliqueNum : ℕ∞)`
+- [`opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.R2.lean#L274-L290) [#2621089]
 
-[`opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.lean#L288-L293) remains open. [#1056947]
+  `∀ (W : Type) [Fintype W] (T : SimpleGraph W), (T.IsTree ∧ 5 ≤ Fintype.card W ∧ ¬ (∃ c : W, ∀ w : W, w ≠ c → T.Adj c w) ∧ ¬ (∃ a b : W, T.Adj a b ∧ ∀ w : W, w = a ∨ w = b ∨ T.Adj a w ∨ T.Adj b w) ∧ ¬ (∃ e : W ≃ Fin (Fintype.card W), ∀ u v, T.Adj u v ↔ (e u).val + 1 = (e v).val ∨ (e v).val + 1 = (e u).val)) → ∀ k b : ℕ, ∃ m : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), ¬ T.IsIndContained G → ∀ S : Finset V, (∀ K : Finset V, K ⊆ S → G.IsClique (K : Set V) → K.card ≤ k) → let C (A : Finset V) (r : ℕ) := ∃ c : V → ℕ, (∀ x ∈ A, c x < r) ∧ ∀ x ∈ A, ∀ y ∈ A, G.Adj x y → c x ≠ c y let N (x : V) := S.filter (G.Adj x) let L (x : V) (A : Finset V) := S.filter fun y => y ≠ x ∧ ¬ G.Adj x y ∧ ∃ z ∈ A, G.Adj z y (∀ x ∈ S, C (N x) b) → ∀ x ∈ S, ∀ A ⊆ N x, (∀ u ∈ A, ∀ v ∈ A, ¬ G.Adj u v) → C (L x A) m`
+- [`opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.R2.lean#L294-L318) [#2621090]
 
-```lean
-∀ (W : Type) [Fintype W] (T : SimpleGraph W), T.IsTree → 5 ≤ Fintype.card W →
-    ¬ (∃ c : W, ∀ w : W, w ≠ c → T.Adj c w) →
-    ¬ (∃ a b : W, T.Adj a b ∧ ∀ w : W, w = a ∨ w = b ∨ T.Adj a w ∨ T.Adj b w) →
-    ∃ f : ℕ → ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V),
-      ¬ T.IsIndContained G → G.chromaticNumber ≤ (f G.cliqueNum : ℕ∞)
-```
+  `∀ (W : Type) [Fintype W] (T : SimpleGraph W), (T.IsTree ∧ 5 ≤ Fintype.card W ∧ ¬ (∃ c : W, ∀ w : W, w ≠ c → T.Adj c w) ∧ ¬ (∃ a b : W, T.Adj a b ∧ ∀ w : W, w = a ∨ w = b ∨ T.Adj a w ∨ T.Adj b w) ∧ ¬ (∃ e : W ≃ Fin (Fintype.card W), ∀ u v, T.Adj u v ↔ (e u).val + 1 = (e v).val ∨ (e v).val + 1 = (e u).val)) → ∀ k b : ℕ, ∃ m : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), ¬ T.IsIndContained G → ∀ S : Finset V, (∀ K : Finset V, K ⊆ S → G.IsClique (K : Set V) → K.card ≤ k) → let C (A : Finset V) (r : ℕ) := ∃ c : V → ℕ, (∀ x ∈ A, c x < r) ∧ ∀ x ∈ A, ∀ y ∈ A, G.Adj x y → c x ≠ c y let N (x : V) := S.filter (G.Adj x) let L (x : V) (A : Finset V) := S.filter fun y => y ≠ x ∧ ¬ G.Adj x y ∧ ∃ z ∈ A, G.Adj z y (∀ x ∈ S, C (({x} ∪ N x) ∪ L x (N x)) b) → let n := Fintype.card W ∀ (D : Finset V) (p : ℕ → V), (((∀ i < n+1, p i ∈ S) ∧ (∀ i < n+1, ∀ j < n+1, p i = p j → i = j) ∧ (∀ i < n+1, ∀ j < n+1, G.Adj (p i) (p j) ↔ i+1 = j ∨ j+1 = i)) ∧ D ⊆ S ∧ (D.Nonempty ∧ ∀ A : Finset V, A.Nonempty → A ⊂ D →`
 
 ## Useful lemmas
 
-Induct on clique number to control the chromatic cost of deleting one neighborhood. For a dominating edge in the tree, seek two independent sets of private neighbors with no edges across the sets. In the other branch reserve a high-chromatic connected remainder while extending an induced path. [#1056946] [#1056947]
+The selected route uses `opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1`, `opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1`, `opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.R2`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.lean#L210-L213) [#1056955], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.lean#L288-L293) [#1056947], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.lean#L205-L208) [#1056954]. [#1219063] [#1056956] [#1056948] [#2621094]
 
 ## Attempts and obstacles
 
-Selecting private neighbors separately does not exclude cross edges. The extension step must bound the chromatic cost of future forbidden adjacencies in terms of the fixed tree and clique number. [#1056946] [#1056947]
+Proposed approach, unverified. For the local estimate work inside the link set L x A and track separately the vertices adjacent to each member of A. In the path construction retain a connected high-chromatic remainder with no edges back to earlier path vertices, so each extension stays induced. [#1056946] [#2621089] [#2621090]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `95f84e3253685a1adee2c187e985a2bee6b83ca7` for `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.lean`, `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H1.lean`, `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1219063]
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.lean`, `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H1.lean`, `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.R2.H1.lean`, `proofs/opg-graphs-with-a-forbidden-induced-tree-are-chi-bounded.R1.H2.R1.H2.R2.H2.lean`. Source review only, without local Lean execution.

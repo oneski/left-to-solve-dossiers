@@ -1,56 +1,29 @@
 # *abc* conjecture
 
-**Left to Solve ID** `ABC.abc`
+**Left to Solve ID** `ABC.abc` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ABC.abc)
 
-For every positive real number `ε`, there exist only finitely many triples `(a, b, c)` of coprime positive integers, with `a + b = c`, such that `c > rad(abc)^(1+ε)`
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/ABC.abc) · [indexed statement record](https://wiki.lefttosolve.com/api/problem/ABC.abc) · [Lean statement record](https://wiki.lefttosolve.com/api/problem/ABC.abc)
+The abc conjecture bounds the exceptional coprime sums for each positive exponent margin. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/ABC.abc) and the pinned reduction target below.
 
-Original statement location: `FormalConjectures/Wikipedia/ABC.lean:63`, as recorded by the wiki; original-source index revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
+`theorem abc (ε : ℝ) (hε : 0 < ε) : {(a, b, c) : ℕ × ℕ × ℕ | 0 < a ∧ 0 < b ∧ 0 < c ∧ ({a, b, c} : Set ℕ).Pairwise Nat.Coprime ∧ a + b = c ∧ (radical <| a * b * c : ℝ)^(1 + ε) < c}.Finite`
 
-## Reduction and accepted work
+## Reduction tree
 
-Selected frontier route: [`ABC.abc.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.R1.lean) → [`ABC.abc.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.R1.H2.R1.lean) → [`ABC.abc.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.R1.H2.R1.H2.R1.lean). Each reduction closes its parent only after its hypotheses are proved; the remaining selected leaf is below.
+The remaining route asks for an eventual integer-power estimate for the quadratic form a²+ab+b² in terms of the radical. [ABC.abc.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.lean#L25-L66) [#828796] derives its target conditionally from `H1 → H2`. [ABC.abc.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R1.lean#L38-L39) [#828787] derives its target conditionally from `H1 → H2 → OMA.R_ABC_abc_R1.H2`. [ABC.abc.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R1.H2.R1.lean#L45-L50) [#828784] derives its target conditionally from `H1 → H2 → OMA.R_ABC_abc_R1_H2_R1.H2`. [ABC.abc.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R2.lean#L113-L171) [#828793] derives its target conditionally from `H1 → H2 → H3 → OMA.R_ABC_abc_R1.H2`. [ABC.abc.R1.H2.R2.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R2.H3.R1.lean#L106-L150) [#2619047] derives its target conditionally from `H1 → H2 → OMA.R_ABC_abc_R1_H2_R2.H3`. [ABC.abc.R1.H2.R3](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R3.lean#L72-L110) [#2603197] derives its target conditionally from `H1 → H2 → OMA.R_ABC_abc_R1.H2`. [ABC.abc.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R2.lean#L80-L100) [#828803] derives its target conditionally from `H1 → H2`. [ABC.abc.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R2.H2.R1.lean#L39-L87) [#828799] derives its target conditionally from `H1 → H2 → OMA.R_ABC_abc_R2.H2`. [Accepted proof of ABC.abc.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/ABC.abc.R1.H1.lean#L1738-L1738) [#828794] [Accepted proof of ABC.abc.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/ABC.abc.R1.H2.R1.H1.lean#L10-L46) [#828785] [Accepted proof of ABC.abc.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean#L37-L148) [#828782] [Accepted proof of ABC.abc.R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/ABC.abc.R1.H2.R2.H1.lean#L67-L85) [#828788] [Accepted proof of ABC.abc.R1.H2.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/ABC.abc.R1.H2.R2.H2.lean#L37-L90) [#828789] [Accepted proof of ABC.abc.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/ABC.abc.R2.H1.lean#L149-L150) [#828800] [Accepted proof of ABC.abc.R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/ABC.abc.R2.H2.R1.H1.lean#L11-L19) [#828797]
 
-- [OMA.R_ABC_abc_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.R1.lean#L14-L16) (solved): `Prop := ∀ S : Finset ℕ, {p : ℕ × ℕ | 0 < p.1 ∧ 0 < p.2 ∧ p.1.Coprime p.2 ∧ (p.1 * p.2 * (p.1 + p.2)).primeFactors ⊆ S}.Finite`
+## Open hypotheses
 
-- [OMA.R_ABC_abc_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.R1.lean#L25-L66) (proved): `H1 → H2 → type_of% @ABC.abc`
+- [`ABC.abc.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R1.H2.R1.lean#L40-L43) [#828783]
 
-- [OMA.R_ABC_abc_R1_H2_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.R1.H2.R1.lean#L17-L29) (solved): supplies the named intermediate hypothesis; its full quantified statement is linked.
+  `∀ m : ℕ, 1 ≤ m → ∃ B : ℕ, ∀ a b : ℕ, 0 < a → 0 < b → a.Coprime b → B < ABC.radical (a * b * (a + b)) → (2 * (a ^ 2 + a * b + b ^ 2)) ^ m ≤ (ABC.radical (a * b * (a + b))) ^ (2 * m + 2)`
 
-- [OMA.R_ABC_abc_R1_H2_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.R1.H2.R1.lean#L38-L39) (proved): `H1 → H2 → OMA.R_ABC_abc_R1.H2`
+## Useful lemmas
 
-- [OMA.R_ABC_abc_R1_H2_R1_H2_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.R1.H2.R1.H2.R1.lean#L31-L36) (solved): Frey–Vieta discriminant parametrization: every coprime split-cubic solution of `Y ^ 2 + 27 * z ^ 2 = 4 * X ^ 3` with `0 < z` satisfies `X = a ^ 2 + a * b + b ^ 2` and `z = a * b * (a + b)` for some positive coprime integers `a, b : ℕ`.
+The selected route uses `ABC.abc.R1`, `ABC.abc.R1.H2.R1`, `ABC.abc.R1.H2.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.lean#L18-L23) [#828795], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R1.lean#L31-L36) [#828786], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R2.lean#L48-L52) [#828790], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R2.H3.R1.lean#L15-L18) [#2619040], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R2.H3.R1.lean#L21-L26) [#2619041], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R3.lean#L57-L62) [#2603195], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R3.lean#L65-L70) [#2603196], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R2.lean#L29-L33) [#828801], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R2.H2.R1.lean#L34-L37) [#828798], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.lean#L14-L16) [#828794], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R1.lean#L17-L29) [#828785], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R1.H2.R1.lean#L31-L36) [#828782], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R2.lean#L31-L36) [#828788], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R1.H2.R2.lean#L39-L45) [#828789], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R2.lean#L21-L27) [#828800], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/ABC.abc.R2.H2.R1.lean#L27-L30) [#828797]. [#828796] [#828787] [#828784] [#828793] [#2619047] [#2603197] [#828803] [#828799]
 
-- [OMA.R_ABC_abc_R1_H2_R1_H2_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.R1.H2.R1.H2.R1.lean#L45-L50) (proved): `H1 → H2 → OMA.R_ABC_abc_R1_H2_R1.H2`
+## Attempts and obstacles
 
-- Accepted proof [`ABC.abc.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ABC.abc.R1.H1.lean): `OMA.R_ABC_abc_R1.H1`.
+Proposed approach, unverified. Write the form as (a+b)²−ab. Compare it above and below with constant multiples of (a+b)² and quantify the slack needed to absorb the factor two by increasing the radical cutoff. This normalizes the estimate but leaves the core arithmetic inequality open. [#828783]
 
-- Accepted proof [`ABC.abc.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ABC.abc.R1.H2.R1.H1.lean): `OMA.R_ABC_abc_R1_H2_R1.H1`.
-
-- Accepted proof [`ABC.abc.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean): `OMA.R_ABC_abc_R1_H2_R1_H2_R1.H1`.
-
-## Remaining Lean goal
-
-For every integer exponent m≥1, sufficiently large radicals of coprime positive a,b must dominate the m-th power of 2(a²+ab+b²) by the exact exponent 2m+2.
-
-Open leaf **`ABC.abc.R1.H2.R1.H2.R1.H2`**: [OMA.R_ABC_abc_R1_H2_R1_H2_R1.H2](https://wiki.lefttosolve.com/api/decl/799293) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ABC.abc.R1.H2.R1.H2.R1.lean).
-
-```lean
-Prop := ∀ m : ℕ, 1 ≤ m → ∃ B : ℕ, ∀ a b : ℕ, 0 < a → 0 < b → a.Coprime b → B < ABC.radical (a * b * (a + b)) → (2 * (a ^ 2 + a * b + b ^ 2)) ^ m ≤ (ABC.radical (a * b * (a + b))) ^ (2 * m + 2)
-```
-
-Two-variable coprime natural-number ABC height bound for `X = a ^ 2 + a * b + b ^ 2` and
-`z = a * b * (a + b)`.
-
-The selected frontier reports no ready reuse proof. No adapted `OMA.solution` is proposed here, and `oma.sh check` was not run. Shared short names must be resolved in the linked declaration namespace before copying any helper.
-
-## Proof lead
-
-For fixed m, seek an eventual radical lower bound rad(a b(a+b)) ≥ (2(a²+ab+b²))^(m/(2m+2)). Prove the elementary conversion from such a real-power bound to the displayed natural-power inequality. The substantive radical estimate remains conjectural; a finite search or coprimality alone does not establish it. This lead is unverified; no new computation or Lean proof was performed for this dossier.
-
-## Verification
-
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The batch frontier supplies the selected route; the problem API supplies the statement, file inventory, and indexed declarations. Only the first 100 of 104 declarations were returned; linked declaration records identify leaves absent from that page.
-
-Upstream main snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact root path `proofs/ABC.abc.lean` and `proofs/ABC.abc.R1.H2.R1.H2.R1.H2.lean`. None is present in the supplied complete proofs-tree inventory. This is a path-presence check, not compilation or a pending-submission audit. Wiki and repository dossier checks found no existing dossier for this target. Desk availability and pending submissions were not checked; no claim or submission was made.
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/ABC.abc.lean`, `proofs/ABC.abc.R1.H2.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.

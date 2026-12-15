@@ -1,70 +1,29 @@
+# Erdős Problem 39
+
+**Left to Solve ID** `Erdos39.erdos_39` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos39.erdos_39)
+
 ## Summary
 
-[Left to Solve ID `Erdos39.erdos_39`](https://wiki.lefttosolve.com/api/problem/Erdos39.erdos_39) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/39.lean#L38-L40) [#932880]
+The question seeks a Sidon set with the prescribed near-square-root lower growth. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos39.erdos_39) and the pinned reduction target below.
 
-Build an infinite Sidon set with counting exponent approaching one half from below. [#932880]
+`theorem erdos_39 : ∃ (A : Set ℕ), A.Infinite ∧ IsSidon A ∧ ∀ᵉ (ε > (0 : ℝ)), (· ^ (1 / 2 - ε) : ℕ → ℝ) =O[atTop] fun N => (((Set.Icc 1 N) ∩ A).ncard : ℝ)`
 
 ## Reduction tree
 
-[Erdos39.erdos_39.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos39.erdos_39.R1.lean#L24-L35) supplies the conditional implication `H1 → H2 → type_of% @Erdos39.erdos_39`. Its remaining premises are listed below. [#932880]
-
-The [accepted proof for `Erdos39.erdos_39.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos39.erdos_39.R1.H2.lean) discharges this premise [#932879]
-
-```lean
-∀ f : ℕ → ℕ, (∀ k, ∃ n, k ≤ f n) →
-    (∀ K : ℕ, ∃ B : Finset ℕ, IsSidon (B : Set ℕ) ∧
-      ∀ n ≤ K, f n ≤ ((Set.Icc 1 n) ∩ (B : Set ℕ)).ncard) →
-    ∃ A : Set ℕ, A.Infinite ∧ IsSidon A ∧ ∀ n, f n ≤ ((Set.Icc 1 n) ∩ A).ncard
-```
-
-[Erdos39.erdos_39.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos39.erdos_39.R1.H1.R1.lean#L227-L453) supplies the conditional implication `H1 → H2 → OMA.R_Erdos39_erdos_39_R1.H1`. Its remaining premises are listed below. [#932877]
-
-The [accepted proof for `Erdos39.erdos_39.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos39.erdos_39.R1.H1.R1.H2.lean) discharges this premise [#932870]
-
-```lean
-∃ (E : ℕ → ℕ) (e : ℕ),
-    (∀ a b u v, E a + E b = E u + E v →
-      a + b = u + v ∧
-        ((Nat.log 2 a = Nat.log 2 u ∧ Nat.log 2 b = Nat.log 2 v) ∨
-         (Nat.log 2 a = Nat.log 2 v ∧ Nat.log 2 b = Nat.log 2 u))) ∧
-    ∀ j, ∀ a ∈ Finset.Ico (2 ^ j) (2 ^ (j + 1)), 1 ≤ E a ∧ E a ≤ 2 ^ j * (j + 2) ^ e
-```
-
-[Erdos39.erdos_39.R1.H1.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos39.erdos_39.R1.H1.R1.H1.R1.lean#L31-L45) supplies the conditional implication `H1 → H2 → OMA.R_Erdos39_erdos_39_R1_H1_R1.H1`. Its remaining premises are listed below. [#2255047]
-
-The [accepted proof for `Erdos39.erdos_39.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos39.erdos_39.R1.H1.R1.H1.R1.H2.lean) discharges this premise [#2255046]
-
-```lean
-∀ (C : Finset ℕ) (P : Finset (ℕ × ℕ)),
-    (∀ e ∈ P, e.1 ∈ C ∧ e.2 ∈ C ∧ e.2 < e.1) →
-    ∃ S ⊆ C, C.card ^ 2 ≤ S.card * (C.card + 2 * P.card) ∧
-      ∀ e ∈ P, e.1 ∈ S → e.2 ∉ S
-```
+The remaining construction uses dyadic Sidon blocks and exceptional pairs recording differences shared with earlier blocks. [Erdos39.erdos_39.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R1.lean#L24-L35) [#932880] derives its target conditionally from `H1 → H2`. [Erdos39.erdos_39.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R1.H1.R1.lean#L227-L453) [#932877] derives its target conditionally from `H1 → H2 → OMA.R_Erdos39_erdos_39_R1.H1`. [Erdos39.erdos_39.R1.H1.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R1.H1.R1.H1.R1.lean#L31-L45) [#2255047] derives its target conditionally from `H1 → H2 → OMA.R_Erdos39_erdos_39_R1_H1_R1.H1`. [Erdos39.erdos_39.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R2.lean#L543-L549) [#932903] derives its target conditionally from `H1 → H2`. [Erdos39.erdos_39.R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R2.H1.R1.lean#L137-L148) [#932889] derives its target conditionally from `H1 → H2 → OMA.R_Erdos39_erdos_39_R2.H1`. [Erdos39.erdos_39.R3](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R3.lean#L33-L33) [#932906] derives its target conditionally from `H1 → H2`. [Erdos39.erdos_39.R3.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R3.H2.R1.lean#L25-L70) [#2271312] derives its target conditionally from `H1 → H2 → OMA.R_Erdos39_erdos_39_R3.H2`. [Erdos39.erdos_39.R7](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R7.lean#L95-L104) [#2632504] derives its target conditionally from `H1 → H2`. [Accepted proof of Erdos39.erdos_39.R1.H1.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos39.erdos_39.R1.H1.R1.H1.R1.H2.lean#L158-L158) [#2255046] [Accepted proof of Erdos39.erdos_39.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos39.erdos_39.R1.H1.R1.H2.lean#L273-L273) [#932870] [Accepted proof of Erdos39.erdos_39.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos39.erdos_39.R1.H2.lean#L6-L28) [#932879] [Accepted proof of Erdos39.erdos_39.R2.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos39.erdos_39.R2.H1.R1.H2.lean#L3-L4) [#932882] [Accepted proof of Erdos39.erdos_39.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos39.erdos_39.R2.H2.lean#L645-L645) [#932902] [Accepted proof of Erdos39.erdos_39.R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos39.erdos_39.R3.H1.lean#L7-L30) [#932904] [Accepted proof of Erdos39.erdos_39.R3.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos39.erdos_39.R3.H2.R1.H1.lean#L62-L62) [#2271310]
 
 ## Open hypotheses
 
-[`Erdos39.erdos_39.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos39.erdos_39.R1.H1.R1.H1.R1.lean#L10-L21) remains open. [#2255045]
+- [`Erdos39.erdos_39.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R1.H1.R1.H1.R1.lean#L10-L21) [#2255045]
 
-```lean
-∃ (g : ℕ → ℕ) (J : ℕ),
-    (∀ ε > (0 : ℝ), (fun j : ℕ => (2 : ℝ) ^ ((1 / 2 - ε) * (j : ℝ))) =O[atTop]
-      fun j => (g j : ℝ)) ∧
-    ∀ N : ℕ, ∃ (C : ℕ → Finset ℕ) (P : ℕ → Finset (ℕ × ℕ)),
-      (∀ j, C j ⊆ Finset.Ico (2 ^ j) (2 ^ (j+1))) ∧
-      (∀ j, IsSidon (C j : Set ℕ)) ∧
-      (∀ j, ∀ e ∈ P j, e.1 ∈ C j ∧ e.2 ∈ C j ∧ e.2 < e.1) ∧
-      (∀ j, J ≤ j → j ≤ N → 0 < (C j).card ∧
-        g j * ((C j).card + 2 * (P j).card) ≤ (C j).card ^ 2) ∧
-      ∀ i j, j / 3 < i → i < j → ∀ a ∈ C i, ∀ b ∈ C i, ∀ u ∈ C j, ∀ v ∈ C j,
-        b < a → v < u → a-b = u-v → (u,v) ∈ P j
-```
+  `∃ (g : ℕ → ℕ) (J : ℕ), (∀ ε > (0 : ℝ), (fun j : ℕ => (2 : ℝ) ^ ((1 / 2 - ε) * (j : ℝ))) =O[atTop] fun j => (g j : ℝ)) ∧ ∀ N : ℕ, ∃ (C : ℕ → Finset ℕ) (P : ℕ → Finset (ℕ × ℕ)), (∀ j, C j ⊆ Finset.Ico (2 ^ j) (2 ^ (j+1))) ∧ (∀ j, IsSidon (C j : Set ℕ)) ∧ (∀ j, ∀ e ∈ P j, e.1 ∈ C j ∧ e.2 ∈ C j ∧ e.2 < e.1) ∧ (∀ j, J ≤ j → j ≤ N → 0 < (C j).card ∧ g j * ((C j).card + 2 * (P j).card) ≤ (C j).card ^ 2) ∧ ∀ i j, j / 3 < i → i < j → ∀ a ∈ C i, ∀ b ∈ C i, ∀ u ∈ C j, ∀ v ∈ C j, b < a → v < u → a-b = u-v → (u,v) ∈ P j`
 
 ## Useful lemmas
 
-Choose finite Sidon blocks on dyadic scales. Mark ordered pairs whose positive differences already occur in an earlier block, then delete at most one endpoint per marked pair. [#2255045]
+The selected route uses `Erdos39.erdos_39.R1`, `Erdos39.erdos_39.R1.H1.R1`, `Erdos39.erdos_39.R1.H1.R1.H1.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R1.lean#L11-L15) [#932878], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R1.H1.R1.lean#L36-L45) [#932869], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R2.lean#L520-L529) [#932901], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R2.H1.R1.lean#L26-L31) [#932881], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R3.lean#L29-L31) [#932905], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R3.H2.R1.lean#L20-L23) [#2271311], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R7.lean#L78-L82) [#2632502], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R7.lean#L86-L93) [#2632503], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R1.lean#L18-L22) [#932879], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R1.H1.R1.lean#L49-L55) [#932870], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R1.H1.R1.H1.R1.lean#L25-L29) [#2255046], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R2.lean#L534-L541) [#932902], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R2.H1.R1.lean#L34-L35) [#932882], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R3.lean#L21-L26) [#932904], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos39.erdos_39.R3.H2.R1.lean#L16-L18) [#2271310]. [#932880] [#932877] [#2255047] [#932903] [#932889] [#932906] [#2271312] [#2632504]
 
 ## Attempts and obstacles
 
-The deletion budget must preserve the same growth function at every scale. Choosing fresh finite blocks without a compatibility argument does not yield one infinite set. [#2255045]
+Proposed approach, unverified. For each new block form the union of positive differences from the relevant earlier scales. Sidonicity gives at most one ordered pair per positive difference within the new block. Bound the intersection with the forbidden union tightly enough to meet the quadratic size budget. [#2255045]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos39.erdos_39.lean`, `proofs/Erdos39.erdos_39.R1.H1.R1.H1.R1.H1.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#932880]
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/Erdos39.erdos_39.lean`, `proofs/Erdos39.erdos_39.R1.H1.R1.H1.R1.H1.lean`. Source review only, without local Lean execution.

@@ -1,39 +1,29 @@
 # Erdős Problem 595 (\$250)
 
-**Left to Solve ID** `Erdos595.erdos_595`
+**Left to Solve ID** `Erdos595.erdos_595` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos595.erdos_595)
 
-**Erdős Problem 595 (\$250)**: Is there an infinite graph $G$ which contains no $K_4$ and is
-not the union of countably many triangle-free graphs?
+## Summary
 
-A problem of Erdős and Hajnal [Er87].
+The target is an infinite graph with no four-clique whose edges cannot be covered by countably many triangle-free graphs. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos595.erdos_595) and the pinned reduction target below.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos595.erdos_595) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos595.erdos_595.lean)
+`theorem erdos_595 : ∃ (V : Type*) (_ : Infinite V) (G : SimpleGraph V), G.CliqueFree 4 ∧ ¬IsCountableUnionOfTriangleFree G`
 
-## Reduction and accepted work
+## Reduction tree
 
-Selected frontier route: [Erdos595.erdos_595.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos595.erdos_595.R1.lean). These reductions derive their parent targets conditional on their hypotheses.
+The remaining input asks for a family of finite four-clique-free graphs whose edge selections force three equally colored selections forming a triangle eventually. [Erdos595.erdos_595.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R1.lean#L331-L345) [#944104] derives its target conditionally from `H1 → H2`. [Erdos595.erdos_595.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R1.H2.R2.lean#L44-L54) [#2633777] derives its target conditionally from `H1 → H2 → OMA.R_Erdos595_erdos_595_R1.H2`. [Erdos595.erdos_595.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R2.lean#L77-L81) [#944139] derives its target conditionally from `H1 → H2`. [Erdos595.erdos_595.R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R2.H1.R1.lean#L43-L57) [#944109] derives its target conditionally from `H1 → H2 → OMA.R_Erdos595_erdos_595_R2.H1`. [Erdos595.erdos_595.R3](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R3.lean#L1658-L1692) [#944203] derives its target conditionally from `H1 → H2`. [Erdos595.erdos_595.R3.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R3.H1.R1.lean#L72-L96) [#944143] derives its target conditionally from `H1 → H2 → OMA.R_Erdos595_erdos_595_R3.H1`. [Erdos595.erdos_595.R3.H1.R2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R3.H1.R2.lean#L507-L573) [#944156] derives its target conditionally from `H1 → H2 → OMA.R_Erdos595_erdos_595_R3.H1`. [Accepted proof of Erdos595.erdos_595.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos595.erdos_595.R1.H1.lean#L10-L11) [#944102] [Accepted proof of Erdos595.erdos_595.R2.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos595.erdos_595.R2.H1.R1.H2.lean#L5-L6) [#944107] [Accepted proof of Erdos595.erdos_595.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos595.erdos_595.R2.H2.lean#L124-L180) [#944138] [Accepted proof of Erdos595.erdos_595.R3.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos595.erdos_595.R3.H1.R1.H2.lean#L5-L6) [#944141] [Accepted proof of Erdos595.erdos_595.R3.H1.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos595.erdos_595.R3.H1.R2.H1.lean#L1370-L1371) [#944154] [Accepted proof of Erdos595.erdos_595.R3.H2](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/Erdos595.erdos_595.R3.H2.lean#L5-L6) [#944200]
 
-- [Erdos595.erdos_595.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos595.erdos_595.R1.H1.lean): Every graph of continuum-bounded edge codegree admits a countable cover by
-triangle-free graphs.. Indexed conclusion: `Prop := ∀ (V : Type) (G : SimpleGraph V), (∀ a b, G.Adj a b → Nonempty ({w : V | G.Adj a w ∧ G.Adj b w} ↪ (ℕ → Bool))) → Erdos595.IsCountableUnionOfTriangleFree G`.
+## Open hypotheses
 
-## Remaining Lean goal
+- [`Erdos595.erdos_595.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R2.H1.R1.lean#L14-L20) [#944106]
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/912080)
+  `∃ (I : Type) (n : Finset I → ℕ) (G : (s : Finset I) → SimpleGraph (Fin (n s))), (∀ s, (G s).CliqueFree 4) ∧ ∀ d : ((s : Finset I) → (G s).edgeSet) → ℕ, ∃ a b c, d a = d b ∧ d a = d c ∧ ∀ᶠ s in (atTop : Filter (Finset I)), ∃ x y z : Fin (n s), (a s : Sym2 _) = s(x,y) ∧ (b s : Sym2 _) = s(y,z) ∧ (c s : Sym2 _) = s(z,x)`
 
-Open leaf: [`Erdos595.erdos_595.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos595.erdos_595.R1.lean#L325-L329) (`OMA.R_Erdos595_erdos_595_R1.H2`). Construct an infinite triangle-Ramsey host. It may contain four-cliques,
-provided that a countable list of continuum-codegree-bounded edge layers hits
-all of them. The common neighbours are measured inside each individual layer. Its exact assumptions and conclusion are:
+## Useful lemmas
 
-```lean
-∃ (V : Type) (_ : Infinite V) (X : SimpleGraph V), (∀ c : X.EdgeLabeling ℕ, ∃ n, ¬ (c.labelGraph n).CliqueFree 3) ∧ ∃ F : ℕ → SimpleGraph V, (∀ n a b, (F n).Adj a b → Nonempty ({w : V | (F n).Adj a w ∧ (F n).Adj b w} ↪ (ℕ → Bool))) ∧ ∀ s : Finset V, X.IsNClique 4 s → ∃ n, ∃ a ∈ s, ∃ b ∈ s, (F n).Adj a b
-```
+The selected route uses `Erdos595.erdos_595.R2`, `Erdos595.erdos_595.R2.H1.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R1.lean#L325-L329) [#944103], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R1.H2.R2.lean#L26-L32) [#2633775], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R1.H2.R2.lean#L36-L42) [#2633776], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R2.lean#L55-L61) [#944137], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R3.lean#L11-L17) [#944157], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R3.H1.R1.lean#L13-L25) [#944140], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R3.H1.R2.lean#L490-L505) [#944155], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R1.lean#L318-L320) [#944102], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R2.lean#L66-L75) [#944138], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R2.H1.R1.lean#L24-L27) [#944107], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R3.lean#L1590-L1596) [#944200], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R3.H1.R1.lean#L29-L37) [#944141], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/reductions/Erdos595.erdos_595.R3.H1.R2.lean#L466-L483) [#944154]. [#944104] [#2633777] [#944139] [#944109] [#944203] [#944143] [#944156]
 
-No ready reuse proof is advertised for this frontier leaf. No candidate `OMA.solution` was adapted or checked with `oma.sh check`.
+## Attempts and obstacles
 
-## Proof lead
+Proposed approach, unverified. Construct coherent finite restrictions indexed by finite subsets. Prove that a fixed triangle in the proposed limit gives the three required edge selections on every sufficiently large index. The coloring is on entire selections, so pointwise finite Ramsey bounds alone do not suffice. [#944106]
 
-Construct a countably edge-Ramsey triangle graph together with the covering family F. Prove the common-neighbor injection into binary sequences for each covering edge; the cardinal bound must be built into the construction. This is a proposed, unverified route; no new computation or Lean proof was performed for this dossier.
-
-## Verification
-
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); frontier from the supplied batch snapshot. Read the wiki dossier endpoint (no existing dossier) and problem declaration record. Upstream `main` proof-tree snapshot: `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact root proof path checked: `proofs/Erdos595.erdos_595.lean` (absent). Leaf proof path checked: `proofs/Erdos595.erdos_595.R1.H2.lean` (absent). The full Lean sources were not downloaded; pinned declaration records and indexed file metadata provide the evidence above. Pending submissions and desk availability were not checked.
+Reviewed 2026-12-15 UTC at wiki index `30773b93d728e710f61444eab157900a0a71f290`. The cited source files agree with upstream main `4e5a88a6ade07eacef18b4c9e86d7463e1461e76`. Checked `proofs/Erdos595.erdos_595.lean`, `proofs/Erdos595.erdos_595.R2.H1.R1.H1.lean`. Source review only, without local Lean execution.
