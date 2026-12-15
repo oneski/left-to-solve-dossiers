@@ -1,6 +1,6 @@
 # Ready to submit
 
-**7,000 dossiers waiting to submit.**
+**6,975 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -19,31 +19,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 
 | Dossier |
 | --- |
-| [`arxiv-2609.32914`](dossiers/arxiv-2609.32914.md) |
-| [`arxiv-2110.07001`](dossiers/arxiv-2110.07001.md) |
-| [`mo-425294`](dossiers/mo-425294.md) |
-| [`mo-226510`](dossiers/mo-226510.md) |
-| [`mo-302049`](dossiers/mo-302049.md) |
-| [`oeis-a378980`](dossiers/oeis-a378980.md) |
-| [`mo-481671`](dossiers/mo-481671.md) |
-| [`arxiv-2508.18895`](dossiers/arxiv-2508.18895.md) |
-| [`oeis-a098664`](dossiers/oeis-a098664.md) |
-| [`oeis-a309037`](dossiers/oeis-a309037.md) |
-| [`mo-296469`](dossiers/mo-296469.md) |
-| [`mo-227924`](dossiers/mo-227924.md) |
-| [`oeis-a210374`](dossiers/oeis-a210374.md) |
-| [`mo-451077`](dossiers/mo-451077.md) |
-| [`oeis-a192250`](dossiers/oeis-a192250.md) |
-| [`oeis-a295317`](dossiers/oeis-a295317.md) |
-| [`mo-66796`](dossiers/mo-66796.md) |
-| [`wp-for-which-dimensions-of-sphere-differential-poincare-conjecture-is-true`](dossiers/wp-for-which-dimensions-of-sphere-differential-poincare-conjecture-is-true.md) |
-| [`arxiv-2410.18776`](dossiers/arxiv-2410.18776.md) |
-| [`mo-426714`](dossiers/mo-426714.md) |
-| [`arxiv-2501.12865`](dossiers/arxiv-2501.12865.md) |
-| [`oeis-a219276`](dossiers/oeis-a219276.md) |
-| [`oeis-a126474`](dossiers/oeis-a126474.md) |
-| [`oeis-a118739`](dossiers/oeis-a118739.md) |
-| [`arxiv-2606.16980`](dossiers/arxiv-2606.16980.md) |
 | [`oeis-a253687`](dossiers/oeis-a253687.md) |
 | [`oeis-a290526`](dossiers/oeis-a290526.md) |
 | [`oeis-a081658`](dossiers/oeis-a081658.md) |
