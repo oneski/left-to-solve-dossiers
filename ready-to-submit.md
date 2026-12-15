@@ -1,6 +1,6 @@
 # Ready to submit
 
-**12,284 dossiers waiting to submit.**
+**12,300 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -12303,3 +12303,19 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-391045`](dossiers/mo-391045.md) |
 | [`mo-415844`](dossiers/mo-415844.md) |
 | [`arxiv-2002.05309`](dossiers/arxiv-2002.05309.md) |
+| [`arxiv-2206.06942`](dossiers/arxiv-2206.06942.md) |
+| [`arxiv-2009.08622`](dossiers/arxiv-2009.08622.md) |
+| [`arxiv-1908.10766`](dossiers/arxiv-1908.10766.md) |
+| [`arxiv-2002.03617`](dossiers/arxiv-2002.03617.md) |
+| [`arxiv-1903.10072`](dossiers/arxiv-1903.10072.md) |
+| [`oeis-a282100`](dossiers/oeis-a282100.md) |
+| [`oeis-a215702`](dossiers/oeis-a215702.md) |
+| [`oeis-a333846`](dossiers/oeis-a333846.md) |
+| [`mse-1294014`](dossiers/mse-1294014.md) |
+| [`wp-hilbert-s-fifteenth-problem`](dossiers/wp-hilbert-s-fifteenth-problem.md) |
+| [`mo-145817`](dossiers/mo-145817.md) |
+| [`mo-415866`](dossiers/mo-415866.md) |
+| [`mo-339037`](dossiers/mo-339037.md) |
+| [`mo-227601`](dossiers/mo-227601.md) |
+| [`mo-456471`](dossiers/mo-456471.md) |
+| [`mo-291318`](dossiers/mo-291318.md) |
