@@ -1,6 +1,6 @@
 # Ready to submit
 
-**6,000 dossiers waiting to submit.**
+**5,975 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -19,31 +19,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 
 | Dossier |
 | --- |
-| [`mo-452713`](dossiers/mo-452713.md) |
-| [`mo-296109`](dossiers/mo-296109.md) |
-| [`mo-390143`](dossiers/mo-390143.md) |
-| [`mo-412045`](dossiers/mo-412045.md) |
-| [`mo-292152`](dossiers/mo-292152.md) |
-| [`mo-280634`](dossiers/mo-280634.md) |
-| [`mo-370196`](dossiers/mo-370196.md) |
-| [`mo-450333`](dossiers/mo-450333.md) |
-| [`mo-457464`](dossiers/mo-457464.md) |
-| [`mo-452588`](dossiers/mo-452588.md) |
-| [`mo-395560`](dossiers/mo-395560.md) |
-| [`mo-282319`](dossiers/mo-282319.md) |
-| [`mo-407264`](dossiers/mo-407264.md) |
-| [`mo-424176`](dossiers/mo-424176.md) |
-| [`arxiv-1910.06843`](dossiers/arxiv-1910.06843.md) |
-| [`arxiv-1912.05363`](dossiers/arxiv-1912.05363.md) |
-| [`opg-s-s-f-s-f-for-reloids`](dossiers/opg-s-s-f-s-f-for-reloids.md) |
-| [`arxiv-1804.05047`](dossiers/arxiv-1804.05047.md) |
-| [`arxiv-2211.09026`](dossiers/arxiv-2211.09026.md) |
-| [`arxiv-2311.04110`](dossiers/arxiv-2311.04110.md) |
-| [`arxiv-2006.11688`](dossiers/arxiv-2006.11688.md) |
-| [`arxiv-2509.02365`](dossiers/arxiv-2509.02365.md) |
-| [`arxiv-2112.02247`](dossiers/arxiv-2112.02247.md) |
-| [`arxiv-1809.10090`](dossiers/arxiv-1809.10090.md) |
-| [`arxiv-2508.04396`](dossiers/arxiv-2508.04396.md) |
 | [`arxiv-2406.05067`](dossiers/arxiv-2406.05067.md) |
 | [`arxiv-2011.13987`](dossiers/arxiv-2011.13987.md) |
 | [`arxiv-2405.12836`](dossiers/arxiv-2405.12836.md) |
