@@ -1,6 +1,6 @@
 # Ready to submit
 
-**10,350 dossiers waiting to submit.**
+**10,325 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -19,31 +19,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 
 | Dossier |
 | --- |
-| [`mo-302098`](dossiers/mo-302098.md) |
-| [`oeis-a160480`](dossiers/oeis-a160480.md) |
-| [`arxiv-2607.22196`](dossiers/arxiv-2607.22196.md) |
-| [`mse-1804411`](dossiers/mse-1804411.md) |
-| [`wp-tripod-packing`](dossiers/wp-tripod-packing.md) |
-| [`erdos-1011`](dossiers/erdos-1011.md) |
-| [`opg-what-are-hyperfuncoids-isomorphic-to`](dossiers/opg-what-are-hyperfuncoids-isomorphic-to.md) |
-| [`mo-405899`](dossiers/mo-405899.md) |
-| [`oeis-a276140`](dossiers/oeis-a276140.md) |
-| [`arxiv-2010.01759`](dossiers/arxiv-2010.01759.md) |
-| [`mse-2908755`](dossiers/mse-2908755.md) |
-| [`wp-hales-jewett-theorem`](dossiers/wp-hales-jewett-theorem.md) |
-| [`erdos-411`](dossiers/erdos-411.md) |
-| [`opg-turan-number-of-a-finite-family`](dossiers/opg-turan-number-of-a-finite-family.md) |
-| [`mo-44926`](dossiers/mo-44926.md) |
-| [`oeis-a287192`](dossiers/oeis-a287192.md) |
-| [`arxiv-2611.18946`](dossiers/arxiv-2611.18946.md) |
-| [`mse-3707101`](dossiers/mse-3707101.md) |
-| [`wp-cap-set`](dossiers/wp-cap-set.md) |
-| [`erdos-1045`](dossiers/erdos-1045.md) |
-| [`opg-shuffle-exchange-conjecture-graph-theoretic-form`](dossiers/opg-shuffle-exchange-conjecture-graph-theoretic-form.md) |
-| [`mo-383232`](dossiers/mo-383232.md) |
-| [`oeis-a081739`](dossiers/oeis-a081739.md) |
-| [`arxiv-2608.01446`](dossiers/arxiv-2608.01446.md) |
-| [`mse-3566870`](dossiers/mse-3566870.md) |
 | [`wp-property-b`](dossiers/wp-property-b.md) |
 | [`erdos-1097`](dossiers/erdos-1097.md) |
 | [`mo-437117`](dossiers/mo-437117.md) |
