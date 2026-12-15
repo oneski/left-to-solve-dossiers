@@ -1082,35 +1082,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Rokhlin's multiple mixing problem
 
-### [ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i](https://wiki.lefttosolve.com/api/task/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Artin's Conjecture on Primitive Roots
-
 ### [arxiv-2608.27058](https://wiki.lefttosolve.com/api/task/arxiv-2608.27058)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Preperiods of the Euler zigzag numbers modulo odd prime powers
-
-### [CramerConjecture.cramer_conjecture](https://wiki.lefttosolve.com/api/task/CramerConjecture.cramer_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cramér's Conjecture
-
-### [CunninghamChain.infinitely_many_firstKind_chains](https://wiki.lefttosolve.com/api/task/CunninghamChain.infinitely_many_firstKind_chains)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cunningham chains — Jones's conjecture — infinitely many firstKind chains
-
-### [DensityHypothesis.density_hypothesis_zeta_zeros](https://wiki.lefttosolve.com/api/task/DensityHypothesis.density_hypothesis_zeta_zeros)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Density hypothesis for Riemann zeta zeros — density hypothesis zeta zeros
 
 ### [Erdos373.erdos_373.variants.maximal_solution](https://wiki.lefttosolve.com/api/task/Erdos373.erdos_373.variants.maximal_solution)
 
@@ -1136,24 +1112,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 561
 
-### [Erdos642.erdos_642](https://wiki.lefttosolve.com/api/task/Erdos642.erdos_642)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 642
-
-### [ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw](https://wiki.lefttosolve.com/api/task/ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Erdős–Ulam problem — solymosi de zeeuw
-
-### [Green21.green_21](https://wiki.lefttosolve.com/api/task/Green21.green_21)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 21
-
 ### [HasseWeil.exists_hasMeromorphicContinuation](https://wiki.lefttosolve.com/api/task/HasseWeil.exists_hasMeromorphicContinuation)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1165,12 +1123,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Conjectures about Latin Squares — latinSquareNearTransversal
-
-### [mo-361229](https://wiki.lefttosolve.com/api/task/mo-361229)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finitely generated commutative rings with the same profinite completion
 
 ### [mo-446494](https://wiki.lefttosolve.com/api/task/mo-446494)
 
@@ -1190,31 +1142,13 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A219842: Number of ways to write n as x+y (0<x<=y) with 2x*y+1 prime.
 
-### [oeis-a306227](https://wiki.lefttosolve.com/api/task/oeis-a306227)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A306227: Number of ways to write n as w + x^4 + y*(y+1)/2 + z*(z+1)/2, where w is 0 or 1, and x, y, z are nonnegative integers with x >= w and y < z.
-
 ### [oeis-a330073](https://wiki.lefttosolve.com/api/task/oeis-a330073)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A330073: a Collatz-like map with modulus 5
 
-### [OeisA34693.exists_k_stronger](https://wiki.lefttosolve.com/api/task/OeisA34693.exists_k_stronger)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest number $k$ such that $kn + 1$ is prime — exists k stronger
-
 <!-- Page 3 of 6 -->
-
-### [opg-odd-incongruent-covering-systems](https://wiki.lefttosolve.com/api/task/opg-odd-incongruent-covering-systems)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Odd incongruent covering systems
 
 ### [wp-falconer-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-falconer-s-conjecture)
 
@@ -1228,65 +1162,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The rational Hodge conjecture
 
-### [mo-315770](https://wiki.lefttosolve.com/api/task/mo-315770)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 315770: is `∑_{d ∣ n} 1/(d+1)` never an integer?
-
-### [oeis-a002385](https://wiki.lefttosolve.com/api/task/oeis-a002385)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A002385: Palindromic primes
-
-### [oeis-a067730](https://wiki.lefttosolve.com/api/task/oeis-a067730)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A067730: Numbers n such that sigma(n-1) + sigma(n+1) = sigma(2n).
-
-### [oeis-a108068](https://wiki.lefttosolve.com/api/task/oeis-a108068)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A108068: ordered pairs with `i! * j! = n`
-
 ### [oeis-a398768](https://wiki.lefttosolve.com/api/task/oeis-a398768)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A398768: Numbers without digits 0 or 1 divisible by (product of digits) * (sum of digits)
 
-### [OeisA231830.conjecture](https://wiki.lefttosolve.com/api/task/OeisA231830.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sequence designed to show there are infinitely many primes congruent to $1$ modulo $4$
-
-### [opg-monochromatoc-reachability-in-arc-colored-digraphs](https://wiki.lefttosolve.com/api/task/opg-monochromatoc-reachability-in-arc-colored-digraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Monochromatic reachability in arc-colored digraphs
-
-### [opg-triangle-packing-vs-triangle-edge-transversal](https://wiki.lefttosolve.com/api/task/opg-triangle-packing-vs-triangle-edge-transversal)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Triangle-packing vs triangle edge-transversal (Tuza's conjecture)
-
 ### [RiemannZetaMoments.moment_isEquiv-83](https://wiki.lefttosolve.com/api/task/RiemannZetaMoments.moment_isEquiv-83)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Moments of the Riemann zeta function on the critical line — moment isEquiv₂
-
-### [wp-ryser-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-ryser-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ryser's conjecture
 
 ### [arxiv-2607.27702](https://wiki.lefttosolve.com/api/task/arxiv-2607.27702)
 
@@ -1335,12 +1221,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A365938: Gilbreath transform of the Euler phi function, third column halved
-
-### [OeisA253187.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA253187.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Representations of $n$ as the sum of two pentagonal and a generalized decagonal number — conjecture 2
 
 ### [wpc-one-way-functions](https://wiki.lefttosolve.com/api/task/wpc-one-way-functions)
 
