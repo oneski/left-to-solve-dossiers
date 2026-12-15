@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,321 dossiers waiting to submit.**
+**14,346 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14340,3 +14340,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.petersen`](dossiers/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.petersen.md) |
 | [`Bugeaud09.problem_10_9.variants.measure_zero`](dossiers/Bugeaud09.problem_10_9.variants.measure_zero.md) |
 | [`Constant1a.c1a_upper_bound`](dossiers/Constant1a.c1a_upper_bound.md) |
+| [`DescartesNumber.descartes_non_example_factor_gt_ten_pow_twelve`](dossiers/DescartesNumber.descartes_non_example_factor_gt_ten_pow_twelve.md) |
+| [`DirichletDivisorProblem.divisor_error_dirichlet`](dossiers/DirichletDivisorProblem.divisor_error_dirichlet.md) |
+| [`EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtyone`](dossiers/EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtyone.md) |
+| [`EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo`](dossiers/EllipticCurveRank.RatEllipticCurve.exists_rank_ge_thirtytwo.md) |
+| [`EllipticCurveRank.WeierstrassCurve.thirty_le_rank_ranksunbounded30`](dossiers/EllipticCurveRank.WeierstrassCurve.thirty_le_rank_ranksunbounded30.md) |
+| [`EllipticCurveRank.WeierstrassCurve.twentynine_le_rank_elkiesKlagsbrun29`](dossiers/EllipticCurveRank.WeierstrassCurve.twentynine_le_rank_elkiesKlagsbrun29.md) |
+| [`Equidistribution.isAccumulationPoint_three_halves_pow_infinite`](dossiers/Equidistribution.isAccumulationPoint_three_halves_pow_infinite.md) |
+| [`Erdos1000.erdos_1000.variants.limsup_eq_one`](dossiers/Erdos1000.erdos_1000.variants.limsup_eq_one.md) |
+| [`Erdos1010.erdos_1010.variants.rademacher`](dossiers/Erdos1010.erdos_1010.variants.rademacher.md) |
+| [`Erdos1028.erdos_1028.variants.lower_bound`](dossiers/Erdos1028.erdos_1028.variants.lower_bound.md) |
+| [`Erdos1033.erdos_1033.variants.fan`](dossiers/Erdos1033.erdos_1033.variants.fan.md) |
+| [`Erdos1033.erdos_1033.variants.three_halves`](dossiers/Erdos1033.erdos_1033.variants.three_halves.md) |
+| [`Erdos1036.erdos_1036.variants.erdos_hajnal`](dossiers/Erdos1036.erdos_1036.variants.erdos_hajnal.md) |
+| [`Erdos1038.erdos_1038.variants.inf_lowerBound`](dossiers/Erdos1038.erdos_1038.variants.inf_lowerBound.md) |
+| [`Erdos1044.erdos_1044.variants.fixed_degree_of_le_two`](dossiers/Erdos1044.erdos_1044.variants.fixed_degree_of_le_two.md) |
+| [`Erdos1047.erdos_1047.variants.referee`](dossiers/Erdos1047.erdos_1047.variants.referee.md) |
+| [`Erdos1048.erdos_1048.variants.diam_ge_two_is_best`](dossiers/Erdos1048.erdos_1048.variants.diam_ge_two_is_best.md) |
+| [`Erdos1048.erdos_1048.variants.pommerenke_diam_tendsto_zero`](dossiers/Erdos1048.erdos_1048.variants.pommerenke_diam_tendsto_zero.md) |
+| [`Erdos1066.erdos_1066.variants.pach_toth`](dossiers/Erdos1066.erdos_1066.variants.pach_toth.md) |
+| [`Erdos1070.erdos_1070.variants.moser_spindle`](dossiers/Erdos1070.erdos_1070.variants.moser_spindle.md) |
+| [`Erdos1084.erdos_1084.variants.upper_lower_d3`](dossiers/Erdos1084.erdos_1084.variants.upper_lower_d3.md) |
+| [`Erdos11.erdos_11.variants.granville_soundararajan`](dossiers/Erdos11.erdos_11.variants.granville_soundararajan.md) |
+| [`Erdos110.erdos_110.variants.lambie_hanson`](dossiers/Erdos110.erdos_110.variants.lambie_hanson.md) |
+| [`Erdos1100.erdos_1100.variants.erdos_hall`](dossiers/Erdos1100.erdos_1100.variants.erdos_hall.md) |
+| [`Erdos1100.erdos_1100.variants.erdos_simonovits`](dossiers/Erdos1100.erdos_1100.variants.erdos_simonovits.md) |
