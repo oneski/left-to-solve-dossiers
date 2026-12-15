@@ -1,9 +1,9 @@
 # left-to-solve-dossiers
 
 
-**41,880 dossiers out of 52,129 · 80.3% coverage** · [Browse the collection](dossiers/)
+**41,905 dossiers out of 52,129 · 80.4% coverage** · [Browse the collection](dossiers/)
 
-**26,509 submitted out of 41,880 repo dossiers · 63.3%** · [Wiki submission status](WIKI-SUBMISSIONS.md)
+**26,509 submitted out of 41,905 repo dossiers · 63.3%** · [Wiki submission status](WIKI-SUBMISSIONS.md)
 
 **Dossier queues** · [Needs updates](needs-updated.md) · [Needs re-audit](needs-reaudit.md) · [Ready to submit](ready-to-submit.md) · [Still to audit](still-to-audit.md)
 
