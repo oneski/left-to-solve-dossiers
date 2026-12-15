@@ -1,6 +1,6 @@
 # Ready to submit
 
-**13,789 dossiers waiting to submit.**
+**13,814 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -13808,3 +13808,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a187511`](dossiers/oeis-a187511.md) |
 | [`oeis-a302184`](dossiers/oeis-a302184.md) |
 | [`mo-38698`](dossiers/mo-38698.md) |
+| [`OeisA181084.a_4`](dossiers/OeisA181084.a_4.md) |
+| [`oeis-a250362`](dossiers/oeis-a250362.md) |
+| [`mo-298796`](dossiers/mo-298796.md) |
+| [`oeis-a230059`](dossiers/oeis-a230059.md) |
+| [`OeisA181078.a_3`](dossiers/OeisA181078.a_3.md) |
+| [`mo-295199`](dossiers/mo-295199.md) |
+| [`mo-344831`](dossiers/mo-344831.md) |
+| [`mo-495931`](dossiers/mo-495931.md) |
+| [`oeis-a238879`](dossiers/oeis-a238879.md) |
+| [`mo-378937`](dossiers/mo-378937.md) |
+| [`OeisA181076.a_2`](dossiers/OeisA181076.a_2.md) |
+| [`mo-262789`](dossiers/mo-262789.md) |
+| [`oeis-a267472`](dossiers/oeis-a267472.md) |
+| [`oeis-a370305`](dossiers/oeis-a370305.md) |
+| [`OpenQuantumProblem23.qubitSICFamily_pairwise`](dossiers/OpenQuantumProblem23.qubitSICFamily_pairwise.md) |
+| [`mo-383938`](dossiers/mo-383938.md) |
+| [`mo-248187`](dossiers/mo-248187.md) |
+| [`mo-219176`](dossiers/mo-219176.md) |
+| [`mo-398126`](dossiers/mo-398126.md) |
+| [`OpenQuantumProblem23.hasSICPOVM_two`](dossiers/OpenQuantumProblem23.hasSICPOVM_two.md) |
+| [`mo-303068`](dossiers/mo-303068.md) |
+| [`oeis-a188861`](dossiers/oeis-a188861.md) |
+| [`oeis-a248597`](dossiers/oeis-a248597.md) |
+| [`WrittenOnTheWallII.Test.C6_cvetkovic`](dossiers/WrittenOnTheWallII.Test.C6_cvetkovic.md) |
+| [`mo-475232`](dossiers/mo-475232.md) |
