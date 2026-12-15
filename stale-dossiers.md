@@ -1830,18 +1830,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Eisenbud-Green-Harris conjecture.
 
-### [mo-117837](https://wiki.lefttosolve.com/api/task/mo-117837)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Uniform closure of subspaces of Baire class 1
-
-### [mo-120315](https://wiki.lefttosolve.com/api/task/mo-120315)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cancellation in torsion-free, virtually abelian groups
-
 ### [mo-122015](https://wiki.lefttosolve.com/api/task/mo-122015)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1859,12 +1847,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-138279
-
-### [mo-140006](https://wiki.lefttosolve.com/api/task/mo-140006)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-140006
 
 ### [mo-148836](https://wiki.lefttosolve.com/api/task/mo-148836)
 
@@ -2040,12 +2022,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Complex Riemannian metrics over real manifolds
 
-### [mo-320147](https://wiki.lefttosolve.com/api/task/mo-320147)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the Baireness a 3-space property of topological groups
-
 ### [mo-322058](https://wiki.lefttosolve.com/api/task/mo-322058)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2070,23 +2046,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Integrals of power towers
 
-### [mo-325909](https://wiki.lefttosolve.com/api/task/mo-325909)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Minimizing the union of overlapping rectangles
-
 ### [mo-327422](https://wiki.lefttosolve.com/api/task/mo-327422)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 327422: Hooks, monomers, dimers and Young diagrams, Part II
-
-### [mo-327425](https://wiki.lefttosolve.com/api/task/mo-327425)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mod p reduction of geometrically irreducible bivariate polynomials (Bertini-Noether)
 
 ### [mo-333178](https://wiki.lefttosolve.com/api/task/mo-333178)
 
@@ -2100,35 +2064,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-336959
 
-### [mo-336967](https://wiki.lefttosolve.com/api/task/mo-336967)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Homogeneous regular sequence
-
-### [mo-341995](https://wiki.lefttosolve.com/api/task/mo-341995)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Restricted Cauchy identity (sum of Schur products over a box)
-
-### [mo-343913](https://wiki.lefttosolve.com/api/task/mo-343913)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the inverse of a measurably parametrised family of bijections between standard Borel spaces measurably parametrised?
-
 ### [mo-348612](https://wiki.lefttosolve.com/api/task/mo-348612)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Centralizer of a cyclic subgroup within the group algebra ℂ S_N of the symmetric group
-
-### [mo-349926](https://wiki.lefttosolve.com/api/task/mo-349926)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finite groups with no central chief factor and unbounded commutator width
 
 ### [mo-350697](https://wiki.lefttosolve.com/api/task/mo-350697)
 
@@ -2136,29 +2076,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Expanding sin(x / ε) / x in powers of ε
 
-### [mo-351520](https://wiki.lefttosolve.com/api/task/mo-351520)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Real rank of matrix algebras over a C*-algebra (MathOverflow 351520)
-
-### [mo-351829](https://wiki.lefttosolve.com/api/task/mo-351829)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nonnegative third-central-moment matrix for a quartic-tilted Gaussian
-
 ### [mo-355222](https://wiki.lefttosolve.com/api/task/mo-355222)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 355222: Cardinal numbers and the Bolzano-Weierstrass theorem
-
-### [mo-356872](https://wiki.lefttosolve.com/api/task/mo-356872)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-356872
 
 ### [mo-35695](https://wiki.lefttosolve.com/api/task/mo-35695)
 
@@ -2167,24 +2089,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: Is the infimum of the Ky Fan metric achieved?
 
 <!-- Page 5 of 5 -->
-
-### [mo-357041](https://wiki.lefttosolve.com/api/task/mo-357041)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-357041
-
-### [mo-359588](https://wiki.lefttosolve.com/api/task/mo-359588)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Real-valued continuous functions on compact T₁ spaces
-
-### [mo-364939](https://wiki.lefttosolve.com/api/task/mo-364939)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is ℤ_p ⊗_ℤ ℤ_p coherent?
 
 ### [mo-376168](https://wiki.lefttosolve.com/api/task/mo-376168)
 
@@ -2228,23 +2132,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: 100 points contained in every half-density subset of the plane?
 
-### [mo-462047](https://wiki.lefttosolve.com/api/task/mo-462047)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Connected Lie-group integrals of simply connected groups
-
 ### [mo-485166](https://wiki.lefttosolve.com/api/task/mo-485166)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Are there infinitely many cubes which are Goldbach numbers?
-
-### [mo-504373](https://wiki.lefttosolve.com/api/task/mo-504373)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dirichlet series that gives power of `π` at positive even integer
 
 ### [mo-87240](https://wiki.lefttosolve.com/api/task/mo-87240)
 
@@ -2300,12 +2192,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A261986: counterexamples to equality of addition-chain lengths under multiplication by four
 
-### [oeis-a275877](https://wiki.lefttosolve.com/api/task/oeis-a275877)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A275877: numbers on the East-West axis of the greedy queens-type spiral A274640
-
 ### [oeis-a280074](https://wiki.lefttosolve.com/api/task/oeis-a280074)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2324,12 +2210,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A296523: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x > 0, y >= 0 and 0 <= z <= w such that 64*x^2 + 65*y^2 = q^2 for some practical number q.
 
-### [oeis-a324480](https://wiki.lefttosolve.com/api/task/oeis-a324480)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A324480: distances of the numbers on the x-axis of the greedy spiral A274641
-
 ### [oeis-a337300](https://wiki.lefttosolve.com/api/task/oeis-a337300)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2341,12 +2221,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A350636: Andrews's strict inequality for basis partitions
-
-### [oeis-a356080](https://wiki.lefttosolve.com/api/task/oeis-a356080)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A356080: The staged Recamán variant continues indefinitely
 
 ### [oeis-a368609](https://wiki.lefttosolve.com/api/task/oeis-a368609)
 
@@ -2365,12 +2239,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A370237: number of genus 3 partitions of the n-set
-
-### [oeis-a397356](https://wiki.lefttosolve.com/api/task/oeis-a397356)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a397356
 
 ### [opg-unit-vector-flows](https://wiki.lefttosolve.com/api/task/opg-unit-vector-flows)
 
