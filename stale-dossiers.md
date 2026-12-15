@@ -2046,12 +2046,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sums of four squares of primes (Waring–Goldbach)
 
-### [arxiv-2003.00622](https://wiki.lefttosolve.com/api/task/arxiv-2003.00622)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2003.00622
-
 ### [arxiv-2005.07581](https://wiki.lefttosolve.com/api/task/arxiv-2005.07581)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2088,12 +2082,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Total variation estimate for a bounded linear functional derivative
 
-### [arxiv-2511.01436](https://wiki.lefttosolve.com/api/task/arxiv-2511.01436)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2511.01436
-
 ### [arxiv-2604.22375](https://wiki.lefttosolve.com/api/task/arxiv-2604.22375)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2124,59 +2112,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The collision-time optimality principle along the prediction
 
-### [mo-102729](https://wiki.lefttosolve.com/api/task/mo-102729)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Axioms for zeta function of a scheme
-
-### [mo-120120](https://wiki.lefttosolve.com/api/task/mo-120120)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: What is the dual of a pre-injective map?
-
-### [mo-127913](https://wiki.lefttosolve.com/api/task/mo-127913)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Enumerating certain solutions to XAX = B
-
-### [mo-150415](https://wiki.lefttosolve.com/api/task/mo-150415)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Weak equivalences of left Bousfield localizations
-
 ### [mo-158677](https://wiki.lefttosolve.com/api/task/mo-158677)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Invariant theory of SL₂: the natural representation
-
-### [mo-162643](https://wiki.lefttosolve.com/api/task/mo-162643)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A homogeneous inclusion with a unique intermediate subgroup is not in a simple group
-
-### [mo-164593](https://wiki.lefttosolve.com/api/task/mo-164593)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Banach space interpolation theory in terms of categories
-
-### [mo-16655](https://wiki.lefttosolve.com/api/task/mo-16655)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-16655
-
-### [mo-176134](https://wiki.lefttosolve.com/api/task/mo-176134)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximal inequalities for square of partial sums
 
 ### [mo-190854](https://wiki.lefttosolve.com/api/task/mo-190854)
 
@@ -2184,47 +2124,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Moser's iteration for non homogeneous quasilinear elliptic PDE
 
-### [mo-196352](https://wiki.lefttosolve.com/api/task/mo-196352)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-196352
-
-### [mo-196613](https://wiki.lefttosolve.com/api/task/mo-196613)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zeros of sums and differences of stretched Riemann ξ-functions
-
-### [mo-198269](https://wiki.lefttosolve.com/api/task/mo-198269)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is this structure a Banach bundle?
-
-### [mo-201008](https://wiki.lefttosolve.com/api/task/mo-201008)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Decidable properties of the Cayley complex of a presentation
-
 ### [mo-204080](https://wiki.lefttosolve.com/api/task/mo-204080)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A tensor equation related to an invariant of a diffeomorphism
-
-### [mo-206998](https://wiki.lefttosolve.com/api/task/mo-206998)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-206998
-
-### [mo-208354](https://wiki.lefttosolve.com/api/task/mo-208354)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Polynomials invariant with respect to a nilpotent Lie algebra
 
 ### [mo-225395](https://wiki.lefttosolve.com/api/task/mo-225395)
 
@@ -2232,65 +2136,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Existence or construction of a sequence of orthogonal matrices with three properties
 
-### [mo-231489](https://wiki.lefttosolve.com/api/task/mo-231489)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does the tensor bundle of a compact manifold have a bounded geometry?
-
-### [mo-234811](https://wiki.lefttosolve.com/api/task/mo-234811)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bounding the number of information sets in a linear binary code
-
-### [mo-234889](https://wiki.lefttosolve.com/api/task/mo-234889)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The 2 by 2 case of the signed off-diagonal mass
-
-### [mo-240397](https://wiki.lefttosolve.com/api/task/mo-240397)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Gaussian width alone does not control empirical deviations for general functions
-
-### [mo-242227](https://wiki.lefttosolve.com/api/task/mo-242227)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finding good high-dimensional sphere coverings in Euclidean space
-
-### [mo-265797](https://wiki.lefttosolve.com/api/task/mo-265797)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Didactic (counter-)examples in algebraic groups and groups schemes
-
-### [mo-266359](https://wiki.lefttosolve.com/api/task/mo-266359)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Resolving complete intersections of quadrics with singularities
-
-### [mo-26663](https://wiki.lefttosolve.com/api/task/mo-26663)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Expected degree of a vertex in a tetrahedralization?
-
 ### [mo-267209](https://wiki.lefttosolve.com/api/task/mo-267209)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-267209
-
-### [mo-269891](https://wiki.lefttosolve.com/api/task/mo-269891)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-269891
 
 ### [mo-29067](https://wiki.lefttosolve.com/api/task/mo-29067)
 
