@@ -1270,37 +1270,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The radical of the least common multiple of polynomial values
 
-### [arxiv-2012.15502](https://wiki.lefttosolve.com/api/task/arxiv-2012.15502)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2012.15502
-
-### [arxiv-2311.03249](https://wiki.lefttosolve.com/api/task/arxiv-2311.03249)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2311.03249
-
-### [arxiv-2503.10504](https://wiki.lefttosolve.com/api/task/arxiv-2503.10504)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Three mutually orthogonal Latin squares of order 10
-
 <!-- Page 4 of 5 -->
-
-### [arxiv-2604.15042](https://wiki.lefttosolve.com/api/task/arxiv-2604.15042)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2604.15042
-
-### [arxiv-2610.12078](https://wiki.lefttosolve.com/api/task/arxiv-2610.12078)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Linear syzygies and linear subspaces whose lines are multisecant
 
 ### [EisenbudGreenHarris.eisenbud_green_harris](https://wiki.lefttosolve.com/api/task/EisenbudGreenHarris.eisenbud_green_harris)
 
@@ -1308,37 +1278,13 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Eisenbud-Green-Harris conjecture.
 
-### [mo-206581](https://wiki.lefttosolve.com/api/task/mo-206581)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Second differences of a greedy prime sequence: every positive even integer?
-
-### [mo-270661](https://wiki.lefttosolve.com/api/task/mo-270661)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Four consecutive integers with squarefree part below √n
-
 <!-- Page 5 of 5 -->
-
-### [mo-396438](https://wiki.lefttosolve.com/api/task/mo-396438)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does the sequence aᵢ hit every positive integer infinitely many times for all i ≥ 1?
 
 ### [oeis-a212212](https://wiki.lefttosolve.com/api/task/oeis-a212212)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A212212: Array read by antidiagonals: pi(n) + pi(k) - pi(n+k), where pi() = A000720.
-
-### [opg-weak-pentagon-problem](https://wiki.lefttosolve.com/api/task/opg-weak-pentagon-problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Weak pentagon problem
 
 ### [PrimesAndPerfectSquares.infinite_prime_sq_add_one](https://wiki.lefttosolve.com/api/task/PrimesAndPerfectSquares.infinite_prime_sq_add_one)
 
