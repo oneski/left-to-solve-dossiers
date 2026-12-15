@@ -1378,12 +1378,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ryser's conjecture
 
-### [ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii](https://wiki.lefttosolve.com/api/task/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Artin's Conjecture on Primitive Roots — ii
-
 ### [arxiv-2307.09736](https://wiki.lefttosolve.com/api/task/arxiv-2307.09736)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1395,18 +1389,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The integral Schur MacMahon spanning conjecture
-
-### [Erdos1178.erdos_1178](https://wiki.lefttosolve.com/api/task/Erdos1178.erdos_1178)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1178
-
-### [Erdos243.erdos_243](https://wiki.lefttosolve.com/api/task/Erdos243.erdos_243)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 243
 
 ### [hartsfield-ringel-antimagic-conjecture](https://wiki.lefttosolve.com/api/task/hartsfield-ringel-antimagic-conjecture)
 
@@ -1444,23 +1426,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A007299: Number of Hadamard matrices of order 4n.
 
-### [oeis-a069748](https://wiki.lefttosolve.com/api/task/oeis-a069748)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A069748: Classification of multi-digit palindromes whose cubes are palindromes
-
 ### [oeis-a217494](https://wiki.lefttosolve.com/api/task/oeis-a217494)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217494: Primes of the form 2*n^2 + 34*n + 15.
-
-### [oeis-a228430](https://wiki.lefttosolve.com/api/task/oeis-a228430)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A228430: Number of ways to write n = x + y (x, y > 0) with x^4 + y*(y+1)/2 prime.
 
 ### [oeis-a238939](https://wiki.lefttosolve.com/api/task/oeis-a238939)
 
@@ -1486,89 +1456,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Zhi-Wei Sun's 1680-Conjecture (A280831)
 
-### [OeisA63880.unique_primitive_108](https://wiki.lefttosolve.com/api/task/OeisA63880.unique_primitive_108)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures associated with A063880 — unique primitive 108
-
-### [opg-linial-berge-path-partition-duality](https://wiki.lefttosolve.com/api/task/opg-linial-berge-path-partition-duality)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Linial-Berge path partition duality
-
-### [opg-oriented-trees-in-n-chromatic-digraphs](https://wiki.lefttosolve.com/api/task/opg-oriented-trees-in-n-chromatic-digraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Oriented trees in n-chromatic digraphs
-
-### [riemannZeta.simple_prop_one_hundred](https://wiki.lefttosolve.com/api/task/riemannZeta.simple_prop_one_hundred)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simple zeros of the Riemann zeta function on the critical line — simple prop one hundred
-
 ### [Schinzel.schinzel_conjecture](https://wiki.lefttosolve.com/api/task/Schinzel.schinzel_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Schinzel conjecture (H hypothesis)
 
-### [wp-quantum-unique-ergodicity-conjecture](https://wiki.lefttosolve.com/api/task/wp-quantum-unique-ergodicity-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-quantum-unique-ergodicity-conjecture
-
-### [arxiv-2107.09838](https://wiki.lefttosolve.com/api/task/arxiv-2107.09838)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sahi's `n`-function FKG conjecture on the unit cube `[0,1]^k`
-
-### [Erdos11.erdos_11.variants.two_pow_two](https://wiki.lefttosolve.com/api/task/Erdos11.erdos_11.variants.two_pow_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 11 — two pow two
-
-### [Green21.green_21.variants.fox_kleitman_modular](https://wiki.lefttosolve.com/api/task/Green21.green_21.variants.fox_kleitman_modular)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 21 — fox kleitman modular
-
 ### [mo-311964](https://wiki.lefttosolve.com/api/task/mo-311964)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Chebyshev-like Problem for Plucker Coordinates
-
-### [oeis-a005117](https://wiki.lefttosolve.com/api/task/oeis-a005117)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime values of polynomials with squarefree coefficients
-
-### [oeis-a005809](https://wiki.lefttosolve.com/api/task/oeis-a005809)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A005809: a(n) = binomial(3n,n).
-
-### [oeis-a178253](https://wiki.lefttosolve.com/api/task/oeis-a178253)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A178253: least `m > 0` such that the `n`-th evil number raised to the `m` is odious.
-
-### [oeis-a279143](https://wiki.lefttosolve.com/api/task/oeis-a279143)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A279143: Decimal representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular automaton defined by 'Rule 137', based on the 5-celled von Neumann neighborhood.
 
 ### [oeis-a365938](https://wiki.lefttosolve.com/api/task/oeis-a365938)
 
@@ -1581,12 +1479,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Representations of $n$ as the sum of two pentagonal and a generalized decagonal number — conjecture 2
-
-### [OeisA303656.conjecture](https://wiki.lefttosolve.com/api/task/OeisA303656.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zhi-Wei Sun's Conjecture (A303656)
 
 ### [wpc-one-way-functions](https://wiki.lefttosolve.com/api/task/wpc-one-way-functions)
 

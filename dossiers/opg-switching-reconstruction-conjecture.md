@@ -1,52 +1,30 @@
+# Switching reconstruction conjecture
+
+**Left to Solve ID** `opg-switching-reconstruction-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-switching-reconstruction-conjecture)
+
 ## Summary
 
-[Left to Solve ID `opg-switching-reconstruction-conjecture`](https://wiki.lefttosolve.com/api/problem/opg-switching-reconstruction-conjecture) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/statements/opg-switching-reconstruction-conjecture.lean#L35-L38) [#1219495]
-
-Reconstruct a graph of order at least five from the multiset of graphs obtained by switching at single vertices. [#1219495]
+Can a graph be recovered up to isomorphism from its deck of single-vertex switches? [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/statements/opg-switching-reconstruction-conjecture.lean#L35-L38) [#1219495]
 
 ## Reduction tree
 
-[opg-switching-reconstruction-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-switching-reconstruction-conjecture.R1.lean#L188-L195) supplies the conditional implication `H1 → H2 → type_of% @OMA.S_opg_switching_reconstruction_conjecture.main`. Its remaining premises are listed below. [#1058343]
-
-[opg-switching-reconstruction-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-switching-reconstruction-conjecture.R1.H2.R1.lean#L223-L268) supplies the conditional implication `H1 → H2 → OMA.R_opg_switching_reconstruction_conjecture_R1.H2`. Its remaining premises are listed below. [#1058336]
-
-The [accepted proof for `opg-switching-reconstruction-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/opg-switching-reconstruction-conjecture.R1.H2.R1.H1.lean) discharges this premise [#1058318]
-
-```lean
-∀ (V : Type) [Fintype V] [DecidableEq V] (A : Matrix V V ℚ) (p q : V → ℚ),
-    Irreducible A.charpoly → p ≠ 0 → q ≠ 0 →
-    ∃ r < Fintype.card V, (∑ x, ∑ y, p x * (A^r) x y * q y) ≠ 0
-```
+The remaining statements distinguish direct reconstruction from comparison with a double switch. [opg-switching-reconstruction-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R1.lean#L188-L195) [#1058343] derives its target conditionally from `H1 → H2`. [opg-switching-reconstruction-conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R1.H2.R1.lean#L223-L268) [#1058336] derives its target conditionally from `H1 → H2 → OMA.R_opg_switching_reconstruction_conjecture_R1.H2`. [opg-switching-reconstruction-conjecture.R2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R2.lean#L425-L452) [#1058370] derives its target conditionally from `H1 → H2`. [opg-switching-reconstruction-conjecture.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R2.H2.R1.lean#L197-L219) [#1058353] derives its target conditionally from `H1 → H2 → OMA.R_opg_switching_reconstruction_conjecture_R2.H2`. [opg-switching-reconstruction-conjecture.R3](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R3.lean#L276-L303) [#2619324] derives its target conditionally from `H1 → H2`. [Accepted proof of opg-switching-reconstruction-conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/opg-switching-reconstruction-conjecture.R1.H2.R1.H1.lean#L7-L74) [#1058318]
 
 ## Open hypotheses
 
-[`opg-switching-reconstruction-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-switching-reconstruction-conjecture.R1.lean#L180-L182) remains open. [#1058341]
+- [`opg-switching-reconstruction-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R1.lean#L180-L182) [#1058341]
 
-```lean
-∀ (V : Type) [Fintype V] [DecidableEq V] (G H : SimpleGraph V)
-    [DecidableRel G.Adj] [DecidableRel H.Adj], 5 ≤ Fintype.card V → Fintype.card V < 16 → Fintype.card V % 4 = 0 →
-    (∃ σ : V ≃ V, ∀ v, Nonempty (switch G v ≃g switch H (σ v))) → Nonempty (G ≃g H)
-```
+  `∀ (V : Type) [Fintype V] [DecidableEq V] (G H : SimpleGraph V) [DecidableRel G.Adj] [DecidableRel H.Adj], 5 ≤ Fintype.card V → Fintype.card V < 16 → Fintype.card V % 4 = 0 → (∃ σ : V ≃ V, ∀ v, Nonempty (switch G v ≃g switch H (σ v))) → Nonempty (G ≃g H)`
+- [`opg-switching-reconstruction-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R1.H2.R1.lean#L40-L48) [#1058319]
 
-[`opg-switching-reconstruction-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/opg-switching-reconstruction-conjecture.R1.H2.R1.lean#L40-L48) remains open. [#1058319]
-
-```lean
-∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],
-    16 ≤ Fintype.card V → Fintype.card V % 4 = 0 →
-    ∀ (A : Matrix V V ℚ), (∀ x y, A x y = if x=y then 0 else if G.Adj x y then 1 else -1) →
-    ∀ u v : V, u ≠ v → ¬ Irreducible A.charpoly →
-    (∀ r < Fintype.card V, (∑ x, ∑ y, (if x=u ∨ x=v then (1 : ℚ) else 0) * (A^r) x y *
-      (1-(if y=u ∨ y=v then (1 : ℚ) else 0))) = 0) →
-    (∃ σ : V ≃ V, ∀ x, Nonempty (switch G x ≃g switch (switch (switch G u) v) (σ x))) →
-    Nonempty (G ≃g switch (switch G u) v)
-```
+  `∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], 16 ≤ Fintype.card V → Fintype.card V % 4 = 0 → ∀ (A : Matrix V V ℚ), (∀ x y, A x y = if x=y then 0 else if G.Adj x y then 1 else -1) → ∀ u v : V, u ≠ v → ¬ Irreducible A.charpoly → (∀ r < Fintype.card V, (∑ x, ∑ y, (if x=u ∨ x=v then (1 : ℚ) else 0) * (A^r) x y * (1-(if y=u ∨ y=v then (1 : ℚ) else 0))) = 0) → (∃ σ : V ≃ V, ∀ x, Nonempty (switch G x ≃g switch (switch (switch G u) v) (σ x))) → Nonempty (G ≃g switch (switch G u) v)`
 
 ## Useful lemmas
 
-For the small orders classify adjacency matrices up to simultaneous permutation and tabulate canonical switched cards with multiplicities. For the larger double-switch branch compare common-neighbor statistics before and after toggling the cut of the two specified vertices. [#1058341] [#1058319]
+The selected route uses `opg-switching-reconstruction-conjecture.R1`, `opg-switching-reconstruction-conjecture.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R1.lean#L184-L186) [#1058342], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R2.lean#L394-L407) [#1058368], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R2.lean#L410-L423) [#1058369], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R2.H2.R1.lean#L161-L176) [#1058351], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R2.H2.R1.lean#L179-L195) [#1058352], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R3.lean#L256-L263) [#2619322], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R3.lean#L267-L274) [#2619323], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/opg-switching-reconstruction-conjecture.R1.H2.R1.lean#L35-L38) [#1058318]. [#1219495] [#1058343] [#1058336] [#1058370] [#1058353] [#2619324]
 
 ## Attempts and obstacles
 
-Card isomorphisms may use different vertex permutations. An invariant must either distinguish the two decks or construct one global isomorphism in the exceptional vanishing case. [#1058341] [#1058319]
+Proposed approach, unverified. Prove the symmetric-difference law for switching sets and transport switching along an isomorphism. When composing two card isomorphisms, pull the second switched vertex back through the first map before simplifying. [#1058341] [#1058319]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `95f84e3253685a1adee2c187e985a2bee6b83ca7` for `proofs/opg-switching-reconstruction-conjecture.lean`, `proofs/opg-switching-reconstruction-conjecture.R1.H1.lean`, `proofs/opg-switching-reconstruction-conjecture.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#1219495]
+Reviewed 2026-12-15 UTC at wiki index `c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5`. The cited source files agree with upstream main `2a5dfc58728a230912014aef00ddf613d8cc4fb6`. Checked `proofs/opg-switching-reconstruction-conjecture.lean`, `proofs/opg-switching-reconstruction-conjecture.R1.H1.lean`, `proofs/opg-switching-reconstruction-conjecture.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.
