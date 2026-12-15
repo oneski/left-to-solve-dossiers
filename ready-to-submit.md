@@ -1,6 +1,6 @@
 # Ready to submit
 
-**5,250 dossiers waiting to submit.**
+**5,225 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -19,31 +19,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 
 | Dossier |
 | --- |
-| [`mo-402457`](dossiers/mo-402457.md) |
-| [`oeis-a385156`](dossiers/oeis-a385156.md) |
-| [`mo-360367`](dossiers/mo-360367.md) |
-| [`oeis-a263135`](dossiers/oeis-a263135.md) |
-| [`mo-366570`](dossiers/mo-366570.md) |
-| [`wp-determine-growth-rate-of-rk-n-see-szemeredi-s-theorem`](dossiers/wp-determine-growth-rate-of-rk-n-see-szemeredi-s-theorem.md) |
-| [`mo-421433`](dossiers/mo-421433.md) |
-| [`oeis-a288926`](dossiers/oeis-a288926.md) |
-| [`wpc-komlos-conjecture`](dossiers/wpc-komlos-conjecture.md) |
-| [`mo-390798`](dossiers/mo-390798.md) |
-| [`mo-3699`](dossiers/mo-3699.md) |
-| [`opg-the-robustness-of-the-tensor-product-0`](dossiers/opg-the-robustness-of-the-tensor-product-0.md) |
-| [`oeis-a367175`](dossiers/oeis-a367175.md) |
-| [`mo-298243`](dossiers/mo-298243.md) |
-| [`oeis-a250813`](dossiers/oeis-a250813.md) |
-| [`oeis-a141351`](dossiers/oeis-a141351.md) |
-| [`oeis-a136269`](dossiers/oeis-a136269.md) |
-| [`mo-369510`](dossiers/mo-369510.md) |
-| [`oeis-a024469`](dossiers/oeis-a024469.md) |
-| [`oeis-a360374`](dossiers/oeis-a360374.md) |
-| [`oeis-a186420`](dossiers/oeis-a186420.md) |
-| [`oeis-a165978`](dossiers/oeis-a165978.md) |
-| [`mo-298359`](dossiers/mo-298359.md) |
-| [`mo-255215`](dossiers/mo-255215.md) |
-| [`oeis-a101602`](dossiers/oeis-a101602.md) |
 | [`oeis-a142248`](dossiers/oeis-a142248.md) |
 | [`mo-476567`](dossiers/mo-476567.md) |
 | [`oeis-a002391`](dossiers/oeis-a002391.md) |
