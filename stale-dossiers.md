@@ -1228,65 +1228,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The rational Hodge conjecture
 
-### [arxiv-2203.16658](https://wiki.lefttosolve.com/api/task/arxiv-2203.16658)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sequenceability conjecture for subsets of abelian groups
-
-### [GyarfasSumnerConjecture.gyarfas_sumner_conjecture](https://wiki.lefttosolve.com/api/task/GyarfasSumnerConjecture.gyarfas_sumner_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Gyárfás–Sumner conjecture (Gyárfás 1975, Sumner 1981).
-
-### [HasseWeil.exists_hasAnalyticContinuation](https://wiki.lefttosolve.com/api/task/HasseWeil.exists_hasAnalyticContinuation)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Hasse--Weil conjecture for elliptic curves — exists hasAnalyticContinuation
-
 ### [mo-315770](https://wiki.lefttosolve.com/api/task/mo-315770)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 315770: is `∑_{d ∣ n} 1/(d+1)` never an integer?
 
-### [mo-363834](https://wiki.lefttosolve.com/api/task/mo-363834)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A conjecture on circular permutations of `n` elements in an abelian group of odd order
-
 ### [oeis-a002385](https://wiki.lefttosolve.com/api/task/oeis-a002385)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A002385: Palindromic primes
-
-### [oeis-a003327](https://wiki.lefttosolve.com/api/task/oeis-a003327)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A003327: Numbers that are the sum of 4 positive cubes in 1 or more way.
-
-### [oeis-a014092](https://wiki.lefttosolve.com/api/task/oeis-a014092)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A014092: Numbers that are not the sum of 2 primes
-
-### [oeis-a061357](https://wiki.lefttosolve.com/api/task/oeis-a061357)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A061357: Number of 0<k<n such that n-k and n+k are both primes.
-
-### [oeis-a062251](https://wiki.lefttosolve.com/api/task/oeis-a062251)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A062251: the prime `p = n(q+1) - 1` for the least admissible prime `q`
 
 ### [oeis-a067730](https://wiki.lefttosolve.com/api/task/oeis-a067730)
 
@@ -1300,30 +1252,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A108068: ordered pairs with `i! * j! = n`
 
-### [oeis-a127441](https://wiki.lefttosolve.com/api/task/oeis-a127441)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A127441: numbers `n` such that between `n` and `n+sqrt(n)` there are no primes
-
-### [oeis-a179831](https://wiki.lefttosolve.com/api/task/oeis-a179831)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A179831: the last zero in a tree-sequence quadrisection
-
-### [oeis-a185145](https://wiki.lefttosolve.com/api/task/oeis-a185145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A185145: smallest average `s` of a twin prime pair such that `n*s` is also such an average
-
-### [oeis-a258139](https://wiki.lefttosolve.com/api/task/oeis-a258139)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A258139: Number of ways to write n as p^2 + q with p and q both prime.
-
 ### [oeis-a398768](https://wiki.lefttosolve.com/api/task/oeis-a398768)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1336,23 +1264,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sequence designed to show there are infinitely many primes congruent to $1$ modulo $4$
 
-### [opg-erdos-szekeres-conjecture](https://wiki.lefttosolve.com/api/task/opg-erdos-szekeres-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Erdős–Szekeres conjecture (happy ending problem)
-
 ### [opg-monochromatoc-reachability-in-arc-colored-digraphs](https://wiki.lefttosolve.com/api/task/opg-monochromatoc-reachability-in-arc-colored-digraphs)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Monochromatic reachability in arc-colored digraphs
-
-### [opg-strong-edge-colouring-conjecture](https://wiki.lefttosolve.com/api/task/opg-strong-edge-colouring-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Strong edge colouring conjecture
 
 ### [opg-triangle-packing-vs-triangle-edge-transversal](https://wiki.lefttosolve.com/api/task/opg-triangle-packing-vs-triangle-edge-transversal)
 
@@ -1366,23 +1282,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Moments of the Riemann zeta function on the critical line — moment isEquiv₂
 
-### [SnakeInBox.coil_small_dimensions](https://wiki.lefttosolve.com/api/task/SnakeInBox.coil_small_dimensions)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Snake in the box — coil small dimensions
-
 ### [wp-ryser-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-ryser-s-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ryser's conjecture
-
-### [arxiv-2307.09736](https://wiki.lefttosolve.com/api/task/arxiv-2307.09736)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Symmetric bracket-Hadamard matrices of all orders
 
 ### [arxiv-2607.27702](https://wiki.lefttosolve.com/api/task/arxiv-2607.27702)
 
@@ -1390,23 +1294,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The integral Schur MacMahon spanning conjecture
 
-### [hartsfield-ringel-antimagic-conjecture](https://wiki.lefttosolve.com/api/task/hartsfield-ringel-antimagic-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hartsfield–Ringel antimagic graph conjecture
-
 ### [mo-314229](https://wiki.lefttosolve.com/api/task/mo-314229)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Tiling squares with oblongs
-
-### [NavierStokes.navier_stokes_existence_and_smoothness_R3](https://wiki.lefttosolve.com/api/task/NavierStokes.navier_stokes_existence_and_smoothness_R3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness R3
 
 ### [oeis-a003075](https://wiki.lefttosolve.com/api/task/oeis-a003075)
 
@@ -1414,47 +1306,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A003075: minimal sorting networks for 13–16 inputs
 
-### [oeis-a005259](https://wiki.lefttosolve.com/api/task/oeis-a005259)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A005259: Apery (Apéry) numbers: Sum_{k=0..n} (binomial(n,k)*binomial(n+k,k))^2
-
-### [oeis-a007299](https://wiki.lefttosolve.com/api/task/oeis-a007299)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A007299: Number of Hadamard matrices of order 4n.
-
 ### [oeis-a217494](https://wiki.lefttosolve.com/api/task/oeis-a217494)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217494: Primes of the form 2*n^2 + 34*n + 15.
 
-### [oeis-a238939](https://wiki.lefttosolve.com/api/task/oeis-a238939)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A238939: Powers of 3 without the digit '0' in their decimal expansion.
-
 ### [oeis-a343419](https://wiki.lefttosolve.com/api/task/oeis-a343419)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A343419: Distinct difference sets of permutations.
-
-### [oeis-a351871](https://wiki.lefttosolve.com/api/task/oeis-a351871)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A351871: a(n) = gcd(a(n-1), a(n-2)) + (a(n-1) + a(n-2))/gcd(a(n-1), a(n-2))
-
-### [OeisA280831.conjecture](https://wiki.lefttosolve.com/api/task/OeisA280831.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zhi-Wei Sun's 1680-Conjecture (A280831)
 
 ### [Schinzel.schinzel_conjecture](https://wiki.lefttosolve.com/api/task/Schinzel.schinzel_conjecture)
 

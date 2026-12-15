@@ -1,62 +1,29 @@
+# Erdős Problem 935 — iii
+
+**Left to Solve ID** `Erdos935.erdos_935.parts.iii` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos935.erdos_935.parts.iii)
+
 ## Summary
 
-[Left to Solve ID `Erdos935.erdos_935.parts.iii`](https://wiki.lefttosolve.com/api/problem/Erdos935.erdos_935.parts.iii) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/935.lean#L88-L91) [#955693]
+Obtain the stated limiting estimate for the prime-factor contribution to a consecutive product. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos935.erdos_935.parts.iii) and the pinned reduction target below.
 
-Show that the powerful part of the product of a fixed run of consecutive integers is negligible on the full product scale. [#955693]
+`theorem erdos_935.parts.iii : ∀ ℓ : ℕ, 2 ≤ ℓ → Tendsto (fun n : ℕ ↦ ((Erdos367.B 2 (∏ m ∈ Finset.Icc n (n + ℓ), m) : ℕ) : ℝ) / (n : ℝ) ^ (ℓ + 1)) atTop (nhds 0)`
 
 ## Reduction tree
 
-[Erdos935.erdos_935.parts.iii.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos935.erdos_935.parts.iii.R1.lean#L38-L40) supplies the conditional implication `H1 → H2 → type_of% @Erdos935.erdos_935.parts.iii`. Its remaining premises are listed below. [#955693]
-
-The [accepted proof for `Erdos935.erdos_935.parts.iii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos935.erdos_935.parts.iii.R1.H1.lean) discharges this premise [#955691]
-
-```lean
-Tendsto
-    (fun n : ℕ => ((Erdos367.B 2 (∏ m ∈ Finset.Icc n (n + 2), m) : ℕ) : ℝ) / (n : ℝ) ^ 3)
-    atTop (nhds 0) →
-  ∀ ℓ : ℕ, 2 ≤ ℓ → Tendsto
-    (fun n : ℕ => ((Erdos367.B 2 (∏ m ∈ Finset.Icc n (n + ℓ), m) : ℕ) : ℝ) / (n : ℝ) ^ (ℓ + 1))
-    atTop (nhds 0)
-```
-
-[Erdos935.erdos_935.parts.iii.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.lean#L33-L34) supplies the conditional implication `H1 → H2 → OMA.R_Erdos935_erdos_935_parts_iii_R1.H2`. Its remaining premises are listed below. [#955690]
-
-The [accepted proof for `Erdos935.erdos_935.parts.iii.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos935.erdos_935.parts.iii.R1.H2.R1.H1.lean) discharges this premise [#955688]
-
-```lean
-(∀ k : ℕ, 1 ≤ k → ∃ N : ℕ, ∀ n : ℕ, N ≤ n →
-    k * Erdos367.B 2 (n * (n + 1) * (n + 2)) ≤ n ^ 3) →
-  (
-    Tendsto
-      (fun n : ℕ => ((Erdos367.B 2 (∏ m ∈ Finset.Icc n (n + 2), m) : ℕ) : ℝ) / (n : ℝ) ^ 3)
-      atTop (nhds 0)
-  )
-```
-
-[Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.lean#L61-L141) supplies the conditional implication `H1 → H2 → OMA.R_Erdos935_erdos_935_parts_iii_R1_H2_R1.H2`. Its remaining premises are listed below. [#955687]
-
-The [accepted proof for `Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.H2.lean) discharges this premise [#955684]
-
-```lean
-∀ m : ℕ, 0 < m → Erdos367.B 2 m * (∏ p ∈ m.primeFactors, p) ^ 2 ≤ m ^ 2
-```
+The remaining input is a uniform radical bound for coprime triples with positive exponent loss. [Erdos935.erdos_935.parts.iii.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.lean#L38-L40) [#955693] derives its target conditionally from `H1 → H2`. [Erdos935.erdos_935.parts.iii.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.lean#L33-L34) [#955690] derives its target conditionally from `H1 → H2 → OMA.R_Erdos935_erdos_935_parts_iii_R1.H2`. [Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.lean#L61-L141) [#955687] derives its target conditionally from `H1 → H2 → OMA.R_Erdos935_erdos_935_parts_iii_R1_H2_R1.H2`. [Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R2.lean#L81-L118) [#2619906] derives its target conditionally from `H1 → H2 → OMA.R_Erdos935_erdos_935_parts_iii_R1_H2_R1.H2`. [Erdos935.erdos_935.parts.iii.R2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R2.lean#L31-L32) [#955696] derives its target conditionally from `H1 → H2`. [Accepted proof of Erdos935.erdos_935.parts.iii.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/Erdos935.erdos_935.parts.iii.R2.H1.lean#L6-L23) [#955694] [Accepted proof of Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.H2.lean#L7-L23) [#955684] [Accepted proof of Erdos935.erdos_935.parts.iii.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/Erdos935.erdos_935.parts.iii.R1.H2.R1.H1.lean#L10-L31) [#955688] [Accepted proof of Erdos935.erdos_935.parts.iii.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/Erdos935.erdos_935.parts.iii.R1.H1.lean#L48-L157) [#955691]
 
 ## Open hypotheses
 
-[`Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.lean#L30-L33) remains open. [#955683]
+- [`Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.lean#L30-L33) [#955683]
 
-```lean
-∀ ε : ℝ, 0 < ε → ∃ K : ℝ, ∀ a b c : ℕ, 0 < a → 0 < b → 0 < c →
-    ({a, b, c} : Set ℕ).Pairwise Nat.Coprime → a + b = c →
-    (c : ℝ) < K * ((∏ p ∈ (a * b * c).primeFactors, p : ℕ) : ℝ) ^ (1 + ε)
-```
+  `∀ ε : ℝ, 0 < ε → ∃ K : ℝ, ∀ a b c : ℕ, 0 < a → 0 < b → 0 < c → ({a, b, c} : Set ℕ).Pairwise Nat.Coprime → a + b = c → (c : ℝ) < K * ((∏ p ∈ (a * b * c).primeFactors, p : ℕ) : ℝ) ^ (1 + ε)`
 
 ## Useful lemmas
 
-Split primes at the length of the run. Larger primes divide at most one factor, so apply a radical bound to consecutive terms and isolate the contribution of the small primes. [#955683]
+The selected route uses `Erdos935.erdos_935.parts.iii.R1`, `Erdos935.erdos_935.parts.iii.R1.H2.R1`, `Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.lean#L33-L36) [#955692], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.lean#L29-L31) [#955689], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R2.lean#L72-L74) [#2619904], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R2.lean#L77-L79) [#2619905], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R2.lean#L27-L29) [#955695], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.lean#L24-L30) [#955691], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.lean#L20-L27) [#955688], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.lean#L36-L37) [#955684], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos935.erdos_935.parts.iii.R2.lean#L19-L24) [#955694]. [#955693] [#955690] [#955687] [#2619906] [#955696]
 
 ## Attempts and obstacles
 
-The proposed radical estimate is conditional on abc. The displayed general inequality for arbitrary coprime triples is itself the unresolved input. [#955683]
+Proposed approach, unverified. Check how the reduction removes common divisors before applying the radical inequality. For fixed interval length isolate primes dividing differences of offsets. The full abc-type estimate remains an independent obstacle. [#955683]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos935.erdos_935.parts.iii.lean`, `proofs/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.H1.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#955693]
+Reviewed 2026-12-15 UTC at wiki index `c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5`. The cited source files agree with upstream main `2a5dfc58728a230912014aef00ddf613d8cc4fb6`. Checked `proofs/Erdos935.erdos_935.parts.iii.lean`, `proofs/Erdos935.erdos_935.parts.iii.R1.H2.R1.H2.R1.H1.lean`. Source review only, without local Lean execution.

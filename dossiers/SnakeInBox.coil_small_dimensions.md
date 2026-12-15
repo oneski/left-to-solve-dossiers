@@ -1,56 +1,29 @@
+# Snake in the box — coil small dimensions
+
+**Left to Solve ID** `SnakeInBox.coil_small_dimensions` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SnakeInBox.coil_small_dimensions)
+
 ## Summary
 
-**Snake in the box — coil small dimensions** · Left to Solve ID `SnakeInBox.coil_small_dimensions` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SnakeInBox.coil_small_dimensions) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/SnakeInBox.coil_small_dimensions.R1.lean#L939-L953) [#981157]
+Determine the exact longest induced cycle lengths in cubes of dimensions zero through eight. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/SnakeInBox.coil_small_dimensions) and the pinned reduction target below.
 
-Bound the lengths of induced hypercube cycles in the remaining small dimensions. [#981157]
+`theorem coil_small_dimensions : map LongestCoilInTheBox (range 9) = [0, 0, 4, 6, 8, 14, 26, 48, 96]`
 
 ## Reduction tree
 
-Frontier route [`SnakeInBox.coil_small_dimensions.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/SnakeInBox.coil_small_dimensions.R1.lean#L939-L953) [#981157] derives `SnakeInBox.coil_small_dimensions` from H1, H2, H3, H4. [#981157]
-Frontier route [`SnakeInBox.coil_small_dimensions.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/SnakeInBox.coil_small_dimensions.R1.H3.R1.lean#L544-L545) [#981127] derives `SnakeInBox.coil_small_dimensions.R1.H3` from H1, H2. [#981130]
-Frontier route [`SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.lean#L781-L788) [#2240494] derives `SnakeInBox.coil_small_dimensions.R1.H3.R1.H1` from H1, H2. [#981108]
-Additional reduction [`SnakeInBox.coil_small_dimensions.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/SnakeInBox.coil_small_dimensions.R2.lean#L28-L37) [#2476634] derives `SnakeInBox.coil_small_dimensions` from H1, H2. [#981157]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/SnakeInBox.coil_small_dimensions.R1.H1.lean#L162) establishes [`SnakeInBox.coil_small_dimensions.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/SnakeInBox.coil_small_dimensions.R1.lean#L14-L14) [#981128]. Its target is `SnakeInBox.LongestCoilInTheBox 5 <= 14`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/SnakeInBox.coil_small_dimensions.R1.H2.lean#L441) establishes [`SnakeInBox.coil_small_dimensions.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/SnakeInBox.coil_small_dimensions.R1.lean#L16-L16) [#981129]. Its target is `SnakeInBox.LongestCoilInTheBox 6 <= 26`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/SnakeInBox.coil_small_dimensions.R1.H3.R1.H2.lean#L10) establishes [`SnakeInBox.coil_small_dimensions.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/SnakeInBox.coil_small_dimensions.R1.H3.R1.lean#L36-L40) [#981109]. Its target is `∀ E O : Finset (Finset (Fin 7)), (∀ v ∈ E, (O.filter (fun w => (Hypercube 7).Adj v w)).card = 2) → (∀ w ∈ O, (E.filter (fun v => (Hypercube 7).Adj w v)).card = 2) → ∀ A ⊆ E, Even ((O.filter (fun w => (A.filter (fun a => (Hypercube 7).Adj w a)).card = 1)).card)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.H1.lean#L691) establishes [`SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.lean#L695-L702) [#2240490].
+Only the nine upper bounds remain on this route. [SnakeInBox.coil_small_dimensions.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R1.lean#L939-L953) [#981157] derives its target conditionally from `H1 → H2 → H3 → H4`. [SnakeInBox.coil_small_dimensions.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R1.H3.R1.lean#L544-L545) [#981127] derives its target conditionally from `H1 → H2 → OMA.R_SnakeInBox_coil_small_dimensions_R1.H3`. [SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.lean#L781-L788) [#2240494] derives its target conditionally from `H1 → H2 → OMA.R_SnakeInBox_coil_small_dimensions_R1_H3_R1.H1`. [SnakeInBox.coil_small_dimensions.R2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R2.lean#L28-L37) [#2476634] derives its target conditionally from `H1 → H2`. [Accepted proof of SnakeInBox.coil_small_dimensions.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/SnakeInBox.coil_small_dimensions.R1.H1.lean#L162-L165) [#981128] [Accepted proof of SnakeInBox.coil_small_dimensions.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/SnakeInBox.coil_small_dimensions.R2.H1.lean#L413-L425) [#2476632] [Accepted proof of SnakeInBox.coil_small_dimensions.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/SnakeInBox.coil_small_dimensions.R1.H2.lean#L441-L444) [#981129] [Accepted proof of SnakeInBox.coil_small_dimensions.R1.H3.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/SnakeInBox.coil_small_dimensions.R1.H3.R1.H2.lean#L10-L11) [#981109] [Accepted proof of SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.H1.lean#L691-L692) [#2240490]
 
 ## Open hypotheses
 
-The following route has 2 open leaves. [#981157]
+- [`SnakeInBox.coil_small_dimensions.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R2.lean#L24-L26) [#2476633]
 
-[`SnakeInBox.coil_small_dimensions.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/SnakeInBox.coil_small_dimensions.R1.lean#L20-L20) [#981131]
-
-```lean
-SnakeInBox.LongestCoilInTheBox 8 <= 96
-```
-
-[`SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.lean#L706-L711) [#2240491]
-
-```lean
-∀ n : ℕ, 50≤n → Even n → ∀ p : ℕ → BitVec 6, Function.Periodic p n → (∀ s t : ℕ, t<n → t%2=0 → p s=p (s+t) → t=0) → (∀ s t : ℕ, t<n → t%2=1 → (((p s ^^^ p (s+t)).toNat ∈ ({0,1,2,4,8,16,32} : Finset ℕ)) ↔ t=1 ∨ t=n-1)) → p 0=0 → p 1=0 → p 2=1 → p 3=3 → p 4=7 → p 5=15 → False
-```
+  `∀ k : ℕ, k < 9 → LongestCoilInTheBox k ≤ ([0, 0, 4, 6, 8, 14, 26, 48, 96] : List ℕ).getD k 0`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For the normalized bit-vector branch extend the fixed prefix by testing xor masks against every earlier position of the appropriate parity. Memoize the unused positions and the admissible closing masks. [#2240491] [#981131]
+The selected route uses `SnakeInBox.coil_small_dimensions.R2`. Other indexed declarations include [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R1.lean#L18-L18) [#981130], [H4 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R1.lean#L20-L20) [#981131], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R1.H3.R1.lean#L22-L33) [#981108], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.lean#L706-L711) [#2240491], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R1.lean#L14-L14) [#981128], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R1.lean#L16-L16) [#981129], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R1.H3.R1.lean#L36-L40) [#981109], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.lean#L695-L702) [#2240490], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/SnakeInBox.coil_small_dimensions.R2.lean#L19-L21) [#2476632]. [#981157] [#981127] [#2240494] [#2476634]
 
 ## Attempts and obstacles
 
-A repeated projected vector at odd separation may be allowed. Enforce the wraparound exception at distance n−1 as well as immediate adjacency. [#2240491] [#981131]
+Proposed approach, unverified. Encode a path by its sequence of flipped coordinates. Normalize the first vertex to zero and order first appearances of coordinates. Prune repeated vertices and forbidden chords while keeping the final edge to the start legal. An exhaustive upper bound needs a checked coverage certificate. [#2476633]
 
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#981157]
-
-Pending work by proof path
-
-- `proofs/SnakeInBox.coil_small_dimensions.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/SnakeInBox.coil_small_dimensions.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/SnakeInBox.coil_small_dimensions.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/SnakeInBox.coil_small_dimensions.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/SnakeInBox.coil_small_dimensions.R1.H4.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/SnakeInBox.coil_small_dimensions.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/SnakeInBox.coil_small_dimensions.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/SnakeInBox.coil_small_dimensions.R1.H3.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/SnakeInBox.coil_small_dimensions.R1.H3.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-15 UTC at wiki index `c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5`. The cited source files agree with upstream main `2a5dfc58728a230912014aef00ddf613d8cc4fb6`. Checked `proofs/SnakeInBox.coil_small_dimensions.lean`, `proofs/SnakeInBox.coil_small_dimensions.R2.H2.lean`. Source review only, without local Lean execution.

@@ -1,56 +1,29 @@
+# The Gyárfás–Sumner conjecture (Gyárfás 1975, Sumner 1981).
+
+**Left to Solve ID** `GyarfasSumnerConjecture.gyarfas_sumner_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/GyarfasSumnerConjecture.gyarfas_sumner_conjecture)
+
 ## Summary
 
-[Left to Solve ID `GyarfasSumnerConjecture.gyarfas_sumner_conjecture`](https://wiki.lefttosolve.com/api/problem/GyarfasSumnerConjecture.gyarfas_sumner_conjecture) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean#L58-L60) [#962581]
+Does excluding any fixed induced tree bound chromatic number in terms of clique number? The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/GyarfasSumnerConjecture.gyarfas_sumner_conjecture) and the pinned reduction target below.
 
-Bound chromatic number by clique number in graphs excluding a fixed induced tree. [#962581]
+`theorem gyarfas_sumner_conjecture : ∀ {W : Type} [Fintype W] [DecidableEq W] (T : SimpleGraph W) [DecidableRel T.Adj], T.IsTree → ∃ f : ℕ → ℕ, IsChiBoundedBy T f`
 
 ## Reduction tree
 
-[GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.lean#L37-L45) supplies the conditional implication `H1 → H2 → H3 → type_of% @GyarfasSumnerConjecture.gyarfas_sumner_conjecture`. Its remaining premises are listed below. [#962581]
-
-The [accepted proof for `GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H1.lean) discharges this premise [#962578]
-
-```lean
-∀ {W : Type} [Fintype W] [DecidableEq W] (T : SimpleGraph W) [DecidableRel T.Adj],
-    T.IsTree → (∃ c : W, ∀ w : W, T.dist c w ≤ 2) → ∃ f : ℕ → ℕ, IsChiBoundedBy T f
-```
-
-The [accepted proof for `GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H2.lean) discharges this premise [#962579]
-
-```lean
-∀ {W : Type} [Fintype W] [DecidableEq W] (T : SimpleGraph W) [DecidableRel T.Adj],
-    T.IsTree → (∀ w : W, T.degree w ≤ 2) → ∃ f : ℕ → ℕ, IsChiBoundedBy T f
-```
-
-[GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.lean#L36-L37) supplies the conditional implication `H1 → H2 → OMA.R_GyarfasSumnerConjecture_gyarfas_sumner_conjecture_R1.H3`. Its remaining premises are listed below. [#962577]
-
-The [accepted proof for `GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.H1.lean) discharges this premise [#962575]
-
-```lean
-(∀ (m : ℕ), 7 ≤ m → ∀ (T : SimpleGraph (Fin m)) [DecidableRel T.Adj],
-    T.IsTree → (¬ ∃ c : Fin m, ∀ w : Fin m, T.dist c w ≤ 2) → (∃ w : Fin m, 3 ≤ T.degree w) →
-      ∃ f : ℕ → ℕ, IsChiBoundedBy T f) →
-  (∀ {W : Type} [Fintype W] [DecidableEq W] (T : SimpleGraph W) [DecidableRel T.Adj],
-    T.IsTree → (¬ ∃ c : W, ∀ w : W, T.dist c w ≤ 2) → (∃ w : W, 3 ≤ T.degree w) →
-      ∃ f : ℕ → ℕ, IsChiBoundedBy T f)
-```
+The remaining case concerns larger trees with the branching condition in the declaration. [GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.lean#L37-L45) [#962581] derives its target conditionally from `H1 → H2 → H3`. [GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.lean#L99-L113) [#962574] derives its target conditionally from `H1 → H2 → OMA.R_GyarfasSumnerConjecture_gyarfas_sumner_conjecture_R1.H3`. [GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.H1.R1.lean#L112-L173) [#2602237] derives its target conditionally from `H1 → H2 → OMA.R_GyarfasSumnerConjecture_gyarfas_sumner_conjecture_R1_H3_R1.H1`. [GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.H2.R1.lean#L58-L67) [#962568] derives its target conditionally from `H1 → H2 → OMA.R_GyarfasSumnerConjecture_gyarfas_sumner_conjecture_R1_H3_R1.H2`. [GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.lean#L36-L37) [#962577] derives its target conditionally from `H1 → H2 → OMA.R_GyarfasSumnerConjecture_gyarfas_sumner_conjecture_R1.H3`. [Accepted proof of GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H2.lean#L637-L643) [#962579] [Accepted proof of GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.H2.R1.H1.lean#L200-L202) [#962566] [Accepted proof of GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H1.lean#L2188-L2202) [#962578] [Accepted proof of GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.H1.lean#L146-L181) [#962575]
 
 ## Open hypotheses
 
-[`GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.lean#L31-L34) remains open. [#962576]
+- [`GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.lean#L31-L34) [#962576]
 
-```lean
-∀ (m : ℕ), 7 ≤ m → ∀ (T : SimpleGraph (Fin m)) [DecidableRel T.Adj],
-    T.IsTree → (¬ ∃ c : Fin m, ∀ w : Fin m, T.dist c w ≤ 2) → (∃ w : Fin m, 3 ≤ T.degree w) →
-      ∃ f : ℕ → ℕ, IsChiBoundedBy T f
-```
+  `∀ (m : ℕ), 7 ≤ m → ∀ (T : SimpleGraph (Fin m)) [DecidableRel T.Adj], T.IsTree → (¬ ∃ c : Fin m, ∀ w : Fin m, T.dist c w ≤ 2) → (∃ w : Fin m, 3 ≤ T.degree w) → ∃ f : ℕ → ℕ, IsChiBoundedBy T f`
 
 ## Useful lemmas
 
-In the remaining branching case root the tree at a high-degree vertex and build induced branches in reservoirs anticomplete to the earlier branches. Use induction on clique number inside neighborhoods. [#962576]
+The selected route uses `GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1`, `GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2`. Other indexed declarations include [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.lean#L32-L35) [#962580], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.lean#L17-L22) [#962569], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.lean#L26-L33) [#962570], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.H1.R1.lean#L10-L18) [#2602231], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.H1.R1.lean#L22-L33) [#2602232], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.H2.R1.lean#L49-L56) [#962567], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.lean#L22-L24) [#962578], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.lean#L27-L29) [#962579], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R1.H2.R1.lean#L34-L46) [#962566], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.lean#L23-L29) [#962575]. [#962581] [#962574] [#2602237] [#962568] [#962577]
 
 ## Attempts and obstacles
 
-Controlling edges between different branches while retaining enough chromatic number at depth beyond two is the missing step. [#962576]
+Proposed approach, unverified. Remove an end branch and preserve a candidate set for each deleted vertex. To restore the induced tree, exclude neighbors of every previously embedded nonparent. A large chromatic reservoir must survive those exclusions. [#962576]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.lean`, `proofs/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#962581]
+Reviewed 2026-12-15 UTC at wiki index `c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5`. The cited source files agree with upstream main `2a5dfc58728a230912014aef00ddf613d8cc4fb6`. Checked `proofs/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.lean`, `proofs/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.R1.H3.R2.H2.lean`. Source review only, without local Lean execution.
