@@ -1,6 +1,6 @@
 # Ready to submit
 
-**13,589 dossiers waiting to submit.**
+**13,614 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -13608,3 +13608,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-381139`](dossiers/mo-381139.md) |
 | [`mo-473053`](dossiers/mo-473053.md) |
 | [`oeis-a329107`](dossiers/oeis-a329107.md) |
+| [`mo-299041`](dossiers/mo-299041.md) |
+| [`mo-295752`](dossiers/mo-295752.md) |
+| [`mo-291506`](dossiers/mo-291506.md) |
+| [`mo-290487`](dossiers/mo-290487.md) |
+| [`mo-287933`](dossiers/mo-287933.md) |
+| [`mo-286464`](dossiers/mo-286464.md) |
+| [`mo-280989`](dossiers/mo-280989.md) |
+| [`mo-278829`](dossiers/mo-278829.md) |
+| [`mo-256117`](dossiers/mo-256117.md) |
+| [`mo-250904`](dossiers/mo-250904.md) |
+| [`mo-228095`](dossiers/mo-228095.md) |
+| [`mo-227079`](dossiers/mo-227079.md) |
+| [`mo-226216`](dossiers/mo-226216.md) |
+| [`mo-220711`](dossiers/mo-220711.md) |
+| [`mo-220330`](dossiers/mo-220330.md) |
+| [`mo-200141`](dossiers/mo-200141.md) |
+| [`mo-187529`](dossiers/mo-187529.md) |
+| [`mo-186914`](dossiers/mo-186914.md) |
+| [`mo-186260`](dossiers/mo-186260.md) |
+| [`mo-178138`](dossiers/mo-178138.md) |
+| [`burdzy-synchronous-coupling-exterior-of-disc`](dossiers/burdzy-synchronous-coupling-exterior-of-disc.md) |
+| [`aist-plane-six-colourings-second-distance`](dossiers/aist-plane-six-colourings-second-distance.md) |
+| [`opg-seymours-second-neighbourhood-conjecture`](dossiers/opg-seymours-second-neighbourhood-conjecture.md) |
+| [`oeis-a271914`](dossiers/oeis-a271914.md) |
+| [`oeis-a219687`](dossiers/oeis-a219687.md) |
