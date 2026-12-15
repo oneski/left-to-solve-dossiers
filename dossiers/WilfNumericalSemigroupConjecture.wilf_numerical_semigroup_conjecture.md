@@ -1,56 +1,29 @@
+# WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture
+
+**Left to Solve ID** `WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture)
+
 ## Summary
 
-[Left to Solve ID `WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture`](https://wiki.lefttosolve.com/api/problem/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean#L97-L98) [#986085]
+Is the conductor of a numerical semigroup at most its embedding dimension times its sporadic count? The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture) and the pinned reduction target below.
 
-Prove Wilf’s conductor inequality for numerical semigroups. [#986085]
+`WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture`
 
 ## Reduction tree
 
-[WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.lean#L28-L158) supplies the conditional implication `H1 → H2 → type_of% @WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture`. Its remaining premises are listed below. [#986085]
-
-The [accepted proof for `WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H1.lean) discharges this premise [#986083]
-
-```lean
-∀ S : AddSubmonoid ℕ, S.IsNumericalSemigroup →
-    2 * sInf {x : ℕ | 0 < x ∧ x ∈ S} < S.conductor →
-    S.conductor ≤ 3 * sInf {x : ℕ | 0 < x ∧ x ∈ S} →
-    S.conductor ≤ S.embeddingDim * sporadicCount S
-```
-
-[WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.lean#L52-L62) supplies the conditional implication `H1 → H2 → OMA.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R1.H2`. Its remaining premises are listed below. [#986077]
-
-The [accepted proof for `WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H1.lean) discharges this premise [#986075]
-
-```lean
-∀ S : AddSubmonoid ℕ, S.IsNumericalSemigroup →
-    let m := sInf {x : ℕ | 0 < x ∧ x ∈ S}
-    3 * m < S.conductor →
-    S.conductor ≤ m * sporadicCount S ∧
-    2 ≤ m ∧
-    2 ≤ S.embeddingDim ∧
-    (m = 3 → S.embeddingDim < 3 → S.conductor ≤ S.embeddingDim * sporadicCount S)
-```
+The remaining regime has conductor greater than three times the multiplicity and the displayed generator bounds. [WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.lean#L28-L158) [#986085] derives its target conditionally from `H1 → H2`. [WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.lean#L52-L62) [#986077] derives its target conditionally from `H1 → H2 → OMA.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R1.H2`. [WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.lean#L61-L70) [#986082] derives its target conditionally from `H1 → H2 → H3 → H4 → OMA.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R1.H2`. [WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H4.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H4.R1.lean#L55-L63) [#2255100] derives its target conditionally from `H1 → H2 → OMA.R_WilfNumericalSemigroupConjecture_wilf_numerical_semigroup_conjecture_R1_H2_R2.H4`. [WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R2.lean#L30-L34) [#986088] derives its target conditionally from `H1 → H2`. [Accepted proof of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H1.lean#L54-L247) [#986075] [Accepted proof of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H2.lean#L1885-L2362) [#986079] [Accepted proof of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H3](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H3.lean#L193-L299) [#986080] [Accepted proof of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R2.H1.lean#L8-L46) [#986086] [Accepted proof of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H1.lean#L256-L524) [#986078] [Accepted proof of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H1.lean#L870-L872) [#986083] [Accepted proof of WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H4.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H4.R1.H1.lean#L5436-L5438) [#2255098]
 
 ## Open hypotheses
 
-[`WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.lean#L43-L50) remains open. [#986076]
+- [`WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.lean#L43-L50) [#986076]
 
-```lean
-∀ S : AddSubmonoid ℕ, S.IsNumericalSemigroup →
-    let m := sInf {x : ℕ | 0 < x ∧ x ∈ S}
-    3 * m < S.conductor →
-    4 ≤ m →
-    2 ≤ S.embeddingDim →
-    S.embeddingDim < m →
-    S.conductor ≤ S.embeddingDim * sporadicCount S
-```
+  `∀ S : AddSubmonoid ℕ, S.IsNumericalSemigroup → let m := sInf {x : ℕ | 0 < x ∧ x ∈ S} 3 * m < S.conductor → 4 ≤ m → 2 ≤ S.embeddingDim → S.embeddingDim < m → S.conductor ≤ S.embeddingDim * sporadicCount S`
 
 ## Useful lemmas
 
-Partition elements below the conductor by residue modulo the multiplicity. Express each count using the least representative in its Apéry class and use closure to constrain sums of two representatives. [#986076]
+The selected route uses `WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1`, `WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.lean#L23-L26) [#986084], [H4 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.lean#L54-L59) [#986081], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H4.R1.lean#L45-L53) [#2255099], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R2.lean#L25-L28) [#986087], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.lean#L16-L20) [#986083], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.lean#L32-L39) [#986075], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.lean#L31-L35) [#986078], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.lean#L38-L43) [#986079], [H3 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.lean#L46-L51) [#986080], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R2.H4.R1.lean#L33-L41) [#2255098], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R2.lean#L19-L22) [#986086]. [#986085] [#986077] [#986082] [#2255100] [#986088]
 
 ## Attempts and obstacles
 
-The difficult range has conductor above three multiplicities and embedding dimension strictly below multiplicity. Counting only the zero class falls short. [#986076]
+Proposed approach, unverified. Partition the elements below the conductor by residue modulo the least positive element m. Express each column length using its Apéry representative and charge short columns to indecomposable generators. [#986076]
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.lean`, `proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#986085]
+Reviewed 2026-12-15 UTC at wiki index `14643411a09097b5da3c98744031b85ab11b9fab`. The cited source files agree with upstream main `982711ea87e6ea3e5903da96513562a3e9813c32`. Checked `proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.lean`, `proofs/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.

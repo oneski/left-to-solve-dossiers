@@ -872,71 +872,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Fujita conjecture
 
-### [AgrawalConjecture.agrawal_conjecture](https://wiki.lefttosolve.com/api/task/AgrawalConjecture.agrawal_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Agrawal's Primality Conjecture.
-
 ### [ButsonHadamardMatrix.butson_hadamard_fourth_roots_conjecture](https://wiki.lefttosolve.com/api/task/ButsonHadamardMatrix.butson_hadamard_fourth_roots_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Complex Hadamard conjecture for fourth roots of unity
-
-### [DeterminantalConjecture.determinantal_conjecture](https://wiki.lefttosolve.com/api/task/DeterminantalConjecture.determinantal_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Determinantal conjecture
-
-### [Erdos137.erdos_137.variants.multiple_powerful_factors](https://wiki.lefttosolve.com/api/task/Erdos137.erdos_137.variants.multiple_powerful_factors)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 137 — multiple powerful factors
-
-### [Erdos366.erdos_366](https://wiki.lefttosolve.com/api/task/Erdos366.erdos_366)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 366
-
-### [Erdos552.erdos_552.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos552.erdos_552.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 552 — ii
-
-### [HardyLittlewood.second_hardy_littlewood_conjecture](https://wiki.lefttosolve.com/api/task/HardyLittlewood.second_hardy_littlewood_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: First Hardy–Littlewood conjecture — second hardy littlewood conjecture
-
-### [mo-268590](https://wiki.lefttosolve.com/api/task/mo-268590)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 268590: can a number be palindromic in more than 3 consecutive bases?
-
-### [mse-2615963](https://wiki.lefttosolve.com/api/task/mse-2615963)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A congruence involving Chebyshev polynomials
-
-### [oeis-a006960](https://wiki.lefttosolve.com/api/task/oeis-a006960)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A006960: Reverse and Add! sequence starting with 196.
-
-### [oeis-a082467](https://wiki.lefttosolve.com/api/task/oeis-a082467)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A082467: Least k>0 such that n-k and n+k are both primes.
 
 ### [oeis-a083514](https://wiki.lefttosolve.com/api/task/oeis-a083514)
 
@@ -950,77 +890,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Least $k$ such that cyclotomic polynomial $\Phi_k(n)$ is prime
 
-### [opg-domination-in-cubic-graphs](https://wiki.lefttosolve.com/api/task/opg-domination-in-cubic-graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Domination in cubic graphs
-
-### [wp-hadwiger-conjecture](https://wiki.lefttosolve.com/api/task/wp-hadwiger-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-hadwiger-conjecture
-
-### [arxiv-1801.04770](https://wiki.lefttosolve.com/api/task/arxiv-1801.04770)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Solutions of (aⁿ − 2)(bⁿ − 2) = x² have n ≤ 6
-
 ### [mo-258842](https://wiki.lefttosolve.com/api/task/mo-258842)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-258842
 
-### [oeis-a234308](https://wiki.lefttosolve.com/api/task/oeis-a234308)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A234308: a(n) = |{0 < k <= n/2: phi(k^2)*phi(n-k) - 1 is a Sophie Germain prime}|, where phi(.) is Euler's totient function.
-
-### [oeis-a279141](https://wiki.lefttosolve.com/api/task/oeis-a279141)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A279141: Binary representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular automaton defined by 'Rule 137', based on the 5-celled von Neumann neighborhood.
-
-### [OeisA166944.conjecture](https://wiki.lefttosolve.com/api/task/OeisA166944.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rowland-style prime-generating recurrence
-
-### [opg-sets-with-distinct-subset-sums](https://wiki.lefttosolve.com/api/task/opg-sets-with-distinct-subset-sums)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sets with distinct subset sums
-
 ### [opg-seymours-r-graph-conjecture](https://wiki.lefttosolve.com/api/task/opg-seymours-r-graph-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Seymour's r-graph conjecture
-
-### [opg-turans-problem-for-hypergraphs](https://wiki.lefttosolve.com/api/task/opg-turans-problem-for-hypergraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Turán's problem for hypergraphs
-
-### [PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture — smooth dimension four
-
-### [wp-1-3-2-3-conjecture](https://wiki.lefttosolve.com/api/task/wp-1-3-2-3-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 1/3–2/3 conjecture
 
 ### [Erdos561.erdos_561](https://wiki.lefttosolve.com/api/task/Erdos561.erdos_561)
 

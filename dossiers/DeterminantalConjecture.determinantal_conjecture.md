@@ -1,53 +1,29 @@
+# DeterminantalConjecture.determinantal_conjecture
+
+**Left to Solve ID** `DeterminantalConjecture.determinantal_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/DeterminantalConjecture.determinantal_conjecture)
+
 ## Summary
 
-**Left to Solve ID** `DeterminantalConjecture.determinantal_conjecture`
+Show the determinant lies in the real convex hull of permutation products. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/DeterminantalConjecture.determinantal_conjecture) and the pinned reduction target below.
 
-Determinantal conjecture
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/DeterminantalConjecture.determinantal_conjecture). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DeterminantalConjecture.lean#L46).
-
-```lean
-theorem determinantal_conjecture
-    (n : Type) [Fintype n] [DecidableEq n]
-    (d1 d2 : n → ℂ) (U1 U2 : unitary (Matrix n n ℂ)) :
-    (U1 * Matrix.diagonal d1 * star U1 + U2 * Matrix.diagonal d2 * star U2).det
-      ∈ convexHull ℝ { ∏ i, (d1 i + d2 (σ i)) | σ : Equiv.Perm n }
-```
+`DeterminantalConjecture.determinantal_conjecture`
 
 ## Reduction tree
 
-- `DeterminantalConjecture.determinantal_conjecture.R2` uses the conditional theorem `OMA.R_DeterminantalConjecture_determinantal_conjecture_R2.main` [#900016] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/DeterminantalConjecture.determinantal_conjecture.R2.lean#L155-L194).
-
-```lean
-H1 → H2 → type_of% @DeterminantalConjecture.determinantal_conjecture
-```
+The residual formulation tests a real projection using rational complex data. [DeterminantalConjecture.determinantal_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.lean#L428-L502) [#841717] derives its target conditionally from `H1 → H2`. [DeterminantalConjecture.determinantal_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.lean#L636-L656) [#841701] derives its target conditionally from `H1 → H2 → OMA.R_DeterminantalConjecture_determinantal_conjecture_R1.H2`. [DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.lean#L204-L269) [#841673] derives its target conditionally from `H1 → H2 → OMA.R_DeterminantalConjecture_determinantal_conjecture_R1_H2_R1.H1`. [DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R1.lean#L35-L73) [#841661] derives its target conditionally from `H1 → H2 → OMA.R_DeterminantalConjecture_determinantal_conjecture_R1_H2_R1_H1_R1.H2`. [DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R2.lean#L85-L117) [#841666] derives its target conditionally from `H1 → H2 → H3 → OMA.R_DeterminantalConjecture_determinantal_conjecture_R1_H2_R1_H1_R1.H2`. [DeterminantalConjecture.determinantal_conjecture.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R2.lean#L115-L126) [#2573042] derives its target conditionally from `H1 → H2 → OMA.R_DeterminantalConjecture_determinantal_conjecture_R1.H2`. [DeterminantalConjecture.determinantal_conjecture.R2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R2.lean#L155-L194) [#2108046] derives its target conditionally from `H1 → H2`. [Accepted proof of DeterminantalConjecture.determinantal_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/DeterminantalConjecture.determinantal_conjecture.R1.H1.lean#L385-L426) [#841715] [Accepted proof of DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H1.lean#L618-L639) [#841671] [Accepted proof of DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R2.H1.lean#L1945-L1946) [#841662] [Accepted proof of DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R2.H2.lean#L9417-L9418) [#841663] [Accepted proof of DeterminantalConjecture.determinantal_conjecture.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/DeterminantalConjecture.determinantal_conjecture.R2.H1.lean#L3-L4) [#2108038]
 
 ## Open hypotheses
 
-### `DeterminantalConjecture.determinantal_conjecture.R2.H2`
+- [`DeterminantalConjecture.determinantal_conjecture.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R2.lean#L25-L36) [#2108039]
 
-`OMA.R_DeterminantalConjecture_determinantal_conjecture_R2.H2` [#900009] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/DeterminantalConjecture.determinantal_conjecture.R2.lean#L25-L36).
-
-```lean
-∀ (n : Type) [Fintype n] [DecidableEq n] (x : Matrix n n (ℚ × ℚ)) (a b : n → ℚ × ℚ) (t : ℚ × ℚ), let c (q : ℚ × ℚ) : ℂ := ⟨q.1, q.2⟩ let X : Matrix n n ℂ := fun i j => c (x i j) let K := X - star X let D := 1 + K let B := 1 - K ∃ σ : Equiv.Perm n, (c t * (D * diagonal (fun i => c (a i)) * star D + B * diagonal (fun i => c (b i)) * star B).det).re ≤ (c t * (D.det * (star D).det) * ∏ i, (c (a i) + c (b (σ i)))).re
-```
+  `∀ (n : Type) [Fintype n] [DecidableEq n] (x : Matrix n n (ℚ × ℚ)) (a b : n → ℚ × ℚ) (t : ℚ × ℚ), let c (q : ℚ × ℚ) : ℂ := ⟨q.1, q.2⟩ let X : Matrix n n ℂ := fun i j => c (x i j) let K := X - star X let D := 1 + K let B := 1 - K ∃ σ : Equiv.Perm n, (c t * (D * diagonal (fun i => c (a i)) * star D + B * diagonal (fun i => c (b i)) * star B).det).re ≤ (c t * (D.det * (star D).det) * ∏ i, (c (a i) + c (b (σ i)))).re`
 
 ## Useful lemmas
 
-- `DeterminantalConjecture.determinantal_conjecture.R2.H1` is discharged by `OMA.solution` [#1370877] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/DeterminantalConjecture.determinantal_conjecture.R2.H1.lean#L3-L4).
-
-```lean
-OMA.R_DeterminantalConjecture_determinantal_conjecture_R2.H1
-```
+The selected route uses `DeterminantalConjecture.determinantal_conjecture.R2`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.lean#L409-L426) [#841716], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.lean#L616-L623) [#841699], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.lean#L627-L634) [#841700], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.lean#L188-L202) [#841672], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R1.lean#L12-L21) [#841659], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R1.lean#L24-L33) [#841660], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R2.lean#L41-L49) [#841664], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R2.lean#L75-L92) [#2573040], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R2.lean#L95-L113) [#2573041], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.lean#L392-L401) [#841715], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.lean#L176-L183) [#841671], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R2.lean#L16-L23) [#841662], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R1.H2.R1.H1.R1.H2.R2.lean#L27-L37) [#841663], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/DeterminantalConjecture.determinantal_conjecture.R2.lean#L17-L21) [#2108038]. [#841717] [#841701] [#841673] [#841661] [#841666] [#2573042] [#2108046]
 
 ## Attempts and obstacles
 
-- `DeterminantalConjecture.determinantal_conjecture` (other). R1 tree on main Break point reported as Work on tree leaves.
+Proposed approach, unverified. Rewrite a real linear functional on the complex plane as the real part after multiplication by a scalar. For fixed data reduce the convex-hull test to a maximum over permutations. Control the determinant normalization before clearing denominators. [#2108039]
 
-[Failure records](https://wiki.lefttosolve.com/api/failures?target=DeterminantalConjecture.determinantal_conjecture)
-
-**Proof lead (unverified).** For the rational-complex leaf, rewrite the order of real parts for each permutation after multiplying by the same complex scalar t. Seek a finite convex separation lemma that yields an appropriate permutation for every t while keeping all rational-complex inputs exact.
-
-### Verification
-
-Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/DeterminantalConjecture.determinantal_conjecture.lean`, `proofs/DeterminantalConjecture.determinantal_conjecture.R2.H2.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
+Reviewed 2026-12-15 UTC at wiki index `14643411a09097b5da3c98744031b85ab11b9fab`. The cited source files agree with upstream main `982711ea87e6ea3e5903da96513562a3e9813c32`. Checked `proofs/DeterminantalConjecture.determinantal_conjecture.lean`, `proofs/DeterminantalConjecture.determinantal_conjecture.R2.H2.lean`. Source review only, without local Lean execution.

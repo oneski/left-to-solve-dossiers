@@ -1,60 +1,29 @@
+# Erdős Problem 552 — ii
+
+**Left to Solve ID** `Erdos552.erdos_552.parts.ii` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos552.erdos_552.parts.ii)
+
 ## Summary
 
-**Left to Solve ID** `Erdos552.erdos_552.parts.ii`
+Study the specified cycle-versus-star Ramsey deficit along an unbounded sequence. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos552.erdos_552.parts.ii) and the pinned reduction target below.
 
-Erdős Problem 552 — ii
-
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos552.erdos_552.parts.ii). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/552.lean#L60).
-
-```lean
-theorem erdos_552.parts.ii :
-    ∀ (c : ℝ), 0 < c →
-      Set.Infinite {n : ℕ |
-        (SimpleGraph.graphRamsey (SimpleGraph.cycleGraph 4)
-          (completeBipartiteGraph (Fin 1) (Fin n)) : ℝ) ≤ (n : ℝ) + Real.sqrt n - c}
-```
+`theorem erdos_552.parts.ii : ∀ (c : ℝ), 0 < c → Set.Infinite {n : ℕ | (SimpleGraph.graphRamsey (SimpleGraph.cycleGraph 4) (completeBipartiteGraph (Fin 1) (Fin n)) : ℝ) ≤ (n : ℝ) + Real.sqrt n - c}`
 
 ## Reduction tree
 
-- `Erdos552.erdos_552.parts.ii.R1` uses the conditional theorem `OMA.R_Erdos552_erdos_552_parts_ii_R1.main` [#1007410] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos552.erdos_552.parts.ii.R1.lean#L51-L67).
-
-```lean
-H1 → H2 → H3 → type_of% @Erdos552.erdos_552.parts.ii
-```
+The open input relates prime-indexed choices to the count of jumps of size two. [Erdos552.erdos_552.parts.ii.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R1.lean#L51-L67) [#943380] derives its target conditionally from `H1 → H2 → H3`. [Erdos552.erdos_552.parts.ii.R2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.lean#L28-L59) [#943398] derives its target conditionally from `H1 → H2`. [Erdos552.erdos_552.parts.ii.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.H2.R1.lean#L245-L272) [#943395] derives its target conditionally from `H1 → H2 → OMA.R_Erdos552_erdos_552_parts_ii_R2.H2`. [Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1.lean#L68-L80) [#943385] derives its target conditionally from `H1 → H2 → OMA.R_Erdos552_erdos_552_parts_ii_R2_H2_R1.H2`. [Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1.H2.R1.lean#L219-L239) [#2605231] derives its target conditionally from `H1 → H2 → OMA.R_Erdos552_erdos_552_parts_ii_R2_H2_R1_H2_R1.H2`. [Erdos552.erdos_552.parts.ii.R3](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R3.lean#L33-L33) [#943401] derives its target conditionally from `H1 → H2`. [Accepted proof of Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1.H1.lean#L4331-L4331) [#943381] [Accepted proof of Erdos552.erdos_552.parts.ii.R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/Erdos552.erdos_552.parts.ii.R2.H2.R1.H1.lean#L60-L112) [#943386] [Accepted proof of Erdos552.erdos_552.parts.ii.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/Erdos552.erdos_552.parts.ii.R1.H2.lean#L468-L472) [#943377] [Accepted proof of Erdos552.erdos_552.parts.ii.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/Erdos552.erdos_552.parts.ii.R1.H1.lean#L536-L544) [#943376] [Accepted proof of Erdos552.erdos_552.parts.ii.R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/Erdos552.erdos_552.parts.ii.R3.H1.lean#L35-L36) [#943399] [Accepted proof of Erdos552.erdos_552.parts.ii.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/proofs/Erdos552.erdos_552.parts.ii.R2.H1.lean#L12-L70) [#943396]
 
 ## Open hypotheses
 
-### `Erdos552.erdos_552.parts.ii.R1.H3`
+- [`Erdos552.erdos_552.parts.ii.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R1.lean#L29-L34) [#943378]
 
-`OMA.R_Erdos552_erdos_552_parts_ii_R1.H3` [#1007408] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Erdos552.erdos_552.parts.ii.R1.lean#L29-L34).
-
-```lean
-let f := fun n : ℕ => graphRamsey (cycleGraph 4) (completeBipartiteGraph (Fin 1) (Fin n)) ∀ K B : ℕ, ∃ n p : ℕ, B < n ∧ p.Prime ∧ n ≤ p^2 ∧ (∀ r : ℕ, r.Prime → n ≤ r^2 → p ≤ r) ∧ ((Ico n (p^2)).filter (fun i => f (i+1) = f i)).card + p + K + 1 ≤ ((Ico n (p^2)).filter (fun i => f (i+1) = f i+2)).card + Nat.sqrt n
-```
+  `let f := fun n : ℕ => graphRamsey (cycleGraph 4) (completeBipartiteGraph (Fin 1) (Fin n)) ∀ K B : ℕ, ∃ n p : ℕ, B < n ∧ p.Prime ∧ n ≤ p^2 ∧ (∀ r : ℕ, r.Prime → n ≤ r^2 → p ≤ r) ∧ ((Ico n (p^2)).filter (fun i => f (i+1) = f i)).card + p + K + 1 ≤ ((Ico n (p^2)).filter (fun i => f (i+1) = f i+2)).card + Nat.sqrt n`
 
 ## Useful lemmas
 
-- `Erdos552.erdos_552.parts.ii.R1.H1` is discharged by `OMA.solution` [#195244] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos552.erdos_552.parts.ii.R1.H1.lean#L535-L544).
-
-```lean
-OMA.R_Erdos552_erdos_552_parts_ii_R1.H1
-```
-- `Erdos552.erdos_552.parts.ii.R1.H2` is discharged by `OMA.solution` [#195261] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Erdos552.erdos_552.parts.ii.R1.H2.lean#L467-L472).
-
-```lean
-OMA.R_Erdos552_erdos_552_parts_ii_R1.H2
-```
+The selected route uses `Erdos552.erdos_552.parts.ii.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.lean#L24-L26) [#943397], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.H2.R1.lean#L36-L41) [#943387], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1.lean#L31-L35) [#943382], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1.H2.R1.lean#L23-L26) [#2605222], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1.H2.R1.lean#L30-L39) [#2605223], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R3.lean#L28-L31) [#943400], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R1.lean#L18-L20) [#943376], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R1.lean#L23-L25) [#943377], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.lean#L19-L21) [#943396], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.H2.R1.lean#L28-L32) [#943386], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R2.H2.R1.H2.R1.lean#L22-L27) [#943381], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/14643411a09097b5da3c98744031b85ab11b9fab/reductions/Erdos552.erdos_552.parts.ii.R3.lean#L18-L25) [#943399]. [#943380] [#943398] [#943395] [#943385] [#2605231] [#943401]
 
 ## Attempts and obstacles
 
-- `Erdos552.erdos_552.parts.ii` (known_barrier). Ramsey bound open Break point reported as Stability partial.
-- `Erdos552.erdos_552.parts.ii` (known_barrier). Infinitely many n with R(C4,K1n) &lt;= n+sqrt(n)-c Break point reported as Erdos 552(ii) open.
-- `Erdos552.erdos_552.parts.ii` (known_barrier). direct proof attempt triage for Erdos552.erdos_552.parts.ii: theorem erdos_552.parts.ii : ∀ (c : ℝ), 0 &lt; c → Set.Infinite {n : ℕ | (SimpleGraph.graphRamsey (SimpleGraph.cycleGraph 4) (completeBipartiteGraph (Fin 1) (Fin n)) : ℝ) ≤ (n : ℝ) + Real.sqrt n - c} Break point reported as DEAD END: Strengthening/correction to the caveat in note2049163: the saturated family rules out ORDINARY subgraph containment in polarity graphs of orderr&lt;2d, too. Every injective adjacency-preserving embedding of a C4-saturated graph into a C4-free host is automatically induced on its verteximage. Indeed, any extra edge between images of nonadjacent Gvertices closes the existing three-edge Gpath.
+Proposed approach, unverified. Telescope the successive Ramsey differences over the indicated interval. Separate jumps of size two from smaller increments and retain the endpoint terms before comparing with the integer square root. [#943378]
 
-[Failure records](https://wiki.lefttosolve.com/api/failures?target=Erdos552.erdos_552.parts.ii)
-
-**Proof lead (unverified).** Prove a telescoping identity for f on [n,p²), separating increments zero, one and two. Then seek unbounded excess of the increment-two count over the flat count after the displayed corrections, retaining that p is the least prime whose square is at least n.
-
-### Verification
-
-Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Erdos552.erdos_552.parts.ii.lean`, `proofs/Erdos552.erdos_552.parts.ii.R1.H3.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
+Reviewed 2026-12-15 UTC at wiki index `14643411a09097b5da3c98744031b85ab11b9fab`. The cited source files agree with upstream main `982711ea87e6ea3e5903da96513562a3e9813c32`. Checked `proofs/Erdos552.erdos_552.parts.ii.lean`, `proofs/Erdos552.erdos_552.parts.ii.R1.H3.lean`. Source review only, without local Lean execution.
