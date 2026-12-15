@@ -1,0 +1,31 @@
+# Serre's positivity conjecture for intersection multiplicities
+
+**Left to Solve ID** `SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean#L1041-L1057)
+
+## Summary
+
+For a regular local ring R and prime ideals P and Q with R/P tensor R/Q of finite length and dim R/P + dim R/Q = dim R, the intersection multiplicity chi(R/P,R/Q) is strictly positive. The root and the four leaves [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean#L1041-L1057) to [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean#L1093-L1104) remain open. [#2606708]
+
+## Reduction tree
+
+The problem statement has no separate statement file; its pinned reduction tree is the recorded route. The pinned reduction files `SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean` contain the proved derivation nodes `OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_pos_quotient_R1.main` that derive the statement from the hypotheses [`OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_pos_quotient_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean#L1041-L1057), [`OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_pos_quotient_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean#L1060-L1070), [`OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_pos_quotient_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean#L1074-L1090), [`OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_pos_quotient_R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean#L1093-L1104). The frontier is reduced, not settled, and records 4 open leaves, listed below. [#2606708] [#2606709] [#2606710] [#2606711] [#2606716]
+
+## Open hypotheses
+
+- Node `SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.H1` is declaration [`OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_pos_quotient_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean#L1041-L1057) in `reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean`, status open, ready false, and no proof file closes it.
+
+- Node `SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.H2` is declaration [`OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_pos_quotient_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean#L1060-L1070) in `reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean`, status open, ready false, and no proof file closes it.
+
+- Node `SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.H3` is declaration [`OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_pos_quotient_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean#L1074-L1090) in `reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean`, status open, ready false, and no proof file closes it.
+
+- Node `SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.H4` is declaration [`OMA.R_SerreMultiplicityConjectures_intersectionMultiplicity_pos_quotient_R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean#L1093-L1104) in `reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean`, status open, ready false, and no proof file closes it. [#2606708] [#2606709] [#2606710] [#2606711]
+
+## Useful lemmas
+
+The reduction `R1` splits the conjecture into the dimension-additivity case, the reduction to the diagonal, the Tor-vanishing estimate and the positivity of the leading Euler characteristic; the frontier lists four open leaves and the proved node `R1.main`. [#2606708]
+
+## Attempts and obstacles
+
+The leaves are the exact targets. The dimension-additivity leaf is the most structured: use the New Intersection theorem to reduce to the diagonal and then Serre's vanishing theorem for the Tor terms. Formalise that reduction before the positivity estimate. [#2606708]
+
+**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `reductions/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.R1.lean` sha1 `b9690f15f28e4b1f68b3f244c8d451bf2edbca38` (sha256 `7b09a93b707c29555f42e8e4d3a4ba2b0e86e46c4c68e4956c6da1a16b73317f`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#2606708]

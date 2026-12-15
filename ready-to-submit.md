@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,296 dossiers waiting to submit.**
+**14,321 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14315,3 +14315,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-454332`](dossiers/mo-454332.md) |
 | [`mo-483788`](dossiers/mo-483788.md) |
 | [`Green14.W_3_35_lower`](dossiers/Green14.W_3_35_lower.md) |
+| [`arxiv-2504.03562`](dossiers/arxiv-2504.03562.md) |
+| [`mo-193603`](dossiers/mo-193603.md) |
+| [`mo-226124`](dossiers/mo-226124.md) |
+| [`mo-271115`](dossiers/mo-271115.md) |
+| [`mo-335807`](dossiers/mo-335807.md) |
+| [`oeis-a344422`](dossiers/oeis-a344422.md) |
+| [`Fermat.infinite_fermat_composite`](dossiers/Fermat.infinite_fermat_composite.md) |
+| [`OeisA196698.conjecture_2`](dossiers/OeisA196698.conjecture_2.md) |
+| [`SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient`](dossiers/SerreMultiplicityConjectures.intersectionMultiplicity_pos_quotient.md) |
+| [`AgohGiuga.agoh_giuga.variants._13000_le_digits_length_of_isStrongGiuga`](dossiers/AgohGiuga.agoh_giuga.variants._13000_le_digits_length_of_isStrongGiuga.md) |
+| [`Algebra.exists_quadraticAlgebra_of_isQuadraticExtension`](dossiers/Algebra.exists_quadraticAlgebra_of_isQuadraticExtension.md) |
+| [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak`](dossiers/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak.md) |
+| [`Arxiv.0805.3777.cprank_le_of_three_slices`](dossiers/Arxiv.0805.3777.cprank_le_of_three_slices.md) |
+| [`Arxiv.0805.3777.isGenericRank_matrix`](dossiers/Arxiv.0805.3777.isGenericRank_matrix.md) |
+| [`Arxiv.2602.05192.four_2`](dossiers/Arxiv.2602.05192.four_2.md) |
+| [`Arxiv.2602.05192.four_3`](dossiers/Arxiv.2602.05192.four_3.md) |
+| [`Arxiv.2605.02731.dean_conjecture.variants.four`](dossiers/Arxiv.2605.02731.dean_conjecture.variants.four.md) |
+| [`Arxiv.2606.03696.bondy_conjecture.variants.one`](dossiers/Arxiv.2606.03696.bondy_conjecture.variants.one.md) |
+| [`Arxiv.2606.03696.bondy_conjecture.variants.two`](dossiers/Arxiv.2606.03696.bondy_conjecture.variants.two.md) |
+| [`Arxiv.2607.05349.hasFiniteConcentration_of_hasMicroscopicWeighting`](dossiers/Arxiv.2607.05349.hasFiniteConcentration_of_hasMicroscopicWeighting.md) |
+| [`Arxiv.2607.27197.maxwell_conjecture.iterated`](dossiers/Arxiv.2607.27197.maxwell_conjecture.iterated.md) |
+| [`Arxiv.2607.27197.maxwell_conjecture.phiZero_critical_points`](dossiers/Arxiv.2607.27197.maxwell_conjecture.phiZero_critical_points.md) |
+| [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.petersen`](dossiers/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.petersen.md) |
+| [`Bugeaud09.problem_10_9.variants.measure_zero`](dossiers/Bugeaud09.problem_10_9.variants.measure_zero.md) |
+| [`Constant1a.c1a_upper_bound`](dossiers/Constant1a.c1a_upper_bound.md) |
