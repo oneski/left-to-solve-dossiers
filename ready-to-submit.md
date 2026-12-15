@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,671 dossiers waiting to submit.**
+**14,696 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14690,3 +14690,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-425205`](dossiers/mo-425205.md) |
 | [`mo-127761`](dossiers/mo-127761.md) |
 | [`mo-509066`](dossiers/mo-509066.md) |
+| [`arxiv-1808.00844`](dossiers/arxiv-1808.00844.md) |
+| [`mo-386754`](dossiers/mo-386754.md) |
+| [`mo-136724`](dossiers/mo-136724.md) |
+| [`mo-398032`](dossiers/mo-398032.md) |
+| [`mo-318881`](dossiers/mo-318881.md) |
+| [`Erdos409.erdos_409.parts.i`](dossiers/Erdos409.erdos_409.parts.i.md) |
+| [`mo-385193`](dossiers/mo-385193.md) |
+| [`mo-365060`](dossiers/mo-365060.md) |
+| [`mo-382757`](dossiers/mo-382757.md) |
+| [`Erdos357.erdos_357.parts.ii.bigO_version`](dossiers/Erdos357.erdos_357.parts.ii.bigO_version.md) |
+| [`mo-365570`](dossiers/mo-365570.md) |
+| [`oeis-a361714`](dossiers/oeis-a361714.md) |
+| [`mo-107497`](dossiers/mo-107497.md) |
+| [`arxiv-2103.02890`](dossiers/arxiv-2103.02890.md) |
+| [`SmithNumber.mcdaniel_infinitely_many_smith_numbers`](dossiers/SmithNumber.mcdaniel_infinitely_many_smith_numbers.md) |
+| [`oeis-a228456`](dossiers/oeis-a228456.md) |
+| [`mo-288165`](dossiers/mo-288165.md) |
+| [`mo-451766`](dossiers/mo-451766.md) |
+| [`Erdos1084.erdos_1084.variants.upper_d2`](dossiers/Erdos1084.erdos_1084.variants.upper_d2.md) |
+| [`mo-307288`](dossiers/mo-307288.md) |
+| [`oeis-a314065`](dossiers/oeis-a314065.md) |
+| [`mo-314352`](dossiers/mo-314352.md) |
+| [`mo-465890`](dossiers/mo-465890.md) |
+| [`Erdos205.erdos_205.parts.ii`](dossiers/Erdos205.erdos_205.parts.ii.md) |
+| [`mo-53174`](dossiers/mo-53174.md) |
