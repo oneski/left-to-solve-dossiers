@@ -1,6 +1,6 @@
 # Ready to submit
 
-**12,134 dossiers waiting to submit.**
+**12,159 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -12153,3 +12153,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-389104`](dossiers/mo-389104.md) |
 | [`oeis-a354075`](dossiers/oeis-a354075.md) |
 | [`mo-439891`](dossiers/mo-439891.md) |
+| [`mo-455676`](dossiers/mo-455676.md) |
+| [`mo-297753`](dossiers/mo-297753.md) |
+| [`mo-510870`](dossiers/mo-510870.md) |
+| [`mo-409999`](dossiers/mo-409999.md) |
+| [`mo-370392`](dossiers/mo-370392.md) |
+| [`mo-290383`](dossiers/mo-290383.md) |
+| [`oeis-a001954`](dossiers/oeis-a001954.md) |
+| [`oeis-a283107`](dossiers/oeis-a283107.md) |
+| [`mo-297486`](dossiers/mo-297486.md) |
+| [`oeis-a258073`](dossiers/oeis-a258073.md) |
+| [`mo-445548`](dossiers/mo-445548.md) |
+| [`arxiv-2607.08160`](dossiers/arxiv-2607.08160.md) |
+| [`wp-hermite-s-problem`](dossiers/wp-hermite-s-problem.md) |
+| [`mo-86981`](dossiers/mo-86981.md) |
+| [`mo-423760`](dossiers/mo-423760.md) |
+| [`mo-469831`](dossiers/mo-469831.md) |
+| [`mo-423839`](dossiers/mo-423839.md) |
+| [`oeis-a095415`](dossiers/oeis-a095415.md) |
+| [`oeis-a288476`](dossiers/oeis-a288476.md) |
+| [`oeis-a215944`](dossiers/oeis-a215944.md) |
+| [`oeis-a277089`](dossiers/oeis-a277089.md) |
+| [`oeis-a340493`](dossiers/oeis-a340493.md) |
+| [`mo-77621`](dossiers/mo-77621.md) |
+| [`mo-418215`](dossiers/mo-418215.md) |
+| [`oeis-a121636`](dossiers/oeis-a121636.md) |
