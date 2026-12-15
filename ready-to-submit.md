@@ -1,6 +1,6 @@
 # Ready to submit
 
-**13,850 dossiers waiting to submit.**
+**13,875 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -13869,3 +13869,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-84949`](dossiers/mo-84949.md) |
 | [`mo-385627`](dossiers/mo-385627.md) |
 | [`mo-188931`](dossiers/mo-188931.md) |
+| [`mo-413955`](dossiers/mo-413955.md) |
+| [`mo-321785`](dossiers/mo-321785.md) |
+| [`Green100.green_100.variants.residuallyFinite_isSofic`](dossiers/Green100.green_100.variants.residuallyFinite_isSofic.md) |
+| [`oeis-a322600`](dossiers/oeis-a322600.md) |
+| [`mo-404618`](dossiers/mo-404618.md) |
+| [`oeis-a045761`](dossiers/oeis-a045761.md) |
+| [`mo-392204`](dossiers/mo-392204.md) |
+| [`Green24.variants.lower_HL`](dossiers/Green24.variants.lower_HL.md) |
+| [`mo-301595`](dossiers/mo-301595.md) |
+| [`mo-351910`](dossiers/mo-351910.md) |
+| [`oeis-a333308`](dossiers/oeis-a333308.md) |
+| [`mo-461506`](dossiers/mo-461506.md) |
+| [`MaximalPrimeGap.infinite_maximalPrimeGapIndex`](dossiers/MaximalPrimeGap.infinite_maximalPrimeGapIndex.md) |
+| [`mo-139686`](dossiers/mo-139686.md) |
+| [`mo-55007`](dossiers/mo-55007.md) |
+| [`mo-460885`](dossiers/mo-460885.md) |
+| [`WrittenOnTheWallII.GraphConjecture25.conjecture25`](dossiers/WrittenOnTheWallII.GraphConjecture25.conjecture25.md) |
+| [`mo-371302`](dossiers/mo-371302.md) |
+| [`mo-44676`](dossiers/mo-44676.md) |
+| [`mo-351323`](dossiers/mo-351323.md) |
+| [`mo-325184`](dossiers/mo-325184.md) |
+| [`Erdos151.erdos_151.variants.sqrt_bound`](dossiers/Erdos151.erdos_151.variants.sqrt_bound.md) |
+| [`mo-499756`](dossiers/mo-499756.md) |
+| [`mo-241707`](dossiers/mo-241707.md) |
+| [`oeis-a267230`](dossiers/oeis-a267230.md) |
