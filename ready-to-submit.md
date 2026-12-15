@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,596 dossiers waiting to submit.**
+**15,600 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -15615,3 +15615,7 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-265169`](dossiers/mo-265169.md) |
 | [`mo-281718`](dossiers/mo-281718.md) |
 | [`oeis-a263001`](dossiers/oeis-a263001.md) |
+| [`mo-467031`](dossiers/mo-467031.md) |
+| [`arxiv-2610.40076`](dossiers/arxiv-2610.40076.md) |
+| [`mo-398173`](dossiers/mo-398173.md) |
+| [`mo-424999`](dossiers/mo-424999.md) |
