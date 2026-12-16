@@ -2784,161 +2784,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 363061: Subharmonic functions with reasonably non absolute continuous laplacian
 
-### [mo-373971](https://wiki.lefttosolve.com/api/task/mo-373971)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Uniform Frobenius bounds for the pseudoinverse
-
-### [mo-374097](https://wiki.lefttosolve.com/api/task/mo-374097)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Correspondence between Riemannian metrics and Euclidean embeddings
-
-### [mo-374537](https://wiki.lefttosolve.com/api/task/mo-374537)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Appending Vandermonde rows to a systematic encoder
-
-### [mo-374567](https://wiki.lefttosolve.com/api/task/mo-374567)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 374567
-
-### [mo-378439](https://wiki.lefttosolve.com/api/task/mo-378439)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nonuniqueness without a growth condition
-
-### [mo-380394](https://wiki.lefttosolve.com/api/task/mo-380394)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 380394: a sequence modified from the Catalan recurrence and 2-adic valuations
-
-### [mo-381579](https://wiki.lefttosolve.com/api/task/mo-381579)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Which matrix decompositions feature permutation matrices?
-
 ### [mo-387137](https://wiki.lefttosolve.com/api/task/mo-387137)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is there a nice way to define discrete enriched categories?
 
-### [mo-391408](https://wiki.lefttosolve.com/api/task/mo-391408)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Estimates for the off-diagonal double Möbius sum in an arithmetic progression
-
-### [mo-391668](https://wiki.lefttosolve.com/api/task/mo-391668)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-391668
-
-### [mo-396775](https://wiki.lefttosolve.com/api/task/mo-396775)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The one-dimensional min-max kernel in logarithmic coordinates
-
-### [mo-398367](https://wiki.lefttosolve.com/api/task/mo-398367)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Almost Lipschitz embedding of compact metric measure spaces into Euclidean spaces
-
-### [mo-401217](https://wiki.lefttosolve.com/api/task/mo-401217)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Two conjectures on a special type of graph: the second conjecture
-
-### [mo-402538](https://wiki.lefttosolve.com/api/task/mo-402538)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Monotonicity of the greedy selection distance
-
-### [mo-412430](https://wiki.lefttosolve.com/api/task/mo-412430)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Stinespring's theorem: can we choose the dilation to be an isometry?
-
-### [mo-414927](https://wiki.lefttosolve.com/api/task/mo-414927)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dual lower estimates and a counterexample for time differentiation
-
-### [mo-416360](https://wiki.lefttosolve.com/api/task/mo-416360)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Relation between polynomial convexity and Runge–Stein neighborhood bases
-
-### [mo-416877](https://wiki.lefttosolve.com/api/task/mo-416877)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-416877
-
-### [mo-418080](https://wiki.lefttosolve.com/api/task/mo-418080)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A question regarding Corollary 4.12 in Mumford's “Analytic construction of deg. Ab. Var.”
-
-### [mo-424611](https://wiki.lefttosolve.com/api/task/mo-424611)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Impossibility of making a Poisson-growing 1D lattice constant by deterministic time change
-
-### [mo-429722](https://wiki.lefttosolve.com/api/task/mo-429722)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An alternative (?) approach to differential ringoids
-
 ### [mo-433748](https://wiki.lefttosolve.com/api/task/mo-433748)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Riemann uniformization theorem (limit case)
-
-### [mo-437641](https://wiki.lefttosolve.com/api/task/mo-437641)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Proof of Crapo's complementation theorem
-
-### [mo-44888](https://wiki.lefttosolve.com/api/task/mo-44888)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finding globally minimal row subsets of an integer matrix which generate the full row span
-
-### [mo-449802](https://wiki.lefttosolve.com/api/task/mo-449802)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-449802
-
-### [mo-450820](https://wiki.lefttosolve.com/api/task/mo-450820)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: What do the Carnot groups act on?
 
 ### [mo-450832](https://wiki.lefttosolve.com/api/task/mo-450832)
 
