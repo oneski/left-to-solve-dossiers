@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,125 dossiers waiting to submit.**
+**14,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14144,3 +14144,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos292.erdos_292.variants.mul`](dossiers/Erdos292.erdos_292.variants.mul.md) |
 | [`Green75.green_75.variants.alon`](dossiers/Green75.green_75.variants.alon.md) |
 | [`Erdos174.erdos_174.variants.brick`](dossiers/Erdos174.erdos_174.variants.brick.md) |
+| [`Erdos1008.erdos_1008.variants.folkman`](dossiers/Erdos1008.erdos_1008.variants.folkman.md) |
+| [`Green24.variants.upper_HL`](dossiers/Green24.variants.upper_HL.md) |
+| [`PartitionParity.kolberg`](dossiers/PartitionParity.kolberg.md) |
+| [`OeisA217703.conjecture_2`](dossiers/OeisA217703.conjecture_2.md) |
+| [`Erdos111.erdos_111.variants.lower_bound`](dossiers/Erdos111.erdos_111.variants.lower_bound.md) |
+| [`SidorenkoConjecture.sidorenko_conjecture.variants.even_cycle`](dossiers/SidorenkoConjecture.sidorenko_conjecture.variants.even_cycle.md) |
+| [`Erdos627.erdos_627.variants.lower`](dossiers/Erdos627.erdos_627.variants.lower.md) |
+| [`Erdos91.erdos_91.test.circleSeven_optimal`](dossiers/Erdos91.erdos_91.test.circleSeven_optimal.md) |
+| [`Erdos329.erdos_329.variants.turan_1941`](dossiers/Erdos329.erdos_329.variants.turan_1941.md) |
+| [`Erdos232.erdos_232.variants.hexagonal_lower_bound`](dossiers/Erdos232.erdos_232.variants.hexagonal_lower_bound.md) |
+| [`Erdos214.erdos_214.variants.juhasz_twelve_points`](dossiers/Erdos214.erdos_214.variants.juhasz_twelve_points.md) |
+| [`Erdos629.erdos_629.variants.property_b`](dossiers/Erdos629.erdos_629.variants.property_b.md) |
+| [`Erdos723.erdos_723.variants.bruck_ryser`](dossiers/Erdos723.erdos_723.variants.bruck_ryser.md) |
+| [`Erdos552.erdos_552.parts.i`](dossiers/Erdos552.erdos_552.parts.i.md) |
+| [`Erdos210.erdos_210.variants.even_upper_bound`](dossiers/Erdos210.erdos_210.variants.even_upper_bound.md) |
+| [`Erdos368.erdos_368.variants.tendsto`](dossiers/Erdos368.erdos_368.variants.tendsto.md) |
+| [`Green85.green_85_loose`](dossiers/Green85.green_85_loose.md) |
+| [`Erdos596.erdos_596.variants.K4_K3_finite_ramsey`](dossiers/Erdos596.erdos_596.variants.K4_K3_finite_ramsey.md) |
+| [`Erdos617.erdos_617.variants.r_eq_3`](dossiers/Erdos617.erdos_617.variants.r_eq_3.md) |
+| [`Green51.green_51`](dossiers/Green51.green_51.md) |
+| [`Erdos812.erdos_812.variants.lower_bound`](dossiers/Erdos812.erdos_812.variants.lower_bound.md) |
+| [`Erdos470.erdos_470.variants.prime_gap_imp_inf_prim_weird`](dossiers/Erdos470.erdos_470.variants.prime_gap_imp_inf_prim_weird.md) |
+| [`Green72.no_three_in_line_le`](dossiers/Green72.no_three_in_line_le.md) |
+| [`Erdos329.exists_sidon_pos_density`](dossiers/Erdos329.exists_sidon_pos_density.md) |
+| [`Erdos211.erdos_211.variants.sharpness`](dossiers/Erdos211.erdos_211.variants.sharpness.md) |
