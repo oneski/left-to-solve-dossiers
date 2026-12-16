@@ -1,6 +1,6 @@
 # Scaled Hermite polynomials satisfy the backward heat equation and the raising relation
 
-**Left to Solve ID** `arxiv-2311.13071` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2311.13071) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/statements/arxiv-2311.13071.lean#L44-L52)
+**Left to Solve ID** `arxiv-2311.13071` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2311.13071) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/121509022149bc1c0a65b8a47ece6de353cf11ae/statements/arxiv-2311.13071.lean#L44-L52)
 
 ## Summary
 
@@ -8,7 +8,7 @@ The file defines the scaled Hermite polynomial of order n by the explicit finite
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2311_13071.main`](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/statements/arxiv-2311.13071.lean#L44-L52) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/d1322ab3029b7ec1f142f865d879220837c671f2/proofs/arxiv-2311.13071.lean#L160-L197); there are no reduction files or intermediate leaves. [#1068853] [#2263133]
+The root [`OMA.S_arxiv_2311_13071.main`](https://github.com/lefttosolve2/open-math-agents/blob/121509022149bc1c0a65b8a47ece6de353cf11ae/statements/arxiv-2311.13071.lean#L44-L52) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/121509022149bc1c0a65b8a47ece6de353cf11ae/proofs/arxiv-2311.13071.lean#L160-L197); there are no reduction files or intermediate leaves. [#1068853] [#2263133]
 
 ## Open hypotheses
 
@@ -32,4 +32,4 @@ The generating function is obtained by expanding the two exponentials, regroupin
 
 A concrete next step is to justify the stochastic application to signatures and quadratic variation, which requires integrating these polynomial identities along semimartingales. The stochastic calculus and tail asymptotics of the source paper are not formalized here. [#2263133]
 
-**Verification (2026-12-14).** Wiki index `d1322ab3029b7ec1f142f865d879220837c671f2`. Pinned Git blobs: `statements/arxiv-2311.13071.lean` sha1 `5753b3b7e094b43fd106edfa0d23bb20a3d8b3d5` (sha256 `1886b994d2cc2d478223d0075f6708566e2198c2131c250302c54e829f23e358`) and `proofs/arxiv-2311.13071.lean` sha1 `024cabb1f1cb345f2539092e6e5f3f113e7e94f6` (sha256 `0ce8ecf263d672fee3bda04d961e6e3a7b950f342cc1ab5ca0ed8bb307103252`); both byte-identical at upstream `main` `419d96173cd8c0c782c716424bb12362b9bef6ba`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1068853] [#2263133]
+**Verification (2026-12-15).** Wiki index `121509022149bc1c0a65b8a47ece6de353cf11ae`. Pinned Git blobs: `statements/arxiv-2311.13071.lean` sha1 `5753b3b7e094b43fd106edfa0d23bb20a3d8b3d5` (sha256 `1886b994d2cc2d478223d0075f6708566e2198c2131c250302c54e829f23e358`) and `proofs/arxiv-2311.13071.lean` sha1 `024cabb1f1cb345f2539092e6e5f3f113e7e94f6` (sha256 `0ce8ecf263d672fee3bda04d961e6e3a7b950f342cc1ab5ca0ed8bb307103252`); both byte-identical at upstream `main` `402bb1a3c5c9f6fc61e988e5aa4cf72cecb5eff4`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1068853] [#2263133]
