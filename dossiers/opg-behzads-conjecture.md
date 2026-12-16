@@ -1,72 +1,71 @@
+# Behzad’s total coloring conjecture for connected graphs
+
+**Left to Solve ID** `opg-behzads-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-behzads-conjecture)
+
 ## Summary
 
-**Total Colouring Conjecture (Behzad)** · Left to Solve ID `opg-behzads-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-behzads-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/statements/opg-behzads-conjecture.lean#L46-L50) [#1218570]
-
-Color vertices and edges simultaneously with at most D+2 colors. [#1218570]
+Color vertices and edges together with at most two more colors than the maximum degree, respecting adjacency and incidence. [`OMA.S_opg_behzads_conjecture.main`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/statements/opg-behzads-conjecture.lean#L46-L50) [#1218570]
 
 ## Reduction tree
 
-Frontier route [`opg-behzads-conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.lean#L449-L467) [#1055874] derives `opg-behzads-conjecture` from H1, H2. [#1218570]
-Frontier route [`opg-behzads-conjecture.R2.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H1.R2.lean#L439-L453) [#1055853] derives `opg-behzads-conjecture.R2.H1` from H1, H2, H3. [#1055860]
-Frontier route [`opg-behzads-conjecture.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H2.R1.lean#L32-L36) [#1055859] derives `opg-behzads-conjecture.R2.H2` from H1, H2. [#1055861]
-Frontier route [`opg-behzads-conjecture.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R1.lean#L51-L53) [#1055856] derives `opg-behzads-conjecture.R2.H2.R1.H2` from H1, H2. [#1055858]
-Additional reduction [`opg-behzads-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R1.lean#L205-L215) [#1055795] derives `opg-behzads-conjecture` from H1, H2. [#1218570]
-Additional reduction [`opg-behzads-conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R1.H2.R1.lean#L166-L178) [#1055786] derives `opg-behzads-conjecture.R1.H2` from H1, H2. [#1055788]
-Additional reduction [`opg-behzads-conjecture.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H1.R1.lean#L676-L678) [#1055843] derives `opg-behzads-conjecture.R2.H1` from H1, H2, H3. [#1055860]
-Additional reduction [`opg-behzads-conjecture.R2.H1.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H1.R1.H3.R1.lean#L1419-L1433) [#1055826] derives `opg-behzads-conjecture.R2.H1.R1.H3` from H1, H2. [#1055829]
-Additional reduction [`opg-behzads-conjecture.R2.H2.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R2.lean#L240-L243) [#2393386] derives `opg-behzads-conjecture.R2.H2.R1.H2` from H1, H2, H3. [#1055858]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-behzads-conjecture.R1.H1.lean#L103) establishes [`opg-behzads-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R1.lean#L23-L27) [#1055787]. Its target is `∀ (V : Type) [Fintype V] [Nonempty V] (G : SimpleGraph V) [DecidableRel G.Adj] (d : ℕ), G.IsRegularOfDegree d → G.IsBipartite → ∃ ce : G.edgeSet → Fin d, ∀ (e f : G.edgeSet), e ≠ f → (∃ v : V, v ∈ (e : Sym2 V) ∧ v ∈ (f : Sym2 V)) → ce e ≠ ce f`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-behzads-conjecture.R2.H1.R1.H1.lean#L960) establishes [`opg-behzads-conjecture.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H1.R1.lean#L32-L35) [#1055827]. Its target is `∀ (n : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj], G.Connected → G.IsRegularOfDegree 3 → ∃ (cv : Fin n → Fin 5) (ce : G.edgeSet → Fin 5), IsTotalColoring G cv ce`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-behzads-conjecture.R2.H1.R1.H2.lean#L2912) establishes [`opg-behzads-conjecture.R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H1.R1.lean#L38-L41) [#1055828]. Its target is `∀ (n : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj], G.Connected → 3 ≤ G.minDegree → G.maxDegree = 4 → ∃ (cv : Fin n → Fin 6) (ce : G.edgeSet → Fin 6), IsTotalColoring G cv ce`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-behzads-conjecture.R2.H1.R2.H1.lean#L9371) establishes [`opg-behzads-conjecture.R2.H1.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H1.R2.lean#L29-L43) [#1055844].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-behzads-conjecture.R2.H1.R2.H2.lean#L5234) establishes [`opg-behzads-conjecture.R2.H1.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H1.R2.lean#L47-L60) [#1055845].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-behzads-conjecture.R2.H1.R2.H3.lean#L10965) establishes [`opg-behzads-conjecture.R2.H1.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H1.R2.lean#L64-L95) [#1055846].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-behzads-conjecture.R2.H2.R1.H1.lean#L13) establishes [`opg-behzads-conjecture.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H2.R1.lean#L19-L23) [#1055857]. Its target is `∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj], 6 ≤ G.maxDegree → Fintype.card V ≤ G.maxDegree + 1 → ∃ (cv : V → Fin (G.maxDegree + 2)) (ce : G.edgeSet → Fin (G.maxDegree + 2)), IsTotalColoring G cv ce`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-behzads-conjecture.R2.H1.R1.H3.R1.H1.lean#L345) establishes [`opg-behzads-conjecture.R2.H1.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H1.R1.H3.R1.lean#L35-L46) [#1055796].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-behzads-conjecture.R2.H2.R1.H2.R1.H1.lean#L157) establishes [`opg-behzads-conjecture.R2.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R1.lean#L33-L41) [#1055854].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-behzads-conjecture.R2.H2.R1.H2.R2.H3.lean#L12) establishes [`opg-behzads-conjecture.R2.H2.R1.H2.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R2.lean#L28-L34) [#2393378].
+The current route uses opg-behzads-conjecture.R2, opg-behzads-conjecture.R2.H1.R2, opg-behzads-conjecture.R2.H2.R1, opg-behzads-conjecture.R2.H2.R1.H2.R1. Its remaining leaves are listed below.
+
+[`opg-behzads-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R1.lean#L205-L215) [#1055795] is conditional on `H1 → H2 → type_of% @OMA.S_opg_behzads_conjecture.main`.
+[`opg-behzads-conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R1.H2.R1.lean#L166-L178) [#1055786] is conditional on `H1 → H2 → OMA.R_opg_behzads_conjecture_R1.H2`.
+[`opg-behzads-conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.lean#L449-L467) [#1055874] is conditional on `H1 → H2 → type_of% @OMA.S_opg_behzads_conjecture.main`.
+[`opg-behzads-conjecture.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H1.R1.lean#L676-L678) [#1055843] is conditional on `H1 → H2 → H3 → OMA.R_opg_behzads_conjecture_R2.H1`.
+[`opg-behzads-conjecture.R2.H1.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H1.R1.H3.R1.lean#L1419-L1433) [#1055826] is conditional on `H1 → H2 → OMA.R_opg_behzads_conjecture_R2_H1_R1.H3`.
+[`opg-behzads-conjecture.R2.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H1.R2.lean#L439-L453) [#1055853] is conditional on `H1 → H2 → H3 → OMA.R_opg_behzads_conjecture_R2.H1`.
+[`opg-behzads-conjecture.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R1.lean#L32-L36) [#1055859] is conditional on `H1 → H2 → OMA.R_opg_behzads_conjecture_R2.H2`.
+[`opg-behzads-conjecture.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R1.lean#L51-L53) [#1055856] is conditional on `H1 → H2 → OMA.R_opg_behzads_conjecture_R2_H2_R1.H2`.
+[`opg-behzads-conjecture.R2.H2.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R2.lean#L240-L243) [#2393386] is conditional on `H1 → H2 → H3 → OMA.R_opg_behzads_conjecture_R2_H2_R1.H2`.
+[`opg-behzads-conjecture.R2.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R2.lean#L33-L37) [#2671282] is conditional on `H1 → H2 → OMA.R_opg_behzads_conjecture_R2.H2`.
+[Proof of opg-behzads-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/opg-behzads-conjecture.R1.H1.lean#L103-L106) [#1055787]
+[Proof of opg-behzads-conjecture.R2.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/opg-behzads-conjecture.R2.H1.R1.H1.lean#L960-L964) [#1055827]
+[Proof of opg-behzads-conjecture.R2.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/opg-behzads-conjecture.R2.H1.R1.H2.lean#L2912-L2936) [#1055828]
+[Proof of opg-behzads-conjecture.R2.H1.R1.H3.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/opg-behzads-conjecture.R2.H1.R1.H3.R1.H1.lean#L345-L349) [#1055796]
+[Proof of opg-behzads-conjecture.R2.H1.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/opg-behzads-conjecture.R2.H1.R2.H1.lean#L9371-L9396) [#1055844]
+[Proof of opg-behzads-conjecture.R2.H1.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/opg-behzads-conjecture.R2.H1.R2.H2.lean#L5234-L5235) [#1055845]
+[Proof of opg-behzads-conjecture.R2.H1.R2.H3](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/opg-behzads-conjecture.R2.H1.R2.H3.lean#L10965-L11013) [#1055846]
+[Proof of opg-behzads-conjecture.R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/opg-behzads-conjecture.R2.H2.R1.H1.lean#L13-L51) [#1055857]
+[Proof of opg-behzads-conjecture.R2.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/opg-behzads-conjecture.R2.H2.R1.H2.R1.H1.lean#L157-L318) [#1055854]
+[Proof of opg-behzads-conjecture.R2.H2.R1.H2.R2.H3](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/opg-behzads-conjecture.R2.H2.R1.H2.R2.H3.lean#L12-L222) [#2393378]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#1218570]
+- [`opg-behzads-conjecture.R2.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R1.lean#L45-L49) [#1055855]
 
-[`opg-behzads-conjecture.R2.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R1.lean#L45-L49) [#1055855]
-
-```lean
-∀ (n D : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj], G.Connected → 6 ≤ D → G.maxDegree ≤ D → D + 2 ≤ n → ∃ (cv : Fin n → Fin (D + 2)) (ce : G.edgeSet → Fin (D + 2)), OMA.S_opg_behzads_conjecture.IsTotalColoring G cv ce
-```
+  `∀ (n D : ℕ) (G : SimpleGraph (Fin n)) [DecidableRel G.Adj], G.Connected → 6 ≤ D → G.maxDegree ≤ D → D + 2 ≤ n → ∃ (cv : Fin n → Fin (D + 2)) (ce : G.edgeSet → Fin (D + 2)), OMA.S_opg_behzads_conjecture.IsTotalColoring G cv ce`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Delete a minimum-degree vertex and inspect the admissible color lists on its incident edges after coloring the smaller graph. Try repairing Hall deficiencies by swapping alternating color chains before assigning the vertex. [#1055855]
+The accepted small-order branch leaves connected graphs on at least D + 2 vertices with maximum degree bounded by D ≥ 6. The alternative split at degrees six and seven uses the actual maximum degree, so its hypotheses differ from the bound D.
+
+- [`opg-behzads-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R1.lean#L31-L40) [#1055788] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R1.H2.R1.lean#L152-L156) [#1055784] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R1.H2.R1.lean#L160-L164) [#1055785] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.lean#L32-L36) [#1055860] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.lean#L39-L43) [#1055861] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H1.R1.lean#L44-L47) [#1055829] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H1.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H1.R1.H3.R1.lean#L51-L58) [#1055797] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R1.lean#L26-L30) [#1055858] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H2.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R2.lean#L16-L19) [#2393376] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H2.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R2.lean#L22-L25) [#2393377] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R2.lean#L20-L24) [#2671280] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R2.lean#L27-L31) [#2671281] (open) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R1.lean#L23-L27) [#1055787] (solved) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H1.R1.lean#L32-L35) [#1055827] (solved) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H1.R1.lean#L38-L41) [#1055828] (solved) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H1.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H1.R1.H3.R1.lean#L35-L46) [#1055796] (solved) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H1.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H1.R2.lean#L29-L43) [#1055844] (solved) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H1.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H1.R2.lean#L47-L60) [#1055845] (solved) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H1.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H1.R2.lean#L64-L95) [#1055846] (solved) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R1.lean#L19-L23) [#1055857] (solved) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R1.lean#L33-L41) [#1055854] (solved) The complete quantified statement is in the linked declaration.
+- [`opg-behzads-conjecture.R2.H2.R1.H2.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/reductions/opg-behzads-conjecture.R2.H2.R1.H2.R2.lean#L28-L34) [#2393378] (solved) The complete quantified statement is in the linked declaration.
 
 ## Attempts and obstacles
 
-An edge color must avoid both endpoint colors. A swap legal for ordinary edge coloring may violate an incidence condition. [#1055855]
+Try deleting a vertex of degree at most two. After coloring the smaller graph componentwise, each incident edge excludes at most D colors at its old endpoint. Choose distinct remaining colors, then color the restored vertex avoiding at most four colors. The high minimum-degree case remains.
 
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1218570]
-
-Pending work by proof path
-
-- `proofs/opg-behzads-conjecture.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H1.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H1.R2.H1.lean` — pending listing for PR #227681 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H1.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H1.R2.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H1.R1.H3.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H1.R1.H3.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H2.R1.H2.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H2.R1.H2.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-behzads-conjecture.R2.H2.R1.H2.R2.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-16 at wiki index `2d7e08e8f496e94fa5c41b790fac2a1101818efc` against upstream main `d510b30f03f945ee6ebd194a1247166a9c1b209d`. Checked paths `proofs/opg-behzads-conjecture.R1.H1.lean` `proofs/opg-behzads-conjecture.R2.H1.R1.H1.lean` `proofs/opg-behzads-conjecture.R2.H1.R1.H2.lean` `proofs/opg-behzads-conjecture.R2.H1.R1.H3.R1.H1.lean` `proofs/opg-behzads-conjecture.R2.H1.R2.H1.lean` `proofs/opg-behzads-conjecture.R2.H1.R2.H2.lean` `proofs/opg-behzads-conjecture.R2.H1.R2.H3.lean` `proofs/opg-behzads-conjecture.R2.H2.R1.H1.lean` `proofs/opg-behzads-conjecture.R2.H2.R1.H2.R1.H1.lean` `proofs/opg-behzads-conjecture.R2.H2.R1.H2.R1.H2.lean` `proofs/opg-behzads-conjecture.R2.H2.R1.H2.R2.H3.lean` `proofs/opg-behzads-conjecture.lean` `reductions/opg-behzads-conjecture.R1.H2.R1.lean` `reductions/opg-behzads-conjecture.R1.lean` `reductions/opg-behzads-conjecture.R2.H1.R1.H3.R1.lean` `reductions/opg-behzads-conjecture.R2.H1.R1.lean` `reductions/opg-behzads-conjecture.R2.H1.R2.lean` `reductions/opg-behzads-conjecture.R2.H2.R1.H2.R1.lean` `reductions/opg-behzads-conjecture.R2.H2.R1.H2.R2.lean` `reductions/opg-behzads-conjecture.R2.H2.R1.lean` `reductions/opg-behzads-conjecture.R2.H2.R2.lean` `reductions/opg-behzads-conjecture.R2.lean` `statements/opg-behzads-conjecture.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.

@@ -156,12 +156,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Computing Bayes–Nash equilibria in Bayesian simple security games
 
-### [OeisA245211.conjecture](https://wiki.lefttosolve.com/api/task/OeisA245211.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sum of $d \cdot \tau(d)$ over proper divisors $d$ of $n$
-
 ### [wpc-yang-mills-existence-and-mass-gap](https://wiki.lefttosolve.com/api/task/wpc-yang-mills-existence-and-mass-gap)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -173,12 +167,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Zhi-Wei Sun's Conjecture (A287616)
-
-### [arxiv-1811.10503](https://wiki.lefttosolve.com/api/task/arxiv-1811.10503)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sun's conjecture on distinct powers a₁, a₂², …, aₙⁿ
 
 ### [PoincareConjecture.poincare_conjecture.variants.dimension_two](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.dimension_two)
 
@@ -240,12 +228,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Frobenius' subgroup conjecture
 
-### [aist-loebl-komlos-sos-conjecture](https://wiki.lefttosolve.com/api/task/aist-loebl-komlos-sos-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Loebl-Komlos-Sos conjecture
-
 ### [Erdos588.erdos_588](https://wiki.lefttosolve.com/api/task/Erdos588.erdos_588)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -284,23 +266,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 2 of 9 -->
 
-### [Erdos1107.erdos_1107.variants.two](https://wiki.lefttosolve.com/api/task/Erdos1107.erdos_1107.variants.two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1107 — two
-
 ### [oeis-a000041](https://wiki.lefttosolve.com/api/task/oeis-a000041)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A000041: a(n) is the number of partitions of n (the partition numbers).
-
-### [DeterminantalConjecture.determinantal_conjecture](https://wiki.lefttosolve.com/api/task/DeterminantalConjecture.determinantal_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Determinantal conjecture
 
 ### [oeis-a007299](https://wiki.lefttosolve.com/api/task/oeis-a007299)
 
@@ -314,23 +284,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A307792: Triangular numbers t(n) such that n / (product of decimal digits of t(n)) is an integer.
 
-### [OeisA117545.conjecture](https://wiki.lefttosolve.com/api/task/OeisA117545.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Least $k$ such that cyclotomic polynomial $\Phi_k(n)$ is prime
-
 ### [Erdos561.erdos_561](https://wiki.lefttosolve.com/api/task/Erdos561.erdos_561)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 561
-
-### [Goormaghtigh.goormaghtigh_conjecture](https://wiki.lefttosolve.com/api/task/Goormaghtigh.goormaghtigh_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Goormaghtigh conjecture
 
 ### [mo-258842](https://wiki.lefttosolve.com/api/task/mo-258842)
 
@@ -349,12 +307,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Seymour's r-graph conjecture
-
-### [SymbolLengthMilnorKTheory.symbol_length_problem.variants.bounded](https://wiki.lefttosolve.com/api/task/SymbolLengthMilnorKTheory.symbol_length_problem.variants.bounded)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The symbol length of $K^M_n(\mathbb{C}(x_1, \dots, x_m))/p$ — bounded
 
 ### [arxiv-2203.16658](https://wiki.lefttosolve.com/api/task/arxiv-2203.16658)
 
@@ -379,12 +331,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A268112: Numbers k for which the numerator of the k-th harmonic number H_k is divisible by the third power of a prime less than k.
-
-### [OeisA231830.conjecture](https://wiki.lefttosolve.com/api/task/OeisA231830.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sequence designed to show there are infinitely many primes congruent to $1$ modulo $4$
 
 ### [mo-491762](https://wiki.lefttosolve.com/api/task/mo-491762)
 
@@ -433,12 +379,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-kusner-conjecture
-
-### [Erdos11.erdos_11.variants.two_pow_two](https://wiki.lefttosolve.com/api/task/Erdos11.erdos_11.variants.two_pow_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 11 — two pow two
 
 ### [mo-393993](https://wiki.lefttosolve.com/api/task/mo-393993)
 
@@ -567,12 +507,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Dissection into orthoschemes: is it possible for simplices of every dimension?
-
-### [arxiv-1812.06288](https://wiki.lefttosolve.com/api/task/arxiv-1812.06288)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Chen–Chvátal conjecture (a De Bruijn–Erdős theorem in metric spaces)
 
 ### [arxiv-2002.12874](https://wiki.lefttosolve.com/api/task/arxiv-2002.12874)
 
