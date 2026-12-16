@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,475 dossiers waiting to submit.**
+**16,450 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -3047,28 +3047,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a094262`](dossiers/oeis-a094262.md) |
 | [`oeis-a085376`](dossiers/oeis-a085376.md) |
 | [`mo-414669`](dossiers/mo-414669.md) |
-| [`oeis-a084013`](dossiers/oeis-a084013.md) |
-| [`oeis-a084262`](dossiers/oeis-a084262.md) |
-| [`oeis-a090996`](dossiers/oeis-a090996.md) |
-| [`oeis-a091258`](dossiers/oeis-a091258.md) |
-| [`oeis-a093875`](dossiers/oeis-a093875.md) |
-| [`oeis-a095149`](dossiers/oeis-a095149.md) |
-| [`oeis-a096135`](dossiers/oeis-a096135.md) |
-| [`oeis-a100099`](dossiers/oeis-a100099.md) |
-| [`oeis-a106628`](dossiers/oeis-a106628.md) |
-| [`oeis-a108430`](dossiers/oeis-a108430.md) |
-| [`oeis-a110545`](dossiers/oeis-a110545.md) |
-| [`oeis-a113424`](dossiers/oeis-a113424.md) |
-| [`oeis-a114467`](dossiers/oeis-a114467.md) |
-| [`oeis-a114726`](dossiers/oeis-a114726.md) |
-| [`oeis-a116863`](dossiers/oeis-a116863.md) |
-| [`oeis-a117386`](dossiers/oeis-a117386.md) |
-| [`oeis-a118534`](dossiers/oeis-a118534.md) |
-| [`oeis-a120860`](dossiers/oeis-a120860.md) |
-| [`oeis-a120862`](dossiers/oeis-a120862.md) |
-| [`oeis-a122536`](dossiers/oeis-a122536.md) |
-| [`oeis-a124380`](dossiers/oeis-a124380.md) |
-| [`oeis-a124496`](dossiers/oeis-a124496.md) |
 | [`Erdos522.erdos_522.variants.number_real_roots`](dossiers/Erdos522.erdos_522.variants.number_real_roots.md) |
 | [`Erdos17.erdos_17.variants.upper_Elsholtz`](dossiers/Erdos17.erdos_17.variants.upper_Elsholtz.md) |
 | [`Arxiv.2606.03696.bondy_conjecture.variants.three`](dossiers/Arxiv.2606.03696.bondy_conjecture.variants.three.md) |
@@ -3120,9 +3098,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-514879`](dossiers/mo-514879.md) |
 | [`mo-93726`](dossiers/mo-93726.md) |
 | [`oeis-a124642`](dossiers/oeis-a124642.md) |
-| [`oeis-a129393`](dossiers/oeis-a129393.md) |
-| [`oeis-a133158`](dossiers/oeis-a133158.md) |
-| [`oeis-a136301`](dossiers/oeis-a136301.md) |
 | [`oeis-a138312`](dossiers/oeis-a138312.md) |
 | [`oeis-a138313`](dossiers/oeis-a138313.md) |
 | [`oeis-a138320`](dossiers/oeis-a138320.md) |
