@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,375 dossiers waiting to submit.**
+**14,400 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14394,3 +14394,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-481486`](dossiers/mo-481486.md) |
 | [`oeis-a271487`](dossiers/oeis-a271487.md) |
 | [`arxiv-1810.02425`](dossiers/arxiv-1810.02425.md) |
+| [`mo-449281`](dossiers/mo-449281.md) |
+| [`mo-456507`](dossiers/mo-456507.md) |
+| [`oeis-a316144`](dossiers/oeis-a316144.md) |
+| [`mo-393975`](dossiers/mo-393975.md) |
+| [`mo-46930`](dossiers/mo-46930.md) |
+| [`oeis-a219167`](dossiers/oeis-a219167.md) |
+| [`oeis-a079665`](dossiers/oeis-a079665.md) |
+| [`oeis-a223840`](dossiers/oeis-a223840.md) |
+| [`mo-385134`](dossiers/mo-385134.md) |
+| [`arxiv-1809.04186`](dossiers/arxiv-1809.04186.md) |
+| [`mo-467389`](dossiers/mo-467389.md) |
+| [`mo-397935`](dossiers/mo-397935.md) |
+| [`mo-250387`](dossiers/mo-250387.md) |
+| [`oeis-a359262`](dossiers/oeis-a359262.md) |
+| [`mo-224915`](dossiers/mo-224915.md) |
+| [`wp-deligne-s-conjecture-on-hochschild-cohomology`](dossiers/wp-deligne-s-conjecture-on-hochschild-cohomology.md) |
+| [`mo-225374`](dossiers/mo-225374.md) |
+| [`oeis-a378578`](dossiers/oeis-a378578.md) |
+| [`mo-334710`](dossiers/mo-334710.md) |
+| [`oeis-a314159`](dossiers/oeis-a314159.md) |
+| [`mo-433613`](dossiers/mo-433613.md) |
+| [`mo-501512`](dossiers/mo-501512.md) |
+| [`aist-erdos-squares-in-a-square`](dossiers/aist-erdos-squares-in-a-square.md) |
+| [`mo-510189`](dossiers/mo-510189.md) |
+| [`mo-364277`](dossiers/mo-364277.md) |
