@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,150 dossiers waiting to submit.**
+**14,175 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14169,3 +14169,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki_graphs`](dossiers/Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki_graphs.md) |
 | [`Green93.green_93`](dossiers/Green93.green_93.md) |
 | [`Erdos146.erdos_146`](dossiers/Erdos146.erdos_146.md) |
+| [`Erdos252.erdos_252.variants.k_eq_four`](dossiers/Erdos252.erdos_252.variants.k_eq_four.md) |
+| [`Erdos80.erdos_80.parts.i`](dossiers/Erdos80.erdos_80.parts.i.md) |
+| [`Kourovka.1.35c.kourovka_1_35c`](dossiers/Kourovka.1.35c.kourovka_1_35c.md) |
+| [`Erdos105.erdos_105.variants.beck_szemeredi_trotter`](dossiers/Erdos105.erdos_105.variants.beck_szemeredi_trotter.md) |
+| [`Erdos1042.erdos_1042.variants.connected_le_quarter`](dossiers/Erdos1042.erdos_1042.variants.connected_le_quarter.md) |
+| [`Erdos510.erdos_510.variants.ruzsa`](dossiers/Erdos510.erdos_510.variants.ruzsa.md) |
+| [`ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.quadratic`](dossiers/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.quadratic.md) |
+| [`Erdos1109.erdos_1109.variants.konyagin_lower`](dossiers/Erdos1109.erdos_1109.variants.konyagin_lower.md) |
+| [`CernyConjecture.shitov_upper_bound`](dossiers/CernyConjecture.shitov_upper_bound.md) |
+| [`EisenbudGreenHarris.eisenbud_green_harris.variants.clements_lindstrom`](dossiers/EisenbudGreenHarris.eisenbud_green_harris.variants.clements_lindstrom.md) |
+| [`Arxiv.0805.3777.isMaxRank_three_three_five_bounds`](dossiers/Arxiv.0805.3777.isMaxRank_three_three_five_bounds.md) |
+| [`Erdos771.erdos_771.variants.erdos_graham_lower`](dossiers/Erdos771.erdos_771.variants.erdos_graham_lower.md) |
+| [`Erdos819.erdos_819.variants.erdos_freud_lower`](dossiers/Erdos819.erdos_819.variants.erdos_freud_lower.md) |
+| [`Erdos83.erdos_83.variants.ahlswede_khachatrian`](dossiers/Erdos83.erdos_83.variants.ahlswede_khachatrian.md) |
+| [`Arxiv.1701.08900.second_moment`](dossiers/Arxiv.1701.08900.second_moment.md) |
+| [`Erdos305.erdos_305.variants.liu_sawhney`](dossiers/Erdos305.erdos_305.variants.liu_sawhney.md) |
+| [`Erdos1036.erdos_1036.variants.alon_hajnal`](dossiers/Erdos1036.erdos_1036.variants.alon_hajnal.md) |
+| [`Green26.green_26`](dossiers/Green26.green_26.md) |
+| [`Sendov.sendov_conjecture.variants.le_eight`](dossiers/Sendov.sendov_conjecture.variants.le_eight.md) |
+| [`Erdos1182.erdos_1182.parts.i`](dossiers/Erdos1182.erdos_1182.parts.i.md) |
+| [`Constant1a.mem_Ico_c1a`](dossiers/Constant1a.mem_Ico_c1a.md) |
+| [`Erdos351.erdos_351.variants.X`](dossiers/Erdos351.erdos_351.variants.X.md) |
+| [`MoserWorm.convex_mosers_worm_problem_upper_bound`](dossiers/MoserWorm.convex_mosers_worm_problem_upper_bound.md) |
+| [`Erdos228.erdos_228`](dossiers/Erdos228.erdos_228.md) |
+| [`SpectralSetProduct.isSpectral_right_of_product_two_dimensional`](dossiers/SpectralSetProduct.isSpectral_right_of_product_two_dimensional.md) |
