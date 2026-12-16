@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,225 dossiers waiting to submit.**
+**14,250 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14244,3 +14244,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Constant14.c14_upper_bound_improved`](dossiers/Constant14.c14_upper_bound_improved.md) |
 | [`OeisA218656.conjecture_4`](dossiers/OeisA218656.conjecture_4.md) |
 | [`Erdos30.erdos_30.variants.O_one`](dossiers/Erdos30.erdos_30.variants.O_one.md) |
+| [`mo-455229`](dossiers/mo-455229.md) |
+| [`mo-292344`](dossiers/mo-292344.md) |
+| [`oeis-a228947`](dossiers/oeis-a228947.md) |
+| [`oeis-a232802`](dossiers/oeis-a232802.md) |
+| [`oeis-a242131`](dossiers/oeis-a242131.md) |
+| [`oeis-a249565`](dossiers/oeis-a249565.md) |
+| [`oeis-a261281`](dossiers/oeis-a261281.md) |
+| [`oeis-a271671`](dossiers/oeis-a271671.md) |
+| [`oeis-a308584`](dossiers/oeis-a308584.md) |
+| [`oeis-a347391`](dossiers/oeis-a347391.md) |
+| [`oeis-a352628`](dossiers/oeis-a352628.md) |
+| [`oeis-a366377`](dossiers/oeis-a366377.md) |
+| [`oeis-a376336`](dossiers/oeis-a376336.md) |
+| [`oeis-a387889`](dossiers/oeis-a387889.md) |
+| [`oeis-a393029`](dossiers/oeis-a393029.md) |
+| [`oeis-a396908`](dossiers/oeis-a396908.md) |
+| [`opg-3-edge-coloring-conjecture`](dossiers/opg-3-edge-coloring-conjecture.md) |
+| [`opg-intersecting-two-perfect-matchings`](dossiers/opg-intersecting-two-perfect-matchings.md) |
+| [`wp-find-the-value-of-the-de-bruijn-newman-constant`](dossiers/wp-find-the-value-of-the-de-bruijn-newman-constant.md) |
+| [`mo-214595`](dossiers/mo-214595.md) |
+| [`oeis-a052999`](dossiers/oeis-a052999.md) |
+| [`Erdos1056.erdos_1056.variants.noll_simmons`](dossiers/Erdos1056.erdos_1056.variants.noll_simmons.md) |
+| [`Erdos382.erdos_382.parts.ii`](dossiers/Erdos382.erdos_382.parts.ii.md) |
+| [`LegendreConjecture.legendre_conjecture`](dossiers/LegendreConjecture.legendre_conjecture.md) |
+| [`OeisA238568.conjecture_3`](dossiers/OeisA238568.conjecture_3.md) |
