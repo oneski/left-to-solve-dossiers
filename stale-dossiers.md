@@ -2796,107 +2796,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Riemann uniformization theorem (limit case)
 
-### [mo-450832](https://wiki.lefttosolve.com/api/task/mo-450832)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Differentiation in the Green–Griffiths jet presentation
-
 ### [mo-456270](https://wiki.lefttosolve.com/api/task/mo-456270)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A local obstruction for a fixed vector potential
 
-### [mo-461192](https://wiki.lefttosolve.com/api/task/mo-461192)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-461192
-
-### [mo-463808](https://wiki.lefttosolve.com/api/task/mo-463808)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Spectrum of an almost Hamiltonian matrix
-
-### [mo-468328](https://wiki.lefttosolve.com/api/task/mo-468328)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Basis vectors using anti-commuting operators?
-
-### [mo-469808](https://wiki.lefttosolve.com/api/task/mo-469808)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Upper and lower bounds on the number of solutions to `π/4 = ∑_{k=1}^{n} c_k arctan (1/x_k)`
-
-### [mo-471372](https://wiki.lefttosolve.com/api/task/mo-471372)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there an alternating power functor on braided monoidal categories?
-
-### [mo-473010](https://wiki.lefttosolve.com/api/task/mo-473010)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Trace morphism in Deligne/Milne's Tannakian categories
-
-### [mo-474344](https://wiki.lefttosolve.com/api/task/mo-474344)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: interchange of integrals and semigroup without the semigroup being an integral operator
-
-### [mo-475475](https://wiki.lefttosolve.com/api/task/mo-475475)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Some details about relationship between central charges and second cohomology group of the Lie algebra
-
-### [mo-476604](https://wiki.lefttosolve.com/api/task/mo-476604)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-476604
-
-### [mo-476639](https://wiki.lefttosolve.com/api/task/mo-476639)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-476639
-
-### [mo-487270](https://wiki.lefttosolve.com/api/task/mo-487270)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ordinal Union Implies the Axiom of Union (MO #487270)
-
-### [mo-491013](https://wiki.lefttosolve.com/api/task/mo-491013)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When is `K[Sₙ] → End_K(V^{⊗r})` injective?
-
 ### [mo-496608](https://wiki.lefttosolve.com/api/task/mo-496608)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Linear clique bounds for the coordinate product of differences
-
-### [mo-496976](https://wiki.lefttosolve.com/api/task/mo-496976)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Functions which are singular on intersections of divisors
-
-### [mo-50051](https://wiki.lefttosolve.com/api/task/mo-50051)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Holonomy around a bounding curve (the holonomy form of Gauss–Bonnet)
 
 ### [mo-501488](https://wiki.lefttosolve.com/api/task/mo-501488)
 
@@ -2918,12 +2828,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Nonexpansive bijections of ℵ₁-dense planar sets under Martin's axiom
 
-### [mo-507295](https://wiki.lefttosolve.com/api/task/mo-507295)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Symmetry-invariant (local) Hodge decomposition
-
 ### [mo-508114](https://wiki.lefttosolve.com/api/task/mo-508114)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2936,59 +2840,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: CW homotopy type of homeomorphism spaces of compact manifolds
 
-### [mo-513029](https://wiki.lefttosolve.com/api/task/mo-513029)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there a computable quandle whose left multiplication group is not computable?
-
-### [mo-61040](https://wiki.lefttosolve.com/api/task/mo-61040)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Computing the Chern class for a flat line bundle using the holonomy group?
-
-### [mo-63272](https://wiki.lefttosolve.com/api/task/mo-63272)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Which connections annihilate the curvature of a given connection?
-
-### [mo-67334](https://wiki.lefttosolve.com/api/task/mo-67334)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An optimal (8, 5, 2) covering design
-
 ### [mo-76372](https://wiki.lefttosolve.com/api/task/mo-76372)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MO 76372: rational independence of ratios of logarithms of primes
 
-### [mo-78973](https://wiki.lefttosolve.com/api/task/mo-78973)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A disconnected superset of a connected subgraph
-
 ### [mo-82173](https://wiki.lefttosolve.com/api/task/mo-82173)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Hyperbolicity of automatic groups without a rank-two free abelian subgroup
-
-### [mse-3241568](https://wiki.lefttosolve.com/api/task/mse-3241568)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mse-3241568
-
-### [mse-4325531](https://wiki.lefttosolve.com/api/task/mse-4325531)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When a null set is countable
 
 ### [mse-4522800](https://wiki.lefttosolve.com/api/task/mse-4522800)
 
