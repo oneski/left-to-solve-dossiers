@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,175 dossiers waiting to submit.**
+**14,200 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14194,3 +14194,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos1085.erdos_1085.variants.lower_d3`](dossiers/Erdos1085.erdos_1085.variants.lower_d3.md) |
 | [`Erdos1162.erdos_1162`](dossiers/Erdos1162.erdos_1162.md) |
 | [`OeisA92243.conjecture1`](dossiers/OeisA92243.conjecture1.md) |
+| [`Green19.green_19`](dossiers/Green19.green_19.md) |
+| [`Erdos651.erdos_651.variants.pohoata_zakharov`](dossiers/Erdos651.erdos_651.variants.pohoata_zakharov.md) |
+| [`Borsuk.borsuk_conjecture.four.eight_parts`](dossiers/Borsuk.borsuk_conjecture.four.eight_parts.md) |
+| [`RegularPrimes.small_regular_primes`](dossiers/RegularPrimes.small_regular_primes.md) |
+| [`Bloch.landauConstant_lower_bound`](dossiers/Bloch.landauConstant_lower_bound.md) |
+| [`Erdos946.erdos_946.variants.hildebrand_lower_bound`](dossiers/Erdos946.erdos_946.variants.hildebrand_lower_bound.md) |
+| [`Erdos323.erdos_323.variants.k_eq_2`](dossiers/Erdos323.erdos_323.variants.k_eq_2.md) |
+| [`Erdos1130.erdos_1130.variants.canonical`](dossiers/Erdos1130.erdos_1130.variants.canonical.md) |
+| [`Erdos295.erdos_295.variants.erdos_straus`](dossiers/Erdos295.erdos_295.variants.erdos_straus.md) |
+| [`Erdos1204.erdos_1204.variants.A_lower`](dossiers/Erdos1204.erdos_1204.variants.A_lower.md) |
+| [`Erdos1032.erdos_1032.variants.five`](dossiers/Erdos1032.erdos_1032.variants.five.md) |
+| [`Kourovka.19.25.kourovka_19_25`](dossiers/Kourovka.19.25.kourovka_19_25.md) |
+| [`Green70.green_70.variants.empty_pentagon`](dossiers/Green70.green_70.variants.empty_pentagon.md) |
+| [`MonochromaticQuantumGraph.eqSystem6_no_solution_ge3`](dossiers/MonochromaticQuantumGraph.eqSystem6_no_solution_ge3.md) |
+| [`Erdos186.erdos_186`](dossiers/Erdos186.erdos_186.md) |
+| [`oeis-a122047`](dossiers/oeis-a122047.md) |
+| [`mo-388967`](dossiers/mo-388967.md) |
+| [`oeis-a245159`](dossiers/oeis-a245159.md) |
+| [`mo-277035`](dossiers/mo-277035.md) |
+| [`oeis-a332878`](dossiers/oeis-a332878.md) |
+| [`oeis-a085577`](dossiers/oeis-a085577.md) |
+| [`oeis-a164734`](dossiers/oeis-a164734.md) |
+| [`mo-121687`](dossiers/mo-121687.md) |
+| [`Erdos499.vanDerWaerden`](dossiers/Erdos499.vanDerWaerden.md) |
+| [`Erdos964.erdos_964.variants.eberhard`](dossiers/Erdos964.erdos_964.variants.eberhard.md) |
