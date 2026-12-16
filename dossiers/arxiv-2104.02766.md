@@ -4,30 +4,22 @@
 
 ## Summary
 
-Lemma 58 of Koppen, Faria Martins and Martin defines a gauge action on fully flat colourings of a cell complex, colourings of edges by a group $G$ and of plaquettes by a group $X$ on which $G$ acts. The formal statement asks that the gauge transformation, acting on edges by $g(s)\,c(e)\,g(t)^{-1}$ and on plaquettes by $g(\mathrm{base})\cdot c(p)$, preserves full flatness and defines a group action of $G^V$. The accepted proof establishes it. [#1065556] [#1301518]
+Lemma 58 of Koppen, Faria Martins and Martin defines a gauge action on fully flat colourings of a cell complex, colourings of edges by a group $G$ and of plaquettes by a group $X$ on which $G$ acts. The formal statement asks that the gauge transformation, acting on edges by $g(s)\,c(e)\,g(t)^{-1}$ and on plaquettes by $g(\mathrm{base})\cdot c(p)$, preserves full flatness and defines a group action of $G^V$. The accepted proof establishes it. [#1065556] [#2653454]
 
 ## Reduction tree
 
-The [accepted `OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/0fb2378a7802556daa5e27631ebd99891498866c/proofs/arxiv-2104.02766.lean#L35-L52) proves the [root `OMA.S_arxiv_2104_02766.main`](https://github.com/lefttosolve2/open-math-agents/blob/0fb2378a7802556daa5e27631ebd99891498866c/statements/arxiv-2104.02766.lean#L48-L53) directly. There are no reduction files and no intermediate hypotheses. [#1301518] [#1065556]
+The statement [`OMA.S_arxiv_2104_02766.main`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/statements/arxiv-2104.02766.lean#L48-L53) [#1065556] is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2104.02766.lean#L18-L44) [#2653454]. The indexed tree has no intermediate reduction.
 
 ## Open hypotheses
 
-No open leaves. Proposition proved at the root. [#1065556] [#1301518]
-
-```lean
-∀ {V E P G X : Type} [Fintype V] [Fintype E] [Fintype P]
-  [Group G] [Fintype G] [Group X] [Fintype X] [MulDistribMulAction G X]
-  (D : CellPaths V E P),
-  ∃ action : MulAction (V → G) {c : (E → G) × (P → X) // FullyFlat D c},
-    ∀ g c, (action.smul g c).val = gaugeTransform D g c.val
-```
+No open leaves remain. The accepted theorem targets `type_of% @OMA.S_arxiv_2104_02766.main`. [#2653454]
 
 ## Useful lemmas
 
-[`transport`](https://github.com/lefttosolve2/open-math-agents/blob/0fb2378a7802556daa5e27631ebd99891498866c/proofs/arxiv-2104.02766.lean#L11) shows that the holonomy along a walk from $u$ to $v$ transforms to $g(u)\cdot\mathrm{hol}\cdot g(v)^{-1}$, because the gauge factors at internal vertices cancel. [`preserve`](https://github.com/lefttosolve2/open-math-agents/blob/0fb2378a7802556daa5e27631ebd99891498866c/proofs/arxiv-2104.02766.lean#L24) applies this to boundary walks, giving flatness of plaquettes, and to the left and right paths of each edge, giving the edge compatibility condition. [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/0fb2378a7802556daa5e27631ebd99891498866c/proofs/arxiv-2104.02766.lean#L35) defines the action on fully flat colourings and checks the identity and composition laws componentwise. [#1301518]
+First show that the gauge transform preserves full flatness, so the operation lands in the subtype. The action laws reduce to equality of the underlying edge and face components. [#2653454]
 
 ## Attempts and obstacles
 
-The paper then builds a Hamiltonian model whose ground states are gauge-invariant fully flat colourings. A next step is to formalize that the number of gauge orbits of fully flat colourings on a closed surface is a topological invariant, or at least to compute it for a sphere or torus with a small crossed module. [#1301518]
+After subtype and product extensionality, use group cancellation on each edge and the scalar action law on each face. Keeping the components separate prevents the noncommutative edge calculation from being mixed with the face action. [#1065556] [#2653454]
 
-**Verification.** 2026-12-14 · Wiki index `0fb2378a7802556daa5e27631ebd99891498866c`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/0fb2378a7802556daa5e27631ebd99891498866c/statements/arxiv-2104.02766.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/0fb2378a7802556daa5e27631ebd99891498866c/proofs/arxiv-2104.02766.lean) against upstream main `76afa016c80449a33d156caf5e21976ffa2dc657`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1065556] [#1301518]
+Reviewed 2026-12-16 at wiki index `8bd1827654f44508a16604eb5808ea6fa76503ff`. The blobs for `statements/arxiv-2104.02766.lean` and `proofs/arxiv-2104.02766.lean` agree with upstream main `8bd1827654f44508a16604eb5808ea6fa76503ff`. Source review only, without a local Lean run.

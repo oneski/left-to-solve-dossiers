@@ -1,36 +1,25 @@
 # Minimizing a geometric synchronization functional
 
-**Left to Solve ID** `arxiv-2311.17052` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2311.17052) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b/statements/arxiv-2311.17052.lean#L52-L60)
+**Left to Solve ID** `arxiv-2311.17052` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2311.17052)
 
 ## Summary
 
-Defines a functional v of two positive parameters from an exponential integral and shows that on the interval (0,1) it equals lam/(1-zeta) + 1/zeta. The root asserts that its image has least value (1 + sqrt lam) squared, attained at zeta = 1/(1 + sqrt lam), and gives an explicit inverse branch on the range. [#1068883]
+Defines a functional v of two positive parameters from an exponential integral and shows that on the interval (0,1) it equals lam/(1-zeta) + 1/zeta. The root asserts that its image has least value (1 + sqrt lam) squared, attained at zeta = 1/(1 + sqrt lam), and gives an explicit inverse branch on the range. [#1068883] [#2653464]
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2311_17052.main`](https://github.com/lefttosolve2/open-math-agents/blob/3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b/statements/arxiv-2311.17052.lean#L52-L60) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b/proofs/arxiv-2311.17052.lean#L9-L9); there are no reduction files or intermediate leaves. [#1068883] [#296223]
+The statement [`OMA.S_arxiv_2311_17052.main`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/statements/arxiv-2311.17052.lean#L52-L60) [#1068883] is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2311.17052.lean#L3-L155) [#2653464]. The indexed tree has no intermediate reduction.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved. [#1068883] [#296223]
-
-```lean
-∀ lam : ℝ, 0 < lam →
-  (∀ ζ ∈ Set.Ioo (0 : ℝ) 1, v lam ζ = lam / (1 - ζ) + 1 / ζ) ∧
-  IsLeast (v lam '' Set.Ioo 0 1) ((1 + Real.sqrt lam) ^ 2) ∧
-  (∀ ζ ∈ Set.Ioo (0 : ℝ) 1,
-    v lam ζ = (1 + Real.sqrt lam) ^ 2 ↔ ζ = 1 / (1 + Real.sqrt lam)) ∧
-  (∀ w : ℝ, (1 + Real.sqrt lam) ^ 2 ≤ w →
-    zetaInv lam w ∈ Set.Ioc 0 (1 / (1 + Real.sqrt lam)) ∧
-    ∀ ζ ∈ Set.Ioc (0 : ℝ) (1 / (1 + Real.sqrt lam)), v lam ζ = w ↔ ζ = zetaInv lam w)
-```
+No open leaves remain. The accepted theorem targets `type_of% @OMA.S_arxiv_2311_17052.main`. [#2653464]
 
 ## Useful lemmas
 
-Evaluates the exponential integral exactly, then minimizes the resulting rational function by completing the square or by the AM-GM inequality. The minimizer is the positive root of a quadratic equation, and monotonicity on each side of the minimizer gives the inverse formula. The range restriction zeta at most the minimizer follows from convexity. [#296223]
+On the open unit interval the integrand combines into one exponential with negative rate, yielding L(−ζ) = 1/(1−ζ). Clear the positive denominator ζ(1−ζ) to turn the level equation into a quadratic. [#2653464]
 
 ## Attempts and obstacles
 
-The functional is the large-deviation rate of a synchronization time. A next step is to feed the minimizer into the particle-system estimate and derive the limiting synchronization rate as the number of particles grows, and to examine the boundary behaviour as lam tends to zero. [#296223]
+Keep the double-root case. At the critical level (1 + √λ)² the discriminant vanishes, so both radical formulas coincide. The accepted proof uses this when the interval constraint forces equality with the critical point. [#1068883] [#2653464]
 
-**Verification (2026-12-15).** Wiki index `3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b`. Pinned Git blobs: `statements/arxiv-2311.17052.lean` sha1 `e96e3cac660d37523293706fdc69b810937ebe0e` (sha256 `67602f3021ceecc9510415b888109fdd041dad219cd3a5bbad2a02309efac302`) and `proofs/arxiv-2311.17052.lean` sha1 `7c5833d423e4890a12e2a22db0a1f13e8c95f1e6` (sha256 `e2e44b74dbe6a457fb2d570932699a8bf00196d0983918f6eb096435867975d1`); both byte-identical at upstream `main` `987bddb2f822758f8c29baddb0d13e92d5c338f8`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1068883] [#296223]
+Reviewed 2026-12-16 at wiki index `8bd1827654f44508a16604eb5808ea6fa76503ff`. The blobs for `statements/arxiv-2311.17052.lean` and `proofs/arxiv-2311.17052.lean` agree with upstream main `8bd1827654f44508a16604eb5808ea6fa76503ff`. Source review only, without a local Lean run.
