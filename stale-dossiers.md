@@ -528,30 +528,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Loebl-Komlos-Sos conjecture
 
-### [arxiv-2509.07792](https://wiki.lefttosolve.com/api/task/arxiv-2509.07792)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integer moments of mixed derivatives of ζ at its nontrivial zeros
-
-### [CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture](https://wiki.lefttosolve.com/api/task/CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cohen–Lenstra Heuristic (Imaginary Quadratic Case, $u = 0$)
-
-### [Erdos504.erdos_504.variants.sendov](https://wiki.lefttosolve.com/api/task/Erdos504.erdos_504.variants.sendov)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sendov (1995).
-
-### [Erdos931.erdos_931.variants.exists_prime](https://wiki.lefttosolve.com/api/task/Erdos931.erdos_931.variants.exists_prime)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 931 — exists prime
-
 ### [wp-hadwiger-conjecture](https://wiki.lefttosolve.com/api/task/wp-hadwiger-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -576,23 +552,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A391205: a(n) is the least k for which n^k contains at least one decimal digit 7, or -1 if there is no such k.
 
-### [OeisA215926.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA215926.conjecture_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest deficient multiplier for non-deficiency — conjecture 1
-
 ### [opg-uniquely-hamiltonian-graphs](https://wiki.lefttosolve.com/api/task/opg-uniquely-hamiltonian-graphs)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: R-regular graphs are not uniquely hamiltonian
-
-### [ReconstructionConjecture.reconstruction_conjecture](https://wiki.lefttosolve.com/api/task/ReconstructionConjecture.reconstruction_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The reconstruction conjecture
 
 ### [Arxiv.2001.02665.kotzig_conjecture_large](https://wiki.lefttosolve.com/api/task/Arxiv.2001.02665.kotzig_conjecture_large)
 
@@ -614,29 +578,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1107 — two
 
-### [MeynielConjecture.meyniel_conjecture](https://wiki.lefttosolve.com/api/task/MeynielConjecture.meyniel_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Meyniel's conjecture (c. 1985).
-
 ### [oeis-a000041](https://wiki.lefttosolve.com/api/task/oeis-a000041)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A000041: a(n) is the number of partitions of n (the partition numbers).
-
-### [oeis-a113890](https://wiki.lefttosolve.com/api/task/oeis-a113890)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A113890: Smallest prime of the form: all eights followed by prime(n), or 0 if no such prime exists
-
-### [PoincareConjecture.poincare_conjecture.variants.smooth_other_cases](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture — smooth other cases
 
 ### [DeterminantalConjecture.determinantal_conjecture](https://wiki.lefttosolve.com/api/task/DeterminantalConjecture.determinantal_conjecture)
 
@@ -644,53 +590,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Determinantal conjecture
 
-### [Erdos552.erdos_552.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos552.erdos_552.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 552 — ii
-
-### [HardyLittlewood.second_hardy_littlewood_conjecture](https://wiki.lefttosolve.com/api/task/HardyLittlewood.second_hardy_littlewood_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: First Hardy–Littlewood conjecture — second hardy littlewood conjecture
-
-### [oeis-a082467](https://wiki.lefttosolve.com/api/task/oeis-a082467)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A082467: Least k>0 such that n-k and n+k are both primes.
-
-### [oeis-a348319](https://wiki.lefttosolve.com/api/task/oeis-a348319)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A348319: Perfect powers m^k, k >= 2 that are palindromes while m is not.
-
-### [BurningNumberConjecture.burning_number_conjecture](https://wiki.lefttosolve.com/api/task/BurningNumberConjecture.burning_number_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The burning number conjecture
-
-### [mse-3587363](https://wiki.lefttosolve.com/api/task/mse-3587363)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: If n! + k is a perfect power with k > 3, must n ≤ k?
-
 ### [oeis-a007299](https://wiki.lefttosolve.com/api/task/oeis-a007299)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A007299: Number of Hadamard matrices of order 4n.
-
-### [oeis-a083514](https://wiki.lefttosolve.com/api/task/oeis-a083514)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A083514: Number of steps for iteration of map x -> (4/3)*ceiling(x) to reach an integer > 3n+1 when started at 3n+1, or -1 if no such integer is ever reached.
 
 ### [oeis-a307792](https://wiki.lefttosolve.com/api/task/oeis-a307792)
 
@@ -704,24 +608,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Least $k$ such that cyclotomic polynomial $\Phi_k(n)$ is prime
 
-### [opg-p-vs-np](https://wiki.lefttosolve.com/api/task/opg-p-vs-np)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: P vs. NP
-
-### [opg-turans-problem-for-hypergraphs](https://wiki.lefttosolve.com/api/task/opg-turans-problem-for-hypergraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Turán's problem for hypergraphs
-
-### [CramerConjecture.cramer_conjecture](https://wiki.lefttosolve.com/api/task/CramerConjecture.cramer_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cramér's Conjecture
-
 ### [Erdos561.erdos_561](https://wiki.lefttosolve.com/api/task/Erdos561.erdos_561)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -734,41 +620,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The Goormaghtigh conjecture
 
-### [LatinSquare.latinSquareNearTransversal](https://wiki.lefttosolve.com/api/task/LatinSquare.latinSquareNearTransversal)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures about Latin Squares — latinSquareNearTransversal
-
 ### [mo-258842](https://wiki.lefttosolve.com/api/task/mo-258842)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-258842
 
-### [mo-511219](https://wiki.lefttosolve.com/api/task/mo-511219)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 511219: is the distance sequence of an associahedron log-concave?
-
-### [OeisA166944.conjecture](https://wiki.lefttosolve.com/api/task/OeisA166944.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rowland-style prime-generating recurrence
-
 ### [OeisA41.noPowerPartitionNumber](https://wiki.lefttosolve.com/api/task/OeisA41.noPowerPartitionNumber)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: No powers as partition numbers
-
-### [opg-oriented-trees-in-n-chromatic-digraphs](https://wiki.lefttosolve.com/api/task/opg-oriented-trees-in-n-chromatic-digraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Oriented trees in n-chromatic digraphs
 
 ### [opg-seymours-r-graph-conjecture](https://wiki.lefttosolve.com/api/task/opg-seymours-r-graph-conjecture)
 
@@ -781,12 +643,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The symbol length of $K^M_n(\mathbb{C}(x_1, \dots, x_m))/p$ — bounded
-
-### [wpc-log-rank-conjecture](https://wiki.lefttosolve.com/api/task/wpc-log-rank-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Log-rank conjecture
 
 ### [arxiv-2203.16658](https://wiki.lefttosolve.com/api/task/arxiv-2203.16658)
 
