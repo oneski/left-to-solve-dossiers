@@ -3,7 +3,7 @@
 
 **50,109 dossiers out of 52,129 · 96.1% coverage** · [Browse the collection](dossiers/)
 
-**35,384 submitted out of 50,109 repo dossiers · 70.6%** · [Wiki submission status](WIKI-SUBMISSIONS.md)
+**35,409 submitted out of 50,109 repo dossiers · 70.7%** · [Wiki submission status](WIKI-SUBMISSIONS.md)
 
 **Dossier queues** · [Needs updates](needs-updated.md) · [Needs re-audit](needs-reaudit.md) · [Ready to submit](ready-to-submit.md) · [Still to audit](still-to-audit.md)
 
