@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,175 dossiers waiting to submit.**
+**14,200 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14194,3 +14194,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-290518`](dossiers/mo-290518.md) |
 | [`mo-294278`](dossiers/mo-294278.md) |
 | [`mo-410654`](dossiers/mo-410654.md) |
+| [`mo-395311`](dossiers/mo-395311.md) |
+| [`mo-420813`](dossiers/mo-420813.md) |
+| [`mo-415961`](dossiers/mo-415961.md) |
+| [`mo-88119`](dossiers/mo-88119.md) |
+| [`oeis-a271915`](dossiers/oeis-a271915.md) |
+| [`arxiv-2506.00878`](dossiers/arxiv-2506.00878.md) |
+| [`mo-277201`](dossiers/mo-277201.md) |
+| [`mo-402829`](dossiers/mo-402829.md) |
+| [`mo-278649`](dossiers/mo-278649.md) |
+| [`mo-396154`](dossiers/mo-396154.md) |
+| [`mo-294274`](dossiers/mo-294274.md) |
+| [`mo-201614`](dossiers/mo-201614.md) |
+| [`mo-272169`](dossiers/mo-272169.md) |
+| [`mo-503252`](dossiers/mo-503252.md) |
+| [`mo-238324`](dossiers/mo-238324.md) |
+| [`mo-346489`](dossiers/mo-346489.md) |
+| [`mo-64693`](dossiers/mo-64693.md) |
+| [`Erdos1132.erdos_1132.parts.ii`](dossiers/Erdos1132.erdos_1132.parts.ii.md) |
+| [`mo-107534`](dossiers/mo-107534.md) |
+| [`EllipticCurveRank.WeierstrassCurve.rank_ranksunbounded30`](dossiers/EllipticCurveRank.WeierstrassCurve.rank_ranksunbounded30.md) |
+| [`PellNumbers.infinite_pellNumber_primes`](dossiers/PellNumbers.infinite_pellNumber_primes.md) |
+| [`Erdos918.erdos_918.variants.all_subgraphs.parts.ii`](dossiers/Erdos918.erdos_918.variants.all_subgraphs.parts.ii.md) |
+| [`arxiv-2610.08976`](dossiers/arxiv-2610.08976.md) |
+| [`mo-248810`](dossiers/mo-248810.md) |
+| [`mo-368066`](dossiers/mo-368066.md) |
