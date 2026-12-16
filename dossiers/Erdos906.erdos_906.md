@@ -1,0 +1,36 @@
+# Erdős Problem 906
+
+**Left to Solve ID** `Erdos906.erdos_906`
+
+Does there exists an entire non-zero transcendental function f : ℂ → ℂ such that for any sequence n₀ < n₁ < ..., { z / ∃ k, iteratedDeriv (n k) f z = 0 } is dense. The exact root is recorded as settled in the live frontier; The root proposition is proved by the recorded reduction tree and proof statuses described below. [#2166013] [#955182]
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos906.erdos_906) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos906.erdos_906.R1.lean#L27-L28) [#955182]
+
+## Reduction and accepted work
+
+The pinned tree contains no standalone statement file; it has 1 reduction file(s) and 3 proof-tree file(s), and its target is `@Erdos906.erdos_906`. The pinned reduction result [`OMA.R_Erdos906_erdos_906_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos906.erdos_906.R1.lean#L27-L28) has live status `proved` and cites the target `@Erdos906.erdos_906`; No standalone `statements/Erdos906.erdos_906.lean` exists in the pinned tree. The root proposition is represented by its registered target name `@Erdos906.erdos_906`; the pinned reduction result [`OMA.R_Erdos906_erdos_906_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos906.erdos_906.R1.lean#L27-L28) has status `proved` and its source theorem type explicitly cites that target. Reduction file `reductions/Erdos906.erdos_906.R1.lean` (30 lines, 3 parsed declarations) is registered as [`OMA.R_Erdos906_erdos_906_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos906.erdos_906.R1.lean#L27-L28) (id [#955182], status `proved`). Its derivation premises are none listed. Its `main` declaration has source type `H1 → H2 → type_of% @Erdos906.erdos_906`. Proof-tree files: `proofs/Erdos906.erdos_906.R1.H1.lean` (48 lines, auxiliary hypothesis proof file); `proofs/Erdos906.erdos_906.R1.H2.lean` (1239 lines, auxiliary hypothesis proof file, 3 proved lemma occurrence(s)); `proofs/Erdos906.erdos_906.lean` (1219 lines, registered `OMA.solution` (id [#2166013], status `proved`), 3 proved lemma occurrence(s)). The accepted proof file `proofs/Erdos906.erdos_906.lean` has 1219 lines and 74 parsed declarations; its closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos906.erdos_906.lean#L1219-L1219) occupies lines 1219–1219. Source landmarks invoked there include [`OMA.completeProof`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos906.erdos_906.lean#L1196) (source doc: “The square-supported factorial series has zeros in every disk for all high derivatives.”). The proof file documentation records: “A square-supported factorial series for Erdős Problem 906. The use of sparse Taylor support is inspired by ZhiJie He’s construction.”. [#2166013] [#955182]
+
+The live frontier reports `settled=true`, `reduced=true`, `disproved=false`, `openNeeded=0`, `0` frontier leaf/leaves, and `progress=open:0, solved:2, closed:true`. A reduction node derives its target from hypotheses and never proves the target by itself. [#2166013] [#955182]
+
+## Remaining Lean goal
+
+No open leaf is required on the accepted route: `settled=true`, `openNeeded=0`, `leaves=[]`, `progress=open:0, solved:2, closed:true`, and the root is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos906.erdos_906.lean#L1219-L1219).
+
+
+```lean
+theorem erdos_906 : ∃ f : ℂ → ℂ, Transcendental (Polynomial ℂ) f ∧
+    Differentiable ℂ f ∧ ∀ n : ℕ → ℕ, StrictMono n →
+    Dense { z | ∃ k, iteratedDeriv (n k) f z = 0 }
+```
+
+The formal root signature features universal quantification, existential quantification, implication, conjunction, and equality. The pinned reduction result [`OMA.R_Erdos906_erdos_906_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos906.erdos_906.R1.lean#L27-L28) has recorded signature `H1 → H2 → type_of% @Erdos906.erdos_906`, which matches its pinned source theorem type exactly after whitespace normalization and cites `@Erdos906.erdos_906`; the brief title and Lean metadata are complete, so the root is taken from that actual pinned declaration record and the live brief rather than inferred. [#2166013] [#955182]
+
+## Proof lead
+
+No proof work remains for the literal root: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos906.erdos_906.lean#L1219-L1219). For reuse, inspect the reduction node [`OMA.R_Erdos906_erdos_906_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos906.erdos_906.R1.lean#L27-L28) and the accepted closing theorem; match their binders and definitions before adapting them to a nearby target. This is conditional reuse guidance, not a new proof. [#2166013] [#955182]
+
+The formal scope is exactly the Lean declarations in the pinned tree (the pinned reduction/proof files listed above); no semantic strengthening or weakening outside those types was checked. [#2166013] [#955182]
+
+## Verification
+
+Checked 2026-12-16 (UTC) against wiki pinned index `a4dd6cb7e783da36c1a3be2525340f801de56071` and upstream `main` `1a6c325e5b5b38316dd192b7e9d2950bc43b7b7b`. No standalone statement path exists; exact pinned reduction target path `reductions/Erdos906.erdos_906.R1.lean` lines 27–28 for [`OMA.R_Erdos906_erdos_906_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos906.erdos_906.R1.lean#L27-L28), accepted result path `proofs/Erdos906.erdos_906.lean` lines 1219–1219, and reduction files `reductions/Erdos906.erdos_906.R1.lean`. Pinned Git blobs: `proofs/Erdos906.erdos_906.R1.H1.lean` sha1 `2cd70cc7f467df76341f7c52cd8eb4661c55180b` (sha256 `30047fe47b68d8e92f3fc981f99a9c908bf8d1b039238a5704683bf8ff313b86`); `proofs/Erdos906.erdos_906.R1.H2.lean` sha1 `13ad14ba7f50c520c15ff29364c18c39efb1f401` (sha256 `6f00ba154438a61ada73b5ebac1a6015a63bdbb53b4908526cd51247fe49ecb2`); `proofs/Erdos906.erdos_906.lean` sha1 `1657ac90d4994f4d6fb1e3f0656bab530c8942f4` (sha256 `da8a86e46e09d520eba6bdcc8f677cc8798e4836189b7650ff6db0ca87ee018f`); `reductions/Erdos906.erdos_906.R1.lean` sha1 `fc4074cb1268a7d46f0dfb88578399fe98e60e8b` (sha256 `5a8bce31f1bcbca9c9aba4c35397a9e05cb44265b3649918c2c7d3ce32a4bfc6`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `1a6c325e5b5b38316dd192b7e9d2950bc43b7b7b`. The statement, reduction and proof files were parsed and reviewed, root and result types and polarity/statuses were matched to the source, citations were matched to live declaration records, and the frontier/leaf data were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#2166013] [#955182]

@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,125 dossiers waiting to submit.**
+**14,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14144,3 +14144,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`grid-prime-labeling`](dossiers/grid-prime-labeling.md) |
 | [`arxiv-2302.11668`](dossiers/arxiv-2302.11668.md) |
 | [`wp-banach-s-problem-is-there-an-ergodic-system-with-simple-lebesgue-spectrum`](dossiers/wp-banach-s-problem-is-there-an-ergodic-system-with-simple-lebesgue-spectrum.md) |
+| [`mo-91560`](dossiers/mo-91560.md) |
+| [`mo-67684`](dossiers/mo-67684.md) |
+| [`mo-484075`](dossiers/mo-484075.md) |
+| [`Erdos160.erdos_160.better_upper`](dossiers/Erdos160.erdos_160.better_upper.md) |
+| [`Erdos669.erdos_669.variants.limit_le`](dossiers/Erdos669.erdos_669.variants.limit_le.md) |
+| [`Erdos1026.erdos_1026.variants.lower_bound`](dossiers/Erdos1026.erdos_1026.variants.lower_bound.md) |
+| [`Erdos712.erdos_712.variants.limit_exists`](dossiers/Erdos712.erdos_712.variants.limit_exists.md) |
+| [`Green14.W_3_31_lower`](dossiers/Green14.W_3_31_lower.md) |
+| [`Erdos1184.erdos_1184.variants.upper`](dossiers/Erdos1184.erdos_1184.variants.upper.md) |
+| [`MonochromaticQuantumGraph.eqSystem14_no_solution_d3`](dossiers/MonochromaticQuantumGraph.eqSystem14_no_solution_d3.md) |
+| [`Erdos655.erdos_655.variants.general_position`](dossiers/Erdos655.erdos_655.variants.general_position.md) |
+| [`Green44.green_44`](dossiers/Green44.green_44.md) |
+| [`Erdos790.erdos_790.parts.iii`](dossiers/Erdos790.erdos_790.parts.iii.md) |
+| [`PierceBirkhoff.pierce_birkhoff_conjecture_dim_two`](dossiers/PierceBirkhoff.pierce_birkhoff_conjecture_dim_two.md) |
+| [`InscribedSquare.exists_inscribed_square_of_C2`](dossiers/InscribedSquare.exists_inscribed_square_of_C2.md) |
+| [`Erdos676.erdos_676`](dossiers/Erdos676.erdos_676.md) |
+| [`Erdos97.erdos_97.variants.k_equidistant`](dossiers/Erdos97.erdos_97.variants.k_equidistant.md) |
+| [`RiemannZetaValues.apery_central_binomial_series`](dossiers/RiemannZetaValues.apery_central_binomial_series.md) |
+| [`Green40.green_40.upper_bound_f_two`](dossiers/Green40.green_40.upper_bound_f_two.md) |
+| [`Erdos1162.erdos_1162.variants.pyber`](dossiers/Erdos1162.erdos_1162.variants.pyber.md) |
+| [`Erdos704.erdos_704.variants.larman_rogers`](dossiers/Erdos704.erdos_704.variants.larman_rogers.md) |
+| [`Erdos399.erdos_399.variants.sum_two_squares`](dossiers/Erdos399.erdos_399.variants.sum_two_squares.md) |
+| [`SnakeInBox.snake_upper_bound`](dossiers/SnakeInBox.snake_upper_bound.md) |
+| [`Erdos950.erdos_950.variants.weaker_pi_implies_f`](dossiers/Erdos950.erdos_950.variants.weaker_pi_implies_f.md) |
+| [`Erdos906.erdos_906`](dossiers/Erdos906.erdos_906.md) |
