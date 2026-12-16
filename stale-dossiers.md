@@ -1462,12 +1462,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 363061: Subharmonic functions with reasonably non absolute continuous laplacian
 
-### [mo-380218](https://wiki.lefttosolve.com/api/task/mo-380218)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When induced minors are always induced topological minors
-
 ### [mo-387137](https://wiki.lefttosolve.com/api/task/mo-387137)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
