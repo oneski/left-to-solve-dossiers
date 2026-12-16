@@ -1,6 +1,6 @@
 # Ready to submit
 
-**17,100 dossiers waiting to submit.**
+**17,075 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -2329,21 +2329,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-89145`](dossiers/mo-89145.md) |
 | [`Arxiv.2604.08040.cyc_alternatingGroup_five`](dossiers/Arxiv.2604.08040.cyc_alternatingGroup_five.md) |
 | [`Erdos554.multicolourGraphRamsey_one_cycleGraph_five`](dossiers/Erdos554.multicolourGraphRamsey_one_cycleGraph_five.md) |
-| [`oeis-a331786`](dossiers/oeis-a331786.md) |
-| [`mo-381450`](dossiers/mo-381450.md) |
-| [`oeis-a270164`](dossiers/oeis-a270164.md) |
-| [`mo-511568`](dossiers/mo-511568.md) |
-| [`oeis-a365025`](dossiers/oeis-a365025.md) |
-| [`mo-382923`](dossiers/mo-382923.md) |
-| [`oeis-a351721`](dossiers/oeis-a351721.md) |
-| [`mo-370111`](dossiers/mo-370111.md) |
-| [`oeis-a235510`](dossiers/oeis-a235510.md) |
-| [`mo-475177`](dossiers/mo-475177.md) |
-| [`oeis-a364507`](dossiers/oeis-a364507.md) |
-| [`mo-191855`](dossiers/mo-191855.md) |
-| [`oeis-a229505`](dossiers/oeis-a229505.md) |
-| [`mo-397982`](dossiers/mo-397982.md) |
-| [`oeis-a384270`](dossiers/oeis-a384270.md) |
 | [`oeis-a388724`](dossiers/oeis-a388724.md) |
 | [`oeis-a283966`](dossiers/oeis-a283966.md) |
 | [`oeis-a110454`](dossiers/oeis-a110454.md) |
@@ -2444,16 +2429,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-285544`](dossiers/mo-285544.md) |
 | [`mo-497189`](dossiers/mo-497189.md) |
 | [`oeis-a297180`](dossiers/oeis-a297180.md) |
-| [`mo-291016`](dossiers/mo-291016.md) |
-| [`mo-503625`](dossiers/mo-503625.md) |
-| [`mo-60883`](dossiers/mo-60883.md) |
-| [`mo-480646`](dossiers/mo-480646.md) |
-| [`mo-454325`](dossiers/mo-454325.md) |
-| [`arxiv-2504.04879`](dossiers/arxiv-2504.04879.md) |
-| [`mo-70610`](dossiers/mo-70610.md) |
-| [`mo-302886`](dossiers/mo-302886.md) |
-| [`arxiv-2602.06553`](dossiers/arxiv-2602.06553.md) |
-| [`mo-300513`](dossiers/mo-300513.md) |
 | [`wpc-syz-conjecture`](dossiers/wpc-syz-conjecture.md) |
 | [`mo-489771`](dossiers/mo-489771.md) |
 | [`mo-389213`](dossiers/mo-389213.md) |
