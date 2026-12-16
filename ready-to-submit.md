@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,125 dossiers waiting to submit.**
+**14,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14144,3 +14144,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos14.erdos_14.parts.ii`](dossiers/Erdos14.erdos_14.parts.ii.md) |
 | [`Erdos1132.erdos_1132.parts.i`](dossiers/Erdos1132.erdos_1132.parts.i.md) |
 | [`mo-230382`](dossiers/mo-230382.md) |
+| [`mo-508331`](dossiers/mo-508331.md) |
+| [`mo-109695`](dossiers/mo-109695.md) |
+| [`mo-497827`](dossiers/mo-497827.md) |
+| [`mo-287506`](dossiers/mo-287506.md) |
+| [`Erdos939.erdos_939.variants.eight`](dossiers/Erdos939.erdos_939.variants.eight.md) |
+| [`Erdos357.erdos_357.parts.ii.littleO_version_symm`](dossiers/Erdos357.erdos_357.parts.ii.littleO_version_symm.md) |
+| [`Erdos619.erdos_619.variants.add_edges_diam_three`](dossiers/Erdos619.erdos_619.variants.add_edges_diam_three.md) |
+| [`Erdos189.erdos_189.variants.square`](dossiers/Erdos189.erdos_189.variants.square.md) |
+| [`BusyBeaver.sanity_check`](dossiers/BusyBeaver.sanity_check.md) |
+| [`Erdos1084.erdos_1084.variants.easy_upper_d2`](dossiers/Erdos1084.erdos_1084.variants.easy_upper_d2.md) |
+| [`Erdos893.erdos_893.variants.unbounded`](dossiers/Erdos893.erdos_893.variants.unbounded.md) |
+| [`Erdos939.erdos_939.variants.triples`](dossiers/Erdos939.erdos_939.variants.triples.md) |
+| [`ClaudesCycles.cube_hamiltonian_arc_decomposition_impossible_m2`](dossiers/ClaudesCycles.cube_hamiltonian_arc_decomposition_impossible_m2.md) |
+| [`Erdos357.erdos_357.variants.weisenberg`](dossiers/Erdos357.erdos_357.variants.weisenberg.md) |
+| [`Jacobson.jacobson_conjecture_of_right_noetherian`](dossiers/Jacobson.jacobson_conjecture_of_right_noetherian.md) |
+| [`Erdos408.erdos_408.variants.pillai`](dossiers/Erdos408.erdos_408.variants.pillai.md) |
+| [`Erdos83.erdos_83.variants.extremal`](dossiers/Erdos83.erdos_83.variants.extremal.md) |
+| [`OeisA396843.a_3`](dossiers/OeisA396843.a_3.md) |
+| [`Erdos875.erdos_875.variants.erdos_nicolas_sarkozy`](dossiers/Erdos875.erdos_875.variants.erdos_nicolas_sarkozy.md) |
+| [`Erdos878.erdos_878.variants.H_div_self_limsup_infinite`](dossiers/Erdos878.erdos_878.variants.H_div_self_limsup_infinite.md) |
+| [`Erdos326.erdos_326.variants.eq`](dossiers/Erdos326.erdos_326.variants.eq.md) |
+| [`OeisA160324.conjecture5`](dossiers/OeisA160324.conjecture5.md) |
+| [`Erdos932.erdos_932.variants.one_le`](dossiers/Erdos932.erdos_932.variants.one_le.md) |
+| [`Erdos785.erdos_785.variants.narkiewicz`](dossiers/Erdos785.erdos_785.variants.narkiewicz.md) |
+| [`CasasAlvero.casas_alvero.prime_power`](dossiers/CasasAlvero.casas_alvero.prime_power.md) |
