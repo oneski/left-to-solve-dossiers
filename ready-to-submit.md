@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,075 dossiers waiting to submit.**
+**14,100 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14094,3 +14094,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-308004`](dossiers/mo-308004.md) |
 | [`mo-352011`](dossiers/mo-352011.md) |
 | [`mo-425228`](dossiers/mo-425228.md) |
+| [`Erdos1191.erdos_1191.variants.liminf_le`](dossiers/Erdos1191.erdos_1191.variants.liminf_le.md) |
+| [`Erdos241.erdos_241.variants.upper_bound_white`](dossiers/Erdos241.erdos_241.variants.upper_bound_white.md) |
+| [`Erdos973.erdos_973.variants.tang`](dossiers/Erdos973.erdos_973.variants.tang.md) |
+| [`Green14.green_14_upper_bound_schoen`](dossiers/Green14.green_14_upper_bound_schoen.md) |
+| [`Erdos659.erdos_659`](dossiers/Erdos659.erdos_659.md) |
+| [`Constant6a.c6a_lower_bound_improved`](dossiers/Constant6a.c6a_lower_bound_improved.md) |
+| [`Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five`](dossiers/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.md) |
+| [`Erdos3.erdos_3.variants.kelley_meka`](dossiers/Erdos3.erdos_3.variants.kelley_meka.md) |
+| [`Erdos785.erdos_785.variants.chen_fang_limsup`](dossiers/Erdos785.erdos_785.variants.chen_fang_limsup.md) |
+| [`OeisA179537.conjecture3`](dossiers/OeisA179537.conjecture3.md) |
+| [`Erdos1069.erdos_1069`](dossiers/Erdos1069.erdos_1069.md) |
+| [`UntouchableNumber.chen_zhao_untouchable_lower_density`](dossiers/UntouchableNumber.chen_zhao_untouchable_lower_density.md) |
+| [`WrittenOnTheWallII.Test.petersen_cvetkovic`](dossiers/WrittenOnTheWallII.Test.petersen_cvetkovic.md) |
+| [`Erdos593.erdos_593.variants.obligatory_implies_two_colorable`](dossiers/Erdos593.erdos_593.variants.obligatory_implies_two_colorable.md) |
+| [`Green84.green_84`](dossiers/Green84.green_84.md) |
+| [`Green27.green_27.lower`](dossiers/Green27.green_27.lower.md) |
+| [`DirichletDivisorProblem.divisor_error_hardy`](dossiers/DirichletDivisorProblem.divisor_error_hardy.md) |
+| [`Erdos1133.erdos_1133`](dossiers/Erdos1133.erdos_1133.md) |
+| [`Arxiv.2607.03582.volume_lpSum_eq_of_isParallelogramAtOrigin`](dossiers/Arxiv.2607.03582.volume_lpSum_eq_of_isParallelogramAtOrigin.md) |
+| [`NumberField.exists_quadraticAlgebra_of_isQuadraticExtension`](dossiers/NumberField.exists_quadraticAlgebra_of_isQuadraticExtension.md) |
+| [`Green31.green_31.variants.upper_hz26`](dossiers/Green31.green_31.variants.upper_hz26.md) |
+| [`Erdos590.erdos_590.variants.two`](dossiers/Erdos590.erdos_590.variants.two.md) |
+| [`Erdos862.erdos_862.variants.lower_bound`](dossiers/Erdos862.erdos_862.variants.lower_bound.md) |
+| [`Arxiv.0805.3777.isGenericRank_three_even`](dossiers/Arxiv.0805.3777.isGenericRank_three_even.md) |
+| [`Erdos23.erdos_23.variants.n1`](dossiers/Erdos23.erdos_23.variants.n1.md) |
