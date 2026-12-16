@@ -2902,60 +2902,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A266724: Barker's closed form, recurrence and generating function for Rule 59
 
-### [oeis-a288761](https://wiki.lefttosolve.com/api/task/oeis-a288761)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A288761: Barker's conjectures for the diagonal (origin to corner, base 10) of Rule 501
-
-### [oeis-a290408](https://wiki.lefttosolve.com/api/task/oeis-a290408)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A290408: the imaginary part of the fixed point of `z ↦ (i + z)^(-i)`
-
-### [oeis-a290526](https://wiki.lefttosolve.com/api/task/oeis-a290526)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A290526: Binary representation of the diagonal from the origin to the corner of Rule 833
-
-### [oeis-a299289](https://wiki.lefttosolve.com/api/task/oeis-a299289)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A299289: coordination sequence for the tsi 3D uniform tiling
-
-### [oeis-a303647](https://wiki.lefttosolve.com/api/task/oeis-a303647)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Barker's recurrence and the companion identity for OEIS A303647
-
-### [oeis-a336397](https://wiki.lefttosolve.com/api/task/oeis-a336397)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A336397: Numbers k such that both k and A122111(k) [its conjugated prime factorization] are Ore's Harmonic numbers (A001599).
-
-### [oeis-a342957](https://wiki.lefttosolve.com/api/task/oeis-a342957)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A342957: a(n) is the least k such that A342956(k) = n.
-
-### [oeis-a352446](https://wiki.lefttosolve.com/api/task/oeis-a352446)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A352446: total number of parts in all partitions of n into an even number of consecutive parts
-
-### [oeis-a352796](https://wiki.lefttosolve.com/api/task/oeis-a352796)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bipronics and consecutive divisor-pair sums
-
 ### [oeis-a356851](https://wiki.lefttosolve.com/api/task/oeis-a356851)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2974,47 +2920,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A binary-string avoiding permutation using the largest term (OEIS A357449)
 
-### [oeis-a357583](https://wiki.lefttosolve.com/api/task/oeis-a357583)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kurkov's polynomial recursion for convolutions of Bell numbers
-
 ### [oeis-a357735](https://wiki.lefttosolve.com/api/task/oeis-a357735)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A357735: Least unused k other than the partial sum s(n) with gcd(k, s(n)) > 1
-
-### [oeis-a360926](https://wiki.lefttosolve.com/api/task/oeis-a360926)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A360926: Smallest number of moves needed to win Integer Lunar Lander with a starting position of (n,n).
-
-### [oeis-a363104](https://wiki.lefttosolve.com/api/task/oeis-a363104)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a363104
-
-### [oeis-a364174](https://wiki.lefttosolve.com/api/task/oeis-a364174)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A364174: a(n) = (9*n)!*(5*n/2)!*(3*n/2)!/((5*n)!*(9*n/2)!*(3*n)!*(n/2)!).
-
-### [oeis-a364470](https://wiki.lefttosolve.com/api/task/oeis-a364470)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A364470: a(n+4) = 4 a(n) for n >= 7
-
-### [oeis-a368773](https://wiki.lefttosolve.com/api/task/oeis-a368773)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mathar's recurrence for A368773
 
 ### [oeis-a370046](https://wiki.lefttosolve.com/api/task/oeis-a370046)
 
@@ -3028,47 +2938,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A370047: Smallest unused number sharing a factor with a(n-1), with sopfr also sharing a factor
 
-### [oeis-a376399](https://wiki.lefttosolve.com/api/task/oeis-a376399)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A376399: a(0) = 1, and for n > 0, a(n) is the least k such that A276075(k) = a(n-1) + A276075(a(n-1)), where A276075 is the factorial base log-function.
-
-### [oeis-a379202](https://wiki.lefttosolve.com/api/task/oeis-a379202)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a379202
-
-### [oeis-a380038](https://wiki.lefttosolve.com/api/task/oeis-a380038)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a380038
-
-### [oeis-a387351](https://wiki.lefttosolve.com/api/task/oeis-a387351)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Distinct gaps between the positions of -1 in the Wythoff–Stolarsky difference
-
-### [oeis-a393669](https://wiki.lefttosolve.com/api/task/oeis-a393669)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Growth of the free implicative semilattice
-
 ### [oeis-a396357](https://wiki.lefttosolve.com/api/task/oeis-a396357)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A396357: Every integer greater than one occurs in the hexagonal spiral starting at two
-
-### [oeis-a396724](https://wiki.lefttosolve.com/api/task/oeis-a396724)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A396724: a(n) = (-4^n/2) p(n, -3/2), p(n,x) the Lagrange interpolating polynomial through (1,0) and (k,1) for k=2..n+1
 
 ### [oeis-a400194](https://wiki.lefttosolve.com/api/task/oeis-a400194)
 
