@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,150 dossiers waiting to submit.**
+**15,125 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -7294,7 +7294,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos765.erdos_765.variants.second_term`](dossiers/Erdos765.erdos_765.variants.second_term.md) |
 | [`LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.odd`](dossiers/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.odd.md) |
 | [`Erdos294.erdos_294.variants.erdos_graham_upper`](dossiers/Erdos294.erdos_294.variants.erdos_graham_upper.md) |
-| [`oeis-a343825`](dossiers/oeis-a343825.md) |
 | [`EllipticCurveRank.WeierstrassCurve.thirtyone_le_rank_claudeAlpogeHowell31`](dossiers/EllipticCurveRank.WeierstrassCurve.thirtyone_le_rank_claudeAlpogeHowell31.md) |
 | [`Green25.green_25.variants.upper_ess89`](dossiers/Green25.green_25.variants.upper_ess89.md) |
 | [`Green14.W_3_23_lower`](dossiers/Green14.W_3_23_lower.md) |
@@ -7320,30 +7319,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos868.erdos_868.variants.fixed_`](dossiers/Erdos868.erdos_868.variants.fixed_.md) |
 | [`Erdos944.erdos_944.variants.dirac_conjecture`](dossiers/Erdos944.erdos_944.variants.dirac_conjecture.md) |
 | [`Erdos983.erdos_983.variants.upper_bound`](dossiers/Erdos983.erdos_983.variants.upper_bound.md) |
-| [`mo-503272`](dossiers/mo-503272.md) |
-| [`oeis-a212039`](dossiers/oeis-a212039.md) |
-| [`mo-249953`](dossiers/mo-249953.md) |
-| [`oeis-a376687`](dossiers/oeis-a376687.md) |
-| [`mo-425532`](dossiers/mo-425532.md) |
-| [`oeis-a207480`](dossiers/oeis-a207480.md) |
-| [`mo-60917`](dossiers/mo-60917.md) |
-| [`oeis-a287519`](dossiers/oeis-a287519.md) |
-| [`mo-430662`](dossiers/mo-430662.md) |
-| [`oeis-a337912`](dossiers/oeis-a337912.md) |
-| [`mo-291580`](dossiers/mo-291580.md) |
-| [`oeis-a226978`](dossiers/oeis-a226978.md) |
-| [`mo-463486`](dossiers/mo-463486.md) |
-| [`oeis-a114965`](dossiers/oeis-a114965.md) |
-| [`mo-427232`](dossiers/mo-427232.md) |
-| [`oeis-a249120`](dossiers/oeis-a249120.md) |
-| [`mo-498100`](dossiers/mo-498100.md) |
-| [`oeis-a279699`](dossiers/oeis-a279699.md) |
-| [`mo-314849`](dossiers/mo-314849.md) |
-| [`mo-498800`](dossiers/mo-498800.md) |
-| [`mo-75600`](dossiers/mo-75600.md) |
-| [`mo-99910`](dossiers/mo-99910.md) |
-| [`oeis-a396099`](dossiers/oeis-a396099.md) |
-| [`mo-412556`](dossiers/mo-412556.md) |
 | [`oeis-a241940`](dossiers/oeis-a241940.md) |
 | [`oeis-a308838`](dossiers/oeis-a308838.md) |
 | [`mo-449485`](dossiers/mo-449485.md) |
