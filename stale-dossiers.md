@@ -108,12 +108,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Collatz conjecture
 
-### [LonelyRunnerConjecture.lonely_runner_conjecture](https://wiki.lefttosolve.com/api/task/LonelyRunnerConjecture.lonely_runner_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lonely runner conjecture
-
 ### [AlspachConjecture.alspach_conjecture.variants.even](https://wiki.lefttosolve.com/api/task/AlspachConjecture.alspach_conjecture.variants.even)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
