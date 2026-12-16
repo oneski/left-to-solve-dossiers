@@ -168,35 +168,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Computing Bayes–Nash equilibria in Bayesian simple security games
 
-### [wpc-yang-mills-existence-and-mass-gap](https://wiki.lefttosolve.com/api/task/wpc-yang-mills-existence-and-mass-gap)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Yang–Mills existence and mass gap
-
 ### [CongruentNumber.Tunnell_odd](https://wiki.lefttosolve.com/api/task/CongruentNumber.Tunnell_odd)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Congruent Number — Tunnell odd
 
-### [OeisA287616.conjecture](https://wiki.lefttosolve.com/api/task/OeisA287616.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zhi-Wei Sun's Conjecture (A287616)
-
 ### [wpc-local-smoothing-conjecture](https://wiki.lefttosolve.com/api/task/wpc-local-smoothing-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sogge’s local smoothing conjecture
-
-### [PoincareConjecture.poincare_conjecture.variants.dimension_two](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.dimension_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture — dimension two
 
 ### [Erdos104.erdos_104](https://wiki.lefttosolve.com/api/task/Erdos104.erdos_104)
 
@@ -210,23 +192,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: NP ≠ coNP
 
-### [Erdos409.erdos_409.variants.sigma_termination](https://wiki.lefttosolve.com/api/task/Erdos409.erdos_409.variants.sigma_termination)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 409 — sigma termination
-
 ### [Erdos559.erdos_559.variants.draganic_petrova](https://wiki.lefttosolve.com/api/task/Erdos559.erdos_559.variants.draganic_petrova)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 559 — draganic petrova
-
-### [oeis-a350520](https://wiki.lefttosolve.com/api/task/oeis-a350520)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The self-composition counts of OEIS A350520
 
 ### [Erdos835.johnson_chromaticNumber](https://wiki.lefttosolve.com/api/task/Erdos835.johnson_chromaticNumber)
 
@@ -234,29 +204,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 835 — johnson chromaticNumber
 
-### [oeis-a246133](https://wiki.lefttosolve.com/api/task/oeis-a246133)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A246133: a(n) = (binomial(2n, n) - 2) mod n^3.
-
-### [opg-subgroup-formed-by-elements-of-order-dividing-n](https://wiki.lefttosolve.com/api/task/opg-subgroup-formed-by-elements-of-order-dividing-n)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Frobenius' subgroup conjecture
-
 ### [Erdos588.erdos_588](https://wiki.lefttosolve.com/api/task/Erdos588.erdos_588)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 588
-
-### [oeis-a391205](https://wiki.lefttosolve.com/api/task/oeis-a391205)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A391205: a(n) is the least k for which n^k contains at least one decimal digit 7, or -1 if there is no such k.
 
 ### [opg-uniquely-hamiltonian-graphs](https://wiki.lefttosolve.com/api/task/opg-uniquely-hamiltonian-graphs)
 
