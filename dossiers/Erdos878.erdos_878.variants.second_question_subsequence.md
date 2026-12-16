@@ -1,0 +1,37 @@
+# Erdős Problem 878 — second question subsequence
+
+**Left to Solve ID** `Erdos878.erdos_878.variants.second_question_subsequence`
+
+Erdős [Er84e] proved that $\max_{n\le x}f(n)\sim x\log x/\log\log x$ for a sequence of $x\to\infty$. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#207814]
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos878.erdos_878.variants.second_question_subsequence) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L6177-L6179) [#207814]
+
+## Reduction and accepted work
+
+There are no reduction files and no statement file: the pinned tree contains only `proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L6177-L6179) has status `proved`. The proof file also declares [`Local878.TrackB.reciprocalLogPhase`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L26), [`Local878.TrackB.reciprocalLogSlope`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L28), [`Local878.TrackB.logCurvature`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L30), [`Local878.TrackB.logCurvatureRate`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L32), [`Local878.TrackB.reciprocalLogCorrelation`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L34), [`Local878.TrackB.hasDerivAt_log_mul`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L37) and 345 further declarations alongside the closing result declaration at [line 6178](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L6178). The accepted proof file `proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean` has 6179 lines (namespace `Local878.TrackB`, `Local878`, `TrackB`) and 352 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L6177-L6179) occupies lines 6177–6179. Tactics appearing in that closing proof region include `exact`. Declarations visible in the closing proof term include [`Local878.TrackB.erdos_878_parts_ii_proved`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L6168). The proof file’s module documentation records: “# A subsequence for the maximal order of the prime-power sum Specialize the full endpoint limit to the identity sequence. The proof of that limit is adapted and dependency-pruned from Kenta Kitamura's Apache-2.0 formalization: . Copyright (c) 2026 Kenta Kitamura, Gershon Bialer, Arend Mellendijk, Math Inc., Evan Chen, Kenny Lau, Seewoo Lee, Ken Ono, and Jujian Zhang.”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#207814]
+
+The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#207814]
+
+## Remaining Lean goal
+
+None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L6177-L6179).
+
+```lean
+∃ X : ℕ → ℕ, Tendsto X atTop atTop ∧
+      Tendsto (fun k : ℕ ↦
+        (maxUpTo f (X k) : ℝ) /
+          ((X k : ℝ) * Real.log (X k) / Real.log (Real.log (X k))))
+        atTop (𝓝 1)
+```
+
+The statement recorded in the brief features existential quantification, implication, and conjunction. The accepted declaration has recorded signature `type_of% @Erdos878.erdos_878.variants.second_question_subsequence`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#207814]
+
+## Proof lead
+
+No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L6177-L6179). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L6177-L6179) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`Local878.TrackB.erdos_878_parts_ii_proved`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean#L6168); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#207814]
+
+The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#207814]
+
+## Verification
+
+Checked 2026-12-16 (UTC) against wiki pinned index `2d7e08e8f496e94fa5c41b790fac2a1101818efc` and upstream `main` `d510b30f03f945ee6ebd194a1247166a9c1b209d`. Exact accepted result path: `proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean` lines 6177–6179 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Erdos878.erdos_878.variants.second_question_subsequence.lean` sha1 `e7eb824a29b220d58af29fa87d4ef19209c5e47d` (sha256 `3254f30fdebc1813e575a568eeb1393f10a516ade08fbe244b4f13de0b07d68b`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `d510b30f03f945ee6ebd194a1247166a9c1b209d`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#207814]

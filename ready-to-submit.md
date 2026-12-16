@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,100 dossiers waiting to submit.**
+**14,125 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14119,3 +14119,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos588.erdos_588.variants.three_lower`](dossiers/Erdos588.erdos_588.variants.three_lower.md) |
 | [`Erdos868.erdos_868.parts.i`](dossiers/Erdos868.erdos_868.parts.i.md) |
 | [`Erdos127.erdos_127.variants.alon_upper`](dossiers/Erdos127.erdos_127.variants.alon_upper.md) |
+| [`Erdos914.erdos_914.variants.equitable_colouring`](dossiers/Erdos914.erdos_914.variants.equitable_colouring.md) |
+| [`Erdos628.erdos_628.variants.quasi_line`](dossiers/Erdos628.erdos_628.variants.quasi_line.md) |
+| [`Erdos263.erdos_263.variants.doubly_exponential_all_but_countable`](dossiers/Erdos263.erdos_263.variants.doubly_exponential_all_but_countable.md) |
+| [`Green14.W_3_38_lower`](dossiers/Green14.W_3_38_lower.md) |
+| [`LatinSquare.maxTransversalsBound`](dossiers/LatinSquare.maxTransversalsBound.md) |
+| [`Erdos5.erdos_5.variants.westzynthius`](dossiers/Erdos5.erdos_5.variants.westzynthius.md) |
+| [`Hilbert17.f_not_sum_of_squares`](dossiers/Hilbert17.f_not_sum_of_squares.md) |
+| [`Erdos210.erdos_210.parts.i`](dossiers/Erdos210.erdos_210.parts.i.md) |
+| [`Erdos12.erdos_12.variants.baier`](dossiers/Erdos12.erdos_12.variants.baier.md) |
+| [`Erdos272.erdos_272.variants.isBigO_sq`](dossiers/Erdos272.erdos_272.variants.isBigO_sq.md) |
+| [`Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one`](dossiers/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one.md) |
+| [`Erdos785.erdos_785.variants.chen_fang`](dossiers/Erdos785.erdos_785.variants.chen_fang.md) |
+| [`Erdos967.erdos_967.variants.yip`](dossiers/Erdos967.erdos_967.variants.yip.md) |
+| [`Erdos878.erdos_878.variants.second_question_subsequence`](dossiers/Erdos878.erdos_878.variants.second_question_subsequence.md) |
+| [`Erdos1109.erdos_1109.variants.erdos_sarkozy_lower`](dossiers/Erdos1109.erdos_1109.variants.erdos_sarkozy_lower.md) |
+| [`Erdos650.erdos_650.variants.erdos_selfridge`](dossiers/Erdos650.erdos_650.variants.erdos_selfridge.md) |
+| [`Kaplansky.direct_finiteness_conjecture.variants.char_zero`](dossiers/Kaplansky.direct_finiteness_conjecture.variants.char_zero.md) |
+| [`Erdos156.erdos_156.variants.greedy_lower_bound`](dossiers/Erdos156.erdos_156.variants.greedy_lower_bound.md) |
+| [`GaussCircleProblem.error_not_isLittleO`](dossiers/GaussCircleProblem.error_not_isLittleO.md) |
+| [`Erdos510.erdos_510.variants.bedert`](dossiers/Erdos510.erdos_510.variants.bedert.md) |
+| [`Hall.danilov`](dossiers/Hall.danilov.md) |
+| [`Erdos821.erdos_821.variants.pillai`](dossiers/Erdos821.erdos_821.variants.pillai.md) |
+| [`OeisA179537.conjecture4`](dossiers/OeisA179537.conjecture4.md) |
+| [`Erdos141.erdos_141.variants.first_cases`](dossiers/Erdos141.erdos_141.variants.first_cases.md) |
+| [`OeisA38552.starkHeegner_classNumberOne`](dossiers/OeisA38552.starkHeegner_classNumberOne.md) |
