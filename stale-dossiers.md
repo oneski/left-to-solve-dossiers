@@ -1306,12 +1306,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: wpc-one-way-functions
 
-### [AndrewsCurtis.andrews_curtis_conjecture](https://wiki.lefttosolve.com/api/task/AndrewsCurtis.andrews_curtis_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Andrews-Curtis conjecture.
-
 ### [arxiv-1812.06288](https://wiki.lefttosolve.com/api/task/arxiv-1812.06288)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1324,41 +1318,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2002.12874
 
-### [arxiv-2304.14167](https://wiki.lefttosolve.com/api/task/arxiv-2304.14167)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On sum-intersecting families of positive integers
-
 ### [arxiv-2609.06717](https://wiki.lefttosolve.com/api/task/arxiv-2609.06717)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2609.06717
 
-### [arxiv-2609.15591](https://wiki.lefttosolve.com/api/task/arxiv-2609.15591)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Bilu–Linial signing conjecture for Ramanujan graphs
-
 ### [Bugeaud32.adamczewski_faverjon](https://wiki.lefttosolve.com/api/task/Bugeaud32.adamczewski_faverjon)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Adamczewski–Faverjon
-
-### [Erdos1049.erdos_1049](https://wiki.lefttosolve.com/api/task/Erdos1049.erdos_1049)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1049
-
-### [Erdos288.erdos_288.variants.i2_card_eq_1](https://wiki.lefttosolve.com/api/task/Erdos288.erdos_288.variants.i2_card_eq_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 288 — i2 card eq 1
 
 ### [Erdos307.erdos_307](https://wiki.lefttosolve.com/api/task/Erdos307.erdos_307)
 
@@ -1672,18 +1642,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A056828: Numbers that are not the sum of at most three powerful numbers (A001694).
 
-### [oeis-a068233](https://wiki.lefttosolve.com/api/task/oeis-a068233)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A068233: a(n) is the smallest prime p such that p and the next n-1 primes are all == 7 (mod 12).
-
-### [oeis-a072868](https://wiki.lefttosolve.com/api/task/oeis-a072868)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A072868: Numbers k such that sigma(sigma(k) - k) = k.
-
 ### [oeis-a074636](https://wiki.lefttosolve.com/api/task/oeis-a074636)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1702,23 +1660,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A129758: Smallest prime p such that there are primes q and r with the property that p, q and r form an arithmetic progression and their sum is the same as three times the n-th prime number.
 
-### [oeis-a185351](https://wiki.lefttosolve.com/api/task/oeis-a185351)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A185351: Sums of distinct perfect numbers
-
 ### [oeis-a217621](https://wiki.lefttosolve.com/api/task/oeis-a217621)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217621: Primes of the form 2*n^2 + 90*n + 43.
-
-### [oeis-a223735](https://wiki.lefttosolve.com/api/task/oeis-a223735)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A223735: Positive numbers that are not a primitive sum of three nonzero squares
 
 ### [oeis-a230230](https://wiki.lefttosolve.com/api/task/oeis-a230230)
 
@@ -1731,12 +1677,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A230494: Number of ways to write n = x^2 + y (x, y >= 0) with 2*y^2 - 1 prime.
-
-### [oeis-a239066](https://wiki.lefttosolve.com/api/task/oeis-a239066)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A239066: Triangle read by rows: row n lists the smallest positive ideal multigrade of degree n, or 2n+2 zeros if none.
 
 ### [oeis-a248588](https://wiki.lefttosolve.com/api/task/oeis-a248588)
 
@@ -1758,29 +1698,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A256224: permutation conjecture
 
-### [oeis-a291624](https://wiki.lefttosolve.com/api/task/oeis-a291624)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A291624: n = x^2 + y^2 + z^2 + w^2 with p = x + 2y + 5z, p - 2 and p + 4 all prime
-
-### [oeis-a306459](https://wiki.lefttosolve.com/api/task/oeis-a306459)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A306459: n as a cube plus three tetrahedral numbers
-
 ### [oeis-a318239](https://wiki.lefttosolve.com/api/task/oeis-a318239)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a318239
-
-### [oeis-a354568](https://wiki.lefttosolve.com/api/task/oeis-a354568)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A354568: Hamiltonian cycles in Kneser graphs
 
 ### [oeis-a357961](https://wiki.lefttosolve.com/api/task/oeis-a357961)
 
@@ -1806,89 +1728,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A394508: Antidiagonal sums of the iterated-prime table
 
-### [oeis-a401194](https://wiki.lefttosolve.com/api/task/oeis-a401194)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A401194: Missing largest incircle tangent lengths of Heronian triangles
-
-### [opg-does-the-symmetric-chromatic-function-distinguish-trees](https://wiki.lefttosolve.com/api/task/opg-does-the-symmetric-chromatic-function-distinguish-trees)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does the chromatic symmetric function distinguish between trees?
-
-### [opg-jorgensens-conjecture](https://wiki.lefttosolve.com/api/task/opg-jorgensens-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Jorgensen's Conjecture
-
 ### [opg-matchings-extends-to-hamilton-cycles-in-hypercubes](https://wiki.lefttosolve.com/api/task/opg-matchings-extends-to-hamilton-cycles-in-hypercubes)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Matchings extend to Hamiltonian cycles in hypercubes
 
-### [opg-p-vs-bpp](https://wiki.lefttosolve.com/api/task/opg-p-vs-bpp)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: P vs. BPP
-
-### [opg-slice-ribbon-problem-0](https://wiki.lefttosolve.com/api/task/opg-slice-ribbon-problem-0)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The smooth slice–ribbon conjecture
-
-### [PartitionParity.ahlgren.odd](https://wiki.lefttosolve.com/api/task/PartitionParity.ahlgren.odd)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Parities of partition numbers — odd
-
-### [wp-are-there-infinitely-many-cousin-primes](https://wiki.lefttosolve.com/api/task/wp-are-there-infinitely-many-cousin-primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are there infinitely many cousin primes?
-
-### [wp-de-polignac-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-de-polignac-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: De Polignac's conjecture
-
 ### [wp-do-the-henson-graphs-have-the-finite-model-property](https://wiki.lefttosolve.com/api/task/wp-do-the-henson-graphs-have-the-finite-model-property)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Do the Henson graphs have the finite model property?
-
-### [wp-is-every-finitely-presented-periodic-group-finite](https://wiki.lefttosolve.com/api/task/wp-is-every-finitely-presented-periodic-group-finite)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-is-every-finitely-presented-periodic-group-finite
-
-### [wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0](https://wiki.lefttosolve.com/api/task/wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-vitushkin-s-conjecture-on-compact-subsets-of-mathbb-c-with-analytic-capacity-0
-
-### [wpc-berman-hartmanis-conjecture](https://wiki.lefttosolve.com/api/task/wpc-berman-hartmanis-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Berman–Hartmanis conjecture
-
-### [wpc-evasiveness-conjecture](https://wiki.lefttosolve.com/api/task/wpc-evasiveness-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Evasiveness (Aanderaa–Karp–Rosenberg) conjecture
 
 ### [arxiv-1905.02856](https://wiki.lefttosolve.com/api/task/arxiv-1905.02856)
 
