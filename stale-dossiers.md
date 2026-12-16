@@ -2882,30 +2882,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A133212: a(n) = 4*a(n-1) - 6*a(n-2) + 4*a(n-3), n > 3; a(0) = 1, a(1) = 4, a(2) = 12, a(3) = 32.
 
-### [oeis-a253122](https://wiki.lefttosolve.com/api/task/oeis-a253122)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Two parity formulas and the generating function for OEIS A253122
-
-### [oeis-a255577](https://wiki.lefttosolve.com/api/task/oeis-a255577)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A255577: Numbers n not coprime to 10 such that there exists an integer k > 1 where n^k contains
-
-### [oeis-a257705](https://wiki.lefttosolve.com/api/task/oeis-a257705)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A257705 general conjecture (Rule 1)
-
-### [oeis-a257878](https://wiki.lefttosolve.com/api/task/oeis-a257878)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A257878: Rule 1 sequences, permutation conjecture
-
 ### [oeis-a258037](https://wiki.lefttosolve.com/api/task/oeis-a258037)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2918,139 +2894,13 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A259678: Primes of the form p(k)^2 + p(m)^2, where k and m are positive integers, and p(.) is the partition function given by A000041.
 
-### [oeis-a260119](https://wiki.lefttosolve.com/api/task/oeis-a260119)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A260119: a(n) is the least positive integer k such that 2^n-1 and k^n-1 are relatively prime.
-
 <!-- Page 9 of 9 -->
-
-### [oeis-a263716](https://wiki.lefttosolve.com/api/task/oeis-a263716)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A263716: Irregular triangle read by rows: numbers in the Collatz conjecture in the order of their first appearance.
-
-### [oeis-a266438](https://wiki.lefttosolve.com/api/task/oeis-a266438)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A266438: De Vlieger's generating function and Barker's conjectures for Rule 23
-
-### [oeis-a266596](https://wiki.lefttosolve.com/api/task/oeis-a266596)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A266596: Barker's conjectures for the OFF cells of Rule 37
-
-### [oeis-a266613](https://wiki.lefttosolve.com/api/task/oeis-a266613)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A266613: Decimal representation of the middle column of the Rule 41 elementary cellular automaton starting with a single ON (black) cell.
-
-### [oeis-a266663](https://wiki.lefttosolve.com/api/task/oeis-a266663)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A266663: Barker's conjectures for the ON cells of Rule 47
 
 ### [oeis-a266724](https://wiki.lefttosolve.com/api/task/oeis-a266724)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A266724: Barker's closed form, recurrence and generating function for Rule 59
-
-### [oeis-a267209](https://wiki.lefttosolve.com/api/task/oeis-a267209)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A267209: Barker's recurrence and generating function for the middle column of Rule 109
-
-### [oeis-a274536](https://wiki.lefttosolve.com/api/task/oeis-a274536)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A274536: a(n) = 6 * sigma(n)
-
-### [oeis-a283349](https://wiki.lefttosolve.com/api/task/oeis-a283349)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A283349: Barker's conjectures for the x-axis (left edge to origin, base 2) of Rule 617
-
-### [oeis-a283350](https://wiki.lefttosolve.com/api/task/oeis-a283350)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A283350: Barker's conjectures for the x-axis (origin to right edge, base 2) of Rule 617
-
-### [oeis-a283356](https://wiki.lefttosolve.com/api/task/oeis-a283356)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A283356
-
-### [oeis-a283713](https://wiki.lefttosolve.com/api/task/oeis-a283713)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A283713: Barker's conjectures for the x-axis (origin to right edge, base 10) of Rule 758
-
-### [oeis-a283752](https://wiki.lefttosolve.com/api/task/oeis-a283752)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A283752: Barker's conjectures for the x-axis (left edge to origin, base 2) of Rule 758
-
-### [oeis-a283798](https://wiki.lefttosolve.com/api/task/oeis-a283798)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A283798: Triangle T(n,k) read by rows: the number of symmetric q-circulant n X n {0,1}-matrices where each column sum, each row sum and the trace equal k.
-
-### [oeis-a284180](https://wiki.lefttosolve.com/api/task/oeis-a284180)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A284180: Barker's conjectures for the x-axis (origin to right edge, base 10) of Rule 813
-
-### [oeis-a285835](https://wiki.lefttosolve.com/api/task/oeis-a285835)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A285835: Decimal representation of the diagonal from the origin to the corner of the n-th stage of growth of the two-dimensional cellular automaton defined by 'Rule 107', based on the 5-celled von Neumann neighborhood.
-
-### [oeis-a286771](https://wiki.lefttosolve.com/api/task/oeis-a286771)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A286771: Binary representation of the diagonal from the origin to the corner of Rule 221
-
-### [oeis-a286772](https://wiki.lefttosolve.com/api/task/oeis-a286772)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A286772: Barker's conjectures for the diagonal from the corner to the origin of the 2D Rule 221
-
-### [oeis-a287192](https://wiki.lefttosolve.com/api/task/oeis-a287192)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A287192: Barker's conjectures for the diagonal (corner to origin, base 2) of Rule 253
-
-### [oeis-a288020](https://wiki.lefttosolve.com/api/task/oeis-a288020)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A288020: Barker's conjectures for the diagonal (corner to origin, base 10) of Rule 501
-
-### [oeis-a288478](https://wiki.lefttosolve.com/api/task/oeis-a288478)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kimberling's iterate-length conjecture for A288478
 
 ### [oeis-a288761](https://wiki.lefttosolve.com/api/task/oeis-a288761)
 
