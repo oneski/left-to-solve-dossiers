@@ -1,6 +1,6 @@
 # Ready to submit
 
-**17,725 dossiers waiting to submit.**
+**17,750 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -17744,3 +17744,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-251772`](dossiers/mo-251772.md) |
 | [`oeis-a200873`](dossiers/oeis-a200873.md) |
 | [`oeis-a280541`](dossiers/oeis-a280541.md) |
+| [`oeis-a251131`](dossiers/oeis-a251131.md) |
+| [`oeis-a095121`](dossiers/oeis-a095121.md) |
+| [`oeis-a379248`](dossiers/oeis-a379248.md) |
+| [`mo-325910`](dossiers/mo-325910.md) |
+| [`mo-422715`](dossiers/mo-422715.md) |
+| [`mo-486889`](dossiers/mo-486889.md) |
+| [`mo-140702`](dossiers/mo-140702.md) |
+| [`mo-48636`](dossiers/mo-48636.md) |
+| [`mo-450827`](dossiers/mo-450827.md) |
+| [`mo-347668`](dossiers/mo-347668.md) |
+| [`mo-383747`](dossiers/mo-383747.md) |
+| [`mo-251944`](dossiers/mo-251944.md) |
+| [`mo-379917`](dossiers/mo-379917.md) |
+| [`mo-501037`](dossiers/mo-501037.md) |
+| [`mo-468605`](dossiers/mo-468605.md) |
+| [`mo-453486`](dossiers/mo-453486.md) |
+| [`mo-401026`](dossiers/mo-401026.md) |
+| [`mo-483928`](dossiers/mo-483928.md) |
+| [`mo-47071`](dossiers/mo-47071.md) |
+| [`mo-159949`](dossiers/mo-159949.md) |
+| [`mo-263177`](dossiers/mo-263177.md) |
+| [`wp-goncharov-conjecture-on-the-cohomology-of-certain-motivic-complexes`](dossiers/wp-goncharov-conjecture-on-the-cohomology-of-certain-motivic-complexes.md) |
+| [`mo-86833`](dossiers/mo-86833.md) |
+| [`mo-509215`](dossiers/mo-509215.md) |
+| [`mo-355810`](dossiers/mo-355810.md) |
