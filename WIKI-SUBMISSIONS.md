@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**34,109 accepted · 0 submitted and unconfirmed · 0 rejected**
+**34,134 accepted · 0 submitted and unconfirmed · 0 rejected**
 
 This log covers submissions from this repository. Look up a dossier by its
 Left to Solve problem ID. An unlisted dossier has no recorded submission
@@ -877,6 +877,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`arxiv-2209.06667`](dossiers/arxiv-2209.06667.md) | Accepted | 2026-12-15T13:49:03.210Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2209.06667) |
 | [`arxiv-2209.06757`](dossiers/arxiv-2209.06757.md) | Accepted | 2026-12-15T14:11:43.800Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2209.06757) |
 | [`arxiv-2209.07056`](dossiers/arxiv-2209.07056.md) | Accepted | 2026-12-15T16:47:40.346Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2209.07056) |
+| [`arxiv-2209.07352`](dossiers/arxiv-2209.07352.md) | Accepted | 2026-12-16T09:54:42.236Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2209.07352) |
 | [`arxiv-2209.08507`](dossiers/arxiv-2209.08507.md) | Accepted | 2026-12-16T03:05:21.608Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2209.08507) |
 | [`arxiv-2209.12142`](dossiers/arxiv-2209.12142.md) | Accepted | 2026-12-15T15:55:45.699Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2209.12142) |
 | [`arxiv-2209.12851`](dossiers/arxiv-2209.12851.md) | Accepted | 2026-12-14T23:12:23.580Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2209.12851) |
@@ -6580,6 +6581,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-225548`](dossiers/mo-225548.md) | Accepted | 2026-12-15T14:55:40.567Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-225548) |
 | [`mo-225648`](dossiers/mo-225648.md) | Accepted | 2026-12-15T09:28:14.727Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-225648) |
 | [`mo-225655`](dossiers/mo-225655.md) | Accepted | 2026-12-15T09:12:29.698Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-225655) |
+| [`mo-225730`](dossiers/mo-225730.md) | Accepted | 2026-12-16T09:55:10.858Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-225730) |
 | [`mo-225732`](dossiers/mo-225732.md) | Accepted | 2026-12-16T03:11:52.458Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-225732) |
 | [`mo-225755`](dossiers/mo-225755.md) | Accepted | 2026-12-13T04:26:34.300Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-225755) |
 | [`mo-225781`](dossiers/mo-225781.md) | Accepted | 2026-12-14T23:30:16.839Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-225781) |
@@ -9017,6 +9019,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-285791`](dossiers/mo-285791.md) | Accepted | 2026-12-16T04:16:26.992Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-285791) |
 | [`mo-285808`](dossiers/mo-285808.md) | Accepted | 2026-12-15T18:40:00.393Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-285808) |
 | [`mo-285932`](dossiers/mo-285932.md) | Accepted | 2026-12-16T09:43:37.698Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-285932) |
+| [`mo-285993`](dossiers/mo-285993.md) | Accepted | 2026-12-16T09:56:36.285Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-285993) |
 | [`mo-286015`](dossiers/mo-286015.md) | Accepted | 2026-12-16T07:14:21.813Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-286015) |
 | [`mo-286063`](dossiers/mo-286063.md) | Accepted | 2026-12-15T16:59:58.727Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-286063) |
 | [`mo-286132`](dossiers/mo-286132.md) | Accepted | 2026-12-16T04:05:42.786Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-286132) |
@@ -13859,6 +13862,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-396672`](dossiers/mo-396672.md) | Accepted | 2026-12-16T05:22:21.859Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-396672) |
 | [`mo-396680`](dossiers/mo-396680.md) | Accepted | 2026-12-16T06:28:02.156Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-396680) |
 | [`mo-396775`](dossiers/mo-396775.md) | Accepted | 2026-12-15T18:54:34.577Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-396775) |
+| [`mo-396873`](dossiers/mo-396873.md) | Accepted | 2026-12-16T09:54:27.781Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-396873) |
 | [`mo-396878`](dossiers/mo-396878.md) | Accepted | 2026-12-15T16:07:40.077Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-396878) |
 | [`mo-396893`](dossiers/mo-396893.md) | Accepted | 2026-12-15T00:56:35.440Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-396893) |
 | [`mo-396909`](dossiers/mo-396909.md) | Accepted | 2026-12-16T06:18:55.417Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-396909) |
@@ -13928,6 +13932,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-401000`](dossiers/mo-401000.md) | Accepted | 2026-12-15T19:40:02.501Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401000) |
 | [`mo-401128`](dossiers/mo-401128.md) | Accepted | 2026-12-16T05:59:42.638Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401128) |
 | [`mo-401156`](dossiers/mo-401156.md) | Accepted | 2026-12-15T13:06:44.959Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401156) |
+| [`mo-401175`](dossiers/mo-401175.md) | Accepted | 2026-12-16T09:55:53.437Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401175) |
 | [`mo-401192`](dossiers/mo-401192.md) | Accepted | 2026-12-13T21:22:10.334Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401192) |
 | [`mo-40121`](dossiers/mo-40121.md) | Accepted | 2026-12-15T06:54:20.202Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-40121) |
 | [`mo-401217`](dossiers/mo-401217.md) | Accepted | 2026-12-16T03:31:37.007Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401217) |
@@ -13980,6 +13985,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-402745`](dossiers/mo-402745.md) | Accepted | 2026-12-16T00:34:11.794Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-402745) |
 | [`mo-402775`](dossiers/mo-402775.md) | Accepted | 2026-12-15T09:12:09.505Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-402775) |
 | [`mo-402794`](dossiers/mo-402794.md) | Accepted | 2026-12-15T16:04:40.476Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-402794) |
+| [`mo-402933`](dossiers/mo-402933.md) | Accepted | 2026-12-16T09:56:08.211Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-402933) |
 | [`mo-402946`](dossiers/mo-402946.md) | Accepted | 2026-12-16T02:55:31.674Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-402946) |
 | [`mo-402958`](dossiers/mo-402958.md) | Accepted | 2026-12-15T05:26:25.141Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-402958) |
 | [`mo-403010`](dossiers/mo-403010.md) | Accepted | 2026-12-14T18:24:08.347Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-403010) |
@@ -14716,6 +14722,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-430232`](dossiers/mo-430232.md) | Accepted | 2026-12-15T18:08:35.542Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-430232) |
 | [`mo-430377`](dossiers/mo-430377.md) | Accepted | 2026-12-16T04:09:08.096Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-430377) |
 | [`mo-430388`](dossiers/mo-430388.md) | Accepted | 2026-12-15T02:08:03.075Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-430388) |
+| [`mo-430459`](dossiers/mo-430459.md) | Accepted | 2026-12-16T09:57:06.109Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-430459) |
 | [`mo-430519`](dossiers/mo-430519.md) | Accepted | 2026-12-16T02:46:46.625Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-430519) |
 | [`mo-430534`](dossiers/mo-430534.md) | Accepted | 2026-12-15T16:36:25.606Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-430534) |
 | [`mo-430561`](dossiers/mo-430561.md) | Accepted | 2026-12-15T16:16:36.821Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-430561) |
@@ -15203,6 +15210,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-448862`](dossiers/mo-448862.md) | Accepted | 2026-12-15T16:34:53.930Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-448862) |
 | [`mo-448870`](dossiers/mo-448870.md) | Accepted | 2026-12-15T19:19:46.537Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-448870) |
 | [`mo-44888`](dossiers/mo-44888.md) | Accepted | 2026-12-16T01:39:05.760Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-44888) |
+| [`mo-448880`](dossiers/mo-448880.md) | Accepted | 2026-12-16T09:56:57.268Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-448880) |
 | [`mo-448883`](dossiers/mo-448883.md) | Accepted | 2026-12-15T00:01:28.739Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-448883) |
 | [`mo-448894`](dossiers/mo-448894.md) | Accepted | 2026-12-15T23:59:07.088Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-448894) |
 | [`mo-448921`](dossiers/mo-448921.md) | Accepted | 2026-12-15T15:48:49.238Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-448921) |
@@ -15306,6 +15314,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-453356`](dossiers/mo-453356.md) | Accepted | 2026-12-15T05:26:09.998Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-453356) |
 | [`mo-453358`](dossiers/mo-453358.md) | Accepted | 2026-12-16T02:03:54.102Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-453358) |
 | [`mo-453373`](dossiers/mo-453373.md) | Accepted | 2026-12-15T19:24:06.126Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-453373) |
+| [`mo-453387`](dossiers/mo-453387.md) | Accepted | 2026-12-16T09:56:22.234Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-453387) |
 | [`mo-453390`](dossiers/mo-453390.md) | Accepted | 2026-12-15T21:28:14.916Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-453390) |
 | [`mo-453430`](dossiers/mo-453430.md) | Accepted | 2026-12-14T23:31:43.815Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-453430) |
 | [`mo-453462`](dossiers/mo-453462.md) | Accepted | 2026-12-16T09:41:45.957Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-453462) |
@@ -15919,6 +15928,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-478017`](dossiers/mo-478017.md) | Accepted | 2026-12-15T14:49:19.079Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-478017) |
 | [`mo-478030`](dossiers/mo-478030.md) | Accepted | 2026-12-14T18:26:37.677Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-478030) |
 | [`mo-478057`](dossiers/mo-478057.md) | Accepted | 2026-12-15T04:05:00.068Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-478057) |
+| [`mo-478074`](dossiers/mo-478074.md) | Accepted | 2026-12-16T09:56:43.305Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-478074) |
 | [`mo-478101`](dossiers/mo-478101.md) | Accepted | 2026-12-16T07:35:31.863Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-478101) |
 | [`mo-478154`](dossiers/mo-478154.md) | Accepted | 2026-12-15T13:53:57.421Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-478154) |
 | [`mo-478195`](dossiers/mo-478195.md) | Accepted | 2026-12-14T23:41:19.473Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-478195) |
@@ -16254,6 +16264,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-489870`](dossiers/mo-489870.md) | Accepted | 2026-12-15T21:51:34.565Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-489870) |
 | [`mo-489883`](dossiers/mo-489883.md) | Accepted | 2026-12-14T23:21:35.524Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-489883) |
 | [`mo-490023`](dossiers/mo-490023.md) | Accepted | 2026-12-15T19:10:28.949Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490023) |
+| [`mo-490040`](dossiers/mo-490040.md) | Accepted | 2026-12-16T09:56:15.197Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490040) |
 | [`mo-490051`](dossiers/mo-490051.md) | Accepted | 2026-12-15T21:14:24.170Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490051) |
 | [`mo-490068`](dossiers/mo-490068.md) | Accepted | 2026-12-15T08:34:58.679Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490068) |
 | [`mo-490105`](dossiers/mo-490105.md) | Accepted | 2026-12-15T15:22:57.254Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490105) |
@@ -16471,6 +16482,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-500253`](dossiers/mo-500253.md) | Accepted | 2026-12-15T00:58:51.634Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-500253) |
 | [`mo-500304`](dossiers/mo-500304.md) | Accepted | 2026-12-15T22:47:24.914Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-500304) |
 | [`mo-500353`](dossiers/mo-500353.md) | Accepted | 2026-12-14T17:57:40.303Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-500353) |
+| [`mo-500399`](dossiers/mo-500399.md) | Accepted | 2026-12-16T09:55:45.900Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-500399) |
 | [`mo-500441`](dossiers/mo-500441.md) | Accepted | 2026-12-15T13:33:08.565Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-500441) |
 | [`mo-500484`](dossiers/mo-500484.md) | Accepted | 2026-12-14T18:27:11.359Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-500484) |
 | [`mo-50051`](dossiers/mo-50051.md) | Accepted | 2026-12-15T16:49:14.814Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-50051) |
@@ -16524,6 +16536,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-503638`](dossiers/mo-503638.md) | Accepted | 2026-12-14T17:57:56.352Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-503638) |
 | [`mo-503640`](dossiers/mo-503640.md) | Accepted | 2026-12-16T05:22:05.735Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-503640) |
 | [`mo-503731`](dossiers/mo-503731.md) | Accepted | 2026-12-15T09:32:02.454Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-503731) |
+| [`mo-503739`](dossiers/mo-503739.md) | Accepted | 2026-12-16T09:54:49.305Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-503739) |
 | [`mo-503764`](dossiers/mo-503764.md) | Accepted | 2026-12-14T23:26:06.873Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-503764) |
 | [`mo-503894`](dossiers/mo-503894.md) | Accepted | 2026-12-16T06:57:34.906Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-503894) |
 | [`mo-503899`](dossiers/mo-503899.md) | Accepted | 2026-12-15T21:39:14.349Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-503899) |
@@ -16811,6 +16824,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-54637`](dossiers/mo-54637.md) | Accepted | 2026-12-15T07:23:35.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-54637) |
 | [`mo-54830`](dossiers/mo-54830.md) | Accepted | 2026-12-15T17:16:41.705Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-54830) |
 | [`mo-55096`](dossiers/mo-55096.md) | Accepted | 2026-12-15T09:07:41.920Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-55096) |
+| [`mo-55147`](dossiers/mo-55147.md) | Accepted | 2026-12-16T09:56:50.444Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-55147) |
 | [`mo-55547`](dossiers/mo-55547.md) | Accepted | 2026-12-15T00:16:19.233Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-55547) |
 | [`mo-55789`](dossiers/mo-55789.md) | Accepted | 2026-12-15T15:50:20.541Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-55789) |
 | [`mo-55954`](dossiers/mo-55954.md) | Accepted | 2026-12-13T21:04:16.826Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-55954) |
@@ -17003,6 +17017,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`mo-72634`](dossiers/mo-72634.md) | Accepted | 2026-12-15T21:27:02.922Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72634) |
 | [`mo-72679`](dossiers/mo-72679.md) | Accepted | 2026-12-16T06:14:21.746Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72679) |
 | [`mo-72928`](dossiers/mo-72928.md) | Accepted | 2026-12-16T05:22:11.674Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72928) |
+| [`mo-72978`](dossiers/mo-72978.md) | Accepted | 2026-12-16T09:57:21.071Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72978) |
 | [`mo-73027`](dossiers/mo-73027.md) | Accepted | 2026-12-14T18:27:54.237Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-73027) |
 | [`mo-73352`](dossiers/mo-73352.md) | Accepted | 2026-12-16T04:55:14.772Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-73352) |
 | [`mo-73437`](dossiers/mo-73437.md) | Accepted | 2026-12-15T18:28:03.293Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-73437) |
@@ -17827,6 +17842,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a007491`](dossiers/oeis-a007491.md) | Accepted | 2026-12-10T17:27:02.209Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007491) |
 | [`oeis-a007508`](dossiers/oeis-a007508.md) | Accepted | 2026-12-15T12:41:54.764Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007508) |
 | [`oeis-a007526`](dossiers/oeis-a007526.md) | Accepted | 2026-12-15T15:15:57.538Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007526) |
+| [`oeis-a007540`](dossiers/oeis-a007540.md) | Accepted | 2026-12-16T09:57:13.685Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007540) |
 | [`oeis-a007549`](dossiers/oeis-a007549.md) | Accepted | 2026-12-15T21:41:38.900Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007549) |
 | [`oeis-a007598`](dossiers/oeis-a007598.md) | Accepted | 2026-12-16T08:21:42.978Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007598) |
 | [`oeis-a007645`](dossiers/oeis-a007645.md) | Accepted | 2026-12-15T07:37:55.423Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007645) |
@@ -18683,6 +18699,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a094787`](dossiers/oeis-a094787.md) | Accepted | 2026-12-15T23:46:35.411Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094787) |
 | [`oeis-a094822`](dossiers/oeis-a094822.md) | Accepted | 2026-12-15T09:31:14.366Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094822) |
 | [`oeis-a094846`](dossiers/oeis-a094846.md) | Accepted | 2026-12-15T01:53:48.901Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094846) |
+| [`oeis-a094856`](dossiers/oeis-a094856.md) | Accepted | 2026-12-16T09:55:31.615Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094856) |
 | [`oeis-a094863`](dossiers/oeis-a094863.md) | Accepted | 2026-12-16T02:19:24.144Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094863) |
 | [`oeis-a094925`](dossiers/oeis-a094925.md) | Accepted | 2026-12-16T09:54:01.459Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094925) |
 | [`oeis-a095149`](dossiers/oeis-a095149.md) | Accepted | 2026-12-16T07:51:14.150Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a095149) |
@@ -18845,6 +18862,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a108628`](dossiers/oeis-a108628.md) | Accepted | 2026-12-15T07:29:48.409Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a108628) |
 | [`oeis-a108630`](dossiers/oeis-a108630.md) | Accepted | 2026-12-13T20:47:13.009Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a108630) |
 | [`oeis-a108716`](dossiers/oeis-a108716.md) | Accepted | 2026-12-15T00:30:08.315Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a108716) |
+| [`oeis-a108863`](dossiers/oeis-a108863.md) | Accepted | 2026-12-16T09:56:29.064Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a108863) |
 | [`oeis-a108946`](dossiers/oeis-a108946.md) | Accepted | 2026-12-15T19:22:14.227Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a108946) |
 | [`oeis-a108954`](dossiers/oeis-a108954.md) | Accepted | 2026-12-14T01:11:41.302Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a108954) |
 | [`oeis-a109134`](dossiers/oeis-a109134.md) | Accepted | 2026-12-15T01:14:56.414Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a109134) |
@@ -19539,6 +19557,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a165027`](dossiers/oeis-a165027.md) | Accepted | 2026-12-15T01:08:02.007Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a165027) |
 | [`oeis-a165105`](dossiers/oeis-a165105.md) | Accepted | 2026-12-14T01:16:46.543Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a165105) |
 | [`oeis-a165201`](dossiers/oeis-a165201.md) | Accepted | 2026-12-15T17:52:47.403Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a165201) |
+| [`oeis-a165203`](dossiers/oeis-a165203.md) | Accepted | 2026-12-16T09:55:38.687Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a165203) |
 | [`oeis-a165204`](dossiers/oeis-a165204.md) | Accepted | 2026-12-16T07:54:55.138Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a165204) |
 | [`oeis-a165217`](dossiers/oeis-a165217.md) | Accepted | 2026-12-16T01:05:57.587Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a165217) |
 | [`oeis-a165275`](dossiers/oeis-a165275.md) | Accepted | 2026-12-15T23:59:41.295Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a165275) |
@@ -19914,6 +19933,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a187714`](dossiers/oeis-a187714.md) | Accepted | 2026-12-12T16:25:38.936Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a187714) |
 | [`oeis-a187767`](dossiers/oeis-a187767.md) | Accepted | 2026-12-15T03:23:59.235Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a187767) |
 | [`oeis-a187772`](dossiers/oeis-a187772.md) | Accepted | 2026-12-15T09:28:40.600Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a187772) |
+| [`oeis-a187851`](dossiers/oeis-a187851.md) | Accepted | 2026-12-16T09:54:35.119Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a187851) |
 | [`oeis-a187916`](dossiers/oeis-a187916.md) | Accepted | 2026-12-14T01:16:38.118Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a187916) |
 | [`oeis-a187941`](dossiers/oeis-a187941.md) | Accepted | 2026-12-15T07:47:24.822Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a187941) |
 | [`oeis-a188039`](dossiers/oeis-a188039.md) | Accepted | 2026-12-16T01:06:27.558Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a188039) |
@@ -19937,6 +19957,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a188556`](dossiers/oeis-a188556.md) | Accepted | 2026-12-13T21:23:54.128Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a188556) |
 | [`oeis-a188557`](dossiers/oeis-a188557.md) | Accepted | 2026-12-16T05:58:52.352Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a188557) |
 | [`oeis-a188570`](dossiers/oeis-a188570.md) | Accepted | 2026-12-15T16:54:16.030Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a188570) |
+| [`oeis-a188572`](dossiers/oeis-a188572.md) | Accepted | 2026-12-16T09:55:03.977Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a188572) |
 | [`oeis-a188573`](dossiers/oeis-a188573.md) | Accepted | 2026-12-15T06:05:41.040Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a188573) |
 | [`oeis-a188644`](dossiers/oeis-a188644.md) | Accepted | 2026-12-14T23:45:59.382Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a188644) |
 | [`oeis-a188645`](dossiers/oeis-a188645.md) | Accepted | 2026-12-15T06:17:17.024Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a188645) |
@@ -19963,6 +19984,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a189809`](dossiers/oeis-a189809.md) | Accepted | 2026-12-13T21:20:52.329Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a189809) |
 | [`oeis-a189888`](dossiers/oeis-a189888.md) | Accepted | 2026-12-15T01:21:38.274Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a189888) |
 | [`oeis-a190036`](dossiers/oeis-a190036.md) | Accepted | 2026-12-14T01:16:07.219Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a190036) |
+| [`oeis-a190154`](dossiers/oeis-a190154.md) | Accepted | 2026-12-16T09:54:56.614Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a190154) |
 | [`oeis-a190160`](dossiers/oeis-a190160.md) | Accepted | 2026-12-15T08:11:09.070Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a190160) |
 | [`oeis-a190166`](dossiers/oeis-a190166.md) | Accepted | 2026-12-15T18:55:44.143Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a190166) |
 | [`oeis-a190171`](dossiers/oeis-a190171.md) | Accepted | 2026-12-15T16:52:42.871Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a190171) |
@@ -21240,6 +21262,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a265732`](dossiers/oeis-a265732.md) | Accepted | 2026-12-15T00:11:33.012Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265732) |
 | [`oeis-a265739`](dossiers/oeis-a265739.md) | Accepted | 2026-12-14T01:55:20.438Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265739) |
 | [`oeis-a265740`](dossiers/oeis-a265740.md) | Accepted | 2026-12-15T00:21:04.857Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265740) |
+| [`oeis-a265741`](dossiers/oeis-a265741.md) | Accepted | 2026-12-16T09:55:24.488Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265741) |
 | [`oeis-a265742`](dossiers/oeis-a265742.md) | Accepted | 2026-12-15T18:20:48.362Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265742) |
 | [`oeis-a265842`](dossiers/oeis-a265842.md) | Accepted | 2026-12-15T06:12:32.648Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265842) |
 | [`oeis-a265946`](dossiers/oeis-a265946.md) | Accepted | 2026-12-15T16:32:00.602Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265946) |
@@ -22349,6 +22372,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a297402`](dossiers/oeis-a297402.md) | Accepted | 2026-12-15T22:57:13.481Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a297402) |
 | [`oeis-a297442`](dossiers/oeis-a297442.md) | Accepted | 2026-12-16T08:27:34.666Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a297442) |
 | [`oeis-a297444`](dossiers/oeis-a297444.md) | Accepted | 2026-12-15T04:33:35.095Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a297444) |
+| [`oeis-a297445`](dossiers/oeis-a297445.md) | Accepted | 2026-12-16T09:56:00.560Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a297445) |
 | [`oeis-a297469`](dossiers/oeis-a297469.md) | Accepted | 2026-12-16T05:03:48.110Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a297469) |
 | [`oeis-a297477`](dossiers/oeis-a297477.md) | Accepted | 2026-12-16T06:35:49.360Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a297477) |
 | [`oeis-a297552`](dossiers/oeis-a297552.md) | Accepted | 2026-12-16T04:08:38.985Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a297552) |
@@ -22574,6 +22598,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a316111`](dossiers/oeis-a316111.md) | Accepted | 2026-12-15T03:32:40.008Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a316111) |
 | [`oeis-a316142`](dossiers/oeis-a316142.md) | Accepted | 2026-12-15T06:17:41.479Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a316142) |
 | [`oeis-a316143`](dossiers/oeis-a316143.md) | Accepted | 2026-12-15T14:11:50.777Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a316143) |
+| [`oeis-a316232`](dossiers/oeis-a316232.md) | Accepted | 2026-12-16T09:55:17.556Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a316232) |
 | [`oeis-a316316`](dossiers/oeis-a316316.md) | Accepted | 2026-12-14T01:45:58.317Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a316316) |
 | [`oeis-a316584`](dossiers/oeis-a316584.md) | Accepted | 2026-12-15T15:56:44.985Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a316584) |
 | [`oeis-a316589`](dossiers/oeis-a316589.md) | Accepted | 2026-12-12T18:16:19.261Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a316589) |
