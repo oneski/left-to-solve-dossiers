@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,150 dossiers waiting to submit.**
+**14,175 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14169,3 +14169,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos319.erdos_319.variants.isTheta`](dossiers/Erdos319.erdos_319.variants.isTheta.md) |
 | [`Erdos88.erdos_88.variants.erdos_mckay`](dossiers/Erdos88.erdos_88.variants.erdos_mckay.md) |
 | [`Erdos858.erdos_858.variants.infinite`](dossiers/Erdos858.erdos_858.variants.infinite.md) |
+| [`mo-111110`](dossiers/mo-111110.md) |
+| [`mo-303540`](dossiers/mo-303540.md) |
+| [`Erdos1013.erdos_1013.variants.graver_yackel`](dossiers/Erdos1013.erdos_1013.variants.graver_yackel.md) |
+| [`Erdos878.erdos_878.variants.H_upper_triple_log`](dossiers/Erdos878.erdos_878.variants.H_upper_triple_log.md) |
+| [`Erdos661.erdos_661.variants.grid_upper_bound`](dossiers/Erdos661.erdos_661.variants.grid_upper_bound.md) |
+| [`Erdos174.erdos_174.variants.simplex`](dossiers/Erdos174.erdos_174.variants.simplex.md) |
+| [`Erdos990.erdos_990.variants.erdos_turan`](dossiers/Erdos990.erdos_990.variants.erdos_turan.md) |
+| [`Erdos36.erdos_36.variants.exists`](dossiers/Erdos36.erdos_36.variants.exists.md) |
+| [`Erdos996.erdos_996.variants.log2`](dossiers/Erdos996.erdos_996.variants.log2.md) |
+| [`Arxiv.0805.3777.isGenericRank_of_eq_critical`](dossiers/Arxiv.0805.3777.isGenericRank_of_eq_critical.md) |
+| [`MultivariableMahlerMeasure.smyth_three_variable_linear_mahler_measure`](dossiers/MultivariableMahlerMeasure.smyth_three_variable_linear_mahler_measure.md) |
+| [`Erdos321.erdos_321.variants.isBigO`](dossiers/Erdos321.erdos_321.variants.isBigO.md) |
+| [`Erdos542.erdos_542.variants.log_power`](dossiers/Erdos542.erdos_542.variants.log_power.md) |
+| [`Green5.green_5.variants.gowers_sl_two`](dossiers/Green5.green_5.variants.gowers_sl_two.md) |
+| [`Arxiv.2607.03582.volume_lpSum_le`](dossiers/Arxiv.2607.03582.volume_lpSum_le.md) |
+| [`Erdos961.erdos_961.sylvester_schur`](dossiers/Erdos961.erdos_961.sylvester_schur.md) |
+| [`Arxiv.0805.3777.isGenericRank_four`](dossiers/Arxiv.0805.3777.isGenericRank_four.md) |
+| [`Erdos934.erdos_934.variants.kmp_liminf`](dossiers/Erdos934.erdos_934.variants.kmp_liminf.md) |
+| [`MonochromaticQuantumGraph.eqSystem6_no_solution_ge3_real`](dossiers/MonochromaticQuantumGraph.eqSystem6_no_solution_ge3_real.md) |
+| [`PowerfulNumbersDensity.asymptotic_bateman_grosswald`](dossiers/PowerfulNumbersDensity.asymptotic_bateman_grosswald.md) |
+| [`Green32.green_32.variants.szemeredi_regime`](dossiers/Green32.green_32.variants.szemeredi_regime.md) |
+| [`Erdos240.erdos_240.variants.finite`](dossiers/Erdos240.erdos_240.variants.finite.md) |
+| [`Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki_graphs`](dossiers/Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki_graphs.md) |
+| [`Green93.green_93`](dossiers/Green93.green_93.md) |
+| [`Erdos146.erdos_146`](dossiers/Erdos146.erdos_146.md) |
