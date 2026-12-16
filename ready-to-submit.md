@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,150 dossiers waiting to submit.**
+**14,175 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14169,3 +14169,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos89.erdos_89.variants.grid_upper_bound`](dossiers/Erdos89.erdos_89.variants.grid_upper_bound.md) |
 | [`Erdos802.erdos_802.variants.aeks`](dossiers/Erdos802.erdos_802.variants.aeks.md) |
 | [`OeisA189286.conjecture_1`](dossiers/OeisA189286.conjecture_1.md) |
+| [`Margulis.conjecture_1_1`](dossiers/Margulis.conjecture_1_1.md) |
+| [`WoodallPrimes.infinitely_many_woodall_primes`](dossiers/WoodallPrimes.infinitely_many_woodall_primes.md) |
+| [`RationalDistanceProblem.rational_distance_problem`](dossiers/RationalDistanceProblem.rational_distance_problem.md) |
+| [`LamLitt.lam_litt.variants.integrality_implies_algebraicity`](dossiers/LamLitt.lam_litt.variants.integrality_implies_algebraicity.md) |
+| [`Erdos174.erdos_174.variants.leader_russell_walters`](dossiers/Erdos174.erdos_174.variants.leader_russell_walters.md) |
+| [`SolitaryNumber.infinite_club_exists`](dossiers/SolitaryNumber.infinite_club_exists.md) |
+| [`ErdosUlamProblem.erdos_ulam_problem`](dossiers/ErdosUlamProblem.erdos_ulam_problem.md) |
+| [`Homogeneous.monolithicSpace_exists_nhds_generated_countable`](dossiers/Homogeneous.monolithicSpace_exists_nhds_generated_countable.md) |
+| [`Erdos1145.erdos_1145`](dossiers/Erdos1145.erdos_1145.md) |
+| [`Erdos876.erdos_876.parts.i`](dossiers/Erdos876.erdos_876.parts.i.md) |
+| [`OeisA179524.conjecture2`](dossiers/OeisA179524.conjecture2.md) |
+| [`Erdos91.erdos_91.test.wheelSeven_optimal`](dossiers/Erdos91.erdos_91.test.wheelSeven_optimal.md) |
+| [`Erdos494.erdos_494.variants.gordon_fraenkel_straus`](dossiers/Erdos494.erdos_494.variants.gordon_fraenkel_straus.md) |
+| [`HallRatioConjecture.hall_ratio_conjecture`](dossiers/HallRatioConjecture.hall_ratio_conjecture.md) |
+| [`Erdos1111.erdos_1111.variants.nguyen_scott_seymour`](dossiers/Erdos1111.erdos_1111.variants.nguyen_scott_seymour.md) |
+| [`ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.one_point`](dossiers/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.one_point.md) |
+| [`Erdos70.erdos_70.variants.erdos_rado`](dossiers/Erdos70.erdos_70.variants.erdos_rado.md) |
+| [`SimpleGraph.theorem1`](dossiers/SimpleGraph.theorem1.md) |
+| [`Erdos883.erdos_883.parts.ii`](dossiers/Erdos883.erdos_883.parts.ii.md) |
+| [`Erdos856.erdos_856.variants.tang_zhang_three_lower`](dossiers/Erdos856.erdos_856.variants.tang_zhang_three_lower.md) |
+| [`Erdos232.erdos_232.variants.croft_lower_bound`](dossiers/Erdos232.erdos_232.variants.croft_lower_bound.md) |
+| [`Erdos148.erdos_148.variants.lower_bound`](dossiers/Erdos148.erdos_148.variants.lower_bound.md) |
+| [`FanelliMoscardelli.stability_threshold_tight`](dossiers/FanelliMoscardelli.stability_threshold_tight.md) |
+| [`Erdos692.erdos_692.variants.erdos_upper_bound`](dossiers/Erdos692.erdos_692.variants.erdos_upper_bound.md) |
+| [`Erdos346.erdos_346`](dossiers/Erdos346.erdos_346.md) |
