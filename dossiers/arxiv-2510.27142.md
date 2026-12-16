@@ -1,32 +1,25 @@
 # Exchange symmetry of the orbifolded Nekrasov factor
 
-**Left to Solve ID** `arxiv-2510.27142` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2510.27142) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5e20da29b1371604f55bb92c0075a6d45949d0bf/statements/arxiv-2510.27142.lean#L39-L43)
+**Left to Solve ID** `arxiv-2510.27142` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2510.27142)
 
 ## Summary
 
-The file formalizes Proposition 4.1 of the paper on non-stationary difference equations and affine Laumon spaces. It defines the orbifolded Nekrasov factor as a product over colored boxes of two Young diagrams, with weights built from the leg lengths and the parameters q, κ and u. The theorem proves the exchange symmetry: swapping the two diagrams, replacing the color by its negative minus one and inverting u multiplies the factor by a sign equal to the total number of selected boxes. [#1071814]
+The file formalizes Proposition 4.1 of the paper on non-stationary difference equations and affine Laumon spaces. It defines the orbifolded Nekrasov factor as a product over colored boxes of two Young diagrams, with weights built from the leg lengths and the parameters q, κ and u. The theorem proves the exchange symmetry: swapping the two diagrams, replacing the color by its negative minus one and inverting u multiplies the factor by a sign equal to the total number of selected boxes. [#1071814] [#2663554]
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2510_27142.main`](https://github.com/lefttosolve2/open-math-agents/blob/5e20da29b1371604f55bb92c0075a6d45949d0bf/statements/arxiv-2510.27142.lean#L39-L43) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5e20da29b1371604f55bb92c0075a6d45949d0bf/proofs/arxiv-2510.27142.lean#L5-L25); there are no reduction files or intermediate leaves. [#1071814] [#303122]
+The statement [`OMA.S_arxiv_2510_27142.main`](https://github.com/lefttosolve2/open-math-agents/blob/ee08718f7c86c23b33f20b76ffb3f9186d6f3d37/statements/arxiv-2510.27142.lean#L39-L43) [#1071814] is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/ee08718f7c86c23b33f20b76ffb3f9186d6f3d37/proofs/arxiv-2510.27142.lean#L11-L28) [#2663554]. The indexed tree has no intermediate reduction.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved. [#1071814] [#303122]
-
-```lean
-∀ {N : ℕ} [NeZero N] (lam μ : YoungDiagram) (k : ZMod N) (u q κ : ℂˣ),
-  nekrasov lam μ k u q κ =
-    (-1 : ℂ) ^ ((colorBoxes lam k).card + (colorBoxes μ (-k - 1)).card) *
-      nekrasov μ lam (-k - 1) u⁻¹ q κ
-```
+No open leaves remain. The accepted theorem targets `type_of% @OMA.S_arxiv_2510_27142.main`. [#2663554]
 
 ## Useful lemmas
 
-The proof uses the elementary identity that the sinh factor of z is the negative of the sinh factor of z inverse. Applying it to each box turns the inverted parameter into the reciprocal weight, and each product gains a sign for each of its boxes. The two products are then exactly the two products in the exchanged factor, and the powers of minus one combine by the addition law. [#303122]
+The basic factor changes sign under inversion. Apply this to each unit product involving u and a weight, rewriting the inverse as a product of inverses. This interchanges the weights in the two products. [#2663554]
 
 ## Attempts and obstacles
 
-The identity is a scalar product manipulation. A concrete next step is to use the exchange symmetry to prove the bispectral duality of the associated difference operators, and to check that the sign agrees with the parity of the box counts in the gl_n case. [#303122]
+Check the index change independently of the signs. Applying k ↦ −k−1 twice recovers k. The minus signs must then be accumulated over the actual finite index sets before comparing the products. [#1071814] [#2663554]
 
-**Verification (2026-12-14).** Wiki index `5e20da29b1371604f55bb92c0075a6d45949d0bf`. Pinned Git blobs: `statements/arxiv-2510.27142.lean` sha1 `bd3adec00c8a6729bfb55e08ff2dff37cd77a9c8` (sha256 `5dda58fe0238d55d858c522ff2f1a3db4e1a04a2ebb284946de53bd02b1165e6`) and `proofs/arxiv-2510.27142.lean` sha1 `73e56942cce605f2d1b6900b81bdd96c196b9fe3` (sha256 `ca890d0d7519312371a212b53b73baf7e04af4b08ce7218dae5fd23582af1eac`); both byte-identical at upstream `main` `b56eaea74b6a114ebbe4b130d0e8e86159213df7`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1071814] [#303122]
+Reviewed 2026-12-16 at wiki index `ee08718f7c86c23b33f20b76ffb3f9186d6f3d37`. The blobs for `statements/arxiv-2510.27142.lean` and `proofs/arxiv-2510.27142.lean` agree with upstream main `ee08718f7c86c23b33f20b76ffb3f9186d6f3d37`. Source review only, without a local Lean run.

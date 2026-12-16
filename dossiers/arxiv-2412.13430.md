@@ -1,37 +1,25 @@
 # Total-variation bound for differences of functionals from linear functional derivatives
 
-**Left to Solve ID** `arxiv-2412.13430` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2412.13430) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/afb40598c4ac244daec7f6b5602b7db8f96d583d/statements/arxiv-2412.13430.lean#L40-L50)
+**Left to Solve ID** `arxiv-2412.13430` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2412.13430)
 
 ## Summary
 
-The file defines probability measures on Euclidean space with finite second moment, their linear mixture measures, the difference of two measures as a signed measure, and the supremum of absolute values of a functional derivative. Assuming the functional difference equals the interval integral from zero to one of the signed integral of the derivative along the mixture, it proves that the absolute functional difference is bounded by that supremum times the total variation of the signed difference on the whole space. [#1070267]
+The file defines probability measures on Euclidean space with finite second moment, their linear mixture measures, the difference of two measures as a signed measure, and the supremum of absolute values of a functional derivative. Assuming the functional difference equals the interval integral from zero to one of the signed integral of the derivative along the mixture, it proves that the absolute functional difference is bounded by that supremum times the total variation of the signed difference on the whole space. [#1070267] [#2627599]
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2412_13430.main`](https://github.com/lefttosolve2/open-math-agents/blob/afb40598c4ac244daec7f6b5602b7db8f96d583d/statements/arxiv-2412.13430.lean#L40-L50) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/afb40598c4ac244daec7f6b5602b7db8f96d583d/proofs/arxiv-2412.13430.lean#L22-L59); there are no reduction files or intermediate leaves. [#1070267] [#1230350]
+The statement [`OMA.S_arxiv_2412_13430.main`](https://github.com/lefttosolve2/open-math-agents/blob/ee08718f7c86c23b33f20b76ffb3f9186d6f3d37/statements/arxiv-2412.13430.lean#L40-L50) [#1070267] is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/ee08718f7c86c23b33f20b76ffb3f9186d6f3d37/proofs/arxiv-2412.13430.lean#L8-L34) [#2627599]. The indexed tree has no intermediate reduction.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved. [#1070267] [#1230350]
-
-```lean
-∀ (d : ℕ) (f : Measure (EuclideanSpace ℝ (Fin d)) → ℝ)
-  (D : Measure (EuclideanSpace ℝ (Fin d)) → EuclideanSpace ℝ (Fin d) → ℝ),
-  BddAbove (derivativeNorms D) →
-  (∀ μ ν (hμ : HasSecondMoment μ) (hν : HasSecondMoment ν),
-    f μ - f ν = ∫ t in (0 : ℝ)..1, signedIntegral (signedDiff μ ν hμ hν)
-      (D (mix t μ ν))) →
-  ∀ μ ν (hμ : HasSecondMoment μ) (hν : HasSecondMoment ν),
-    |f μ - f ν| ≤ sSup (derivativeNorms D) *
-      (signedDiff μ ν hμ hν).totalVariation.real univ
-```
+No open leaves remain. The accepted theorem targets `type_of% @OMA.S_arxiv_2412_13430.main`. [#2627599]
 
 ## Useful lemmas
 
-The proof first checks that every convex mixture of two finite-second-moment probability measures is again a probability measure of finite second moment, using additivity of the Lebesgue integral and finiteness of the component second moments. For each mixture parameter, the derivative values are bounded pointwise by the supremum along the variation measure of the signed difference, and the vector-valued integral norm bound controls the signed integral of the derivative operator by the supremum times the norm of scalar multiplication times the variation. Since scalar multiplication as an operator has norm one and total variation equals variation, integrating this uniform bound over the unit interval gives the stated inequality. [#1230350]
+The proof bounds the derivative along the entire line of mixtures by the supremum of derivative norms. Each mixture retains a finite second moment. The signed difference is controlled using its variation measure. [#2627599]
 
 ## Attempts and obstacles
 
-A concrete next step is to apply this total-variation estimate to the master-equation or non-autonomous approximation steps of the cited paper and to weaken the finite-second-moment assumption to local integrability conditions. The file proves only the abstract inequality from the mixture derivative formula; the multiscale stochastic system convergence theorems remain unverified. [#1230350]
+Keep the two integrals separate. Bound the signed integral at each time using total variation first. The interval integral on [0,1] then has the same uniform bound because the interval has length one. [#1070267] [#2627599]
 
-**Verification (2026-12-15).** Wiki index `afb40598c4ac244daec7f6b5602b7db8f96d583d`. Pinned Git blobs: `statements/arxiv-2412.13430.lean` sha1 `9932cf085a407afc192d698ac816da7d608a0023` (sha256 `2f9fea832cbb6615e923b2371a050b549425330586207a0de311ced162338ae3`) and `proofs/arxiv-2412.13430.lean` sha1 `1f843c03aeaac1fde19dac1c2bc28edc6b13a269` (sha256 `50418539f27bb27df3f78cdba92ab5e94b8fda13511f5d240e2c3e86b7628987`); both byte-identical at upstream `main` `87bc8a298a9daef4cfabc77fa2486e691e0971a1`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1070267] [#1230350]
+Reviewed 2026-12-16 at wiki index `ee08718f7c86c23b33f20b76ffb3f9186d6f3d37`. The blobs for `statements/arxiv-2412.13430.lean` and `proofs/arxiv-2412.13430.lean` agree with upstream main `ee08718f7c86c23b33f20b76ffb3f9186d6f3d37`. Source review only, without a local Lean run.
