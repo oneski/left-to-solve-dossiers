@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,125 dossiers waiting to submit.**
+**14,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14144,3 +14144,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`FanelliMoscardelli.stability_threshold_tight`](dossiers/FanelliMoscardelli.stability_threshold_tight.md) |
 | [`Erdos692.erdos_692.variants.erdos_upper_bound`](dossiers/Erdos692.erdos_692.variants.erdos_upper_bound.md) |
 | [`Erdos346.erdos_346`](dossiers/Erdos346.erdos_346.md) |
+| [`WeaklyFirstCountable.CH.existsWeaklyFirstCountableCompactNotFirstCountable`](dossiers/WeaklyFirstCountable.CH.existsWeaklyFirstCountableCompactNotFirstCountable.md) |
+| [`OeisA179524.conjecture4`](dossiers/OeisA179524.conjecture4.md) |
+| [`Erdos321.erdos_321.variants.isLittleO`](dossiers/Erdos321.erdos_321.variants.isLittleO.md) |
+| [`Erdos743.erdos_743.variants.fishburn`](dossiers/Erdos743.erdos_743.variants.fishburn.md) |
+| [`Arxiv.0805.3777.isMaxRank_three`](dossiers/Arxiv.0805.3777.isMaxRank_three.md) |
+| [`Erdos1042.erdos_1042.parts.i`](dossiers/Erdos1042.erdos_1042.parts.i.md) |
+| [`MonochromaticQuantumGraph.eqSystem10_no_solution_d5`](dossiers/MonochromaticQuantumGraph.eqSystem10_no_solution_d5.md) |
+| [`MonochromaticQuantumGraph.eqSystem6_no_solution_d3_real`](dossiers/MonochromaticQuantumGraph.eqSystem6_no_solution_d3_real.md) |
+| [`Arxiv.2507.17780.tx_graffiti_conjecture_3`](dossiers/Arxiv.2507.17780.tx_graffiti_conjecture_3.md) |
+| [`Green84.green_84.variants.bbmst`](dossiers/Green84.green_84.variants.bbmst.md) |
+| [`Erdos1063.erdos_1063.better_upper`](dossiers/Erdos1063.erdos_1063.better_upper.md) |
+| [`Erdos180.erdos_180`](dossiers/Erdos180.erdos_180.md) |
+| [`Erdos433.erdos_433`](dossiers/Erdos433.erdos_433.md) |
+| [`Erdos884.erdos_884_false_of_hardy_littlewood`](dossiers/Erdos884.erdos_884_false_of_hardy_littlewood.md) |
+| [`Erdos283.erdos_283.variants.graham_alpha`](dossiers/Erdos283.erdos_283.variants.graham_alpha.md) |
+| [`Erdos1129.erdos_1129.variants.canonical`](dossiers/Erdos1129.erdos_1129.variants.canonical.md) |
+| [`Erdos508.HadwigerNelsonAtLeastFive`](dossiers/Erdos508.HadwigerNelsonAtLeastFive.md) |
+| [`Erdos90.erdos_90`](dossiers/Erdos90.erdos_90.md) |
+| [`Erdos92.erdos_92.variants.strong`](dossiers/Erdos92.erdos_92.variants.strong.md) |
+| [`Green14.green_14_upper_bound_kelley_meka`](dossiers/Green14.green_14_upper_bound_kelley_meka.md) |
+| [`arxiv-2606.27606`](dossiers/arxiv-2606.27606.md) |
+| [`Transcendental.sin_exp_transcendental`](dossiers/Transcendental.sin_exp_transcendental.md) |
+| [`Erdos14.erdos_14.parts.ii`](dossiers/Erdos14.erdos_14.parts.ii.md) |
+| [`Erdos1132.erdos_1132.parts.i`](dossiers/Erdos1132.erdos_1132.parts.i.md) |
+| [`mo-230382`](dossiers/mo-230382.md) |
