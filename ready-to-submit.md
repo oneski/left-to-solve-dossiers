@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,275 dossiers waiting to submit.**
+**14,300 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14294,3 +14294,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a357062`](dossiers/oeis-a357062.md) |
 | [`opg-grahams-conjecture-on-tree-reconstruction`](dossiers/opg-grahams-conjecture-on-tree-reconstruction.md) |
 | [`wp-does-the-partition-principle-pp-imply-the-axiom-of-choice-ac`](dossiers/wp-does-the-partition-principle-pp-imply-the-axiom-of-choice-ac.md) |
+| [`mo-482185`](dossiers/mo-482185.md) |
+| [`mo-389798`](dossiers/mo-389798.md) |
+| [`oeis-a247556`](dossiers/oeis-a247556.md) |
+| [`oeis-a251360`](dossiers/oeis-a251360.md) |
+| [`oeis-a266152`](dossiers/oeis-a266152.md) |
+| [`oeis-a278209`](dossiers/oeis-a278209.md) |
+| [`oeis-a295339`](dossiers/oeis-a295339.md) |
+| [`oeis-a330433`](dossiers/oeis-a330433.md) |
+| [`oeis-a369833`](dossiers/oeis-a369833.md) |
+| [`oeis-a379240`](dossiers/oeis-a379240.md) |
+| [`oeis-a389789`](dossiers/oeis-a389789.md) |
+| [`oeis-a397260`](dossiers/oeis-a397260.md) |
+| [`opg-acyclic-edge-coloring`](dossiers/opg-acyclic-edge-coloring.md) |
+| [`opg-even-vs-odd-latin-squares`](dossiers/opg-even-vs-odd-latin-squares.md) |
+| [`wp-hilbert-arnold-problem`](dossiers/wp-hilbert-arnold-problem.md) |
+| [`wp-kaplan-yorke-conjecture`](dossiers/wp-kaplan-yorke-conjecture.md) |
+| [`wp-reduct`](dossiers/wp-reduct.md) |
+| [`wp-uniqueness-conjecture-for-markov-numbers`](dossiers/wp-uniqueness-conjecture-for-markov-numbers.md) |
+| [`wpc-factoring-in-p`](dossiers/wpc-factoring-in-p.md) |
+| [`wpc-lovasz-woodall-conjecture`](dossiers/wpc-lovasz-woodall-conjecture.md) |
+| [`opg-minimum-number-of-transitive-subtournaments-of-order-3-in-a-tournament`](dossiers/opg-minimum-number-of-transitive-subtournaments-of-order-3-in-a-tournament.md) |
+| [`oeis-a093504`](dossiers/oeis-a093504.md) |
+| [`arxiv-2611.25767`](dossiers/arxiv-2611.25767.md) |
+| [`mo-160945`](dossiers/mo-160945.md) |
+| [`arxiv-2106.06262`](dossiers/arxiv-2106.06262.md) |
