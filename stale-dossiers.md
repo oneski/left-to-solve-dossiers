@@ -252,18 +252,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 588
 
-### [oeis-a336344](https://wiki.lefttosolve.com/api/task/oeis-a336344)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A336344: Number of k's, 1 <= k <= n where gcd(n,k) = 1, such that the continued fraction for n^2/k^2 has twice as many elements as the continued fraction for n/k.
-
-### [oeis-a354532](https://wiki.lefttosolve.com/api/task/oeis-a354532)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A354532 — k with 2*(2^k-1) in A354525, and k not a Mersenne exponent
-
 ### [oeis-a391205](https://wiki.lefttosolve.com/api/task/oeis-a391205)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -276,42 +264,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: R-regular graphs are not uniquely hamiltonian
 
-### [Arxiv.2001.02665.kotzig_conjecture_large](https://wiki.lefttosolve.com/api/task/Arxiv.2001.02665.kotzig_conjecture_large)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ringel's Conjecture and Kotzig's Conjecture for large $n$ — kotzig conjecture large
-
-### [ButsonHadamardMatrix.butson_hadamard_fourth_roots_conjecture](https://wiki.lefttosolve.com/api/task/ButsonHadamardMatrix.butson_hadamard_fourth_roots_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Complex Hadamard conjecture for fourth roots of unity
-
-### [DensityHypothesis.guth_maynard_zero_density](https://wiki.lefttosolve.com/api/task/DensityHypothesis.guth_maynard_zero_density)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Density hypothesis for Riemann zeta zeros — guth maynard zero density
-
-### [Erdos686.erdos_686.variants.square](https://wiki.lefttosolve.com/api/task/Erdos686.erdos_686.variants.square)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 686 — square
-
-### [arxiv-2609.27836](https://wiki.lefttosolve.com/api/task/arxiv-2609.27836)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2609.27836
-
-### [oeis-a007299](https://wiki.lefttosolve.com/api/task/oeis-a007299)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A007299: Number of Hadamard matrices of order 4n.
-
 ### [oeis-a307792](https://wiki.lefttosolve.com/api/task/oeis-a307792)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -323,12 +275,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Catalan's conjecture and related Diophantine equations
-
-### [Erdos561.erdos_561](https://wiki.lefttosolve.com/api/task/Erdos561.erdos_561)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 561
 
 ### [mo-258842](https://wiki.lefttosolve.com/api/task/mo-258842)
 
@@ -348,29 +294,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Seymour's r-graph conjecture
 
-### [oeis-a192993](https://wiki.lefttosolve.com/api/task/oeis-a192993)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A192993: Numbers that are in more than one way the concatenation of the decimal representation of two nonzero squares.
-
 ### [oeis-a229110](https://wiki.lefttosolve.com/api/task/oeis-a229110)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A229110: Sum of non-divisors of n reduced modulo n.
-
-### [oeis-a268112](https://wiki.lefttosolve.com/api/task/oeis-a268112)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A268112: Numbers k for which the numerator of the k-th harmonic number H_k is divisible by the third power of a prime less than k.
-
-### [oeis-a273875](https://wiki.lefttosolve.com/api/task/oeis-a273875)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A273875: Number of ordered ways to write n as w^2 + x^2 + y^2 + z^2 with x*y + 2*y*z + 4*z*x a nonnegative cube, where w,x,y,z are integers with w >= 0 and x > 0.
 
 ### [mse-2751881](https://wiki.lefttosolve.com/api/task/mse-2751881)
 

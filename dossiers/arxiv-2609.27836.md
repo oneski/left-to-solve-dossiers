@@ -1,66 +1,52 @@
+# arxiv-2609.27836
+
+**Left to Solve ID** `arxiv-2609.27836` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2609.27836)
+
 ## Summary
 
-**arxiv-2609.27836** · Left to Solve ID `arxiv-2609.27836` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2609.27836) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/statements/arxiv-2609.27836.lean#L61-L68) [#1074022]
-
-Estimate the normalized spectral-gap ratios and identify the two-state infimum. [#1074022]
+Bound the infimum of the normalized ratios for reversible kernels in terms of the number of states. [`OMA.S_arxiv_2609_27836.main`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/arxiv-2609.27836.lean#L61-L68) [#1074022]
 
 ## Reduction tree
 
-Frontier route [`arxiv-2609.27836.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.lean#L110-L122) [#991908] derives `arxiv-2609.27836` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.lean#L105-L106) [#991906], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.lean#L108-L108) [#991907]. [#1074022]
-Frontier route [`arxiv-2609.27836.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.lean#L29-L40) [#2152608] derives `arxiv-2609.27836.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.lean#L21-L22) [#2152606], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.lean#L26-L27) [#2152607]. [#991906]
-Frontier route [`arxiv-2609.27836.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L531-L604) [#2231471] derives `arxiv-2609.27836.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L486-L492) [#2231467], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L495-L504) [#2231468], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L507-L517) [#2231469], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L520-L529) [#2231470]. [#2152606]
-Frontier route [`arxiv-2609.27836.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.lean#L541-L622) [#2231517] derives `arxiv-2609.27836.R1.H1.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.lean#L524-L528) [#2231515], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.lean#L535-L539) [#2231516]. [#2152607]
-Frontier route [`arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.lean#L740-L771) [#2347830] derives `arxiv-2609.27836.R1.H1.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.lean#L728-L731) [#2347828], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.lean#L735-L738) [#2347829]. [#2231516]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/arxiv-2609.27836.R1.H2.lean#L5456)  establishes [`arxiv-2609.27836.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.lean#L108-L108) [#991907]. Its target is `IsGLB (normalizedRatios 2) (1/4 : ℝ)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H1.lean#L681)  establishes [`arxiv-2609.27836.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L486-L492) [#2231467].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H2.lean#L926)  establishes [`arxiv-2609.27836.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L495-L504) [#2231468].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H3.lean#L831)  establishes [`arxiv-2609.27836.R1.H1.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L507-L517) [#2231469].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/proofs/arxiv-2609.27836.R1.H1.R1.H2.R1.H1.lean#L742)  establishes [`arxiv-2609.27836.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.lean#L524-L528) [#2231515]. Its target is `∀ (r : ℕ) (a : ℝ) (L : ℕ), 0 < a → a < 1 → ∀ δ : ℝ, 0 < δ → ∀ᶠ n : ℕ in atTop, ∀ᶠ t : ℝ in 𝓝[>] 0, excursionMass a L r - δ < windowVariance n (chain a t) (law (r + 1) t) (countTest r a L) / ((n : ℝ) * scale r t)`.
+The current route uses arxiv-2609.27836.R1, arxiv-2609.27836.R1.H1.R1, arxiv-2609.27836.R1.H1.R1.H1.R1, arxiv-2609.27836.R1.H1.R1.H2.R1, arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1. Its remaining leaves are listed below.
+
+[`arxiv-2609.27836.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.lean#L110-L122) [#991908] is conditional on `H1 → H2 → type_of% @OMA.S_arxiv_2609_27836.main`.
+[`arxiv-2609.27836.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.lean#L29-L40) [#2152608] is conditional on `H1 → H2 → OMA.R_arxiv_2609_27836_R1.H1`.
+[`arxiv-2609.27836.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L531-L604) [#2231471] is conditional on `H1 → H2 → H3 → H4 → OMA.R_arxiv_2609_27836_R1_H1_R1.H1`.
+[`arxiv-2609.27836.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.lean#L541-L622) [#2231517] is conditional on `H1 → H2 → OMA.R_arxiv_2609_27836_R1_H1_R1.H2`.
+[`arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.lean#L740-L771) [#2347830] is conditional on `H1 → H2 → OMA.R_arxiv_2609_27836_R1_H1_R1_H2_R1.H2`.
+[Proof of arxiv-2609.27836.R1.H1.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H1.lean#L681-L727) [#2231467]
+[Proof of arxiv-2609.27836.R1.H1.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H2.lean#L926-L972) [#2231468]
+[Proof of arxiv-2609.27836.R1.H1.R1.H1.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H3.lean#L831-L864) [#2231469]
+[Proof of arxiv-2609.27836.R1.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/proofs/arxiv-2609.27836.R1.H1.R1.H2.R1.H1.lean#L742-L742) [#2231515]
+[Proof of arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/proofs/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H1.lean#L1382-L1382) [#2347828]
+[Proof of arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/proofs/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H2.lean#L1299-L1299) [#2347829]
+[Proof of arxiv-2609.27836.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/proofs/arxiv-2609.27836.R1.H2.lean#L5456-L5458) [#991907]
 
 ## Open hypotheses
 
-The selected route has 3 open leaves. [#1074022]
+- [`arxiv-2609.27836.R1.H1.R1.H1.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L520-L529) [#2231470]
 
-[`arxiv-2609.27836.R1.H1.R1.H1.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L520-L529) [#2231470]
-
-```lean
-∀ (m n : ℕ) (P : StateKernel m) (π : Fin m → ℝ), 2 ≤ m → 2 ≤ n → ReversibleKernel P π → (m : ℝ) < (n : ℝ) * baseGap P π → ∀ f : Counts m → ℝ, let A := Finset.univ.filter (fun v => 1 ≤ 2 * (m : ℝ) * π v) let V (v : Fin m) := variance (fun w : S_arxiv_2609_27836.Path m n => pathWeight P (fun x => if x = v then 1 else 0) w) (fun w => f (occupation (fun i : Fin n => w i.castSucc))) let B := 3 * (m : ℝ) / baseGap P π (∑ v ∈ A, π v * V v) ≤ (∑ v ∈ A, π v) * ((64 * (n : ℝ) * B + 48 * (n : ℝ)) * windowEnergy n P π f)
-```
-
-[`arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.lean#L728-L731) [#2347828]
-
-```lean
-∀ (r : ℕ) (a : ℝ) (L n : ℕ), 0 < a → a < 1 → (r + 2) * (L + 1) < n → lowEndEnergy r a L n = a * shallowEdge (1 - a) (shallow a (upperBound r)) L * excursionMass a L r
-```
-
-[`arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4319239f09d2499aaa81331b11d374c910a8baeb/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.lean#L735-L738) [#2347829]
-
-```lean
-∀ (r : ℕ) (a : ℝ) (L n : ℕ), 0 < a → a < 1 → (r + 2) * (L + 1) < n → highEndEnergy r a L n = a * oneBlock (1 - a) (shallow a (upperBound r)) L * rootedEnergy r a L n
-```
+  `∀ (m n : ℕ) (P : StateKernel m) (π : Fin m → ℝ), 2 ≤ m → 2 ≤ n → ReversibleKernel P π → (m : ℝ) < (n : ℝ) * baseGap P π → ∀ f : Counts m → ℝ, let A := Finset.univ.filter (fun v => 1 ≤ 2 * (m : ℝ) * π v) let V (v : Fin m) := variance (fun w : S_arxiv_2609_27836.Path m n => pathWeight P (fun x => if x = v then 1 else 0) w) (fun w => f (occupation (fun i : Fin n => w i.castSucc))) let B := 3 * (m : ℝ) / baseGap P π (∑ v ∈ A, π v * V v) ≤ (∑ v ∈ A, π v) * ((64 * (n : ℝ) * B + 48 * (n : ℝ)) * windowEnergy n P π f)`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For the weighted variance leaf condition the reversible path on its first state. Expand each conditional variance by two independent paths and telescope the change of occupation counts along shifted windows. [#2231470] [#2347828] [#2347829]
+The remaining inequality concerns the large-window regime m < n times the base spectral gap. It compares a stationary weighted variance contribution with window energy.
+
+- [`arxiv-2609.27836.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.lean#L105-L106) [#991906] (open) `∀ m : ℕ, 2 ≤ m → ∃ c : ℝ, IsGLB (normalizedRatios m) c ∧ 1/(1080*(m:ℝ)) ≤ c ∧ c ≤ upperBound (m-2)`
+- [`arxiv-2609.27836.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.lean#L21-L22) [#2152606] (open) `∀ m : ℕ, 2 ≤ m → ∀ a ∈ normalizedRatios m, 1 / (1080 * (m : ℝ)) ≤ a`
+- [`arxiv-2609.27836.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.lean#L26-L27) [#2152607] (open) `∀ m : ℕ, 2 ≤ m → ∀ ε : ℝ, 0 < ε → ∃ a ∈ normalizedRatios m, a < upperBound (m - 2) + ε`
+- [`arxiv-2609.27836.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.lean#L535-L539) [#2231516] (open) `∀ (r : ℕ) (a : ℝ) (L : ℕ), 0 < a → a < 1 → ∀ δ : ℝ, 0 < δ → ∀ᶠ n : ℕ in atTop, ∀ᶠ t : ℝ in 𝓝[>] 0, windowEnergy n (chain a t) (law (r + 1) t) (countTest r a L) / scale r t < excursionEnergy a L r + δ`
+- [`arxiv-2609.27836.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.lean#L108-L108) [#991907] (solved) `IsGLB (normalizedRatios 2) (1/4 : ℝ)`
+- [`arxiv-2609.27836.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L486-L492) [#2231467] (solved) `∀ (m n : ℕ) (P : StateKernel m) (π : Fin m → ℝ), 2 ≤ m → 2 ≤ n → ReversibleKernel P π → ∀ f : Counts m → ℝ, min 1 ((n : ℝ) * baseGap P π) * windowVariance n P π f ≤ 4 * ((∑ w : S_arxiv_2609_27836.Path m (2 * n), pathWeight P π w * (f (occupation (fun i : Fin n => w ⟨i.val, by omega⟩)) - f (occupation (fun i : Fin n => w ⟨n + i.val, by omega⟩))) ^ 2) / 2)`
+- [`arxiv-2609.27836.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L495-L504) [#2231468] (solved) `∀ (m n : ℕ) (P : StateKernel m) (π : Fin m → ℝ), 2 ≤ m → 2 ≤ n → ReversibleKernel P π → ∀ (f : Counts m → ℝ) (v : Fin m), 1 ≤ 2 * (m : ℝ) * π v → let K (w : S_arxiv_2609_27836.Path m n) := occupation (fun i : Fin n => w i.castSucc) let p (w : S_arxiv_2609_27836.Path m n) := pathWeight P (fun x => if x = v then 1 else 0) w let c := ∑ w, p w * f (K w) let B := 3 * (m : ℝ) / baseGap P π (∑ w : S_arxiv_2609_27836.Path m n, if K w v = 0 then pathWeight P π w * (f (K w) - c) ^ 2 else 0) ≤ (60 * B ^ 2 + 4 * (n : ℝ) * B) * windowEnergy n P π f`
+- [`arxiv-2609.27836.R1.H1.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean#L507-L517) [#2231469] (solved) `∀ (m n : ℕ) (P : StateKernel m) (π : Fin m → ℝ), 2 ≤ m → 2 ≤ n → ReversibleKernel P π → ∀ (f : Counts m → ℝ) (v : Fin m), 1 ≤ 2 * (m : ℝ) * π v → let K (w : S_arxiv_2609_27836.Path m n) := occupation (fun i : Fin n => w i.castSucc) let p (w : S_arxiv_2609_27836.Path m n) := pathWeight P (fun x => if x = v then 1 else 0) w let c := ∑ w, p w * f (K w) let B := 3 * (m : ℝ) / baseGap P π (∑ w : S_arxiv_2609_27836.Path m n, if K w v = 0 then 0 else pathWeight P π w * (f (K w) - c) ^ 2) ≤ 4 * ((n : ℝ) * B + B ^ 2) * windowEnergy n P π f + 2 * variance p (fun w => f (K w))`
+- [`arxiv-2609.27836.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.lean#L524-L528) [#2231515] (solved) `∀ (r : ℕ) (a : ℝ) (L : ℕ), 0 < a → a < 1 → ∀ δ : ℝ, 0 < δ → ∀ᶠ n : ℕ in atTop, ∀ᶠ t : ℝ in 𝓝[>] 0, excursionMass a L r - δ < windowVariance n (chain a t) (law (r + 1) t) (countTest r a L) / ((n : ℝ) * scale r t)`
+- [`arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.lean#L728-L731) [#2347828] (solved) `∀ (r : ℕ) (a : ℝ) (L n : ℕ), 0 < a → a < 1 → (r + 2) * (L + 1) < n → lowEndEnergy r a L n = a * shallowEdge (1 - a) (shallow a (upperBound r)) L * excursionMass a L r`
+- [`arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.lean#L735-L738) [#2347829] (solved) `∀ (r : ℕ) (a : ℝ) (L n : ℕ), 0 < a → a < 1 → (r + 2) * (L + 1) < n → highEndEnergy r a L n = a * oneBlock (1 - a) (shallow a (upperBound r)) L * rootedEnergy r a L n`
 
 ## Attempts and obstacles
 
-The estimate is weighted only over states above the mass threshold. Keep the exact factors involving the base gap and the length n. [#2231470] [#2347828] [#2347829]
+Keep the mass of the restricted set A outside the energy estimate. First prove a version with both sides multiplied by the positive base gap, then separate the terms proportional to nB and n. Any normalization by the mass of A requires treating zero mass first.
 
-Checked 2026-12-13 UTC at wiki index `4319239f09d2499aaa81331b11d374c910a8baeb`. The statement, reductions and proof paths agree with upstream main `26db5bf966c9114340e144ca5bf0225aa1a229e0`. Source review only, without a local Lean run. [#1074022]
-
-Pending work by proof path
-
-- `proofs/arxiv-2609.27836.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H1.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H1.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H3.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H4.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T14:58:17.387Z
-- `proofs/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T14:58:17.387Z
+Reviewed 2026-12-16 at wiki index `2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff` against upstream main `2a32fe21e0e80b43a0d044bdc4dcfd6d841bd4f7`. Checked paths `proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H1.lean` `proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H2.lean` `proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H3.lean` `proofs/arxiv-2609.27836.R1.H1.R1.H1.R1.H4.lean` `proofs/arxiv-2609.27836.R1.H1.R1.H2.R1.H1.lean` `proofs/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H1.lean` `proofs/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.H2.lean` `proofs/arxiv-2609.27836.R1.H2.lean` `proofs/arxiv-2609.27836.lean` `reductions/arxiv-2609.27836.R1.H1.R1.H1.R1.lean` `reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.H2.R1.lean` `reductions/arxiv-2609.27836.R1.H1.R1.H2.R1.lean` `reductions/arxiv-2609.27836.R1.H1.R1.lean` `reductions/arxiv-2609.27836.R1.lean` `statements/arxiv-2609.27836.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.
