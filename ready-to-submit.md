@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,150 dossiers waiting to submit.**
+**14,175 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14169,3 +14169,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos1004.erdos_1004.variants.le_of_isDistinctTotientRun`](dossiers/Erdos1004.erdos_1004.variants.le_of_isDistinctTotientRun.md) |
 | [`Erdos1055.exists_p`](dossiers/Erdos1055.exists_p.md) |
 | [`BurningNumberConjecture.burning_number_conjecture.variants.path`](dossiers/BurningNumberConjecture.burning_number_conjecture.variants.path.md) |
+| [`RamseyNumbers.ramsey_number_six_six_lower_bound`](dossiers/RamseyNumbers.ramsey_number_six_six_lower_bound.md) |
+| [`Erdos792.erdos_792.variants.alon_kleitman`](dossiers/Erdos792.erdos_792.variants.alon_kleitman.md) |
+| [`Erdos600.erdos_600.variants.ruzsa_szemeredi_upper_bound`](dossiers/Erdos600.erdos_600.variants.ruzsa_szemeredi_upper_bound.md) |
+| [`WrittenOnTheWallII.GraphConjecture23.conjecture23`](dossiers/WrittenOnTheWallII.GraphConjecture23.conjecture23.md) |
+| [`Erdos942.erdos_942.variants.limsup`](dossiers/Erdos942.erdos_942.variants.limsup.md) |
+| [`Erdos436.erdos_436.variants.two_two`](dossiers/Erdos436.erdos_436.variants.two_two.md) |
+| [`WrittenOnTheWallII.GraphConjecture5.conjecture5`](dossiers/WrittenOnTheWallII.GraphConjecture5.conjecture5.md) |
+| [`Erdos264.erdos_264.variants.ko_tao_neg`](dossiers/Erdos264.erdos_264.variants.ko_tao_neg.md) |
+| [`Kaplansky.promislow_group_is_torsionfree`](dossiers/Kaplansky.promislow_group_is_torsionfree.md) |
+| [`Erdos210.erdos_210.variants.seven`](dossiers/Erdos210.erdos_210.variants.seven.md) |
+| [`Arxiv.2607.27197.maxwell_conjecture.variants.two_charges`](dossiers/Arxiv.2607.27197.maxwell_conjecture.variants.two_charges.md) |
+| [`Arxiv.2605.12342.conjecture_1.variants.rank_4_3`](dossiers/Arxiv.2605.12342.conjecture_1.variants.rank_4_3.md) |
+| [`Erdos388.erdos_388.variants.classification`](dossiers/Erdos388.erdos_388.variants.classification.md) |
+| [`Mathoverflow486451.exists_semiring_unique_left_maximal_not_unique_right_maximal`](dossiers/Mathoverflow486451.exists_semiring_unique_left_maximal_not_unique_right_maximal.md) |
+| [`Mathoverflow235893.mathoverflow_260589`](dossiers/Mathoverflow235893.mathoverflow_260589.md) |
+| [`Erdos727.erdos_727.variants.k_1`](dossiers/Erdos727.erdos_727.variants.k_1.md) |
+| [`Erdos423.erdos_423.variants.lower_bound`](dossiers/Erdos423.erdos_423.variants.lower_bound.md) |
+| [`Erdos36.minimum_overlap.variants.upper.MRS_1956`](dossiers/Erdos36.minimum_overlap.variants.upper.MRS_1956.md) |
+| [`Erdos1034.erdos_1034.variants.upper_bound`](dossiers/Erdos1034.erdos_1034.variants.upper_bound.md) |
+| [`AgohGiuga.isStrongGiuga_iff`](dossiers/AgohGiuga.isStrongGiuga_iff.md) |
+| [`Erdos282.erdos_282.variants.general`](dossiers/Erdos282.erdos_282.variants.general.md) |
+| [`Erdos126.erdos_126.variants.IsBigO`](dossiers/Erdos126.erdos_126.variants.IsBigO.md) |
+| [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov`](dossiers/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov.md) |
+| [`Erdos629.erdos_629`](dossiers/Erdos629.erdos_629.md) |
+| [`Erdos857.erdos_857`](dossiers/Erdos857.erdos_857.md) |

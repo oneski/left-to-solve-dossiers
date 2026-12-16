@@ -1,0 +1,33 @@
+# Erdős Problem 210 — seven
+
+**Left to Solve ID** `Erdos210.erdos_210.variants.seven`
+
+Kelly and Moser [KeMo58] give a seven-point configuration with three ordinary lines, attaining their lower bound at $n=7$. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#149728]
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos210.erdos_210.variants.seven) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L24-L90) [#149728]
+
+## Reduction and accepted work
+
+There are no reduction files and no statement file: the pinned tree contains only `proofs/Erdos210.erdos_210.variants.seven.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L24-L90) has status `proved`. The proof file also declares [`D`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L20), [`P`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L21), [`g`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L22) alongside the closing result declaration at [line 24](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L24). The accepted proof file `proofs/Erdos210.erdos_210.variants.seven.lean` has 90 lines (the root namespace) and 4 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L24-L90) occupies lines 24–90. Tactics appearing in that closing proof region include `refine, simp, have, simpa, trans, obtain, rcases, decide, kernel, exact`. Declarations visible in the closing proof term include [`D`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L20), [`P`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L21), [`g`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L22). The proof file’s module documentation records: “# The sharp ordinary-line guarantee at seven points Upper bound: an integer model of a triangle, an interior-type point and its three diagonal points; a kernel decide finds, for every pair outside three exceptional ones, a third point on its line. Lower bound: modulo 3, the ordered pairs 42 = ∑ w (w - 1) over connecting lines give 3 ∣ t₂ unless some line has five points.”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#149728]
+
+The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#149728]
+
+## Remaining Lean goal
+
+None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L24-L90).
+
+```lean
+f 7 = 3
+```
+
+The statement recorded in the brief features equality. The accepted declaration has recorded signature `type_of% @Erdos210.erdos_210.variants.seven`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#149728]
+
+## Proof lead
+
+No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L24-L90). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L24-L90) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`D`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L20), [`P`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L21), [`g`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos210.erdos_210.variants.seven.lean#L22); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#149728]
+
+The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Erdos210.erdos_210.variants.seven.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#149728]
+
+## Verification
+
+Checked 2026-12-16 (UTC) against wiki pinned index `55881be5430512849883044015b6021ac5f13eb7` and upstream `main` `7e53799a473ebde2d840e41385c78dc8bb5b42c0`. Exact accepted result path: `proofs/Erdos210.erdos_210.variants.seven.lean` lines 24–90 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Erdos210.erdos_210.variants.seven.lean` sha1 `d910e2a3931589a1ebc60fd8c77f2af63c0a8aaa` (sha256 `d0b857478e9bb8e9903d08d753c02b24ee7d1a02fbad5fbdc77d2111564f2bd4`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `7e53799a473ebde2d840e41385c78dc8bb5b42c0`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#149728]
