@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,300 dossiers waiting to submit.**
+**14,325 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14319,3 +14319,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos470.erdos_470.variants.odd_weird_prime_div`](dossiers/Erdos470.erdos_470.variants.odd_weird_prime_div.md) |
 | [`Transcendental.rlog_rlog_two_transcendental`](dossiers/Transcendental.rlog_rlog_two_transcendental.md) |
 | [`Green9.green_9_i`](dossiers/Green9.green_9_i.md) |
+| [`Erdos700.erdos_700.parts.ii`](dossiers/Erdos700.erdos_700.parts.ii.md) |
+| [`Erdos1099.erdos_1099.variants.factorial`](dossiers/Erdos1099.erdos_1099.variants.factorial.md) |
+| [`Erdos504.erdos_504`](dossiers/Erdos504.erdos_504.md) |
+| [`Erdos14.erdos_14.parts.i`](dossiers/Erdos14.erdos_14.parts.i.md) |
+| [`Green54.green_54_known_case`](dossiers/Green54.green_54_known_case.md) |
+| [`OeisA69004.conjecture2.variants.without_upper_bound`](dossiers/OeisA69004.conjecture2.variants.without_upper_bound.md) |
+| [`WolstenholmePrime.wolstenholme_bernoulli`](dossiers/WolstenholmePrime.wolstenholme_bernoulli.md) |
+| [`Erdos1204.erdos_1204.variants.B_upper`](dossiers/Erdos1204.erdos_1204.variants.B_upper.md) |
+| [`AuslanderReiten.auslander_reiten.variants.normal`](dossiers/AuslanderReiten.auslander_reiten.variants.normal.md) |
+| [`Erdos517.erdos_517.variants.fejer`](dossiers/Erdos517.erdos_517.variants.fejer.md) |
+| [`Erdos1062.erdos_1062.variants.lebensold_bounds`](dossiers/Erdos1062.erdos_1062.variants.lebensold_bounds.md) |
+| [`KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture`](dossiers/KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture.md) |
+| [`Erdos344.erdos_344.variants.sqrt_two`](dossiers/Erdos344.erdos_344.variants.sqrt_two.md) |
+| [`Erdos156.erdos_156`](dossiers/Erdos156.erdos_156.md) |
+| [`Erdos133.erdos_133.variants.asymptotic`](dossiers/Erdos133.erdos_133.variants.asymptotic.md) |
+| [`Erdos710.erdos_710.variants.upper_bound`](dossiers/Erdos710.erdos_710.variants.upper_bound.md) |
+| [`Erdos292.erdos_292.variants.martin`](dossiers/Erdos292.erdos_292.variants.martin.md) |
+| [`Erdos123.erdos_123.variants.powers_2_3_5_snug`](dossiers/Erdos123.erdos_123.variants.powers_2_3_5_snug.md) |
+| [`Green72.no_k_in_line_big`](dossiers/Green72.no_k_in_line_big.md) |
+| [`Erdos657.erdos_657.variants.dim_one_lower`](dossiers/Erdos657.erdos_657.variants.dim_one_lower.md) |
+| [`Erdos981.erdos_981.variants.first_time`](dossiers/Erdos981.erdos_981.variants.first_time.md) |
+| [`Erdos683.erdos_683.variant.erdos_log`](dossiers/Erdos683.erdos_683.variant.erdos_log.md) |
+| [`Erdos448.erdos_448.variants.ford`](dossiers/Erdos448.erdos_448.variants.ford.md) |
+| [`Erdos88.erdos_88.variants.kwan_sah_sauermann_sawhney`](dossiers/Erdos88.erdos_88.variants.kwan_sah_sauermann_sawhney.md) |
+| [`OeisA100800.conjecture`](dossiers/OeisA100800.conjecture.md) |
