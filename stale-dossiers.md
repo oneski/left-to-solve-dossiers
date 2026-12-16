@@ -204,12 +204,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The self-composition counts of OEIS A350520
 
-### [opg-wide-partition-conjecture](https://wiki.lefttosolve.com/api/task/opg-wide-partition-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Wide partition conjecture
-
 ### [Erdos835.johnson_chromaticNumber](https://wiki.lefttosolve.com/api/task/Erdos835.johnson_chromaticNumber)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -332,18 +326,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Can `9k ± 4` be written as a sum of four cubes?
 
-### [oeis-a005259](https://wiki.lefttosolve.com/api/task/oeis-a005259)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A005259: Apery (Apéry) numbers: Sum_{k=0..n} (binomial(n,k)*binomial(n+k,k))^2
-
-### [oeis-a065382](https://wiki.lefttosolve.com/api/task/oeis-a065382)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a065382
-
 ### [oeis-a279732](https://wiki.lefttosolve.com/api/task/oeis-a279732)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -362,12 +344,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Moments of the Riemann zeta function on the critical line — moment isEquiv₂
 
-### [wp-kusner-conjecture](https://wiki.lefttosolve.com/api/task/wp-kusner-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-kusner-conjecture
-
 ### [mo-393993](https://wiki.lefttosolve.com/api/task/mo-393993)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -379,12 +355,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A003075: minimal sorting networks for 13–16 inputs
-
-### [oeis-a075788](https://wiki.lefttosolve.com/api/task/oeis-a075788)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A075788: conjectured zeros for differences of perfect powers
 
 ### [oeis-a217494](https://wiki.lefttosolve.com/api/task/oeis-a217494)
 
@@ -472,12 +442,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A222227: primes at distance 16 bracketing a power of two
 
-### [oeis-a246780](https://wiki.lefttosolve.com/api/task/oeis-a246780)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A246780: strictly increasing terms of A246778
-
 ### [oeis-a370740](https://wiki.lefttosolve.com/api/task/oeis-a370740)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -562,12 +526,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A068869: Smallest number k such that n! + k is a square.
 
-### [oeis-a205531](https://wiki.lefttosolve.com/api/task/oeis-a205531)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A205531: P. Underwood's 4.X Selfridge Conjecture
-
 ### [oeis-a213677](https://wiki.lefttosolve.com/api/task/oeis-a213677)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -585,12 +543,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A222424: primes at distance 14 bracketing a power of two
-
-### [oeis-a241492](https://wiki.lefttosolve.com/api/task/oeis-a241492)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A241492: every prime p > 7 has a primitive root below p of the form k*(k+1)
 
 ### [oeis-a254748](https://wiki.lefttosolve.com/api/task/oeis-a254748)
 
@@ -621,12 +573,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sums of a square and three weighted cubes — conjecture 1
-
-### [opg-57-regular-moore-graph](https://wiki.lefttosolve.com/api/task/opg-57-regular-moore-graph)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 57-regular Moore graph?
 
 ### [opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere](https://wiki.lefttosolve.com/api/task/opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere)
 
@@ -688,12 +634,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A056828: Numbers that are not the sum of at most three powerful numbers (A001694).
 
-### [oeis-a074636](https://wiki.lefttosolve.com/api/task/oeis-a074636)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A074636: the recursion `b(k+1) = b(k) - ⌊k/b(k)⌋` always reaches `0`
-
 ### [oeis-a074766](https://wiki.lefttosolve.com/api/task/oeis-a074766)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -711,12 +651,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217621: Primes of the form 2*n^2 + 90*n + 43.
-
-### [oeis-a230230](https://wiki.lefttosolve.com/api/task/oeis-a230230)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A230230: 2n = p + q with p, q, 3p - 10, 3q + 10 all prime
 
 ### [oeis-a230494](https://wiki.lefttosolve.com/api/task/oeis-a230494)
 
@@ -912,12 +846,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A258661: four consecutive numbers none of the form p^2 + q
 
-### [oeis-a262985](https://wiki.lefttosolve.com/api/task/oeis-a262985)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A262985: Number of ordered ways to write n as 2^x + phi(y^2) + z*(z+1)/2 with x, y and z positive integers, where phi(.) is Euler's totient function given by A000010.
-
 ### [oeis-a270390](https://wiki.lefttosolve.com/api/task/oeis-a270390)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -995,12 +923,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Pebbling a cartesian product (Graham's conjecture)
-
-### [opg-simultaneous-partition-of-hypergraphs](https://wiki.lefttosolve.com/api/task/opg-simultaneous-partition-of-hypergraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simultaneous partition of hypergraphs
 
 ### [wpc-mortality-2x2](https://wiki.lefttosolve.com/api/task/wpc-mortality-2x2)
 
@@ -1088,12 +1010,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A088618: odd numbers arranged so that every concatenation of consecutive terms is composite
 
-### [oeis-a098699](https://wiki.lefttosolve.com/api/task/oeis-a098699)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A098699: Anti-derivative of n (least x with arithmetic derivative x' = n, or 0)
-
 ### [oeis-a103960](https://wiki.lefttosolve.com/api/task/oeis-a103960)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1172,12 +1088,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A261628: Least prime p such that n-(p*n'-1) and n+(p*n'-1) are both prime where n' = (3+(-1)^n)/2, or 0 if no such prime p exists.
 
-### [oeis-a280074](https://wiki.lefttosolve.com/api/task/oeis-a280074)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A280074: numbers k with Sum_{d|k} tau(d) = Sum_{d|k+1} tau(d)
-
 ### [oeis-a280683](https://wiki.lefttosolve.com/api/task/oeis-a280683)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1232,12 +1142,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ordered ways to write $2n = p + q$ with $p, q$ and $p_{p+2} + 2$ all prime — conjecture 1
 
-### [opg-weak-pentagon-problem](https://wiki.lefttosolve.com/api/task/opg-weak-pentagon-problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Weak pentagon problem
-
 ### [ReedOmegaDeltaChi.reed_conjecture_-_6_-_2](https://wiki.lefttosolve.com/api/task/ReedOmegaDeltaChi.reed_conjecture_-_6_-_2)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1249,12 +1153,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-consistency
-
-### [wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs](https://wiki.lefttosolve.com/api/task/wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős–Gyárfás conjecture on cycles with power-of-two lengths
 
 ### [wpc-omv-conjecture](https://wiki.lefttosolve.com/api/task/wpc-omv-conjecture)
 
