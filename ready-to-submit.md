@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,300 dossiers waiting to submit.**
+**15,275 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -6094,28 +6094,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos338.erdos_338.variants.kelly_lowerDensity`](dossiers/Erdos338.erdos_338.variants.kelly_lowerDensity.md) |
 | [`mo-441280`](dossiers/mo-441280.md) |
 | [`mse-3692582`](dossiers/mse-3692582.md) |
-| [`mo-476647`](dossiers/mo-476647.md) |
-| [`oeis-a204565`](dossiers/oeis-a204565.md) |
-| [`arxiv-2509.22648`](dossiers/arxiv-2509.22648.md) |
-| [`mo-47078`](dossiers/mo-47078.md) |
-| [`oeis-a354538`](dossiers/oeis-a354538.md) |
-| [`mo-49356`](dossiers/mo-49356.md) |
-| [`oeis-a294361`](dossiers/oeis-a294361.md) |
-| [`mo-75205`](dossiers/mo-75205.md) |
-| [`oeis-a294362`](dossiers/oeis-a294362.md) |
-| [`mo-395855`](dossiers/mo-395855.md) |
-| [`oeis-a034836`](dossiers/oeis-a034836.md) |
-| [`mo-56032`](dossiers/mo-56032.md) |
-| [`oeis-a376201`](dossiers/oeis-a376201.md) |
-| [`oeis-a011553`](dossiers/oeis-a011553.md) |
-| [`oeis-a002596`](dossiers/oeis-a002596.md) |
-| [`mo-481570`](dossiers/mo-481570.md) |
-| [`mo-286173`](dossiers/mo-286173.md) |
-| [`mo-57828`](dossiers/mo-57828.md) |
-| [`mo-460508`](dossiers/mo-460508.md) |
-| [`mo-515303`](dossiers/mo-515303.md) |
-| [`oeis-a384539`](dossiers/oeis-a384539.md) |
-| [`arxiv-2608.17045`](dossiers/arxiv-2608.17045.md) |
 | [`Erdos1100.erdos_1100.variants.erdos_tenenbaum_g`](dossiers/Erdos1100.erdos_1100.variants.erdos_tenenbaum_g.md) |
 | [`Erdos1100.erdos_1100.variants.erdos_tenenbaum_max`](dossiers/Erdos1100.erdos_1100.variants.erdos_tenenbaum_max.md) |
 | [`Erdos1119.erdos_1119.variants.erdos_wetzel`](dossiers/Erdos1119.erdos_1119.variants.erdos_wetzel.md) |
@@ -6416,9 +6394,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-465890`](dossiers/mo-465890.md) |
 | [`Erdos205.erdos_205.parts.ii`](dossiers/Erdos205.erdos_205.parts.ii.md) |
 | [`mo-53174`](dossiers/mo-53174.md) |
-| [`mo-159396`](dossiers/mo-159396.md) |
-| [`oeis-a289098`](dossiers/oeis-a289098.md) |
-| [`arxiv-2304.10243`](dossiers/arxiv-2304.10243.md) |
 | [`mo-88441`](dossiers/mo-88441.md) |
 | [`oeis-a076157`](dossiers/oeis-a076157.md) |
 | [`arxiv-1911.06943`](dossiers/arxiv-1911.06943.md) |
