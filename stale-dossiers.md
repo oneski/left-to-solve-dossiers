@@ -2852,119 +2852,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hyperbolicity of automatic groups without a rank-two free abelian subgroup
 
-### [mse-4522800](https://wiki.lefttosolve.com/api/task/mse-4522800)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Uniform ball and closure formulations of the open mapping theorem
-
-### [oeis-a000185](https://wiki.lefttosolve.com/api/task/oeis-a000185)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A000185: a(n) = A058087(n,n-5).
-
-### [oeis-a000254](https://wiki.lefttosolve.com/api/task/oeis-a000254)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A000254: Unsigned Stirling numbers of first kind, s(n+1,2): a(n+1) = (n+1)*a(n) + n!.
-
-### [oeis-a000265](https://wiki.lefttosolve.com/api/task/oeis-a000265)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A000265: Remove all factors of 2 from n; or largest odd divisor of n; or odd part of n.
-
-### [oeis-a001108](https://wiki.lefttosolve.com/api/task/oeis-a001108)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A001108: a(n)-th triangular number is a square
-
-### [oeis-a002791](https://wiki.lefttosolve.com/api/task/oeis-a002791)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A002791: Irvine's formula 4*sigma(n) - f(n mod 6)
-
-### [oeis-a005726](https://wiki.lefttosolve.com/api/task/oeis-a005726)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A005726: quadrinomial coefficients, a D-finite recurrence
-
-### [oeis-a025163](https://wiki.lefttosolve.com/api/task/oeis-a025163)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A025163: Associated Legendre polynomial P_n^1(2^(-1/2)) * 2^(3n/2 - 1)
-
-### [oeis-a047946](https://wiki.lefttosolve.com/api/task/oeis-a047946)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A047946
-
-### [oeis-a053510](https://wiki.lefttosolve.com/api/task/oeis-a053510)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a053510
-
-### [oeis-a055246](https://wiki.lefttosolve.com/api/task/oeis-a055246)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A055246: left endpoints (times 3^k) of the intervals erased in the Cantor middle-third construction.
-
-### [oeis-a056243](https://wiki.lefttosolve.com/api/task/oeis-a056243)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A056243: Third diagonal of triangle A056242.
-
-### [oeis-a059135](https://wiki.lefttosolve.com/api/task/oeis-a059135)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A059135: A hierarchical sequence (S(W2{3}c) - see A059126).
-
-### [oeis-a059145](https://wiki.lefttosolve.com/api/task/oeis-a059145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A059145: A hierarchical sequence (S(W3{2,2}*cc) - see A059126)
-
-### [oeis-a061062](https://wiki.lefttosolve.com/api/task/oeis-a061062)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A061062: sums of squared factorials
-
-### [oeis-a061078](https://wiki.lefttosolve.com/api/task/oeis-a061078)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A061078
-
 ### [oeis-a070788](https://wiki.lefttosolve.com/api/task/oeis-a070788)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A070788: Reverse and Add! trajectories that (presumably) never join
-
-### [oeis-a070875](https://wiki.lefttosolve.com/api/task/oeis-a070875)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A070875: the ones of A309019 - A002487 sit at the terms of A070875
-
-### [oeis-a080978](https://wiki.lefttosolve.com/api/task/oeis-a080978)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a080978
 
 ### [oeis-a084653](https://wiki.lefttosolve.com/api/task/oeis-a084653)
 
@@ -2972,59 +2864,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A084653: primitive-factor base-2 pseudoprimes
 
-### [oeis-a089587](https://wiki.lefttosolve.com/api/task/oeis-a089587)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A089587: Smallest k in (0, n) maximizing descents of k^m mod n
-
-### [oeis-a090413](https://wiki.lefttosolve.com/api/task/oeis-a090413)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A090413, the Chebyshev transform of powers of three
-
-### [oeis-a092967](https://wiki.lefttosolve.com/api/task/oeis-a092967)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A092967: Largest prime of the form a squarefree number + 1 where the prime divisors of the
-
-### [oeis-a099155](https://wiki.lefttosolve.com/api/task/oeis-a099155)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A099155
-
-### [oeis-a106505](https://wiki.lefttosolve.com/api/task/oeis-a106505)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A106505: Ordered and uniqued length of side common to the two angles, one being the double of the other, of a primitive integer-sided triangle.
-
 ### [oeis-a107740](https://wiki.lefttosolve.com/api/task/oeis-a107740)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Boundedness of the number of decimal generators of a prime
 
-### [oeis-a110408](https://wiki.lefttosolve.com/api/task/oeis-a110408)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A110408: a(n) is 0 exactly for palindromic primes and multiples of 3
-
 ### [oeis-a124418](https://wiki.lefttosolve.com/api/task/oeis-a124418)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a124418
-
-### [oeis-a126674](https://wiki.lefttosolve.com/api/task/oeis-a126674)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A126674: a(n) = n! * Sum_{j = 0 .. n - 1} 2^j / (j + 1)
 
 ### [oeis-a131662](https://wiki.lefttosolve.com/api/task/oeis-a131662)
 
