@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,275 dossiers waiting to submit.**
+**14,300 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14294,3 +14294,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos354.erdos_354.parts.ii`](dossiers/Erdos354.erdos_354.parts.ii.md) |
 | [`Erdos340.erdos_340.variants._33_mem_sub`](dossiers/Erdos340.erdos_340.variants._33_mem_sub.md) |
 | [`Arxiv.2107.00295.independentDominationEven`](dossiers/Arxiv.2107.00295.independentDominationEven.md) |
+| [`Borsuk.borsuk_conjecture.not_of_nine_le`](dossiers/Borsuk.borsuk_conjecture.not_of_nine_le.md) |
+| [`mo-479729`](dossiers/mo-479729.md) |
+| [`OeisA108569.conjecture`](dossiers/OeisA108569.conjecture.md) |
+| [`Erdos976.erdos_976.variants.tenenbaum`](dossiers/Erdos976.erdos_976.variants.tenenbaum.md) |
+| [`Erdos1013.erdos_1013.variants.upper`](dossiers/Erdos1013.erdos_1013.variants.upper.md) |
+| [`Green95.green_95.variants.three_palindromes`](dossiers/Green95.green_95.variants.three_palindromes.md) |
+| [`Erdos50.erdos_50_singular`](dossiers/Erdos50.erdos_50_singular.md) |
+| [`Green100.green_100.parts.i`](dossiers/Green100.green_100.parts.i.md) |
+| [`ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov`](dossiers/ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov.md) |
+| [`AlspachConjecture.alspach_conjecture.variants.long_cycles`](dossiers/AlspachConjecture.alspach_conjecture.variants.long_cycles.md) |
+| [`oeis-a248593`](dossiers/oeis-a248593.md) |
+| [`Erdos710.erdos_710.variants.lower_bound`](dossiers/Erdos710.erdos_710.variants.lower_bound.md) |
+| [`Arxiv.0805.3777.isGenericRank_cube`](dossiers/Arxiv.0805.3777.isGenericRank_cube.md) |
+| [`Erdos570.erdos_570`](dossiers/Erdos570.erdos_570.md) |
+| [`Erdos161.erdos_161.parts.ii`](dossiers/Erdos161.erdos_161.parts.ii.md) |
+| [`Erdos436.erdos_436.variants.five_two`](dossiers/Erdos436.erdos_436.variants.five_two.md) |
+| [`Erdos651.erdos_651`](dossiers/Erdos651.erdos_651.md) |
+| [`UnionClosed.union_closed.variants.univ_card`](dossiers/UnionClosed.union_closed.variants.univ_card.md) |
+| [`Erdos6.erdos_6.variants.decreasing`](dossiers/Erdos6.erdos_6.variants.decreasing.md) |
+| [`Erdos694.erdos_694`](dossiers/Erdos694.erdos_694.md) |
+| [`EllipticDivisibilitySequence.silverman_eds_primitive_prime_divisors`](dossiers/EllipticDivisibilitySequence.silverman_eds_primitive_prime_divisors.md) |
+| [`RegularPrimes.isRegularPrime_iff_Bernoulli`](dossiers/RegularPrimes.isRegularPrime_iff_Bernoulli.md) |
+| [`Erdos470.erdos_470.variants.odd_weird_prime_div`](dossiers/Erdos470.erdos_470.variants.odd_weird_prime_div.md) |
+| [`Transcendental.rlog_rlog_two_transcendental`](dossiers/Transcendental.rlog_rlog_two_transcendental.md) |
+| [`Green9.green_9_i`](dossiers/Green9.green_9_i.md) |
