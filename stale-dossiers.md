@@ -2722,35 +2722,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A probability problem
 
-### [mo-210042](https://wiki.lefttosolve.com/api/task/mo-210042)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Surjectivity locus of a morphism of families of sheaves
-
 ### [mo-214476](https://wiki.lefttosolve.com/api/task/mo-214476)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: BCOV's holomorphic anomaly equation at genus one
-
-### [mo-21751](https://wiki.lefttosolve.com/api/task/mo-21751)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does an étale equivalence relation of schemes induce an equivalence relation on points?
-
-### [mo-218553](https://wiki.lefttosolve.com/api/task/mo-218553)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Operators into quotients of ℓr
-
-### [mo-219089](https://wiki.lefttosolve.com/api/task/mo-219089)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: How hard is recognizing a permutation that is a square for the shift product?
 
 ### [mo-221720](https://wiki.lefttosolve.com/api/task/mo-221720)
 
@@ -2758,133 +2734,13 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Can one take roots of rank-into-rank embeddings infinitely many times?
 
-### [mo-221963](https://wiki.lefttosolve.com/api/task/mo-221963)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On sets of coprime numbers
-
-### [mo-221966](https://wiki.lefttosolve.com/api/task/mo-221966)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The h-expansion of a ribbon (border strip) skew Schur function
-
-### [mo-226309](https://wiki.lefttosolve.com/api/task/mo-226309)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The negative-parameter case of a recurrence
-
-### [mo-228385](https://wiki.lefttosolve.com/api/task/mo-228385)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Order statistics of a finite Markov sample path
-
-### [mo-229705](https://wiki.lefttosolve.com/api/task/mo-229705)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Density of ratios of an arbitrary increasing sequence of prime numbers
-
-### [mo-235791](https://wiki.lefttosolve.com/api/task/mo-235791)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Well-definedness on C₀∞(ℝⁿ)
-
-### [mo-235889](https://wiki.lefttosolve.com/api/task/mo-235889)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Divergence theorem on stratified spaces
-
-### [mo-239017](https://wiki.lefttosolve.com/api/task/mo-239017)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-239017
-
-### [mo-239819](https://wiki.lefttosolve.com/api/task/mo-239819)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Monotonicity of integral of Bessel functions
-
-### [mo-243301](https://wiki.lefttosolve.com/api/task/mo-243301)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-243301
-
 ### [mo-254537](https://wiki.lefttosolve.com/api/task/mo-254537)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Dimensions of three unitary irreducibles with an invariant tensor
 
-### [mo-255706](https://wiki.lefttosolve.com/api/task/mo-255706)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Inverting conditional expectation in the process's own filtration
-
-### [mo-256078](https://wiki.lefttosolve.com/api/task/mo-256078)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A finite group with regular outer automorphism actions on generating pairs
-
-### [mo-260014](https://wiki.lefttosolve.com/api/task/mo-260014)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Quantum Cohomology of fiber products
-
-### [mo-260137](https://wiki.lefttosolve.com/api/task/mo-260137)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Vasconcelos' flatness criterion for `R[X]/I` over coherent local rings
-
-### [mo-260502](https://wiki.lefttosolve.com/api/task/mo-260502)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-260502
-
-### [mo-262248](https://wiki.lefttosolve.com/api/task/mo-262248)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Special unitary group of an affine algebra is integral
-
-### [mo-267209](https://wiki.lefttosolve.com/api/task/mo-267209)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-267209
-
-### [mo-277243](https://wiki.lefttosolve.com/api/task/mo-277243)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does each weakly feathered topological group admit an injective homomorphism into a feathered topological group?
-
-### [mo-277491](https://wiki.lefttosolve.com/api/task/mo-277491)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Riesz rearrangement inequality for weighted spaces
-
 <!-- Page 7 of 9 -->
-
-### [mo-279402](https://wiki.lefttosolve.com/api/task/mo-279402)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Geometric properties of fine moduli space of representations of a bound quiver
 
 ### [mo-279592](https://wiki.lefttosolve.com/api/task/mo-279592)
 
