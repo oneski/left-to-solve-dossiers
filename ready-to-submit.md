@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,475 dossiers waiting to submit.**
+**15,450 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -5427,39 +5427,14 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a351727`](dossiers/oeis-a351727.md) |
 | [`oeis-a379732`](dossiers/oeis-a379732.md) |
 | [`mo-439133`](dossiers/mo-439133.md) |
-| [`mo-437679`](dossiers/mo-437679.md) |
 | [`mo-437415`](dossiers/mo-437415.md) |
-| [`mo-436732`](dossiers/mo-436732.md) |
-| [`mo-435922`](dossiers/mo-435922.md) |
 | [`mo-433173`](dossiers/mo-433173.md) |
-| [`mo-428874`](dossiers/mo-428874.md) |
-| [`mo-428725`](dossiers/mo-428725.md) |
-| [`mo-423554`](dossiers/mo-423554.md) |
-| [`mo-421579`](dossiers/mo-421579.md) |
-| [`mo-420383`](dossiers/mo-420383.md) |
-| [`mo-419491`](dossiers/mo-419491.md) |
 | [`mo-417959`](dossiers/mo-417959.md) |
-| [`mo-416015`](dossiers/mo-416015.md) |
-| [`mo-415664`](dossiers/mo-415664.md) |
 | [`mo-415149`](dossiers/mo-415149.md) |
-| [`mo-410758`](dossiers/mo-410758.md) |
 | [`mo-409299`](dossiers/mo-409299.md) |
 | [`mo-423714`](dossiers/mo-423714.md) |
-| [`mo-404933`](dossiers/mo-404933.md) |
-| [`mo-403570`](dossiers/mo-403570.md) |
-| [`mo-401766`](dossiers/mo-401766.md) |
-| [`mo-401447`](dossiers/mo-401447.md) |
-| [`mo-401213`](dossiers/mo-401213.md) |
-| [`mo-397814`](dossiers/mo-397814.md) |
-| [`mo-396756`](dossiers/mo-396756.md) |
 | [`mo-396688`](dossiers/mo-396688.md) |
-| [`mo-395207`](dossiers/mo-395207.md) |
-| [`mo-395098`](dossiers/mo-395098.md) |
-| [`mo-392607`](dossiers/mo-392607.md) |
-| [`mo-383416`](dossiers/mo-383416.md) |
 | [`mo-378769`](dossiers/mo-378769.md) |
-| [`mo-369502`](dossiers/mo-369502.md) |
-| [`mo-366626`](dossiers/mo-366626.md) |
 | [`mo-366383`](dossiers/mo-366383.md) |
 | [`mo-365856`](dossiers/mo-365856.md) |
 | [`mo-364759`](dossiers/mo-364759.md) |
