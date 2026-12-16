@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,150 dossiers waiting to submit.**
+**16,125 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -3685,13 +3685,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a314068`](dossiers/oeis-a314068.md) |
 | [`mo-315502`](dossiers/mo-315502.md) |
 | [`oeis-a300386`](dossiers/oeis-a300386.md) |
-| [`oeis-a027302`](dossiers/oeis-a027302.md) |
-| [`mo-408235`](dossiers/mo-408235.md) |
-| [`mo-361459`](dossiers/mo-361459.md) |
-| [`mo-189113`](dossiers/mo-189113.md) |
-| [`mo-393300`](dossiers/mo-393300.md) |
-| [`mo-432233`](dossiers/mo-432233.md) |
-| [`oeis-a255874`](dossiers/oeis-a255874.md) |
 | [`oeis-a288601`](dossiers/oeis-a288601.md) |
 | [`oeis-a267840`](dossiers/oeis-a267840.md) |
 | [`oeis-a183068`](dossiers/oeis-a183068.md) |
@@ -3702,7 +3695,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a282796`](dossiers/oeis-a282796.md) |
 | [`oeis-a221599`](dossiers/oeis-a221599.md) |
 | [`mo-239538`](dossiers/mo-239538.md) |
-| [`mo-141883`](dossiers/mo-141883.md) |
 | [`oeis-a026087`](dossiers/oeis-a026087.md) |
 | [`oeis-a187159`](dossiers/oeis-a187159.md) |
 | [`mo-445640`](dossiers/mo-445640.md) |
@@ -3717,23 +3709,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a241151`](dossiers/oeis-a241151.md) |
 | [`oeis-a187380`](dossiers/oeis-a187380.md) |
 | [`oeis-a270130`](dossiers/oeis-a270130.md) |
-| [`oeis-a284956`](dossiers/oeis-a284956.md) |
-| [`oeis-a286044`](dossiers/oeis-a286044.md) |
-| [`oeis-a286066`](dossiers/oeis-a286066.md) |
-| [`oeis-a286182`](dossiers/oeis-a286182.md) |
-| [`oeis-a287724`](dossiers/oeis-a287724.md) |
-| [`oeis-a288164`](dossiers/oeis-a288164.md) |
-| [`oeis-a288231`](dossiers/oeis-a288231.md) |
-| [`oeis-a288237`](dossiers/oeis-a288237.md) |
-| [`oeis-a288510`](dossiers/oeis-a288510.md) |
-| [`oeis-a288531`](dossiers/oeis-a288531.md) |
-| [`oeis-a288666`](dossiers/oeis-a288666.md) |
-| [`oeis-a288671`](dossiers/oeis-a288671.md) |
-| [`oeis-a288966`](dossiers/oeis-a288966.md) |
-| [`oeis-a289096`](dossiers/oeis-a289096.md) |
-| [`oeis-a292304`](dossiers/oeis-a292304.md) |
-| [`oeis-a295431`](dossiers/oeis-a295431.md) |
-| [`oeis-a295456`](dossiers/oeis-a295456.md) |
 | [`oeis-a297575`](dossiers/oeis-a297575.md) |
 | [`oeis-a298036`](dossiers/oeis-a298036.md) |
 | [`oeis-a299037`](dossiers/oeis-a299037.md) |
