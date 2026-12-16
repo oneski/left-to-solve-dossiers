@@ -4,28 +4,22 @@
 
 ## Summary
 
-Martin and Pharis's bound for the trace factor $p_k(t,n)=(u^{k-1}-v^{k-1})/(u-v)$, where $u,v$ are the roots of $X^2-tX+n$ with $t^2<4n$: for $k\ge2$, $|p_k(t,n)|<2(4n)^{(k-1)/2}$. [#1065460] [#289479]
+Martin and Pharis's bound for the trace factor $p_k(t,n)=(u^{k-1}-v^{k-1})/(u-v)$, where $u,v$ are the roots of $X^2-tX+n$ with $t^2<4n$: for $k\ge2$, $|p_k(t,n)|<2(4n)^{(k-1)/2}$. [#1065460] [#2653451]
 
 ## Reduction tree
 
-The [accepted `OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-2103.02115.lean#L5-L71) proves the [root `OMA.S_arxiv_2103_02115.main`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/statements/arxiv-2103.02115.lean#L25-L28) directly. There are no reduction files and no intermediate hypotheses. [#289479] [#1065460]
+The statement [`OMA.S_arxiv_2103_02115.main`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/statements/arxiv-2103.02115.lean#L25-L28) [#1065460] is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2103.02115.lean#L3-L57) [#2653451]. The indexed tree has no intermediate reduction.
 
 ## Open hypotheses
 
-No open leaves. Proposition proved at the root. [#1065460] [#289479]
-
-```lean
-∀ (k : ℕ) (t : ℤ) (n : ℕ), 2 ≤ k →
-  t ^ 2 < 4 * (n : ℤ) →
-  ‖traceFactor k t n‖ < 2 * (4 * (n : ℝ)) ^ (((k : ℝ) - 1) / 2)
-```
+No open leaves remain. The accepted theorem targets `type_of% @OMA.S_arxiv_2103_02115.main`. [#2653451]
 
 ## Useful lemmas
 
-[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-2103.02115.lean#L5) writes the roots explicitly via `quadraticRoot`, computes $|u|=|v|=\sqrt n$ from $|u|^2=t^2/4+(4n-t^2)/4$, and gets $|u-v|=\sqrt{4n-t^2}\ge1$ because $4n-t^2$ is a positive integer. The triangle inequality then bounds $|p_k|\le 2n^{(k-1)/2}$, and strict monotonicity of $x\mapsto x^{(k-1)/2}$ gives the strict comparison with $(4n)^{(k-1)/2}$. [#289479]
+Integrality strengthens the strict discriminant inequality to 4n − t² ≥ 1. Its square root bounds the norm of the denominator from below. Both complex roots have norm √n, so the triangle inequality bounds the quotient by twice (√n)^(k−1). [#2653451]
 
 ## Attempts and obstacles
 
-The proved bound is far from sharp: the argument actually gives $2n^{(k-1)/2}/\sqrt{4n-t^2}$. A natural next goal is to state and formalize the sharper bound $|p_k|\le k\,n^{(k-2)/2}$, obtained from $p_k=\sum_{j} u^j v^{k-2-j}$, which also covers the degenerate $t^2=4n$ case. [#289479]
+Keep this non-strict estimate separate from the final strict comparison. The hypothesis k ≥ 2 makes the real exponent (k−1)/2 positive. With n positive, replacing n by 4n then strictly increases the power. [#1065460] [#2653451]
 
-**Verification.** 2026-12-14 · Wiki index `759030d80b0d2ca361af6257bc2ec3bbb92004c0`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/statements/arxiv-2103.02115.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-2103.02115.lean) against upstream main `3f8399bbef7cf79e1581a9398da08ce583caf4bb`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1065460] [#289479]
+Reviewed 2026-12-16 at wiki index `8bd1827654f44508a16604eb5808ea6fa76503ff`. The blobs for `statements/arxiv-2103.02115.lean` and `proofs/arxiv-2103.02115.lean` agree with upstream main `8bd1827654f44508a16604eb5808ea6fa76503ff`. Source review only, without a local Lean run.

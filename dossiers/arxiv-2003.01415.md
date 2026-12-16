@@ -1,32 +1,25 @@
 # Two soft cost transforms stay within the sup norm plus twice the maximum cost
 
-**Left to Solve ID** `arxiv-2003.01415` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2003.01415) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/statements/arxiv-2003.01415.lean#L24-L29)
+**Left to Solve ID** `arxiv-2003.01415` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2003.01415)
 
 ## Summary
 
-The statement formalises a uniform bound from the appendix of Mensch and Peyre on online Sinkhorn. For a compact metric space, a nonnegative continuous cost, two probability measures, a continuous potential f and a point x, the soft cost transform applied twice has absolute value at most the supremum norm of f plus twice the supremum of the cost. [#1064331]
+The statement formalises a uniform bound from the appendix of Mensch and Peyre on online Sinkhorn. For a compact metric space, a nonnegative continuous cost, two probability measures, a continuous potential f and a point x, the soft cost transform applied twice has absolute value at most the supremum norm of f plus twice the supremum of the cost. [#1064331] [#2663503]
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2003_01415.main`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/statements/arxiv-2003.01415.lean#L24-L29) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/30773b93d728e710f61444eab157900a0a71f290/proofs/arxiv-2003.01415.lean#L3-L45); there are no reduction files or intermediate leaves. [#1064331] [#2171495]
+The statement [`OMA.S_arxiv_2003_01415.main`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/statements/arxiv-2003.01415.lean#L24-L29) [#1064331] is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2003.01415.lean#L18-L29) [#2663503]. The indexed tree has no intermediate reduction.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved. [#1064331] [#2171495]
-
-```lean
-∀ (X : Type) [MetricSpace X] [CompactSpace X] [MeasurableSpace X] [BorelSpace X]
-  (c : C(X × X, ℝ)) (_ : ∀ x, 0 ≤ c x) (μ ν : Measure X)
-  [IsProbabilityMeasure μ] [IsProbabilityMeasure ν] (f : C(X, ℝ)) (x : X),
-  |softTransform c ν (softTransform c μ f) x| ≤ ‖f‖ + 2 * sSup (range c)
-```
+No open leaves remain. The accepted theorem targets `type_of% @OMA.S_arxiv_2003_01415.main`. [#2663503]
 
 ## Useful lemmas
 
-The proof isolates a general estimate: for any probability measure and any bounded function h with absolute value at most B, the negative logarithm of the integral of the exponential of h has absolute value at most B. This follows by bounding the integral between the exponentials of minus B and B, using positivity and monotonicity of the logarithm, with the nonintegrable case handled separately. The estimate is applied first with the potential shifted by the cost in the second variable, whose absolute value is bounded by the norm of f plus the maximum cost, and then once more for the other measure, producing the factor two. [#2171495]
+The private bound compares the exponential integral with exp(−A) and exp(A) under a probability measure, then uses logarithm monotonicity. A single transform thus increases the absolute bound by at most the supremum M of the cost. [#2663503]
 
 ## Attempts and obstacles
 
-The argument uses compactness to obtain the maximum of the cost and continuity to integrate. A concrete next step is to replace compactness by boundedness of the cost and to allow subprobability measures, which would cover the streaming setting directly. A second lead is to extract the contraction rate for the Sinkhorn iteration from the same estimate and to compare it with the Hilbert metric bound used in the paper. [#2171495]
+Use compactness to bound the range of the continuous cost. Nonnegativity gives 0 ≤ M and controls its absolute value. Iterate the one-step bound first with μ and then ν, starting at ‖f‖. The second application needs a uniform bound on the first transform. [#1064331] [#2663503]
 
-**Verification (2026-12-15).** Wiki index `30773b93d728e710f61444eab157900a0a71f290`. Pinned Git blobs: `statements/arxiv-2003.01415.lean` sha1 `555b95d5dd3c14d8d757859dfa50181bc18f1ad3` (sha256 `8d08a9fa8150f4b3d27f6de1976c960395f074a1588284eb51cf380cef5d943b`) and `proofs/arxiv-2003.01415.lean` sha1 `f3afe168447b5fee7799a1b84cd3e75855935887` (sha256 `a2033b07e12ff561f4db55bff44ecdfa9809f4c923587c0994b7a1a8bf7bba0f`); both byte-identical at upstream `main` `a2c7f1f7994a1b2dbb4fb782adf8c69d589e510e`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1064331] [#2171495]
+Reviewed 2026-12-16 at wiki index `8bd1827654f44508a16604eb5808ea6fa76503ff`. The blobs for `statements/arxiv-2003.01415.lean` and `proofs/arxiv-2003.01415.lean` agree with upstream main `8bd1827654f44508a16604eb5808ea6fa76503ff`. Source review only, without a local Lean run.

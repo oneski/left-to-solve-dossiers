@@ -2690,167 +2690,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Online Boolean matrix–vector (OMv) conjecture
 
-### [arxiv-1801.04214](https://wiki.lefttosolve.com/api/task/arxiv-1801.04214)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Units of the form 1 + p^ρ (X + Y √m) in a real quadratic field
-
-### [arxiv-1805.04219](https://wiki.lefttosolve.com/api/task/arxiv-1805.04219)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lattice-valued ultrametrics and families of equivalence relations
-
-### [arxiv-1808.05156](https://wiki.lefttosolve.com/api/task/arxiv-1808.05156)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Pathwise equivalence of the two coordinate descent implementations
-
-### [arxiv-1809.08330](https://wiki.lefttosolve.com/api/task/arxiv-1809.08330)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Benjamini–Hochberg rejection after setting one p-value to zero
-
-### [arxiv-1812.03714](https://wiki.lefttosolve.com/api/task/arxiv-1812.03714)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A characterization of finite meet-semilattices
-
-### [arxiv-1901.03451](https://wiki.lefttosolve.com/api/task/arxiv-1901.03451)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Edges between the two neighborhoods of a regular tournament vertex
-
-### [arxiv-1907.04714](https://wiki.lefttosolve.com/api/task/arxiv-1907.04714)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A contractive section of a contraction is an isometry and the adjoint
-
-### [arxiv-1909.00459](https://wiki.lefttosolve.com/api/task/arxiv-1909.00459)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Near-subadditivity of f_p(x) = (1 + log₊^p x) x
-
-### [arxiv-1909.01972](https://wiki.lefttosolve.com/api/task/arxiv-1909.01972)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The zero-average Green kernel and field
-
-### [arxiv-1911.08742](https://wiki.lefttosolve.com/api/task/arxiv-1911.08742)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A no-fixed-prime-divisor lemma for three affine linear forms
-
-### [arxiv-1911.12041](https://wiki.lefttosolve.com/api/task/arxiv-1911.12041)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Landweber step of a cutter is a cutter
-
-### [arxiv-1912.08783](https://wiki.lefttosolve.com/api/task/arxiv-1912.08783)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Adjoint invariants of a Hopf algebra are central
-
-### [arxiv-2002.01790](https://wiki.lefttosolve.com/api/task/arxiv-2002.01790)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Gaussian property (α+) constant satisfies K ≥ √(π/2) > 1
-
-### [arxiv-2003.01415](https://wiki.lefttosolve.com/api/task/arxiv-2003.01415)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Uniform bound for two soft cost transforms
-
 ### [arxiv-2003.05205](https://wiki.lefttosolve.com/api/task/arxiv-2003.05205)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Minimal-height totally T-adic functions
 
-### [arxiv-2003.13812](https://wiki.lefttosolve.com/api/task/arxiv-2003.13812)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Invertible 1-morphisms in a bicategory
-
 ### [arxiv-2005.05505](https://wiki.lefttosolve.com/api/task/arxiv-2005.05505)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Every avoidable palindrome pattern is 4-avoidable
-
-### [arxiv-2005.07581](https://wiki.lefttosolve.com/api/task/arxiv-2005.07581)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Dirichlet (Abel summation) bound on integer intervals
-
-### [arxiv-2010.08343](https://wiki.lefttosolve.com/api/task/arxiv-2010.08343)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2010.08343
-
-### [arxiv-2010.09708](https://wiki.lefttosolve.com/api/task/arxiv-2010.09708)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Vanishing root sum for periodic subsets
-
-### [arxiv-2012.02244](https://wiki.lefttosolve.com/api/task/arxiv-2012.02244)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Energy conservation and a speed bound for the open Toda chain with fixed-end forcing
-
-### [arxiv-2012.02617](https://wiki.lefttosolve.com/api/task/arxiv-2012.02617)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Truncating majorization constraints for bounded row sums
-
-### [arxiv-2101.04517](https://wiki.lefttosolve.com/api/task/arxiv-2101.04517)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Switching preserves the complete lift matroid
-
-### [arxiv-2103.00102](https://wiki.lefttosolve.com/api/task/arxiv-2103.00102)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Continuity across a closed set with clopen complementary pieces
-
-### [arxiv-2103.02115](https://wiki.lefttosolve.com/api/task/arxiv-2103.02115)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bound for the quadratic-root factor in the Hecke trace
-
-### [arxiv-2103.09177](https://wiki.lefttosolve.com/api/task/arxiv-2103.09177)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Oracle inequalities for complexity-penalized empirical risk minimization
-
-### [arxiv-2103.14106](https://wiki.lefttosolve.com/api/task/arxiv-2103.14106)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The polynomial ring attains Macaulay’s bound
 
 ### [arxiv-2104.02766](https://wiki.lefttosolve.com/api/task/arxiv-2104.02766)
 
@@ -5157,4 +5007,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: What is the perfect value of komi?
-

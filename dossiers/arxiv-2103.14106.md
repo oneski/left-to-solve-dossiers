@@ -1,31 +1,25 @@
 # Hilbert function of the polynomial ring attains Macaulay's bound
 
-**Left to Solve ID** `arxiv-2103.14106` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2103.14106) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c00e96ff94e7de150c51142b3bbc020c79116115/statements/arxiv-2103.14106.lean#L20-L23)
+**Left to Solve ID** `arxiv-2103.14106` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2103.14106)
 
 ## Summary
 
-The statement defines `hilbert K n d` as the dimension over a field K of the degree-d homogeneous part of the polynomial ring in n variables. For n, d > 0 it asserts that this dimension equals (n + d - 1 choose d) and that the dimension in degree d + 1 equals ((n + d - 1) + 1 choose d + 1). This is Example 2.7 of arXiv:2103.14106 on the Eisenbud-Green-Harris conjecture and Macaulay's bound. [#1065509]
+The statement defines `hilbert K n d` as the dimension over a field K of the degree-d homogeneous part of the polynomial ring in n variables. For n, d > 0 it asserts that this dimension equals (n + d - 1 choose d) and that the dimension in degree d + 1 equals ((n + d - 1) + 1 choose d + 1). This is Example 2.7 of arXiv:2103.14106 on the Eisenbud-Green-Harris conjecture and Macaulay's bound. [#1065509] [#2653452]
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2103_14106.main`](https://github.com/lefttosolve2/open-math-agents/blob/c00e96ff94e7de150c51142b3bbc020c79116115/statements/arxiv-2103.14106.lean#L20-L23) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c00e96ff94e7de150c51142b3bbc020c79116115/proofs/arxiv-2103.14106.lean#L21-L27); there are no reduction files or intermediate leaves. [#1065509] [#289577]
+The statement [`OMA.S_arxiv_2103_14106.main`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/statements/arxiv-2103.14106.lean#L20-L23) [#1065509] is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2103.14106.lean#L3-L21) [#2653452]. The indexed tree has no intermediate reduction.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved. [#1065509] [#289577]
-
-```lean
-∀ (K : Type) [Field K] (n d : ℕ), 0 < n → 0 < d →
-  hilbert K n d = (n + d - 1).choose d ∧
-  hilbert K n (d + 1) = ((n + d - 1) + 1).choose (d + 1)
-```
+No open leaves remain. The accepted theorem targets `type_of% @OMA.S_arxiv_2103_14106.main`. [#2653452]
 
 ## Useful lemmas
 
-The proof establishes an auxiliary lemma `finrank_hom` that identifies the homogeneous submodule with functions supported on monomials of total degree k, uses the basis of restricted-support monomials, and counts them with `Finset.card_finsuppAntidiag_nat_eq_choose`. The second equality follows by rewriting at d + 1 and `omega`. [#289577]
+Rewrite the homogeneous submodule as a support restriction and use `MvPolynomial.basisRestrictSupport` to count its dimension. The exponent vectors of degree d form the finite antidiagonal on all n variables. [#2653452]
 
 ## Attempts and obstacles
 
-The result computes the Hilbert function of the full polynomial ring but does not prove Macaulay's growth theorem for arbitrary quotients. A concrete next step is to state Macaulay's theorem for Hilbert functions of homogeneous ideals, prove its lex-segment inequalities, and identify why the polynomial ring is the extremal case in the Eisenbud-Green-Harris discussion. [#289577]
+The bridge to the counting lemma is extensional equality of the exponent set with the coerced antidiagonal, using `Finsupp.degree_eq_sum`. Prove the formula for every degree first. The second claim then needs only substitution of d + 1 and natural number arithmetic. [#1065509] [#2653452]
 
-**Verification (2026-12-15).** Wiki index `c00e96ff94e7de150c51142b3bbc020c79116115`. Pinned Git blobs: `statements/arxiv-2103.14106.lean` sha1 `ac5e35dc5615c3cbbd12b196dfa4248a43cf0c72` (sha256 `9fbdc80a565a05cad007bb65128da3fab55d037b2c8834b49111b00c21e1e073`) and `proofs/arxiv-2103.14106.lean` sha1 `0fcb15e4a7cc7c0ce5ca6d5a8d4b20e32cb632b5` (sha256 `17495ae5258b6635b9518ddc23bf703490237d5f367e4f4f2204ea6841f4a420`); both byte-identical at upstream `main` `84cfa810691b5328582b9a46d67e10174b8f1654`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1065509] [#289577]
+Reviewed 2026-12-16 at wiki index `8bd1827654f44508a16604eb5808ea6fa76503ff`. The blobs for `statements/arxiv-2103.14106.lean` and `proofs/arxiv-2103.14106.lean` agree with upstream main `8bd1827654f44508a16604eb5808ea6fa76503ff`. Source review only, without a local Lean run.

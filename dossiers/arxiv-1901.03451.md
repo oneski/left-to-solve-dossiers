@@ -4,33 +4,22 @@
 
 ## Summary
 
-In the maximum-indegree-three case of Theorem 2.2, Fleming and Foisy use an edge count in a regular $7$-vertex tournament. Split the six other vertices by their arcs to and from vertex $7$. Then exactly three arcs go from the in-neighbours to the out-neighbours. The formal statement labels vertex $7$ as $0$, the in-neighbours $\{1,4,5\}$ and the out-neighbours $\{2,3,6\}$, and the accepted proof establishes the count. [#1063042] [#284969]
+In the maximum-indegree-three case of Theorem 2.2, Fleming and Foisy use an edge count in a regular $7$-vertex tournament. Split the six other vertices by their arcs to and from vertex $7$. Then exactly three arcs go from the in-neighbours to the out-neighbours. The formal statement labels vertex $7$ as $0$, the in-neighbours $\{1,4,5\}$ and the out-neighbours $\{2,3,6\}$, and the accepted proof establishes the count. [#1063042] [#2663494]
 
 ## Reduction tree
 
-The [accepted `OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-1901.03451.lean#L4-L27) proves the [root `OMA.S_arxiv_1901_03451.main`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/statements/arxiv-1901.03451.lean#L20-L29) directly. There are no reduction files and no intermediate hypotheses. [#284969] [#1063042]
+The statement [`OMA.S_arxiv_1901_03451.main`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/statements/arxiv-1901.03451.lean#L20-L29) [#1063042] is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-1901.03451.lean#L7-L20) [#2663494]. The indexed tree has no intermediate reduction.
 
 ## Open hypotheses
 
-No open leaves. Proposition proved at the root. [#1063042] [#284969]
-
-```lean
-∀ (edge : Fin 7 → Fin 7 → ℕ),
-  (∀ v, edge v v = 0) →
-  (∀ u v, u ≠ v → edge u v + edge v u = 1) →
-  (∀ v, (∑ u, edge u v) = 3) →
-  (∀ u ∈ ({1, 4, 5} : Finset (Fin 7)), edge u 0 = 1) →
-  (∀ v ∈ ({2, 3, 6} : Finset (Fin 7)), edge 0 v = 1) →
-  (∑ u ∈ ({1, 4, 5} : Finset (Fin 7)),
-    ∑ v ∈ ({2, 3, 6} : Finset (Fin 7)), edge u v) = 3
-```
+No open leaves remain. The accepted theorem targets `type_of% @OMA.S_arxiv_1901_03451.main`. [#2663494]
 
 ## Useful lemmas
 
-[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-1901.03451.lean#L4) expands the indegree equations at the out-neighbours $2,3,6$ over all seven vertices. Each has indegree $3$ and receives one arc from $0$, and the arcs among $\{2,3,6\}$ contribute exactly $3$ in total by the tournament condition. The remaining $9-3-3=3$ incoming arcs must come from $\{1,4,5\}$, and `omega` closes the linear system. [#284969]
+Sum the three indegrees at 2, 3 and 6 to obtain nine. Three contributions come from vertex 0 and three from pairs internal to the triple, leaving three from its complement outside 0. [#2663494]
 
 ## Attempts and obstacles
 
-The count is closed. The surrounding theorem is that every tournament on seven vertices with maximum indegree three is intrinsically linked, and its proof needs spatial embeddings. That is out of formal reach, but the combinatorial case analysis on regular $7$-tournaments (three isomorphism classes) is finite and could be checked by enumeration as the next step. [#284969]
+The current proof expands just these columns with `cols`. The orientation identity for each of the three unordered internal pairs removes the unknown directions. This avoids enumerating tournaments or fixing orientations inside the other triple. [#1063042] [#2663494]
 
-**Verification.** 2026-12-14 · Wiki index `759030d80b0d2ca361af6257bc2ec3bbb92004c0`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/statements/arxiv-1901.03451.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-1901.03451.lean) against upstream main `534fea8328e67b96da45ffd19490f0d0d3f752bb`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1063042] [#284969]
+Reviewed 2026-12-16 at wiki index `8bd1827654f44508a16604eb5808ea6fa76503ff`. The blobs for `statements/arxiv-1901.03451.lean` and `proofs/arxiv-1901.03451.lean` agree with upstream main `8bd1827654f44508a16604eb5808ea6fa76503ff`. Source review only, without a local Lean run.

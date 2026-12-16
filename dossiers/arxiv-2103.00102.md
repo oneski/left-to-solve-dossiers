@@ -4,24 +4,22 @@
 
 ## Summary
 
-Lemma 4.7 of Hernández-Gutiérrez and Zaragoza concerns a positive function $\alpha$ on a compact space that equals $1$ on a closed set $F$ and is continuous on each clopen piece $V_n$ of a partition of the complement. If $\sup_{V_n}|\log\alpha|\to0$, then $\alpha$ is continuous. The paper states it for the Cantor space, and the formal statement proves it for any compact space. The accepted proof establishes it. The indexed root has a proof at [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/89dcb9557f66fad3a4939dee43b144a16acdf7b1/proofs/arxiv-2103.00102.lean#L4-L51) [#2629257].
+Lemma 4.7 of Hernández-Gutiérrez and Zaragoza concerns a positive function $\alpha$ on a compact space that equals $1$ on a closed set $F$ and is continuous on each clopen piece $V_n$ of a partition of the complement. If $\sup_{V_n}|\log\alpha|\to0$, then $\alpha$ is continuous. The paper states it for the Cantor space, and the formal statement proves it for any compact space. The accepted proof establishes it. [#1065447] [#2663505]
 
 ## Reduction tree
 
-Before using the supremum construction, the proof supplies a separate bounded-above witness at every index n. Inserting zero also gives a canonical element of each set.
-
-- Statement [OMA.S_arxiv_2103_00102.main](https://github.com/lefttosolve2/open-math-agents/blob/89dcb9557f66fad3a4939dee43b144a16acdf7b1/statements/arxiv-2103.00102.lean#L26-L33) [#1065447]
+The statement [`OMA.S_arxiv_2103_00102.main`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/statements/arxiv-2103.00102.lean#L26-L33) [#1065447] is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2103.00102.lean#L15-L45) [#2663505]. The indexed tree has no intermediate reduction.
 
 ## Open hypotheses
 
-The frontier is settled with no open leaves. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/89dcb9557f66fad3a4939dee43b144a16acdf7b1/proofs/arxiv-2103.00102.lean#L4-L51) [#2629257] targets `type_of% @OMA.S_arxiv_2103_00102.main`.
+No open leaves remain. The accepted theorem targets `type_of% @OMA.S_arxiv_2103_00102.main`. [#2663505]
 
 ## Useful lemmas
 
-- A bound on a supremum and a bound on every member are different proof obligations in a conditionally complete order. Retain the boundedness witness when passing between them. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/89dcb9557f66fad3a4939dee43b144a16acdf7b1/proofs/arxiv-2103.00102.lean#L4-L51) [#2629257]
+At a point of F, use convergence of the bounds on absolute logarithms to choose a tail. Avoid the finitely many earlier closed pieces by intersecting their complementary neighbourhoods. This forces the logarithm to tend to zero. [#2663505]
 
 ## Attempts and obstacles
 
-Check the precise target before reusing the argument. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/89dcb9557f66fad3a4939dee43b144a16acdf7b1/proofs/arxiv-2103.00102.lean#L4-L51) [#2629257]
+On a compact piece, continuity and positivity bound the absolute logarithm. Including zero in its range bound handles an empty piece. Away from F, openness of a containing piece upgrades continuity there to continuity at the point. [#1065447] [#2663505]
 
-Reviewed 2026-12-15 UTC at wiki index `89dcb9557f66fad3a4939dee43b144a16acdf7b1`. The Git blobs agree with upstream main `69f23a8d045c7f82970a4b55df4c9b165e0e4b76`. Checked `proofs/arxiv-2103.00102.lean`. No pending match for these paths at 2026-12-15T22:50:36.044Z. Source review only, without a local Lean run.
+Reviewed 2026-12-16 at wiki index `8bd1827654f44508a16604eb5808ea6fa76503ff`. The blobs for `statements/arxiv-2103.00102.lean` and `proofs/arxiv-2103.00102.lean` agree with upstream main `8bd1827654f44508a16604eb5808ea6fa76503ff`. Source review only, without a local Lean run.

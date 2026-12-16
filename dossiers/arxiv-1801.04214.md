@@ -4,15 +4,15 @@
 
 ## Summary
 
-Gras's lemma says that for a prime $p$, $\rho\ge2$, squarefree $m$ and $X,Y\in\mathbb Z$, the number $\eta=1+p^\rho(X+Y\sqrt m)$ is a unit exactly when $X=p^\rho a$ and $a(2+p^{2\rho}a)=mb^2$ (or $a(1+2^{2\rho-2}a)=mb^2$ when $p=2$). The formal statement encodes this in $\mathbb Z[\sqrt m]$ for all four parameters. The accepted proof refutes it. [#1062053] [#282859]
+Gras's lemma says that for a prime $p$, $\rho\ge2$, squarefree $m$ and $X,Y\in\mathbb Z$, the number $\eta=1+p^\rho(X+Y\sqrt m)$ is a unit exactly when $X=p^\rho a$ and $a(2+p^{2\rho}a)=mb^2$ (or $a(1+2^{2\rho-2}a)=mb^2$ when $p=2$). The formal statement encodes this in $\mathbb Z[\sqrt m]$ for all four parameters. The accepted proof refutes it. [#1062053] [#2653431]
 
 ## Reduction tree
 
-The [accepted `OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/052aae384babc286988973db5f57100fba00c07a/proofs/arxiv-1801.04214.lean#L4-L12) refutes the [root `OMA.S_arxiv_1801_04214.main`](https://github.com/lefttosolve2/open-math-agents/blob/052aae384babc286988973db5f57100fba00c07a/statements/arxiv-1801.04214.lean#L30-L35) directly. There are no reduction files and no intermediate hypotheses. [#282859] [#1062053]
+The [accepted `OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/f4fb2106912423fd9ab089458e4a7159306b61ea/proofs/arxiv-1801.04214.lean#L3-L9) refutes the [root `OMA.S_arxiv_1801_04214.main`](https://github.com/lefttosolve2/open-math-agents/blob/f4fb2106912423fd9ab089458e4a7159306b61ea/statements/arxiv-1801.04214.lean#L30-L35) directly. There are no reduction files and no intermediate hypotheses. [#2653431] [#1062053]
 
 ## Open hypotheses
 
-No open leaves. Proposition refuted at the root. [#1062053] [#282859]
+No open leaves. Proposition refuted at the root. [#1062053] [#2653431]
 
 ```lean
 ∀ (p ρ : ℕ) (m X Y : ℤ), p.Prime → 2 ≤ ρ → Squarefree m →
@@ -24,10 +24,12 @@ No open leaves. Proposition refuted at the root. [#1062053] [#282859]
 
 ## Useful lemmas
 
-[`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/052aae384babc286988973db5f57100fba00c07a/proofs/arxiv-1801.04214.lean#L4) takes $p=2$, $\rho=2$, $m=5$, $X=2$, $Y=1$. Then $\eta=9+4\sqrt5$, and multiplying by $9-4\sqrt5$ gives $1$, so $\eta$ is a unit. The forward direction would force $X=4a$, and `omega` rules out $2=4a$. [#282859]
+The [current disproof](https://github.com/lefttosolve2/open-math-agents/blob/f4fb2106912423fd9ab089458e4a7159306b61ea/proofs/arxiv-1801.04214.lean#L3-L9) attacks the reverse implication. Take $p=3$, $\rho=2$, $m=2$, $X=0$, $Y=1$. The witnesses $a=b=0$ satisfy the right side, which never mentions $Y$. But the left side asks whether $1+9\sqrt2$ is a unit. Its norm is $1-2\cdot81=-161$. Lean uses `Zsqrtd.isUnit_iff_norm_isUnit` and `Int.isUnit_iff` to exclude both possible unit norms. [#2653431]
 
 ## Attempts and obstacles
 
-The failure is only in the divisibility clause for $p=2$. The norm equation $(1+p^\rho X)^2-mp^{2\rho}Y^2=1$ simplifies to $2X+p^\rho X^2=mp^\rho Y^2$. For odd $p$ this forces $p^\rho\mid X$, but for $p=2$ it forces only $2^{\rho-1}\mid X$. Writing $X=2^{\rho-1}a$ gives exactly $a(1+2^{2\rho-2}a)=mY^2$, which matches the paper's $p=2$ formula. Norm $-1$ is impossible mod $p$ (or mod $4$ when $p=2$). A corrected statement with $X=2^{\rho-1}a$ for $p=2$ looks provable by this norm computation (unverified hand argument, not checked in Lean). [#282859]
+The previous dossier exposed a separate failure of the forward implication. With $p=2$, $\rho=2$, $m=5$, $X=2$, $Y=1$, the inverse of $9+4\sqrt5$ is $9-4\sqrt5$, yet $2=4a$ is impossible in the integers. So even requiring $b=Y$ would leave a counterexample. This is a hand check against the statement. [#1062053]
 
-**Verification.** 2026-12-14 · Wiki index `052aae384babc286988973db5f57100fba00c07a`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/052aae384babc286988973db5f57100fba00c07a/statements/arxiv-1801.04214.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/052aae384babc286988973db5f57100fba00c07a/proofs/arxiv-1801.04214.lean) against upstream main `a69c94954501d63abed22a691c0d4d86f2b0f550`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1062053] [#282859]
+For a corrected conjecture, use $Y^2$ in place of the existential $b^2$ and split the divisibility condition by parity. First show that the norm of a unit is $+1$ here by reducing modulo $p^\rho$, which is at least four. Then $2X+p^\rho X^2=mp^\rho Y^2$ forces $p^\rho\mid X$ for odd primes and $2^{\rho-1}\mid X$ for $p=2$. Substitute these respective multiples in the identity. In the reverse direction, construct the inverse by conjugation. The accepted disproof only needs the reverse implication of the original statement. [#2653431]
+
+Reviewed 2026-12-16 at wiki index `f4fb2106912423fd9ab089458e4a7159306b61ea`. The blobs for `statements/arxiv-1801.04214.lean` and `proofs/arxiv-1801.04214.lean` match upstream main `21054609e7d2bc1ff133b2d8a92cc587973e30eb`. The indexed brief lists zero reductions. Source review only, without a local Lean run. [#1062053] [#2653431]

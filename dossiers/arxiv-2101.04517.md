@@ -4,30 +4,22 @@
 
 ## Summary
 
-Corollary 3.5 of Guo and Torielli, in the representation of Definition 3.6 and Theorem 3.8, says that switching an additive rational gain graph by a vertex potential preserves its complete lift matroid. Switching replaces each gain $\gamma(e)$ by $-\varphi(\mathrm{src}\,e)+\gamma(e)+\varphi(\mathrm{dst}\,e)$, and an extra element represents the hyperplane at infinity. The formal statement asks that every set be linearly independent in the canonical lift representation before switching iff after, and the accepted proof establishes it. [#1065358] [#289282]
+Corollary 3.5 of Guo and Torielli, in the representation of Definition 3.6 and Theorem 3.8, says that switching an additive rational gain graph by a vertex potential preserves its complete lift matroid. Switching replaces each gain $\gamma(e)$ by $-\varphi(\mathrm{src}\,e)+\gamma(e)+\varphi(\mathrm{dst}\,e)$, and an extra element represents the hyperplane at infinity. The formal statement asks that every set be linearly independent in the canonical lift representation before switching iff after, and the accepted proof establishes it. [#1065358] [#2653449]
 
 ## Reduction tree
 
-The [accepted `OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-2101.04517.lean#L30-L38) proves the [root `OMA.S_arxiv_2101_04517.main`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/statements/arxiv-2101.04517.lean#L29-L34) directly. There are no reduction files and no intermediate hypotheses. [#289282] [#1065358]
+The statement [`OMA.S_arxiv_2101_04517.main`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/statements/arxiv-2101.04517.lean#L29-L34) [#1065358] is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2101.04517.lean#L3-L29) [#2653449]. The indexed tree has no intermediate reduction.
 
 ## Open hypotheses
 
-No open leaves. Proposition proved at the root. [#1065358] [#289282]
-
-```lean
-∀ {V E : Type*} [Finite V] [Finite E]
-  (src dst : E → V) (gain : E → ℚ) (potential : V → ℚ) (S : Set (Option E)),
-  LinearIndepOn ℚ (liftNormal src dst gain) S ↔
-    LinearIndepOn ℚ
-      (liftNormal src dst (fun e => -potential (src e) + gain e + potential (dst e))) S
-```
+No open leaves remain. The accepted theorem targets `type_of% @OMA.S_arxiv_2101_04517.main`. [#2653449]
 
 ## Useful lemmas
 
-[`OMA.aux_dir`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-2101.04517.lean#L5) proves one direction by applying an invertible linear change of coordinates. It adds $\varphi(v)$ times the infinity coordinate to the vertex coordinate $v$, which carries each switched normal vector to the original one and fixes the infinity element. [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-2101.04517.lean#L30) gets the converse by applying the same lemma with $-\varphi$. [#289282]
+The proof constructs a surjective linear map ψ on rational coordinates indexed by Option V. Its dual is injective. Evaluating the dual action on each lifted normal gives exactly the switched gain formula. [#2653449]
 
 ## Attempts and obstacles
 
-The switching invariance is closed. The paper computes the Falk invariant of Shi and Linial arrangements, which needs the Orlik–Solomon algebra, and that is out of formal reach for now. A smaller next target is the characteristic polynomial of the Shi arrangement, $t(t-n)^{n-1}$, from the gain-graph description by finite-field counting. [#289282]
+Prove the equality of the two normal families before transporting linear independence on S. The dual map acts by precomposition, so the sign of the source potential must agree with the displayed switching rule. [#1065358] [#2653449]
 
-**Verification.** 2026-12-14 · Wiki index `759030d80b0d2ca361af6257bc2ec3bbb92004c0`. Checked [statement](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/statements/arxiv-2101.04517.lean) and [proof](https://github.com/lefttosolve2/open-math-agents/blob/759030d80b0d2ca361af6257bc2ec3bbb92004c0/proofs/arxiv-2101.04517.lean) against upstream main `3f8399bbef7cf79e1581a9398da08ce583caf4bb`; both files are byte-identical at the two revisions. No independent Lean or `oma.sh check` run. [#1065358] [#289282]
+Reviewed 2026-12-16 at wiki index `8bd1827654f44508a16604eb5808ea6fa76503ff`. The blobs for `statements/arxiv-2101.04517.lean` and `proofs/arxiv-2101.04517.lean` agree with upstream main `8bd1827654f44508a16604eb5808ea6fa76503ff`. Source review only, without a local Lean run.
