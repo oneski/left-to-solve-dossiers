@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,150 dossiers waiting to submit.**
+**14,175 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14169,3 +14169,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov`](dossiers/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov.md) |
 | [`Erdos629.erdos_629`](dossiers/Erdos629.erdos_629.md) |
 | [`Erdos857.erdos_857`](dossiers/Erdos857.erdos_857.md) |
+| [`Erdos1048.erdos_1048.variants.r_le_one`](dossiers/Erdos1048.erdos_1048.variants.r_le_one.md) |
+| [`Erdos399.erdos_399.variants.pollack_shapiro`](dossiers/Erdos399.erdos_399.variants.pollack_shapiro.md) |
+| [`Erdos707.erdos_707.variants.counterexample_mian_chowla`](dossiers/Erdos707.erdos_707.variants.counterexample_mian_chowla.md) |
+| [`WrittenOnTheWallII.GraphConjecture72.conjecture72`](dossiers/WrittenOnTheWallII.GraphConjecture72.conjecture72.md) |
+| [`Erdos158.erdos_158.variants.isSidon-prime`](dossiers/Erdos158.erdos_158.variants.isSidon-prime.md) |
+| [`Erdos264.erdos_264.variants.ko_tao_pos`](dossiers/Erdos264.erdos_264.variants.ko_tao_pos.md) |
+| [`AgohGiuga.agoh_giuga.variants._1700_le_digits_length_of_isStrongGiuga`](dossiers/AgohGiuga.agoh_giuga.variants._1700_le_digits_length_of_isStrongGiuga.md) |
+| [`Erdos1042.erdos_1042.variants.chebyshev_segment`](dossiers/Erdos1042.erdos_1042.variants.chebyshev_segment.md) |
+| [`Green51.green_51.upper`](dossiers/Green51.green_51.upper.md) |
+| [`Erdos660.erdos_660.variants.altman_planar`](dossiers/Erdos660.erdos_660.variants.altman_planar.md) |
+| [`Erdos1129.erdos_1129.variants.chebyshev_upper_bound`](dossiers/Erdos1129.erdos_1129.variants.chebyshev_upper_bound.md) |
+| [`Erdos588.erdos_588.variants.sylvester`](dossiers/Erdos588.erdos_588.variants.sylvester.md) |
+| [`Erdos480.erdos_480.variants.chung_graham_best_possible`](dossiers/Erdos480.erdos_480.variants.chung_graham_best_possible.md) |
+| [`Erdos1032.erdos_1032.variants.simonovits_toft`](dossiers/Erdos1032.erdos_1032.variants.simonovits_toft.md) |
+| [`AgohGiuga.agoh_giuga.variants.isStrongGiuga_growth`](dossiers/AgohGiuga.agoh_giuga.variants.isStrongGiuga_growth.md) |
+| [`Erdos740.erdos_740`](dossiers/Erdos740.erdos_740.md) |
+| [`Erdos1010.erdos_1010.variants.erdos`](dossiers/Erdos1010.erdos_1010.variants.erdos.md) |
+| [`Erdos1100.erdos_1100.parts.ii`](dossiers/Erdos1100.erdos_1100.parts.ii.md) |
+| [`HedetniemiConjecture.hedetniemi_conjecture.variants.shitov`](dossiers/HedetniemiConjecture.hedetniemi_conjecture.variants.shitov.md) |
+| [`DescartesNumber.descartes_cubeFree_not_dvd_three_primeFactors_gt_million`](dossiers/DescartesNumber.descartes_cubeFree_not_dvd_three_primeFactors_gt_million.md) |
+| [`Bugeaud06.pollington_de_mathan`](dossiers/Bugeaud06.pollington_de_mathan.md) |
+| [`Erdos535.erdos_535.variants.abbott_hanson`](dossiers/Erdos535.erdos_535.variants.abbott_hanson.md) |
+| [`Erdos89.erdos_89.variants.grid_upper_bound`](dossiers/Erdos89.erdos_89.variants.grid_upper_bound.md) |
+| [`Erdos802.erdos_802.variants.aeks`](dossiers/Erdos802.erdos_802.variants.aeks.md) |
+| [`OeisA189286.conjecture_1`](dossiers/OeisA189286.conjecture_1.md) |
