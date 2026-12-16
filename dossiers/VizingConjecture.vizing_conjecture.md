@@ -1,75 +1,92 @@
+# Vizing's conjecture (1968).
+
+**Left to Solve ID** `VizingConjecture.vizing_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/VizingConjecture.vizing_conjecture)
+
 ## Summary
 
-[Left to Solve ID `VizingConjecture.vizing_conjecture`](https://wiki.lefttosolve.com/api/problem/VizingConjecture.vizing_conjecture) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/VizingConjecture.lean#L49-L52) [#982634]
-
-Lower-bound the domination number of a Cartesian product by the product of the two domination numbers. [#982634]
+Lower-bound the domination number of a Cartesian product by the product of the two domination numbers. [Imported statement](https://wiki.lefttosolve.com/api/brief/VizingConjecture.vizing_conjecture)
 
 ## Reduction tree
 
-[VizingConjecture.vizing_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/VizingConjecture.vizing_conjecture.R1.lean#L38-L42) supplies the conditional implication `H1 → H2 → type_of% @VizingConjecture.vizing_conjecture`. Its remaining premises are listed below. [#982634]
+The current route uses VizingConjecture.vizing_conjecture.R1, VizingConjecture.vizing_conjecture.R1.H2.R1, VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1. Its remaining leaves are listed below.
 
-The [accepted proof for `VizingConjecture.vizing_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/proofs/VizingConjecture.vizing_conjecture.R1.H1.lean) discharges this premise [#982632]
-
-```lean
-∀ {α β : Type} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β]
-    (G : SimpleGraph α) (H : SimpleGraph β),
-    G.dominationNumber ≤ 1 ∨ H.dominationNumber ≤ 1 →
-    G.dominationNumber * H.dominationNumber ≤ (G □ H).dominationNumber
-```
-
-[VizingConjecture.vizing_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.lean#L59-L73) supplies the conditional implication `H1 → H2 → H3 → OMA.R_VizingConjecture_vizing_conjecture_R1.H2`. Its remaining premises are listed below. [#982631]
-
-The [accepted proof for `VizingConjecture.vizing_conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H1.lean) discharges this premise [#982627]
-
-```lean
-∀ {α β : Type} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β]
-    (G : SimpleGraph α) (H : SimpleGraph β),
-    G.dominationNumber = 2 →
-    G.dominationNumber * H.dominationNumber ≤ (G □ H).dominationNumber
-```
-
-The [accepted proof for `VizingConjecture.vizing_conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.lean) discharges this premise [#982628]
-
-```lean
-∀ {α β : Type} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β]
-    (G : SimpleGraph α) (H : SimpleGraph β),
-    G.dominationNumber = 3 →
-    G.dominationNumber * H.dominationNumber ≤ (G □ H).dominationNumber
-```
-
-[VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.lean#L50-L62) supplies the conditional implication `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R1_H2_R1.H3`. Its remaining premises are listed below. [#2343338]
-
-The [accepted proof for `VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H1.lean) discharges this premise [#2343336]
-
-```lean
-(∀ {α : Type} [Fintype α] [DecidableEq α] (G : SimpleGraph α),
-    ∃ G' : SimpleGraph α,
-      G ≤ G' ∧ G'.dominationNumber = G.dominationNumber ∧
-      ∀ G'' : SimpleGraph α, G' < G'' → G''.dominationNumber < G'.dominationNumber) ∧
-  (∀ {α β : Type} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β]
-    (G G' : SimpleGraph α) (H H' : SimpleGraph β),
-    G ≤ G' → H ≤ H' → (G' □ H').dominationNumber ≤ (G □ H).dominationNumber)
-```
+[`VizingConjecture.vizing_conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.lean#L38-L42) [#982634] is conditional on `H1 → H2 → type_of% @VizingConjecture.vizing_conjecture`.
+[`VizingConjecture.vizing_conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.lean#L59-L73) [#982631] is conditional on `H1 → H2 → H3 → OMA.R_VizingConjecture_vizing_conjecture_R1.H2`.
+[`VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.lean#L56-L60) [#982626] is conditional on `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R1_H2_R1.H2`.
+[`VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.lean#L93-L115) [#982622] is conditional on `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R1_H2_R1_H2_R1.H2`.
+[`VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.lean#L50-L62) [#2343338] is conditional on `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R1_H2_R1.H3`.
+[`VizingConjecture.vizing_conjecture.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R2.lean#L56-L65) [#2658541] is conditional on `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R1.H2`.
+[`VizingConjecture.vizing_conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.lean#L32-L38) [#982637] is conditional on `H1 → H2 → type_of% @VizingConjecture.vizing_conjecture`.
+[`VizingConjecture.vizing_conjecture.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.H2.R1.lean#L59-L61) [#2343341] is conditional on `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R2.H2`.
+[`VizingConjecture.vizing_conjecture.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.H2.R1.H2.R1.lean#L302-L306) [#2658547] is conditional on `SH1 → SH2 → VzSunTarget`.
+[`VizingConjecture.vizing_conjecture.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.H2.R1.H2.R1.lean#L529-L551) [#2658551] is conditional on `SH1 → SH2 → VzSunA.SH2`.
+[`VizingConjecture.vizing_conjecture.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.H2.R1.H2.R1.lean#L1744-L1760) [#2658554] is conditional on `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R2_H2_R1.H2`.
+[`VizingConjecture.vizing_conjecture.R2.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.H2.R2.lean#L57-L66) [#2658558] is conditional on `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R2.H2`.
+[`VizingConjecture.vizing_conjecture.R3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.lean#L52-L59) [#982644] is conditional on `H1 → H2 → type_of% @VizingConjecture.vizing_conjecture`.
+[`VizingConjecture.vizing_conjecture.R3.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R1.lean#L51-L52) [#982640] is conditional on `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R3.H2`.
+[`VizingConjecture.vizing_conjecture.R3.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R1.H2.R1.lean#L300-L304) [#2658264] is conditional on `SH1 → SH2 → VzSunTarget`.
+[`VizingConjecture.vizing_conjecture.R3.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R1.H2.R1.lean#L527-L549) [#2658268] is conditional on `SH1 → SH2 → VzSunA.SH2`.
+[`VizingConjecture.vizing_conjecture.R3.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R1.H2.R1.lean#L1726-L1734) [#2658271] is conditional on `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R3_H2_R1.H2`.
+[`VizingConjecture.vizing_conjecture.R3.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R2.lean#L149-L176) [#2435991] is conditional on `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R3.H2`.
+[`VizingConjecture.vizing_conjecture.R3.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R2.H2.R1.lean#L298-L302) [#2658277] is conditional on `SH1 → SH2 → VzSunTarget`.
+[`VizingConjecture.vizing_conjecture.R3.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R2.H2.R1.lean#L525-L547) [#2658281] is conditional on `SH1 → SH2 → VzSunA.SH2`.
+[`VizingConjecture.vizing_conjecture.R3.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R2.H2.R1.lean#L1726-L1732) [#2658284] is conditional on `H1 → H2 → OMA.R_VizingConjecture_vizing_conjecture_R3_H2_R2.H2`.
+[Proof of VizingConjecture.vizing_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R1.H1.lean#L38-L54) [#982632]
+[Proof of VizingConjecture.vizing_conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H1.lean#L168-L199) [#982627]
+[Proof of VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H1.lean#L33-L127) [#982623]
+[Proof of VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.H1.lean#L128-L218) [#982619]
+[Proof of VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.H2.lean#L899-L900) [#982620]
+[Proof of VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.lean#L1259-L1260) [#982624]
+[Proof of VizingConjecture.vizing_conjecture.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.lean#L1458-L1460) [#982628]
+[Proof of VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H1.lean#L31-L81) [#2343336]
+[Proof of VizingConjecture.vizing_conjecture.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R2.H1.lean#L14-L62) [#982635]
+[Proof of VizingConjecture.vizing_conjecture.R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R2.H2.R1.H1.lean#L115-L219) [#2343339]
+[Proof of VizingConjecture.vizing_conjecture.R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R3.H1.lean#L105-L109) [#982641]
+[Proof of VizingConjecture.vizing_conjecture.R3.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/VizingConjecture.vizing_conjecture.R3.H2.R1.H1.lean#L108-L173) [#982638]
 
 ## Open hypotheses
 
-[`VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.lean#L42-L48) remains open. [#2343337]
+- [`VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.lean#L42-L48) [#2343337]
 
-```lean
-∀ {α β : Type} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β]
-    (G : SimpleGraph α) (H : SimpleGraph β),
-    4 ≤ G.dominationNumber → G.dominationNumber ≤ H.dominationNumber →
-    (∀ G' : SimpleGraph α, G < G' → G'.dominationNumber < G.dominationNumber) →
-    (∀ H' : SimpleGraph β, H < H' → H'.dominationNumber < H.dominationNumber) →
-    G.dominationNumber * H.dominationNumber ≤ (G □ H).dominationNumber
-```
+  `∀ {α β : Type} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β] (G : SimpleGraph α) (H : SimpleGraph β), 4 ≤ G.dominationNumber → G.dominationNumber ≤ H.dominationNumber → (∀ G' : SimpleGraph α, G < G' → G'.dominationNumber < G.dominationNumber) → (∀ H' : SimpleGraph β, H < H' → H'.dominationNumber < H.dominationNumber) → G.dominationNumber * H.dominationNumber ≤ (G □ H).dominationNumber`
 
 ## Useful lemmas
 
-In the edge-maximal factors assign every missing edge a smaller dominating set made possible by adding that edge. Use the exceptional endpoint as a witness when counting deficient product fibers. [#2343337]
+The remaining route works with factors where every strict edge extension reduces domination number, so maximality must be exploited for both factors.
+
+- [`VizingConjecture.vizing_conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.lean#L32-L36) [#982633] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.lean#L42-L46) [#982629] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R2.lean#L42-L47) [#2658539] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R2.lean#L50-L54) [#2658540] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.lean#L26-L30) [#982636] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.H2.R1.lean#L52-L57) [#2343340] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R2.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.H2.R1.H2.R1.lean#L1728-L1734) [#2658552] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R2.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.H2.R1.H2.R1.lean#L1737-L1742) [#2658553] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R2.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.H2.R2.lean#L42-L47) [#2658556] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R2.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.H2.R2.lean#L50-L55) [#2658557] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.lean#L34-L39) [#982642] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R3.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R1.lean#L40-L49) [#982639] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R3.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R1.H2.R1.lean#L1701-L1711) [#2658269] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R3.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R1.H2.R1.lean#L1714-L1724) [#2658270] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R3.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R2.lean#L123-L133) [#2435989] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R3.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R2.lean#L137-L147) [#2435990] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R3.H2.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R2.H2.R1.lean#L1699-L1710) [#2658282] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R3.H2.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R2.H2.R1.lean#L1713-L1724) [#2658283] (open) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.lean#L25-L29) [#982632] (solved) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.lean#L28-L32) [#982627] (solved) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.lean#L35-L39) [#982628] (solved) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.lean#L29-L33) [#982623] (solved) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.lean#L37-L42) [#982624] (solved) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.lean#L35-L49) [#982619] (solved) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.lean#L53-L69) [#982620] (solved) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.lean#L31-L38) [#2343336] (solved) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.lean#L19-L23) [#982635] (solved) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R2.H2.R1.lean#L40-L48) [#2343339] (solved) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.lean#L27-L31) [#982641] (solved) The complete quantified statement is in the linked declaration.
+- [`VizingConjecture.vizing_conjecture.R3.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/VizingConjecture.vizing_conjecture.R3.H2.R1.lean#L24-L38) [#982638] (solved) The complete quantified statement is in the linked declaration.
 
 ## Attempts and obstacles
 
-A projected product dominator may cover many fibers simultaneously. The witnesses must be charged without counting the same product vertex twice. [#2343337]
+For a missing edge extract a smaller dominating set in the enlarged graph. Removing the edge can leave only an endpoint undominated. Use these endpoint witnesses to charge underrepresented product fibers to excess vertices in neighboring fibers without double counting.
 
-**Verification** — 2026-12-12, wiki index `8df6f28cd623aca72b421b19bb423a7ec48b3e2e`. Checked upstream main `71fb7fd5b673bc6473f830626d26c6fdad75d0f5` for `proofs/VizingConjecture.vizing_conjecture.lean`, `proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#982634]
+Reviewed 2026-12-16 at wiki index `e7f3012bac1c63db278975046092823cdf4decc9` against upstream main `d6156857438f88535a2e4113c86ca185958a71d4`. Checked paths `proofs/VizingConjecture.vizing_conjecture.R1.H1.lean` `proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H1.lean` `proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H1.lean` `proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.H1.lean` `proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.H2.lean` `proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.lean` `proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.lean` `proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H1.lean` `proofs/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.H2.lean` `proofs/VizingConjecture.vizing_conjecture.R2.H1.lean` `proofs/VizingConjecture.vizing_conjecture.R2.H2.R1.H1.lean` `proofs/VizingConjecture.vizing_conjecture.R3.H1.lean` `proofs/VizingConjecture.vizing_conjecture.R3.H2.R1.H1.lean` `proofs/VizingConjecture.vizing_conjecture.lean` `reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.H2.R1.lean` `reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H2.R1.lean` `reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.H3.R1.lean` `reductions/VizingConjecture.vizing_conjecture.R1.H2.R1.lean` `reductions/VizingConjecture.vizing_conjecture.R1.H2.R2.lean` `reductions/VizingConjecture.vizing_conjecture.R1.lean` `reductions/VizingConjecture.vizing_conjecture.R2.H2.R1.H2.R1.lean` `reductions/VizingConjecture.vizing_conjecture.R2.H2.R1.lean` `reductions/VizingConjecture.vizing_conjecture.R2.H2.R2.lean` `reductions/VizingConjecture.vizing_conjecture.R2.lean` `reductions/VizingConjecture.vizing_conjecture.R3.H2.R1.H2.R1.lean` `reductions/VizingConjecture.vizing_conjecture.R3.H2.R1.lean` `reductions/VizingConjecture.vizing_conjecture.R3.H2.R2.H2.R1.lean` `reductions/VizingConjecture.vizing_conjecture.R3.H2.R2.lean` `reductions/VizingConjecture.vizing_conjecture.R3.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.

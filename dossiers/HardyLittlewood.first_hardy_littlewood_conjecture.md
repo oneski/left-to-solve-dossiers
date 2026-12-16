@@ -1,84 +1,113 @@
+# First Hardy–Littlewood conjecture — first hardy littlewood conjecture
+
+**Left to Solve ID** `HardyLittlewood.first_hardy_littlewood_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/HardyLittlewood.first_hardy_littlewood_conjecture)
+
 ## Summary
 
-[Left to Solve ID `HardyLittlewood.first_hardy_littlewood_conjecture`](https://wiki.lefttosolve.com/api/problem/HardyLittlewood.first_hardy_littlewood_conjecture) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/HardyLittlewood.lean#L94-L95) [#962725]
-
-Obtain the first Hardy–Littlewood prime tuple asymptotic. [#962725]
+Predict simultaneous primality along an admissible tuple of shifts. [Imported statement](https://wiki.lefttosolve.com/api/brief/HardyLittlewood.first_hardy_littlewood_conjecture)
 
 ## Reduction tree
 
-[HardyLittlewood.first_hardy_littlewood_conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R1.lean#L158-L189) supplies the conditional implication `H1 → H2 → type_of% @HardyLittlewood.first_hardy_littlewood_conjecture`. Its remaining premises are listed below. [#962725]
+The current route uses HardyLittlewood.first_hardy_littlewood_conjecture.R2, HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R1. Its remaining leaves are listed below. Short labels are suffixes of the problem ID. Follow each pinned reduction for its conditional statement and each hypothesis for its full type.
 
-The [accepted proof for `HardyLittlewood.first_hardy_littlewood_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H1.lean) discharges this premise [#962718]
-
-```lean
-∀ {k : ℕ} (m : Fin k.succ → ℕ), Function.Injective m →
-    (∀ q : {q : ℕ // q.Prime ∧ 3 ≤ q}, ¬ Function.Surjective (fun i => (m i : ZMod q))) →
-    ∃ L : ℝ, 0 < L ∧ HasProd (fun q : {q : ℕ // q.Prime ∧ 3 ≤ q} =>
-      (1 - (Nat.numResidues q m : ℝ) / q) / (1 - 1 / q) ^ k.succ) L
-```
-
-[HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.lean#L53-L54) supplies the conditional implication `H1 → H2 → OMA.R_HardyLittlewood_first_hardy_littlewood_conjecture_R1.H2`. Its remaining premises are listed below. [#962717]
-
-The [accepted proof for `HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H1.lean) discharges this premise [#962715]
-
-```lean
-(∀ {k : ℕ} (m : Fin k.succ → ℕ), m 0 = 0 → StrictMono m → (∀ i ≠ 0, Even (m i)) →
-    (∀ q : {q : ℕ // q.Prime ∧ 3 ≤ q}, Nat.numResidues q m < q) →
-    ∀ j : ℕ, ∃ S : Finset {q : ℕ // q.Prime ∧ 3 ≤ q},
-      ∀ s : Finset {q : ℕ // q.Prime ∧ 3 ≤ q}, S ⊆ s →
-        ∃ N : ℕ, ∀ n : ℕ, N ≤ n →
-          |(Nat.primeTupleCounting m n : ℝ) /
-            (∫ t in (2 : ℝ)..n, 1 / t.log ^ k.succ) -
-           2 ^ k * ∏ q ∈ s,
-            (1 - (Nat.numResidues q m : ℝ) / q) / (1 - 1 / q) ^ k.succ| ≤
-          1 / ((j : ℝ) + 1)) →
-  (∀ {k : ℕ} (m : Fin k.succ → ℕ), m 0 = 0 → (∀ i ≠ 0, Even (m i)) →
-    Function.Injective m →
-    (∀ q : {q : ℕ // q.Prime ∧ 3 ≤ q}, ¬ Function.Surjective (fun i => (m i : ZMod q))) →
-    ∀ ε : ℝ, 0 < ε → ∀ᶠ s : Finset {q : ℕ // q.Prime ∧ 3 ≤ q} in atTop,
-    ∀ᶠ n : ℕ in atTop, dist ((Nat.primeTupleCounting m n : ℝ) /
-      (∫ t in (2 : ℝ)..n, 1 / t.log ^ k.succ))
-      (2 ^ k * ∏ q ∈ s,
-        (1 - (Nat.numResidues q m : ℝ) / q) / (1 - 1 / q) ^ k.succ) < ε)
-```
-
-[HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.lean#L58-L87) supplies the conditional implication `H1 → H2 → OMA.R_HardyLittlewood_first_hardy_littlewood_conjecture_R1_H2_R1.H2`. Its remaining premises are listed below. [#2435515]
-
-The [accepted proof for `HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H1.lean) discharges this premise [#2435513]
-
-```lean
-∀ {k : ℕ} (m : Fin k.succ → ℕ), m 0 = 0 → StrictMono m →
-    (∀ q : {q : ℕ // q.Prime ∧ 3 ≤ q}, Nat.numResidues q m < q) →
-    ∃ C : ℝ, 0 < C ∧
-      Tendsto (fun s : Finset {q : ℕ // q.Prime ∧ 3 ≤ q} =>
-        2 ^ k * ∏ q ∈ s,
-          (1 - (Nat.numResidues q m : ℝ) / q) / (1 - 1 / q) ^ k.succ)
-        atTop (𝓝 C)
-```
+[`R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R1.lean#L158-L189) [#962725] — H2 open [#962719], H1 solved [#962718]
+[`R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.lean#L53-L54) [#962717] — H2 open [#962716], H1 solved [#962715]
+[`R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.lean#L58-L87) [#2435515] — H2 open [#2435514], H1 solved [#2435513]
+[`R1.H2.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.lean#L120-L151) [#2643089] — H1 open [#2643087], H2 open [#2643088]
+[`HardyLittlewood.first_hardy_littlewood_conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.lean#L960-L1080) [#962978] — H2 open [#962959], H1 solved [#962958]
+[`HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R1.lean#L70-L87) [#962729] — H1 solved [#962727]
+[`R2.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.lean#L886-L1127) [#962957] — H2 open [#962936], H1 solved [#962935]
+[`R2.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.lean#L205-L321) [#962934] — H1 open [#962930], H2 open [#962931]
+[`R2.H2.R2.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.lean#L126-L167) [#962859] — H2 open [#962856], H1 solved [#962855]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.lean#L190-L244) [#962854] — H1 open [#962850], H2 open [#962851]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.lean#L403-L538) [#962834] — H1 open [#962828], H2 open [#962829]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.lean#L127-L192) [#962811] — H2 open [#962808], H1 solved [#962807]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L40-L79) [#962735] — H2 open [#962734], H1 solved [#962733]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.lean#L44-L117) [#962732] — H1 open [#962730], H2 solved [#962731]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.lean#L4663-L4665) [#962806] — H1 solved [#962798], H2 solved [#962799], H3 solved [#962800], H4 solved [#962801]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean#L237-L296) [#962827] — H2 open [#962822], H1 solved [#962821]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.lean#L40-L71) [#962814] — H1 solved [#962812], H2 solved [#962813]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean#L43-L111) [#2182585] — H1 open [#2182583], H2 open [#2182584]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.lean#L60-L137) [#962820] — H2 open [#962819], H1 solved [#962818]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean#L51-L127) [#962817] — H1 open [#962815], H2 open [#962816]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean#L150-L625) [#2271413] — H1 open [#2271411], H2 solved [#2271412]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.lean#L78-L97) [#962849] — H1 open [#962847], H2 open [#962848]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean#L69-L113) [#962840] — H1 open [#962838], H2 solved [#962839]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.lean#L85-L107) [#962837] — H1 open [#962835], H2 open [#962836]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R2.lean#L87-L181) [#962846] — H1 open [#962844], H2 open [#962845]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.lean#L85-L164) [#962843] — H1 open [#962841], H2 open [#962842]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.H1.R1.lean#L61-L173) [#2255077] — H1 open [#2255075], H2 open [#2255076]
+[`R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H2.R2.H1.R1.H2.R1.lean#L94-L198) [#2335787] — H1 open [#2335785], H2 open [#2335786]
+[`R2.H2.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.lean#L216-L344) [#962929] — H1 open [#962926], H2 open [#962927]
+[`R2.H2.R2.H2.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.lean#L88-L128) [#962889] — H2 open [#962887], H1 solved [#962886]
+[`R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.lean#L77-L232) [#962874] — H1 solved [#962870], H2 solved [#962871]
+[`R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.lean#L54-L187) [#962869] — H1 solved [#962867], H2 solved [#962868]
+[`R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.lean#L258-L435) [#962866] — H1 solved [#962860], H2 solved [#962861]
+[`R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean#L74-L142) [#1299725] — H1 solved [#1299722], H2 solved [#1299723]
+[`R2.H2.R2.H2.R1.H2.R1.H1.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H2.R2.lean#L194-L250) [#962885] — H1 open [#962881], H2 open [#962882]
+[`R2.H2.R2.H2.R1.H2.R1.H1.R1.H2.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H2.R2.H1.R1.lean#L65-L201) [#962877] — H2 open [#962876], H1 solved [#962875]
+[`R2.H2.R2.H2.R1.H2.R1.H1.R1.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H2.R2.H2.R1.lean#L63-L94) [#962880] — H2 open [#962879], H1 solved [#962878]
+[`R2.H2.R2.H2.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.lean#L378-L386) [#962925] — H1 open [#962921], H2 open [#962922]
+[`R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.lean#L68-L102) [#962914] — H1 open [#962912], H2 open [#962913]
+[`R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.lean#L71-L134) [#962908] — H1 open [#962906], H2 solved [#962907]
+[`R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L170-L411) [#962895] — H2 open [#962891], H1 solved [#962890]
+[`R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.lean#L65-L153) [#962905] — H2 open [#962904], H1 solved [#962903]
+[`R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.lean#L163-L444) [#962902] — H1 solved [#962896], H2 solved [#962897]
+[`R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H2.R1.lean#L78-L152) [#962911] — H1 open [#962909], H2 open [#962910]
+[`R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R2.lean#L68-L102) [#962920] — H2 open [#962919], H1 solved [#962918]
+[`R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R2.H2.R1.lean#L78-L152) [#962917] — H1 open [#962915], H2 open [#962916]
+[Proof of R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H1.lean#L10-L11) [#962718]
+[Proof of R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H1.lean#L63-L94) [#962715]
+[Proof of R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H1.lean#L100-L215) [#2435513]
+[Proof of R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H1.lean#L1134-L1138) [#962958]
+[Proof of R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R1.H1.lean#L31-L81) [#962727]
+[Proof of R2.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H1.lean#L1125-L1135) [#962935]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H1.lean#L1124-L1149) [#962855]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.lean#L1121-L1155) [#962733]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.lean#L998-L1000) [#962731]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.lean#L9479-L9583) [#962807]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.lean#L1349-L1370) [#962798]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.lean#L3542-L3543) [#962799]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.lean#L7737-L7787) [#962800]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H4](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.H2.R1.H4.lean#L3728-L3729) [#962801]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1.lean#L1122-L1156) [#962812]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean#L2767-L2771) [#962813]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.lean#L9077-L9155) [#962821]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.lean#L6055-L6057) [#962818]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.lean#L338-L373) [#2271412]
+[Proof of R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.lean#L1301-L1327) [#962839]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H1.lean#L1019-L1044) [#962870]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.lean#L69-L213) [#962867]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.lean#L720-L721) [#1299722]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.lean#L159-L161) [#1299723]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.lean#L810-L812) [#962860]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.lean#L292-L298) [#962861]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.lean#L1555-L1556) [#962868]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H2.lean#L1964-L1965) [#962871]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.lean#L3471-L3472) [#962886]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H1.R1.H2.R2.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H2.R2.H1.R1.H1.lean#L180-L475) [#962875]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H1.R1.H2.R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H1.R1.H2.R2.H2.R1.H1.lean#L200-L253) [#962878]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.lean#L1122-L1147) [#962890]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.lean#L624-L752) [#962903]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.lean#L1125-L1150) [#962896]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H2.lean#L1970-L1971) [#962897]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.lean#L3494-L3681) [#962907]
+[Proof of R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R2.H1.lean#L4347-L4499) [#962918]
 
 ## Open hypotheses
 
-[`HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.lean#L46-L56) remains open. [#2435514]
+- [`HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R1.lean#L61-L68) [#962728]
 
-```lean
-∀ {k : ℕ} (m : Fin k.succ → ℕ), m 0 = 0 → StrictMono m → (∀ i ≠ 0, Even (m i)) →
-    (∀ q : {q : ℕ // q.Prime ∧ 3 ≤ q}, Nat.numResidues q m < q) →
-    ∀ C : ℝ, 0 < C →
-      Tendsto (fun s : Finset {q : ℕ // q.Prime ∧ 3 ≤ q} =>
-        2 ^ k * ∏ q ∈ s,
-          (1 - (Nat.numResidues q m : ℝ) / q) / (1 - 1 / q) ^ k.succ)
-        atTop (𝓝 C) →
-      ∀ j : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n →
-        |(Nat.primeTupleCounting m n : ℝ) /
-          (∫ t in (2 : ℝ)..n, 1 / t.log ^ k.succ) - C| ≤ 1 / ((j : ℝ) + 1)
-```
+  `∀ {k : ℕ} (m : Fin (k + 2) → ℕ), m 0 = 0 → (∀ i ≠ 0, Even (m i)) → Function.Injective m → (∀ q : {q : ℕ // q.Prime ∧ 3 ≤ q}, ¬ Function.Surjective (fun i => (m i : ZMod q))) → Tendsto (fun x : ℝ => (∑ n ∈ Finset.Ioc 0 ⌊x⌋₊, (x - (n : ℝ)) * ∏ i : Fin (k + 2), ArithmeticFunction.vonMangoldt (n + m i)) / x ^ 2) atTop (𝓝 ((2 ^ (k + 1) * ∏' (q : {q : ℕ // q.Prime ∧ 3 ≤ q}), (1 - (Nat.numResidues q m : ℝ) / q) / (1 - 1 / q) ^ (k + 2)) / 2))`
 
 ## Useful lemmas
 
-Separate local obstructions by counting occupied residues at each small prime. For admissible shifts target a weighted von Mangoldt correlation and apply partial summation to obtain the logarithmic integral normalization. [#2435514]
+R2 isolates a triangularly smoothed von Mangoldt correlation. The tuple starts at zero and is injective with even remaining entries. The product over odd primes is multiplied by the explicit factor at two and divided by two for smoothing.
+
+
 
 ## Attempts and obstacles
 
-Local densities predict a constant but cannot supply an asymptotic. Bound contributions from prime powers before passing to the unweighted count. [#2435514]
+Express the triangle as an integral of the cumulative correlation up to x. Integrating a linear main term gives the factor one half. Check that omitting prime powers costs little-o of x squared for fixed tuple size. The joint prime estimate itself is still missing.
 
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `8309c06621543cd04453987ec88f7f07ba6420df` for `proofs/HardyLittlewood.first_hardy_littlewood_conjecture.lean`, `proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#962725]
+Reviewed 2026-12-16 at wiki index `e7f3012bac1c63db278975046092823cdf4decc9` against upstream main `d6156857438f88535a2e4113c86ca185958a71d4`. Checked paths all pinned paths above and `proofs/HardyLittlewood.first_hardy_littlewood_conjecture.lean` `proofs/HardyLittlewood.first_hardy_littlewood_conjecture.R2.H2.R1.H2.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.

@@ -1,63 +1,110 @@
+# The Maxwell conjecture — polynomial bound
+
+**Left to Solve ID** `Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound)
+
 ## Summary
 
-**The Maxwell conjecture — polynomial bound** · Left to Solve ID `Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.lean#L79-L97) [#833764]
-
-The Maxwell branch seeks a polynomial bound on the number of equilibrium points. [#833764]
+Seek a polynomial bound on the number of equilibria of a configuration of point charges. [Imported statement](https://wiki.lefttosolve.com/api/brief/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound)
 
 ## Reduction tree
 
-Frontier route [`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.lean#L79-L97) [#833764] derives `Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.lean#L16-L26) [#833761], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.lean#L29-L34) [#833762]. [#833764]
-Frontier route [`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.lean#L90-L109) [#833753] derives `Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.lean#L63-L72) [#833751], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.lean#L76-L88) [#833752]. [#833762]
-Frontier route [`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.lean#L71-L95) [#833750] derives `Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.lean#L29-L46) [#833748], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.lean#L49-L69) [#833749]. [#833752]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H1.lean#L547)  establishes [`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.lean#L16-L26) [#833761].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H1.lean#L5373)  establishes [`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.lean#L63-L72) [#833751].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.H1.lean#L1542)  establishes [`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.lean#L29-L46) [#833748].
+The current route uses Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2, Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1, Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1. Its remaining leaves are listed below. Short labels are suffixes of the problem ID. Follow each pinned reduction for its conditional statement and each hypothesis for its full type.
+
+[`R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.lean#L446-L488) [#833740] — H1 open [#833723], H2 open [#833724], H3 open [#833725]
+[`R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H1.R1.lean#L35-L59) [#833709] — H2 open [#833708], H1 solved [#833707]
+[`R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H2.R1.lean#L48-L74) [#2101014] — H2 open [#2101012], H1 solved [#2101011]
+[`R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H2.R2.lean#L465-L513) [#2110522] — H2 open [#2110519], H1 solved [#2110518]
+[`R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H3.R1.lean#L35-L59) [#833712] — H2 open [#833711], H1 solved [#833710]
+[`R1.H3.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H3.R2.lean#L48-L87) [#833722] — H2 open [#833721], H1 solved [#833720]
+[`R1.H3.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H3.R2.H2.R1.lean#L103-L137) [#833719] — H3 open [#833715], H1 solved [#833713], H2 solved [#833714]
+[`R10`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R10.lean#L41-L67) [#833743] — H2 open [#833742], H1 solved [#833741]
+[`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.lean#L79-L97) [#833764] — H2 open [#833762], H1 solved [#833761]
+[`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.lean#L90-L109) [#833753] — H2 open [#833752], H1 solved [#833751]
+[`R2.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H1.R1.lean#L52-L61) [#833746] — H1 solved [#833744], H2 solved [#833745]
+[`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.lean#L71-L95) [#833750] — H1 solved [#833748]
+[`R2.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R2.lean#L35-L52) [#833756] — H1 open [#833754], H2 solved [#833755]
+[`R2.H2.R3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R3.lean#L63-L173) [#833760] — H2 open [#833758], H3 open [#833759], H1 solved [#833757]
+[`R2.H2.R4`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R4.lean#L45-L63) [#2509038] — H1 open [#2509036], H2 open [#2509037]
+[`R3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R3.lean#L35-L49) [#833782] — H2 open [#833781], H1 solved [#833780]
+[`R3.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R3.H2.R1.lean#L168-L197) [#833773] — H2 open [#833766], H1 solved [#833765]
+[`R3.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R3.H2.R2.lean#L46-L78) [#833776] — H1 open [#833774], H2 open [#833775]
+[`R3.H2.R3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R3.H2.R3.lean#L33-L54) [#833779] — H2 open [#833778], H1 solved [#833777]
+[`R4`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R4.lean#L40-L71) [#833791] — H1 open [#833789], H2 open [#833790]
+[`R4.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R4.H2.R1.lean#L85-L93) [#833787] — H2 open [#833785], H1 solved [#833784], H3 solved [#833786]
+[`R5`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R5.lean#L30-L65) [#833794] — H2 open [#833793], H1 solved [#833792]
+[`R5.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R5.H2.R1.lean#L50-L92) [#2107171] — H2 open [#2107169], H3 open [#2107170], H1 solved [#2107168]
+[`R6`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R6.lean#L60-L90) [#833806] — H1 open [#833804], H2 open [#833805]
+[`R6.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R6.H1.R1.lean#L47-L99) [#833803] — H2 open [#833802], H1 solved [#833801]
+[`R6.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R6.H1.R1.H2.R1.lean#L29-L49) [#833800] — H2 open [#833799], H1 solved [#833798]
+[`R6.H1.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R6.H1.R1.H2.R1.H2.R1.lean#L30-L64) [#833797] — H2 open [#833796], H1 solved [#833795]
+[`R7`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.lean#L41-L63) [#833830] — H1 open [#833828], H2 open [#833829]
+[`R7.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.lean#L56-L120) [#833827] — H2 open [#833826], H1 solved [#833825]
+[`R7.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H1.R1.lean#L30-L46) [#833813] — H1 solved [#833811], H2 solved [#833812]
+[`R7.H1.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H1.R1.H1.R1.lean#L38-L89) [#833810] — H1 solved [#833808], H2 solved [#833809]
+[`R7.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H2.R1.lean#L41-L83) [#833823] — H2 open [#833822], H1 solved [#833821]
+[`R7.H1.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H2.R1.H1.R1.lean#L51-L77) [#833817] — H1 solved [#833814], H2 solved [#833815]
+[`R7.H1.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H2.R1.H2.R1.lean#L50-L103) [#833820] — H1 open [#833818], H2 solved [#833819]
+[`R8`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R8.lean#L36-L69) [#833833] — H2 open [#833832], H1 solved [#833831]
+[`R9`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R9.lean#L30-L80) [#833836] — H1 open [#833834], H2 solved [#833835]
+[`R9.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R9.H1.R1.lean#L37-L49) [#2107174] — H2 open [#2107173], H1 solved [#2107172]
+[`R9.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R9.H1.R1.H1.R1.lean#L46-L50) [#2110525] — H1 solved [#2110523], H2 solved [#2110524]
+[`R9.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R9.H1.R2.lean#L37-L49) [#2110528] — H2 open [#2110527], H1 solved [#2110526]
+[`R9.H1.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R9.H1.R2.H2.R1.lean#L40-L113) [#2114163] — H1 open [#2114161], H2 open [#2114162]
+[Proof of R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H1.R1.H1.lean#L2066-L2070) [#833707]
+[Proof of R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H2.R1.H1.lean#L734-L795) [#2101011]
+[Proof of R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H2.R2.H1.lean#L119-L121) [#2110518]
+[Proof of R1.H3.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H3.R1.H1.lean#L429-L429) [#833710]
+[Proof of R1.H3.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H3.R2.H1.lean#L858-L871) [#833720]
+[Proof of R1.H3.R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H3.R2.H2.R1.H1.lean#L492-L504) [#833713]
+[Proof of R1.H3.R2.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R1.H3.R2.H2.R1.H2.lean#L979-L981) [#833714]
+[Proof of R10.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R10.H1.lean#L1560-L1586) [#833741]
+[Proof of R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H1.lean#L547-L562) [#833761]
+[Proof of R2.H2.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H1.R1.H1.lean#L4730-L4742) [#833744]
+[Proof of R2.H2.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H1.R1.H2.lean#L545-L550) [#833745]
+[Proof of R2.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H1.lean#L5373-L5375) [#833751]
+[Proof of R2.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.H1.lean#L1542-L1560) [#833748]
+[Proof of R2.H2.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R2.H2.lean#L8352-L8353) [#833755]
+[Proof of R2.H2.R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R3.H1.lean#L553-L577) [#833757]
+[Proof of R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R3.H1.lean#L613-L617) [#833780]
+[Proof of R3.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R3.H2.R1.H1.lean#L5-L6) [#833765]
+[Proof of R3.H2.R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R3.H2.R3.H1.lean#L534-L550) [#833777]
+[Proof of R4.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R4.H2.R1.H1.lean#L78-L79) [#833784]
+[Proof of R4.H2.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R4.H2.R1.H3.lean#L115-L152) [#833786]
+[Proof of R5.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R5.H1.lean#L170-L189) [#833792]
+[Proof of R5.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R5.H2.R1.H1.lean#L241-L309) [#2107168]
+[Proof of R6.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R6.H1.R1.H1.lean#L2860-L2905) [#833801]
+[Proof of R6.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R6.H1.R1.H2.R1.H1.lean#L72-L79) [#833798]
+[Proof of R6.H1.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R6.H1.R1.H2.R1.H2.R1.H1.lean#L66-L68) [#833795]
+[Proof of R7.H1.R1.H1.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H1.R1.H1.R1.H1.lean#L368-L370) [#833808]
+[Proof of R7.H1.R1.H1.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H1.R1.H1.R1.H2.lean#L333-L337) [#833809]
+[Proof of R7.H1.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H1.R1.H1.lean#L798-L799) [#833811]
+[Proof of R7.H1.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H1.R1.H2.lean#L142-L145) [#833812]
+[Proof of R7.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H1.lean#L990-L991) [#833825]
+[Proof of R7.H1.R1.H2.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H2.R1.H1.R1.H1.lean#L214-L217) [#833814]
+[Proof of R7.H1.R1.H2.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H2.R1.H1.R1.H2.lean#L1408-L1410) [#833815]
+[Proof of R7.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H2.R1.H1.lean#L1710-L1711) [#833821]
+[Proof of R7.H1.R1.H2.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R7.H1.R1.H2.R1.H2.R1.H2.lean#L1637-L1639) [#833819]
+[Proof of R8.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R8.H1.lean#L271-L273) [#833831]
+[Proof of R9.H1.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R9.H1.R1.H1.R1.H1.lean#L1037-L1050) [#2110523]
+[Proof of R9.H1.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R9.H1.R1.H1.R1.H2.lean#L1398-L1399) [#2110524]
+[Proof of R9.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R9.H1.R1.H1.lean#L2770-L2771) [#2107172]
+[Proof of R9.H1.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R9.H1.R2.H1.lean#L834-L854) [#2110526]
+[Proof of R9.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R9.H2.lean#L341-L343) [#833835]
 
 ## Open hypotheses
 
-The selected route has 1 open leaf. [#833764]
+- [`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.lean#L49-L69) [#833749]
 
-[`Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.lean#L49-L69) [#833749]
-
-```lean
-∃ B d : ℕ, ∀ n : ℕ, 0 < n →
-    let E := EuclideanSpace ℝ (Fin 3)
-    let W := (Fin n → ℝ) × (Fin n → E) × Finset E
-    let valid (w : W) := Function.Injective w.2.1 ∧ (∀ j, w.1 j ≠ 0) ∧
-      ∀ x ∈ w.2.2, x ∈ nondegenerateEquilibria w.1 w.2.1
-    let integral (w : W) := ∃ (p : Fin n → ℤ) (b : Fin n → Fin 3 → ℤ),
-      w.1 = (fun j => (p j : ℝ)) ∧ w.2.1 = (fun j => WithLp.toLp 2 (fun k => (b j k : ℝ)))
-    let sign (w : W) := fun j => decide (0 < w.1 j)
-    let maximum (σ : Fin n → Bool) (w : W) := valid w ∧ integral w ∧ sign w = σ ∧
-      ∀ z : W, valid z → integral z → sign z = σ → z.2.2.card ≤ w.2.2.card
-    let good (L : ℕ) (w : W) := ∀ x ∈ w.2.2, ∀ (v : E) (j : Fin n),
-      (∑ i, |w.1 i| / dist x (w.2.1 i)^2) * ‖v‖ ≤
-        (2 : ℝ)^L * dist x (w.2.1 j) *
-          ‖fderiv ℝ (fun y => ∑ i, w.1 i • ((‖y - w.2.1 i‖^3)⁻¹ • (y - w.2.1 i))) x v‖
-    let thresholds (σ : Fin n → Bool) : Set ℕ := {L | ∃ z : W, maximum σ z ∧ good L z}
-    ∀ (σ : Fin n → Bool) (L : ℕ) (w : W),
-      IsLeast (thresholds σ) L → maximum σ w → good L w → B*n^d < L →
-      ∃ z : W, Function.Injective z.2.1 ∧ (∀ j, z.1 j ≠ 0) ∧
-        (∀ x ∈ z.2.2, x ∈ equilibria z.1 z.2.1) ∧
-        good (B*n^d) z ∧ w.2.2.card ≤ (B*n^d)*z.2.2.card
-```
+  The complete quantified statement is in the linked declaration.
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Fix a sign pattern and the maximal good configuration from the leaf. Study perturbations of the weights and positions via the Jacobian of the field at the selected zeros. [#833749]
+The remaining R2 step concerns a maximizer at its least conditioning threshold. When that threshold is too high, a replacement configuration may lose a polynomial factor in the number of equilibria but must meet the lower threshold.
+
+
 
 ## Attempts and obstacles
 
-A local continuation argument must preserve distinctness and the threshold inequalities. An exponential bound from clearing radicals does not supply fixed polynomial degree. [#833749]
+Select a subfamily of separated equilibrium neighborhoods and quantify stability using the derivative lower bound in good. A perturbation argument must produce the prescribed polynomial threshold and retain enough distinct zeros, not merely preserve one nonsingular equilibrium.
 
-Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#833764]
-
-Pending work by proof path
-
-- `proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+Reviewed 2026-12-16 at wiki index `e7f3012bac1c63db278975046092823cdf4decc9` against upstream main `d6156857438f88535a2e4113c86ca185958a71d4`. Checked paths all pinned paths above and `proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.lean` `proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R1.H2.R1.H2.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.

@@ -1,40 +1,145 @@
+# Erdős Problem 713 — i
+
+**Left to Solve ID** `Erdos713.erdos_713.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos713.erdos_713.parts.i)
+
 ## Summary
 
-**Erdős Problem 713 — i** · Left to Solve ID `Erdos713.erdos_713.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos713.erdos_713.parts.i) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos713.erdos_713.parts.i.R1.lean#L1010-L1112) [#949383]
-
-The proposed positive-leading-coefficient asymptotic is refuted by the accepted root declaration. [#949383] [#2487992]
+Decide the proposed positive-coefficient power asymptotic for the bipartite extremal function. [Imported statement](https://wiki.lefttosolve.com/api/brief/Erdos713.erdos_713.parts.i)
 
 ## Reduction tree
 
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos713.erdos_713.parts.i.lean#L8896-L8897) [#2487992] refutes [`Erdos713.erdos_713.parts.i`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos713.erdos_713.parts.i.R1.lean#L1010-L1112) [#949383].
+The root is settled directly. No open leaf is required. Open labels below belong to alternate reductions. Short labels are suffixes of the problem ID. Follow each pinned reduction for its conditional statement and each hypothesis for its full type.
+
+[`R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.lean#L1010-L1112) [#949383]
+[`R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.lean#L573-L598) [#949336]
+[`R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.lean#L601-L617) [#949312]
+[`R1.H1.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.lean#L226-L268) [#949209]
+[`R1.H1.R1.H2.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean#L116-L138) [#949181]
+[`R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.lean#L18-L23) [#949175]
+[`R1.H1.R1.H2.R1.H1.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.lean#L109-L139) [#949201]
+[`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.lean#L291-L321) [#949195]
+[`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.lean#L191-L213) [#1241132]
+[`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1.lean#L171-L243) [#2314155]
+[`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R2.lean#L26-L38) [#2314158]
+[`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.lean#L65-L81) [#2314163]
+[`R1.H1.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.lean#L497-L527) [#949273]
+[`R1.H1.R1.H2.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean#L1588-L1608) [#949256]
+[`R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.lean#L93-L103) [#1241136]
+[`R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.lean#L77-L89) [#2314167]
+[`R1.H1.R1.H2.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H3.R1.lean#L717-L738) [#949294]
+[`R1.H1.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R2.lean#L81-L106) [#949316]
+[`R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H2.R1.lean#L370-L387) [#949349]
+[`R2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R2.lean#L580-L629) [#949424]
+[`R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R2.H1.R1.lean#L161-L183) [#949390]
+[`R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R2.H2.R1.lean#L762-L781) [#949402]
+[`R3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R3.lean#L588-L640) [#949468]
+[`R3.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R3.H3.R1.lean#L400-L471) [#949445]
+[`R4`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R4.lean#L1265-L1314) [#949517]
+[`R6`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R6.lean#L305-L323) [#2647852]
+[`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.lean#L8896-L8897) [#2487992] establishes `¬ (type_of% @Erdos713.erdos_713.parts.i)`.
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H1.lean#L2707-L2951) [#949334]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H1.lean#L948-L970) [#949206]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1.lean#L1319-L1324) [#949173]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean#L1319-L1324) [#949174]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.lean#L1299-L1308) [#949179]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.lean#L260-L290) [#949180]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.lean#L1746-L1747) [#949207]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.lean#L1024-L1025) [#949197]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H2.lean#L423-L425) [#949198]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H3.lean#L2095-L2100) [#949199]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.lean#L1277-L1278) [#949191]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.lean#L641-L642) [#949192]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H3.lean#L3587-L3588) [#949193]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H1.lean#L2135-L2201) [#1241128]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H3.lean#L2224-L2225) [#1241130]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.H2.lean#L2229-L2230) [#2314160]
+[Proof of Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1.lean#L242-L243) [#1241133]
+[Proof of Erdos713.erdos_713.parts.i.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H2.R1.H1.lean#L529-L532) [#949346]
+[Proof of Erdos713.erdos_713.parts.i.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H2.R1.H2.lean#L604-L661) [#949347]
+[Proof of Erdos713.erdos_713.parts.i.R1.H2.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H2.R1.H3.lean#L719-L725) [#949348]
+[Proof of Erdos713.erdos_713.parts.i.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R1.H2.lean#L1063-L1068) [#949382]
+[Proof of Erdos713.erdos_713.parts.i.R3.H2](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R3.H2.lean#L772-L799) [#949447]
+[Proof of Erdos713.erdos_713.parts.i.R3.H3.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R3.H3.R1.H1.lean#L302-L304) [#949443]
+[Proof of Erdos713.erdos_713.parts.i.R4.H1](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/proofs/Erdos713.erdos_713.parts.i.R4.H1.lean#L580-L582) [#949515]
 
 ## Open hypotheses
 
-The frontier is settled. [#949383]
-
-The root has an accepted disproof. [#949383]
-
-Root proposition [#949383]
-
-```lean
-theorem erdos_713.parts.i :
-    ∀ (q : ℕ) (G : SimpleGraph (Fin q)), G.IsBipartite → 2 ≤ G.edgeFinset.card →
-      ∃ α c : ℝ, α ∈ Set.Ico 1 2 ∧ 0 < c ∧
-        Asymptotics.IsEquivalent atTop
-          (fun n : ℕ => (extremalNumber n G : ℝ))
-          (fun n : ℕ => c * (n : ℝ) ^ α)
-```
+None required for the root.
 
 ## Useful lemmas
 
-Trace `Long713.disproof` through the forcing estimate on orders q²⁰⁰. Restrict any proposed asymptotic to that subsequence and compare its implication with the forced obstruction. [#949383] [#2487992]
+The root is disproved. Long713.disproof uses a fixed bipartite witness on 1793 vertices. The proposed power law forces a lower density incompatible with the gap along arbitrarily large sizes.
+
+- [`R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.lean#L994-L998) [#949381] (open)
+- [`R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.lean#L567-L571) [#949335] (open)
+- [`R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.lean#L566-L574) [#949309] (open)
+- [`R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.lean#L578-L586) [#949310] (open)
+- [`R1.H1.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.lean#L590-L597) [#949311] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.lean#L214-L224) [#949208] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.lean#L91-L107) [#949200] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.lean#L263-L289) [#949194] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.lean#L155-L160) [#1241129] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.lean#L168-L189) [#1241131] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1.lean#L134-L139) [#2314151] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1.lean#L142-L149) [#2314152] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1.lean#L152-L158) [#2314153] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1.lean#L162-L169) [#2314154] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R2.lean#L12-L14) [#2314156] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R2.lean#L17-L24) [#2314157] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.lean#L14-L16) [#2314159] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.lean#L23-L39) [#2314161] (open)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.lean#L42-L63) [#2314162] (open)
+- [`R1.H1.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.lean#L482-L484) [#949271] (open)
+- [`R1.H1.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.lean#L488-L495) [#949272] (open)
+- [`R1.H1.R1.H2.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean#L1468-L1471) [#949251] (open)
+- [`R1.H1.R1.H2.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean#L1474-L1490) [#949252] (open)
+- [`R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.lean#L20-L38) [#1241134] (open)
+- [`R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.lean#L12-L16) [#2314164] (open)
+- [`R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.lean#L18-L36) [#2314165] (open)
+- [`R1.H1.R1.H2.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H3.R1.lean#L696-L698) [#949291] (open)
+- [`R1.H1.R1.H2.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H3.R1.lean#L702-L707) [#949292] (open)
+- [`R1.H1.R1.H2.R1.H3.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H3.R1.lean#L710-L715) [#949293] (open)
+- [`R1.H1.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R2.lean#L66-L70) [#949314] (open)
+- [`R1.H1.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R2.lean#L73-L79) [#949315] (open)
+- [`R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R2.lean#L32-L35) [#949403] (open)
+- [`R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R2.lean#L39-L42) [#949404] (open)
+- [`R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R2.H1.R1.lean#L146-L151) [#949388] (open)
+- [`R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R2.H1.R1.lean#L154-L159) [#949389] (open)
+- [`R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R2.H2.R1.lean#L747-L752) [#949400] (open)
+- [`R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R2.H2.R1.lean#L755-L760) [#949401] (open)
+- [`R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R3.lean#L33-L36) [#949446] (open)
+- [`R3.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R3.lean#L47-L50) [#949448] (open)
+- [`R3.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R3.H3.R1.lean#L395-L398) [#949444] (open)
+- [`R4.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R4.lean#L1261-L1263) [#949516] (open)
+- [`R6.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R6.lean#L288-L294) [#2647850] (open)
+- [`R6.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R6.lean#L297-L303) [#2647851] (open)
+- [`R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.lean#L1002-L1006) [#949382] (solved)
+- [`R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.lean#L562-L563) [#949334] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.lean#L201-L204) [#949206] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.lean#L207-L209) [#949207] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean#L107-L108) [#949179] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean#L112-L114) [#949180] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.lean#L10-L12) [#949173] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.lean#L14-L16) [#949174] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.lean#L66-L69) [#949197] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.lean#L73-L76) [#949198] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.lean#L80-L86) [#949199] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.lean#L238-L244) [#949191] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.lean#L248-L251) [#949192] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.lean#L254-L260) [#949193] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.lean#L148-L152) [#1241128] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.lean#L163-L164) [#1241130] (solved)
+- [`R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.lean#L19-L20) [#2314160] (solved)
+- [`R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.lean#L12-L18) [#1241133] (solved)
+- [`R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H2.R1.lean#L345-L351) [#949346] (solved)
+- [`R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H2.R1.lean#L353-L359) [#949347] (solved)
+- [`R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R1.H2.R1.lean#L361-L367) [#949348] (solved)
+- [`R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R3.lean#L40-L43) [#949447] (solved)
+- [`R3.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R3.H3.R1.lean#L389-L391) [#949443] (solved)
+- [`R4.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/Erdos713.erdos_713.parts.i.R4.lean#L1257-L1259) [#949515] (solved)
 
 ## Attempts and obstacles
 
-The argument refutes the specified asymptotic. It does not by itself determine a replacement leading term. [#949383] [#2487992]
+For reuse, distinguish the negated universal asymptotic from a bound for every individual graph. Extract the fixed witness and compare its density normalization with the target before applying the gap argument. An alternate conditional route cannot overturn the root disproof.
 
-Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#949383]
-
-Pending work by proof path
-
-- `proofs/Erdos713.erdos_713.parts.i.lean` — no entry at 2026-12-13T16:18:47.498Z
+Reviewed 2026-12-16 at wiki index `e7f3012bac1c63db278975046092823cdf4decc9` against upstream main `d6156857438f88535a2e4113c86ca185958a71d4`. Checked paths `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H1.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H1.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H2.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H3.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H1.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H3.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H1.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H3.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.H2.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H2.R1.H1.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H2.R1.H2.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H2.R1.H3.lean` `proofs/Erdos713.erdos_713.parts.i.R1.H2.lean` `proofs/Erdos713.erdos_713.parts.i.R3.H2.lean` `proofs/Erdos713.erdos_713.parts.i.R3.H3.R1.H1.lean` `proofs/Erdos713.erdos_713.parts.i.R4.H1.lean` `proofs/Erdos713.erdos_713.parts.i.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R2.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.H4.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.H3.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H1.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H2.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.H3.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.H2.R2.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H1.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.H2.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R2.H1.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R2.H2.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R2.lean` `reductions/Erdos713.erdos_713.parts.i.R3.H3.R1.lean` `reductions/Erdos713.erdos_713.parts.i.R3.lean` `reductions/Erdos713.erdos_713.parts.i.R4.lean` `reductions/Erdos713.erdos_713.parts.i.R6.lean`. All listed files match. Source review only, without a local Lean run.

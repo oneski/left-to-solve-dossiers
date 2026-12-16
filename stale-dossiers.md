@@ -114,18 +114,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Lonely runner conjecture
 
-### [Erdos1135.erdos_1135](https://wiki.lefttosolve.com/api/task/Erdos1135.erdos_1135)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1135
-
-### [ERH.extended_riemann_hypothesis](https://wiki.lefttosolve.com/api/task/ERH.extended_riemann_hypothesis)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Riemann Hypothesis and its generalizations
-
 ### [AlspachConjecture.alspach_conjecture.variants.even](https://wiki.lefttosolve.com/api/task/AlspachConjecture.alspach_conjecture.variants.even)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -138,53 +126,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Vanishing elementary symmetric polynomials from a system of complex equations
 
-### [Erdos687.erdos_687.variants.maier_pomerance](https://wiki.lefttosolve.com/api/task/Erdos687.erdos_687.variants.maier_pomerance)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 687 — maier pomerance
-
-### [Erdos151.erdos_151.variants.cliqueFree_four](https://wiki.lefttosolve.com/api/task/Erdos151.erdos_151.variants.cliqueFree_four)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 151 — cliqueFree four
-
-### [PoincareConjecture.poincare_conjecture](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PoincareConjecture
-
 ### [oeis-a263979](https://wiki.lefttosolve.com/api/task/oeis-a263979)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A263979: least prime of the form a^2 + b^2 with a > n and b > n
-
-### [Erdos128.erdos_128](https://wiki.lefttosolve.com/api/task/Erdos128.erdos_128)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 128
-
-### [HardyLittlewood.first_hardy_littlewood_conjecture](https://wiki.lefttosolve.com/api/task/HardyLittlewood.first_hardy_littlewood_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: First Hardy–Littlewood conjecture — first hardy littlewood conjecture
-
-### [Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound](https://wiki.lefttosolve.com/api/task/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Maxwell conjecture — polynomial bound
-
-### [Arxiv.0805.3777.isGenericRank_of_le_critical](https://wiki.lefttosolve.com/api/task/Arxiv.0805.3777.isGenericRank_of_le_critical)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Friedland's conjecture.
 
 ### [ComplexityTheory.P_ne_NP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.P_ne_NP)
 
@@ -192,41 +138,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: P ≠ NP
 
-### [erdos-132](https://wiki.lefttosolve.com/api/task/erdos-132)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 132
-
-### [Erdos1182.erdos_1182.variants.small_values](https://wiki.lefttosolve.com/api/task/Erdos1182.erdos_1182.variants.small_values)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1182 — small values
-
-### [Erdos1020.erdos_1020](https://wiki.lefttosolve.com/api/task/Erdos1020.erdos_1020)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1020
-
-### [OeisA247824.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA247824.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Least $m$ such that $m + n$ divides $\mathrm{prime}(m) + \mathrm{prime}(n)$ — conjecture 2
-
 ### [wp-regularity-of-solutions-of-vlasov-maxwell-equations](https://wiki.lefttosolve.com/api/task/wp-regularity-of-solutions-of-vlasov-maxwell-equations)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Regularity of solutions of Vlasov–Maxwell equations
-
-### [Erdos713.erdos_713.parts.i](https://wiki.lefttosolve.com/api/task/Erdos713.erdos_713.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 713 — i
 
 ### [WrittenOnTheWallII.GraphConjecture189.conjecture189](https://wiki.lefttosolve.com/api/task/WrittenOnTheWallII.GraphConjecture189.conjecture189)
 
@@ -234,41 +150,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Written on the Wall II - Conjecture 189
 
-### [Erdos827.erdos_827.variants.n_five_le](https://wiki.lefttosolve.com/api/task/Erdos827.erdos_827.variants.n_five_le)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 827 — n five le
-
-### [TwinPrimes.twin_primes](https://wiki.lefttosolve.com/api/task/TwinPrimes.twin_primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Twin prime conjecture
-
 ### [mo-264127](https://wiki.lefttosolve.com/api/task/mo-264127)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Infection of a neighbor in regular graphs
-
-### [Erdos1029.erdos_1029](https://wiki.lefttosolve.com/api/task/Erdos1029.erdos_1029)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1029
-
-### [ChowlaLiouvilleConjecture.chowla_liouville_conjecture](https://wiki.lefttosolve.com/api/task/ChowlaLiouvilleConjecture.chowla_liouville_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chowla's Conjecture
-
-### [PerfectNumbers.odd_perfect_number_conjecture](https://wiki.lefttosolve.com/api/task/PerfectNumbers.odd_perfect_number_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Odd Perfect Number Conjecture.
 
 ### [Arxiv.2610.08796.exists_isPolyTime_bayesNash](https://wiki.lefttosolve.com/api/task/Arxiv.2610.08796.exists_isPolyTime_bayesNash)
 
@@ -288,47 +174,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Yang–Mills existence and mass gap
 
-### [CongruentNumber.Tunnell_odd](https://wiki.lefttosolve.com/api/task/CongruentNumber.Tunnell_odd)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Congruent Number — Tunnell odd
-
-### [CernyConjecture.cerny_conjecture](https://wiki.lefttosolve.com/api/task/CernyConjecture.cerny_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Černý Conjecture
-
-### [Erdos89.erdos_89](https://wiki.lefttosolve.com/api/task/Erdos89.erdos_89)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 89
-
-### [GoldbachConjecture.goldbach](https://wiki.lefttosolve.com/api/task/GoldbachConjecture.goldbach)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Goldbach's conjecture
-
 ### [OeisA287616.conjecture](https://wiki.lefttosolve.com/api/task/OeisA287616.conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Zhi-Wei Sun's Conjecture (A287616)
-
-### [Erdos1191.erdos_1191.parts.i](https://wiki.lefttosolve.com/api/task/Erdos1191.erdos_1191.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1191 — i
-
-### [VizingConjecture.vizing_conjecture](https://wiki.lefttosolve.com/api/task/VizingConjecture.vizing_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Vizing's conjecture (1968).
 
 ### [arxiv-1811.10503](https://wiki.lefttosolve.com/api/task/arxiv-1811.10503)
 
