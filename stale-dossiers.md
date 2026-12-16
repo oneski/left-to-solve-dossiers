@@ -794,59 +794,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sequenceability conjecture for subsets of abelian groups
 
-### [arxiv-2506.00360](https://wiki.lefttosolve.com/api/task/arxiv-2506.00360)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2506.00360
-
-### [Catalan.pillais_conjecture](https://wiki.lefttosolve.com/api/task/Catalan.pillais_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Catalan's conjecture and related Diophantine equations
-
-### [Erdos949.erdos_949](https://wiki.lefttosolve.com/api/task/Erdos949.erdos_949)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 949
-
-### [oeis-a001013](https://wiki.lefttosolve.com/api/task/oeis-a001013)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A001013: Jordan–Pólya numbers
-
-### [oeis-a074987](https://wiki.lefttosolve.com/api/task/oeis-a074987)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A074987: a(n) is the least m not equal to n such that phi(m) = phi(n)
-
 ### [oeis-a192993](https://wiki.lefttosolve.com/api/task/oeis-a192993)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A192993: Numbers that are in more than one way the concatenation of the decimal representation of two nonzero squares.
 
-### [oeis-a197988](https://wiki.lefttosolve.com/api/task/oeis-a197988)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A197988, the generating function for symmetric three-pentagon nanocones
-
 ### [oeis-a229110](https://wiki.lefttosolve.com/api/task/oeis-a229110)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A229110: Sum of non-divisors of n reduced modulo n.
-
-### [oeis-a237588](https://wiki.lefttosolve.com/api/task/oeis-a237588)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237588: sigma(n) - 2n + 1 vanishes exactly at the powers of 2 (almost perfect numbers)
 
 ### [oeis-a268112](https://wiki.lefttosolve.com/api/task/oeis-a268112)
 
@@ -860,53 +818,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sequence designed to show there are infinitely many primes congruent to $1$ modulo $4$
 
-### [opg-erdos-szekeres-conjecture](https://wiki.lefttosolve.com/api/task/opg-erdos-szekeres-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Erdős–Szekeres conjecture (happy ending problem)
-
-### [wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24](https://wiki.lefttosolve.com/api/task/wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kissing number problem in dimensions other than 1, 2, 3, 4, 8, and 24
-
-### [InscribedSquare.inscribed_square_problem](https://wiki.lefttosolve.com/api/task/InscribedSquare.inscribed_square_problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Inscribed square problem
-
-### [Mathoverflow17560.mathoverflow_17560](https://wiki.lefttosolve.com/api/task/Mathoverflow17560.mathoverflow_17560)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mathoverflow17560
-
-### [mo-342377](https://wiki.lefttosolve.com/api/task/mo-342377)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Near Pochhammer symbols: the equation (n)_m - (k)_l = 2
-
-### [mo-388795](https://wiki.lefttosolve.com/api/task/mo-388795)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Hardy–Littlewood-type inequality for primes `(n^2 - n + 4)/2`
-
 ### [mo-491762](https://wiki.lefttosolve.com/api/task/mo-491762)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (II)
-
-### [mo-80550](https://wiki.lefttosolve.com/api/task/mo-80550)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Injectivity of f_n(a,b) = (C(n,a)/C(n,b))^(1/(b-a))
 
 ### [mse-2751881](https://wiki.lefttosolve.com/api/task/mse-2751881)
 
@@ -920,23 +836,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A005259: Apery (Apéry) numbers: Sum_{k=0..n} (binomial(n,k)*binomial(n+k,k))^2
 
-### [oeis-a007944](https://wiki.lefttosolve.com/api/task/oeis-a007944)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A007944: Largest even k such that 6, 8, ..., k are sums of 2 of the first n odd primes
-
 ### [oeis-a065382](https://wiki.lefttosolve.com/api/task/oeis-a065382)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a065382
-
-### [oeis-a185145](https://wiki.lefttosolve.com/api/task/oeis-a185145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A185145: smallest average `s` of a twin prime pair such that `n*s` is also such an average
 
 ### [oeis-a279732](https://wiki.lefttosolve.com/api/task/oeis-a279732)
 
@@ -944,29 +848,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A279732: partial sums equal to k! - 1 infinitely often
 
-### [oeis-a394227](https://wiki.lefttosolve.com/api/task/oeis-a394227)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A394227: Positive integers whose decimal digits are 2, 3, or 6, and that are divisible by the product of their digits.
-
-### [opg-waring-rank-of-determinant](https://wiki.lefttosolve.com/api/task/opg-waring-rank-of-determinant)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: opg-waring-rank-of-determinant
-
 ### [ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture](https://wiki.lefttosolve.com/api/task/ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Reed's omega, delta, and chi conjecture — reed omega delta chi conjecture
-
-### [riemannZeta.distinct_prop_one_hundred](https://wiki.lefttosolve.com/api/task/riemannZeta.distinct_prop_one_hundred)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simple zeros of the Riemann zeta function on the critical line — distinct prop one hundred
 
 ### [RiemannZetaMoments.moment_isEquiv-83](https://wiki.lefttosolve.com/api/task/RiemannZetaMoments.moment_isEquiv-83)
 
@@ -974,29 +860,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Moments of the Riemann zeta function on the critical line — moment isEquiv₂
 
-### [Schinzel.schinzel_conjecture](https://wiki.lefttosolve.com/api/task/Schinzel.schinzel_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Schinzel conjecture (H hypothesis)
-
-### [SnakeInBox.coil_small_dimensions](https://wiki.lefttosolve.com/api/task/SnakeInBox.coil_small_dimensions)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Snake in the box — coil small dimensions
-
 ### [wp-kusner-conjecture](https://wiki.lefttosolve.com/api/task/wp-kusner-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-kusner-conjecture
-
-### [wp-quantum-unique-ergodicity-conjecture](https://wiki.lefttosolve.com/api/task/wp-quantum-unique-ergodicity-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-quantum-unique-ergodicity-conjecture
 
 ### [Erdos11.erdos_11.variants.two_pow_two](https://wiki.lefttosolve.com/api/task/Erdos11.erdos_11.variants.two_pow_two)
 
