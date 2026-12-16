@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,125 dossiers waiting to submit.**
+**15,100 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -7319,7 +7319,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos868.erdos_868.variants.fixed_`](dossiers/Erdos868.erdos_868.variants.fixed_.md) |
 | [`Erdos944.erdos_944.variants.dirac_conjecture`](dossiers/Erdos944.erdos_944.variants.dirac_conjecture.md) |
 | [`Erdos983.erdos_983.variants.upper_bound`](dossiers/Erdos983.erdos_983.variants.upper_bound.md) |
-| [`oeis-a241940`](dossiers/oeis-a241940.md) |
 | [`oeis-a308838`](dossiers/oeis-a308838.md) |
 | [`mo-449485`](dossiers/mo-449485.md) |
 | [`arxiv-2606.18654`](dossiers/arxiv-2606.18654.md) |
@@ -7470,31 +7469,7 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos506.erdos_506.variants.large_n`](dossiers/Erdos506.erdos_506.variants.large_n.md) |
 | [`Erdos560.erdos_560.variants.lower_bound`](dossiers/Erdos560.erdos_560.variants.lower_bound.md) |
 | [`Bloch.blochConstant_upper_bound`](dossiers/Bloch.blochConstant_upper_bound.md) |
-| [`mo-472066`](dossiers/mo-472066.md) |
-| [`oeis-a181547`](dossiers/oeis-a181547.md) |
-| [`mo-451072`](dossiers/mo-451072.md) |
-| [`oeis-a302188`](dossiers/oeis-a302188.md) |
-| [`mo-254834`](dossiers/mo-254834.md) |
-| [`oeis-a280416`](dossiers/oeis-a280416.md) |
-| [`oeis-a326604`](dossiers/oeis-a326604.md) |
-| [`mo-283979`](dossiers/mo-283979.md) |
-| [`oeis-a386548`](dossiers/oeis-a386548.md) |
-| [`mo-483625`](dossiers/mo-483625.md) |
-| [`oeis-a368945`](dossiers/oeis-a368945.md) |
-| [`mo-397016`](dossiers/mo-397016.md) |
-| [`oeis-a036913`](dossiers/oeis-a036913.md) |
 | [`mo-165744`](dossiers/mo-165744.md) |
-| [`oeis-a345484`](dossiers/oeis-a345484.md) |
-| [`mo-420356`](dossiers/mo-420356.md) |
-| [`oeis-a364368`](dossiers/oeis-a364368.md) |
-| [`mo-470320`](dossiers/mo-470320.md) |
-| [`mo-483839`](dossiers/mo-483839.md) |
-| [`mo-255286`](dossiers/mo-255286.md) |
-| [`mo-472391`](dossiers/mo-472391.md) |
-| [`mo-433629`](dossiers/mo-433629.md) |
-| [`oeis-a385580`](dossiers/oeis-a385580.md) |
-| [`mo-376962`](dossiers/mo-376962.md) |
-| [`oeis-a355585`](dossiers/oeis-a355585.md) |
 | [`GyarfasSumnerConjecture.gyarfas_sumner_conjecture.variants.radius_two`](dossiers/GyarfasSumnerConjecture.gyarfas_sumner_conjecture.variants.radius_two.md) |
 | [`Erdos21.erdos_21.variants.three_n`](dossiers/Erdos21.erdos_21.variants.three_n.md) |
 | [`Erdos1207.erdos_1207`](dossiers/Erdos1207.erdos_1207.md) |
