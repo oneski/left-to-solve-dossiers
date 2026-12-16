@@ -1962,12 +1962,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-1905.02856
 
-### [arxiv-2405.09134](https://wiki.lefttosolve.com/api/task/arxiv-2405.09134)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Contractibility of the integer-lattice Rips complex at scale at least n
-
 ### [arxiv-2511.03668](https://wiki.lefttosolve.com/api/task/arxiv-2511.03668)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2286,29 +2280,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2305.00279
 
-### [arxiv-2405.03626](https://wiki.lefttosolve.com/api/task/arxiv-2405.03626)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Problems and results on determinants involving Legendre symbols
-
 ### [arxiv-2503.10504](https://wiki.lefttosolve.com/api/task/arxiv-2503.10504)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Three mutually orthogonal Latin squares of order 10
-
-### [arxiv-2505.02767](https://wiki.lefttosolve.com/api/task/arxiv-2505.02767)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sum-of-squares identities for Sun's polynomials S_n^(m)(x)
-
-### [arxiv-2511.09012](https://wiki.lefttosolve.com/api/task/arxiv-2511.09012)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A polynomially accelerated fixed-point iteration for vector problems
 
 ### [arxiv-2610.12078](https://wiki.lefttosolve.com/api/task/arxiv-2610.12078)
 
@@ -2346,53 +2322,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Mathoverflow 34145 — rectangles cover unit square
 
-### [mo-162399](https://wiki.lefttosolve.com/api/task/mo-162399)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-162399
-
-### [mo-260431](https://wiki.lefttosolve.com/api/task/mo-260431)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: VC dimension of axis-parallel boxes on the torus
-
 ### [mo-316298](https://wiki.lefttosolve.com/api/task/mo-316298)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Can we write each positive integer as $x^2+y^2+\varphi(z^2)$?
 
-### [mo-324203](https://wiki.lefttosolve.com/api/task/mo-324203)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integrals of power towers
-
-### [mo-458116](https://wiki.lefttosolve.com/api/task/mo-458116)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 458116
-
-### [mo-479382](https://wiki.lefttosolve.com/api/task/mo-479382)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A sieve-type statement for residues in short initial intervals
-
 ### [mo-504015](https://wiki.lefttosolve.com/api/task/mo-504015)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: For a prime, is there always a prime number for which it is a primitive root?
-
-### [mo-513849](https://wiki.lefttosolve.com/api/task/mo-513849)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ramsey numbers when each color has small chromatic number
 
 ### [mo-514194](https://wiki.lefttosolve.com/api/task/mo-514194)
 
@@ -2406,19 +2346,7 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Positive universal sum of fourth powers with coefficients
 
-### [mo-75480](https://wiki.lefttosolve.com/api/task/mo-75480)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MO 75480: Range of the least witness function
-
 <!-- Page 5 of 9 -->
-
-### [mo-87240](https://wiki.lefttosolve.com/api/task/mo-87240)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Divisibility in products of prime numbers
 
 ### [oeis-a082769](https://wiki.lefttosolve.com/api/task/oeis-a082769)
 
@@ -2474,12 +2402,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A225835: Smallest prime p such that there is a prime q satisfying (2*n + 1)*p^2 - (2*n-1)*q^2 = 2, or 0 if no such p exists.
 
-### [oeis-a237203](https://wiki.lefttosolve.com/api/task/oeis-a237203)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A237203: Least positive integer k < n/2 with phi(k)*phi(n-k) a square, or 0 if such a number k does not exist.
-
 ### [oeis-a242482](https://wiki.lefttosolve.com/api/task/oeis-a242482)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2522,12 +2444,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A261628: Least prime p such that n-(p*n'-1) and n+(p*n'-1) are both prime where n' = (3+(-1)^n)/2, or 0 if no such prime p exists.
 
-### [oeis-a278834](https://wiki.lefttosolve.com/api/task/oeis-a278834)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Record values of (digit sum of F(n)) - n (OEIS A278834)
-
 ### [oeis-a280074](https://wiki.lefttosolve.com/api/task/oeis-a280074)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2546,12 +2462,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A282226: Least nonnegative integer m which can be written in exactly n ways as x^2 + y^2 + z^2 + w^2 with both x and x + 24*y squares, where x,y,z,w are nonnegative integers with z <= w.
 
-### [oeis-a291635](https://wiki.lefttosolve.com/api/task/oeis-a291635)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A291635: n = x^2 + y^2 + z^2 + w^2 with p = x + 2y + 5z, p - 2, p + 4, p + 10 all prime
-
 ### [oeis-a293833](https://wiki.lefttosolve.com/api/task/oeis-a293833)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2563,12 +2473,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A302174: smallest x with x^n + y^(n+1) = z^(n+2)
-
-### [oeis-a353075](https://wiki.lefttosolve.com/api/task/oeis-a353075)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A353075: Smallest unused number sharing a factor with a(n-1) a(n-2) + |a(n-1) - a(n-2)|
 
 ### [oeis-a353638](https://wiki.lefttosolve.com/api/task/oeis-a353638)
 
@@ -2600,23 +2504,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ordered ways to write $2n = p + q$ with $p, q$ and $p_{p+2} + 2$ all prime — conjecture 1
 
-### [opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle](https://wiki.lefttosolve.com/api/task/opg-every-4-connected-toroidal-graph-has-a-hamilton-cycle)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Every 4-connected toroidal graph has a Hamilton cycle
-
 ### [opg-growth-of-finitely-presented-groups](https://wiki.lefttosolve.com/api/task/opg-growth-of-finitely-presented-groups)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Growth of finitely presented groups
-
-### [opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter](https://wiki.lefttosolve.com/api/task/opg-several-ways-to-apply-a-multivalued-multiargument-function-to-a-family-of-filter)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Several ways to apply a multivalued multiargument function to a family of filters
 
 ### [opg-weak-pentagon-problem](https://wiki.lefttosolve.com/api/task/opg-weak-pentagon-problem)
 
@@ -2624,41 +2516,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Weak pentagon problem
 
-### [PrimesAndPerfectSquares.infinite_prime_sq_add_one](https://wiki.lefttosolve.com/api/task/PrimesAndPerfectSquares.infinite_prime_sq_add_one)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Primes and perfect squares
-
 ### [ReedOmegaDeltaChi.reed_conjecture_-_6_-_2](https://wiki.lefttosolve.com/api/task/ReedOmegaDeltaChi.reed_conjecture_-_6_-_2)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Reed's omega, delta, and chi conjecture — reed conjecture Δ 6 ω 2
 
-### [sierksma-tverberg-partitions-conjecture](https://wiki.lefttosolve.com/api/task/sierksma-tverberg-partitions-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sierksma's conjecture on the number of Tverberg partitions (Dutch cheese problem)
-
 ### [vizing-independence-critical-graphs](https://wiki.lefttosolve.com/api/task/vizing-independence-critical-graphs)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Vizing's independence number conjecture for edge-chromatic critical graphs
-
-### [wp-are-there-infinitely-many-safe-and-sophie-germain-primes](https://wiki.lefttosolve.com/api/task/wp-are-there-infinitely-many-safe-and-sophie-germain-primes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are there infinitely many safe and Sophie Germain primes?
-
-### [wp-chvatal-s-toughness-conjecture](https://wiki.lefttosolve.com/api/task/wp-chvatal-s-toughness-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chvátal's toughness conjecture
 
 ### [wp-consistency](https://wiki.lefttosolve.com/api/task/wp-consistency)
 
@@ -2671,18 +2539,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős–Gyárfás conjecture on cycles with power-of-two lengths
-
-### [wp-what-is-the-smallest-skewes-s-number](https://wiki.lefttosolve.com/api/task/wp-what-is-the-smallest-skewes-s-number)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: What is the smallest Skewes's number?
-
-### [wpc-komlos-conjecture](https://wiki.lefttosolve.com/api/task/wpc-komlos-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Komlós conjecture
 
 ### [wpc-omv-conjecture](https://wiki.lefttosolve.com/api/task/wpc-omv-conjecture)
 
@@ -2943,12 +2799,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A396357: Every integer greater than one occurs in the hexagonal spiral starting at two
-
-### [oeis-a400194](https://wiki.lefttosolve.com/api/task/oeis-a400194)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A400194: Maximum number of terms in a 2-dense sublist of divisors of n.
 
 ### [wp-how-many-puzzles-with-exactly-one-solution-are-minimal](https://wiki.lefttosolve.com/api/task/wp-how-many-puzzles-with-exactly-one-solution-are-minimal)
 

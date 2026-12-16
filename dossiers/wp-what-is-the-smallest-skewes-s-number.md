@@ -1,30 +1,31 @@
 # Skewes number defined by infimum has the defining extremal property
 
-**Left to Solve ID** `wp-what-is-the-smallest-skewes-s-number` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-what-is-the-smallest-skewes-s-number) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/statements/wp-what-is-the-smallest-skewes-s-number.lean#L33-L36)
+**Left to Solve ID** `wp-what-is-the-smallest-skewes-s-number` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-what-is-the-smallest-skewes-s-number)
 
 ## Summary
 
-The file defines the offset logarithmic integral li(x) as the interval integral of 1/log t from 2 to x, and defines skewesNumber as the infimum of natural numbers x for which the prime-counting function π(x) is strictly larger than li(x). The theorem states that every natural y below skewesNumber satisfies π(y)≤li(y), and that skewesNumber itself satisfies π(skewesNumber)>li(skewesNumber). [#1221469]
+With li defined by the interval integral from two, the natural infimum of the strict crossing set is itself a crossing and all smaller naturals satisfy the opposite weak inequality. [`OMA.S_wp_what_is_the_smallest_skewes_s_number.main`](https://github.com/lefttosolve2/open-math-agents/blob/2f87fa78bb8af30c2f662b969115299671cb85d4/statements/wp-what-is-the-smallest-skewes-s-number.lean#L33-L36) [#1221469]
 
 ## Reduction tree
 
-The root [`OMA.S_wp_what_is_the_smallest_skewes_s_number.main`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/statements/wp-what-is-the-smallest-skewes-s-number.lean#L33-L36) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/wp-what-is-the-smallest-skewes-s-number.lean#L6-L18); there are no reduction files or intermediate leaves. [#1221469] [#2177896]
+The root is settled directly. No open leaf is required. Open labels below belong to alternate reductions.
+
+[`wp-what-is-the-smallest-skewes-s-number.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2f87fa78bb8af30c2f662b969115299671cb85d4/reductions/wp-what-is-the-smallest-skewes-s-number.R1.lean#L23-L25) [#2629918] is conditional on `H1 → H2 → type_of% @OMA.S_wp_what_is_the_smallest_skewes_s_number.main`.
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2f87fa78bb8af30c2f662b969115299671cb85d4/proofs/wp-what-is-the-smallest-skewes-s-number.lean#L6-L18) [#2177896] establishes `type_of% @OMA.S_wp_what_is_the_smallest_skewes_s_number.main`.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved. [#1221469] [#2177896]
-
-```lean
-(∀ y < skewesNumber, (Nat.primeCounting y : ℝ) ≤ li (y : ℝ)) ∧
-  (Nat.primeCounting skewesNumber : ℝ) > li (skewesNumber : ℝ)
-```
+None required for the root.
 
 ## Useful lemmas
 
-The proof forms the set S of natural numbers satisfying the inequality and shows it is nonempty using the witness x=2, where primeCounting 2 equals one and the integral over the singleton interval vanishes. It then rewrites the goal using sInf. For y below the infimum, a contradiction argument with Nat.sInf_le shows membership of y in S would force sInf S≤y. Membership of the infimum itself follows from Nat.sInf_mem applied to nonemptiness. [#2177896]
+At two the integral is zero and the prime count is one. This supplies the nonempty set required by Nat.sInf_mem. For any smaller crossing Nat.sInf_le contradicts strict smallness.
+
+- [`wp-what-is-the-smallest-skewes-s-number.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2f87fa78bb8af30c2f662b969115299671cb85d4/reductions/wp-what-is-the-smallest-skewes-s-number.R1.lean#L16-L17) [#2629916] (open) `(∀ y < skewesNumber, (Nat.primeCounting y : ℝ) ≤ li (y : ℝ))`
+- [`wp-what-is-the-smallest-skewes-s-number.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2f87fa78bb8af30c2f662b969115299671cb85d4/reductions/wp-what-is-the-smallest-skewes-s-number.R1.lean#L20-L21) [#2629917] (open) `(Nat.primeCounting skewesNumber : ℝ) > li (skewesNumber : ℝ)`
 
 ## Attempts and obstacles
 
-A concrete next step is to prove an explicit numerical bound for skewesNumber or formalize the analytic estimates establishing that S is nonempty far beyond x=2. The file proves only the abstract extremal property of the infimum; no concrete numerical value or analytic bound on the first sign change is computed or verified. [#2177896]
+This proof depends on the offset convention. It establishes the minimum specification for that definition and does not compute the classical large Skewes bound.
 
-**Verification (2026-12-15).** Wiki index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `statements/wp-what-is-the-smallest-skewes-s-number.lean` sha1 `45d22d37b9efc34cdf8fa0131c24b6c0b884a46f` (sha256 `0198f8cd7dddf68351ded2d6722b4504bc852df5c0fc99cc20ca3df137a8816b`) and `proofs/wp-what-is-the-smallest-skewes-s-number.lean` sha1 `46ff5de7c3a0c482c7de038d170e5a7e7330a62f` (sha256 `b587409c6184d07d9048d5285b034c28e74eff9c3f5197cb5d015dce5f5ae846`); both byte-identical at upstream `main` `8f54c26e35fd6894212a51eda353571b3d1274f2`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1221469] [#2177896]
+Reviewed 2026-12-16 at wiki index `2f87fa78bb8af30c2f662b969115299671cb85d4` against upstream main `493e93ed5db11c84d22a43b94d2967e197c2536c`. Checked paths `proofs/wp-what-is-the-smallest-skewes-s-number.lean` `reductions/wp-what-is-the-smallest-skewes-s-number.R1.lean` `statements/wp-what-is-the-smallest-skewes-s-number.lean`. All listed files match. Source review only, without a local Lean run.
