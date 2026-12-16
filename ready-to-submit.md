@@ -1,6 +1,6 @@
 # Ready to submit
 
-**17,800 dossiers waiting to submit.**
+**17,775 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -826,35 +826,10 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`arxiv-2510.02955`](dossiers/arxiv-2510.02955.md) |
 | [`mo-402105`](dossiers/mo-402105.md) |
 | [`oeis-a269760`](dossiers/oeis-a269760.md) |
-| [`arxiv-2112.01976`](dossiers/arxiv-2112.01976.md) |
 | [`mo-419577`](dossiers/mo-419577.md) |
-| [`oeis-a163000`](dossiers/oeis-a163000.md) |
-| [`arxiv-2603.04876`](dossiers/arxiv-2603.04876.md) |
-| [`mo-228385`](dossiers/mo-228385.md) |
-| [`oeis-a339826`](dossiers/oeis-a339826.md) |
-| [`arxiv-2610.20146`](dossiers/arxiv-2610.20146.md) |
-| [`mo-479127`](dossiers/mo-479127.md) |
-| [`oeis-a154151`](dossiers/oeis-a154151.md) |
-| [`arxiv-2010.00945`](dossiers/arxiv-2010.00945.md) |
-| [`oeis-a289107`](dossiers/oeis-a289107.md) |
-| [`arxiv-2103.08831`](dossiers/arxiv-2103.08831.md) |
 | [`mo-496092`](dossiers/mo-496092.md) |
-| [`oeis-a153772`](dossiers/oeis-a153772.md) |
 | [`arxiv-2507.16484`](dossiers/arxiv-2507.16484.md) |
-| [`mo-486561`](dossiers/mo-486561.md) |
-| [`oeis-a357385`](dossiers/oeis-a357385.md) |
 | [`arxiv-2607.23462`](dossiers/arxiv-2607.23462.md) |
-| [`oeis-a386580`](dossiers/oeis-a386580.md) |
-| [`mo-383125`](dossiers/mo-383125.md) |
-| [`oeis-a248897`](dossiers/oeis-a248897.md) |
-| [`mo-295591`](dossiers/mo-295591.md) |
-| [`oeis-a226770`](dossiers/oeis-a226770.md) |
-| [`mo-512628`](dossiers/mo-512628.md) |
-| [`oeis-a361430`](dossiers/oeis-a361430.md) |
-| [`mo-430519`](dossiers/mo-430519.md) |
-| [`oeis-a160268`](dossiers/oeis-a160268.md) |
-| [`mo-492647`](dossiers/mo-492647.md) |
-| [`oeis-a273419`](dossiers/oeis-a273419.md) |
 | [`mo-40583`](dossiers/mo-40583.md) |
 | [`oeis-a026328`](dossiers/oeis-a026328.md) |
 | [`mo-269826`](dossiers/mo-269826.md) |
