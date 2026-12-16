@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,275 dossiers waiting to submit.**
+**14,300 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14294,3 +14294,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`arxiv-2611.25767`](dossiers/arxiv-2611.25767.md) |
 | [`mo-160945`](dossiers/mo-160945.md) |
 | [`arxiv-2106.06262`](dossiers/arxiv-2106.06262.md) |
+| [`Erdos977.erdos_977.variants.lai`](dossiers/Erdos977.erdos_977.variants.lai.md) |
+| [`oeis-a399898`](dossiers/oeis-a399898.md) |
+| [`oeis-a269519`](dossiers/oeis-a269519.md) |
+| [`oeis-a229088`](dossiers/oeis-a229088.md) |
+| [`arxiv-2609.09972`](dossiers/arxiv-2609.09972.md) |
+| [`oeis-a202650`](dossiers/oeis-a202650.md) |
+| [`wpc-new-digraph-reconstruction-conjecture`](dossiers/wpc-new-digraph-reconstruction-conjecture.md) |
+| [`oeis-a219052`](dossiers/oeis-a219052.md) |
+| [`oeis-a347259`](dossiers/oeis-a347259.md) |
+| [`oeis-a326042`](dossiers/oeis-a326042.md) |
+| [`wpc-frame-stewart-conjecture`](dossiers/wpc-frame-stewart-conjecture.md) |
+| [`arxiv-2210.05851`](dossiers/arxiv-2210.05851.md) |
+| [`oeis-a238645`](dossiers/oeis-a238645.md) |
+| [`oeis-a392732`](dossiers/oeis-a392732.md) |
+| [`opg-unconditional-derandomization-of-mathcal-am`](dossiers/opg-unconditional-derandomization-of-mathcal-am.md) |
+| [`oeis-a266314`](dossiers/oeis-a266314.md) |
+| [`oeis-a278560`](dossiers/oeis-a278560.md) |
+| [`oeis-a303234`](dossiers/oeis-a303234.md) |
+| [`oeis-a254617`](dossiers/oeis-a254617.md) |
+| [`alspach-hamilton-decomposition-abelian-cayley`](dossiers/alspach-hamilton-decomposition-abelian-cayley.md) |
+| [`Fermat.fermat_number_are_composite`](dossiers/Fermat.fermat_number_are_composite.md) |
+| [`OeisA250131.conjecture_1`](dossiers/OeisA250131.conjecture_1.md) |
+| [`Constant14.c14_upper_bound_improved`](dossiers/Constant14.c14_upper_bound_improved.md) |
+| [`OeisA218656.conjecture_4`](dossiers/OeisA218656.conjecture_4.md) |
+| [`Erdos30.erdos_30.variants.O_one`](dossiers/Erdos30.erdos_30.variants.O_one.md) |
