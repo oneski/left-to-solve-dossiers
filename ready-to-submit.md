@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,275 dossiers waiting to submit.**
+**14,300 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14294,3 +14294,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos1042.erdos_1042.variants.universal`](dossiers/Erdos1042.erdos_1042.variants.universal.md) |
 | [`Erdos652.erdos_652.variants.order_sqrt`](dossiers/Erdos652.erdos_652.variants.order_sqrt.md) |
 | [`ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.parts.i`](dossiers/ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.parts.i.md) |
+| [`Erdos1041.exists_connected_component_contains_two_roots`](dossiers/Erdos1041.exists_connected_component_contains_two_roots.md) |
+| [`SierpinskiEgyptianFractionConjecture.sierpinski_counterexamples_hasDensity_zero`](dossiers/SierpinskiEgyptianFractionConjecture.sierpinski_counterexamples_hasDensity_zero.md) |
+| [`Erdos554.erdos_554.variants.day_johnson`](dossiers/Erdos554.erdos_554.variants.day_johnson.md) |
+| [`Erdos651.erdos_651.variants.antitone`](dossiers/Erdos651.erdos_651.variants.antitone.md) |
+| [`Erdos1182.erdos_1182.variants.f_lower`](dossiers/Erdos1182.erdos_1182.variants.f_lower.md) |
+| [`Erdos652.erdos_652.variants.mathialagan`](dossiers/Erdos652.erdos_652.variants.mathialagan.md) |
+| [`Erdos241.erdos_241.variants.upper_bound`](dossiers/Erdos241.erdos_241.variants.upper_bound.md) |
+| [`Erdos100.erdos_100.variants.kanold`](dossiers/Erdos100.erdos_100.variants.kanold.md) |
+| [`Erdos283.erdos_283.variants.cassels`](dossiers/Erdos283.erdos_283.variants.cassels.md) |
+| [`Erdos975.erdos_975.variants.upper_bound`](dossiers/Erdos975.erdos_975.variants.upper_bound.md) |
+| [`OhbaConjecture.ohba_conjecture`](dossiers/OhbaConjecture.ohba_conjecture.md) |
+| [`Erdos1190.erdos_1190.variants.lower_bound`](dossiers/Erdos1190.erdos_1190.variants.lower_bound.md) |
+| [`Erdos830.erdos_830.variants.pomerance_stronger`](dossiers/Erdos830.erdos_830.variants.pomerance_stronger.md) |
+| [`Erdos338.erdos_338`](dossiers/Erdos338.erdos_338.md) |
+| [`Erdos573.erdos_573.variants.kst`](dossiers/Erdos573.erdos_573.variants.kst.md) |
+| [`Erdos357.erdos_357.variants.hegyvari`](dossiers/Erdos357.erdos_357.variants.hegyvari.md) |
+| [`Erdos305.erdos_305.variants.yokota`](dossiers/Erdos305.erdos_305.variants.yokota.md) |
+| [`Green26.green_26.variants.yu25`](dossiers/Green26.green_26.variants.yu25.md) |
+| [`MovingSofa.romiksSofa_area_le_ambidextrousSofaConstant`](dossiers/MovingSofa.romiksSofa_area_le_ambidextrousSofaConstant.md) |
+| [`Erdos1024.erdos_1024`](dossiers/Erdos1024.erdos_1024.md) |
+| [`Sendov.sendov_conjecture.variants.eventually_true`](dossiers/Sendov.sendov_conjecture.variants.eventually_true.md) |
+| [`Erdos53.erdos_53.variants.upper`](dossiers/Erdos53.erdos_53.variants.upper.md) |
+| [`Erdos394.erdos_394.variants.hall_conjecture`](dossiers/Erdos394.erdos_394.variants.hall_conjecture.md) |
+| [`OeisA113258.conjecture`](dossiers/OeisA113258.conjecture.md) |
+| [`mo-470016`](dossiers/mo-470016.md) |
