@@ -1,51 +1,46 @@
+# Summary
+
+**Left to Solve ID** `MathOverflow434111.restricted_prime_number_theorem` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/MathOverflow434111.restricted_prime_number_theorem)
+
 ## Summary
 
-**Are prime numbers among sums of prime numbers distributed as $\frac n{2\ln(n)}$?** · Left to Solve ID `MathOverflow434111.restricted_prime_number_theorem` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/MathOverflow434111.restricted_prime_number_theorem) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.lean#L24-L30) [#966077]
-
-The restricted prime number theorem calls for matching upper and lower estimates for prime values among the designated partial sums. [#966077]
+The restricted counting function is conjectured to be asymptotic to n divided by twice the natural logarithm of n. [Imported statement](https://wiki.lefttosolve.com/api/brief/MathOverflow434111.restricted_prime_number_theorem)
 
 ## Reduction tree
 
-Frontier route [`MathOverflow434111.restricted_prime_number_theorem.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.lean#L24-L30) [#966077] derives `MathOverflow434111.restricted_prime_number_theorem` from H1, H2. [#966077]
-Frontier route [`MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.lean#L23-L56) [#966074] derives `MathOverflow434111.restricted_prime_number_theorem.R1.H1` from H1, H2. [#966075]
-Additional reduction [`MathOverflow434111.restricted_prime_number_theorem.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/MathOverflow434111.restricted_prime_number_theorem.R2.lean#L188-L216) [#966091] derives `MathOverflow434111.restricted_prime_number_theorem` from H1, H2. [#966077]
-Additional reduction [`MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.lean#L255-L301) [#2281639] derives `MathOverflow434111.restricted_prime_number_theorem.R2.H1` from H1, H2. [#966089]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.H2.lean#L27) establishes [`MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.lean#L20-L21) [#966073]. Its target is `∀ ⦃k : ℕ⦄, 3 ≤ k → Nat.Prime (S k) → Even k`.
+The current route uses MathOverflow434111.restricted_prime_number_theorem.R1, MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1. Its remaining leaves are listed below.
+
+[`MathOverflow434111.restricted_prime_number_theorem.R1`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.lean#L24-L30) [#966077] is conditional on `H1 → H2 → type_of% @MathOverflow434111.restricted_prime_number_theorem`.
+[`MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.lean#L23-L56) [#966074] is conditional on `H1 → H2 → OMA.R_MathOverflow434111_restricted_prime_number_theorem_R1.H1`.
+[`MathOverflow434111.restricted_prime_number_theorem.R2`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R2.lean#L188-L216) [#966091] is conditional on `H1 → H2 → type_of% @MathOverflow434111.restricted_prime_number_theorem`.
+[`MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.lean#L255-L301) [#2281639] is conditional on `H1 → H2 → OMA.R_MathOverflow434111_restricted_prime_number_theorem_R2.H1`.
+[`MathOverflow434111.restricted_prime_number_theorem.R3`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R3.lean#L22-L34) [#2651901] is conditional on `H1 → H2 → type_of% @MathOverflow434111.restricted_prime_number_theorem`.
+[Proof of MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/proofs/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.H2.lean#L27-L40) [#966073]
 
 ## Open hypotheses
 
-The following route has 2 open leaves. [#966077]
+- [`MathOverflow434111.restricted_prime_number_theorem.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.lean#L19-L22) [#966076]
 
-[`MathOverflow434111.restricted_prime_number_theorem.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.lean#L19-L22) [#966076]
+  `∃ l : ℕ → ℝ, Tendsto l atTop (𝓝 1) ∧ ∀ᶠ n : ℕ in atTop, l n ≤ (piRestricted n : ℝ) / ((n : ℝ) / (2 * Real.log n))`
+- [`MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.lean#L13-L17) [#966072]
 
-```lean
-∃ l : ℕ → ℝ, Tendsto l atTop (𝓝 1) ∧ ∀ᶠ n : ℕ in atTop, l n ≤ (piRestricted n : ℝ) / ((n : ℝ) / (2 * Real.log n))
-```
-
-[`MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.lean#L13-L17) [#966072]
-
-```lean
-∃ u : ℕ → ℝ, Tendsto u atTop (𝓝 1) ∧ ∀ᶠ n : ℕ in atTop, ((((Finset.Icc 1 n).filter (fun k : ℕ => Even k ∧ Nat.Prime (S k))).card + 1 : ℕ) : ℝ) / ((n : ℝ) / (2 * Real.log n)) ≤ u n
-```
+  `∃ u : ℕ → ℝ, Tendsto u atTop (𝓝 1) ∧ ∀ᶠ n : ℕ in atTop, ((((Finset.Icc 1 n).filter (fun k : ℕ => Even k ∧ Nat.Prime (S k))).card + 1 : ℕ) : ℝ) / ((n : ℝ) / (2 * Real.log n)) ≤ u n`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Separate the even-index count and its exceptional term. Normalize the error by n/(2 log n) and prove that the additive one vanishes after scaling. Then squeeze the ratio with the two proposed comparison functions. [#966072] [#966076]
+The accepted parity lemma reduces the upper bound to even indices plus one exceptional term. The remaining leaves need an upper envelope for that count and a lower envelope for the full count, both tending to one after normalization.
+
+- [`MathOverflow434111.restricted_prime_number_theorem.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.lean#L13-L16) [#966075] (open) `∃ u : ℕ → ℝ, Tendsto u atTop (𝓝 1) ∧ ∀ᶠ n : ℕ in atTop, (piRestricted n : ℝ) / ((n : ℝ) / (2 * Real.log n)) ≤ u n`
+- [`MathOverflow434111.restricted_prime_number_theorem.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R2.lean#L179-L181) [#966089] (open) `∀ ε : ℝ, 0 < ε → ∀ᶠ k : ℕ in atTop, ∀ n : ℕ, k ≤ piRestricted n → (1-ε) * (2*(k:ℝ)*Real.log (k:ℝ)) ≤ (n:ℝ)`
+- [`MathOverflow434111.restricted_prime_number_theorem.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R2.lean#L184-L186) [#966090] (open) `∀ ε : ℝ, 0 < ε → ∀ᶠ k : ℕ in atTop, ∃ n : ℕ, k ≤ piRestricted n ∧ (n:ℝ) ≤ (1+ε) * (2*(k:ℝ)*Real.log (k:ℝ))`
+- [`MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.lean#L29-L29) [#2281628] (open) `∀ δ : ℝ, 0 < δ → ∀ᶠ n : ℕ in atTop, Chebyshev.psi n ≤ (1+δ)*(n:ℝ)`
+- [`MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.lean#L32-L34) [#2281629] (open) `∀ δ : ℝ, 0 < δ → ∀ᶠ n : ℕ in atTop, -(∑ d ∈ (Ioc 0 (S n)).erase 2, (ArithmeticFunction.moebius d : ℝ)*Real.log d* ((((Ioc 0 n).filter (fun i => d ∣ S i)).card : ℝ)-((n/d:ℕ):ℝ)))-(∑ i ∈ range n, if Nat.Prime (S (i+1)) then (0:ℝ) else ArithmeticFunction.vonMangoldt (S (i+1))) ≤ δ*(n:ℝ)`
+- [`MathOverflow434111.restricted_prime_number_theorem.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R3.lean#L13-L15) [#2651899] (open) `(fun k : ℕ => (piRestricted (2 * k) : ℝ)) ~[atTop] (fun k : ℕ => ((2 * k : ℕ) : ℝ) / (2 * Real.log (2 * k : ℕ)))`
+- [`MathOverflow434111.restricted_prime_number_theorem.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R3.lean#L18-L20) [#2651900] (open) `(fun k : ℕ => (piRestricted (2 * k + 1) : ℝ)) ~[atTop] (fun k : ℕ => ((2 * k + 1 : ℕ) : ℝ) / (2 * Real.log (2 * k + 1 : ℕ)))`
+- [`MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/d0d6c9a421f533c373737e9709b09bca91790714/reductions/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.lean#L20-L21) [#966073] (solved) `∀ ⦃k : ℕ⦄, 3 ≤ k → Nat.Prime (S k) → Even k`
 
 ## Attempts and obstacles
 
-The normalization step cannot replace a prime-value estimate along the sparse sequence. A prime number theorem for all integers is insufficient. [#966072] [#966076]
+Prove that the extra unit contributes 2 log n / n, tending to zero. An upper estimate for the even-index count can then absorb it in u. For the lower leaf a matching estimate on even indices alone would suffice by inclusion. The prime distribution estimates remain open.
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#966077]
-
-Pending work by proof path
-
-- `proofs/MathOverflow434111.restricted_prime_number_theorem.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/MathOverflow434111.restricted_prime_number_theorem.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/MathOverflow434111.restricted_prime_number_theorem.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/MathOverflow434111.restricted_prime_number_theorem.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/MathOverflow434111.restricted_prime_number_theorem.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-16 at wiki index `d0d6c9a421f533c373737e9709b09bca91790714` against upstream main `d0d6c9a421f533c373737e9709b09bca91790714`. Checked paths `proofs/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.H1.lean` `proofs/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.H2.lean` `proofs/MathOverflow434111.restricted_prime_number_theorem.R1.H2.lean` `proofs/MathOverflow434111.restricted_prime_number_theorem.lean` `reductions/MathOverflow434111.restricted_prime_number_theorem.R1.H1.R1.lean` `reductions/MathOverflow434111.restricted_prime_number_theorem.R1.lean` `reductions/MathOverflow434111.restricted_prime_number_theorem.R2.H1.R1.lean` `reductions/MathOverflow434111.restricted_prime_number_theorem.R2.lean` `reductions/MathOverflow434111.restricted_prime_number_theorem.R3.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.

@@ -1148,23 +1148,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2406.01778
 
-### [arxiv-2410.19186](https://wiki.lefttosolve.com/api/task/arxiv-2410.19186)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2410.19186
-
 ### [arxiv-2611.17855](https://wiki.lefttosolve.com/api/task/arxiv-2611.17855)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2611.17855
-
-### [Erdos657.erdos_657](https://wiki.lefttosolve.com/api/task/Erdos657.erdos_657)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 657
 
 ### [Green40.green_40](https://wiki.lefttosolve.com/api/task/Green40.green_40)
 
@@ -1190,12 +1178,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A007491: Smallest prime > n^2
 
-### [oeis-a064591](https://wiki.lefttosolve.com/api/task/oeis-a064591)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A064591: Nonunitary perfect numbers: k is the sum of its nonunitary divisors; i.e., k = sigma(k) - usigma(k).
-
 ### [oeis-a071387](https://wiki.lefttosolve.com/api/task/oeis-a071387)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1209,12 +1191,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: OEIS A110074: numbers n such that sigma(n) = 2n - 3 phi(phi(n))
 
 <!-- Page 3 of 9 -->
-
-### [oeis-a136958](https://wiki.lefttosolve.com/api/task/oeis-a136958)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A136958: Numbers k such that k and k^2 use only the digits 0, 4, 7 and 8.
 
 ### [oeis-a210642](https://wiki.lefttosolve.com/api/task/oeis-a210642)
 
@@ -1233,12 +1209,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A246780: strictly increasing terms of A246778
-
-### [oeis-a319940](https://wiki.lefttosolve.com/api/task/oeis-a319940)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A319940: parity of the series with [x^n] exp(-n A(x)) / (1 - n x)^n = 0
 
 ### [oeis-a351064](https://wiki.lefttosolve.com/api/task/oeis-a351064)
 
@@ -1360,41 +1330,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Balog's theorem.
 
-### [InverseGalois.inverse_galois_problem](https://wiki.lefttosolve.com/api/task/InverseGalois.inverse_galois_problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Inverse Galois problem
-
-### [Lemoine.lemoine_conjecture](https://wiki.lefttosolve.com/api/task/Lemoine.lemoine_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lemoine's conjectures — lemoine conjecture
-
-### [MathOverflow434111.restricted_prime_number_theorem](https://wiki.lefttosolve.com/api/task/MathOverflow434111.restricted_prime_number_theorem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are prime numbers among sums of prime numbers distributed as $\frac n{2\ln(n)}$?
-
-### [mo-306760](https://wiki.lefttosolve.com/api/task/mo-306760)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MO 306760: nonunitary perfect numbers
-
 ### [mo-330734](https://wiki.lefttosolve.com/api/task/mo-330734)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Two-colouring the edges so that large induced subgraphs are not monochromatic
-
-### [mo-496898](https://wiki.lefttosolve.com/api/task/mo-496898)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A triangular prime pattern in an infinite sumset
 
 ### [mo-504693](https://wiki.lefttosolve.com/api/task/mo-504693)
 
@@ -1426,29 +1366,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A006512: Greater of twin primes
 
-### [oeis-a055180](https://wiki.lefttosolve.com/api/task/oeis-a055180)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A055180: Cumulative counting sequence: method B (noun,adjective)-pairs with first term 4.
-
 ### [oeis-a068869](https://wiki.lefttosolve.com/api/task/oeis-a068869)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A068869: Smallest number k such that n! + k is a square.
-
-### [oeis-a101349](https://wiki.lefttosolve.com/api/task/oeis-a101349)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A101349: Numbers of cubes between prime(n) and prime(n+1).
-
-### [oeis-a190786](https://wiki.lefttosolve.com/api/task/oeis-a190786)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A190786: numbers m such that sigma(2m - 1) = 3m
 
 ### [oeis-a205531](https://wiki.lefttosolve.com/api/task/oeis-a205531)
 
@@ -1480,12 +1402,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A241492: every prime p > 7 has a primitive root below p of the form k*(k+1)
 
-### [oeis-a247790](https://wiki.lefttosolve.com/api/task/oeis-a247790)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A247790: Primes p such that sigma(sigma(2p-1)) is prime
-
 ### [oeis-a254748](https://wiki.lefttosolve.com/api/task/oeis-a254748)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1510,12 +1426,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Partitions $n = x + y$ with $x^2 + xy + y^2$ prime — conjecture 1
 
-### [OeisA232174.conjecture](https://wiki.lefttosolve.com/api/task/OeisA232174.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zhi-Wei Sun's Conjecture (A232174)
-
 ### [OeisA262824.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA262824.conjecture_1)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1528,41 +1438,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: 57-regular Moore graph?
 
-### [opg-diagonal-ramsey-numbers](https://wiki.lefttosolve.com/api/task/opg-diagonal-ramsey-numbers)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Diagonal Ramsey numbers
-
-### [opg-hamiltonicity-of-cayley-graphs](https://wiki.lefttosolve.com/api/task/opg-hamiltonicity-of-cayley-graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hamiltonicity of Cayley graphs
-
 ### [opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere](https://wiki.lefttosolve.com/api/task/opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere
-
-### [wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function](https://wiki.lefttosolve.com/api/task/wp-density-hypothesis-for-zeroes-of-the-riemann-zeta-function)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Density hypothesis for zeroes of the Riemann zeta function.
-
-### [wp-margulis](https://wiki.lefttosolve.com/api/task/wp-margulis)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-margulis
-
-### [wp-spectral-gap-conjecture](https://wiki.lefttosolve.com/api/task/wp-spectral-gap-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-spectral-gap-conjecture
 
 ### [arxiv-2006.11634](https://wiki.lefttosolve.com/api/task/arxiv-2006.11634)
 
