@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,150 dossiers waiting to submit.**
+**14,175 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14169,3 +14169,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`MoserWorm.convex_mosers_worm_problem_upper_bound`](dossiers/MoserWorm.convex_mosers_worm_problem_upper_bound.md) |
 | [`Erdos228.erdos_228`](dossiers/Erdos228.erdos_228.md) |
 | [`SpectralSetProduct.isSpectral_right_of_product_two_dimensional`](dossiers/SpectralSetProduct.isSpectral_right_of_product_two_dimensional.md) |
+| [`VCDimConvex.exists_exponential_bound_hasAddVCNDimAtMost_n_of_convex_rn_add_one`](dossiers/VCDimConvex.exists_exponential_bound_hasAddVCNDimAtMost_n_of_convex_rn_add_one.md) |
+| [`Erdos214.erdos_214.variants.juhasz`](dossiers/Erdos214.erdos_214.variants.juhasz.md) |
+| [`Green14.green_14_lower_bound_hunter`](dossiers/Green14.green_14_lower_bound_hunter.md) |
+| [`EisenbudGreenHarris.eisenbud_green_harris.variants.caviglia_deStefani`](dossiers/EisenbudGreenHarris.eisenbud_green_harris.variants.caviglia_deStefani.md) |
+| [`mo-359563`](dossiers/mo-359563.md) |
+| [`arxiv-2610.25845`](dossiers/arxiv-2610.25845.md) |
+| [`oeis-a165141`](dossiers/oeis-a165141.md) |
+| [`mo-379806`](dossiers/mo-379806.md) |
+| [`oeis-a143898`](dossiers/oeis-a143898.md) |
+| [`mo-154025`](dossiers/mo-154025.md) |
+| [`mo-421333`](dossiers/mo-421333.md) |
+| [`oeis-a333309`](dossiers/oeis-a333309.md) |
+| [`oeis-a348511`](dossiers/oeis-a348511.md) |
+| [`oeis-a299439`](dossiers/oeis-a299439.md) |
+| [`oeis-a391714`](dossiers/oeis-a391714.md) |
+| [`oeis-a007980`](dossiers/oeis-a007980.md) |
+| [`arxiv-2111.07595`](dossiers/arxiv-2111.07595.md) |
+| [`oeis-a294200`](dossiers/oeis-a294200.md) |
+| [`mo-459222`](dossiers/mo-459222.md) |
+| [`mo-452348`](dossiers/mo-452348.md) |
+| [`opg-universal-steiner-triple-systems`](dossiers/opg-universal-steiner-triple-systems.md) |
+| [`oeis-a323831`](dossiers/oeis-a323831.md) |
+| [`grid-prime-labeling`](dossiers/grid-prime-labeling.md) |
+| [`arxiv-2302.11668`](dossiers/arxiv-2302.11668.md) |
+| [`wp-banach-s-problem-is-there-an-ergodic-system-with-simple-lebesgue-spectrum`](dossiers/wp-banach-s-problem-is-there-an-ergodic-system-with-simple-lebesgue-spectrum.md) |
