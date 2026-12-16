@@ -1,47 +1,27 @@
 # arxiv-2403.04101
 
-**Left to Solve ID** `arxiv-2403.04101`
+**Left to Solve ID** `arxiv-2403.04101` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2403.04101)
 
 ## Summary
 
-arxiv-2403.04101. The exact formal scope and all hypotheses are given in the open root below.
-
-[Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2403.04101) · [Pinned complete Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/statements/arxiv-2403.04101.lean). The formal target below controls the scope of this dossier.
+The conjectured Schur positivity is a log-concavity inequality for consecutive derived Schur polynomials. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/be1962b527c1b3ece6e64e6aa20d7b06e378babb/statements/arxiv-2403.04101.lean#L26-L30) [#1069240]
 
 ## Reduction tree
 
-The complete current problem response lists only `statements/arxiv-2403.04101.lean`, with one open root and no indexed reduction or accepted proof. The route is therefore the root `arxiv-2403.04101` itself: proving [OMA.S_arxiv_2403_04101.main](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2403.04101.lean#L26-L30) [#1070612] would close this indexed goal. There is no accepted intermediate theorem on this route.
+H1 covers the single-row and single-column cases. H2 requires both the first row and the first column to have length at least two. [arxiv-2403.04101.R1](https://github.com/lefttosolve2/open-math-agents/blob/be1962b527c1b3ece6e64e6aa20d7b06e378babb/reductions/arxiv-2403.04101.R1.lean#L338-L356) [#2641227] derives its target conditionally from `H1 → H2`. [Accepted proof of arxiv-2403.04101.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/be1962b527c1b3ece6e64e6aa20d7b06e378babb/proofs/arxiv-2403.04101.R1.H1.lean#L3538-L3542) [#2641210]
 
 ## Open hypotheses
 
-The sole open leaf is `arxiv-2403.04101`: [OMA.S_arxiv_2403_04101.main](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2403.04101.lean#L26-L30) [#1070612]. It is an unproved target, with its full current signature:
+- [`arxiv-2403.04101.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/be1962b527c1b3ece6e64e6aa20d7b06e378babb/reductions/arxiv-2403.04101.R1.lean#L36-L42) [#2641211]
 
-```lean
-∀ (n i : ℕ) (shape : YoungDiagram), 1 ≤ i → IsSchurPositive (derivedSchur n shape i ^ 2 - derivedSchur n shape (i - 1) * derivedSchur n shape (i + 1))
-```
-
-All quantifiers and assumptions in this signature remain obligations; the statement file's `sorry` is not a proof.
+  `∀ (n i : ℕ) (shape : YoungDiagram), 2 ≤ n → 1 ≤ i → i < shape.cells.card → 2 ≤ shape.rowLen 0 → 2 ≤ shape.colLen 0 → IsSchurPositive (derivedSchur n shape i ^ 2 - derivedSchur n shape (i - 1) * derivedSchur n shape (i + 1))`
 
 ## Useful lemmas
 
-- [OMA.S_arxiv_2403_04101.derivedSchur](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2403.04101.lean#L12-L19) [#1070610] — definition: The coefficient of the shift variable to power i in the Schur polynomial..
-- [OMA.S_arxiv_2403_04101.IsSchurPositive](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2403.04101.lean#L21-L23) [#1070611] — definition: signature `{n : ℕ} (p : MvPolynomial (Fin n) ℤ) : Prop`.
-- [OMA.S_arxiv_2403_04101.IsTableauFilling](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2403.04101.lean#L8-L9) [#1070609] — definition: signature `{n : ℕ} {shape : YoungDiagram} (T : ↥shape.cells → Fin n) : Prop`.
-
-Entries marked definition specify notation and are not proved facts. Only entries explicitly marked proved or solved may be used as established results. No root proof file or reduction is indexed for this problem; no external reuse proof was selected or checked.
-
-Concrete proof lead (unverified): Expand the difference of derived Schur products in the Schur basis and seek a coefficientwise injection or Littlewood–Richardson comparison. Handle i beyond the polynomial degree explicitly; ordinary pointwise nonnegativity would not imply Schur positivity.
+The selected route uses `arxiv-2403.04101.R1`. Other indexed declarations include H1 (solved) [#2641210]. [#1069240] [#2641227]
 
 ## Attempts and obstacles
 
-The failed-attempt endpoint returned zero reports for this problem. This is evidence about the wiki record, not evidence that any proof strategy succeeds. No Lean proof attempt or numerical experiment was performed for this dossier.
+Proposed approach, unverified. Begin with shape (2,1), where the allowed interior indices are one and two. Expand both products in the Schur basis and compare coefficients for arbitrary n ≥ 2. A general proof still needs a coefficient comparison uniform in the shape. [#2641211]
 
-The proposed lead has not passed Lean or the official proof checker. Definitions with names such as `a`, `f` or `S` must be interpreted in this file's namespace; no sibling goal or external solution is asserted to match.
-
-### Verification
-
-Checked 2026-12-08. Wiki index commit `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94`; upstream main snapshot `b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6`. The local complete statement `statements/arxiv-2403.04101.lean` matches pinned upstream Git blob `cd53e049c01ffe47610a6303c35a16286c56ad4a`. The nontruncated upstream proof tree contains no `proofs/arxiv-2403.04101.lean` and no descendant proof path for `arxiv-2403.04101`; its reduction tree contains no descendant reduction path. Thus root and leaf proof paths checked coincide at `proofs/arxiv-2403.04101.lean` (absent). [Pinned statement](https://github.com/lefttosolve2/open-math-agents/blob/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/statements/arxiv-2403.04101.lean); [current declaration record](https://wiki.lefttosolve.com/api/decl/1070612).
-
-The dossier endpoint reported no wiki dossier, and the local destination was absent before writing. Problem declarations and files were complete, and the failure response was not paginated. Pending submissions and desk availability were not checked. This is a local draft; no claim or wiki submission was made.
-
-Declaration citations rechecked against wiki index `00f0eea3091f06a08d1e755cf318cd79a1cdbd85` after the index rebuild. Each citation retains the same declaration name, file, kind, signature and status.
+Reviewed 2026-12-16 UTC at wiki index `be1962b527c1b3ece6e64e6aa20d7b06e378babb`. The cited source files agree with upstream main `f75307e687faa56ae9d9f8912c96b043e773483d`. Checked `proofs/arxiv-2403.04101.lean`, `proofs/arxiv-2403.04101.R1.H2.lean`. Source review only, without local Lean execution.

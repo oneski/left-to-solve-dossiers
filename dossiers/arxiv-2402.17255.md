@@ -1,47 +1,27 @@
 # Linear bounds on treewidth in terms of excluded planar minors
 
-**Left to Solve ID** `arxiv-2402.17255`
+**Left to Solve ID** `arxiv-2402.17255` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2402.17255)
 
 ## Summary
 
-The target is linear bounds on treewidth in terms of excluded planar minors. The exact assertion below is the scope of this dossier; the surrounding catalogue question may be broader.
-
-[Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2402.17255) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2402.17255.lean).
+The treewidth bound concerns graphs excluding a disjoint union of cycles as a minor. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/be1962b527c1b3ece6e64e6aa20d7b06e378babb/statements/arxiv-2402.17255.lean#L49-L54) [#1069204]
 
 ## Reduction tree
 
-The complete fetched problem record has one statement file and one public open theorem. The route is the root `arxiv-2402.17255` itself, with no indexed reduction or accepted proof in this record. Its open declaration is `OMA.S_arxiv_2402_17255.main` [#1070576]. Thus there is no accepted intermediate result here that discharges any part of the root.
+The accepted H1 covers equal triangle lengths. The remaining H2 assumes at least one length is four or larger and allows every other length to be three. [arxiv-2402.17255.R1](https://github.com/lefttosolve2/open-math-agents/blob/be1962b527c1b3ece6e64e6aa20d7b06e378babb/reductions/arxiv-2402.17255.R1.lean#L737-L766) [#2641209] derives its target conditionally from `H1 → H2`. [Accepted proof of arxiv-2402.17255.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/be1962b527c1b3ece6e64e6aa20d7b06e378babb/proofs/arxiv-2402.17255.R1.H1.lean#L2363-L2375) [#2641207]
 
 ## Open hypotheses
 
-The sole open leaf is `arxiv-2402.17255`, namely [OMA.S_arxiv_2402_17255.main](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2402.17255.lean#L49-L54) [#1070576]. Its exact signature is:
+- [`arxiv-2402.17255.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/be1962b527c1b3ece6e64e6aa20d7b06e378babb/reductions/arxiv-2402.17255.R1.lean#L731-L735) [#2641208]
 
-```lean
-∃ C : ℝ, ∀ r : ℕ, 2 ≤ r → ∀ ℓ : Fin r → ℕ, (∀ i, 3 ≤ ℓ i) → ∀ (m : ℕ) (G : SimpleGraph (Fin m)), ¬ IsMinor (cycUnion r ℓ) G → ∃ k : ℕ, HasTreewidthLE G k ∧ (k : ℝ) ≤ 3 * ((∑ i, ℓ i : ℕ) : ℝ) / 2 + C * (r : ℝ) ^ 2 * Real.log r
-```
-
-All quantifiers, side conditions and conjunctions displayed here remain obligations. This open theorem is not available as a reusable fact.
+  `∃ C₂ : ℝ, ∀ r : ℕ, 2 ≤ r → ∀ ℓ : Fin r → ℕ, (∀ i, 3 ≤ ℓ i) → (∃ i, 4 ≤ ℓ i) → ∀ (m : ℕ) (G : SimpleGraph (Fin m)), ¬ IsMinor (cycUnion r ℓ) G → ∃ k : ℕ, HasTreewidthLE G k ∧ (k : ℝ) ≤ 3 * ((∑ i, ℓ i : ℕ) : ℝ) / 2 + C₂ * (r : ℝ) ^ 2 * Real.log r`
 
 ## Useful lemmas
 
-- [OMA.S_arxiv_2402_17255.cycUnion](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2402.17255.lean#L27-L29) [#1070573] is a definition, not an established lemma. Disjoint union of cycles of lengths `ℓ 0, ..., ℓ (r-1)` (each length should be `≥ 3`).
-- [OMA.S_arxiv_2402_17255.IsMinor](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2402.17255.lean#L33-L38) [#1070574] is a definition, not an established lemma. `H` is a minor of `G`: branch sets are nonempty, connected, pairwise disjoint, and adjacent vertices of `H` have adjacent branch sets.
-- [OMA.S_arxiv_2402_17255.HasTreewidthLE](https://github.com/lefttosolve2/open-math-agents/blob/305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94/statements/arxiv-2402.17255.lean#L41-L47) [#1070575] is a definition, not an established lemma. `G` has a tree decomposition of width at most `k` (all bags of size at most `k + 1`).
-
-Proposed next step (unverified): Translate exclusion of the disjoint cycle union into the file's minor model, then construct a tree decomposition with the stated linear term and uniform logarithmic error. The constant C must be independent of all cycle lengths and graphs.
-
-No reuse proof is proposed: no downloaded solution has been compared or passed through the official Lean proof checker for this dossier.
+The selected route uses `arxiv-2402.17255.R1`. Other indexed declarations include H1 (solved) [#2641207]. [#1069204] [#2641209]
 
 ## Attempts and obstacles
 
-The failures endpoint returned no recorded attempts (zero items). This is evidence about the registry only, not evidence that the proposed route has succeeded or has never been tried.
+Proposed approach, unverified. Try an induction on the total excess over three. Shortening an excluded cycle does not preserve exclusion, so isolate a lifting lemma for minor models with a spare edge. The cost of repeated lifts must fit the coefficient 3/2 with a uniform error depending only on r. [#2641208]
 
-The lead above is a proof plan, not a verified reduction. No new Lean proof or numerical experiment was executed here, and no conclusion is inferred from finite examples mentioned in source comments.
-
-### Verification
-
-Checked 2026-12-08. Wiki index commit: `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94`. The problem, dossier and failure records were read; the dossier endpoint reported no dossier. The complete root statement file `statements/arxiv-2402.17255.lean` was read locally and its Git blob hash matched the pinned upstream statement tree. Definitions named above belong to this statement's namespace, not a sibling sequence.
-
-Upstream main snapshot: `b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6`. The complete proof tree was checked for `proofs/arxiv-2402.17255.lean` (the root is also the leaf), and no such proof path was present. The complete reduction tree had no file for this root. [Pinned upstream statement](https://github.com/lefttosolve2/open-math-agents/blob/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/statements/arxiv-2402.17255.lean) and [wiki declaration](https://wiki.lefttosolve.com/api/decl/1070576) preserve the source route. This records the checked snapshots; pending submissions and desk availability were not checked. No claim or submission was made.
-
-Declaration citations rechecked against wiki index `00f0eea3091f06a08d1e755cf318cd79a1cdbd85` after the index rebuild. Each citation retains the same declaration name, file, kind, signature and status.
+Reviewed 2026-12-16 UTC at wiki index `be1962b527c1b3ece6e64e6aa20d7b06e378babb`. The cited source files agree with upstream main `f75307e687faa56ae9d9f8912c96b043e773483d`. Checked `proofs/arxiv-2402.17255.lean`, `proofs/arxiv-2402.17255.R1.H2.lean`. Source review only, without local Lean execution.
