@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,200 dossiers waiting to submit.**
+**14,225 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14219,3 +14219,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Green29.green_29.variant`](dossiers/Green29.green_29.variant.md) |
 | [`Green39.green_39.variant_101`](dossiers/Green39.green_39.variant_101.md) |
 | [`Erdos1154.erdos_1154.variants.group`](dossiers/Erdos1154.erdos_1154.variants.group.md) |
+| [`mo-155439`](dossiers/mo-155439.md) |
+| [`mo-490891`](dossiers/mo-490891.md) |
+| [`mo-435255`](dossiers/mo-435255.md) |
+| [`mo-478543`](dossiers/mo-478543.md) |
+| [`mo-415440`](dossiers/mo-415440.md) |
+| [`mo-417789`](dossiers/mo-417789.md) |
+| [`mo-280636`](dossiers/mo-280636.md) |
+| [`mo-362570`](dossiers/mo-362570.md) |
+| [`mo-210138`](dossiers/mo-210138.md) |
+| [`mo-321995`](dossiers/mo-321995.md) |
+| [`mo-324638`](dossiers/mo-324638.md) |
+| [`mo-324473`](dossiers/mo-324473.md) |
+| [`mo-100747`](dossiers/mo-100747.md) |
+| [`mo-435708`](dossiers/mo-435708.md) |
+| [`mo-454119`](dossiers/mo-454119.md) |
+| [`wp-maulik-nekrasov-okounkov-pandharipande-conjecture`](dossiers/wp-maulik-nekrasov-okounkov-pandharipande-conjecture.md) |
+| [`Erdos704.erdos_704.variants.davies_upper`](dossiers/Erdos704.erdos_704.variants.davies_upper.md) |
+| [`Erdos717.erdos_717.variants.erdos_fajtlowicz`](dossiers/Erdos717.erdos_717.variants.erdos_fajtlowicz.md) |
+| [`Arxiv.2607.05739.x_eq_tan_sum_arctan`](dossiers/Arxiv.2607.05739.x_eq_tan_sum_arctan.md) |
+| [`UnionClosed.union_closed.variants.yu`](dossiers/UnionClosed.union_closed.variants.yu.md) |
+| [`Erdos337.erdos_337.variants.h_fold`](dossiers/Erdos337.erdos_337.variants.h_fold.md) |
+| [`Erdos802.erdos_802.variants.alon`](dossiers/Erdos802.erdos_802.variants.alon.md) |
+| [`Erdos542.erdos_542.variants.chen`](dossiers/Erdos542.erdos_542.variants.chen.md) |
+| [`Erdos683.erdos_683.variant.sylvester_schur`](dossiers/Erdos683.erdos_683.variant.sylvester_schur.md) |
+| [`Erdos887.erdos_887.variants.rosenfeld_infinite`](dossiers/Erdos887.erdos_887.variants.rosenfeld_infinite.md) |
