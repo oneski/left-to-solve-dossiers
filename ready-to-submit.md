@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,250 dossiers waiting to submit.**
+**14,275 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14269,3 +14269,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a271863`](dossiers/oeis-a271863.md) |
 | [`oeis-a282014`](dossiers/oeis-a282014.md) |
 | [`oeis-a285549`](dossiers/oeis-a285549.md) |
+| [`mo-511793`](dossiers/mo-511793.md) |
+| [`mo-365003`](dossiers/mo-365003.md) |
+| [`mo-279919`](dossiers/mo-279919.md) |
+| [`mo-461613`](dossiers/mo-461613.md) |
+| [`mo-362289`](dossiers/mo-362289.md) |
+| [`mo-498158`](dossiers/mo-498158.md) |
+| [`mo-369964`](dossiers/mo-369964.md) |
+| [`mo-387505`](dossiers/mo-387505.md) |
+| [`arxiv-2508.21603`](dossiers/arxiv-2508.21603.md) |
+| [`mo-441580`](dossiers/mo-441580.md) |
+| [`mo-286022`](dossiers/mo-286022.md) |
+| [`mo-402690`](dossiers/mo-402690.md) |
+| [`wp-is-every-group-surjunctive`](dossiers/wp-is-every-group-surjunctive.md) |
+| [`arxiv-1812.02032`](dossiers/arxiv-1812.02032.md) |
+| [`mo-332490`](dossiers/mo-332490.md) |
+| [`mo-413124`](dossiers/mo-413124.md) |
+| [`Erdos1003.erdos_1003.variants.eps87`](dossiers/Erdos1003.erdos_1003.variants.eps87.md) |
+| [`Green72.green_72.variants.eventually`](dossiers/Green72.green_72.variants.eventually.md) |
+| [`Erdos597.erdos_597.variants.finite`](dossiers/Erdos597.erdos_597.variants.finite.md) |
+| [`Erdos30.erdos_30.variants.isEquivalent_sqrt`](dossiers/Erdos30.erdos_30.variants.isEquivalent_sqrt.md) |
+| [`Erdos955.erdos_955.variants.troupe_unusually_many_prime_factors`](dossiers/Erdos955.erdos_955.variants.troupe_unusually_many_prime_factors.md) |
+| [`Arxiv.2501.03234.conjecture_4_4`](dossiers/Arxiv.2501.03234.conjecture_4_4.md) |
+| [`Mills.exists-prime`](dossiers/Mills.exists-prime.md) |
+| [`oeis-a087664`](dossiers/oeis-a087664.md) |
+| [`mo-144221`](dossiers/mo-144221.md) |
