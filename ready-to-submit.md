@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,275 dossiers waiting to submit.**
+**14,300 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14294,3 +14294,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-484890`](dossiers/mo-484890.md) |
 | [`mo-512850`](dossiers/mo-512850.md) |
 | [`mo-72990`](dossiers/mo-72990.md) |
+| [`oeis-a306427`](dossiers/oeis-a306427.md) |
+| [`oeis-a309392`](dossiers/oeis-a309392.md) |
+| [`oeis-a322155`](dossiers/oeis-a322155.md) |
+| [`oeis-a339753`](dossiers/oeis-a339753.md) |
+| [`oeis-a346501`](dossiers/oeis-a346501.md) |
+| [`oeis-a347469`](dossiers/oeis-a347469.md) |
+| [`oeis-a349998`](dossiers/oeis-a349998.md) |
+| [`oeis-a355039`](dossiers/oeis-a355039.md) |
+| [`oeis-a359858`](dossiers/oeis-a359858.md) |
+| [`oeis-a383135`](dossiers/oeis-a383135.md) |
+| [`oeis-a393798`](dossiers/oeis-a393798.md) |
+| [`opg-torsion-for-subsets-of-mathbb-r-3`](dossiers/opg-torsion-for-subsets-of-mathbb-r-3.md) |
+| [`wp-birch-and-swinnerton-dyer-conjecture`](dossiers/wp-birch-and-swinnerton-dyer-conjecture.md) |
+| [`wp-cherlin-zilber-conjecture`](dossiers/wp-cherlin-zilber-conjecture.md) |
+| [`Arxiv.2501.03234.conjecture_4_3`](dossiers/Arxiv.2501.03234.conjecture_4_3.md) |
+| [`Erdos1065.erdos_1065.parts.ii`](dossiers/Erdos1065.erdos_1065.parts.ii.md) |
+| [`Erdos3.erdos_3.variants.green_tao`](dossiers/Erdos3.erdos_3.variants.green_tao.md) |
+| [`ErdosMoser.erdos_moser_conjecture`](dossiers/ErdosMoser.erdos_moser_conjecture.md) |
+| [`OeisA2.density_one`](dossiers/OeisA2.density_one.md) |
+| [`OeisA240088.conjecture`](dossiers/OeisA240088.conjecture.md) |
+| [`mo-429059`](dossiers/mo-429059.md) |
+| [`oeis-a000521`](dossiers/oeis-a000521.md) |
+| [`oeis-a032448`](dossiers/oeis-a032448.md) |
+| [`oeis-a143226`](dossiers/oeis-a143226.md) |
+| [`oeis-a238504`](dossiers/oeis-a238504.md) |
