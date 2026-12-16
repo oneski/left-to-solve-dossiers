@@ -872,12 +872,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Kissing number problem in dimensions other than 1, 2, 3, 4, 8, and 24
 
-### [Erdos41.erdos_41](https://wiki.lefttosolve.com/api/task/Erdos41.erdos_41)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 41
-
 ### [InscribedSquare.inscribed_square_problem](https://wiki.lefttosolve.com/api/task/InscribedSquare.inscribed_square_problem)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1010,18 +1004,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 11 — two pow two
 
-### [Erdos126.erdos_126.variants.isLittleO](https://wiki.lefttosolve.com/api/task/Erdos126.erdos_126.variants.isLittleO)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 126 — isLittleO
-
-### [Erdos5.erdos_5.variants.merikoski_bounded_gaps](https://wiki.lefttosolve.com/api/task/Erdos5.erdos_5.variants.merikoski_bounded_gaps)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 5 — merikoski bounded gaps
-
 ### [mo-393993](https://wiki.lefttosolve.com/api/task/mo-393993)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1040,35 +1022,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A075788: conjectured zeros for differences of perfect powers
 
-### [oeis-a178253](https://wiki.lefttosolve.com/api/task/oeis-a178253)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A178253: least `m > 0` such that the `n`-th evil number raised to the `m` is odious.
-
-### [oeis-a187054](https://wiki.lefttosolve.com/api/task/oeis-a187054)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A187054: Numbers that are not the sum of three powerful numbers (A001694).
-
 ### [oeis-a217494](https://wiki.lefttosolve.com/api/task/oeis-a217494)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A217494: Primes of the form 2*n^2 + 34*n + 15.
-
-### [oeis-a218797](https://wiki.lefttosolve.com/api/task/oeis-a218797)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A218797: 2n - 1 = p + q + r with p, q, r and p^2 + q^2 + r^2 all prime
-
-### [oeis-a281622](https://wiki.lefttosolve.com/api/task/oeis-a281622)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A281622: Numbers k such that sigma(k-1) is a Mersenne prime (A000668).
 
 ### [oeis-a365020](https://wiki.lefttosolve.com/api/task/oeis-a365020)
 
@@ -1076,65 +1034,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A365020: k^5 as a sum of seven positive fifth powers
 
-### [OeisA255916.conjecture_2](https://wiki.lefttosolve.com/api/task/OeisA255916.conjecture_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Representations of $n$ as a sum of generalized heptagonal, octagonal, and nonagonal numbers — conjecture 2
-
-### [opg-coloring-and-immersion](https://wiki.lefttosolve.com/api/task/opg-coloring-and-immersion)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Coloring and immersion
-
 ### [opg-decomposing-a-connected-graph-into-paths](https://wiki.lefttosolve.com/api/task/opg-decomposing-a-connected-graph-into-paths)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Decomposing a connected graph into paths
-
-### [opg-double-critical-graph-conjecture](https://wiki.lefttosolve.com/api/task/opg-double-critical-graph-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Double-critical graph conjecture
-
-### [opg-high-connectivity-no-k-n](https://wiki.lefttosolve.com/api/task/opg-high-connectivity-no-k-n)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Highly connected graphs with no K_n minor
-
-### [opg-hoand-reed-conjecture](https://wiki.lefttosolve.com/api/task/opg-hoand-reed-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hoàng-Reed Conjecture
-
-### [SnakeInBox.snake_small_dimensions](https://wiki.lefttosolve.com/api/task/SnakeInBox.snake_small_dimensions)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Snake in the box — snake small dimensions
-
-### [Transcendental.pi_pow_exp_transcendental](https://wiki.lefttosolve.com/api/task/Transcendental.pi_pow_exp_transcendental)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Open questions on transcendence of numbers — pi pow exp transcendental
-
-### [wp-dade-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-dade-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-dade-s-conjecture
-
-### [wp-triangular-billiards-does-every-triangle-have-a-periodic-billiards-path](https://wiki.lefttosolve.com/api/task/wp-triangular-billiards-does-every-triangle-have-a-periodic-billiards-path)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Triangular billiards: does every triangle have a periodic billiard path?
 
 ### [arxiv-2305.11749](https://wiki.lefttosolve.com/api/task/arxiv-2305.11749)
 
@@ -1210,29 +1114,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A246780: strictly increasing terms of A246778
 
-### [oeis-a351064](https://wiki.lefttosolve.com/api/task/oeis-a351064)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A351064: The positive integers that require five distinct-exponent powers
-
-### [oeis-a365938](https://wiki.lefttosolve.com/api/task/oeis-a365938)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A365938: Gilbreath transform of the Euler phi function, third column halved
-
 ### [oeis-a370740](https://wiki.lefttosolve.com/api/task/oeis-a370740)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A370740: a primorial-radical greedy sequence
-
-### [OeisA1599.eq_one_of_odd_of_a](https://wiki.lefttosolve.com/api/task/OeisA1599.eq_one_of_odd_of_a)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ore's harmonic numbers
 
 ### [opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles](https://wiki.lefttosolve.com/api/task/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles)
 
@@ -1240,41 +1126,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hamilton decomposition of prisms over 3-connected cubic planar graphs
 
-### [opg-hamiltonian-paths-and-cycles-in-vertex-transitive-graphs](https://wiki.lefttosolve.com/api/task/opg-hamiltonian-paths-and-cycles-in-vertex-transitive-graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hamiltonian paths and cycles in vertex transitive graphs
-
-### [opg-p-vs-pspace](https://wiki.lefttosolve.com/api/task/opg-p-vs-pspace)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: P vs. PSPACE
-
-### [opg-splitting-a-digraph-with-minimum-outdegree-constraints](https://wiki.lefttosolve.com/api/task/opg-splitting-a-digraph-with-minimum-outdegree-constraints)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Splitting a digraph with minimum outdegree constraints
-
 ### [wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension](https://wiki.lefttosolve.com/api/task/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Dissection into orthoschemes: is it possible for simplices of every dimension?
-
-### [wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow](https://wiki.lefttosolve.com/api/task/wp-every-bridgeless-graph-has-a-nowhere-zero-5-flow)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Every bridgeless graph has a nowhere-zero 5-flow
-
-### [wpc-one-way-functions](https://wiki.lefttosolve.com/api/task/wpc-one-way-functions)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wpc-one-way-functions
 
 ### [arxiv-1812.06288](https://wiki.lefttosolve.com/api/task/arxiv-1812.06288)
 
