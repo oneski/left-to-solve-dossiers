@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,125 dossiers waiting to submit.**
+**14,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14144,3 +14144,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`SnakeInBox.snake_upper_bound`](dossiers/SnakeInBox.snake_upper_bound.md) |
 | [`Erdos950.erdos_950.variants.weaker_pi_implies_f`](dossiers/Erdos950.erdos_950.variants.weaker_pi_implies_f.md) |
 | [`Erdos906.erdos_906`](dossiers/Erdos906.erdos_906.md) |
+| [`mo-481769`](dossiers/mo-481769.md) |
+| [`QuasiperfectNumbers.exists_quasiperfect`](dossiers/QuasiperfectNumbers.exists_quasiperfect.md) |
+| [`Erdos416.erdos_416.variants.Erdos`](dossiers/Erdos416.erdos_416.variants.Erdos.md) |
+| [`Arxiv.0805.3777.isMaxRank_of_le_min`](dossiers/Arxiv.0805.3777.isMaxRank_of_le_min.md) |
+| [`Erdos1204.erdos_1204.variants.A_upper`](dossiers/Erdos1204.erdos_1204.variants.A_upper.md) |
+| [`BusyBeaver.BB_3`](dossiers/BusyBeaver.BB_3.md) |
+| [`Erdos326.erdos_326`](dossiers/Erdos326.erdos_326.md) |
+| [`Erdos910.erdos_910.variants.rudin_CH`](dossiers/Erdos910.erdos_910.variants.rudin_CH.md) |
+| [`Erdos591.erdos_591`](dossiers/Erdos591.erdos_591.md) |
+| [`Erdos1130.erdos_1130.parts.i`](dossiers/Erdos1130.erdos_1130.parts.i.md) |
+| [`Erdos186.erdos_186.variants.pham_zakharov`](dossiers/Erdos186.erdos_186.variants.pham_zakharov.md) |
+| [`Erdos272.erdos_272.variants.szabo`](dossiers/Erdos272.erdos_272.variants.szabo.md) |
+| [`Erdos525.erdos_525.variants.konyagin_schlag`](dossiers/Erdos525.erdos_525.variants.konyagin_schlag.md) |
+| [`RegularPrimes.not_isRegularPrime_37`](dossiers/RegularPrimes.not_isRegularPrime_37.md) |
+| [`Erdos852.erdos_852.parts.i`](dossiers/Erdos852.erdos_852.parts.i.md) |
+| [`Erdos994.erdos_994`](dossiers/Erdos994.erdos_994.md) |
+| [`Erdos507.erdos_507.variants.lower_kps82`](dossiers/Erdos507.erdos_507.variants.lower_kps82.md) |
+| [`Green82.green_82_lower_bound`](dossiers/Green82.green_82_lower_bound.md) |
+| [`RiemannHypothesis.li_criterion`](dossiers/RiemannHypothesis.li_criterion.md) |
+| [`Erdos599.erdos_599.variants.aharoni_berger`](dossiers/Erdos599.erdos_599.variants.aharoni_berger.md) |
+| [`Erdos830.erdos_830.variants.erdos`](dossiers/Erdos830.erdos_830.variants.erdos.md) |
+| [`Erdos1186.erdos_1186.variants.prs_bounds`](dossiers/Erdos1186.erdos_1186.variants.prs_bounds.md) |
+| [`RegularPrimes.infinitude_of_irregularprimes`](dossiers/RegularPrimes.infinitude_of_irregularprimes.md) |
+| [`Green14.W_3_10`](dossiers/Green14.W_3_10.md) |
+| [`Arxiv.2107.00295.independentDominationOdd`](dossiers/Arxiv.2107.00295.independentDominationOdd.md) |
