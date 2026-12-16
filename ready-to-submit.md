@@ -1,6 +1,6 @@
 # Ready to submit
 
-**18,100 dossiers waiting to submit.**
+**18,075 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -871,31 +871,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-382968`](dossiers/mo-382968.md) |
 | [`arxiv-2610.18636`](dossiers/arxiv-2610.18636.md) |
 | [`mo-76009`](dossiers/mo-76009.md) |
-| [`arxiv-2507.14473`](dossiers/arxiv-2507.14473.md) |
-| [`mse-3709724`](dossiers/mse-3709724.md) |
-| [`erdos-1188`](dossiers/erdos-1188.md) |
-| [`opg-termination-of-the-sixth-goodstein-sequence`](dossiers/opg-termination-of-the-sixth-goodstein-sequence.md) |
-| [`mo-423233`](dossiers/mo-423233.md) |
-| [`oeis-a103974`](dossiers/oeis-a103974.md) |
-| [`arxiv-2412.03500`](dossiers/arxiv-2412.03500.md) |
-| [`mse-3400484`](dossiers/mse-3400484.md) |
-| [`opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian`](dossiers/opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian.md) |
-| [`mo-323251`](dossiers/mo-323251.md) |
-| [`oeis-a082397`](dossiers/oeis-a082397.md) |
-| [`arxiv-2310.18712`](dossiers/arxiv-2310.18712.md) |
-| [`mse-2937341`](dossiers/mse-2937341.md) |
-| [`opg-partial-list-coloring`](dossiers/opg-partial-list-coloring.md) |
-| [`mo-331989`](dossiers/mo-331989.md) |
-| [`oeis-a100833`](dossiers/oeis-a100833.md) |
-| [`arxiv-2409.03613`](dossiers/arxiv-2409.03613.md) |
-| [`mo-279391`](dossiers/mo-279391.md) |
-| [`oeis-a257178`](dossiers/oeis-a257178.md) |
-| [`arxiv-2610.05838`](dossiers/arxiv-2610.05838.md) |
-| [`mo-420848`](dossiers/mo-420848.md) |
-| [`oeis-a153197`](dossiers/oeis-a153197.md) |
-| [`arxiv-2403.20111`](dossiers/arxiv-2403.20111.md) |
-| [`mo-401582`](dossiers/mo-401582.md) |
-| [`arxiv-2112.04275`](dossiers/arxiv-2112.04275.md) |
 | [`mo-239311`](dossiers/mo-239311.md) |
 | [`arxiv-2404.01508`](dossiers/arxiv-2404.01508.md) |
 | [`mo-321119`](dossiers/mo-321119.md) |
