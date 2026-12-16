@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,200 dossiers waiting to submit.**
+**14,225 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14219,3 +14219,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`OeisA179537.conjecture1`](dossiers/OeisA179537.conjecture1.md) |
 | [`MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_real`](dossiers/MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_real.md) |
 | [`MonochromaticQuantumGraph.eqSystem16_no_solution_d3`](dossiers/MonochromaticQuantumGraph.eqSystem16_no_solution_d3.md) |
+| [`Green41.green_41.variants.kravitz_leng`](dossiers/Green41.green_41.variants.kravitz_leng.md) |
+| [`Erdos934.erdos_934.variants.lower_large_t`](dossiers/Erdos934.erdos_934.variants.lower_large_t.md) |
+| [`Constant7a.irrationalityExponent_of_algebraic`](dossiers/Constant7a.irrationalityExponent_of_algebraic.md) |
+| [`Erdos793.erdos_793`](dossiers/Erdos793.erdos_793.md) |
+| [`Erdos245.erdos_245`](dossiers/Erdos245.erdos_245.md) |
+| [`Green93.green_93.variants.konyagin`](dossiers/Green93.green_93.variants.konyagin.md) |
+| [`Erdos1130.erdos_1130.variants.erdos_inequality_canonical`](dossiers/Erdos1130.erdos_1130.variants.erdos_inequality_canonical.md) |
+| [`Erdos283.erdos_283.variants.van_doorn_linear`](dossiers/Erdos283.erdos_283.variants.van_doorn_linear.md) |
+| [`Erdos999.erdos_999.variants.erdos`](dossiers/Erdos999.erdos_999.variants.erdos.md) |
+| [`Erdos351.erdos_351.variants.X_sq`](dossiers/Erdos351.erdos_351.variants.X_sq.md) |
+| [`Erdos118.erdos_118.variants.larson`](dossiers/Erdos118.erdos_118.variants.larson.md) |
+| [`Kaplansky.direct_finiteness_conjecture.variants.char_two`](dossiers/Kaplansky.direct_finiteness_conjecture.variants.char_two.md) |
+| [`Erdos522.erdos_522.variants.yakir_solution`](dossiers/Erdos522.erdos_522.variants.yakir_solution.md) |
+| [`FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field`](dossiers/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field.md) |
+| [`mo-264567`](dossiers/mo-264567.md) |
+| [`mo-435160`](dossiers/mo-435160.md) |
+| [`mo-510181`](dossiers/mo-510181.md) |
+| [`mo-115508`](dossiers/mo-115508.md) |
+| [`arxiv-2201.11763`](dossiers/arxiv-2201.11763.md) |
+| [`mo-479178`](dossiers/mo-479178.md) |
+| [`arxiv-1912.07129`](dossiers/arxiv-1912.07129.md) |
+| [`mo-209527`](dossiers/mo-209527.md) |
+| [`oeis-a334501`](dossiers/oeis-a334501.md) |
+| [`mo-218521`](dossiers/mo-218521.md) |
+| [`oeis-a000276`](dossiers/oeis-a000276.md) |
