@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,275 dossiers waiting to submit.**
+**14,300 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14294,3 +14294,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a303255`](dossiers/oeis-a303255.md) |
 | [`oeis-a349957`](dossiers/oeis-a349957.md) |
 | [`oeis-a357880`](dossiers/oeis-a357880.md) |
+| [`opg-crossing-sequences`](dossiers/opg-crossing-sequences.md) |
+| [`wp-berry-tabor-conjecture-in-quantum-chaos`](dossiers/wp-berry-tabor-conjecture-in-quantum-chaos.md) |
+| [`wp-brumer-stark-conjecture`](dossiers/wp-brumer-stark-conjecture.md) |
+| [`wp-serre-s-conjecture-ii`](dossiers/wp-serre-s-conjecture-ii.md) |
+| [`PudlakFiniteDomain.sat_no_p_optimal_proof_system`](dossiers/PudlakFiniteDomain.sat_no_p_optimal_proof_system.md) |
+| [`arxiv-2508.16152`](dossiers/arxiv-2508.16152.md) |
+| [`higman-porc-conjecture`](dossiers/higman-porc-conjecture.md) |
+| [`oeis-a010846`](dossiers/oeis-a010846.md) |
+| [`oeis-a239207`](dossiers/oeis-a239207.md) |
+| [`oeis-a265211`](dossiers/oeis-a265211.md) |
+| [`oeis-a266968`](dossiers/oeis-a266968.md) |
+| [`oeis-a320722`](dossiers/oeis-a320722.md) |
+| [`oeis-a330165`](dossiers/oeis-a330165.md) |
+| [`oeis-a380137`](dossiers/oeis-a380137.md) |
+| [`arxiv-1908.03647`](dossiers/arxiv-1908.03647.md) |
+| [`arxiv-2103.10004`](dossiers/arxiv-2103.10004.md) |
+| [`arxiv-2210.13935`](dossiers/arxiv-2210.13935.md) |
+| [`mo-303500`](dossiers/mo-303500.md) |
+| [`oeis-a078720`](dossiers/oeis-a078720.md) |
+| [`oeis-a192056`](dossiers/oeis-a192056.md) |
+| [`oeis-a246779`](dossiers/oeis-a246779.md) |
+| [`oeis-a257903`](dossiers/oeis-a257903.md) |
+| [`oeis-a280444`](dossiers/oeis-a280444.md) |
+| [`oeis-a338347`](dossiers/oeis-a338347.md) |
+| [`opg-sum-of-prime-and-semiprime-conjecture`](dossiers/opg-sum-of-prime-and-semiprime-conjecture.md) |
