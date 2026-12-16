@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,050 dossiers waiting to submit.**
+**14,075 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14069,3 +14069,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-433461`](dossiers/mo-433461.md) |
 | [`mo-365457`](dossiers/mo-365457.md) |
 | [`mo-402945`](dossiers/mo-402945.md) |
+| [`Erdos1087.erdos_1087.variants.upper`](dossiers/Erdos1087.erdos_1087.variants.upper.md) |
+| [`OeisA183129.a_3`](dossiers/OeisA183129.a_3.md) |
+| [`SmallCohenMacaulayModules.isBalancedBigCohenMacaulay_iff_isSmallCohenMacaulay`](dossiers/SmallCohenMacaulayModules.isBalancedBigCohenMacaulay_iff_isSmallCohenMacaulay.md) |
+| [`OeisA100475.conjecture`](dossiers/OeisA100475.conjecture.md) |
+| [`Erdos920.erdos_920.variants.upper_bound`](dossiers/Erdos920.erdos_920.variants.upper_bound.md) |
+| [`Erdos619.erdos_619.variants.h_five_le`](dossiers/Erdos619.erdos_619.variants.h_five_le.md) |
+| [`Erdos1092.f_asymptotic_2`](dossiers/Erdos1092.f_asymptotic_2.md) |
+| [`Erdos348.erdos_348`](dossiers/Erdos348.erdos_348.md) |
+| [`PollocksConjecture.pollock_tetrahedral.ncard_exceptions`](dossiers/PollocksConjecture.pollock_tetrahedral.ncard_exceptions.md) |
+| [`EulerBrick.cuboid_perfect_euler_brick`](dossiers/EulerBrick.cuboid_perfect_euler_brick.md) |
+| [`OeisA158110.a_1`](dossiers/OeisA158110.a_1.md) |
+| [`Erdos1085.erdos_1085.variants.upper_lower_d5_odd`](dossiers/Erdos1085.erdos_1085.variants.upper_lower_d5_odd.md) |
+| [`OeisA181084.a_0`](dossiers/OeisA181084.a_0.md) |
+| [`Erdos214.erdos_214.variants.bounds`](dossiers/Erdos214.erdos_214.variants.bounds.md) |
+| [`Erdos1109.erdos_1109.variants.erdos_sarkozy_upper`](dossiers/Erdos1109.erdos_1109.variants.erdos_sarkozy_upper.md) |
+| [`NoetherProblem.noether_problem.variants.three`](dossiers/NoetherProblem.noether_problem.variants.three.md) |
+| [`Erdos174.erdos_174.variants.graham`](dossiers/Erdos174.erdos_174.variants.graham.md) |
+| [`Erdos60.erdos_60.variants.he_ma_yang`](dossiers/Erdos60.erdos_60.variants.he_ma_yang.md) |
+| [`Gourevitch.gourevitch_series_identity`](dossiers/Gourevitch.gourevitch_series_identity.md) |
+| [`Erdos670.erdos_670.variants.uniform_in_dim`](dossiers/Erdos670.erdos_670.variants.uniform_in_dim.md) |
+| [`EswarathasanLevineConjecture.harmonicNumDivisibleSet_two_empty`](dossiers/EswarathasanLevineConjecture.harmonicNumDivisibleSet_two_empty.md) |
+| [`Erdos416.erdos_416.variants.Pillai`](dossiers/Erdos416.erdos_416.variants.Pillai.md) |
+| [`PudlakFiniteDomain.tfnp_no_complete_problem.variants.exists_of_NP_eq_coNP`](dossiers/PudlakFiniteDomain.tfnp_no_complete_problem.variants.exists_of_NP_eq_coNP.md) |
+| [`Erdos1189.erdos_1189.parts.iv`](dossiers/Erdos1189.erdos_1189.parts.iv.md) |
+| [`Green32.green_32.variants.sh20_general`](dossiers/Green32.green_32.variants.sh20_general.md) |
