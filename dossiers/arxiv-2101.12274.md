@@ -1,6 +1,6 @@
 # A logarithm bound and a product-expansion estimate
 
-**Left to Solve ID** `arxiv-2101.12274` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2101.12274) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/statements/arxiv-2101.12274.lean#L35-L42)
+**Left to Solve ID** `arxiv-2101.12274` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2101.12274) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2101.12274.lean#L35-L42)
 
 ## Summary
 
@@ -8,7 +8,7 @@ The paper's two lemmas bound the imaginary part of a difference of logarithms by
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2101_12274.main`](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/statements/arxiv-2101.12274.lean#L35-L42) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/proofs/arxiv-2101.12274.lean#L165-L166); there are no reduction files or intermediate leaves. [#1065396] [#289338]
+The root [`OMA.S_arxiv_2101_12274.main`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2101.12274.lean#L35-L42) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/proofs/arxiv-2101.12274.lean#L165-L166); there are no reduction files or intermediate leaves. [#1065396] [#289338]
 
 ## Open hypotheses
 
@@ -31,4 +31,4 @@ For the first lemma, the proof writes the difference of the exponentials as the 
 
 The proofs are elementary estimates with explicit constants. A concrete next step is to optimize the constants in the strip estimate, which would improve the small-data well-posedness interval for the derivative nonlinear Schrodinger equation in the paper. [#289338]
 
-**Verification (2026-12-14).** Wiki index `7125233f69b1efe5a8216d40eee4dec199a40913`. Pinned Git blobs: `statements/arxiv-2101.12274.lean` sha1 `c6888edadd30f5f5195f5be7615f6c75822189bf` (sha256 `b9f94babc1ae68f207387b1ec1495a73cb04b679907324a2d265fbf5dcf79552`) and `proofs/arxiv-2101.12274.lean` sha1 `149cc7a25c15df46ffcf5770f1b9eafaa08dcde1` (sha256 `4827474c826740a7109c507109a7745bfa3c44a7d4a53565c8be8d8815b51989`); both byte-identical at upstream `main` `d1096cd55a43611897c49f623cdc6e63cf95f286`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1065396] [#289338]
+**Verification (2026-12-15).** Wiki index `da08ab19f6e3bce1d135ce246a56454c87b01c93`. Pinned Git blobs: `statements/arxiv-2101.12274.lean` sha1 `c6888edadd30f5f5195f5be7615f6c75822189bf` (sha256 `b9f94babc1ae68f207387b1ec1495a73cb04b679907324a2d265fbf5dcf79552`) and `proofs/arxiv-2101.12274.lean` sha1 `149cc7a25c15df46ffcf5770f1b9eafaa08dcde1` (sha256 `4827474c826740a7109c507109a7745bfa3c44a7d4a53565c8be8d8815b51989`); both byte-identical at upstream `main` `b2ce971f9c090f986e927378c6d7aa1451d2f8d5`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1065396] [#289338]
