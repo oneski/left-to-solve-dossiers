@@ -2704,36 +2704,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 6 of 9 -->
 
-### [arxiv-2610.25035](https://wiki.lefttosolve.com/api/task/arxiv-2610.25035)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Saddle self-adjoint maps have at most one eigenvalue of each sign
-
-### [arxiv-2610.31655](https://wiki.lefttosolve.com/api/task/arxiv-2610.31655)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Commutation of structural minors with right-cleared columns
-
-### [arxiv-2610.34398](https://wiki.lefttosolve.com/api/task/arxiv-2610.34398)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Left approximations by summands and by their quotients
-
-### [arxiv-2611.05527](https://wiki.lefttosolve.com/api/task/arxiv-2611.05527)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bregman divergence under convex and affine additions
-
-### [arxiv-2611.19679](https://wiki.lefttosolve.com/api/task/arxiv-2611.19679)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The collision-time optimality principle along the prediction
-
 ### [Bugeaud01.problem_10_2](https://wiki.lefttosolve.com/api/task/Bugeaud01.problem_10_2)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2746,119 +2716,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1170
 
-### [mo-104582](https://wiki.lefttosolve.com/api/task/mo-104582)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the set of real-valued lower semi-continuous functions measurable in epigraph topology?
-
-### [mo-111344](https://wiki.lefttosolve.com/api/task/mo-111344)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Invertibility of a finite-dimensional Gram matrix
-
-### [mo-111420](https://wiki.lefttosolve.com/api/task/mo-111420)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Question about the balance of a signed graph construction
-
-### [mo-119910](https://wiki.lefttosolve.com/api/task/mo-119910)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: How similar or different are dense subgroups of a compact group?
-
-### [mo-121134](https://wiki.lefttosolve.com/api/task/mo-121134)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-121134
-
-### [mo-125470](https://wiki.lefttosolve.com/api/task/mo-125470)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Commutativity of convolution over a finite group
-
 ### [mo-126549](https://wiki.lefttosolve.com/api/task/mo-126549)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A probability problem
-
-### [mo-134092](https://wiki.lefttosolve.com/api/task/mo-134092)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Exact membership of a binary vector in a real affine span
-
-### [mo-137839](https://wiki.lefttosolve.com/api/task/mo-137839)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When a Whitney stratification has no stratum of codimension one?
-
-### [mo-140631](https://wiki.lefttosolve.com/api/task/mo-140631)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Localisation of injectives
-
-### [mo-144206](https://wiki.lefttosolve.com/api/task/mo-144206)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The periodic resolution for the dual numbers
-
-### [mo-148816](https://wiki.lefttosolve.com/api/task/mo-148816)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Best convergence rate for convolutions on `ℤ/pℤ`
-
-### [mo-149802](https://wiki.lefttosolve.com/api/task/mo-149802)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Kleene theorem
-
-### [mo-151399](https://wiki.lefttosolve.com/api/task/mo-151399)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-151399
-
-### [mo-15229](https://wiki.lefttosolve.com/api/task/mo-15229)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: In what way do exact sequences of Lie ideals integrate to the category of groups?
-
-### [mo-153059](https://wiki.lefttosolve.com/api/task/mo-153059)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Balanced ternary: c · (1, 3, ..., 3^(n-1)) + (1 + 3 + ... + 3^(n-1)) runs once over 0, ..., 3^n - 1
-
-### [mo-156072](https://wiki.lefttosolve.com/api/task/mo-156072)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-156072
-
-### [mo-158649](https://wiki.lefttosolve.com/api/task/mo-158649)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sort of units for the Yoneda product
-
-### [mo-159779](https://wiki.lefttosolve.com/api/task/mo-159779)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The eigenvalues of [[A, B], [B, A]] are those of A + B together with those of A - B
 
 ### [mo-161481](https://wiki.lefttosolve.com/api/task/mo-161481)
 
