@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,325 dossiers waiting to submit.**
+**14,350 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14344,3 +14344,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a395495`](dossiers/oeis-a395495.md) |
 | [`oeis-a157616`](dossiers/oeis-a157616.md) |
 | [`mo-100816`](dossiers/mo-100816.md) |
+| [`mo-471923`](dossiers/mo-471923.md) |
+| [`mo-365481`](dossiers/mo-365481.md) |
+| [`mo-249540`](dossiers/mo-249540.md) |
+| [`arxiv-2310.09377`](dossiers/arxiv-2310.09377.md) |
+| [`oeis-a175406`](dossiers/oeis-a175406.md) |
+| [`arxiv-1805.03186`](dossiers/arxiv-1805.03186.md) |
+| [`mo-404548`](dossiers/mo-404548.md) |
+| [`oeis-a223951`](dossiers/oeis-a223951.md) |
+| [`mo-477903`](dossiers/mo-477903.md) |
+| [`mo-70391`](dossiers/mo-70391.md) |
+| [`oeis-a347834`](dossiers/oeis-a347834.md) |
+| [`oeis-a326169`](dossiers/oeis-a326169.md) |
+| [`opg-point-sets-with-no-empty-pentagon`](dossiers/opg-point-sets-with-no-empty-pentagon.md) |
+| [`mo-456570`](dossiers/mo-456570.md) |
+| [`mo-384550`](dossiers/mo-384550.md) |
+| [`mo-453792`](dossiers/mo-453792.md) |
+| [`oeis-a243930`](dossiers/oeis-a243930.md) |
+| [`mo-171797`](dossiers/mo-171797.md) |
+| [`mo-420098`](dossiers/mo-420098.md) |
+| [`oeis-a358696`](dossiers/oeis-a358696.md) |
+| [`oeis-a183982`](dossiers/oeis-a183982.md) |
+| [`oeis-a363321`](dossiers/oeis-a363321.md) |
+| [`mo-301799`](dossiers/mo-301799.md) |
+| [`oeis-a333563`](dossiers/oeis-a333563.md) |
+| [`oeis-a364515`](dossiers/oeis-a364515.md) |
