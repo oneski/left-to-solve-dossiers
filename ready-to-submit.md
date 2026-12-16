@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,950 dossiers waiting to submit.**
+**16,975 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -16969,3 +16969,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a231103`](dossiers/oeis-a231103.md) |
 | [`mo-466795`](dossiers/mo-466795.md) |
 | [`mo-476014`](dossiers/mo-476014.md) |
+| [`mo-503994`](dossiers/mo-503994.md) |
+| [`arxiv-2407.06929`](dossiers/arxiv-2407.06929.md) |
+| [`mo-404768`](dossiers/mo-404768.md) |
+| [`mo-381907`](dossiers/mo-381907.md) |
+| [`mo-408254`](dossiers/mo-408254.md) |
+| [`arxiv-2410.17681`](dossiers/arxiv-2410.17681.md) |
+| [`mo-488898`](dossiers/mo-488898.md) |
+| [`mo-492198`](dossiers/mo-492198.md) |
+| [`mo-225962`](dossiers/mo-225962.md) |
+| [`mo-427699`](dossiers/mo-427699.md) |
+| [`mo-155628`](dossiers/mo-155628.md) |
+| [`mo-282938`](dossiers/mo-282938.md) |
+| [`mo-464069`](dossiers/mo-464069.md) |
+| [`oeis-a314963`](dossiers/oeis-a314963.md) |
+| [`opg-turan-problem-for-10-cycles-in-the-hypercube`](dossiers/opg-turan-problem-for-10-cycles-in-the-hypercube.md) |
+| [`arxiv-1903.08625`](dossiers/arxiv-1903.08625.md) |
+| [`mo-168841`](dossiers/mo-168841.md) |
+| [`oeis-a277273`](dossiers/oeis-a277273.md) |
+| [`oeis-a096316`](dossiers/oeis-a096316.md) |
+| [`oeis-a267604`](dossiers/oeis-a267604.md) |
+| [`mo-88569`](dossiers/mo-88569.md) |
+| [`oeis-a263869`](dossiers/oeis-a263869.md) |
+| [`oeis-a308016`](dossiers/oeis-a308016.md) |
+| [`mo-299115`](dossiers/mo-299115.md) |
+| [`mo-280023`](dossiers/mo-280023.md) |
