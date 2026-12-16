@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,125 dossiers waiting to submit.**
+**14,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14144,3 +14144,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos269.erdos_269.variants.rational`](dossiers/Erdos269.erdos_269.variants.rational.md) |
 | [`Fuglede.FugledeConjecture.variants.dim_2`](dossiers/Fuglede.FugledeConjecture.variants.dim_2.md) |
 | [`Erdos1154.erdos_1154.variants.continuumHypothesis_field`](dossiers/Erdos1154.erdos_1154.variants.continuumHypothesis_field.md) |
+| [`mo-489738`](dossiers/mo-489738.md) |
+| [`mo-475156`](dossiers/mo-475156.md) |
+| [`mo-429788`](dossiers/mo-429788.md) |
+| [`mo-250110`](dossiers/mo-250110.md) |
+| [`oeis-a396659`](dossiers/oeis-a396659.md) |
+| [`arxiv-2405.14833`](dossiers/arxiv-2405.14833.md) |
+| [`mo-124851`](dossiers/mo-124851.md) |
+| [`mo-313775`](dossiers/mo-313775.md) |
+| [`mo-488719`](dossiers/mo-488719.md) |
+| [`mo-496296`](dossiers/mo-496296.md) |
+| [`mo-373281`](dossiers/mo-373281.md) |
+| [`mo-20971`](dossiers/mo-20971.md) |
+| [`arxiv-2507.02452`](dossiers/arxiv-2507.02452.md) |
+| [`mo-445501`](dossiers/mo-445501.md) |
+| [`arxiv-2309.00799`](dossiers/arxiv-2309.00799.md) |
+| [`mo-139449`](dossiers/mo-139449.md) |
+| [`Constant6a.c6a_upper_bound`](dossiers/Constant6a.c6a_upper_bound.md) |
+| [`Erdos477.erdos_477.variants.S_sq`](dossiers/Erdos477.erdos_477.variants.S_sq.md) |
+| [`Erdos91.erdos_91.test.dissimilar_circleSeven_wheelSeven`](dossiers/Erdos91.erdos_91.test.dissimilar_circleSeven_wheelSeven.md) |
+| [`Erdos770.erdos_770.variants.odd_h_unbounded`](dossiers/Erdos770.erdos_770.variants.odd_h_unbounded.md) |
+| [`Erdos1198.erdos_1198.variants.hindman`](dossiers/Erdos1198.erdos_1198.variants.hindman.md) |
+| [`WeaklyFirstCountable.exists_weakly_first_countable_not_first_countable`](dossiers/WeaklyFirstCountable.exists_weakly_first_countable_not_first_countable.md) |
+| [`Erdos1004.erdos_1004.variants.le_of_isDistinctTotientRun`](dossiers/Erdos1004.erdos_1004.variants.le_of_isDistinctTotientRun.md) |
+| [`Erdos1055.exists_p`](dossiers/Erdos1055.exists_p.md) |
+| [`BurningNumberConjecture.burning_number_conjecture.variants.path`](dossiers/BurningNumberConjecture.burning_number_conjecture.variants.path.md) |
