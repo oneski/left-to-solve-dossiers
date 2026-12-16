@@ -1,34 +1,29 @@
 # Artin's Conjecture on Primitive Roots — part ii power squarefreePart not modeq one
 
-**Left to Solve ID** `ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one`
+**Left to Solve ID** `ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one)
 
-Establish the Artin primitive-root density in the odd-power, non-1-modulo-4 squarefree-part case through the chosen conditional route. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean#L202) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one)
+## Summary
 
-## Reduction and accepted work
+This variant asks for the primitive-root density for an odd perfect power with the specified squarefree-part restriction. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one) and the pinned reduction target below.
 
-The linked reductions are conditional implications, not proofs of their hypotheses. Follow them in order to the displayed remaining inputs; accepted siblings, when listed, close only their own branches. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.lean)
+`theorem artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one (a m b : ℕ) (ha : a = b ^ m) (hb : ∀ u v, 1 < u → b ≠ v^u) (hm₁ : 1 < m) (hm₂ : Odd m) (hb' : ¬ b.squarefreePart ≡ 1 [MOD 4]) : (S a).HasDensity (ArtinConstant * powCorrectionFactor m) {p | p.Prime}`
 
-The selected route lists its open inputs below.
+## Reduction tree
 
+The accepted H2 is the conditional density theorem assuming the Hooley hypothesis. The remaining H1 asks for the extended Riemann hypothesis over every number field. [ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1](https://github.com/lefttosolve2/open-math-agents/blob/47720e717a2b732de1be6f1b5f98e4b5948bf838/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.lean#L36-L39) [#830981] derives its target conditionally from `H1 → H2`. [Accepted proof of ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/47720e717a2b732de1be6f1b5f98e4b5948bf838/proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.H2.lean#L11365-L11399) [#830980]
 
+## Open hypotheses
 
-## Remaining Lean goal
+- [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/47720e717a2b732de1be6f1b5f98e4b5948bf838/reductions/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.lean#L25-L26) [#830979]
 
-- `ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.H1` · [Lean declaration 801281](https://wiki.lefttosolve.com/api/decl/801281).
+  `∀ (K : Type) [Field K] [NumberField K], ExtendedRiemannHypothesis K`
 
-```lean
-∀ (K : Type) [Field K] [NumberField K], ExtendedRiemannHypothesis K
-```
-- `ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.H2` · [Lean declaration 801282](https://wiki.lefttosolve.com/api/decl/801282).
+## Useful lemmas
 
-```lean
-∀ (a m b : ℕ), a = b ^ m → (∀ u v, 1 < u → b ≠ v ^ u) → 1 < m → Odd m → ¬ b.squarefreePart ≡ 1 [MOD 4] → HooleyHypothesis a → (S a).HasDensity (ArtinConstant * powCorrectionFactor m) {p | p.Prime}
-```
+The selected route uses `ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1`. Other indexed declarations include H2 (solved) [#830980]. [#830981]
 
-## Proof lead
+## Attempts and obstacles
 
-Separate the global extended Riemann hypothesis leaf from the conditional density calculation. For the latter, expand HooleyHypothesis and derive the Kummer splitting densities with the odd perfect-power correction, retaining the squarefree-part congruence. A conditional proof of the density does not discharge the universal ERH hypothesis. This is an unverified research lead.
+Proposed approach, unverified. Isolate the specialization to the fields actually used by the reduction before attempting a weaker alternative route. A theorem restricted to those fields would require changing the reduction because H1 itself quantifies over all number fields. [#830979]
 
-## Verification
-
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.lean`, `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.H1.lean`, `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. No proof computation or `oma.sh check` was run; desk leases and pending submissions were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one)
+Reviewed 2026-12-16 UTC at wiki index `47720e717a2b732de1be6f1b5f98e4b5948bf838`. The cited source files agree with upstream main `606abe666fa64fde22d2c78477324cf47ff20e88`. Checked `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.lean`, `proofs/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.H1.lean`. Source review only, without local Lean execution.
