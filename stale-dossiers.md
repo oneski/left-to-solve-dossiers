@@ -734,12 +734,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 420 — ii
 
-### [Erdos967.erdos_967.variants.two_three_five](https://wiki.lefttosolve.com/api/task/Erdos967.erdos_967.variants.two_three_five)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 967 — two three five
-
 ### [mo-322491](https://wiki.lefttosolve.com/api/task/mo-322491)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -878,12 +872,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Do the Henson graphs have the finite model property?
 
-### [arxiv-1905.02856](https://wiki.lefttosolve.com/api/task/arxiv-1905.02856)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-1905.02856
-
 ### [Arxiv.2001.02665.ringel_conjecture_large](https://wiki.lefttosolve.com/api/task/Arxiv.2001.02665.ringel_conjecture_large)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -907,18 +895,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Four exponentials conjecture
-
-### [mo-209236](https://wiki.lefttosolve.com/api/task/mo-209236)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The hexagonal unit-frequency cosine sum
-
-### [mo-479710](https://wiki.lefttosolve.com/api/task/mo-479710)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Density of ones in the Ehrenfeucht–Mycielski sequence
 
 ### [mo-495403](https://wiki.lefttosolve.com/api/task/mo-495403)
 
@@ -1034,12 +1010,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A279756: smallest prime p ≥ prime(n) with p ≡ 2 (mod prime(n))
 
-### [oeis-a288249](https://wiki.lefttosolve.com/api/task/oeis-a288249)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A288249: conjectured closed form for large n
-
 ### [oeis-a324713](https://wiki.lefttosolve.com/api/task/oeis-a324713)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1100,12 +1070,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers — conjecture3
 
-### [OeisA237578.conjecture_3](https://wiki.lefttosolve.com/api/task/OeisA237578.conjecture_3)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of $0 < k < n$ such that $\pi(kn)$ is prime — conjecture 3
-
 ### [opg-pebbling-a-cartesian-product](https://wiki.lefttosolve.com/api/task/opg-pebbling-a-cartesian-product)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1129,12 +1093,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2305.00279
-
-### [arxiv-2610.12078](https://wiki.lefttosolve.com/api/task/arxiv-2610.12078)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Linear syzygies and linear subspaces whose lines are multisecant
 
 ### [arxiv-2610.34772](https://wiki.lefttosolve.com/api/task/arxiv-2610.34772)
 

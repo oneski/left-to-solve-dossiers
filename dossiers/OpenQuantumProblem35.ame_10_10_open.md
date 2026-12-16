@@ -1,39 +1,36 @@
+# Open Quantum Problem 35: existence of absolutely maximally entangled pure states — ame 10 10 open
+
+**Left to Solve ID** `OpenQuantumProblem35.ame_10_10_open` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OpenQuantumProblem35.ame_10_10_open)
+
 ## Summary
 
-**Open Quantum Problem 35: existence of absolutely maximally entangled pure states — ame 10 10 open** · Left to Solve ID `OpenQuantumProblem35.ame_10_10_open` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OpenQuantumProblem35.ame_10_10_open) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L219-L246) [#976982]
-
-The remaining ten-party, ten-level construction asks for a normalized vector with vanishing low-weight shift-phase sums. [#976982]
+Establish existence of an absolutely maximally entangled state on ten systems of local dimension ten. [Imported statement](https://wiki.lefttosolve.com/api/brief/OpenQuantumProblem35.ame_10_10_open)
 
 ## Reduction tree
 
-Frontier route [`OpenQuantumProblem35.ame_10_10_open.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L219-L246) [#976982] derives `OpenQuantumProblem35.ame_10_10_open` from H1, H2. [#976982]
-Additional reduction [`OpenQuantumProblem35.ame_10_10_open.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/OpenQuantumProblem35.ame_10_10_open.R2.lean#L104-L108) [#2465878] derives `OpenQuantumProblem35.ame_10_10_open` from H1, H2. [#976982]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/OpenQuantumProblem35.ame_10_10_open.R1.H2.lean#L171) establishes [`OpenQuantumProblem35.ame_10_10_open.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L42-L56) [#976974].
+The current route uses OpenQuantumProblem35.ame_10_10_open.R1. Its remaining leaves are listed below.
+
+[`OpenQuantumProblem35.ame_10_10_open.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L219-L246) [#976982] is conditional on `H1 → H2 → type_of% @OpenQuantumProblem35.ame_10_10_open`.
+[`OpenQuantumProblem35.ame_10_10_open.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R2.lean#L104-L108) [#2465878] is conditional on `H1 → H2 → type_of% @OpenQuantumProblem35.ame_10_10_open`.
+[Proof of OpenQuantumProblem35.ame_10_10_open.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/proofs/OpenQuantumProblem35.ame_10_10_open.R1.H2.lean#L171-L189) [#976974]
+[Proof of OpenQuantumProblem35.ame_10_10_open.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/proofs/OpenQuantumProblem35.ame_10_10_open.R2.H2.lean#L10-L114) [#2465874]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#976982]
+- [`OpenQuantumProblem35.ame_10_10_open.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L28-L39) [#976973]
 
-[`OpenQuantumProblem35.ame_10_10_open.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L28-L39) [#976973]
-
-```lean
-∃ ψ : StateVector 10 10, IsNormalized ψ ∧ ∀ (a b : Config 10 10), let wt := (Finset.univ.filter fun j : Fin 10 => (a j).1 ≠ 0 ∨ (b j).1 ≠ 0).card 1 ≤ wt → wt ≤ 5 → ∑ x : Config 10 10, star (ψ x) * (∏ j : Fin 10, Complex.exp (2 * Real.pi * Complex.I * (((b j).1 * (x j).1 : ℕ) : ℂ) / (10 : ℂ))) * ψ (fun j => ⟨((x j).1 + (a j).1) % 10, Nat.mod_lt _ (by decide)⟩) = 0
-```
+  `∃ ψ : StateVector 10 10, IsNormalized ψ ∧ ∀ (a b : Config 10 10), let wt := (Finset.univ.filter fun j : Fin 10 => (a j).1 ≠ 0 ∨ (b j).1 ≠ 0).card 1 ≤ wt → wt ≤ 5 → ∑ x : Config 10 10, star (ψ x) * (∏ j : Fin 10, Complex.exp (2 * Real.pi * Complex.I * (((b j).1 * (x j).1 : ℕ) : ℂ) / (10 : ℂ))) * ψ (fun j => ⟨((x j).1 + (a j).1) % 10, Nat.mod_lt _ (by decide)⟩) = 0`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For zero shift rewrite the equations as Fourier coefficients of projected squared amplitudes. Use character inversion to force uniform marginals, then look for phases cancelling the nonzero-shift overlap sums. [#976973]
+The accepted R1.H2 converts vanishing low-weight displacement expectations into the required marginal condition. The missing object is a single normalized state satisfying every weight-one through weight-five test.
+
+- [`OpenQuantumProblem35.ame_10_10_open.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R2.lean#L44-L48) [#2465873] (open) `∃ C : Finset (Config 10 10), C.card = 10 ^ 5 ∧ ∀ c ∈ C, ∀ c' ∈ C, c ≠ c' → 6 ≤ (Finset.univ.filter (fun i : Fin 10 => c i ≠ c' i)).card`
+- [`OpenQuantumProblem35.ame_10_10_open.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L42-L56) [#976974] (solved) `∀ (n d m : ℕ) (hd : 2 ≤ d) (hm : m ≤ n) (ψ : StateVector n d), IsNormalized ψ → (∀ (a b : Config m d), (∃ i : Fin m, (a i).1 ≠ 0 ∨ (b i).1 ≠ 0) → ∑ x : Config n d, star (ψ x) * (∏ i : Fin m, Complex.exp (2 * Real.pi * Complex.I * (((b i).1 * (x (leftIndex hm i)).1 : ℕ) : ℂ) / (d : ℂ))) * ψ (fun j => if hj : j.1 < m then ⟨((x j).1 + (a ⟨j.1, hj⟩).1) % d, Nat.mod_lt _ (by omega)⟩ else x j) = 0) → HasMaximallyMixedFirstReduction (n := n) (d := d) m hm ψ`
+- [`OpenQuantumProblem35.ame_10_10_open.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R2.lean#L53-L59) [#2465874] (solved) `∀ (C : Finset (Config 10 10)), C.card = 10 ^ 5 → (∀ c ∈ C, ∀ c' ∈ C, c ≠ c' → 6 ≤ (Finset.univ.filter (fun i : Fin 10 => c i ≠ c' i)).card) → ∀ π : Equiv.Perm (Fin 10), HasMaximallyMixedFirstReduction (n := 10) (d := 10) (10 / 2) (Nat.div_le_self 10 2) (permuteState π (mkStateVector fun x : Config 10 10 => if x ∈ C then ((Real.sqrt (10 ^ 5 : ℝ))⁻¹ : ℂ) else 0))`
 
 ## Attempts and obstacles
 
-Balanced marginal probabilities do not imply vanishing off-diagonal correlations. Those equations involve products of distinct amplitudes. [#976973]
+Proposed certificate. For a support with phases given by tenth roots, group each shifted overlap by its phase exponent modulo ten. Equal counts at residues r and r+5 suffice for cancellation. Verify normalization independently and include the pure phase tests with zero shift. No such support is certified here.
 
-Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#976982]
-
-Pending work by proof path
-
-- `proofs/OpenQuantumProblem35.ame_10_10_open.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/OpenQuantumProblem35.ame_10_10_open.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/OpenQuantumProblem35.ame_10_10_open.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/OpenQuantumProblem35.ame_10_10_open.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/OpenQuantumProblem35.ame_10_10_open.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-16 at wiki index `4651e135645a3d1c35b01eb0e33b299d218f52c6` against upstream main `beff336c0615e4982f861e6bb4916f6e7bdcd50a`. Checked paths `proofs/OpenQuantumProblem35.ame_10_10_open.R1.H1.lean` `proofs/OpenQuantumProblem35.ame_10_10_open.R1.H2.lean` `proofs/OpenQuantumProblem35.ame_10_10_open.R2.H2.lean` `proofs/OpenQuantumProblem35.ame_10_10_open.lean` `reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean` `reductions/OpenQuantumProblem35.ame_10_10_open.R2.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.
