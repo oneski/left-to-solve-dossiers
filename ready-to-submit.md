@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,275 dossiers waiting to submit.**
+**14,300 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14294,3 +14294,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a289118`](dossiers/oeis-a289118.md) |
 | [`oeis-a257717`](dossiers/oeis-a257717.md) |
 | [`mo-435157`](dossiers/mo-435157.md) |
+| [`oeis-a234309`](dossiers/oeis-a234309.md) |
+| [`oeis-a307628`](dossiers/oeis-a307628.md) |
+| [`arxiv-2012.13070`](dossiers/arxiv-2012.13070.md) |
+| [`erdos-1208`](dossiers/erdos-1208.md) |
+| [`oeis-a374068`](dossiers/oeis-a374068.md) |
+| [`oeis-a379652`](dossiers/oeis-a379652.md) |
+| [`arxiv-2507.05732`](dossiers/arxiv-2507.05732.md) |
+| [`oeis-a282463`](dossiers/oeis-a282463.md) |
+| [`arxiv-2610.34320`](dossiers/arxiv-2610.34320.md) |
+| [`oeis-a350543`](dossiers/oeis-a350543.md) |
+| [`oeis-a275604`](dossiers/oeis-a275604.md) |
+| [`wp-unknotting-problem`](dossiers/wp-unknotting-problem.md) |
+| [`mo-362458`](dossiers/mo-362458.md) |
+| [`wp-borromean-rings`](dossiers/wp-borromean-rings.md) |
+| [`mo-390617`](dossiers/mo-390617.md) |
+| [`wp-section-conjecture`](dossiers/wp-section-conjecture.md) |
+| [`Erdos1101.erdos_1101.parts.i`](dossiers/Erdos1101.erdos_1101.parts.i.md) |
+| [`oeis-a263399`](dossiers/oeis-a263399.md) |
+| [`wp-more-than-seven-faces`](dossiers/wp-more-than-seven-faces.md) |
+| [`mo-407685`](dossiers/mo-407685.md) |
+| [`oeis-a259503`](dossiers/oeis-a259503.md) |
+| [`opg-partitioning-edge-connectivity`](dossiers/opg-partitioning-edge-connectivity.md) |
+| [`oeis-a357062`](dossiers/oeis-a357062.md) |
+| [`opg-grahams-conjecture-on-tree-reconstruction`](dossiers/opg-grahams-conjecture-on-tree-reconstruction.md) |
+| [`wp-does-the-partition-principle-pp-imply-the-axiom-of-choice-ac`](dossiers/wp-does-the-partition-principle-pp-imply-the-axiom-of-choice-ac.md) |
