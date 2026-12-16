@@ -1,0 +1,34 @@
+# Erdős Problem 269 — rational
+
+**Left to Solve ID** `Erdos269.erdos_269.variants.rational`
+
+Let $P$ be a finite set of primes with $/P/ \ge 2$ and let $\{a_1 < a_2 < \dots\}$ be the set of positive integers whose prime factors are all in $P$. Is the sum $$ \sum_{n=1}^\infty \frac{1}{[a_1,\ldots,a_n]} $$ rational? The exact problem statement is marked disproved in the live frontier and is refuted by the accepted proof result. [#152317]
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos269.erdos_269.variants.rational) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L1113-L1118) [#152317]
+
+## Reduction and accepted work
+
+There are no reduction files and no statement file: the pinned tree contains only `proofs/Erdos269.erdos_269.variants.rational.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L1113-L1118) has status `proved`. The proof file also declares [`E269.P23`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L21) (“The prime set {2, 3}, as the coercion of a Finset (the form the target uses).”), [`E269.e`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L24) (“e(j) = ⌊j log₂ 3⌋.”), [`E269.f`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L27) (“f(i) = ⌊i log₃ 2⌋.”), [`E269.t`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L30) (“t_j = 1 / (3^j 2^{e(j)}).”), [`E269.S1`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L33) (“S1 = Σ_i 1 / (2^i 3^{f(i)}).”), [`E269.S2`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L36) and 60 further declarations alongside the closing result declaration at [line 1113](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L1113). The accepted proof file `proofs/Erdos269.erdos_269.variants.rational.lean` has 1118 lines (namespace `E269`) and 67 parsed declarations; the closing [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L1113-L1118) occupies lines 1113–1118. Tactics appearing in that closing proof region include `intro, have, simp, rcases, norm_num, decide, exact`. Declarations visible in the closing proof term include [`E269.not_rational`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L1061). The proof file’s module documentation records: “### Generic facts about Int.floor / Int.fract of a sum”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#152317]
+
+The live frontier is settled rather than reduced: `settled=true`, `disproved=true`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#152317]
+
+## Remaining Lean goal
+
+None open. The frontier has zero leaves and the brief statement is disproved by [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L1113-L1118).
+
+```lean
+∀ᵉ (P : Finset ℕ) (h : ∀ p ∈ P, p.Prime) (h_card : P.card ≥ 2),
+    ∃ (q : ℚ), q = (series (P : Set ℕ))
+```
+
+The statement recorded in the brief features universal quantification, existential quantification, non-strict inequality, and equality. The accepted declaration has recorded signature `¬ (type_of% @Erdos269.erdos_269.variants.rational)`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#152317]
+
+## Proof lead
+
+No proof work remains for the literal statement: it is disproved by accepted [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L1113-L1118). For a nearby target, the concrete adaptation entry point is [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L1113-L1118) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`E269.not_rational`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos269.erdos_269.variants.rational.lean#L1061); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#152317]
+
+The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Erdos269.erdos_269.variants.rational.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#152317]
+
+## Verification
+
+Checked 2026-12-16 (UTC) against wiki pinned index `a4dd6cb7e783da36c1a3be2525340f801de56071`, served declaration index `55881be5430512849883044015b6021ac5f13eb7` and upstream `main` `ab4b7db5de9e2104867cfc41ed43a0676bbb7fe9`. Exact accepted result path: `proofs/Erdos269.erdos_269.variants.rational.lean` lines 1113–1118 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Erdos269.erdos_269.variants.rational.lean` sha1 `f34e7751e0c79d4a106a614c31e47376b1e73990` (sha256 `cccb1f1374fb5ce1b6263c3ebdd545e298f47c66bf9c777a0816ffbb5fb1c084`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `ab4b7db5de9e2104867cfc41ed43a0676bbb7fe9`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#152317]

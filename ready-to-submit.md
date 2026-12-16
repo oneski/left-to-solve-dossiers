@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,125 dossiers waiting to submit.**
+**14,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14144,3 +14144,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos997.erdos_997.variants.irrational`](dossiers/Erdos997.erdos_997.variants.irrational.md) |
 | [`BranchingVAS.reachability_decidable`](dossiers/BranchingVAS.reachability_decidable.md) |
 | [`Erdos239.erdos_239`](dossiers/Erdos239.erdos_239.md) |
+| [`Erdos137.erdos_137.variants.perfect_power`](dossiers/Erdos137.erdos_137.variants.perfect_power.md) |
+| [`ChebyshevBias.littlewood_mod_four_sign_changes`](dossiers/ChebyshevBias.littlewood_mod_four_sign_changes.md) |
+| [`Erdos375.erdos_375.variants.log`](dossiers/Erdos375.erdos_375.variants.log.md) |
+| [`Erdos393.erdos_393.variants.bui_pratt_zaharescu`](dossiers/Erdos393.erdos_393.variants.bui_pratt_zaharescu.md) |
+| [`Erdos910.erdos_910.parts.ii`](dossiers/Erdos910.erdos_910.parts.ii.md) |
+| [`OeisA1818.conjecture2`](dossiers/OeisA1818.conjecture2.md) |
+| [`Erdos294.erdos_294`](dossiers/Erdos294.erdos_294.md) |
+| [`Erdos946.erdos_946.variants.heathbrown_lower_bound`](dossiers/Erdos946.erdos_946.variants.heathbrown_lower_bound.md) |
+| [`RamseyNumbers.ramsey_number_three_seven`](dossiers/RamseyNumbers.ramsey_number_three_seven.md) |
+| [`DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP`](dossiers/DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.md) |
+| [`Erdos883.erdos_883.parts.i`](dossiers/Erdos883.erdos_883.parts.i.md) |
+| [`Erdos968.erdos_968.variants.infinite_increasingTriples`](dossiers/Erdos968.erdos_968.variants.infinite_increasingTriples.md) |
+| [`Hilbert17.hilbert_17th_problem`](dossiers/Hilbert17.hilbert_17th_problem.md) |
+| [`PartitionParity.bellaiche_nicolas.even`](dossiers/PartitionParity.bellaiche_nicolas.even.md) |
+| [`Erdos420.erdos_420.variants.pow_four_ninths`](dossiers/Erdos420.erdos_420.variants.pow_four_ninths.md) |
+| [`Erdos297.erdos_297.variants.general`](dossiers/Erdos297.erdos_297.variants.general.md) |
+| [`Erdos1140.erdos_1140.variants.at_most_one_exception`](dossiers/Erdos1140.erdos_1140.variants.at_most_one_exception.md) |
+| [`Erdos865.erdos_865.variants.sos`](dossiers/Erdos865.erdos_865.variants.sos.md) |
+| [`LatinSquare.numTransversalsZn`](dossiers/LatinSquare.numTransversalsZn.md) |
+| [`Erdos875.erdos_875.variants.deshouillers_freiman`](dossiers/Erdos875.erdos_875.variants.deshouillers_freiman.md) |
+| [`Erdos338.erdos_338.variants.triangular`](dossiers/Erdos338.erdos_338.variants.triangular.md) |
+| [`Green3.green_3`](dossiers/Green3.green_3.md) |
+| [`Erdos269.erdos_269.variants.rational`](dossiers/Erdos269.erdos_269.variants.rational.md) |
+| [`Fuglede.FugledeConjecture.variants.dim_2`](dossiers/Fuglede.FugledeConjecture.variants.dim_2.md) |
+| [`Erdos1154.erdos_1154.variants.continuumHypothesis_field`](dossiers/Erdos1154.erdos_1154.variants.continuumHypothesis_field.md) |
