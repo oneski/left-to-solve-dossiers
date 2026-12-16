@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,200 dossiers waiting to submit.**
+**14,175 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -10363,33 +10363,9 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-307106`](dossiers/mo-307106.md) |
 | [`arxiv-2506.09015`](dossiers/arxiv-2506.09015.md) |
 | [`mo-436156`](dossiers/mo-436156.md) |
-| [`arxiv-2608.07768`](dossiers/arxiv-2608.07768.md) |
-| [`mo-415141`](dossiers/mo-415141.md) |
-| [`mo-499359`](dossiers/mo-499359.md) |
-| [`mo-471751`](dossiers/mo-471751.md) |
-| [`mo-441966`](dossiers/mo-441966.md) |
 | [`oeis-a002448`](dossiers/oeis-a002448.md) |
-| [`mo-48887`](dossiers/mo-48887.md) |
 | [`mo-480222`](dossiers/mo-480222.md) |
-| [`oeis-a250815`](dossiers/oeis-a250815.md) |
-| [`arxiv-2303.06462`](dossiers/arxiv-2303.06462.md) |
-| [`oeis-a369692`](dossiers/oeis-a369692.md) |
-| [`mo-388726`](dossiers/mo-388726.md) |
-| [`mo-430101`](dossiers/mo-430101.md) |
-| [`oeis-a284506`](dossiers/oeis-a284506.md) |
-| [`mo-434929`](dossiers/mo-434929.md) |
-| [`oeis-a134972`](dossiers/oeis-a134972.md) |
-| [`mo-382704`](dossiers/mo-382704.md) |
-| [`oeis-a271913`](dossiers/oeis-a271913.md) |
-| [`mo-281008`](dossiers/mo-281008.md) |
-| [`oeis-a380645`](dossiers/oeis-a380645.md) |
 | [`oeis-a313145`](dossiers/oeis-a313145.md) |
-| [`mo-368964`](dossiers/mo-368964.md) |
-| [`oeis-a068130`](dossiers/oeis-a068130.md) |
-| [`mo-499043`](dossiers/mo-499043.md) |
-| [`oeis-a226434`](dossiers/oeis-a226434.md) |
-| [`oeis-a279878`](dossiers/oeis-a279878.md) |
-| [`arxiv-2201.05204`](dossiers/arxiv-2201.05204.md) |
 | [`oeis-a167152`](dossiers/oeis-a167152.md) |
 | [`mo-81741`](dossiers/mo-81741.md) |
 | [`arxiv-2509.04978`](dossiers/arxiv-2509.04978.md) |
@@ -13000,7 +12976,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-252279`](dossiers/mo-252279.md) |
 | [`mo-242701`](dossiers/mo-242701.md) |
 | [`mo-244418`](dossiers/mo-244418.md) |
-| [`mo-59399`](dossiers/mo-59399.md) |
 | [`mo-288241`](dossiers/mo-288241.md) |
 | [`mo-402997`](dossiers/mo-402997.md) |
 | [`oeis-a022444`](dossiers/oeis-a022444.md) |
