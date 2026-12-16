@@ -1,6 +1,6 @@
 # The autoconvolution mass identity and one step of the deautoconvolution algorithm
 
-**Left to Solve ID** `arxiv-2111.14430` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2111.14430) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5e20da29b1371604f55bb92c0075a6d45949d0bf/statements/arxiv-2111.14430.lean#L38-L45)
+**Left to Solve ID** `arxiv-2111.14430` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2111.14430) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c7e2240bc37d4ccc61a41b932d8614aae50ec659/statements/arxiv-2111.14430.lean#L38-L45)
 
 ## Summary
 
@@ -8,7 +8,7 @@ The statement formalises three facts from a paper on the inverse problem of posi
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2111_14430.main`](https://github.com/lefttosolve2/open-math-agents/blob/5e20da29b1371604f55bb92c0075a6d45949d0bf/statements/arxiv-2111.14430.lean#L38-L45) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5e20da29b1371604f55bb92c0075a6d45949d0bf/proofs/arxiv-2111.14430.lean#L53-L97); there are no reduction files or intermediate leaves. [#1066350] [#291139]
+The root [`OMA.S_arxiv_2111_14430.main`](https://github.com/lefttosolve2/open-math-agents/blob/c7e2240bc37d4ccc61a41b932d8614aae50ec659/statements/arxiv-2111.14430.lean#L38-L45) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c7e2240bc37d4ccc61a41b932d8614aae50ec659/proofs/arxiv-2111.14430.lean#L53-L97); there are no reduction files or intermediate leaves. [#1066350] [#291139]
 
 ## Open hypotheses
 
@@ -32,4 +32,4 @@ The proof first establishes a reindexing identity: the sum over the convolution 
 
 The proof is a reindexing computation and does not discuss convergence of the iteration. A concrete next step is to analyse the iteration as a fixed-point scheme and to determine its convergence rate near a solution. A second lead is to extend the identities to signals with complex values, where positivity fails but the algebraic reindexing still applies. [#291139]
 
-**Verification (2026-12-14).** Wiki index `5e20da29b1371604f55bb92c0075a6d45949d0bf`. Pinned Git blobs: `statements/arxiv-2111.14430.lean` sha1 `d1d3b296856a837a920d72ac78ae2d679abaa69e` (sha256 `d5df8205f2322c8b916c5c174b1367bc3e03f4dfe3284b03f88cb63743f8d670`) and `proofs/arxiv-2111.14430.lean` sha1 `fd021680666f6a8a24982c47370f9bd795c09f5a` (sha256 `b4ffbe292f941c7db491de76fe8ec217720114ca8892db9a28ae9038de22a331`); both byte-identical at upstream `main` `7125233f69b1efe5a8216d40eee4dec199a40913`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1066350] [#291139]
+**Verification (2026-12-15).** Wiki index `c7e2240bc37d4ccc61a41b932d8614aae50ec659`. Pinned Git blobs: `statements/arxiv-2111.14430.lean` sha1 `d1d3b296856a837a920d72ac78ae2d679abaa69e` (sha256 `d5df8205f2322c8b916c5c174b1367bc3e03f4dfe3284b03f88cb63743f8d670`) and `proofs/arxiv-2111.14430.lean` sha1 `fd021680666f6a8a24982c47370f9bd795c09f5a` (sha256 `b4ffbe292f941c7db491de76fe8ec217720114ca8892db9a28ae9038de22a331`); both byte-identical at upstream `main` `8827502656cd9bebd851fa0c752c81db9cdbeb29`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1066350] [#291139]
