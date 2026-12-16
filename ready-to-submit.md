@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,100 dossiers waiting to submit.**
+**14,125 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14119,3 +14119,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a250404`](dossiers/oeis-a250404.md) |
 | [`oeis-a392059`](dossiers/oeis-a392059.md) |
 | [`oeis-a267815`](dossiers/oeis-a267815.md) |
+| [`mo-511040`](dossiers/mo-511040.md) |
+| [`mo-238033`](dossiers/mo-238033.md) |
+| [`mo-431591`](dossiers/mo-431591.md) |
+| [`Erdos691.erdos_691`](dossiers/Erdos691.erdos_691.md) |
+| [`Erdos1111.erdos_1111.variants.el_zahar_erdos`](dossiers/Erdos1111.erdos_1111.variants.el_zahar_erdos.md) |
+| [`Erdos1064.erdos_1064.variants.general_function`](dossiers/Erdos1064.erdos_1064.variants.general_function.md) |
+| [`SteinerSystems.steiner_system_5_8_24`](dossiers/SteinerSystems.steiner_system_5_8_24.md) |
+| [`Arxiv.2607.05739.x_succ`](dossiers/Arxiv.2607.05739.x_succ.md) |
+| [`Erdos332.erdos_332`](dossiers/Erdos332.erdos_332.md) |
+| [`Erdos1057.erdos_1057.variants.upper_bound`](dossiers/Erdos1057.erdos_1057.variants.upper_bound.md) |
+| [`Erdos878.erdos_878.parts.iii_all`](dossiers/Erdos878.erdos_878.parts.iii_all.md) |
+| [`WrittenOnTheWallII.Test.C6_girth`](dossiers/WrittenOnTheWallII.Test.C6_girth.md) |
+| [`Erdos700.erdos_700.variants.prime_power_divisor`](dossiers/Erdos700.erdos_700.variants.prime_power_divisor.md) |
+| [`Arxiv.1609.08688.maximalLength_pow_eventually`](dossiers/Arxiv.1609.08688.maximalLength_pow_eventually.md) |
+| [`Erdos593.erdos_593.variants.common_pair_not_obligatory`](dossiers/Erdos593.erdos_593.variants.common_pair_not_obligatory.md) |
+| [`Bugeaud09.problem_10_9.variants.dimH_lt_one`](dossiers/Bugeaud09.problem_10_9.variants.dimH_lt_one.md) |
+| [`Erdos767.erdos_767.variants.posa`](dossiers/Erdos767.erdos_767.variants.posa.md) |
+| [`Erdos1136.erdos_1136.variants.multiples_of_three`](dossiers/Erdos1136.erdos_1136.variants.multiples_of_three.md) |
+| [`Erdos573.erdos_573.variants.c4_c5`](dossiers/Erdos573.erdos_573.variants.c4_c5.md) |
+| [`Erdos764.erdos_764.variants.vaughan`](dossiers/Erdos764.erdos_764.variants.vaughan.md) |
+| [`Erdos865.erdos_865.variants.upper_bound`](dossiers/Erdos865.erdos_865.variants.upper_bound.md) |
+| [`MeanValueProblem.mean_value_problem`](dossiers/MeanValueProblem.mean_value_problem.md) |
+| [`Erdos588.erdos_588.variants.three_lower`](dossiers/Erdos588.erdos_588.variants.three_lower.md) |
+| [`Erdos868.erdos_868.parts.i`](dossiers/Erdos868.erdos_868.parts.i.md) |
+| [`Erdos127.erdos_127.variants.alon_upper`](dossiers/Erdos127.erdos_127.variants.alon_upper.md) |
