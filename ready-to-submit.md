@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,125 dossiers waiting to submit.**
+**14,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14144,3 +14144,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Green72.no_three_in_line_le`](dossiers/Green72.no_three_in_line_le.md) |
 | [`Erdos329.exists_sidon_pos_density`](dossiers/Erdos329.exists_sidon_pos_density.md) |
 | [`Erdos211.erdos_211.variants.sharpness`](dossiers/Erdos211.erdos_211.variants.sharpness.md) |
+| [`oeis-a272032`](dossiers/oeis-a272032.md) |
+| [`mo-290565`](dossiers/mo-290565.md) |
+| [`Erdos628.erdos_628.variants.k_5_a_3_b_3`](dossiers/Erdos628.erdos_628.variants.k_5_a_3_b_3.md) |
+| [`Green37.green_37`](dossiers/Green37.green_37.md) |
+| [`Green14.green_14_lower_bound_li_shu`](dossiers/Green14.green_14_lower_bound_li_shu.md) |
+| [`PetersenColoringConjecture.petersen_coloring_conjecture`](dossiers/PetersenColoringConjecture.petersen_coloring_conjecture.md) |
+| [`Erdos168.erdos_168.parts.i`](dossiers/Erdos168.erdos_168.parts.i.md) |
+| [`Green14.green_14_lower_bound_brown_landman_robertson`](dossiers/Green14.green_14_lower_bound_brown_landman_robertson.md) |
+| [`Green95.green_95`](dossiers/Green95.green_95.md) |
+| [`Erdos1066.erdos_1066.variants.higher_dim`](dossiers/Erdos1066.erdos_1066.variants.higher_dim.md) |
+| [`Mathoverflow508539.mathoverflow_508539`](dossiers/Mathoverflow508539.mathoverflow_508539.md) |
+| [`Erdos418.erdos_418.variants.soln`](dossiers/Erdos418.erdos_418.variants.soln.md) |
+| [`Erdos41.erdos_41.variants.pairwise`](dossiers/Erdos41.erdos_41.variants.pairwise.md) |
+| [`Erdos790.erdos_790.variants.near_linear`](dossiers/Erdos790.erdos_790.variants.near_linear.md) |
+| [`Erdos1085.erdos_1085.variants.lower_d2`](dossiers/Erdos1085.erdos_1085.variants.lower_d2.md) |
+| [`Erdos588.erdos_588.variants.grunbaum_order`](dossiers/Erdos588.erdos_588.variants.grunbaum_order.md) |
+| [`Erdos138.erdos_138.variants.prime`](dossiers/Erdos138.erdos_138.variants.prime.md) |
+| [`Erdos36.minimum_overlap.variants.lower.haugland_1996`](dossiers/Erdos36.minimum_overlap.variants.lower.haugland_1996.md) |
+| [`Erdos707.erdos_707.variants.counterexample_hall`](dossiers/Erdos707.erdos_707.variants.counterexample_hall.md) |
+| [`Erdos756.erdos_756.variants.bhowmick_general`](dossiers/Erdos756.erdos_756.variants.bhowmick_general.md) |
+| [`Erdos802.erdos_802.variants.shearer`](dossiers/Erdos802.erdos_802.variants.shearer.md) |
+| [`Erdos833.erdos_833`](dossiers/Erdos833.erdos_833.md) |
+| [`Erdos319.erdos_319.variants.isTheta`](dossiers/Erdos319.erdos_319.variants.isTheta.md) |
+| [`Erdos88.erdos_88.variants.erdos_mckay`](dossiers/Erdos88.erdos_88.variants.erdos_mckay.md) |
+| [`Erdos858.erdos_858.variants.infinite`](dossiers/Erdos858.erdos_858.variants.infinite.md) |

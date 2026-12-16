@@ -1,0 +1,33 @@
+# Ben Green's Open Problem 14 — green 14 lower bound brown landman robertson
+
+**Left to Solve ID** `Green14.green_14_lower_bound_brown_landman_robertson`
+
+[BLR08] proved $W(3, r) \gg r^{2 - 1/\log \log r}$. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#225306]
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Green14.green_14_lower_bound_brown_landman_robertson) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L321-L322) [#225306]
+
+## Reduction and accepted work
+
+There are no reduction files and no statement file: the pinned tree contains only `proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L321-L322) has status `proved`. The proof file also declares [`G14.ap_mem`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L8), [`G14.mk_ap`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L23), [`G14.nonempty`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L29), [`G14.bad`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L44), [`G14.good`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L46), [`G14.anti`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L49) and 16 further declarations alongside the closing result declaration at [line 321](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L321). The accepted proof file `proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean` has 322 lines (namespace `G14`) and 23 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L321-L322) occupies lines 321–322. Tactics appearing in that closing proof region include `trans`. Declarations visible in the closing proof term include [`G14.lower_bound`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L268).  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#225306]
+
+The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#225306]
+
+## Remaining Lean goal
+
+None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L321-L322).
+
+```lean
+(fun (r : ℕ) => (r : ℝ)^(2 - 1 / Real.log (Real.log r))) =O[atTop] (fun r => (W 3 r : ℝ))
+```
+
+The statement recorded in the brief features strict inequality, and equality. The accepted declaration has recorded signature `type_of% @Green14.green_14_lower_bound_brown_landman_robertson`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#225306]
+
+## Proof lead
+
+No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L321-L322). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L321-L322) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`G14.lower_bound`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean#L268); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#225306]
+
+The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#225306]
+
+## Verification
+
+Checked 2026-12-16 (UTC) against wiki pinned index `07ea19272ef917cd7a632e4cb2424fbea7e4c7e3` and upstream `main` `440392050383e100276d370bfd82543dc9665181`. Exact accepted result path: `proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean` lines 321–322 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Green14.green_14_lower_bound_brown_landman_robertson.lean` sha1 `f3f823bf00cd7b6c78ec536c94125d212fe37572` (sha256 `61873c354a493b3c7a1afe6ad80d14cd712e0f82a3c43f385c29805d488e5d7b`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `440392050383e100276d370bfd82543dc9665181`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#225306]
