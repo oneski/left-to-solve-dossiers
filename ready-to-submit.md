@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,225 dossiers waiting to submit.**
+**14,250 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14244,3 +14244,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a334501`](dossiers/oeis-a334501.md) |
 | [`mo-218521`](dossiers/mo-218521.md) |
 | [`oeis-a000276`](dossiers/oeis-a000276.md) |
+| [`oeis-a126395`](dossiers/oeis-a126395.md) |
+| [`oeis-a329450`](dossiers/oeis-a329450.md) |
+| [`oeis-a373516`](dossiers/oeis-a373516.md) |
+| [`oeis-a227603`](dossiers/oeis-a227603.md) |
+| [`oeis-a311943`](dossiers/oeis-a311943.md) |
+| [`oeis-a228289`](dossiers/oeis-a228289.md) |
+| [`mse-997604`](dossiers/mse-997604.md) |
+| [`oeis-a343397`](dossiers/oeis-a343397.md) |
+| [`oeis-a128760`](dossiers/oeis-a128760.md) |
+| [`oeis-a302249`](dossiers/oeis-a302249.md) |
+| [`oeis-a078173`](dossiers/oeis-a078173.md) |
+| [`oeis-a094960`](dossiers/oeis-a094960.md) |
+| [`oeis-a084030`](dossiers/oeis-a084030.md) |
+| [`oeis-a397683`](dossiers/oeis-a397683.md) |
+| [`Green68.green_68.variants.f_four_little_o`](dossiers/Green68.green_68.variants.f_four_little_o.md) |
+| [`Erdos654.erdos_654.variants.general_position_one_sub_eps`](dossiers/Erdos654.erdos_654.variants.general_position_one_sub_eps.md) |
+| [`BeaverMathOlympiad.beaver_math_olympiad_problem_8`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_8.md) |
+| [`Fermat.infinite_fermat_primes`](dossiers/Fermat.infinite_fermat_primes.md) |
+| [`Green14.W_3_27_eq`](dossiers/Green14.W_3_27_eq.md) |
+| [`Green41.green_41.variants.polynomial_bound`](dossiers/Green41.green_41.variants.polynomial_bound.md) |
+| [`Green39.green_39.variant_theta`](dossiers/Green39.green_39.variant_theta.md) |
+| [`OeisA113010.conjecture`](dossiers/OeisA113010.conjecture.md) |
+| [`SternPrime.stern_primes_finite`](dossiers/SternPrime.stern_primes_finite.md) |
+| [`RiemannHypothesis.beurling_nyman_criterion_rhs`](dossiers/RiemannHypothesis.beurling_nyman_criterion_rhs.md) |
+| [`OeisA157237.conjecture`](dossiers/OeisA157237.conjecture.md) |
