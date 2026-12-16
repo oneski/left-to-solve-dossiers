@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,175 dossiers waiting to submit.**
+**14,200 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14194,3 +14194,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-339960`](dossiers/mo-339960.md) |
 | [`mo-148656`](dossiers/mo-148656.md) |
 | [`mo-514288`](dossiers/mo-514288.md) |
+| [`OeisA232616.conjecture_1`](dossiers/OeisA232616.conjecture_1.md) |
+| [`KeithNumber.klazar_luca_keith_counting_bound`](dossiers/KeithNumber.klazar_luca_keith_counting_bound.md) |
+| [`Erdos1092.f_asymptotic_general`](dossiers/Erdos1092.f_asymptotic_general.md) |
+| [`Erdos707.erdos_707.variants.counterexample_prime`](dossiers/Erdos707.erdos_707.variants.counterexample_prime.md) |
+| [`WrittenOnTheWallII.Test.house_cvetkovic`](dossiers/WrittenOnTheWallII.Test.house_cvetkovic.md) |
+| [`WrittenOnTheWallII.GraphConjecture91.conjecture91`](dossiers/WrittenOnTheWallII.GraphConjecture91.conjecture91.md) |
+| [`Erdos373.erdos_373.variants.of_limit`](dossiers/Erdos373.erdos_373.variants.of_limit.md) |
+| [`SquarePacking.twenty_one_circle_packing_in_square_bound`](dossiers/SquarePacking.twenty_one_circle_packing_in_square_bound.md) |
+| [`Erdos441.erdos_441.variants.chen_dai_infinitely_often`](dossiers/Erdos441.erdos_441.variants.chen_dai_infinitely_often.md) |
+| [`Erdos282.erdos_282.variants.graham`](dossiers/Erdos282.erdos_282.variants.graham.md) |
+| [`Green35.green_35.upper`](dossiers/Green35.green_35.upper.md) |
+| [`Green84.green_84.variants.golay`](dossiers/Green84.green_84.variants.golay.md) |
+| [`Erdos509.erdos_509.variants.Pommerenke_connected`](dossiers/Erdos509.erdos_509.variants.Pommerenke_connected.md) |
+| [`CramerConjecture.cramer_conjecture.variants.westzynthius`](dossiers/CramerConjecture.cramer_conjecture.variants.westzynthius.md) |
+| [`Erdos1182.erdos_1182.variants.brandt`](dossiers/Erdos1182.erdos_1182.variants.brandt.md) |
+| [`Erdos628.erdos_628.variants.independence_number_2`](dossiers/Erdos628.erdos_628.variants.independence_number_2.md) |
+| [`Green26.green_26.variants.alm91`](dossiers/Green26.green_26.variants.alm91.md) |
+| [`Arxiv.2606.03696.bondy_conjecture.variants.large_explicit`](dossiers/Arxiv.2606.03696.bondy_conjecture.variants.large_explicit.md) |
+| [`Erdos1192.erdos_1192.variants.ruzsa`](dossiers/Erdos1192.erdos_1192.variants.ruzsa.md) |
+| [`Mathoverflow75792.complexity_three_pow`](dossiers/Mathoverflow75792.complexity_three_pow.md) |
+| [`SidorenkoConjecture.tournament_anti_sidorenko_spider234`](dossiers/SidorenkoConjecture.tournament_anti_sidorenko_spider234.md) |
+| [`Gerstenhaber.finrank_adjoin_triple_le`](dossiers/Gerstenhaber.finrank_adjoin_triple_le.md) |
+| [`Green29.green_29.variant`](dossiers/Green29.green_29.variant.md) |
+| [`Green39.green_39.variant_101`](dossiers/Green39.green_39.variant_101.md) |
+| [`Erdos1154.erdos_1154.variants.group`](dossiers/Erdos1154.erdos_1154.variants.group.md) |
