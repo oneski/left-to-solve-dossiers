@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,675 dossiers waiting to submit.**
+**15,650 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -5274,26 +5274,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-94765`](dossiers/mo-94765.md) |
 | [`oeis-a292625`](dossiers/oeis-a292625.md) |
 | [`oeis-a288928`](dossiers/oeis-a288928.md) |
-| [`mo-483068`](dossiers/mo-483068.md) |
-| [`oeis-a198632`](dossiers/oeis-a198632.md) |
-| [`mo-447896`](dossiers/mo-447896.md) |
-| [`oeis-a375449`](dossiers/oeis-a375449.md) |
-| [`mo-504168`](dossiers/mo-504168.md) |
-| [`oeis-a140608`](dossiers/oeis-a140608.md) |
-| [`oeis-a322466`](dossiers/oeis-a322466.md) |
-| [`oeis-a281012`](dossiers/oeis-a281012.md) |
-| [`mo-387230`](dossiers/mo-387230.md) |
-| [`oeis-a365619`](dossiers/oeis-a365619.md) |
-| [`mo-426693`](dossiers/mo-426693.md) |
-| [`mo-29478`](dossiers/mo-29478.md) |
-| [`mo-435254`](dossiers/mo-435254.md) |
-| [`mo-471905`](dossiers/mo-471905.md) |
-| [`mo-404643`](dossiers/mo-404643.md) |
-| [`oeis-a092765`](dossiers/oeis-a092765.md) |
-| [`mo-462635`](dossiers/mo-462635.md) |
-| [`oeis-a271093`](dossiers/oeis-a271093.md) |
-| [`mo-511105`](dossiers/mo-511105.md) |
-| [`oeis-a090335`](dossiers/oeis-a090335.md) |
 | [`oeis-a248183`](dossiers/oeis-a248183.md) |
 | [`oeis-a250155`](dossiers/oeis-a250155.md) |
 | [`oeis-a250405`](dossiers/oeis-a250405.md) |
@@ -5319,11 +5299,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-432722`](dossiers/mo-432722.md) |
 | [`mo-433768`](dossiers/mo-433768.md) |
 | [`oeis-a304916`](dossiers/oeis-a304916.md) |
-| [`mo-490898`](dossiers/mo-490898.md) |
-| [`mo-369948`](dossiers/mo-369948.md) |
-| [`mo-405131`](dossiers/mo-405131.md) |
-| [`mo-365830`](dossiers/mo-365830.md) |
-| [`mo-423012`](dossiers/mo-423012.md) |
 | [`mo-71632`](dossiers/mo-71632.md) |
 | [`mo-408662`](dossiers/mo-408662.md) |
 | [`mo-385441`](dossiers/mo-385441.md) |
