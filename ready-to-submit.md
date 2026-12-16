@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,075 dossiers waiting to submit.**
+**14,100 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14094,3 +14094,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos156.erdos_156.variants.ruzsa_upper_bound`](dossiers/Erdos156.erdos_156.variants.ruzsa_upper_bound.md) |
 | [`HajosConjecture.hajos_conjecture`](dossiers/HajosConjecture.hajos_conjecture.md) |
 | [`Erdos882.erdos_882`](dossiers/Erdos882.erdos_882.md) |
+| [`mo-295691`](dossiers/mo-295691.md) |
+| [`oeis-a330288`](dossiers/oeis-a330288.md) |
+| [`oeis-a319430`](dossiers/oeis-a319430.md) |
+| [`mo-474585`](dossiers/mo-474585.md) |
+| [`mo-321067`](dossiers/mo-321067.md) |
+| [`mo-257964`](dossiers/mo-257964.md) |
+| [`oeis-a217482`](dossiers/oeis-a217482.md) |
+| [`oeis-a006702`](dossiers/oeis-a006702.md) |
+| [`oeis-a219699`](dossiers/oeis-a219699.md) |
+| [`arxiv-2609.39917`](dossiers/arxiv-2609.39917.md) |
+| [`wp-cycle-double-cover-conjecture`](dossiers/wp-cycle-double-cover-conjecture.md) |
+| [`oeis-a357512`](dossiers/oeis-a357512.md) |
+| [`mo-10885`](dossiers/mo-10885.md) |
+| [`mo-494950`](dossiers/mo-494950.md) |
+| [`oeis-a183556`](dossiers/oeis-a183556.md) |
+| [`mo-101134`](dossiers/mo-101134.md) |
+| [`oeis-a347637`](dossiers/oeis-a347637.md) |
+| [`arxiv-2303.09513`](dossiers/arxiv-2303.09513.md) |
+| [`arxiv-2611.13676`](dossiers/arxiv-2611.13676.md) |
+| [`oeis-a003185`](dossiers/oeis-a003185.md) |
+| [`mo-512496`](dossiers/mo-512496.md) |
+| [`mo-360993`](dossiers/mo-360993.md) |
+| [`mo-38547`](dossiers/mo-38547.md) |
+| [`arxiv-2010.01390`](dossiers/arxiv-2010.01390.md) |
+| [`mo-330781`](dossiers/mo-330781.md) |
