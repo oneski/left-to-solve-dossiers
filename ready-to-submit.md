@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,450 dossiers waiting to submit.**
+**15,425 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -5435,16 +5435,8 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-423714`](dossiers/mo-423714.md) |
 | [`mo-396688`](dossiers/mo-396688.md) |
 | [`mo-378769`](dossiers/mo-378769.md) |
-| [`mo-366383`](dossiers/mo-366383.md) |
 | [`mo-365856`](dossiers/mo-365856.md) |
-| [`mo-364759`](dossiers/mo-364759.md) |
 | [`mo-362496`](dossiers/mo-362496.md) |
-| [`mo-332427`](dossiers/mo-332427.md) |
-| [`mo-329975`](dossiers/mo-329975.md) |
-| [`mo-323065`](dossiers/mo-323065.md) |
-| [`mo-321968`](dossiers/mo-321968.md) |
-| [`mo-301586`](dossiers/mo-301586.md) |
-| [`mo-300968`](dossiers/mo-300968.md) |
 | [`oeis-a400541`](dossiers/oeis-a400541.md) |
 | [`opg-continous-analogue-of-hirsch-conjecture`](dossiers/opg-continous-analogue-of-hirsch-conjecture.md) |
 | [`opg-general-position-subsets`](dossiers/opg-general-position-subsets.md) |
@@ -5459,27 +5451,10 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-381139`](dossiers/mo-381139.md) |
 | [`mo-473053`](dossiers/mo-473053.md) |
 | [`oeis-a329107`](dossiers/oeis-a329107.md) |
-| [`mo-299041`](dossiers/mo-299041.md) |
 | [`mo-295752`](dossiers/mo-295752.md) |
-| [`mo-291506`](dossiers/mo-291506.md) |
-| [`mo-290487`](dossiers/mo-290487.md) |
-| [`mo-287933`](dossiers/mo-287933.md) |
-| [`mo-286464`](dossiers/mo-286464.md) |
-| [`mo-280989`](dossiers/mo-280989.md) |
-| [`mo-278829`](dossiers/mo-278829.md) |
-| [`mo-256117`](dossiers/mo-256117.md) |
-| [`mo-250904`](dossiers/mo-250904.md) |
-| [`mo-228095`](dossiers/mo-228095.md) |
 | [`mo-227079`](dossiers/mo-227079.md) |
-| [`mo-226216`](dossiers/mo-226216.md) |
 | [`mo-220711`](dossiers/mo-220711.md) |
 | [`mo-220330`](dossiers/mo-220330.md) |
-| [`mo-200141`](dossiers/mo-200141.md) |
-| [`mo-187529`](dossiers/mo-187529.md) |
-| [`mo-186914`](dossiers/mo-186914.md) |
-| [`mo-186260`](dossiers/mo-186260.md) |
-| [`mo-178138`](dossiers/mo-178138.md) |
-| [`burdzy-synchronous-coupling-exterior-of-disc`](dossiers/burdzy-synchronous-coupling-exterior-of-disc.md) |
 | [`aist-plane-six-colourings-second-distance`](dossiers/aist-plane-six-colourings-second-distance.md) |
 | [`opg-seymours-second-neighbourhood-conjecture`](dossiers/opg-seymours-second-neighbourhood-conjecture.md) |
 | [`oeis-a271914`](dossiers/oeis-a271914.md) |
