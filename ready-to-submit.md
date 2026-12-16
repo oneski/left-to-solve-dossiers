@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,150 dossiers waiting to submit.**
+**14,175 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14169,3 +14169,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos932.erdos_932.variants.one_le`](dossiers/Erdos932.erdos_932.variants.one_le.md) |
 | [`Erdos785.erdos_785.variants.narkiewicz`](dossiers/Erdos785.erdos_785.variants.narkiewicz.md) |
 | [`CasasAlvero.casas_alvero.prime_power`](dossiers/CasasAlvero.casas_alvero.prime_power.md) |
+| [`mo-42895`](dossiers/mo-42895.md) |
+| [`mo-95849`](dossiers/mo-95849.md) |
+| [`oeis-a387759`](dossiers/oeis-a387759.md) |
+| [`mo-283476`](dossiers/mo-283476.md) |
+| [`oeis-a395909`](dossiers/oeis-a395909.md) |
+| [`Erdos902.erdos_902.variants.szekeres_f_three`](dossiers/Erdos902.erdos_902.variants.szekeres_f_three.md) |
+| [`PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP`](dossiers/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.md) |
+| [`WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.regularized`](dossiers/WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.regularized.md) |
+| [`RefactorableNumber.no_three_consecutive_refactorable`](dossiers/RefactorableNumber.no_three_consecutive_refactorable.md) |
+| [`RamseyNumbers.ramsey_number_three_six`](dossiers/RamseyNumbers.ramsey_number_three_six.md) |
+| [`Erdos617.erdos_617.variants.r_eq_4`](dossiers/Erdos617.erdos_617.variants.r_eq_4.md) |
+| [`Erdos4.erdos_4.variants.rankin`](dossiers/Erdos4.erdos_4.variants.rankin.md) |
+| [`Erdos934.erdos_934.variants.h_two`](dossiers/Erdos934.erdos_934.variants.h_two.md) |
+| [`Erdos859.erdos_859.variants.erdos_upper_lower_bounds`](dossiers/Erdos859.erdos_859.variants.erdos_upper_lower_bounds.md) |
+| [`OeisA251758.conjecture`](dossiers/OeisA251758.conjecture.md) |
+| [`Erdos30.erdos_30.variants.singer`](dossiers/Erdos30.erdos_30.variants.singer.md) |
+| [`Arxiv.0805.3777.cprank_le_of_square_slices`](dossiers/Arxiv.0805.3777.cprank_le_of_square_slices.md) |
+| [`Erdos311.delta_ge_exp`](dossiers/Erdos311.delta_ge_exp.md) |
+| [`Erdos830.erdos_830.variants.pomerance`](dossiers/Erdos830.erdos_830.variants.pomerance.md) |
+| [`Erdos1221.erdos_1221.parts.i`](dossiers/Erdos1221.erdos_1221.parts.i.md) |
+| [`Erdos392.erdos_392.variants.lower`](dossiers/Erdos392.erdos_392.variants.lower.md) |
+| [`OeisA117531.conjecture`](dossiers/OeisA117531.conjecture.md) |
+| [`Green14.green_14_lower_bound_green`](dossiers/Green14.green_14_lower_bound_green.md) |
+| [`Erdos920.erdos_920.variants.lower_bound_k_eq_4`](dossiers/Erdos920.erdos_920.variants.lower_bound_k_eq_4.md) |
+| [`Erdos319.erdos_319.variants.lb`](dossiers/Erdos319.erdos_319.variants.lb.md) |
