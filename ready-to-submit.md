@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,175 dossiers waiting to submit.**
+**14,200 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14194,3 +14194,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos692.erdos_692.variants.cambie_local_maxima`](dossiers/Erdos692.erdos_692.variants.cambie_local_maxima.md) |
 | [`mo-117478`](dossiers/mo-117478.md) |
 | [`Erdos1038.erdos_1038.parts.ii`](dossiers/Erdos1038.erdos_1038.parts.ii.md) |
+| [`Erdos782.erdos_782.variants.dietmann_elsholtz`](dossiers/Erdos782.erdos_782.variants.dietmann_elsholtz.md) |
+| [`OeisA208425.conjecture_3`](dossiers/OeisA208425.conjecture_3.md) |
+| [`Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ`](dossiers/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.md) |
+| [`Erdos210.erdos_210.lower_bound`](dossiers/Erdos210.erdos_210.lower_bound.md) |
+| [`Erdos975.erdos_975.variants.n2_plus_1`](dossiers/Erdos975.erdos_975.variants.n2_plus_1.md) |
+| [`Erdos377.erdos_377.variants.ae`](dossiers/Erdos377.erdos_377.variants.ae.md) |
+| [`Erdos724.erdos_724.variants.chowla_erdos_straus`](dossiers/Erdos724.erdos_724.variants.chowla_erdos_straus.md) |
+| [`Erdos652.erdos_652.variants.kth_lower_bound`](dossiers/Erdos652.erdos_652.variants.kth_lower_bound.md) |
+| [`OeisA212334.conjecture_2`](dossiers/OeisA212334.conjecture_2.md) |
+| [`Erdos1115.erdos_1115`](dossiers/Erdos1115.erdos_1115.md) |
+| [`Erdos1104.erdos_1104.variants.upper`](dossiers/Erdos1104.erdos_1104.variants.upper.md) |
+| [`Erdos123.erdos_123.variants.erdos_lewin_3_5_7`](dossiers/Erdos123.erdos_123.variants.erdos_lewin_3_5_7.md) |
+| [`Erdos851.erdos_851.variants.romanoff`](dossiers/Erdos851.erdos_851.variants.romanoff.md) |
+| [`Erdos44.erdos_44.variants.empty_start`](dossiers/Erdos44.erdos_44.variants.empty_start.md) |
+| [`LovaszConjecture.lovasz_conjecture.variants.babai`](dossiers/LovaszConjecture.lovasz_conjecture.variants.babai.md) |
+| [`Erdos338.erdos_338.variants.basis_after_finite_removal`](dossiers/Erdos338.erdos_338.variants.basis_after_finite_removal.md) |
+| [`ClassNumberProblem.class_number_problem.variants.imaginary`](dossiers/ClassNumberProblem.class_number_problem.variants.imaginary.md) |
+| [`Erdos505.erdos_505.small_dim`](dossiers/Erdos505.erdos_505.small_dim.md) |
+| [`Erdos934.erdos_934.variants.h_three_three`](dossiers/Erdos934.erdos_934.variants.h_three_three.md) |
+| [`RiemannZetaMoments.moment_isEquiv-77`](dossiers/RiemannZetaMoments.moment_isEquiv-77.md) |
+| [`OeisA179537.conjecture2`](dossiers/OeisA179537.conjecture2.md) |
+| [`VCDimConvex.hasAddVCNDimAtMost_n_two_of_convex_rn_add_one`](dossiers/VCDimConvex.hasAddVCNDimAtMost_n_two_of_convex_rn_add_one.md) |
+| [`OeisA179537.conjecture1`](dossiers/OeisA179537.conjecture1.md) |
+| [`MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_real`](dossiers/MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3_real.md) |
+| [`MonochromaticQuantumGraph.eqSystem16_no_solution_d3`](dossiers/MonochromaticQuantumGraph.eqSystem16_no_solution_d3.md) |
