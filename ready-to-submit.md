@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,150 dossiers waiting to submit.**
+**14,175 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14169,3 +14169,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`RegularPrimes.infinitude_of_irregularprimes`](dossiers/RegularPrimes.infinitude_of_irregularprimes.md) |
 | [`Green14.W_3_10`](dossiers/Green14.W_3_10.md) |
 | [`Arxiv.2107.00295.independentDominationOdd`](dossiers/Arxiv.2107.00295.independentDominationOdd.md) |
+| [`Irrational.irrational_ln_pi`](dossiers/Irrational.irrational_ln_pi.md) |
+| [`Erdos918.erdos_918.parts.ii`](dossiers/Erdos918.erdos_918.parts.ii.md) |
+| [`EllipticCurveRank.WeierstrassCurve.rank_elkies28`](dossiers/EllipticCurveRank.WeierstrassCurve.rank_elkies28.md) |
+| [`Mersenne.catalans_mersenne_conjecture`](dossiers/Mersenne.catalans_mersenne_conjecture.md) |
+| [`Erdos951.erdos_951.variants.beurling`](dossiers/Erdos951.erdos_951.variants.beurling.md) |
+| [`PebblingNumberConjecture.pebbling_number_conjecture`](dossiers/PebblingNumberConjecture.pebbling_number_conjecture.md) |
+| [`Erdos971.erdos_971.variants.infinite_sequence`](dossiers/Erdos971.erdos_971.variants.infinite_sequence.md) |
+| [`TarskiExponentialFunctionProblem.isDecidable_completeTheory_real_orderedField`](dossiers/TarskiExponentialFunctionProblem.isDecidable_completeTheory_real_orderedField.md) |
+| [`Erdos70.erdos_70.variants.omega_times_two_four`](dossiers/Erdos70.erdos_70.variants.omega_times_two_four.md) |
+| [`Erdos724.erdos_724.variants.beth`](dossiers/Erdos724.erdos_724.variants.beth.md) |
+| [`Erdos16.erdos_16.variant.romanoff`](dossiers/Erdos16.erdos_16.variant.romanoff.md) |
+| [`Erdos694.erdos_694.variants.inf_unique`](dossiers/Erdos694.erdos_694.variants.inf_unique.md) |
+| [`Erdos877.erdos_877.variants.balogh_liu_sharifzadeh_treglown`](dossiers/Erdos877.erdos_877.variants.balogh_liu_sharifzadeh_treglown.md) |
+| [`Erdos89.erdos_89.variants.n_dvd_log_n`](dossiers/Erdos89.erdos_89.variants.n_dvd_log_n.md) |
+| [`Erdos145.erdos_145.variants.le_three`](dossiers/Erdos145.erdos_145.variants.le_three.md) |
+| [`MoserWorm.mosers_worm_problem_upper_bound`](dossiers/MoserWorm.mosers_worm_problem_upper_bound.md) |
+| [`Erdos968.erdos_968.variants.infinite_decreasingTriples`](dossiers/Erdos968.erdos_968.variants.infinite_decreasingTriples.md) |
+| [`ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture`](dossiers/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.md) |
+| [`Erdos1066.erdos_1066.variants.swanepoel`](dossiers/Erdos1066.erdos_1066.variants.swanepoel.md) |
+| [`Erdos667.erdos_667.variants.ramsey_bounds`](dossiers/Erdos667.erdos_667.variants.ramsey_bounds.md) |
+| [`Erdos107.variants.hmpt_bound`](dossiers/Erdos107.variants.hmpt_bound.md) |
+| [`Erdos651.erdos_651.variants.subexponential`](dossiers/Erdos651.erdos_651.variants.subexponential.md) |
+| [`Erdos997.erdos_997.variants.irrational`](dossiers/Erdos997.erdos_997.variants.irrational.md) |
+| [`BranchingVAS.reachability_decidable`](dossiers/BranchingVAS.reachability_decidable.md) |
+| [`Erdos239.erdos_239`](dossiers/Erdos239.erdos_239.md) |
