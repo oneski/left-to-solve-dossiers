@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,200 dossiers waiting to submit.**
+**15,175 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -7246,30 +7246,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-384363`](dossiers/mo-384363.md) |
 | [`arxiv-2602.05719`](dossiers/arxiv-2602.05719.md) |
 | [`WrittenOnTheWallII.GraphConjecture18.conjecture18`](dossiers/WrittenOnTheWallII.GraphConjecture18.conjecture18.md) |
-| [`oeis-a297292`](dossiers/oeis-a297292.md) |
-| [`mo-249659`](dossiers/mo-249659.md) |
-| [`oeis-a160999`](dossiers/oeis-a160999.md) |
-| [`mo-388602`](dossiers/mo-388602.md) |
-| [`oeis-a285091`](dossiers/oeis-a285091.md) |
-| [`mo-300306`](dossiers/mo-300306.md) |
-| [`oeis-a027027`](dossiers/oeis-a027027.md) |
-| [`mo-501634`](dossiers/mo-501634.md) |
-| [`oeis-a072939`](dossiers/oeis-a072939.md) |
-| [`mo-403543`](dossiers/mo-403543.md) |
-| [`oeis-a295437`](dossiers/oeis-a295437.md) |
-| [`oeis-a250122`](dossiers/oeis-a250122.md) |
-| [`mo-455347`](dossiers/mo-455347.md) |
-| [`oeis-a372018`](dossiers/oeis-a372018.md) |
-| [`mo-186203`](dossiers/mo-186203.md) |
-| [`oeis-a275453`](dossiers/oeis-a275453.md) |
-| [`mo-511698`](dossiers/mo-511698.md) |
-| [`mo-499047`](dossiers/mo-499047.md) |
-| [`mo-283744`](dossiers/mo-283744.md) |
-| [`mo-507986`](dossiers/mo-507986.md) |
-| [`oeis-a294515`](dossiers/oeis-a294515.md) |
-| [`mo-298623`](dossiers/mo-298623.md) |
-| [`oeis-a284349`](dossiers/oeis-a284349.md) |
-| [`mo-458039`](dossiers/mo-458039.md) |
 | [`Erdos1085.erdos_1085.variants.upper_d4_erdos`](dossiers/Erdos1085.erdos_1085.variants.upper_d4_erdos.md) |
 | [`Erdos535.erdos_535.variants.lower_bound`](dossiers/Erdos535.erdos_535.variants.lower_bound.md) |
 | [`mo-385252`](dossiers/mo-385252.md) |
@@ -7278,7 +7254,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Green14.W_3_12`](dossiers/Green14.W_3_12.md) |
 | [`mo-410121`](dossiers/mo-410121.md) |
 | [`Erdos198.baumgartner_strong`](dossiers/Erdos198.baumgartner_strong.md) |
-| [`arxiv-2303.04079`](dossiers/arxiv-2303.04079.md) |
 | [`mo-419570`](dossiers/mo-419570.md) |
 | [`Green1.green_1`](dossiers/Green1.green_1.md) |
 | [`Erdos244.erdos_244.variants.Romanoff`](dossiers/Erdos244.erdos_244.variants.Romanoff.md) |
