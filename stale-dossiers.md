@@ -2310,12 +2310,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Do the two peaks of a random labeling of the square grid repel each other?
 
-### [EisenbudGreenHarris.eisenbud_green_harris](https://wiki.lefttosolve.com/api/task/EisenbudGreenHarris.eisenbud_green_harris)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Eisenbud-Green-Harris conjecture.
-
 ### [Mathoverflow34145.rectangles_cover_unit_square](https://wiki.lefttosolve.com/api/task/Mathoverflow34145.rectangles_cover_unit_square)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2504,12 +2498,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ordered ways to write $2n = p + q$ with $p, q$ and $p_{p+2} + 2$ all prime — conjecture 1
 
-### [opg-growth-of-finitely-presented-groups](https://wiki.lefttosolve.com/api/task/opg-growth-of-finitely-presented-groups)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Growth of finitely presented groups
-
 ### [opg-weak-pentagon-problem](https://wiki.lefttosolve.com/api/task/opg-weak-pentagon-problem)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2521,12 +2509,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Reed's omega, delta, and chi conjecture — reed conjecture Δ 6 ω 2
-
-### [vizing-independence-critical-graphs](https://wiki.lefttosolve.com/api/task/vizing-independence-critical-graphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Vizing's independence number conjecture for edge-chromatic critical graphs
 
 ### [wp-consistency](https://wiki.lefttosolve.com/api/task/wp-consistency)
 
@@ -2578,18 +2560,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A probability problem
 
-### [mo-214476](https://wiki.lefttosolve.com/api/task/mo-214476)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: BCOV's holomorphic anomaly equation at genus one
-
-### [mo-221720](https://wiki.lefttosolve.com/api/task/mo-221720)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can one take roots of rank-into-rank embeddings infinitely many times?
-
 ### [mo-254537](https://wiki.lefttosolve.com/api/task/mo-254537)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2598,23 +2568,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 7 of 9 -->
 
-### [mo-279592](https://wiki.lefttosolve.com/api/task/mo-279592)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Euclidean domain in which radix expansion is not possible
-
 ### [mo-287363](https://wiki.lefttosolve.com/api/task/mo-287363)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Vector martingale concentration
-
-### [mo-293498](https://wiki.lefttosolve.com/api/task/mo-293498)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Divisible orientation preserving diffeomorphism which is time-1 map of no smooth flow
 
 ### [mo-300604](https://wiki.lefttosolve.com/api/task/mo-300604)
 
@@ -2627,12 +2585,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-303955
-
-### [mo-309660](https://wiki.lefttosolve.com/api/task/mo-309660)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Matrices that admit a power that is symmetric
 
 ### [mo-363061](https://wiki.lefttosolve.com/api/task/mo-363061)
 
@@ -2651,12 +2603,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Riemann uniformization theorem (limit case)
-
-### [mo-456270](https://wiki.lefttosolve.com/api/task/mo-456270)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A local obstruction for a fixed vector potential
 
 ### [mo-496608](https://wiki.lefttosolve.com/api/task/mo-496608)
 
@@ -2737,12 +2683,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A133212: a(n) = 4*a(n-1) - 6*a(n-2) + 4*a(n-3), n > 3; a(0) = 1, a(1) = 4, a(2) = 12, a(3) = 32.
-
-### [oeis-a258037](https://wiki.lefttosolve.com/api/task/oeis-a258037)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A258037: gaps in a set selected by prime differences
 
 ### [oeis-a259678](https://wiki.lefttosolve.com/api/task/oeis-a259678)
 
