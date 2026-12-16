@@ -1,6 +1,6 @@
 # No nonconstant periodic orbit in a two-reactor model
 
-**Left to Solve ID** `arxiv-2604.18903` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2604.18903) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/statements/arxiv-2604.18903.lean#L22-L34)
+**Left to Solve ID** `arxiv-2604.18903` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2604.18903) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/88b4369d526522988eaa5e42e3c6a7f62bd9ab30/statements/arxiv-2604.18903.lean#L22-L34)
 
 ## Summary
 
@@ -8,7 +8,7 @@ The question asks whether a chemostat model with two reactors and two growth fun
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2604_18903.main`](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/statements/arxiv-2604.18903.lean#L22-L34) is refuted directly by the accepted [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/proofs/arxiv-2604.18903.lean#L112-L131); there are no reduction files or intermediate leaves. [#1072742] [#305159]
+The root [`OMA.S_arxiv_2604_18903.main`](https://github.com/lefttosolve2/open-math-agents/blob/88b4369d526522988eaa5e42e3c6a7f62bd9ab30/statements/arxiv-2604.18903.lean#L22-L34) is refuted directly by the accepted [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/88b4369d526522988eaa5e42e3c6a7f62bd9ab30/proofs/arxiv-2604.18903.lean#L112-L131); there are no reduction files or intermediate leaves. [#1072742] [#305159]
 
 ## Open hypotheses
 
@@ -38,4 +38,4 @@ The disproof shows that every periodic solution of any of the four blocks must b
 
 The argument is a maximum-principle computation and does not require monotonicity of the growth functions beyond positivity. A concrete next step is to determine which additional hypotheses, such as an external substrate input, would allow sustained oscillations, which would require a Poincare-Bendixson or Hopf analysis. [#305159]
 
-**Verification (2026-12-14).** Wiki index `7125233f69b1efe5a8216d40eee4dec199a40913`. Pinned Git blobs: `statements/arxiv-2604.18903.lean` sha1 `7861b4cfe7732e126d78d51475ab9d4c08fcbf98` (sha256 `d2ef9138ed0f67e393c435412bbf92ec69188a30972e74a0197c0d1ebfddae88`) and `proofs/arxiv-2604.18903.lean` sha1 `e29c00efd76d0982931229c0cf32486e8d95eeca` (sha256 `d2e9402a24961a6adbeb44eed839e481824b212d4026f416faa5708a098d051a`); both byte-identical at upstream `main` `9fb24b49cb9157032e132cbe30362f1faea2beb0`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1072742] [#305159]
+**Verification (2026-12-15).** Wiki index `88b4369d526522988eaa5e42e3c6a7f62bd9ab30`. Pinned Git blobs: `statements/arxiv-2604.18903.lean` sha1 `7861b4cfe7732e126d78d51475ab9d4c08fcbf98` (sha256 `d2ef9138ed0f67e393c435412bbf92ec69188a30972e74a0197c0d1ebfddae88`) and `proofs/arxiv-2604.18903.lean` sha1 `e29c00efd76d0982931229c0cf32486e8d95eeca` (sha256 `d2e9402a24961a6adbeb44eed839e481824b212d4026f416faa5708a098d051a`); both byte-identical at upstream `main` `a5951603d74e260af2091ee4d7b09216ca1a42cb`. Statement and accepted proof read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run. [#1072742] [#305159]
