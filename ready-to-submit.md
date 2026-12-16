@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,150 dossiers waiting to submit.**
+**14,175 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14169,3 +14169,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Green14.green_14_lower_bound_green`](dossiers/Green14.green_14_lower_bound_green.md) |
 | [`Erdos920.erdos_920.variants.lower_bound_k_eq_4`](dossiers/Erdos920.erdos_920.variants.lower_bound_k_eq_4.md) |
 | [`Erdos319.erdos_319.variants.lb`](dossiers/Erdos319.erdos_319.variants.lb.md) |
+| [`Erdos252.erdos_252.variants.k_eq_two`](dossiers/Erdos252.erdos_252.variants.k_eq_two.md) |
+| [`Erdos304.erdos_304.variants.upper_1950`](dossiers/Erdos304.erdos_304.variants.upper_1950.md) |
+| [`Erdos1032.erdos_1032.variants.dirac_six`](dossiers/Erdos1032.erdos_1032.variants.dirac_six.md) |
+| [`Erdos876.erdos_876.variants.dem_ratio`](dossiers/Erdos876.erdos_876.variants.dem_ratio.md) |
+| [`Erdos785.erdos_785.variants.chen_fang_sharp`](dossiers/Erdos785.erdos_785.variants.chen_fang_sharp.md) |
+| [`Erdos503.erdos_503.variants.upper_bound`](dossiers/Erdos503.erdos_503.variants.upper_bound.md) |
+| [`Erdos775.erdos_775.variants.spencer`](dossiers/Erdos775.erdos_775.variants.spencer.md) |
+| [`Erdos1017.erdos_1017.upper_bound`](dossiers/Erdos1017.erdos_1017.upper_bound.md) |
+| [`Erdos597.erdos_597.variants.erdos_hajnal`](dossiers/Erdos597.erdos_597.variants.erdos_hajnal.md) |
+| [`RefactorableNumber.infinitely_many_consecutive_refactorable_pairs`](dossiers/RefactorableNumber.infinitely_many_consecutive_refactorable_pairs.md) |
+| [`OeisA368630.a_1`](dossiers/OeisA368630.a_1.md) |
+| [`OeisA234360.conjecture_2`](dossiers/OeisA234360.conjecture_2.md) |
+| [`Erdos619.erdos_619.variants.h_three_lower`](dossiers/Erdos619.erdos_619.variants.h_three_lower.md) |
+| [`Erdos1129.erdos_1129.variants.free_nodes_not_unique`](dossiers/Erdos1129.erdos_1129.variants.free_nodes_not_unique.md) |
+| [`Erdos329.erdos_329.variants.kruckeberg_1961`](dossiers/Erdos329.erdos_329.variants.kruckeberg_1961.md) |
+| [`Erdos1047.erdos_1047.variants.pommerenke`](dossiers/Erdos1047.erdos_1047.variants.pommerenke.md) |
+| [`Erdos513.erdos_513.variants.lower_bound`](dossiers/Erdos513.erdos_513.variants.lower_bound.md) |
+| [`Kaplansky.UnitConjecture.counterexamples.i`](dossiers/Kaplansky.UnitConjecture.counterexamples.i.md) |
+| [`Erdos615.erdos_615.variants.sudakov`](dossiers/Erdos615.erdos_615.variants.sudakov.md) |
+| [`MonochromaticQuantumGraph.eqSystem_no_solution_nnreal_even_ge6_ge3`](dossiers/MonochromaticQuantumGraph.eqSystem_no_solution_nnreal_even_ge6_ge3.md) |
+| [`WeighingMatrix.weighing_matrix_conjecture.variants.asymptotic`](dossiers/WeighingMatrix.weighing_matrix_conjecture.variants.asymptotic.md) |
+| [`Erdos790.erdos_790.variants.lower_bound`](dossiers/Erdos790.erdos_790.variants.lower_bound.md) |
+| [`Erdos1085.erdos_1085.variants.lower_d3`](dossiers/Erdos1085.erdos_1085.variants.lower_d3.md) |
+| [`Erdos1162.erdos_1162`](dossiers/Erdos1162.erdos_1162.md) |
+| [`OeisA92243.conjecture1`](dossiers/OeisA92243.conjecture1.md) |
