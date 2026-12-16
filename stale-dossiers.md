@@ -1618,12 +1618,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2605.12793
 
-### [burdzy-percolation-dimension-planar-brownian-trace](https://wiki.lefttosolve.com/api/task/burdzy-percolation-dimension-planar-brownian-trace)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Percolation dimension of the planar Brownian trace
-
 ### [Erdos102.erdos_102](https://wiki.lefttosolve.com/api/task/Erdos102.erdos_102)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1642,65 +1636,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 420 — ii
 
-### [Erdos838.erdos_838.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos838.erdos_838.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 838 — ii
-
 ### [Erdos967.erdos_967.variants.two_three_five](https://wiki.lefttosolve.com/api/task/Erdos967.erdos_967.variants.two_three_five)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 967 — two three five
 
-### [Gilbreath.gilbreath_conjecture](https://wiki.lefttosolve.com/api/task/Gilbreath.gilbreath_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Gilbreath's conjecture
-
-### [Green40.green_40.f_eq_one_for_all](https://wiki.lefttosolve.com/api/task/Green40.green_40.f_eq_one_for_all)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ben Green's Open Problem 40 — f eq one for all
-
-### [Hilbert5.hilbert_smith_padic_formulation](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_smith_padic_formulation)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: p-adic formulation
-
-### [MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices](https://wiki.lefttosolve.com/api/task/MaximalPrimeGap.shanks_maximal_prime_gap_conjecture.variants.record_indices)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Shanks's asymptotic conjecture for maximal prime gaps — record indices
-
-### [Mersenne.new_mersenne_conjecture.variants.prime](https://wiki.lefttosolve.com/api/task/Mersenne.new_mersenne_conjecture.variants.prime)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures about Mersenne primes
-
 ### [mo-322491](https://wiki.lefttosolve.com/api/task/mo-322491)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 322491: does the primes snake-product converge?
-
-### [mo-341983](https://wiki.lefttosolve.com/api/task/mo-341983)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Krenn-Engelhardt equation system for perfect-matching colourings
-
-### [mo-445673](https://wiki.lefttosolve.com/api/task/mo-445673)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 445673: Irreducibility of polynomials associated to binomial coefficients
 
 ### [mo-499945](https://wiki.lefttosolve.com/api/task/mo-499945)
 
@@ -1714,23 +1660,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is 1001 the only palindrome which is a product of three consecutive primes?
 
-### [MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture](https://wiki.lefttosolve.com/api/task/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Montgomery's GUE pair correlation conjecture for zeta zeros
-
 ### [oeis-a014201](https://wiki.lefttosolve.com/api/task/oeis-a014201)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A014201: lattice points in `x² + xy + y² ≤ n`
-
-### [oeis-a054978](https://wiki.lefttosolve.com/api/task/oeis-a054978)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A054978: Gilbreath transform of the lucky numbers (A000959).
 
 ### [oeis-a056828](https://wiki.lefttosolve.com/api/task/oeis-a056828)
 
@@ -1980,12 +1914,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Diophantine $m$-tuples — noIntegralDiophantineFiveTuple
 
-### [Erdos770.erdos_770.variants.three](https://wiki.lefttosolve.com/api/task/Erdos770.erdos_770.variants.three)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 770 — three
-
 ### [Erdos887.erdos_887.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos887.erdos_887.parts.ii)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1997,12 +1925,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Four exponentials conjecture
-
-### [Green32.green_32.variants.log_regime](https://wiki.lefttosolve.com/api/task/Green32.green_32.variants.log_regime)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Green's Open Problem 32 — log regime
 
 ### [mo-209236](https://wiki.lefttosolve.com/api/task/mo-209236)
 
@@ -2046,18 +1968,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Irreducibility for the shifted Pascal matrix
 
-### [mo-58128](https://wiki.lefttosolve.com/api/task/mo-58128)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Edges minus 4-cliques when every edge lies in a 4-clique
-
-### [oeis-a075127](https://wiki.lefttosolve.com/api/task/oeis-a075127)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A075127: Safe perfect powers
-
 ### [oeis-a138220](https://wiki.lefttosolve.com/api/task/oeis-a138220)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2075,12 +1985,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A161323: Perfect numbers written in base 8.
-
-### [oeis-a164338](https://wiki.lefttosolve.com/api/task/oeis-a164338)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conway's RATS conjecture
 
 ### [oeis-a165659](https://wiki.lefttosolve.com/api/task/oeis-a165659)
 
@@ -2112,23 +2016,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A221211: cousin primes bracketing a power of two
 
-### [oeis-a230546](https://wiki.lefttosolve.com/api/task/oeis-a230546)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A230546: Least positive integer k <= n such that 2*k^2-1 is a prime and n - k is a square, or 0 if such an integer k does not exist.
-
 ### [oeis-a240775](https://wiki.lefttosolve.com/api/task/oeis-a240775)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A240775: residues n mod 840 for which Mordell's formulas give no solution of 4/n
-
-### [oeis-a244272](https://wiki.lefttosolve.com/api/task/oeis-a244272)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A244272: Lenstra's heuristic asymptotic for Mersenne prime exponents
 
 ### [oeis-a258661](https://wiki.lefttosolve.com/api/task/oeis-a258661)
 
@@ -2171,18 +2063,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A324713: Zeros of the XOR of a factorization encoding and its divisor sum
-
-### [oeis-a327969](https://wiki.lefttosolve.com/api/task/oeis-a327969)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A327969: Shortest path to zero using the arithmetic derivative and A276086
-
-### [oeis-a338929](https://wiki.lefttosolve.com/api/task/oeis-a338929)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A338929: least prime p > A072668(n) with p ≡ 1 (mod A072668(n))
 
 ### [oeis-a340630](https://wiki.lefttosolve.com/api/task/oeis-a340630)
 
@@ -2237,24 +2117,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Simultaneous partition of hypergraphs
-
-### [opg-smooth-4-dimensional-poincare-conjecture](https://wiki.lefttosolve.com/api/task/opg-smooth-4-dimensional-poincare-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smooth 4-dimensional Poincare conjecture
-
-### [wp-crossing-number](https://wiki.lefttosolve.com/api/task/wp-crossing-number)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Crossing number: rectilinear crossing number and halving lines
-
-### [wp-quadrisecants-of-wild-knots](https://wiki.lefttosolve.com/api/task/wp-quadrisecants-of-wild-knots)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-quadrisecants-of-wild-knots
 
 ### [wpc-mortality-2x2](https://wiki.lefttosolve.com/api/task/wpc-mortality-2x2)
 
