@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,200 dossiers waiting to submit.**
+**14,225 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14219,3 +14219,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`GaussCircleProblem.exact_form_floor`](dossiers/GaussCircleProblem.exact_form_floor.md) |
 | [`Erdos188.erdos_188.variants.estimate`](dossiers/Erdos188.erdos_188.variants.estimate.md) |
 | [`Erdos579.erdos_579.variants.ehss_large_delta`](dossiers/Erdos579.erdos_579.variants.ehss_large_delta.md) |
+| [`Erdos969.erdos_969.variants.prime_number_theorem`](dossiers/Erdos969.erdos_969.variants.prime_number_theorem.md) |
+| [`Erdos240.erdos_240.variants.tijdeman_finite`](dossiers/Erdos240.erdos_240.variants.tijdeman_finite.md) |
+| [`DeGiorgi.DeGiorgi_three`](dossiers/DeGiorgi.DeGiorgi_three.md) |
+| [`Erdos821.erdos_821.variants.erdos`](dossiers/Erdos821.erdos_821.variants.erdos.md) |
+| [`Green14.green_14_polynomial`](dossiers/Green14.green_14_polynomial.md) |
+| [`oeis-a274264`](dossiers/oeis-a274264.md) |
+| [`oeis-a345079`](dossiers/oeis-a345079.md) |
+| [`arxiv-1803.02515`](dossiers/arxiv-1803.02515.md) |
+| [`Constant7a.c7a_lt_14_797075`](dossiers/Constant7a.c7a_lt_14_797075.md) |
+| [`Erdos436.erdos_436.variants.three_three`](dossiers/Erdos436.erdos_436.variants.three_three.md) |
+| [`BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_le_two`](dossiers/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_le_two.md) |
+| [`Erdos917.erdos_917.variants.lower_construction`](dossiers/Erdos917.erdos_917.variants.lower_construction.md) |
+| [`Erdos787.erdos_787.variants.beker`](dossiers/Erdos787.erdos_787.variants.beker.md) |
+| [`arxiv-2502.17274`](dossiers/arxiv-2502.17274.md) |
+| [`Green91.green_91.variants.fknss`](dossiers/Green91.green_91.variants.fknss.md) |
+| [`ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy`](dossiers/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy.md) |
+| [`ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.parts.ii`](dossiers/ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.parts.ii.md) |
+| [`Erdos554.erdos_554.variants.jenssen_skokan`](dossiers/Erdos554.erdos_554.variants.jenssen_skokan.md) |
+| [`Erdos18.erdos_18b`](dossiers/Erdos18.erdos_18b.md) |
+| [`PfisterPythagorasNumber.pfister_problem.variants.lower_bound`](dossiers/PfisterPythagorasNumber.pfister_problem.variants.lower_bound.md) |
+| [`OeisA218585.conjecture_3`](dossiers/OeisA218585.conjecture_3.md) |
+| [`Erdos456.erdos_456.variants.linniks_theorem`](dossiers/Erdos456.erdos_456.variants.linniks_theorem.md) |
+| [`Erdos692.erdos_692.variants.cambie_local_maxima`](dossiers/Erdos692.erdos_692.variants.cambie_local_maxima.md) |
+| [`mo-117478`](dossiers/mo-117478.md) |
+| [`Erdos1038.erdos_1038.parts.ii`](dossiers/Erdos1038.erdos_1038.parts.ii.md) |
