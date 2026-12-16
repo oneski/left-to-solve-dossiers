@@ -348,12 +348,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Seymour's r-graph conjecture
 
-### [arxiv-2203.16658](https://wiki.lefttosolve.com/api/task/arxiv-2203.16658)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sequenceability conjecture for subsets of abelian groups
-
 ### [oeis-a192993](https://wiki.lefttosolve.com/api/task/oeis-a192993)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -384,29 +378,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Can `9k ± 4` be written as a sum of four cubes?
 
-### [oeis-a279732](https://wiki.lefttosolve.com/api/task/oeis-a279732)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A279732: partial sums equal to k! - 1 infinitely often
-
 ### [ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture](https://wiki.lefttosolve.com/api/task/ReedOmegaDeltaChi.reed_omega_delta_chi_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Reed's omega, delta, and chi conjecture — reed omega delta chi conjecture
-
-### [RiemannZetaMoments.moment_isEquiv-83](https://wiki.lefttosolve.com/api/task/RiemannZetaMoments.moment_isEquiv-83)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Moments of the Riemann zeta function on the critical line — moment isEquiv₂
-
-### [mo-393993](https://wiki.lefttosolve.com/api/task/mo-393993)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zeros in the decimal expansion of n!
 
 ### [oeis-a003075](https://wiki.lefttosolve.com/api/task/oeis-a003075)
 
@@ -462,18 +438,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ben Green's Open Problem 40
 
-### [mo-311964](https://wiki.lefttosolve.com/api/task/mo-311964)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chebyshev-like Problem for Plucker Coordinates
-
-### [mo-330161](https://wiki.lefttosolve.com/api/task/mo-330161)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lengths of edges of a triangulated surface
-
 ### [oeis-a007491](https://wiki.lefttosolve.com/api/task/oeis-a007491)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -510,35 +474,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A254748: numbers without superdivisors
 
-### [oeis-a364969](https://wiki.lefttosolve.com/api/task/oeis-a364969)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A364969: does every positive integer appear?
-
 ### [oeis-a370740](https://wiki.lefttosolve.com/api/task/oeis-a370740)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A370740: a primorial-radical greedy sequence
-
-### [opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles](https://wiki.lefttosolve.com/api/task/opg-decomposing-the-prism-of-a-3-connected-cubic-planar-graphs-in-hamilton-cycles)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hamilton decomposition of prisms over 3-connected cubic planar graphs
-
-### [wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension](https://wiki.lefttosolve.com/api/task/wp-dissection-into-orthoschemes-is-it-possible-for-simplices-of-every-dimension)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dissection into orthoschemes: is it possible for simplices of every dimension?
-
-### [wp-froberg-conjecture-on-the-hilbert-functions-of-a-set-of-forms](https://wiki.lefttosolve.com/api/task/wp-froberg-conjecture-on-the-hilbert-functions-of-a-set-of-forms)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fröberg conjecture on the Hilbert functions of a set of forms
 
 ### [Arxiv.2607.05739.tan_arctan_sum_not_integer](https://wiki.lefttosolve.com/api/task/Arxiv.2607.05739.tan_arctan_sum_not_integer)
 
