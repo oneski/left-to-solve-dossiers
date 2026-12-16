@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,050 dossiers waiting to submit.**
+**15,025 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -8021,30 +8021,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos302.erdos_302.variants.lower_five_eighths`](dossiers/Erdos302.erdos_302.variants.lower_five_eighths.md) |
 | [`Erdos1132.erdos_1132.variants.tao`](dossiers/Erdos1132.erdos_1132.variants.tao.md) |
 | [`OeisA358684.a_7`](dossiers/OeisA358684.a_7.md) |
-| [`mo-94568`](dossiers/mo-94568.md) |
-| [`oeis-a272917`](dossiers/oeis-a272917.md) |
-| [`oeis-a033496`](dossiers/oeis-a033496.md) |
-| [`mo-415359`](dossiers/mo-415359.md) |
-| [`oeis-a234566`](dossiers/oeis-a234566.md) |
-| [`oeis-a229878`](dossiers/oeis-a229878.md) |
-| [`mo-500613`](dossiers/mo-500613.md) |
-| [`oeis-a379773`](dossiers/oeis-a379773.md) |
-| [`mo-289501`](dossiers/mo-289501.md) |
-| [`oeis-a223228`](dossiers/oeis-a223228.md) |
-| [`mo-279637`](dossiers/mo-279637.md) |
-| [`oeis-a137281`](dossiers/oeis-a137281.md) |
-| [`mo-69822`](dossiers/mo-69822.md) |
-| [`oeis-a269642`](dossiers/oeis-a269642.md) |
-| [`mo-488825`](dossiers/mo-488825.md) |
-| [`oeis-a184041`](dossiers/oeis-a184041.md) |
-| [`mo-77036`](dossiers/mo-77036.md) |
-| [`mo-499727`](dossiers/mo-499727.md) |
-| [`mo-371557`](dossiers/mo-371557.md) |
-| [`mo-504129`](dossiers/mo-504129.md) |
-| [`mo-291088`](dossiers/mo-291088.md) |
-| [`oeis-a184043`](dossiers/oeis-a184043.md) |
-| [`mo-364269`](dossiers/mo-364269.md) |
-| [`oeis-a240395`](dossiers/oeis-a240395.md) |
 | [`mo-75390`](dossiers/mo-75390.md) |
 | [`Erdos466.erdos_466.variants.sarkozy`](dossiers/Erdos466.erdos_466.variants.sarkozy.md) |
 | [`Fuglede.FugledeConjecture.variants.dim_3_or_higher`](dossiers/Fuglede.FugledeConjecture.variants.dim_3_or_higher.md) |
@@ -8221,7 +8197,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-283894`](dossiers/mo-283894.md) |
 | [`mo-503433`](dossiers/mo-503433.md) |
 | [`mo-415432`](dossiers/mo-415432.md) |
-| [`mo-512028`](dossiers/mo-512028.md) |
 | [`oeis-a208827`](dossiers/oeis-a208827.md) |
 | [`mo-39431`](dossiers/mo-39431.md) |
 | [`oeis-a340362`](dossiers/oeis-a340362.md) |
