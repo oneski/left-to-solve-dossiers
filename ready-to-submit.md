@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,300 dossiers waiting to submit.**
+**14,325 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14319,3 +14319,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a280444`](dossiers/oeis-a280444.md) |
 | [`oeis-a338347`](dossiers/oeis-a338347.md) |
 | [`opg-sum-of-prime-and-semiprime-conjecture`](dossiers/opg-sum-of-prime-and-semiprime-conjecture.md) |
+| [`mo-248164`](dossiers/mo-248164.md) |
+| [`mo-370532`](dossiers/mo-370532.md) |
+| [`mo-295163`](dossiers/mo-295163.md) |
+| [`mo-405182`](dossiers/mo-405182.md) |
+| [`mo-512788`](dossiers/mo-512788.md) |
+| [`mo-515486`](dossiers/mo-515486.md) |
+| [`mo-390499`](dossiers/mo-390499.md) |
+| [`mo-361618`](dossiers/mo-361618.md) |
+| [`mo-58726`](dossiers/mo-58726.md) |
+| [`mo-470265`](dossiers/mo-470265.md) |
+| [`mo-269855`](dossiers/mo-269855.md) |
+| [`mo-444518`](dossiers/mo-444518.md) |
+| [`mo-29771`](dossiers/mo-29771.md) |
+| [`mo-301860`](dossiers/mo-301860.md) |
+| [`mo-464580`](dossiers/mo-464580.md) |
+| [`mo-281604`](dossiers/mo-281604.md) |
+| [`wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl`](dossiers/wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl.md) |
+| [`mo-148467`](dossiers/mo-148467.md) |
+| [`mo-400861`](dossiers/mo-400861.md) |
+| [`mo-292136`](dossiers/mo-292136.md) |
+| [`PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid`](dossiers/PrimorialPrime.infinitely_many_primorial_primes.variants.composite_euclid.md) |
+| [`PrimorialPrime.infinitely_many_primorial_primes.variants.composite`](dossiers/PrimorialPrime.infinitely_many_primorial_primes.variants.composite.md) |
+| [`mo-195276`](dossiers/mo-195276.md) |
+| [`Constant7a.c7a_upper_bound`](dossiers/Constant7a.c7a_upper_bound.md) |
+| [`Erdos891.erdos_891.variants.schinzel`](dossiers/Erdos891.erdos_891.variants.schinzel.md) |
