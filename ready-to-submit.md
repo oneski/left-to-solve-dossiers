@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,175 dossiers waiting to submit.**
+**15,150 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -7286,7 +7286,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos782.erdos_782.variants.no_four_term_ap`](dossiers/Erdos782.erdos_782.variants.no_four_term_ap.md) |
 | [`Erdos70.erdos_70.variants.omega_one`](dossiers/Erdos70.erdos_70.variants.omega_one.md) |
 | [`Erdos668.erdos_668.parts.ii`](dossiers/Erdos668.erdos_668.parts.ii.md) |
-| [`arxiv-2607.19411`](dossiers/arxiv-2607.19411.md) |
 | [`mo-35683`](dossiers/mo-35683.md) |
 | [`Arxiv.2607.27197.maxwell_conjecture.variants.three_equal_magnitudes`](dossiers/Arxiv.2607.27197.maxwell_conjecture.variants.three_equal_magnitudes.md) |
 | [`mo-220215`](dossiers/mo-220215.md) |
@@ -7295,30 +7294,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos765.erdos_765.variants.second_term`](dossiers/Erdos765.erdos_765.variants.second_term.md) |
 | [`LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.odd`](dossiers/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.odd.md) |
 | [`Erdos294.erdos_294.variants.erdos_graham_upper`](dossiers/Erdos294.erdos_294.variants.erdos_graham_upper.md) |
-| [`mo-141165`](dossiers/mo-141165.md) |
-| [`oeis-a286053`](dossiers/oeis-a286053.md) |
-| [`mo-483848`](dossiers/mo-483848.md) |
-| [`oeis-a289352`](dossiers/oeis-a289352.md) |
-| [`oeis-a184063`](dossiers/oeis-a184063.md) |
-| [`mo-465929`](dossiers/mo-465929.md) |
-| [`oeis-a003722`](dossiers/oeis-a003722.md) |
-| [`mo-370748`](dossiers/mo-370748.md) |
-| [`oeis-a357560`](dossiers/oeis-a357560.md) |
-| [`mo-371405`](dossiers/mo-371405.md) |
-| [`oeis-a338276`](dossiers/oeis-a338276.md) |
-| [`mo-425421`](dossiers/mo-425421.md) |
-| [`oeis-a211837`](dossiers/oeis-a211837.md) |
-| [`mo-227959`](dossiers/mo-227959.md) |
-| [`oeis-a342309`](dossiers/oeis-a342309.md) |
-| [`mo-487781`](dossiers/mo-487781.md) |
-| [`oeis-a188288`](dossiers/oeis-a188288.md) |
-| [`mo-396478`](dossiers/mo-396478.md) |
-| [`mo-444826`](dossiers/mo-444826.md) |
-| [`mo-483983`](dossiers/mo-483983.md) |
-| [`mo-88547`](dossiers/mo-88547.md) |
-| [`oeis-a348352`](dossiers/oeis-a348352.md) |
-| [`mo-412411`](dossiers/mo-412411.md) |
-| [`oeis-a209008`](dossiers/oeis-a209008.md) |
 | [`oeis-a343825`](dossiers/oeis-a343825.md) |
 | [`EllipticCurveRank.WeierstrassCurve.thirtyone_le_rank_claudeAlpogeHowell31`](dossiers/EllipticCurveRank.WeierstrassCurve.thirtyone_le_rank_claudeAlpogeHowell31.md) |
 | [`Green25.green_25.variants.upper_ess89`](dossiers/Green25.green_25.variants.upper_ess89.md) |
