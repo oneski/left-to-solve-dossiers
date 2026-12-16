@@ -1,6 +1,6 @@
 # Ready to submit
 
-**16,800 dossiers waiting to submit.**
+**16,775 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -2762,13 +2762,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-284442`](dossiers/mo-284442.md) |
 | [`arxiv-2504.21204`](dossiers/arxiv-2504.21204.md) |
 | [`mo-486107`](dossiers/mo-486107.md) |
-| [`oeis-a100036`](dossiers/oeis-a100036.md) |
-| [`mo-299162`](dossiers/mo-299162.md) |
-| [`mo-483756`](dossiers/mo-483756.md) |
-| [`mo-90934`](dossiers/mo-90934.md) |
-| [`mo-495058`](dossiers/mo-495058.md) |
-| [`mo-434953`](dossiers/mo-434953.md) |
-| [`oeis-a250364`](dossiers/oeis-a250364.md) |
 | [`EuclideanRamseyCircle.at_most_five_circle_points_ramsey`](dossiers/EuclideanRamseyCircle.at_most_five_circle_points_ramsey.md) |
 | [`MonochromaticQuantumGraph.eqSystem10_no_solution_d3_real`](dossiers/MonochromaticQuantumGraph.eqSystem10_no_solution_d3_real.md) |
 | [`Erdos873.erdos_873.variants.triple_lower_bound_infinitely_often`](dossiers/Erdos873.erdos_873.variants.triple_lower_bound_infinitely_often.md) |
@@ -2794,24 +2787,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Green35.variants.c_inf_lower_young`](dossiers/Green35.variants.c_inf_lower_young.md) |
 | [`mo-380877`](dossiers/mo-380877.md) |
 | [`mo-99300`](dossiers/mo-99300.md) |
-| [`mo-365225`](dossiers/mo-365225.md) |
-| [`mo-112504`](dossiers/mo-112504.md) |
-| [`mo-250585`](dossiers/mo-250585.md) |
-| [`oeis-a322041`](dossiers/oeis-a322041.md) |
-| [`mo-89413`](dossiers/mo-89413.md) |
-| [`oeis-a185895`](dossiers/oeis-a185895.md) |
-| [`mo-439942`](dossiers/mo-439942.md) |
-| [`oeis-a203286`](dossiers/oeis-a203286.md) |
-| [`mo-286015`](dossiers/mo-286015.md) |
-| [`mo-507990`](dossiers/mo-507990.md) |
-| [`mo-512372`](dossiers/mo-512372.md) |
-| [`mo-476740`](dossiers/mo-476740.md) |
-| [`oeis-a232951`](dossiers/oeis-a232951.md) |
-| [`mo-362436`](dossiers/mo-362436.md) |
-| [`mo-422001`](dossiers/mo-422001.md) |
-| [`mo-41063`](dossiers/mo-41063.md) |
-| [`oeis-a304177`](dossiers/oeis-a304177.md) |
-| [`mo-506960`](dossiers/mo-506960.md) |
 | [`oeis-a238016`](dossiers/oeis-a238016.md) |
 | [`oeis-a276797`](dossiers/oeis-a276797.md) |
 | [`mo-295221`](dossiers/mo-295221.md) |
