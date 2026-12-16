@@ -2748,71 +2748,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A Euclidean domain in which radix expansion is not possible
 
-### [mo-284846](https://wiki.lefttosolve.com/api/task/mo-284846)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-284846
-
 ### [mo-287363](https://wiki.lefttosolve.com/api/task/mo-287363)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Vector martingale concentration
-
-### [mo-288981](https://wiki.lefttosolve.com/api/task/mo-288981)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Existence of a G-map between finite G-simplicial complexes
-
-### [mo-289690](https://wiki.lefttosolve.com/api/task/mo-289690)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The normalized solutions need not be orthogonal
-
-### [mo-290960](https://wiki.lefttosolve.com/api/task/mo-290960)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Analytic Space with No Regular Points
-
-### [mo-29156](https://wiki.lefttosolve.com/api/task/mo-29156)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Analogue of a ring extension splitting in the Kummer case
-
-### [mo-291783](https://wiki.lefttosolve.com/api/task/mo-291783)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Limiting halves of a connected space
-
-### [mo-292309](https://wiki.lefttosolve.com/api/task/mo-292309)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Trace bounds `tr (AB)^k ≤ tr f_k(A) + tr f_k(B)` for `k = 1, 2`
-
-### [mo-292555](https://wiki.lefttosolve.com/api/task/mo-292555)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: If there is a right calculus of fractions, L-local morphisms are pullback stable
-
-### [mo-29266](https://wiki.lefttosolve.com/api/task/mo-29266)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-29266
-
-### [mo-292842](https://wiki.lefttosolve.com/api/task/mo-292842)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-292842
 
 ### [mo-293498](https://wiki.lefttosolve.com/api/task/mo-293498)
 
@@ -2820,77 +2760,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Divisible orientation preserving diffeomorphism which is time-1 map of no smooth flow
 
-### [mo-293816](https://wiki.lefttosolve.com/api/task/mo-293816)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Uniform bounds for solutions of polynomial congruences on units
-
-### [mo-294162](https://wiki.lefttosolve.com/api/task/mo-294162)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ellipticity of the Kazdan–Warner perturbed scalar curvature operator
-
-### [mo-294245](https://wiki.lefttosolve.com/api/task/mo-294245)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are the convolution roots of an infinitely divisible probability infinitely divisible?
-
-### [mo-294475](https://wiki.lefttosolve.com/api/task/mo-294475)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-294475
-
-### [mo-294597](https://wiki.lefttosolve.com/api/task/mo-294597)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Why c.p.c order zero maps induce morphism between cuntz semigroups
-
-### [mo-295120](https://wiki.lefttosolve.com/api/task/mo-295120)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Proving that system is Hamiltonian
-
-### [mo-296521](https://wiki.lefttosolve.com/api/task/mo-296521)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-296521
-
-### [mo-297733](https://wiki.lefttosolve.com/api/task/mo-297733)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Euclides' sieve: the closure of {1} is {1, 2, 3, 7, 43}
-
-### [mo-298936](https://wiki.lefttosolve.com/api/task/mo-298936)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A local input-error bound need not control the global ODE error
-
 ### [mo-300604](https://wiki.lefttosolve.com/api/task/mo-300604)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Almost monochromatic point sets
-
-### [mo-302691](https://wiki.lefttosolve.com/api/task/mo-302691)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-302691
-
-### [mo-303340](https://wiki.lefttosolve.com/api/task/mo-303340)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 303340: Is the set of norming vectors of a bounded linear operator weakly closed?
 
 ### [mo-303955](https://wiki.lefttosolve.com/api/task/mo-303955)
 
@@ -2898,29 +2772,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-303955
 
-### [mo-304255](https://wiki.lefttosolve.com/api/task/mo-304255)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A subadditive bijection on the positive reals
-
 ### [mo-309660](https://wiki.lefttosolve.com/api/task/mo-309660)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Matrices that admit a power that is symmetric
-
-### [mo-30976](https://wiki.lefttosolve.com/api/task/mo-30976)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Condition number for Ellipsoid method matrix
-
-### [mo-310768](https://wiki.lefttosolve.com/api/task/mo-310768)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: If two group actions lead to the same orbifold, are they conjugate?
 
 ### [mo-311053](https://wiki.lefttosolve.com/api/task/mo-311053)
 
