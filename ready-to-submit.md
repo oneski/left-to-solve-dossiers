@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,150 dossiers waiting to submit.**
+**14,125 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -9753,32 +9753,10 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a288672`](dossiers/oeis-a288672.md) |
 | [`oeis-a087446`](dossiers/oeis-a087446.md) |
 | [`mo-244868`](dossiers/mo-244868.md) |
-| [`oeis-a208284`](dossiers/oeis-a208284.md) |
-| [`mo-435068`](dossiers/mo-435068.md) |
-| [`mo-496152`](dossiers/mo-496152.md) |
-| [`arxiv-2204.08930`](dossiers/arxiv-2204.08930.md) |
-| [`mo-448827`](dossiers/mo-448827.md) |
-| [`oeis-a201373`](dossiers/oeis-a201373.md) |
-| [`oeis-a220198`](dossiers/oeis-a220198.md) |
-| [`mo-290855`](dossiers/mo-290855.md) |
-| [`mo-489218`](dossiers/mo-489218.md) |
-| [`oeis-a267622`](dossiers/oeis-a267622.md) |
-| [`mo-508360`](dossiers/mo-508360.md) |
 | [`oeis-a336532`](dossiers/oeis-a336532.md) |
-| [`oeis-a286013`](dossiers/oeis-a286013.md) |
 | [`oeis-a077223`](dossiers/oeis-a077223.md) |
-| [`mo-282373`](dossiers/mo-282373.md) |
 | [`oeis-a299273`](dossiers/oeis-a299273.md) |
-| [`mo-227954`](dossiers/mo-227954.md) |
-| [`mo-479793`](dossiers/mo-479793.md) |
-| [`opg-sums-of-independent-random-variables-with-unbounded-variance`](dossiers/opg-sums-of-independent-random-variables-with-unbounded-variance.md) |
-| [`oeis-a225605`](dossiers/oeis-a225605.md) |
-| [`mo-389208`](dossiers/mo-389208.md) |
-| [`oeis-a321862`](dossiers/oeis-a321862.md) |
-| [`oeis-a098151`](dossiers/oeis-a098151.md) |
-| [`oeis-a361884`](dossiers/oeis-a361884.md) |
 | [`mo-485321`](dossiers/mo-485321.md) |
-| [`mo-297084`](dossiers/mo-297084.md) |
 | [`oeis-a376317`](dossiers/oeis-a376317.md) |
 | [`mo-506695`](dossiers/mo-506695.md) |
 | [`mo-383109`](dossiers/mo-383109.md) |
@@ -9854,9 +9832,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`arxiv-2005.11661`](dossiers/arxiv-2005.11661.md) |
 | [`arxiv-2301.06318`](dossiers/arxiv-2301.06318.md) |
 | [`mo-448967`](dossiers/mo-448967.md) |
-| [`mo-299077`](dossiers/mo-299077.md) |
-| [`oeis-a077568`](dossiers/oeis-a077568.md) |
-| [`mo-409440`](dossiers/mo-409440.md) |
 | [`oeis-a204216`](dossiers/oeis-a204216.md) |
 | [`oeis-a377106`](dossiers/oeis-a377106.md) |
 | [`mo-483877`](dossiers/mo-483877.md) |
