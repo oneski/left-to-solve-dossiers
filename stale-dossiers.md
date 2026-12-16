@@ -336,35 +336,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sun's conjecture on distinct powers a₁, a₂², …, aₙⁿ
 
-### [oeis-a117339](https://wiki.lefttosolve.com/api/task/oeis-a117339)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A117339: Eventual periodicity for a modified Fibonacci recurrence
-
-### [OeisA17666.conjecture](https://wiki.lefttosolve.com/api/task/OeisA17666.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Denominator of sum of reciprocals of divisors
-
 ### [PoincareConjecture.poincare_conjecture.variants.dimension_two](https://wiki.lefttosolve.com/api/task/PoincareConjecture.poincare_conjecture.variants.dimension_two)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: PoincareConjecture — dimension two
-
-### [Erdos723.erdos_723.variants.eq_12](https://wiki.lefttosolve.com/api/task/Erdos723.erdos_723.variants.eq_12)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 723: The prime power conjecture. — eq 12
-
-### [wpc-entropy-influence-conjecture](https://wiki.lefttosolve.com/api/task/wpc-entropy-influence-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Friedgut–Kalai entropy–influence conjecture
 
 ### [Erdos104.erdos_104](https://wiki.lefttosolve.com/api/task/Erdos104.erdos_104)
 
@@ -372,29 +348,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 104
 
-### [Hilbert5.hilbert_fifth_problem](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_fifth_problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hilbert's fifth problem
-
 ### [ComplexityTheory.NP_ne_coNP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.NP_ne_coNP)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: NP ≠ coNP
-
-### [Erdos40.erdos_40.variants.weaker](https://wiki.lefttosolve.com/api/task/Erdos40.erdos_40.variants.weaker)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 40 — weaker
-
-### [Erdos364.erdos_364.variants.strong](https://wiki.lefttosolve.com/api/task/Erdos364.erdos_364.variants.strong)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 364 — strong
 
 ### [Erdos409.erdos_409.variants.sigma_termination](https://wiki.lefttosolve.com/api/task/Erdos409.erdos_409.variants.sigma_termination)
 
@@ -408,83 +366,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 559 — draganic petrova
 
-### [oeis-a014197](https://wiki.lefttosolve.com/api/task/oeis-a014197)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A014197: Number of positive integers m with Euler's totient phi(m) = n
-
-### [oeis-a254576](https://wiki.lefttosolve.com/api/task/oeis-a254576)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A254576: Primes p such that phi(p-2) divides p-1 where phi is Euler's totient function (A000010).
-
 ### [oeis-a350520](https://wiki.lefttosolve.com/api/task/oeis-a350520)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The self-composition counts of OEIS A350520
-
-### [opg-3-flow-conjecture](https://wiki.lefttosolve.com/api/task/opg-3-flow-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 3-flow conjecture
-
-### [opg-chords-of-longest-cycles](https://wiki.lefttosolve.com/api/task/opg-chords-of-longest-cycles)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chords of longest cycles
-
-### [Erdos50.erdos_50](https://wiki.lefttosolve.com/api/task/Erdos50.erdos_50)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 50 — erdos 50
-
-### [Erdos940.erdos_940.variants.three_powerful](https://wiki.lefttosolve.com/api/task/Erdos940.erdos_940.variants.three_powerful)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 940 — three powerful
-
-### [NavierStokes.navier_stokes_existence_and_smoothness_periodic](https://wiki.lefttosolve.com/api/task/NavierStokes.navier_stokes_existence_and_smoothness_periodic)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Existence And Smoothness Of The Navier–Stokes Equation — navier stokes existence and smoothness periodic
-
-### [oeis-a006093](https://wiki.lefttosolve.com/api/task/oeis-a006093)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Distinct reciprocal sums over intervals of shifted primes
-
-### [OeisA160324.conjecture2](https://wiki.lefttosolve.com/api/task/OeisA160324.conjecture2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers — conjecture2
-
-### [wp-agrawal-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-agrawal-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Agrawal's conjecture
-
-### [Erdos78.erdos_78](https://wiki.lefttosolve.com/api/task/Erdos78.erdos_78)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 78
-
-### [OeisA76495.conjecture](https://wiki.lefttosolve.com/api/task/OeisA76495.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smallest $x$ such that $\sigma(x) \bmod x = n$
 
 ### [opg-wide-partition-conjecture](https://wiki.lefttosolve.com/api/task/opg-wide-partition-conjecture)
 
@@ -492,23 +378,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Wide partition conjecture
 
-### [wp-sphere-packing](https://wiki.lefttosolve.com/api/task/wp-sphere-packing)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sphere packing
-
 ### [Erdos835.johnson_chromaticNumber](https://wiki.lefttosolve.com/api/task/Erdos835.johnson_chromaticNumber)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 835 — johnson chromaticNumber
-
-### [oeis-a064807](https://wiki.lefttosolve.com/api/task/oeis-a064807)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A064807: Numbers which are divisible by their digital root (A010888).
 
 ### [oeis-a246133](https://wiki.lefttosolve.com/api/task/oeis-a246133)
 
@@ -527,12 +401,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Loebl-Komlos-Sos conjecture
-
-### [wp-hadwiger-conjecture](https://wiki.lefttosolve.com/api/task/wp-hadwiger-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-hadwiger-conjecture
 
 ### [Erdos588.erdos_588](https://wiki.lefttosolve.com/api/task/Erdos588.erdos_588)
 
