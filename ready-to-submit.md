@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,100 dossiers waiting to submit.**
+**15,075 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -7577,7 +7577,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-423666`](dossiers/mo-423666.md) |
 | [`graham-haggkvist-conjecture`](dossiers/graham-haggkvist-conjecture.md) |
 | [`mo-352072`](dossiers/mo-352072.md) |
-| [`arxiv-2308.01442`](dossiers/arxiv-2308.01442.md) |
 | [`Erdos441.erdos_441.variants.chen_dai_upper_bound`](dossiers/Erdos441.erdos_441.variants.chen_dai_upper_bound.md) |
 | [`Erdos116.erdos_116.variants.upper`](dossiers/Erdos116.erdos_116.variants.upper.md) |
 | [`Koethe.amitsur_conjecture`](dossiers/Koethe.amitsur_conjecture.md) |
@@ -7589,7 +7588,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos305.erdos_305.variants.bleicher_erdos`](dossiers/Erdos305.erdos_305.variants.bleicher_erdos.md) |
 | [`Erdos930.erdos_930.variants.consecutive_strong`](dossiers/Erdos930.erdos_930.variants.consecutive_strong.md) |
 | [`MinimalPrime.base_ten_minimal_primes_eq`](dossiers/MinimalPrime.base_ten_minimal_primes_eq.md) |
-| [`arxiv-2206.05800`](dossiers/arxiv-2206.05800.md) |
 | [`LatinSquare.growthRateZn`](dossiers/LatinSquare.growthRateZn.md) |
 | [`mo-304564`](dossiers/mo-304564.md) |
 | [`mo-167768`](dossiers/mo-167768.md) |
@@ -7720,30 +7718,8 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos890.erdos_890.variants.liminf_lower_bound`](dossiers/Erdos890.erdos_890.variants.liminf_lower_bound.md) |
 | [`Erdos1100.erdos_1100.parts.i`](dossiers/Erdos1100.erdos_1100.parts.i.md) |
 | [`Erdos627.erdos_627.variants.conditional`](dossiers/Erdos627.erdos_627.variants.conditional.md) |
-| [`mo-478578`](dossiers/mo-478578.md) |
 | [`oeis-a380191`](dossiers/oeis-a380191.md) |
-| [`mo-464613`](dossiers/mo-464613.md) |
-| [`oeis-a245875`](dossiers/oeis-a245875.md) |
-| [`mo-65931`](dossiers/mo-65931.md) |
-| [`oeis-a010786`](dossiers/oeis-a010786.md) |
-| [`mo-65529`](dossiers/mo-65529.md) |
-| [`oeis-a356508`](dossiers/oeis-a356508.md) |
-| [`mo-418665`](dossiers/mo-418665.md) |
-| [`oeis-a211838`](dossiers/oeis-a211838.md) |
 | [`oeis-a322944`](dossiers/oeis-a322944.md) |
-| [`mo-325814`](dossiers/mo-325814.md) |
-| [`oeis-a202458`](dossiers/oeis-a202458.md) |
-| [`mo-368061`](dossiers/mo-368061.md) |
-| [`oeis-a184034`](dossiers/oeis-a184034.md) |
-| [`mo-25118`](dossiers/mo-25118.md) |
-| [`oeis-a295423`](dossiers/oeis-a295423.md) |
-| [`mo-488481`](dossiers/mo-488481.md) |
-| [`mo-394413`](dossiers/mo-394413.md) |
-| [`mo-289052`](dossiers/mo-289052.md) |
-| [`oeis-a184038`](dossiers/oeis-a184038.md) |
-| [`oeis-a252822`](dossiers/oeis-a252822.md) |
-| [`mo-300479`](dossiers/mo-300479.md) |
-| [`oeis-a174506`](dossiers/oeis-a174506.md) |
 | [`mo-290183`](dossiers/mo-290183.md) |
 | [`OpenQuantumProblem23.hasSICPOVM_three`](dossiers/OpenQuantumProblem23.hasSICPOVM_three.md) |
 | [`Erdos1000.erdos_1000.variants.liminf_eq_zero`](dossiers/Erdos1000.erdos_1000.variants.liminf_eq_zero.md) |
@@ -14930,7 +14906,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-252279`](dossiers/mo-252279.md) |
 | [`mo-242701`](dossiers/mo-242701.md) |
 | [`mo-244418`](dossiers/mo-244418.md) |
-| [`oeis-a340581`](dossiers/oeis-a340581.md) |
 | [`oeis-a145920`](dossiers/oeis-a145920.md) |
 | [`mo-477352`](dossiers/mo-477352.md) |
 | [`oeis-a227016`](dossiers/oeis-a227016.md) |
