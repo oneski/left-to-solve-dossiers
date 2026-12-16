@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,275 dossiers waiting to submit.**
+**14,300 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14294,3 +14294,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos394.erdos_394.variants.hall_conjecture`](dossiers/Erdos394.erdos_394.variants.hall_conjecture.md) |
 | [`OeisA113258.conjecture`](dossiers/OeisA113258.conjecture.md) |
 | [`mo-470016`](dossiers/mo-470016.md) |
+| [`Erdos627.erdos_627.variants.afm_upper`](dossiers/Erdos627.erdos_627.variants.afm_upper.md) |
+| [`Mills.exists_least`](dossiers/Mills.exists_least.md) |
+| [`Erdos307.erdos_307.variants.coprime_one_notMem`](dossiers/Erdos307.erdos_307.variants.coprime_one_notMem.md) |
+| [`Erdos1182.erdos_1182.variants.befrs_lower`](dossiers/Erdos1182.erdos_1182.variants.befrs_lower.md) |
+| [`Erdos724.erdos_724.variants.bose_parker_shrikhande`](dossiers/Erdos724.erdos_724.variants.bose_parker_shrikhande.md) |
+| [`Erdos46.erdos_46.variants.infinitely_many_disjoint`](dossiers/Erdos46.erdos_46.variants.infinitely_many_disjoint.md) |
+| [`SkewesNumber.littlewood_pi_minus_li_infinite_sign_changes`](dossiers/SkewesNumber.littlewood_pi_minus_li_infinite_sign_changes.md) |
+| [`Erdos75.erdos_75`](dossiers/Erdos75.erdos_75.md) |
+| [`Erdos1164.erdos_1164`](dossiers/Erdos1164.erdos_1164.md) |
+| [`Erdos100.erdos_100.variants.guth_katz`](dossiers/Erdos100.erdos_100.variants.guth_katz.md) |
+| [`Green92.green_92.variants.chase_upper`](dossiers/Green92.green_92.variants.chase_upper.md) |
+| [`Erdos978.erdos_978.variants.sub_two`](dossiers/Erdos978.erdos_978.variants.sub_two.md) |
+| [`Erdos969.erdos_969.variants.evelyn_linfoot`](dossiers/Erdos969.erdos_969.variants.evelyn_linfoot.md) |
+| [`Green92.green_92.variants.chase_lower`](dossiers/Green92.green_92.variants.chase_lower.md) |
+| [`Erdos599.erdos_599`](dossiers/Erdos599.erdos_599.md) |
+| [`Erdos19.erdos_19.variants.kahn`](dossiers/Erdos19.erdos_19.variants.kahn.md) |
+| [`Erdos1099.erdos_1099.variants.lcm`](dossiers/Erdos1099.erdos_1099.variants.lcm.md) |
+| [`Erdos1109.erdos_1109.variants.konyagin_upper`](dossiers/Erdos1109.erdos_1109.variants.konyagin_upper.md) |
+| [`Erdos5.erdos_5.variants.goldston_pintz_yildirim`](dossiers/Erdos5.erdos_5.variants.goldston_pintz_yildirim.md) |
+| [`Erdos930.erdos_930.variants.consecutive_integers`](dossiers/Erdos930.erdos_930.variants.consecutive_integers.md) |
+| [`Erdos6.erdos_6.variants.increasing`](dossiers/Erdos6.erdos_6.variants.increasing.md) |
+| [`Green100.green_100.variants.operator_norm`](dossiers/Green100.green_100.variants.operator_norm.md) |
+| [`Erdos90.erdos_90.variants.sawin_explicit`](dossiers/Erdos90.erdos_90.variants.sawin_explicit.md) |
+| [`Erdos20.erdos_20`](dossiers/Erdos20.erdos_20.md) |
+| [`SumnerUniversalTournamentConjecture.sumner_conjecture`](dossiers/SumnerUniversalTournamentConjecture.sumner_conjecture.md) |
