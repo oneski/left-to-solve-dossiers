@@ -1,44 +1,40 @@
+# Erdős Problem 78 — li strongly explicit
+
+**Left to Solve ID** `Erdos78.erdos_78.variants.li_strongly_explicit` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos78.erdos_78.variants.li_strongly_explicit)
+
 ## Summary
 
-**Erdős Problem 78 — li strongly explicit** · Left to Solve ID `Erdos78.erdos_78.variants.li_strongly_explicit` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos78.erdos_78.variants.li_strongly_explicit) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.lean#L56-L84) [#952895]
-
-An efficiently computed bit must color a fixed positive fraction of every large rectangle each way. [#952895]
+Construct a strongly explicit coloring with the required two-color rectangle property. [Imported statement](https://wiki.lefttosolve.com/api/brief/Erdos78.erdos_78.variants.li_strongly_explicit)
 
 ## Reduction tree
 
-Frontier route [`Erdos78.erdos_78.variants.li_strongly_explicit.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.lean#L56-L84) [#952895] derives `Erdos78.erdos_78.variants.li_strongly_explicit` from H1, H2. [#952895]
-Frontier route [`Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.lean#L81-L112) [#952890] derives `Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1` from H1, H2. [#952893]
-Additional reduction [`Erdos78.erdos_78.variants.li_strongly_explicit.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R2.lean#L31-L31) [#952898] derives `Erdos78.erdos_78.variants.li_strongly_explicit` from H1, H2. [#952895]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H2.lean#L1070) establishes [`Erdos78.erdos_78.variants.li_strongly_explicit.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.lean#L52-L54) [#952894]. Its target is `∀ f : ℕ × ℕ × ℕ → Bool, IsPolyTime f → IsPolyTime (fun x : ℕ × ℕ × ℕ ↦ if x.2.1 < x.2.2 then f x else false)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R2.H1.lean#L6) establishes [`Erdos78.erdos_78.variants.li_strongly_explicit.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R2.lean#L20-L24) [#952896].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.H2.lean#L492) establishes [`Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.lean#L28-L30) [#952887]. Its target is `∀ f : ℕ × ℕ × ℕ → Bool, IsPolyTime f → IsPolyTime (fun p : ℕ × ℕ × ℕ => f (2 ^ Nat.size p.1, p.2))`.
+The current route uses Erdos78.erdos_78.variants.li_strongly_explicit.R1, Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1. Its remaining leaves are listed below.
+
+[`Erdos78.erdos_78.variants.li_strongly_explicit.R1`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.lean#L56-L84) [#952895] is conditional on `H1 → H2 → type_of% @Erdos78.erdos_78.variants.li_strongly_explicit`.
+[`Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.lean#L81-L112) [#952890] is conditional on `H1 → H2 → OMA.R_Erdos78_erdos_78_variants_li_strongly_explicit_R1.H1`.
+[`Erdos78.erdos_78.variants.li_strongly_explicit.R2`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R2.lean#L31-L31) [#952898] is conditional on `H1 → H2 → type_of% @Erdos78.erdos_78.variants.li_strongly_explicit`.
+[Proof of Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.H2.lean#L500-L503) [#952887]
+[Proof of Erdos78.erdos_78.variants.li_strongly_explicit.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H2.lean#L1070-L1071) [#952894]
+[Proof of Erdos78.erdos_78.variants.li_strongly_explicit.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R2.H1.lean#L6-L26) [#952896]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#952895]
+- [`Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.lean#L18-L24) [#952886]
 
-[`Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.lean#L18-L24) [#952886]
-
-```lean
-∃ D : ℕ, ∃ f : ℕ × ℕ × ℕ → Bool, IsPolyTime f ∧ ∀ᶠ w : ℕ in atTop, ∀ A B : Finset ℕ, (∀ a ∈ A, a < 2 ^ w) → (∀ b ∈ B, b < 2 ^ w) → w ^ D ≤ A.card → w ^ D ≤ B.card → ∀ c : Bool, A.card * B.card ≤ 4 * ((A ×ˢ B).filter (fun z => f (2 ^ w, z.1, z.2) = c)).card
-```
+  `∃ D : ℕ, ∃ f : ℕ × ℕ × ℕ → Bool, IsPolyTime f ∧ ∀ᶠ w : ℕ in atTop, ∀ A B : Finset ℕ, (∀ a ∈ A, a < 2 ^ w) → (∀ b ∈ B, b < 2 ^ w) → w ^ D ≤ A.card → w ^ D ≤ B.card → ∀ c : Bool, A.card * B.card ≤ 4 * ((A ×ˢ B).filter (fun z => f (2 ^ w, z.1, z.2) = c)).card`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Bound the signed discrepancy on A times B by half its size. Convert that one inequality into both lower counts by splitting the product finset into the two fibers. [#952886]
+The accepted padding lemma wraps a polynomial-time computation. The remaining input is a single polynomial-time Boolean function on triples and a fixed exponent D that work eventually for all widths.
+
+- [`Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.lean#L43-L48) [#952893] (open) `∃ C : ℕ, ∃ f : ℕ × ℕ × ℕ → Bool, IsPolyTime f ∧ ∀ᶠ n : ℕ in atTop, ∀ A B : Finset (Fin n), A.card = ⌈(log n) ^ C⌉₊ → B.card = ⌈(log n) ^ C⌉₊ → (∀ x ∈ A, ∀ y ∈ B, x < y) → ∀ v : Bool, ∃ x ∈ A, ∃ y ∈ B, f (n, x.val, y.val) = v`
+- [`Erdos78.erdos_78.variants.li_strongly_explicit.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R2.lean#L27-L29) [#952897] (open) `∃ C : ℕ, 0 < C ∧ ∃ adj : ℕ × ℕ × ℕ → Bool, IsPolyTime adj ∧ ∀ᶠ n in atTop, Erdos78.NoHomogeneousSet (Erdos78.stronglyExplicitGraph adj n) (Nat.log 3 n ^ C)`
+- [`Erdos78.erdos_78.variants.li_strongly_explicit.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.lean#L52-L54) [#952894] (solved) `∀ f : ℕ × ℕ × ℕ → Bool, IsPolyTime f → IsPolyTime (fun x : ℕ × ℕ × ℕ ↦ if x.2.1 < x.2.2 then f x else false)`
+- [`Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.lean#L28-L30) [#952887] (solved) `∀ f : ℕ × ℕ × ℕ → Bool, IsPolyTime f → IsPolyTime (fun p : ℕ × ℕ × ℕ => f (2 ^ Nat.size p.1, p.2))`
+- [`Erdos78.erdos_78.variants.li_strongly_explicit.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R2.lean#L20-L24) [#952896] (solved) `(∃ C : ℕ, 0 < C ∧ ∃ adj : ℕ × ℕ × ℕ → Bool, IsPolyTime adj ∧ ∀ᶠ n in atTop, Erdos78.NoHomogeneousSet (Erdos78.stronglyExplicitGraph adj n) (Nat.log 3 n ^ C)) → ∃ C > (0 : ℝ), ∃ adj : ℕ × ℕ × ℕ → Bool, IsPolyTime adj ∧ ∀ᶠ n in atTop, Erdos78.NoHomogeneousSet (Erdos78.stronglyExplicitGraph adj n) ⌈(log n) ^ C⌉₊`
 
 ## Attempts and obstacles
 
-The algorithm receives 2^w as an input value. Time bounds must be expressed in the specified encoding size. [#952886]
+A sufficient intermediate result is absolute signed rectangle discrepancy at most half the rectangle size. Expand the signed sum as the difference of the two color counts and add the identity for their sum. This gives both quarter bounds without rounding. The uniform construction and runtime proof remain open.
 
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#952895]
-
-Pending work by proof path
-
-- `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.H2.lean` — pending listing for PR #226714 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-16 at wiki index `3b6bddde516296723eaa7eadc7ea8ad0b90a3b23` against upstream main `8c86f48f7ec949d6d7f1be1a4c7667fa2fe55e37`. Checked paths `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.H1.lean` `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.H2.lean` `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H2.lean` `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.R2.H1.lean` `proofs/Erdos78.erdos_78.variants.li_strongly_explicit.lean` `reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.H1.R1.lean` `reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R1.lean` `reductions/Erdos78.erdos_78.variants.li_strongly_explicit.R2.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.

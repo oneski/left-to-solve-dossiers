@@ -438,18 +438,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2305.11749
 
-### [arxiv-2406.01778](https://wiki.lefttosolve.com/api/task/arxiv-2406.01778)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2406.01778
-
-### [arxiv-2610.01216](https://wiki.lefttosolve.com/api/task/arxiv-2610.01216)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2610.01216
-
 ### [arxiv-2611.17855](https://wiki.lefttosolve.com/api/task/arxiv-2611.17855)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -467,12 +455,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 770 — iii
-
-### [Erdos943.erdos_943](https://wiki.lefttosolve.com/api/task/Erdos943.erdos_943)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 943
 
 ### [Green40.green_40](https://wiki.lefttosolve.com/api/task/Green40.green_40)
 
@@ -558,12 +540,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Fröberg conjecture on the Hilbert functions of a set of forms
 
-### [arxiv-2002.12874](https://wiki.lefttosolve.com/api/task/arxiv-2002.12874)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2002.12874
-
 ### [Arxiv.2607.05739.tan_arctan_sum_not_integer](https://wiki.lefttosolve.com/api/task/Arxiv.2607.05739.tan_arctan_sum_not_integer)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -608,23 +584,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 2 of 3 -->
 
-### [Erdos78.erdos_78.variants.li_strongly_explicit](https://wiki.lefttosolve.com/api/task/Erdos78.erdos_78.variants.li_strongly_explicit)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 78 — li strongly explicit
-
 ### [Erdos810.erdos_810](https://wiki.lefttosolve.com/api/task/Erdos810.erdos_810)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 810
-
-### [Green59.green_59.variants.balog](https://wiki.lefttosolve.com/api/task/Green59.green_59.variants.balog)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Balog's theorem.
 
 ### [mo-504693](https://wiki.lefttosolve.com/api/task/mo-504693)
 
@@ -674,12 +638,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A222424: primes at distance 14 bracketing a power of two
 
-### [oeis-a261176](https://wiki.lefttosolve.com/api/task/oeis-a261176)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A261176: minimal Delacorte number of an n X n arrangement
-
 ### [oeis-a336744](https://wiki.lefttosolve.com/api/task/oeis-a336744)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -703,12 +661,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sums of a square and three weighted cubes — conjecture 1
-
-### [opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere](https://wiki.lefttosolve.com/api/task/opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere
 
 ### [erdos-576](https://wiki.lefttosolve.com/api/task/erdos-576)
 
@@ -794,12 +746,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A217621: Primes of the form 2*n^2 + 90*n + 43.
 
-### [oeis-a230494](https://wiki.lefttosolve.com/api/task/oeis-a230494)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A230494: Number of ways to write n = x^2 + y (x, y >= 0) with 2*y^2 - 1 prime.
-
 ### [oeis-a248588](https://wiki.lefttosolve.com/api/task/oeis-a248588)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -842,18 +788,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A364246: least novel multiple of a primorial-driven prime product
 
-### [oeis-a387890](https://wiki.lefttosolve.com/api/task/oeis-a387890)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A387890: Even perfect-power gap descents
-
-### [oeis-a388012](https://wiki.lefttosolve.com/api/task/oeis-a388012)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A388012: numbers k with sigma(k)/k >= 5/3
-
 ### [oeis-a394508](https://wiki.lefttosolve.com/api/task/oeis-a394508)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -865,12 +799,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Matchings extend to Hamiltonian cycles in hypercubes
-
-### [wp-do-the-henson-graphs-have-the-finite-model-property](https://wiki.lefttosolve.com/api/task/wp-do-the-henson-graphs-have-the-finite-model-property)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Do the Henson graphs have the finite model property?
 
 ### [Arxiv.2001.02665.ringel_conjecture_large](https://wiki.lefttosolve.com/api/task/Arxiv.2001.02665.ringel_conjecture_large)
 

@@ -4,26 +4,30 @@
 
 ## Summary
 
-The formal Henson graph problem asks for finite models of sentences true in the specified graph. The indexed root has a proof at [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b/proofs/wp-do-the-henson-graphs-have-the-finite-model-property.lean#L894-L897) [#2546548].
+The indexed theorem gives a finite model for a sentence true in the specified Henson graph. [`OMA.S_wp_do_the_henson_graphs_have_the_finite_model_property.main`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/statements/wp-do-the-henson-graphs-have-the-finite-model-property.lean#L32-L37) [#1220144]
 
 ## Reduction tree
 
-The proof combines HensonBuild.approximants with HensonBuild.transfer for the chosen forbidden clique size.
+The root is settled directly. No open leaf is required. Open labels below belong to alternate reductions.
 
-- Statement [OMA.S_wp_do_the_henson_graphs_have_the_finite_model_property.main](https://github.com/lefttosolve2/open-math-agents/blob/3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b/statements/wp-do-the-henson-graphs-have-the-finite-model-property.lean#L32-L37) [#1220144]
-- Conditional reduction [OMA.R_wp_do_the_henson_graphs_have_the_finite_model_property_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b/reductions/wp-do-the-henson-graphs-have-the-finite-model-property.R1.lean#L70-L85) [#2558224] from `H1 → H2`
+[`wp-do-the-henson-graphs-have-the-finite-model-property.R1`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/wp-do-the-henson-graphs-have-the-finite-model-property.R1.lean#L70-L85) [#2558224] is conditional on `H1 → H2 → type_of% @OMA.S_wp_do_the_henson_graphs_have_the_finite_model_property.main`.
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/proofs/wp-do-the-henson-graphs-have-the-finite-model-property.lean#L894-L897) [#2546548] establishes `type_of% @OMA.S_wp_do_the_henson_graphs_have_the_finite_model_property.main`.
+[Proof of wp-do-the-henson-graphs-have-the-finite-model-property.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/proofs/wp-do-the-henson-graphs-have-the-finite-model-property.R1.H1.lean#L905-L908) [#2558222]
+[Proof of wp-do-the-henson-graphs-have-the-finite-model-property.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/proofs/wp-do-the-henson-graphs-have-the-finite-model-property.R1.H2.lean#L905-L908) [#2558223]
 
 ## Open hypotheses
 
-The frontier is settled with no open leaves. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b/proofs/wp-do-the-henson-graphs-have-the-finite-model-property.lean#L894-L897) [#2546548] targets `type_of% @OMA.S_wp_do_the_henson_graphs_have_the_finite_model_property.main`. Any open labels below belong to alternative reductions and do not block the root.
+None required for the root.
 
 ## Useful lemmas
 
-- [OMA.R_wp_do_the_henson_graphs_have_the_finite_model_property_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b/reductions/wp-do-the-henson-graphs-have-the-finite-model-property.R1.lean#L35-L50) [#2558222] — open
-- [OMA.R_wp_do_the_henson_graphs_have_the_finite_model_property_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b/reductions/wp-do-the-henson-graphs-have-the-finite-model-property.R1.lean#L53-L68) [#2558223] — open
+The direct proof constructs approximants at the given n and passes them to HensonBuild.transfer. The graph hypothesis is unpacked into the forbidden configuration and extension properties.
+
+- [`wp-do-the-henson-graphs-have-the-finite-model-property.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/wp-do-the-henson-graphs-have-the-finite-model-property.R1.lean#L35-L50) [#2558222] (solved) `∀ n : ℕ, 3 ≤ n → ∀ (V : Type) [Countable V] (G : SimpleGraph V), IsHenson n G → ∀ φ : Language.graph.Sentence, (BoundedFormula.rec (motive := fun _ _ => ℕ) (fun {_} => 0) (fun {_} _ _ => 0) (fun {_ _} _ _ => 0) (fun {_} _ _ d₁ d₂ => max d₁ d₂) (fun {_} _ d => d + 1) φ ≤ 3 ∨ (∃ (k : ℕ) (ψ : Language.graph.BoundedFormula Empty k), ψ.IsUniversal ∧ φ.toPrenex = ψ.exs) ∨ (∀ S : Set Language.graph.Sentence, BoundedFormula.falsum ∈ S → (∀ ψ, (ψ.toPrenex.IsExistential ∨ ψ.toPrenex.IsUniversal) → ψ ∈ S) → (∀ ψ₁ ψ₂, ψ₁ ∈ S → ψ₂ ∈ S → ψ₁.imp ψ₂ ∈ S) → φ ∈ S)) → (letI := G.structure; V ⊨ φ) → ∃ (M : Type) (_ : Fintype M) (_ : Nonempty M) (H : SimpleGraph M), letI := H.structure; M ⊨ φ`
+- [`wp-do-the-henson-graphs-have-the-finite-model-property.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3b6bddde516296723eaa7eadc7ea8ad0b90a3b23/reductions/wp-do-the-henson-graphs-have-the-finite-model-property.R1.lean#L53-L68) [#2558223] (solved) `∀ n : ℕ, 3 ≤ n → ∀ (V : Type) [Countable V] (G : SimpleGraph V), IsHenson n G → ∀ φ : Language.graph.Sentence, ¬ (BoundedFormula.rec (motive := fun _ _ => ℕ) (fun {_} => 0) (fun {_} _ _ => 0) (fun {_ _} _ _ => 0) (fun {_} _ _ d₁ d₂ => max d₁ d₂) (fun {_} _ d => d + 1) φ ≤ 3 ∨ (∃ (k : ℕ) (ψ : Language.graph.BoundedFormula Empty k), ψ.IsUniversal ∧ φ.toPrenex = ψ.exs) ∨ (∀ S : Set Language.graph.Sentence, BoundedFormula.falsum ∈ S → (∀ ψ, (ψ.toPrenex.IsExistential ∨ ψ.toPrenex.IsUniversal) → ψ ∈ S) → (∀ ψ₁ ψ₂, ψ₁ ∈ S → ψ₂ ∈ S → ψ₁.imp ψ₂ ∈ S) → φ ∈ S)) → (letI := G.structure; V ⊨ φ) → ∃ (M : Type) (_ : Fintype M) (_ : Nonempty M) (H : SimpleGraph M), letI := H.structure; M ⊨ φ`
 
 ## Attempts and obstacles
 
-Instantiate the approximants at the fixed n before transferring a particular sentence. A single finite graph satisfying the entire theory is not required. This is a follow-up for reuse, outside the settled goal. [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b/proofs/wp-do-the-henson-graphs-have-the-finite-model-property.lean#L894-L897) [#2546548]
+When adapting the transfer step, preserve the finite-set restrictions on A and B in the extension hypothesis. The two alternative leaf proofs specialize the same root argument to restricted sentences.
 
-Reviewed 2026-12-15 UTC at wiki index `3adec7b2660b6e5dadf5ea2f2f204a6e4f3e7b5b`. The Git blobs agree with upstream main `5383efd711c6d00ef33aeb53ab0fa2f1b57a70ac`. Checked `proofs/wp-do-the-henson-graphs-have-the-finite-model-property.lean`, `proofs/wp-do-the-henson-graphs-have-the-finite-model-property.R1.H1.lean`, `proofs/wp-do-the-henson-graphs-have-the-finite-model-property.R1.H2.lean`. No pending match for these paths at 2026-12-15T16:13:08.684Z. Source review only, without a local Lean run.
+Reviewed 2026-12-16 at wiki index `3b6bddde516296723eaa7eadc7ea8ad0b90a3b23` against upstream main `8c86f48f7ec949d6d7f1be1a4c7667fa2fe55e37`. Checked paths `proofs/wp-do-the-henson-graphs-have-the-finite-model-property.R1.H1.lean` `proofs/wp-do-the-henson-graphs-have-the-finite-model-property.R1.H2.lean` `proofs/wp-do-the-henson-graphs-have-the-finite-model-property.lean` `reductions/wp-do-the-henson-graphs-have-the-finite-model-property.R1.lean` `statements/wp-do-the-henson-graphs-have-the-finite-model-property.lean`. All listed files match. Source review only, without a local Lean run.
