@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,050 dossiers waiting to submit.**
+**14,075 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14069,3 +14069,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos862.erdos_862.variants.lower_bound`](dossiers/Erdos862.erdos_862.variants.lower_bound.md) |
 | [`Arxiv.0805.3777.isGenericRank_three_even`](dossiers/Arxiv.0805.3777.isGenericRank_three_even.md) |
 | [`Erdos23.erdos_23.variants.n1`](dossiers/Erdos23.erdos_23.variants.n1.md) |
+| [`Erdos1221.erdos_1221.variants.r_one`](dossiers/Erdos1221.erdos_1221.variants.r_one.md) |
+| [`Erdos319.erdos_319`](dossiers/Erdos319.erdos_319.md) |
+| [`Erdos409.erdos_409.variants.sigma`](dossiers/Erdos409.erdos_409.variants.sigma.md) |
+| [`Erdos867.erdos_867.variants.freud`](dossiers/Erdos867.erdos_867.variants.freud.md) |
+| [`Erdos247.erdos_247.variants.strong_condition`](dossiers/Erdos247.erdos_247.variants.strong_condition.md) |
+| [`Erdos596.erdos_596.variants.exists_exceptional`](dossiers/Erdos596.erdos_596.variants.exists_exceptional.md) |
+| [`OeisA261876.conjecture_3`](dossiers/OeisA261876.conjecture_3.md) |
+| [`Erdos59.erdos_59.variants.c4`](dossiers/Erdos59.erdos_59.variants.c4.md) |
+| [`FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.reduced_base`](dossiers/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.reduced_base.md) |
+| [`VCDimConvex.exists_convex_rn_add_two_vc_n_forall_not_hasAddVCNDimAtMost`](dossiers/VCDimConvex.exists_convex_rn_add_two_vc_n_forall_not_hasAddVCNDimAtMost.md) |
+| [`AtiyahSutcliffe.conjecture_one`](dossiers/AtiyahSutcliffe.conjecture_one.md) |
+| [`Erdos1177.erdos_1177.parts.iii`](dossiers/Erdos1177.erdos_1177.parts.iii.md) |
+| [`Erdos1005.erdos_1005`](dossiers/Erdos1005.erdos_1005.md) |
+| [`OeisA357513.general_supercongruence`](dossiers/OeisA357513.general_supercongruence.md) |
+| [`MeynielConjecture.meyniel_conjecture.variants.scott_sudakov`](dossiers/MeynielConjecture.meyniel_conjecture.variants.scott_sudakov.md) |
+| [`Erdos535.erdos_535.variants.sunflower_erdos_rado`](dossiers/Erdos535.erdos_535.variants.sunflower_erdos_rado.md) |
+| [`Erdos860.erdos_860.variants.erdos_pomerance_upper`](dossiers/Erdos860.erdos_860.variants.erdos_pomerance_upper.md) |
+| [`Erdos1182.erdos_1182.variants.ramsey_ge`](dossiers/Erdos1182.erdos_1182.variants.ramsey_ge.md) |
+| [`Erdos559.erdos_559.variants.trees`](dossiers/Erdos559.erdos_559.variants.trees.md) |
+| [`Erdos840.erdos_840.variants.pikhurko`](dossiers/Erdos840.erdos_840.variants.pikhurko.md) |
+| [`OneTwoThreeConjecture.one_two_three_conjecture`](dossiers/OneTwoThreeConjecture.one_two_three_conjecture.md) |
+| [`Erdos975.erdos_975.variants.n2_plus_1_strong`](dossiers/Erdos975.erdos_975.variants.n2_plus_1_strong.md) |
+| [`Erdos156.erdos_156.variants.ruzsa_upper_bound`](dossiers/Erdos156.erdos_156.variants.ruzsa_upper_bound.md) |
+| [`HajosConjecture.hajos_conjecture`](dossiers/HajosConjecture.hajos_conjecture.md) |
+| [`Erdos882.erdos_882`](dossiers/Erdos882.erdos_882.md) |
