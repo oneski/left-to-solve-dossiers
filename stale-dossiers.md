@@ -1432,12 +1432,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A probability problem
 
-### [mo-182129](https://wiki.lefttosolve.com/api/task/mo-182129)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Detecting smoothness of differential forms by low-dimensional pullbacks
-
 ### [mo-254537](https://wiki.lefttosolve.com/api/task/mo-254537)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1461,12 +1455,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-303955
-
-### [mo-337202](https://wiki.lefttosolve.com/api/task/mo-337202)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A signature obstruction for the two-dimensional metrics
 
 ### [mo-363061](https://wiki.lefttosolve.com/api/task/mo-363061)
 
@@ -1719,12 +1707,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: What is the perfect value of komi?
-
-### [arxiv-2005.01272](https://wiki.lefttosolve.com/api/task/arxiv-2005.01272)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Congruences for the total number of parts of partitions with given rank or crank
 
 ### [oeis-a122722](https://wiki.lefttosolve.com/api/task/oeis-a122722)
 
