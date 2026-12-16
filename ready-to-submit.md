@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,325 dossiers waiting to submit.**
+**14,350 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14344,3 +14344,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos448.erdos_448.variants.ford`](dossiers/Erdos448.erdos_448.variants.ford.md) |
 | [`Erdos88.erdos_88.variants.kwan_sah_sauermann_sawhney`](dossiers/Erdos88.erdos_88.variants.kwan_sah_sauermann_sawhney.md) |
 | [`OeisA100800.conjecture`](dossiers/OeisA100800.conjecture.md) |
+| [`LovaszPlummerConjecture.sheehan_conjecture.variants.thomassen`](dossiers/LovaszPlummerConjecture.sheehan_conjecture.variants.thomassen.md) |
+| [`MeynielConjecture.meyniel_conjecture.variants.soft`](dossiers/MeynielConjecture.meyniel_conjecture.variants.soft.md) |
+| [`Erdos318.erdos_318.parts.ii`](dossiers/Erdos318.erdos_318.parts.ii.md) |
+| [`Green54.green_54`](dossiers/Green54.green_54.md) |
+| [`Erdos556.erdos_556.variants.kss_large_odd`](dossiers/Erdos556.erdos_556.variants.kss_large_odd.md) |
+| [`Erdos881.erdos_881`](dossiers/Erdos881.erdos_881.md) |
+| [`GromovPolynomialGrowth.GromovPolynomialGrowthTheorem`](dossiers/GromovPolynomialGrowth.GromovPolynomialGrowthTheorem.md) |
+| [`Erdos1104.erdos_1104.variants.lower`](dossiers/Erdos1104.erdos_1104.variants.lower.md) |
+| [`Arxiv.2605.02731.dean_conjecture.variants.five`](dossiers/Arxiv.2605.02731.dean_conjecture.variants.five.md) |
+| [`Erdos786.erdos_786.parts.ii`](dossiers/Erdos786.erdos_786.parts.ii.md) |
+| [`Green2.green_2_lower_bound_sanders`](dossiers/Green2.green_2_lower_bound_sanders.md) |
+| [`Erdos556.erdos_556.variants.luczak_asymptotic`](dossiers/Erdos556.erdos_556.variants.luczak_asymptotic.md) |
+| [`Erdos824.erdos_824.variants.pollack_pomerance`](dossiers/Erdos824.erdos_824.variants.pollack_pomerance.md) |
+| [`ChebyshevBias.knapowski_turan_natural_density_false`](dossiers/ChebyshevBias.knapowski_turan_natural_density_false.md) |
+| [`Green75.green_75.variants.pinchasi`](dossiers/Green75.green_75.variants.pinchasi.md) |
+| [`Erdos946.erdos_946.variants.spiro_5040`](dossiers/Erdos946.erdos_946.variants.spiro_5040.md) |
+| [`Erdos933.erdos_933.variants.mahler`](dossiers/Erdos933.erdos_933.variants.mahler.md) |
+| [`Erdos1002.erdos_1002.variants.kesten`](dossiers/Erdos1002.erdos_1002.variants.kesten.md) |
+| [`Erdos999.erdos_999`](dossiers/Erdos999.erdos_999.md) |
+| [`Erdos1086.erdos_1086.variants.raz_sharir`](dossiers/Erdos1086.erdos_1086.variants.raz_sharir.md) |
+| [`Erdos233.erdos_233.variants.upper_bound`](dossiers/Erdos233.erdos_233.variants.upper_bound.md) |
+| [`Green68.green_68.variants.voloch`](dossiers/Green68.green_68.variants.voloch.md) |
+| [`Erdos1042.erdos_1042.variants.universal`](dossiers/Erdos1042.erdos_1042.variants.universal.md) |
+| [`Erdos652.erdos_652.variants.order_sqrt`](dossiers/Erdos652.erdos_652.variants.order_sqrt.md) |
+| [`ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.parts.i`](dossiers/ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.parts.i.md) |
