@@ -1,6 +1,6 @@
 # Ready to submit
 
-**17,625 dossiers waiting to submit.**
+**17,650 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -17644,3 +17644,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`wp-ryser-s-conjecture-on-circulant-hadamard-matrices`](dossiers/wp-ryser-s-conjecture-on-circulant-hadamard-matrices.md) |
 | [`oeis-a272203`](dossiers/oeis-a272203.md) |
 | [`oeis-a334166`](dossiers/oeis-a334166.md) |
+| [`mo-253903`](dossiers/mo-253903.md) |
+| [`oeis-a277866`](dossiers/oeis-a277866.md) |
+| [`mo-229455`](dossiers/mo-229455.md) |
+| [`oeis-a267259`](dossiers/oeis-a267259.md) |
+| [`mo-42912`](dossiers/mo-42912.md) |
+| [`oeis-a294543`](dossiers/oeis-a294543.md) |
+| [`oeis-a315477`](dossiers/oeis-a315477.md) |
+| [`mo-292653`](dossiers/mo-292653.md) |
+| [`mo-433311`](dossiers/mo-433311.md) |
+| [`mo-248770`](dossiers/mo-248770.md) |
+| [`mo-429373`](dossiers/mo-429373.md) |
+| [`oeis-a350053`](dossiers/oeis-a350053.md) |
+| [`oeis-a175386`](dossiers/oeis-a175386.md) |
+| [`oeis-a382954`](dossiers/oeis-a382954.md) |
+| [`oeis-a313097`](dossiers/oeis-a313097.md) |
+| [`mo-63316`](dossiers/mo-63316.md) |
+| [`oeis-a249621`](dossiers/oeis-a249621.md) |
+| [`oeis-a225127`](dossiers/oeis-a225127.md) |
+| [`arxiv-2611.09301`](dossiers/arxiv-2611.09301.md) |
+| [`mo-306800`](dossiers/mo-306800.md) |
+| [`oeis-a105974`](dossiers/oeis-a105974.md) |
+| [`arxiv-2508.02985`](dossiers/arxiv-2508.02985.md) |
+| [`oeis-a192763`](dossiers/oeis-a192763.md) |
+| [`mo-391284`](dossiers/mo-391284.md) |
+| [`oeis-a119370`](dossiers/oeis-a119370.md) |
