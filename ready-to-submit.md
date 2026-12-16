@@ -1,6 +1,6 @@
 # Ready to submit
 
-**14,250 dossiers waiting to submit.**
+**14,275 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -14269,3 +14269,28 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`SternPrime.stern_primes_finite`](dossiers/SternPrime.stern_primes_finite.md) |
 | [`RiemannHypothesis.beurling_nyman_criterion_rhs`](dossiers/RiemannHypothesis.beurling_nyman_criterion_rhs.md) |
 | [`OeisA157237.conjecture`](dossiers/OeisA157237.conjecture.md) |
+| [`Erdos358.f_id`](dossiers/Erdos358.f_id.md) |
+| [`Erdos803.erdos_803.variants.janzer_sudakov`](dossiers/Erdos803.erdos_803.variants.janzer_sudakov.md) |
+| [`mo-64966`](dossiers/mo-64966.md) |
+| [`oeis-a212344`](dossiers/oeis-a212344.md) |
+| [`oeis-a232624`](dossiers/oeis-a232624.md) |
+| [`mo-412100`](dossiers/mo-412100.md) |
+| [`mo-385322`](dossiers/mo-385322.md) |
+| [`OeisA108864.conjecture`](dossiers/OeisA108864.conjecture.md) |
+| [`ElliottHalberstamConjecture.elliott_halberstam.variants.friedlander_granville`](dossiers/ElliottHalberstamConjecture.elliott_halberstam.variants.friedlander_granville.md) |
+| [`Erdos501.erdos_501.variants.gladysz_size2`](dossiers/Erdos501.erdos_501.variants.gladysz_size2.md) |
+| [`mo-429235`](dossiers/mo-429235.md) |
+| [`mo-62998`](dossiers/mo-62998.md) |
+| [`mo-490165`](dossiers/mo-490165.md) |
+| [`Transcendental.rlog_pi_transcendental`](dossiers/Transcendental.rlog_pi_transcendental.md) |
+| [`Erdos97.erdos_97`](dossiers/Erdos97.erdos_97.md) |
+| [`Erdos786.erdos_786.parts.i`](dossiers/Erdos786.erdos_786.parts.i.md) |
+| [`Erdos1081.erdos_1081`](dossiers/Erdos1081.erdos_1081.md) |
+| [`OeisA105720.conjecture`](dossiers/OeisA105720.conjecture.md) |
+| [`Erdos1075.erdos_1075`](dossiers/Erdos1075.erdos_1075.md) |
+| [`Erdos96.erdos_96`](dossiers/Erdos96.erdos_96.md) |
+| [`Erdos131.erdos_131.variants.pham_zakharov`](dossiers/Erdos131.erdos_131.variants.pham_zakharov.md) |
+| [`Erdos945.erdos_945.variants.equivalence`](dossiers/Erdos945.erdos_945.variants.equivalence.md) |
+| [`Erdos354.erdos_354.parts.ii`](dossiers/Erdos354.erdos_354.parts.ii.md) |
+| [`Erdos340.erdos_340.variants._33_mem_sub`](dossiers/Erdos340.erdos_340.variants._33_mem_sub.md) |
+| [`Arxiv.2107.00295.independentDominationEven`](dossiers/Arxiv.2107.00295.independentDominationEven.md) |
