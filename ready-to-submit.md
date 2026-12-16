@@ -1,6 +1,6 @@
 # Ready to submit
 
-**15,425 dossiers waiting to submit.**
+**15,400 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -5455,34 +5455,9 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-227079`](dossiers/mo-227079.md) |
 | [`mo-220711`](dossiers/mo-220711.md) |
 | [`mo-220330`](dossiers/mo-220330.md) |
-| [`aist-plane-six-colourings-second-distance`](dossiers/aist-plane-six-colourings-second-distance.md) |
 | [`opg-seymours-second-neighbourhood-conjecture`](dossiers/opg-seymours-second-neighbourhood-conjecture.md) |
 | [`oeis-a271914`](dossiers/oeis-a271914.md) |
 | [`oeis-a219687`](dossiers/oeis-a219687.md) |
-| [`oeis-a089708`](dossiers/oeis-a089708.md) |
-| [`mo-223932`](dossiers/mo-223932.md) |
-| [`oeis-a290192`](dossiers/oeis-a290192.md) |
-| [`mo-194201`](dossiers/mo-194201.md) |
-| [`oeis-a191998`](dossiers/oeis-a191998.md) |
-| [`mo-452243`](dossiers/mo-452243.md) |
-| [`oeis-a068819`](dossiers/oeis-a068819.md) |
-| [`mo-483769`](dossiers/mo-483769.md) |
-| [`oeis-a287726`](dossiers/oeis-a287726.md) |
-| [`mo-44237`](dossiers/mo-44237.md) |
-| [`oeis-a079213`](dossiers/oeis-a079213.md) |
-| [`oeis-a059269`](dossiers/oeis-a059269.md) |
-| [`mo-439790`](dossiers/mo-439790.md) |
-| [`oeis-a268137`](dossiers/oeis-a268137.md) |
-| [`mo-247275`](dossiers/mo-247275.md) |
-| [`oeis-a280369`](dossiers/oeis-a280369.md) |
-| [`mo-251576`](dossiers/mo-251576.md) |
-| [`mo-144955`](dossiers/mo-144955.md) |
-| [`mo-439122`](dossiers/mo-439122.md) |
-| [`mo-469464`](dossiers/mo-469464.md) |
-| [`mo-418343`](dossiers/mo-418343.md) |
-| [`oeis-a183979`](dossiers/oeis-a183979.md) |
-| [`mo-471943`](dossiers/mo-471943.md) |
-| [`oeis-a309128`](dossiers/oeis-a309128.md) |
 | [`mo-444387`](dossiers/mo-444387.md) |
 | [`oeis-a399793`](dossiers/oeis-a399793.md) |
 | [`oeis-a383580`](dossiers/oeis-a383580.md) |
