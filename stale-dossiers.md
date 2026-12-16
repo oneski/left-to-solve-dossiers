@@ -266,12 +266,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 2 of 9 -->
 
-### [oeis-a000041](https://wiki.lefttosolve.com/api/task/oeis-a000041)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A000041: a(n) is the number of partitions of n (the partition numbers).
-
 ### [oeis-a007299](https://wiki.lefttosolve.com/api/task/oeis-a007299)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -331,12 +325,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A268112: Numbers k for which the numerator of the k-th harmonic number H_k is divisible by the third power of a prime less than k.
-
-### [mo-491762](https://wiki.lefttosolve.com/api/task/mo-491762)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (II)
 
 ### [mse-2751881](https://wiki.lefttosolve.com/api/task/mse-2751881)
 
@@ -514,12 +502,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2002.12874
 
-### [arxiv-2609.06717](https://wiki.lefttosolve.com/api/task/arxiv-2609.06717)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2609.06717
-
 ### [Bugeaud32.adamczewski_faverjon](https://wiki.lefttosolve.com/api/task/Bugeaud32.adamczewski_faverjon)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -556,12 +538,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Balog's theorem.
 
-### [mo-330734](https://wiki.lefttosolve.com/api/task/mo-330734)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Two-colouring the edges so that large induced subgraphs are not monochromatic
-
 ### [mo-504693](https://wiki.lefttosolve.com/api/task/mo-504693)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -573,18 +549,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Are prime-difference matrices always nonsingular?
-
-### [mse-1264972](https://wiki.lefttosolve.com/api/task/mse-1264972)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rationality of the series $\sum_{n=0}^{\infty} \frac{1}{n^2 + 2an + b}$
-
-### [oeis-a001171](https://wiki.lefttosolve.com/api/task/oeis-a001171)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A001171: a conjectured holonomic recurrence for the pq-coefficient of E tr((XᵀX)^n)
 
 ### [oeis-a006512](https://wiki.lefttosolve.com/api/task/oeis-a006512)
 
@@ -669,30 +633,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere
-
-### [arxiv-2006.11634](https://wiki.lefttosolve.com/api/task/arxiv-2006.11634)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2006.11634
-
-### [arxiv-2108.13277](https://wiki.lefttosolve.com/api/task/arxiv-2108.13277)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hadwiger's covering conjecture (translates of the interior)
-
-### [arxiv-2208.00577](https://wiki.lefttosolve.com/api/task/arxiv-2208.00577)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2208.00577
-
-### [arxiv-2605.12793](https://wiki.lefttosolve.com/api/task/arxiv-2605.12793)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2605.12793
 
 ### [Erdos102.erdos_102](https://wiki.lefttosolve.com/api/task/Erdos102.erdos_102)
 
@@ -852,12 +792,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-1905.02856
 
-### [arxiv-2511.03668](https://wiki.lefttosolve.com/api/task/arxiv-2511.03668)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Borsuk's conjecture for two-distance sets
-
 ### [Arxiv.2001.02665.ringel_conjecture_large](https://wiki.lefttosolve.com/api/task/Arxiv.2001.02665.ringel_conjecture_large)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -887,12 +821,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The hexagonal unit-frequency cosine sum
-
-### [mo-460882](https://wiki.lefttosolve.com/api/task/mo-460882)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 100 points contained in every half-density subset of the plane?
 
 ### [mo-495403](https://wiki.lefttosolve.com/api/task/mo-495403)
 
@@ -1086,23 +1014,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-1903.09619
 
-### [arxiv-2207.02509](https://wiki.lefttosolve.com/api/task/arxiv-2207.02509)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime congruent numbers p ≡ 1 mod 8 are reflecting congruent (conjecture)
-
 ### [arxiv-2305.00279](https://wiki.lefttosolve.com/api/task/arxiv-2305.00279)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2305.00279
-
-### [arxiv-2503.10504](https://wiki.lefttosolve.com/api/task/arxiv-2503.10504)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Three mutually orthogonal Latin squares of order 10
 
 ### [arxiv-2610.12078](https://wiki.lefttosolve.com/api/task/arxiv-2610.12078)
 

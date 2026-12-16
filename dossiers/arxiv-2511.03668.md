@@ -1,30 +1,38 @@
-# arxiv-2511.03668
+# Coloring the diameter graph of a two-distance set
 
 **Left to Solve ID** `arxiv-2511.03668` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2511.03668)
 
 ## Summary
 
-Partition every finite two-distance set in dimension at most 63 into d+1 parts of strictly smaller diameter. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/statements/arxiv-2511.03668.lean#L22-L26) [#1071834]
+The problem asks for a partition into at most d + 1 classes of smaller diameter in dimensions at most 63. [`OMA.S_arxiv_2511_03668.main`](https://github.com/lefttosolve2/open-math-agents/blob/39b406f982ae5035e95766e089e30f28d0c22e67/statements/arxiv-2511.03668.lean#L22-L26) [#1071834]
 
 ## Reduction tree
 
-R3 reduces to coloring the longer-distance graph and separates dimensions two and three from four through 63 under size bounds. R2 instead asks for a size bound, uniqueness of a feasible distance ratio and a rank-constrained coloring result. [arxiv-2511.03668.R2](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/reductions/arxiv-2511.03668.R2.lean#L83-L128) [#2563921] derives its target conditionally from `H1 → H2 → H3`. [arxiv-2511.03668.R3](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/reductions/arxiv-2511.03668.R3.lean#L678-L701) [#2582249] derives its target conditionally from `H1 → H2`.
+The current route uses arxiv-2511.03668.R2. Its remaining leaves are listed below.
+
+[`arxiv-2511.03668.R2`](https://github.com/lefttosolve2/open-math-agents/blob/39b406f982ae5035e95766e089e30f28d0c22e67/reductions/arxiv-2511.03668.R2.lean#L83-L128) [#2563921] is conditional on `H1 → H2 → H3 → type_of% @OMA.S_arxiv_2511_03668.main`.
+[`arxiv-2511.03668.R3`](https://github.com/lefttosolve2/open-math-agents/blob/39b406f982ae5035e95766e089e30f28d0c22e67/reductions/arxiv-2511.03668.R3.lean#L678-L701) [#2582249] is conditional on `H1 → H2 → type_of% @OMA.S_arxiv_2511_03668.main`.
+[Proof of arxiv-2511.03668.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/39b406f982ae5035e95766e089e30f28d0c22e67/proofs/arxiv-2511.03668.R2.H1.lean#L6-L100) [#2563918]
 
 ## Open hypotheses
 
-- [`arxiv-2511.03668.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/reductions/arxiv-2511.03668.R3.lean#L662-L667) [#2582247]
+- [`arxiv-2511.03668.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/39b406f982ae5035e95766e089e30f28d0c22e67/reductions/arxiv-2511.03668.R2.lean#L61-L70) [#2563919]
 
-  `∀ d : ℕ, (d = 2 ∨ d = 3) → ∀ X : Finset (EuclideanSpace ℝ (Fin d)), d + 2 ≤ X.card → X.card ≤ (d + 2).choose 2 → ∀ a b : ℝ, 0 < a → a < b → (∀ x ∈ X, ∀ y ∈ X, x ≠ y → dist x y = a ∨ dist x y = b) → ∃ c : X → Fin (d + 1), ∀ x y : X, dist x.1 y.1 = b → c x ≠ c y`
-- [`arxiv-2511.03668.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/reductions/arxiv-2511.03668.R3.lean#L671-L676) [#2582248]
+  `∀ (d : ℕ) (V : Type) [Fintype V] [DecidableEq V] (p : V) (D : ℝ → V → V → ℝ), d + 2 ≤ Fintype.card V → (∀ t i, D t i i = 0) → (∀ i j, i ≠ j → (∀ t, D t i j = t) ∨ ∀ t, D t i j = 1) → (∃ (x : V → EuclideanSpace ℝ (Fin d)) (b t : ℝ), 0 < b ∧ 0 < t ∧ t < 1 ∧ ∀ i j, D t i j = (dist (x i) (x j) / b)^2) → let M := fun t => Matrix.of (fun i j : {i : V // i ≠ p} => (D t i.val p + D t j.val p - D t i.val j.val) / 2) ∃! t, 0 < t ∧ t < 1 ∧ (M t).PosSemidef ∧ (M t).rank ≤ d`
+- [`arxiv-2511.03668.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/39b406f982ae5035e95766e089e30f28d0c22e67/reductions/arxiv-2511.03668.R2.lean#L73-L81) [#2563920]
 
-  `∀ d : ℕ, 4 ≤ d → d ≤ 63 → ∀ X : Finset (EuclideanSpace ℝ (Fin d)), d + 2 ≤ X.card → X.card ≤ (d + 2).choose 2 → ∀ a b : ℝ, 0 < a → a < b → (∀ x ∈ X, ∀ y ∈ X, x ≠ y → dist x y = a ∨ dist x y = b) → ∃ c : X → Fin (d + 1), ∀ x y : X, dist x.1 y.1 = b → c x ≠ c y`
+  `∀ (d : ℕ) (V : Type) [Fintype V] [DecidableEq V] (p : V) (D : ℝ → V → V → ℝ), d ≤ 63 → d + 2 ≤ Fintype.card V → Fintype.card V ≤ (d + 2).choose 2 → (∀ t i, D t i i = 0) → (∀ t i j, D t i j = D t j i) → (∀ i j, i ≠ j → (∀ t, D t i j = t) ∨ ∀ t, D t i j = 1) → let M := fun t => Matrix.of (fun i j : {i : V // i ≠ p} => (D t i.val p + D t j.val p - D t i.val j.val) / 2) (∃! t, 0 < t ∧ t < 1 ∧ (M t).PosSemidef ∧ (M t).rank ≤ d) → ∃ c : V → Fin (d + 1), ∀ i j, D 0 i j = 1 → c i ≠ c j`
 
 ## Useful lemmas
 
-The selected route uses `arxiv-2511.03668.R3`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/reductions/arxiv-2511.03668.R2.lean#L55-L58) [#2563918], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/reductions/arxiv-2511.03668.R2.lean#L61-L70) [#2563919], [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/7125233f69b1efe5a8216d40eee4dec199a40913/reductions/arxiv-2511.03668.R2.lean#L73-L81) [#2563920]. [#1071834] [#2563921] [#2582249]
+The accepted cardinality estimate on R2 bounds the number of points via a sum of squares. The selected route instead uses a normalized distance matrix and a Gram matrix based at one point.
+
+- [`arxiv-2511.03668.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/39b406f982ae5035e95766e089e30f28d0c22e67/reductions/arxiv-2511.03668.R3.lean#L662-L667) [#2582247] (open) `∀ d : ℕ, (d = 2 ∨ d = 3) → ∀ X : Finset (EuclideanSpace ℝ (Fin d)), d + 2 ≤ X.card → X.card ≤ (d + 2).choose 2 → ∀ a b : ℝ, 0 < a → a < b → (∀ x ∈ X, ∀ y ∈ X, x ≠ y → dist x y = a ∨ dist x y = b) → ∃ c : X → Fin (d + 1), ∀ x y : X, dist x.1 y.1 = b → c x ≠ c y`
+- [`arxiv-2511.03668.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/39b406f982ae5035e95766e089e30f28d0c22e67/reductions/arxiv-2511.03668.R3.lean#L671-L676) [#2582248] (open) `∀ d : ℕ, 4 ≤ d → d ≤ 63 → ∀ X : Finset (EuclideanSpace ℝ (Fin d)), d + 2 ≤ X.card → X.card ≤ (d + 2).choose 2 → ∀ a b : ℝ, 0 < a → a < b → (∀ x ∈ X, ∀ y ∈ X, x ≠ y → dist x y = a ∨ dist x y = b) → ∃ c : X → Fin (d + 1), ∀ x y : X, dist x.1 y.1 = b → c x ≠ c y`
+- [`arxiv-2511.03668.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/39b406f982ae5035e95766e089e30f28d0c22e67/reductions/arxiv-2511.03668.R2.lean#L55-L58) [#2563918] (solved) `∀ (d : ℕ) (X : Finset (EuclideanSpace ℝ (Fin d))) (a b : ℝ), 0 < a → 0 < b → (∀ x ∈ X, ∀ y ∈ X, x ≠ y → dist x y = a ∨ dist x y = b) → X.card ≤ (d + 2).choose 2`
 
 ## Attempts and obstacles
 
-Proposed approach, unverified. For the low-dimensional branch enumerate candidate long-edge graphs up to relabeling. Test the anchored Gram matrix as a function of the squared distance ratio and exclude graphs without a positive semidefinite realization of rank at most d. The remaining graphs need explicit colorings. Numerical eigenvalues alone cannot certify exclusion. [#2582247] [#2582248]
+For the first leaf realize the true squared ratio by the translated point vectors, then use vanishing minors to isolate all feasible ratios. For the second, seek a coloring certificate for the unit-distance edges of D 0 under the uniqueness assumption.
 
-Reviewed 2026-12-15 UTC at wiki index `7125233f69b1efe5a8216d40eee4dec199a40913`. The source inventory and Git blobs agree with upstream main `ebffacd88c1fe37ff9a1a524a2d49506998cd38e`. Checked `proofs/arxiv-2511.03668.lean`, `proofs/arxiv-2511.03668.R3.H1.lean`, `proofs/arxiv-2511.03668.R3.H2.lean`. Pending entries, unverified: proofs/arxiv-2511.03668.R3.H1.lean PR #293902 at 2026-12-15T04:19:47.406Z. Source review only, without local Lean execution.
+Reviewed 2026-12-16 at wiki index `39b406f982ae5035e95766e089e30f28d0c22e67` against upstream main `c478a5e2fc0007d72b5c9bc4c4bcf96faf75d7c9`. Checked paths `proofs/arxiv-2511.03668.R2.H1.lean` `proofs/arxiv-2511.03668.R2.H2.lean` `proofs/arxiv-2511.03668.R2.H3.lean` `proofs/arxiv-2511.03668.lean` `reductions/arxiv-2511.03668.R2.lean` `reductions/arxiv-2511.03668.R3.lean` `statements/arxiv-2511.03668.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.
