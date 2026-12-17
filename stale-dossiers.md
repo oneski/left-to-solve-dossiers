@@ -2618,12 +2618,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A092937: most frequent prime gaps around even numbers
 
-### [oeis-a152020](https://wiki.lefttosolve.com/api/task/oeis-a152020)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A152020: Denominator of 8/(9*n^2) divided by 9.
-
 ### [oeis-a178772](https://wiki.lefttosolve.com/api/task/oeis-a178772)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
