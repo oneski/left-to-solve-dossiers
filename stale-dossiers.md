@@ -1774,18 +1774,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Mathoverflow 34145 — rectangles cover unit square
 
-### [mo-115427](https://wiki.lefttosolve.com/api/task/mo-115427)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: PDE with the Jacobian determinant
-
-### [mo-145621](https://wiki.lefttosolve.com/api/task/mo-145621)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Holomorphic extensions from an affine quadric
-
 ### [mo-151774](https://wiki.lefttosolve.com/api/task/mo-151774)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1797,12 +1785,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Kopell's lemma in dimension two
-
-### [mo-177018](https://wiki.lefttosolve.com/api/task/mo-177018)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The lonely molecule in a reflecting cube
 
 ### [mo-207565](https://wiki.lefttosolve.com/api/task/mo-207565)
 
@@ -1872,12 +1854,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Positive universal sum of fourth powers with coefficients
 
-### [oeis-a015827](https://wiki.lefttosolve.com/api/task/oeis-a015827)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A015827: Numbers k such that phi(k + 9) | sigma(k)
-
 ### [oeis-a023192](https://wiki.lefttosolve.com/api/task/oeis-a023192)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1889,12 +1865,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A033932: Least positive m such that n! + m is prime
-
-### [oeis-a070993](https://wiki.lefttosolve.com/api/task/oeis-a070993)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A070993: `3x + 1` trajectories reaching `n + 1`
 
 ### [oeis-a075343](https://wiki.lefttosolve.com/api/task/oeis-a075343)
 
@@ -2045,12 +2015,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A302174: smallest x with x^n + y^(n+1) = z^(n+2)
-
-### [oeis-a307734](https://wiki.lefttosolve.com/api/task/oeis-a307734)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Adjusted frequency depths of factorials
 
 ### [oeis-a322743](https://wiki.lefttosolve.com/api/task/oeis-a322743)
 
@@ -2695,12 +2659,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A324275: Infinite pawn walks on the diagonally numbered board
-
-### [oeis-a332937](https://wiki.lefttosolve.com/api/task/oeis-a332937)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a332937
 
 ### [oeis-a345755](https://wiki.lefttosolve.com/api/task/oeis-a345755)
 
