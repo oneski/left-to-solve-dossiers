@@ -1764,23 +1764,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-332427
 
-### [mo-333932](https://wiki.lefttosolve.com/api/task/mo-333932)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Pieces of a scalar piecewise-linear network
-
 ### [mo-349727](https://wiki.lefttosolve.com/api/task/mo-349727)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Can a non-compact manifold become compact by cutting it?
-
-### [mo-350703](https://wiki.lefttosolve.com/api/task/mo-350703)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integral isometries of the hyperbolic intersection form
 
 ### [mo-361613](https://wiki.lefttosolve.com/api/task/mo-361613)
 
@@ -1794,12 +1782,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 363061: Subharmonic functions with reasonably non absolute continuous laplacian
 
-### [mo-387137](https://wiki.lefttosolve.com/api/task/mo-387137)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there a nice way to define discrete enriched categories?
-
 ### [mo-389307](https://wiki.lefttosolve.com/api/task/mo-389307)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1811,18 +1793,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-391126
-
-### [mo-412187](https://wiki.lefttosolve.com/api/task/mo-412187)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-412187
-
-### [mo-424258](https://wiki.lefttosolve.com/api/task/mo-424258)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-424258
 
 ### [mo-427326](https://wiki.lefttosolve.com/api/task/mo-427326)
 
@@ -1841,12 +1811,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is 'weak' Strassen Conjecture true?
-
-### [mo-445599](https://wiki.lefttosolve.com/api/task/mo-445599)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-445599
 
 ### [mo-449177](https://wiki.lefttosolve.com/api/task/mo-449177)
 
@@ -1871,18 +1835,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Extending isomorphisms to automorphisms & the lattices of closed subspaces
-
-### [mo-476999](https://wiki.lefttosolve.com/api/task/mo-476999)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conditions for an open mapping between spectra
-
-### [mo-495205](https://wiki.lefttosolve.com/api/task/mo-495205)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Explicit generators for filtrations in Klyachko's classification of toric vector bundles
 
 ### [mo-495487](https://wiki.lefttosolve.com/api/task/mo-495487)
 
@@ -1938,12 +1890,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: CW homotopy type of homeomorphism spaces of compact manifolds
 
-### [mo-65973](https://wiki.lefttosolve.com/api/task/mo-65973)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-65973
-
 ### [mo-76372](https://wiki.lefttosolve.com/api/task/mo-76372)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1956,12 +1902,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hyperbolicity of automatic groups without a rank-two free abelian subgroup
 
-### [mo-90160](https://wiki.lefttosolve.com/api/task/mo-90160)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Root system generalizations of Sekiguchi-Debiard operators
-
 ### [mo-95337](https://wiki.lefttosolve.com/api/task/mo-95337)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1973,24 +1913,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The partition generating function A006950 and Omar Pol's two arrays
-
-### [oeis-a026013](https://wiki.lefttosolve.com/api/task/oeis-a026013)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A recurrence for OEIS A026013
-
-### [oeis-a047098](https://wiki.lefttosolve.com/api/task/oeis-a047098)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A047098: a(n) = 2*binomial(3*n, n) - Sum_{k=0..n} binomial(3*n, k)
-
-### [oeis-a047947](https://wiki.lefttosolve.com/api/task/oeis-a047947)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A047947: multiplicities of the admissible-tuple maximum
 
 ### [oeis-a070788](https://wiki.lefttosolve.com/api/task/oeis-a070788)
 
@@ -2015,18 +1937,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Boundedness of the number of decimal generators of a prime
-
-### [oeis-a124418](https://wiki.lefttosolve.com/api/task/oeis-a124418)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a124418
-
-### [oeis-a133212](https://wiki.lefttosolve.com/api/task/oeis-a133212)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A133212: a(n) = 4*a(n-1) - 6*a(n-2) + 4*a(n-3), n > 3; a(0) = 1, a(1) = 4, a(2) = 12, a(3) = 32.
 
 ### [oeis-a178772](https://wiki.lefttosolve.com/api/task/oeis-a178772)
 
