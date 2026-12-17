@@ -794,35 +794,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 420 — ii
 
-### [Erdos567.erdos_567.parts.i](https://wiki.lefttosolve.com/api/task/Erdos567.erdos_567.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 567 (Q3)
-
-### [mo-190646](https://wiki.lefttosolve.com/api/task/mo-190646)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Positivity of Hall-Littlewood polynomials at -t for strictly 2-separated weights
-
 ### [mo-322491](https://wiki.lefttosolve.com/api/task/mo-322491)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 322491: does the primes snake-product converge?
-
-### [mo-357489](https://wiki.lefttosolve.com/api/task/mo-357489)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are most semigroups nilpotent of degree 3?
-
-### [mo-46444](https://wiki.lefttosolve.com/api/task/mo-46444)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: No `n > 1` has exactly `n` groups of order `n`
 
 ### [mo-476254](https://wiki.lefttosolve.com/api/task/mo-476254)
 
@@ -908,12 +884,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A256224: permutation conjecture
 
-### [oeis-a269363](https://wiki.lefttosolve.com/api/task/oeis-a269363)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A269363: lexicographically first injection from a(1) = 3 with fibbinary products
-
 ### [oeis-a318239](https://wiki.lefttosolve.com/api/task/oeis-a318239)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -986,12 +956,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Four exponentials conjecture
 
-### [mo-111422](https://wiki.lefttosolve.com/api/task/mo-111422)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is `2` always a `p`-th power nonresidue modulo `2^p - 1`?
-
 ### [mo-117659](https://wiki.lefttosolve.com/api/task/mo-117659)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1057,12 +1021,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Irreducibility for the shifted Pascal matrix
-
-### [mo-87240](https://wiki.lefttosolve.com/api/task/mo-87240)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Divisibility in products of prime numbers
 
 ### [mo-93972](https://wiki.lefttosolve.com/api/task/mo-93972)
 
@@ -1312,12 +1270,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-123940
 
-### [mo-270661](https://wiki.lefttosolve.com/api/task/mo-270661)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Four consecutive integers with squarefree part below √n
-
 ### [mo-316298](https://wiki.lefttosolve.com/api/task/mo-316298)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1347,12 +1299,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A033932: Least positive m such that n! + m is prime
-
-### [oeis-a059917](https://wiki.lefttosolve.com/api/task/oeis-a059917)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A059917: a(n) = (3^(2^n) + 1)/2 = A059919(n)/2, n >= 0.
 
 ### [oeis-a065026](https://wiki.lefttosolve.com/api/task/oeis-a065026)
 
@@ -1402,12 +1348,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A103960: Number of primes p such that prime(n)*p - 2 is prime and p <= prime(n).
 
-### [oeis-a167485](https://wiki.lefttosolve.com/api/task/oeis-a167485)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A167485: smallest m such that n is a sum of an initial run of divisors of m
-
 ### [oeis-a210533](https://wiki.lefttosolve.com/api/task/oeis-a210533)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1426,35 +1366,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A212212: Array read by antidiagonals: pi(n) + pi(k) - pi(n+k), where pi() = A000720.
 
-### [oeis-a213894](https://wiki.lefttosolve.com/api/task/oeis-a213894)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A213894: fixed points of the minimal number of 5's in n*[n,5,...,5,n] = [x,...,x]
-
 ### [oeis-a219433](https://wiki.lefttosolve.com/api/task/oeis-a219433)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A219433: a(n) is the smallest 3-smooth number such that prime(n)*a(n) + 1 is prime.
 
-### [oeis-a225552](https://wiki.lefttosolve.com/api/task/oeis-a225552)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A225552: Longest checkmate in king and rook versus king endgame on an n X n chessboard
-
 ### [oeis-a225835](https://wiki.lefttosolve.com/api/task/oeis-a225835)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A225835: Smallest prime p such that there is a prime q satisfying (2*n + 1)*p^2 - (2*n-1)*q^2 = 2, or 0 if no such p exists.
-
-### [oeis-a229609](https://wiki.lefttosolve.com/api/task/oeis-a229609)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A229609: prime array where each prime p is followed by the greatest prime < 3p
 
 ### [oeis-a242482](https://wiki.lefttosolve.com/api/task/oeis-a242482)
 
@@ -1467,12 +1389,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A243451: Primes of the form n^2 + 16
-
-### [oeis-a247097](https://wiki.lefttosolve.com/api/task/oeis-a247097)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A247097: a(n) = least integer m such that prime(n)+m and prime(n+1)+m are prime.
 
 ### [oeis-a248133](https://wiki.lefttosolve.com/api/task/oeis-a248133)
 
@@ -1521,12 +1437,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A293833: Number of primes p with A020330(n) < p < A020330(n+1).
-
-### [oeis-a293929](https://wiki.lefttosolve.com/api/task/oeis-a293929)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A293929: smallest number that cannot be collapsed to a single digit with fewer than n plus signs
 
 ### [oeis-a302174](https://wiki.lefttosolve.com/api/task/oeis-a302174)
 
