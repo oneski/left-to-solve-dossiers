@@ -2420,23 +2420,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Cups in a bounded strictly convex domain
 
-### [mo-332753](https://wiki.lefttosolve.com/api/task/mo-332753)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Automorphism groups of graphs with three vertices
-
 ### [mo-336138](https://wiki.lefttosolve.com/api/task/mo-336138)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Subpolynomial counts of integer points on Weierstrass curves
-
-### [mo-337847](https://wiki.lefttosolve.com/api/task/mo-337847)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-337847
 
 ### [mo-339346](https://wiki.lefttosolve.com/api/task/mo-339346)
 
