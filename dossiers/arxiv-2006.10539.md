@@ -1,23 +1,47 @@
 # Restricted realizations and the logic of an image-finite frame
 
-**Left to Solve ID** `arxiv-2006.10539` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2006.10539) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/statements/arxiv-2006.10539.lean#L42-L49)
+**Left to Solve ID** `arxiv-2006.10539` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2006.10539) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/statements/arxiv-2006.10539.lean#L42-L49)
 
-Thomas F. Icard and Joost J. Joosten, *Provability and Interpretability Logics with Restricted Realizations*, Theorem 2.1. The fragment is the modal language on a fixed family of named constants. If provability of its sentences agrees with validity in a fixed model, every point is definable in that model, and the frame is image-finite, the logic under all realizations from the fragment equals the logic of the underlying frame. The accepted proof establishes the exact pinned proposition. [#1064708]
+## Summary
 
-## Reduction and accepted work
+Joosten, *Provability and Interpretability Logics with Restricted Realizations*, Theorem 2.1. [#1064708]
 
-The root [`OMA.S_arxiv_2006_10539.main`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/statements/arxiv-2006.10539.lean#L42-L49) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L83-L84); there are no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#1064708] [#287892] [#287891]
+## Reduction tree
 
-## Remaining Lean goal
+The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2006.10539.lean#L83-L84) proves [`OMA.S_arxiv_2006_10539.main`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/statements/arxiv-2006.10539.lean#L42-L49) directly. The brief lists no reduction files. [#1064708] [#287892]
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L83-L84). [#1064708] [#287892]
+## Open hypotheses
 
-## Proof lead
+None. The frontier is closed with no remaining leaves. The pinned statement gives the full declaration below, with its proof omitted. [#1064708] [#287892]
 
-Pinned proof declarations include [`OMA.P_arxiv_2006_10539.subst_truth`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L8-L8) (theorem, line 8), [`OMA.P_arxiv_2006_10539.agree_on`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L23-L23) (theorem, line 23), [`OMA.P_arxiv_2006_10539.fin_def`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L39-L39) (theorem, line 39), [`OMA.P_arxiv_2006_10539.solution_main`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L52-L79) (theorem, line 52), [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L83-L84) (theorem, line 83). [#287892] [#1064708]
+```lean
+theorem main : ∀ {W α κ : Type*} (R : W → W → Prop)
+    (trans : ∀ ⦃x y z⦄, R x y → R y z → R x z)
+    (M : κ → W → Prop) (T : Formula κ → Prop)
+    (agree : ∀ B, T B ↔ ∀ w, B.truth R M w)
+    (finiteSuccessors : ∀ w, {v | R w v}.Finite)
+    (definable : ∀ x, ∃ D : Formula κ, ∀ w, D.truth R M w ↔ w = x),
+    (restrictedLogic T : Set (Formula α)) = frameLogic R
+```
 
-The pinned claim is already proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L83-L84) at proofs/arxiv-2006.10539.lean line 83. A concrete next step is to reuse the formalized declarations [`OMA.P_arxiv_2006_10539.subst_truth`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L8-L8), [`OMA.P_arxiv_2006_10539.agree_on`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L23-L23), [`OMA.P_arxiv_2006_10539.fin_def`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L39-L39), [`OMA.P_arxiv_2006_10539.solution_main`](https://github.com/lefttosolve2/open-math-agents/blob/8a2760658754b6348277942cfb8aff03c7f792c6/proofs/arxiv-2006.10539.lean#L52-L79) on a neighboring case or weakened hypothesis, checking each hypothesis before applying them, and to record any new claim as a separate problem. Limitations: the proof covers only the exact pinned statement; no independent Lean compilation or desk check was run here. [#287892] [#1064708]
+## Useful lemmas
 
-## Verification
+The closing theorem applies [`solution_main`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2006.10539.lean#L52). This excerpt shows how that helper begins. [#287892]
 
-**Verification (2026-12-15).** Wiki index `8a2760658754b6348277942cfb8aff03c7f792c6`. Pinned Git blobs: `proofs/arxiv-2006.10539.lean` sha1 `d19c96fdbe82c6adee85121edda563cbf4112866` (sha256 `962dbce7a37b2a22536514eae453bec4952d71a800a02fe6e8bfadddf51a11c6`); `statements/arxiv-2006.10539.lean` sha1 `31773a9b1b85a0752bdc7e553662368871cff85e` (sha256 `b08371f3359378935d4214cd02e44bdf25350773988e58dd8ddeaae72a12015f`); byte-identical at upstream `main` `402bb1a3c5c9f6fc61e988e5aa4cf72cecb5eff4`. The statement file was read and the proof declarations, docstrings and closing theorem were reviewed, with the hypothesis statuses and cited lemmas checked against the live brief and frontier. Limitations: this dossier records the pinned statement and accepted proof source only; no independent Lean build or desk check was run, no new computation was performed, and no wiki write was made. [#1064708] [#287892]
+```lean
+intro W α κ R trans M T agree finiteSuccessors definable
+  ext A
+  constructor
+  · intro hA V w
+    let S : Set W := {u | u = w ∨ R w u}
+    have hSfin : S.Finite := by
+      have : S = insert w {v | R w v} := by
+        ext u; simp [S]
+      rw [this]
+```
+
+## Attempts and obstacles
+
+To adapt this proof, start with [`solution_main`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2006.10539.lean#L52). Compare its hypotheses with the values available where `OMA.solution` uses `solution_main`. A generalization would need to justify that application under the new assumptions. [#1064708] [#287892]
+
+**Verification (2026-12-16).** Wiki index `922a27f35a16174c8eef499da63a16bf703e5755`. Checked the brief and frontier. The files `statements/arxiv-2006.10539.lean` (Git blob `31773a9b1b85a0752bdc7e553662368871cff85e`, SHA-256 `b08371f3359378935d4214cd02e44bdf25350773988e58dd8ddeaae72a12015f`) and `proofs/arxiv-2006.10539.lean` (Git blob `d19c96fdbe82c6adee85121edda563cbf4112866`, SHA-256 `962dbce7a37b2a22536514eae453bec4952d71a800a02fe6e8bfadddf51a11c6`) match upstream `main` `72ec87ba9fb3f541f593b051389807ff36ebde2c`. No independent Lean build or desk check. [#1064708] [#287892]
