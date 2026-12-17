@@ -498,24 +498,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Snake in the box — snake small dimensions
 
-### [Erdos567.erdos_567.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos567.erdos_567.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 567 (K33)
-
-### [mo-199797](https://wiki.lefttosolve.com/api/task/mo-199797)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Estimating the growth rate of nondeterministic finite automata
-
-### [mo-316709](https://wiki.lefttosolve.com/api/task/mo-316709)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A challenging problem on disjoint cosets
-
 ### [oeis-a047160](https://wiki.lefttosolve.com/api/task/oeis-a047160)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -534,29 +516,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A217494: Primes of the form 2*n^2 + 34*n + 15.
 
-### [oeis-a273045](https://wiki.lefttosolve.com/api/task/oeis-a273045)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A273045: Fibonacci numbers with digits in nondecreasing order.
-
-### [oeis-a273458](https://wiki.lefttosolve.com/api/task/oeis-a273458)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A273458: n = x^2 + y^2 + z^2 + w^2 with x - y + z + w a nonnegative cube
-
 ### [oeis-a365020](https://wiki.lefttosolve.com/api/task/oeis-a365020)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A365020: k^5 as a sum of seven positive fifth powers
-
-### [OeisA212844.conjecture](https://wiki.lefttosolve.com/api/task/OeisA212844.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Remainder of $2^{n+2}$ modulo $n$
 
 ### [opg-decomposing-a-connected-graph-into-paths](https://wiki.lefttosolve.com/api/task/opg-decomposing-a-connected-graph-into-paths)
 
@@ -614,12 +578,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: On even almost perfect numbers other than powers of two
 
-### [mo-490214](https://wiki.lefttosolve.com/api/task/mo-490214)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-490214
-
 ### [oeis-a007491](https://wiki.lefttosolve.com/api/task/oeis-a007491)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -644,12 +602,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A222227: primes at distance 16 bracketing a power of two
 
-### [oeis-a228730](https://wiki.lefttosolve.com/api/task/oeis-a228730)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A228730: earliest sequence of distinct numbers whose consecutive sums are palindromes
-
 ### [oeis-a254748](https://wiki.lefttosolve.com/api/task/oeis-a254748)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -667,12 +619,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A370740: a primorial-radical greedy sequence
-
-### [opg-coloring-random-subgraphs](https://wiki.lefttosolve.com/api/task/opg-coloring-random-subgraphs)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Coloring random subgraphs
 
 ### [arxiv-2511.03668](https://wiki.lefttosolve.com/api/task/arxiv-2511.03668)
 
@@ -920,12 +866,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A129758: Smallest prime p such that there are primes q and r with the property that p, q and r form an arithmetic progression and their sum is the same as three times the n-th prime number.
 
-### [oeis-a202275](https://wiki.lefttosolve.com/api/task/oeis-a202275)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A202275: A074753(n) - A202276(n)
-
 ### [oeis-a217621](https://wiki.lefttosolve.com/api/task/oeis-a217621)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -961,12 +901,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A322605: k such that k - u is an Ulam number for every Ulam number u in [k/2, k)
-
-### [oeis-a357961](https://wiki.lefttosolve.com/api/task/oeis-a357961)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A357961: a(n+1) is the k-th unused positive number, k the Hamming weight of a(n)
 
 ### [oeis-a359256](https://wiki.lefttosolve.com/api/task/oeis-a359256)
 
@@ -1215,12 +1149,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A279756: smallest prime p ≥ prime(n) with p ≡ 2 (mod prime(n))
-
-### [oeis-a305237](https://wiki.lefttosolve.com/api/task/oeis-a305237)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A305237: three consecutive integers that all have primitive roots
 
 ### [oeis-a324713](https://wiki.lefttosolve.com/api/task/oeis-a324713)
 
