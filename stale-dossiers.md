@@ -908,65 +908,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 420 — ii
 
-### [mo-169046](https://wiki.lefttosolve.com/api/task/mo-169046)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-169046
-
-### [mo-200568](https://wiki.lefttosolve.com/api/task/mo-200568)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 200568: commuting interval maps without common fixed points
-
-### [mo-209664](https://wiki.lefttosolve.com/api/task/mo-209664)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bitwise agreement of the binary expansions of `√2` and `√3`
-
-### [mo-250801](https://wiki.lefttosolve.com/api/task/mo-250801)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Entangled Diophantine equations a(x₁² + k x₂²) + b(x₃² + k x₄²) + c(x₅² + k x₆²) = abc
-
 ### [mo-262802](https://wiki.lefttosolve.com/api/task/mo-262802)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: An exponential Diophantine system
 
-### [mo-322271](https://wiki.lefttosolve.com/api/task/mo-322271)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On sums of three squares
-
 ### [mo-322491](https://wiki.lefttosolve.com/api/task/mo-322491)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 322491: does the primes snake-product converge?
-
-### [mo-339013](https://wiki.lefttosolve.com/api/task/mo-339013)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cartan tensor products of unitary Virasoro highest-weight modules
-
-### [mo-479710](https://wiki.lefttosolve.com/api/task/mo-479710)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Density of ones in the Ehrenfeucht–Mycielski sequence
-
-### [mo-481312](https://wiki.lefttosolve.com/api/task/mo-481312)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Generic points of an invariant measure of a minimal system: `F_σ` but not `G_δ`
 
 ### [mo-499945](https://wiki.lefttosolve.com/api/task/mo-499945)
 
@@ -1034,12 +986,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A217621: Primes of the form 2*n^2 + 90*n + 43.
 
-### [oeis-a231903](https://wiki.lefttosolve.com/api/task/oeis-a231903)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A231903: even numbers that are the sum of two different primes `> 3` in exactly one way
-
 ### [oeis-a248588](https://wiki.lefttosolve.com/api/task/oeis-a248588)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1058,18 +1004,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A256224: permutation conjecture
 
-### [oeis-a292569](https://wiki.lefttosolve.com/api/task/oeis-a292569)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A292569: least pandigital number whose sum with the n-th pandigital number is pandigital
-
-### [oeis-a297574](https://wiki.lefttosolve.com/api/task/oeis-a297574)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A297574: Sun's congruence conjecture for Lucas sequences u(m) ≡ u(n) (mod m n)
-
 ### [oeis-a318239](https://wiki.lefttosolve.com/api/task/oeis-a318239)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1081,12 +1015,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A322605: k such that k - u is an Ulam number for every Ulam number u in [k/2, k)
-
-### [oeis-a354255](https://wiki.lefttosolve.com/api/task/oeis-a354255)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A354255: Even numbers in A090252 in order of appearance
 
 ### [oeis-a357961](https://wiki.lefttosolve.com/api/task/oeis-a357961)
 
