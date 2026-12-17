@@ -2334,12 +2334,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Word problem for braid groups with a power relation
 
-### [mo-26365](https://wiki.lefttosolve.com/api/task/mo-26365)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-26365
-
 ### [mo-273933](https://wiki.lefttosolve.com/api/task/mo-273933)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2369,12 +2363,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Transmission of finite projections
-
-### [mo-304377](https://wiki.lefttosolve.com/api/task/mo-304377)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 304377: Pascal's theorem for a spherical hexagon
 
 ### [mo-315114](https://wiki.lefttosolve.com/api/task/mo-315114)
 
