@@ -650,12 +650,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 364
 
-### [Erdos60.erdos_60](https://wiki.lefttosolve.com/api/task/Erdos60.erdos_60)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 60
-
 ### [Erdos65.erdos_65.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos65.erdos_65.parts.ii)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -667,18 +661,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 810
-
-### [Erdos967.erdos_967.variants.two_three_five](https://wiki.lefttosolve.com/api/task/Erdos967.erdos_967.variants.two_three_five)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 967 — two three five
-
-### [minkowski-product-linear-forms](https://wiki.lefttosolve.com/api/task/minkowski-product-linear-forms)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Minkowski's conjecture on products of inhomogeneous linear forms
 
 ### [mo-504693](https://wiki.lefttosolve.com/api/task/mo-504693)
 
@@ -740,12 +722,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A336744: bases where the digit-square-sum map has exactly three cycles
 
-### [oeis-a354499](https://wiki.lefttosolve.com/api/task/oeis-a354499)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A354499: runs of primes among the odd squares plus `2n`
-
 ### [oeis-a375552](https://wiki.lefttosolve.com/api/task/oeis-a375552)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -794,12 +770,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 322491: does the primes snake-product converge?
 
-### [mo-476254](https://wiki.lefttosolve.com/api/task/mo-476254)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Do most semigroups have a zero?
-
 ### [mo-499945](https://wiki.lefttosolve.com/api/task/mo-499945)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -829,12 +799,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A056828: Numbers that are not the sum of at most three powerful numbers (A001694).
-
-### [oeis-a074766](https://wiki.lefttosolve.com/api/task/oeis-a074766)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A074766: a(n) = prime(2n) - 2*prime(n) - n.
 
 ### [oeis-a076868](https://wiki.lefttosolve.com/api/task/oeis-a076868)
 
@@ -914,12 +878,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Matchings extend to Hamiltonian cycles in hypercubes
 
-### [arxiv-2207.02509](https://wiki.lefttosolve.com/api/task/arxiv-2207.02509)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime congruent numbers p ≡ 1 mod 8 are reflecting congruent (conjecture)
-
 ### [Arxiv.2001.02665.ringel_conjecture_large](https://wiki.lefttosolve.com/api/task/Arxiv.2001.02665.ringel_conjecture_large)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -944,12 +902,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Four exponentials conjecture
 
-### [mo-117659](https://wiki.lefttosolve.com/api/task/mo-117659)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A conjecture on Möbius transformations
-
 ### [mo-285146](https://wiki.lefttosolve.com/api/task/mo-285146)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -961,12 +913,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Real-rootedness of set-partition polynomials counting big blocks
-
-### [mo-479382](https://wiki.lefttosolve.com/api/task/mo-479382)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A sieve-type statement for residues in short initial intervals
 
 ### [mo-495403](https://wiki.lefttosolve.com/api/task/mo-495403)
 
@@ -1009,18 +955,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Irreducibility for the shifted Pascal matrix
-
-### [mo-93972](https://wiki.lefttosolve.com/api/task/mo-93972)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A maximum discrepancy hypergraph 2-colouring problem
-
-### [oeis-a108957](https://wiki.lefttosolve.com/api/task/oeis-a108957)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A108957: Values of n such that n - 2^k is deficient for all 1 <= 2^k < n.
 
 ### [oeis-a128930](https://wiki.lefttosolve.com/api/task/oeis-a128930)
 
@@ -1227,12 +1161,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Are shy couplings of reflected Brownian motion necessarily rigid?
-
-### [burdzy-twin-peaks-grid](https://wiki.lefttosolve.com/api/task/burdzy-twin-peaks-grid)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Do the two peaks of a random labeling of the square grid repel each other?
 
 ### [Erdos726.erdos_726](https://wiki.lefttosolve.com/api/task/Erdos726.erdos_726)
 
@@ -1534,12 +1462,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Some conjectures about ranks of elliptic curves over ℚ — rank elkiesKlagsbrun29
 
-### [erdos-1170](https://wiki.lefttosolve.com/api/task/erdos-1170)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1170
-
 ### [mo-126549](https://wiki.lefttosolve.com/api/task/mo-126549)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1613,12 +1535,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Fixed-point-free compositions of chord reflections on convex bodies
-
-### [mo-427326](https://wiki.lefttosolve.com/api/task/mo-427326)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Reshuffling power series (Melvin–Morton expansion)
 
 ### [mo-444412](https://wiki.lefttosolve.com/api/task/mo-444412)
 
@@ -1703,12 +1619,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A084653: primitive-factor base-2 pseudoprimes
-
-### [oeis-a096343](https://wiki.lefttosolve.com/api/task/oeis-a096343)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A096343: Number of 1's in binary expansion(product of nonzero digits(n^n)).
 
 ### [oeis-a107740](https://wiki.lefttosolve.com/api/task/oeis-a107740)
 
