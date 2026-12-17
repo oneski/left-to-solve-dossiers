@@ -450,12 +450,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1060 — ii
 
-### [Erdos423.erdos_423](https://wiki.lefttosolve.com/api/task/Erdos423.erdos_423)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 423
-
 ### [oeis-a064591](https://wiki.lefttosolve.com/api/task/oeis-a064591)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -908,12 +902,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A364246: least novel multiple of a primorial-driven prime product
 
-### [oeis-a392155](https://wiki.lefttosolve.com/api/task/oeis-a392155)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A392155: greedy sequence with a prime suffix sum at every index
-
 ### [oeis-a394508](https://wiki.lefttosolve.com/api/task/oeis-a394508)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1263,12 +1251,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Mathoverflow 34145 — rectangles cover unit square
-
-### [mo-123940](https://wiki.lefttosolve.com/api/task/mo-123940)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-123940
 
 ### [mo-316298](https://wiki.lefttosolve.com/api/task/mo-316298)
 
@@ -1644,12 +1626,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-303955
 
-### [mo-306063](https://wiki.lefttosolve.com/api/task/mo-306063)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Description of Shapiro lemma by cochain
-
 ### [mo-312642](https://wiki.lefttosolve.com/api/task/mo-312642)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1667,12 +1643,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Cups in a bounded strictly convex domain
-
-### [mo-332427](https://wiki.lefttosolve.com/api/task/mo-332427)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-332427
 
 ### [mo-349727](https://wiki.lefttosolve.com/api/task/mo-349727)
 
@@ -1698,12 +1668,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Fixed-point-free compositions of chord reflections on convex bodies
 
-### [mo-391126](https://wiki.lefttosolve.com/api/task/mo-391126)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-391126
-
 ### [mo-427326](https://wiki.lefttosolve.com/api/task/mo-427326)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1722,23 +1686,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is 'weak' Strassen Conjecture true?
 
-### [mo-449177](https://wiki.lefttosolve.com/api/task/mo-449177)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The world of non-weak*-topologies on P(X)
-
 ### [mo-461792](https://wiki.lefttosolve.com/api/task/mo-461792)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A copy of `c₀` in the projective tensor square of a reflexive space
-
-### [mo-467765](https://wiki.lefttosolve.com/api/task/mo-467765)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there a Hausdorff space with a σ-locally finite basis but no σ-discrete basis?
 
 ### [mo-474586](https://wiki.lefttosolve.com/api/task/mo-474586)
 
@@ -1818,12 +1770,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Subgroups of M-groups
 
-### [oeis-a006950](https://wiki.lefttosolve.com/api/task/oeis-a006950)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The partition generating function A006950 and Omar Pol's two arrays
-
 ### [oeis-a070788](https://wiki.lefttosolve.com/api/task/oeis-a070788)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1854,24 +1800,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Counting Fibonacci integers: the Luca–Pomerance–Wagner conjecture (A178772)
 
-### [oeis-a190163](https://wiki.lefttosolve.com/api/task/oeis-a190163)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A190163: Mathar's recurrence
-
-### [oeis-a190724](https://wiki.lefttosolve.com/api/task/oeis-a190724)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A190724: Row sums of Riordan matrix A118384.
-
-### [oeis-a192069](https://wiki.lefttosolve.com/api/task/oeis-a192069)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A192069: (A192249)/5.
-
 ### [oeis-a259678](https://wiki.lefttosolve.com/api/task/oeis-a259678)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1884,35 +1812,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Song's two Zsigmondy-number conjectures in OEIS A261524
 
-### [oeis-a266724](https://wiki.lefttosolve.com/api/task/oeis-a266724)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A266724: Barker's closed form, recurrence and generating function for Rule 59
-
 ### [oeis-a268298](https://wiki.lefttosolve.com/api/task/oeis-a268298)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A268298: coefficients of Sum_{n in Z} x^n (1 - x^n)^(3n)
 
-### [oeis-a312963](https://wiki.lefttosolve.com/api/task/oeis-a312963)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A312963: Wu's conjectures for the coordination sequence Gal.6.153.2
-
 ### [oeis-a324275](https://wiki.lefttosolve.com/api/task/oeis-a324275)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A324275: Infinite pawn walks on the diagonally numbered board
-
-### [oeis-a348263](https://wiki.lefttosolve.com/api/task/oeis-a348263)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a348263
 
 ### [oeis-a356567](https://wiki.lefttosolve.com/api/task/oeis-a356567)
 
