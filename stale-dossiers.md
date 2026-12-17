@@ -1438,12 +1438,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Infinitely many common terms of A003325 and A052276
 
-### [oeis-a057702](https://wiki.lefttosolve.com/api/task/oeis-a057702)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A057702: Even numbers not the sum of a pair of twin lucky numbers
-
 ### [oeis-a128930](https://wiki.lefttosolve.com/api/task/oeis-a128930)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1533,12 +1527,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Growth ratio of generations in the tree of Gaussian rationals (A233696 / A245264)
-
-### [oeis-a253241](https://wiki.lefttosolve.com/api/task/oeis-a253241)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A253241
 
 ### [oeis-a258661](https://wiki.lefttosolve.com/api/task/oeis-a258661)
 
@@ -2075,12 +2063,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Idealness of $k$-wise intersecting families
-
-### [arxiv-2206.08606](https://wiki.lefttosolve.com/api/task/arxiv-2206.08606)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The span of singular tuples of a tensor beyond the boundary format
 
 ### [arxiv-2509.07788](https://wiki.lefttosolve.com/api/task/arxiv-2509.07788)
 
