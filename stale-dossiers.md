@@ -582,12 +582,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2305.11749
 
-### [arxiv-2609.06717](https://wiki.lefttosolve.com/api/task/arxiv-2609.06717)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2609.06717
-
 ### [arxiv-2611.17855](https://wiki.lefttosolve.com/api/task/arxiv-2611.17855)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -619,12 +613,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On even almost perfect numbers other than powers of two
-
-### [mo-330734](https://wiki.lefttosolve.com/api/task/mo-330734)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Two-colouring the edges so that large induced subgraphs are not monochromatic
 
 ### [mo-490214](https://wiki.lefttosolve.com/api/task/mo-490214)
 
@@ -686,12 +674,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Coloring random subgraphs
 
-### [arxiv-1810.01210](https://wiki.lefttosolve.com/api/task/arxiv-1810.01210)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Grytczuk's (k+2)-conjecture on k-Thue sequences
-
 ### [arxiv-2511.03668](https://wiki.lefttosolve.com/api/task/arxiv-2511.03668)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -752,18 +734,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 364
 
-### [Erdos456.erdos_456.parts.iii](https://wiki.lefttosolve.com/api/task/Erdos456.erdos_456.parts.iii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 456 — iii
-
-### [Erdos567.erdos_567.parts.i](https://wiki.lefttosolve.com/api/task/Erdos567.erdos_567.parts.i)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 567 (Q3)
-
 ### [Erdos65.erdos_65.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos65.erdos_65.parts.ii)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -775,18 +745,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 810
-
-### [Mersenne.new_mersenne_conjecture.variants.prime](https://wiki.lefttosolve.com/api/task/Mersenne.new_mersenne_conjecture.variants.prime)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjectures about Mersenne primes
-
-### [mo-209236](https://wiki.lefttosolve.com/api/task/mo-209236)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The hexagonal unit-frequency cosine sum
 
 ### [mo-302465](https://wiki.lefttosolve.com/api/task/mo-302465)
 
@@ -884,12 +842,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sums of a square and three weighted cubes — conjecture 1
 
-### [wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers](https://wiki.lefttosolve.com/api/task/wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers
-
 ### [erdos-529](https://wiki.lefttosolve.com/api/task/erdos-529)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -907,12 +859,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 420 — ii
-
-### [mo-262802](https://wiki.lefttosolve.com/api/task/mo-262802)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An exponential Diophantine system
 
 ### [mo-322491](https://wiki.lefttosolve.com/api/task/mo-322491)
 
@@ -1366,12 +1312,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-1903.09619
 
-### [arxiv-2305.00279](https://wiki.lefttosolve.com/api/task/arxiv-2305.00279)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2305.00279
-
 ### [arxiv-2306.12713](https://wiki.lefttosolve.com/api/task/arxiv-2306.12713)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1575,12 +1515,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A219433: a(n) is the smallest 3-smooth number such that prime(n)*a(n) + 1 is prime.
-
-### [oeis-a225835](https://wiki.lefttosolve.com/api/task/oeis-a225835)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A225835: Smallest prime p such that there is a prime q satisfying (2*n + 1)*p^2 - (2*n-1)*q^2 = 2, or 0 if no such p exists.
 
 ### [oeis-a238405](https://wiki.lefttosolve.com/api/task/oeis-a238405)
 
