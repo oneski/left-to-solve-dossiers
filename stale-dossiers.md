@@ -410,18 +410,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ben Green's Open Problem 40
 
-### [mo-235576](https://wiki.lefttosolve.com/api/task/mo-235576)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On even almost perfect numbers other than powers of two
-
-### [oeis-a007491](https://wiki.lefttosolve.com/api/task/oeis-a007491)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A007491: Smallest prime > n^2
-
 ### [oeis-a071387](https://wiki.lefttosolve.com/api/task/oeis-a071387)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -505,12 +493,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 323 — ii
-
-### [Erdos325.erdos_325](https://wiki.lefttosolve.com/api/task/Erdos325.erdos_325)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 325
 
 ### [Erdos364.erdos_364](https://wiki.lefttosolve.com/api/task/Erdos364.erdos_364)
 
@@ -602,12 +584,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A253202: arranging 1..2n in a circle with semiprime adjacent sums
 
-### [oeis-a336744](https://wiki.lefttosolve.com/api/task/oeis-a336744)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A336744: bases where the digit-square-sum map has exactly three cycles
-
 ### [oeis-a375552](https://wiki.lefttosolve.com/api/task/oeis-a375552)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -698,12 +674,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A124129
 
-### [oeis-a129758](https://wiki.lefttosolve.com/api/task/oeis-a129758)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A129758: Smallest prime p such that there are primes q and r with the property that p, q and r form an arithmetic progression and their sum is the same as three times the n-th prime number.
-
 ### [oeis-a217621](https://wiki.lefttosolve.com/api/task/oeis-a217621)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -758,12 +728,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A365259: Permutation conjecture for the greedy forward-gcd sequence
 
-### [oeis-a394508](https://wiki.lefttosolve.com/api/task/oeis-a394508)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A394508: Antidiagonal sums of the iterated-prime table
-
 ### [opg-matchings-extends-to-hamilton-cycles-in-hypercubes](https://wiki.lefttosolve.com/api/task/opg-matchings-extends-to-hamilton-cycles-in-hypercubes)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -805,12 +769,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Uniqueness conjecture for integer triples
-
-### [mo-226014](https://wiki.lefttosolve.com/api/task/mo-226014)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nonconvergence of a sum of hyperbolic cosines
 
 ### [mo-258197](https://wiki.lefttosolve.com/api/task/mo-258197)
 
@@ -855,12 +813,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Congruence restrictions on prime divisors of polynomial values
-
-### [mo-509684](https://wiki.lefttosolve.com/api/task/mo-509684)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-509684
 
 ### [mo-514194](https://wiki.lefttosolve.com/api/task/mo-514194)
 
@@ -1308,12 +1260,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A261628: Least prime p such that n-(p*n'-1) and n+(p*n'-1) are both prime where n' = (3+(-1)^n)/2, or 0 if no such prime p exists.
 
-### [oeis-a272342](https://wiki.lefttosolve.com/api/task/oeis-a272342)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A272342: Cubes that are sums of four distinct powers of two.
-
 ### [oeis-a272620](https://wiki.lefttosolve.com/api/task/oeis-a272620)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1379,12 +1325,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A355814: least t with exactly n solutions of 1/s^2 + 1/t^2 = 1/p^2 + 1/q^2
-
-### [oeis-a362466](https://wiki.lefttosolve.com/api/task/oeis-a362466)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A362466
 
 ### [oeis-a370500](https://wiki.lefttosolve.com/api/task/oeis-a370500)
 
