@@ -1,41 +1,32 @@
-# Simultaneous minimal intersections of Sylow subgroups
+# Simultaneously minimal Sylow intersections
 
-**Left to Solve ID** `arxiv-2505.21222`
+**Left to Solve ID** `arxiv-2505.21222` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2505.21222)
 
 ## Summary
 
-Find one group element whose conjugation places each selected Sylow subgroup at a minimal intersection with itself among its conjugates. [#1072516] [Pinned root](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/arxiv-2505.21222.lean#L20-L26) [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2505.21222)
-
-```lean
-∀ (G : Type*) [Group G] [Finite G] (n : ℕ) (p : Fin n → ℕ), Function.Injective p → (∀ i, (p i).Prime) → ∀ P : (i : Fin n) → Sylow (p i) G, ∃ x : G, ∀ (i : Fin n) (g : G), ¬ conjugateIntersection (P i).toSubgroup g < conjugateIntersection (P i).toSubgroup x
-```
+For chosen Sylow subgroups at distinct primes in a finite group, find one conjugator giving an inclusion-minimal intersection for every chosen subgroup. The intersection uses g⁻¹Pg. [`OMA.S_arxiv_2505_21222.main`](https://github.com/lefttosolve2/open-math-agents/blob/399ee52509d2c2152c0495a899df8799515a464c/statements/arxiv-2505.21222.lean#L20-L26) [#1071105]
 
 ## Reduction tree
 
-The current frontier points directly to the root declaration.
+The current route uses arxiv-2505.21222.R1. Its remaining leaves are listed below.
+
+[`arxiv-2505.21222.R1`](https://github.com/lefttosolve2/open-math-agents/blob/399ee52509d2c2152c0495a899df8799515a464c/reductions/arxiv-2505.21222.R1.lean#L592-L635) [#2682417] is conditional on `H1 → H2 → type_of% @OMA.S_arxiv_2505_21222.main`.
+[Proof of arxiv-2505.21222.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/399ee52509d2c2152c0495a899df8799515a464c/proofs/arxiv-2505.21222.R1.H1.lean#L1030-L1036) [#2682415]
 
 ## Open hypotheses
 
-[Current frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2505.21222)
+- [`arxiv-2505.21222.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/399ee52509d2c2152c0495a899df8799515a464c/reductions/arxiv-2505.21222.R1.lean#L576-L590) [#2682416]
 
-- `arxiv-2505.21222` is indexed open. [#1072516] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/arxiv-2505.21222.lean#L20-L26)
-
-```lean
-∀ (G : Type*) [Group G] [Finite G] (n : ℕ) (p : Fin n → ℕ), Function.Injective p → (∀ i, (p i).Prime) → ∀ P : (i : Fin n) → Sylow (p i) G, ∃ x : G, ∀ (i : Fin n) (g : G), ¬ conjugateIntersection (P i).toSubgroup g < conjugateIntersection (P i).toSubgroup x
-```
+  `∀ (G : Type) [Group G] [Finite G] (n : ℕ) (p : Fin n → ℕ) (hn : 2 ≤ n), Function.Injective p → (∀ i, (p i).Prime) → ∀ P : (i : Fin n) → Sylow (p i) G, (∀ i, ¬ (P i).toSubgroup.Normal) → (n = 2 → ¬ ∀ g : G, ∃ a ∈ Subgroup.normalizer ((P ⟨0, Nat.lt_of_lt_of_le Nat.zero_lt_two hn⟩).toSubgroup : Set G), ∃ b ∈ Subgroup.normalizer ((P ⟨1, Nat.lt_of_lt_of_le Nat.one_lt_two hn⟩).toSubgroup : Set G), g = a * b) → ¬ ((n ≤ 5 ∨ Group.IsSolvable G) ∧ ∀ i g, g ∉ Subgroup.normalizer ((P i).toSubgroup : Set G) → conjugateIntersection (P i).toSubgroup g = ⊥) → ∃ x : G, ∀ (i : Fin n) (g : G), ¬ conjugateIntersection (P i).toSubgroup g < conjugateIntersection (P i).toSubgroup x`
 
 ## Useful lemmas
 
-The linked root and reduction declarations give the definitions needed for the proof route.
+The accepted H1 finds an element outside every selected normalizer in the solvable nonnormal case. Under the extra trivial-intersection assumption this makes all intersections bottom. H2 excludes that favorable condition for solvable groups or at most five choices, and excludes a normalizer product covering the group for two choices.
+
+- [`arxiv-2505.21222.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/399ee52509d2c2152c0495a899df8799515a464c/reductions/arxiv-2505.21222.R1.lean#L565-L574) [#2682415] (solved) `∀ (G : Type) [Group G] [Finite G] [Group.IsSolvable G] (n : ℕ) (p : Fin n → ℕ), Function.Injective p → (∀ i, (p i).Prime) → ∀ P : (i : Fin n) → Sylow (p i) G, (∀ i, ¬ (P i).toSubgroup.Normal) → (∀ i g, g ∉ Subgroup.normalizer ((P i).toSubgroup : Set G) → conjugateIntersection (P i).toSubgroup g = ⊥) → ∃ x : G, ∀ (i : Fin n) (g : G), ¬ conjugateIntersection (P i).toSubgroup g < conjugateIntersection (P i).toSubgroup x`
 
 ## Attempts and obstacles
 
-The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=arxiv-2505.21222)
+Define the good set for each P as the union of double cosets of its normalizer on which the intersection is minimal. Left multiplication by a normalizer element fixes the intersection, while right multiplication conjugates it and preserves the inclusion order on possible intersections. Prove this invariance first. Then seek a common element by bounding the union of bad double cosets. Avoiding normalizers alone need not imply minimality in H2.
 
-### Proof lead
-
-For each prime, encode the bad conjugators as a union of cosets by classifying their intersection subgroup. Compare these unions for the distinct primes or use the source's simultaneous selection argument to produce a point outside all of them. Track subgroup inclusion minimality, which is the relation actually tested by Lean. This is a proposed approach.
-
-### Verification
-
-Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/arxiv-2505.21222.lean`, `proofs/arxiv-2505.21222.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
+Reviewed 2026-12-17 at wiki index `399ee52509d2c2152c0495a899df8799515a464c` against upstream main `567343696ef5ddff71c67fcd5acc87e48548732a`. Checked paths `proofs/arxiv-2505.21222.R1.H1.lean` `proofs/arxiv-2505.21222.R1.H2.lean` `proofs/arxiv-2505.21222.lean` `reductions/arxiv-2505.21222.R1.lean` `statements/arxiv-2505.21222.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.

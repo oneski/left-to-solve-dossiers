@@ -1052,12 +1052,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Matchings extend to Hamiltonian cycles in hypercubes
 
-### [arxiv-2311.10069](https://wiki.lefttosolve.com/api/task/arxiv-2311.10069)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The fractional chromatic number of the plane is at least 4 (Conjecture 1)
-
 ### [arxiv-2501.17383](https://wiki.lefttosolve.com/api/task/arxiv-2501.17383)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1372,12 +1366,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-1903.09619
 
-### [arxiv-2107.00735](https://wiki.lefttosolve.com/api/task/arxiv-2107.00735)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Derived length is at most the number of codegrees (solvable case)
-
 ### [arxiv-2305.00279](https://wiki.lefttosolve.com/api/task/arxiv-2305.00279)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1401,12 +1389,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Proper h-conflict-free colourings with h * Delta + 1 colours
-
-### [arxiv-2505.21222](https://wiki.lefttosolve.com/api/task/arxiv-2505.21222)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simultaneous minimal intersections of Sylow subgroups
 
 ### [arxiv-2609.19038](https://wiki.lefttosolve.com/api/task/arxiv-2609.19038)
 
@@ -1437,12 +1419,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Mathoverflow 34145 — rectangles cover unit square
-
-### [mo-109489](https://wiki.lefttosolve.com/api/task/mo-109489)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A well-covered extension preserving Shannon capacity
 
 ### [mo-141953](https://wiki.lefttosolve.com/api/task/mo-141953)
 
@@ -1776,35 +1752,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Online Boolean matrix–vector (OMv) conjecture
 
-### [arxiv-1911.05456](https://wiki.lefttosolve.com/api/task/arxiv-1911.05456)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A conjectural series for 1/π with generalized central trinomial coefficients
-
 ### [arxiv-1912.00614](https://wiki.lefttosolve.com/api/task/arxiv-1912.00614)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Idealness of $k$-wise intersecting families
-
-### [arxiv-2004.00516](https://wiki.lefttosolve.com/api/task/arxiv-2004.00516)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Core growth of strongly synchronizing transducers
-
-### [arxiv-2005.05505](https://wiki.lefttosolve.com/api/task/arxiv-2005.05505)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Every avoidable palindrome pattern is 4-avoidable
-
-### [arxiv-2505.07145](https://wiki.lefttosolve.com/api/task/arxiv-2505.07145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zero critical intensity for the nonamenable Poisson zoo
 
 ### [arxiv-2509.07788](https://wiki.lefttosolve.com/api/task/arxiv-2509.07788)
 
@@ -1848,29 +1800,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A probability problem
 
-### [mo-141131](https://wiki.lefttosolve.com/api/task/mo-141131)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ergodic actions with co-finite stabilizers
-
 ### [mo-141744](https://wiki.lefttosolve.com/api/task/mo-141744)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Perfect cuboids via sums of consecutive odd numbers
-
-### [mo-157366](https://wiki.lefttosolve.com/api/task/mo-157366)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Logarithms of ratios of squarefree numbers
-
-### [mo-168930](https://wiki.lefttosolve.com/api/task/mo-168930)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The projective tensor square of c₀ and subspaces of C(K)
 
 ### [mo-176987](https://wiki.lefttosolve.com/api/task/mo-176987)
 
@@ -1950,23 +1884,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Word problem for braid groups with a power relation
 
-### [mo-259231](https://wiki.lefttosolve.com/api/task/mo-259231)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Irreducible specialization subject to syzygies
-
 ### [mo-273933](https://wiki.lefttosolve.com/api/task/mo-273933)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Squarefreeness of leftover Fibonacci factors
-
-### [mo-278218](https://wiki.lefttosolve.com/api/task/mo-278218)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 278218: Maximal subgroups of finite simple groups isomorphic to `ℤₚ ⋊ ℤ_q`
 
 ### [mo-287363](https://wiki.lefttosolve.com/api/task/mo-287363)
 
