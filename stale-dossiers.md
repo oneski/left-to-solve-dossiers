@@ -1106,12 +1106,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Common divisors of powers of two and five
 
-### [oeis-a271365](https://wiki.lefttosolve.com/api/task/oeis-a271365)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A271365: Number of ordered ways to write n as u^2 + v^3 + x^4 + y^5 + z^6, where u is a positive integer, and v, x, y, z are nonnegative integers.
-
 ### [oeis-a279756](https://wiki.lefttosolve.com/api/task/oeis-a279756)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1288,12 +1282,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A065026: a(1) = 1; for n>1, a(n) = smallest number that is not a sum or product of any subset of the numbers a(1) to a(n-1).
 
-### [oeis-a072532](https://wiki.lefttosolve.com/api/task/oeis-a072532)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A072532: Smallest prime of the form k*a(n-1) - 1 with k > 1
-
 ### [oeis-a076768](https://wiki.lefttosolve.com/api/task/oeis-a076768)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1402,12 +1390,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A275386: concatenating |a(n) - a(n+1)| and a(n+1) gives a prime
 
-### [oeis-a280683](https://wiki.lefttosolve.com/api/task/oeis-a280683)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sums of two distinct-prime products
-
 ### [oeis-a282226](https://wiki.lefttosolve.com/api/task/oeis-a282226)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1425,12 +1407,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A302174: smallest x with x^n + y^(n+1) = z^(n+2)
-
-### [oeis-a309655](https://wiki.lefttosolve.com/api/task/oeis-a309655)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A309655: sum of the first n primes minus the following consecutive primes
 
 ### [oeis-a330731](https://wiki.lefttosolve.com/api/task/oeis-a330731)
 
@@ -1522,12 +1498,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Idealness of $k$-wise intersecting families
 
-### [arxiv-2003.05205](https://wiki.lefttosolve.com/api/task/arxiv-2003.05205)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Minimal-height totally T-adic functions
-
 ### [arxiv-2004.00516](https://wiki.lefttosolve.com/api/task/arxiv-2004.00516)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1570,12 +1540,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1170
 
-### [mo-105966](https://wiki.lefttosolve.com/api/task/mo-105966)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Van der Poorten: algebraicity of a rational diagonal from its reductions modulo p
-
 ### [mo-126549](https://wiki.lefttosolve.com/api/task/mo-126549)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1587,18 +1551,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The projective tensor square of c₀ and subspaces of C(K)
-
-### [mo-195900](https://wiki.lefttosolve.com/api/task/mo-195900)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Path connected spectra in the reduced C*-algebra of the free group
-
-### [mo-230655](https://wiki.lefttosolve.com/api/task/mo-230655)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Holomorphic vector fields with zeros on compact complex manifolds
 
 ### [mo-254537](https://wiki.lefttosolve.com/api/task/mo-254537)
 
@@ -1650,12 +1602,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Can a non-compact manifold become compact by cutting it?
 
-### [mo-361613](https://wiki.lefttosolve.com/api/task/mo-361613)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bandwidth of subgraphs of the planar grid
-
 ### [mo-363061](https://wiki.lefttosolve.com/api/task/mo-363061)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1674,23 +1620,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Reshuffling power series (Melvin–Morton expansion)
 
-### [mo-433748](https://wiki.lefttosolve.com/api/task/mo-433748)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Riemann uniformization theorem (limit case)
-
 ### [mo-444412](https://wiki.lefttosolve.com/api/task/mo-444412)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is 'weak' Strassen Conjecture true?
-
-### [mo-461792](https://wiki.lefttosolve.com/api/task/mo-461792)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A copy of `c₀` in the projective tensor square of a reflexive space
 
 ### [mo-474586](https://wiki.lefttosolve.com/api/task/mo-474586)
 
@@ -1715,18 +1649,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Possible cardinalities of a connected Hausdorff topology
-
-### [mo-506106](https://wiki.lefttosolve.com/api/task/mo-506106)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The good cover conjecture for topological manifolds
-
-### [mo-506354](https://wiki.lefttosolve.com/api/task/mo-506354)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nonexpansive bijections of ℵ₁-dense planar sets under Martin's axiom
 
 ### [mo-507680](https://wiki.lefttosolve.com/api/task/mo-507680)
 
@@ -1842,12 +1764,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A357433: binary string of a(n) plus the running sum appears in the binary concatenation
 
-### [oeis-a357449](https://wiki.lefttosolve.com/api/task/oeis-a357449)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A binary-string avoiding permutation using the largest term (OEIS A357449)
-
 ### [oeis-a357735](https://wiki.lefttosolve.com/api/task/oeis-a357735)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1901,12 +1817,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Reinhardt cardinals
-
-### [wp-varieties](https://wiki.lefttosolve.com/api/task/wp-varieties)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: wp-varieties
 
 ### [wp-what-is-the-perfect-value-of-komi](https://wiki.lefttosolve.com/api/task/wp-what-is-the-perfect-value-of-komi)
 

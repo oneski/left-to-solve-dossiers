@@ -1,50 +1,34 @@
+# Polynomial witnesses for multiplicity of hypersurface germs
+
+**Left to Solve ID** `wp-varieties` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-varieties)
+
 ## Summary
 
-**wp-varieties**
-
-**Left to Solve ID** `wp-varieties`
-
-The indexed record has no separate prose; the formal root is the Lean statement below.
-
-Root statement:
-
-```lean
-¬MultiplicityIsTopological
-```
-
-The indexed root declaration is open. [#1299235]
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/wp-varieties.lean#L36-L37) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-varieties)
+The selected reduction seeks two reduced polynomial germs in dimension at least three that are ambiently equivalent but have distinct least support degrees, together with a formula identifying that degree with analytic multiplicity. [`OMA.S_wp_varieties.main`](https://github.com/lefttosolve2/open-math-agents/blob/1b3f5e503c4e11184a5a13ad896c02e368dafa93/statements/wp-varieties.lean#L36-L37) [#1221324]
 
 ## Reduction tree
 
-The frontier response lists no intermediate `via` nodes. The open leaves below are the recorded route.
+The current route uses wp-varieties.R3. Its remaining leaves are listed below.
+
+[`wp-varieties.R3`](https://github.com/lefttosolve2/open-math-agents/blob/1b3f5e503c4e11184a5a13ad896c02e368dafa93/reductions/wp-varieties.R3.lean#L40-L48) [#2658305] is conditional on `H1 → H2 → type_of% @OMA.S_wp_varieties.main`.
 
 ## Open hypotheses
 
-Open leaves on the cheapest frontier path (1). `ready` is the wiki reuse flag, not a checked proof.
+- [`wp-varieties.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/1b3f5e503c4e11184a5a13ad896c02e368dafa93/reductions/wp-varieties.R3.lean#L23-L31) [#2658303]
 
-- `wp-varieties` · `OMA.S_wp_varieties.main` · [#1299235] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/wp-varieties.lean#L36-L37)
-  File `statements/wp-varieties.lean`.
+  `∃ (n : ℕ), 3 ≤ n ∧ ∃ (P Q : MvPolynomial (Fin n) ℂ), ReducedAtOrigin (fun z : Space n => MvPolynomial.eval z P) ∧ ReducedAtOrigin (fun z : Space n => MvPolynomial.eval z Q) ∧ AmbientEquivalent (fun z : Space n => MvPolynomial.eval z P) (fun z : Space n => MvPolynomial.eval z Q) ∧ sInf {k : ℕ | ∃ m ∈ P.support, m.sum (fun _ e => e) = k} ≠ sInf {k : ℕ | ∃ m ∈ Q.support, m.sum (fun _ e => e) = k}`
+- [`wp-varieties.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/1b3f5e503c4e11184a5a13ad896c02e368dafa93/reductions/wp-varieties.R3.lean#L35-L38) [#2658304]
 
-```lean
-¬MultiplicityIsTopological
-```
+  `∀ (n : ℕ) (P : MvPolynomial (Fin n) ℂ), OMA.S_wp_varieties.multiplicity (fun z : Space n => MvPolynomial.eval z P) = sInf {k : ℕ | ∃ m ∈ P.support, m.sum (fun _ e => e) = k}`
 
 ## Useful lemmas
 
-The fetched declaration pages contain no proved lemma outside the statement file.
+The polynomial formula compares infima of natural numbers. One side uses nonvanishing iterated derivatives at zero and the other uses sums of monomial exponents. The counterexample branch also needs a local ambient homeomorphism fixing zero.
+
+
 
 ## Attempts and obstacles
 
-The failure index for target `wp-varieties` returned no reports.
-`wp-varieties` has ready=false. No reuse proof was compared.
+For H2 expand the polynomial into homogeneous components. Show that the kth derivative at zero sees only degree k, then evaluate on repeated coordinate vectors for a chosen monomial to isolate its coefficient times factorials. Check the zero polynomial separately. Even a complete formula leaves the pair of germs in H1 to construct.
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
-
-### Original verification
-
-Verified 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/wp-varieties.lean` is not in the indexed file list. Leaf proof paths checked: proofs/wp-varieties.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
-
-### Prep check
-
-Wiki index for declaration citations `1a6c937364b71edcd74d25f35431fd7518557c19`. Checked exact root and open-leaf proof paths on upstream main `b728401bd0a25637b9b33da3755f01bfb9246bbc`.
+Reviewed 2026-12-16 at wiki index `1b3f5e503c4e11184a5a13ad896c02e368dafa93` against upstream main `a5403b512b2c2726da506a26664336200d3619ac`. Checked paths `proofs/wp-varieties.R3.H1.lean` `proofs/wp-varieties.R3.H2.lean` `proofs/wp-varieties.lean` `reductions/wp-varieties.R3.lean` `statements/wp-varieties.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.
