@@ -1812,12 +1812,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Integer moments of the zeta derivative at its nontrivial zeros
 
-### [arxiv-2610.42125](https://wiki.lefttosolve.com/api/task/arxiv-2610.42125)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Optimal decay exponents for fractional Burgers rarefaction waves
-
 ### [Borsuk.borsuk_conjecture.four](https://wiki.lefttosolve.com/api/task/Borsuk.borsuk_conjecture.four)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1896,12 +1890,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Reciprocals of primes followed by a short gap
 
-### [mo-186028](https://wiki.lefttosolve.com/api/task/mo-186028)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Karrass–Solitar or Ivanov–Schupp property for profinite groups
-
 ### [mo-211315](https://wiki.lefttosolve.com/api/task/mo-211315)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1913,12 +1901,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A square matrix over any field is congruent to its transpose
-
-### [mo-230163](https://wiki.lefttosolve.com/api/task/mo-230163)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Square integral of a finite Euler product
 
 ### [mo-230767](https://wiki.lefttosolve.com/api/task/mo-230767)
 
@@ -1992,12 +1974,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Vector martingale concentration
 
-### [mo-291250](https://wiki.lefttosolve.com/api/task/mo-291250)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smooth and Nash diffeomorphism of open semialgebraic sets
-
 ### [mo-295287](https://wiki.lefttosolve.com/api/task/mo-295287)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2009,12 +1985,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Almost monochromatic point sets
-
-### [mo-300694](https://wiki.lefttosolve.com/api/task/mo-300694)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Small common primitive roots modulo two primes
 
 ### [mo-303955](https://wiki.lefttosolve.com/api/task/mo-303955)
 
@@ -2119,12 +2089,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Can a non-compact manifold become compact by cutting it?
-
-### [mo-350784](https://wiki.lefttosolve.com/api/task/mo-350784)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is `|{k^{k+1} + (k+1)^k mod p : k = 0, …, p-1}| = (1 - e^{-1}) p + O(√p)`?
 
 ### [mo-363061](https://wiki.lefttosolve.com/api/task/mo-363061)
 
@@ -2252,12 +2216,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hyperbolicity of automatic groups without a rank-two free abelian subgroup
 
-### [mo-91692](https://wiki.lefttosolve.com/api/task/mo-91692)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Infinitely many Gaussian primes along lines that contain at least one?
-
 ### [mo-93179](https://wiki.lefttosolve.com/api/task/mo-93179)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2287,12 +2245,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A019335: Primes with primitive root 5
-
-### [oeis-a053617](https://wiki.lefttosolve.com/api/task/oeis-a053617)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A053617: Permutations avoiding 1234 and 1324
 
 ### [oeis-a070788](https://wiki.lefttosolve.com/api/task/oeis-a070788)
 
