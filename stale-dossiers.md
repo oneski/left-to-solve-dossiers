@@ -2078,12 +2078,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Subgroups of M-groups
 
-### [mse-3369746](https://wiki.lefttosolve.com/api/task/mse-3369746)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rare gaps between integers having the same number of co-primes
-
 ### [oeis-a002146](https://wiki.lefttosolve.com/api/task/oeis-a002146)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2096,23 +2090,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A019335: Primes with primitive root 5
 
-### [oeis-a070788](https://wiki.lefttosolve.com/api/task/oeis-a070788)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A070788: Reverse and Add! trajectories that (presumably) never join
-
 ### [oeis-a076259](https://wiki.lefttosolve.com/api/task/oeis-a076259)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A076259: large gaps between squarefree numbers
-
-### [oeis-a084653](https://wiki.lefttosolve.com/api/task/oeis-a084653)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A084653: primitive-factor base-2 pseudoprimes
 
 ### [oeis-a092937](https://wiki.lefttosolve.com/api/task/oeis-a092937)
 
@@ -2120,23 +2102,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A092937: most frequent prime gaps around even numbers
 
-### [oeis-a107740](https://wiki.lefttosolve.com/api/task/oeis-a107740)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Boundedness of the number of decimal generators of a prime
-
 ### [oeis-a152020](https://wiki.lefttosolve.com/api/task/oeis-a152020)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A152020: Denominator of 8/(9*n^2) divided by 9.
-
-### [oeis-a159671](https://wiki.lefttosolve.com/api/task/oeis-a159671)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A159671: the conjectured value of Landau's constant
 
 ### [oeis-a178772](https://wiki.lefttosolve.com/api/task/oeis-a178772)
 
@@ -2204,12 +2174,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A356431: smallest unused number sharing a factor with a(n-1) and with d(a(n-1))
 
-### [oeis-a356567](https://wiki.lefttosolve.com/api/task/oeis-a356567)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A356567: record runs of primes (2x-1)^2 + 2K
-
 ### [oeis-a356851](https://wiki.lefttosolve.com/api/task/oeis-a356851)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2228,12 +2192,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A357735: Least unused k other than the partial sum s(n) with gcd(k, s(n)) > 1
 
-### [oeis-a362938](https://wiki.lefttosolve.com/api/task/oeis-a362938)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A362938: dissecting an even-sided regular polygon into a monotile
-
 ### [oeis-a370046](https://wiki.lefttosolve.com/api/task/oeis-a370046)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2241,18 +2199,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: OEIS A370046: least unused number whose binary value is a substring of the running sum
 
 <!-- Page 6 of 6 -->
-
-### [oeis-a370047](https://wiki.lefttosolve.com/api/task/oeis-a370047)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A370047: Smallest unused number sharing a factor with a(n-1), with sopfr also sharing a factor
-
-### [oeis-a390228](https://wiki.lefttosolve.com/api/task/oeis-a390228)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime discriminators of the modular j coefficients
 
 ### [oeis-a396357](https://wiki.lefttosolve.com/api/task/oeis-a396357)
 
@@ -2289,18 +2235,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Universality problem for C-free graphs
-
-### [wp-reinhardt-cardinals](https://wiki.lefttosolve.com/api/task/wp-reinhardt-cardinals)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Reinhardt cardinals
-
-### [wp-what-is-the-perfect-value-of-komi](https://wiki.lefttosolve.com/api/task/wp-what-is-the-perfect-value-of-komi)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: What is the perfect value of komi?
 
 ### [oeis-a122722](https://wiki.lefttosolve.com/api/task/oeis-a122722)
 
