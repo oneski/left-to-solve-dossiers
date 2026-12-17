@@ -1896,53 +1896,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Vector martingale concentration
 
-### [mo-295287](https://wiki.lefttosolve.com/api/task/mo-295287)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Transverse Lyapunov exponents for disk diffeomorphisms
-
 ### [mo-300604](https://wiki.lefttosolve.com/api/task/mo-300604)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Almost monochromatic point sets
 
-### [mo-303955](https://wiki.lefttosolve.com/api/task/mo-303955)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-303955
-
 ### [mo-304310](https://wiki.lefttosolve.com/api/task/mo-304310)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Transmission of finite projections
-
-### [mo-307301](https://wiki.lefttosolve.com/api/task/mo-307301)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does preserving closed and co-closed forms imply preserving all co-closed forms?
-
-### [mo-308142](https://wiki.lefttosolve.com/api/task/mo-308142)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 308142
-
-### [mo-312642](https://wiki.lefttosolve.com/api/task/mo-312642)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Normality of powers and hypersymmetric powers
-
-### [mo-314037](https://wiki.lefttosolve.com/api/task/mo-314037)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Non-inner automorphisms realised on finite quotients
 
 ### [mo-315114](https://wiki.lefttosolve.com/api/task/mo-315114)
 
@@ -2018,12 +1982,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 363061: Subharmonic functions with reasonably non absolute continuous laplacian
 
-### [mo-378236](https://wiki.lefttosolve.com/api/task/mo-378236)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Joint cycle lengths for a noncrossing permutation and its complement
-
 ### [mo-389307](https://wiki.lefttosolve.com/api/task/mo-389307)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2066,23 +2024,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Extending isomorphisms to automorphisms & the lattices of closed subspaces
 
-### [mo-479341](https://wiki.lefttosolve.com/api/task/mo-479341)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Schur positivity of the refined meander matrix
-
 ### [mo-495487](https://wiki.lefttosolve.com/api/task/mo-495487)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: On the Lindelöf degree of the G_δ-topology
-
-### [mo-496091](https://wiki.lefttosolve.com/api/task/mo-496091)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Eventual coefficientwise monotonicity of stretched spherical Kazhdan–Lusztig polynomials
 
 ### [mo-496608](https://wiki.lefttosolve.com/api/task/mo-496608)
 
@@ -2096,29 +2042,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Possible cardinalities of a connected Hausdorff topology
 
-### [mo-507680](https://wiki.lefttosolve.com/api/task/mo-507680)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime divisors of coordinates in a general Pell-type equation
-
-### [mo-508114](https://wiki.lefttosolve.com/api/task/mo-508114)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sum of two prime powers equals a third
-
 ### [mo-509760](https://wiki.lefttosolve.com/api/task/mo-509760)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Do finitely generated perfect-by-nilpotent groups almost split?
-
-### [mo-510865](https://wiki.lefttosolve.com/api/task/mo-510865)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: CW homotopy type of homeomorphism spaces of compact manifolds
 
 ### [mo-512328](https://wiki.lefttosolve.com/api/task/mo-512328)
 
