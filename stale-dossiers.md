@@ -2372,12 +2372,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sequence of numbers related to line-segment intersections
 
-### [mo-453136](https://wiki.lefttosolve.com/api/task/mo-453136)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Morphisms whose direct-image structure algebra is finitely generated
-
 ### [mo-470376](https://wiki.lefttosolve.com/api/task/mo-470376)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2390,35 +2384,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Extending isomorphisms to automorphisms & the lattices of closed subspaces
 
-### [mo-478461](https://wiki.lefttosolve.com/api/task/mo-478461)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-478461
-
-### [mo-478879](https://wiki.lefttosolve.com/api/task/mo-478879)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-478879
-
 ### [mo-479341](https://wiki.lefttosolve.com/api/task/mo-479341)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Schur positivity of the refined meander matrix
-
-### [mo-491660](https://wiki.lefttosolve.com/api/task/mo-491660)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rationality and stable rationality in first-order logic
-
-### [mo-492638](https://wiki.lefttosolve.com/api/task/mo-492638)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Periodic Distributions and Banach Completions of the Schwartz Space
 
 ### [mo-495487](https://wiki.lefttosolve.com/api/task/mo-495487)
 
@@ -2437,18 +2407,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Linear clique bounds for the coordinate product of differences
-
-### [mo-496970](https://wiki.lefttosolve.com/api/task/mo-496970)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A direct distance controlled by holomorphic test functions
-
-### [mo-500081](https://wiki.lefttosolve.com/api/task/mo-500081)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Regularity of independently changed elementary symmetric polynomials
 
 ### [mo-501488](https://wiki.lefttosolve.com/api/task/mo-501488)
 
@@ -2486,12 +2444,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Equivalence of (AR) and (AR*) for Almost Split Sequences
 
-### [mo-67078](https://wiki.lefttosolve.com/api/task/mo-67078)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Toric Kahler Manifolds
-
 ### [mo-76372](https://wiki.lefttosolve.com/api/task/mo-76372)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2503,24 +2455,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Hyperbolicity of automatic groups without a rank-two free abelian subgroup
-
-### [mo-84148](https://wiki.lefttosolve.com/api/task/mo-84148)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Row-module membership for a polynomial matrix over a finite field
-
-### [mo-86883](https://wiki.lefttosolve.com/api/task/mo-86883)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Higher-dimensional algebraic subgroups of the proalgebraic Nottingham group?
-
-### [mo-91503](https://wiki.lefttosolve.com/api/task/mo-91503)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Retaining edges in random subgraphs of bounded treewidth
 
 ### [mo-91692](https://wiki.lefttosolve.com/api/task/mo-91692)
 
@@ -2545,12 +2479,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Rare gaps between integers having the same number of co-primes
-
-### [mse-4934709](https://wiki.lefttosolve.com/api/task/mse-4934709)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Coverage by the displayed 13-link chain
 
 ### [oeis-a002146](https://wiki.lefttosolve.com/api/task/oeis-a002146)
 
@@ -2588,35 +2516,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A084653: primitive-factor base-2 pseudoprimes
 
-### [oeis-a092925](https://wiki.lefttosolve.com/api/task/oeis-a092925)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A092925: a prime one less than a falling product
-
 ### [oeis-a092937](https://wiki.lefttosolve.com/api/task/oeis-a092937)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A092937: most frequent prime gaps around even numbers
 
-### [oeis-a103152](https://wiki.lefttosolve.com/api/task/oeis-a103152)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A103152: divisibility by three
-
 ### [oeis-a107740](https://wiki.lefttosolve.com/api/task/oeis-a107740)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Boundedness of the number of decimal generators of a prime
-
-### [oeis-a112293](https://wiki.lefttosolve.com/api/task/oeis-a112293)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A112293: Row sums of number triangle A112292
 
 ### [oeis-a133058](https://wiki.lefttosolve.com/api/task/oeis-a133058)
 
