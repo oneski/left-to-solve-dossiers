@@ -2238,12 +2238,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is the trace-zero part of Monsky's characteristic-3 ring stable under the shallow Hecke algebra?
 
-### [mo-148525](https://wiki.lefttosolve.com/api/task/mo-148525)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Indization of a sequential colimit along an adjoint endofunctor
-
 ### [mo-176435](https://wiki.lefttosolve.com/api/task/mo-176435)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
