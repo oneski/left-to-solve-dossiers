@@ -2456,12 +2456,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Rank-two elementary abelian images in GL₄(Fₚ) and their split groups
 
-### [mo-385948](https://wiki.lefttosolve.com/api/task/mo-385948)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-385948
-
 ### [mo-390971](https://wiki.lefttosolve.com/api/task/mo-390971)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2473,12 +2467,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The Weyl-equivariant quotient-frame map to the G2 flag manifold
-
-### [mo-408526](https://wiki.lefttosolve.com/api/task/mo-408526)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 408526: (Sharp) bounds on E(XYZ) given all the bivariate marginals
 
 ### [mo-40991](https://wiki.lefttosolve.com/api/task/mo-40991)
 
@@ -2503,12 +2491,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The average and the minimum enclosing ball of constant-weight binary vectors
-
-### [mo-444956](https://wiki.lefttosolve.com/api/task/mo-444956)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Confusion about Turaev's description of G-bundles on the cylinder and pairs of pants
 
 ### [mo-446645](https://wiki.lefttosolve.com/api/task/mo-446645)
 
