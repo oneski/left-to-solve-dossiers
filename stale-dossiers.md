@@ -1618,12 +1618,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Online Boolean matrix–vector (OMv) conjecture
 
-### [arxiv-1909.00689](https://wiki.lefttosolve.com/api/task/arxiv-1909.00689)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Commuting projections for the electromagnetic Stekloff problem
-
 ### [arxiv-1911.05456](https://wiki.lefttosolve.com/api/task/arxiv-1911.05456)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1660,12 +1654,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Zero critical intensity for the nonamenable Poisson zoo
 
-### [arxiv-2609.31843](https://wiki.lefttosolve.com/api/task/arxiv-2609.31843)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mass balance for finite toppling sequences
-
 ### [Borsuk.borsuk_conjecture.four](https://wiki.lefttosolve.com/api/task/Borsuk.borsuk_conjecture.four)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1690,23 +1678,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1170
 
-### [mo-101522](https://wiki.lefttosolve.com/api/task/mo-101522)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 101522
-
 ### [mo-105966](https://wiki.lefttosolve.com/api/task/mo-105966)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Van der Poorten: algebraicity of a rational diagonal from its reductions modulo p
-
-### [mo-118045](https://wiki.lefttosolve.com/api/task/mo-118045)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chow–Künneth motivic decomposition for dummies
 
 ### [mo-126549](https://wiki.lefttosolve.com/api/task/mo-126549)
 
@@ -1726,83 +1702,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Path connected spectra in the reduced C*-algebra of the free group
 
-### [mo-203476](https://wiki.lefttosolve.com/api/task/mo-203476)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-203476
-
-### [mo-218426](https://wiki.lefttosolve.com/api/task/mo-218426)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximum-likelihood estimation for univariate responses from multivariate data
-
-### [mo-218808](https://wiki.lefttosolve.com/api/task/mo-218808)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-218808
-
-### [mo-218905](https://wiki.lefttosolve.com/api/task/mo-218905)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-218905
-
-### [mo-219439](https://wiki.lefttosolve.com/api/task/mo-219439)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Torsion ideal in symmetric algebra
-
-### [mo-220105](https://wiki.lefttosolve.com/api/task/mo-220105)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The mean prime factor: the post's example and its three stated properties
-
-### [mo-220321](https://wiki.lefttosolve.com/api/task/mo-220321)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MO 220321: a decomposition strengthening of the Sauer-Shelah lemma
-
-### [mo-220685](https://wiki.lefttosolve.com/api/task/mo-220685)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Perron vectors before and after row normalization
-
-### [mo-229136](https://wiki.lefttosolve.com/api/task/mo-229136)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Do we have independence if we let the indices of the events increase?
-
 ### [mo-230655](https://wiki.lefttosolve.com/api/task/mo-230655)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Holomorphic vector fields with zeros on compact complex manifolds
 
-### [mo-231408](https://wiki.lefttosolve.com/api/task/mo-231408)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Finite dimensional subrepresentations in a Fréchet space
-
 ### [mo-254537](https://wiki.lefttosolve.com/api/task/mo-254537)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Dimensions of three unitary irreducibles with an invariant tensor
-
-### [mo-261484](https://wiki.lefttosolve.com/api/task/mo-261484)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Convergence of a sequence involving a truncated exponential
 
 ### [mo-287363](https://wiki.lefttosolve.com/api/task/mo-287363)
 
@@ -2369,4 +2279,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A122722: number of triangulations of Delta^2 x Delta^(n-1)
-
