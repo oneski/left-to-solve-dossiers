@@ -1300,12 +1300,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Birkhoff conjecture (billiards)
 
-### [arxiv-2402.15886](https://wiki.lefttosolve.com/api/task/arxiv-2402.15886)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2402.15886
-
 ### [arxiv-2501.17383](https://wiki.lefttosolve.com/api/task/arxiv-2501.17383)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1317,12 +1311,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ringel's Conjecture and Kotzig's Conjecture for large $n$ — ringel conjecture large
-
-### [DeGiorgi.DeGiorgi_seven](https://wiki.lefttosolve.com/api/task/DeGiorgi.DeGiorgi_seven)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: De Giorgi's conjecture — DeGiorgi seven
 
 ### [DiophantineTuple.noIntegralDiophantineFiveTuple](https://wiki.lefttosolve.com/api/task/DiophantineTuple.noIntegralDiophantineFiveTuple)
 
@@ -1354,18 +1342,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Four exponentials conjecture
 
-### [Irrational.irrational_e_plus_pi](https://wiki.lefttosolve.com/api/task/Irrational.irrational_e_plus_pi)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Open questions on irrationality of numbers — irrational e plus pi
-
-### [Mathoverflow34145.rectangles_pack_unit_square](https://wiki.lefttosolve.com/api/task/Mathoverflow34145.rectangles_pack_unit_square)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mathoverflow 34145 — rectangles pack unit square
-
 ### [mo-141953](https://wiki.lefttosolve.com/api/task/mo-141953)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1377,12 +1353,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Uniqueness conjecture for integer triples
-
-### [mo-162460](https://wiki.lefttosolve.com/api/task/mo-162460)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there a tensor norm that preserves Rosenthal Banach spaces?
 
 ### [mo-258197](https://wiki.lefttosolve.com/api/task/mo-258197)
 
@@ -1774,12 +1744,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Mathoverflow 34145 — rectangles cover unit square
 
-### [mo-151774](https://wiki.lefttosolve.com/api/task/mo-151774)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Stable rank one under finite-kernel group extensions
-
 ### [mo-168550](https://wiki.lefttosolve.com/api/task/mo-168550)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2016,12 +1980,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A302174: smallest x with x^n + y^(n+1) = z^(n+2)
 
-### [oeis-a322743](https://wiki.lefttosolve.com/api/task/oeis-a322743)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A322743: least composite with exactly n primes among its single-bit complements
-
 ### [oeis-a351494](https://wiki.lefttosolve.com/api/task/oeis-a351494)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2058,12 +2016,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A370500: Least unused number coprime to the previous term whose sopfr shares a factor with sopfr of it
 
-### [oeis-a371511](https://wiki.lefttosolve.com/api/task/oeis-a371511)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A371511: smallest prime with all base-n digits except n-1
-
 ### [oeis-a387405](https://wiki.lefttosolve.com/api/task/oeis-a387405)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2094,12 +2046,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ordered ways to write $2n = p + q$ with $p, q$ and $p_{p+2} + 2$ all prime — conjecture 1
 
-### [opg-is-there-an-algorithm-to-determine-if-a-triangulated-4-manifold-is-combinatorial](https://wiki.lefttosolve.com/api/task/opg-is-there-an-algorithm-to-determine-if-a-triangulated-4-manifold-is-combinatorial)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there an algorithm to determine if a triangulated 4-manifold is combinatorially equivalent
-
 ### [ReedOmegaDeltaChi.reed_conjecture_-_6_-_2](https://wiki.lefttosolve.com/api/task/ReedOmegaDeltaChi.reed_conjecture_-_6_-_2)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2111,18 +2057,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-consistency
-
-### [wp-does-a-moore-graph-with-girth-5-and-degree-57-exist](https://wiki.lefttosolve.com/api/task/wp-does-a-moore-graph-with-girth-5-and-degree-57-exist)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does a Moore graph with girth 5 and degree 57 exist?
-
-### [wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients](https://wiki.lefttosolve.com/api/task/wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Give a combinatorial interpretation of the Kronecker coefficients
 
 ### [wp-lander-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-lander-s-conjecture)
 
