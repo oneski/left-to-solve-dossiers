@@ -2004,24 +2004,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Every avoidable palindrome pattern is 4-avoidable
 
-### [arxiv-2206.01726](https://wiki.lefttosolve.com/api/task/arxiv-2206.01726)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A distance inequality for two vectors over a subspace
-
-### [arxiv-2303.09708](https://wiki.lefttosolve.com/api/task/arxiv-2303.09708)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Commutation and conjugation identities for the continued fraction matrices
-
-### [arxiv-2312.16052](https://wiki.lefttosolve.com/api/task/arxiv-2312.16052)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: k-regular words avoiding 121, 123, 132, 213 are counted by a k-Fibonacci recurrence
-
 ### [arxiv-2505.07145](https://wiki.lefttosolve.com/api/task/arxiv-2505.07145)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2033,12 +2015,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Integer moments of the zeta derivative at its nontrivial zeros
-
-### [arxiv-2608.25975](https://wiki.lefttosolve.com/api/task/arxiv-2608.25975)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A smooth conic with a rational point at infinity has an affine rational point
 
 ### [arxiv-2610.42125](https://wiki.lefttosolve.com/api/task/arxiv-2610.42125)
 
@@ -2082,12 +2058,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A probability problem
 
-### [mo-136063](https://wiki.lefttosolve.com/api/task/mo-136063)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Convolution Integral Equation
-
 ### [mo-141131](https://wiki.lefttosolve.com/api/task/mo-141131)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2100,29 +2070,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Perfect cuboids via sums of consecutive odd numbers
 
-### [mo-152204](https://wiki.lefttosolve.com/api/task/mo-152204)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The length of paths in a specific graph
-
-### [mo-154537](https://wiki.lefttosolve.com/api/task/mo-154537)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Upper bound for the product of Schubert cycles
-
 ### [mo-157366](https://wiki.lefttosolve.com/api/task/mo-157366)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Logarithms of ratios of squarefree numbers
-
-### [mo-16608](https://wiki.lefttosolve.com/api/task/mo-16608)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hadamard's Gamma function: the functional equation
 
 ### [mo-168930](https://wiki.lefttosolve.com/api/task/mo-168930)
 
@@ -2154,24 +2106,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A Karrass–Solitar or Ivanov–Schupp property for profinite groups
 
-### [mo-199748](https://wiki.lefttosolve.com/api/task/mo-199748)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kripke frames as classes of partitions
-
-### [mo-200678](https://wiki.lefttosolve.com/api/task/mo-200678)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Number of 0-1 matrices with determinant 1: n = 1, 2, 3
-
-### [mo-206583](https://wiki.lefttosolve.com/api/task/mo-206583)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Reflected Brownian Motion with random barrier?
-
 ### [mo-211315](https://wiki.lefttosolve.com/api/task/mo-211315)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2184,35 +2118,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A square matrix over any field is congruent to its transpose
 
-### [mo-220164](https://wiki.lefttosolve.com/api/task/mo-220164)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An extremum of the Jacobi elliptic function sn on a segment
-
-### [mo-221238](https://wiki.lefttosolve.com/api/task/mo-221238)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Non-Convex Quadratic Program with `d` Squared-Distance Constraints
-
-### [mo-221409](https://wiki.lefttosolve.com/api/task/mo-221409)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nearly self-distributive Laver-table-like families
-
 ### [mo-230163](https://wiki.lefttosolve.com/api/task/mo-230163)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Square integral of a finite Euler product
-
-### [mo-230383](https://wiki.lefttosolve.com/api/task/mo-230383)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Structure theorem for non-connected graded Hopf algebras
 
 ### [mo-230767](https://wiki.lefttosolve.com/api/task/mo-230767)
 
