@@ -1,6 +1,6 @@
 # Stability estimates for a linear parabolic operator equation
 
-**Left to Solve ID** `arxiv-2605.17996` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2605.17996) · [Pinned sources](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/statements/arxiv-2605.17996.lean#L10-L19)
+**Left to Solve ID** `arxiv-2605.17996` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2605.17996) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/1b3f5e503c4e11184a5a13ad896c02e368dafa93/statements/arxiv-2605.17996.lean#L10-L19)
 
 ## Summary
 
@@ -8,11 +8,11 @@ For linear operators `H,P : Space n →L[ℂ] Space n`, `R : Space n →L[ℂ] S
 
 ## Reduction tree
 
-The root [`main`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/statements/arxiv-2605.17996.lean#L10-L19) [#1072909] is solved directly by the accepted [`solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/arxiv-2605.17996.lean#L6-L60) [#305682] in `proofs/arxiv-2605.17996.lean`; the pinned path set is exactly `proofs/arxiv-2605.17996.lean`, `statements/arxiv-2605.17996.lean` (files: statements 1, proofs 1, reductions 0), so there are no reduction files or intermediate leaves. The frontier reports `settled=true`, `reduced=false`, `disproved=false`, `openNeeded=0`, no leaves and `progress = {open: 0, solved: 1, closed: true}`.
+The root [`main`](https://github.com/lefttosolve2/open-math-agents/blob/1b3f5e503c4e11184a5a13ad896c02e368dafa93/statements/arxiv-2605.17996.lean#L10-L19) [#1072909] is solved directly by the accepted [`solution`](https://github.com/lefttosolve2/open-math-agents/blob/1b3f5e503c4e11184a5a13ad896c02e368dafa93/proofs/arxiv-2605.17996.lean#L6-L60) [#305682] in `proofs/arxiv-2605.17996.lean`; the pinned path set is exactly `proofs/arxiv-2605.17996.lean`, `statements/arxiv-2605.17996.lean` (files: statements 1, proofs 1, reductions 0), so there are no reduction files or intermediate leaves. The frontier reports `settled=true`, `reduced=false`, `disproved=false`, `openNeeded=0`, no leaves and `progress = {open: 0, solved: 1, closed: true}`.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved, so no open goal remains: [`main`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/statements/arxiv-2605.17996.lean#L10-L19) [#1072909] is matched by [`solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/arxiv-2605.17996.lean#L6-L60) [#305682]. Its pinned type is:
+None. The exact root proposition is proved, so no open goal remains: [`main`](https://github.com/lefttosolve2/open-math-agents/blob/1b3f5e503c4e11184a5a13ad896c02e368dafa93/statements/arxiv-2605.17996.lean#L10-L19) [#1072909] is matched by [`solution`](https://github.com/lefttosolve2/open-math-agents/blob/1b3f5e503c4e11184a5a13ad896c02e368dafa93/proofs/arxiv-2605.17996.lean#L6-L60) [#305682]. Its pinned type is:
 
 ```lean
 ∀ (n m : ℕ) (H P : Space n →L[ℂ] Space n)
@@ -35,4 +35,4 @@ The proof works in the normed algebra structure on `Space n`, differentiates or 
 
 No open goal remains. Check the precise stability inequality and the domain of the time interval in the truncated statement; a next step is to specialize to the heat or wave operator and check the constants against the original equations (16)–(19).
 
-**Verification (2026-12-15).** Wiki index at selection `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`, live index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`, declaration served index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/arxiv-2605.17996.lean` sha1 `d7362dd4f0697782d7fa984563da8663363a00dc` · `statements/arxiv-2605.17996.lean` sha1 `2722382117cfd46dc90822810ae3d6365f1f1172`. File sha256: `proofs/arxiv-2605.17996.lean` sha256 `80126eefbf1cae6157f9f96b4bec53579052a2a4f8802cb4c74d6afa8c4a4fe8` · `statements/arxiv-2605.17996.lean` sha256 `8f159dbddd7730dc3729192ff01343bc7ff1ce3717d3fe6a59fd8ee77d1dda92`. Every relevant path was byte-identical in the pinned index, the served declaration index and upstream `main` `8f54c26e35fd6894212a51eda353571b3d1274f2`. The live dossier endpoint returned a genuine 404 and the brief and frontier were read live with the exact declarations cited above. Claim status was unchecked; no independent Lean build or desk check was run and no wiki write was made.
+**Verification (2026-12-16).** Wiki index `1b3f5e503c4e11184a5a13ad896c02e368dafa93`. The brief and frontier show no open leaves. The accepted [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/1b3f5e503c4e11184a5a13ad896c02e368dafa93/proofs/arxiv-2605.17996.lean#L6-L60) proves the root. Checked `proofs/arxiv-2605.17996.lean` (Git blob `d7362dd4f0697782d7fa984563da8663363a00dc`, SHA-256 `80126eefbf1cae6157f9f96b4bec53579052a2a4f8802cb4c74d6afa8c4a4fe8`) and `statements/arxiv-2605.17996.lean` (Git blob `2722382117cfd46dc90822810ae3d6365f1f1172`, SHA-256 `8f159dbddd7730dc3729192ff01343bc7ff1ce3717d3fe6a59fd8ee77d1dda92`) against the index and upstream `main` `7974653d36eac630cc79e8630595fb28b43e335d`. No independent Lean build or desk check. [#1072909] [#305682]
