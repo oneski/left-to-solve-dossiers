@@ -179,7 +179,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`RamanujanTau.lehmer_ramanujan_tau`](dossiers/RamanujanTau.lehmer_ramanujan_tau.md) | Accepted | 2026-12-12T16:59:22.593Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RamanujanTau.lehmer_ramanujan_tau) |
 | [`ReconstructionConjecture.edge_reconstruction_conjecture`](dossiers/ReconstructionConjecture.edge_reconstruction_conjecture.md) | Accepted | 2026-12-13T16:58:05.151Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ReconstructionConjecture.edge_reconstruction_conjecture) |
 | [`ReconstructionConjecture.reconstruction_conjecture`](dossiers/ReconstructionConjecture.reconstruction_conjecture.md) | Accepted | 2026-12-16T18:24:20.821Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ReconstructionConjecture.reconstruction_conjecture) |
-| [`RiemannHypothesis.robin_criterion`](dossiers/RiemannHypothesis.robin_criterion.md) | Accepted | 2026-12-12T17:59:32.379Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RiemannHypothesis.robin_criterion) |
+| [`RiemannHypothesis.robin_criterion`](dossiers/RiemannHypothesis.robin_criterion.md) | Accepted | 2026-12-17T18:45:06.520Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RiemannHypothesis.robin_criterion) |
 | [`RowlandSequence.rowland_generates_all_odd_primes`](dossiers/RowlandSequence.rowland_generates_all_odd_primes.md) | Accepted | 2026-12-12T16:48:05.485Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RowlandSequence.rowland_generates_all_odd_primes) |
 | [`SierpinskiEgyptianFractionConjecture.sierpinski_egyptian_fraction_conjecture`](dossiers/SierpinskiEgyptianFractionConjecture.sierpinski_egyptian_fraction_conjecture.md) | Accepted | 2026-12-12T17:59:44.025Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SierpinskiEgyptianFractionConjecture.sierpinski_egyptian_fraction_conjecture) |
 | [`SierpinskiNumber.prime_sierpinski_problem`](dossiers/SierpinskiNumber.prime_sierpinski_problem.md) | Accepted | 2026-12-12T16:57:00.037Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SierpinskiNumber.prime_sierpinski_problem) |
@@ -192,7 +192,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`VizingConjecture.vizing_conjecture`](dossiers/VizingConjecture.vizing_conjecture.md) | Accepted | 2026-12-16T18:33:54.930Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/VizingConjecture.vizing_conjecture) |
 | [`WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber`](dossiers/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.md) | Accepted | 2026-12-12T18:03:39.123Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber) |
 | [`WeierstrassCurve.Affine.Rat.weakBSD`](dossiers/WeierstrassCurve.Affine.Rat.weakBSD.md) | Accepted | 2026-12-13T19:57:29.007Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WeierstrassCurve.Affine.Rat.weakBSD) |
-| [`WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture`](dossiers/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.md) | Accepted | 2026-12-15T18:41:32.812Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture) |
+| [`WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture`](dossiers/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture.md) | Accepted | 2026-12-17T18:35:24.334Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture) |
 | [`WrittenOnTheWallII.GraphConjecture189.conjecture189`](dossiers/WrittenOnTheWallII.GraphConjecture189.conjecture189.md) | Accepted | 2026-12-12T18:40:07.550Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WrittenOnTheWallII.GraphConjecture189.conjecture189) |
 | [`WrittenOnTheWallII.GraphConjecture40.conjecture40`](dossiers/WrittenOnTheWallII.GraphConjecture40.conjecture40.md) | Accepted | 2026-12-12T18:02:02.346Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/WrittenOnTheWallII.GraphConjecture40.conjecture40) |
 | [`aist-arithmetic-kakeya-conjecture`](dossiers/aist-arithmetic-kakeya-conjecture.md) | Accepted | 2026-12-15T18:11:20.435Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/aist-arithmetic-kakeya-conjecture) |
@@ -2462,7 +2462,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos11.erdos_11.variants.two_pow_two`](dossiers/Erdos11.erdos_11.variants.two_pow_two.md) | Accepted | 2026-12-16T19:18:12.874Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos11.erdos_11.variants.two_pow_two) |
 | [`Erdos1106.erdos_1106.parts.ii`](dossiers/Erdos1106.erdos_1106.parts.ii.md) | Accepted | 2026-12-13T13:04:40.294Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1106.erdos_1106.parts.ii) |
 | [`Erdos1107.erdos_1107`](dossiers/Erdos1107.erdos_1107.md) | Accepted | 2026-12-13T14:21:39.362Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1107.erdos_1107) |
-| [`Erdos1107.erdos_1107.variants.two`](dossiers/Erdos1107.erdos_1107.variants.two.md) | Accepted | 2026-12-17T04:37:01.085Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1107.erdos_1107.variants.two) |
+| [`Erdos1107.erdos_1107.variants.two`](dossiers/Erdos1107.erdos_1107.variants.two.md) | Accepted | 2026-12-17T18:40:06.305Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1107.erdos_1107.variants.two) |
 | [`Erdos1108.erdos_1108.parts.i`](dossiers/Erdos1108.erdos_1108.parts.i.md) | Accepted | 2026-12-16T18:05:17.514Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1108.erdos_1108.parts.i) |
 | [`Erdos1108.erdos_1108.parts.ii`](dossiers/Erdos1108.erdos_1108.parts.ii.md) | Accepted | 2026-12-11T05:13:50.384Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1108.erdos_1108.parts.ii) |
 | [`Erdos1109.erdos_1109`](dossiers/Erdos1109.erdos_1109.md) | Accepted | 2026-12-10T03:37:12.337Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1109.erdos_1109) |
@@ -2477,7 +2477,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos1154.erdos_1154.parts.ii`](dossiers/Erdos1154.erdos_1154.parts.ii.md) | Accepted | 2026-12-09T12:26:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1154.erdos_1154.parts.ii) |
 | [`Erdos1159.erdos_1159`](dossiers/Erdos1159.erdos_1159.md) | Accepted | 2026-12-09T12:26:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1159.erdos_1159) |
 | [`Erdos1160.erdos_1160`](dossiers/Erdos1160.erdos_1160.md) | Accepted | 2026-12-13T18:23:39.254Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1160.erdos_1160) |
-| [`Erdos1162.erdos_1162.variants.roney_dougal_tracey`](dossiers/Erdos1162.erdos_1162.variants.roney_dougal_tracey.md) | Accepted | 2026-12-13T17:05:36.935Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1162.erdos_1162.variants.roney_dougal_tracey) · SHA-256 `11ecb063300d23ca3e42b2bd5847f7c8f0d779c80411146648bfc9f387a28fd2` |
+| [`Erdos1162.erdos_1162.variants.roney_dougal_tracey`](dossiers/Erdos1162.erdos_1162.variants.roney_dougal_tracey.md) | Accepted | 2026-12-17T18:46:33.428Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1162.erdos_1162.variants.roney_dougal_tracey) · SHA-256 `11ecb063300d23ca3e42b2bd5847f7c8f0d779c80411146648bfc9f387a28fd2` |
 | [`Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds`](dossiers/Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds.md) | Accepted | 2026-12-09T18:53:42.912Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds) |
 | [`Erdos1165.erdos_1165`](dossiers/Erdos1165.erdos_1165.md) | Accepted | 2026-12-09T18:53:57.583Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1165.erdos_1165) |
 | [`Erdos1165.erdos_1165.variants.hao_li_okada_zheng`](dossiers/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.md) | Accepted | 2026-12-09T12:26:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1165.erdos_1165.variants.hao_li_okada_zheng) |
@@ -2489,7 +2489,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos1182.erdos_1182.variants.brandt_expects`](dossiers/Erdos1182.erdos_1182.variants.brandt_expects.md) | Accepted | 2026-12-09T18:54:13.280Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1182.erdos_1182.variants.brandt_expects) |
 | [`Erdos1182.erdos_1182.variants.small_values`](dossiers/Erdos1182.erdos_1182.variants.small_values.md) | Accepted | 2026-12-16T18:38:00.124Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1182.erdos_1182.variants.small_values) |
 | [`Erdos1184.erdos_1184`](dossiers/Erdos1184.erdos_1184.md) | Accepted | 2026-12-15T17:50:37.634Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1184.erdos_1184) |
-| [`Erdos1191.erdos_1191.parts.ii`](dossiers/Erdos1191.erdos_1191.parts.ii.md) | Accepted | 2026-12-16T18:27:34.709Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1191.erdos_1191.parts.ii) |
+| [`Erdos1191.erdos_1191.parts.ii`](dossiers/Erdos1191.erdos_1191.parts.ii.md) | Accepted | 2026-12-17T18:40:53.866Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1191.erdos_1191.parts.ii) |
 | [`Erdos1192.erdos_1192`](dossiers/Erdos1192.erdos_1192.md) | Accepted | 2026-12-13T08:23:54.342Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1192.erdos_1192) |
 | [`Erdos1201.erdos_1201`](dossiers/Erdos1201.erdos_1201.md) | Accepted | 2026-12-13T13:20:05.858Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1201.erdos_1201) |
 | [`Erdos1203.erdos_1203`](dossiers/Erdos1203.erdos_1203.md) | Accepted | 2026-12-08T19:13:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1203.erdos_1203) |
@@ -2642,7 +2642,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos400.erdos_400.parts.i`](dossiers/Erdos400.erdos_400.parts.i.md) | Accepted | 2026-12-08T19:23:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos400.erdos_400.parts.i) |
 | [`Erdos400.erdos_400.parts.ii`](dossiers/Erdos400.erdos_400.parts.ii.md) | Accepted | 2026-12-11T05:15:57.643Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos400.erdos_400.parts.ii) |
 | [`Erdos402.erdos_402`](dossiers/Erdos402.erdos_402.md) | Accepted | 2026-12-13T08:35:22.293Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos402.erdos_402) |
-| [`Erdos402.erdos_402.variants.equality`](dossiers/Erdos402.erdos_402.variants.equality.md) | Accepted | 2026-12-17T04:35:06.662Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos402.erdos_402.variants.equality) |
+| [`Erdos402.erdos_402.variants.equality`](dossiers/Erdos402.erdos_402.variants.equality.md) | Accepted | 2026-12-17T18:36:48.854Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos402.erdos_402.variants.equality) |
 | [`Erdos406.erdos_406`](dossiers/Erdos406.erdos_406.md) | Accepted | 2026-12-08T19:24:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos406.erdos_406) |
 | [`Erdos406.erdos_406.variants.one_two`](dossiers/Erdos406.erdos_406.variants.one_two.md) | Accepted | 2026-12-13T08:15:45.068Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos406.erdos_406.variants.one_two) |
 | [`Erdos408.erdos_408.parts.i`](dossiers/Erdos408.erdos_408.parts.i.md) | Accepted | 2026-12-11T13:50:02.180Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos408.erdos_408.parts.i) |
@@ -2738,7 +2738,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos596.erdos_596.variants.K4_K3_exceptional_iff`](dossiers/Erdos596.erdos_596.variants.K4_K3_exceptional_iff.md) | Accepted | 2026-12-08T19:30:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos596.erdos_596.variants.K4_K3_exceptional_iff) |
 | [`Erdos597.erdos_597.variants.baumgartner`](dossiers/Erdos597.erdos_597.variants.baumgartner.md) | Accepted | 2026-12-13T06:25:28.188Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos597.erdos_597.variants.baumgartner) |
 | [`Erdos60.erdos_60`](dossiers/Erdos60.erdos_60.md) | Accepted | 2026-12-17T04:25:46.126Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos60.erdos_60) |
-| [`Erdos60.erdos_60.variants.two_copies`](dossiers/Erdos60.erdos_60.variants.two_copies.md) | Accepted | 2026-12-15T23:01:49.698Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos60.erdos_60.variants.two_copies) |
+| [`Erdos60.erdos_60.variants.two_copies`](dossiers/Erdos60.erdos_60.variants.two_copies.md) | Accepted | 2026-12-17T18:43:23.481Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos60.erdos_60.variants.two_copies) |
 | [`Erdos600.erdos_600.parts.i`](dossiers/Erdos600.erdos_600.parts.i.md) | Accepted | 2026-12-08T19:30:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos600.erdos_600.parts.i) |
 | [`Erdos600.erdos_600.parts.ii`](dossiers/Erdos600.erdos_600.parts.ii.md) | Accepted | 2026-12-08T19:30:37Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos600.erdos_600.parts.ii) |
 | [`Erdos601.erdos_601.variants.universal`](dossiers/Erdos601.erdos_601.variants.universal.md) | Accepted | 2026-12-15T17:47:12.583Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos601.erdos_601.variants.universal) |
@@ -2872,7 +2872,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos890.erdos_890.parts.a`](dossiers/Erdos890.erdos_890.parts.a.md) | Accepted | 2026-12-13T05:35:52.311Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos890.erdos_890.parts.a) |
 | [`Erdos890.erdos_890.parts.b`](dossiers/Erdos890.erdos_890.parts.b.md) | Accepted | 2026-12-13T14:30:41.401Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos890.erdos_890.parts.b) |
 | [`Erdos891.erdos_891`](dossiers/Erdos891.erdos_891.md) | Accepted | 2026-12-08T19:39:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos891.erdos_891) |
-| [`Erdos891.erdos_891.variants.case_k_2`](dossiers/Erdos891.erdos_891.variants.case_k_2.md) | Accepted | 2026-12-15T18:49:28.869Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos891.erdos_891.variants.case_k_2) |
+| [`Erdos891.erdos_891.variants.case_k_2`](dossiers/Erdos891.erdos_891.variants.case_k_2.md) | Accepted | 2026-12-17T18:37:34.667Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos891.erdos_891.variants.case_k_2) |
 | [`Erdos893.erdos_893`](dossiers/Erdos893.erdos_893.md) | Accepted | 2026-12-15T17:37:25.272Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos893.erdos_893) |
 | [`Erdos897.erdos_897.variants.parts.i`](dossiers/Erdos897.erdos_897.variants.parts.i.md) | Accepted | 2026-12-08T19:39:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos897.erdos_897.variants.parts.i) |
 | [`Erdos897.erdos_897.variants.parts.ii`](dossiers/Erdos897.erdos_897.variants.parts.ii.md) | Accepted | 2026-12-13T13:05:09.506Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos897.erdos_897.variants.parts.ii) |
@@ -31217,7 +31217,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a325269`](dossiers/oeis-a325269.md) | Accepted | 2026-12-15T22:32:25.477Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a325269) |
 | [`oeis-a325350`](dossiers/oeis-a325350.md) | Accepted | 2026-12-17T17:14:15.384Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a325350) |
 | [`oeis-a325458`](dossiers/oeis-a325458.md) | Accepted | 2026-12-16T05:23:48.516Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a325458) |
-| [`oeis-a325480`](dossiers/oeis-a325480.md) | Accepted | 2026-12-13T16:59:17.044Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a325480) |
+| [`oeis-a325480`](dossiers/oeis-a325480.md) | Accepted | 2026-12-17T18:38:41.212Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a325480) |
 | [`oeis-a325498`](dossiers/oeis-a325498.md) | Accepted | 2026-12-14T01:43:55.777Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a325498) |
 | [`oeis-a325499`](dossiers/oeis-a325499.md) | Accepted | 2026-12-17T17:14:26.992Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a325499) |
 | [`oeis-a325524`](dossiers/oeis-a325524.md) | Accepted | 2026-12-13T20:02:37.106Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a325524) |
@@ -34307,7 +34307,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`arxiv-2603.08510`](dossiers/arxiv-2603.08510.md) | Accepted | 2026-12-13T01:51:09.452Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2603.08510) |
 | [`arxiv-2603.15098`](dossiers/arxiv-2603.15098.md) | Accepted | 2026-12-08T20:35:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2603.15098) |
 | [`arxiv-2603.16658`](dossiers/arxiv-2603.16658.md) | Accepted | 2026-12-15T21:19:51.112Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2603.16658) |
-| [`arxiv-2603.17434`](dossiers/arxiv-2603.17434.md) | Accepted | 2026-12-13T16:58:33.969Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2603.17434) |
+| [`arxiv-2603.17434`](dossiers/arxiv-2603.17434.md) | Accepted | 2026-12-17T18:36:09.975Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2603.17434) |
 | [`arxiv-2603.18802`](dossiers/arxiv-2603.18802.md) | Accepted | 2026-12-11T04:39:32.906Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2603.18802) |
 | [`arxiv-2603.24915`](dossiers/arxiv-2603.24915.md) | Accepted | 2026-12-09T20:17:11.190Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2603.24915) |
 | [`arxiv-2603.29973`](dossiers/arxiv-2603.29973.md) | Accepted | 2026-12-13T14:42:07.960Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2603.29973) |
@@ -37333,7 +37333,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a007063`](dossiers/oeis-a007063.md) | Accepted | 2026-12-13T07:38:26.453Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007063) |
 | [`oeis-a007185`](dossiers/oeis-a007185.md) | Accepted | 2026-12-09T07:53:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007185) |
 | [`oeis-a007293`](dossiers/oeis-a007293.md) | Accepted | 2026-12-09T21:43:05.342Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007293) |
-| [`oeis-a007299`](dossiers/oeis-a007299.md) | Accepted | 2026-12-16T22:42:42.644Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007299) |
+| [`oeis-a007299`](dossiers/oeis-a007299.md) | Accepted | 2026-12-17T18:39:26.381Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007299) |
 | [`oeis-a007356`](dossiers/oeis-a007356.md) | Accepted | 2026-12-13T02:04:22.265Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007356) |
 | [`oeis-a007366`](dossiers/oeis-a007366.md) | Accepted | 2026-12-13T06:56:18.944Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007366) |
 | [`oeis-a007374`](dossiers/oeis-a007374.md) | Accepted | 2026-12-13T20:48:12.941Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a007374) |
@@ -37371,7 +37371,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a014085`](dossiers/oeis-a014085.md) | Accepted | 2026-12-10T23:05:24.855Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a014085) |
 | [`oeis-a014092`](dossiers/oeis-a014092.md) | Accepted | 2026-12-15T18:20:54.086Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a014092) |
 | [`oeis-a014120`](dossiers/oeis-a014120.md) | Accepted | 2026-12-11T06:34:09.677Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a014120) |
-| [`oeis-a014197`](dossiers/oeis-a014197.md) | Accepted | 2026-12-16T18:29:53.105Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a014197) |
+| [`oeis-a014197`](dossiers/oeis-a014197.md) | Accepted | 2026-12-17T18:44:23.672Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a014197) |
 | [`oeis-a014201`](dossiers/oeis-a014201.md) | Accepted | 2026-12-08T21:46:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a014201) |
 | [`oeis-a014321`](dossiers/oeis-a014321.md) | Accepted | 2026-12-09T05:46:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a014321) |
 | [`oeis-a014573`](dossiers/oeis-a014573.md) | Accepted | 2026-12-13T08:01:47.949Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a014573) |
@@ -37977,7 +37977,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a080201`](dossiers/oeis-a080201.md) | Accepted | 2026-12-09T07:42:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a080201) |
 | [`oeis-a080208`](dossiers/oeis-a080208.md) | Accepted | 2026-12-09T06:23:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a080208) |
 | [`oeis-a080209`](dossiers/oeis-a080209.md) | Accepted | 2026-12-09T05:48:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a080209) |
-| [`oeis-a080262`](dossiers/oeis-a080262.md) | Accepted | 2026-12-13T08:01:30.886Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a080262) |
+| [`oeis-a080262`](dossiers/oeis-a080262.md) | Accepted | 2026-12-17T18:38:04.466Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a080262) |
 | [`oeis-a080371`](dossiers/oeis-a080371.md) | Accepted | 2026-12-08T18:11:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a080371) |
 | [`oeis-a080435`](dossiers/oeis-a080435.md) | Accepted | 2026-12-09T06:41:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a080435) |
 | [`oeis-a080469`](dossiers/oeis-a080469.md) | Accepted | 2026-12-09T19:47:51.099Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a080469) |
@@ -38570,7 +38570,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a121111`](dossiers/oeis-a121111.md) | Accepted | 2026-12-08T22:43:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a121111) |
 | [`oeis-a121255`](dossiers/oeis-a121255.md) | Accepted | 2026-12-13T15:46:48.340Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a121255) |
 | [`oeis-a121510`](dossiers/oeis-a121510.md) | Accepted | 2026-12-09T07:22:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a121510) |
-| [`oeis-a121571`](dossiers/oeis-a121571.md) | Accepted | 2026-12-13T08:10:49.742Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a121571) |
+| [`oeis-a121571`](dossiers/oeis-a121571.md) | Accepted | 2026-12-17T18:41:58.713Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a121571) |
 | [`oeis-a121716`](dossiers/oeis-a121716.md) | Accepted | 2026-12-09T23:34:42.788Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a121716) |
 | [`oeis-a121861`](dossiers/oeis-a121861.md) | Accepted | 2026-12-11T16:50:54.902Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a121861) |
 | [`oeis-a122036`](dossiers/oeis-a122036.md) | Accepted | 2026-12-08T22:43:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a122036) |
@@ -42997,7 +42997,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`opg-roller-coaster-permutations`](dossiers/opg-roller-coaster-permutations.md) | Accepted | 2026-12-12T22:37:39.808Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-roller-coaster-permutations) |
 | [`opg-saturation-in-the-hypercube`](dossiers/opg-saturation-in-the-hypercube.md) | Accepted | 2026-12-09T04:32:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-saturation-in-the-hypercube) |
 | [`opg-seagull-problem`](dossiers/opg-seagull-problem.md) | Accepted | 2026-12-13T06:05:42.167Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-seagull-problem) |
-| [`opg-seymours-self-minor-conjecture`](dossiers/opg-seymours-self-minor-conjecture.md) | Accepted | 2026-12-13T08:10:41.543Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-seymours-self-minor-conjecture) |
+| [`opg-seymours-self-minor-conjecture`](dossiers/opg-seymours-self-minor-conjecture.md) | Accepted | 2026-12-17T18:42:43.703Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-seymours-self-minor-conjecture) |
 | [`opg-small-universal-point-sets-for-planar-graphs`](dossiers/opg-small-universal-point-sets-for-planar-graphs.md) | Accepted | 2026-12-09T04:32:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-small-universal-point-sets-for-planar-graphs) |
 | [`opg-smooth-4-dimensional-poincare-conjecture`](dossiers/opg-smooth-4-dimensional-poincare-conjecture.md) | Accepted | 2026-12-16T17:49:29.142Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-smooth-4-dimensional-poincare-conjecture) |
 | [`opg-star-chromatic-index-of-complete-graphs`](dossiers/opg-star-chromatic-index-of-complete-graphs.md) | Accepted | 2026-12-15T04:20:09.019Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-star-chromatic-index-of-complete-graphs) |

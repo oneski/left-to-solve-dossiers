@@ -258,47 +258,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: NP ≠ coNP
 
-### [Erdos60.erdos_60.variants.two_copies](https://wiki.lefttosolve.com/api/task/Erdos60.erdos_60.variants.two_copies)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 60 — two copies
-
 ### [Erdos559.erdos_559.variants.draganic_petrova](https://wiki.lefttosolve.com/api/task/Erdos559.erdos_559.variants.draganic_petrova)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 559 — draganic petrova
 
-### [oeis-a121571](https://wiki.lefttosolve.com/api/task/oeis-a121571)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A121571: sums of fourth powers of distinct primes
-
-### [opg-seymours-self-minor-conjecture](https://wiki.lefttosolve.com/api/task/opg-seymours-self-minor-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Seymour's self-minor conjecture
-
-### [Erdos1191.erdos_1191.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos1191.erdos_1191.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1191 — ii
-
 ### [Erdos835.johnson_chromaticNumber](https://wiki.lefttosolve.com/api/task/Erdos835.johnson_chromaticNumber)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 835 — johnson chromaticNumber
-
-### [Erdos1107.erdos_1107.variants.two](https://wiki.lefttosolve.com/api/task/Erdos1107.erdos_1107.variants.two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1107 — two
 
 ### [Erdos588.erdos_588](https://wiki.lefttosolve.com/api/task/Erdos588.erdos_588)
 
@@ -318,30 +288,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 647
 
-### [oeis-a007299](https://wiki.lefttosolve.com/api/task/oeis-a007299)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A007299: Number of Hadamard matrices of order 4n.
-
-### [Erdos402.erdos_402.variants.equality](https://wiki.lefttosolve.com/api/task/Erdos402.erdos_402.variants.equality)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 402 — equality
-
-### [Erdos891.erdos_891.variants.case_k_2](https://wiki.lefttosolve.com/api/task/Erdos891.erdos_891.variants.case_k_2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 891 — case k 2
-
-### [oeis-a325480](https://wiki.lefttosolve.com/api/task/oeis-a325480)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A325480: largest run of n consecutive integers with at most n prime divisors
-
 ### [Erdos424.erdos_424.variants.exact_density](https://wiki.lefttosolve.com/api/task/Erdos424.erdos_424.variants.exact_density)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -359,12 +305,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Rowland-style prime-generating recurrence
-
-### [WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture](https://wiki.lefttosolve.com/api/task/WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Wilf's Conjecture
 
 ### [Green21.green_21](https://wiki.lefttosolve.com/api/task/Green21.green_21)
 
