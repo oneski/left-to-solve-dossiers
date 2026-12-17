@@ -1962,42 +1962,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A192069: (A192249)/5.
 
-### [oeis-a192251](https://wiki.lefttosolve.com/api/task/oeis-a192251)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A192251: 1-sequence of reduction of central binomial coefficient sequence by x^2 -> x+1.
-
-### [oeis-a192252](https://wiki.lefttosolve.com/api/task/oeis-a192252)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A192252: 0-sequence of reduction of (n!) by x^2 -> x+1.
-
-### [oeis-a192430](https://wiki.lefttosolve.com/api/task/oeis-a192430)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A192430: Constant term of the reduction by x^2->x+1 of the polynomial p(n,x) defined below in Comments
-
-### [oeis-a192473](https://wiki.lefttosolve.com/api/task/oeis-a192473)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A192473: Coefficient of x in the reduction by x^2->x+1 of the polynomial p(n,x)=1+x^n+x^(2n+2).
-
-### [oeis-a242747](https://wiki.lefttosolve.com/api/task/oeis-a242747)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A242747: Largest number k such that (k!+n!)/(k+n) is an integer.
-
-### [oeis-a243106](https://wiki.lefttosolve.com/api/task/oeis-a243106)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Digits of signed sums of consecutive powers (OEIS A243106)
-
 ### [oeis-a259678](https://wiki.lefttosolve.com/api/task/oeis-a259678)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2022,65 +1986,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A268298: coefficients of Sum_{n in Z} x^n (1 - x^n)^(3n)
 
-### [oeis-a269495](https://wiki.lefttosolve.com/api/task/oeis-a269495)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Four-letter words with restrictions on repetitions (OEIS A269495)
-
-### [oeis-a273287](https://wiki.lefttosolve.com/api/task/oeis-a273287)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A273287: Number of triples (x,y,z) with x,y,z in {0,...,n-1} such that x*y*z is a
-
-### [oeis-a289921](https://wiki.lefttosolve.com/api/task/oeis-a289921)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nonnegative coefficients of Kimberling's reciprocal series
-
-### [oeis-a310117](https://wiki.lefttosolve.com/api/task/oeis-a310117)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A310117: Wu's conjectures for the coordination sequence Gal.5.20.1
-
-### [oeis-a310392](https://wiki.lefttosolve.com/api/task/oeis-a310392)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A310392: coordination sequence Gal.6.366.1
-
-### [oeis-a311344](https://wiki.lefttosolve.com/api/task/oeis-a311344)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A311344: coordination sequence Gal.5.95.1
-
-### [oeis-a311491](https://wiki.lefttosolve.com/api/task/oeis-a311491)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A311491: coordination sequence Gal.5.91.3
-
 ### [oeis-a312963](https://wiki.lefttosolve.com/api/task/oeis-a312963)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A312963: Wu's conjectures for the coordination sequence Gal.6.153.2
-
-### [oeis-a314460](https://wiki.lefttosolve.com/api/task/oeis-a314460)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A314460: Wu's conjectures for the coordination sequence Gal.4.110.2
-
-### [oeis-a315306](https://wiki.lefttosolve.com/api/task/oeis-a315306)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A315306: coordination sequence Gal.5.130.5
 
 ### [oeis-a324275](https://wiki.lefttosolve.com/api/task/oeis-a324275)
 
