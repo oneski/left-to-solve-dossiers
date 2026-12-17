@@ -2178,12 +2178,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Idealness of $k$-wise intersecting families
 
-### [arxiv-2006.04195](https://wiki.lefttosolve.com/api/task/arxiv-2006.04195)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The quadratic for invariant Einstein metrics on `SO(4n)/Sp(n)` has two real roots
-
 ### [arxiv-2206.08606](https://wiki.lefttosolve.com/api/task/arxiv-2206.08606)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2845,4 +2839,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A122722: number of triangulations of Delta^2 x Delta^(n-1)
-
