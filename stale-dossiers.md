@@ -1,10 +1,10 @@
 # Stale Left-to-Solve Dossiers
 
-**Last updated: 2026-12-16 16:20 EST** · 287 stale dossiers
+**Last updated: 2026-12-16**
 
 These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.lefttosolve.com)
 
-<!-- Page 1 of 3 -->
+<!-- Page 1 of 4 -->
 
 ### [Erdos1052.erdos_1052](https://wiki.lefttosolve.com/api/task/Erdos1052.erdos_1052)
 
@@ -36,17 +36,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 396
 
-### [Erdos107.erdos_107](https://wiki.lefttosolve.com/api/task/Erdos107.erdos_107)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 107
-
 ### [Erdos114.erdos_114](https://wiki.lefttosolve.com/api/task/Erdos114.erdos_114)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 114
+
+### [Erdos107.erdos_107](https://wiki.lefttosolve.com/api/task/Erdos107.erdos_107)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 107
 
 ### [WeierstrassCurve.Affine.Rat.weakBSD](https://wiki.lefttosolve.com/api/task/WeierstrassCurve.Affine.Rat.weakBSD)
 
@@ -132,6 +132,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A263979: least prime of the form a^2 + b^2 with a > n and b > n
 
+### [Arxiv.0805.3777.isGenericRank_of_le_critical](https://wiki.lefttosolve.com/api/task/Arxiv.0805.3777.isGenericRank_of_le_critical)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Friedland's conjecture.
+
 ### [ComplexityTheory.P_ne_NP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.P_ne_NP)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -155,6 +161,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Written on the Wall II - Conjecture 189
+
+### [Erdos827.erdos_827.variants.n_five_le](https://wiki.lefttosolve.com/api/task/Erdos827.erdos_827.variants.n_five_le)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 827 — n five le
 
 ### [mo-264127](https://wiki.lefttosolve.com/api/task/mo-264127)
 
@@ -180,6 +192,24 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sogge’s local smoothing conjecture
 
+### [Erdos723.erdos_723.variants.eq_12](https://wiki.lefttosolve.com/api/task/Erdos723.erdos_723.variants.eq_12)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 723: The prime power conjecture. — eq 12
+
+### [oeis-a340230](https://wiki.lefttosolve.com/api/task/oeis-a340230)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A340230: runs of consecutive numbers with doubling numbers of divisors
+
+### [opg-caccetta-haggkvist-conjecture](https://wiki.lefttosolve.com/api/task/opg-caccetta-haggkvist-conjecture)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Caccetta-Häggkvist Conjecture
+
 ### [Erdos104.erdos_104](https://wiki.lefttosolve.com/api/task/Erdos104.erdos_104)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -192,17 +222,65 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: NP ≠ coNP
 
+### [Erdos7.erdos_7](https://wiki.lefttosolve.com/api/task/Erdos7.erdos_7)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 7
+
 ### [Erdos559.erdos_559.variants.draganic_petrova](https://wiki.lefttosolve.com/api/task/Erdos559.erdos_559.variants.draganic_petrova)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 559 — draganic petrova
 
+### [oeis-a121571](https://wiki.lefttosolve.com/api/task/oeis-a121571)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A121571: sums of fourth powers of distinct primes
+
+### [Andrica.andrica_conjecture](https://wiki.lefttosolve.com/api/task/Andrica.andrica_conjecture)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Andrica's conjecture
+
 ### [Erdos835.johnson_chromaticNumber](https://wiki.lefttosolve.com/api/task/Erdos835.johnson_chromaticNumber)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 835 — johnson chromaticNumber
+
+### [WrittenOnTheWallII.GraphConjecture199.conjecture199](https://wiki.lefttosolve.com/api/task/WrittenOnTheWallII.GraphConjecture199.conjecture199)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Written on the Wall II - Conjecture 199
+
+### [oeis-a362726](https://wiki.lefttosolve.com/api/task/oeis-a362726)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A362726: a(n) = [x^n] E(x)^n, E(x) = exp(Sum_{k>=1} A208675(k) x^k/k)
+
+### [PartitionParity.bellaiche_nicolas.odd_explicit](https://wiki.lefttosolve.com/api/task/PartitionParity.bellaiche_nicolas.odd_explicit)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Parities of partition numbers — odd explicit
+
+### [Erdos1107.erdos_1107.variants.two](https://wiki.lefttosolve.com/api/task/Erdos1107.erdos_1107.variants.two)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 1107 — two
+
+### [Erdos561.erdos_561](https://wiki.lefttosolve.com/api/task/Erdos561.erdos_561)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 561
 
 ### [Erdos588.erdos_588](https://wiki.lefttosolve.com/api/task/Erdos588.erdos_588)
 
@@ -216,17 +294,77 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: R-regular graphs are not uniquely hamiltonian
 
+### [arxiv-2609.27836](https://wiki.lefttosolve.com/api/task/arxiv-2609.27836)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: arxiv-2609.27836
+
+### [Erdos137.erdos_137.variants.multiple_powerful_factors](https://wiki.lefttosolve.com/api/task/Erdos137.erdos_137.variants.multiple_powerful_factors)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 137 — multiple powerful factors
+
+### [Erdos891.erdos_891.variants.case_k_2](https://wiki.lefttosolve.com/api/task/Erdos891.erdos_891.variants.case_k_2)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 891 — case k 2
+
+### [Erdos402.erdos_402.variants.equality](https://wiki.lefttosolve.com/api/task/Erdos402.erdos_402.variants.equality)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 402 — equality
+
+### [Erdos424.erdos_424.variants.exact_density](https://wiki.lefttosolve.com/api/task/Erdos424.erdos_424.variants.exact_density)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 424: Sequence generated by $a_i a_j - 1$ — exact density
+
+### [Grimm.grimm_conjecture](https://wiki.lefttosolve.com/api/task/Grimm.grimm_conjecture)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Grimm's Conjecture
+
+### [oeis-a003075](https://wiki.lefttosolve.com/api/task/oeis-a003075)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A003075: minimal sorting networks for 13–16 inputs
+
 ### [oeis-a307792](https://wiki.lefttosolve.com/api/task/oeis-a307792)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A307792: Triangular numbers t(n) such that n / (product of decimal digits of t(n)) is an integer.
 
+### [opg-oriented-trees-in-n-chromatic-digraphs](https://wiki.lefttosolve.com/api/task/opg-oriented-trees-in-n-chromatic-digraphs)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Oriented trees in n-chromatic digraphs
+
+### [arxiv-2608.27058](https://wiki.lefttosolve.com/api/task/arxiv-2608.27058)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Preperiods of the Euler zigzag numbers modulo odd prime powers
+
 ### [Catalan.pillais_conjecture](https://wiki.lefttosolve.com/api/task/Catalan.pillais_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Catalan's conjecture and related Diophantine equations
+
+### [CramerConjecture.cramer_conjecture](https://wiki.lefttosolve.com/api/task/CramerConjecture.cramer_conjecture)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Cramér's Conjecture
 
 ### [mo-258842](https://wiki.lefttosolve.com/api/task/mo-258842)
 
@@ -246,11 +384,41 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Seymour's r-graph conjecture
 
+### [BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud](https://wiki.lefttosolve.com/api/task/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: The Fan–Raspaud conjecture (1994).
+
 ### [oeis-a229110](https://wiki.lefttosolve.com/api/task/oeis-a229110)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A229110: Sum of non-divisors of n reduced modulo n.
+
+### [OeisA255916.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA255916.conjecture_1)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Representations of $n$ as a sum of generalized heptagonal, octagonal, and nonagonal numbers — conjecture 1
+
+### [OeisA64313.conjecture](https://wiki.lefttosolve.com/api/task/OeisA64313.conjecture)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Integer part of area of a regular polygon with $n$ sides each of length 1
+
+### [Erdos59.erdos_59.variants.big_o](https://wiki.lefttosolve.com/api/task/Erdos59.erdos_59.variants.big_o)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 59 — big o
+
+### [mo-515472](https://wiki.lefttosolve.com/api/task/mo-515472)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Can two Pascal triangles generate SL_n(F_p)?
 
 ### [mse-2751881](https://wiki.lefttosolve.com/api/task/mse-2751881)
 
@@ -264,11 +432,35 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Reed's omega, delta, and chi conjecture — reed omega delta chi conjecture
 
-### [oeis-a003075](https://wiki.lefttosolve.com/api/task/oeis-a003075)
+### [arxiv-2405.01166](https://wiki.lefttosolve.com/api/task/arxiv-2405.01166)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
-**Title**: OEIS A003075: minimal sorting networks for 13–16 inputs
+**Title**: The e-positivity conjecture for theta graphs (D.G.L. Wang)
+
+### [arxiv-2606.30287](https://wiki.lefttosolve.com/api/task/arxiv-2606.30287)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A weighted Bernoulli sum exceeds its mean with probability at least `p` (for `p ≤ 1/3`)
+
+### [Erdos1060.erdos_1060.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos1060.erdos_1060.parts.ii)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 1060 — ii
+
+### [Erdos423.erdos_423](https://wiki.lefttosolve.com/api/task/Erdos423.erdos_423)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 423
+
+### [oeis-a064591](https://wiki.lefttosolve.com/api/task/oeis-a064591)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A064591: Nonunitary perfect numbers: k is the sum of its nonunitary divisors; i.e., k = sigma(k) - usigma(k).
 
 ### [oeis-a217494](https://wiki.lefttosolve.com/api/task/oeis-a217494)
 
@@ -288,6 +480,18 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Decomposing a connected graph into paths
 
+### [opg-quartic-rationally-derived-polynomials](https://wiki.lefttosolve.com/api/task/opg-quartic-rationally-derived-polynomials)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Quartic rationally derived polynomials
+
+### [SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast](https://wiki.lefttosolve.com/api/task/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_isLeast)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Becher and Hoffmann's question
+
 ### [arxiv-2305.11749](https://wiki.lefttosolve.com/api/task/arxiv-2305.11749)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -299,6 +503,18 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2611.17855
+
+### [arxiv-2611.24563](https://wiki.lefttosolve.com/api/task/arxiv-2611.24563)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: arxiv-2611.24563
+
+### [ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform](https://wiki.lefttosolve.com/api/task/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Uniform Shift-Averaged Two-Point Chowla Theorem
 
 ### [Erdos1109.erdos_1109](https://wiki.lefttosolve.com/api/task/Erdos1109.erdos_1109)
 
@@ -317,6 +533,30 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ben Green's Open Problem 40
+
+### [LatinTableau.SimpleGraph.LatinTableauConjecture](https://wiki.lefttosolve.com/api/task/LatinTableau.SimpleGraph.LatinTableauConjecture)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Latin Tableau Conjecture
+
+### [mo-134257](https://wiki.lefttosolve.com/api/task/mo-134257)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: On the primitive prime divisors of q^n-1
+
+### [mo-199797](https://wiki.lefttosolve.com/api/task/mo-199797)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Estimating the growth rate of nondeterministic finite automata
+
+### [mo-316709](https://wiki.lefttosolve.com/api/task/mo-316709)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A challenging problem on disjoint cosets
 
 ### [oeis-a007491](https://wiki.lefttosolve.com/api/task/oeis-a007491)
 
@@ -354,11 +594,25 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A254748: numbers without superdivisors
 
+### [oeis-a350072](https://wiki.lefttosolve.com/api/task/oeis-a350072)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A350072: sigma(n^2) / gcd(sigma(n^2), A003961(n^2)) is never 1 after n = 1
+
 ### [oeis-a370740](https://wiki.lefttosolve.com/api/task/oeis-a370740)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A370740: a primorial-radical greedy sequence
+
+<!-- Page 2 of 4 -->
+
+### [Arxiv.2406.10319.pittel_hyperbola_threshold](https://wiki.lefttosolve.com/api/task/Arxiv.2406.10319.pittel_hyperbola_threshold)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Pittel's stable-matching hyperbola threshold conjecture
 
 ### [Arxiv.2607.05739.tan_arctan_sum_not_integer](https://wiki.lefttosolve.com/api/task/Arxiv.2607.05739.tan_arctan_sum_not_integer)
 
@@ -371,6 +625,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Adamczewski–Faverjon
+
+### [Erdos102.erdos_102](https://wiki.lefttosolve.com/api/task/Erdos102.erdos_102)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 102
 
 ### [Erdos307.erdos_307](https://wiki.lefttosolve.com/api/task/Erdos307.erdos_307)
 
@@ -396,19 +656,35 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 364
 
+### [Erdos60.erdos_60](https://wiki.lefttosolve.com/api/task/Erdos60.erdos_60)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 60
+
 ### [Erdos65.erdos_65.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos65.erdos_65.parts.ii)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 65 — ii
 
-<!-- Page 2 of 3 -->
-
 ### [Erdos810.erdos_810](https://wiki.lefttosolve.com/api/task/Erdos810.erdos_810)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 810
+
+### [Erdos967.erdos_967.variants.two_three_five](https://wiki.lefttosolve.com/api/task/Erdos967.erdos_967.variants.two_three_five)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 967 — two three five
+
+### [minkowski-product-linear-forms](https://wiki.lefttosolve.com/api/task/minkowski-product-linear-forms)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Minkowski's conjecture on products of inhomogeneous linear forms
 
 ### [mo-504693](https://wiki.lefttosolve.com/api/task/mo-504693)
 
@@ -458,11 +734,23 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A222424: primes at distance 14 bracketing a power of two
 
+### [oeis-a309580](https://wiki.lefttosolve.com/api/task/oeis-a309580)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A309580: primes with one zero in a fundamental period of the Pell numbers mod p
+
 ### [oeis-a336744](https://wiki.lefttosolve.com/api/task/oeis-a336744)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A336744: bases where the digit-square-sum map has exactly three cycles
+
+### [oeis-a354499](https://wiki.lefttosolve.com/api/task/oeis-a354499)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A354499: runs of primes among the odd squares plus `2n`
 
 ### [oeis-a375552](https://wiki.lefttosolve.com/api/task/oeis-a375552)
 
@@ -482,17 +770,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sums of a square and three weighted cubes — conjecture 1
 
+### [opg-does-the-symmetric-chromatic-function-distinguish-trees](https://wiki.lefttosolve.com/api/task/opg-does-the-symmetric-chromatic-function-distinguish-trees)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Does the chromatic symmetric function distinguish between trees?
+
 ### [erdos-576](https://wiki.lefttosolve.com/api/task/erdos-576)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 576
-
-### [Erdos102.erdos_102](https://wiki.lefttosolve.com/api/task/Erdos102.erdos_102)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 102
 
 ### [Erdos1057.erdos_1057.variants.agp_lower_bound](https://wiki.lefttosolve.com/api/task/Erdos1057.erdos_1057.variants.agp_lower_bound)
 
@@ -506,11 +794,41 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 420 — ii
 
+### [Erdos567.erdos_567.parts.i](https://wiki.lefttosolve.com/api/task/Erdos567.erdos_567.parts.i)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 567 (Q3)
+
+### [mo-190646](https://wiki.lefttosolve.com/api/task/mo-190646)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Positivity of Hall-Littlewood polynomials at -t for strictly 2-separated weights
+
 ### [mo-322491](https://wiki.lefttosolve.com/api/task/mo-322491)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 322491: does the primes snake-product converge?
+
+### [mo-357489](https://wiki.lefttosolve.com/api/task/mo-357489)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Are most semigroups nilpotent of degree 3?
+
+### [mo-46444](https://wiki.lefttosolve.com/api/task/mo-46444)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: No `n > 1` has exactly `n` groups of order `n`
+
+### [mo-476254](https://wiki.lefttosolve.com/api/task/mo-476254)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Do most semigroups have a zero?
 
 ### [mo-499945](https://wiki.lefttosolve.com/api/task/mo-499945)
 
@@ -523,6 +841,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is 1001 the only palindrome which is a product of three consecutive primes?
+
+### [mo-85863](https://wiki.lefttosolve.com/api/task/mo-85863)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Nonnegativity of a family of q-binomial sums
 
 ### [oeis-a014201](https://wiki.lefttosolve.com/api/task/oeis-a014201)
 
@@ -584,6 +908,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A256224: permutation conjecture
 
+### [oeis-a269363](https://wiki.lefttosolve.com/api/task/oeis-a269363)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A269363: lexicographically first injection from a(1) = 3 with fibbinary products
+
 ### [oeis-a318239](https://wiki.lefttosolve.com/api/task/oeis-a318239)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -608,6 +938,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A364246: least novel multiple of a primorial-driven prime product
 
+### [oeis-a392155](https://wiki.lefttosolve.com/api/task/oeis-a392155)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A392155: greedy sequence with a prime suffix sum at every index
+
 ### [oeis-a394508](https://wiki.lefttosolve.com/api/task/oeis-a394508)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -619,6 +955,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Matchings extend to Hamiltonian cycles in hypercubes
+
+### [arxiv-2207.02509](https://wiki.lefttosolve.com/api/task/arxiv-2207.02509)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Prime congruent numbers p ≡ 1 mod 8 are reflecting congruent (conjecture)
 
 ### [Arxiv.2001.02665.ringel_conjecture_large](https://wiki.lefttosolve.com/api/task/Arxiv.2001.02665.ringel_conjecture_large)
 
@@ -644,6 +986,36 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Four exponentials conjecture
 
+### [mo-111422](https://wiki.lefttosolve.com/api/task/mo-111422)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Is `2` always a `p`-th power nonresidue modulo `2^p - 1`?
+
+### [mo-117659](https://wiki.lefttosolve.com/api/task/mo-117659)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A conjecture on Möbius transformations
+
+### [mo-285146](https://wiki.lefttosolve.com/api/task/mo-285146)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Noetherian rings as images of finite products of Noetherian domains
+
+### [mo-462360](https://wiki.lefttosolve.com/api/task/mo-462360)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Real-rootedness of set-partition polynomials counting big blocks
+
+### [mo-479382](https://wiki.lefttosolve.com/api/task/mo-479382)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A sieve-type statement for residues in short initial intervals
+
 ### [mo-495403](https://wiki.lefttosolve.com/api/task/mo-495403)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -668,11 +1040,47 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-509684
 
+### [mo-510489](https://wiki.lefttosolve.com/api/task/mo-510489)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Decomposition of simply connected planar domains by crosscuts
+
+### [mo-514194](https://wiki.lefttosolve.com/api/task/mo-514194)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: mo-514194
+
 ### [mo-515444](https://wiki.lefttosolve.com/api/task/mo-515444)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Irreducibility for the shifted Pascal matrix
+
+### [mo-87240](https://wiki.lefttosolve.com/api/task/mo-87240)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Divisibility in products of prime numbers
+
+### [mo-93972](https://wiki.lefttosolve.com/api/task/mo-93972)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A maximum discrepancy hypergraph 2-colouring problem
+
+### [oeis-a108957](https://wiki.lefttosolve.com/api/task/oeis-a108957)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A108957: Values of n such that n - 2^k is deficient for all 1 <= 2^k < n.
+
+### [oeis-a128930](https://wiki.lefttosolve.com/api/task/oeis-a128930)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A128930: `a(n) = prime(n) * π(n)`.
 
 ### [oeis-a138220](https://wiki.lefttosolve.com/api/task/oeis-a138220)
 
@@ -734,6 +1142,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A240775: residues n mod 840 for which Mordell's formulas give no solution of 4/n
 
+### [oeis-a245264](https://wiki.lefttosolve.com/api/task/oeis-a245264)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Growth ratio of generations in the tree of Gaussian rationals (A233696 / A245264)
+
 ### [oeis-a258661](https://wiki.lefttosolve.com/api/task/oeis-a258661)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -758,6 +1172,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A279756: smallest prime p ≥ prime(n) with p ≡ 2 (mod prime(n))
 
+### [oeis-a292570](https://wiki.lefttosolve.com/api/task/oeis-a292570)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A292570: Least k > 0 such that A171102(n) + A171102(k) is again a term of A171102, the pandigital numbers (having each digit from '0' to '9' at least once).
+
 ### [oeis-a324713](https://wiki.lefttosolve.com/api/task/oeis-a324713)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -776,11 +1196,19 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A340630: Minimal sum of an n × n grid of nonnegative integers with distinct von Neumann neighborhood sums
 
+### [oeis-a356275](https://wiki.lefttosolve.com/api/task/oeis-a356275)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A356275: integer products (3 + 1/t_1)^m (3 + 1/t_2)^k
+
 ### [oeis-a357993](https://wiki.lefttosolve.com/api/task/oeis-a357993)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A357993: An upper bound for positions of powers of two
+
+<!-- Page 3 of 4 -->
 
 ### [oeis-a365861](https://wiki.lefttosolve.com/api/task/oeis-a365861)
 
@@ -793,6 +1221,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A self-referential factor-sharing permutation (OEIS A366021)
+
+### [oeis-a368559](https://wiki.lefttosolve.com/api/task/oeis-a368559)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A368559: least unused number containing the digits of the previous difference
 
 ### [oeis-a379441](https://wiki.lefttosolve.com/api/task/oeis-a379441)
 
@@ -860,11 +1294,29 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Do the two peaks of a random labeling of the square grid repel each other?
 
+### [Erdos726.erdos_726](https://wiki.lefttosolve.com/api/task/Erdos726.erdos_726)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Erdős Problem 726
+
 ### [Mathoverflow34145.rectangles_cover_unit_square](https://wiki.lefttosolve.com/api/task/Mathoverflow34145.rectangles_cover_unit_square)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Mathoverflow 34145 — rectangles cover unit square
+
+### [mo-123940](https://wiki.lefttosolve.com/api/task/mo-123940)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: mo-123940
+
+### [mo-270661](https://wiki.lefttosolve.com/api/task/mo-270661)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Four consecutive integers with squarefree part below √n
 
 ### [mo-316298](https://wiki.lefttosolve.com/api/task/mo-316298)
 
@@ -877,12 +1329,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: For a prime, is there always a prime number for which it is a primitive root?
-
-### [mo-514194](https://wiki.lefttosolve.com/api/task/mo-514194)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-514194
 
 ### [mo-74932](https://wiki.lefttosolve.com/api/task/mo-74932)
 
@@ -902,19 +1348,53 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A033932: Least positive m such that n! + m is prime
 
+### [oeis-a059917](https://wiki.lefttosolve.com/api/task/oeis-a059917)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A059917: a(n) = (3^(2^n) + 1)/2 = A059919(n)/2, n >= 0.
+
+### [oeis-a065026](https://wiki.lefttosolve.com/api/task/oeis-a065026)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A065026: a(1) = 1; for n>1, a(n) = smallest number that is not a sum or product of any subset of the numbers a(1) to a(n-1).
+
+### [oeis-a072532](https://wiki.lefttosolve.com/api/task/oeis-a072532)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A072532: Smallest prime of the form k*a(n-1) - 1 with k > 1
+
+### [oeis-a076768](https://wiki.lefttosolve.com/api/task/oeis-a076768)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: oeis-a076768
+
+### [oeis-a077085](https://wiki.lefttosolve.com/api/task/oeis-a077085)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A077085: starting values whose phi(sigma + phi) orbit does not
+
 ### [oeis-a082769](https://wiki.lefttosolve.com/api/task/oeis-a082769)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A082769: a(n) = smallest palindromic prime that begins with A082768(n), or 0 if no such number exists.
 
+### [oeis-a087319](https://wiki.lefttosolve.com/api/task/oeis-a087319)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A087319: smallest n^k + 1 with the same number of divisors as n
+
 ### [oeis-a088618](https://wiki.lefttosolve.com/api/task/oeis-a088618)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A088618: odd numbers arranged so that every concatenation of consecutive terms is composite
-
-<!-- Page 3 of 3 -->
 
 ### [oeis-a103960](https://wiki.lefttosolve.com/api/task/oeis-a103960)
 
@@ -958,11 +1438,23 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A219433: a(n) is the smallest 3-smooth number such that prime(n)*a(n) + 1 is prime.
 
+### [oeis-a225552](https://wiki.lefttosolve.com/api/task/oeis-a225552)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A225552: Longest checkmate in king and rook versus king endgame on an n X n chessboard
+
 ### [oeis-a225835](https://wiki.lefttosolve.com/api/task/oeis-a225835)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A225835: Smallest prime p such that there is a prime q satisfying (2*n + 1)*p^2 - (2*n-1)*q^2 = 2, or 0 if no such p exists.
+
+### [oeis-a229609](https://wiki.lefttosolve.com/api/task/oeis-a229609)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A229609: prime array where each prime p is followed by the greatest prime < 3p
 
 ### [oeis-a242482](https://wiki.lefttosolve.com/api/task/oeis-a242482)
 
@@ -976,11 +1468,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A243451: Primes of the form n^2 + 16
 
-### [oeis-a245264](https://wiki.lefttosolve.com/api/task/oeis-a245264)
+### [oeis-a247097](https://wiki.lefttosolve.com/api/task/oeis-a247097)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
-**Title**: Growth ratio of generations in the tree of Gaussian rationals (A233696 / A245264)
+**Title**: A247097: a(n) = least integer m such that prime(n)+m and prime(n+1)+m are prime.
 
 ### [oeis-a248133](https://wiki.lefttosolve.com/api/task/oeis-a248133)
 
@@ -1006,6 +1498,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A261628: Least prime p such that n-(p*n'-1) and n+(p*n'-1) are both prime where n' = (3+(-1)^n)/2, or 0 if no such prime p exists.
 
+### [oeis-a275386](https://wiki.lefttosolve.com/api/task/oeis-a275386)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A275386: concatenating |a(n) - a(n+1)| and a(n+1) gives a prime
+
 ### [oeis-a280683](https://wiki.lefttosolve.com/api/task/oeis-a280683)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1024,11 +1522,23 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A293833: Number of primes p with A020330(n) < p < A020330(n+1).
 
+### [oeis-a293929](https://wiki.lefttosolve.com/api/task/oeis-a293929)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A293929: smallest number that cannot be collapsed to a single digit with fewer than n plus signs
+
 ### [oeis-a302174](https://wiki.lefttosolve.com/api/task/oeis-a302174)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A302174: smallest x with x^n + y^(n+1) = z^(n+2)
+
+### [oeis-a309655](https://wiki.lefttosolve.com/api/task/oeis-a309655)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A309655: sum of the first n primes minus the following consecutive primes
 
 ### [oeis-a330731](https://wiki.lefttosolve.com/api/task/oeis-a330731)
 
@@ -1053,6 +1563,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A353639: characteristic function of the odd n with A064989(sigma(n)) > A064989(n)
+
+### [oeis-a355814](https://wiki.lefttosolve.com/api/task/oeis-a355814)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A355814: least t with exactly n solutions of 1/s^2 + 1/t^2 = 1/p^2 + 1/q^2
 
 ### [oeis-a370500](https://wiki.lefttosolve.com/api/task/oeis-a370500)
 
@@ -1090,11 +1606,35 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: wp-consistency
 
+### [wp-lander-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-lander-s-conjecture)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Lander's conjecture
+
 ### [wpc-omv-conjecture](https://wiki.lefttosolve.com/api/task/wpc-omv-conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Online Boolean matrix–vector (OMv) conjecture
+
+### [arxiv-1909.00689](https://wiki.lefttosolve.com/api/task/arxiv-1909.00689)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Commuting projections for the electromagnetic Stekloff problem
+
+### [arxiv-1911.05456](https://wiki.lefttosolve.com/api/task/arxiv-1911.05456)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A conjectural series for 1/π with generalized central trinomial coefficients
+
+### [arxiv-1912.00614](https://wiki.lefttosolve.com/api/task/arxiv-1912.00614)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Idealness of $k$-wise intersecting families
 
 ### [arxiv-2003.05205](https://wiki.lefttosolve.com/api/task/arxiv-2003.05205)
 
@@ -1102,11 +1642,29 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Minimal-height totally T-adic functions
 
+### [arxiv-2004.00516](https://wiki.lefttosolve.com/api/task/arxiv-2004.00516)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Core growth of strongly synchronizing transducers
+
 ### [arxiv-2005.05505](https://wiki.lefttosolve.com/api/task/arxiv-2005.05505)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Every avoidable palindrome pattern is 4-avoidable
+
+### [arxiv-2505.07145](https://wiki.lefttosolve.com/api/task/arxiv-2505.07145)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Zero critical intensity for the nonamenable Poisson zoo
+
+### [arxiv-2609.31843](https://wiki.lefttosolve.com/api/task/arxiv-2609.31843)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Mass balance for finite toppling sequences
 
 ### [Borsuk.borsuk_conjecture.four](https://wiki.lefttosolve.com/api/task/Borsuk.borsuk_conjecture.four)
 
@@ -1132,11 +1690,107 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1170
 
+### [mo-101522](https://wiki.lefttosolve.com/api/task/mo-101522)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: MathOverflow 101522
+
+### [mo-105966](https://wiki.lefttosolve.com/api/task/mo-105966)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Van der Poorten: algebraicity of a rational diagonal from its reductions modulo p
+
+### [mo-118045](https://wiki.lefttosolve.com/api/task/mo-118045)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Chow–Künneth motivic decomposition for dummies
+
 ### [mo-126549](https://wiki.lefttosolve.com/api/task/mo-126549)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A probability problem
+
+### [mo-168930](https://wiki.lefttosolve.com/api/task/mo-168930)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: The projective tensor square of c₀ and subspaces of C(K)
+
+### [mo-195900](https://wiki.lefttosolve.com/api/task/mo-195900)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Path connected spectra in the reduced C*-algebra of the free group
+
+### [mo-203476](https://wiki.lefttosolve.com/api/task/mo-203476)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: mo-203476
+
+### [mo-218426](https://wiki.lefttosolve.com/api/task/mo-218426)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Maximum-likelihood estimation for univariate responses from multivariate data
+
+### [mo-218808](https://wiki.lefttosolve.com/api/task/mo-218808)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: mo-218808
+
+### [mo-218905](https://wiki.lefttosolve.com/api/task/mo-218905)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: mo-218905
+
+### [mo-219439](https://wiki.lefttosolve.com/api/task/mo-219439)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Torsion ideal in symmetric algebra
+
+### [mo-220105](https://wiki.lefttosolve.com/api/task/mo-220105)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: The mean prime factor: the post's example and its three stated properties
+
+### [mo-220321](https://wiki.lefttosolve.com/api/task/mo-220321)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: MO 220321: a decomposition strengthening of the Sauer-Shelah lemma
+
+### [mo-220685](https://wiki.lefttosolve.com/api/task/mo-220685)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Perron vectors before and after row normalization
+
+### [mo-229136](https://wiki.lefttosolve.com/api/task/mo-229136)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Do we have independence if we let the indices of the events increase?
+
+### [mo-230655](https://wiki.lefttosolve.com/api/task/mo-230655)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Holomorphic vector fields with zeros on compact complex manifolds
+
+### [mo-231408](https://wiki.lefttosolve.com/api/task/mo-231408)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Finite dimensional subrepresentations in a Fréchet space
 
 ### [mo-254537](https://wiki.lefttosolve.com/api/task/mo-254537)
 
@@ -1144,11 +1798,19 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Dimensions of three unitary irreducibles with an invariant tensor
 
+### [mo-261484](https://wiki.lefttosolve.com/api/task/mo-261484)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Convergence of a sequence involving a truncated exponential
+
 ### [mo-287363](https://wiki.lefttosolve.com/api/task/mo-287363)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Vector martingale concentration
+
+<!-- Page 4 of 4 -->
 
 ### [mo-300604](https://wiki.lefttosolve.com/api/task/mo-300604)
 
@@ -1162,6 +1824,60 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-303955
 
+### [mo-306063](https://wiki.lefttosolve.com/api/task/mo-306063)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Description of Shapiro lemma by cochain
+
+### [mo-312642](https://wiki.lefttosolve.com/api/task/mo-312642)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Normality of powers and hypersymmetric powers
+
+### [mo-322848](https://wiki.lefttosolve.com/api/task/mo-322848)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Unimodality of the specialized Eulerian polynomials of MO322848
+
+### [mo-327324](https://wiki.lefttosolve.com/api/task/mo-327324)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Cups in a bounded strictly convex domain
+
+### [mo-332427](https://wiki.lefttosolve.com/api/task/mo-332427)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: mo-332427
+
+### [mo-333932](https://wiki.lefttosolve.com/api/task/mo-333932)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Pieces of a scalar piecewise-linear network
+
+### [mo-349727](https://wiki.lefttosolve.com/api/task/mo-349727)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Can a non-compact manifold become compact by cutting it?
+
+### [mo-350703](https://wiki.lefttosolve.com/api/task/mo-350703)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Integral isometries of the hyperbolic intersection form
+
+### [mo-361613](https://wiki.lefttosolve.com/api/task/mo-361613)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Bandwidth of subgraphs of the planar grid
+
 ### [mo-363061](https://wiki.lefttosolve.com/api/task/mo-363061)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1174,11 +1890,95 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is there a nice way to define discrete enriched categories?
 
+### [mo-389307](https://wiki.lefttosolve.com/api/task/mo-389307)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Fixed-point-free compositions of chord reflections on convex bodies
+
+### [mo-391126](https://wiki.lefttosolve.com/api/task/mo-391126)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: mo-391126
+
+### [mo-412187](https://wiki.lefttosolve.com/api/task/mo-412187)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: mo-412187
+
+### [mo-424258](https://wiki.lefttosolve.com/api/task/mo-424258)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: mo-424258
+
+### [mo-427326](https://wiki.lefttosolve.com/api/task/mo-427326)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Reshuffling power series (Melvin–Morton expansion)
+
 ### [mo-433748](https://wiki.lefttosolve.com/api/task/mo-433748)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Riemann uniformization theorem (limit case)
+
+### [mo-444412](https://wiki.lefttosolve.com/api/task/mo-444412)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Is 'weak' Strassen Conjecture true?
+
+### [mo-445599](https://wiki.lefttosolve.com/api/task/mo-445599)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: mo-445599
+
+### [mo-449177](https://wiki.lefttosolve.com/api/task/mo-449177)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: The world of non-weak*-topologies on P(X)
+
+### [mo-461792](https://wiki.lefttosolve.com/api/task/mo-461792)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A copy of `c₀` in the projective tensor square of a reflexive space
+
+### [mo-467765](https://wiki.lefttosolve.com/api/task/mo-467765)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Is there a Hausdorff space with a σ-locally finite basis but no σ-discrete basis?
+
+### [mo-474586](https://wiki.lefttosolve.com/api/task/mo-474586)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Extending isomorphisms to automorphisms & the lattices of closed subspaces
+
+### [mo-476999](https://wiki.lefttosolve.com/api/task/mo-476999)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Conditions for an open mapping between spectra
+
+### [mo-495205](https://wiki.lefttosolve.com/api/task/mo-495205)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Explicit generators for filtrations in Klyachko's classification of toric vector bundles
+
+### [mo-495487](https://wiki.lefttosolve.com/api/task/mo-495487)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: On the Lindelöf degree of the G_δ-topology
 
 ### [mo-496608](https://wiki.lefttosolve.com/api/task/mo-496608)
 
@@ -1216,11 +2016,23 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sum of two prime powers equals a third
 
+### [mo-509760](https://wiki.lefttosolve.com/api/task/mo-509760)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Do finitely generated perfect-by-nilpotent groups almost split?
+
 ### [mo-510865](https://wiki.lefttosolve.com/api/task/mo-510865)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: CW homotopy type of homeomorphism spaces of compact manifolds
+
+### [mo-65973](https://wiki.lefttosolve.com/api/task/mo-65973)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: mo-65973
 
 ### [mo-76372](https://wiki.lefttosolve.com/api/task/mo-76372)
 
@@ -1234,11 +2046,41 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hyperbolicity of automatic groups without a rank-two free abelian subgroup
 
+### [mo-90160](https://wiki.lefttosolve.com/api/task/mo-90160)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Root system generalizations of Sekiguchi-Debiard operators
+
+### [mo-95337](https://wiki.lefttosolve.com/api/task/mo-95337)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Subgroups of M-groups
+
+### [oeis-a006950](https://wiki.lefttosolve.com/api/task/oeis-a006950)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: The partition generating function A006950 and Omar Pol's two arrays
+
 ### [oeis-a026013](https://wiki.lefttosolve.com/api/task/oeis-a026013)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A recurrence for OEIS A026013
+
+### [oeis-a047098](https://wiki.lefttosolve.com/api/task/oeis-a047098)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A047098: a(n) = 2*binomial(3*n, n) - Sum_{k=0..n} binomial(3*n, k)
+
+### [oeis-a047947](https://wiki.lefttosolve.com/api/task/oeis-a047947)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A047947: multiplicities of the admissible-tuple maximum
 
 ### [oeis-a070788](https://wiki.lefttosolve.com/api/task/oeis-a070788)
 
@@ -1251,6 +2093,12 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A084653: primitive-factor base-2 pseudoprimes
+
+### [oeis-a096343](https://wiki.lefttosolve.com/api/task/oeis-a096343)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A096343: Number of 1's in binary expansion(product of nonzero digits(n^n)).
 
 ### [oeis-a107740](https://wiki.lefttosolve.com/api/task/oeis-a107740)
 
@@ -1270,17 +2118,107 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A133212: a(n) = 4*a(n-1) - 6*a(n-2) + 4*a(n-3), n > 3; a(0) = 1, a(1) = 4, a(2) = 12, a(3) = 32.
 
+### [oeis-a178772](https://wiki.lefttosolve.com/api/task/oeis-a178772)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Counting Fibonacci integers: the Luca–Pomerance–Wagner conjecture (A178772)
+
+### [oeis-a190163](https://wiki.lefttosolve.com/api/task/oeis-a190163)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A190163: Mathar's recurrence
+
+### [oeis-a190724](https://wiki.lefttosolve.com/api/task/oeis-a190724)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A190724: Row sums of Riordan matrix A118384.
+
+### [oeis-a192069](https://wiki.lefttosolve.com/api/task/oeis-a192069)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A192069: (A192249)/5.
+
+### [oeis-a192251](https://wiki.lefttosolve.com/api/task/oeis-a192251)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A192251: 1-sequence of reduction of central binomial coefficient sequence by x^2 -> x+1.
+
+### [oeis-a192252](https://wiki.lefttosolve.com/api/task/oeis-a192252)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A192252: 0-sequence of reduction of (n!) by x^2 -> x+1.
+
+### [oeis-a192430](https://wiki.lefttosolve.com/api/task/oeis-a192430)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A192430: Constant term of the reduction by x^2->x+1 of the polynomial p(n,x) defined below in Comments
+
+### [oeis-a192473](https://wiki.lefttosolve.com/api/task/oeis-a192473)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A192473: Coefficient of x in the reduction by x^2->x+1 of the polynomial p(n,x)=1+x^n+x^(2n+2).
+
+### [oeis-a242747](https://wiki.lefttosolve.com/api/task/oeis-a242747)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A242747: Largest number k such that (k!+n!)/(k+n) is an integer.
+
+### [oeis-a243106](https://wiki.lefttosolve.com/api/task/oeis-a243106)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Digits of signed sums of consecutive powers (OEIS A243106)
+
 ### [oeis-a259678](https://wiki.lefttosolve.com/api/task/oeis-a259678)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A259678: Primes of the form p(k)^2 + p(m)^2, where k and m are positive integers, and p(.) is the partition function given by A000041.
 
+### [oeis-a261524](https://wiki.lefttosolve.com/api/task/oeis-a261524)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Song's two Zsigmondy-number conjectures in OEIS A261524
+
 ### [oeis-a266724](https://wiki.lefttosolve.com/api/task/oeis-a266724)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A266724: Barker's closed form, recurrence and generating function for Rule 59
+
+### [oeis-a268298](https://wiki.lefttosolve.com/api/task/oeis-a268298)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: OEIS A268298: coefficients of Sum_{n in Z} x^n (1 - x^n)^(3n)
+
+### [oeis-a269495](https://wiki.lefttosolve.com/api/task/oeis-a269495)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Four-letter words with restrictions on repetitions (OEIS A269495)
+
+### [oeis-a273287](https://wiki.lefttosolve.com/api/task/oeis-a273287)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A273287: Number of triples (x,y,z) with x,y,z in {0,...,n-1} such that x*y*z is a
+
+### [oeis-a289921](https://wiki.lefttosolve.com/api/task/oeis-a289921)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: Nonnegative coefficients of Kimberling's reciprocal series
 
 ### [oeis-a310117](https://wiki.lefttosolve.com/api/task/oeis-a310117)
 
@@ -1323,6 +2261,24 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A315306: coordination sequence Gal.5.130.5
+
+### [oeis-a324275](https://wiki.lefttosolve.com/api/task/oeis-a324275)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A324275: Infinite pawn walks on the diagonally numbered board
+
+### [oeis-a348263](https://wiki.lefttosolve.com/api/task/oeis-a348263)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: oeis-a348263
+
+### [oeis-a356567](https://wiki.lefttosolve.com/api/task/oeis-a356567)
+
+*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
+
+**Title**: A356567: record runs of primes (2x-1)^2 + 2K
 
 ### [oeis-a356851](https://wiki.lefttosolve.com/api/task/oeis-a356851)
 
@@ -1413,3 +2369,4 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A122722: number of triangulations of Delta^2 x Delta^(n-1)
+
