@@ -2130,12 +2130,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Subspaces splitting for every primitive element are multiples of the intermediate field
 
-### [mo-236328](https://wiki.lefttosolve.com/api/task/mo-236328)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Average nastiness of a Newton polytope
-
 ### [mo-239974](https://wiki.lefttosolve.com/api/task/mo-239974)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2184,24 +2178,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Irreducible specialization subject to syzygies
 
-### [mo-259331](https://wiki.lefttosolve.com/api/task/mo-259331)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Martingale bounds for the first visit to zero in a birth–death chain
-
-### [mo-263443](https://wiki.lefttosolve.com/api/task/mo-263443)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-263443
-
-### [mo-270518](https://wiki.lefttosolve.com/api/task/mo-270518)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Geodesics on Sp(2,R)
-
 ### [mo-273933](https://wiki.lefttosolve.com/api/task/mo-273933)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2213,12 +2189,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 278218: Maximal subgroups of finite simple groups isomorphic to `ℤₚ ⋊ ℤ_q`
-
-### [mo-283304](https://wiki.lefttosolve.com/api/task/mo-283304)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Convex caps with prescribed edges and curvature
 
 ### [mo-287363](https://wiki.lefttosolve.com/api/task/mo-287363)
 
@@ -2238,12 +2208,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Transverse Lyapunov exponents for disk diffeomorphisms
 
-### [mo-295674](https://wiki.lefttosolve.com/api/task/mo-295674)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: (Co)Monad Extension of Lawvere Theories and the Theory of the Tails Bimonad
-
 ### [mo-300604](https://wiki.lefttosolve.com/api/task/mo-300604)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2255,18 +2219,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Small common primitive roots modulo two primes
-
-### [mo-302132](https://wiki.lefttosolve.com/api/task/mo-302132)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 302132
-
-### [mo-302806](https://wiki.lefttosolve.com/api/task/mo-302806)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hyperbolic angle in signature (1,1)
 
 ### [mo-303955](https://wiki.lefttosolve.com/api/task/mo-303955)
 
@@ -2354,12 +2306,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Cups in a bounded strictly convex domain
 
-### [mo-330466](https://wiki.lefttosolve.com/api/task/mo-330466)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-330466
-
 ### [mo-337847](https://wiki.lefttosolve.com/api/task/mo-337847)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2371,12 +2317,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Rational homology of a topological pushout
-
-### [mo-343060](https://wiki.lefttosolve.com/api/task/mo-343060)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zero section of quasi-coherent bundle
 
 ### [mo-349727](https://wiki.lefttosolve.com/api/task/mo-349727)
 
@@ -2390,41 +2330,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is `|{k^{k+1} + (k+1)^k mod p : k = 0, …, p-1}| = (1 - e^{-1}) p + O(√p)`?
 
-### [mo-358050](https://wiki.lefttosolve.com/api/task/mo-358050)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 358050
-
 ### [mo-363061](https://wiki.lefttosolve.com/api/task/mo-363061)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 363061: Subharmonic functions with reasonably non absolute continuous laplacian
 
-### [mo-369074](https://wiki.lefttosolve.com/api/task/mo-369074)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When every closed and connected subset is path connected
-
-### [mo-376778](https://wiki.lefttosolve.com/api/task/mo-376778)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fibonacci products: the identity quoted in the question
-
 ### [mo-378236](https://wiki.lefttosolve.com/api/task/mo-378236)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Joint cycle lengths for a noncrossing permutation and its complement
-
-### [mo-383589](https://wiki.lefttosolve.com/api/task/mo-383589)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: When is a pair of space curves that intersect (plenty) a complete intersection?
 
 ### [mo-389307](https://wiki.lefttosolve.com/api/task/mo-389307)
 
@@ -2449,12 +2365,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is 'weak' Strassen Conjecture true?
-
-### [mo-445397](https://wiki.lefttosolve.com/api/task/mo-445397)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-445397
 
 ### [mo-448407](https://wiki.lefttosolve.com/api/task/mo-448407)
 
