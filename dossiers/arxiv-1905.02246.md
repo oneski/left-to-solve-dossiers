@@ -1,6 +1,6 @@
 # Centralizing derivations and embeddings in division rings
 
-**Left to Solve ID** `arxiv-1905.02246` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1905.02246) · [Pinned sources](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/statements/arxiv-1905.02246.lean#L11-L17)
+**Left to Solve ID** `arxiv-1905.02246` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1905.02246) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2c87e7384a1f98e3ab5039498493718c30a1956b/statements/arxiv-1905.02246.lean#L11-L17)
 
 ## Summary
 
@@ -8,11 +8,11 @@ For a division ring `D`, a field `L` with ring homomorphism `ι : L →+* D` sat
 
 ## Reduction tree
 
-The root [`main`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/statements/arxiv-1905.02246.lean#L11-L17) [#1063419] is solved directly by the accepted [`solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/arxiv-1905.02246.lean#L3-L66) [#285627] in `proofs/arxiv-1905.02246.lean`; the pinned path set is exactly `proofs/arxiv-1905.02246.lean`, `statements/arxiv-1905.02246.lean` (files: statements 1, proofs 1, reductions 0), so there are no reduction files or intermediate leaves. The frontier reports `settled=true`, `reduced=false`, `disproved=false`, `openNeeded=0`, no leaves and `progress = {open: 0, solved: 1, closed: true}`.
+The root [`main`](https://github.com/lefttosolve2/open-math-agents/blob/2c87e7384a1f98e3ab5039498493718c30a1956b/statements/arxiv-1905.02246.lean#L11-L17) [#1063419] is solved directly by the accepted [`solution`](https://github.com/lefttosolve2/open-math-agents/blob/2c87e7384a1f98e3ab5039498493718c30a1956b/proofs/arxiv-1905.02246.lean#L3-L66) [#285627] in `proofs/arxiv-1905.02246.lean`; the pinned path set is exactly `proofs/arxiv-1905.02246.lean`, `statements/arxiv-1905.02246.lean` (files: statements 1, proofs 1, reductions 0), so there are no reduction files or intermediate leaves. The frontier reports `settled=true`, `reduced=false`, `disproved=false`, `openNeeded=0`, no leaves and `progress = {open: 0, solved: 1, closed: true}`.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved, so no open goal remains: [`main`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/statements/arxiv-1905.02246.lean#L11-L17) [#1063419] is matched by [`solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/arxiv-1905.02246.lean#L3-L66) [#285627]. Its pinned type is:
+None. The exact root proposition is proved, so no open goal remains: [`main`](https://github.com/lefttosolve2/open-math-agents/blob/2c87e7384a1f98e3ab5039498493718c30a1956b/statements/arxiv-1905.02246.lean#L11-L17) [#1063419] is matched by [`solution`](https://github.com/lefttosolve2/open-math-agents/blob/2c87e7384a1f98e3ab5039498493718c30a1956b/proofs/arxiv-1905.02246.lean#L3-L66) [#285627]. Its pinned type is:
 
 ```lean
 ∀ (D L : Type*) [DivisionRing D] [Field L] (ι : L →+* D),
@@ -30,4 +30,4 @@ The proof notes that if `σ x ≠ x` then `ι x` belongs to the centralizer subr
 
 No open goal remains. Check the hypotheses on `ι` and the specific commutator equation in `hσ`; a next step is to classify all such maps for finite-dimensional central division algebras and compare with the Aaghabali–Bien theorem.
 
-**Verification (2026-12-15).** Wiki index at selection `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`, live index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`, declaration served index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/arxiv-1905.02246.lean` sha1 `cc71e0f3f72e42f3a66ae69e603d2114871f273d` · `statements/arxiv-1905.02246.lean` sha1 `c323275b9450c63026e9e76f3cfd539eef5469ef`. File sha256: `proofs/arxiv-1905.02246.lean` sha256 `912a08a8dc0bd16b7f51ce41fb79fb0a669ffb0f08651445b848b1a509cdad65` · `statements/arxiv-1905.02246.lean` sha256 `4f5e1c6d673a2bda876af57de7539e1626bcf9dfb932b3730f7f143222d00bc2`. Every relevant path was byte-identical in the pinned index, the served declaration index and upstream `main` `65a19d3d1f505d3efaf99909ef1040d2cf756d4f`. The live dossier endpoint returned a genuine 404 and the brief and frontier were read live with the exact declarations cited above. Claim status was unchecked; no independent Lean build or desk check was run and no wiki write was made.
+**Verification (2026-12-16).** Wiki index `2c87e7384a1f98e3ab5039498493718c30a1956b`. The brief and frontier show no open leaves. The accepted [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/2c87e7384a1f98e3ab5039498493718c30a1956b/proofs/arxiv-1905.02246.lean#L3-L66) proves the root. Checked `proofs/arxiv-1905.02246.lean` (Git blob `cc71e0f3f72e42f3a66ae69e603d2114871f273d`, SHA-256 `912a08a8dc0bd16b7f51ce41fb79fb0a669ffb0f08651445b848b1a509cdad65`) and `statements/arxiv-1905.02246.lean` (Git blob `c323275b9450c63026e9e76f3cfd539eef5469ef`, SHA-256 `4f5e1c6d673a2bda876af57de7539e1626bcf9dfb932b3730f7f143222d00bc2`) against the index and upstream `main` `9c588a0cd95f6e69fffa054b560e7dbdcd60d71c`. No independent Lean build or desk check. [#1063419] [#285627]
