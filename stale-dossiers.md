@@ -354,12 +354,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Preperiods of the Euler zigzag numbers modulo odd prime powers
 
-### [Catalan.pillais_conjecture](https://wiki.lefttosolve.com/api/task/Catalan.pillais_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Catalan's conjecture and related Diophantine equations
-
 ### [CramerConjecture.cramer_conjecture](https://wiki.lefttosolve.com/api/task/CramerConjecture.cramer_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -396,24 +390,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A229110: Sum of non-divisors of n reduced modulo n.
 
-### [OeisA255916.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA255916.conjecture_1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Representations of $n$ as a sum of generalized heptagonal, octagonal, and nonagonal numbers — conjecture 1
-
-### [OeisA64313.conjecture](https://wiki.lefttosolve.com/api/task/OeisA64313.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integer part of area of a regular polygon with $n$ sides each of length 1
-
-### [Erdos59.erdos_59.variants.big_o](https://wiki.lefttosolve.com/api/task/Erdos59.erdos_59.variants.big_o)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 59 — big o
-
 ### [mo-515472](https://wiki.lefttosolve.com/api/task/mo-515472)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -443,12 +419,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A weighted Bernoulli sum exceeds its mean with probability at least `p` (for `p ≤ 1/3`)
-
-### [Erdos1060.erdos_1060.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos1060.erdos_1060.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1060 — ii
 
 ### [oeis-a064591](https://wiki.lefttosolve.com/api/task/oeis-a064591)
 
@@ -504,12 +474,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2611.24563
 
-### [ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform](https://wiki.lefttosolve.com/api/task/ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Uniform Shift-Averaged Two-Point Chowla Theorem
-
 ### [Erdos1109.erdos_1109](https://wiki.lefttosolve.com/api/task/Erdos1109.erdos_1109)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -527,30 +491,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ben Green's Open Problem 40
-
-### [LatinTableau.SimpleGraph.LatinTableauConjecture](https://wiki.lefttosolve.com/api/task/LatinTableau.SimpleGraph.LatinTableauConjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Latin Tableau Conjecture
-
-### [mo-134257](https://wiki.lefttosolve.com/api/task/mo-134257)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On the primitive prime divisors of q^n-1
-
-### [mo-199797](https://wiki.lefttosolve.com/api/task/mo-199797)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Estimating the growth rate of nondeterministic finite automata
-
-### [mo-316709](https://wiki.lefttosolve.com/api/task/mo-316709)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A challenging problem on disjoint cosets
 
 ### [oeis-a007491](https://wiki.lefttosolve.com/api/task/oeis-a007491)
 
@@ -710,12 +650,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A222424: primes at distance 14 bracketing a power of two
 
-### [oeis-a309580](https://wiki.lefttosolve.com/api/task/oeis-a309580)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A309580: primes with one zero in a fundamental period of the Pell numbers mod p
-
 ### [oeis-a336744](https://wiki.lefttosolve.com/api/task/oeis-a336744)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -739,12 +673,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sums of a square and three weighted cubes — conjecture 1
-
-### [opg-does-the-symmetric-chromatic-function-distinguish-trees](https://wiki.lefttosolve.com/api/task/opg-does-the-symmetric-chromatic-function-distinguish-trees)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does the chromatic symmetric function distinguish between trees?
 
 ### [erdos-576](https://wiki.lefttosolve.com/api/task/erdos-576)
 
@@ -902,12 +830,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Four exponentials conjecture
 
-### [mo-285146](https://wiki.lefttosolve.com/api/task/mo-285146)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Noetherian rings as images of finite products of Noetherian domains
-
 ### [mo-462360](https://wiki.lefttosolve.com/api/task/mo-462360)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -979,12 +901,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A161323: Perfect numbers written in base 8.
-
-### [oeis-a164736](https://wiki.lefttosolve.com/api/task/oeis-a164736)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A164736: Number of n-digit cycles of length 5 under the Kaprekar map
 
 ### [oeis-a165659](https://wiki.lefttosolve.com/api/task/oeis-a165659)
 
@@ -1203,12 +1119,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A033932: Least positive m such that n! + m is prime
-
-### [oeis-a065026](https://wiki.lefttosolve.com/api/task/oeis-a065026)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A065026: a(1) = 1; for n>1, a(n) = smallest number that is not a sum or product of any subset of the numbers a(1) to a(n-1).
 
 ### [oeis-a076768](https://wiki.lefttosolve.com/api/task/oeis-a076768)
 

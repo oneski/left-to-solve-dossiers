@@ -1,54 +1,49 @@
+# Latin tableau colorings by the number of row lengths
+
+**Left to Solve ID** `LatinTableau.SimpleGraph.LatinTableauConjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/LatinTableau.SimpleGraph.LatinTableauConjecture)
+
 ## Summary
 
-**Latin Tableau Conjecture** · Left to Solve ID `LatinTableau.SimpleGraph.LatinTableauConjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/LatinTableau.SimpleGraph.LatinTableauConjecture) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.lean#L29-L34) [#964695]
-
-Construct the required graph coloring for Young diagrams with several distinct positive row lengths. [#964695]
+The selected route seeks CDSColorable for the graph attached to each Young diagram. Its two remaining cases distinguish exactly three positive row lengths from at least four. [Imported statement](https://wiki.lefttosolve.com/api/brief/LatinTableau.SimpleGraph.LatinTableauConjecture)
 
 ## Reduction tree
 
-Frontier route [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.lean#L29-L34) [#964695] derives `LatinTableau.SimpleGraph.LatinTableauConjecture` from H1, H2. [#964695]
-Frontier route [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.lean#L1420-L1488) [#2465526] derives `LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2` from H1, H2. [#964694]
-Additional reduction [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.lean#L307-L314) [#1252315] derives `LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2` from H1, H2. [#964694]
-Additional reduction [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.R1.lean#L22-L65) [#2435578] derives `LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1` from H1, H2. [#1252313]
-Additional reduction [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R1.lean#L21-L39) [#2435582] derives `LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2` from H1, H2. [#1252314]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H1.lean#L98) establishes [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.lean#L20-L22) [#964693]. Its target is `∀ (μ : YoungDiagram) (a b : ℕ), (∀ c : ℕ × ℕ, c ∈ μ ↔ c.1 < a ∧ c.2 < b) → μ.toSimpleGraph.CDSColorable`.
+The current route uses LatinTableau.SimpleGraph.LatinTableauConjecture.R1, LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2. Its remaining leaves are listed below.
+
+[`LatinTableau.SimpleGraph.LatinTableauConjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.lean#L29-L34) [#964695] is conditional on `H1 → H2 → type_of% @LatinTableau.SimpleGraph.LatinTableauConjecture`.
+[`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.lean#L307-L314) [#1252315] is conditional on `H1 → H2 → OMA.R_LatinTableau_SimpleGraph_LatinTableauConjecture_R1.H2`.
+[`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.R1.lean#L22-L65) [#2435578] is conditional on `H1 → H2 → OMA.R_LatinTableau_SimpleGraph_LatinTableauConjecture_R1_H2_R1.H1`.
+[`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R1.lean#L21-L39) [#2435582] is conditional on `H1 → H2 → OMA.R_LatinTableau_SimpleGraph_LatinTableauConjecture_R1_H2_R1.H2`.
+[`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R2.lean#L241-L256) [#2676947] is conditional on `H1 → H2 → OMA.R_LatinTableau_SimpleGraph_LatinTableauConjecture_R1_H2_R1.H2`.
+[`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.lean#L1420-L1488) [#2465526] is conditional on `H1 → H2 → OMA.R_LatinTableau_SimpleGraph_LatinTableauConjecture_R1.H2`.
+[Proof of LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H1.lean#L98-L120) [#964693]
 
 ## Open hypotheses
 
-The following route has 2 open leaves. [#964695]
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.lean#L1406-L1411) [#2465524]
 
-[`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.lean#L1406-L1411) [#2465524]
+  `∀ (μ : YoungDiagram), (∃ i₁ i₂ i₃ : ℕ, 0 < μ.rowLen i₃ ∧ μ.rowLen i₃ < μ.rowLen i₂ ∧ μ.rowLen i₂ < μ.rowLen i₁) → (¬ ∃ i₁ i₂ i₃ i₄ : ℕ, 0 < μ.rowLen i₄ ∧ μ.rowLen i₄ < μ.rowLen i₃ ∧ μ.rowLen i₃ < μ.rowLen i₂ ∧ μ.rowLen i₂ < μ.rowLen i₁) → μ.toSimpleGraph.CDSColorable`
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.lean#L1414-L1418) [#2465525]
 
-```lean
-∀ (μ : YoungDiagram), (∃ i₁ i₂ i₃ : ℕ, 0 < μ.rowLen i₃ ∧ μ.rowLen i₃ < μ.rowLen i₂ ∧ μ.rowLen i₂ < μ.rowLen i₁) → (¬ ∃ i₁ i₂ i₃ i₄ : ℕ, 0 < μ.rowLen i₄ ∧ μ.rowLen i₄ < μ.rowLen i₃ ∧ μ.rowLen i₃ < μ.rowLen i₂ ∧ μ.rowLen i₂ < μ.rowLen i₁) → μ.toSimpleGraph.CDSColorable
-```
-
-[`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.lean#L1414-L1418) [#2465525]
-
-```lean
-∀ (μ : YoungDiagram), (∃ i₁ i₂ i₃ i₄ : ℕ, 0 < μ.rowLen i₄ ∧ μ.rowLen i₄ < μ.rowLen i₃ ∧ μ.rowLen i₃ < μ.rowLen i₂ ∧ μ.rowLen i₂ < μ.rowLen i₁) → μ.toSimpleGraph.CDSColorable
-```
+  `∀ (μ : YoungDiagram), (∃ i₁ i₂ i₃ i₄ : ℕ, 0 < μ.rowLen i₄ ∧ μ.rowLen i₄ < μ.rowLen i₃ ∧ μ.rowLen i₃ < μ.rowLen i₂ ∧ μ.rowLen i₂ < μ.rowLen i₁) → μ.toSimpleGraph.CDSColorable`
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Group equal-length rows and expose one rectangular strip at a time. Describe the remaining allowable color sets on columns after each strip and seek compatible matchings for the next block. [#2465524] [#2465525]
+The accepted rectangle argument addresses constant positive row length. The nested split uses witnesses of strict chains of positive lengths. Equal-length rows may occur with arbitrary multiplicity, and zero-length rows do not count.
+
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.lean#L25-L27) [#964694] (open) `∀ (μ : YoungDiagram), (¬ ∃ a b : ℕ, ∀ c : ℕ × ℕ, c ∈ μ ↔ c.1 < a ∧ c.2 < b) → μ.toSimpleGraph.CDSColorable`
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.lean#L298-L300) [#1252313] (open) `∀ (μ : YoungDiagram), (1, 1) ∈ μ → μ.rowLen 1 = μ.rowLen 0 → (¬ ∃ a b : ℕ, ∀ c : ℕ × ℕ, c ∈ μ ↔ c.1 < a ∧ c.2 < b) → μ.toSimpleGraph.CDSColorable`
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.lean#L303-L305) [#1252314] (open) `∀ (μ : YoungDiagram), (1, 1) ∈ μ → μ.rowLen 1 < μ.rowLen 0 → (¬ ∃ a b : ℕ, ∀ c : ℕ × ℕ, c ∈ μ ↔ c.1 < a ∧ c.2 < b) → μ.toSimpleGraph.CDSColorable`
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.R1.lean#L14-L16) [#2435576] (open) `∀ (μ : YoungDiagram) (h : ℕ), TopBlock μ h → (∀ i, h ≤ i → i < μ.colLen 0 → μ.rowLen i = μ.rowLen h) → μ.toSimpleGraph.CDSColorable`
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.R1.lean#L18-L20) [#2435577] (open) `∀ (μ : YoungDiagram) (h : ℕ), TopBlock μ h → (∃ i, h ≤ i ∧ i < μ.colLen 0 ∧ μ.rowLen i < μ.rowLen h) → μ.toSimpleGraph.CDSColorable`
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R1.lean#L13-L15) [#2435580] (open) `∀ (μ : YoungDiagram), Overhang μ → (∀ i, 1 ≤ i → i < μ.colLen 0 → μ.rowLen i = μ.rowLen 1) → μ.toSimpleGraph.CDSColorable`
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R1.lean#L17-L19) [#2435581] (open) `∀ (μ : YoungDiagram), Overhang μ → (∃ i, 2 ≤ i ∧ i < μ.colLen 0 ∧ 0 < μ.rowLen i ∧ μ.rowLen i < μ.rowLen 1) → μ.toSimpleGraph.CDSColorable`
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R2.lean#L230-L233) [#2676945] (open) `∀ (μ : YoungDiagram), (1, 1) ∈ μ → μ.rowLen 1 < μ.rowLen 0 → (¬ ∃ a b : ℕ, ∀ c : ℕ × ℕ, c ∈ μ ↔ c.1 < a ∧ c.2 < b) → 3 ≤ μ.colLen 0 → (∃ i < μ.colLen 0, μ.rowLen i < μ.colLen 0) → μ.rowLen 2 ≤ 2 → μ.toSimpleGraph.CDSColorable`
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R2.lean#L236-L239) [#2676946] (open) `∀ (μ : YoungDiagram), (1, 1) ∈ μ → μ.rowLen 1 < μ.rowLen 0 → (¬ ∃ a b : ℕ, ∀ c : ℕ × ℕ, c ∈ μ ↔ c.1 < a ∧ c.2 < b) → 3 ≤ μ.colLen 0 → (∃ i < μ.colLen 0, μ.rowLen i < μ.colLen 0) → 3 ≤ μ.rowLen 2 → μ.toSimpleGraph.CDSColorable`
+- [`LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2c15a6e8d4d6d721825a886cfe289d7eba71a773/reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.lean#L20-L22) [#964693] (solved) `∀ (μ : YoungDiagram) (a b : ℕ), (∀ c : ℕ × ℕ, c ∈ μ ↔ c.1 < a ∧ c.2 < b) → μ.toSimpleGraph.CDSColorable`
 
 ## Attempts and obstacles
 
-The three-length case excludes a fourth distinct positive length. Repeated rows still contribute separate constraints. [#2465524] [#2465525]
+For the three-length case encode the diagram by three rectangular bands and seek a compatibility lemma for extending a coloring across a band. The proof must check the required color counts globally after extending. For four or more lengths a viable induction would need a band-removal operation preserving those counts. A rectangle coloring alone gives no gluing theorem.
 
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#964695]
-
-Pending work by proof path
-
-- `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-16 at wiki index `2c15a6e8d4d6d721825a886cfe289d7eba71a773` against upstream main `9a2f273a6040bd2ec849bee97abf00adffe0d67f`. Checked paths `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H1.lean` `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.H1.lean` `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.H2.lean` `proofs/LatinTableau.SimpleGraph.LatinTableauConjecture.lean` `reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H1.R1.lean` `reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R1.lean` `reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.H2.R2.lean` `reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R1.lean` `reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.H2.R2.lean` `reductions/LatinTableau.SimpleGraph.LatinTableauConjecture.R1.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.
