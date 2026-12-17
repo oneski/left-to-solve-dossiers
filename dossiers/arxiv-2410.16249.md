@@ -1,35 +1,55 @@
 # Elementary properties of the join rates for composable stepsize schedules
 
-**Left to Solve ID** `arxiv-2410.16249`
+**Left to Solve ID** `arxiv-2410.16249` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2410.16249) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/statements/arxiv-2410.16249.lean#L49-L64)
 
-of Lemma 6 (Benjamin Grimmer, Kevin Shu and Alex L. Wang, "Composing Optimized Stepsize Schedules for Gradient Descent") The paper composes stepsize schedules for gradient descent by three join operations. On the level of convergence rates they act on positive reals by * the s-join `α ⋈ β = 2αβ / (α + β + √(α² + 6αβ + β²))`, * the f-join `α ▷ β = 2αβ / (α + 4β + √(α² + 8αβ))`, and the g-join `β ◁ α` is given by the same expression as `α ▷ β`. Lemma 4 lists the basic properties of these rates, for all `α, β > 0`: the joins are homogeneous of degree one, The exact root is marked proved in the live frontier and is proved by the accepted proof result. [#1070015] [#299755]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2410.16249) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/statements/arxiv-2410.16249.lean#L49-L64) [#1070015]
+of Lemma 6 (Benjamin Grimmer, Kevin Shu and Alex L. Wang, "Composing Optimized Stepsize Schedules for Gradient Descent") The paper composes stepsize schedules for gradient descent by three join operations. On the level of convergence rates they act on positive reals by * the s-join `α ⋈ β = 2αβ / (α + β + √(α² + 6αβ + β²))`, * the f-join `α ▷ β = 2αβ / (α + 4β + √(α² + 8αβ))`, and the g-join `β ◁ α` is given by the same expression as `α ▷ β`. [#1070015]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files: the pinned tree contains only `statements/arxiv-2410.16249.lean` and `proofs/arxiv-2410.16249.lean`. The root [`OMA.S_arxiv_2410_16249.main`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/statements/arxiv-2410.16249.lean#L49-L64) is recorded with status `solved`, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L101-L131) has status `proved`. The statement file defines [`sJoin`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/statements/arxiv-2410.16249.lean#L38), [`fJoin`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/statements/arxiv-2410.16249.lean#L42), [`sMid`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/statements/arxiv-2410.16249.lean#L46), with the root `main` declaration at [lines 49](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/statements/arxiv-2410.16249.lean#L49). The accepted proof file `proofs/arxiv-2410.16249.lean` has 131 lines and provides a compact structured proof (namespace `OMA.Proof_arxiv_2410_16249`); it declares 10 local declarations and the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L101-L131) at lines 101–131. The closing theorem invokes the local declarations [`sJoin_comm`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L19), [`sJoin_mono`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L24), [`fJoin_mono_left`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L38), [`fJoin_mono_right`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L50), [`sJoin_self`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L63), [`sJoin_homog`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L71). Other identifiers visible in the closing proof term include `Real.sqrt`, `Real.lt_sqrt`, `sJoin`, `div_lt_iff`, `mul_pos`, `sub_pos.2`. In the pinned source the closing declaration has result status `proved` and the live frontier reports the exact root as settled. [#1070015] [#299755]
+The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2410.16249.lean#L101-L131) proves [`OMA.S_arxiv_2410_16249.main`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/statements/arxiv-2410.16249.lean#L49-L64) directly. The brief lists no reduction files. [#1070015] [#299755]
 
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:1, closed:true`. [#1070015] [#299755]
+## Open hypotheses
 
-Pinned declarations and source landmarks:
+None. The frontier is closed with no remaining leaves. The pinned statement gives the full declaration below, with its proof omitted. [#1070015] [#299755]
 
-- [`sJoin_comm`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L19) — theorem declared at line 19
-- [`sJoin_mono`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L24) — theorem declared at line 24
-- [`fJoin_mono_left`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L38) — theorem declared at line 38
-- [`fJoin_mono_right`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L50) — theorem declared at line 50
+```lean
+theorem main :
+    (∀ a b : ℝ, 0 < a → 0 < b →
+      (∀ r : ℝ, 0 < r →
+        sJoin (r * a) (r * b) = r * sJoin a b ∧ fJoin (r * a) (r * b) = r * fJoin a b) ∧
+      (∀ a' : ℝ, a < a' → sJoin a b < sJoin a' b ∧ fJoin a b < fJoin a' b) ∧
+      (∀ b' : ℝ, b < b' → sJoin a b < sJoin a b' ∧ fJoin a b < fJoin a b') ∧
+      sJoin a b = sJoin b a ∧
+      sJoin a a = a / (1 + Real.sqrt 2) ∧
+      sJoin a 1 < a ∧
+      fJoin 1 a < a) ∧
+    (∀ k : ℕ,
+      sMid ((1 + Real.sqrt 2) ^ (-(k : ℤ))) ((1 + Real.sqrt 2) ^ (-(k : ℤ))) =
+        1 + (1 + Real.sqrt 2) ^ ((k : ℤ) - 1) ∧
+      sJoin ((1 + Real.sqrt 2) ^ (-(k : ℤ))) ((1 + Real.sqrt 2) ^ (-(k : ℤ))) =
+        (1 + Real.sqrt 2) ^ (-((k : ℤ) + 1)))
+```
 
-## Remaining Lean goal
+## Useful lemmas
 
-None open. The frontier has zero leaves and the root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L101-L131).
-The formal root signature features universal quantification, implication, conjunction, strict inequality, and equality. The statement file's `main` type matches both the live brief's `signature` and `lean` fields after whitespace normalization, which checks the quantifier order, implication direction, and strict versus weak inequalities against the pinned source; no hypothesis or conclusion was altered. [#1070015] [#299755]
+Local declarations named in the closing proof include [`sJoin_self`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2410.16249.lean#L63), [`sJoin_homog`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2410.16249.lean#L71), [`fJoin_homog`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2410.16249.lean#L82), [`sMid_self`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2410.16249.lean#L92). The opening of the proof is shown here. [#299755]
 
-## Proof lead
+```lean
+by
+  refine ⟨fun a b ha hb => ⟨fun r hr => ⟨sJoin_homog ha hb hr, fJoin_homog ha hb hr⟩,
+    fun a' h => ⟨sJoin_mono ha hb h, fJoin_mono_left ha hb h⟩,
+    fun b' h => ⟨?_, fJoin_mono_right ha hb h⟩, sJoin_comm a b, sJoin_self ha, ?_, ?_⟩,
+    fun k => ?_⟩
+  · rw [sJoin_comm a b, sJoin_comm a b']
+    exact sJoin_mono hb ha h
+  · have hs : 1 < Real.sqrt (a ^ 2 + 6 * a * 1 + 1 ^ 2) := by
+      rw [Real.lt_sqrt (by norm_num)]
+```
 
-No proof work remains for this target: the exact root is already proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L101-L131). For a nearby problem, the concrete entry point is [`sJoin_comm`](https://github.com/lefttosolve2/open-math-agents/blob/266f75fb343d2d5db9da39ccda4ab8276c36fa17/proofs/arxiv-2410.16249.lean#L19); match its binders against the quoted root signature and, if the target differs, formalize the missing specialization as a separate lemma next to it rather than reproving the settled statement. The closing proof term also names `Real.sqrt`, `Real.lt_sqrt`, `sJoin`, `div_lt_iff`, which are the first library interfaces to check for a direct adaptation. This is conditional reuse guidance, not a new argument. [#1070015] [#299755]
+## Attempts and obstacles
 
-The formal scope is exactly the Lean declaration in `statements/arxiv-2410.16249.lean` with its local definitions and hypotheses; no semantic strengthening or weakening outside that type was checked, and no reduction files exist for this problem. [#1070015] [#299755]
+To adapt this proof, start with [`sMid_self`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2410.16249.lean#L92). Compare its hypotheses with the values available where `OMA.solution` uses `sMid_self`. A generalization would need to justify that application under the new assumptions. [#1070015] [#299755]
 
-## Verification
-
-Checked 2026-12-15 (UTC) against wiki pinned index `266f75fb343d2d5db9da39ccda4ab8276c36fa17` and upstream `main` `7c4a2fe970c6f87960636a6be25e4281162bc826`. Exact root proof paths: `statements/arxiv-2410.16249.lean` lines 49–64 for the root declaration and `proofs/arxiv-2410.16249.lean` lines 101–131 for the accepted result; no reduction path exists. Pinned Git blobs: `proofs/arxiv-2410.16249.lean` sha1 `97d2fff796b662fd2273df3312eb777df9f33123` (sha256 `d4b17a17e4b1ab723b98a7ee1dcdc07f37516acda6178fcf44fb7b67ca0af776`); `statements/arxiv-2410.16249.lean` sha1 `f18409464b14c2f6e3ddc27b1ba2659b800d0d2d` (sha256 `7bb8dea4ce9311185f1b52f8d0e14ff0453e5349a578de95c4e4017d7f7d2e48`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `7c4a2fe970c6f87960636a6be25e4281162bc826`. The statement and proof files were read in full, root and result types and polarity were matched to the source, citations were matched to live declaration records, and the hypothesis statuses and frontier were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#1070015] [#299755]
+**Verification (2026-12-16).** Wiki index `922a27f35a16174c8eef499da63a16bf703e5755`. Checked the brief and frontier. The files `statements/arxiv-2410.16249.lean` (Git blob `f18409464b14c2f6e3ddc27b1ba2659b800d0d2d`, SHA-256 `7bb8dea4ce9311185f1b52f8d0e14ff0453e5349a578de95c4e4017d7f7d2e48`) and `proofs/arxiv-2410.16249.lean` (Git blob `97d2fff796b662fd2273df3312eb777df9f33123`, SHA-256 `d4b17a17e4b1ab723b98a7ee1dcdc07f37516acda6178fcf44fb7b67ca0af776`) match upstream `main` `f3c2deb8c1a0ea4674ec407cc8326d0b386972fd`. No independent Lean build or desk check. [#1070015] [#299755]

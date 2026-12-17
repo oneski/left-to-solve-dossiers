@@ -1,28 +1,21 @@
 # Gradient of the smoothed discrete total variation
 
-**Left to Solve ID** `arxiv-2310.15359`
+**Left to Solve ID** `arxiv-2310.15359` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2310.15359) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/statements/arxiv-2310.15359.lean#L27-L34)
 
-Mickael Bestard, Emmanuel Franck, Laurent Navoret, and Yannick Privat, *Optimal scenario for road evacuation in an urban environment*, Section 4.1, coordinate gradient of the smoothed discrete TV in equation (19). The partial derivative at a road and time sample adds the contribution of the preceding difference and subtracts that of the following difference. At either endpoint only the incident difference contributes. Time samples are indexed from zero through n, so there are n successive differences per road. The exact root is marked proved in the live frontier and is proved by the accepted proof result. [#1068745] [#296001]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2310.15359) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/statements/arxiv-2310.15359.lean#L27-L34) [#1068745]
+Mickael Bestard, Emmanuel Franck, Laurent Navoret, and Yannick Privat, *Optimal scenario for road evacuation in an urban environment*, Section 4.1, coordinate gradient of the smoothed discrete TV in equation (19). The partial derivative at a road and time sample adds the contribution of the preceding difference and subtracts that of the following difference. At either endpoint only the incident difference contributes. [#1068745]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files: the pinned tree contains only `statements/arxiv-2310.15359.lean` and `proofs/arxiv-2310.15359.lean`. The root [`OMA.S_arxiv_2310_15359.main`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/statements/arxiv-2310.15359.lean#L27-L34) is recorded with status `solved`, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/proofs/arxiv-2310.15359.lean#L69-L70) has status `proved`. The statement file defines [`smoothAbs`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/statements/arxiv-2310.15359.lean#L19), [`smoothSlope`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/statements/arxiv-2310.15359.lean#L21), [`totalVariation`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/statements/arxiv-2310.15359.lean#L23), with the root `main` declaration at [lines 27](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/statements/arxiv-2310.15359.lean#L27). The accepted proof file `proofs/arxiv-2310.15359.lean` has 70 lines and provides a short direct proof (namespace `OMA.P_arxiv_2310_15359`); it declares 3 local declarations and the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/proofs/arxiv-2310.15359.lean#L69-L70) at lines 69–70. The closing theorem invokes the local declarations [`solution_main`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/proofs/arxiv-2310.15359.lean#L23). In the pinned source the closing declaration has result status `proved` and the live frontier reports the exact root as settled. [#1068745] [#296001]
+The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2310.15359.lean#L69-L70) proves [`OMA.S_arxiv_2310_15359.main`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/statements/arxiv-2310.15359.lean#L27-L34) directly. The brief lists no reduction files. [#1068745] [#296001]
 
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:1, closed:true`. [#1068745] [#296001]
+## Open hypotheses
 
-Pinned declarations and source landmarks:
-
-- [`solution_main`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/proofs/arxiv-2310.15359.lean#L23) — theorem declared at line 23
-- [`term_deriv`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/proofs/arxiv-2310.15359.lean#L8) — lemma declared at line 8
-
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/proofs/arxiv-2310.15359.lean#L69-L70).
+None. The frontier is closed with no remaining leaves. The pinned statement gives the full declaration below, with its proof omitted. [#1068745] [#296001]
 
 ```lean
-∀ {R : Type*} [Fintype R] [DecidableEq R]
+theorem main : ∀ {R : Type*} [Fintype R] [DecidableEq R]
     (n : ℕ) (ν : ℝ) (hν : 0 < ν) (u : R → ℕ → ℝ) (r₀ : R)
     (k : ℕ) (hk : k ≤ n),
     HasDerivAt
@@ -31,14 +24,24 @@ None open. The frontier has zero leaves and the root proposition is proved by [`
         (if k < n then smoothSlope ν (u r₀ (k + 1) - u r₀ k) else 0)) 0
 ```
 
-The formal root signature features universal quantification, implication, conjunction, non-strict inequality, strict inequality, and equality. The statement file's `main` type matches both the live brief's `signature` and `lean` fields after whitespace normalization, which checks the quantifier order, implication direction, and strict versus weak inequalities against the pinned source; no hypothesis or conclusion was altered. [#1068745] [#296001]
+## Useful lemmas
 
-## Proof lead
+The closing theorem applies [`solution_main`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2310.15359.lean#L23). This excerpt shows how that helper begins. [#296001]
 
-No proof work remains for this target: the exact root is already proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/proofs/arxiv-2310.15359.lean#L69-L70). For a nearby problem, the concrete entry point is [`solution_main`](https://github.com/lefttosolve2/open-math-agents/blob/010d8dfb506c24764211ece8f990609696750ad5/proofs/arxiv-2310.15359.lean#L23); match its binders against the quoted root signature and, if the target differs, formalize the missing specialization as a separate lemma next to it rather than reproving the settled statement. This is conditional reuse guidance, not a new argument. [#1068745] [#296001]
+```lean
+intro R _ _ n ν hν u r₀ k hk
+  set c : R → ℕ → ℝ := fun r j =>
+    (if r = r₀ ∧ j + 1 = k then 1 else 0) - (if r = r₀ ∧ j = k then 1 else 0) with hc
+  set a : R → ℕ → ℝ := fun r j => u r (j + 1) - u r j with ha
+  have hfun : (fun t => totalVariation n ν
+      (fun r j => u r j + if r = r₀ ∧ j = k then t else 0)) =
+      (fun t => ∑ r, ∑ j ∈ Finset.range n, smoothAbs ν (a r j + c r j * t)) := by
+    funext t
+    unfold totalVariation
+```
 
-The formal scope is exactly the Lean declaration in `statements/arxiv-2310.15359.lean` with its local definitions and hypotheses; no semantic strengthening or weakening outside that type was checked, and no reduction files exist for this problem. [#1068745] [#296001]
+## Attempts and obstacles
 
-## Verification
+To adapt this proof, start with [`solution_main`](https://github.com/lefttosolve2/open-math-agents/blob/922a27f35a16174c8eef499da63a16bf703e5755/proofs/arxiv-2310.15359.lean#L23). Compare its hypotheses with the values available where `OMA.solution` uses `solution_main`. A generalization would need to justify that application under the new assumptions. [#1068745] [#296001]
 
-Checked 2026-12-15 (UTC) against wiki pinned index `010d8dfb506c24764211ece8f990609696750ad5` and upstream `main` `2218d7a7dafb61f84be1998d3643778174caefb8`. Exact root proof paths: `statements/arxiv-2310.15359.lean` lines 27–34 for the root declaration and `proofs/arxiv-2310.15359.lean` lines 69–70 for the accepted result; no reduction path exists. Pinned Git blobs: `proofs/arxiv-2310.15359.lean` sha1 `743cdcfa70ca5ebc2e3c2e6612b15244b182ef22` (sha256 `ee167691dadb42f38238e71f1e2ef5edbf6c5e1de8a78a63707204297ab20d8a`); `statements/arxiv-2310.15359.lean` sha1 `e41955e5cd86f207fe874cfb0626b5e370b4e6ec` (sha256 `b34e475011fb8bf05cd33a7dea176f1a0aa9512049aa22e6a7beb6c9e32d7d99`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `2218d7a7dafb61f84be1998d3643778174caefb8`. The statement and proof files were read in full, root and result types and polarity were matched to the source, citations were matched to live declaration records, and the hypothesis statuses and frontier were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#1068745] [#296001]
+**Verification (2026-12-16).** Wiki index `922a27f35a16174c8eef499da63a16bf703e5755`. Checked the brief and frontier. The files `statements/arxiv-2310.15359.lean` (Git blob `e41955e5cd86f207fe874cfb0626b5e370b4e6ec`, SHA-256 `b34e475011fb8bf05cd33a7dea176f1a0aa9512049aa22e6a7beb6c9e32d7d99`) and `proofs/arxiv-2310.15359.lean` (Git blob `743cdcfa70ca5ebc2e3c2e6612b15244b182ef22`, SHA-256 `ee167691dadb42f38238e71f1e2ef5edbf6c5e1de8a78a63707204297ab20d8a`) match upstream `main` `f3c2deb8c1a0ea4674ec407cc8326d0b386972fd`. No independent Lean build or desk check. [#1068745] [#296001]
