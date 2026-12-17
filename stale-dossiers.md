@@ -1528,12 +1528,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Derived length is at most the number of codegrees (solvable case)
 
-### [arxiv-2204.11472](https://wiki.lefttosolve.com/api/task/arxiv-2204.11472)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2204.11472
-
 ### [arxiv-2305.00279](https://wiki.lefttosolve.com/api/task/arxiv-2305.00279)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1612,12 +1606,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Holomorphic extensions from an affine quadric
 
-### [mo-152946](https://wiki.lefttosolve.com/api/task/mo-152946)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Unbounded orbits of the "strange arithmetic derivative"
-
 ### [mo-168550](https://wiki.lefttosolve.com/api/task/mo-168550)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1636,29 +1624,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Differences associated with differences of primes: are they all 1, 2, 3?
 
-### [mo-230965](https://wiki.lefttosolve.com/api/task/mo-230965)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Singularities of algebraic curves and torsion of the pullback of Kähler differentials
-
 ### [mo-239965](https://wiki.lefttosolve.com/api/task/mo-239965)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Künneth Decomposition of the Relative Diagonal of a Projective Bundle (`mo-239965`)
-
-### [mo-266016](https://wiki.lefttosolve.com/api/task/mo-266016)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are these convex cones polyhedral?
-
-### [mo-302576](https://wiki.lefttosolve.com/api/task/mo-302576)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Jacobian pairs whose degrees have gcd twice a prime
 
 ### [mo-316298](https://wiki.lefttosolve.com/api/task/mo-316298)
 
@@ -1672,35 +1642,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: On covers of groups by cosets
 
-### [mo-330350](https://wiki.lefttosolve.com/api/task/mo-330350)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Colouring k cliques of order k that pairwise share at most one vertex
-
 ### [mo-332985](https://wiki.lefttosolve.com/api/task/mo-332985)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Does a hereditary 2-coloring imply a polychromatic 3-coloring for large edges?
 
-### [mo-368849](https://wiki.lefttosolve.com/api/task/mo-368849)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Formally étale algebras over fields of characteristic zero are ind-étale
-
 ### [mo-429329](https://wiki.lefttosolve.com/api/task/mo-429329)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-429329
-
-### [mo-459060](https://wiki.lefttosolve.com/api/task/mo-459060)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Max-cut from Laplacian
 
 ### [mo-504015](https://wiki.lefttosolve.com/api/task/mo-504015)
 
@@ -1871,12 +1823,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A275676: Number of ordered ways to write n as 4^k*(1+5*x^2+y^2) + z^2, where k,x,y,z are nonnegative integers with x <= y.
-
-### [oeis-a282091](https://wiki.lefttosolve.com/api/task/oeis-a282091)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A282091: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x + y - z a cube of an integer, where x,y,z,w are nonnegative integers with x >= y <= z and x == y (mod 2).
 
 ### [oeis-a282226](https://wiki.lefttosolve.com/api/task/oeis-a282226)
 
@@ -2636,18 +2582,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A362938: dissecting an even-sided regular polygon into a monotile
 
-### [oeis-a363308](https://wiki.lefttosolve.com/api/task/oeis-a363308)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A363308: a(n) is odd iff n is a power of 2 or n = 0
-
-### [oeis-a369275](https://wiki.lefttosolve.com/api/task/oeis-a369275)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a369275
-
 ### [oeis-a370046](https://wiki.lefttosolve.com/api/task/oeis-a370046)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2673,18 +2607,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A396357: Every integer greater than one occurs in the hexagonal spiral starting at two
-
-### [oeis-a397520](https://wiki.lefttosolve.com/api/task/oeis-a397520)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A397520: Lexicographically earliest infinite sequence of distinct nonnegative integers such that each 1-bit in the binary plot of the sequence is a knight's move apart from one, and only one, other 1-bit.
-
-### [oeis-a398792](https://wiki.lefttosolve.com/api/task/oeis-a398792)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A398792: consecutive integers whose Collatz iterates agree, together with their parity counts
 
 ### [OpenQuantumProblem23.hasSICPOVM_71](https://wiki.lefttosolve.com/api/task/OpenQuantumProblem23.hasSICPOVM_71)
 
