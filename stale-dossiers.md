@@ -1064,12 +1064,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: De Polignac's conjecture
 
-### [aist-rank-4x4-matrix-multiplication-char0](https://wiki.lefttosolve.com/api/task/aist-rank-4x4-matrix-multiplication-char0)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can 4×4 matrices be multiplied with 47 multiplications in characteristic 0?
-
 ### [erdos-529](https://wiki.lefttosolve.com/api/task/erdos-529)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1105,18 +1099,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Diagonal multipartite partitions with odd coordinates
-
-### [mo-324203](https://wiki.lefttosolve.com/api/task/mo-324203)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integrals of power towers
-
-### [mo-450427](https://wiki.lefttosolve.com/api/task/mo-450427)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hamiltonian paths in the prime sum graph
 
 ### [mo-499945](https://wiki.lefttosolve.com/api/task/mo-499945)
 
@@ -1323,12 +1305,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 84
-
-### [Erdos1062.erdos_1062.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos1062.erdos_1062.parts.ii)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1062 — ii
 
 ### [Erdos887.erdos_887.parts.ii](https://wiki.lefttosolve.com/api/task/Erdos887.erdos_887.parts.ii)
 
@@ -2124,12 +2100,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-176435
 
-### [mo-176987](https://wiki.lefttosolve.com/api/task/mo-176987)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Entropy of a random partial circulant matrix-vector product
-
 ### [mo-178693](https://wiki.lefttosolve.com/api/task/mo-178693)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2159,12 +2129,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A square matrix over any field is congruent to its transpose
-
-### [mo-217889](https://wiki.lefttosolve.com/api/task/mo-217889)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Periodic cycles of endomorphisms of `ℙⁿ` that miss the critical hypersurface
 
 ### [mo-230767](https://wiki.lefttosolve.com/api/task/mo-230767)
 
@@ -2282,12 +2246,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: On computability of sheafification
 
-### [mo-324164](https://wiki.lefttosolve.com/api/task/mo-324164)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Proper and flat morphism, geometric fibers nonempty, connected, and reduced implies isomorphism?
-
 ### [mo-324422](https://wiki.lefttosolve.com/api/task/mo-324422)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2312,12 +2270,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Rational homology of a topological pushout
 
-### [mo-34692](https://wiki.lefttosolve.com/api/task/mo-34692)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-34692
-
 ### [mo-349727](https://wiki.lefttosolve.com/api/task/mo-349727)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2341,12 +2293,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Positivity of the largest Lyapunov exponent
-
-### [mo-392504](https://wiki.lefttosolve.com/api/task/mo-392504)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Weyl-equivariant quotient-frame map to the G2 flag manifold
 
 ### [mo-40991](https://wiki.lefttosolve.com/api/task/mo-40991)
 
