@@ -1,6 +1,6 @@
 # Ready to submit
 
-**9,525 dossiers waiting to submit.**
+**9,500 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -525,7 +525,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`arxiv-2301.01816`](dossiers/arxiv-2301.01816.md) |
 | [`mo-253403`](dossiers/mo-253403.md) |
 | [`oeis-a357314`](dossiers/oeis-a357314.md) |
-| [`oeis-a308758`](dossiers/oeis-a308758.md) |
 | [`mo-190931`](dossiers/mo-190931.md) |
 | [`oeis-a285279`](dossiers/oeis-a285279.md) |
 | [`mo-365763`](dossiers/mo-365763.md) |
@@ -805,7 +804,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-187168`](dossiers/mo-187168.md) |
 | [`oeis-a273310`](dossiers/oeis-a273310.md) |
 | [`oeis-a326578`](dossiers/oeis-a326578.md) |
-| [`oeis-a308096`](dossiers/oeis-a308096.md) |
 | [`oeis-a277800`](dossiers/oeis-a277800.md) |
 | [`oeis-a085153`](dossiers/oeis-a085153.md) |
 | [`oeis-a205810`](dossiers/oeis-a205810.md) |
@@ -839,7 +837,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a354152`](dossiers/oeis-a354152.md) |
 | [`mo-405008`](dossiers/mo-405008.md) |
 | [`arxiv-2112.13743`](dossiers/arxiv-2112.13743.md) |
-| [`oeis-a308828`](dossiers/oeis-a308828.md) |
 | [`arxiv-2012.14380`](dossiers/arxiv-2012.14380.md) |
 | [`oeis-a321644`](dossiers/oeis-a321644.md) |
 | [`oeis-a002457`](dossiers/oeis-a002457.md) |
@@ -1182,7 +1179,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a289764`](dossiers/oeis-a289764.md) |
 | [`oeis-a257948`](dossiers/oeis-a257948.md) |
 | [`oeis-a363482`](dossiers/oeis-a363482.md) |
-| [`oeis-a309156`](dossiers/oeis-a309156.md) |
 | [`oeis-a329388`](dossiers/oeis-a329388.md) |
 | [`arxiv-2611.01282`](dossiers/arxiv-2611.01282.md) |
 | [`mo-448118`](dossiers/mo-448118.md) |
@@ -1598,7 +1594,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a290412`](dossiers/oeis-a290412.md) |
 | [`oeis-a026876`](dossiers/oeis-a026876.md) |
 | [`oeis-a361129`](dossiers/oeis-a361129.md) |
-| [`oeis-a309696`](dossiers/oeis-a309696.md) |
 | [`mo-293820`](dossiers/mo-293820.md) |
 | [`mo-282226`](dossiers/mo-282226.md) |
 | [`oeis-a340525`](dossiers/oeis-a340525.md) |
@@ -1774,7 +1769,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a295159`](dossiers/oeis-a295159.md) |
 | [`oeis-a350759`](dossiers/oeis-a350759.md) |
 | [`oeis-a246073`](dossiers/oeis-a246073.md) |
-| [`oeis-a309869`](dossiers/oeis-a309869.md) |
 | [`oeis-a298005`](dossiers/oeis-a298005.md) |
 | [`oeis-a378738`](dossiers/oeis-a378738.md) |
 | [`oeis-a101992`](dossiers/oeis-a101992.md) |
@@ -2705,7 +2699,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a361711`](dossiers/oeis-a361711.md) |
 | [`oeis-a131672`](dossiers/oeis-a131672.md) |
 | [`oeis-a201533`](dossiers/oeis-a201533.md) |
-| [`oeis-a310215`](dossiers/oeis-a310215.md) |
 | [`mo-498823`](dossiers/mo-498823.md) |
 | [`oeis-a240359`](dossiers/oeis-a240359.md) |
 | [`oeis-a047972`](dossiers/oeis-a047972.md) |
@@ -4403,8 +4396,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a070318`](dossiers/oeis-a070318.md) |
 | [`arxiv-2512.20878`](dossiers/arxiv-2512.20878.md) |
 | [`oeis-a277152`](dossiers/oeis-a277152.md) |
-| [`oeis-a310102`](dossiers/oeis-a310102.md) |
-| [`oeis-a310529`](dossiers/oeis-a310529.md) |
 | [`oeis-a333565`](dossiers/oeis-a333565.md) |
 | [`arxiv-2405.03472`](dossiers/arxiv-2405.03472.md) |
 | [`oeis-a353944`](dossiers/oeis-a353944.md) |
@@ -4666,7 +4657,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`arxiv-2512.18825`](dossiers/arxiv-2512.18825.md) |
 | [`oeis-a312226`](dossiers/oeis-a312226.md) |
 | [`oeis-a356984`](dossiers/oeis-a356984.md) |
-| [`oeis-a310462`](dossiers/oeis-a310462.md) |
 | [`oeis-a232622`](dossiers/oeis-a232622.md) |
 | [`wp-imbalance-conjecture`](dossiers/wp-imbalance-conjecture.md) |
 | [`oeis-a160686`](dossiers/oeis-a160686.md) |
@@ -4740,7 +4730,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a220030`](dossiers/oeis-a220030.md) |
 | [`oeis-a011946`](dossiers/oeis-a011946.md) |
 | [`mo-497582`](dossiers/mo-497582.md) |
-| [`oeis-a310096`](dossiers/oeis-a310096.md) |
 | [`oeis-a333482`](dossiers/oeis-a333482.md) |
 | [`oeis-a315748`](dossiers/oeis-a315748.md) |
 | [`mo-406957`](dossiers/mo-406957.md) |
@@ -4804,7 +4793,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`arxiv-2310.12748`](dossiers/arxiv-2310.12748.md) |
 | [`mo-509359`](dossiers/mo-509359.md) |
 | [`mo-495690`](dossiers/mo-495690.md) |
-| [`oeis-a311385`](dossiers/oeis-a311385.md) |
 | [`oeis-a235146`](dossiers/oeis-a235146.md) |
 | [`oeis-a313965`](dossiers/oeis-a313965.md) |
 | [`mo-70255`](dossiers/mo-70255.md) |
@@ -4824,7 +4812,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a180632`](dossiers/oeis-a180632.md) |
 | [`oeis-a314140`](dossiers/oeis-a314140.md) |
 | [`mo-487188`](dossiers/mo-487188.md) |
-| [`oeis-a311042`](dossiers/oeis-a311042.md) |
 | [`mo-363621`](dossiers/mo-363621.md) |
 | [`mo-249948`](dossiers/mo-249948.md) |
 | [`oeis-a354571`](dossiers/oeis-a354571.md) |
@@ -5703,7 +5690,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos143.erdos_143.parts.i`](dossiers/Erdos143.erdos_143.parts.i.md) |
 | [`Erdos601.erdos_601.variants.erdos_hajnal_milner_1970`](dossiers/Erdos601.erdos_601.variants.erdos_hajnal_milner_1970.md) |
 | [`oeis-a381242`](dossiers/oeis-a381242.md) |
-| [`oeis-a310640`](dossiers/oeis-a310640.md) |
 | [`oeis-a047926`](dossiers/oeis-a047926.md) |
 | [`oeis-a313682`](dossiers/oeis-a313682.md) |
 | [`oeis-a329024`](dossiers/oeis-a329024.md) |
@@ -5778,7 +5764,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a096732`](dossiers/oeis-a096732.md) |
 | [`arxiv-2601.18715`](dossiers/arxiv-2601.18715.md) |
 | [`oeis-a313981`](dossiers/oeis-a313981.md) |
-| [`oeis-a311593`](dossiers/oeis-a311593.md) |
 | [`oeis-a314929`](dossiers/oeis-a314929.md) |
 | [`oeis-a310089`](dossiers/oeis-a310089.md) |
 | [`oeis-a166103`](dossiers/oeis-a166103.md) |
@@ -5819,7 +5804,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a312484`](dossiers/oeis-a312484.md) |
 | [`oeis-a314024`](dossiers/oeis-a314024.md) |
 | [`mo-486250`](dossiers/mo-486250.md) |
-| [`oeis-a308047`](dossiers/oeis-a308047.md) |
 | [`oeis-a318008`](dossiers/oeis-a318008.md) |
 | [`mo-441514`](dossiers/mo-441514.md) |
 | [`oeis-a229681`](dossiers/oeis-a229681.md) |
@@ -5913,7 +5897,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a384195`](dossiers/oeis-a384195.md) |
 | [`oeis-a227329`](dossiers/oeis-a227329.md) |
 | [`mo-300462`](dossiers/mo-300462.md) |
-| [`oeis-a310040`](dossiers/oeis-a310040.md) |
 | [`arxiv-2611.25447`](dossiers/arxiv-2611.25447.md) |
 | [`oeis-a054688`](dossiers/oeis-a054688.md) |
 | [`oeis-a082528`](dossiers/oeis-a082528.md) |
@@ -5945,7 +5928,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos360.erdos_360.variants.vu`](dossiers/Erdos360.erdos_360.variants.vu.md) |
 | [`mo-415852`](dossiers/mo-415852.md) |
 | [`Bloch.univalentBlochConstant_lower_bound`](dossiers/Bloch.univalentBlochConstant_lower_bound.md) |
-| [`oeis-a308750`](dossiers/oeis-a308750.md) |
 | [`wpc-nivat-conjecture`](dossiers/wpc-nivat-conjecture.md) |
 | [`oeis-a364304`](dossiers/oeis-a364304.md) |
 | [`oeis-a396760`](dossiers/oeis-a396760.md) |
@@ -6139,7 +6121,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`arxiv-2003.13166`](dossiers/arxiv-2003.13166.md) |
 | [`oeis-a271485`](dossiers/oeis-a271485.md) |
 | [`oeis-a077653`](dossiers/oeis-a077653.md) |
-| [`oeis-a310319`](dossiers/oeis-a310319.md) |
 | [`oeis-a270090`](dossiers/oeis-a270090.md) |
 | [`mo-486000`](dossiers/mo-486000.md) |
 | [`oeis-a073165`](dossiers/oeis-a073165.md) |
@@ -6397,7 +6378,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-485321`](dossiers/mo-485321.md) |
 | [`oeis-a376317`](dossiers/oeis-a376317.md) |
 | [`arxiv-2602.13566`](dossiers/arxiv-2602.13566.md) |
-| [`oeis-a307684`](dossiers/oeis-a307684.md) |
 | [`oeis-a365026`](dossiers/oeis-a365026.md) |
 | [`mo-87817`](dossiers/mo-87817.md) |
 | [`oeis-a381707`](dossiers/oeis-a381707.md) |
@@ -6480,7 +6460,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-462543`](dossiers/mo-462543.md) |
 | [`oeis-a269907`](dossiers/oeis-a269907.md) |
 | [`oeis-a287674`](dossiers/oeis-a287674.md) |
-| [`oeis-a310440`](dossiers/oeis-a310440.md) |
 | [`oeis-a267261`](dossiers/oeis-a267261.md) |
 | [`oeis-a076935`](dossiers/oeis-a076935.md) |
 | [`oeis-a334413`](dossiers/oeis-a334413.md) |
@@ -7150,13 +7129,11 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-491555`](dossiers/mo-491555.md) |
 | [`oeis-a185371`](dossiers/oeis-a185371.md) |
 | [`oeis-a321966`](dossiers/oeis-a321966.md) |
-| [`oeis-a308760`](dossiers/oeis-a308760.md) |
 | [`mo-382202`](dossiers/mo-382202.md) |
 | [`oeis-a314840`](dossiers/oeis-a314840.md) |
 | [`mo-375294`](dossiers/mo-375294.md) |
 | [`oeis-a387171`](dossiers/oeis-a387171.md) |
 | [`oeis-a190039`](dossiers/oeis-a190039.md) |
-| [`oeis-a311285`](dossiers/oeis-a311285.md) |
 | [`mo-290901`](dossiers/mo-290901.md) |
 | [`oeis-a005867`](dossiers/oeis-a005867.md) |
 | [`mo-510479`](dossiers/mo-510479.md) |
@@ -7697,7 +7674,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a210456`](dossiers/oeis-a210456.md) |
 | [`oeis-a303112`](dossiers/oeis-a303112.md) |
 | [`oeis-a181480`](dossiers/oeis-a181480.md) |
-| [`oeis-a307872`](dossiers/oeis-a307872.md) |
 | [`oeis-a316586`](dossiers/oeis-a316586.md) |
 | [`mo-279010`](dossiers/mo-279010.md) |
 | [`mo-424474`](dossiers/mo-424474.md) |
@@ -7713,7 +7689,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-85966`](dossiers/mo-85966.md) |
 | [`mo-485642`](dossiers/mo-485642.md) |
 | [`oeis-a153386`](dossiers/oeis-a153386.md) |
-| [`oeis-a310509`](dossiers/oeis-a310509.md) |
 | [`mo-477402`](dossiers/mo-477402.md) |
 | [`oeis-a288710`](dossiers/oeis-a288710.md) |
 | [`oeis-a335038`](dossiers/oeis-a335038.md) |
