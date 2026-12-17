@@ -216,41 +216,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hadamard's conjecture
 
-### [wpc-local-smoothing-conjecture](https://wiki.lefttosolve.com/api/task/wpc-local-smoothing-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sogge’s local smoothing conjecture
-
-### [opg-caccetta-haggkvist-conjecture](https://wiki.lefttosolve.com/api/task/opg-caccetta-haggkvist-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Caccetta-Häggkvist Conjecture
-
-### [oeis-a340230](https://wiki.lefttosolve.com/api/task/oeis-a340230)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A340230: runs of consecutive numbers with doubling numbers of divisors
-
-### [Hilbert5.hilbert_fifth_problem](https://wiki.lefttosolve.com/api/task/Hilbert5.hilbert_fifth_problem)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hilbert's fifth problem
-
 ### [Erdos104.erdos_104](https://wiki.lefttosolve.com/api/task/Erdos104.erdos_104)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 104
-
-### [oeis-a000961](https://wiki.lefttosolve.com/api/task/oeis-a000961)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A000961: powers of primes, a power-sum characterisation
 
 ### [ComplexityTheory.NP_ne_coNP](https://wiki.lefttosolve.com/api/task/ComplexityTheory.NP_ne_coNP)
 
@@ -1102,12 +1072,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Mortality problem for 2 × 2 integer matrices
 
-### [arxiv-1903.09619](https://wiki.lefttosolve.com/api/task/arxiv-1903.09619)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-1903.09619
-
 ### [arxiv-2306.12713](https://wiki.lefttosolve.com/api/task/arxiv-2306.12713)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1331,18 +1295,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A243451: Primes of the form n^2 + 16
-
-### [oeis-a248133](https://wiki.lefttosolve.com/api/task/oeis-a248133)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A248133: Least positive integer m such that m + n divides T(m) + T(n), where T(.) is given by A002426.
-
-### [oeis-a260080](https://wiki.lefttosolve.com/api/task/oeis-a260080)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A260080: Least positive integer k such that prime(k*n)^2 - 2 = prime(i*n)*prime(j*n) for some integers 0 < i < j.
 
 ### [oeis-a260928](https://wiki.lefttosolve.com/api/task/oeis-a260928)
 
@@ -1712,12 +1664,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 363061: Subharmonic functions with reasonably non absolute continuous laplacian
 
-### [mo-389307](https://wiki.lefttosolve.com/api/task/mo-389307)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fixed-point-free compositions of chord reflections on convex bodies
-
 ### [mo-41062](https://wiki.lefttosolve.com/api/task/mo-41062)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1729,12 +1675,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The average and the minimum enclosing ball of constant-weight binary vectors
-
-### [mo-444412](https://wiki.lefttosolve.com/api/task/mo-444412)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is 'weak' Strassen Conjecture true?
 
 ### [mo-448407](https://wiki.lefttosolve.com/api/task/mo-448407)
 
@@ -1760,23 +1700,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: On the Lindelöf degree of the G_δ-topology
 
-### [mo-496608](https://wiki.lefttosolve.com/api/task/mo-496608)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Linear clique bounds for the coordinate product of differences
-
 ### [mo-501488](https://wiki.lefttosolve.com/api/task/mo-501488)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Possible cardinalities of a connected Hausdorff topology
-
-### [mo-509760](https://wiki.lefttosolve.com/api/task/mo-509760)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Do finitely generated perfect-by-nilpotent groups almost split?
 
 ### [mo-512328](https://wiki.lefttosolve.com/api/task/mo-512328)
 
@@ -1801,12 +1729,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Uniform lower bounds for matrix-valued sums of translations on SU(2)
-
-### [mo-95337](https://wiki.lefttosolve.com/api/task/mo-95337)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Subgroups of M-groups
 
 ### [oeis-a002146](https://wiki.lefttosolve.com/api/task/oeis-a002146)
 
@@ -1849,12 +1771,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A188145: Solutions of the equation n" - n' - n = 0, where n' and n" are the first and second arithmetic derivatives (see A003415).
-
-### [oeis-a252593](https://wiki.lefttosolve.com/api/task/oeis-a252593)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A252593: Number of ways to place 8 nonattacking queens on an n X n board
 
 ### [oeis-a256965](https://wiki.lefttosolve.com/api/task/oeis-a256965)
 
