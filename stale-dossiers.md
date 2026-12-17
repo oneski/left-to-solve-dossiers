@@ -2528,18 +2528,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Boundedness of the number of decimal generators of a prime
 
-### [oeis-a133058](https://wiki.lefttosolve.com/api/task/oeis-a133058)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A133058: the Fly straight, dammit recurrence
-
-### [oeis-a139376](https://wiki.lefttosolve.com/api/task/oeis-a139376)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A139376: Mathar's recurrence
-
 ### [oeis-a152020](https://wiki.lefttosolve.com/api/task/oeis-a152020)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2564,42 +2552,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A188145: Solutions of the equation n" - n' - n = 0, where n' and n" are the first and second arithmetic derivatives (see A003415).
 
-### [oeis-a190952](https://wiki.lefttosolve.com/api/task/oeis-a190952)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A190952: Irwin's count of the terms up to n
-
-### [oeis-a224013](https://wiki.lefttosolve.com/api/task/oeis-a224013)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A224013: Number of 3 X n 0..2 arrays with rows nondecreasing and antidiagonals unimodal
-
-### [oeis-a227162](https://wiki.lefttosolve.com/api/task/oeis-a227162)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A227162: Number of n X 3 0,1 arrays indicating 2 X 2 subblocks of some larger (n+1) X 4 binary array having a sum of one or less, with rows and columns of the latter in lexicographically nondecreasing order.
-
-### [oeis-a229244](https://wiki.lefttosolve.com/api/task/oeis-a229244)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A229244: Mathar's recurrence
-
-### [oeis-a241968](https://wiki.lefttosolve.com/api/task/oeis-a241968)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A241968: Number of length 5+3 0..n arrays with no consecutive four elements summing to more than 2*n.
-
-### [oeis-a242429](https://wiki.lefttosolve.com/api/task/oeis-a242429)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A242429: Length of longest chain of nonempty proper subsemigroups of the monoid of partial injective order-preserving functions of a chain with n elements.
-
 ### [oeis-a252593](https://wiki.lefttosolve.com/api/task/oeis-a252593)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2618,23 +2570,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A259678: Primes of the form p(k)^2 + p(m)^2, where k and m are positive integers, and p(.) is the partition function given by A000041.
 
-### [oeis-a261524](https://wiki.lefttosolve.com/api/task/oeis-a261524)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Song's two Zsigmondy-number conjectures in OEIS A261524
-
 ### [oeis-a266951](https://wiki.lefttosolve.com/api/task/oeis-a266951)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Goldbach-related conjecture: A266948(n) > 0 for all n > 1
-
-### [oeis-a267851](https://wiki.lefttosolve.com/api/task/oeis-a267851)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A267851: Decimal representation of the n-th iteration of the Rule 229 elementary cellular automaton starting with a single ON (black) cell.
 
 ### [oeis-a268298](https://wiki.lefttosolve.com/api/task/oeis-a268298)
 
@@ -2642,23 +2582,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A268298: coefficients of Sum_{n in Z} x^n (1 - x^n)^(3n)
 
-### [oeis-a268554](https://wiki.lefttosolve.com/api/task/oeis-a268554)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A268554: Mathar's recurrence
-
 ### [oeis-a305400](https://wiki.lefttosolve.com/api/task/oeis-a305400)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A305400: liminf of A073918(n)/A002110(n) equals 1
-
-### [oeis-a319371](https://wiki.lefttosolve.com/api/task/oeis-a319371)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A319371: wheel orders whose characteristic polynomial has exactly one zero coefficient
 
 ### [oeis-a324275](https://wiki.lefttosolve.com/api/task/oeis-a324275)
 
@@ -2671,18 +2599,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a332937
-
-### [oeis-a338577](https://wiki.lefttosolve.com/api/task/oeis-a338577)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A338577: primes p with (q - p)(r - p) > p, q and r the next two primes
-
-### [oeis-a344962](https://wiki.lefttosolve.com/api/task/oeis-a344962)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A344962: a(n) is the position in A341258 of the reversal of the n-th word in A341258.
 
 ### [oeis-a356431](https://wiki.lefttosolve.com/api/task/oeis-a356431)
 
@@ -2713,12 +2629,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A357735: Least unused k other than the partial sum s(n) with gcd(k, s(n)) > 1
-
-### [oeis-a360254](https://wiki.lefttosolve.com/api/task/oeis-a360254)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a360254
 
 ### [oeis-a362938](https://wiki.lefttosolve.com/api/task/oeis-a362938)
 
