@@ -1,25 +1,34 @@
-# Existence of a lattice family with exponentially many shortest vectors
+# Sparsifying lattices with many points on a sphere
 
-**Left to Solve ID** `arxiv-2410.16660`
+**Left to Solve ID** `arxiv-2410.16660` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2410.16660)
 
-There is a real b > 1 and arbitrarily large n such that an n-dimensional real lattice (ℤ-span of linearly independent vectors in ℝⁿ) has kissing number at least b^n. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/db8e14c76273a10ba83031a530acc7013d906632/statements/arxiv-2410.16660.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2410.16660)
+## Summary
 
-## Reduction and accepted work
+The goal is an exponential lower bound on the number of shortest nonzero vectors of full-rank lattices in arbitrarily large dimensions. [`OMA.S_arxiv_2410_16660.main`](https://github.com/lefttosolve2/open-math-agents/blob/df4b92d16f058dc08d6307750ff951705e749f09/statements/arxiv-2410.16660.lean#L22-L27) [#1070017]
 
-The checked wiki record contains the root statement and no reduction or accepted proof file. The open goal is the root declaration itself.
+## Reduction tree
 
-## Remaining Lean goal
+The current route uses arxiv-2410.16660.R1. Its remaining leaves are listed below.
 
-- `arxiv-2410.16660` · [Lean declaration 1043279](https://wiki.lefttosolve.com/api/decl/1043279) (`OMA.S_arxiv_2410_16660.main`).
+[`arxiv-2410.16660.R1`](https://github.com/lefttosolve2/open-math-agents/blob/df4b92d16f058dc08d6307750ff951705e749f09/reductions/arxiv-2410.16660.R1.lean#L159-L206) [#2701846] is conditional on `H1 → H2 → type_of% @OMA.S_arxiv_2410_16660.main`.
 
-```lean
-∃ b : ℝ, 1 < b ∧ ∀ N : ℕ, ∃ n : ℕ, N ≤ n ∧ ∃ (k : ℕ) (B : Fin k → EuclideanSpace ℝ (Fin n)), LinearIndependent ℝ B ∧ b ^ n ≤ (kissingNumber (Submodule.span ℤ (Set.range B)) : ℝ)
-```
+## Open hypotheses
 
-## Proof lead
+- [`arxiv-2410.16660.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/df4b92d16f058dc08d6307750ff951705e749f09/reductions/arxiv-2410.16660.R1.lean#L13-L20) [#2701840]
 
-Open question of Bennett–Golovnev–Stephens-Davidowitz. Best known lower bound: the Barnes–Wall / Craig / Kabatiansky–Levenshtein constructions yield kissing number ≥ 2^{0.0048 n}, which gives b ≈ 1.0033. In Lean, a natural route: formalize the Barnes–Wall lattice BW_{2^k} (recursive glue code construction) and its minimum weight count 2^{k(k+1)/2 + ...} via Mathlib's `EuclideanSpace`. Minimum existence: use `IsMinOn`, needed since `kissingNumber`'s `∀ w ≠ 0, ‖v‖ ≤ ‖w‖` requires nonempty minimum which Minkowski gives. Trap: `Submodule.span ℤ (Set.range B)` with `LinearIndependent ℝ B` is a genuine rank-k lattice, and the span lives in ℝⁿ; nothing forces k=n, so the construction may embed a lower-dim lattice. This is an unverified research lead.
+  `∃ b : ℝ, 1 < b ∧ ∀ N : ℕ, ∃ n : ℕ, N ≤ n ∧ ∃ (L : Submodule ℤ (EuclideanSpace ℝ (Fin n))) (r : ℝ) (B G : Finset (EuclideanSpace ℝ (Fin n))), DiscreteTopology L ∧ Submodule.span ℝ (L : Set (EuclideanSpace ℝ (Fin n))) = ⊤ ∧ 0 < r ∧ (∀ x, x ∈ B ↔ x ∈ L ∧ ‖x‖ < r) ∧ (∀ x ∈ G, x ∈ L ∧ ‖x‖ = r) ∧ 9 * b ^ n * B.card ≤ (G.card : ℝ)`
+- [`arxiv-2410.16660.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/df4b92d16f058dc08d6307750ff951705e749f09/reductions/arxiv-2410.16660.R1.lean#L26-L34) [#2701841]
 
-## Verification
+  `∀ (n : ℕ) (L : Submodule ℤ (EuclideanSpace ℝ (Fin n))) (B G : Finset (EuclideanSpace ℝ (Fin n))) (q : ℕ), DiscreteTopology L → q.Prime → 2 * B.card < q → G.Nonempty → (∀ x ∈ B, x ∈ L) → (∀ x ∈ G, x ∈ L) → (∀ x ∈ B, x ≠ 0 → ∀ g ∈ G, ∀ a : ℤ, ∀ z ∈ L, (q : ℤ) • z ≠ x + a • g) → ∃ (K : Submodule ℤ (EuclideanSpace ℝ (Fin n))) (S : Finset (EuclideanSpace ℝ (Fin n))), K ≤ L ∧ (∀ x ∈ L, (q : ℤ) • x ∈ K) ∧ (∀ x ∈ B, x ∈ K → x = 0) ∧ S ⊆ G ∧ (∀ x ∈ S, x ∈ K) ∧ G.card ≤ 2 * q * S.card`
 
-Checked 2026-12-07 against wiki index `db8e14c76273a10ba83031a530acc7013d906632`. The wiki reported no existing dossier. Upstream revision `d3b1933a9c2d34036bcfd130ce02211b57c31ed1` has no file at `proofs/arxiv-2410.16660.lean`. The checks cover the indexed declarations and exact proof paths. The proposed lead was not Lean-checked. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2410.16660)
+## Useful lemmas
+
+H1 supplies a sphere with at least 9bⁿ times as many marked points as interior lattice points. H2 asks for a sublattice containing qL that removes the nonzero interior points while retaining at least a 1/(2q) fraction of the marked set.
+
+
+
+## Attempts and obstacles
+
+For H2 choose a uniform linear form on L/qL and pull its kernel back to L. For each g, condition on killing g. The exclusion involving x + ag makes every nonzero bad x nonzero modulo the span of g, giving conditional probability 1/q of killing x. A union bound loses less than half. Sum over g, allowing g itself to vanish modulo q. Formalize finiteness of L/qL first.
+
+Reviewed 2026-12-17 at wiki index `df4b92d16f058dc08d6307750ff951705e749f09` against upstream main `79432d138c3cce19855151c7b341f9dbef6984c2`. Checked paths `proofs/arxiv-2410.16660.R1.H1.lean` `proofs/arxiv-2410.16660.R1.H2.lean` `proofs/arxiv-2410.16660.lean` `reductions/arxiv-2410.16660.R1.lean` `statements/arxiv-2410.16660.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.

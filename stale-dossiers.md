@@ -1746,18 +1746,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Online Boolean matrix–vector (OMv) conjecture
 
-### [arxiv-1912.00614](https://wiki.lefttosolve.com/api/task/arxiv-1912.00614)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Idealness of $k$-wise intersecting families
-
-### [arxiv-2509.07788](https://wiki.lefttosolve.com/api/task/arxiv-2509.07788)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Integer moments of the zeta derivative at its nontrivial zeros
-
 ### [Borsuk.borsuk_conjecture.four](https://wiki.lefttosolve.com/api/task/Borsuk.borsuk_conjecture.four)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1776,23 +1764,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Some conjectures about ranks of elliptic curves over ℚ — rank elkiesKlagsbrun29
 
-### [erdos-580](https://wiki.lefttosolve.com/api/task/erdos-580)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 580
-
 ### [mo-141744](https://wiki.lefttosolve.com/api/task/mo-141744)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Perfect cuboids via sums of consecutive odd numbers
-
-### [mo-144325](https://wiki.lefttosolve.com/api/task/mo-144325)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the trace-zero part of Monsky's characteristic-3 ring stable under the shallow Hecke algebra?
 
 ### [mo-176435](https://wiki.lefttosolve.com/api/task/mo-176435)
 
@@ -1806,23 +1782,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Polynomial realization of analytic flows on the sphere
 
-### [mo-184918](https://wiki.lefttosolve.com/api/task/mo-184918)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Reciprocals of primes followed by a short gap
-
 ### [mo-185777](https://wiki.lefttosolve.com/api/task/mo-185777)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Large Deviations: Exponential decay in normed spaces
-
-### [mo-211315](https://wiki.lefttosolve.com/api/task/mo-211315)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Approximating a real by a ratio of primes
 
 ### [mo-21544](https://wiki.lefttosolve.com/api/task/mo-21544)
 
@@ -1847,12 +1811,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Integrality at infinity under level-preserving slash actions
-
-### [mo-243113](https://wiki.lefttosolve.com/api/task/mo-243113)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 243113: Inverse limit of Noetherian regular local rings
 
 ### [mo-247975](https://wiki.lefttosolve.com/api/task/mo-247975)
 
