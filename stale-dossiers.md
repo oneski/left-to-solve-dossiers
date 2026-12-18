@@ -462,41 +462,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Seymour's r-graph conjecture
 
-### [Erdos41.erdos_41](https://wiki.lefttosolve.com/api/task/Erdos41.erdos_41)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 41
-
-### [Green17.green_17.variants.bklm](https://wiki.lefttosolve.com/api/task/Green17.green_17.variants.bklm)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Bhangale, Khot, Liu and Minzer.
-
-### [mo-388795](https://wiki.lefttosolve.com/api/task/mo-388795)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Hardy–Littlewood-type inequality for primes `(n^2 - n + 4)/2`
-
-### [mo-491762](https://wiki.lefttosolve.com/api/task/mo-491762)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (II)
-
 ### [oeis-a229110](https://wiki.lefttosolve.com/api/task/oeis-a229110)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A229110: Sum of non-divisors of n reduced modulo n.
-
-### [oeis-a288992](https://wiki.lefttosolve.com/api/task/oeis-a288992)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A288992: positions of 0 in A288991
 
 ### [oeis-a289194](https://wiki.lefttosolve.com/api/task/oeis-a289194)
 
