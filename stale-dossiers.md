@@ -1126,29 +1126,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A221211: cousin primes bracketing a power of two
 
-### [oeis-a236968](https://wiki.lefttosolve.com/api/task/oeis-a236968)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A236968: Number of ordered ways to write n = k + m with k > 0 and m > 0 such that 6*k - 1, 6*k + 1 and k + phi(m) are all prime, where phi(.) is Euler's totient function.
-
-### [oeis-a239430](https://wiki.lefttosolve.com/api/task/oeis-a239430)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A prime count and a square count in two summand intervals
-
 ### [oeis-a240775](https://wiki.lefttosolve.com/api/task/oeis-a240775)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A240775: residues n mod 840 for which Mordell's formulas give no solution of 4/n
-
-### [oeis-a245264](https://wiki.lefttosolve.com/api/task/oeis-a245264)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Growth ratio of generations in the tree of Gaussian rationals (A233696 / A245264)
 
 ### [oeis-a258661](https://wiki.lefttosolve.com/api/task/oeis-a258661)
 
@@ -1156,59 +1138,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A258661: four consecutive numbers none of the form p^2 + q
 
-### [oeis-a270390](https://wiki.lefttosolve.com/api/task/oeis-a270390)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Common divisors of powers of two and five
-
-### [oeis-a275412](https://wiki.lefttosolve.com/api/task/oeis-a275412)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A275412: least k with phi(k*n) = phi(k*n+1)
-
-### [oeis-a279756](https://wiki.lefttosolve.com/api/task/oeis-a279756)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A279756: smallest prime p ≥ prime(n) with p ≡ 2 (mod prime(n))
-
 ### [oeis-a282495](https://wiki.lefttosolve.com/api/task/oeis-a282495)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A282495: Number of ways to write n as x^4 + y^2 + z^2 + w^2 with y^2 + 228*y*z + 60*z^2 a square, where x,y,z are nonnegative integers and w is a positive integer.
-
-### [oeis-a301391](https://wiki.lefttosolve.com/api/task/oeis-a301391)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A301391: Number of ways to write n^2 as x^2 + y^2 + z^2 + w^2 with x,y,z,w nonnegative integers and y even such that x^2 - (6*y)^2 = 4^k for some k = 0,1,2,....
-
-### [oeis-a324713](https://wiki.lefttosolve.com/api/task/oeis-a324713)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A324713: Zeros of the XOR of a factorization encoding and its divisor sum
-
-### [oeis-a330731](https://wiki.lefttosolve.com/api/task/oeis-a330731)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A330731: a greedy binary sequence that stays as normal as possible
-
-### [oeis-a340630](https://wiki.lefttosolve.com/api/task/oeis-a340630)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A340630: Minimal sum of an n × n grid of nonnegative integers with distinct von Neumann neighborhood sums
-
-### [oeis-a356275](https://wiki.lefttosolve.com/api/task/oeis-a356275)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A356275: integer products (3 + 1/t_1)^m (3 + 1/t_2)^k
 
 ### [oeis-a357993](https://wiki.lefttosolve.com/api/task/oeis-a357993)
 
