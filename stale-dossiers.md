@@ -1794,18 +1794,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A square matrix over any field is congruent to its transpose
 
-### [mo-230767](https://wiki.lefttosolve.com/api/task/mo-230767)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Subspaces splitting for every primitive element are multiples of the intermediate field
-
-### [mo-239974](https://wiki.lefttosolve.com/api/task/mo-239974)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nonvanishing of the dual Euler totient on boolean intervals of finite groups
-
 ### [mo-241672](https://wiki.lefttosolve.com/api/task/mo-241672)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1830,23 +1818,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Word problem for braid groups with a power relation
 
-### [mo-273933](https://wiki.lefttosolve.com/api/task/mo-273933)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Squarefreeness of leftover Fibonacci factors
-
 ### [mo-287363](https://wiki.lefttosolve.com/api/task/mo-287363)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Vector martingale concentration
-
-### [mo-294576](https://wiki.lefttosolve.com/api/task/mo-294576)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 294576: Goldbach and the subpolynomial primality radius
 
 ### [mo-300604](https://wiki.lefttosolve.com/api/task/mo-300604)
 
@@ -1892,12 +1868,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Unimodality of the specialized Eulerian polynomials of MO322848
 
-### [mo-323387](https://wiki.lefttosolve.com/api/task/mo-323387)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On computability of sheafification
-
 ### [mo-324422](https://wiki.lefttosolve.com/api/task/mo-324422)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1921,12 +1891,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Rational homology of a topological pushout
-
-### [mo-349727](https://wiki.lefttosolve.com/api/task/mo-349727)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can a non-compact manifold become compact by cutting it?
 
 ### [mo-363061](https://wiki.lefttosolve.com/api/task/mo-363061)
 
