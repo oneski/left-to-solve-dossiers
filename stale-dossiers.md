@@ -1366,24 +1366,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2301.01137
 
-### [arxiv-2306.12713](https://wiki.lefttosolve.com/api/task/arxiv-2306.12713)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Oberwolfach problem
-
-### [arxiv-2406.16647](https://wiki.lefttosolve.com/api/task/arxiv-2406.16647)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2406.16647
-
-### [arxiv-2505.04543](https://wiki.lefttosolve.com/api/task/arxiv-2505.04543)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Proper h-conflict-free colourings with h * Delta + 1 colours
-
 ### [arxiv-2609.19038](https://wiki.lefttosolve.com/api/task/arxiv-2609.19038)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1964,12 +1946,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A268298: coefficients of Sum_{n in Z} x^n (1 - x^n)^(3n)
 
-### [oeis-a305400](https://wiki.lefttosolve.com/api/task/oeis-a305400)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A305400: liminf of A073918(n)/A002110(n) equals 1
-
 ### [oeis-a320227](https://wiki.lefttosolve.com/api/task/oeis-a320227)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1988,12 +1964,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A345755: Primes in consecutive logarithm-squared intervals
 
-### [oeis-a349366](https://wiki.lefttosolve.com/api/task/oeis-a349366)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A349366: conjectured scale of prime gaps
-
 ### [oeis-a356431](https://wiki.lefttosolve.com/api/task/oeis-a356431)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2006,23 +1976,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A356851: Smallest unused number sharing a factor with the previous Omega(a(n)) terms
 
-### [oeis-a357433](https://wiki.lefttosolve.com/api/task/oeis-a357433)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A357433: binary string of a(n) plus the running sum appears in the binary concatenation
-
 ### [oeis-a357735](https://wiki.lefttosolve.com/api/task/oeis-a357735)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A357735: Least unused k other than the partial sum s(n) with gcd(k, s(n)) > 1
-
-### [oeis-a396357](https://wiki.lefttosolve.com/api/task/oeis-a396357)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A396357: Every integer greater than one occurs in the hexagonal spiral starting at two
 
 ### [OpenQuantumProblem23.hasSICPOVM_71](https://wiki.lefttosolve.com/api/task/OpenQuantumProblem23.hasSICPOVM_71)
 
@@ -2036,29 +1994,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Infinitude of Wall–Sun–Sun primes — infinite isWallSunSunPrime of disc eq
 
-### [wp-dittert-conjecture](https://wiki.lefttosolve.com/api/task/wp-dittert-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dittert conjecture (Dittert–Hajek conjecture)
-
-### [wp-how-many-puzzles-with-exactly-one-solution-are-minimal](https://wiki.lefttosolve.com/api/task/wp-how-many-puzzles-with-exactly-one-solution-are-minimal)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: How many puzzles with exactly one solution are minimal?
-
 ### [wp-is-oca-the-open-coloring-axiom-consistent-with-2-aleph-0-aleph-2](https://wiki.lefttosolve.com/api/task/wp-is-oca-the-open-coloring-axiom-consistent-with-2-aleph-0-aleph-2)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-is-oca-the-open-coloring-axiom-consistent-with-2-aleph-0-aleph-2
-
-### [wp-journal-of-combinatorial-theory](https://wiki.lefttosolve.com/api/task/wp-journal-of-combinatorial-theory)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Universality problem for C-free graphs
 
 ### [oeis-a122722](https://wiki.lefttosolve.com/api/task/oeis-a122722)
 
