@@ -890,12 +890,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 810
 
-### [Erdos912.erdos_912.variants.tao](https://wiki.lefttosolve.com/api/task/Erdos912.erdos_912.variants.tao)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 912 — tao
-
 ### [LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three](https://wiki.lefttosolve.com/api/task/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1216,35 +1210,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A364246: least novel multiple of a primorial-driven prime product
 
-### [oeis-a365259](https://wiki.lefttosolve.com/api/task/oeis-a365259)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A365259: Permutation conjecture for the greedy forward-gcd sequence
-
 ### [OeisA69191.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA69191.conjecture_1)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Determinant of prime sum indicator matrix — conjecture 1
 
-### [opg-closing-lemma-for-diffeomorphism-dynamical-systems](https://wiki.lefttosolve.com/api/task/opg-closing-lemma-for-diffeomorphism-dynamical-systems)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The closing lemma in the Cʳ topology
-
 ### [opg-matchings-extends-to-hamilton-cycles-in-hypercubes](https://wiki.lefttosolve.com/api/task/opg-matchings-extends-to-hamilton-cycles-in-hypercubes)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Matchings extend to Hamiltonian cycles in hypercubes
-
-### [wp-birkhoff](https://wiki.lefttosolve.com/api/task/wp-birkhoff)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Birkhoff conjecture (billiards)
 
 ### [arxiv-2501.17383](https://wiki.lefttosolve.com/api/task/arxiv-2501.17383)
 
