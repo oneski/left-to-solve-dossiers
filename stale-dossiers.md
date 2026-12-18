@@ -1836,12 +1836,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Transmission of finite projections
 
-### [mo-315114](https://wiki.lefttosolve.com/api/task/mo-315114)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Legendre signs of semiprime values of quadratics
-
 ### [mo-319687](https://wiki.lefttosolve.com/api/task/mo-319687)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1880,12 +1874,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Cups in a bounded strictly convex domain
 
-### [mo-336138](https://wiki.lefttosolve.com/api/task/mo-336138)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Subpolynomial counts of integer points on Weierstrass curves
-
 ### [mo-339346](https://wiki.lefttosolve.com/api/task/mo-339346)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1904,29 +1892,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Rank-two elementary abelian images in GL₄(Fₚ) and their split groups
 
-### [mo-390971](https://wiki.lefttosolve.com/api/task/mo-390971)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Positivity of the largest Lyapunov exponent
-
-### [mo-40991](https://wiki.lefttosolve.com/api/task/mo-40991)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Quotients of residually finite groups by amenable normal subgroups
-
 ### [mo-41062](https://wiki.lefttosolve.com/api/task/mo-41062)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Inflating/Deflating diffeomorphism
-
-### [mo-428302](https://wiki.lefttosolve.com/api/task/mo-428302)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are these CW-complexes homotopy dominated by each other?
 
 ### [mo-433993](https://wiki.lefttosolve.com/api/task/mo-433993)
 
