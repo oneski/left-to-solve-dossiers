@@ -638,29 +638,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A365020: k^5 as a sum of seven positive fifth powers
 
-### [OeisA303656.conjecture](https://wiki.lefttosolve.com/api/task/OeisA303656.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Zhi-Wei Sun's Conjecture (A303656)
-
-### [RingelConjecture.ringel_conjecture](https://wiki.lefttosolve.com/api/task/RingelConjecture.ringel_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ringel's Conjecture
-
 ### [ScholzConjecture.scholz_conjecture](https://wiki.lefttosolve.com/api/task/ScholzConjecture.scholz_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Scholz conjecture on addition chains
-
-### [wp-sunflower-conjecture](https://wiki.lefttosolve.com/api/task/wp-sunflower-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sunflower conjecture
 
 ### [AndrewsCurtis.andrews_curtis_conjecture](https://wiki.lefttosolve.com/api/task/AndrewsCurtis.andrews_curtis_conjecture)
 
@@ -937,18 +919,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A253202: arranging 1..2n in a circle with semiprime adjacent sums
-
-### [oeis-a265482](https://wiki.lefttosolve.com/api/task/oeis-a265482)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A265482: Numbers k such that 16^k - 4^k - 1 is prime.
-
-### [oeis-a272617](https://wiki.lefttosolve.com/api/task/oeis-a272617)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A272617: Concatenation of the numbers from n down to 1 with numbers from 1 to n.
 
 ### [oeis-a316189](https://wiki.lefttosolve.com/api/task/oeis-a316189)
 
