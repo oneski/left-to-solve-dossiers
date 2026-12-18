@@ -1,6 +1,6 @@
 # Ready to submit
 
-**7,000 dossiers waiting to submit.**
+**6,975 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -117,38 +117,13 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-430580`](dossiers/mo-430580.md) |
 | [`mo-225030`](dossiers/mo-225030.md) |
 | [`mo-187446`](dossiers/mo-187446.md) |
-| [`oeis-a377112`](dossiers/oeis-a377112.md) |
-| [`mo-364720`](dossiers/mo-364720.md) |
-| [`mo-383368`](dossiers/mo-383368.md) |
-| [`mo-255626`](dossiers/mo-255626.md) |
-| [`mo-441268`](dossiers/mo-441268.md) |
-| [`mo-408119`](dossiers/mo-408119.md) |
-| [`mo-495803`](dossiers/mo-495803.md) |
-| [`oeis-a367118`](dossiers/oeis-a367118.md) |
-| [`arxiv-2510.24280`](dossiers/arxiv-2510.24280.md) |
 | [`mo-45330`](dossiers/mo-45330.md) |
-| [`arxiv-2611.02012`](dossiers/arxiv-2611.02012.md) |
 | [`mo-435446`](dossiers/mo-435446.md) |
-| [`mo-470917`](dossiers/mo-470917.md) |
-| [`mo-409117`](dossiers/mo-409117.md) |
-| [`mo-284969`](dossiers/mo-284969.md) |
-| [`arxiv-2411.01888`](dossiers/arxiv-2411.01888.md) |
-| [`arxiv-2509.04607`](dossiers/arxiv-2509.04607.md) |
-| [`mo-426884`](dossiers/mo-426884.md) |
-| [`mo-469845`](dossiers/mo-469845.md) |
-| [`mo-370785`](dossiers/mo-370785.md) |
 | [`mo-424041`](dossiers/mo-424041.md) |
-| [`mo-67469`](dossiers/mo-67469.md) |
-| [`mo-108903`](dossiers/mo-108903.md) |
 | [`mo-77844`](dossiers/mo-77844.md) |
 | [`mo-251943`](dossiers/mo-251943.md) |
 | [`mo-477425`](dossiers/mo-477425.md) |
 | [`mo-254059`](dossiers/mo-254059.md) |
-| [`mo-249374`](dossiers/mo-249374.md) |
-| [`mo-288070`](dossiers/mo-288070.md) |
-| [`oeis-a238977`](dossiers/oeis-a238977.md) |
-| [`mo-504268`](dossiers/mo-504268.md) |
-| [`arxiv-2202.11288`](dossiers/arxiv-2202.11288.md) |
 | [`arxiv-2305.12007`](dossiers/arxiv-2305.12007.md) |
 | [`mo-473489`](dossiers/mo-473489.md) |
 | [`mo-229719`](dossiers/mo-229719.md) |
