@@ -1416,18 +1416,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-429329
 
-### [mo-454946](https://wiki.lefttosolve.com/api/task/mo-454946)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can the optimal packing density in the integer lattice be irrational?
-
-### [mo-504015](https://wiki.lefttosolve.com/api/task/mo-504015)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: For a prime, is there always a prime number for which it is a primitive root?
-
 ### [mo-514726](https://wiki.lefttosolve.com/api/task/mo-514726)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1499,12 +1487,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A210533: Number of ways to write 2n = x+y (x,y>0) with x-1 and x+1 both prime, and x and x^3+y^3 both practical.
-
-### [oeis-a210722](https://wiki.lefttosolve.com/api/task/oeis-a210722)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A210722: Number of ways to write n = (2-(n mod 2))p+q+2^k with p, q-1, q+1 all prime, and p-1, p+1, q all practical.
 
 ### [oeis-a212212](https://wiki.lefttosolve.com/api/task/oeis-a212212)
 
@@ -1752,12 +1734,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Word problem for braid groups with a power relation
 
-### [mo-304310](https://wiki.lefttosolve.com/api/task/mo-304310)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Transmission of finite projections
-
 ### [mo-321773](https://wiki.lefttosolve.com/api/task/mo-321773)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1838,12 +1814,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Reflexive symmetrically amenable Banach algebras
 
-### [mo-501488](https://wiki.lefttosolve.com/api/task/mo-501488)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Possible cardinalities of a connected Hausdorff topology
-
 ### [mo-512328](https://wiki.lefttosolve.com/api/task/mo-512328)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1867,18 +1837,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Uniform lower bounds for matrix-valued sums of translations on SU(2)
-
-### [oeis-a002146](https://wiki.lefttosolve.com/api/task/oeis-a002146)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A002146: primes 7 mod 8 reach each odd class number before primes 3 mod 8
-
-### [oeis-a019335](https://wiki.lefttosolve.com/api/task/oeis-a019335)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A019335: Primes with primitive root 5
 
 ### [oeis-a090975](https://wiki.lefttosolve.com/api/task/oeis-a090975)
 
@@ -1909,12 +1867,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A268298: coefficients of Sum_{n in Z} x^n (1 - x^n)^(3n)
-
-### [oeis-a320227](https://wiki.lefttosolve.com/api/task/oeis-a320227)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The two largest exceptional starts in the fibers of OEIS A320227
 
 ### [oeis-a324275](https://wiki.lefttosolve.com/api/task/oeis-a324275)
 
