@@ -1358,29 +1358,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 5 of 5 -->
 
-### [mo-433993](https://wiki.lefttosolve.com/api/task/mo-433993)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The average and the minimum enclosing ball of constant-weight binary vectors
-
-### [mo-446645](https://wiki.lefttosolve.com/api/task/mo-446645)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Counting rectangular tilings with two right isosceles triangles
-
 ### [mo-485169](https://wiki.lefttosolve.com/api/task/mo-485169)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Reflexive symmetrically amenable Banach algebras
-
-### [mo-78233](https://wiki.lefttosolve.com/api/task/mo-78233)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Simultaneous diophantine approximation with polynomial bound
 
 ### [mo-82173](https://wiki.lefttosolve.com/api/task/mo-82173)
 
