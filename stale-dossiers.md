@@ -1782,18 +1782,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 580
 
-### [mo-106408](https://wiki.lefttosolve.com/api/task/mo-106408)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Weak admissibility in algebraic families
-
-### [mo-126549](https://wiki.lefttosolve.com/api/task/mo-126549)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A probability problem
-
 ### [mo-141744](https://wiki.lefttosolve.com/api/task/mo-141744)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1853,12 +1841,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Nonvanishing of the dual Euler totient on boolean intervals of finite groups
-
-### [mo-240347](https://wiki.lefttosolve.com/api/task/mo-240347)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Continuity of the discounted payoff of a scalar diffusion
 
 ### [mo-241672](https://wiki.lefttosolve.com/api/task/mo-241672)
 
