@@ -1542,18 +1542,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A351494: least prime p with n*(p+1)+1 the square of a prime
 
-### [oeis-a353638](https://wiki.lefttosolve.com/api/task/oeis-a353638)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A353638: odd n with A064989(sigma(n)) < A064989(n)
-
-### [oeis-a353639](https://wiki.lefttosolve.com/api/task/oeis-a353639)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A353639: characteristic function of the odd n with A064989(sigma(n)) > A064989(n)
-
 ### [oeis-a355814](https://wiki.lefttosolve.com/api/task/oeis-a355814)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1571,12 +1559,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A370500: Least unused number coprime to the previous term whose sopfr shares a factor with sopfr of it
-
-### [oeis-a387405](https://wiki.lefttosolve.com/api/task/oeis-a387405)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A387405: a(n) = A006530(d) * d for d = A240991(n)
 
 ### [oeis-a387790](https://wiki.lefttosolve.com/api/task/oeis-a387790)
 
@@ -1613,12 +1595,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: wp-consistency
-
-### [wp-lander-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-lander-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lander's conjecture
 
 ### [wpc-omv-conjecture](https://wiki.lefttosolve.com/api/task/wpc-omv-conjecture)
 
