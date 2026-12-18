@@ -1446,12 +1446,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A210533: Number of ways to write 2n = x+y (x,y>0) with x-1 and x+1 both prime, and x and x^3+y^3 both practical.
 
-### [oeis-a212212](https://wiki.lefttosolve.com/api/task/oeis-a212212)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A212212: Array read by antidiagonals: pi(n) + pi(k) - pi(n+k), where pi() = A000720.
-
 ### [oeis-a219433](https://wiki.lefttosolve.com/api/task/oeis-a219433)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1634,36 +1628,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 5 of 5 -->
 
-### [mo-322848](https://wiki.lefttosolve.com/api/task/mo-322848)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Unimodality of the specialized Eulerian polynomials of MO322848
-
-### [mo-327324](https://wiki.lefttosolve.com/api/task/mo-327324)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cups in a bounded strictly convex domain
-
-### [mo-339346](https://wiki.lefttosolve.com/api/task/mo-339346)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rational homology of a topological pushout
-
-### [mo-363061](https://wiki.lefttosolve.com/api/task/mo-363061)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 363061: Subharmonic functions with reasonably non absolute continuous laplacian
-
-### [mo-375835](https://wiki.lefttosolve.com/api/task/mo-375835)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Rank-two elementary abelian images in GL₄(Fₚ) and their split groups
-
 ### [mo-41062](https://wiki.lefttosolve.com/api/task/mo-41062)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1682,29 +1646,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Counting rectangular tilings with two right isosceles triangles
 
-### [mo-448407](https://wiki.lefttosolve.com/api/task/mo-448407)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sequence of numbers related to line-segment intersections
-
-### [mo-474586](https://wiki.lefttosolve.com/api/task/mo-474586)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Extending isomorphisms to automorphisms & the lattices of closed subspaces
-
 ### [mo-485169](https://wiki.lefttosolve.com/api/task/mo-485169)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Reflexive symmetrically amenable Banach algebras
-
-### [mo-512328](https://wiki.lefttosolve.com/api/task/mo-512328)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Equivalence of (AR) and (AR*) for Almost Split Sequences
 
 ### [mo-78233](https://wiki.lefttosolve.com/api/task/mo-78233)
 
@@ -1729,12 +1675,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A090975: Least integer k such that n!+1-k is prime.
-
-### [oeis-a178772](https://wiki.lefttosolve.com/api/task/oeis-a178772)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Counting Fibonacci integers: the Luca–Pomerance–Wagner conjecture (A178772)
 
 ### [oeis-a259678](https://wiki.lefttosolve.com/api/task/oeis-a259678)
 
