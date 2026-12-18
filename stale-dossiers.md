@@ -644,12 +644,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Are different notions of the crossing number the same?
 
-### [opg-diagonal-ramsey-numbers](https://wiki.lefttosolve.com/api/task/opg-diagonal-ramsey-numbers)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Diagonal Ramsey numbers
-
 ### [PrimeTuplesConjecture.prime_tuples_conjecture](https://wiki.lefttosolve.com/api/task/PrimeTuplesConjecture.prime_tuples_conjecture)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1114,59 +1108,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A128930: `a(n) = prime(n) * π(n)`.
 
-### [oeis-a138220](https://wiki.lefttosolve.com/api/task/oeis-a138220)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A138220: Primes of the form `(30k)^(2^m) + 1`
-
 ### [oeis-a152763](https://wiki.lefttosolve.com/api/task/oeis-a152763)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Comparing divisor counts of Catalan numbers near powers of two
 
-### [oeis-a161323](https://wiki.lefttosolve.com/api/task/oeis-a161323)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A161323: Perfect numbers written in base 8.
-
-### [oeis-a165659](https://wiki.lefttosolve.com/api/task/oeis-a165659)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A165659: Numerators of A007504 divided by A033955, starting from the second term of A033955.
-
 ### [oeis-a179479](https://wiki.lefttosolve.com/api/task/oeis-a179479)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A179479: a(n) > 0 for all n
-
-### [oeis-a181487](https://wiki.lefttosolve.com/api/task/oeis-a181487)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A181487: S-abundant numbers
-
-### [oeis-a188672](https://wiki.lefttosolve.com/api/task/oeis-a188672)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A188672: a(n) is the least r > 1 for which the interval (r*n, r*(n+1)) contains no prime powers (p^k, k >= 1), or a(n) = 0 if no such r exists.
-
-### [oeis-a214016](https://wiki.lefttosolve.com/api/task/oeis-a214016)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A214016
-
-### [oeis-a216231](https://wiki.lefttosolve.com/api/task/oeis-a216231)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A216231: Fibonacci with priority for primes
 
 ### [oeis-a221211](https://wiki.lefttosolve.com/api/task/oeis-a221211)
 
@@ -1458,12 +1410,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A238405: a(n) = |{0 < k < n: prime(k) + pi(n-k) is a triangular number}|, where pi(.) is given by A000720.
 
-### [oeis-a243451](https://wiki.lefttosolve.com/api/task/oeis-a243451)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A243451: Primes of the form n^2 + 16
-
 ### [oeis-a260928](https://wiki.lefttosolve.com/api/task/oeis-a260928)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1505,12 +1451,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A355814: least t with exactly n solutions of 1/s^2 + 1/t^2 = 1/p^2 + 1/q^2
-
-### [oeis-a370046](https://wiki.lefttosolve.com/api/task/oeis-a370046)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A370046: least unused number whose binary value is a substring of the running sum
 
 ### [oeis-a370500](https://wiki.lefttosolve.com/api/task/oeis-a370500)
 
