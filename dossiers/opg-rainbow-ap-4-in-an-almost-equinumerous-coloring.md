@@ -1,38 +1,34 @@
-# Rainbow AP(4) in an almost equinumerous coloring
+# Rainbow four-term progressions in balanced colourings
 
-**Left to Solve ID** `opg-rainbow-ap-4-in-an-almost-equinumerous-coloring`
+**Left to Solve ID** `opg-rainbow-ap-4-in-an-almost-equinumerous-coloring` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring)
 
 ## Summary
 
-Every sufficiently large prime cyclic group with an almost equal four-coloring should contain a nondegenerate four-term arithmetic progression having four distinct colors. This dossier concerns the literal Lean target, whose full quantifiers appear below; source commentary may describe a broader conjecture. [Wiki problem](https://wiki.lefttosolve.com/problem/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/statements/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.lean).
+For all sufficiently large primes a nearly balanced four-colouring of the residue field should contain a four-term progression with distinct colours. [`OMA.S_opg_rainbow_ap_4_in_an_almost_equinumerous_coloring.main`](https://github.com/lefttosolve2/open-math-agents/blob/0fdca1af60a815f13d3e39a4369cfb7ce16fe33e/statements/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.lean#L18-L21) [#1219364]
 
 ## Reduction tree
 
-The complete current problem record contains only `statements/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.lean`: the open root `opg-rainbow-ap-4-in-an-almost-equinumerous-coloring` [#1220987] is itself the remaining leaf. There is no indexed reduction route or accepted proof in this record. Closing this root requires the full statement below; no conditional reduction is being treated as a proof.
+The current route uses opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3. Its remaining leaves are listed below.
+
+[`opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3`](https://github.com/lefttosolve2/open-math-agents/blob/0fdca1af60a815f13d3e39a4369cfb7ce16fe33e/reductions/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3.lean#L261-L291) [#2738987] is conditional on `H1 → H2 → type_of% @OMA.S_opg_rainbow_ap_4_in_an_almost_equinumerous_coloring.main`.
 
 ## Open hypotheses
 
-- Node `opg-rainbow-ap-4-in-an-almost-equinumerous-coloring`; declaration `OMA.S_opg_rainbow_ap_4_in_an_almost_equinumerous_coloring.main` [#1220987] ([pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/00f0eea3091f06a08d1e755cf318cd79a1cdbd85/statements/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.lean#L18-L21)). Status: **open**.
+- [`opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/0fdca1af60a815f13d3e39a4369cfb7ce16fe33e/reductions/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3.lean#L238-L242) [#2738985]
 
-```lean
-∃ N : ℕ, ∀ p : ℕ, N ≤ p → p.Prime → ∀ col : ZMod p → Fin 4, AlmostEquinumerous col → ∃ a r : ZMod p, r ≠ 0 ∧ Function.Injective (fun i : Fin 4 => col (a + i.val * r))
-```
+  `∀ p : ℕ, 5 ≤ p → p.Prime → ∀ col : ZMod p → Fin 4, AlmostEquinumerous col → 4 * (∑ c : Fin 4, Set.ncard {x : ZMod p | col x = c} * (Set.ncard {x : ZMod p | col x = c} - 1)) = (p - 1) * (p - 3)`
+- [`opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/0fdca1af60a815f13d3e39a4369cfb7ce16fe33e/reductions/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3.lean#L249-L259) [#2738986]
 
-This is the entire current root goal, not a sibling hypothesis. Symbols are those of its own statement namespace and the Mathlib imports in the pinned source.
+  `∃ N : ℕ, 11 ≤ N ∧ ∀ (p : ℕ) [NeZero p], N ≤ p → p.Prime → ∀ col : ZMod p → Fin 4, AlmostEquinumerous col → (p - 1) * (p - 9) < 2 * ∑ a : ZMod p, ∑ r ∈ (Finset.univ : Finset (ZMod p)).erase 0, (((if col a = col (a + r) then 1 else 0) + (if col a = col (a + 2 * r) then 1 else 0) + (if col a = col (a + 3 * r) then 1 else 0) + (if col (a + r) = col (a + 2 * r) then 1 else 0) + (if col (a + r) = col (a + 3 * r) then 1 else 0) + (if col (a + 2 * r) = col (a + 3 * r) then 1 else 0)) - 1)`
 
 ## Useful lemmas
 
-- [#1220986] `OMA.S_opg_rainbow_ap_4_in_an_almost_equinumerous_coloring.AlmostEquinumerous`: Definition with type `{p : ℕ} (col : ZMod p → Fin 4) : Prop`.
-These are definitions, not proved helper results. Their full bodies and namespace context are in the pinned statement; no cross-problem reuse proof was compared or verified.
+The reduction separates the exact count of equal-colour ordered pairs from a strict inequality summing coincidence statistics over nonzero steps.
 
-**Concrete proof lead (unverified).** Count nondegenerate four-term arithmetic progressions weighted by distinct colors. Use the almost-equinumerous condition to force a positive rainbow count for sufficiently large primes; the error bound must be uniform over all colorings. This proposal has not been compiled or checked by the official Lean proof checker; it is not an accepted proof or a claim of a new result.
+
 
 ## Attempts and obstacles
 
-The failures endpoint returned zero recorded attempts for this problem. This is evidence about the wiki record, not evidence that every proposed approach succeeds. No local Lean proof attempt or computational range is reported by this dossier. The proposed lead still needs a proof of its stated bridge and verification against the exact definitions.
+Proposed counting step. Write p=4q+s with s one or three. The four fibre sizes sum to p, so exactly s sizes are q+1. Substitute these sizes in the ordered-pair sum and simplify each remainder case. For the strict inequality classify progressions by colour multiplicity before estimating their counts.
 
-### Verification
-
-Checked 2026-12-08 for problem `opg-rainbow-ap-4-in-an-almost-equinumerous-coloring`. Wiki index revision: `305ce9bb707b48e7fa50bd6cc6c8a2fefbacba94` (index build `2026-12-08T22:05:03.816Z`). The serial problem, dossier and failures GET records were inspected; the dossier endpoint reported no dossier. No claim, submission, pending-proof queue, or desk availability was checked.
-
-Pinned upstream main revision: `b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6`. Local `statements/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.lean` matches pinned tree blob `1a2af726c4e7b3220fd83e1dd5e200012ef470d2` by Git blob SHA-1, without relying on the local branch revision. The complete upstream proof tree has no `proofs/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.lean` (the root and leaf proof path coincide), and the reduction tree has no route for this root. [Pinned proof directory](https://github.com/lefttosolve2/open-math-agents/tree/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/proofs) · [Pinned statement](https://github.com/lefttosolve2/open-math-agents/blob/b8bfc3beea00b6fd911f5cd67e9dbd5714b860e6/statements/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.lean). This establishes absence at that snapshot, not absence of unpublished or later work.
+Reviewed 2026-12-18 at wiki index `0fdca1af60a815f13d3e39a4369cfb7ce16fe33e` against upstream main `4346cdf39eee68866cca69ee868902b36e12b4c4`. Checked paths `proofs/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3.H1.lean` `proofs/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3.H2.lean` `proofs/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.lean` `reductions/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.R3.lean` `statements/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.
