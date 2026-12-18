@@ -1130,12 +1130,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A014201: lattice points in `x² + xy + y² ≤ n`
 
-### [oeis-a030063](https://wiki.lefttosolve.com/api/task/oeis-a030063)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A030063: Fermat's Diophantine m-tuple: 1 + the product of any two distinct terms is a square.
-
 ### [oeis-a056828](https://wiki.lefttosolve.com/api/task/oeis-a056828)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1160,23 +1154,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A076868: smallest m such that a spherical n-design with m points exists in three dimensions
 
-### [oeis-a088783](https://wiki.lefttosolve.com/api/task/oeis-a088783)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A088783: `n` such that `10 * n^k + 1` is composite for all `k > 0`
-
 ### [oeis-a124129](https://wiki.lefttosolve.com/api/task/oeis-a124129)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A124129
-
-### [oeis-a210452](https://wiki.lefttosolve.com/api/task/oeis-a210452)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A210452: Number of integers k<n with k-1 and k+1 both prime, and k and k*n both practical.
 
 ### [oeis-a217621](https://wiki.lefttosolve.com/api/task/oeis-a217621)
 
@@ -1204,18 +1186,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A256224: permutation conjecture
 
-### [oeis-a287299](https://wiki.lefttosolve.com/api/task/oeis-a287299)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A287299: Number of ways of writing n as a sum of a proper prime power (A246547) and a nonprime squarefree number (A000469).
-
-### [oeis-a293657](https://wiki.lefttosolve.com/api/task/oeis-a293657)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A293657: Base-4 circular primes that are not base-4 repunits.
-
 ### [oeis-a318239](https://wiki.lefttosolve.com/api/task/oeis-a318239)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1233,12 +1203,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A327859: non-squarefree n have a(n) not dividing n
-
-### [oeis-a350755](https://wiki.lefttosolve.com/api/task/oeis-a350755)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A350755: Numbers k such that 11...111 (with k 1's) = (10^k - 1)/9 is a Kaprekar prime.
 
 ### [oeis-a359256](https://wiki.lefttosolve.com/api/task/oeis-a359256)
 
@@ -1557,12 +1521,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A340630: Minimal sum of an n × n grid of nonnegative integers with distinct von Neumann neighborhood sums
-
-### [oeis-a350714](https://wiki.lefttosolve.com/api/task/oeis-a350714)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A350714: Least positive integer m such that m^12*n = x^4 + y^3 + z^2 for some nonnegative integers x,y,z.
 
 ### [oeis-a356275](https://wiki.lefttosolve.com/api/task/oeis-a356275)
 
@@ -2348,12 +2306,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Reflexive symmetrically amenable Banach algebras
 
-### [mo-491978](https://wiki.lefttosolve.com/api/task/mo-491978)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A finitely presented residually finite group that is not virtually residually solvable
-
 ### [mo-495487](https://wiki.lefttosolve.com/api/task/mo-495487)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2378,12 +2330,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MO 76372: rational independence of ratios of logarithms of primes
 
-### [mo-77568](https://wiki.lefttosolve.com/api/task/mo-77568)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MathOverflow 77568
-
 ### [mo-78233](https://wiki.lefttosolve.com/api/task/mo-78233)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -2407,12 +2353,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Uniform lower bounds for matrix-valued sums of translations on SU(2)
-
-### [mo-95848](https://wiki.lefttosolve.com/api/task/mo-95848)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Surjectivity on rational third homology for Serre fibrations
 
 ### [oeis-a002146](https://wiki.lefttosolve.com/api/task/oeis-a002146)
 
