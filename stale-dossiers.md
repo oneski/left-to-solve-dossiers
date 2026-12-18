@@ -1788,12 +1788,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Large Deviations: Exponential decay in normed spaces
 
-### [mo-21544](https://wiki.lefttosolve.com/api/task/mo-21544)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A square matrix over any field is congruent to its transpose
-
 ### [mo-241672](https://wiki.lefttosolve.com/api/task/mo-241672)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1806,41 +1800,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A question about Kolmogorov Superpositions
 
-### [mo-254537](https://wiki.lefttosolve.com/api/task/mo-254537)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dimensions of three unitary irreducibles with an invariant tensor
-
 ### [mo-255318](https://wiki.lefttosolve.com/api/task/mo-255318)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Word problem for braid groups with a power relation
 
-### [mo-287363](https://wiki.lefttosolve.com/api/task/mo-287363)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Vector martingale concentration
-
-### [mo-300604](https://wiki.lefttosolve.com/api/task/mo-300604)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Almost monochromatic point sets
-
 ### [mo-304310](https://wiki.lefttosolve.com/api/task/mo-304310)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Transmission of finite projections
-
-### [mo-319687](https://wiki.lefttosolve.com/api/task/mo-319687)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: How many partition values are prime?
 
 ### [mo-321773](https://wiki.lefttosolve.com/api/task/mo-321773)
 
@@ -1861,12 +1831,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Unimodality of the specialized Eulerian polynomials of MO322848
-
-### [mo-324422](https://wiki.lefttosolve.com/api/task/mo-324422)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On Total Coloring of Regular Graphs
 
 ### [mo-327324](https://wiki.lefttosolve.com/api/task/mo-327324)
 
@@ -1916,12 +1880,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sequence of numbers related to line-segment intersections
 
-### [mo-470376](https://wiki.lefttosolve.com/api/task/mo-470376)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hex: is there a single-stone edge template on every row?
-
 ### [mo-474586](https://wiki.lefttosolve.com/api/task/mo-474586)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1933,12 +1891,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Reflexive symmetrically amenable Banach algebras
-
-### [mo-495487](https://wiki.lefttosolve.com/api/task/mo-495487)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On the Lindelöf degree of the G_δ-topology
 
 ### [mo-501488](https://wiki.lefttosolve.com/api/task/mo-501488)
 
@@ -1952,12 +1904,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Equivalence of (AR) and (AR*) for Almost Split Sequences
 
-### [mo-76372](https://wiki.lefttosolve.com/api/task/mo-76372)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: MO 76372: rational independence of ratios of logarithms of primes
-
 ### [mo-78233](https://wiki.lefttosolve.com/api/task/mo-78233)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1969,12 +1915,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Hyperbolicity of automatic groups without a rank-two free abelian subgroup
-
-### [mo-83769](https://wiki.lefttosolve.com/api/task/mo-83769)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Pro-algebraic completion of the free semigroup on one generator
 
 ### [mo-93179](https://wiki.lefttosolve.com/api/task/mo-93179)
 
@@ -1993,12 +1933,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A019335: Primes with primitive root 5
-
-### [oeis-a076259](https://wiki.lefttosolve.com/api/task/oeis-a076259)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A076259: large gaps between squarefree numbers
 
 ### [oeis-a090975](https://wiki.lefttosolve.com/api/task/oeis-a090975)
 
