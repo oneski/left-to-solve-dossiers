@@ -516,18 +516,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A392116: a(n) = floor(prime(n + 1) / 5) - floor(prime(n) / 5)
 
-### [arxiv-2405.01166](https://wiki.lefttosolve.com/api/task/arxiv-2405.01166)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The e-positivity conjecture for theta graphs (D.G.L. Wang)
-
-### [Erdos322.erdos_322](https://wiki.lefttosolve.com/api/task/Erdos322.erdos_322)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 322
-
 ### [IrvingLeather.irving_leather_pow_two](https://wiki.lefttosolve.com/api/task/IrvingLeather.irving_leather_pow_two)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -644,23 +632,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Scholz conjecture on addition chains
 
-### [AndrewsCurtis.andrews_curtis_conjecture](https://wiki.lefttosolve.com/api/task/AndrewsCurtis.andrews_curtis_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Andrews-Curtis conjecture.
-
 ### [arxiv-2305.11749](https://wiki.lefttosolve.com/api/task/arxiv-2305.11749)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2305.11749
-
-### [arxiv-2511.03668](https://wiki.lefttosolve.com/api/task/arxiv-2511.03668)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Borsuk's conjecture for two-distance sets
 
 ### [arxiv-2611.17855](https://wiki.lefttosolve.com/api/task/arxiv-2611.17855)
 
@@ -674,12 +650,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1109
 
-### [Erdos626.erdos_626.variants.h_odd_conjecture](https://wiki.lefttosolve.com/api/task/Erdos626.erdos_626.variants.h_odd_conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 626 — h odd conjecture
-
 ### [Erdos770.erdos_770.parts.iii](https://wiki.lefttosolve.com/api/task/Erdos770.erdos_770.parts.iii)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -691,12 +661,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Ben Green's Open Problem 40
-
-### [Kourovka.1.40.kourovka_1_40](https://wiki.lefttosolve.com/api/task/Kourovka.1.40.kourovka_1_40)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjecture 1.40
 
 ### [mo-108830](https://wiki.lefttosolve.com/api/task/mo-108830)
 
@@ -938,12 +902,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A375552: permutation of the primes conjecture
 
-### [OeisA120424.conjecture1](https://wiki.lefttosolve.com/api/task/OeisA120424.conjecture1)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Half-Fibonacci sequence — conjecture1
-
 ### [OeisA218585.conjecture_1](https://wiki.lefttosolve.com/api/task/OeisA218585.conjecture_1)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -961,12 +919,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sums of a square and three weighted cubes — conjecture 1
-
-### [wp-de-polignac-s-conjecture](https://wiki.lefttosolve.com/api/task/wp-de-polignac-s-conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: De Polignac's conjecture
 
 ### [erdos-529](https://wiki.lefttosolve.com/api/task/erdos-529)
 
