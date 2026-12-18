@@ -1122,12 +1122,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 4 of 5 -->
 
-### [mo-239965](https://wiki.lefttosolve.com/api/task/mo-239965)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Künneth Decomposition of the Relative Diagonal of a Projective Bundle (`mo-239965`)
-
 ### [mo-316298](https://wiki.lefttosolve.com/api/task/mo-316298)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
