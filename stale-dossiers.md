@@ -1940,53 +1940,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A090975: Least integer k such that n!+1-k is prime.
 
-### [oeis-a092937](https://wiki.lefttosolve.com/api/task/oeis-a092937)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A092937: most frequent prime gaps around even numbers
-
 ### [oeis-a178772](https://wiki.lefttosolve.com/api/task/oeis-a178772)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Counting Fibonacci integers: the Luca–Pomerance–Wagner conjecture (A178772)
-
-### [oeis-a188145](https://wiki.lefttosolve.com/api/task/oeis-a188145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A188145: Solutions of the equation n" - n' - n = 0, where n' and n" are the first and second arithmetic derivatives (see A003415).
-
-### [oeis-a193628](https://wiki.lefttosolve.com/api/task/oeis-a193628)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A193628: Asymptotic integer quotient of twin-prime indices
-
-### [oeis-a205989](https://wiki.lefttosolve.com/api/task/oeis-a205989)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A205989: smallest prime at least 10^n with primitive root 10
-
-### [oeis-a217788](https://wiki.lefttosolve.com/api/task/oeis-a217788)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A217788: Least integer s > p_n such that sum_{k=1}^n p_k*s^(n-k) (the number [p_1,...,p_n] in base s) is prime, where p_k denotes the k-th prime.
-
-### [oeis-a248891](https://wiki.lefttosolve.com/api/task/oeis-a248891)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A248891 conjecture: decreasing n-th roots of lesser twin primes
-
-### [oeis-a256965](https://wiki.lefttosolve.com/api/task/oeis-a256965)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A256965: decimal expansion of sqrt(2) + sqrt(3/2), the opaque square constant
 
 ### [oeis-a259678](https://wiki.lefttosolve.com/api/task/oeis-a259678)
 
