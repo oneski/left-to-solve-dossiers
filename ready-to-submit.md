@@ -1,6 +1,6 @@
 # Ready to submit
 
-**6,775 dossiers waiting to submit.**
+**6,750 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -167,38 +167,13 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-51765`](dossiers/mo-51765.md) |
 | [`mo-45135`](dossiers/mo-45135.md) |
 | [`mo-226552`](dossiers/mo-226552.md) |
-| [`mo-381017`](dossiers/mo-381017.md) |
-| [`oeis-a025187`](dossiers/oeis-a025187.md) |
-| [`mo-412572`](dossiers/mo-412572.md) |
-| [`oeis-a125189`](dossiers/oeis-a125189.md) |
-| [`oeis-a236326`](dossiers/oeis-a236326.md) |
-| [`mo-386263`](dossiers/mo-386263.md) |
-| [`oeis-a113052`](dossiers/oeis-a113052.md) |
 | [`oeis-a095720`](dossiers/oeis-a095720.md) |
 | [`mo-482640`](dossiers/mo-482640.md) |
-| [`mo-426416`](dossiers/mo-426416.md) |
-| [`mo-293903`](dossiers/mo-293903.md) |
-| [`mo-510477`](dossiers/mo-510477.md) |
-| [`mo-477118`](dossiers/mo-477118.md) |
-| [`mo-393568`](dossiers/mo-393568.md) |
-| [`mo-404966`](dossiers/mo-404966.md) |
-| [`mo-295565`](dossiers/mo-295565.md) |
 | [`mo-462388`](dossiers/mo-462388.md) |
-| [`mo-496110`](dossiers/mo-496110.md) |
-| [`mo-404184`](dossiers/mo-404184.md) |
 | [`mo-255631`](dossiers/mo-255631.md) |
-| [`mo-438560`](dossiers/mo-438560.md) |
-| [`mo-323413`](dossiers/mo-323413.md) |
-| [`mo-328103`](dossiers/mo-328103.md) |
-| [`arxiv-2502.18575`](dossiers/arxiv-2502.18575.md) |
 | [`mo-446657`](dossiers/mo-446657.md) |
 | [`oeis-a329813`](dossiers/oeis-a329813.md) |
 | [`oeis-a290527`](dossiers/oeis-a290527.md) |
-| [`arxiv-2609.32786`](dossiers/arxiv-2609.32786.md) |
-| [`mo-401206`](dossiers/mo-401206.md) |
-| [`mo-490088`](dossiers/mo-490088.md) |
-| [`oeis-a372288`](dossiers/oeis-a372288.md) |
-| [`mo-245309`](dossiers/mo-245309.md) |
 | [`mo-299064`](dossiers/mo-299064.md) |
 | [`arxiv-2302.06224`](dossiers/arxiv-2302.06224.md) |
 | [`mo-467990`](dossiers/mo-467990.md) |
