@@ -1338,23 +1338,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Polynomial realization of analytic flows on the sphere
 
-### [mo-185777](https://wiki.lefttosolve.com/api/task/mo-185777)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Large Deviations: Exponential decay in normed spaces
-
 ### [mo-241672](https://wiki.lefttosolve.com/api/task/mo-241672)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Integrality at infinity under level-preserving slash actions
-
-### [mo-247975](https://wiki.lefttosolve.com/api/task/mo-247975)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A question about Kolmogorov Superpositions
 
 ### [mo-321773](https://wiki.lefttosolve.com/api/task/mo-321773)
 
@@ -1369,12 +1357,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: Does shifted conjugacy still give you free self-distributive algebras on one generator for quotient groups of the braid groups?
 
 <!-- Page 5 of 5 -->
-
-### [mo-41062](https://wiki.lefttosolve.com/api/task/mo-41062)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Inflating/Deflating diffeomorphism
 
 ### [mo-433993](https://wiki.lefttosolve.com/api/task/mo-433993)
 
