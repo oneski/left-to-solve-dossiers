@@ -608,41 +608,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 <!-- Page 2 of 5 -->
 
-### [LatinTableau.SimpleGraph.LatinTableauConjecture](https://wiki.lefttosolve.com/api/task/LatinTableau.SimpleGraph.LatinTableauConjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Latin Tableau Conjecture
-
-### [mo-311964](https://wiki.lefttosolve.com/api/task/mo-311964)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Chebyshev-like Problem for Plucker Coordinates
-
 ### [mo-315679](https://wiki.lefttosolve.com/api/task/mo-315679)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Chen primes and permutations
-
-### [mo-433746](https://wiki.lefttosolve.com/api/task/mo-433746)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Even eigenfunctions of the Dirichlet half-Laplacian on an interval
-
-### [mo-461569](https://wiki.lefttosolve.com/api/task/mo-461569)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Squares with digit sum 9
-
-### [oeis-a005809](https://wiki.lefttosolve.com/api/task/oeis-a005809)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A005809: a(n) = binomial(3n,n).
 
 ### [oeis-a047160](https://wiki.lefttosolve.com/api/task/oeis-a047160)
 
@@ -890,12 +860,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 810
 
-### [LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three](https://wiki.lefttosolve.com/api/task/LanderParkinSelfridge.lander_parkin_selfridge.variants.five_three)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Lander, Parkin, and Selfridge Conjecture — five three
-
 ### [mo-302465](https://wiki.lefttosolve.com/api/task/mo-302465)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -926,12 +890,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A006512: Greater of twin primes
 
-### [oeis-a020700](https://wiki.lefttosolve.com/api/task/oeis-a020700)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A020700: Numbers k such that k + sum of its prime factors = (k+1) + sum of its prime factors.
-
 ### [oeis-a068869](https://wiki.lefttosolve.com/api/task/oeis-a068869)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -949,24 +907,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Positive square plus positive squarefree representation levels
-
-### [oeis-a140454](https://wiki.lefttosolve.com/api/task/oeis-a140454)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A140454: number of primes p less than 10^n such that p^2-2 is prime
-
-### [oeis-a166051](https://wiki.lefttosolve.com/api/task/oeis-a166051)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A166051: Nonsquare integers of the form 4n+1 for which Sum_{i=1..u} J(i,4n+1) is never negative for any u in range [1,(2n)], where J(i,k) is the Jacobi symbol.
-
-### [oeis-a174056](https://wiki.lefttosolve.com/api/task/oeis-a174056)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A174056: Prime sums of three Mersenne primes. Primes in A174055.
 
 ### [oeis-a182481](https://wiki.lefttosolve.com/api/task/oeis-a182481)
 
