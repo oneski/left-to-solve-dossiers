@@ -830,12 +830,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sums of a square and three weighted cubes — conjecture 1
 
-### [erdos-529](https://wiki.lefttosolve.com/api/task/erdos-529)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 529
-
 ### [Erdos1057.erdos_1057.variants.agp_lower_bound](https://wiki.lefttosolve.com/api/task/Erdos1057.erdos_1057.variants.agp_lower_bound)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1144,53 +1138,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A282495: Number of ways to write n as x^4 + y^2 + z^2 + w^2 with y^2 + 228*y*z + 60*z^2 a square, where x,y,z are nonnegative integers and w is a positive integer.
 
-### [oeis-a357993](https://wiki.lefttosolve.com/api/task/oeis-a357993)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A357993: An upper bound for positions of powers of two
-
-### [oeis-a365861](https://wiki.lefttosolve.com/api/task/oeis-a365861)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A365861: a(1) = 4; a(n) is the first unlisted semiprime k with |k - a(n-1)| and k + a(n-1) semiprime
-
-### [oeis-a366021](https://wiki.lefttosolve.com/api/task/oeis-a366021)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A self-referential factor-sharing permutation (OEIS A366021)
-
-### [oeis-a368559](https://wiki.lefttosolve.com/api/task/oeis-a368559)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A368559: least unused number containing the digits of the previous difference
-
 ### [oeis-a379441](https://wiki.lefttosolve.com/api/task/oeis-a379441)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A379441: smallest unused number sharing a factor, with prime exponents differing by one
-
-### [oeis-a391938](https://wiki.lefttosolve.com/api/task/oeis-a391938)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A391938: numbers k not divisible by p^p with A373842(k) >= k
-
-### [oeis-a393111](https://wiki.lefttosolve.com/api/task/oeis-a393111)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A393111: Simmons' conjecture, no base-10 palindrome is a k-th power with k ≥ 5
-
-### [oeis-a398551](https://wiki.lefttosolve.com/api/task/oeis-a398551)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A398551: Even numbers that are not sums of two isolated primes.
 
 ### [OeisA160324.conjecture3](https://wiki.lefttosolve.com/api/task/OeisA160324.conjecture3)
 
@@ -1215,12 +1167,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Pebbling a cartesian product (Graham's conjecture)
-
-### [wpc-mortality-2x2](https://wiki.lefttosolve.com/api/task/wpc-mortality-2x2)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mortality problem for 2 × 2 integer matrices
 
 ### [arxiv-2610.34772](https://wiki.lefttosolve.com/api/task/arxiv-2610.34772)
 
