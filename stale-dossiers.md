@@ -462,12 +462,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Seymour's r-graph conjecture
 
-### [arxiv-1809.08324](https://wiki.lefttosolve.com/api/task/arxiv-1809.08324)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Short directed cycles in bipartite digraphs
-
 ### [Erdos41.erdos_41](https://wiki.lefttosolve.com/api/task/Erdos41.erdos_41)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -516,18 +510,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A392116: a(n) = floor(prime(n + 1) / 5) - floor(prime(n) / 5)
 
-### [IrvingLeather.irving_leather_pow_two](https://wiki.lefttosolve.com/api/task/IrvingLeather.irving_leather_pow_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Irving–Leather conjecture on stable matchings — irving leather pow two
-
-### [mo-242299](https://wiki.lefttosolve.com/api/task/mo-242299)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Intervals of finite groups versus subgroup lattices
-
 ### [mo-366273](https://wiki.lefttosolve.com/api/task/mo-366273)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -557,18 +539,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Sum of squares of divisors of $n$
-
-### [OeisA55487.conjecture](https://wiki.lefttosolve.com/api/task/OeisA55487.conjecture)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Least $m$ such that $\phi(m) = n!$
-
-### [opg-coloring-and-immersion](https://wiki.lefttosolve.com/api/task/opg-coloring-and-immersion)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Coloring and immersion
 
 ### [opg-decomposing-a-connected-graph-into-paths](https://wiki.lefttosolve.com/api/task/opg-decomposing-a-connected-graph-into-paths)
 
@@ -601,12 +571,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Chen primes and permutations
-
-### [oeis-a047160](https://wiki.lefttosolve.com/api/task/oeis-a047160)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A047160: least `m ≥ 0` such that `n-m` and `n+m` are both prime, or `-1` if none exists.
 
 ### [oeis-a063535](https://wiki.lefttosolve.com/api/task/oeis-a063535)
 
@@ -667,24 +631,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 108830: When are k-sectors of a Lie groupoid a manifold?
-
-### [mo-161149](https://wiki.lefttosolve.com/api/task/mo-161149)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Relations between the cohomology of discrete groups and of profinite groups
-
-### [mo-491655](https://wiki.lefttosolve.com/api/task/mo-491655)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On a_n(x)=sum_{i,j=0}^n binom(n,i)^2 binom(n,j)^2 binom(i+j,i) x^{i+j} (I)
-
-### [oeis-a033810](https://wiki.lefttosolve.com/api/task/oeis-a033810)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A033810: Birthday problem
 
 ### [oeis-a071387](https://wiki.lefttosolve.com/api/task/oeis-a071387)
 
