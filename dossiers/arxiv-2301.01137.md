@@ -1,30 +1,32 @@
-# arxiv-2301.01137
+# Berge extremal numbers and clique counts
 
-**Left to Solve ID** `arxiv-2301.01137`
+**Left to Solve ID** `arxiv-2301.01137` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2301.01137)
 
-Compare a colored-edge extremal graph objective with the extremal number of cliques avoiding a fixed graph. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/statements/arxiv-2301.01137.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2301.01137)
+## Summary
 
-## Reduction and accepted work
+For k at least three and below the chromatic number of F, the target is eventual equality of the Berge extremal number and the maximum k-clique count in an F-free graph. [`OMA.S_arxiv_2301_01137.main`](https://github.com/lefttosolve2/open-math-agents/blob/415755519cf633c9f901f42fcf20977707cacbb4/statements/arxiv-2301.01137.lean#L21-L25) [#1067500]
 
-The pinned route splits the root into the exact open hypotheses below. Each is a sufficient input to the reduction only together with its sibling inputs. [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/arxiv-2301.01137.R1.lean). No accepted sibling proof file was found on this selected route in the pinned upstream proof tree.
+## Reduction tree
 
-## Remaining Lean goal
+The current route uses arxiv-2301.01137.R1. Its remaining leaves are listed below.
 
-- `arxiv-2301.01137.R1.H1` · [pinned declaration 956027](https://wiki.lefttosolve.com/api/decl/956027).
+[`arxiv-2301.01137.R1`](https://github.com/lefttosolve2/open-math-agents/blob/415755519cf633c9f901f42fcf20977707cacbb4/reductions/arxiv-2301.01137.R1.lean#L240-L251) [#989238] is conditional on `H1 → H2 → type_of% @OMA.S_arxiv_2301_01137.main`.
+[Proof of arxiv-2301.01137.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/415755519cf633c9f901f42fcf20977707cacbb4/proofs/arxiv-2301.01137.R1.H1.lean#L5121-L5122) [#989232]
 
-```lean
-∀ (m : ℕ) (F : SimpleGraph (Fin m)) (k : ℕ), 3 ≤ k → (k : ℕ∞) < F.chromaticNumber → ∃ C N : ℕ, ∀ n : ℕ, N ≤ n → ∃ G B : SimpleGraph (Fin n), B ≤ G ∧ ¬ContainsCopy F G ∧ G.edgeSet.ncard - B.edgeSet.ncard ≤ C ∧ ∀ G' B' : SimpleGraph (Fin n), B' ≤ G' → ¬ContainsCopy F G' → G'.edgeSet.ncard - B'.edgeSet.ncard + (B'.cliqueFinset k).card ≤ G.edgeSet.ncard - B.edgeSet.ncard + (B.cliqueFinset k).card
-```
-- `arxiv-2301.01137.R1.H2` · [pinned declaration 956028](https://wiki.lefttosolve.com/api/decl/956028).
+## Open hypotheses
 
-```lean
-∀ (m : ℕ) (F : SimpleGraph (Fin m)) (k : ℕ), 3 ≤ k → (k : ℕ∞) < F.chromaticNumber → ∀ C : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ G B : SimpleGraph (Fin n), B ≤ G → ¬ContainsCopy F G → G.edgeSet.ncard - B.edgeSet.ncard ≤ C → G.edgeSet.ncard - B.edgeSet.ncard + (B.cliqueFinset k).card ≤ cliqueExtremal F k n
-```
+- [`arxiv-2301.01137.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/415755519cf633c9f901f42fcf20977707cacbb4/reductions/arxiv-2301.01137.R1.lean#L21-L25) [#989233]
 
-## Proof lead
+  `∀ (m : ℕ) (F : SimpleGraph (Fin m)) (k : ℕ), 3 ≤ k → (k : ℕ∞) < F.chromaticNumber → ∀ C : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ G B : SimpleGraph (Fin n), B ≤ G → ¬ContainsCopy F G → G.edgeSet.ncard - B.edgeSet.ncard ≤ C → G.edgeSet.ncard - B.edgeSet.ncard + (B.cliqueFinset k).card ≤ cliqueExtremal F k n`
 
-For H1, prove existence of an optimizer whose surplus edges G\B are bounded independently of n. For H2, show every bounded-surplus pair has objective at most cliqueExtremal eventually. Preserve the order ∀C ∃N in H2; a single finite enumeration cannot supply it. This is an unverified research lead; no new computation or Lean check was run for this dossier.
+## Useful lemmas
 
-## Verification
+The accepted H1 proof supplies an optimizing pair B ≤ G with at most C edges removed from the F-free graph G. H2 must bound the sum of the removed edge count and the surviving k-clique count for every fixed C and all sufficiently large orders.
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier and an open problem. Upstream revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/arxiv-2301.01137.lean`, `proofs/arxiv-2301.01137.R1.H1.lean`, `proofs/arxiv-2301.01137.R1.H2.lean`. The complete upstream proof-tree listing was checked for those exact paths; leaf statements use the pinned wiki declaration records rather than downloaded full sources. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2301.01137)
+- [`arxiv-2301.01137.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/415755519cf633c9f901f42fcf20977707cacbb4/reductions/arxiv-2301.01137.R1.lean#L12-L18) [#989232] (solved) `∀ (m : ℕ) (F : SimpleGraph (Fin m)) (k : ℕ), 3 ≤ k → (k : ℕ∞) < F.chromaticNumber → ∃ C N : ℕ, ∀ n : ℕ, N ≤ n → ∃ G B : SimpleGraph (Fin n), B ≤ G ∧ ¬ContainsCopy F G ∧ G.edgeSet.ncard - B.edgeSet.ncard ≤ C ∧ ∀ G' B' : SimpleGraph (Fin n), B' ≤ G' → ¬ContainsCopy F G' → G'.edgeSet.ncard - B'.edgeSet.ncard + (B'.cliqueFinset k).card ≤ G.edgeSet.ncard - B.edgeSet.ncard + (B.cliqueFinset k).card`
+
+## Attempts and obstacles
+
+First handle pairs where the removed edges admit distinct k-cliques of G containing them. Those cliques are absent from B and pay for the entire edge deficit. Hall’s condition follows if every removed edge is in at least C cliques of G. The missing case has a low-clique edge and requires slack below the global extremal count.
+
+Reviewed 2026-12-17 at wiki index `415755519cf633c9f901f42fcf20977707cacbb4` against upstream main `32c71085e3cd9ba3e36ba1809d114655876ad26b`. Checked paths `proofs/arxiv-2301.01137.R1.H1.lean` `proofs/arxiv-2301.01137.R1.H2.lean` `proofs/arxiv-2301.01137.lean` `reductions/arxiv-2301.01137.R1.lean` `statements/arxiv-2301.01137.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.
