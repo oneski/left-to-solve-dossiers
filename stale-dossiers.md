@@ -716,12 +716,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 810
 
-### [mo-302465](https://wiki.lefttosolve.com/api/task/mo-302465)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A refinement of Lagrange's four-square theorem
-
 ### [mo-322491](https://wiki.lefttosolve.com/api/task/mo-322491)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -854,23 +848,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A056828: Numbers that are not the sum of at most three powerful numbers (A001694).
 
-### [oeis-a064537](https://wiki.lefttosolve.com/api/task/oeis-a064537)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A064537: Limit of the recursion B_[k] = P[k](B_[k-1]), where B_[0] = (1,2,3,4,5,...) and P[k] is the permutation that permutes the entries k+j and 2k + j for all j = 1,..,k.
-
 ### [oeis-a076868](https://wiki.lefttosolve.com/api/task/oeis-a076868)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A076868: smallest m such that a spherical n-design with m points exists in three dimensions
-
-### [oeis-a124129](https://wiki.lefttosolve.com/api/task/oeis-a124129)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A124129
 
 ### [oeis-a217621](https://wiki.lefttosolve.com/api/task/oeis-a217621)
 
