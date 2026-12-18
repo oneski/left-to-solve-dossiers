@@ -1036,12 +1036,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Four exponentials conjecture
 
-### [mo-141953](https://wiki.lefttosolve.com/api/task/mo-141953)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: On the prime divisors of two numbers
-
 ### [mo-161095](https://wiki.lefttosolve.com/api/task/mo-161095)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1053,12 +1047,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Claim in OEIS will give some results about Legendre's and Brocard's conjectures
-
-### [mo-301039](https://wiki.lefttosolve.com/api/task/mo-301039)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A primitive root g < p which is the sum of two central binomial coefficients
 
 ### [mo-313507](https://wiki.lefttosolve.com/api/task/mo-313507)
 
@@ -1084,12 +1072,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A curious irrational series for `π`
 
-### [mo-498971](https://wiki.lefttosolve.com/api/task/mo-498971)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Possible primality criterion for Wagstaff numbers
-
 ### [mo-503713](https://wiki.lefttosolve.com/api/task/mo-503713)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1101,12 +1083,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Congruence restrictions on prime divisors of polynomial values
-
-### [mo-514194](https://wiki.lefttosolve.com/api/task/mo-514194)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-514194
 
 ### [mo-515444](https://wiki.lefttosolve.com/api/task/mo-515444)
 
@@ -1416,12 +1392,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-429329
 
-### [mo-74932](https://wiki.lefttosolve.com/api/task/mo-74932)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Positive universal sum of fourth powers with coefficients
-
 ### [oeis-a023192](https://wiki.lefttosolve.com/api/task/oeis-a023192)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1433,12 +1403,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A033932: Least positive m such that n! + m is prime
-
-### [oeis-a075343](https://wiki.lefttosolve.com/api/task/oeis-a075343)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A075343: a(1) = 1, a(n+1) is the smallest number such that there are n composite numbers between a(n) and a(n+1) exclusive.
 
 ### [oeis-a076768](https://wiki.lefttosolve.com/api/task/oeis-a076768)
 
