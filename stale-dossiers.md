@@ -1416,12 +1416,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-429329
 
-### [mo-514726](https://wiki.lefttosolve.com/api/task/mo-514726)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A single conjugacy class containing two elements and their commutator
-
 ### [mo-74932](https://wiki.lefttosolve.com/api/task/mo-74932)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1506,12 +1500,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A238405: a(n) = |{0 < k < n: prime(k) + pi(n-k) is a triangular number}|, where pi(.) is given by A000720.
 
-### [oeis-a242482](https://wiki.lefttosolve.com/api/task/oeis-a242482)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A242482: complement of A242483 (with 1 excluded)
-
 ### [oeis-a243451](https://wiki.lefttosolve.com/api/task/oeis-a243451)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1530,23 +1518,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A261628: Least prime p such that n-(p*n'-1) and n+(p*n'-1) are both prime where n' = (3+(-1)^n)/2, or 0 if no such prime p exists.
 
-### [oeis-a272620](https://wiki.lefttosolve.com/api/task/oeis-a272620)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A272620: Number of ordered ways to write n as w^2 + x^2 + y^2 + z^2 with w + x + y - z a square, where w is an integer and x,y,z are nonnegative integers with |w| <= x >= y <= z < x + y.
-
 ### [oeis-a275386](https://wiki.lefttosolve.com/api/task/oeis-a275386)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A275386: concatenating |a(n) - a(n+1)| and a(n+1) gives a prime
-
-### [oeis-a275676](https://wiki.lefttosolve.com/api/task/oeis-a275676)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A275676: Number of ordered ways to write n as 4^k*(1+5*x^2+y^2) + z^2, where k,x,y,z are nonnegative integers with x <= y.
 
 ### [oeis-a282226](https://wiki.lefttosolve.com/api/task/oeis-a282226)
 
@@ -1559,30 +1535,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A293833: Number of primes p with A020330(n) < p < A020330(n+1).
-
-### [oeis-a298904](https://wiki.lefttosolve.com/api/task/oeis-a298904)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A298904: primes reached by iterating prime factors of 2p - 1
-
-### [oeis-a300908](https://wiki.lefttosolve.com/api/task/oeis-a300908)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A300908: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with (3*x)^2 + (4*y)^2 + (12*z)^2 a square , where w is a positive integer and x,y,z are nonnegative integers such that z or 2*z or 3*z is a square.
-
-### [oeis-a301376](https://wiki.lefttosolve.com/api/task/oeis-a301376)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A301376: Number of ways to write n^2 as x^2 + y^2 + z^2 + w^2 with x,y,z,w nonnegative integers and z <= w such that x^2-(3*y)^2 = 4^k for some k = 0,1,2,....
-
-### [oeis-a302174](https://wiki.lefttosolve.com/api/task/oeis-a302174)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A302174: smallest x with x^n + y^(n+1) = z^(n+2)
 
 ### [oeis-a351494](https://wiki.lefttosolve.com/api/task/oeis-a351494)
 
@@ -1728,12 +1680,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A question about Kolmogorov Superpositions
 
-### [mo-255318](https://wiki.lefttosolve.com/api/task/mo-255318)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Word problem for braid groups with a power relation
-
 ### [mo-321773](https://wiki.lefttosolve.com/api/task/mo-321773)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -1861,12 +1807,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Goldbach-related conjecture: A266948(n) > 0 for all n > 1
-
-### [oeis-a268298](https://wiki.lefttosolve.com/api/task/oeis-a268298)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A268298: coefficients of Sum_{n in Z} x^n (1 - x^n)^(3n)
 
 ### [oeis-a324275](https://wiki.lefttosolve.com/api/task/oeis-a324275)
 
