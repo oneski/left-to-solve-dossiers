@@ -1,41 +1,42 @@
+# Small-ball probabilities for Gaussian matrix products
+
+**Left to Solve ID** `arxiv-2611.22414` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2611.22414)
+
 ## Summary
 
-**arxiv-2611.22414** · Left to Solve ID `arxiv-2611.22414` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2611.22414) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/arxiv-2611.22414.lean#L65-L83) [#1075075]
-
-The Gaussian matrix-product Laplace transform must equal a multiple integral of complex Gamma factors. [#1075075]
+Determine the leading small-ball behavior for a product of rectangular Gaussian matrices, including the logarithmic multiplicity. [`OMA.S_arxiv_2611_22414.main`](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/statements/arxiv-2611.22414.lean#L65-L83) [#1075075]
 
 ## Reduction tree
 
-Frontier route [`arxiv-2611.22414.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2611.22414.R2.lean#L1203-L1275) [#992395] derives `arxiv-2611.22414` from H1, H2. [#1075075]
-Additional reduction [`arxiv-2611.22414.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2611.22414.R1.lean#L264-L295) [#992365] derives `arxiv-2611.22414` from H1, H2, H3. [#1075075]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2611.22414.R1.H3.lean#L443) establishes [`arxiv-2611.22414.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2611.22414.R1.lean#L254-L262) [#992364].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/arxiv-2611.22414.R2.H2.lean#L7019) establishes [`arxiv-2611.22414.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2611.22414.R2.lean#L1170-L1201) [#992394].
+The current route uses arxiv-2611.22414.R1. Its remaining leaves are listed below.
+
+[`arxiv-2611.22414.R1`](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/reductions/arxiv-2611.22414.R1.lean#L264-L295) [#992365] is conditional on `H1 → H2 → H3 → type_of% @OMA.S_arxiv_2611_22414.main`.
+[`arxiv-2611.22414.R2`](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/reductions/arxiv-2611.22414.R2.lean#L1203-L1275) [#992395] is conditional on `H1 → H2 → type_of% @OMA.S_arxiv_2611_22414.main`.
+[`arxiv-2611.22414.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/reductions/arxiv-2611.22414.R2.H1.R1.lean#L59-L114) [#2715070] is conditional on `H1 → H2 → OMA.R_arxiv_2611_22414_R2.H1`.
+[Proof of arxiv-2611.22414.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/proofs/arxiv-2611.22414.R1.H3.lean#L443-L511) [#992364]
+[Proof of arxiv-2611.22414.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/proofs/arxiv-2611.22414.R2.H2.lean#L7019-L7020) [#992394]
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#1075075]
+- [`arxiv-2611.22414.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/reductions/arxiv-2611.22414.R1.lean#L203-L223) [#992362]
 
-[`arxiv-2611.22414.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/arxiv-2611.22414.R2.lean#L1148-L1166) [#992393]
+  The complete quantified statement is in the linked declaration.
+- [`arxiv-2611.22414.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/reductions/arxiv-2611.22414.R1.lean#L228-L248) [#992363]
 
-```lean
-∀ (N : ℕ) (_hN : 2 ≤ N) (d : Fin (N+1) → ℕ) (_hd : ∀ i, 0 < d i) (m : Fin (N+1)) (_hm : ∀ i, d m ≤ d i) (t : ℝ) (_ht : 0 < t), let n := d m let ν : Fin N → ℕ := fun j => d (m.succAbove j) - n (∫ v, Real.exp (-t * squaredFrobenius (d := d) v) ∂(Measure.pi (fun _ : MatrixEntry d => ProbabilityTheory.gaussianReal 0 1))) = let x := (2 : ℝ)^N * t let z (w : Fin n → ℝ) (i : Fin n) : ℂ := 1/8 + Complex.I * (w i : ℂ) let integrand (w : Fin n → ℝ) : ℂ := (∏ i, (x : ℂ) ^ z w i * Complex.Gamma (1/2-z w i) * ∏ j, Complex.Gamma ((ν j : ℂ)/2 + z w i)) * ∏ i, ∏ k ∈ Finset.univ.filter (fun k : Fin n => i < k), (Complex.Gamma ((z w i - z w k) + 1/2) / Complex.Gamma (z w i - z w k)) * (Complex.Gamma (-(z w i - z w k) + 1/2) / Complex.Gamma (-(z w i - z w k))) Real.Gamma (1/2)^n / ((n.factorial : ℝ) * gammaSuperfactorial n) * x ^ (-((n : ℝ) * (n+1) / 4)) / ((∏ j, ∏ v ∈ Finset.Icc 1 n, Real.Gamma (((ν j : ℝ) + v) / 2)) * (2*Real.pi)^n) * (∫ w, integrand w).re
-```
+  The complete quantified statement is in the linked declaration.
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Begin with the minimal dimension n=1. The pairwise product is empty, so condition successively on the Gaussian layers and compare the resulting scalar Mellin factors with the contour at real part one eighth. [#992393]
+The first route separates low logarithmic multiplicity and vector chains from the remaining Laplace estimates. Its accepted Tauberian lemma converts transform asymptotics to a distribution estimate. The alternate accepted result treats the finite shell coefficient with a factorial determinant.
+
+- [`arxiv-2611.22414.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/reductions/arxiv-2611.22414.R2.lean#L1148-L1166) [#992393] (open) The complete quantified statement is in the linked declaration.
+- [`arxiv-2611.22414.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/reductions/arxiv-2611.22414.R2.H1.R1.lean#L17-L22) [#2715067] (open) `∀ (K : ℕ) (w : Fin (K+1) → ℕ) (b : ℕ) (t : ℝ) (_ht : 0 ≤ t), let L (D : Fin (K+2) → ℕ) := ∫ v, Real.exp (-t * squaredFrobenius (d := D) v) ∂(Measure.pi (fun _ : MatrixEntry D => gaussianReal 0 1)) let J := ∫ v, (let A := prefixProduct (d := w) v K le_rfl ((Real.sqrt (1 + (2*t) • (A * A.transpose)).det)⁻¹)^b) ∂(Measure.pi (fun _ : MatrixEntry w => gaussianReal 0 1)) L (Fin.cons b w) = J ∧ L (Fin.snoc (α := fun _ => ℕ) w b) = J`
+- [`arxiv-2611.22414.R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/reductions/arxiv-2611.22414.R2.H1.R1.lean#L26-L44) [#2715068] (open) The complete quantified statement is in the linked declaration.
+- [`arxiv-2611.22414.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/reductions/arxiv-2611.22414.R1.lean#L254-L262) [#992364] (solved) `∀ (Ω : Type) [MeasurableSpace Ω] (P : Measure Ω), IsProbabilityMeasure P → ∀ (X : Ω → ℝ), Measurable X → (∀ x, 0 ≤ X x) → ∀ (α : ℝ), 0 < α → ∀ (q : ℕ) (K : ℝ), Tendsto (fun t : ℝ => t ^ α / (Real.log t) ^ q * ∫ x, Real.exp (-t * X x) ∂P) atTop (𝓝 (Real.Gamma (α + 1) * K)) → Tendsto (fun ε : ℝ => P.real {x | X x ≤ ε} / (ε ^ α * (Real.log (1 / ε)) ^ q)) (𝓝[>] 0) (𝓝 K)`
+- [`arxiv-2611.22414.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/07face3e4ec2670eb88dee7a4106514962137e09/reductions/arxiv-2611.22414.R2.lean#L1170-L1201) [#992394] (solved) The complete quantified statement is in the linked declaration.
 
 ## Attempts and obstacles
 
-For larger n the interacting Gamma ratios require integrability and normalization before exchanging the Gaussian and contour integrations. [#992393]
+For the transform leaves first specialize to two factors and record the minimizing occupation vector and its tie cases. Check that the same power and logarithmic exponent occur in the transform before applying the transfer lemma. Distinguish a threshold for the norm from one for the squared norm, as squaring changes both the power and the leading logarithmic factor.
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1075075]
-
-Pending work by proof path
-
-- `proofs/arxiv-2611.22414.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2611.22414.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2611.22414.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2611.22414.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2611.22414.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/arxiv-2611.22414.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-17 at wiki index `07face3e4ec2670eb88dee7a4106514962137e09` against upstream main `dd3eac6e45ec19af9b892a924dda3ca73d2a417a`. Checked paths `proofs/arxiv-2611.22414.R1.H1.lean` `proofs/arxiv-2611.22414.R1.H2.lean` `proofs/arxiv-2611.22414.R1.H3.lean` `proofs/arxiv-2611.22414.R2.H2.lean` `proofs/arxiv-2611.22414.lean` `reductions/arxiv-2611.22414.R1.lean` `reductions/arxiv-2611.22414.R2.H1.R1.lean` `reductions/arxiv-2611.22414.R2.lean` `statements/arxiv-2611.22414.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.

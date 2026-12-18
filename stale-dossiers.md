@@ -734,18 +734,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Arbitrarily long runs of consecutive even noncototients
 
-### [mo-514613](https://wiki.lefttosolve.com/api/task/mo-514613)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are prime-difference matrices always nonsingular?
-
-### [oeis-a006512](https://wiki.lefttosolve.com/api/task/oeis-a006512)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A006512: Greater of twin primes
-
 ### [oeis-a068869](https://wiki.lefttosolve.com/api/task/oeis-a068869)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -854,36 +842,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 950 — weaker pi
 
-### [mo-224253](https://wiki.lefttosolve.com/api/task/mo-224253)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Diagonal multipartite partitions with odd coordinates
-
-### [mo-499945](https://wiki.lefttosolve.com/api/task/mo-499945)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Linear independence of compositions with a generic polynomial
-
-### [mo-503999](https://wiki.lefttosolve.com/api/task/mo-503999)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is 1001 the only palindrome which is a product of three consecutive primes?
-
-### [mo-515627](https://wiki.lefttosolve.com/api/task/mo-515627)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Recovering optimal Hamiltonian paths and cycles from partial information
-
-### [mo-85863](https://wiki.lefttosolve.com/api/task/mo-85863)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Nonnegativity of a family of q-binomial sums
-
 ### [oeis-a014201](https://wiki.lefttosolve.com/api/task/oeis-a014201)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -895,12 +853,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A056828: Numbers that are not the sum of at most three powerful numbers (A001694).
-
-### [oeis-a056851](https://wiki.lefttosolve.com/api/task/oeis-a056851)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A056851: Integers n such that the number of digits in n! is a cube.
 
 ### [oeis-a064537](https://wiki.lefttosolve.com/api/task/oeis-a064537)
 
@@ -946,23 +898,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A256224: permutation conjecture
 
-### [oeis-a318239](https://wiki.lefttosolve.com/api/task/oeis-a318239)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a318239
-
 ### [oeis-a322605](https://wiki.lefttosolve.com/api/task/oeis-a322605)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A322605: k such that k - u is an Ulam number for every Ulam number u in [k/2, k)
-
-### [oeis-a327859](https://wiki.lefttosolve.com/api/task/oeis-a327859)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A327859: non-squarefree n have a(n) not dividing n
 
 ### [oeis-a359256](https://wiki.lefttosolve.com/api/task/oeis-a359256)
 
