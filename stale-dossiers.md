@@ -7404,18 +7404,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-283176
 
-### [mo-290187](https://wiki.lefttosolve.com/api/task/mo-290187)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: How are the left and the right group of a bitorsor related?
-
-### [mo-290399](https://wiki.lefttosolve.com/api/task/mo-290399)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dual of representation is irreducible implies the representation is irreducible?
-
 ### [mo-296077](https://wiki.lefttosolve.com/api/task/mo-296077)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7434,35 +7422,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Gaussian empirical log-density identity
 
-### [mo-300604](https://wiki.lefttosolve.com/api/task/mo-300604)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Almost monochromatic point sets
-
-### [mo-301313](https://wiki.lefttosolve.com/api/task/mo-301313)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: One-row matrices are totally unimodular
-
 ### [mo-302098](https://wiki.lefttosolve.com/api/task/mo-302098)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The complexity of the surjection (1,2,1,3,1,2) is three
-
-### [mo-302993](https://wiki.lefttosolve.com/api/task/mo-302993)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does There Exist a Planar, Linear, Triodic Tree-Like Continuum?
-
-### [mo-303955](https://wiki.lefttosolve.com/api/task/mo-303955)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-303955
 
 ### [mo-304936](https://wiki.lefttosolve.com/api/task/mo-304936)
 
@@ -7475,12 +7439,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is the box product of countably many copies of ℝ metacompact?
-
-### [mo-309299](https://wiki.lefttosolve.com/api/task/mo-309299)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Distance-preserving graph contraction to a given set of vertices
 
 ### [mo-310443](https://wiki.lefttosolve.com/api/task/mo-310443)
 
@@ -7632,12 +7590,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Copies of $\ell_\infty^k$ in subspaces of the space of operators between $n$-dimensional Banach spaces
 
-### [mo-352170](https://wiki.lefttosolve.com/api/task/mo-352170)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Vacuously winning Banach-Mazur quasistrategy on a pruned chainless poset
-
 ### [mo-356663](https://wiki.lefttosolve.com/api/task/mo-356663)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7670,12 +7622,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Divisor-sum factors needed to cover the radical of an odd perfect number
 
-### [mo-363550](https://wiki.lefttosolve.com/api/task/mo-363550)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Boundedness of an integral operator with Bessel kernel on L^2(0, +∞)
-
 ### [mo-364034](https://wiki.lefttosolve.com/api/task/mo-364034)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7693,18 +7639,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Morphism of distinguished triangles where one of the arrows is a quasi-isomorphism
-
-### [mo-368414](https://wiki.lefttosolve.com/api/task/mo-368414)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Problem mo-368414: Kauffman Bracket Invariant of Colored Links
-
-### [mo-369492](https://wiki.lefttosolve.com/api/task/mo-369492)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-369492
 
 ### [mo-369542](https://wiki.lefttosolve.com/api/task/mo-369542)
 
@@ -7724,35 +7658,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Twin primes between consecutive triangular numbers
 
-### [mo-370588](https://wiki.lefttosolve.com/api/task/mo-370588)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A generating Bruhat path with a nonsimple root label
-
-### [mo-371011](https://wiki.lefttosolve.com/api/task/mo-371011)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Kubilius model in higher sieve dimension
-
 ### [mo-371281](https://wiki.lefttosolve.com/api/task/mo-371281)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: MathOverflow 371281: Does there exist a complete metric space which is Rothberger (or Menger) but not Hurewicz?
-
-### [mo-371362](https://wiki.lefttosolve.com/api/task/mo-371362)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can we make cryptography signature algorithm based on hardness of isomorphism?
-
-### [mo-373344](https://wiki.lefttosolve.com/api/task/mo-373344)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hamiltonian dynamics on cotangent bundle
 
 ### [mo-374486](https://wiki.lefttosolve.com/api/task/mo-374486)
 
