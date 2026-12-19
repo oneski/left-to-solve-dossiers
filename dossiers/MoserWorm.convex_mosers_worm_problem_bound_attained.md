@@ -1,25 +1,30 @@
-# Attainment of the convex Moser worm constant
+# Existence of a least-area convex worm cover
 
-**Left to Solve ID** `MoserWorm.convex_mosers_worm_problem_bound_attained` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/MoserWorm.convex_mosers_worm_problem_bound_attained) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/MoserWorm.convex_mosers_worm_problem_bound_attained.lean#L536-L537)
+**Left to Solve ID** `MoserWorm.convex_mosers_worm_problem_bound_attained` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/MoserWorm.convex_mosers_worm_problem_bound_attained) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/41bcd89efe521ad73f9a097a546d0af675473a15/proofs/MoserWorm.convex_mosers_worm_problem_bound_attained.lean#L536-L537)
 
 ## Summary
 
-The minimal area of a convex shape covering every unit-length curve is attained, by the Blaschke selection theorem. The accepted proof establishes the existence of a minimiser with the stated area. [#244085]
+A measurable convex planar set attains the infimum of areas among convex covers of all images of the unit interval under 1-Lipschitz maps. Each worm may use its own rotation and translation of the cover. [#244085]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/MoserWorm.convex_mosers_worm_problem_bound_attained.lean#L536-L537) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#244085]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/41bcd89efe521ad73f9a097a546d0af675473a15/proofs/MoserWorm.convex_mosers_worm_problem_bound_attained.lean#L536-L537) establishes `type_of% @MoserWorm.convex_mosers_worm_problem_bound_attained` directly via `OMA.solution`. The frontier has no intermediate reductions. [#244085]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/MoserWorm.convex_mosers_worm_problem_bound_attained.lean#L536-L537). [#244085]
+None. The settled declaration is in `FormalConjectures/Wikipedia/MoserWorm.lean#L119-L120` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `dde1095202a8b98d82984e3f695a3aa4e9cde1db`. [#244085]
+
+```lean
+theorem convex_mosers_worm_problem_bound_attained :
+    ∃ X ∈ WormCovers, Convex ℝ X ∧ volume X = convexWormCoverConstant
+```
 
 ## Useful lemmas
 
-The proof applies the Blaschke selection theorem to a minimising sequence of convex bodies, using the uniform area bound to extract a convergent subsequence. The result is stated as the existence of a convex member of `WormCovers` with volume equal to the constant and no reductions. [#244085]
+WormCompact.attains uses WormCoverLimit.isClosed_covers to keep the covering condition at the limit. The limit argument transports points back through the inverse isometry and adjusts the translation. [#244085]
 
 ## Attempts and obstacles
 
-The constant is not identified. Determine its value or a rigorous enclosure, and check whether the minimiser is unique; the compactness argument is the existence part, and the value is the remaining problem. [#244085]
+For an area estimate, compare the minimizing cover with an explicit feasible convex competitor. Attainment by itself supplies neither a numerical value nor uniqueness of the minimizing shape. [#244085]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/MoserWorm.convex_mosers_worm_problem_bound_attained.lean` sha1 `958b3858bcb70575b755c6f9fafd7a16f6da25d4` (sha256 `42c446a26093ab3e0ba5009f51fe771e90f2ec9ea622c932988a7621f1ff8004`); byte-identical at upstream `main` `4eca970a8d48e49a091e601787a953d38ed16b0b`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#244085]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `41bcd89efe521ad73f9a097a546d0af675473a15` and GitHub `main` `51591fd320542026f048db6ca95e2f532978ae89` for `proofs/MoserWorm.convex_mosers_worm_problem_bound_attained.lean` Git blob `958b3858bcb70575b755c6f9fafd7a16f6da25d4`. Checked declaration records and source lines. No independent Lean build or desk check. [#244085]

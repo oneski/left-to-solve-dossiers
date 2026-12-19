@@ -1,33 +1,30 @@
-# Green's Open Problem 51 — upper
+# Limits on affine dimension in dense binary sumsets
 
-**Left to Solve ID** `Green51.green_51.upper`
+**Left to Solve ID** `Green51.green_51.upper` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green51.green_51.upper) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/41bcd89efe521ad73f9a097a546d0af675473a15/proofs/Green51.green_51.upper.lean#L447-L496)
 
-It is known that $A + A$ need not contain a coset of dimension $n - \sqrt{n}$ [Gr13]. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#230791]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Green51.green_51.upper) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L447-L496) [#230791]
+For some fixed positive density in the binary vector space of dimension n, the maximum affine dimension guaranteed inside every qualifying sumset A + A is eventually strictly below n − √n. [#230791]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Green51.green_51.upper.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L447-L496) has status `proved`. The proof file also declares [`Green51Proof.zmod2_add_one_eq_zero_iff`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L34), [`Green51Proof.zmod2_add_one_add_one`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L37), [`Green51Proof.zmod2_eq_one_of_ne_zero`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L40), [`Green51Proof.wt`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L45), [`Green51Proof.wt_add_le`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L48), [`Green51Proof.signedSum`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L61) and 15 further declarations alongside the closing result declaration at [line 447](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L447). The accepted proof file `proofs/Green51.green_51.upper.lean` has 496 lines (namespace `Green51Proof`) and 22 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L447-L496) occupies lines 447–496. Tactics appearing in that closing proof region include `refine, norm_num, let, have, rw, exact, exact_mod_cast, omega, linarith, simp`. Declarations visible in the closing proof term include [`Green51Proof.wt`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L45), [`Green51Proof.wt_add_le`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L48), [`Green51Proof.signedSum`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L61), [`Green51Proof.signedSum_eq`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L64), [`Green51Proof.tail_dens_ge`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L236). The proof file’s module documentation records: “# Green's Open Problem 51 — upper We prove Green51.green_51.upper: there exists α ∈ (0, 1] such that for all sufficiently large n, guaranteedMaxCosetDim n α < n - √n. ## Proof outline 1. For x : 𝔽₂ n, let wt x be its Hamming weight and signedSum x = ∑ i, (±1) = n - 2 * wt x. 2. By induction on n, the even moments T k n = ∑ x : 𝔽₂ n, (signedSum x) ^ k satisfy T 2 n = n * 2^n,”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#230791]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/41bcd89efe521ad73f9a097a546d0af675473a15/proofs/Green51.green_51.upper.lean#L447-L496) establishes `type_of% @Green51.green_51.upper` directly via `OMA.solution`. The frontier has no intermediate reductions. [#230791]
 
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#230791]
+## Open hypotheses
 
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L447-L496).
+None. The settled declaration is in `FormalConjectures/GreensOpenProblems/51.lean#L68-L69` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `fc022c8a408e758de72fbc6f062aeddd69de8054`. [#230791]
 
 ```lean
-∃ α > 0, α ≤ 1 ∧ ∀ᶠ (n : ℕ) in atTop, (guaranteedMaxCosetDim n α : ℝ) < (n : ℝ) - sqrt n
+theorem green_51.upper :
+    ∃ α > 0, α ≤ 1 ∧ ∀ᶠ (n : ℕ) in atTop, (guaranteedMaxCosetDim n α : ℝ) < (n : ℝ) - sqrt n
 ```
 
-The statement recorded in the brief features universal quantification, existential quantification, conjunction, non-strict inequality, and strict inequality. The accepted declaration has recorded signature `type_of% @Green51.green_51.upper`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#230791]
+## Useful lemmas
 
-## Proof lead
+The proof uses density 1/210 and a set cut out by a signed sum at least 1.1√n. It bounds the maximal coset dimension for this example by the floor of n − 1.1√n, which also bounds the infimum. [#230791]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L447-L496). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L447-L496) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`Green51Proof.wt`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L45), [`Green51Proof.wt_add_le`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L48), [`Green51Proof.signedSum`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Green51.green_51.upper.lean#L61); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#230791]
+## Attempts and obstacles
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Green51.green_51.upper.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#230791]
+To extend the same obstruction to smaller positive density thresholds, keep the example and weaken its density inequality. The admissible family then still contains this set. [#230791]
 
-## Verification
-
-Checked 2026-12-16 (UTC) against wiki pinned index `55881be5430512849883044015b6021ac5f13eb7` and upstream `main` `a180f94ab3ad39c990f31acec1aca2961eabbc94`. Exact accepted result path: `proofs/Green51.green_51.upper.lean` lines 447–496 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Green51.green_51.upper.lean` sha1 `088ba4ed500419f7a6b2a2baed6d23cceb9a861a` (sha256 `c46643db2c072e18f6585d5692941bbfe1b85278e7302b87dc4b5f6849d7beb4`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `a180f94ab3ad39c990f31acec1aca2961eabbc94`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#230791]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `41bcd89efe521ad73f9a097a546d0af675473a15` and GitHub `main` `51591fd320542026f048db6ca95e2f532978ae89` for `proofs/Green51.green_51.upper.lean` Git blob `088ba4ed500419f7a6b2a2baed6d23cceb9a861a`. Checked declaration records and source lines. No independent Lean build or desk check. [#230791]
