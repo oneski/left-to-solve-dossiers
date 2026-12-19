@@ -1,28 +1,29 @@
-# A counterexample to the inverse Kazhdan-Lusztig conjecture for matroids
+# A rank-five obstruction to the first inverse KL coefficient inequality
 
-**Left to Solve ID** `arxiv-2609.13417` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2609.13417) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2609.13417.lean#L33-L38)
+**Left to Solve ID** `arxiv-2609.13417` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2609.13417) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/daef3a6401dc28d73b690216d2b4ba3b48bbb262/proofs/arxiv-2609.13417.lean#L2184-L2187)
 
-The statement asserts that for every `n` there is an inverse Kazhdan-Lusztig family `Q` on the lattice of flats of finite matroids of rank `n` whose specialization at the loopless deletion of `M` computes the characteristic polynomial. The accepted file disproves the statement with an explicit rank-seventeen matroid. [#1073854]
+## Summary
 
-## Reduction and accepted work
+The proposed inverse Kazhdan–Lusztig family cannot satisfy the first log-concavity inequality after loop deletion for every finite matroid. [#1073854] [#310414]
 
-The root [`OMA.S_arxiv_2609_13417.main`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2609.13417.lean#L33-L38) is refuted directly by the accepted [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2609.13417.lean#L2184-L2187); there are no reduction files or intermediate leaves. The counterexample is `CaioloFerroniHoster.witness17`, whose ground set, looplessness, rank and flag counts are certified in [`witness17_spec`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2609.13417.lean#L1403). The general contradiction is `InverseKLTuran.contradiction_of_witness`, which shows that any such family would force the flag counts of the witness to satisfy the inverse KL recurrences, and those counts violate them. The supporting development builds flag matroids, coalesced matroids, ranked flats and the finite-field graph subspaces used in the construction. [#1073854] [#310414]
+## Reduction tree
 
-## Remaining Lean goal
+The [statement](https://github.com/lefttosolve2/open-math-agents/blob/daef3a6401dc28d73b690216d2b4ba3b48bbb262/statements/arxiv-2609.13417.lean#L33-L38) is refuted directly by [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/daef3a6401dc28d73b690216d2b4ba3b48bbb262/proofs/arxiv-2609.13417.lean#L2184-L2187). The proof file targets `¬ (type_of% @OMA.S_arxiv_2609_13417.main)` without intermediate reductions. [#1073854] [#310414]
 
-None. The exact root proposition is refuted. [#1073854] [#310414]
+## Open hypotheses
+
+None. The following is the refuted proposition of `OMA.S_arxiv_2609_13417.main`. [#1073854] [#310414]
 
 ```lean
-∀ n : ℕ, ∃ Q : FiniteMatroid n → Polynomial ℤ, IsInverseKLFamily Q ∧
-  ∀ M : FiniteMatroid n,
-    let p := Q (M.delete M.loops)
-    2 ≤ p.natDegree → p.coeff 0 * p.coeff 2 ≤ (p.coeff 1) ^ 2
+∀ n : ℕ, ∃ Q : FiniteMatroid n → Polynomial ℤ, IsInverseKLFamily Q ∧ ∀ M : FiniteMatroid n, let p
 ```
 
-## Proof lead
+## Useful lemmas
 
-The disproof is a single witness and does not characterize which matroids satisfy the inverse KL property. A concrete next step is to run [`contradiction_of_witness`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2609.13417.lean#L2111) against the smallest deletion of [`witness17`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2609.13417.lean#L1400) and locate the first flag count that fails. [#310414]
+The proof credits Cinna Davis and the Solved Conjectures contributors for the q = 17 example. The lemma `witness17_spec` verifies the ground set, looplessness, rank five and flag counts. The reduction `contradiction_of_witness` transfers it to a finite ordinal. [#310414]
 
-## Verification
+## Attempts and obstacles
 
-**Verification (2026-12-15).** Wiki index `7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b`. Pinned Git blobs: `statements/arxiv-2609.13417.lean` sha1 `ccc51ff9eb80a3065327ed54c0a1d4d883b4e50f` (sha256 `232b801731c589476b5a1e97a81451148a29f87d26b075f1717f516f1eed9995`) and `proofs/arxiv-2609.13417.lean` sha1 `fbb2c6163a9884486df639fbb33dc48f48de314a` (sha256 `2f039b1590da12b2815c5e5b97033e484432ed14fc254dfe09cbaf97c26d5663`); both byte-identical at upstream `main` `622c3adadbaf7faf725f4037e89bd984c79b44da`. Statement read in full and the accepted proof checked across its declarations, comments and main body; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1073854] [#310414]
+Separate relabeling from the coefficient calculation. Transport flat flags through a bijection with the finite ordinal and check that the loop set remains empty. Before comparing the first three coefficients, verify the degree threshold so the implication applies. [#1073854] [#310414]
+
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `daef3a6401dc28d73b690216d2b4ba3b48bbb262` and GitHub `main` `a70c86cbfa1c74c86bcbbc4273642955b19d8cc2` for `proofs/arxiv-2609.13417.lean` Git blob `fbb2c6163a9884486df639fbb33dc48f48de314a`, `statements/arxiv-2609.13417.lean` Git blob `ccc51ff9eb80a3065327ed54c0a1d4d883b4e50f`. Checked declaration records and source lines. No independent Lean build or desk check. [#310414]
