@@ -1,25 +1,29 @@
 # Breuil, Herzig, Hu, Morra and Schraen, Lemma 3.2.1
 
-**Left to Solve ID** `arxiv-2211.00438` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2211.00438) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/statements/arxiv-2211.00438.lean#L13-L29)
+**Left to Solve ID** `arxiv-2211.00438` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2211.00438)
 
 ## Summary
 
-Breuil, Herzig, Hu, Morra and Schraen, Lemma 3.2.1. The étale decomposition is expressed as uniqueness of the Frobenius coordinates for each transversal. The group G acts through the operators denoted δ_n in the paper. The accepted proof establishes the exact pinned proposition. [#1067328]
+Breuil, Herzig, Hu, Morra and Schraen, Lemma 3.2.1. The étale decomposition is expressed as uniqueness of the Frobenius coordinates for each transversal. The group G acts through the operators denoted δ_n in the paper. The accepted proof establishes the exact pinned proposition. [#1067328] [`OMA.S_arxiv_2211_00438.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4437932473f5f04a53213bb5c0d51b567dde292/statements/arxiv-2211.00438.lean#L13-L29) [#1067328]
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_2211_00438.main`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/statements/arxiv-2211.00438.lean#L13-L29) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2211.00438.lean#L4-L106); there are no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#1067328] [#293114]
+The frontier marks the root settled. No open leaf is required.
+
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e4437932473f5f04a53213bb5c0d51b567dde292/proofs/arxiv-2211.00438.lean#L3-L86) [#2818038] (proved) establishes `type_of% @OMA.S_arxiv_2211_00438.main`.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2211.00438.lean#L4-L106). [#1067328] [#293114]
+No open hypothesis remains in the current brief.
+
+Solved or proved hypotheses: [`OMA.S_arxiv_2211_00438.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4437932473f5f04a53213bb5c0d51b567dde292/statements/arxiv-2211.00438.lean#L13-L29) [#1067328] (solved).
 
 ## Useful lemmas
 
-Pinned proof declarations include [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2211.00438.lean#L4-L106) (theorem, line 4). The closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2211.00438.lean#L4-L106) proof uses simp, rcases, obtain, calc, ext, exact, refine, rw steps. [#293114] [#1067328]
+The accepted proof file `proofs/arxiv-2211.00438.lean` has 86 lines. The closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e4437932473f5f04a53213bb5c0d51b567dde292/proofs/arxiv-2211.00438.lean#L3-L86) [#2818038] is the only declaration. Its most frequent tactics are `rw`, `intro`, `simp`, `exact`, `obtain`, `refine`. Qualified library names it relies on include `Finset.sum_eq_single`, `Finset.mem_univ`, `Function.LeftInverse`, `Pi.single`, `Finset.smul_sum`, `Finset.sum_add_distrib`.
 
 ## Attempts and obstacles
 
-The pinned claim is already proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/proofs/arxiv-2211.00438.lean#L4-L106) at proofs/arxiv-2211.00438.lean line 4. A concrete next step is to reuse the formalized declarations [`OMA.S_arxiv_2211_00438.main`](https://github.com/lefttosolve2/open-math-agents/blob/8bd1827654f44508a16604eb5808ea6fa76503ff/statements/arxiv-2211.00438.lean#L13-L29) on a neighboring case or weakened hypothesis, checking each hypothesis before applying them, and to record any new claim as a separate problem. Limitations: the proof covers only the exact pinned statement; no independent Lean compilation or desk check was run here. [#293114] [#1067328]
+The proof settles exactly the pinned statement The complete quantified statement is in the linked declaration. and does not by itself give a stronger or neighboring result. Reuse it by specializing the pinned theorem and checking each binder and hypothesis against the statement file before applying it; the source scan below found no `sorry` or `axiom` in the proof file.
 
-**Verification (2026-12-16).** Wiki index `8bd1827654f44508a16604eb5808ea6fa76503ff`. Checked the brief and frontier. The files `statements/arxiv-2211.00438.lean` (Git blob `ab0a2d1eb33d1164658f819c0ccebfe29e7d887b`, SHA-256 `a1ec482b0516dc889e575859479671fbaa70bbe1248433e27e001b007451f70c`) and `proofs/arxiv-2211.00438.lean` (Git blob `326fb6af5fd1d722c1327ae0aaf3310e2db23bcb`, SHA-256 `747078f39a92f399b8ce76046bf17f9e0b4aa182d3fd78f2e97bb9a93f8f4d52`) match upstream `main` `8bd1827654f44508a16604eb5808ea6fa76503ff`. No independent Lean build or desk check. [#1067328] [#293114]
+Reviewed 2026-12-19 at wiki index `e4437932473f5f04a53213bb5c0d51b567dde292` against upstream main `e4437932473f5f04a53213bb5c0d51b567dde292`. Source scan of the pinned files: `proofs/arxiv-2211.00438.lean` 86 lines, 0 sorry, 0 axiom, 0 native_decide; `statements/arxiv-2211.00438.lean` 31 lines, 1 sorry, 0 axiom, 0 native_decide. The statements and statuses above come from the live brief and frontier at that index; earlier prose and any pending-submission records from earlier reviews were not carried forward unless time-independent. Source review only, without a local Lean run.

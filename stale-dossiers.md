@@ -6874,24 +6874,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Second adjoint action on the degree-two symmetric root sum
 
-### [arxiv-1806.09209](https://wiki.lefttosolve.com/api/task/arxiv-1806.09209)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Definability in the substructure ordering of finite directed graphs
-
-### [arxiv-1810.13406](https://wiki.lefttosolve.com/api/task/arxiv-1810.13406)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-1810.13406
-
-### [arxiv-1811.05107](https://wiki.lefttosolve.com/api/task/arxiv-1811.05107)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-1811.05107
-
 ### [arxiv-1811.06188](https://wiki.lefttosolve.com/api/task/arxiv-1811.06188)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -6928,12 +6910,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-1910.11149
 
-### [arxiv-1911.09172](https://wiki.lefttosolve.com/api/task/arxiv-1911.09172)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Periods of the Hofstadter rotation-number torus map
-
 ### [arxiv-1912.06771](https://wiki.lefttosolve.com/api/task/arxiv-1912.06771)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -6963,12 +6939,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Gaussian moments of primes in arithmetic progressions
-
-### [arxiv-2010.11023](https://wiki.lefttosolve.com/api/task/arxiv-2010.11023)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2010.11023
 
 ### [arxiv-2103.10117](https://wiki.lefttosolve.com/api/task/arxiv-2103.10117)
 
@@ -7006,12 +6976,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2209.12851
 
-### [arxiv-2211.00438](https://wiki.lefttosolve.com/api/task/arxiv-2211.00438)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2211.00438
-
 ### [arxiv-2212.08797](https://wiki.lefttosolve.com/api/task/arxiv-2212.08797)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7023,12 +6987,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2301.12484
-
-### [arxiv-2302.05295](https://wiki.lefttosolve.com/api/task/arxiv-2302.05295)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Singular locus of the second secant variety of a spinor variety
 
 ### [arxiv-2302.06824](https://wiki.lefttosolve.com/api/task/arxiv-2302.06824)
 
@@ -7047,12 +7005,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Cohen–Lenstra distribution for two-dimensional hypertrees
-
-### [arxiv-2310.09857](https://wiki.lefttosolve.com/api/task/arxiv-2310.09857)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ubiquity of the consistently oriented double ray
 
 ### [arxiv-2311.04110](https://wiki.lefttosolve.com/api/task/arxiv-2311.04110)
 
@@ -7090,12 +7042,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2409.17454
 
-### [arxiv-2412.06557](https://wiki.lefttosolve.com/api/task/arxiv-2412.06557)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hitting cycles through prescribed vertices (undirected vertex version)
-
 ### [arxiv-2412.12530](https://wiki.lefttosolve.com/api/task/arxiv-2412.12530)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7108,35 +7054,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The USPP conjecture
 
-### [arxiv-2502.06032](https://wiki.lefttosolve.com/api/task/arxiv-2502.06032)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Positivity of quotients of $q$-binomial coefficients with the same top argument
-
 ### [arxiv-2503.00991](https://wiki.lefttosolve.com/api/task/arxiv-2503.00991)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Rotation identities for primitive-equation advection
 
-### [arxiv-2503.05311](https://wiki.lefttosolve.com/api/task/arxiv-2503.05311)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mean-field approximation of the upper tail for strictly balanced graphs
-
 ### [arxiv-2508.10470](https://wiki.lefttosolve.com/api/task/arxiv-2508.10470)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Path length for an internal metric
-
-### [arxiv-2508.16885](https://wiki.lefttosolve.com/api/task/arxiv-2508.16885)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The proposed supersingular obstruction N.3.0.1
 
 ### [arxiv-2510.05640](https://wiki.lefttosolve.com/api/task/arxiv-2510.05640)
 
@@ -7156,12 +7084,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2512.02570
 
-### [arxiv-2602.19989](https://wiki.lefttosolve.com/api/task/arxiv-2602.19989)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2602.19989
-
 ### [arxiv-2606.17366](https://wiki.lefttosolve.com/api/task/arxiv-2606.17366)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7173,12 +7095,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Minkowski sums with convex curves without pointwise Fourier decay
-
-### [arxiv-2611.17465](https://wiki.lefttosolve.com/api/task/arxiv-2611.17465)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2611.17465
 
 ### [arxiv-2611.31549](https://wiki.lefttosolve.com/api/task/arxiv-2611.31549)
 
@@ -7209,12 +7125,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 1150
-
-### [erdos-117](https://wiki.lefttosolve.com/api/task/erdos-117)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 117
 
 ### [erdos-486](https://wiki.lefttosolve.com/api/task/erdos-486)
 
@@ -10701,4 +10611,3 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Written on the Wall II - Conjecture 5
-
