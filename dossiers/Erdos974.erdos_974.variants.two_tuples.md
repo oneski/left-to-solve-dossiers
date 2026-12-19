@@ -1,25 +1,32 @@
-# Two vanishing power-sum tuples force roots of unity
+# Two runs of vanishing power sums force a Turán configuration
 
-**Left to Solve ID** `Erdos974.erdos_974.variants.two_tuples` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos974.erdos_974.variants.two_tuples) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos974.erdos_974.variants.two_tuples.lean#L329-L333)
+**Left to Solve ID** `Erdos974.erdos_974.variants.two_tuples` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos974.erdos_974.variants.two_tuples) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos974.erdos_974.variants.two_tuples.lean#L329-L333)
 
 ## Summary
 
-If two distinct (n-1)-tuples of consecutive power sums of z_1,...,z_n vanish and z_0 = 1, then the z_i are the n-th roots of unity when n is odd, and the vertices of two regular n-gons when n is even. The accepted proof establishes the stronger two-tuple form. [#217232]
+For n positive and n complex entries starting with one, suppose the power sums vanish for n − 1 consecutive exponents at each of two distinct natural starts. For odd n the range is all nth roots of unity. For even n it consists of the solutions of z^(n/2) equal to one or to a second fixed unit complex number distinct from one. [#217232]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos974.erdos_974.variants.two_tuples.lean#L329-L333) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#217232]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos974.erdos_974.variants.two_tuples.lean#L329-L333) establishes `type_of% @Erdos974.erdos_974.variants.two_tuples` directly via `OMA.solution`. The frontier has no intermediate reductions. [#217232]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos974.erdos_974.variants.two_tuples.lean#L329-L333). [#217232]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/974.lean#L77-L80` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `63b1137dee708f57897c534a80fca60fb1e801c0`. [#217232]
+
+```lean
+theorem erdos_974.variants.two_tuples {n : ℕ} [NeZero n] (z : Fin n → ℂ) (hz : z 0 = 1)
+    {a b : ℕ} (hab : a ≠ b) (ha : ∀ j < n - 1, ∑ i, z i ^ (a + j) = 0)
+    (hb : ∀ j < n - 1, ∑ i, z i ^ (b + j) = 0) :
+    IsTuranConfiguration z
+```
 
 ## Useful lemmas
 
-The proof uses the Newton identities and the vanishing of the consecutive power sums to force the elementary symmetric functions, then classifies the resulting polynomials. The result is stated as the classification under the two-tuple hypothesis with no reductions. [#217232]
+The proof orders the starting exponents and swaps the two hypotheses when needed. The ordered argument derives a centred periodicity relation before separating the odd and even configurations. [#217232]
 
 ## Attempts and obstacles
 
-The classification is complete; the next question is the stability version. Determine how many approximate vanishing tuples are needed to force near-roots of unity; the Newton identity step is the place to quantify. [#217232]
+To use a tuple normalized at another nonzero entry, first permute it into position zero and divide every entry by it. Each power sum scales by a common factor, and the resulting range must be scaled back afterward. [#217232]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Erdos974.erdos_974.variants.two_tuples.lean` sha1 `1146d962f4bc484abf3f28b2570a621ad528a971` (sha256 `537ab23f2a90bc202cf80be7026930bfaff35a40a9205d575f90fff33791724a`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#217232]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `b704163d1dd9f1cdb8830c05fa14021a6f52f9ef` and GitHub `main` `040629d40d28b4eb75e8195215a08cda2b48f10a` for `proofs/Erdos974.erdos_974.variants.two_tuples.lean` Git blob `1146d962f4bc484abf3f28b2570a621ad528a971`. Checked declaration records and source lines. No independent Lean build or desk check. [#217232]

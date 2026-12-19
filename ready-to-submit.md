@@ -1,6 +1,6 @@
 # Ready to submit
 
-**4,500 dossiers waiting to submit.**
+**4,475 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -1577,7 +1577,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos763.erdos_763.variants.erdos_fuchs`](dossiers/Erdos763.erdos_763.variants.erdos_fuchs.md) |
 | [`Erdos771.erdos_771.variants.alon_freiman_upper`](dossiers/Erdos771.erdos_771.variants.alon_freiman_upper.md) |
 | [`Erdos775.erdos_775.variants.gao`](dossiers/Erdos775.erdos_775.variants.gao.md) |
-| [`Erdos805.erdos_805.variants.alon_bucic_sudakov`](dossiers/Erdos805.erdos_805.variants.alon_bucic_sudakov.md) |
 | [`Erdos808.erdos_808.variants.positive`](dossiers/Erdos808.erdos_808.variants.positive.md) |
 | [`Erdos829.variants.mordell`](dossiers/Erdos829.variants.mordell.md) |
 | [`Erdos829.variants.stewart`](dossiers/Erdos829.variants.stewart.md) |
@@ -1597,30 +1596,16 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a277152`](dossiers/oeis-a277152.md) |
 | [`oeis-a386844`](dossiers/oeis-a386844.md) |
 | [`oeis-a208086`](dossiers/oeis-a208086.md) |
-| [`Erdos831.erdos_831.variants.szekeres`](dossiers/Erdos831.erdos_831.variants.szekeres.md) |
-| [`Erdos834.erdos_834.parts.ii`](dossiers/Erdos834.erdos_834.parts.ii.md) |
-| [`Erdos835.chromaticNumber_johnson_2k_k_lower_bound`](dossiers/Erdos835.chromaticNumber_johnson_2k_k_lower_bound.md) |
 | [`Erdos858.erdos_858.variants.positive`](dossiers/Erdos858.erdos_858.variants.positive.md) |
 | [`Erdos859.erdos_859.variants.positive_density`](dossiers/Erdos859.erdos_859.variants.positive_density.md) |
-| [`Erdos867.erdos_867.variants.coppersmith_phillips_lower_bound`](dossiers/Erdos867.erdos_867.variants.coppersmith_phillips_lower_bound.md) |
-| [`Erdos876.erdos_876.variants.recip_sum_lt`](dossiers/Erdos876.erdos_876.variants.recip_sum_lt.md) |
-| [`Erdos882.erdos_882.variants.greedy`](dossiers/Erdos882.erdos_882.variants.greedy.md) |
 | [`Erdos90.sawin_lattice_reduction`](dossiers/Erdos90.sawin_lattice_reduction.md) |
-| [`Erdos917.erdos_917.variants.erdos_three_dvd`](dossiers/Erdos917.erdos_917.variants.erdos_three_dvd.md) |
 | [`Erdos917.erdos_917.variants.luo_ma_yang`](dossiers/Erdos917.erdos_917.variants.luo_ma_yang.md) |
 | [`Erdos917.erdos_917.variants.stiebitz_upper`](dossiers/Erdos917.erdos_917.variants.stiebitz_upper.md) |
 | [`Erdos926.erdos_926.variants.aks`](dossiers/Erdos926.erdos_926.variants.aks.md) |
-| [`Erdos934.erdos_934.variants.ccjk_conjecture_false`](dossiers/Erdos934.erdos_934.variants.ccjk_conjecture_false.md) |
-| [`Erdos934.erdos_934.variants.h_one`](dossiers/Erdos934.erdos_934.variants.h_one.md) |
-| [`Erdos934.erdos_934.variants.kmp_h_three_four`](dossiers/Erdos934.erdos_934.variants.kmp_h_three_four.md) |
 | [`Erdos934.erdos_934.variants.lower_liminf`](dossiers/Erdos934.erdos_934.variants.lower_liminf.md) |
-| [`Erdos94.erdos_94.variants.no_three_on_a_line`](dossiers/Erdos94.erdos_94.variants.no_three_on_a_line.md) |
 | [`Erdos954.erdos_954.variants.lower`](dossiers/Erdos954.erdos_954.variants.lower.md) |
-| [`Erdos955.erdos_955.variants.empty_preimage`](dossiers/Erdos955.erdos_955.variants.empty_preimage.md) |
 | [`Erdos963.erdos_963.parts.i`](dossiers/Erdos963.erdos_963.parts.i.md) |
 | [`Erdos965.erdos_965.variants.generalization`](dossiers/Erdos965.erdos_965.variants.generalization.md) |
-| [`Erdos97.erdos_97.variants.three_unit_distance`](dossiers/Erdos97.erdos_97.variants.three_unit_distance.md) |
-| [`Erdos974.erdos_974.variants.two_tuples`](dossiers/Erdos974.erdos_974.variants.two_tuples.md) |
 | [`Erdos975.erdos_975.variants.lower_bound`](dossiers/Erdos975.erdos_975.variants.lower_bound.md) |
 | [`Erdos704.erdos_704.variants.raigorodskii`](dossiers/Erdos704.erdos_704.variants.raigorodskii.md) |
 | [`SquarePacking.fifteen_circle_packing_in_circle_bound`](dossiers/SquarePacking.fifteen_circle_packing_in_circle_bound.md) |
@@ -1650,7 +1635,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`oeis-a289654`](dossiers/oeis-a289654.md) |
 | [`Erdos98.erdos_98.variants.upper_bound`](dossiers/Erdos98.erdos_98.variants.upper_bound.md) |
 | [`Erdos983.erdos_983.parts.i`](dossiers/Erdos983.erdos_983.parts.i.md) |
-| [`Erdos990.erdos_990.variants.counterexample`](dossiers/Erdos990.erdos_990.variants.counterexample.md) |
 | [`Erdos995.erdos_995.variants.erdos_lower_bound`](dossiers/Erdos995.erdos_995.variants.erdos_lower_bound.md) |
 | [`Erdos997.erdos_997.variants.lacunary`](dossiers/Erdos997.erdos_997.variants.lacunary.md) |
 | [`Green100.green_100.variants.helfgott_juschenko`](dossiers/Green100.green_100.variants.helfgott_juschenko.md) |
@@ -1660,18 +1644,11 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Green14.W_3_28_lower`](dossiers/Green14.W_3_28_lower.md) |
 | [`Green14.W_3_29_eq`](dossiers/Green14.W_3_29_eq.md) |
 | [`Green14.W_3_33_lower`](dossiers/Green14.W_3_33_lower.md) |
-| [`Green15.green_15_ap4`](dossiers/Green15.green_15_ap4.md) |
-| [`Green2.green_2_upper_bound_choi`](dossiers/Green2.green_2_upper_bound_choi.md) |
-| [`Green2.green_2_upper_bound_erdos`](dossiers/Green2.green_2_upper_bound_erdos.md) |
-| [`Green2.green_2_upper_bound_ruzsa`](dossiers/Green2.green_2_upper_bound_ruzsa.md) |
-| [`Green21.green_21.variants.fox_kleitman`](dossiers/Green21.green_21.variants.fox_kleitman.md) |
 | [`Green31.green_31.variants.sidon_01n_clz01`](dossiers/Green31.green_31.variants.sidon_01n_clz01.md) |
-| [`Green32.green_32.variants.sh20_sqrt`](dossiers/Green32.green_32.variants.sh20_sqrt.md) |
 | [`Green38.green_38.lower`](dossiers/Green38.green_38.lower.md) |
 | [`Green38.green_38.variants.best_upper`](dossiers/Green38.green_38.variants.best_upper.md) |
 | [`Green38.green_38.variants.lower_itty_rosin_carstensen_reichman`](dossiers/Green38.green_38.variants.lower_itty_rosin_carstensen_reichman.md) |
 | [`Green40.green_40.f_two_eq_one`](dossiers/Green40.green_40.f_two_eq_one.md) |
-| [`Green41.green_41.variants.double_exponential_bound`](dossiers/Green41.green_41.variants.double_exponential_bound.md) |
 | [`Green44.green_44.variants.less_than_sqrt`](dossiers/Green44.green_44.variants.less_than_sqrt.md) |
 | [`ClaudesCycles.cube_hamiltonian_arc_decomposition_even`](dossiers/ClaudesCycles.cube_hamiltonian_arc_decomposition_even.md) |
 | [`RamseyNumbers.ramsey_number_four_four`](dossiers/RamseyNumbers.ramsey_number_four_four.md) |
@@ -1693,7 +1670,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Green77.green_77`](dossiers/Green77.green_77.md) |
 | [`Green93.green_93.variants.breuillard_varju`](dossiers/Green93.green_93.variants.breuillard_varju.md) |
 | [`HajosConjecture.hajos_conjecture.variants.catlin`](dossiers/HajosConjecture.hajos_conjecture.variants.catlin.md) |
-| [`HajosConjecture.hajos_conjecture.variants.le_four`](dossiers/HajosConjecture.hajos_conjecture.variants.le_four.md) |
 | [`InverseGalois.inverse_galois_problem.variants.complex_function_field`](dossiers/InverseGalois.inverse_galois_problem.variants.complex_function_field.md) |
 | [`Kaplansky.UnitConjecture.counterexamples.ii`](dossiers/Kaplansky.UnitConjecture.counterexamples.ii.md) |
 | [`Mahler32.mahler_conjecture.variants.flatto_lagarias_pollington`](dossiers/Mahler32.mahler_conjecture.variants.flatto_lagarias_pollington.md) |
@@ -1705,7 +1681,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`MonochromaticQuantumGraph.eqSystem4_no_solution_nnreal_ge4`](dossiers/MonochromaticQuantumGraph.eqSystem4_no_solution_nnreal_ge4.md) |
 | [`MoserWorm.convex_mosers_worm_problem_bound_attained`](dossiers/MoserWorm.convex_mosers_worm_problem_bound_attained.md) |
 | [`NoetherProblem.noether_problem.variants.forty_seven`](dossiers/NoetherProblem.noether_problem.variants.forty_seven.md) |
-| [`NoetherProblem.noether_problem.variants.four`](dossiers/NoetherProblem.noether_problem.variants.four.md) |
 | [`OeisA110566.conjecture`](dossiers/OeisA110566.conjecture.md) |
 | [`OeisA114216.conjecture`](dossiers/OeisA114216.conjecture.md) |
 | [`OeisA179524.conjecture5`](dossiers/OeisA179524.conjecture5.md) |

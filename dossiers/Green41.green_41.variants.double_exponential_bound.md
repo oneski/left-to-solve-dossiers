@@ -1,25 +1,30 @@
-# A double-exponential bound for the number of rotations
+# Covering the plane by rotations of periodic strips
 
-**Left to Solve ID** `Green41.green_41.variants.double_exponential_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green41.green_41.variants.double_exponential_bound) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Green41.green_41.variants.double_exponential_bound.lean#L4828-L4829)
+**Left to Solve ID** `Green41.green_41.variants.double_exponential_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green41.green_41.variants.double_exponential_bound) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/41bcd89efe521ad73f9a097a546d0af675473a15/proofs/Green41.green_41.variants.double_exponential_bound.lean#L4828-L4829)
 
 ## Summary
 
-There are C and epsilon_0 > 0 such that for every 0 < epsilon <= epsilon_0 the minimum number of copies needed is at most exp(exp(epsilon^(-C))), improving the triple-exponential bound by one exponential. The accepted proof establishes the double-exponential bound. [#229640]
+Take all complex points whose real part is within epsilon of an integer. For sufficiently small positive epsilon, the minimum number of rotations about the origin covering the plane is bounded by exp(exp(epsilon^(−C))) for a fixed real C. [#229640]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Green41.green_41.variants.double_exponential_bound.lean#L4828-L4829) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#229640]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/41bcd89efe521ad73f9a097a546d0af675473a15/proofs/Green41.green_41.variants.double_exponential_bound.lean#L4828-L4829) establishes `type_of% @Green41.green_41.variants.double_exponential_bound` directly via `OMA.solution`. The frontier has no intermediate reductions. [#229640]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Green41.green_41.variants.double_exponential_bound.lean#L4828-L4829). [#229640]
+None. The settled declaration is in `FormalConjectures/GreensOpenProblems/41.lean#L82-L83` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `598f5a356c305400e33d9cfc9a4056f2310475b1`. [#229640]
+
+```lean
+theorem green_41.variants.double_exponential_bound :
+    ∃ C : ℝ, ∃ ε₀ > 0, ∀ ε ∈ Ioc 0 ε₀, (minCopies ε : ℝ) ≤ Real.exp (Real.exp (ε ^ (-C)))
+```
 
 ## Useful lemmas
 
-The proof follows the source's Section 8.1 discussion, saving one of the three exponentials in the rotation-counting argument. The result is stated as the existential constants with the explicit nested exponential and no reductions. [#229640]
+The proof supplies the KL57 hypothesis with parameter 100 via kl57With_100 and passes it to doubleExponentialBound_of_KL57. The final statement leaves the exponent constant existential. [#229640]
 
 ## Attempts and obstacles
 
-The double-exponential bound is the current target; a single exponential is the natural conjecture. Determine whether the remaining two exponentials can be reduced, and identify where each is lost; the counting argument is the place to look. [#229640]
+To extend a fixed cover to a larger width, prove inclusion of the original strips in the wider strips and transport it through each rotation. Reuse the same finite set of angles. [#229640]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Green41.green_41.variants.double_exponential_bound.lean` sha1 `5bfd30a003e64a7e7e5963fe8cefa838d49fd1f7` (sha256 `384ee23be2b3fbf3ea7e4ad1014d97ac6e17bcc7402c6432644b7a80c70a09e8`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#229640]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `41bcd89efe521ad73f9a097a546d0af675473a15` and GitHub `main` `51591fd320542026f048db6ca95e2f532978ae89` for `proofs/Green41.green_41.variants.double_exponential_bound.lean` Git blob `5bfd30a003e64a7e7e5963fe8cefa838d49fd1f7`. Checked declaration records and source lines. No independent Lean build or desk check. [#229640]
