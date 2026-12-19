@@ -1,25 +1,30 @@
-# The Alon-Krivelevich-Sudakov bound for H_k
+# A uniform edge bound for forbidden subdivided cliques with a hub
 
-**Left to Solve ID** `Erdos926.erdos_926.variants.aks` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos926.erdos_926.variants.aks) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos926.erdos_926.variants.aks.lean#L321-L321)
+**Left to Solve ID** `Erdos926.erdos_926.variants.aks` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos926.erdos_926.variants.aks) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/8c827da757a1afd6a61aaa368fe797750f86ce09/proofs/Erdos926.erdos_926.variants.aks.lean#L321-L321)
 
 ## Summary
 
-There is an absolute C such that for every k >= 4 and every n, the extremal number of H_k is at most C k n^(3/2), by Alon, Krivelevich and Sudakov. The accepted proof establishes the bound. [#212250]
+Form H(k) from k vertices by adding a common neighbour and a separate new common neighbour for each pair. For k at least four the maximum edge count of an n-vertex graph avoiding H(k) is at most Ck times n^(3/2) with one absolute constant C. [#212250]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos926.erdos_926.variants.aks.lean#L321-L321) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#212250]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/8c827da757a1afd6a61aaa368fe797750f86ce09/proofs/Erdos926.erdos_926.variants.aks.lean#L321-L321) establishes `type_of% @Erdos926.erdos_926.variants.aks` directly via `OMA.solution`. The frontier has no intermediate reductions. [#212250]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos926.erdos_926.variants.aks.lean#L321-L321). [#212250]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/926.lean#L88-L89` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `ade97c7dc4ce6be8de390568561962439a2c3eca`. [#212250]
+
+```lean
+theorem erdos_926.variants.aks : ∃ C : ℝ, ∀ k : ℕ, 4 ≤ k → ∀ n : ℕ,
+    (extremalNumber n (H k) : ℝ) ≤ C * k * (n : ℝ) ^ (3 / 2 : ℝ)
+```
 
 ## Useful lemmas
 
-The proof uses the dependent random choice technique to bound the number of copies of H_k and hence the extremal number. The result is stated as the universal constant bound with no reductions. [#212250]
+The proof chooses eight as the constant. It rewrites the extremal-number inequality as a bound for each avoiding graph on Fin n and invokes main_bound after checking the parameter restriction. [#212250]
 
 ## Attempts and obstacles
 
-The exponent 3/2 is the conjectured order. Determine whether the lower bound matches it, and check the dependence on k; the dependent random choice estimate is the place to compare. [#212250]
+To force a copy, assume strictly more than 8k times n^(3/2) edges. A proposed embedding must distinguish the hub from all the pair vertices, even though all serve as common neighbours. [#212250]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Erdos926.erdos_926.variants.aks.lean` sha1 `24b17d1a65791c4a5003a525807e3128f52d4807` (sha256 `993e13a976696fae1340ec0c5ee6823c37ad520c6b9aa262117298932ebeb63e`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#212250]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `8c827da757a1afd6a61aaa368fe797750f86ce09` and GitHub `main` `caf79d7c99e21d64e1a8001c2292423a1e222d24` for `proofs/Erdos926.erdos_926.variants.aks.lean` Git blob `24b17d1a65791c4a5003a525807e3128f52d4807`. Checked declaration records and source lines. No independent Lean build or desk check. [#212250]

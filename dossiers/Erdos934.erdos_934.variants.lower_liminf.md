@@ -1,25 +1,31 @@
-# The liminf lower bound for h_t
+# A lower asymptotic threshold for far-apart edges
 
-**Left to Solve ID** `Erdos934.erdos_934.variants.lower_liminf` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos934.erdos_934.variants.lower_liminf) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos934.erdos_934.variants.lower_liminf.lean#L9130-L9140)
+**Left to Solve ID** `Erdos934.erdos_934.variants.lower_liminf` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos934.erdos_934.variants.lower_liminf) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/8c827da757a1afd6a61aaa368fe797750f86ce09/proofs/Erdos934.erdos_934.variants.lower_liminf.lean#L9130-L9140)
 
 ## Summary
 
-For every fixed t >= 2 and every epsilon > 0, h_t(d) is at least (1 - epsilon) d^t for all sufficiently large d. The accepted proof establishes the liminf lower bound. [#213280]
+For fixed t at least two and any positive epsilon, the edge threshold forcing two edges at cross-endpoint distance at least t under maximum degree d is eventually at least (1 − epsilon)d^t. [#213280]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos934.erdos_934.variants.lower_liminf.lean#L9130-L9140) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#213280]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/8c827da757a1afd6a61aaa368fe797750f86ce09/proofs/Erdos934.erdos_934.variants.lower_liminf.lean#L9130-L9140) establishes `type_of% @Erdos934.erdos_934.variants.lower_liminf` directly via `OMA.solution`. The frontier has no intermediate reductions. [#213280]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos934.erdos_934.variants.lower_liminf.lean#L9130-L9140). [#213280]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/934.lean#L178-L180` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `b1a85ce37a9ac6187e190855d20e33a9e815596b`. [#213280]
+
+```lean
+theorem erdos_934.variants.lower_liminf :
+    ∀ t : ℕ, 2 ≤ t → ∀ ε > (0 : ℝ), ∀ᶠ d : ℕ in atTop,
+      (1 - ε) * (d : ℝ) ^ t ≤ (h t d : ℝ)
+```
 
 ## Useful lemmas
 
-The proof constructs the required edge family for each large d and verifies the pairwise-intersection property, following the source's Corollary 1.2. The result is stated as the eventual epsilon-inequality with no reductions. [#213280]
+The proof sets k equal to t − 1 and applies DegreeDiameter.proposition31_eventually_lt_edgeRatio with comparison value 1 − epsilon. It restricts to positive d before clearing the denominator d^t. [#213280]
 
 ## Attempts and obstacles
 
-The construction gives the asymptotic d^t. Determine the second-order term and whether the limit exists; the construction's parameters are the place to refine. [#213280]
+For a lower-limit statement, divide back by d^t on the positive tail and use the eventual inequality for every epsilon. The degree cutoff can depend on both t and epsilon. [#213280]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Erdos934.erdos_934.variants.lower_liminf.lean` sha1 `f1ff7c5cd93c035328cd8b3e7e4d29d4dd4bf0ea` (sha256 `f0e2f582fd0e540a1d8990ef3a8983030b8b816add06115eb9c9ab9999b27916`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#213280]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `8c827da757a1afd6a61aaa368fe797750f86ce09` and GitHub `main` `caf79d7c99e21d64e1a8001c2292423a1e222d24` for `proofs/Erdos934.erdos_934.variants.lower_liminf.lean` Git blob `f1ff7c5cd93c035328cd8b3e7e4d29d4dd4bf0ea`. Checked declaration records and source lines. No independent Lean build or desk check. [#213280]
