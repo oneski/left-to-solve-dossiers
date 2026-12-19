@@ -8772,18 +8772,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A247170: Mathar's recurrence
 
-### [oeis-a247727](https://wiki.lefttosolve.com/api/task/oeis-a247727)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A247727: Number of length 1+3 0..n arrays with no disjoint pairs in any consecutive four terms having the same sum.
-
-### [oeis-a252934](https://wiki.lefttosolve.com/api/task/oeis-a252934)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A252934: Barker's generating function and recurrence
-
 ### [oeis-a254074](https://wiki.lefttosolve.com/api/task/oeis-a254074)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8813,12 +8801,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A257300: Number of Motzkin paths of length n with no peaks at level 2.
-
-### [oeis-a257889](https://wiki.lefttosolve.com/api/task/oeis-a257889)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a257889
 
 ### [oeis-a258409](https://wiki.lefttosolve.com/api/task/oeis-a258409)
 
@@ -8856,12 +8838,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A266516: Keller's closed forms for the decimal rows of Rule 29
 
-### [oeis-a266616](https://wiki.lefttosolve.com/api/task/oeis-a266616)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A266616: Number of OFF (white) cells in the n-th iteration of the 'Rule 41' elementary cellular automaton starting with a single ON (black) cell.
-
 ### [oeis-a266680](https://wiki.lefttosolve.com/api/task/oeis-a266680)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8880,12 +8856,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A267274: Barker's closed form, recurrence and g.f. for the decimal rows of Rule 117
 
-### [oeis-a267351](https://wiki.lefttosolve.com/api/task/oeis-a267351)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A267351: Barker's conjectures for the decimal representation of Rule 123
-
 ### [oeis-a267459](https://wiki.lefttosolve.com/api/task/oeis-a267459)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8897,12 +8867,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A267688: Binary representation of the n-th iteration of the 'Rule 199' elementary cellular automaton starting with a single ON (black) cell.
-
-### [oeis-a267775](https://wiki.lefttosolve.com/api/task/oeis-a267775)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A267775: Barker's conjectures for the binary representation of Rule 207
 
 ### [oeis-a267779](https://wiki.lefttosolve.com/api/task/oeis-a267779)
 
@@ -8917,12 +8881,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: A267847: Decimal representation of the n-th iteration of the 'Rule 227' elementary cellular automaton starting with a single ON (black) cell.
 
 <!-- Page 17 of 18 -->
-
-### [oeis-a267926](https://wiki.lefttosolve.com/api/task/oeis-a267926)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A267926: Decimal representation of the n-th iteration of the 'Rule 246' elementary cellular automaton starting with a single ON (black) cell.
 
 ### [oeis-a269620](https://wiki.lefttosolve.com/api/task/oeis-a269620)
 
@@ -8996,23 +8954,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A273767: Blomberg's other rules and closed form and Barker's recurrence and g.f. for Rule 913
 
-### [oeis-a273847](https://wiki.lefttosolve.com/api/task/oeis-a273847)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A273847: Barker's conjectures for the two-dimensional Rule 969
-
 ### [oeis-a274121](https://wiki.lefttosolve.com/api/task/oeis-a274121)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A274121: occurrence numbers of prime gaps.
-
-### [oeis-a274271](https://wiki.lefttosolve.com/api/task/oeis-a274271)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A274271: closed form and recurrence
 
 ### [oeis-a275300](https://wiki.lefttosolve.com/api/task/oeis-a275300)
 
@@ -9044,12 +8990,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A277797: Barker's closed form, recurrence and g.f. for the x-axis of the 2D Rule 1
 
-### [oeis-a277799](https://wiki.lefttosolve.com/api/task/oeis-a277799)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A277799: Decimal representation of the x-axis, from the left edge to the origin, of the n-th stage of growth of the two-dimensional cellular automaton defined by 'Rule 1', based on the 5-celled von Neumann neighborhood.
-
 ### [oeis-a277865](https://wiki.lefttosolve.com/api/task/oeis-a277865)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -9061,12 +9001,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A277867: Barker's closed form and generating function for the x-axis of the 2D Rule 3
-
-### [oeis-a277926](https://wiki.lefttosolve.com/api/task/oeis-a277926)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A277926: Barker's closed forms, recurrence and g.f. for the x-axis of the 2D Rule 5
 
 ### [oeis-a277936](https://wiki.lefttosolve.com/api/task/oeis-a277936)
 
@@ -9169,30 +9103,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A284405: Barker's closed form, recurrence and g.f. for the x-axis of the 2D Rule 913
-
-### [oeis-a285134](https://wiki.lefttosolve.com/api/task/oeis-a285134)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A285134: the n-th 0 of the 0-limiting word of 0 -> 10, 1 -> 0001: the conjectured bounds on n * r - a(n)
-
-### [oeis-a285137](https://wiki.lefttosolve.com/api/task/oeis-a285137)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A285137: the n-th 0 of the 1-limiting word of 0 -> 10, 1 -> 0001: the conjectured bounds on n * r - a(n)
-
-### [oeis-a285138](https://wiki.lefttosolve.com/api/task/oeis-a285138)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A285138: the n-th 1 of the 1-limiting word of 0 -> 10, 1 -> 0001: the conjectured bounds on n * r - a(n)
-
-### [oeis-a285144](https://wiki.lefttosolve.com/api/task/oeis-a285144)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A285144: the n-th 1 of the 1-limiting word of 0 -> 10, 1 -> 0010: the conjectured bounds on n * r - a(n)
 
 ### [oeis-a285650](https://wiki.lefttosolve.com/api/task/oeis-a285650)
 
