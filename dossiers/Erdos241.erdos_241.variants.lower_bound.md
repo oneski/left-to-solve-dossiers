@@ -1,25 +1,31 @@
-# The Bose-Chowla lower bound for f(N)
+# A cube-root lower bound for unique triple sums
 
-**Left to Solve ID** `Erdos241.erdos_241.variants.lower_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos241.erdos_241.variants.lower_bound) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos241.erdos_241.variants.lower_bound.lean#L2940-L2941)
+**Left to Solve ID** `Erdos241.erdos_241.variants.lower_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos241.erdos_241.variants.lower_bound) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/4b4960611271073a07ff633b9e0fd92a133e6cc3/proofs/Erdos241.erdos_241.variants.lower_bound.lean#L2940-L2941)
 
 ## Summary
 
-The Bose-Chowla construction gives (1 + o(1)) N^(1/3) <= f(N), the lower half of the Erdos 241 estimate. The accepted proof establishes the asymptotic lower bound. [#151098]
+The maximum size of a subset of one through N whose three-term sums determine the multiset of summands is eventually at least (1 + epsilon(N)) times the cube root of N for an error tending to zero. [#151098]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos241.erdos_241.variants.lower_bound.lean#L2940-L2941) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#151098]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4b4960611271073a07ff633b9e0fd92a133e6cc3/proofs/Erdos241.erdos_241.variants.lower_bound.lean#L2940-L2941) establishes `type_of% @Erdos241.erdos_241.variants.lower_bound` directly via `OMA.solution`. The frontier has no intermediate reductions. [#151098]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos241.erdos_241.variants.lower_bound.lean#L2940-L2941). [#151098]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/241.lean#L73-L75` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `3fae062d7c3addd72fadb3b62e93ae79a7f8fc4c`. [#151098]
+
+```lean
+theorem erdos_241.variants.lower_bound :
+    ∃ ε : ℕ → ℝ, ε =o[atTop] (fun _ ↦ (1 : ℝ)) ∧
+    ∀ᶠ N in atTop, (1 + ε N) * (N : ℝ) ^ ((1 : ℝ) / 3) ≤ (f N 3 : ℝ)
+```
 
 ## Useful lemmas
 
-The proof builds the extremal set from the Bose-Chowla finite-field construction and verifies the defining property. The result is stated with the little-o error term and has no reductions. [#151098]
+The proof applies OMA.BoseChowla.lower_bound_from_short_primes with OMA.PNT.h1. The short-prime input permits passage from the construction scale to general large N. [#151098]
 
 ## Attempts and obstacles
 
-The matching upper bound is the hard direction. Determine whether the Bose-Chowla construction is optimal, and test small N against the predicted N^(1/3) growth; the finite-field construction is the object to analyse. [#151098]
+For any fixed positive delta, bound the error below by minus delta eventually. This yields the factor 1 − delta without assuming that the vanishing error has positive sign. [#151098]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos241.erdos_241.variants.lower_bound.lean` sha1 `38dbff67cd4b942e4701b62ae5c4d418c9a4eeed` (sha256 `fbec7c51522446809f272bad714e65466ba1d1b089cc294a6b115bee62a2e33a`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#151098]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `4b4960611271073a07ff633b9e0fd92a133e6cc3` and GitHub `main` `877c640827020ac2be7e5a82dc6b8b94bed32ec8` for `proofs/Erdos241.erdos_241.variants.lower_bound.lean` Git blob `38dbff67cd4b942e4701b62ae5c4d418c9a4eeed`. Checked declaration records and source lines. No independent Lean build or desk check. [#151098]

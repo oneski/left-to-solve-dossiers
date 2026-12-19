@@ -1,25 +1,30 @@
-# The set of Z-numbers has measure zero
+# Mahler’s Z-numbers form a null set
 
-**Left to Solve ID** `Bugeaud09.problem_10_9.variants.measure_zero` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bugeaud09.problem_10_9.variants.measure_zero) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Bugeaud09.problem_10_9.variants.measure_zero.lean#L7-L20)
+**Left to Solve ID** `Bugeaud09.problem_10_9.variants.measure_zero` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bugeaud09.problem_10_9.variants.measure_zero) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/41bcd89efe521ad73f9a097a546d0af675473a15/proofs/Bugeaud09.problem_10_9.variants.measure_zero.lean#L7-L20)
 
 ## Summary
 
-Mahler proved that the set of Z-numbers has Lebesgue measure zero. The accepted proof establishes the measure-zero statement. [#2145211]
+The real numbers satisfying Mahler’s Z-number condition have Lebesgue measure zero. [#2145211]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Bugeaud09.problem_10_9.variants.measure_zero.lean#L7-L20) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#2145211]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/41bcd89efe521ad73f9a097a546d0af675473a15/proofs/Bugeaud09.problem_10_9.variants.measure_zero.lean#L7-L20) establishes `type_of% @Bugeaud09.problem_10_9.variants.measure_zero` directly via `OMA.solution`. The frontier has no intermediate reductions. [#2145211]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Bugeaud09.problem_10_9.variants.measure_zero.lean#L7-L20). [#2145211]
+None. The settled declaration is in `FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean#L64-L65` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `d668590c23efb80775250a07fd192bbe812dd46b`. [#2145211]
+
+```lean
+theorem problem_10_9.variants.measure_zero :
+    MeasureTheory.volume {ξ : ℝ | IsZNumber ξ} = 0
+```
 
 ## Useful lemmas
 
-The proof follows Mahler's argument, bounding the measure of the set of numbers approximated too well by algebraic numbers of bounded degree and summing over the degree. The result is stated directly as a measure-zero claim. [#2145211]
+The proof encodes a number by the floor of its first scaled value. A recurrence propagates equal floor data, but distinct numbers separate under repeated multiplication by three halves. Injectivity into the integers gives countability and hence measure zero. [#2145211]
 
 ## Attempts and obstacles
 
-The measure-zero result leaves the Hausdorff dimension open. Determine the dimension of the Z-number set, which requires a refined covering estimate; the degree-sum argument is the starting point. [#2145211]
+To extract the countability statement, stop before applying the null-set lemma. Neither countability nor measure zero rules out individual Z-numbers. [#2145211]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Bugeaud09.problem_10_9.variants.measure_zero.lean` sha1 `b641fa9221b06102a790d4d143d49351f9a12c44` (sha256 `0d6dace1556d79f8d24178c1c3202ded7a9fd6bf5e1ab807754b3cc4153467e4`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#2145211]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `41bcd89efe521ad73f9a097a546d0af675473a15` and GitHub `main` `51591fd320542026f048db6ca95e2f532978ae89` for `proofs/Bugeaud09.problem_10_9.variants.measure_zero.lean` Git blob `b641fa9221b06102a790d4d143d49351f9a12c44`. Checked declaration records and source lines. No independent Lean build or desk check. [#2145211]
