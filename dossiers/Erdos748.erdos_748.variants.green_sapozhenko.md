@@ -1,25 +1,30 @@
-# An exponential upper bound for the f function
+# A uniform bound on counts of sum-free subsets
 
-**Left to Solve ID** `Erdos748.erdos_748.variants.green_sapozhenko` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos748.erdos_748.variants.green_sapozhenko) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos748.erdos_748.variants.green_sapozhenko.lean#L5056-L5075)
+**Left to Solve ID** `Erdos748.erdos_748.variants.green_sapozhenko` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos748.erdos_748.variants.green_sapozhenko) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos748.erdos_748.variants.green_sapozhenko.lean#L5056-L5075)
 
 ## Summary
 
-There is C such that f(n) is at most C 2^(n/2) for all n, by Green and Sapozhenko. The accepted proof establishes the bound. [#199305]
+There is a constant C such that the number of sum-free subsets of the integers from one through n is at most C times 2^(n/2) for every natural n. [#199305]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos748.erdos_748.variants.green_sapozhenko.lean#L5056-L5075) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#199305] [#199304]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos748.erdos_748.variants.green_sapozhenko.lean#L5056-L5075) establishes `type_of% @Erdos748.erdos_748.variants.green_sapozhenko` directly via `OMA.solution`. The frontier has no intermediate reductions. [#199305]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos748.erdos_748.variants.green_sapozhenko.lean#L5056-L5075). [#199305]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/748.lean#L101-L102` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `a9efe0be7291b895196ee101368b038fc5c73c3f`. [#199305]
+
+```lean
+theorem erdos_748.variants.green_sapozhenko :
+    ∃ C : ℝ, ∀ n : ℕ, (f n : ℝ) ≤ C * 2 ^ ((n : ℝ) / 2)
+```
 
 ## Useful lemmas
 
-The proof uses the container or entropy method on the family counted by f, bounding its size by 2^(n/2). The result is stated as the universal constant bound with no reductions. [#199305]
+The proof obtains bounded ranges for the normalized counts along the even and odd subsequences from asym_main. It takes the larger upper bound and clears the positive denominator separately in each parity case. [#199305]
 
 ## Attempts and obstacles
 
-The base 2^(1/2) is the conjectured order. Determine whether the lower bound matches it, and check the constant C; the container argument is the place to compare. [#199305]
+For a lower comparison, take all subsets of the upper half of the interval. Two elements there sum to more than n even when equal, so the entire power set contributes. [#199305]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Erdos748.erdos_748.variants.green_sapozhenko.lean` sha1 `7d169fa701831c73a90bd6be0d8633142f934534` (sha256 `21d0d6778a6f671d02a24867469cbf580b2db3b6518855d2ebb09c81b7259eaa`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#199305]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `b704163d1dd9f1cdb8830c05fa14021a6f52f9ef` and GitHub `main` `3b17a2690f9711ff8ee97df57454bcc98fe697e3` for `proofs/Erdos748.erdos_748.variants.green_sapozhenko.lean` Git blob `7d169fa701831c73a90bd6be0d8633142f934534`. Checked declaration records and source lines. No independent Lean build or desk check. [#199305]

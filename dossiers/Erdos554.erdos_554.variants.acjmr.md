@@ -1,25 +1,32 @@
-# A recent upper bound for size-Ramsey numbers of odd cycles
+# A real-power bound for odd-cycle Ramsey numbers
 
-**Left to Solve ID** `Erdos554.erdos_554.variants.acjmr` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos554.erdos_554.variants.acjmr) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos554.erdos_554.variants.acjmr.lean#L754-L776)
+**Left to Solve ID** `Erdos554.erdos_554.variants.acjmr` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos554.erdos_554.variants.acjmr) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos554.erdos_554.variants.acjmr.lean#L754-L776)
 
 ## Summary
 
-For all n, k >= 1, the size-Ramsey number R_k(C_{2n+1}) is at most (4n-2)^k k^(k/n) + 1, by Axenovich, Cames van Batenburg, Janzer, Michel and Rundstrom. The accepted proof establishes the bound. [#177782]
+For positive n and k the k-colour Ramsey number of the cycle of length 2n + 1 is at most (4n − 2)^k times k^(k/n), plus one. [#177782]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos554.erdos_554.variants.acjmr.lean#L754-L776) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#177782]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos554.erdos_554.variants.acjmr.lean#L754-L776) establishes `type_of% @Erdos554.erdos_554.variants.acjmr` directly via `OMA.solution`. The frontier has no intermediate reductions. [#177782]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos554.erdos_554.variants.acjmr.lean#L754-L776). [#177782]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/554.lean#L128-L131` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `98da34e1abba117b22a9fa708e3b351d6567ec52`. [#177782]
+
+```lean
+theorem erdos_554.variants.acjmr :
+    ∀ n : ℕ, 1 ≤ n → ∀ k : ℕ, 1 ≤ k →
+      (multicolourGraphRamsey k (cycleGraph (2 * n + 1)) : ℝ) ≤
+        (4 * n - 2 : ℝ) ^ k * (k : ℝ) ^ ((k : ℝ) / n) + 1
+```
 
 ## Useful lemmas
 
-The proof builds the Ramsey graph by a probabilistic construction and verifies the embedding of every k-colouring. The result is stated as the upper bound with the explicit k^(k/n) factor and no reductions. [#177782]
+The proof uses the natural floor of the product plus one as a forcing size. This size strictly exceeds the product, so the bound for colourings without such a cycle contradicts avoidance. Taking the infimum then gives the real inequality. [#177782]
 
 ## Attempts and obstacles
 
-For n >= 2 this improves the older (k+2)! bound. Determine the correct dependence on n and k by comparing with the lower bound n2^k+1; the construction's density is the parameter to optimise. [#177782]
+For an integer bound, stop at the natural floor plus one. The strict inequality matters when the product is already integral, since the ceiling alone then gives no increase. [#177782]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos554.erdos_554.variants.acjmr.lean` sha1 `7e31f2dad42816a0a0a779f06e8325f58a13d4a6` (sha256 `d5782233234149e926f8cd1bd99febc4001f2172d46f1b0f749fa5794530ab8a`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#177782]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `b704163d1dd9f1cdb8830c05fa14021a6f52f9ef` and GitHub `main` `d2c91967fd1f6aaefc91171869d2ec64ffd38b4e` for `proofs/Erdos554.erdos_554.variants.acjmr.lean` Git blob `7e31f2dad42816a0a0a779f06e8325f58a13d4a6`. Checked declaration records and source lines. No independent Lean build or desk check. [#177782]

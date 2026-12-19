@@ -1,25 +1,33 @@
-# The induced-subgraph form implies a cardinal exponentiation inequality
+# Induced chromatic interpolation and the continuum function
 
-**Left to Solve ID** `Erdos739.erdos_739.variants.induced` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos739.erdos_739.variants.induced) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos739.erdos_739.variants.induced.lean#L20-L46)
+**Left to Solve ID** `Erdos739.erdos_739.variants.induced` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos739.erdos_739.variants.induced) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos739.erdos_739.variants.induced.lean#L20-L46)
 
 ## Summary
 
-If every graph of chromatic number above a cardinal n has an induced subgraph of chromatic number exactly n, then 2^k < 2^n for all cardinals k < n. The accepted proof establishes this implication, following Galvin. [#198633]
+Assume every graph realizes every infinite cardinal strictly below its chromatic cardinal as the chromatic cardinal of an induced subgraph. Then cardinal exponentiation with base two is strictly increasing. [#198633]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos739.erdos_739.variants.induced.lean#L20-L46) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#198633]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos739.erdos_739.variants.induced.lean#L20-L46) establishes `type_of% @Erdos739.erdos_739.variants.induced` directly via `OMA.solution`. The frontier has no intermediate reductions. [#198633]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos739.erdos_739.variants.induced.lean#L20-L46). [#198633]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/739.lean#L85-L89` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `a75153c81888ce1c64e3eb1536b824b8b40a2459`. [#198633]
+
+```lean
+theorem erdos_739.variants.induced :
+    (∀ (V : Type u) (G : SimpleGraph V) (n : Cardinal.{u}),
+      ℵ₀ ≤ n → n < G.chromaticCardinal →
+        ∃ s : Set V, (G.induce s).chromaticCardinal = n) →
+    ∀ κ μ : Cardinal.{u}, κ < μ → (2 : Cardinal.{u}) ^ κ < 2 ^ μ
+```
 
 ## Useful lemmas
 
-The proof derives the cardinal inequality from the induced-subgraph property by a diagonal argument on colourings. The result is stated as the implication between the two cardinal statements with no reductions. [#198633]
+The finite case reduces to natural powers. In the infinite case the proof constructs a graph on ordered pairs of unequal families of subsets, using equality of the second and first entries to generate adjacency. A separating coordinate supplies a colouring bound. [#198633]
 
 ## Attempts and obstacles
 
-The implication is one direction; the converse is the interesting question. Determine whether the cardinal inequality suffices to build the induced subgraphs, which would give an equivalence; the diagonal argument is the place to start. [#198633]
+For the contrapositive, fix two increasing cardinals with equal power-set sizes and negate the interpolation hypothesis. Preserve both the infinite lower bound on the requested cardinal and strict inequality with the host chromatic cardinal. [#198633]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Erdos739.erdos_739.variants.induced.lean` sha1 `2d6e72a6eebe8a3f32f4d1ce761fc162cc1ef67d` (sha256 `cc41ca84392ac766eaeb874837aa4fbf5f72ab27a37046e62d46aceec183e8b3`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#198633]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `b704163d1dd9f1cdb8830c05fa14021a6f52f9ef` and GitHub `main` `2cff7b89b363bb337252a32f23eaac2e0de1ed74` for `proofs/Erdos739.erdos_739.variants.induced.lean` Git blob `2d6e72a6eebe8a3f32f4d1ce761fc162cc1ef67d`. Checked declaration records and source lines. No independent Lean build or desk check. [#198633]

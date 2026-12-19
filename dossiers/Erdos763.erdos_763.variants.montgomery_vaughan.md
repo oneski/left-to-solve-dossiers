@@ -1,25 +1,31 @@
-# The Montgomery-Vaughan strengthening
+# A fourth-root obstruction for cumulative representation counts
 
-**Left to Solve ID** `Erdos763.erdos_763.variants.montgomery_vaughan` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos763.erdos_763.variants.montgomery_vaughan) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos763.erdos_763.variants.montgomery_vaughan.lean#L1412-L1457)
+**Left to Solve ID** `Erdos763.erdos_763.variants.montgomery_vaughan` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos763.erdos_763.variants.montgomery_vaughan) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos763.erdos_763.variants.montgomery_vaughan.lean#L1412-L1457)
 
 ## Summary
 
-There is no set A of positive density c for which the summatory representation count equals cN plus an error of order N^(1/4). The accepted proof establishes the Jurkat-Montgomery-Vaughan theorem. [#2308313]
+No set of naturals and positive real c make the cumulative two-term sum representation count through N equal to cN with error little-o of N^(1/4). [#2308313]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos763.erdos_763.variants.montgomery_vaughan.lean#L1412-L1457) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#2308313]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos763.erdos_763.variants.montgomery_vaughan.lean#L1412-L1457) establishes `type_of% @Erdos763.erdos_763.variants.montgomery_vaughan` directly via `OMA.solution`. The frontier has no intermediate reductions. [#2308313]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos763.erdos_763.variants.montgomery_vaughan.lean#L1412-L1457). [#2308313]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/763.lean#L75-L77` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `72d2ab0812867f8a054ee7f78c3aa5cc8bbd08ae`. [#2308313]
+
+```lean
+theorem erdos_763.variants.montgomery_vaughan : ¬ ∃ (A : Set ℕ) (c : ℝ), 0 < c ∧
+    (fun N : ℕ ↦ (∑ n ∈ Finset.range (N + 1), sumRep A n : ℝ) - c * N) =o[atTop]
+      fun N ↦ (N : ℝ) ^ (1 / 4 : ℝ)
+```
 
 ## Useful lemmas
 
-The proof refines the Erdos-Fuchs Fourier argument to remove the logarithmic factor, using a sharper mean-square estimate for the exponential sum. The result is stated as the negation of the existence of such A and c with no reductions. [#2308313]
+The auxiliary error q2 differs from the stated error by the fixed term minus c. The proof absorbs that constant into the fourth-root scale and combines an eventual envelope with the large-index conditions of impossible_sharp. [#2308313]
 
 ## Attempts and obstacles
 
-The exponent 1/4 is the boundary of the method. Determine whether a smaller exponent is also impossible, and compare with the known constructions; the mean-square estimate is the input to sharpen. [#2308313]
+To shift the linear comparison to c times (N + 1), bound the constant difference by half the requested error tolerance times N^(1/4) for sufficiently large N. Preserve the inclusion of the endpoint N in the cumulative sum. [#2308313]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Erdos763.erdos_763.variants.montgomery_vaughan.lean` sha1 `14dffebfce630099d5bfde55e880f62398d307e0` (sha256 `5ba9ebe65f28cd65747e7c41e3b17c0923f8f1a71fbf75eb3e4d505b8fa25dfd`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#2308313]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `b704163d1dd9f1cdb8830c05fa14021a6f52f9ef` and GitHub `main` `3b17a2690f9711ff8ee97df57454bcc98fe697e3` for `proofs/Erdos763.erdos_763.variants.montgomery_vaughan.lean` Git blob `14dffebfce630099d5bfde55e880f62398d307e0`. Checked declaration records and source lines. No independent Lean build or desk check. [#2308313]

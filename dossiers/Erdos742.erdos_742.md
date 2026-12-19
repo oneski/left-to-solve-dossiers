@@ -1,25 +1,32 @@
-# The Murty-Simon bound for diameter-two-critical graphs
+# An edge bound for diameter-two critical graphs
 
-**Left to Solve ID** `Erdos742.erdos_742` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos742.erdos_742) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos742.erdos_742.lean#L2439-L2442)
+**Left to Solve ID** `Erdos742.erdos_742` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos742.erdos_742) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos742.erdos_742.lean#L2439-L2442)
 
 ## Summary
 
-Every diameter-two-critical graph on n vertices has at most n^2/4 edges, with equality conjectured for the balanced complete bipartite graph. The accepted proof establishes the edge bound. [#198862]
+A finite simple graph of diameter two in which deleting any single edge changes the diameter has at most the floor of one quarter of the squared vertex count edges. [#198862]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos742.erdos_742.lean#L2439-L2442) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#198862]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos742.erdos_742.lean#L2439-L2442) establishes `type_of% @Erdos742.erdos_742` directly via `OMA.solution`. The frontier has no intermediate reductions. [#198862]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos742.erdos_742.lean#L2439-L2442). [#198862]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/742.lean#L58-L61` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `f7120d44058202f533c2eebfdc22815306aaab84`. [#198862]
+
+```lean
+theorem erdos_742 :
+    ∀ (V : Type*) [Fintype V] [DecidableEq V]
+    (G : SimpleGraph V) [DecidableRel G.Adj], IsDiameter2Critical G →
+    G.edgeFinset.card ≤ (Fintype.card V) ^ 2 / 4
+```
 
 ## Useful lemmas
 
-The proof uses the structure of diameter-two-critical graphs, bounding the edges through the degree constraints forced by criticality. The result is stated as the edge-count inequality with no reductions. [#198862]
+The final proof converts the cardinality of the finite edge enumeration into the natural cardinality of the edge set. It then applies Erdos742.Campaign.row20_corollary_B with the criticality hypothesis intact. [#198862]
 
 ## Attempts and obstacles
 
-The equality case is the remaining structural question. Determine whether the balanced complete bipartite graph is the unique extremal example, which Fan verified for small n; the degree analysis is where equality would be characterised. [#198862]
+To state the bound without natural division, multiply the edge count by four and compare with the squared vertex count using the natural division equivalence. Keep the deletion test as inequality with two when handling disconnected deletions. [#198862]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Erdos742.erdos_742.lean` sha1 `aa718af456c5195d808f74a8f6abd6879384893a` (sha256 `2a8a4dbddf51547d7311e7a518fc8b2d4930258a32dfc34320d751b75cc9a15f`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#198862]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `b704163d1dd9f1cdb8830c05fa14021a6f52f9ef` and GitHub `main` `3b17a2690f9711ff8ee97df57454bcc98fe697e3` for `proofs/Erdos742.erdos_742.lean` Git blob `aa718af456c5195d808f74a8f6abd6879384893a`. Checked declaration records and source lines. No independent Lean build or desk check. [#198862]
