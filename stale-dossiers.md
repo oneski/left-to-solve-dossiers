@@ -7664,12 +7664,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 371281: Does there exist a complete metric space which is Rothberger (or Menger) but not Hurewicz?
 
-### [mo-374486](https://wiki.lefttosolve.com/api/task/mo-374486)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Thin indecomposable representations of bound quivers
-
 ### [mo-376258](https://wiki.lefttosolve.com/api/task/mo-376258)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7681,18 +7675,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is equality of chromatic symmetric functions of trees in P?
-
-### [mo-380565](https://wiki.lefttosolve.com/api/task/mo-380565)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-380565
-
-### [mo-380698](https://wiki.lefttosolve.com/api/task/mo-380698)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-380698
 
 ### [mo-381310](https://wiki.lefttosolve.com/api/task/mo-381310)
 
@@ -7748,12 +7730,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: An affine construction for the prescribed distance ratio
 
-### [mo-392607](https://wiki.lefttosolve.com/api/task/mo-392607)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Properties of C′(1/6) groups
-
 ### [mo-392878](https://wiki.lefttosolve.com/api/task/mo-392878)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7784,12 +7760,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: How do you compute the w₂ of Freedman's E8 manifold?
 
-### [mo-396056](https://wiki.lefttosolve.com/api/task/mo-396056)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Distance from a point on the real line
-
 ### [mo-396694](https://wiki.lefttosolve.com/api/task/mo-396694)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7813,12 +7783,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Hausdorff dimension of the critical set of a p-harmonic function
-
-### [mo-402419](https://wiki.lefttosolve.com/api/task/mo-402419)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is there data base of quadratic fields which have abelian Hilbert class field?
 
 ### [mo-404849](https://wiki.lefttosolve.com/api/task/mo-404849)
 
@@ -7850,18 +7814,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Compact transitive actions on homogeneous manifolds
 
-### [mo-410494](https://wiki.lefttosolve.com/api/task/mo-410494)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-410494
-
-### [mo-410564](https://wiki.lefttosolve.com/api/task/mo-410564)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Double estimates relating Ruzsa distance and doubling constant
-
 ### [mo-412149](https://wiki.lefttosolve.com/api/task/mo-412149)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7885,18 +7837,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-415442
-
-### [mo-416694](https://wiki.lefttosolve.com/api/task/mo-416694)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Proper isotopy of proper embeddings of manifolds
-
-### [mo-418736](https://wiki.lefttosolve.com/api/task/mo-418736)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Two completely different norms on a unital algebra!
 
 ### [mo-421938](https://wiki.lefttosolve.com/api/task/mo-421938)
 
@@ -7928,12 +7868,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Equivalence of covers in Quine's prime-implicant chart
 
-### [mo-427087](https://wiki.lefttosolve.com/api/task/mo-427087)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Convergence of all four BCH series does not imply associativity
-
 ### [mo-428554](https://wiki.lefttosolve.com/api/task/mo-428554)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7952,35 +7886,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-430668
 
-### [mo-430750](https://wiki.lefttosolve.com/api/task/mo-430750)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-430750
-
-### [mo-431661](https://wiki.lefttosolve.com/api/task/mo-431661)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The embedding of a Banach lattice in an ultrapower
-
 ### [mo-432230](https://wiki.lefttosolve.com/api/task/mo-432230)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Exact uniform mean of the caterpillar deletion distance of a free tree
-
-### [mo-433010](https://wiki.lefttosolve.com/api/task/mo-433010)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The space of nonunital ring homomorphisms to the two-element field
-
-### [mo-434486](https://wiki.lefttosolve.com/api/task/mo-434486)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-434486
 
 ### [mo-434606](https://wiki.lefttosolve.com/api/task/mo-434606)
 
