@@ -1,32 +1,29 @@
-# Polytopal realizations of lattice Bruhat intervals
+# Realizing lattice Bruhat intervals by convex polytopes
 
-**Left to Solve ID** `arxiv-2610.17798` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2610.17798) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2610.17798.lean#L29-L38)
+**Left to Solve ID** `arxiv-2610.17798` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2610.17798) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/312e0cdaf23e4da10bb16987538d28f706db6b8c/proofs/arxiv-2610.17798.lean#L7878-L7879)
 
-The statement proves Theorem 1.1 of arXiv:2610.17798: every nontrivial Bruhat interval `[x,y]` in a Coxeter group that is a lattice has a polytopal realization of dimension `ℓ(y) - ℓ(x) - 1`, with an order-reversing bijection between the interval elements and the faces of the polytope. [#1074348]
+## Summary
 
-## Reduction and accepted work
+A strict Bruhat interval with meets and joins is order-isomorphic to the faces of a full-dimensional polytope of dimension the length difference minus one. [#1074348] [#311536]
 
-The root [`OMA.S_arxiv_2610_17798.main`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2610.17798.lean#L29-L38) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.17798.lean#L7878-L7879); there are no reduction files or intermediate leaves. The proof follows the Tits representation and root-section strategy. [`BruhatLE`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2610.17798.lean#L5) is defined by sublists of reduced words, and [`IsPosVec`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.17798.lean#L243) packages the positive root data. The `TitsRep` section constructs the geometric representation and the `BruhatOrder` section proves the lifting property. The `LatticeAndNoLongEdge`, `RootSections`, `DihedralAndNoLongEdge` and `Lemma31And36` sections establish the needed root-system lemmas, and `Lemma37And35` builds the polytope from the interval. `Theorem11` assembles the face bijection. [#1074348] [#311536]
+## Reduction tree
 
-## Remaining Lean goal
+The [statement](https://github.com/lefttosolve2/open-math-agents/blob/312e0cdaf23e4da10bb16987538d28f706db6b8c/statements/arxiv-2610.17798.lean#L29-L38) is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/312e0cdaf23e4da10bb16987538d28f706db6b8c/proofs/arxiv-2610.17798.lean#L7878-L7879). The proof file targets `type_of% @OMA.S_arxiv_2610_17798.main` without intermediate reductions. [#1074348] [#311536]
 
-None. The exact root proposition is proved. [#1074348] [#311536]
+## Open hypotheses
+
+None. The following is the settled statement of `OMA.S_arxiv_2610_17798.main`. [#1074348] [#311536]
 
 ```lean
-∀ (I W : Type) [Group W] (M : CoxeterMatrix I) (cs : CoxeterSystem M W) (x y : W),
-  BruhatLE cs x y → x ≠ y → HasMeetsAndJoins cs x y →
-    let d := cs.length y - cs.length x - 1
-    ∃ (v : Finset (Fin d → ℝ)), v.Nonempty ∧
-      let P := convexHull ℝ (v : Set (Fin d → ℝ))
-      affineSpan ℝ P = ⊤ ∧
-      ∃ e : Interval cs x y ≃ Face P,
-        ∀ a b : Interval cs x y, BruhatLE cs a.val b.val ↔ (e a).val ⊆ (e b).val
+∀ (I W : Type) [Group W] (M : CoxeterMatrix I) (cs : CoxeterSystem M W) (x y : W), BruhatLE cs x y → x ≠ y → HasMeetsAndJoins cs x y → let d
 ```
 
-## Proof lead
+## Useful lemmas
 
-The result is for lattice intervals and does not cover non-lattice intervals, where the face poset can fail to be a polytope. A concrete next step is to test the construction on the smallest non-lattice interval in `A₃` and identify where `LatticeAndNoLongEdge` fails. [#311536]
+The proof constructs a finite nonempty generating set and proves full affine span. It turns the map to faces into an equivalence by proving injectivity and surjectivity, with the order comparison established separately. [#311536]
 
-## Verification
+## Attempts and obstacles
 
-**Verification (2026-12-15).** Wiki index `7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b`. Pinned Git blobs: `statements/arxiv-2610.17798.lean` sha1 `f6583872ead8b749bce0df2c47485231885fc58f` (sha256 `3d694a995d5fafc08fcda528c2698e713c30474325ad79927b741ce1a6fd3b18`) and `proofs/arxiv-2610.17798.lean` sha1 `7af56f8ad5bb473b6f7ff62ebd06fa523561d5d0` (sha256 `1c2089d3e567eaf04cf08e33bc42c045779c5e38bdc4e7313fa7bbaa91b9f25e`); both byte-identical at upstream `main` `14b946df8227f618d4d8f5d27e0b4f27471c1f1f`. Statement read in full and the accepted proof checked across its declarations, comments and main body; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1074348] [#311536]
+Recover the endpoint faces from the order equivalence by taking a preimage of each face. The image of the lower endpoint lies in every face and the image of the upper endpoint contains every face. [#1074348] [#311536]
+
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `312e0cdaf23e4da10bb16987538d28f706db6b8c` and GitHub `main` `312e0cdaf23e4da10bb16987538d28f706db6b8c` for `proofs/arxiv-2610.17798.lean` Git blob `7af56f8ad5bb473b6f7ff62ebd06fa523561d5d0`, `statements/arxiv-2610.17798.lean` Git blob `f6583872ead8b749bce0df2c47485231885fc58f`. Checked declaration records and source lines. No independent Lean build or desk check. [#311536]
