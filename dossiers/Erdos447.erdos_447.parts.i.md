@@ -1,25 +1,30 @@
-# Union-free families of subsets of [n]
+# Union-free families have vanishing relative size
 
-**Left to Solve ID** `Erdos447.erdos_447.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos447.erdos_447.parts.i) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos447.erdos_447.parts.i.lean#L3373-L3379)
+**Left to Solve ID** `Erdos447.erdos_447.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos447.erdos_447.parts.i) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/4b4960611271073a07ff633b9e0fd92a133e6cc3/proofs/Erdos447.erdos_447.parts.i.lean#L3373-L3379)
 
 ## Summary
 
-A union-free family of subsets of [n], with no distinct A, B, C satisfying A union B = C, has size o(2^n). The accepted proof establishes the subexponential bound reported by Erdos from unpublished work of Sarkozy and Szemeredi. [#169592]
+The largest family of subsets of an n-element ground set containing no three distinct members A, B and C with A union B equal to C has size little-o of 2^n. [#169592]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos447.erdos_447.parts.i.lean#L3373-L3379) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#169592]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4b4960611271073a07ff633b9e0fd92a133e6cc3/proofs/Erdos447.erdos_447.parts.i.lean#L3373-L3379) establishes `type_of% @Erdos447.erdos_447.parts.i` directly via `OMA.solution`. The frontier has no intermediate reductions. [#169592]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos447.erdos_447.parts.i.lean#L3373-L3379). [#169592]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/447.lean#L50-L51` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `c0d4efd4a4e82c35d98f64efefc2b00938e213c9`. [#169592]
+
+```lean
+theorem erdos_447.parts.i :
+    (fun n : ℕ => (maxUnionFree n : ℝ)) =o[atTop] (fun n : ℕ => (2 : ℝ) ^ n)
+```
 
 ## Useful lemmas
 
-The proof decomposes the family according to the sizes of the unions and applies a counting argument on the incidence structure. The result is an asymptotic o(2^n) statement with no reduction files. [#169592]
+The proof identifies the two formal extremal functions pointwise using maxUF_eq. It then composes a big-O comparison with the little-o estimate choose_isLittleO. [#169592]
 
 ## Attempts and obstacles
 
-The rate of the o(2^n) is not explicit. Extract the exponent from the counting argument and compare with the known constructions; the size decomposition is where a quantitative bound would appear. [#169592]
+For a fixed positive density threshold, use the little-o bound with half that threshold. Any family meeting the threshold for sufficiently large n must then contain a forbidden triple. [#169592]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos447.erdos_447.parts.i.lean` sha1 `7e8c8709f54e6b555719bb55ead0a1285fcf16c4` (sha256 `cf020cb2361b4008c82cf9d1e5e0ee2dd8bd1a1a6bc0cbf9b55caa6787318f40`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#169592]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `4b4960611271073a07ff633b9e0fd92a133e6cc3` and GitHub `main` `877c640827020ac2be7e5a82dc6b8b94bed32ec8` for `proofs/Erdos447.erdos_447.parts.i.lean` Git blob `7e8c8709f54e6b555719bb55ead0a1285fcf16c4`. Checked declaration records and source lines. No independent Lean build or desk check. [#169592]

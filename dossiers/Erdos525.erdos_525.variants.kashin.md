@@ -1,25 +1,30 @@
-# Kashin's almost-sure bound for the Littlewood function
+# Small minimum modulus for random sign polynomials
 
-**Left to Solve ID** `Erdos525.erdos_525.variants.kashin` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos525.erdos_525.variants.kashin) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos525.erdos_525.variants.kashin.lean#L6042-L6047)
+**Left to Solve ID** `Erdos525.erdos_525.variants.kashin` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos525.erdos_525.variants.kashin) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/4b4960611271073a07ff633b9e0fd92a133e6cc3/proofs/Erdos525.erdos_525.variants.kashin.lean#L6042-L6047)
 
 ## Summary
 
-Littlewood conjectured that m(f) = o(1) holds almost surely, and Kashin proved it. The accepted proof establishes the almost-sure statement for the random Fourier series. [#175882]
+For every fixed positive delta, the proportion of degree-n polynomials with coefficients independently chosen from plus and minus one whose minimum modulus on the unit circle is below delta tends to one. [#175882]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos525.erdos_525.variants.kashin.lean#L6042-L6047) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#175882]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4b4960611271073a07ff633b9e0fd92a133e6cc3/proofs/Erdos525.erdos_525.variants.kashin.lean#L6042-L6047) establishes `type_of% @Erdos525.erdos_525.variants.kashin` directly via `OMA.solution`. The frontier has no intermediate reductions. [#175882]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos525.erdos_525.variants.kashin.lean#L6042-L6047). [#175882]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/525.lean#L99-L100` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `91a0731ea84331fe5f5041e9cdf22b41800302ac`. [#175882]
+
+```lean
+theorem erdos_525.variants.kashin (δ : ℝ) (hδ : 0 < δ) :
+    Tendsto (fun n : ℕ ↦ prob n fun f ↦ m f < δ) atTop (nhds 1)
+```
 
 ## Useful lemmas
 
-The proof uses the entropy method and a chaining argument to bound the supremum of the random trigonometric polynomial. The result is stated as the almost-sure little-o bound with no reductions. [#175882]
+The proof assembles the four subsidiary estimates into the hypothesis of K525.kashin_of and supplies the other two estimates separately. K525.prob_eq then identifies the internal probability with the normalized finite count. [#175882]
 
 ## Attempts and obstacles
 
-The rate of m(f) is not determined. Determine the almost-sure order of m(f), which the chaining argument should give with a small modification; the entropy estimate is the key input. [#175882]
+For the exceptional family bounded below by one on the circle, set delta equal to one and pass to the complementary event. Use the full count 2^(n + 1) because the constant coefficient also has a sign. [#175882]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos525.erdos_525.variants.kashin.lean` sha1 `d63772d1bd9683a4151733fef9dc882434dbb9cb` (sha256 `c4e21179e1503f5cd1bf25b4343094ac171eef409b789327b0c850b9e86bc40f`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#175882]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `4b4960611271073a07ff633b9e0fd92a133e6cc3` and GitHub `main` `877c640827020ac2be7e5a82dc6b8b94bed32ec8` for `proofs/Erdos525.erdos_525.variants.kashin.lean` Git blob `d63772d1bd9683a4151733fef9dc882434dbb9cb`. Checked declaration records and source lines. No independent Lean build or desk check. [#175882]
