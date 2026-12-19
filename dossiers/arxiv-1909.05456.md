@@ -1,28 +1,29 @@
-# Fixed-point ratios do not decrease when passing to a block system
+# Fixed-point ratios under an invariant partition
 
-**Left to Solve ID** `arxiv-1909.05456`
+**Left to Solve ID** `arxiv-1909.05456` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1909.05456) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2d7ca2e95f211ed4edb7a91df5054844f3e53138/proofs/arxiv-1909.05456.lean#L3-L43)
 
-points of automorphisms of vertex-transitive graphs of bounded valency, Lemma 1.16 (label lem:quofix), subsection Miscellanea) > Let $G$ be a group acting transitively on the set $\Omega$ and let $\Sigma$ be a $G$-invariant > partition of $\Omega$. For $g\in G$, let $g^\Sigma$ be the permutation of $\Sigma$ induced by > $g$. Then > $$\fpr_{\Omega}(g) \le \fpr_{\Sigma}(g^\Sigma).$$ Here, for a permutation g of a finite set Ω, the paper defines Fix_Ω(g) = {ω ∈ Ω | ω^g = ω} and the fixed-point ratio fpr_Ω(g) = |Fix_Ω(g)| / |Ω|. The exact root is marked proved in the live frontier and is proved by the accepted proof result. [#1063777] [#2324753]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1909.05456) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c7e2240bc37d4ccc61a41b932d8614aae50ec659/statements/arxiv-1909.05456.lean#L33-L42) [#1063777]
+For a transitive action on a finite set with an invariant partition, the fraction of points fixed by any group element is at most the fraction of blocks it fixes setwise. [#1063777] [#2653437]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files: the pinned tree contains only `statements/arxiv-1909.05456.lean` and `proofs/arxiv-1909.05456.lean`. The root [`OMA.S_arxiv_1909_05456.main`](https://github.com/lefttosolve2/open-math-agents/blob/c7e2240bc37d4ccc61a41b932d8614aae50ec659/statements/arxiv-1909.05456.lean#L33-L42) is recorded with status `solved`, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c7e2240bc37d4ccc61a41b932d8614aae50ec659/proofs/arxiv-1909.05456.lean#L3-L50) has status `proved`. The statement file contains no auxiliary definitions before the root `main` declaration at [line 33](https://github.com/lefttosolve2/open-math-agents/blob/c7e2240bc37d4ccc61a41b932d8614aae50ec659/statements/arxiv-1909.05456.lean#L33). The accepted proof file `proofs/arxiv-1909.05456.lean` has 50 lines and provides a short direct proof (the unnamespaced root); it declares 1 local declaration and the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c7e2240bc37d4ccc61a41b932d8614aae50ec659/proofs/arxiv-1909.05456.lean#L3-L50) at lines 3–50. The closing theorem is self-contained and has no additional local declaration cited in its proof term. Other identifiers visible in the closing proof term include `P.parts`, `B.Nonempty`, `P.nonempty_of_mem_parts`, `B'.card`, `B.card`, `MulAction.exists_smul_eq`. In the pinned source the closing declaration has result status `proved` and the live frontier reports the exact root as settled. [#1063777] [#2324753]
+The [statement](https://github.com/lefttosolve2/open-math-agents/blob/2d7ca2e95f211ed4edb7a91df5054844f3e53138/statements/arxiv-1909.05456.lean#L33-L42) is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7ca2e95f211ed4edb7a91df5054844f3e53138/proofs/arxiv-1909.05456.lean#L3-L43). The proof file targets `type_of% @OMA.S_arxiv_1909_05456.main` without intermediate reductions. [#1063777] [#2653437]
 
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:1, closed:true`. [#1063777] [#2324753]
+## Open hypotheses
 
-## Remaining Lean goal
+None. The following is the settled statement of `OMA.S_arxiv_1909_05456.main`. [#1063777] [#2653437]
 
-None open. The frontier has zero leaves and the root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c7e2240bc37d4ccc61a41b932d8614aae50ec659/proofs/arxiv-1909.05456.lean#L3-L50).
-The formal root signature features universal quantification, implication, non-strict inequality, strict inequality, and equality. The statement file's `main` type matches both the live brief's `signature` and `lean` fields after whitespace normalization, which checks the quantifier order, implication direction, and strict versus weak inequalities against the pinned source; no hypothesis or conclusion was altered. [#1063777] [#2324753]
+```lean
+∀ (G Ω : Type) [Group G] [MulAction G Ω] [Fintype Ω] [DecidableEq Ω], MulAction.IsPretransitive G Ω → ∀ (P : Finpartition (Finset.univ : Finset Ω)), (∀ g : G, ∀ B ∈ P.parts, B.image (fun x => g • x) ∈ P.parts) → ∀ g : G, ((Finset.univ.filter (fun x : Ω => g • x = x)).card : ℚ) / Fintype.card Ω ≤ ((P.parts.filter (fun B => B.image (fun x => g • x) = B)).card : ℚ) / P.parts.card
+```
 
-## Proof lead
+## Useful lemmas
 
-No proof work remains for this target: the exact root is already proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c7e2240bc37d4ccc61a41b932d8614aae50ec659/proofs/arxiv-1909.05456.lean#L3-L50). For a nearby problem, the concrete entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c7e2240bc37d4ccc61a41b932d8614aae50ec659/proofs/arxiv-1909.05456.lean#L3-L50); match its binders against the quoted root signature and, if the target differs, formalize the missing specialization as a separate lemma next to it rather than reproving the settled statement. The closing proof term also names `P.parts`, `B.Nonempty`, `P.nonempty_of_mem_parts`, `B'.card`, which are the first library interfaces to check for a direct adaptation. This is conditional reuse guidance, not a new argument. [#1063777] [#2324753]
+The proof bounds the number of fixed points by the number of fixed blocks times the common block size. It compares the rational ratios by clearing the positive denominators in the nonempty case. [#2653437]
 
-The formal scope is exactly the Lean declaration in `statements/arxiv-1909.05456.lean` with its local definitions and hypotheses; no semantic strengthening or weakening outside that type was checked, and no reduction files exist for this problem. [#1063777] [#2324753]
+## Attempts and obstacles
 
-## Verification
+A fixed point belongs to both its block and the translate of that block. Disjointness forces the two blocks to coincide. Use transitivity to map a chosen point of one block to a point of any other block to establish equal sizes. [#1063777] [#2653437]
 
-Checked 2026-12-15 (UTC) against wiki pinned index `c7e2240bc37d4ccc61a41b932d8614aae50ec659` and upstream `main` `7af793238859139a38a3d47765b078e060a7c1bc`. Exact root proof paths: `statements/arxiv-1909.05456.lean` lines 33–42 for the root declaration and `proofs/arxiv-1909.05456.lean` lines 3–50 for the accepted result; no reduction path exists. Pinned Git blobs: `proofs/arxiv-1909.05456.lean` sha1 `ede40f687970f6d7de10be0df9f9758d221c7448` (sha256 `7f7f35b8ff5c1d8f9505202d4a7e3f21d882eccff0e82515faeed5a98d2ed21e`); `statements/arxiv-1909.05456.lean` sha1 `a38707d656d7b87e8fbe4fccbff92c4b41d0eb77` (sha256 `b59323a670d0a0183f2a791cc611334c4880f1376141a8009e3734bc472545b5`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `7af793238859139a38a3d47765b078e060a7c1bc`. The statement and proof files were read in full, root and result types and polarity were matched to the source, citations were matched to live declaration records, and the hypothesis statuses and frontier were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#1063777] [#2324753]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2d7ca2e95f211ed4edb7a91df5054844f3e53138` and GitHub `main` `2d7ca2e95f211ed4edb7a91df5054844f3e53138` for `proofs/arxiv-1909.05456.lean` Git blob `71b1b74b9b2dde0ec5208cb361b550392af88995`, `statements/arxiv-1909.05456.lean` Git blob `a38707d656d7b87e8fbe4fccbff92c4b41d0eb77`. Checked declaration records and source lines. No independent Lean build or desk check. [#2653437]
