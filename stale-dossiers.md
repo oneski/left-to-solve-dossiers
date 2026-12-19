@@ -6922,12 +6922,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Constant payoff in absorbing games
 
-### [arxiv-2005.01272](https://wiki.lefttosolve.com/api/task/arxiv-2005.01272)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Congruences for the total number of parts of partitions with given rank or crank
-
 ### [arxiv-2007.00438](https://wiki.lefttosolve.com/api/task/arxiv-2007.00438)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7023,12 +7017,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: arxiv-2404.03851
-
-### [arxiv-2407.20217](https://wiki.lefttosolve.com/api/task/arxiv-2407.20217)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: arxiv-2407.20217
 
 ### [arxiv-2408.00519](https://wiki.lefttosolve.com/api/task/arxiv-2408.00519)
 
@@ -7512,12 +7500,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Homology of linear groups over integral domains and their field of fractions
 
-### [mo-333725](https://wiki.lefttosolve.com/api/task/mo-333725)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Dense Polish subspaces of indecomposable continua meet some composant twice
-
 ### [mo-335226](https://wiki.lefttosolve.com/api/task/mo-335226)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7603,12 +7585,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: Cohn's equation y^2 = a^3 + 3a: the equivalent form and the four integral points
 
 <!-- Page 14 of 18 -->
-
-### [mo-359854](https://wiki.lefttosolve.com/api/task/mo-359854)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Approximate identities: a converse question
 
 ### [mo-361562](https://wiki.lefttosolve.com/api/task/mo-361562)
 
@@ -9628,59 +9604,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1194 — limsup eq top
 
-### [Erdos420.erdos_420.variants.rankin_frequently_lt_two](https://wiki.lefttosolve.com/api/task/Erdos420.erdos_420.variants.rankin_frequently_lt_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 420 — rankin frequently lt two
-
-### [Erdos454.erdos_454.variants.two_le_limsup](https://wiki.lefttosolve.com/api/task/Erdos454.erdos_454.variants.two_le_limsup)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 454 — two le limsup
-
-### [Erdos554.multicolourGraphRamsey_one_cycleGraph_five](https://wiki.lefttosolve.com/api/task/Erdos554.multicolourGraphRamsey_one_cycleGraph_five)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 554 — multicolourGraphRamsey one cycleGraph five
-
-### [Erdos669.erdos_669.variants.k_two](https://wiki.lefttosolve.com/api/task/Erdos669.erdos_669.variants.k_two)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 669 — k two
-
-### [Erdos743.erdos_743.variants.stars_or_paths](https://wiki.lefttosolve.com/api/task/Erdos743.erdos_743.variants.stars_or_paths)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 743 — stars or paths
-
 ### [Erdos748.erdos_748.variants.green_sapozhenko](https://wiki.lefttosolve.com/api/task/Erdos748.erdos_748.variants.green_sapozhenko)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 748 — green sapozhenko
-
-### [Erdos878.erdos_878.variants.second_question_subsequence](https://wiki.lefttosolve.com/api/task/Erdos878.erdos_878.variants.second_question_subsequence)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 878 — second question subsequence
-
-### [Erdos944.erdos_944.variants.dirac_conjecture.k_eq_5](https://wiki.lefttosolve.com/api/task/Erdos944.erdos_944.variants.dirac_conjecture.k_eq_5)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 944 — k eq 5
-
-### [Green24.variants.upper_HL](https://wiki.lefttosolve.com/api/task/Green24.variants.upper_HL)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Green's Open Problem 24 — upper HL
 
 ### [Green84.green_84.variants.golay](https://wiki.lefttosolve.com/api/task/Green84.green_84.variants.golay)
 
@@ -9688,26 +9616,8 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ben Green's Open Problem 84 — golay
 
-### [MovingSofa.romiksSofa_area_le_ambidextrousSofaConstant](https://wiki.lefttosolve.com/api/task/MovingSofa.romiksSofa_area_le_ambidextrousSofaConstant)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Moving Sofa Problem — romiksSofa area le ambidextrousSofaConstant
-
 ### [oeis-a122722](https://wiki.lefttosolve.com/api/task/oeis-a122722)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A122722: number of triangulations of Delta^2 x Delta^(n-1)
-
-### [PudlakFiniteDomain.tfnp_no_complete_problem.variants.exists_of_NP_eq_coNP](https://wiki.lefttosolve.com/api/task/PudlakFiniteDomain.tfnp_no_complete_problem.variants.exists_of_NP_eq_coNP)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: If `NP = coNP` then TFNP has a complete problem
-
-### [WrittenOnTheWallII.GraphConjecture5.conjecture5](https://wiki.lefttosolve.com/api/task/WrittenOnTheWallII.GraphConjecture5.conjecture5)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Written on the Wall II - Conjecture 5
