@@ -1,25 +1,36 @@
-# The Erdos lower bound for the discrepancy of lacunary sequences
+# Large normalized sums along a lacunary sequence
 
-**Left to Solve ID** `Erdos995.erdos_995.variants.erdos_lower_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos995.erdos_995.variants.erdos_lower_bound) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos995.erdos_995.variants.erdos_lower_bound.lean#L2770-L2776)
+**Left to Solve ID** `Erdos995.erdos_995.variants.erdos_lower_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos995.erdos_995.variants.erdos_lower_bound) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/46c38f25d81d4d79681c6325f86b4e134884851c/proofs/Erdos995.erdos_995.variants.erdos_lower_bound.lean#L2770-L2776)
 
 ## Summary
 
-There are a lacunary sequence n_k and a mean-zero L2 function f such that for every epsilon > 0 and almost every alpha, the partial sums of f({alpha n_k}) divided by N (log log N)^(1/2 - epsilon) are unbounded above. The accepted proof establishes the lower bound. [#219803]
+There exist a lacunary sequence and a square-integrable mean-zero function on the unit interval such that for every positive epsilon, almost every multiplier gives infinite upper limit for the fractional-part sums divided by N times (log log N)^(1/2 − epsilon). [#219803]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos995.erdos_995.variants.erdos_lower_bound.lean#L2770-L2776) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#219803]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/46c38f25d81d4d79681c6325f86b4e134884851c/proofs/Erdos995.erdos_995.variants.erdos_lower_bound.lean#L2770-L2776) establishes `type_of% @Erdos995.erdos_995.variants.erdos_lower_bound` directly via `OMA.solution`. The frontier has no intermediate reductions. [#219803]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos995.erdos_995.variants.erdos_lower_bound.lean#L2770-L2776). [#219803]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/995.lean#L76-L83` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `fd3923ccdef266d4c33dea91a4c9faa7a58c36fd`. [#219803]
+
+```lean
+theorem erdos_995.variants.erdos_lower_bound :
+    ∃ (n : ℕ → ℕ), IsLacunary n ∧ ∃ (f : ℝ → ℝ),
+      MemLp f 2 (volume.restrict (Icc (0 : ℝ) 1)) ∧
+      ∫ x in (0 : ℝ)..1, f x = 0 ∧
+      ∀ ε > (0 : ℝ),
+        ∀ᵐ α ∂(volume.restrict (Icc (0 : ℝ) 1)),
+          atTop.limsup (fun N => (((partialSum n f α N) /
+            ((N : ℝ) * (Real.log (Real.log N)) ^ ((1 : ℝ) / 2 - ε)) : ℝ) : EReal)) = ⊤
+```
 
 ## Useful lemmas
 
-The proof follows Erdos's construction, choosing the lacunary sequence and the mean-zero test function to make the Birkhoff sums large on a positive-measure set of alpha. The result is stated as the existential sequence and function with the limsup condition and no reductions. [#219803]
+The proof transfers the sequence and function from hoLowerBound, including the integral and square-integrability conditions. It rewrites partial sums after the almost-everywhere transfer and applies limsup_top in the extended reals. [#219803]
 
 ## Attempts and obstacles
 
-The exponent 1/2 is the boundary of the method. Determine whether the power can be removed entirely, and test the construction at epsilon = 0; the choice of f is the object to refine. [#219803]
+For a simultaneous assertion over positive rational epsilon, intersect the countably many full-measure sets. Extending to all real epsilon requires comparing the normalizations on a tail where log log N exceeds one. [#219803]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Erdos995.erdos_995.variants.erdos_lower_bound.lean` sha1 `3aaccfbedc56287600701d60973acc389989ad78` (sha256 `e176414fb050194315d1d8f0a469a0b612154c31aa1955da2f7849f852c69584`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#219803]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `46c38f25d81d4d79681c6325f86b4e134884851c` and GitHub `main` `a88828aab6676d9d5f2602476719b29c8b06cfa1` for `proofs/Erdos995.erdos_995.variants.erdos_lower_bound.lean` Git blob `3aaccfbedc56287600701d60973acc389989ad78`. Checked declaration records and source lines. No independent Lean build or desk check. [#219803]

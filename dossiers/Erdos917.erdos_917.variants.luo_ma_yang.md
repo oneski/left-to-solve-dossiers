@@ -1,25 +1,32 @@
-# The Luo-Ma-Yang upper bound
+# A quadratic gap below the clique extremal number
 
-**Left to Solve ID** `Erdos917.erdos_917.variants.luo_ma_yang` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos917.erdos_917.variants.luo_ma_yang) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos917.erdos_917.variants.luo_ma_yang.lean#L1043-L1044)
+**Left to Solve ID** `Erdos917.erdos_917.variants.luo_ma_yang` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos917.erdos_917.variants.luo_ma_yang) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/46c38f25d81d4d79681c6325f86b4e134884851c/proofs/Erdos917.erdos_917.variants.luo_ma_yang.lean#L1043-L1044)
 
 ## Summary
 
-For k >= 4 and all large n, f_k(n) is at most the Turan number ex(n,K_(k-1)) minus n^2/(36(k-1)^2). The accepted proof establishes the improved upper bound. [#211009]
+For fixed k at least four and large n, the maximum edge count of a k-critical graph on n vertices is at most the extremal number forbidding a clique of size k − 1 minus n² divided by 36(k − 1)². [#211009]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos917.erdos_917.variants.luo_ma_yang.lean#L1043-L1044) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#211009] [#211005] [#211006] [#211007] [#211008]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/46c38f25d81d4d79681c6325f86b4e134884851c/proofs/Erdos917.erdos_917.variants.luo_ma_yang.lean#L1043-L1044) establishes `type_of% @Erdos917.erdos_917.variants.luo_ma_yang` directly via `OMA.solution`. The frontier has no intermediate reductions. [#211009]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Erdos917.erdos_917.variants.luo_ma_yang.lean#L1043-L1044). [#211009]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/917.lean#L222-L225` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `909270fe4130ae95913c4c6fa75386dbc063dc3e`. [#211009]
+
+```lean
+theorem erdos_917.variants.luo_ma_yang (k : ℕ) (hk : 4 ≤ k) :
+    ∀ᶠ n : ℕ in atTop, (f k n : ℝ) ≤
+      (SimpleGraph.extremalNumber n (SimpleGraph.completeGraph (Fin (k - 1))) : ℝ) -
+        (n : ℝ) ^ 2 / (36 * ((k : ℝ) - 1) ^ 2)
+```
 
 ## Useful lemmas
 
-The proof refines the earlier extremal argument by quantifying the defect from the Turan graph, using the structure of K_(k-1)-free graphs. The result is stated as the eventual inequality with the explicit correction and no reductions. [#211009]
+The assembly proves the bound by passing OMA.Scalar917.impossible to upper_of_obstruction. The gap is a real quantity, with both extremal counts cast from naturals. [#211009]
 
 ## Attempts and obstacles
 
-The correction term is the new feature. Determine whether the constant 1/36 can be improved and whether the method gives a lower-order expansion; the defect analysis is the place to refine. [#211009]
+To recover a strict comparison of natural counts, restrict to positive n and prove the gap positive from k at least four. Drop the positive amount before reflecting the strict inequality through the casts. [#211009]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Erdos917.erdos_917.variants.luo_ma_yang.lean` sha1 `0e3e2c6f37a9ccedfbf441f419d1bd3c1fad86b9` (sha256 `5642cabd1ebf83856236ff68bc502cba326bad34b240ef9b05493f852255f407`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#211009]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `46c38f25d81d4d79681c6325f86b4e134884851c` and GitHub `main` `1f9a0bb9541b2628ce3b7fc5829389b2daf0ff22` for `proofs/Erdos917.erdos_917.variants.luo_ma_yang.lean` Git blob `0e3e2c6f37a9ccedfbf441f419d1bd3c1fad86b9`. Checked declaration records and source lines. No independent Lean build or desk check. [#211009]

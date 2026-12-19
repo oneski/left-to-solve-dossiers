@@ -1,25 +1,32 @@
-# Counting exceptional prime gaps
+# Counting exceptional consecutive prime gaps
 
-**Left to Solve ID** `Erdos682.erdos_682.variants.exceptional_count` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos682.erdos_682.variants.exceptional_count) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos682.erdos_682.variants.exceptional_count.lean#L6158-L6159)
+**Left to Solve ID** `Erdos682.erdos_682.variants.exceptional_count` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos682.erdos_682.variants.exceptional_count) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/46c38f25d81d4d79681c6325f86b4e134884851c/proofs/Erdos682.erdos_682.variants.exceptional_count.lean#L6158-L6159)
 
 ## Summary
 
-The number of exceptional prime gaps (p_n, p_(n+1)) with p_n in [X,2X] is O(X/(log X)^2), by Gafni and Tao. The accepted proof establishes the count. [#189365]
+Among consecutive primes whose left endpoint is in [X,2X], the number of gaps where every interior integer has least prime factor strictly below the gap length is O(X/(log X)²). [#189365]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos682.erdos_682.variants.exceptional_count.lean#L6158-L6159) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#189365]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/46c38f25d81d4d79681c6325f86b4e134884851c/proofs/Erdos682.erdos_682.variants.exceptional_count.lean#L6158-L6159) establishes `type_of% @Erdos682.erdos_682.variants.exceptional_count` directly via `OMA.solution`. The frontier has no intermediate reductions. [#189365]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos682.erdos_682.variants.exceptional_count.lean#L6158-L6159). [#189365]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/682.lean#L60-L63` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `40e6ac804ac5f8597fef96ea98562e5b2c086b85`. [#189365]
+
+```lean
+theorem erdos_682.variants.exceptional_count :
+    (fun X : ℕ ↦ ({n | p n ∈ Set.Icc X (2 * X) ∧
+        ∀ m ∈ Set.Ioo (p n) (p (n + 1)), m.minFac < p (n + 1) - p n}.ncard : ℝ)) =O[atTop]
+      fun X : ℕ ↦ (X : ℝ) / Real.log X ^ 2
+```
 
 ## Useful lemmas
 
-The proof combines the sieve with a covering argument for the exceptional gaps, bounding their number by the density of the required prime configurations. The result is stated as the eventual O(X/log^2 X) bound with no reductions. [#189365]
+The proof of main_exceptional_count bounds a medium-gap contribution by counting empty windows. The count of these exceptional indices times the window parameter is bounded by the available windows, giving the required scale after comparison. [#189365]
 
 ## Attempts and obstacles
 
-The exceptional gaps are the ones where every intermediate integer has a small prime factor. Determine whether the logarithmic exponent 2 can be improved toward the conjectured 1, and test the count numerically; the covering argument is the place to sharpen. [#189365]
+For a relative estimate among prime gaps, combine the count with a lower bound of order X/log X for primes in the same interval. Classify a gap by its left endpoint even when its right endpoint exceeds 2X. [#189365]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos682.erdos_682.variants.exceptional_count.lean` sha1 `1d61f0ab285b60fb6ec9aa026311a880e6e9b82e` (sha256 `6d6c8c4d1e26919668101a3dbb401c9eff17d1b48e9dac89b4d7dee81602f39b`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#189365]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `46c38f25d81d4d79681c6325f86b4e134884851c` and GitHub `main` `1f9a0bb9541b2628ce3b7fc5829389b2daf0ff22` for `proofs/Erdos682.erdos_682.variants.exceptional_count.lean` Git blob `1d61f0ab285b60fb6ec9aa026311a880e6e9b82e`. Checked declaration records and source lines. No independent Lean build or desk check. [#189365]
