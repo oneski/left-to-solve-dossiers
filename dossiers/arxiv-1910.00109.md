@@ -1,34 +1,29 @@
-# Periodicity of the Ulam sequence of the integer polynomial ring
+# Eventual bands for polynomial Ulam endpoints
 
-**Left to Solve ID** `arxiv-1910.00109` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1910.00109) · [Pinned sources](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/statements/arxiv-1910.00109.lean#L51-L58)
+**Left to Solve ID** `arxiv-1910.00109` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1910.00109) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/514eb01e9e06e877510c0f718c37e98a7165ae68/statements/arxiv-1910.00109.lean#L51-L58)
 
 ## Summary
 
-The root states that for an Ulam set `U` of linear forms with standard form given by `left` and `right`, there are a period and bands such that eventually both sequences lie in the bands. This is Conjecture 1.6 of Sheydvasser's paper on the Ulam sequence of the integer polynomial ring. [#2201074]
+For any Ulam set starting at 1 and X with the specified separated interval representation, find a positive period correction and two cutoffs so both endpoints eventually fall in the two stated residue-dependent bands for every positive tolerance. [#2201074]
 
 ## Reduction tree
 
-The problem is a single open Lean statement. The pinned path set is exactly `statements/arxiv-1910.00109.lean` (files: statements 1, proofs 0, reductions 0), so there is no proof or reduction file. The live frontier reports the exact open leaf node `arxiv-1910.00109` with declaration id `2201074` and declaration [`main`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/statements/arxiv-1910.00109.lean#L51-L58) [#2201074], `openNeeded=1`, `ready=0`, `reduced=false`, `settled=false`, `disproved=false` and `progress = {open: 1, solved: 0, closed: false}`.
+The index lists only the statement. There is no accepted proof or reduction in the brief. The root remains open. [#2201074]
 
 ## Open hypotheses
 
-The only open hypothesis is [`main`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/statements/arxiv-1910.00109.lean#L51-L58) [#2201074], status `open`: it is the exact proposition still to prove and not an established result. It is the frontier leaf node `arxiv-1910.00109` (declaration id `2201074`). Its pinned type is:
+The sole open node is `arxiv-1910.00109`, declared as [`OMA.S_arxiv_1910_00109.main`](https://github.com/lefttosolve2/open-math-agents/blob/514eb01e9e06e877510c0f718c37e98a7165ae68/statements/arxiv-1910.00109.lean#L51-L58). [#2201074]
 
 ```lean
-∀ (U : Set LinearForm) (left right : ℕ → LinearForm), isUlam U →
-      standardForm U left right →
-      ∃ period upper lower : ℝ, 0 < period ∧
-        ∀ ε : ℝ, 0 < ε → ∃ N : ℕ, ∀ i ≥ N,
-          inBands period upper lower ε (left i) ∧
-          inBands period upper lower ε (right i)
+∀ (U : Set LinearForm) (left right : ℕ → LinearForm), isUlam U → standardForm U left right → ∃ period upper lower : ℝ, 0 < period ∧ ∀ ε : ℝ, 0 < ε → ∃ N : ℕ, ∀ i ≥ N, inBands period upper lower ε (left i) ∧ inBands period upper lower ε (right i)
 ```
 
 ## Useful lemmas
 
-The file defines `LinearForm`, `precedes`, `closedInterval`, `candidate`, `isUlam`, `standardForm` and `inBands`. The statement is a periodicity claim for a recursively defined set, so a proof needs a structural description of the Ulam sequence in this ring.
+Proposed intermediate step for [#2201074]. First use tolerance one to deduce necessary conditions. Eventually no endpoint may have leading coefficient divisible by three, and the constant coefficient minus the period correction times the integer quotient of the leading coefficient by three must stay bounded.
 
 ## Attempts and obstacles
 
-No proof is pinned, and the conjecture is the paper's own open problem. A solver should treat the file as the precise statement of the target: the work would be to formalise Sheydvasser's partial results and identify the invariant that forces the bands, which the pinned definitions support but do not supply.
+For a proposed correction and bounded remainders, it suffices to prove the lower limiting inequality for residue one and the upper limiting inequality for residue two, choosing the free cutoffs from the bounds. The order on linear forms is lexicographic, so an interval between different leading coefficients need not be finite. [#2201074]
 
-**Verification (2026-12-15).** Wiki index at selection `78a5671e7ce42920894b0be3e79fa4c01eda6f02`, live index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`, declaration served index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `statements/arxiv-1910.00109.lean` sha1 `6e8a598e7051030b9505997c7416cb3404ff08dd`. File sha256: `statements/arxiv-1910.00109.lean` sha256 `f80f469869a16e2452d2a501590f37a2d81739f153e7ce75d3b8889bbc0a61eb`. Every relevant path was byte-identical in the pinned index, the served declaration index and upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The live dossier endpoint returned a genuine 404 and the brief and frontier were read live with the exact declarations cited above. Claim status was unchecked; no independent Lean build or desk check was run and no wiki write was made.
+**Verification (2026-12-19).** Checked the live brief, frontier and declaration against `statements/arxiv-1910.00109.lean` at wiki index `514eb01e9e06e877510c0f718c37e98a7165ae68` and GitHub main `822bae8ced2c48bbc5c40936044e581254a661d7`. Both have Git blob `6e8a598e7051030b9505997c7416cb3404ff08dd`. The proposed steps have not been checked in Lean. [#2201074]
