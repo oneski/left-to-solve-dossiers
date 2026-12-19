@@ -1,21 +1,29 @@
-# The complementarity relation for the tumor growth free boundary limit
+# A pressure identity in the stiff tumor growth limit
 
-**Left to Solve ID** `arxiv-2003.10731` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2003.10731) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2003.10731.lean#L149-L174)
+**Left to Solve ID** `arxiv-2003.10731` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2003.10731) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/3658578adc2ef1d88d46d4dbb1c3928afc53fbc9/proofs/arxiv-2003.10731.lean#L7612-L7612)
 
-The statement proves the complementarity relation in the free boundary limit of the compressible tumor growth model of David and Perthame: for a family of weak solutions with `γ → ∞`, every `L¹` limit `(p∞, c∞)` admits a square-integrable weak gradient `g` such that `∬ (-‖g‖² ζ - p∞ ⟪g, ∇ζ⟫ + p∞ G(p∞,c∞) ζ) = 0` for every test function `ζ`. [#1241648]
+## Summary
 
-## Reduction and accepted work
+Under the stated reaction, initial data and weak solution assumptions, suppose pressure and nutrient converge in L¹ on each finite time cylinder along exponents tending to infinity. The limiting pressure has a spatial gradient square integrable on each cylinder and satisfies the tested complementarity identity. [#1241648] [#1249701]
 
-The root [`OMA.S_arxiv_2003_10731.main`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2003.10731.lean#L149-L174) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2003.10731.lean#L7612-L7612); there are no reduction files or intermediate leaves. The proof is a measure-theoretic passage to the limit, formalized in the `OMA.TG` namespace. The abstract part [`tendsto_integral_complementarity`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2003.10731.lean#L294) shows that if the `k`-th complementarity integral is `O(ε_k)` with `ε_k → 0`, then the limit integral vanishes. The `L²` tools [`eLpNorm_two_le_of_lintegral_sq_le`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2003.10731.lean#L506) and the mollification and Steklov averages `eLpNorm_normed_convolution_sub` and `eLpNorm_steklov_sub` supply the compactness needed to pass from the discrete `γ_k` to the weak gradient. The final assembly is `OMA.TG.main_thm`. [#1241648] [#1249701]
+## Reduction tree
 
-## Remaining Lean goal
+The [statement](https://github.com/lefttosolve2/open-math-agents/blob/3658578adc2ef1d88d46d4dbb1c3928afc53fbc9/statements/arxiv-2003.10731.lean#L149-L174) is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3658578adc2ef1d88d46d4dbb1c3928afc53fbc9/proofs/arxiv-2003.10731.lean#L7612-L7612). The proof file targets `type_of% @OMA.S_arxiv_2003_10731.main` without intermediate reductions. [#1241648] [#1249701]
 
-None. The exact root proposition is proved. [#1241648] [#1249701]
+## Open hypotheses
 
-## Proof lead
+None. The following is the settled statement of `OMA.S_arxiv_2003_10731.main`. [#1241648] [#1249701]
 
-The result is a limit relation and does not establish uniqueness or regularity of the limit. A concrete next step is to combine it with the weak formulation to derive the Hele-Shaw free boundary condition, which the paper proves separately. [#1249701]
+```lean
+∀ (d : ℕ) (G : ℝ → ℝ → ℝ) (H K : ℝ → ℝ) (β pH pB cB : ℝ) (n₀ c₀ : ℝ → E d → ℝ) (nLim cLim : E d → ℝ) (n c : ℝ → ST d → ℝ), 0 < d → Reaction G H K β pH pB cB → InitialFamily G H K pH cB n₀ c₀ nLim cLim → (∀ γ : ℝ, 1 < γ → ∀ T : ℝ, 0 < T → ∃ gp gc : ST d → E d, IsWeakSolution γ G H K cB T (n₀ γ) (c₀ γ) (n γ) (c γ) gp gc) → ∀ (γs : ℕ → ℝ) (pInf cInf : ST d → ℝ), (∀ k, 1 < γs k) → Tendsto γs atTop atTop → AEStronglyMeasurable pInf (volume.restrict (Ioi (0 : ℝ) ×ˢ (univ : Set (E d)))) → AEStronglyMeasurable cInf (volume.restrict (Ioi (0 : ℝ) ×ˢ (univ : Set (E d)))) → (∀ T : ℝ, 0 < T → Tendsto (fun k => eLpNorm (fun z => n (γs k) z ^ γs k - pInf z) 1 (volume.restrict (Q d T))) atTop (𝓝 0)) → (∀ T : ℝ, 0 < T → Tendsto (fun k => eLpNorm (fun z => c (γs k) z - cInf z) 1 (volume.restrict (Q d T))) atTop (𝓝 0)) → ∃ g : ST d → E d, (∀ T : ℝ, 0 < T → MemLp g 2 (volume.restrict (Q d T)) ∧ IsSpaceGrad T pInf g) ∧ ∀ ζ : ST d → ℝ, ContDiff ℝ ∞ ζ → HasCompactSupport ζ → tsupport ζ ⊆ Ioi (0 : ℝ) ×ˢ (univ : Set (E d)) → ∫ z in Ioi (0 : ℝ) ×ˢ (univ : Set (E d)), (-(‖g z‖ ^ 2 * ζ z) - pInf z * dx ζ z (g z) + pInf z * G (pInf z) (cInf z) * ζ z) = 0
+```
 
-## Verification
+## Useful lemmas
 
-**Verification (2026-12-15).** Wiki index `7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b`. Pinned Git blobs: `statements/arxiv-2003.10731.lean` sha1 `bcd4e10f7c4792d09750673c10e8d1a32c96d584` (sha256 `de10f7b9b53ce920173373bd904ad62c8ce33036c97530331cc2a54ec7a111f8`) and `proofs/arxiv-2003.10731.lean` sha1 `b43894407c554377088ab2d4ee2b8791264753a1` (sha256 `f88f2178b55d84430a3585c71ab88810c6ec117675e3a42b4a44378572918f3d`); both byte-identical at upstream `main` `14b946df8227f618d4d8f5d27e0b4f27471c1f1f`. Statement read in full and the accepted proof checked across its declarations, comments and main body; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1241648] [#1249701]
+The proof localizes a compactly supported positive-time test to a cylinder whose upper endpoint exceeds a bound on its support. It transfers the finite-time integral identity to all positive times by vanishing outside that cylinder. [#1249701]
+
+## Attempts and obstacles
+
+In checking the localization choose the floor of the support bound plus one for the endpoint. Outside the test support both the test and its spatial derivative vanish locally. Verify agreement of the chosen gradient with the finite-cylinder representative before replacing the squared norm. [#1241648] [#1249701]
+
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `3658578adc2ef1d88d46d4dbb1c3928afc53fbc9` and GitHub `main` `735b465fa20539cb522b8f9648d883bbf18c8d4c` for `proofs/arxiv-2003.10731.lean` Git blob `b43894407c554377088ab2d4ee2b8791264753a1`, `statements/arxiv-2003.10731.lean` Git blob `bcd4e10f7c4792d09750673c10e8d1a32c96d584`. Checked declaration records and source lines. No independent Lean build or desk check. [#1249701]
