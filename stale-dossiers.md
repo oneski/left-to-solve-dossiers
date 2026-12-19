@@ -7132,12 +7132,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 486
 
-### [erdos-952](https://wiki.lefttosolve.com/api/task/erdos-952)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 952
-
 <!-- Page 13 of 18 -->
 
 ### [Erdos1169.erdos_1169.variants.finite_blue_target](https://wiki.lefttosolve.com/api/task/Erdos1169.erdos_1169.variants.finite_blue_target)
@@ -7205,12 +7199,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: CW structures on mapping path spaces
-
-### [mo-138136](https://wiki.lefttosolve.com/api/task/mo-138136)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Between Cover and Partition
 
 ### [mo-141744](https://wiki.lefttosolve.com/api/task/mo-141744)
 
@@ -7314,23 +7302,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-223321
 
-### [mo-224121](https://wiki.lefttosolve.com/api/task/mo-224121)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Ordered determinantal inequalities for positive definite matrices
-
 ### [mo-224360](https://wiki.lefttosolve.com/api/task/mo-224360)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Wild automorphisms of a free group
-
-### [mo-233413](https://wiki.lefttosolve.com/api/task/mo-233413)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Structures on the free path space object
 
 ### [mo-237695](https://wiki.lefttosolve.com/api/task/mo-237695)
 
@@ -7380,59 +7356,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Smallest group with a large independent set
 
-### [mo-255880](https://wiki.lefttosolve.com/api/task/mo-255880)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Birthday Inequality for non uniform distribution with specific collision entropy
-
 ### [mo-257710](https://wiki.lefttosolve.com/api/task/mo-257710)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-257710
 
-### [mo-259686](https://wiki.lefttosolve.com/api/task/mo-259686)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Connected objects in `Type` are precisely the singletons
-
 ### [mo-262745](https://wiki.lefttosolve.com/api/task/mo-262745)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Finite p-groups as points of unipotent groups
-
-### [mo-265382](https://wiki.lefttosolve.com/api/task/mo-265382)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-265382
-
-### [mo-266781](https://wiki.lefttosolve.com/api/task/mo-266781)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-266781
-
-### [mo-269366](https://wiki.lefttosolve.com/api/task/mo-269366)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Linear orders on nonzero vectors of naturals with the seesaw property
-
-### [mo-270436](https://wiki.lefttosolve.com/api/task/mo-270436)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: For which groups is (non-)left orderability decidable?
-
-### [mo-273375](https://wiki.lefttosolve.com/api/task/mo-273375)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A convergent relation between the integral at positive and negative integers
 
 ### [mo-279520](https://wiki.lefttosolve.com/api/task/mo-279520)
 
@@ -7469,30 +7403,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-283176
-
-### [mo-284862](https://wiki.lefttosolve.com/api/task/mo-284862)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Automorphisms of rationally connected varieties
-
-### [mo-286608](https://wiki.lefttosolve.com/api/task/mo-286608)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conditions on a $n\times n$ Hermitian matrix such that its extremal eigenvectors have equal magnitude entries
-
-### [mo-287565](https://wiki.lefttosolve.com/api/task/mo-287565)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Partial symmetries of principal submatrices of group circulants
-
-### [mo-287956](https://wiki.lefttosolve.com/api/task/mo-287956)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The rank-one quadratic covariance equation and its iteration
 
 ### [mo-290187](https://wiki.lefttosolve.com/api/task/mo-290187)
 
