@@ -1,25 +1,31 @@
-# The fixed-degree extremal polynomial z^n - 1
+# Minimum maximal boundary length in degrees one and two
 
-**Left to Solve ID** `Erdos1044.erdos_1044.variants.fixed_degree_of_le_two` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1044.erdos_1044.variants.fixed_degree_of_le_two) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1044.erdos_1044.variants.fixed_degree_of_le_two.lean#L462-L475)
+**Left to Solve ID** `Erdos1044.erdos_1044.variants.fixed_degree_of_le_two` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1044.erdos_1044.variants.fixed_degree_of_le_two) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos1044.erdos_1044.variants.fixed_degree_of_le_two.lean#L462-L475)
 
 ## Summary
 
-For fixed degree n, Tang suggests that the infimum over polynomials of degree n is attained by f_n(z) = z^n - 1, and proves this for n = 1 and n = 2. The accepted proof establishes the n = 1 and n = 2 cases. [#2138075]
+For monic polynomials of degree one or two with roots in the closed unit disk, Xⁿ−1 minimizes the supremum of the boundary lengths of components of the strict unit sublevel set. [#2138075]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1044.erdos_1044.variants.fixed_degree_of_le_two.lean#L462-L475) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#2138075]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos1044.erdos_1044.variants.fixed_degree_of_le_two.lean#L462-L475) establishes `type_of% @Erdos1044.erdos_1044.variants.fixed_degree_of_le_two` directly via `OMA.solution`. The frontier has no intermediate reductions. [#2138075]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1044.erdos_1044.variants.fixed_degree_of_le_two.lean#L462-L475). [#2138075]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/1044.lean#L100-L102` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `3b28b9476b1e3675d434777a9a741e91dd7cb4c2`. [#2138075]
+
+```lean
+theorem erdos_1044.variants.fixed_degree_of_le_two (n : ℕ) (hn : n = 1 ∨ n = 2) :
+    IsLeast {L : ℝ≥0∞ | ∃ f : ℂ[X], IsAdmissible f ∧ f.natDegree = n ∧ maxBoundaryLength f = L}
+      (maxBoundaryLength (X ^ n - 1))
+```
 
 ## Useful lemmas
 
-The proof computes the sublevel measure for degree one and two explicitly and compares it with the general lower bound. The result is stated for the two small degrees and has no reductions. [#2138075]
+The proof supplies explicit root lists for the candidates, using 1 in degree one and 1 and −1 in degree two. It then applies the separate linear and quadratic comparison results. [#2138075]
 
 ## Attempts and obstacles
 
-The conjecture for general n is open. Test n = 3 and n = 4 numerically against z^n - 1, and look for a proof via the symmetry of the extremal polynomial; the degree-two computation is the template. [#2138075]
+For a proposed cubic extension, verify admissibility using the three cube roots of unity. The missing step is a lower bound for the largest component boundary of an arbitrary admissible cubic, including disconnected sublevel sets. [#2138075]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos1044.erdos_1044.variants.fixed_degree_of_le_two.lean` sha1 `0bfaa3d4f574b834d6f720d6ec6f12682789d142` (sha256 `fb62c9ea8bc929e5a4fedd81d2b1643173988846ca607414f0a22d6501be4b9a`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#2138075]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2b8d7569858cba4a3edea2d629b16db903a6ceed` and GitHub `main` `3986daf60f1a6c48b6e66edeb3f81350521c752a` for `proofs/Erdos1044.erdos_1044.variants.fixed_degree_of_le_two.lean` Git blob `0bfaa3d4f574b834d6f720d6ec6f12682789d142`. Checked declaration records and source lines. No independent Lean build or desk check. [#2138075]

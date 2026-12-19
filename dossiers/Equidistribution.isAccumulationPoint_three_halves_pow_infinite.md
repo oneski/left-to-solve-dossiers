@@ -1,25 +1,30 @@
-# Infinitely many accumulation points of (3/2)^n modulo one
+# Infinitely many accumulation points of fractional powers of three halves
 
-**Left to Solve ID** `Equidistribution.isAccumulationPoint_three_halves_pow_infinite` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Equidistribution.isAccumulationPoint_three_halves_pow_infinite) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Equidistribution.isAccumulationPoint_three_halves_pow_infinite.lean#L23-L63)
+**Left to Solve ID** `Equidistribution.isAccumulationPoint_three_halves_pow_infinite` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Equidistribution.isAccumulationPoint_three_halves_pow_infinite) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Equidistribution.isAccumulationPoint_three_halves_pow_infinite.lean#L23-L63)
 
 ## Summary
 
-The sequence (3/2)^n has infinitely many accumulation points modulo 1. The accepted proof establishes the infinitude of the accumulation set. [#2111923]
+The fractional parts of successive natural powers of 3/2 have infinitely many accumulation points. The conclusion does not assert equidistribution. [#2111923]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Equidistribution.isAccumulationPoint_three_halves_pow_infinite.lean#L23-L63) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#2111923]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Equidistribution.isAccumulationPoint_three_halves_pow_infinite.lean#L23-L63) establishes `type_of% @Equidistribution.isAccumulationPoint_three_halves_pow_infinite` directly via `OMA.solution`. The frontier has no intermediate reductions. [#2111923]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Equidistribution.isAccumulationPoint_three_halves_pow_infinite.lean#L23-L63). [#2111923]
+None. The settled declaration is in `FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean#L104-L105` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `1c289d7d50768ee0d542b705885890d619624845`. [#2111923]
+
+```lean
+theorem isAccumulationPoint_three_halves_pow_infinite :
+    {x | IsAccumulationPoint x (fun n => Int.fract <| (3 / 2 : ℝ)^n)}.Infinite
+```
 
 ## Useful lemmas
 
-The proof uses the distribution of the fractional parts of (3/2)^n, combining the multiplicative independence of powers of 3 and 2 with a compactness argument to produce infinitely many limit points. The result is direct and has no reduction files. [#2111923]
+Under a finiteness assumption the proof selects a nearest accumulation point to each term by compactness. The floor identity makes three times a fractional part minus twice the next one an integer, constraining nearby successive pairs. [#2111923]
 
 ## Attempts and obstacles
 
-The accumulation set is shown infinite but not described. Determine its closure and whether it has positive measure; the compactness argument in the proof should give a first description, and the natural next step is the Hausdorff dimension of the set. [#2111923]
+For a proposed reusable separation lemma, bound the difference of two such integer expressions by three times the first-coordinate gap plus twice the second. A strict bound below one forces the integers to coincide. [#2111923]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Equidistribution.isAccumulationPoint_three_halves_pow_infinite.lean` sha1 `48bf758d8da95928e75727df9d21baf439c6e428` (sha256 `d786cba57c4b131d1dc647b6364dd1ed289c6f0b555854e80d1a9e2baea866eb`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#2111923]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2b8d7569858cba4a3edea2d629b16db903a6ceed` and GitHub `main` `39e6e534b3d5ff772019d9e80fb00b4330bc9430` for `proofs/Equidistribution.isAccumulationPoint_three_halves_pow_infinite.lean` Git blob `48bf758d8da95928e75727df9d21baf439c6e428`. Checked declaration records and source lines. No independent Lean build or desk check. [#2111923]

@@ -1,25 +1,32 @@
-# Many non-isomorphic induced subgraphs from a bipartite restriction
+# Exponential induced-subgraph diversity under a biclique bound
 
-**Left to Solve ID** `Erdos1036.erdos_1036.variants.erdos_hajnal` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1036.erdos_1036.variants.erdos_hajnal) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1036.erdos_1036.variants.erdos_hajnal.lean#L499-L500)
+**Left to Solve ID** `Erdos1036.erdos_1036.variants.erdos_hajnal` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1036.erdos_1036.variants.erdos_hajnal) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos1036.erdos_1036.variants.erdos_hajnal.lean#L499-L500)
 
 ## Summary
 
-If neither G nor its complement contains a balanced K_{k,k} on more than c log n vertices, then G has at least 2^(Omega_c(n)) non-isomorphic induced subgraphs, by Erdos and Hajnal. The accepted proof establishes the exponential lower bound. [#42414]
+For each positive c there is a positive δ giving at least 2^(δn) nonisomorphic induced subgraphs for large n whenever every balanced biclique in the graph or its complement has at most c log n total vertices. [#42414]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1036.erdos_1036.variants.erdos_hajnal.lean#L499-L500) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#42414]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos1036.erdos_1036.variants.erdos_hajnal.lean#L499-L500) establishes `type_of% @Erdos1036.erdos_1036.variants.erdos_hajnal` directly via `OMA.solution`. The frontier has no intermediate reductions. [#42414]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1036.erdos_1036.variants.erdos_hajnal.lean#L499-L500). [#42414]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/1036.lean#L91-L94` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `b1c86ac458b14286bbd6522bd71b08ac64c0c21c`. [#42414]
+
+```lean
+theorem erdos_1036.variants.erdos_hajnal :
+    ∀ c : ℝ, 0 < c → ∃ δ : ℝ, 0 < δ ∧ ∀ᶠ n : ℕ in atTop, ∀ G : SimpleGraph (Fin n),
+      NoLargeBiclique G (c * Real.log (n : ℝ)) →
+        HasManyNonIsomorphicInducedSubgraphs G ((2 : ℝ) ^ (δ * (n : ℝ)))
+```
 
 ## Useful lemmas
 
-The proof uses the bipartite restriction to build a large family of pairwise non-isomorphic induced subgraphs through a coding argument on neighbourhoods. The result is stated directly and has no reductions. [#42414]
+The closing estimate compares exponents after taking logarithms. It factors out log 2 and absorbs a fixed subtraction into a smaller linear exponent for sufficiently large n. [#42414]
 
 ## Attempts and obstacles
 
-The exponent in 2^(Omega_c(n)) depends on c but is not explicit. Extract the dependence from the coding argument and test the bound on the extremal graphs; that would make the theorem quantitative. [#42414]
+When applying the theorem to a bound on the size of one side of a balanced biclique, double that constant to control total size. Verify the same bound for the complement before selecting δ. [#42414]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos1036.erdos_1036.variants.erdos_hajnal.lean` sha1 `e738fb73ba7cd739ff25b3b86a9974bdb0b4e8f7` (sha256 `6226c7ce184e1ae5d4ea5c8557bd2df9da80040ec3b841579b71dfb8eeed3742`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#42414]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2b8d7569858cba4a3edea2d629b16db903a6ceed` and GitHub `main` `3986daf60f1a6c48b6e66edeb3f81350521c752a` for `proofs/Erdos1036.erdos_1036.variants.erdos_hajnal.lean` Git blob `e738fb73ba7cd739ff25b3b86a9974bdb0b4e8f7`. Checked declaration records and source lines. No independent Lean build or desk check. [#42414]
