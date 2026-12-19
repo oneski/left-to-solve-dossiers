@@ -1,21 +1,29 @@
-# Flow enumeration, reduction trees and the Morales-Shi recurrence
+# Reduction-tree leaves and the Catalan product for complete graph flows
 
-**Left to Solve ID** `arxiv-2610.19119` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2610.19119) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2610.19119.lean#L99-L116)
+**Left to Solve ID** `arxiv-2610.19119` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2610.19119) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2e06e49151a87752c2b4f24ba3b5ca79dced36fe/proofs/arxiv-2610.19119.lean#L1797-L1798)
 
-The statement proves five combinatorial results for directed multigraph flows: the flow set of any edge list is finite and has a reduction tree whose leaf count equals the number of flows; left- and right-marked flows are equinumerous with an explicit Narayana-type recurrence; a closed formula relates the flow count to `m`, `k` and the complete-graph flow count; the two-exit flows of size `m+1` split over a marked vertex; and the complete-graph flow count is the product of Catalan numbers. [#1074365]
+## Summary
 
-## Reduction and accepted work
+For the directed edge lists in the formalization every reduction tree has as many leaves as there are flows. For the complete list this count is the product of Catalan numbers from 1 through m−1. [#1074365] [#311705]
 
-The root [`OMA.S_arxiv_2610_19119.main`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2610.19119.lean#L99-L116) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.19119.lean#L1797-L1798); there are no reduction files or intermediate leaves. The proof builds the flow model from [`DirEdge`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2610.19119.lean#L10), [`GraphFlow`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2610.19119.lean#L20) and [`RedTree`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2610.19119.lean#L32). Part 1 proves finiteness and the leaf-count identity in [`redTree_leaves_eq_card`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.19119.lean#L577). Part 2 constructs the reduction equivalence [`reductionStepEquiv`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.19119.lean#L522) and the marked-pair bijection [`marked_pair_bijection`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.19119.lean#L1419), which yields [`morales_shi_recurrence`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.19119.lean#L1215). Part 3 identifies the complete-graph flows with `TwoExitFlow m 0` via [`completeGraphFlowEquivTwoExitZero`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.19119.lean#L695). Part 4 proves the pivot equivalence [`pivotEquiv`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.19119.lean#L1123) and the deletion equivalence [`deletionEquiv`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.19119.lean#L1586). Part 5 derives the Narayana formula [`narayana_formula`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.19119.lean#L1508), the row sum [`row_sum_eq_catalan_mul`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.19119.lean#L1546) and [`completeFlow_card_eq_catalan_prod`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2610.19119.lean#L1751). [#1074365] [#311705]
+## Reduction tree
 
-## Remaining Lean goal
+The [statement](https://github.com/lefttosolve2/open-math-agents/blob/2e06e49151a87752c2b4f24ba3b5ca79dced36fe/statements/arxiv-2610.19119.lean#L99-L116) is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2e06e49151a87752c2b4f24ba3b5ca79dced36fe/proofs/arxiv-2610.19119.lean#L1797-L1798). The proof file targets `type_of% @OMA.S_arxiv_2610_19119.main` without intermediate reductions. [#1074365] [#311705]
 
-None. The exact root proposition is proved. [#1074365] [#311705]
+## Open hypotheses
 
-## Proof lead
+None. The following is the settled statement of `OMA.S_arxiv_2610_19119.main`. [#1074365] [#311705]
 
-The results concern directed multigraph flows with labeled edges and do not cover the labeled-tree or parking-function generalizations. A concrete next step is to replace the complete graph by a complete bipartite graph and compute the corresponding flow count, which should specialize to a product of ballot numbers. [#311705]
+```lean
+(∀ (m : ℕ) (G : List (DirEdge m)), Finite (GraphFlow G) ∧ Nonempty (RedTree m G) ∧ ∀ T : RedTree m G, T.leaves = Nat.card (GraphFlow G)) ∧ (∀ (m k : ℕ), 1 ≤ k → k ≤ m - 1 → Nonempty (LeftMarkedFlow m k ≃ RightMarkedFlow m k) ∧ Nat.choose (k + 1) 2 * Nat.card (TwoExitFlow m k) = Nat.choose (m - k + 1) 2 * Nat.card (TwoExitFlow m (k - 1))) ∧ (∀ (m k : ℕ), 1 ≤ m → k ≤ m - 1 → m * Nat.card (TwoExitFlow m k) = Nat.card (GraphFlow (completeEdges m)) * Nat.choose m k * Nat.choose m (k + 1)) ∧ (∀ m : ℕ, 1 ≤ m → Nonempty (TwoExitFlow (m + 1) m ≃ (k : Fin m) × TwoExitFlow m k.val)) ∧ (∀ m : ℕ, 1 ≤ m → Nat.card (GraphFlow (completeEdges m)) = ∏ j ∈ Finset.Ico 1 m, catalanNum j ∧ ∀ T : RedTree m (completeEdges m), T.leaves = ∏ j ∈ Finset.Ico 1 m, catalanNum j)
+```
 
-## Verification
+## Useful lemmas
 
-**Verification (2026-12-15).** Wiki index `7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b`. Pinned Git blobs: `statements/arxiv-2610.19119.lean` sha1 `155e1a120d9405a13acda1359bc3c8e0876d898c` (sha256 `11c3f8e87ce314d870f505c651b9589f8c8d78e56102f9ba700c2003bd840a61`) and `proofs/arxiv-2610.19119.lean` sha1 `9978cfe914cb1713f725b0f5ce8c01c7138a1084` (sha256 `66b74d162540c2ae0f65e1a1de5b8389ff1eb12a14b0231c2c6222d49db6c58e`); both byte-identical at upstream `main` `622c3adadbaf7faf725f4037e89bd984c79b44da`. Statement read in full and the accepted proof checked across its declarations, comments and main body; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1074365] [#311705]
+The proof relates two marked flow families, derives `narayana_formula` for the two-exit counts and uses `deletionEquiv` to pass between sizes. The general identity `redTree_leaves_eq_card` transfers the complete flow count to every tree. [#311705]
+
+## Attempts and obstacles
+
+For fixed m compare adjacent factors binom(m,k)binom(m,k+1). Their ratio to the preceding product is (m−k+1)(m−k)/(k(k+1)), exactly the ratio required by the marked-flow recurrence. Keep the normalization by m in the cardinal identity. [#1074365] [#311705]
+
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2e06e49151a87752c2b4f24ba3b5ca79dced36fe` and GitHub `main` `8e95e68065af13984efe5b982fbcdfa1e2d7bf2f` for `proofs/arxiv-2610.19119.lean` Git blob `9978cfe914cb1713f725b0f5ce8c01c7138a1084`, `statements/arxiv-2610.19119.lean` Git blob `155e1a120d9405a13acda1359bc3c8e0876d898c`. Checked declaration records and source lines. No independent Lean build or desk check. [#311705]
