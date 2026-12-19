@@ -7928,12 +7928,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Attainment of the least cut length in polygon equidissections
 
-### [mo-438422](https://wiki.lefttosolve.com/api/task/mo-438422)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Strict heat-kernel comparison on the half-line
-
 ### [mo-438479](https://wiki.lefttosolve.com/api/task/mo-438479)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7952,18 +7946,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The $K_0$ mapping of an automorphism induced by a derivation
 
-### [mo-439503](https://wiki.lefttosolve.com/api/task/mo-439503)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Exponential-sum discrepancy of lattice cones
-
-### [mo-440333](https://wiki.lefttosolve.com/api/task/mo-440333)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fractional integrals and $\sum f(n) n^x$
-
 ### [mo-441379](https://wiki.lefttosolve.com/api/task/mo-441379)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7976,23 +7958,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is there some kind of construction of a canonical unirational variety like the one for toric varieties?
 
-### [mo-444177](https://wiki.lefttosolve.com/api/task/mo-444177)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Smith normal form of the hypercube Laplacian
-
 ### [mo-446778](https://wiki.lefttosolve.com/api/task/mo-446778)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-446778
-
-### [mo-448792](https://wiki.lefttosolve.com/api/task/mo-448792)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Conjugacy classes of PGammaL(2,q)
 
 ### [mo-449918](https://wiki.lefttosolve.com/api/task/mo-449918)
 
@@ -8000,35 +7970,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Calculating a relaxed Delaunay Triangulation
 
-### [mo-450121](https://wiki.lefttosolve.com/api/task/mo-450121)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Making the analogy of finiteness and compactness precise
-
 ### [mo-45096](https://wiki.lefttosolve.com/api/task/mo-45096)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Solutions of n! + 1 = m^2 (Brocard's problem), finite range
 
-### [mo-454430](https://wiki.lefttosolve.com/api/task/mo-454430)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-454430
-
 ### [mo-455658](https://wiki.lefttosolve.com/api/task/mo-455658)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Injectivity of a Morphism of Torsion-Free Modules After Base Change to the Fraction Field
-
-### [mo-456377](https://wiki.lefttosolve.com/api/task/mo-456377)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A sum of reciprocals of squarefree integers with `2k` prime factors
 
 ### [mo-456404](https://wiki.lefttosolve.com/api/task/mo-456404)
 
@@ -8060,12 +8012,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Number of zeros of the zeta function along horizontal lines
 
-### [mo-464331](https://wiki.lefttosolve.com/api/task/mo-464331)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Closure of an embedded $C^1$ surface with continuously extending normal
-
 ### [mo-467036](https://wiki.lefttosolve.com/api/task/mo-467036)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8073,12 +8019,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 **Title**: Fredholm property of linearization of Floer map
 
 <!-- Page 15 of 18 -->
-
-### [mo-467201](https://wiki.lefttosolve.com/api/task/mo-467201)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Fourier series but different waveform
 
 ### [mo-468737](https://wiki.lefttosolve.com/api/task/mo-468737)
 
@@ -8109,18 +8049,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-476604
-
-### [mo-480034](https://wiki.lefttosolve.com/api/task/mo-480034)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Limiting block Gram moments for uniformly random two-regular graphs
-
-### [mo-480289](https://wiki.lefttosolve.com/api/task/mo-480289)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: 'Center' of a set of binary strings
 
 ### [mo-481310](https://wiki.lefttosolve.com/api/task/mo-481310)
 
@@ -8164,35 +8092,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Matrices over ℤ_l
 
-### [mo-489778](https://wiki.lefttosolve.com/api/task/mo-489778)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximal Jordan blocks in split orthogonal groups
-
 ### [mo-490701](https://wiki.lefttosolve.com/api/task/mo-490701)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Smooth structure on the leaf space of a foliation
 
-### [mo-491048](https://wiki.lefttosolve.com/api/task/mo-491048)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can we always extend these finitely axiomatized first order theories with stages?
-
 ### [mo-491712](https://wiki.lefttosolve.com/api/task/mo-491712)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Group algebra representations that preserve involution
-
-### [mo-491993](https://wiki.lefttosolve.com/api/task/mo-491993)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-491993
 
 ### [mo-492250](https://wiki.lefttosolve.com/api/task/mo-492250)
 
