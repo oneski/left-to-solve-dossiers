@@ -1,25 +1,32 @@
-# The Erdos-Tenenbaum lower bound for tau-perp
+# A lower bound for the maximal adjacent coprime divisor count
 
-**Left to Solve ID** `Erdos1100.erdos_1100.variants.erdos_tenenbaum_max` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1100.erdos_1100.variants.erdos_tenenbaum_max) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1100.erdos_1100.variants.erdos_tenenbaum_max.lean#L623-L623)
+**Left to Solve ID** `Erdos1100.erdos_1100.variants.erdos_tenenbaum_max` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1100.erdos_1100.variants.erdos_tenenbaum_max) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos1100.erdos_1100.variants.erdos_tenenbaum_max.lean#L623-L623)
 
 ## Summary
 
-For x >= 3, the maximum of tau_perp(n) over n <= x is at least exp(((log 2)^2 + o(1)) log x/(log log x)^2). The accepted proof establishes the lower bound with o(1) replaced by an arbitrarily small delta. [#107084]
+For each positive δ and every sufficiently large x, some n at most x has at least exp(((log 2)²−δ) log x / (log log x)²) adjacent coprime divisor pairs. [#107084]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1100.erdos_1100.variants.erdos_tenenbaum_max.lean#L623-L623) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#107084]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos1100.erdos_1100.variants.erdos_tenenbaum_max.lean#L623-L623) establishes `type_of% @Erdos1100.erdos_1100.variants.erdos_tenenbaum_max` directly via `OMA.solution`. The frontier has no intermediate reductions. [#107084]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1100.erdos_1100.variants.erdos_tenenbaum_max.lean#L623-L623). [#107084]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/1100.lean#L199-L202` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `2f03a33a94ad05fb7184e0e655ce38d70b6c71cc`. [#107084]
+
+```lean
+theorem erdos_1100.variants.erdos_tenenbaum_max : ∀ δ : ℝ, 0 < δ → ∀ᶠ x : ℝ in atTop,
+    ∃ n : ℕ, (n : ℝ) ≤ x ∧
+      Real.exp (((Real.log 2) ^ 2 - δ) * Real.log x / (Real.log (Real.log x)) ^ 2) ≤
+        (tauPerp n : ℝ)
+```
 
 ## Useful lemmas
 
-The proof builds n as a product of primes in a short interval to maximise the perpendicular divisor count, then evaluates the resulting exponent. The result is stated as the existence of n with the bound, with no reductions. [#107084]
+The last estimate converts a lower exponential bound into 2^r divided by eight. It then uses the divisor-pair count for the constructed witness, absorbing the constant loss in the preceding exponent comparison. [#107084]
 
 ## Attempts and obstacles
 
-The exponent (log 2)^2 is the constant to test. Compare with the upper bound from the companion entries and determine whether the o(1) can be made explicit; the prime-product construction is the object to refine. [#107084]
+For a proposed growth corollary, fix δ at half of (log 2)². Show log x divided by the square of log log x tends to infinity and apply monotonicity of the exponential to exceed any fixed count. [#107084]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos1100.erdos_1100.variants.erdos_tenenbaum_max.lean` sha1 `3c3dc0ca25d13d68df4f677f32ee3be0048a3924` (sha256 `a0462c8d1bab0d8920efeab305d464d785fd3c3b13c36f0465760874236f73c4`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#107084]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2b8d7569858cba4a3edea2d629b16db903a6ceed` and GitHub `main` `af229ab80d441fca3192defdc941f391780771f7` for `proofs/Erdos1100.erdos_1100.variants.erdos_tenenbaum_max.lean` Git blob `3c3dc0ca25d13d68df4f677f32ee3be0048a3924`. Checked declaration records and source lines. No independent Lean build or desk check. [#107084]

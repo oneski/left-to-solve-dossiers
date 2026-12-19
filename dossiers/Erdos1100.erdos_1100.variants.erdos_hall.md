@@ -1,25 +1,30 @@
-# Lower bounds for the maximum of tau-perp
+# Many coprime pairs of consecutive divisors
 
-**Left to Solve ID** `Erdos1100.erdos_1100.variants.erdos_hall` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1100.erdos_1100.variants.erdos_hall) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1100.erdos_1100.variants.erdos_hall.lean#L530-L541)
+**Left to Solve ID** `Erdos1100.erdos_1100.variants.erdos_hall` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1100.erdos_1100.variants.erdos_hall) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos1100.erdos_1100.variants.erdos_hall.lean#L530-L541)
 
 ## Summary
 
-For every epsilon > 0 and sufficiently large x there is n < x with tau_perp(n) above exp((log log x)^(2-epsilon)). The accepted proof establishes the Erdos-Hall lower bound. [#107029]
+For every positive ε and all sufficiently large real x, some natural n below x has more than exp((log log x)^(2−ε)) coprime adjacent pairs in its increasing divisor list. [#107029]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1100.erdos_1100.variants.erdos_hall.lean#L530-L541) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#107029]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos1100.erdos_1100.variants.erdos_hall.lean#L530-L541) establishes `type_of% @Erdos1100.erdos_1100.variants.erdos_hall` directly via `OMA.solution`. The frontier has no intermediate reductions. [#107029]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1100.erdos_1100.variants.erdos_hall.lean#L530-L541). [#107029]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/1100.lean#L187-L188` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `2f03a33a94ad05fb7184e0e655ce38d70b6c71cc`. [#107029]
+
+```lean
+theorem erdos_1100.variants.erdos_hall : ∀ ε : ℝ, 0 < ε → ∀ᶠ x : ℝ in atTop,
+    ∃ n : ℕ, (n : ℝ) < x ∧ Real.exp (Real.log (Real.log x) ^ (2 - ε)) < (tauPerp n : ℝ)
+```
 
 ## Useful lemmas
 
-The proof constructs n from a product of many small prime powers to maximise the perpendicular divisor count. The result is stated as the existence of n with the stated lower bound and has no reductions. [#107029]
+The proof uses the estimate at η = min(ε,1). Once log log x is at least one, monotonicity in the exponent lets the same witness work at the original ε. [#107029]
 
 ## Attempts and obstacles
 
-The exponent 2 - epsilon is not known to be sharp. Test the construction at epsilon = 0 and determine whether a logarithmic correction appears; the prime-power product is the object to optimise. [#107029]
+To deduce unboundedness of the count, specialize ε to one. For large x the threshold simplifies to log x, so choose x beyond the eventual cutoff and the exponential of the desired bound. [#107029]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos1100.erdos_1100.variants.erdos_hall.lean` sha1 `f152c64889655a00fbd5f3713ad962ae69d7be08` (sha256 `af5c90ae4e9cdf2d3c2610a60d4c387c413591af1964f8c0e513d85a027fe505`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#107029]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2b8d7569858cba4a3edea2d629b16db903a6ceed` and GitHub `main` `af229ab80d441fca3192defdc941f391780771f7` for `proofs/Erdos1100.erdos_1100.variants.erdos_hall.lean` Git blob `f152c64889655a00fbd5f3713ad962ae69d7be08`. Checked declaration records and source lines. No independent Lean build or desk check. [#107029]

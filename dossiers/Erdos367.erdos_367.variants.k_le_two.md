@@ -1,25 +1,31 @@
-# The n^2 product bound for k at most two
+# Quadratic control of one or two powerful parts
 
-**Left to Solve ID** `Erdos367.erdos_367.variants.k_le_two` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos367.erdos_367.variants.k_le_two) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos367.erdos_367.variants.k_le_two.lean#L7-L17)
+**Left to Solve ID** `Erdos367.erdos_367.variants.k_le_two` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos367.erdos_367.variants.k_le_two) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos367.erdos_367.variants.k_le_two.lean#L7-L17)
 
 ## Summary
 
-For k <= 2 the product of B_2(m) over n <= m < n+k is O(n^2). The accepted proof establishes the trivial bound for the two small k values. [#159392]
+For any natural window length at most two, the product of the powerful parts starting at n is O(n²). Each part retains prime powers with exponent at least two. [#159392]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos367.erdos_367.variants.k_le_two.lean#L7-L17) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#159392]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos367.erdos_367.variants.k_le_two.lean#L7-L17) establishes `type_of% @Erdos367.erdos_367.variants.k_le_two` directly via `OMA.solution`. The frontier has no intermediate reductions. [#159392]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos367.erdos_367.variants.k_le_two.lean#L7-L17). [#159392]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/367.lean#L69-L71` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `7dc1a26138daf1b0caf321f20e46ced21cd02bc4`. [#159392]
+
+```lean
+theorem erdos_367.variants.k_le_two : ∀ k : ℕ, k ≤ 2 →
+    (fun n ↦ ((∏ m ∈ .Ico n (n + k), B 2 m : ℕ) : ℝ)) =O[atTop]
+      fun n ↦ (n : ℝ) ^ (2 : ℝ)
+```
 
 ## Useful lemmas
 
-The proof bounds each of the one or two factors by the explicit size of B_2(m) near n, then multiplies. The result is stated as the eventual O(n^2) relation for k <= 2 with no reductions. [#159392]
+For positive m the filtered product divides m by the full prime factorization identity. Bounding the two possible factors by n and n + 1 gives constant two from n equal to one onward, with the empty product handled separately. [#159392]
 
 ## Attempts and obstacles
 
-The transition at k = 3 is the interesting point. Determine the exact growth there, and check whether a uniform bound in k holds for the first few values; the factor bounds are the input. [#159392]
+For a sharp asymptotic upper estimate at length two, divide n(n + 1) by n² for positive n and bound the excess over one by 1/n. This comparison alone gives no matching lower bound. [#159392]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos367.erdos_367.variants.k_le_two.lean` sha1 `cbf623264249202f6701e5bbdb2a5fe5039b72e3` (sha256 `7b81c170bad7f5644ee25dd5c2f9605168cd85884eb6ca245e1ce6916c026afd`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#159392]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2b8d7569858cba4a3edea2d629b16db903a6ceed` and GitHub `main` `e5931357a4c73f6f6334776ed4e146f082d052f0` for `proofs/Erdos367.erdos_367.variants.k_le_two.lean` Git blob `cbf623264249202f6701e5bbdb2a5fe5039b72e3`. Checked declaration records and source lines. No independent Lean build or desk check. [#159392]

@@ -1,25 +1,30 @@
-# The limsup of a perfect difference set is infinite
+# Large representatives in perfect difference sets
 
-**Left to Solve ID** `Erdos1194.erdos_1194.variants.limsup_eq_top` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1194.erdos_1194.variants.limsup_eq_top) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1194.erdos_1194.variants.limsup_eq_top.lean#L88-L116)
+**Left to Solve ID** `Erdos1194.erdos_1194.variants.limsup_eq_top` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1194.erdos_1194.variants.limsup_eq_top) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/e5931357a4c73f6f6334776ed4e146f082d052f0/proofs/Erdos1194.erdos_1194.variants.limsup_eq_top.lean#L88-L116)
 
 ## Summary
 
-For every perfect difference set A and every constant C, A has an element larger than C n, so the limsup of a_n/n is infinite. The accepted proof establishes the divergence. [#2106554]
+For a perfect difference set of naturals excluding zero and each real C, arbitrarily large differences n have a representation whose larger element is at least Cn. [#2106554]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1194.erdos_1194.variants.limsup_eq_top.lean#L88-L116) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#2106554]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e5931357a4c73f6f6334776ed4e146f082d052f0/proofs/Erdos1194.erdos_1194.variants.limsup_eq_top.lean#L88-L116) establishes `type_of% @Erdos1194.erdos_1194.variants.limsup_eq_top` directly via `OMA.solution`. The frontier has no intermediate reductions. [#2106554]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos1194.erdos_1194.variants.limsup_eq_top.lean#L88-L116). [#2106554]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/1194.lean#L147-L148` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `7baf9ac59cc7990feaf47c583982095afffdbb66`. [#2106554]
+
+```lean
+theorem erdos_1194.variants.limsup_eq_top :
+    ∀ A : Set ℕ, IsPerfectDifferenceSetInt A → ∀ C : ℝ, HasLargeElement A (fun n ↦ C * n)
+```
 
 ## Useful lemmas
 
-The proof uses the Sidon property: if a_n were bounded by f(n)n, then all differences in a short interval would be realised inside A intersect [1,x], forcing too many elements. The result is stated as the universal large-element property with no reductions. [#2106554]
+The final contradiction assumes an eventual upper constraint on larger representatives. It bounds a selected a by an integer multiple of a−b and uses a larger constant incorporating the finitely many early terms. [#2106554]
 
 ## Attempts and obstacles
 
-The argument gives divergence but no rate. Determine a quantitative lower bound for the limsup in terms of the counting function of A; the difference-counting inequality is where a rate would appear. [#2106554]
+To extract an unbounded-ratio sequence, choose the threshold C successively as each positive integer and require the next difference to exceed the preceding one. Divide only after enforcing positivity of the difference. [#2106554]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos1194.erdos_1194.variants.limsup_eq_top.lean` sha1 `113497ed61101356e8de1bd8c5a68c311e922c5e` (sha256 `be7625818fec418de27c2b7dfb2ae2cf99c6f2ebe5a8838387f1be2f664102e1`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#2106554]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `e5931357a4c73f6f6334776ed4e146f082d052f0` and GitHub `main` `e5931357a4c73f6f6334776ed4e146f082d052f0` for `proofs/Erdos1194.erdos_1194.variants.limsup_eq_top.lean` Git blob `113497ed61101356e8de1bd8c5a68c311e922c5e`. Checked declaration records and source lines. No independent Lean build or desk check. [#2106554]

@@ -1,25 +1,32 @@
-# Lambie-Hanson's quantitative chromatic theorem
+# Prescribing lower bounds on finite chromatic witnesses
 
-**Left to Solve ID** `Erdos110.erdos_110.variants.lambie_hanson` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos110.erdos_110.variants.lambie_hanson) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos110.erdos_110.variants.lambie_hanson.lean#L1076-L1078)
+**Left to Solve ID** `Erdos110.erdos_110.variants.lambie_hanson` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos110.erdos_110.variants.lambie_hanson) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos110.erdos_110.variants.lambie_hanson.lean#L1076-L1078)
 
 ## Summary
 
-For every f : N -> N there is a graph of chromatic number aleph_1 such that every finite subgraph with fewer than f(k) vertices has chromatic number less than k. The accepted proof establishes this theorem, of which the Erdos 110 statement is a consequence. [#106911]
+For every function f on the naturals there is a graph of chromatic number ℵ₁ in which each finite subgraph of chromatic number at least k has at least f(k) vertices whenever k ≥ 3. [#106911]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos110.erdos_110.variants.lambie_hanson.lean#L1076-L1078) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#106911]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2b8d7569858cba4a3edea2d629b16db903a6ceed/proofs/Erdos110.erdos_110.variants.lambie_hanson.lean#L1076-L1078) establishes `type_of% @Erdos110.erdos_110.variants.lambie_hanson` directly via `OMA.solution`. The frontier has no intermediate reductions. [#106911]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos110.erdos_110.variants.lambie_hanson.lean#L1076-L1078). [#106911]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/110.lean#L76-L79` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `ae2ceb188e2c86399153fd51dbed0839ddceb273`. [#106911]
+
+```lean
+theorem erdos_110.variants.lambie_hanson (f : ℕ → ℕ) :
+    ∃ (V : Type 1) (G : SimpleGraph V), Erdos737.ChromaticNumberAlephOne G ∧
+      ∀ k : ℕ, 3 ≤ k → ∀ H : G.Subgraph, H.verts.Finite → H.verts.ncard < f k →
+        H.coe.chromaticNumber < (k : ℕ∞)
+```
 
 ## Useful lemmas
 
-The proof constructs the graph by transfinite recursion with 2^aleph_1 vertices, arranging the finite-subgraph colouring bounds at each stage. The result is stated directly with no reduction files. [#106911]
+The proof applies the assembled graph existence theorem directly to f. Its conclusion constrains all finite subgraphs, with a strict size inequality implying a strict chromatic bound. [#106911]
 
 ## Attempts and obstacles
 
-The construction has size 2^aleph_1; determine whether a graph of size aleph_1 suffices for the same function f. That is the natural sharpening, and the recursion in the proof is where the cardinality enters. [#106911]
+For a proposed concrete growth example, specialize f to k ↦ 2^k. Apply contraposition at fixed k and keep the finiteness premise when converting the vertex-set cardinal to a natural number. [#106911]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos110.erdos_110.variants.lambie_hanson.lean` sha1 `a8615d98a3ce3f53f209ac278c03cd32cee12565` (sha256 `c95f0e00108433ccbb4c4e49d6bbefc60f6082100d817252d50709400e8ce579`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#106911]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2b8d7569858cba4a3edea2d629b16db903a6ceed` and GitHub `main` `8f9a2854494522700750ab52bebe513405534913` for `proofs/Erdos110.erdos_110.variants.lambie_hanson.lean` Git blob `a8615d98a3ce3f53f209ac278c03cd32cee12565`. Checked declaration records and source lines. No independent Lean build or desk check. [#106911]
