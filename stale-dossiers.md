@@ -9128,23 +9128,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A286773: Barker's closed forms, recurrence and g.f. for the diagonal of the 2D Rule 221
 
-### [oeis-a288603](https://wiki.lefttosolve.com/api/task/oeis-a288603)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A288603: a(n) = 2*a(n-1) - a(n-3) for n >= 3, where a(0) = 2, a(1) = 4, a(2) = 6, a(3) = 8.
-
 ### [oeis-a288915](https://wiki.lefttosolve.com/api/task/oeis-a288915)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A288915
-
-### [oeis-a288999](https://wiki.lefttosolve.com/api/task/oeis-a288999)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A288999: Positions of 1 in A288997; complement of A288998.
 
 ### [oeis-a289239](https://wiki.lefttosolve.com/api/task/oeis-a289239)
 
@@ -9254,23 +9242,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A301303: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x >= y >= 0 <= z <= w such that x^2 + 23*y^2 = 2^k*m^3 for some k = 0,1,2 and m = 1,2,3,....
 
-### [oeis-a302994](https://wiki.lefttosolve.com/api/task/oeis-a302994)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A302994: number of bi-unitary abundant numbers < 10^n
-
 ### [oeis-a305319](https://wiki.lefttosolve.com/api/task/oeis-a305319)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A305319: characteristic polynomials of a skew band matrix and irreducibility
-
-### [oeis-a305716](https://wiki.lefttosolve.com/api/task/oeis-a305716)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Four-prime divisor rowmotion
 
 ### [oeis-a308009](https://wiki.lefttosolve.com/api/task/oeis-a308009)
 
@@ -9278,35 +9254,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Three asymptotic lines for the Slater–Vélez permutation
 
-### [oeis-a308159](https://wiki.lefttosolve.com/api/task/oeis-a308159)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A308159: Barker's generating function and recurrence
-
 ### [oeis-a309037](https://wiki.lefttosolve.com/api/task/oeis-a309037)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A309037: Barker's g.f., closed form and recurrence for the exponential Demlo numbers of 2
-
-### [oeis-a310988](https://wiki.lefttosolve.com/api/task/oeis-a310988)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A310988: Wu's conjectures for the coordination sequence Gal.4.16.3
-
-### [oeis-a311285](https://wiki.lefttosolve.com/api/task/oeis-a311285)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A311285: Wu's conjectures for the coordination sequence Gal.4.70.2
-
-### [oeis-a316589](https://wiki.lefttosolve.com/api/task/oeis-a316589)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A316589: Prime numbers p whose number of steps to reach 1 in Collatz (3x+1) problem is a prime number k and, in addition, the least prime n
 
 ### [oeis-a319116](https://wiki.lefttosolve.com/api/task/oeis-a319116)
 
@@ -9344,12 +9296,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A329333: exactly one odd prime among the pairwise sums of any three consecutive terms
 
-### [oeis-a330191](https://wiki.lefttosolve.com/api/task/oeis-a330191)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A330191
-
 ### [oeis-a331042](https://wiki.lefttosolve.com/api/task/oeis-a331042)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -9361,12 +9307,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Call count for König's memoized Fibonacci algorithm
-
-### [oeis-a333299](https://wiki.lefttosolve.com/api/task/oeis-a333299)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A333299: canonical quarter-turn sequences
 
 ### [oeis-a333331](https://wiki.lefttosolve.com/api/task/oeis-a333331)
 
@@ -9386,12 +9326,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: oeis-a337950
 
-### [oeis-a341522](https://wiki.lefttosolve.com/api/task/oeis-a341522)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a341522
-
 ### [oeis-a341685](https://wiki.lefttosolve.com/api/task/oeis-a341685)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -9410,31 +9344,13 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A345938: a(n) = uphi(n) / gcd(n-1, uphi(n)), where uphi is unitary totient (or unitary phi) function, A047994.
 
-### [oeis-a346071](https://wiki.lefttosolve.com/api/task/oeis-a346071)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cubes with three representations as sums of three positive cubes (OEIS A346071)
-
 ### [oeis-a347009](https://wiki.lefttosolve.com/api/task/oeis-a347009)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A347009: largest m with e^(-m) > e - Sum_{k=0..n} 1/k!
 
-### [oeis-a347140](https://wiki.lefttosolve.com/api/task/oeis-a347140)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A347140: a tag automaton
-
 <!-- Page 18 of 18 -->
-
-### [oeis-a348263](https://wiki.lefttosolve.com/api/task/oeis-a348263)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a348263
 
 ### [oeis-a350877](https://wiki.lefttosolve.com/api/task/oeis-a350877)
 
@@ -9453,12 +9369,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A351497: share a factor with the second largest previous term, not with the largest
-
-### [oeis-a352329](https://wiki.lefttosolve.com/api/task/oeis-a352329)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Squares with permutation-of-digits decimal expansions
 
 ### [oeis-a352655](https://wiki.lefttosolve.com/api/task/oeis-a352655)
 
