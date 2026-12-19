@@ -8122,18 +8122,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Automorphism group of a commutative ring as a module over itself
 
-### [mo-497372](https://wiki.lefttosolve.com/api/task/mo-497372)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A uniform Poincaré inequality on shrinking level shells
-
-### [mo-500554](https://wiki.lefttosolve.com/api/task/mo-500554)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Help with a step in Dubuc's adjoint triangle theorem
-
 ### [mo-506545](https://wiki.lefttosolve.com/api/task/mo-506545)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8152,35 +8140,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Computing the action of the Frobenius on ℓ-adic cohomology
 
-### [mo-508253](https://wiki.lefttosolve.com/api/task/mo-508253)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Positive Dirichlet eigenpairs for an operator elliptic in the interior
-
-### [mo-509231](https://wiki.lefttosolve.com/api/task/mo-509231)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Definability of the AP-rich ideal in βℕ
-
 ### [mo-510485](https://wiki.lefttosolve.com/api/task/mo-510485)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: mo-510485
-
-### [mo-510770](https://wiki.lefttosolve.com/api/task/mo-510770)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Cycle enclosing origin in random graph defined on ℤ²
-
-### [mo-511424](https://wiki.lefttosolve.com/api/task/mo-511424)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Regular polygons on circles sharing a common point
 
 ### [mo-514701](https://wiki.lefttosolve.com/api/task/mo-514701)
 
@@ -8200,29 +8164,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: MathOverflow 515455
 
-### [mo-515469](https://wiki.lefttosolve.com/api/task/mo-515469)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Can both second terms start an optimal TREE(3) sequence?
-
 ### [mo-52143](https://wiki.lefttosolve.com/api/task/mo-52143)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Constant forcing for the scaled Poisson equation
-
-### [mo-53739](https://wiki.lefttosolve.com/api/task/mo-53739)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: mo-53739
-
-### [mo-55103](https://wiki.lefttosolve.com/api/task/mo-55103)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: What subgroups of M-groups are guaranteed to be M-groups themselves?
 
 ### [mo-55789](https://wiki.lefttosolve.com/api/task/mo-55789)
 
@@ -8236,12 +8182,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-57310
 
-### [mo-58885](https://wiki.lefttosolve.com/api/task/mo-58885)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Extremal curves with a pass-through constraint
-
 ### [mo-61905](https://wiki.lefttosolve.com/api/task/mo-61905)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8254,18 +8194,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: When is the subobject classifier of a functor category a cogenerator?
 
-### [mo-66013](https://wiki.lefttosolve.com/api/task/mo-66013)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The sum of the reciprocals of the strictly non-palindromic numbers
-
-### [mo-67673](https://wiki.lefttosolve.com/api/task/mo-67673)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Connectivity and bridges in a random graph with a fixed edge count
-
 ### [mo-68595](https://wiki.lefttosolve.com/api/task/mo-68595)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8277,12 +8205,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Analog of Peter-Weyl theorem for $G[[t]]$
-
-### [mo-73004](https://wiki.lefttosolve.com/api/task/mo-73004)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Equivalence classes induced on binary strings by set of permutations
 
 ### [mo-75404](https://wiki.lefttosolve.com/api/task/mo-75404)
 
@@ -8302,23 +8224,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The equation x^p + y^q = (x + y)^r: parametrization and listed solutions
 
-### [mo-78405](https://wiki.lefttosolve.com/api/task/mo-78405)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A Category of Knot Diagrams
-
 ### [mo-78829](https://wiki.lefttosolve.com/api/task/mo-78829)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The S₁ relation on three vertices
-
-### [mo-79646](https://wiki.lefttosolve.com/api/task/mo-79646)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An isoperimetric inequality for "order" polytopes
 
 ### [mo-80910](https://wiki.lefttosolve.com/api/task/mo-80910)
 
