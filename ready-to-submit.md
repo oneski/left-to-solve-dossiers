@@ -1,6 +1,6 @@
 # Ready to submit
 
-**4,550 dossiers waiting to submit.**
+**4,525 dossiers waiting to submit.**
 
 The 780-dossier audit found 91 ready candidates. The wiki accepted 65, and 26 moved to [needs-updated.md](needs-updated.md) with their blockers and next steps. The other 689 already had audit blockers.
 
@@ -1506,22 +1506,12 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`mo-252381`](dossiers/mo-252381.md) |
 | [`Erdos174.erdos_174`](dossiers/Erdos174.erdos_174.md) |
 | [`Erdos189.erdos_189.variants.parallelogram`](dossiers/Erdos189.erdos_189.variants.parallelogram.md) |
-| [`Erdos205.erdos_205.parts.iii`](dossiers/Erdos205.erdos_205.parts.iii.md) |
-| [`Erdos238.erdos_238.variants.small_c1`](dossiers/Erdos238.erdos_238.variants.small_c1.md) |
 | [`Erdos241.erdos_241.variants.lower_bound`](dossiers/Erdos241.erdos_241.variants.lower_bound.md) |
-| [`Erdos252.erdos_252.variants.k_eq_three`](dossiers/Erdos252.erdos_252.variants.k_eq_three.md) |
 | [`Erdos252.erdos_252.variants.k_ge_five`](dossiers/Erdos252.erdos_252.variants.k_ge_five.md) |
 | [`Erdos254.erdos_254.variants.cassels`](dossiers/Erdos254.erdos_254.variants.cassels.md) |
-| [`Erdos263.erdos_263.parts.ii`](dossiers/Erdos263.erdos_263.parts.ii.md) |
-| [`Erdos282.erdos_282.variants.fibonacci`](dossiers/Erdos282.erdos_282.variants.fibonacci.md) |
-| [`Erdos283.erdos_283.variants.burr`](dossiers/Erdos283.erdos_283.variants.burr.md) |
-| [`Erdos283.erdos_283.variants.van_doorn_quadratic`](dossiers/Erdos283.erdos_283.variants.van_doorn_quadratic.md) |
-| [`Erdos292.erdos_292.variants.prime_pow`](dossiers/Erdos292.erdos_292.variants.prime_pow.md) |
 | [`Erdos295.exists_k`](dossiers/Erdos295.exists_k.md) |
 | [`Erdos297.erdos_297.variants.steinerberger`](dossiers/Erdos297.erdos_297.variants.steinerberger.md) |
 | [`Erdos321.erdos_321`](dossiers/Erdos321.erdos_321.md) |
-| [`Erdos338.erdos_338.variants.hegyvari_hennecart_plagne`](dossiers/Erdos338.erdos_338.variants.hegyvari_hennecart_plagne.md) |
-| [`Erdos345.kthPowers_isAddComplete`](dossiers/Erdos345.kthPowers_isAddComplete.md) |
 | [`Erdos349.complete_for_alpha_in_Ioo_one_to_goldenRatio`](dossiers/Erdos349.complete_for_alpha_in_Ioo_one_to_goldenRatio.md) |
 | [`Erdos349.erdos_349`](dossiers/Erdos349.erdos_349.md) |
 | [`Erdos350.erdos_350.variants.strengthening`](dossiers/Erdos350.erdos_350.variants.strengthening.md) |
@@ -1543,30 +1533,18 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos387.erdos_387.variants.schinzel`](dossiers/Erdos387.erdos_387.variants.schinzel.md) |
 | [`Erdos394.erdos_394.variants.hall_bound`](dossiers/Erdos394.erdos_394.variants.hall_bound.md) |
 | [`Erdos394.erdos_394.variants.lower_bound`](dossiers/Erdos394.erdos_394.variants.lower_bound.md) |
-| [`Erdos395.erdos_395.variants.one`](dossiers/Erdos395.erdos_395.variants.one.md) |
 | [`Erdos409.erdos_409.parts.i.isBigO`](dossiers/Erdos409.erdos_409.parts.i.isBigO.md) |
 | [`Erdos409.erdos_409.parts.i.isLittleO`](dossiers/Erdos409.erdos_409.parts.i.isLittleO.md) |
-| [`Erdos418.erdos_418.variants.sigma`](dossiers/Erdos418.erdos_418.variants.sigma.md) |
-| [`Erdos423.erdos_423.variants.infinite_complement`](dossiers/Erdos423.erdos_423.variants.infinite_complement.md) |
 | [`Erdos445.erdos_445.variants.heath_brown`](dossiers/Erdos445.erdos_445.variants.heath_brown.md) |
 | [`Erdos447.erdos_447.parts.i`](dossiers/Erdos447.erdos_447.parts.i.md) |
-| [`Erdos456.erdos_456.variants.m_div_n`](dossiers/Erdos456.erdos_456.variants.m_div_n.md) |
-| [`Erdos480.erdos_480.variants.chung_graham`](dossiers/Erdos480.erdos_480.variants.chung_graham.md) |
-| [`Erdos481.erdos_481`](dossiers/Erdos481.erdos_481.md) |
 | [`Erdos489.erdos_489.variants.squarefree`](dossiers/Erdos489.erdos_489.variants.squarefree.md) |
 | [`Erdos500.erdos_500`](dossiers/Erdos500.erdos_500.md) |
 | [`Erdos500.erdos_500.variants.lower_bound`](dossiers/Erdos500.erdos_500.variants.lower_bound.md) |
-| [`Erdos503.erdos_503.variants.lower_bound`](dossiers/Erdos503.erdos_503.variants.lower_bound.md) |
 | [`Erdos506.erdos_506.variants.small_n`](dossiers/Erdos506.erdos_506.variants.small_n.md) |
 | [`Erdos525.erdos_525.variants.kashin`](dossiers/Erdos525.erdos_525.variants.kashin.md) |
-| [`Erdos539.erdos_539.variants.isBigO_sq_cube_root`](dossiers/Erdos539.erdos_539.variants.isBigO_sq_cube_root.md) |
-| [`Erdos539.erdos_539.variants.sq_isBigO`](dossiers/Erdos539.erdos_539.variants.sq_isBigO.md) |
 | [`Erdos554.erdos_554.variants.acjmr`](dossiers/Erdos554.erdos_554.variants.acjmr.md) |
-| [`Erdos554.erdos_554.variants.lower_bound`](dossiers/Erdos554.erdos_554.variants.lower_bound.md) |
-| [`Erdos554.erdos_554.variants.upper_bound`](dossiers/Erdos554.erdos_554.variants.upper_bound.md) |
 | [`Erdos578.erdos_578`](dossiers/Erdos578.erdos_578.md) |
 | [`Erdos578.erdos_578.variants.riordan`](dossiers/Erdos578.erdos_578.variants.riordan.md) |
-| [`Erdos588.erdos_588.variants.solymosi_stojakovic`](dossiers/Erdos588.erdos_588.variants.solymosi_stojakovic.md) |
 | [`Erdos590.erdos_590.variants.finite_cardinal`](dossiers/Erdos590.erdos_590.variants.finite_cardinal.md) |
 | [`Erdos590.erdos_590.variants.ge_three_false`](dossiers/Erdos590.erdos_590.variants.ge_three_false.md) |
 | [`Erdos593.erdos_593.variants.two_colorable_implies_obligatory`](dossiers/Erdos593.erdos_593.variants.two_colorable_implies_obligatory.md) |
@@ -1580,7 +1558,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`Erdos626.erdos_626.variants.h_upper_odd`](dossiers/Erdos626.erdos_626.variants.h_upper_odd.md) |
 | [`Erdos626.erdos_626.variants.kostochka`](dossiers/Erdos626.erdos_626.variants.kostochka.md) |
 | [`Erdos627.erdos_627.variants.theta`](dossiers/Erdos627.erdos_627.variants.theta.md) |
-| [`Erdos627.erdos_627.variants.upper`](dossiers/Erdos627.erdos_627.variants.upper.md) |
 | [`Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five`](dossiers/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five.md) |
 | [`Erdos636.erdos_636.variants.best_possible`](dossiers/Erdos636.erdos_636.variants.best_possible.md) |
 | [`Erdos651.nonempty_cardSet`](dossiers/Erdos651.nonempty_cardSet.md) |
@@ -1776,7 +1753,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`wpc-crouzeix-conjecture`](dossiers/wpc-crouzeix-conjecture.md) |
 | [`oeis-a261862`](dossiers/oeis-a261862.md) |
 | [`mo-433731`](dossiers/mo-433731.md) |
-| [`mo-202177`](dossiers/mo-202177.md) |
 | [`mo-271972`](dossiers/mo-271972.md) |
 | [`oeis-a314121`](dossiers/oeis-a314121.md) |
 | [`oeis-a049505`](dossiers/oeis-a049505.md) |
@@ -1813,7 +1789,6 @@ The wiki listed these problems as missing dossiers during read-only preparation.
 | [`WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths`](dossiers/WrittenOnTheWallII.GraphConjecture372.conjecture372.variants.two_paths.md) |
 | [`mo-132502`](dossiers/mo-132502.md) |
 | [`wp-sister-beiter-conjecture`](dossiers/wp-sister-beiter-conjecture.md) |
-| [`mo-424255`](dossiers/mo-424255.md) |
 | [`mo-318960`](dossiers/mo-318960.md) |
 | [`mo-476529`](dossiers/mo-476529.md) |
 | [`mo-368909`](dossiers/mo-368909.md) |

@@ -1,25 +1,30 @@
-# Infinitely many missing values in the Hofstadter sequence
+# Infinitely many omissions in the Hofstadter sequence
 
-**Left to Solve ID** `Erdos423.erdos_423.variants.infinite_complement` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos423.erdos_423.variants.infinite_complement) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos423.erdos_423.variants.infinite_complement.lean#L5-L71)
+**Left to Solve ID** `Erdos423.erdos_423.variants.infinite_complement` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos423.erdos_423.variants.infinite_complement) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/70bbf4743c030e88de7448c790dc95384e47f164/proofs/Erdos423.erdos_423.variants.infinite_complement.lean#L5-L71)
 
 ## Summary
 
-Infinitely many positive integers do not occur in the Hofstadter sequence. The accepted proof establishes the infinitude of the complement, as proved independently by Bolan and Tang. [#167921]
+Start with one and two and repeatedly take the least larger sum of a consecutive block of at least two earlier terms. Infinitely many natural numbers never occur. [#167921]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos423.erdos_423.variants.infinite_complement.lean#L5-L71) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#167921]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/70bbf4743c030e88de7448c790dc95384e47f164/proofs/Erdos423.erdos_423.variants.infinite_complement.lean#L5-L71) establishes `type_of% @Erdos423.erdos_423.variants.infinite_complement` directly via `OMA.solution`. The frontier has no intermediate reductions. [#167921]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos423.erdos_423.variants.infinite_complement.lean#L5-L71). [#167921]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/423.lean#L158-L159` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `2316862a8a4a3bcc47c4b71eacbf13f5da9e2163`. [#167921]
+
+```lean
+theorem erdos_423.variants.infinite_complement :
+    ∀ a : ℕ → ℕ, IsHofstadterSeq a → Set.Infinite (Set.range a)ᶜ
+```
 
 ## Useful lemmas
 
-The proof analyses the recursive definition of the sequence and shows that the gaps between consecutive values grow without bound along a subsequence. The result is stated directly with no reduction files. [#167921]
+Assuming finitely many omissions bounds the nondecreasing integer excess over the index. Its eventual constancy forces a linear tail, which the proof contradicts using inequalities between squares of opposite parity. [#167921]
 
 ## Attempts and obstacles
 
-The density of the complement is not determined. Estimate how many values below x are missing, which requires a quantitative gap analysis; the recursion in the proof is the place to extract it. [#167921]
+For another increasing integer sequence, separate the general implication from finite complement to eventual constant excess. The specific block rule is needed to rule out that linear tail. [#167921]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos423.erdos_423.variants.infinite_complement.lean` sha1 `91e0f0719edb67d458fd5a2bbafdaf6a13e3194f` (sha256 `9706931ebc0ff7c2896bbce626a5268aadbb6b76b6464cbf571e65595053188e`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#167921]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `70bbf4743c030e88de7448c790dc95384e47f164` and GitHub `main` `70bbf4743c030e88de7448c790dc95384e47f164` for `proofs/Erdos423.erdos_423.variants.infinite_complement.lean` Git blob `91e0f0719edb67d458fd5a2bbafdaf6a13e3194f`. Checked declaration records and source lines. No independent Lean build or desk check. [#167921]

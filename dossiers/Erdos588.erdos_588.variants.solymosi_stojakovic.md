@@ -1,25 +1,32 @@
-# A near-quadratic lower bound for the f_k function
+# Nearly quadratic counts of lines through k points
 
-**Left to Solve ID** `Erdos588.erdos_588.variants.solymosi_stojakovic` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos588.erdos_588.variants.solymosi_stojakovic) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos588.erdos_588.variants.solymosi_stojakovic.lean#L370-L437)
+**Left to Solve ID** `Erdos588.erdos_588.variants.solymosi_stojakovic` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos588.erdos_588.variants.solymosi_stojakovic) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos588.erdos_588.variants.solymosi_stojakovic.lean#L370-L437)
 
 ## Summary
 
-For k >= 4, Solymosi and Stojakovic proved f_k(n) is at least a constant times n^(2 - O_k(1/sqrt(log n))), a near-quadratic lower bound. The accepted proof establishes the bound with the stated error term. [#2141364]
+For fixed k at least four, configurations of n points in the real plane with no k + 1 collinear can determine at least c times n^(2 − C/√(log n)) lines through k points for all sufficiently large n, with positive constants depending on k. [#2141364]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos588.erdos_588.variants.solymosi_stojakovic.lean#L370-L437) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#2141364]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/b704163d1dd9f1cdb8830c05fa14021a6f52f9ef/proofs/Erdos588.erdos_588.variants.solymosi_stojakovic.lean#L370-L437) establishes `type_of% @Erdos588.erdos_588.variants.solymosi_stojakovic` directly via `OMA.solution`. The frontier has no intermediate reductions. [#2141364]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos588.erdos_588.variants.solymosi_stojakovic.lean#L370-L437). [#2141364]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/588.lean#L140-L143` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `30ab55c2006a23ce6fe64237a49dafd3dbd6e0b0`. [#2141364]
+
+```lean
+theorem erdos_588.variants.solymosi_stojakovic :
+    ∀ k : ℕ, 4 ≤ k → ∃ c > (0 : ℝ), ∃ C > (0 : ℝ), ∀ᶠ n : ℕ in atTop,
+      c * (n : ℝ) ^ (2 - C / Real.sqrt (Real.log (n : ℝ))) ≤
+        (numLinesWithPointsMax k n : ℝ)
+```
 
 ## Useful lemmas
 
-The proof uses the incidence geometry of the k-point configurations together with a slicing argument to produce the required number of distinct sums. The result is stated as the asymptotic lower bound with the k-dependent error and no reductions. [#2141364]
+The proof chooses c equal to one and C equal to 13 + 2 log(2k). Setting t equal to the square root of log n turns the final estimate into a lower bound of 2t² − Ct on the logarithm of the count. [#2141364]
 
 ## Attempts and obstacles
 
-The exponent 2 is the conjectured maximum. Determine whether the error term can be removed to give a clean n^(2-o(1)) bound, and test the construction at k = 4; the slicing argument is the place to sharpen. [#2141364]
+For any fixed positive epsilon, take n large enough that t exceeds C divided by epsilon. Monotonicity of real powers for base at least one then gives a lower bound of n^(2 − epsilon). [#2141364]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos588.erdos_588.variants.solymosi_stojakovic.lean` sha1 `37142df5b1b69c48bb774f8c568dbb63357ed09a` (sha256 `2ad917768944514c7028e60033f2bcc565a9e71e34534900ea2240ffded53ed2`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#2141364]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `b704163d1dd9f1cdb8830c05fa14021a6f52f9ef` and GitHub `main` `d2c91967fd1f6aaefc91171869d2ec64ffd38b4e` for `proofs/Erdos588.erdos_588.variants.solymosi_stojakovic.lean` Git blob `37142df5b1b69c48bb774f8c568dbb63357ed09a`. Checked declaration records and source lines. No independent Lean build or desk check. [#2141364]

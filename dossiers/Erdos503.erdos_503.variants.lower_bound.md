@@ -1,25 +1,30 @@
-# The Alweiss lower bound for a distinct-subset-sum family
+# Large isosceles sets from simplex vertices
 
-**Left to Solve ID** `Erdos503.erdos_503.variants.lower_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos503.erdos_503.variants.lower_bound) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos503.erdos_503.variants.lower_bound.lean#L156-L165)
+**Left to Solve ID** `Erdos503.erdos_503.variants.lower_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos503.erdos_503.variants.lower_bound) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/70bbf4743c030e88de7448c790dc95384e47f164/proofs/Erdos503.erdos_503.variants.lower_bound.lean#L156-L165)
 
 ## Summary
 
-Considering the set of all vectors e_i + e_j in R^{n+1} gives a family with the required distinct-subset-sum property and at least binomial(n+1,2) elements. The accepted proof establishes the lower bound. [#174553]
+In Euclidean dimension n there exists a set of at least binomial(n + 1, 2) points in which every triple of distinct points forms an isosceles triangle. [#174553]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos503.erdos_503.variants.lower_bound.lean#L156-L165) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#174553]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/70bbf4743c030e88de7448c790dc95384e47f164/proofs/Erdos503.erdos_503.variants.lower_bound.lean#L156-L165) establishes `type_of% @Erdos503.erdos_503.variants.lower_bound` directly via `OMA.solution`. The frontier has no intermediate reductions. [#174553]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos503.erdos_503.variants.lower_bound.lean#L156-L165). [#174553]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/503.lean#L89-L90` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `ba0a80ab1f9da255f373edb34358b2cde67df650`. [#174553]
+
+```lean
+theorem erdos_503.variants.lower_bound (n : ℕ) :
+    ∃ m ∈ {(A.ncard) | (A : Set (ℝ^n)) (hA : A.IsIsosceles)}, (n + 1).choose 2 ≤ m
+```
 
 ## Useful lemmas
 
-The proof verifies that the vectors e_i + e_j have distinct subset sums by a direct linear-algebra argument and counts the family. The result is a lower bound stated as the existence of such a set. [#174553]
+For positive dimension the construction takes sums of two distinct vertices of a regular simplex. Two possible pairwise distances suffice for the triangle property. A singleton handles dimension zero. [#174553]
 
 ## Attempts and obstacles
 
-The binomial(n+1,2) bound is the starting point. Determine whether the quadratic construction can be improved to a cubic one, which would separate the two regimes; the linear-algebra verification is the reusable part. [#174553]
+To reuse the construction with edge midpoints, scale the pair sums by one half. Prove that scaling is injective and multiplies each distance by the same positive factor before transferring cardinality and equalities. [#174553]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos503.erdos_503.variants.lower_bound.lean` sha1 `d9bf0827bc7c0577a0a393ef08aa9727940321df` (sha256 `b806d3ec158c271cfc9bfe482a633e3b5c8ae95b623f893a258ce5e8a2e15931`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#174553]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `70bbf4743c030e88de7448c790dc95384e47f164` and GitHub `main` `b704163d1dd9f1cdb8830c05fa14021a6f52f9ef` for `proofs/Erdos503.erdos_503.variants.lower_bound.lean` Git blob `d9bf0827bc7c0577a0a393ef08aa9727940321df`. Checked declaration records and source lines. No independent Lean build or desk check. [#174553]

@@ -1,25 +1,29 @@
-# Irrationality of the k = 3 divisor sum
+# Irrationality of the factorial series for divisor cubes
 
-**Left to Solve ID** `Erdos252.erdos_252.variants.k_eq_three` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos252.erdos_252.variants.k_eq_three) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos252.erdos_252.variants.k_eq_three.lean#L618-L619)
+**Left to Solve ID** `Erdos252.erdos_252.variants.k_eq_three` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos252.erdos_252.variants.k_eq_three) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/e5931357a4c73f6f6334776ed4e146f082d052f0/proofs/Erdos252.erdos_252.variants.k_eq_three.lean#L618-L619)
 
 ## Summary
 
-The sum over n of sigma_3(n)/n! is irrational, as proved in the cited references. The accepted proof establishes the k = 3 case of Erdos 252. [#151611]
+Summing the sum of cubes of divisors of n divided by n factorial gives an irrational real number. [#151611]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos252.erdos_252.variants.k_eq_three.lean#L618-L619) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#151611]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e5931357a4c73f6f6334776ed4e146f082d052f0/proofs/Erdos252.erdos_252.variants.k_eq_three.lean#L618-L619) establishes `type_of% @Erdos252.erdos_252.variants.k_eq_three` directly via `OMA.solution`. The frontier has no intermediate reductions. [#151611]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos252.erdos_252.variants.k_eq_three.lean#L618-L619). [#151611]
+None. The settled declaration is in `FormalConjectures/ErdosProblems/252.lean#L73-L73` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `8f737119a0329d6da65d0dda41fe36a7f876ed0a`. [#151611]
+
+```lean
+theorem erdos_252.variants.k_eq_three : Irrational (erdos_252_sum 3)
+```
 
 ## Useful lemmas
 
-The proof uses the speed of convergence of the series together with a rational-approximation contradiction, following the Schur-type argument recorded in the source. The result is stated as `Irrational (erdos_252_sum 3)` with no reductions. [#151611]
+The final step specializes Erdos252Short.irrational_pos to exponent three. Arithmetic discharges the positivity requirement on the exponent. [#151611]
 
 ## Attempts and obstacles
 
-The general k >= 5 case is the companion entry. Determine whether the same approximation argument works for all k, and check the k = 4 gap; the convergence estimate is the reusable input. [#151611]
+For another positive exponent, unfold the named series and compare its divisor function and starting index with the general lemma. The zero exponent requires a separate argument because positivity fails. [#151611]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos252.erdos_252.variants.k_eq_three.lean` sha1 `da1f84eda11923ebe7064ef229cb91b72ffbc018` (sha256 `7378886f9ccf488c10dfc0c7e97f1e01fa1e5e5c8cf95433cb61cf0434602870`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#151611]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `e5931357a4c73f6f6334776ed4e146f082d052f0` and GitHub `main` `70bbf4743c030e88de7448c790dc95384e47f164` for `proofs/Erdos252.erdos_252.variants.k_eq_three.lean` Git blob `da1f84eda11923ebe7064ef229cb91b72ffbc018`. Checked declaration records and source lines. No independent Lean build or desk check. [#151611]
