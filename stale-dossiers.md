@@ -8230,18 +8230,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The S₁ relation on three vertices
 
-### [mo-80910](https://wiki.lefttosolve.com/api/task/mo-80910)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Path connectedness of the complement of a null set
-
-### [mo-80960](https://wiki.lefttosolve.com/api/task/mo-80960)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Tensor/hypermatrix analogues of GL(n,C)
-
 ### [mo-81816](https://wiki.lefttosolve.com/api/task/mo-81816)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8253,12 +8241,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Determinant of 2x2 arrangements of the multiset {1, 1, 1, -1}
-
-### [mo-83982](https://wiki.lefttosolve.com/api/task/mo-83982)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: finitely many orbits of integer solutions module unimodular groups
 
 ### [mo-85628](https://wiki.lefttosolve.com/api/task/mo-85628)
 
@@ -8308,12 +8290,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Stochastic control / geometric mean
 
-### [mo-93774](https://wiki.lefttosolve.com/api/task/mo-93774)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Making a complex unitary matrix symmetric via a real orthogonal factor
-
 ### [mo-93995](https://wiki.lefttosolve.com/api/task/mo-93995)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8331,12 +8307,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Is the SUSY Algebra isomorphic for all Kähler Manifolds?
-
-### [mo-97843](https://wiki.lefttosolve.com/api/task/mo-97843)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Recovering a Lie algebra from its affine Lie algebra
 
 ### [mo-98330](https://wiki.lefttosolve.com/api/task/mo-98330)
 
@@ -8398,12 +8368,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A003171: Negated discriminants of imaginary quadratic orders with 1 class per genus
 
-### [oeis-a004129](https://wiki.lefttosolve.com/api/task/oeis-a004129)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a004129
-
 ### [oeis-a007008](https://wiki.lefttosolve.com/api/task/oeis-a007008)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8415,12 +8379,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A007306: Denominators of Farey tree fractions
-
-### [oeis-a008676](https://wiki.lefttosolve.com/api/task/oeis-a008676)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a008676
 
 ### [oeis-a025416](https://wiki.lefttosolve.com/api/task/oeis-a025416)
 
@@ -8439,12 +8397,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A053289: first differences of consecutive perfect powers
-
-### [oeis-a054117](https://wiki.lefttosolve.com/api/task/oeis-a054117)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Mathar's recurrence conjecture for OEIS A054117
 
 ### [oeis-a054118](https://wiki.lefttosolve.com/api/task/oeis-a054118)
 
@@ -8475,12 +8427,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A068780
-
-### [oeis-a068962](https://wiki.lefttosolve.com/api/task/oeis-a068962)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A068962: Number of successive terms of A028356 that add to n; or length of n-th term of A028355.
 
 ### [oeis-a070297](https://wiki.lefttosolve.com/api/task/oeis-a070297)
 
@@ -8514,53 +8460,17 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A084829: Best packing of m>1 equal spheres in a sphere setting a new density record
 
-### [oeis-a087482](https://wiki.lefttosolve.com/api/task/oeis-a087482)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A087482: Number of binary polynomials of degree n irreducible over the integers
-
-### [oeis-a090780](https://wiki.lefttosolve.com/api/task/oeis-a090780)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A090780: a(n) = n*Product_{p prime, p|n} (p - 1)/2.
-
 ### [oeis-a090975](https://wiki.lefttosolve.com/api/task/oeis-a090975)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A090975: Least integer k such that n!+1-k is prime.
 
-### [oeis-a092305](https://wiki.lefttosolve.com/api/task/oeis-a092305)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A092305: Length of period of sequence of Genocchi number of first kind read modulo (2n+1).
-
 ### [oeis-a093348](https://wiki.lefttosolve.com/api/task/oeis-a093348)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A093348: A 5-fractal castle starting with 0.
-
-### [oeis-a096010](https://wiki.lefttosolve.com/api/task/oeis-a096010)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A096010: Number of different cycles computed with the generalized 3x+1 problem using C=2, B=Cn+m, A=C^m.
-
-### [oeis-a098746](https://wiki.lefttosolve.com/api/task/oeis-a098746)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Burstein's permutation-avoidance conjecture in OEIS A098746
-
-### [oeis-a100434](https://wiki.lefttosolve.com/api/task/oeis-a100434)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A100434: Dement's conjectured relations between companion sequences
 
 ### [oeis-a101602](https://wiki.lefttosolve.com/api/task/oeis-a101602)
 
