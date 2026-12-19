@@ -8478,12 +8478,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A101602: Expansion of g.f. c(3x)^4, where c(x) is the g.f. of A000108
 
-### [oeis-a102297](https://wiki.lefttosolve.com/api/task/oeis-a102297)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A102297: Number of distinct divisors of n+1 where n and n+1 are composite or twin composite numbers.
-
 ### [oeis-a103176](https://wiki.lefttosolve.com/api/task/oeis-a103176)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8519,12 +8513,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A110408: a(n) is 0 exactly for palindromic primes and multiples of 3
-
-### [oeis-a116408](https://wiki.lefttosolve.com/api/task/oeis-a116408)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A116408: E.g.f. exp(x)*(Bessel_I(2,2*x) - Bessel_I(3,2*x) + Bessel_I(4,2*x)).
 
 ### [oeis-a117119](https://wiki.lefttosolve.com/api/task/oeis-a117119)
 
@@ -8562,35 +8550,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A126476: Number of base 8 n-digit numbers with adjacent digits differing by three or less
 
-### [oeis-a126504](https://wiki.lefttosolve.com/api/task/oeis-a126504)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A126504: Number of base 9 n-digit numbers with adjacent digits differing by four or less.
-
 ### [oeis-a128057](https://wiki.lefttosolve.com/api/task/oeis-a128057)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A128057: Mathar's recurrence
-
-### [oeis-a128743](https://wiki.lefttosolve.com/api/task/oeis-a128743)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A128743: Mathar's recurrence
-
-### [oeis-a130095](https://wiki.lefttosolve.com/api/task/oeis-a130095)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Successive quotients of A130095
-
-### [oeis-a130770](https://wiki.lefttosolve.com/api/task/oeis-a130770)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A130770: One third of the least common multiple of 3 and n^2+n+1.
 
 ### [oeis-a131758](https://wiki.lefttosolve.com/api/task/oeis-a131758)
 
@@ -8639,12 +8603,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A156849: Numbers k such that k^2 == 2 (mod 23^2).
-
-### [oeis-a158196](https://wiki.lefttosolve.com/api/task/oeis-a158196)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A158196: Mathar's recurrence
 
 ### [oeis-a163198](https://wiki.lefttosolve.com/api/task/oeis-a163198)
 
@@ -8700,23 +8658,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A182145: the XOR of two consecutive prime gaps
 
-### [oeis-a188145](https://wiki.lefttosolve.com/api/task/oeis-a188145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A188145: Solutions of the equation n" - n' - n = 0, where n' and n" are the first and second arithmetic derivatives (see A003415).
-
 ### [oeis-a189045](https://wiki.lefttosolve.com/api/task/oeis-a189045)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A189045: Semiprimes which are sub-perfect powers.
-
-### [oeis-a189202](https://wiki.lefttosolve.com/api/task/oeis-a189202)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A189202
 
 ### [oeis-a190803](https://wiki.lefttosolve.com/api/task/oeis-a190803)
 
@@ -8730,29 +8676,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A192252: 0-sequence of reduction of (n!) by x^2 -> x+1.
 
-### [oeis-a193418](https://wiki.lefttosolve.com/api/task/oeis-a193418)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: An exponential upper bound contradicting OEIS A193418
-
 ### [oeis-a195531](https://wiki.lefttosolve.com/api/task/oeis-a195531)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A195531 — primitive Pythagorean hypotenuses from convergents to sqrt(3)
-
-### [oeis-a201950](https://wiki.lefttosolve.com/api/task/oeis-a201950)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: oeis-a201950
-
-### [oeis-a203242](https://wiki.lefttosolve.com/api/task/oeis-a203242)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A203242: second elementary symmetric sums of the Mersenne numbers
 
 ### [oeis-a203298](https://wiki.lefttosolve.com/api/task/oeis-a203298)
 
@@ -8790,12 +8718,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A225557: The longest king-and-two-bishops mate
 
-### [oeis-a228464](https://wiki.lefttosolve.com/api/task/oeis-a228464)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A228464: Barker's recurrence and generating function
-
 ### [oeis-a228943](https://wiki.lefttosolve.com/api/task/oeis-a228943)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8808,12 +8730,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: oeis-a229827
 
-### [oeis-a234269](https://wiki.lefttosolve.com/api/task/oeis-a234269)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A234269: Mathar's recurrence
-
 ### [oeis-a235230](https://wiki.lefttosolve.com/api/task/oeis-a235230)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8825,12 +8741,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A241605: Fibonacci quadratic nonresidues below sqrt(p) log p
-
-### [oeis-a241965](https://wiki.lefttosolve.com/api/task/oeis-a241965)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A241965: Number of length 2+3 0..n arrays with no consecutive four elements summing to more than 2*n.
 
 ### [oeis-a242165](https://wiki.lefttosolve.com/api/task/oeis-a242165)
 
