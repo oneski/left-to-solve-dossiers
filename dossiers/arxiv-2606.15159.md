@@ -1,25 +1,29 @@
-# The semiprime gap-free floor conjecture
+# Central intervals of primorial subset sums
 
-**Left to Solve ID** `arxiv-2606.15159` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2606.15159) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2606.15159.lean#L27-L29)
+**Left to Solve ID** `arxiv-2606.15159` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2606.15159) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/5b7fafab00b5387466879004388a033b0b95da37/proofs/arxiv-2606.15159.lean#L5358-L5361)
 
-The statement proves the semiprime gap-free-floor conjecture: the largest gap-free floor obtainable from unit fractions with semiprime denominators tends to zero, formalized as `gapFreeFloor → 0` along the natural filtration. [#1073087]
+## Summary
 
-## Reduction and accepted work
+Divide the first N primes’ product by every distinct pair of its prime factors. The infimal margin at each end of the subset-sum range needed to cover every central integer, normalized by the primorial, tends to zero. [#1073087] [#306222]
 
-The root [`OMA.S_arxiv_2606_15159.main`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/statements/arxiv-2606.15159.lean#L27-L29) is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2606.15159.lean#L5360-L5361); there are no reduction files or intermediate leaves. The proof reuses Shisheng Li's separated-small-target theorem and the Erdős 306 framework, kept under the names `Erdos306` and `Erdos306Transfer`. The new ingredients are the finite separating bank [`Bset`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2606.15159.lean#L323), the sparse residue resolver [`HV`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2606.15159.lean#L335), and the greedy fill argument [`lem_tuning`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2606.15159.lean#L610). The analytic input is [`lem_cheb_erdos`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2606.15159.lean#L155) and the Mertens estimate [`cor_mertens`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2606.15159.lean#L214), which control the density of the semiprime atoms. The counting phases [`colIII_numeric`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2606.15159.lean#L846), [`caseII_numeric`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2606.15159.lean#L878) and [`count_phase_numeric`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2606.15159.lean#L948) cover the parameter ranges, and [`canonical_limit_of_separated`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/arxiv-2606.15159.lean#L5336) assembles the limit. [#1073087] [#306222]
+## Reduction tree
 
-## Remaining Lean goal
+The [statement](https://github.com/lefttosolve2/open-math-agents/blob/5b7fafab00b5387466879004388a033b0b95da37/statements/arxiv-2606.15159.lean#L27-L29) is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5b7fafab00b5387466879004388a033b0b95da37/proofs/arxiv-2606.15159.lean#L5358-L5361). The proof file targets `type_of% @OMA.S_arxiv_2606_15159.main` without intermediate reductions. [#1073087] [#306222]
 
-None. The exact root proposition is proved. [#1073087] [#306222]
+## Open hypotheses
+
+None. The following is the settled statement of `OMA.S_arxiv_2606_15159.main`. [#1073087] [#306222]
 
 ```lean
 Filter.Tendsto gapFreeFloor Filter.atTop (nhds (0 : ℝ))
 ```
 
-## Proof lead
+## Useful lemmas
 
-The proof relies on a preprint (arXiv:2609.32140) whose refereed status is unverified, as the header states. A concrete next step is to isolate the separated-small-target input and check whether it can be replaced by the fully formalized Erdős 306 argument. [#306222]
+The proof feeds the eventual dyadic count into `thm_small`, converts the small-target statement using `separated_of_li`, and invokes `canonical_limit_of_separated`. [#306222]
 
-## Verification
+## Attempts and obstacles
 
-**Verification (2026-12-15).** Wiki index `7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b`. Pinned Git blobs: `statements/arxiv-2606.15159.lean` sha1 `b96308f89c8e8feb5bd53908729785836f062adc` (sha256 `5bc6dea2819ea65bad981ca07ff8221417cec0310c16edb1b7d32ded1f74a693`) and `proofs/arxiv-2606.15159.lean` sha1 `a9337bd6f20584f7cfbfbac3dbe909199529a7fb` (sha256 `7037bfb9235169e932bf248f2b30b3fe807137af10355653cf6d7814d6f27593`); both byte-identical at upstream `main` `f7f083f6ee27b7622795c893f489eeea62f35b4a`. Statement read in full and the accepted proof checked across its declarations, comments and main body; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. [#1073087] [#306222]
+To transfer a lower-half coverage lemma to the upper half, take the complement of a witnessing finset inside the atoms and subtract its sum from the total. Keep the integer casts explicit at the endpoints. [#1073087] [#306222]
+
+**Verification (2026-12-18).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `5b7fafab00b5387466879004388a033b0b95da37` and GitHub `main` `742f66d2d2adebbf3fc80ae27d9322de1bb1da18` for `proofs/arxiv-2606.15159.lean` Git blob `a9337bd6f20584f7cfbfbac3dbe909199529a7fb`, `statements/arxiv-2606.15159.lean` Git blob `b96308f89c8e8feb5bd53908729785836f062adc`. Checked declaration records and source lines. No independent Lean build or desk check. [#306222]
