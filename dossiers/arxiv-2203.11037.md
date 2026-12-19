@@ -1,31 +1,29 @@
-# Increment recurrences and the two-row formula for half-space log-gamma partition functions
+# Increment identities for a triangular partition recurrence
 
-**Left to Solve ID** `arxiv-2203.11037`
+**Left to Solve ID** `arxiv-2203.11037` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2203.11037) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/cd61d5a6642ed47474b058d98be87a0740364fd4/proofs/arxiv-2203.11037.lean#L10-L60)
 
-for the log-gamma polymer and KPZ equation in half-space; Section 2.1 (One-row stationary measures), the display after the recurrence, and Section 2.3, the display for m = 2 in the proof of the half-space log-gamma theorem (TeX labels eq:recurrenceforincrements, eq:explicittworowinitialdata)) > The partition function satisfies the recurrence [...] > Z^stat_u(n,m) = ϖ_{n,m}(Z^stat_u(n−1,m) + Z^stat_u(n,m−1)), > where we fix Z^stat_u(n,m) ≡ 0 for (n,m) ∉ {(i,j) ∈ ℤ²_{>0} : i ≥ j}. Hence, The exact root is marked proved in the live frontier and is proved by the accepted proof result. [#1066668] [#292021]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2203.11037) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/statements/arxiv-2203.11037.lean#L46-L60) [#1066668]
+Positive weights, a positive initial value and zero data outside the triangular region yield positive partition values throughout the region. The theorem gives the two interior ratio recurrences and an explicit normalized second-row sum. [#1066668] [#2663523]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files: the pinned tree contains only `statements/arxiv-2203.11037.lean` and `proofs/arxiv-2203.11037.lean`. The root [`OMA.S_arxiv_2203_11037.main`](https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/statements/arxiv-2203.11037.lean#L46-L60) is recorded with status `solved`, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/proofs/arxiv-2203.11037.lean#L4-L101) has status `proved`. The statement file declares [`OMA.S_arxiv_2203_11037.U`](https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/statements/arxiv-2203.11037.lean#L41) (“Horizontal increment U_{n,m} = Z(n,m)/Z(n−1,m).”), [`OMA.S_arxiv_2203_11037.V`](https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/statements/arxiv-2203.11037.lean#L44) (“Vertical increment V_{n,m} = Z(n,m)/Z(n,m−1).”) before the root `main` declaration at [line 46](https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/statements/arxiv-2203.11037.lean#L46). The accepted proof file `proofs/arxiv-2203.11037.lean` has 101 lines (the root namespace) and 1 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/proofs/arxiv-2203.11037.lean#L4-L101) occupies lines 4–101. Tactics appearing in that closing proof region include `intro, have, induction, omega, exact, simp, obtain, linarith, by_contra, apply`. No other local declaration name is visibly invoked by the closing proof term.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the exact root as settled. [#1066668] [#292021]
+The [statement](https://github.com/lefttosolve2/open-math-agents/blob/cd61d5a6642ed47474b058d98be87a0740364fd4/statements/arxiv-2203.11037.lean#L46-L60) is proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/cd61d5a6642ed47474b058d98be87a0740364fd4/proofs/arxiv-2203.11037.lean#L10-L60). The proof file targets `type_of% @OMA.S_arxiv_2203_11037.main` without intermediate reductions. [#1066668] [#2663523]
 
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:1, closed:true`. [#1066668] [#292021]
+## Open hypotheses
 
-## Remaining Lean goal
+None. The following is the settled statement of `OMA.S_arxiv_2203_11037.main`. [#1066668] [#2663523]
 
-None open. The frontier has zero leaves and the root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/proofs/arxiv-2203.11037.lean#L4-L101).
+```lean
+∀ (w Z : ℕ → ℕ → ℝ), (∀ i j, 0 < w i j) → 0 < Z 1 1 → (∀ n m, ¬ (1 ≤ m ∧ m ≤ n) → Z n m = 0) → (∀ n m, 1 ≤ m → m ≤ n → (n, m) ≠ (1, 1) → Z n m = w n m * (Z (n - 1) m + Z n (m - 1))) → (∀ n m, 1 ≤ m → m ≤ n → 0 < Z n m) ∧ (∀ n m, 2 ≤ m → m < n → U Z n m = w n m * (1 + U Z n (m - 1) / V Z (n - 1) m) ∧ V Z n m = w n m * (1 + V Z (n - 1) m / U Z n (m - 1))) ∧ (∀ k : ℕ, Z (2 + k) 2 / Z 2 2 = 1 / w 2 2 * ∑ l ∈ Finset.Icc 2 (k + 2), (∏ i ∈ Finset.Icc 3 l, w i 1) * ∏ j ∈ Finset.Icc l (k + 2), w j 2)
+```
 
-The full pinned type is at [https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/statements/arxiv-2203.11037.lean#L46-L60](https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/statements/arxiv-2203.11037.lean#L46-L60); its opening portion is `∀ (w Z : ℕ → ℕ → ℝ), (∀ i j, 0 < w i j) → 0 < Z 1 1 → (∀ n m, ¬ (1 ≤ m ∧ m ≤ n) → Z n m = 0) → (∀ n m, 1 ≤ m → m ≤ n → (n, m) ≠ (1, 1) → Z n m = w n m * (Z (n - 1) m + Z n (m - 1))) → (∀ n m, 1 ≤ m → m ≤ n → 0 < Z n m) ∧ (∀ n m,`.
+## Useful lemmas
 
-The formal root signature features universal quantification, implication, negation, conjunction, non-strict inequality, strict inequality, and equality. The statement file's `main` type matches both the live brief's `signature` and `lean` fields after whitespace normalization, which checks the quantifier order, implication direction, and strict versus weak inequalities against the pinned source; no hypothesis or conclusion was altered. [#1066668] [#292021]
+The proof expands the second row into products of first- and second-row weights. In the induction step the new second-row weight factors out of the earlier summands. The diagonal relation supplies the normalization at (2,2). [#2663523]
 
-## Proof lead
+## Attempts and obstacles
 
-No proof work remains for the literal root statement: it is established by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/proofs/arxiv-2203.11037.lean#L4-L101). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/659db5bb667367a198fad9ba0dfdefab7d3d3986/proofs/arxiv-2203.11037.lean#L4-L101) together with the pinned statement definitions. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#1066668] [#292021]
+Prove positivity before cancelling neighboring partition values. In the second-row formula index the transition by l from 2 through k + 2. At l = 2 the first-row product starting at three is empty and contributes one. [#1066668] [#2663523]
 
-The formal scope is exactly the Lean declaration in `statements/arxiv-2203.11037.lean` with its local definitions and hypotheses; no semantic strengthening or weakening outside that type was checked, and no reduction files exist for this problem. [#1066668] [#292021]
-
-## Verification
-
-Checked 2026-12-16 (UTC) against wiki pinned index `659db5bb667367a198fad9ba0dfdefab7d3d3986` and upstream `main` `c5a220595698e0bce2489eb9f3d404bb9d148ed4`. Exact root proof paths: `statements/arxiv-2203.11037.lean` lines 46–60 for the root declaration and `proofs/arxiv-2203.11037.lean` lines 4–101 for the accepted result; no reduction path exists. Pinned Git blobs: `proofs/arxiv-2203.11037.lean` sha1 `88ddd07aa1137c2f6b8ea6b0f1ed891fdc2a7400` (sha256 `c1c484e80a2cb98f1db64807f6cb091b013ae29c6b1a784b8ff5ce0c3af3dd3d`); `statements/arxiv-2203.11037.lean` sha1 `b448b67fad79b4eaed9fa4a5b2302ee6b368ae4c` (sha256 `6c099d7ad34f762b66880ab69d3be73c5048ab8a42e87881dc39f7bec9a2c7fc`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `c5a220595698e0bce2489eb9f3d404bb9d148ed4`. The statement and proof files were parsed and reviewed, root and result types and polarity were matched to the source, citations were matched to live declaration records, and hypothesis statuses and the frontier were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#1066668] [#292021]
+**Verification (2026-12-19).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `cd61d5a6642ed47474b058d98be87a0740364fd4` and GitHub `main` `d812b0f9e6d912c19d13b869ccfded77b173a2c4` for `proofs/arxiv-2203.11037.lean` Git blob `9266e40e982f7271845d3ab27e3635117393166b`, `statements/arxiv-2203.11037.lean` Git blob `b448b67fad79b4eaed9fa4a5b2302ee6b368ae4c`. Checked declaration records and source lines. No independent Lean build or desk check. [#2663523]
