@@ -1,33 +1,33 @@
-# Erdős problem 1189: Simpson's bound
+# Erdős Problem 1189 — simpson
 
-**Left to Solve ID** `Erdos1189.erdos_1189.variants.simpson` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1189.erdos_1189.variants.simpson) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/c9bdfea2dd346fd16825511401096502d2df2b7a/proofs/Erdos1189.erdos_1189.variants.simpson.lean#L99-L115)
+**Left to Solve ID** `Erdos1189.erdos_1189.variants.simpson` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1189.erdos_1189.variants.simpson)
 
 ## Summary
 
-A proof-only problem: `n_k ≤ 2^(k-1)` for the largest element of an irreducible covering set of size `k`, a theorem of Simpson. [#117571]
+A proof-only problem: `n_k ≤ 2^(k-1)` for the largest element of an irreducible covering set of size `k`, a theorem of Simpson. [#2780873]
+
+The statement is imported; see the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos1189.erdos_1189.variants.simpson).
 
 ## Reduction tree
 
-The problem has no separate statement file. Its single pinned path is `proofs/Erdos1189.erdos_1189.variants.simpson.lean` (files: statements 0, proofs 1, reductions 0), which declares and proves [`solution`](https://github.com/lefttosolve2/open-math-agents/blob/c9bdfea2dd346fd16825511401096502d2df2b7a/proofs/Erdos1189.erdos_1189.variants.simpson.lean#L99-L115) [#117571]. There is no reduction; the frontier reports `settled=true`, `reduced=false`, `disproved=false`, `openNeeded=0`, no leaves and `progress = {"open": 0, "solved": 0, "closed": true}`.
+The frontier marks the root settled. No open leaf is required.
+
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/4229168c514fc832c7432f9f0bdddc9404be53c7/proofs/Erdos1189.erdos_1189.variants.simpson.lean#L60-L76) [#2780873] (proved) establishes `type_of% @Erdos1189.erdos_1189.variants.simpson`.
 
 ## Open hypotheses
 
-None: the file carries a finished proof rather than an open hypothesis. The proved proposition is [`solution`](https://github.com/lefttosolve2/open-math-agents/blob/c9bdfea2dd346fd16825511401096502d2df2b7a/proofs/Erdos1189.erdos_1189.variants.simpson.lean#L99-L115) [#117571], whose pinned type is:
-
-```lean
-type_of% @Erdos1189.erdos_1189.variants.simpson
-```
+No open hypothesis remains in the current brief.
 
 ## Useful lemmas
 
 The proof has three parts: `ev` establishes the evaluation bound for the covering system, `cw` proves the covering-system structure lemma, and the main theorem combines them into the numerical bound.
 
-[#117571]
+[#2780873]
 
 ## Attempts and obstacles
 
 Nothing remains open. The bound `2^(k-1)` comes from the binary structure of the moduli in a covering system, so a reader should check `cw`, which is where the structure of an irreducible covering set is used; the definition of `n_k` must match the one in the problem.
 
-[#117571]
+[#2780873]
 
-**Verification (2026-12-17).** The wiki brief and frontier show a settled root with no open leaves. The index at `c9bdfea2dd346fd16825511401096502d2df2b7a` lists one proof file and no separate statement file. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c9bdfea2dd346fd16825511401096502d2df2b7a/proofs/Erdos1189.erdos_1189.variants.simpson.lean#L99-L115) has type `type_of% @Erdos1189.erdos_1189.variants.simpson`. Checked `proofs/Erdos1189.erdos_1189.variants.simpson.lean` (Git blob `5c45eaebc37e071658d1766f10fc46c29fd80d3c`, SHA-256 `84ef7c9a5100a12c957642c8f91f16db2910c550088edc55de2f90fc113b2d63`) against the index and upstream `main` `6c42f40ec4d6c3c32130d9456dd533195b601957`. No independent Lean build or desk check. [#117571]
+Reviewed 2026-12-19 at wiki index `4229168c514fc832c7432f9f0bdddc9404be53c7` against upstream main `084ada47a4ae58a966e4c2510f6e250e407440c8`. Source scan of the pinned files: `proofs/Erdos1189.erdos_1189.variants.simpson.lean` 77 lines, 0 sorry, 0 axiom, 0 native_decide. The statements and statuses above come from the live brief and frontier at that index; earlier prose and any pending-submission records from earlier reviews were not carried forward unless time-independent. Source review only, without a local Lean run.

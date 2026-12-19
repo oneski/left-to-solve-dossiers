@@ -9406,12 +9406,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: oeis-a362006
 
-### [oeis-a362451](https://wiki.lefttosolve.com/api/task/oeis-a362451)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A362451: the Gilbreath transform of `sigma`.
-
 ### [oeis-a362728](https://wiki.lefttosolve.com/api/task/oeis-a362728)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -9453,12 +9447,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Divisibility of record indices for lattice triangle counts
-
-### [oeis-a374057](https://wiki.lefttosolve.com/api/task/oeis-a374057)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A374057: k whose primitive practical numbers in [k/2, k) all have primitive practical complements
 
 ### [oeis-a376971](https://wiki.lefttosolve.com/api/task/oeis-a376971)
 
@@ -9507,18 +9495,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A383047: a predicted criterion for the cubic Fermat equation
-
-### [oeis-a384270](https://wiki.lefttosolve.com/api/task/oeis-a384270)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Paul D. Hanna's parity conjecture for OEIS A384270
-
-### [oeis-a385330](https://wiki.lefttosolve.com/api/task/oeis-a385330)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The unique replacement in Nagy's rotating-star construction
 
 ### [oeis-a385613](https://wiki.lefttosolve.com/api/task/oeis-a385613)
 
@@ -9646,77 +9622,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Kontsevich's homological mirror symmetry conjecture
 
-### [Erdos1034.erdos_1034.variants.upper_bound](https://wiki.lefttosolve.com/api/task/Erdos1034.erdos_1034.variants.upper_bound)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1034 — upper bound
-
-### [Erdos1100.erdos_1100.variants.eq_omega](https://wiki.lefttosolve.com/api/task/Erdos1100.erdos_1100.variants.eq_omega)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1100 — eq omega
-
-### [Erdos1129.erdos_1129.variants.canonical](https://wiki.lefttosolve.com/api/task/Erdos1129.erdos_1129.variants.canonical)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1129 — canonical
-
-### [Erdos1186.erdos_1186.variants.probabilistic](https://wiki.lefttosolve.com/api/task/Erdos1186.erdos_1186.variants.probabilistic)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1186 — probabilistic
-
-### [Erdos1189.erdos_1189.variants.simpson](https://wiki.lefttosolve.com/api/task/Erdos1189.erdos_1189.variants.simpson)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1189 — simpson
-
 ### [Erdos1194.erdos_1194.variants.limsup_eq_top](https://wiki.lefttosolve.com/api/task/Erdos1194.erdos_1194.variants.limsup_eq_top)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: Erdős Problem 1194 — limsup eq top
-
-### [Erdos285.erdos_285.variants.lb](https://wiki.lefttosolve.com/api/task/Erdos285.erdos_285.variants.lb)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 285 — lb
-
-### [Erdos30.erdos_30.variants.lindstrom](https://wiki.lefttosolve.com/api/task/Erdos30.erdos_30.variants.lindstrom)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 30 — lindstrom
-
-### [Erdos338.erdos_338.variants.kelly_lowerDensity](https://wiki.lefttosolve.com/api/task/Erdos338.erdos_338.variants.kelly_lowerDensity)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 338 — kelly lowerDensity
-
-### [Erdos351.erdos_351.variants.X](https://wiki.lefttosolve.com/api/task/Erdos351.erdos_351.variants.X)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 351 — X
-
-### [Erdos351.erdos_351.variants.X_sq](https://wiki.lefttosolve.com/api/task/Erdos351.erdos_351.variants.X_sq)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 351 — X sq
-
-### [Erdos408.erdos_408.variants.ford_konyagin_luca](https://wiki.lefttosolve.com/api/task/Erdos408.erdos_408.variants.ford_konyagin_luca)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 408 — ford konyagin luca
 
 ### [Erdos420.erdos_420.variants.rankin_frequently_lt_two](https://wiki.lefttosolve.com/api/task/Erdos420.erdos_420.variants.rankin_frequently_lt_two)
 

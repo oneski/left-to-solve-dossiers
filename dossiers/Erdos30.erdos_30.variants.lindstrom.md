@@ -1,25 +1,29 @@
-# Lindström's sharpened Sidon bound
+# Erdős Problem 30 — lindstrom
 
-**Left to Solve ID** `Erdos30.erdos_30.variants.lindstrom` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos30.erdos_30.variants.lindstrom) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/5a4ca6e1ba8068a09823df4978631557f26039da/proofs/Erdos30.erdos_30.variants.lindstrom.lean#L115-L120)
+**Left to Solve ID** `Erdos30.erdos_30.variants.lindstrom` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos30.erdos_30.variants.lindstrom)
 
 ## Summary
 
-The file proves Lindström's refinement for Erdős Problem 30: for every N the size of a Sidon subset of the first N integers is at most the square root of N plus N to the one quarter plus one. [#155352]
+The file proves Lindström's refinement for Erdős Problem 30: for every N the size of a Sidon subset of the first N integers is at most the square root of N plus N to the one quarter plus one. [#2728055]
+
+The statement is imported; see the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos30.erdos_30.variants.lindstrom).
 
 ## Reduction tree
 
-The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5a4ca6e1ba8068a09823df4978631557f26039da/proofs/Erdos30.erdos_30.variants.lindstrom.lean#L115-L120) proves `Erdos30.erdos_30.variants.lindstrom` directly. Its type is `type_of% @Erdos30.erdos_30.variants.lindstrom`. The brief lists no reductions. [#155352]
+The frontier marks the root settled. No open leaf is required.
+
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/4229168c514fc832c7432f9f0bdddc9404be53c7/proofs/Erdos30.erdos_30.variants.lindstrom.lean#L7-L95) [#2728055] (proved) establishes `type_of% @Erdos30.erdos_30.variants.lindstrom`.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by the accepted result. [#155352]
+No open hypothesis remains in the current brief.
 
 ## Useful lemmas
 
-No reduction files or intermediate leaves are recorded for this problem. The root proposition is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5a4ca6e1ba8068a09823df4978631557f26039da/proofs/Erdos30.erdos_30.variants.lindstrom.lean#L115-L120) in `proofs/Erdos30.erdos_30.variants.lindstrom.lean`, whose type is `type_of% @Erdos30.erdos_30.variants.lindstrom`. The proof formalizes the Erdős-Turán argument in the sharpened Lindström form, with a triangular sum inequality and the core Sidon estimate. A supremum over Sidon subsets and a floor comparison convert the real inequality into the stated bound for the integer function h. [#155352]
+No reduction files or intermediate leaves are recorded for this problem. The root proposition is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/4229168c514fc832c7432f9f0bdddc9404be53c7/proofs/Erdos30.erdos_30.variants.lindstrom.lean#L7-L95) in `proofs/Erdos30.erdos_30.variants.lindstrom.lean`, whose type is `type_of% @Erdos30.erdos_30.variants.lindstrom`. The proof formalizes the Erdős-Turán argument in the sharpened Lindström form, with a triangular sum inequality and the core Sidon estimate. A supremum over Sidon subsets and a floor comparison convert the real inequality into the stated bound for the integer function h. [#2728055]
 
 ## Attempts and obstacles
 
-A concrete next step is the lower bound matching the error term, which would show the form is sharp. The triangular-sum inequality is the reusable estimate. [#155352]
+A concrete next step is the lower bound matching the error term, which would show the form is sharp. The triangular-sum inequality is the reusable estimate. [#2728055]
 
-**Verification (2026-12-17).** The wiki brief and frontier show a settled root with no open leaves. The index at `5a4ca6e1ba8068a09823df4978631557f26039da` lists one proof file and no separate statement file. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5a4ca6e1ba8068a09823df4978631557f26039da/proofs/Erdos30.erdos_30.variants.lindstrom.lean#L115-L120) has type `type_of% @Erdos30.erdos_30.variants.lindstrom`. Checked `proofs/Erdos30.erdos_30.variants.lindstrom.lean` (Git blob `d0bb595d6bdcbdb652d80cd5d696fda7f7f108e0`, SHA-256 `ba7195993b62a10da69d8cbfc9dd76303fffd7cdf3681221074852b2ca334883`) against the index and upstream `main` `682585c8926ac9c956d0a2567446c3d41755f38a`. No independent Lean build or desk check. [#155352]
+Reviewed 2026-12-19 at wiki index `4229168c514fc832c7432f9f0bdddc9404be53c7` against upstream main `084ada47a4ae58a966e4c2510f6e250e407440c8`. Source scan of the pinned files: `proofs/Erdos30.erdos_30.variants.lindstrom.lean` 95 lines, 0 sorry, 0 axiom, 0 native_decide. The statements and statuses above come from the live brief and frontier at that index; earlier prose and any pending-submission records from earlier reviews were not carried forward unless time-independent. Source review only, without a local Lean run.
