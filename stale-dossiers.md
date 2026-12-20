@@ -8104,12 +8104,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Product volume of the unit cube is incompatible with square summability
 
-### [mo-514708](https://wiki.lefttosolve.com/api/task/mo-514708)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are there infinitely many permutable primes?
-
 ### [mo-515455](https://wiki.lefttosolve.com/api/task/mo-515455)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8284,12 +8278,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Sequences with integral generalized binomial coefficients
 
-### [mse-3200433](https://wiki.lefttosolve.com/api/task/mse-3200433)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Complete Classification of Nontrivial Identical Binomial Coefficients
-
 ### [mse-3616238](https://wiki.lefttosolve.com/api/task/mse-3616238)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -8405,12 +8393,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A083137
-
-### [oeis-a084829](https://wiki.lefttosolve.com/api/task/oeis-a084829)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A084829: Best packing of m>1 equal spheres in a sphere setting a new density record
 
 ### [oeis-a090975](https://wiki.lefttosolve.com/api/task/oeis-a090975)
 
@@ -8681,12 +8663,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: oeis-a229827
-
-### [oeis-a235230](https://wiki.lefttosolve.com/api/task/oeis-a235230)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A235230: circles tiled by square tiles with an integer uncut/cut ratio
 
 ### [oeis-a241605](https://wiki.lefttosolve.com/api/task/oeis-a241605)
 
@@ -9122,12 +9098,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A290837: Barker's closed form, recurrence and g.f. for the diagonal of the 2D Rule 969
 
-### [oeis-a291150](https://wiki.lefttosolve.com/api/task/oeis-a291150)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A291150: Number of ways to write 2*n+1 as x^2 + y^2 + z^2 + 4*w^2, where x,y,z,w are nonnegative integers with x <= y <= z such that 2^x + 2^y + 2^z + 1 is prime.
-
 ### [oeis-a291191](https://wiki.lefttosolve.com/api/task/oeis-a291191)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -9187,18 +9157,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A300896: consecutive triple sums are Fibbinary numbers
-
-### [oeis-a301303](https://wiki.lefttosolve.com/api/task/oeis-a301303)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A301303: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x >= y >= 0 <= z <= w such that x^2 + 23*y^2 = 2^k*m^3 for some k = 0,1,2 and m = 1,2,3,....
-
-### [oeis-a305319](https://wiki.lefttosolve.com/api/task/oeis-a305319)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A305319: characteristic polynomials of a skew band matrix and irreducibility
 
 ### [oeis-a308009](https://wiki.lefttosolve.com/api/task/oeis-a308009)
 
@@ -9283,12 +9241,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A341685: Expansion of the 3-adic integer Sum_{k>=0} k!
-
-### [oeis-a345755](https://wiki.lefttosolve.com/api/task/oeis-a345755)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A345755: Primes in consecutive logarithm-squared intervals
 
 ### [oeis-a345938](https://wiki.lefttosolve.com/api/task/oeis-a345938)
 
