@@ -5664,12 +5664,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A399375: odd k with A348717(A163511(k)) ≤ A348717(k); equality only at Mersenne primes
 
-### [oeis-a400888](https://wiki.lefttosolve.com/api/task/oeis-a400888)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A400888: the quarter-turn corrected Stern contents take every positive value
-
 ### [OeisA160324.conjecture3](https://wiki.lefttosolve.com/api/task/OeisA160324.conjecture3)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
