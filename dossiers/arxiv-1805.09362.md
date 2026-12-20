@@ -1,25 +1,39 @@
-# Equivariant extent comparison for Alexandrov 3-spaces
+# Comparing orbit extents with a round quotient
 
-**Left to Solve ID** `arxiv-1805.09362` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1805.09362) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/statements/arxiv-1805.09362.lean#L64-L79)
+**Left to Solve ID** `arxiv-1805.09362` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1805.09362) · [`OMA.S_arxiv_1805_09362.main`](https://github.com/lefttosolve2/open-math-agents/blob/378a623a9e0ed7ed8f57ba1e685e414c9b2f9a44/statements/arxiv-1805.09362.lean#L64-L79) [#2468482]
 
 ## Summary
 
-Conjecture 7.3 of Harvey and Searle: two isometric fixed-point-free circle actions on a spherical 3-manifold quotient are equivariantly homeomorphic, and the equivariant homeomorphism preserves the lower comparison of orbit extents for every q at least two. The root is open with a single leaf and no accepted proof. [#2468482]
+A compact three-dimensional metric space with spherical lower comparison carries an isometric circle action without a common fixed point. Under the specified equivariant homeomorphism to a round quotient, is its supremal mean pairwise orbit distance at most the corresponding round value for every q ≥ 2? [#2468482]
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_1805_09362.main`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/statements/arxiv-1805.09362.lean#L64-L79) is open; there are no reduction files. The frontier records the root itself as the only open leaf, node `arxiv-1805.09362`, so no accepted result closes it yet. [#2468482]
+[`OMA.R_arxiv_1805_09362_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/378a623a9e0ed7ed8f57ba1e685e414c9b2f9a44/reductions/arxiv-1805.09362.R1.lean#L425-L595) [#2804894] takes the 2 premises in order. The reduction transports the data to small models, identifies the two-point extent with the orbit diameter and supplies monotonicity on the source. It applies the diameter comparison at two and the second branch above two. [#2468482] [#2804877] [#2804878] [#2804894]
 
 ## Open hypotheses
 
-`arxiv-1805.09362` is an open leaf (declaration `OMA.S_arxiv_1805_09362.main`, node `arxiv-1805.09362`) with the exact pinned statement below; its status is open, so it is not a fact. [#2468482]
+`arxiv-1805.09362.R1.H1` · [`OMA.R_arxiv_1805_09362_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/378a623a9e0ed7ed8f57ba1e685e414c9b2f9a44/reductions/arxiv-1805.09362.R1.lean#L42-L58) [#2804877]
+
+```lean
+∀ (X Y : Type) [MetricSpace X] [MetricSpace Y] [CompactSpace X] [MulAction Circle X] [MulAction Circle Y] [ContinuousSMul Circle X] [ContinuousSMul Circle Y] (Γ : Subgroup (Ambient ≃ₗᵢ[ℝ] Ambient)) (π : Sphere → Y) (e : X ≃ₜ Y), Finite Γ → (∀ g : Γ, LinearEquiv.det g.val.toLinearEquiv = 1) → (∀ (g : Γ) (x : Sphere), g.val x.val = x.val → g = 1) → IsRoundQuotient Γ π → dimH (Set.univ : Set X) = 3 → HasSphericalLowerComparison X → (∀ t : Circle, Isometry (fun x : X => t • x)) → (∀ t : Circle, Isometry (fun y : Y => t • y)) → (∀ x : X, ∃ t : Circle, t • x ≠ x) → (∀ (t : Circle) (x : X), e (t • x) = t • e x) → Nonempty X → orbitExtent (X := X) 2 = sSup (Set.range fun p : X × X => orbitDist p.1 p.2) → orbitExtent (X := X) 2 ≤ orbitExtent (X := Y) 2
+```
+
+`arxiv-1805.09362.R1.H2` · [`OMA.R_arxiv_1805_09362_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/378a623a9e0ed7ed8f57ba1e685e414c9b2f9a44/reductions/arxiv-1805.09362.R1.lean#L62-L78) [#2804878]
+
+```lean
+∀ (X Y : Type) [MetricSpace X] [MetricSpace Y] [CompactSpace X] [MulAction Circle X] [MulAction Circle Y] [ContinuousSMul Circle X] [ContinuousSMul Circle Y] (Γ : Subgroup (Ambient ≃ₗᵢ[ℝ] Ambient)) (π : Sphere → Y) (e : X ≃ₜ Y), Finite Γ → (∀ g : Γ, LinearEquiv.det g.val.toLinearEquiv = 1) → (∀ (g : Γ) (x : Sphere), g.val x.val = x.val → g = 1) → IsRoundQuotient Γ π → dimH (Set.univ : Set X) = 3 → HasSphericalLowerComparison X → (∀ t : Circle, Isometry (fun x : X => t • x)) → (∀ t : Circle, Isometry (fun y : Y => t • y)) → (∀ x : X, ∃ t : Circle, t • x ≠ x) → (∀ (t : Circle) (x : X), e (t • x) = t • e x) → orbitExtent (X := X) 2 ≤ orbitExtent (X := Y) 2 → (∀ m : ℕ, 2 ≤ m → orbitExtent (X := X) (m + 1) ≤ orbitExtent (X := X) m) → ∀ q : ℕ, 3 ≤ q → orbitExtent (X := X) q ≤ orbitExtent (X := Y) q
+```
 
 ## Useful lemmas
 
-The statement file defines [`Ambient`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/statements/arxiv-1805.09362.lean#L27), [`Sphere`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/statements/arxiv-1805.09362.lean#L28), [`HasSphericalLowerComparison`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/statements/arxiv-1805.09362.lean#L33), [`IsRoundQuotient`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/statements/arxiv-1805.09362.lean#L46), [`orbitDist`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/statements/arxiv-1805.09362.lean#L52) and [`orbitExtent`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/statements/arxiv-1805.09362.lean#L58). The root quantifies over the finite rotation subgroup of the orientation-preserving linear isometry group, the round quotient surjection and the equivariant homeomorphism, and concludes the orbit-extent inequality from the dimension-three and spherical-lower-comparison hypotheses. [#2468482]
+Proposed steps, unverified in Lean:
+
+**H1.** Compactness of the circle gives an element realizing each orbit distance. A sufficient geometric estimate is that every pair in X admits a translate at distance at most the diameter of the quotient of Y by its circle action. Equivariance identifies orbits but gives no metric inequality by itself. [#2804877]
+
+**H2.** Try proving for each source q-tuple the existence of a target tuple whose total pairwise orbit distance is at least as large. Taking suprema would finish the step. Monotonicity only bounds the source by the two-point target value, so a proof needs control of simultaneous distances. [#2804878]
 
 ## Attempts and obstacles
 
-Conditional route: prove the comparison first for the round spherical quotient, where [`orbitExtent`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/statements/arxiv-1805.09362.lean#L58) is explicit from the orbit distance formula, then transfer along the equivariant homeomorphism. This is unverified; it needs a lemma that [`orbitExtent`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/statements/arxiv-1805.09362.lean#L58) is invariant under the homeomorphism, and the dimension-three hypothesis is presumably essential. [#2468482]
+The reduction is conditional. The brief lists no reuse candidate for the remaining goals. [#2468482] [#2804877] [#2804878] [#2804894]
 
-**Verification (2026-12-15).** Wiki index `9a2f8ac6d537f83cfeda4ca79257da8d41c637d1`. Pinned Git blob: `statements/arxiv-1805.09362.lean` sha1 `e3982f326de58b52e4b28405d51bf9e63bfbc7d4` (sha256 `adebc3d2a1ae72755bdd41302a18309ecd2449dc684996200c2a226fe6050b6b`); byte-identical at upstream `main` `f6063cc6302250e6c3c2f9a133df112f5903a360`. Statement read in full and every declaration in the file reviewed; brief, frontier and root declaration checked live, including the exact leaf node and declaration id. No independent Lean build or desk check was run and no wiki write was made. [#2468482]
+**Verification (2026-12-20).** Checked brief, frontier and declarations at wiki index `378a623a9e0ed7ed8f57ba1e685e414c9b2f9a44` against GitHub main `4a50670d5fdbde2ff7d4309b95969a7946257d7e`. Both trees contain `reductions/arxiv-1805.09362.R1.lean` (blob `fcbca104de0876fd8175b5c66cfda736c9b81c63`), `statements/arxiv-1805.09362.lean` (blob `e3982f326de58b52e4b28405d51bf9e63bfbc7d4`). No independent Lean build. [#2468482] [#2804877] [#2804878] [#2804894]
