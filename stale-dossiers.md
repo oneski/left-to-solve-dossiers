@@ -6128,12 +6128,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is 'weak' Strassen Conjecture true?
 
-### [mo-454454](https://wiki.lefttosolve.com/api/task/mo-454454)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Word length for an m-transitive set of permutations
-
 ### [mo-459060](https://wiki.lefttosolve.com/api/task/mo-459060)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -6607,12 +6601,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A280185: n minus the digit sum of the n-th Fibonacci number
-
-### [oeis-a281292](https://wiki.lefttosolve.com/api/task/oeis-a281292)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A281292: Squarefree numbers that are the sum of two squares in exactly one way.
 
 <!-- Page 12 of 18 -->
 
