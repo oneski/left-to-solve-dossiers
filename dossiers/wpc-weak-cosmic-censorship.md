@@ -1,48 +1,79 @@
-# Weak cosmic censorship conjecture
+# Residual initial data and future null infinity
 
-**Left to Solve ID** `wpc-weak-cosmic-censorship`
+**Left to Solve ID** `wpc-weak-cosmic-censorship` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-weak-cosmic-censorship) · [`OMA.S_wpc_weak_cosmic_censorship.main`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/statements/wpc-weak-cosmic-censorship.lean#L474-L480) [#2239071]
 
-Posed by: Roger Penrose The statement is the 3+1 dimensional vacuum formulation. Generic asymptotically flat constraint-satisfying initial data have a maximal globally hyperbolic vacuum development with complete future null infinity. Completeness uses Christodoulou's intrinsic formulation (Class. Quantum Grav. 16 (1999), A23–A35, p. A26): A fixed relatively compact initial domain determines the outer null boundary. Larger initial domains have incoming null generators normalized at their initial boundary. The exact root is recorded as open in the live frontier; The root proposition remains open by the recorded reduction tree and proof statuses described below. [#2239071] [#2610395]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/wpc-weak-cosmic-censorship) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/statements/wpc-weak-cosmic-censorship.lean#L474-L480) [#2239071]
+On each smooth three-manifold the target is a residual set of asymptotically flat vacuum data admitting a maximal globally hyperbolic vacuum development with complete future null infinity. The wiki signature stops at the local AF binding. The full quantifiers are in the linked statement at lines 474–480. [#2239071]
 
-## Reduction and accepted work
+## Reduction tree
 
-The pinned tree contains `statements/wpc-weak-cosmic-censorship.lean` with 1 reduction file(s) and 0 proof-tree file(s). The root [`OMA.S_wpc_weak_cosmic_censorship.main`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/statements/wpc-weak-cosmic-censorship.lean#L474-L480) has live status `open`; The statement file declares [`OMA.S_wpc_weak_cosmic_censorship.E3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/statements/wpc-weak-cosmic-censorship.lean#L41) (“Local coordinate model for 3-dimensional initial-data hypersurfaces.”), [`OMA.S_wpc_weak_cosmic_censorship.E4`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/statements/wpc-weak-cosmic-censorship.lean#L44) (“Local coordinate model for (3+1)-dimensional spacetimes.”), [`OMA.S_wpc_weak_cosmic_censorship.smoothCharts`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/statements/wpc-weak-cosmic-censorship.lean#L47) (“All smooth charts, including permissible asymptotic coordinate charts.”), [`OMA.S_wpc_weak_cosmic_censorship.minkowskiMatrix`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/statements/wpc-weak-cosmic-censorship.lean#L52) (“The standard 4-dimensional Minkowski metric matrix diag(-1, 1, 1, 1).”), [`OMA.S_wpc_weak_cosmic_censorship.IsLorentzianMatrix`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/statements/wpc-weak-cosmic-censorship.lean#L56) (“A real 4 × 4 matrix has Lorentzian signature (-, +, +, +).”), [`OMA.S_wpc_weak_cosmic_censorship.IsRiemannianMatrix`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/statements/wpc-weak-cosmic-censorship.lean#L60) (“A real 3 × 3 matrix is symmetric positive-definite (Riemannian).”) and 41 further declarations before the root `main` declaration at [line 474](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/statements/wpc-weak-cosmic-censorship.lean#L474). Reduction file `reductions/wpc-weak-cosmic-censorship.R1.lean` (164 lines, 7 parsed declarations) is registered as [`OMA.R_wpc_weak_cosmic_censorship_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/wpc-weak-cosmic-censorship.R1.lean#L131-L162) (id [#2610395], status `proved`). Its derivation premises are [`OMA.R_wpc_weak_cosmic_censorship_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/wpc-weak-cosmic-censorship.R1.lean#L25-L27) (id [#2610389], status `open`), [`OMA.R_wpc_weak_cosmic_censorship_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/wpc-weak-cosmic-censorship.R1.lean#L31-L45) (id [#2610390], status `open`), [`OMA.R_wpc_weak_cosmic_censorship_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/wpc-weak-cosmic-censorship.R1.lean#L50-L70) (id [#2610391], status `open`). It also carries 3 proved lemma record(s). Its `main` declaration has source type `H1 → H2 → H3 → type_of% @OMA.S_wpc_weak_cosmic_censorship.main`. Module documentation records: “# Affine length from scalar energy on null boundaries The outgoing test is an unbounded height with controlled energy on finite segments. For an incoming boundary a single continuous scalar separates the initial section from a positive level. Its zero set on that boundary lies on the fixed outgoing boundary.”.  [#2239071] [#2610395]
+[`OMA.R_wpc_weak_cosmic_censorship_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/wpc-weak-cosmic-censorship.R1.lean#L131-L162) [#2610395] takes the 3 premises in order. The reduction intersects the residual outgoing condition with generic crossing conditions at all natural scales. H1 gives a development. An energy estimate rules out bounded outgoing parameter intervals because the exhaustion escapes every bound. On incoming generators the change of at least one and the small squared derivative integral force a long interval, while a zero of the separating function lies on the outgoing boundary. [#2239071] [#2610389] [#2610390] [#2610391] [#2610395]
 
-The live frontier reports `settled=false`, `reduced=true`, `disproved=false`, `openNeeded=3`, `3` frontier leaf/leaves, and `progress=open:4, solved:0, closed:false`. A reduction node derives its target from hypotheses and never proves the target by itself. [#2239071] [#2610395]
+## Open hypotheses
 
-## Remaining Lean goal
-
-The live frontier is open and reduced: `settled=false`, `reduced=true`, `openNeeded=3`, `progress=open:4, solved:0, closed:false`. The root itself is recorded open; no accepted solution result exists, so the reductions only derive the root from hypotheses. The remaining frontier leaves are:
-
-- Leaf node `wpc-weak-cosmic-censorship.R1.H1` is declaration [`OMA.R_wpc_weak_cosmic_censorship_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/wpc-weak-cosmic-censorship.R1.lean#L25-L27) (id [#2610389]) in `reductions/wpc-weak-cosmic-censorship.R1.lean`, status `open`, `ready=false`. Source doc: “Existence of a maximal development for asymptotically flat data.”.
-
-  ```lean
-  ∀ (M : SmoothManifold3) (d : VacuumInitialData M), IsAsymptoticallyFlat d → ∃ D : GloballyHyperbolicVacuumDev d, IsMaximalGHD D
-  ```
-- Leaf node `wpc-weak-cosmic-censorship.R1.H2` is declaration [`OMA.R_wpc_weak_cosmic_censorship_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/wpc-weak-cosmic-censorship.R1.lean#L31-L45) (id [#2610390]) in `reductions/wpc-weak-cosmic-censorship.R1.lean`, status `open`, `ready=false`. Source doc: “Generic outgoing escape with at most linear growth of the integrated squared speed of one continuous height on the outgoing boundary.”.
-- Leaf node `wpc-weak-cosmic-censorship.R1.H3` is declaration [`OMA.R_wpc_weak_cosmic_censorship_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/wpc-weak-cosmic-censorship.R1.lean#L50-L70) (id [#2610391]) in `reductions/wpc-weak-cosmic-censorship.R1.lean`, status `open`, `ready=false`. Source doc: “In every open patch of data, find a smaller open patch supporting a separator of small energy at the prescribed scale. One domain and one separator must work simultaneously for the whole incoming family.”.
-
-These open declarations are not usable facts; none is proved by the partial reduction tree.
-
+`wpc-weak-cosmic-censorship.R1.H1` · [`OMA.R_wpc_weak_cosmic_censorship_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/wpc-weak-cosmic-censorship.R1.lean#L25-L27) [#2610389]
 
 ```lean
-∀ (M3 : SmoothManifold3),
-      let AF := {d : VacuumInitialData M3 | IsAsymptoticallyFlat d}
-      {d : AF |
-        ∃ D : GloballyHyperbolicVacuumDev d.1, IsMaximalGHD D ∧
-          HasCompleteFutureNullInfinity D} ∈ residual AF
+∀ (M : SmoothManifold3) (d : VacuumInitialData M), IsAsymptoticallyFlat d → ∃ D : GloballyHyperbolicVacuumDev d, IsMaximalGHD D
 ```
 
-The formal root signature features universal quantification, existential quantification, conjunction, equality, and local let bindings. The live brief exposes only a capped prefix of the long root declaration; that prefix matches the pinned source `main` type after whitespace normalization, and the full source type was checked in the statement file for quantifier order, implication direction, and strict versus weak relations. [#2239071] [#2610395]
+`wpc-weak-cosmic-censorship.R1.H2` · [`OMA.R_wpc_weak_cosmic_censorship_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/wpc-weak-cosmic-censorship.R1.lean#L31-L45) [#2610390]
 
-## Proof lead
+```lean
+∀ M : SmoothManifold3,
+    let AF := {d : VacuumInitialData M | IsAsymptoticallyFlat d}
+    ∀ᶠ d : AF in residual AF, ∀ D : GloballyHyperbolicVacuumDev d.1, IsMaximalGHD D →
+      ∃ B₀ : InitialDomain M,
+        let S := outgoingBoundary D B₀
+        IsGeneratedBoundary D B₀ true S ∧
+        ∃ (u : D.spacetime.carrier → ℝ) (C : ℝ), ContinuousOn u S ∧ 0 ≤ C ∧
+          ∀ p I γ, IsNullGenerator D B₀ true S p I γ →
+            (∀ R : ℝ, ∃ t ∈ I, R < u (γ t)) ∧
+            ∀ t ∈ I, ∃ v : ℝ → ℝ,
+              (∀ x ∈ Ioo 0 t, HasDerivAt (u ∘ γ) (v x) x) ∧
+              IntervalIntegrable v volume 0 t ∧
+              IntervalIntegrable (fun x => v x ^ 2) volume 0 t ∧
+              (∫ x in (0 : ℝ)..t, v x ^ 2) ≤ C * (1 + t)
+```
 
-The target remains open at leaf node `wpc-weak-cosmic-censorship.R1.H1`, declaration [`OMA.R_wpc_weak_cosmic_censorship_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/wpc-weak-cosmic-censorship.R1.lean#L25-L27) (id [#2610389]). Conditional, unverified lead: introduce the displayed antecedents in order and isolate the final conclusion as an auxiliary lemma `wpc_weak_cosmic_censorship_R1_H1_conclusion`; check that each intermediate implication direction and strictness matches the source type. This is an unverified structural lead derived from the pinned source; no source in the pool supplies a proof of this leaf. [#2239071] [#2610395]
+`wpc-weak-cosmic-censorship.R1.H3` · [`OMA.R_wpc_weak_cosmic_censorship_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/wpc-weak-cosmic-censorship.R1.lean#L50-L70) [#2610391]
 
-The formal scope is exactly the Lean declarations in the pinned tree (`statements/wpc-weak-cosmic-censorship.lean` and the reduction/proof files listed above); no semantic strengthening or weakening outside those types was checked. [#2239071] [#2610395]
+```lean
+∀ M : SmoothManifold3,
+    let AF := {d : VacuumInitialData M | IsAsymptoticallyFlat d}
+    ∀ (n : ℕ) (U : Set AF), IsOpen U → U.Nonempty →
+      ∃ V : Set AF, V ⊆ U ∧ IsOpen V ∧ V.Nonempty ∧
+        ∀ d ∈ V, ∀ D : GloballyHyperbolicVacuumDev d.1, IsMaximalGHD D →
+          ∀ B₀ : InitialDomain M,
+            let S := outgoingBoundary D B₀
+            IsGeneratedBoundary D B₀ true S →
+            (∀ p I γ, IsNullGenerator D B₀ true S p I γ → ¬ BddAbove I) →
+            ∃ B : InitialDomain M, closure B₀.region ⊆ B.region ∧
+              let T := incomingBoundary D B
+              IsGeneratedBoundary D B false T ∧
+              ∃ f : D.spacetime.carrier → ℝ, ContinuousOn f T ∧
+                (∀ q ∈ T, f q = 0 → q ∈ S) ∧
+                ∀ p I γ, IsNullGenerator D B false T p I γ →
+                  f (γ 0) ≤ 0 ∧ ∃ s ∈ I, 1 ≤ f (γ s) ∧ ∃ v : ℝ → ℝ,
+                    (∀ x ∈ Ioo 0 s, HasDerivAt (f ∘ γ) (v x) x) ∧
+                    IntervalIntegrable v volume 0 s ∧
+                    IntervalIntegrable (fun x => v x ^ 2) volume 0 s ∧
+                    (n : ℝ) * (∫ x in (0 : ℝ)..s, v x ^ 2) ≤ 1
+```
 
-## Verification
+## Useful lemmas
 
-Checked 2026-12-16 (UTC) against wiki pinned index `e7f3012bac1c63db278975046092823cdf4decc9` and upstream `main` `9baac9f7a8bb6649fe359ca4440551ce4a46860e`. Exact root path `statements/wpc-weak-cosmic-censorship.lean` lines 474–480 for the root declaration, no accepted solution path, reduction files `reductions/wpc-weak-cosmic-censorship.R1.lean`, and open leaf declaration paths include [`OMA.R_wpc_weak_cosmic_censorship_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/wpc-weak-cosmic-censorship.R1.lean#L25-L27), [`OMA.R_wpc_weak_cosmic_censorship_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/wpc-weak-cosmic-censorship.R1.lean#L31-L45), [`OMA.R_wpc_weak_cosmic_censorship_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7f3012bac1c63db278975046092823cdf4decc9/reductions/wpc-weak-cosmic-censorship.R1.lean#L50-L70). Pinned Git blobs: `reductions/wpc-weak-cosmic-censorship.R1.lean` sha1 `da889db83779ce5bcf2a78ba837d796231b2f9e6` (sha256 `ac4db3653701bd0aa7186dcd6e17b3f82f5b65eb79af7cce6c23fab1a3ba166e`); `statements/wpc-weak-cosmic-censorship.lean` sha1 `1b81656530d86dfed3c7e69789770e7550c77765` (sha256 `99abb284312503a8e2007ebfc8c41049e15053226956d37e0718431ac245d545`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `9baac9f7a8bb6649fe359ca4440551ce4a46860e`. The statement, reduction and proof files were parsed and reviewed, root and result types and polarity/statuses were matched to the source, citations were matched to live declaration records, and the frontier/leaf data were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#2239071] [#2610395]
+Proposed steps, unverified in Lean:
+
+**H1.** Separate existence of a development from extension to a maximal one. Check that a proposed maximality theorem uses the exact extension relation in IsMaximalGHD. [#2610389]
+
+**H2.** Seek a common continuous exhaustion on the generated boundary and a uniform derivative bound along its generators. Integrating the squared bound would yield the required linear estimate, leaving escape and residuality to prove. [#2610390]
+
+**H3.** Fix the natural scale before shrinking the open set of data. Try a continuous separating function whose transition spreads over a long incoming parameter interval. Estimate its squared derivative integral uniformly over generators and verify its zero set on the incoming boundary lies on the outgoing one. [#2610391]
+
+## Attempts and obstacles
+
+The reduction is conditional. The brief lists no reuse candidate for the remaining goals. [#2239071] [#2610389] [#2610390] [#2610391] [#2610395]
+
+**Verification (2026-12-20).** Checked brief, frontier and declarations at wiki index `5f5b789b358f971bfd00e647aa6c739ba26edda2` against GitHub main `31ca17d78da82a2ff7da10ae4cb80f8ec429a0fd`. Both trees contain `reductions/wpc-weak-cosmic-censorship.R1.lean` (blob `da889db83779ce5bcf2a78ba837d796231b2f9e6`), `statements/wpc-weak-cosmic-censorship.lean` (blob `1b81656530d86dfed3c7e69789770e7550c77765`). No independent Lean build. [#2239071] [#2610389] [#2610390] [#2610391] [#2610395]

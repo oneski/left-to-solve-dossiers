@@ -1,67 +1,72 @@
-# The conjectured moment asymptotics for the Riemann zeta function
+# Positive leading constants for the moments of zeta
 
-**Left to Solve ID** `RiemannZetaMoments.moment_isEquiv` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/RiemannZetaMoments.moment_isEquiv) · [Pinned accepted work](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/RiemannZetaMoments.moment_isEquiv.R1.lean#L34-L40)
+**Left to Solve ID** `RiemannZetaMoments.moment_isEquiv` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/RiemannZetaMoments.moment_isEquiv) · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.lean#L34-L40) [#2136180]
 
-For every $k$ there is $c>0$ with the $2k$-th moment of $\\zeta$ on the critical line asymptotic to $c\\log^{k^2}T$, the Keating–Snaith conjecture; the indexed reduction has twelve open hypotheses. [#2136180]
+## Summary
 
-## Reduction and accepted work
-
-Reduction package. No top-level `statements/` or `proofs/` file is indexed for this problem; the goal lives in the reduction chain, whose `main` is `proved`. The frontier reports {"open": 12, "solved": 1, "closed": false} with `settled` false.
-
-- Accepted proof [`reductions/RiemannZetaMoments.moment_isEquiv.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/RiemannZetaMoments.moment_isEquiv.R1.lean): `OMA.R_RiemannZetaMoments_moment_isEquiv_R1.main` is proved [#2136180].
-- Reduction [`reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R1.lean): `OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R1.main` is proved [#2465952]; 3 hypothesis, 3 still open.
-- Reduction [`reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R2.lean): `OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R2.main` is proved [#2483273]; 3 hypothesis, 3 still open.
-- Reduction [`reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R3.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R3.lean): `OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R3.main` is proved [#2510642]; 4 hypothesis, 4 still open.
-- Reduction [`reductions/RiemannZetaMoments.moment_isEquiv.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/RiemannZetaMoments.moment_isEquiv.R1.lean): `OMA.R_RiemannZetaMoments_moment_isEquiv_R1.main` is proved [#2136180]; 3 hypothesis, 2 still open.
-
-Reduction `R1` has three branches. `H1` is the $k=1$ case, `H2` the positive lower bound for $k\\ge3$, and `H3` the matching upper comparison, which is further refined through smoothed comparisons (`prefix_of_fixed_window`), trigonometric prefixes and diagonal series convergence. The development also contains the irrationality of $\\log3/\\log2$ as a side lemma.
-
-## Remaining Lean goal
-
-The frontier reports 4 open leaves at progress `{"open": 12, "solved": 1, "closed": false}`.
-
-Open leaf **`OMA.R_RiemannZetaMoments_moment_isEquiv_R1.H2`** in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/RiemannZetaMoments.moment_isEquiv.R1.lean) [#2136178] — node `RiemannZetaMoments.moment_isEquiv.R1.H2`.
-
-
+For each natural k, seek a positive constant c such that the normalized moment is asymptotic to c times (log T)^(k²). [#2136180]
 
 ```lean
-(∃ c > (0 : ℝ), Asymptotics.IsEquivalent Filter.atTop (RiemannZetaMoments.moment 1) (fun T ↦ c * Real.log T ^ (1 ^ 2))) ∧ (∃ c > (0 : ℝ), Asymptotics.IsEquivalent Filter.atTop (RiemannZetaMoments.moment 2) (fun T ↦ c * Real.log T ^ (2 ^ 2)))
+theorem moment_isEquiv (k : ℕ) : ∃ c > (0 : ℝ),
+    moment k ~[atTop] fun T ↦ c * T.log ^ (k ^ 2)
 ```
 
-Open leaf **`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R1.H1`** in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R1.lean) [#2465943] — node `RiemannZetaMoments.moment_isEquiv.R1.H3.R1.H1`.
+## Reduction tree
 
+`RiemannZetaMoments.moment_isEquiv.R1` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.lean#L34-L40) [#2136180] (selected) · `RiemannZetaMoments.moment_isEquiv.R1.H1.R1` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H1_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.H1.R1.lean#L34-L37) [#2819060] (alternative) · `RiemannZetaMoments.moment_isEquiv.R1.H2.R1` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H2_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.H2.R1.lean#L36-L39) [#2819063] (selected) · `RiemannZetaMoments.moment_isEquiv.R1.H3.R1` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R1.lean#L254-L269) [#2465952] (selected) · `RiemannZetaMoments.moment_isEquiv.R1.H3.R2` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R2.lean#L436-L442) [#2483273] (alternative) · `RiemannZetaMoments.moment_isEquiv.R1.H3.R3` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R3.main`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R3.lean#L531-L564) [#2510642] (alternative)
 
+The first reduction splits off zero, the two low positive orders and orders at least three. The selected branches use an explicit formula for low orders and scale comparisons for high orders. [#2136177] [#2136178] [#2136179] [#2136180] [#2465943] [#2465944] [#2465945] [#2465952] [#2483259] [#2483260] [#2483261] [#2483273] [#2510621] [#2510622] [#2510623] [#2510624] [#2510642] [#2819058] [#2819059] [#2819060] [#2819061] [#2819062] [#2819063]
+
+`RiemannZetaMoments.moment_isEquiv.R1.H1` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.lean#L20-L22) [#2136177] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/proofs/RiemannZetaMoments.moment_isEquiv.R1.H1.lean#L7) — The zero-order proof evaluates the integral of a constant and obtains the required asymptotic directly.
+
+## Open hypotheses
+
+`RiemannZetaMoments.moment_isEquiv.R1.H2.R1.H1` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.H2.R1.lean#L21-L24) [#2819061]
+
+```lean
+∀ k : ℕ, RiemannZetaMoments.moment k ~[atTop] fun T ↦ (RiemannZetaMoments.arithmeticFactor k * ∏ j ∈ Finset.range k, (j ! : ℝ) / (j + k) !) * T.log ^ (k ^ 2)
+```
+
+`RiemannZetaMoments.moment_isEquiv.R1.H2.R1.H2` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.H2.R1.lean#L27-L34) [#2819062]
+
+```lean
+(∀ k : ℕ, RiemannZetaMoments.moment k ~[atTop] fun T ↦ (RiemannZetaMoments.arithmeticFactor k * ∏ j ∈ Finset.range k, (j ! : ℝ) / (j + k) !) * T.log ^ (k ^ 2)) → (∃ c > (0 : ℝ), Asymptotics.IsEquivalent Filter.atTop (RiemannZetaMoments.moment 1) (fun T ↦ c * Real.log T ^ (1 ^ 2))) ∧ (∃ c > (0 : ℝ), Asymptotics.IsEquivalent Filter.atTop (RiemannZetaMoments.moment 2) (fun T ↦ c * Real.log T ^ (2 ^ 2)))
+```
+
+`RiemannZetaMoments.moment_isEquiv.R1.H3.R1.H1` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R1.lean#L33-L35) [#2465943]
 
 ```lean
 ∀ k : ℕ, 3 ≤ k → ∃ b : ℝ, 0 < b ∧ ∀ᶠ T : ℝ in atTop, b * Real.log T ^ (k ^ 2) ≤ RiemannZetaMoments.moment k T
 ```
 
-Open leaf **`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R1.H2`** in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R1.lean) [#2465944] — node `RiemannZetaMoments.moment_isEquiv.R1.H3.R1.H2`.
-
-
+`RiemannZetaMoments.moment_isEquiv.R1.H3.R1.H2` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R1.lean#L38-L41) [#2465944]
 
 ```lean
 ∀ k : ℕ, 3 ≤ k → ∀ ε : ℝ, 0 < ε → ∀ᶠ T : ℝ in atTop, ∀ j : ℕ, RiemannZetaMoments.moment k (T ^ (2 ^ j : ℕ)) ≤ (1 + ε) * ((2 : ℝ) ^ j) ^ (k ^ 2) * RiemannZetaMoments.moment k T
 ```
 
-Open leaf **`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R1.H3`** in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R1.lean) [#2465945] — node `RiemannZetaMoments.moment_isEquiv.R1.H3.R1.H3`.
-
-
+`RiemannZetaMoments.moment_isEquiv.R1.H3.R1.H3` · [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1_H3_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/5f5b789b358f971bfd00e647aa6c739ba26edda2/reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R1.lean#L44-L46) [#2465945]
 
 ```lean
 ∀ k : ℕ, 3 ≤ k → ∀ ε : ℝ, 0 < ε → ∀ᶠ T : ℝ in atTop, RiemannZetaMoments.moment k (T ^ 3) ≤ (1 + ε) * 3 ^ (k ^ 2) * RiemannZetaMoments.moment k T
 ```
 
-The exact indexed statement text is:
+## Useful lemmas
 
-```lean
-theorem moment_isEquiv (k : ℕ) : ∃ c > (0 : ℝ), moment k ~[atTop] fun T ↦ c * T.log ^ (k ^ 2)
-```
+Proposed steps, unverified in Lean:
 
-## Proof lead
+**R1.H2.R1.H1.** The explicit formula is required for every k. Separate the diagonal coefficient from the remainder and target an error little-o of the displayed logarithmic power. Specialization alone cannot establish this premise. [#2819061]
 
-Twelve leaves are open, including the $k=1$ moment itself. A concrete next step is to discharge [`OMA.R_RiemannZetaMoments_moment_isEquiv_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/RiemannZetaMoments.moment_isEquiv.R1.lean#L20-L22) from the classical fourth-moment theorem, which would fix the normalization constant for all higher moments. [#2136180]
+**R1.H2.R1.H2.** Specialize the proposed formula at one and two. Prove positivity of the arithmetic factors separately, then use positivity of the finite factorial products. [#2819062]
 
-## Verification
+**R1.H3.R1.H1.** For each k ≥ 3 seek a lower estimate for the unnormalized integral of order T(log T)^(k²), then divide by positive T and retain the constant. [#2465943]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`, served brief revision `990ca035d0caa5383218a5eefe5b1421950d6398`. Pinned Git blobs (5 file(s), all byte-identical at upstream `main` `3b53d2675c2a1a1dfaf61a293686c16c0a6699c6` by tree metadata): reductions/RiemannZetaMoments.moment_isEquiv.R1.lean sha1 `452a2dfd41416d868a68ee72fbe9291b52fe2bb6` (sha256 `1424f3a276b3c3ea7d3cc91534d52c1bef6840c484f83b5ffcee483396e96f78`), proofs/RiemannZetaMoments.moment_isEquiv.R1.H1.lean sha1 `b62fcdc8ad0839b06d7b43296fd5869ff6054729` (sha256 `7d0e230ad947afd690b1193bac484c25f2364dbf0e25c67c7fb5682647f7a7ce`), reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R1.lean sha1 `d021a867ec8a7ec93a3f4e2cc4555bad1a05865f` (sha256 `51f09b98dc5f60f313d5d56d8ec1405191acd143a0660a7a24c5713e1e03d961`), reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R2.lean sha1 `73c6fae05e29383656bcedc2dbc84d7e0d52eb4f` (sha256 `8e019cb0e2b3a40ca91101e9f5c168df72dd0614bd9486e49fe2f8fdb7dc76e4`), reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R3.lean sha1 `53afccb4d94095c69d3fb9e2a43e973c8f509afc` (sha256 `bea65a0351d8c6391186f324cbac271122272ef9e989a1b36e8a11c51d433d50`). The brief statement, the accepted proof and every reduction declaration were read in full; brief, frontier and declaration records were checked live against a genuine public dossier 404. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked (skipped per instruction). [#2136180]
+**R1.H3.R1.H2.** Normalize by the logarithmic power before comparing T and T^(2^j). A fixed loss at every squaring compounds, so seek summable relative errors along the entire orbit to keep the bound uniform in j. [#2465944]
+
+**R1.H3.R1.H3.** For the cubic scale, normalization cancels 3^(k²). Try bounding the positive part of the normalized increment by a vanishing relative error, using the lower estimate to control the denominator. [#2465945]
+
+## Attempts and obstacles
+
+The selected reduction is conditional. Imported statement `FormalConjectures/Paper/RiemannZetaMoments.lean#L70-L71` at Formal Conjectures `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `caedd8ebb46a9f1de210ced4c4c61ac9bcccb83d`. [#2136177] [#2136178] [#2136179] [#2136180] [#2465943] [#2465944] [#2465945] [#2465952] [#2483259] [#2483260] [#2483261] [#2483273] [#2510621] [#2510622] [#2510623] [#2510624] [#2510642] [#2819058] [#2819059] [#2819060] [#2819061] [#2819062] [#2819063]
+
+**Verification (2026-12-20).** Checked brief, frontier and declarations at wiki index `5f5b789b358f971bfd00e647aa6c739ba26edda2` against GitHub main `123ee26c4df0f93754a9fb688113cc67c6bdf022`. Both trees contain `reductions/RiemannZetaMoments.moment_isEquiv.R1.H1.R1.lean` (blob `0c0927c02058ed8d0cec001b513c68e4980000e5`), `reductions/RiemannZetaMoments.moment_isEquiv.R1.H2.R1.lean` (blob `cace6298f90f7fa8fb9b47f8ce38ec3653a1b8ae`), `reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R1.lean` (blob `d021a867ec8a7ec93a3f4e2cc4555bad1a05865f`), `reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R2.lean` (blob `73c6fae05e29383656bcedc2dbc84d7e0d52eb4f`), `reductions/RiemannZetaMoments.moment_isEquiv.R1.H3.R3.lean` (blob `53afccb4d94095c69d3fb9e2a43e973c8f509afc`), `reductions/RiemannZetaMoments.moment_isEquiv.R1.lean` (blob `452a2dfd41416d868a68ee72fbe9291b52fe2bb6`), `proofs/RiemannZetaMoments.moment_isEquiv.R1.H1.lean` (blob `b62fcdc8ad0839b06d7b43296fd5869ff6054729`). No independent Lean build. [#2136177] [#2136178] [#2136179] [#2136180] [#2465943] [#2465944] [#2465945] [#2465952] [#2483259] [#2483260] [#2483261] [#2483273] [#2510621] [#2510622] [#2510623] [#2510624] [#2510642] [#2819058] [#2819059] [#2819060] [#2819061] [#2819062] [#2819063]
