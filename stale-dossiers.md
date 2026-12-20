@@ -7760,12 +7760,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Hausdorff dimension of the critical set of a p-harmonic function
 
-### [mo-404849](https://wiki.lefttosolve.com/api/task/mo-404849)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Does $n \mid \sigma(n^2)$, if $q^k n^2$ is an odd perfect number?
-
 ### [mo-405699](https://wiki.lefttosolve.com/api/task/mo-405699)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
