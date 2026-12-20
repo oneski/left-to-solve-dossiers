@@ -1,34 +1,10 @@
-# Erdős Problem 654 — general position one sub eps
+# Almost all distances distinct from one point
 
-**Left to Solve ID** `Erdos654.erdos_654.variants.general_position_one_sub_eps`
+**Left to Solve ID** `Erdos654.erdos_654.variants.general_position_one_sub_eps` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos654.erdos_654.variants.general_position_one_sub_eps)
 
-Let $x_1,\ldots,x_n\in \mathbb{R}^2$ with no three points on a line and no four points on a circle. Is there some $x_i$ with at least $(1-o(1))n$ distinct distances to the other $x_j$? This is the general-position analogue of Erdos654.erdos_654.parts.i. The remark on erdosproblems.com notes that the construction of [Fe26], which has all points on two lines, does not settle the version in general position. The exact root is recorded as open in the live frontier; The root proposition remains open by the recorded reduction tree and proof statuses described below. [#2528867]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos654.erdos_654.variants.general_position_one_sub_eps) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L105-L175) [#2528867]
-
-## Reduction and accepted work
-
-The pinned tree contains no standalone statement file; it has 1 reduction file(s) and 0 proof-tree file(s), and its target is `@Erdos654.erdos_654.variants.general_position_one_sub_eps`. The pinned reduction result [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L105-L175) has live status `proved` and cites the target `@Erdos654.erdos_654.variants.general_position_one_sub_eps`; No standalone `statements/Erdos654.erdos_654.variants.general_position_one_sub_eps.lean` exists in the pinned tree. The root proposition is represented by its registered target name `@Erdos654.erdos_654.variants.general_position_one_sub_eps`; the pinned reduction result [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L105-L175) has status `proved` and its source theorem type explicitly cites that target. Reduction file `reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean` (177 lines, 5 parsed declarations) is registered as [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L105-L175) (id [#2528867], status `proved`). Its derivation premises are [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L90-L95) (id [#2528865], status `open`), [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L98-L103) (id [#2528866], status `open`). It also carries 2 proved lemma record(s). Its `main` declaration has source type `H1 → H2 → type_of% @Erdos654.erdos_654.variants.general_position_one_sub_eps`. Module documentation records: “# Equidistant-Shell Decomposition Reduction (Erdos654.variants.general_position_one_sub_eps.R1) For any finite set A : Finset ℝ² in general position (NonTrilinear A ∧ NoFourConcyclic A), every circle centered at x ∈ A contains at most 3 points of A.erase x.”.  [#2528867]
-
-The live frontier reports `settled=false`, `reduced=true`, `disproved=false`, `openNeeded=2`, `2` frontier leaf/leaves, and `progress=open:2, solved:0, closed:false`. A reduction node derives its target from hypotheses and never proves the target by itself. [#2528867]
-
-## Remaining Lean goal
-
-The live frontier is open and reduced: `settled=false`, `reduced=true`, `openNeeded=2`, `ready=0`, `progress=open:2, solved:0, closed:false`. The target has no standalone statement-file declaration; the proved reduction results derive it from the hypotheses, and the reductions only derive the root from hypotheses. The remaining frontier leaves are:
-
-- Leaf node `Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.H1` is declaration [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L90-L95) (id [#2528865]) in `reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean`, status `open`, `ready=false`. Source doc: “Total number of 3-point equidistant shells centered at points of A is o(n²).”.
-
-  ```lean
-  ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition A → ((∑ x ∈ A, #(((A.erase x).image fun y ↦ dist y x).filter fun r ↦ #((A.erase x).filter fun y ↦ dist y x = r) = 3) : ℕ) : ℝ) ≤ ε * (n : ℝ) ^ 2
-  ```
-- Leaf node `Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.H2` is declaration [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L98-L103) (id [#2528866]) in `reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean`, status `open`, `ready=false`. Source doc: “Total number of 2-point equidistant shells centered at points of A is o(n²).”.
-
-  ```lean
-  ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition A → ((∑ x ∈ A, #(((A.erase x).image fun y ↦ dist y x).filter fun r ↦ #((A.erase x).filter fun y ↦ dist y x = r) = 2) : ℕ) : ℝ) ≤ ε * (n : ℝ) ^ 2
-  ```
-
-These open declarations are not usable facts; none is proved by the partial reduction tree.
-
+For sufficiently large planar sets in general position, must some point determine more than (1−ε)n distinct distances for each fixed positive ε? [#2528867]
 
 ```lean
 theorem erdos_654.variants.general_position_one_sub_eps :
@@ -36,14 +12,34 @@ theorem erdos_654.variants.general_position_one_sub_eps :
       ∃ x ∈ A, (1 - ε) * (n : ℝ) < (distinctDistancesFrom A x : ℝ)
 ```
 
-The formal root signature features universal quantification, existential quantification, implication, strict inequality, and equality. The pinned reduction result [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L105-L175) has recorded signature `H1 → H2 → type_of% @Erdos654.erdos_654.variants.general_position_one_sub_eps`, which matches its pinned source theorem type exactly after whitespace normalization and cites `@Erdos654.erdos_654.variants.general_position_one_sub_eps`; the brief title and Lean metadata are complete, so the root is taken from that actual pinned declaration record and the live brief rather than inferred. [#2528867]
+## Reduction tree
 
-## Proof lead
+[`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L105-L175) [#2528867] takes the 2 premises in order. No four concyclic points limits each positive radius about a centre to at most three other points. The reduction budgets ε/6 for triple radii and ε/3 for double radii, then averages the resulting distance loss over centres. [#2528865] [#2528866] [#2528867]
 
-The target remains open at leaf node `Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.H1`, declaration [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L90-L95) (id [#2528865]). Conditional, unverified lead: introduce the displayed antecedents in order and isolate the final conclusion as an auxiliary lemma `Erdos654_erdos_654_variants_general_position_one_sub_eps_R1_H1_conclusion`; check that each intermediate implication direction and strictness matches the source type. This is an unverified structural lead derived from the pinned source; no source in the pool supplies a proof of this leaf. [#2528867]
+## Open hypotheses
 
-The formal scope is exactly the Lean declarations in the pinned tree (the pinned reduction/proof files listed above); no semantic strengthening or weakening outside those types was checked. [#2528867]
+`Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.H1` · [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L90-L95) [#2528865]
 
-## Verification
+```lean
+∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition A → ((∑ x ∈ A, #(((A.erase x).image fun y ↦ dist y x).filter fun r ↦ #((A.erase x).filter fun y ↦ dist y x = r) = 3) : ℕ) : ℝ) ≤ ε * (n : ℝ) ^ 2
+```
 
-Checked 2026-12-16 (UTC) against wiki pinned index `3360c7e7a65e92b92666c4a756f54eaea3e24d8e` and upstream `main` `a4f135d013b6346ae3a50b01f6d7c46f29fcb661`. No standalone statement path exists; pinned reduction target path `reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean` lines 105–175 for [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L105-L175), no accepted solution path, reduction files `reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean`, and open leaf declaration paths include [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L90-L95), [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L98-L103). Pinned Git blobs: `reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean` sha1 `25f88fded7d386648a416a867a28e491ee6f6e9f` (sha256 `093ab9555d789d2715c175c6f342e3d6a893396b4dcbb2915af6b836b9730fb9`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `a4f135d013b6346ae3a50b01f6d7c46f29fcb661`. The statement, reduction and proof files were parsed and reviewed, root and result types and polarity/statuses were matched to the source, citations were matched to live declaration records, and the frontier/leaf data were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#2528867]
+`Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.H2` · [`OMA.R_Erdos654_erdos_654_variants_general_position_one_sub_eps_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean#L98-L103) [#2528866]
+
+```lean
+∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition A → ((∑ x ∈ A, #(((A.erase x).image fun y ↦ dist y x).filter fun r ↦ #((A.erase x).filter fun y ↦ dist y x = r) = 2) : ℕ) : ℝ) ≤ ε * (n : ℝ) ^ 2
+```
+
+## Useful lemmas
+
+The imported statement is in `FormalConjectures/ErdosProblems/654.lean#L136-L138` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `70d258dbdcbcfe4c42758e58f0bf5c8a0ac866ba`. [#2528865] [#2528866] [#2528867]
+
+## Attempts and obstacles
+
+Proposed follow-up, unverified in Lean. [#2528865] [#2528866] [#2528867]
+
+**H1.** Record the three points at each triple radius as an unordered triangle. Its circumcentre determines the centre uniquely. Seek a subquadratic bound on triangles whose circumcentre is also in the set. Uniqueness alone gives only a cubic count. [#2528865]
+
+**H2.** Count equal-distance pairs by their perpendicular bisectors. No three collinear points allows at most two centres per bisector, giving only a quadratic estimate. The remaining task is to show that pairs contributing an exact double radius have vanishing density. [#2528866]
+
+**Verification (2026-12-20).** Checked brief, frontier and declarations at wiki index `0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6` against GitHub main `99d6369fb1a991099faad7c0c600524c2e9f8305`. Both trees contain `reductions/Erdos654.erdos_654.variants.general_position_one_sub_eps.R1.lean` (blob `25f88fded7d386648a416a867a28e491ee6f6e9f`). No independent Lean build. [#2528865] [#2528866] [#2528867]

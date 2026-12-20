@@ -1,21 +1,36 @@
-# The growth answer for perfect difference sets
+# Large endpoints in perfect difference sets
 
-**Left to Solve ID** `Erdos1194.erdos_1194` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1194.erdos_1194) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/43b4bbf60b0f3062992bcc27452504a493580090/proofs/Erdos1194.erdos_1194.lean#L390-L410)
+**Left to Solve ID** `Erdos1194.erdos_1194` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1194.erdos_1194)
 
-The file proves the answer set for Erdős Problem 1194: the class of nondecreasing growth functions G such that every perfect difference set A has infinitely many n with the larger element at least c times G of n times n is exactly the arithmetic-tree class defined by the answer function. [#2085719]
+## Summary
 
-## Reduction and accepted work
+The proposed criterion characterizes nondecreasing functions G for which every perfect difference set has a positive constant c such that the larger endpoint representing difference n reaches at least cnG(n) for arbitrarily large n. [#2085719]
 
-No reduction files or intermediate leaves are recorded for this problem. The root proposition is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/43b4bbf60b0f3062992bcc27452504a493580090/proofs/Erdos1194.erdos_1194.lean#L390-L410) in `proofs/Erdos1194.erdos_1194.lean`, whose type is `type_of% @Erdos1194.erdos_1194`. The proof builds an arithmetic tree test from finite lists of cutoff indices and function values, where a finite sum of products decides extendability. Admissible growth functions are those whose trees are well-founded. Compactness turns the nonvanishing of the finite tests along a branch into a single infinite witness, and the two directions of the characterization are proved separately. [#2085719]
+## Reduction tree
 
-## Remaining Lean goal
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/proofs/Erdos1194.erdos_1194.lean#L390-L410) [#2085719] proves the target under the explicit identification `Erdos1194.erdos_1194.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/proofs/Erdos1194.erdos_1194.lean#L387) is [#2085719]
 
-None. The exact root proposition is proved by the accepted result. [#2085719]
+```lean
+noncomputable def OMA.answer : Set (ℕ → ℝ) :=
+  {G | Monotone G ∧ ∀ M : ℕ, WellFounded (OMA.below G M)}
+```
 
-## Proof lead
+## Open hypotheses
 
-A concrete next step is an explicit description of the well-founded trees in terms of growth conditions, which the problem implicitly asks for. The compactness argument is the structural core. [#2085719]
+No active leaf remains. The indexed result has type `Erdos1194.erdos_1194.answer = OMA.answer → type_of% @Erdos1194.erdos_1194`. [#2085719]
 
-## Verification
+```lean
+theorem erdos_1194 :
+    {G : ℕ → ℝ | Monotone G ∧ ∀ A : Set ℕ, IsPerfectDifferenceSetInt A →
+      ∃ c > (0 : ℝ), HasLargeElement A (fun n ↦ c * G n * n)} = erdos_1194.answer
+```
 
-**Verification (2026-12-15).** Wiki index `43b4bbf60b0f3062992bcc27452504a493580090`. Pinned Git blob `proofs/Erdos1194.erdos_1194.lean` sha1 `e2c0bab7de1e94997364b11c4b65af875317f6be` (sha256 `afc2bc17ff0399d93b42fd03c886d60fe652d7c1b3cbef8d6f7c3be948f4e201`), byte-identical at upstream `main` `a21fafa1aedac4a69a1d8271fdaf2be4ffc9fa0d` and at the served declaration revision. Brief and frontier checked live; problem record title and Lean statement consulted. Accepted proof read through its full declaration structure and the principal steps of the final argument; No independent Lean build or desk check was run and no wiki write was made. [#2085719]
+## Useful lemmas
+
+The answer uses well-foundedness of an extension relation for every budget parameter M. The proof converts an infinite descending chain of longer prefixes into a sequence avoiding all zero tests, and conversely uses initial segments of such a sequence. [#2085719]
+
+## Attempts and obstacles
+
+Index the bound by the difference n itself. The witness is the larger member of the pair representing n, which need not be the nth element in increasing order. In reconstructing a sequence from a chain, check stability of each coordinate before applying the finite test. [#2085719]
+
+**Verification (2026-12-20).** Wiki index `0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6` and GitHub main `5ebc6130148407590f1c744bfeb8bf4436503c7d` agree on `proofs/Erdos1194.erdos_1194.lean` at blob `e2c0bab7de1e94997364b11c4b65af875317f6be`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/1194.lean#L100-L102` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `7baf9ac59cc7990feaf47c583982095afffdbb66`. No independent Lean build or desk check. [#2085719]
