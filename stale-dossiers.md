@@ -6538,12 +6538,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A351494: least prime p with n*(p+1)+1 the square of a prime
 
-### [oeis-a355374](https://wiki.lefttosolve.com/api/task/oeis-a355374)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A355374: number of proper divisors equals the binary weight of the previous term
-
 ### [oeis-a355814](https://wiki.lefttosolve.com/api/task/oeis-a355814)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
