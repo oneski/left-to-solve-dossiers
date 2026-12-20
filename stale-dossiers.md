@@ -6440,12 +6440,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A189025: Prime counts in a short interval
 
-### [oeis-a210484](https://wiki.lefttosolve.com/api/task/oeis-a210484)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A210484: ordered areas of primitive integer Soddyian triangles
-
 ### [oeis-a210533](https://wiki.lefttosolve.com/api/task/oeis-a210533)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
