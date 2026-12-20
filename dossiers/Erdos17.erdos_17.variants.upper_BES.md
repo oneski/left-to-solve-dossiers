@@ -1,25 +1,33 @@
-# An upper bound for cluster primes
+# Cluster primes are sparse beyond every logarithmic power
 
-**Left to Solve ID** `Erdos17.erdos_17.variants.upper_BES` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos17.erdos_17.variants.upper_BES) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos17.erdos_17.variants.upper_BES.lean#L2035-L2036)
+**Left to Solve ID** `Erdos17.erdos_17.variants.upper_BES` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos17.erdos_17.variants.upper_BES) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Erdos17.erdos_17.variants.upper_BES.lean#L2035-L2036)
 
 ## Summary
 
-The number of cluster primes up to `x` is `O(x / (log x)^A)` for every `A > 0`, in particular `x exp (-c (log log x)^2)`. The statement is the Blecksmith–Erdős–Selfridge upper bound. [#145161]
+A cluster prime p realizes each even natural number up to p − 3 as a difference of two primes at most p. For every fixed A > 0 the count through x is O(x/(log x)^A). [#145161]
 
 ## Reduction tree
 
-The pinned reduction files `Erdos17.erdos_17.variants.upper_BES.R1.lean` record the alternative derivation nodes `OMA.R_Erdos17_erdos_17_variants_upper_BES_R1.main`: those nodes derive the statement from the hypotheses [`OMA.R_Erdos17_erdos_17_variants_upper_BES_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos17.erdos_17.variants.upper_BES.R1.lean#L15-L17), [`OMA.R_Erdos17_erdos_17_variants_upper_BES_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos17.erdos_17.variants.upper_BES.R1.lean#L20-L22). The sibling proof files `Erdos17.erdos_17.variants.upper_BES.R1.H1.lean`, `Erdos17.erdos_17.variants.upper_BES.R1.H2.lean`, `Erdos17.erdos_17.variants.upper_BES.lean` discharge the solved hypotheses and carry the final assembly. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos17.erdos_17.variants.upper_BES.lean#L2035-L2036) proves the exact statement. The frontier is settled with no open leaves. [#145161] [#926862]
+The [root proof](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Erdos17.erdos_17.variants.upper_BES.lean#L2035-L2036) establishes `type_of% @Erdos17.erdos_17.variants.upper_BES` [#145161]. The [R1 reduction](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/reductions/Erdos17.erdos_17.variants.upper_BES.R1.lean#L24-L26) derives that target from these 2 solved hypotheses [#926862].
+
+- [Erdos17.erdos_17.variants.upper_BES.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Erdos17.erdos_17.variants.upper_BES.R1.H1.lean#L1994) — The first proof takes constant one in the eventual comparison with x exp(−c(log log x)²) for every 0 < c < 1/8. [#926860]
+- [Erdos17.erdos_17.variants.upper_BES.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Erdos17.erdos_17.variants.upper_BES.R1.H2.lean#L7) — The second shows that this expression is eventually bounded by a constant times x/(log x)^A for any fixed positive c and A. [#926861]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos17.erdos_17.variants.upper_BES.lean#L2035-L2036). [#145161]
+None. The imported statement is in `FormalConjectures/ErdosProblems/17.lean#L56-L57` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `8da8b3d0f0984815b2954848dc39225825f5d859`. [#145161]
+
+```lean
+theorem erdos_17.variants.upper_BES {A : ℝ} (hA : 0 < A) :
+  (fun x ↦ (clusterPrimeCount x : ℝ)) =O[atTop] fun x ↦ x / (log x) ^ A
+```
 
 ## Useful lemmas
 
-The reduction `R1` derives the Blomer–Elsholtz–Schlage-Puchta bound from Elsholtz's stronger estimate and the elementary comparison `x exp (-c (log log x)^2) = O(x / (log x)^A)`. [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos17.erdos_17.variants.upper_BES.R1.lean#L15-L17) proves Elsholtz's bound by Mertens estimates and a Bonferroni inclusion-exclusion upper sieve, and [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos17.erdos_17.variants.upper_BES.R1.lean#L20-L22) is the comparison. [#145161]
+The root invokes the upper estimate for cluster primes. The reduction factors the argument through a stronger bound involving the square of log log x in the exponential. [#145161]
 
 ## Attempts and obstacles
 
-The reusable core is the elementary sieve [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos17.erdos_17.variants.upper_BES.R1.lean#L15-L17): cluster primes imply prime tuples, and the Bonferroni sieve bounds their count. A follow-up target is the matching lower bound, which the OEIS data suggests is of the same shape with a different constant. [#145161]
+Take c = 1/16 and restrict to log log x ≥ 16A. The quadratic exponent then dominates A log log x. Exponentiate and multiply by x to obtain the desired logarithmic saving. [#145161]
 
-**Verification (2026-12-15).** Wiki index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/Erdos17.erdos_17.variants.upper_BES.R1.H1.lean` sha1 `4d593238de2b2d8a59170be1fc7311bd6d1f0e38` (sha256 `90008a2af7092387cc5c1ca2740a96b0762977370b592a646ed595db0a323062`); `proofs/Erdos17.erdos_17.variants.upper_BES.R1.H2.lean` sha1 `4cb8a42c6f6910d433173464769422a6073601f0` (sha256 `b6b576e6314c4e51dbbeb251eaf8b44371d9f2d27a870292e7b3c9451a1c87dd`); `proofs/Erdos17.erdos_17.variants.upper_BES.lean` sha1 `53ccca104594795685bf039a0dbc21f361972bcc` (sha256 `6286d80e73465d85e76273ab6be2e0c4df0e7d21b579d96afbe998c838fe8fd9`); `reductions/Erdos17.erdos_17.variants.upper_BES.R1.lean` sha1 `69ce38b1ec600cba010a30696f2ad7542bcf7df9` (sha256 `0aa0280ca3f1a514e07d42817571a5ea8c9a121bdf9c26baad7eeec5ebaf9595`); byte-identical at upstream `main` `dbe32f24e69beca3ecd6d46b51f5c2af9ab7e6ca`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#145161]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `48e2ceeb7d5f98211c8b160348ff0047e803762c` and GitHub `main` `c8f711ab2a2306f0147bc438c9cf50ed514d4ad6` for `proofs/Erdos17.erdos_17.variants.upper_BES.R1.H1.lean` Git blob `4d593238de2b2d8a59170be1fc7311bd6d1f0e38`, `proofs/Erdos17.erdos_17.variants.upper_BES.R1.H2.lean` Git blob `4cb8a42c6f6910d433173464769422a6073601f0`, `proofs/Erdos17.erdos_17.variants.upper_BES.lean` Git blob `53ccca104594795685bf039a0dbc21f361972bcc`, `reductions/Erdos17.erdos_17.variants.upper_BES.R1.lean` Git blob `69ce38b1ec600cba010a30696f2ad7542bcf7df9`. Checked declaration records and source lines. No independent Lean build or desk check. [#145161]

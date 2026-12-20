@@ -1,32 +1,34 @@
-# Erdős 1183: the union-closed monochromatic family is subexponential
+# Intermediate growth of guaranteed monochromatic union-closed families
 
-**Left to Solve ID** `Erdos1183.erdos_1183.parts.iii` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1183.erdos_1183.parts.iii) · [Pinned accepted work](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1183.erdos_1183.parts.iii.lean#L612-L613)
+**Left to Solve ID** `Erdos1183.erdos_1183.parts.iii` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1183.erdos_1183.parts.iii) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos1183.erdos_1183.parts.iii.lean#L612-L613)
 
-For every real $c$, all large $n$ satisfy $n^c<F(n)$, and for every $\\varepsilon>0$, all large $n$ satisfy $F(n)<(1+\\varepsilon)^n$, so $F$ is subexponential but superpolynomial. [#117057]
+## Summary
 
-## Reduction and accepted work
+Let F(n) be the largest size of a monochromatic union-closed family guaranteed in every two-coloring of subsets of an n-element set. It eventually exceeds every fixed real power of n and is eventually below (1 + ε)^n for every ε > 0. [#117057]
 
-Settled through reductions. The accepted root declaration `OMA.solution` (proved) in [`proofs/Erdos1183.erdos_1183.parts.iii.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1183.erdos_1183.parts.iii.lean) rests on the reduction chain below; every reduction hypothesis is `solved` and its `main` is `proved`, so the chain closes the goal with no open leaf.
+## Reduction tree
 
-- Accepted proof [`proofs/Erdos1183.erdos_1183.parts.iii.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1183.erdos_1183.parts.iii.lean): `OMA.solution` is proved [#117057].
-- Reduction [`reductions/Erdos1183.erdos_1183.parts.iii.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1183.erdos_1183.parts.iii.R1.lean): `OMA.R_Erdos1183_erdos_1183_parts_iii_R1.main` is proved [#914665]; 2 hypothesis all solved.
+The [root proof](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos1183.erdos_1183.parts.iii.lean#L612-L613) establishes `type_of% @Erdos1183.erdos_1183.parts.iii` [#117057]. The [R1 reduction](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/reductions/Erdos1183.erdos_1183.parts.iii.R1.lean#L23-L25) derives that target from these 2 solved hypotheses [#914665].
 
-The accepted top-level proof [`proofs/Erdos1183.erdos_1183.parts.iii.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1183.erdos_1183.parts.iii.lean) supplies `OMA.solution` and no indexed hypothesis remains open [#117057].
+- [Erdos1183.erdos_1183.parts.iii.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos1183.erdos_1183.parts.iii.R1.H1.lean#L448) — The first branch invokes OMA1183.lower for each fixed real exponent, allowing the threshold to depend on it. [#914663]
+- [Erdos1183.erdos_1183.parts.iii.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos1183.erdos_1183.parts.iii.R1.H2.lean#L485) — The second branch applies main_H2 for each positive ε, giving strict eventual exponential domination. [#914664]
 
-The reduction splits into a lower bound `H1` and an upper bound `H2`. `H1` uses the block-cube gluing construction, while `H2` uses the Sauer–Shelah lemma `sauer_shelah`, the union-cube `cube`, the shattering lemma `exists_cube_of_shattered`, and the monochromatic colouring count `card_mono_colorings`.
+## Open hypotheses
 
-## Remaining Lean goal
-
-None. The exact root proposition is settled [#117057].
+None. The imported statement is in `FormalConjectures/ErdosProblems/1183.lean#L110-L112` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `5552753292375338f35b21307e54851b1a2e56b7`. [#117057]
 
 ```lean
-theorem erdos_1183.parts.iii : (∀ c : ℝ, ∀ᶠ n : ℕ in atTop, (n : ℝ) ^ c < (F n : ℝ)) ∧ ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (F n : ℝ) < (1 + ε) ^ n
+theorem erdos_1183.parts.iii :
+    (∀ c : ℝ, ∀ᶠ n : ℕ in atTop, (n : ℝ) ^ c < (F n : ℝ)) ∧
+      ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (F n : ℝ) < (1 + ε) ^ n
 ```
 
-## Proof lead
+## Useful lemmas
 
-Both hypotheses are solved. A concrete next step is to determine the precise subexponential order of $F$, which the $n^c$ lower bound leaves wide open. [#117057]
+The proof pairs independent asymptotic comparisons. Its upper argument takes logarithms of a finite family bound and compares the resulting expression with n times the logarithm of the desired base. [#117057]
 
-## Verification
+## Attempts and obstacles
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`, served brief revision `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs (4 file(s), all byte-identical at upstream `main` `3b53d2675c2a1a1dfaf61a293686c16c0a6699c6` by tree metadata): proofs/Erdos1183.erdos_1183.parts.iii.lean sha1 `4089d41bdfbdd17a3621d8f8d47cb9956b9a8205` (sha256 `a80f0c1dc17602e153bf6b55910eabb5f729a4bb1a2fb16f4a9f8dbdbd69cba6`), proofs/Erdos1183.erdos_1183.parts.iii.R1.H1.lean sha1 `fa00d03da719266bfcba5de1611cdfc1f7bdd10f` (sha256 `9705c53469da0fe9d84a67b84c153b7e8354e3d62140aa442eb6360b5399f8c7`), proofs/Erdos1183.erdos_1183.parts.iii.R1.H2.lean sha1 `ff786d4dddb79fc6d6d8dd7f65978476b17bd039` (sha256 `60f8214f21f96ce351c4bfb4ea6d177974e9598c111214a72993c082bbda191c`), reductions/Erdos1183.erdos_1183.parts.iii.R1.lean sha1 `0e77f1673aa203fa9256f345c5ecb5230687ec2f` (sha256 `ed64fe30ec0d6dfe3c5bb3e2ee327e0b7fc77eb57b63dc6daf70948715777c66`). The brief statement, the accepted proof and every reduction declaration were read in full; brief, frontier and declaration records were checked live against a genuine public dossier 404. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked (skipped per instruction). [#117057]
+To derive log F(n) = o(n), first use exponent zero in the lower bound to ensure positivity. For a target tolerance δ > 0 choose ε = exp(δ) − 1 and take logs in the upper estimate. Union closure alone is the condition used here. [#117057]
+
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2052e9da29d6fe7cbc18661739f367ce103cb1f7` and GitHub `main` `197983da72d25db60332732465451772ce36ba0c` for `proofs/Erdos1183.erdos_1183.parts.iii.R1.H1.lean` Git blob `fa00d03da719266bfcba5de1611cdfc1f7bdd10f`, `proofs/Erdos1183.erdos_1183.parts.iii.R1.H2.lean` Git blob `ff786d4dddb79fc6d6d8dd7f65978476b17bd039`, `proofs/Erdos1183.erdos_1183.parts.iii.lean` Git blob `4089d41bdfbdd17a3621d8f8d47cb9956b9a8205`, `reductions/Erdos1183.erdos_1183.parts.iii.R1.lean` Git blob `0e77f1673aa203fa9256f345c5ecb5230687ec2f`. Checked declaration records and source lines. No independent Lean build or desk check. [#117057]

@@ -1,25 +1,35 @@
-# A single colour represents every positive rational
+# Monochromatic Egyptian fractions for every positive rational
 
-**Left to Solve ID** `Erdos46.erdos_46.variants.positive_rat` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos46.erdos_46.variants.positive_rat) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/proofs/Erdos46.erdos_46.variants.positive_rat.lean#L4453-L4459)
+**Left to Solve ID** `Erdos46.erdos_46.variants.positive_rat` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos46.erdos_46.variants.positive_rat) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Erdos46.erdos_46.variants.positive_rat.lean#L4453-L4459)
 
 ## Summary
 
-In every finite colouring of the positive integers, some colour class has the property that every positive rational is a finite sum of distinct reciprocals from it. The statement is the rational form of the Erdős 46 variant. [#170335]
+In any finite coloring of the natural numbers, each positive rational is a sum of reciprocals of distinct integers at least two, all of one color. [#170335]
 
 ## Reduction tree
 
-The pinned reduction files `Erdos46.erdos_46.variants.positive_rat.R1.lean` record the alternative derivation nodes `OMA.R_Erdos46_erdos_46_variants_positive_rat_R1.main`: those nodes derive the statement from the hypotheses [`OMA.R_Erdos46_erdos_46_variants_positive_rat_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/reductions/Erdos46.erdos_46.variants.positive_rat.R1.lean#L10-L11), [`OMA.R_Erdos46_erdos_46_variants_positive_rat_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/reductions/Erdos46.erdos_46.variants.positive_rat.R1.lean#L14-L15). The sibling proof files `Erdos46.erdos_46.variants.positive_rat.R1.H1.lean`, `Erdos46.erdos_46.variants.positive_rat.R1.H2.lean`, `Erdos46.erdos_46.variants.positive_rat.lean` discharge the solved hypotheses and carry the final assembly. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/proofs/Erdos46.erdos_46.variants.positive_rat.lean#L4453-L4459) proves the exact statement. The frontier is settled with no open leaves. [#170335] [#940743]
+The [root proof](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Erdos46.erdos_46.variants.positive_rat.lean#L4453-L4459) establishes `type_of% @Erdos46.erdos_46.variants.positive_rat` [#170335]. The [R1 reduction](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/reductions/Erdos46.erdos_46.variants.positive_rat.R1.lean#L17-L67) derives that target from these 2 solved hypotheses [#940743].
+
+- [Erdos46.erdos_46.variants.positive_rat.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Erdos46.erdos_46.variants.positive_rat.R1.H1.lean#L8) — The first proof finds a color whose class retains positive upper density beyond every finite cutoff. [#940741]
+- [Erdos46.erdos_46.variants.positive_rat.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Erdos46.erdos_46.variants.positive_rat.R1.H2.lean#L4337) — The second uses Bloom298.extract to obtain a finite reciprocal sum of one inside a positive upper density set avoiding zero. [#940742]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/proofs/Erdos46.erdos_46.variants.positive_rat.lean#L4453-L4459). [#170335]
+None. The imported statement is in `FormalConjectures/ErdosProblems/46.lean#L70-L73` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `8e1f06a4aa9be79ec44e64e356284cd0a32ef20c`. [#170335]
+
+```lean
+theorem erdos_46.variants.positive_rat :
+    ∀ (𝓒 : ℕ → ℕ), (Set.range 𝓒).Finite → ∀ q : ℚ, 0 < q →
+      ∃ S : Finset ℕ, (∀ n ∈ S, 2 ≤ n) ∧ ∑ n ∈ S, (1 / n : ℚ) = q ∧
+        (𝓒 '' (S : Set ℕ)).Subsingleton
+```
 
 ## Useful lemmas
 
-The reduction `R1` selects one dense colour after dilation by the denominator, applies the unit-fraction theorem beyond the largest previous summand, and dilates the union. [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/reductions/Erdos46.erdos_46.variants.positive_rat.R1.lean#L10-L11) gives the pigeonhole step (some colour has positive density on a tail), and [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/reductions/Erdos46.erdos_46.variants.positive_rat.R1.lean#L14-L15) is Bloom's unit-sum theorem in bounded-denominator rational form, assembled from the regularity, pruning, concentration and Fourier arguments ([`main`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/reductions/Erdos46.erdos_46.variants.positive_rat.R1.lean#L17-L67), `log_factorial_eq_sum`). [#170335]
+The root invokes universal_color and chooses cutoff one to exclude both zero and one. [#170335]
 
 ## Attempts and obstacles
 
-The reusable core is Bloom's density-to-unit-fractions extraction [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/reductions/Erdos46.erdos_46.variants.positive_rat.R1.lean#L14-L15), which is independent of the colouring. A follow-up target is the same conclusion for countably many colours under a density hypothesis, where the pigeonhole step fails and a different selection is needed. [#170335]
+To reuse a fixed color for q = a/b, first seek disjoint blocks summing to 1/b. Increase the cutoff past each chosen block before taking the next, so the union of a blocks has the required sum without multiplicities. [#170335]
 
-**Verification (2026-12-15).** Wiki index `8f54c26e35fd6894212a51eda353571b3d1274f2`. Pinned Git blobs: `proofs/Erdos46.erdos_46.variants.positive_rat.R1.H1.lean` sha1 `3b2eaa1da176cd7d1b0899bc9322f4087552c1af` (sha256 `d01e1d91de75afebd13e1c7aa855ec92d8a3d988a6835ea2bff07dd37c84f019`); `proofs/Erdos46.erdos_46.variants.positive_rat.R1.H2.lean` sha1 `47af8ba717eb02b289d706cdc9cbc1732c58f826` (sha256 `4f365ac8f222baa0517f18c5e5469a979b1adc80de041bb0b3743e2d1b44e7ba`); `proofs/Erdos46.erdos_46.variants.positive_rat.lean` sha1 `adeca5157fcf7381cc9e8a8d633b20bd1eb9494d` (sha256 `485dc5a604e9804b6e46f789c21b25bed93973c80bdc6a919d51581efee4a411`); `reductions/Erdos46.erdos_46.variants.positive_rat.R1.lean` sha1 `72e672f48a041ad0cefec23d3d571b56212f8e68` (sha256 `581a9c2a0e9b99f3432fcdd82523bfd0bebb8f667a205e5a60010b622d4c35a5`); byte-identical at upstream `main` `dbe32f24e69beca3ecd6d46b51f5c2af9ab7e6ca`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#170335]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `48e2ceeb7d5f98211c8b160348ff0047e803762c` and GitHub `main` `334f5a545909b65a883c9a79670effa6013d398f` for `proofs/Erdos46.erdos_46.variants.positive_rat.R1.H1.lean` Git blob `3b2eaa1da176cd7d1b0899bc9322f4087552c1af`, `proofs/Erdos46.erdos_46.variants.positive_rat.R1.H2.lean` Git blob `47af8ba717eb02b289d706cdc9cbc1732c58f826`, `proofs/Erdos46.erdos_46.variants.positive_rat.lean` Git blob `adeca5157fcf7381cc9e8a8d633b20bd1eb9494d`, `reductions/Erdos46.erdos_46.variants.positive_rat.R1.lean` Git blob `72e672f48a041ad0cefec23d3d571b56212f8e68`. Checked declaration records and source lines. No independent Lean build or desk check. [#170335]
