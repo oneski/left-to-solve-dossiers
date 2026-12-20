@@ -1,25 +1,34 @@
-# Ultraflat polynomials with disk-valued coefficients
+# Ultraflat complex polynomials with unimodular coefficients
 
-**Left to Solve ID** `Erdos230.erdos_230.variants.ultraflat` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos230.erdos_230.variants.ultraflat) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/proofs/Erdos230.erdos_230.variants.ultraflat.lean#L3740-L3741)
+**Left to Solve ID** `Erdos230.erdos_230.variants.ultraflat` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos230.erdos_230.variants.ultraflat) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/ad30327ae240c0f6206cb99a632f2f101bc2673a/proofs/Erdos230.erdos_230.variants.ultraflat.lean#L3740-L3741)
 
 ## Summary
 
-The variant constructs, for every large `n`, a polynomial with coefficients on the unit circle whose modulus is approximately flat on the unit circle, improving the `sqrt` discrepancy. The statement is the ultraflat variant. [#150868]
+For each n choose coefficients of modulus one on powers one through n so that the polynomial modulus divided by √n converges uniformly to one on the unit circle. [#150868]
 
 ## Reduction tree
 
-The pinned reduction files `Erdos230.erdos_230.variants.ultraflat.R1.lean` record the alternative derivation nodes `OMA.R_Erdos230_erdos_230_variants_ultraflat_R1.main`: those nodes derive the statement from the hypotheses [`OMA.R_Erdos230_erdos_230_variants_ultraflat_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/reductions/Erdos230.erdos_230.variants.ultraflat.R1.lean#L22-L28), [`OMA.R_Erdos230_erdos_230_variants_ultraflat_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/reductions/Erdos230.erdos_230.variants.ultraflat.R1.lean#L32-L35). The sibling proof files `Erdos230.erdos_230.variants.ultraflat.R1.H1.lean`, `Erdos230.erdos_230.variants.ultraflat.R1.H2.lean`, `Erdos230.erdos_230.variants.ultraflat.lean` discharge the solved hypotheses and carry the final assembly. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/proofs/Erdos230.erdos_230.variants.ultraflat.lean#L3740-L3741) proves the exact statement. The frontier is settled with no open leaves. [#150868] [#929223] [#150867]
+The [root proof](https://github.com/lefttosolve2/open-math-agents/blob/ad30327ae240c0f6206cb99a632f2f101bc2673a/proofs/Erdos230.erdos_230.variants.ultraflat.lean#L3740-L3741) establishes `type_of% @Erdos230.erdos_230.variants.ultraflat` [#150868]. The [R1 reduction](https://github.com/lefttosolve2/open-math-agents/blob/ad30327ae240c0f6206cb99a632f2f101bc2673a/reductions/Erdos230.erdos_230.variants.ultraflat.R1.lean#L228-L274) derives that target from these 2 solved hypotheses [#929223].
+
+- [Erdos230.erdos_230.variants.ultraflat.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/ad30327ae240c0f6206cb99a632f2f101bc2673a/proofs/Erdos230.erdos_230.variants.ultraflat.R1.H1.lean#L3293) — The first constructs coefficients of modulus at most one with small normalized error on an angular grid and a bound on the total squared-modulus deficit. [#929213]
+- [Erdos230.erdos_230.variants.ultraflat.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/ad30327ae240c0f6206cb99a632f2f101bc2673a/proofs/Erdos230.erdos_230.variants.ultraflat.R1.H2.lean#L59) — The second chooses one sign vector controlling a finite family of weighted sums from a common squared-norm bound. [#929214]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/proofs/Erdos230.erdos_230.variants.ultraflat.lean#L3740-L3741). [#150868]
+None. The imported statement is in `FormalConjectures/ErdosProblems/230.lean#L87-L89` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `446bcd13d860590d221fdece5ec6e0cb209baddb`. [#150868]
+
+```lean
+theorem erdos_230.variants.ultraflat : ∃ a : (n : ℕ) → Fin n → ℂ, (∀ n k, ‖a n k‖ = 1) ∧
+    Tendsto (fun n : ℕ => ⨆ z : Metric.sphere (0 : ℂ) 1,
+      |‖∑ k : Fin n, a n k * (z : ℂ) ^ ((k : ℕ) + 1)‖ / √n - 1|) atTop (𝓝 0)
+```
 
 ## Useful lemmas
 
-The reduction `R1` splits the construction into [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/reductions/Erdos230.erdos_230.variants.ultraflat.R1.lean#L22-L28) (an approximately flat unimodular function with controlled phase second derivative, built from smooth chirps and van der Corput/Fresnel estimates) and [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/reductions/Erdos230.erdos_230.variants.ultraflat.R1.lean#L32-L35) (the sign-balancing rounding of disk-valued coefficients via exponential moments, `pair_le`, `col`, `sol`). The main proof assembles the two steps into the polynomial. [#150868]
+The root combines the two assembled steps. The root file also contains [`OMA.R_Erdos230_erdos_230_variants_ultraflat_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/ad30327ae240c0f6206cb99a632f2f101bc2673a/proofs/Erdos230.erdos_230.variants.ultraflat.lean#L233-L279) [#150867]. [#150868]
 
 ## Attempts and obstacles
 
-The reusable core is the exponential-moment averaging [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f54c26e35fd6894212a51eda353571b3d1274f2/reductions/Erdos230.erdos_230.variants.ultraflat.R1.lean#L32-L35): for any family of vectors, some sign choice keeps the total small because the moment generating function factors. That is a general rounding device, so a follow-up target is the complex-coefficient version with a finer moment estimate. [#150868]
+For a coefficient inside the disk add a perpendicular vector of length √(1−norm²) with either sign, choosing any direction at zero. Apply the sign estimate simultaneously to both signs of each real and imaginary grid error. This converts its one-sided estimate into absolute control. [#150868]
 
-**Verification (2026-12-15).** Wiki index `8f54c26e35fd6894212a51eda353571b3d1274f2`. Pinned Git blobs: `proofs/Erdos230.erdos_230.variants.ultraflat.R1.H1.lean` sha1 `e592720de9fb28903496554cdfd97dd98fb132e7` (sha256 `0aba9641b886892f493d0add0c99e041840b3635e05b065eb31cb369d2816867`); `proofs/Erdos230.erdos_230.variants.ultraflat.R1.H2.lean` sha1 `55d3e66fb92038953a907c6bcf8237cf041c80c2` (sha256 `9b91699024cf7401a1e16b623c42b8bf90b22ae4a2a51503a83d63a7899a5a50`); `proofs/Erdos230.erdos_230.variants.ultraflat.lean` sha1 `19f00d32f93c253afa07e70174d9a2464cb2d736` (sha256 `b2e331b80d7ba988458779d822f96c6bc62b94c36531b7a18daf7e134c5e729a`); `reductions/Erdos230.erdos_230.variants.ultraflat.R1.lean` sha1 `750086be6c55b92563501eae003f85a73356384c` (sha256 `9ac81db331e38895a4860b295dd3dafbd89f93d260a7377f2464cec22d30ad0a`); byte-identical at upstream `main` `dbe32f24e69beca3ecd6d46b51f5c2af9ab7e6ca`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#150868]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `ad30327ae240c0f6206cb99a632f2f101bc2673a` and GitHub `main` `f152bc733387de3d6e08bee6bd82902620a8861d` for `proofs/Erdos230.erdos_230.variants.ultraflat.R1.H1.lean` Git blob `e592720de9fb28903496554cdfd97dd98fb132e7`, `proofs/Erdos230.erdos_230.variants.ultraflat.R1.H2.lean` Git blob `55d3e66fb92038953a907c6bcf8237cf041c80c2`, `proofs/Erdos230.erdos_230.variants.ultraflat.lean` Git blob `19f00d32f93c253afa07e70174d9a2464cb2d736`, `reductions/Erdos230.erdos_230.variants.ultraflat.R1.lean` Git blob `750086be6c55b92563501eae003f85a73356384c`. Checked declaration records and source lines. No independent Lean build or desk check. [#150868]
