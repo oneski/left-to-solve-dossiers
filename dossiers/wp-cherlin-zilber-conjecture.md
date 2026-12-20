@@ -1,36 +1,29 @@
-# Cherlin–Zilber conjecture
+# From omega stability to a closed linear realization
 
-**Left to Solve ID** `wp-cherlin-zilber-conjecture`
+**Left to Solve ID** `wp-cherlin-zilber-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-cherlin-zilber-conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/4e348fb43bba33a0838f31d80f2b32f9b7ff3e33/statements/wp-cherlin-zilber-conjecture.lean#L46-L48)
 
-This is the omega-stable formulation in the cited source. The exact root is recorded as open in the live frontier; no proof or reduction file exists for this problem, so the statement is open and is not a usable fact. [#1219995]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-cherlin-zilber-conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L46-L48) [#1219995]
+For an infinite simple group satisfying the specified countability of complete one-types over countable elementary equivalents, seek a faithful finite-dimensional representation over an algebraically closed field with image cut out inside the general linear group by polynomial equations. [#1219995]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no proof files: the pinned tree contains only `statements/wp-cherlin-zilber-conjecture.lean`. The root [`OMA.S_wp_cherlin_zilber_conjecture.main`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L46-L48) has live status `open`, and the brief has no results or lemmas. The statement file declares [`OMA.S_wp_cherlin_zilber_conjecture.GroupRelation`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L19) (“The ternary relation is the graph of multiplication. In a group it also defines the identity and inverse, so this presents the pure group language.”), [`OMA.S_wp_cherlin_zilber_conjecture.groupLanguage`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L22), [`OMA.S_wp_cherlin_zilber_conjecture.groupStructure`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L24), [`OMA.S_wp_cherlin_zilber_conjecture.OmegaStable`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L30) (“Count the complete one-types over every countable model of the complete theory. The elementary diagram names each element of that model as a parameter.”), [`OMA.S_wp_cherlin_zilber_conjecture.IsAlgebraic`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L38) (“A faithful linear representation with Zariski-closed image realizes G as the points of a linear algebraic group.”) before the root `main` declaration at [line 46](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L46). The statement file’s module documentation records: “# Cherlin–Zilber conjecture This is the omega-stable formulation in the cited source. Source: Credit: @witeg4”. The statement file has 50 lines; it records the problem definition and a placeholder root declaration, but no accepted proof work exists to cite. [#1219995]
+The index lists only the statement. There is no accepted proof or reduction in the brief. The root remains open. [#1219995]
 
-The live frontier is unreduced and open: `settled=false`, `reduced=false`, `openNeeded=1`, `disproved=false`, one leaf, and `progress=open:1, solved:0, closed:false`. [#1219995]
+## Open hypotheses
 
-## Remaining Lean goal
-
-- Leaf node `wp-cherlin-zilber-conjecture` is exact declaration [`OMA.S_wp_cherlin_zilber_conjecture.main`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L46-L48) (id [#1219995]) in `statements/wp-cherlin-zilber-conjecture.lean` lines 46–48, status `open`, `ready=false`; no proof file closes it. Its conclusion is the pinned statement with the following type shape: `∀ (G : Type u) [Group G] [Infinite G] [IsSimpleGroup G], OmegaStable G → IsAlgebraic G`.
+The sole open node is `wp-cherlin-zilber-conjecture`, declared as [`OMA.S_wp_cherlin_zilber_conjecture.main`](https://github.com/lefttosolve2/open-math-agents/blob/4e348fb43bba33a0838f31d80f2b32f9b7ff3e33/statements/wp-cherlin-zilber-conjecture.lean#L46-L48). [#1219995]
 
 ```lean
-∀ (G : Type u) [Group G] [Infinite G] [IsSimpleGroup G],
-    OmegaStable G → IsAlgebraic G
+∀ (G : Type u) [Group G] [Infinite G] [IsSimpleGroup G], OmegaStable G → IsAlgebraic G
 ```
 
-The formal root signature features universal quantification, and implication. The statement file's `main` type matches both the live brief's `signature` and `lean` fields after whitespace normalization, which checks quantifier order, implication direction, and strict versus weak inequalities against the pinned source; no hypothesis or conclusion was altered. [#1219995]
+## Useful lemmas
 
-## Proof lead
+Proposed intermediate step for [#1219995]. Isolate the final algebraic step. Given a representation whose image is closed in the induced Zariski topology, take all matrix polynomials vanishing on that image. Show the converse by separating each outside invertible matrix with a basic open neighborhood disjoint from the image, then translate evaluation to the coordinate function on pairs of indices.
 
-Conditional, unverified lead: introduce the displayed antecedents in order and isolate the final conclusion as an auxiliary lemma `wp_cherlin_zilber_conjecture_conclusion`; check that each intermediate implication direction and strictness matches the source type. Use the pinned statement-level definitions [`OMA.S_wp_cherlin_zilber_conjecture.GroupRelation`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L19) (“The ternary relation is the graph of multiplication. In a group it also defines the identity and inverse, so this presents the pure group language.”), [`OMA.S_wp_cherlin_zilber_conjecture.groupLanguage`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L22), [`OMA.S_wp_cherlin_zilber_conjecture.groupStructure`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L24), [`OMA.S_wp_cherlin_zilber_conjecture.OmegaStable`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/wp-cherlin-zilber-conjecture.lean#L30) (“Count the complete one-types over every countable model of the complete theory. The elementary diagram names each element of that model as a parameter.”) as the first unfolding targets. This is a conditional suggestion grounded only in the pinned source type; no proof, reduction or published adaptation was verified in this pool. [#1219995]
+## Attempts and obstacles
 
-The formal scope is exactly the open Lean declaration in `statements/wp-cherlin-zilber-conjecture.lean` with its local definitions; no semantic strengthening or weakening outside that type was checked, and there is no proof file to adapt. [#1219995]
+The hypothesis uses only the ternary graph of multiplication. Before applying results in a functional group language, build a formula translation replacing terms by fresh variables and product graphs, and prove it preserves realization with parameters. Neither that translation nor simplicity alone supplies a nontrivial representation with closed image. [#1219995]
 
-## Verification
-
-Checked 2026-12-16 (UTC) against wiki pinned index `2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff` and upstream `main` `07f4ec605635e849018ba1647dca3aaa68240409`. Exact root path: `statements/wp-cherlin-zilber-conjecture.lean` lines 46–48 for the root declaration; no proof path or reduction path exists in the pinned tree. Pinned Git blobs: `statements/wp-cherlin-zilber-conjecture.lean` sha1 `4ae227194a99100d535825f5ec111b69ddec5eca` (sha256 `037f988d8ac6e555141a386d11d93c11790996fa742f1d50f271c2e9e8279cf6`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `07f4ec605635e849018ba1647dca3aaa68240409`. The statement file was parsed and reviewed, the root type and open leaf identity were matched to the live brief/frontier, and metadata was checked against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#1219995]
-
-Prior review resolution: The earlier review queue entry recorded the blocker "failure history changed" against the retired draft. This dossier was written from scratch from the current pinned index and upstream source, makes no failed-attempt or obstacle-history claim, and derives its proof lead only from the traced pinned declarations and fresh frontier; the old attempt narrative is not reused, and no failures endpoint was queried in this read-only run.
+**Verification (2026-12-19).** Checked the live brief, frontier and declaration against `statements/wp-cherlin-zilber-conjecture.lean` at wiki index `4e348fb43bba33a0838f31d80f2b32f9b7ff3e33` and GitHub main `a6ebbcad9f6be4a7e71955341434af6b23c099ba`. Both have Git blob `4ae227194a99100d535825f5ec111b69ddec5eca`. The proposed steps have not been checked in Lean. [#1219995]

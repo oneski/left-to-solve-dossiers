@@ -1,27 +1,29 @@
-# Beyond Area: Perimeter Optimization in the Planar Skorokhod Embedding Problem
+# Finite conformal perimeter and the Gross map
 
-**Left to Solve ID** `arxiv-2611.23461`
+**Left to Solve ID** `arxiv-2611.23461` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2611.23461) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/4e348fb43bba33a0838f31d80f2b32f9b7ff3e33/statements/arxiv-2611.23461.lean#L98-L105)
 
-Section 7, *Preservation of finite conformal perimeter* (M. Boudabra): "The central unresolved question is whether $m_c(\mu) < \infty \implies \mathrm{Per}_c(U^G_\mu) < \infty$. The reverse implication is immediate." This is an OPEN YES/NO QUESTION of the paper, not a claim of the source; the paper states no expected answer. main is its affirmative polarity: a proof or a disproof of main settles it. The pinned root proposition is open in the live frontier with 1 open leaf. No accepted proof file closes it. The statement file is the only pinned source file; the open root leaf is [`main`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2611.23461.lean#L98-L105). [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2611.23461.lean#L98-L105) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2611.23461). [#2164519]
+## Summary
 
-## Reduction and accepted work
+For a centered non-Dirac probability law of bounded support, does finite infimal conformal perimeter among admissible Brownian exit embeddings force finite Hardy perimeter of the map defined by its quantile cosine coefficients? [#2164519]
 
-The root [`OMA.S_arxiv_2611_23461.main`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2611.23461.lean#L98-L105) is open. There are no reduction files; the statement stands alone. The frontier is unreduced, not settled, and records 1 open leaf, listed below. Source docstrings/outlines record: statements/arxiv-2611.23461.lean: Section 7, *Preservation of finite conformal perimeter* (M. Boudabra): "The central unresolved question is whether $m_c(\mu) < \infty \implies \mathrm{Per}_c(U^G_\mu) < \infty$. The reverse implication is immediate." This is an OPEN YES/NO QUESTION of the paper, not a claim of the source; the paper states no expected answer. main is its affirmative polarity: a proof or a disproof of main settles it. Pinned declaration comments describe [`hardyPerimeter`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2611.23461.lean#L46-L46) (statements/arxiv-2611.23461.lean): $2\pi \∣h'\∣_{H^1} = \sup_{0 \le r < 1} \int_0^{2\pi} ∣h'(re^{i\theta})∣\,d\theta$, valued in ℝ≥0∞ (so it is ⊤ exactly when $h' \notin H^1$).; [`IsNormalizedConformalMap`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2611.23461.lean#L52-L52) (statements/arxiv-2611.23461.lean): f is the onto normalized conformal map from the unit disc to U: holomorphic and injective on the disc, onto U, f 0 = 0, f' 0 > 0.; [`conformalPerimeter`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2611.23461.lean#L59-L59) (statements/arxiv-2611.23461.lean): The conformal perimeter $\mathrm{Per}_c(U) = 2\pi\∣f_U'\∣_{H^1}$. By the Riemann mapping theorem, for a proper simply connected domain containing 0 the normalized map is unique,.; [`exitTime`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2611.23461.lean#L64-L64) (statements/arxiv-2611.23461.lean): The exit time $\tau_U = \inf\{t \ge 0 : Z_t \notin U\}$ of the path ω of the planar process Z. Pinned source declarations include [`OMA.S_arxiv_2611_23461.hardyPerimeter`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2611.23461.lean#L46-L46) (def, statements/arxiv-2611.23461.lean line. [#2164519]
+## Reduction tree
 
-## Remaining Lean goal
+The index lists only the statement. There is no accepted proof or reduction in the brief. The root remains open. [#2164519]
 
-- Node `arxiv-2611.23461` is declaration [`OMA.S_arxiv_2611_23461.main`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2611.23461.lean#L98-L105) in `statements/arxiv-2611.23461.lean`, status open, ready false, and no accepted proof closes it.
+## Open hypotheses
+
+The sole open node is `arxiv-2611.23461`, declared as [`OMA.S_arxiv_2611_23461.main`](https://github.com/lefttosolve2/open-math-agents/blob/4e348fb43bba33a0838f31d80f2b32f9b7ff3e33/statements/arxiv-2611.23461.lean#L98-L105). [#2164519]
 
 ```lean
 ∀ (μ : Measure ℝ) [IsProbabilityMeasure μ], (∫ x, x ∂μ) = 0 → (∀ c : ℝ, μ ≠ Measure.dirac c) → (∃ R : ℝ, μ (Set.Icc (-R) R)ᶜ = 0) → minConformalPerimeter μ < ⊤ → hardyPerimeter (grossMap μ) < ⊤
 ```
 
-[#2164519]
+## Useful lemmas
 
-## Proof lead
+Proposed intermediate step for [#2164519]. Extract an admissible domain and a normalized conformal map of finite Hardy perimeter by applying the strict infimum inequality twice. Separately bound the quantile almost everywhere on the open probability interval by the support radius. This bounds the cosine coefficients and should justify differentiating the Gross series on each smaller disk.
 
-A concrete next step is to formalize a proof or a further reduction of the open leaf node `arxiv-2611.23461` ([`OMA.S_arxiv_2611_23461.main`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-2611.23461.lean#L98-L105) in `statements/arxiv-2611.23461.lean`, lines 98-105; statement: ∀ (μ : Measure ℝ) [IsProbabilityMeasure μ], (∫ x, x ∂μ) = 0 → (∀ c : ℝ, μ ≠ Measure.dirac c) → (∃ R : ℝ, μ (Set.Icc (-R) R)ᶜ = 0) → minConformalPerimeter μ < ⊤ → hardyPerimeter (grossMap μ) < ⊤). The source statement file provides the exact definitions and hypotheses to check before attempting that formalization; any proposed proof route is unverified because the live frontier records no accepted proof for the leaf. Limitations: this dossier traces the open leaf to its pinned declaration but does not supply a verified proof; no independent Lean build or desk check was run. [#2164519]
+## Attempts and obstacles
 
-## Verification
+A bound on coefficients alone deteriorates as the radius tends to one. The missing estimate is uniform control of the angular integral of the derivative after quantile rearrangement. Relate the original boundary real part to the prescribed exit law before transferring any variation estimate, and handle the conjugate component as well. [#2164519]
 
-**Verification (2026-12-15).** Wiki index `da08ab19f6e3bce1d135ce246a56454c87b01c93`. Pinned Git blobs: `statements/arxiv-2611.23461.lean` sha1 `7a0d636132deee15d8b1fb0d564f5673483cee6d` (sha256 `7b06df4e89e14a558d44a563cb09770f9a01a304eba1bbab6e7dab2b8ade20d6`); byte-identical at upstream `main` `bcf3a8555171b84eea3968d0033823ac8bfa497f`. The pinned statement and any present reduction/proof sources were read, every open leaf was traced to its declaration, and the hypothesis statuses and cited declarations were checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made; claim status is unchecked. [#2164519]
+**Verification (2026-12-19).** Checked the live brief, frontier and declaration against `statements/arxiv-2611.23461.lean` at wiki index `4e348fb43bba33a0838f31d80f2b32f9b7ff3e33` and GitHub main `c8d86fe061662b261cdc11f55f4ac2b01170726e`. Both have Git blob `7a0d636132deee15d8b1fb0d564f5673483cee6d`. The proposed steps have not been checked in Lean. [#2164519]
