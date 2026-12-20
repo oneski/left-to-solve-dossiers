@@ -8990,12 +8990,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A290837: Barker's closed form, recurrence and g.f. for the diagonal of the 2D Rule 969
 
-### [oeis-a291191](https://wiki.lefttosolve.com/api/task/oeis-a291191)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A291191: Representations of 2n+1 as x^2 + y^2 + z^2 + w^2 with 2^(x+y) + 2^(z+w) + 1 prime
-
 ### [oeis-a298799](https://wiki.lefttosolve.com/api/task/oeis-a298799)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A

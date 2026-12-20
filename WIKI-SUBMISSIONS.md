@@ -46993,7 +46993,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a291123`](dossiers/oeis-a291123.md) | Accepted | 2026-12-09T05:49:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a291123) |
 | [`oeis-a291139`](dossiers/oeis-a291139.md) | Accepted | 2026-12-09T04:56:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a291139) |
 | [`oeis-a291150`](dossiers/oeis-a291150.md) | Accepted | 2026-12-20T03:51:55.991Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a291150) |
-| [`oeis-a291191`](dossiers/oeis-a291191.md) | Accepted | 2026-12-10T09:31:48.329Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a291191) |
+| [`oeis-a291191`](dossiers/oeis-a291191.md) | Accepted | 2026-12-20T07:47:25.926Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a291191) |
 | [`oeis-a291293`](dossiers/oeis-a291293.md) | Accepted | 2026-12-09T06:19:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a291293) |
 | [`oeis-a291422`](dossiers/oeis-a291422.md) | Accepted | 2026-12-09T07:41:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a291422) |
 | [`oeis-a291437`](dossiers/oeis-a291437.md) | Accepted | 2026-12-15T04:04:26.196Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a291437) |
