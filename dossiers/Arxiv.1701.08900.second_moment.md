@@ -1,35 +1,33 @@
-# Pittel's second-moment conjecture for nearly balanced markets — second moment
+# A sublinear worker surplus does not ensure a bounded second-moment ratio
 
-**Left to Solve ID** `Arxiv.1701.08900.second_moment`
+**Left to Solve ID** `Arxiv.1701.08900.second_moment` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.1701.08900.second_moment)
 
-Pittel conjectures that if $d_n \ge 1$ and $d_n/n \to 0$, then the second moment of the number $S_n$ of stable matchings is $O((\mathbb{E}[S_n])^2)$. The bound may depend on the sequence $d_n$. The exact problem statement is marked disproved in the live frontier and is refuted by the accepted proof result. [#5124]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.1701.08900.second_moment) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L3506-L3508) [#5124]
+The proposed eventual upper bound on the second moment of the stable matching count by a constant times its squared mean fails even when the positive worker surplus divided by the number of firms tends to zero. [#5124]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Arxiv.1701.08900.second_moment.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L3506-L3508) has status `proved`. The proof file also declares [`OMA.card_first`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L45) (“**Lemma K.** Among the rankings of Fin N, exactly N! / (/T/ + 1) put a ahead of every element of T.”), [`OMA.card_last`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L112) (“Lemma K with the order reversed: a is behind every element of T.”), [`OMA.integral_I`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L131) (“Integrals over the unit interval as interval integrals.”), [`OMA.integral_I_one_sub_pow`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L135), [`OMA.integral_I_pow`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L140), [`OMA.integrable_of_continuous`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L145) (“Continuous functions on a compact space are integrable for a finite measure.”) and 138 further declarations alongside the closing result declaration at [line 3506](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L3506). The accepted proof file `proofs/Arxiv.1701.08900.second_moment.lean` has 3508 lines (namespace `OMA`) and 145 parsed declarations; the closing [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L3506-L3508) occupies lines 3506–3508. Declarations visible in the closing proof term include [`OMA.not_second_moment_general`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L3494) (source doc: “The general statement fails too: take the constant sequence d n = 1.”). The proof file’s module documentation records: “A disproof. With n firms and n + 1 workers and uniform random preferences, let S be the number of stable matchings. This file proves, for n = 16 P ^ 4 with P large, * E[S] <= 10 n / log n (OMA.expected_le), and * E[S ^ 2] >= e ^ (-75) n ^ 2 / (115200 log n) (OMA.second_moment_lower), so E[S ^ 2] / E[S] ^ 2 is unbounded and no constant C works.”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#5124]
+[`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/proofs/Arxiv.1701.08900.second_moment.lean#L3506-L3508) [#5124] refutes the imported statement directly.
 
-The live frontier is settled rather than reduced: `settled=true`, `disproved=true`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#5124]
+## Open hypotheses
 
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is disproved by [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L3506-L3508).
+No active leaf remains. The indexed result has type `¬ (type_of% @Arxiv.«1701.08900».second_moment)`. [#5124]
 
 ```lean
-∃ C : ℝ, 0 < C ∧ ∀ᶠ n : ℕ in atTop,
+theorem second_moment (d : ℕ → ℕ) (hd : ∀ n, 1 ≤ d n)
+    (hd_limit : Tendsto (fun n ↦ (d n : ℝ) / n) atTop (𝓝 0)) :
+    ∃ C : ℝ, 0 < C ∧ ∀ᶠ n : ℕ in atTop,
       secondMomentNumStableMatchings n (n + d n) ≤
         C * (expectedNumStableMatchings n (n + d n)) ^ 2
 ```
 
-The statement recorded in the brief features universal quantification, existential quantification, conjunction, non-strict inequality, and strict inequality. The accepted declaration has recorded signature `¬ (type_of% @Arxiv.«1701.08900».second_moment)`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#5124]
+## Useful lemmas
 
-## Proof lead
+The disproof specializes the universal assertion to the constant surplus one. Its ratio to market size tends to zero. The resulting bound is exactly the one-extra-worker estimate contradicted by the moment comparison in the same file. [#5124]
 
-No proof work remains for the literal statement: it is disproved by accepted [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L3506-L3508). For a nearby target, the concrete adaptation entry point is [`OMA.disproof`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L3506-L3508) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`OMA.not_second_moment_general`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Arxiv.1701.08900.second_moment.lean#L3494) (source doc: “The general statement fails too: take the constant sequence d n = 1.”); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#5124]
+## Attempts and obstacles
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Arxiv.1701.08900.second_moment.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#5124]
+When revising the hypothesis, distinguish a surplus that is merely positive from one tending to infinity. Allowing the constant to depend on the chosen sequence does not help with this particular fixed sequence. [#5124]
 
-## Verification
-
-Checked 2026-12-16 (UTC) against wiki pinned index `07ea19272ef917cd7a632e4cb2424fbea7e4c7e3`, served declaration index `8c20811c8ce5ade0fe2ae39104b9980b3e080105` and upstream `main` `4f6d50053ed2627d14336c9be9be49299e9e5e34`. Exact accepted result path: `proofs/Arxiv.1701.08900.second_moment.lean` lines 3506–3508 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Arxiv.1701.08900.second_moment.lean` sha1 `a7b6f942760bbcc8a92b2ac50aa786fefceeccb4` (sha256 `ef938177a03989d99e10bac24cc38ccbd8411f04ae34feaddd1e2a83eee8935f`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `4f6d50053ed2627d14336c9be9be49299e9e5e34`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#5124]
+**Verification (2026-12-20).** Wiki index `0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6` and GitHub main `2aa4bdddf7fbfabb853a1699c357c5280bdf7d80` agree on `proofs/Arxiv.1701.08900.second_moment.lean` at blob `a7b6f942760bbcc8a92b2ac50aa786fefceeccb4`. The statement quoted here comes from the pinned import in `FormalConjectures/Arxiv/1701.08900/SecondMoment.lean#L45-L49` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `3894517635db7f9fe12640880628b63b2a25187e`. No independent Lean build or desk check. [#5124]

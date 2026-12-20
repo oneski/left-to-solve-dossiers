@@ -1,33 +1,40 @@
-# Erdős Problem 321 — isBigO
+# An iterated-logarithm upper bound for distinct reciprocal sums
 
-**Left to Solve ID** `Erdos321.erdos_321.variants.isBigO`
+**Left to Solve ID** `Erdos321.erdos_321.variants.isBigO` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos321.erdos_321.variants.isBigO)
 
-Let $R(N)$ be the size of the largest $A\subseteq\{1, ..., N\}$ such that all sums $\sum_{n\in S} \frac{1}{n}$ are distinct for $S\subseteq A$. Find the simplest $g(N)$ such that $R(N) = O(g(N))$. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#156697]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos321.erdos_321.variants.isBigO) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L834-L842) [#156697]
+Let R(N) be the maximum size of a subset of the first N positive integers whose reciprocal subset sums are all distinct. The proposed upper scale minimizes a finite collection of iterated-logarithm bounds together with the trivial scale N. [#156697]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Erdos321.erdos_321.variants.isBigO.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L834-L842) has status `proved`. The proof file also declares [`OMA.Helpers.Valid`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L17), [`OMA.Helpers.r_eq`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L20), [`OMA.Helpers.bounded`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L30), [`OMA.Helpers.card_le_R`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L35), [`OMA.Helpers.exists_valid`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L39), [`OMA.Helpers.R_le`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L44) and 48 further declarations alongside the closing result declaration at [line 834](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L834). The accepted proof file `proofs/Erdos321.erdos_321.variants.isBigO.lean` has 844 lines (namespace `OMA.Helpers`) and 55 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L834-L842) occupies lines 834–842. Tactics appearing in that closing proof region include `intro, rw, refine, have, positivity, linarith, simpa`. Declarations visible in the closing proof term include [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L807) (source doc: “Minimize the explicit Bleicher–Erdős estimates over the available depths and the bound N.”), [`answer_bound`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L816). The proof file’s module documentation records: “Adapted from @Salofe's formalization of the Bleicher–Erdős upper bound. For an admissible set of denominators, count the subsets of its smooth part by clearing denominators, and bound the multiples of each large prime by scaling. The factorial estimate for the large primes then gives a recurrence via Abel summation.”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#156697]
-
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#156697]
-
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L834-L842).
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/proofs/Erdos321.erdos_321.variants.isBigO.lean#L834-L842) [#156697] proves the target under the explicit identification `Erdos321.erdos_321.variants.isBigO.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/proofs/Erdos321.erdos_321.variants.isBigO.lean#L807) is [#156697]
 
 ```lean
-(fun N ↦ (R N : ℝ)) =O[atTop] erdos_321.variants.isBigO.answer
+noncomputable def OMA.answer (n : ℕ) : ℝ := by
+  classical
+  let depths := (Finset.Icc 1 n).filter (fun r => ∀ i ≤ 2 * r, 1 ≤ Real.log^[i] (n : ℝ))
+  let bounds := depths.image (fun r =>
+    1 / Real.log 2 * Real.log^[r] (n : ℝ) * n / Real.log n *
+      ∏ i ∈ Finset.Icc 3 r, Real.log^[i] (n : ℝ))
+  exact (insert (n : ℝ) bounds).min' (Finset.insert_nonempty _ _)
 ```
 
-The statement recorded in the brief features equality. The accepted declaration has recorded signature `Erdos321.erdos_321.variants.isBigO.answer = OMA.answer → type_of% @Erdos321.erdos_321.variants.isBigO`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#156697]
+## Open hypotheses
 
-## Proof lead
+No active leaf remains. The indexed result has type `Erdos321.erdos_321.variants.isBigO.answer = OMA.answer → type_of% @Erdos321.erdos_321.variants.isBigO`. [#156697]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L834-L842). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L834-L842) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L807) (source doc: “Minimize the explicit Bleicher–Erdős estimates over the available depths and the bound N.”), [`answer_bound`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Erdos321.erdos_321.variants.isBigO.lean#L816); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#156697]
+```lean
+theorem erdos_321.variants.isBigO :
+    (fun N ↦ (R N : ℝ)) =O[atTop] erdos_321.variants.isBigO.answer
+```
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Erdos321.erdos_321.variants.isBigO.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#156697]
+## Useful lemmas
 
-## Verification
+The proof obtains a pointwise upper estimate by ten times the proposed minimum. Nonnegativity of R and the estimate give nonnegativity of the answer, converting the inequality to the real norm bound for big-O. [#156697]
 
-Checked 2026-12-16 (UTC) against wiki pinned index `07ea19272ef917cd7a632e4cb2424fbea7e4c7e3` and upstream `main` `8c20811c8ce5ade0fe2ae39104b9980b3e080105`. Exact accepted result path: `proofs/Erdos321.erdos_321.variants.isBigO.lean` lines 834–842 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Erdos321.erdos_321.variants.isBigO.lean` sha1 `fb6308450ace64b283ea5ce9890696d028a9a0ad` (sha256 `ff3599da6d9698ccfea761634113caa4f14ff5d67d0282e5ba3d9d9ff2317139`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `8c20811c8ce5ade0fe2ae39104b9980b3e080105`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#156697]
+## Attempts and obstacles
+
+Check admissibility of a depth r through iterate 2r before using its estimate. Inserting N makes the minimum defined even when no depth survives. The bound alone does not establish optimality of the resulting scale. [#156697]
+
+**Verification (2026-12-20).** Wiki index `0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6` and GitHub main `e9811475aebb6c9fd5feca5ca3515844e1ac8ab0` agree on `proofs/Erdos321.erdos_321.variants.isBigO.lean` at blob `fb6308450ace64b283ea5ce9890696d028a9a0ad`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/321.lean#L79-L80` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `436374b8ede02553073aec5141b380bb6575328d`. No independent Lean build or desk check. [#156697]

@@ -1,20 +1,24 @@
-# Erdős Problem 40
+# A finite profile test for unbounded sum representations
 
-**Left to Solve ID** `Erdos40.erdos_40` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos40.erdos_40) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos40.erdos_40.lean#L175-L178)
+**Left to Solve ID** `Erdos40.erdos_40` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos40.erdos_40)
 
 ## Summary
 
-At a fixed representation bound and cutoff `T`, `survivors` enumerates subsets of `{0, ..., T}` satisfying the representation cap and prefix density lower bounds. Compactness of `{0, 1}^ℕ` yields an equivalence with `Erdos40.Erdos40For g`, and filtering `profiles` to coordinatewise-maximal rows yields the finite-table criterion in `OMA.answer`. Formally the root is a conditional implication. The pinned statement is `theorem erdos_40 : {g : ℕ → ℝ | Tendsto g atTop atTop ∧ Erdos40For g} = erdos_40.answer`. The accepted solution [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos40.erdos_40.lean#L175-L178) establishes the root proposition. The accepted result is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos40.erdos_40.lean#L175-L178) in `proofs/Erdos40.erdos_40.lean`. [#165742]
+For which functions g tending to infinity does a counting function dominating √N/g(N) up to a positive constant force infinite limsup of the sum representation counts? The proposed criterion tests finite prefix counts. [#165742]
 
 ## Reduction tree
 
-The root proposition `erdos_40` is supplied by the upstream statement library named in the brief; it has no `statements/` file in the index. The accepted result [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos40.erdos_40.lean#L175-L178) states its exact type [#165742].
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/proofs/Erdos40.erdos_40.lean#L175-L178) [#165742] proves the target under the explicit identification `Erdos40.erdos_40.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/proofs/Erdos40.erdos_40.lean#L171) is [#165742]
 
-The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos40.erdos_40.lean#L175-L178) [#165742] in `proofs/Erdos40.erdos_40.lean` concludes the root directly, which is why the frontier is closed.
+```lean
+def OMA.answer : Set (ℕ → ℝ) :=
+  {g | Tendsto g atTop atTop ∧ ∀ k : ℕ, ∃ T ≥ k, ∀ p ∈ maximalProfiles k T,
+    ∃ i : Fin (T + 1), k ≤ i.val ∧ (↑(k + 1) : ℝ) * (p i : ℝ) < ‖√(i.val : ℝ) / g i.val‖}
+```
 
 ## Open hypotheses
 
-None. The frontier lists no open hypothesis for this problem, so every needed leaf has an accepted proof. [#165742]
+No active leaf remains. The indexed result has type `Erdos40.erdos_40.answer = OMA.answer → type_of% @Erdos40.erdos_40`. [#165742]
 
 ```lean
 theorem erdos_40 :
@@ -23,10 +27,10 @@ theorem erdos_40 :
 
 ## Useful lemmas
 
-The accepted file `proofs/Erdos40.erdos_40.lean` has 178 lines and uses `obtain`×14, `simp`×12, `exact`×11, `rw`×8, `omega`×7, `ext`×4 with 16 intermediate `have` step(s). Its top-level auxiliary results include `mem_survivors`, `mem_trunc`, `pairCount_trunc`, `prefixCount_trunc`. The proof term is checked against the exact root signature. Declarations available in the accepted files include [`pairCount`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos40.erdos_40.lean#L17), [`prefixCount`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos40.erdos_40.lean#L20), [`survivors`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos40.erdos_40.lean#L22), [`mem_survivors`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos40.erdos_40.lean#L27), [`trunc`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos40.erdos_40.lean#L32), [`mem_trunc`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos40.erdos_40.lean#L35). [#165742]
+The proof replaces the universal assertion by a finite obstruction condition and then tests only profiles maximal under coordinatewise comparison. Every such profile must miss the specified quota somewhere between k and the chosen horizon T. [#165742]
 
 ## Attempts and obstacles
 
-The accepted proof settles the claim. A concrete next step is to test the same argument on the neighbouring parameters recorded in the source entry and to identify which hypothesis, if dropped, breaks the proof. [#165742]
+The horizon may depend on k but must work simultaneously for all maximal profiles. Each profile can fail at its own index. To pass from maximal profiles to all profiles, extend one upward in the finite partial order and use the same failing index. [#165742]
 
-**Verification (2026-12-15).** Wiki pinned index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`, live index `4eca970a8d48e49a091e601787a953d38ed16b0b`. Pinned Git blobs: `proofs/Erdos40.erdos_40.lean` sha1 `d5576f740683229204784128c4f3ace3e730085e` (sha256 `a91329eb28eccbd55d2c2d22ef8e811809535f6faacad13bd2196ddfac5a445a`); all byte-identical at upstream `main` `990ca035d0caa5383218a5eefe5b1421950d6398`. Statement, accepted proof and reduction files read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked. [#165742]
+**Verification (2026-12-20).** Wiki index `0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6` and GitHub main `e9811475aebb6c9fd5feca5ca3515844e1ac8ab0` agree on `proofs/Erdos40.erdos_40.lean` at blob `d5576f740683229204784128c4f3ace3e730085e`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/40.lean#L52-L53` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `72eec7afb88c7d7811d3ef8b3bb597898bc1475e`. No independent Lean build or desk check. [#165742]

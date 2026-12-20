@@ -1,33 +1,34 @@
-# Erdős Problem 1182 — i
+# Edge growth in connected triangle-good graphs
 
-**Left to Solve ID** `Erdos1182.erdos_1182.parts.i`
+**Left to Solve ID** `Erdos1182.erdos_1182.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1182.erdos_1182.parts.i)
 
-Let $f(n)$ be maximal such that there is a connected graph $G$ with $n$ vertices and $f(n)$ edges such that $$R(K_3,G)= 2n-1.$$ Let $F(n)$ be maximal such that every connected graph $G$ with $n$ vertices and $\leq F(n)$ edges has $$R(K_3,G)= 2n-1.$$ Estimate $f(n)$ and $F(n)$. In particular, is it true that $F(n)/n\to \infty$? This is the first part: estimate $f(n)$. The problem is due to Burr, Erdős, Faudree, Rousseau and Schelp [BEFRS80] and appears in [Er78, p. 33]. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#116440]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1182.erdos_1182.parts.i) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L8591-L8595) [#116440]
+The maximum edge count of a connected n-vertex graph whose Ramsey number against a triangle equals 2n−1 has proposed order n to the three-halves times the square root of log n. [#116440]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Erdos1182.erdos_1182.parts.i.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L8591-L8595) has status `proved`. The proof file also declares [`E1182.RamseySet`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L115) (“The set of N such that every graph on N vertices contains a triangle or its complement contains G. By definition R(K_3, G) = sInf (RamseySet G).”), [`E1182.graphRamsey_eq_sInf`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L118), [`E1182.not_top_isContained_iff`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L122) (“A graph contains no copy of K_3 iff it is CliqueFree 3.”), [`CliqueFree3.false`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L127) (“Three pairwise adjacent vertices contradict CliqueFree 3.”), [`E1182.cliqueFree3_of_forall`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L133) (“A graph in which no three vertices are pairwise adjacent is CliqueFree 3.”), [`E1182.isContained_compl_iff`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L142) (“G is contained in the complement of C iff there is an injective map of the vertices sending edges of G to non-edges of C.”) and 448 further declarations alongside the closing result declaration at [line 8591](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L8591). The accepted proof file `proofs/Erdos1182.erdos_1182.parts.i.lean` has 8595 lines (namespace `E1182`, `TFP`, `StepAux`) and 455 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L8591-L8595) occupies lines 8591–8595. Tactics appearing in that closing proof region include `intro, rw, exact`. Declarations visible in the closing proof term include [`E1182.erdos_1182_i`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L8578), [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L8589). The proof file’s module documentation records: “# Erdős Problem 1182: the orders of magnitude of f(n) and F(n) Part (i) asks for the order of magnitude of f(n), the largest number of edges of a connected graph G on n vertices with R(K_3, G) = 2n - 1. With the definitions of FormalConjectures/ErdosProblems/1182.lean (Erdos1182.f, Erdos1182.IsTriangleGood,”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#116440]
-
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#116440]
-
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L8591-L8595).
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/proofs/Erdos1182.erdos_1182.parts.i.lean#L8591-L8595) [#116440] proves the target under the explicit identification `Erdos1182.erdos_1182.parts.i.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/proofs/Erdos1182.erdos_1182.parts.i.lean#L8589) is [#116440]
 
 ```lean
-(fun n : ℕ ↦ (f n : ℝ)) =Θ[atTop] erdos_1182.parts.i.answer
+noncomputable def OMA.answer : ℕ → ℝ := fun n : ℕ => (n : ℝ) ^ (3 / 2 : ℝ) * Real.sqrt (Real.log n)
 ```
 
-The statement recorded in the brief features equality. The accepted declaration has recorded signature `Erdos1182.erdos_1182.parts.i.answer = OMA.answer → type_of% @Erdos1182.erdos_1182.parts.i`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#116440]
+## Open hypotheses
 
-## Proof lead
+No active leaf remains. The indexed result has type `Erdos1182.erdos_1182.parts.i.answer = OMA.answer → type_of% @Erdos1182.erdos_1182.parts.i`. [#116440]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L8591-L8595). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L8591-L8595) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`E1182.erdos_1182_i`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L8578), [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/8c20811c8ce5ade0fe2ae39104b9980b3e080105/proofs/Erdos1182.erdos_1182.parts.i.lean#L8589); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#116440]
+```lean
+theorem erdos_1182.parts.i :
+    (fun n : ℕ ↦ (f n : ℝ)) =Θ[atTop] erdos_1182.parts.i.answer
+```
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Erdos1182.erdos_1182.parts.i.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#116440]
+## Useful lemmas
 
-## Verification
+The proof instantiates the two-sided growth implication f_isTheta_of_blocker with the established blockerStatement. The concluding theorem rewrites the imported answer to this same growth scale. [#116440]
 
-Checked 2026-12-16 (UTC) against wiki pinned index `07ea19272ef917cd7a632e4cb2424fbea7e4c7e3`, served declaration index `8c20811c8ce5ade0fe2ae39104b9980b3e080105` and upstream `main` `4f6d50053ed2627d14336c9be9be49299e9e5e34`. Exact accepted result path: `proofs/Erdos1182.erdos_1182.parts.i.lean` lines 8591–8595 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Erdos1182.erdos_1182.parts.i.lean` sha1 `3deeef5c75ccd5b9e08195f25f8728c3ffa98586` (sha256 `2f9f464bc4139b389a44436c14899429d577bde48b97706c2872b538b16dd263`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `4f6d50053ed2627d14336c9be9be49299e9e5e34`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#116440]
+## Attempts and obstacles
+
+Preserve the existential graph quantifier defining f. For the lower estimate one witness of the required density suffices, while the upper estimate must bound every connected graph satisfying the Ramsey equality. A threshold about all graphs of a given size is a different quantity. [#116440]
+
+**Verification (2026-12-20).** Wiki index `0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6` and GitHub main `e9811475aebb6c9fd5feca5ca3515844e1ac8ab0` agree on `proofs/Erdos1182.erdos_1182.parts.i.lean` at blob `3deeef5c75ccd5b9e08195f25f8728c3ffa98586`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/1182.lean#L108-L109` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `ae7f3251fe7b5a935ca084090bfccf6f7f076407`. No independent Lean build or desk check. [#116440]

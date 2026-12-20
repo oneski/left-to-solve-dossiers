@@ -1,39 +1,39 @@
-# Pluriclosed flow on balanced manifolds with vanishing first Chern class
+# Global pluriclosed flow and a Kähler limit
 
-**Left to Solve ID** `arxiv-2606.03176` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2606.03176) · [Pinned sources](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/statements/arxiv-2606.03176.lean#L127-L139)
+**Left to Solve ID** `arxiv-2606.03176` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2606.03176) · [`OMA.S_arxiv_2606_03176.main`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/statements/arxiv-2606.03176.lean#L127-L139) [#2135721]
 
 ## Summary
 
-The root states a long-time existence and convergence statement for the pluriclosed flow starting from a balanced Hermitian metric with exact Bismut-Ricci form, converging to a pluriclosed metric. This is Conjecture 1.2 of Fino and Vezzoni, arXiv:2606.03176. [#2135721]
+On a compact second-countable Hausdorff complex manifold admitting a balanced Hermitian metric with exact Ricci form, does every pluriclosed Hermitian initial metric admit a global pluriclosed flow converging smoothly to a Kähler metric? [#2135721]
 
 ## Reduction tree
 
-The problem is a single open Lean statement. The pinned path set is exactly `statements/arxiv-2606.03176.lean` (files: statements 1, proofs 0, reductions 0), so there is no proof or reduction file. The live frontier reports the exact open leaf node `arxiv-2606.03176` with declaration id `2135721` and declaration [`main`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/statements/arxiv-2606.03176.lean#L127-L139) [#2135721], `openNeeded=1`, `ready=0`, `reduced=false`, `settled=false`, `disproved=false` and `progress = {open: 1, solved: 0, closed: false}`.
+[`OMA.R_arxiv_2606_03176_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/reductions/arxiv-2606.03176.R1.lean#L559-L694) [#2826080] takes the 2 premises in order. The reduction handles dimension zero directly and moves the positive-dimensional manifold to a smaller universe. It combines existence with convergence for the resulting flow and transports the chartwise identities and derivative limits back. [#2135721] [#2826049] [#2826050] [#2826080]
 
 ## Open hypotheses
 
-The only open hypothesis is [`main`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/statements/arxiv-2606.03176.lean#L127-L139) [#2135721], status `open`: it is the exact proposition still to prove and not an established result. It is the frontier leaf node `arxiv-2606.03176` (declaration id `2135721`). Its pinned type is:
+`arxiv-2606.03176.R1.H1` · [`OMA.R_arxiv_2606_03176_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/reductions/arxiv-2606.03176.R1.lean#L45-L52) [#2826049]
 
 ```lean
-∀ (n : ℕ) (M : Type u) [TopologicalSpace M] [T2Space M]
-      [SecondCountableTopology M] [CompactSpace M] [ChartedSpace (Coordinates n) M]
-      [IsManifold (ComplexModel n) ω M],
-    ∀ gB g₀ : MetricData n M,
-      IsHermitianMetric gB → IsBalanced gB → HasExactRicciForm gB →
-      IsHermitianMetric g₀ → IsPluriclosed g₀ →
-      ∃ (g : ℝ → MetricData n M) (gLimit : MetricData n M),
-        IsPluriclosedFlow g₀ g ∧ IsHermitianMetric gLimit ∧
-        (∀ a, ∀ z ∈ (chartAt (Coordinates n) a).target, ∀ u v w : Coordinates n,
-          exteriorDerivative (gLimit a) z u v w = 0) ∧
-        ConvergesSmoothly g gLimit
+∀ (n : ℕ), 1 ≤ n → ∀ (M : Type) [TopologicalSpace M] [T2Space M] [SecondCountableTopology M] [CompactSpace M] [ChartedSpace (Coordinates n) M] [IsManifold (ComplexModel n) ω M], ∀ gB g₀ : MetricData n M, IsHermitianMetric gB → IsBalanced gB → HasExactRicciForm gB → IsHermitianMetric g₀ → IsPluriclosed g₀ → ∃ g : ℝ → MetricData n M, IsPluriclosedFlow g₀ g
+```
+
+`arxiv-2606.03176.R1.H2` · [`OMA.R_arxiv_2606_03176_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6/reductions/arxiv-2606.03176.R1.lean#L56-L68) [#2826050]
+
+```lean
+∀ (n : ℕ), 1 ≤ n → ∀ (M : Type) [TopologicalSpace M] [T2Space M] [SecondCountableTopology M] [CompactSpace M] [ChartedSpace (Coordinates n) M] [IsManifold (ComplexModel n) ω M], ∀ gB g₀ : MetricData n M, IsHermitianMetric gB → IsBalanced gB → HasExactRicciForm gB → IsHermitianMetric g₀ → IsPluriclosed g₀ → ∀ g : ℝ → MetricData n M, IsPluriclosedFlow g₀ g → ∃ gLimit : MetricData n M, IsHermitianMetric gLimit ∧ (∀ a, ∀ z ∈ (chartAt (Coordinates n) a).target, ∀ u v w : Coordinates n, exteriorDerivative (gLimit a) z u v w = 0) ∧ ConvergesSmoothly g gLimit
 ```
 
 ## Useful lemmas
 
-The file defines `Coordinates`, `ComplexModel`, `BilinearForm`, `Connection`, `MetricData`, `J`, `coordinateVector`, `transitionDerivative` and `IsHermitianMetric` and states the flow statement. The conjecture is a geometric flow existence result, so a proof needs parabolic regularity theory and the structure of the Bismut connection.
+Proposed steps, unverified in Lean:
+
+**H1.** Separate the initial condition and smoothness up to time zero from the equation at strictly positive times. A continuation argument would need local existence in compatible charts and estimates preventing degeneration of the Hermitian form at finite time. Uniqueness of the Bismut connection alone supplies neither. [#2826049]
+
+**H2.** For an arbitrary flow satisfying the definition, seek an integrable bound on the time derivative in every spatial derivative norm on compact chart subsets. This would give a Cauchy criterion for the whole trajectory. Positivity of the limit and vanishing exterior derivative require additional estimates. [#2826050]
 
 ## Attempts and obstacles
 
-No proof is pinned, and the conjecture is the paper's own. A solver should treat the pinned statement as the target; the analytic ingredients are a short-time existence theorem for the pluriclosed flow and a monotonicity formula, neither of which is in the pinned file.
+The reduction is conditional. The brief lists no reuse candidate for the remaining goals. [#2135721] [#2826049] [#2826050] [#2826080]
 
-**Verification (2026-12-15).** Wiki index at selection `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`, live index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`, declaration served index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `statements/arxiv-2606.03176.lean` sha1 `b04f5e6dd53de9cd98bc9173278ab52dfbf427c5`. File sha256: `statements/arxiv-2606.03176.lean` sha256 `8976f8ee716c2bda51aed3d96feee936e04af143692fefbf7665e212da2ffac9`. Every relevant path was byte-identical in the pinned index, the served declaration index and upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The live dossier endpoint returned a genuine 404 and the brief and frontier were read live with the exact declarations cited above. Claim status was unchecked; no independent Lean build or desk check was run and no wiki write was made.
+**Verification (2026-12-20).** Checked brief, frontier and declarations at wiki index `0f6ec1fa0ce72e2475682c2fb8c9a2ad11e610c6` against GitHub main `2aa4bdddf7fbfabb853a1699c357c5280bdf7d80`. Both trees contain `reductions/arxiv-2606.03176.R1.lean` (blob `389c81469030a437c45d318e4c1fd1b5169c5050`), `statements/arxiv-2606.03176.lean` (blob `b04f5e6dd53de9cd98bc9173278ab52dfbf427c5`). No independent Lean build. [#2135721] [#2826049] [#2826050] [#2826080]
