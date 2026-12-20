@@ -5874,12 +5874,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1119
 
-### [Erdos25.erdos_25](https://wiki.lefttosolve.com/api/task/Erdos25.erdos_25)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 25: Logarithmic density of size-dependent congruences
-
 ### [Erdos288.erdos_288.variants.exists_k_gt_2](https://wiki.lefttosolve.com/api/task/Erdos288.erdos_288.variants.exists_k_gt_2)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
