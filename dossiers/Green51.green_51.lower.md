@@ -1,25 +1,31 @@
-# A linear lower bound for the guaranteed coset dimension
+# Linear-dimensional cosets in dense binary sumsets
 
-**Left to Solve ID** `Green51.green_51.lower` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green51.green_51.lower) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Green51.green_51.lower.lean#L182-L233)
+**Left to Solve ID** `Green51.green_51.lower` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green51.green_51.lower) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/3d663341dc55aefac6beb93140e8283deeeef371/proofs/Green51.green_51.lower.lean#L182-L233)
 
 ## Summary
 
-For every 0 < alpha <= 1 there is c > 0 such that for all sufficiently large n the guaranteed maximum coset dimension is at least c n. The accepted proof establishes the linear lower bound. [#230678]
+Fix a density α in (0,1]. In all sufficiently large binary vector spaces of dimension n, every set A of density at least α has a coset of dimension at least c n in A + A for some positive c depending only on α. [#230678]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Green51.green_51.lower.lean#L182-L233) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#230678]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/3d663341dc55aefac6beb93140e8283deeeef371/proofs/Green51.green_51.lower.lean#L182-L233) establishes `type_of% @Green51.green_51.lower` directly via `OMA.solution`. The frontier has no intermediate reductions. [#230678]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e5edf07a5932fdf3ea21795c4e626a1bfbe514d6/proofs/Green51.green_51.lower.lean#L182-L233). [#230678]
+None. The settled declaration is in `FormalConjectures/GreensOpenProblems/51.lean#L61-L63` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `fc022c8a408e758de72fbc6f062aeddd69de8054`. [#230678]
+
+```lean
+theorem green_51.lower :
+    ∀ (α : ℝ), 0 < α → α ≤ 1 →
+    ∃ c > 0, ∀ᶠ (n : ℕ) in atTop, c * (n : ℝ) ≤ guaranteedMaxCosetDim n α
+```
 
 ## Useful lemmas
 
-The proof uses the structure of sumsets in the relevant group and a dimension argument to force a large coset inside A + A. The result is stated as the eventual linear lower bound with no reductions. [#230678]
+Choose t with (1 − α/2)^t below one half and put B = t + 1. Applying `iter_rest` with n − ⌊n/B⌋ steps leads to the integer lower bound ⌊n/B⌋ for the infimum. For n ≥ 2B the proof converts this to n/(2B). [#230678]
 
 ## Attempts and obstacles
 
-The constant c depends on alpha but is not explicit. Extract its dependence from the dimension argument, and compare with the upper bounds; the coset construction is the object to analyse. [#230678]
+Keep the integer estimate when computing an explicit threshold for a fixed density. For α = 1/2 verify (3/4)^3 < 1/2 and specialize the argument to B = 4. [#230678]
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Green51.green_51.lower.lean` sha1 `d2f82a0a0dc8075e951b8939397a8e42a6402e63` (sha256 `c5db41873797ea415722d51625aba71363668e199e6e2632aa9a1a618291f899`); byte-identical at upstream `main` `4eca970a8d48e49a091e601787a953d38ed16b0b`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#230678]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `3d663341dc55aefac6beb93140e8283deeeef371` and GitHub `main` `0acaea864e4439e52d82744ec5ac0714a13449dc` for `proofs/Green51.green_51.lower.lean` Git blob `d2f82a0a0dc8075e951b8939397a8e42a6402e63`. Checked declaration records and source lines. No independent Lean build or desk check. [#230678]
