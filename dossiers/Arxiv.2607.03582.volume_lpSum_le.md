@@ -1,33 +1,32 @@
-# Corollary 29 (Fradelizi-Manui-Meyer-Ndiaye, 2026).
+# A planar volume bound for a symmetric convex body
 
-**Left to Solve ID** `Arxiv.2607.03582.volume_lpSum_le`
+**Left to Solve ID** `Arxiv.2607.03582.volume_lpSum_le` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2607.03582.volume_lpSum_le) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/57310b0a4fa4c29db0ec1cc92390fc68cbb9373e/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1094-L1104)
 
-**Corollary 29 (Fradelizi-Manui-Meyer-Ndiaye, 2026).** For a planar convex body $K$ with a centre of symmetry containing the origin and $p > 1$, $$/K \oplus_p -K/ \leq \left(\frac{2\Gamma(1+1/q)^2}{\Gamma(1+2/q)} + 2\right)/K/,$$ where $q$ is the Hölder conjugate of $p$. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#6685]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2607.03582.volume_lpSum_le) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1094-L1104) [#6685]
+For a compact convex planar body with interior, a center of symmetry and membership of the origin, the Lᵖ sum of K and −K has area at most the stated constant times the area of K. [#6685]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Arxiv.2607.03582.volume_lpSum_le.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1094-L1104) has status `proved`. The proof file also declares [`LpRogersShephardLean4Web.translate`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L19) (“Translation written as an image, to keep all subsequent set identities explicit.”), [`LpRogersShephardLean4Web.slice`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L23) (“The one-parameter Minkowski slice from Lemma 5.3 of arXiv:2607.20387.”), [`LpRogersShephardLean4Web.weightedSlice`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L28) (“The two-body weighted slice.”), [`LpRogersShephardLean4Web.parameterBody`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L33) (“The parameter-body presentation of the Firey sum.”), [`LpRogersShephardLean4Web.supportFunctionE`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L38), [`LpRogersShephardLean4Web.lpSumE`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L43) (“Generic half-space definition of the Firey L_p sum.”) and 56 further declarations alongside the closing result declaration at [line 1094](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1094). The accepted proof file `proofs/Arxiv.2607.03582.volume_lpSum_le.lean` has 1104 lines (namespace `LpRogersShephardLean4Web`) and 63 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1094-L1104) occupies lines 1094–1104. Tactics appearing in that closing proof region include `intro, have, norm_num, linarith, rw, exact`. Declarations visible in the closing proof term include [`LpRogersShephardLean4Web.conjecture4_proved`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1069), [`LpRogersShephardLean4Web.symmetricRSConstant_two_eq_rsConstant`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1080). The proof file’s module documentation records: “## The centered-slice algebra used by both proofs”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#6685]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57310b0a4fa4c29db0ec1cc92390fc68cbb9373e/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1094-L1104) establishes `type_of% @Arxiv.«2607.03582».volume_lpSum_le` directly via `OMA.solution`. The frontier has no intermediate reductions. [#6685]
 
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#6685]
+## Open hypotheses
 
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1094-L1104).
+None. The brief omits the theorem text. The declaration below comes from the pinned import. The settled declaration is in `FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean#L75-L78` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `538bcac26a400c09fed5c4fe4d53e7e86f07bb8a`. [#6685]
 
 ```lean
-volume (lpSum p K (-K)) ≤ ENNReal.ofReal (rsConstant q) * volume K
+theorem volume_lpSum_le (K : Set ℝ²) (hK : Convex ℝ K) (hKc : IsCompact K)
+    (hKi : (interior K).Nonempty) (hsym : HasCentreOfSymmetry K) (h0 : (0 : ℝ²) ∈ K)
+    (p q : ℝ) (hp : 1 < p) (hq : 1 / p + 1 / q = 1) :
+    volume (lpSum p K (-K)) ≤ ENNReal.ofReal (rsConstant q) * volume K
 ```
 
-The statement recorded in the brief features non-strict inequality. The accepted declaration has recorded signature `type_of% @Arxiv.«2607.03582».volume_lpSum_le`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#6685]
+## Useful lemmas
 
-## Proof lead
+The proof specializes the symmetric inequality to dimension two. It derives positivity of q from the reciprocal relation and rewrites the general constant as the planar expression involving Gamma. [#6685]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1094-L1104). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1094-L1104) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`LpRogersShephardLean4Web.conjecture4_proved`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1069), [`LpRogersShephardLean4Web.symmetricRSConstant_two_eq_rsConstant`](https://github.com/lefttosolve2/open-math-agents/blob/07ea19272ef917cd7a632e4cb2424fbea7e4c7e3/proofs/Arxiv.2607.03582.volume_lpSum_le.lean#L1080); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#6685]
+## Attempts and obstacles
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Arxiv.2607.03582.volume_lpSum_le.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#6685]
+Do not identify the center with zero. If the center is c, symmetry gives −K=K−2c. The origin assumption ensures nonnegative support values, while the center controls the translation between the two bodies. [#6685]
 
-## Verification
-
-Checked 2026-12-16 (UTC) against wiki pinned index `07ea19272ef917cd7a632e4cb2424fbea7e4c7e3` and upstream `main` `8c20811c8ce5ade0fe2ae39104b9980b3e080105`. Exact accepted result path: `proofs/Arxiv.2607.03582.volume_lpSum_le.lean` lines 1094–1104 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Arxiv.2607.03582.volume_lpSum_le.lean` sha1 `4107c1299ecd46b4413a7aefac0703549065e495` (sha256 `1bdc3edb194172044a1e89982d2b4c9f6f7ce8ae70b10ab8a73405ab79fdd2d1`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `8c20811c8ce5ade0fe2ae39104b9980b3e080105`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#6685]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `57310b0a4fa4c29db0ec1cc92390fc68cbb9373e` and GitHub `main` `014993e344610b4684d8738fc1de4aa3fd974d5d` for `proofs/Arxiv.2607.03582.volume_lpSum_le.lean` Git blob `4107c1299ecd46b4413a7aefac0703549065e495`. Checked declaration records and source lines. No independent Lean build or desk check. [#6685]

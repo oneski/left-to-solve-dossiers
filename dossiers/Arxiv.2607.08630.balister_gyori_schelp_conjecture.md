@@ -1,20 +1,18 @@
-# The Balister–Győri–Schelp conjecture
+# Pairing binary vectors with prescribed sums
 
-**Left to Solve ID** `Arxiv.2607.08630.balister_gyori_schelp_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2607.08630.balister_gyori_schelp_conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L6563-L6565)
+**Left to Solve ID** `Arxiv.2607.08630.balister_gyori_schelp_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2607.08630.balister_gyori_schelp_conjecture) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/57310b0a4fa4c29db0ec1cc92390fc68cbb9373e/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L6563-L6565)
 
 ## Summary
 
-Shared definitions and core lemmas for the proof of the Balister–Győri–Schelp conjecture following Aryeh Lev Zabokritskiy (arXiv:2611.32557). Formally the root is a conditional implication. The pinned statement is `theorem balister_gyori_schelp_conjecture (s : ℕ) (hs : 2 ≤ s) (v : Fin (2 ^ (s - 1)) → 𝔽₂ s) (hv_nonzero : ∀ i, v i ≠ 0) (hv_sum : ∑ i, v i = 0) : ∃ e : Fin (2 ^ (s - 1)) × Fin 2 ≃ 𝔽₂ s, ∀ i, e (i, 0) + e (i, 1) = v i`. The accepted solution [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L6563-L6565) establishes the root proposition. The accepted result is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L6563-L6565) in `proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean`. [#2558986]
+In dimension s at least two, a zero-sum list of 2^(s−1) nonzero binary vectors can be realized as the sums of disjoint pairs covering the entire vector space. [#2558986]
 
 ## Reduction tree
 
-The root proposition `balister_gyori_schelp_conjecture` is supplied by the upstream statement library named in the brief; it has no `statements/` file in the index. The accepted result [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L6563-L6565) states its exact type [#2558986].
-
-The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L6563-L6565) [#2558986] in `proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean` concludes the root directly, which is why the frontier is closed.
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57310b0a4fa4c29db0ec1cc92390fc68cbb9373e/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L6563-L6565) establishes `type_of% @Arxiv.«2607.08630».balister_gyori_schelp_conjecture` directly via `OMA.solution`. The frontier has no intermediate reductions. [#2558986]
 
 ## Open hypotheses
 
-None. The frontier lists no open hypothesis for this problem, so every needed leaf has an accepted proof. [#2558986]
+None. The settled declaration is in `FormalConjectures/Arxiv/2607.08630/BalisterGyoriSchelp.lean#L45-L50` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `096cc09a6e24e8242b055e5237f450711c29d20c`. [#2558986]
 
 ```lean
 theorem balister_gyori_schelp_conjecture (s : ℕ) (hs : 2 ≤ s)
@@ -27,10 +25,10 @@ theorem balister_gyori_schelp_conjecture (s : ℕ) (hs : 2 ≤ s)
 
 ## Useful lemmas
 
-The accepted file `proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean` has 6565 lines and uses `rw`×891, `exact`×599, `simp`×549, `rfl`×368, `rcases`×242, `refine`×225 with 1081 intermediate `have` step(s). Its top-level auxiliary results include `zz05`, `zz0g`, `zz0r`, `zz0y`. The proof term is checked against the exact root signature. Declarations available in the accepted files include [`dot2`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L16), [`symp`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L19), [`sign2`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L22), [`zz05`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L25), [`zz0g`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L28), [`zz0r`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean#L33). [#2558986]
+The proof transfers the data to a linear model and uses separate coefficient estimates for proper nonempty subsets and for the full set. It transports the resulting endpoint equivalence back through the inverse linear equivalence. [#2558986]
 
 ## Attempts and obstacles
 
-The accepted proof settles the claim. A concrete next step is to test the same argument on the neighbouring parameters recorded in the source entry and to identify which hypothesis, if dropped, breaks the proof. [#2558986]
+Check the zero-sum necessity by adding all pairs. Each coordinate is one in exactly 2^(s−1) vectors, an even number. For sufficiency keep the pair index even when two requested sums coincide, since the endpoint equivalence must use distinct vertices. [#2558986]
 
-**Verification (2026-12-15).** Wiki pinned index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`, live index `8f54c26e35fd6894212a51eda353571b3d1274f2`. Pinned Git blobs: `proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean` sha1 `f234204e0eda4be1a4dcdcddca6857488aca2e72` (sha256 `cdff822b8f7920f711b7109342b344841bf2ac072e31fffcea99779cf928dbf0`); all byte-identical at upstream `main` `b58d73e55d7adf2218656b76f4d2f8370f756f24`. Statement, accepted proof and reduction files read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked. [#2558986]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `57310b0a4fa4c29db0ec1cc92390fc68cbb9373e` and GitHub `main` `a3749d8ccc00b7f2bb2a11792b3ce3f49bf343c2` for `proofs/Arxiv.2607.08630.balister_gyori_schelp_conjecture.lean` Git blob `f234204e0eda4be1a4dcdcddca6857488aca2e72`. Checked declaration records and source lines. No independent Lean build or desk check. [#2558986]

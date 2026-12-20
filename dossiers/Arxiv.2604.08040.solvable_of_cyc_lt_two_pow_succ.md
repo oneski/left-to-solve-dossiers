@@ -1,33 +1,30 @@
-# Theorem 4.2.
+# Solvability from the cyclic subgroup count
 
-**Left to Solve ID** `Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ`
+**Left to Solve ID** `Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/57310b0a4fa4c29db0ec1cc92390fc68cbb9373e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L1425-L1428)
 
-**Theorem 4.2.** Below $2^{t+1}$ cyclic subgroups, the group is supersolvable. Stated here as solvability, which supersolvability implies, since Mathlib does not currently have a standalone IsSupersolvable class. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#2136573]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L1425-L1428) [#2136573]
+A finite group with fewer than 2^(r+1) cyclic subgroups is solvable, where r counts the distinct prime divisors of the group order. [#2136573]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L1425-L1428) has status `proved`. The proof file also declares [`powEqOneEquivSigma`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L19), [`card_pow_eq_one_mul_coprime`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L99), [`card_pow_eq_one_eq_of_conj`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L106), [`card_stabilizer_conjAct`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L148), [`card_orbit_mul_centralizer`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L172), [`dvd_pow_sub_of_dvd_mul`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L179) and 16 further declarations alongside the closing result declaration at [line 1425](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L1425). The accepted proof file `proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean` has 1428 lines (the root namespace) and 23 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L1425-L1428) occupies lines 1425–1428. Tactics appearing in that closing proof region include `intro, have`. Declarations visible in the closing proof term include [`isZGroup_of_cyc_lt_two_pow_succ`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L1019). The proof file’s module documentation records: “Proof of Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#2136573]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57310b0a4fa4c29db0ec1cc92390fc68cbb9373e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L1425-L1428) establishes `type_of% @Arxiv.«2604.08040».solvable_of_cyc_lt_two_pow_succ` directly via `OMA.solution`. The frontier has no intermediate reductions. [#2136573]
 
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#2136573]
+## Open hypotheses
 
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L1425-L1428).
+None. The brief omits the theorem text. The declaration below comes from the pinned import. The surrounding declaration is `variable (G : Type*) [Group G] [Fintype G]`. The settled declaration is in `FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean#L101-L102` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `1e550d057a233fb21fff1c3da0ee45e9220448fd`. [#2136573]
 
 ```lean
-Group.IsSolvable G
+theorem solvable_of_cyc_lt_two_pow_succ (h : cyc G < 2 ^ (numPrimeFactors G + 1)) :
+    Group.IsSolvable G
 ```
 
-The statement recorded in the brief features a single closed Lean proposition. The accepted declaration has recorded signature `type_of% @Arxiv.«2604.08040».solvable_of_cyc_lt_two_pow_succ`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#2136573]
+## Useful lemmas
 
-## Proof lead
+The proof first obtains the Z-group property from the strict counting inequality. It then uses the solvability instance available for such groups. [#2136573]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L1425-L1428). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L1425-L1428) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`isZGroup_of_cyc_lt_two_pow_succ`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean#L1019); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#2136573]
+## Attempts and obstacles
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#2136573]
+When applying the result, count each cyclic subgroup once, including the trivial subgroup. The exponent uses the cardinality of the prime-factor set of the order, so repeated prime powers contribute only once. [#2136573]
 
-## Verification
-
-Checked 2026-12-16 (UTC) against wiki pinned index `3360c7e7a65e92b92666c4a756f54eaea3e24d8e` and upstream `main` `ec4db689dacfd1e718e640d86986b2e021514529`. Exact accepted result path: `proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean` lines 1425–1428 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean` sha1 `d84244f36dabf3454c54649ac05a33bb3248c7ed` (sha256 `b55b23774177418f22e88d655b28a24d6854abf6384adc3df6ce6eca42a52502`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `ec4db689dacfd1e718e640d86986b2e021514529`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#2136573]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `57310b0a4fa4c29db0ec1cc92390fc68cbb9373e` and GitHub `main` `a3749d8ccc00b7f2bb2a11792b3ce3f49bf343c2` for `proofs/Arxiv.2604.08040.solvable_of_cyc_lt_two_pow_succ.lean` Git blob `d84244f36dabf3454c54649ac05a33bb3248c7ed`. Checked declaration records and source lines. No independent Lean build or desk check. [#2136573]

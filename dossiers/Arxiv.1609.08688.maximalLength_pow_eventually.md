@@ -1,33 +1,31 @@
-# The length of an $s$-increasing sequence of $r$-tuples — maximalLength pow eventually
+# Eventual lower exponents for increasing triples
 
-**Left to Solve ID** `Arxiv.1609.08688.maximalLength_pow_eventually`
+**Left to Solve ID** `Arxiv.1609.08688.maximalLength_pow_eventually` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.1609.08688.maximalLength_pow_eventually) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/57310b0a4fa4c29db0ec1cc92390fc68cbb9373e/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L161-L211)
 
-Moreover, for every $\beta < \alpha$ and all sufficiently large $m$ we have $F(m) \geq m^{\beta}$. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#2650755]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.1609.08688.maximalLength_pow_eventually) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L161-L211) [#2650755]
+For the maximal length F of lists increasing pairwise in at least two of three coordinates, suppose F(n)=nᵉ at a fixed n>1. Every exponent b<e then gives F(m)≥mᵇ for all sufficiently large m. [#2650755]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L161-L211) has status `proved`. The proof file also declares [`q0`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L15), [`q1`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L46), [`q2`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L55), [`q3`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L60), [`q4`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L67), [`q5₂_left`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L70) and 6 further declarations alongside the closing result declaration at [line 161](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L161). The accepted proof file `proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean` has 211 lines (the root namespace) and 13 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L161-L211) occupies lines 161–211. Tactics appearing in that closing proof region include `intro, have, exact_mod_cast, linarith, simpa, rw, obtain, refine, push_cast, trans`. Declarations visible in the closing proof term include [`q3`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L60), [`q10`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L149). The proof file’s module documentation records: “# Proof of maximalLength_pow_eventually Original formalization by @mattdorman. This shortening factors the coordinate order argument and uses the standard real-power identities and inverse-threshold equivalence.”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#2650755]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57310b0a4fa4c29db0ec1cc92390fc68cbb9373e/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L161-L211) establishes `type_of% @Arxiv.«1609.08688».maximalLength_pow_eventually` directly via `OMA.solution`. The frontier has no intermediate reductions. [#2650755]
 
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#2650755]
+## Open hypotheses
 
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L161-L211).
+None. The brief omits the theorem text. The declaration below comes from the pinned import. The settled declaration is in `FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean#L292-L294` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `303640071d591f7d45f594fed90a4c832519b5dc`. [#2650755]
 
 ```lean
-∀ᶠ m : ℕ in Filter.atTop, (m : ℝ) ^ b ≤ F m
+theorem maximalLength_pow_eventually {n : ℕ} {e : ℝ} (hn : 1 < n) (h : F n = (n : ℝ) ^ e)
+    {b : ℝ} (hb : b < e) :
+    ∀ᶠ m : ℕ in Filter.atTop, (m : ℝ) ^ b ≤ F m
 ```
 
-The statement recorded in the brief features universal quantification, and non-strict inequality. The accepted declaration has recorded signature `type_of% @Arxiv.«1609.08688».maximalLength_pow_eventually`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#2650755]
+## Useful lemmas
 
-## Proof lead
+The proof uses monotonicity and the product bound on powers of n. It chooses a threshold so m raised to e−b dominates the fixed loss nᵉ, then cancels that positive factor. [#2650755]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L161-L211). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L161-L211) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`q3`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L60), [`q10`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean#L149); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#2650755]
+## Attempts and obstacles
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#2650755]
+Choose k with nᵏ≤m<nᵏ⁺¹. The product construction gives F(m)≥(nᵏ)ᵉ. Since e is nonnegative, moving to the upper endpoint loses at most nᵉ. The strict gap between b and e absorbs this loss. [#2650755]
 
-## Verification
-
-Checked 2026-12-16 (UTC) against wiki pinned index `2d7e08e8f496e94fa5c41b790fac2a1101818efc` and upstream `main` `bb053066b60d23cca74093468881e8f01611d39e`. Exact accepted result path: `proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean` lines 161–211 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean` sha1 `a81d8de66931900c130e9fe8346a38dc763910f1` (sha256 `7c02f5ce92fadb49386e4195313a83d440f62c92015b3ba19733af4d13674a55`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `bb053066b60d23cca74093468881e8f01611d39e`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#2650755]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `57310b0a4fa4c29db0ec1cc92390fc68cbb9373e` and GitHub `main` `014993e344610b4684d8738fc1de4aa3fd974d5d` for `proofs/Arxiv.1609.08688.maximalLength_pow_eventually.lean` Git blob `a81d8de66931900c130e9fe8346a38dc763910f1`. Checked declaration records and source lines. No independent Lean build or desk check. [#2650755]
