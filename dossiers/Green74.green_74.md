@@ -1,20 +1,25 @@
-# Ben Green's Open Problem 74
+# The largest grid subset with no five coplanar points
 
-**Left to Solve ID** `Green74.green_74` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green74.green_74) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Green74.green_74.lean#L212-L256)
+**Left to Solve ID** `Green74.green_74` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green74.green_74)
 
 ## Summary
 
-An exact inclusion-exclusion formula for the extremal size. Formally the root is an equality claim. The pinned statement is `theorem green_74 : ∀ d N : ℕ, maxNoFiveCoplanar d N = green_74.answer d N`. The accepted solution [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Green74.green_74.lean#L212-L256) establishes the root proposition. The accepted result is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Green74.green_74.lean#L212-L256) in `proofs/Green74.green_74.lean`. [#2086288]
+In the d-dimensional grid with coordinates from one to N, maximize the number of points with no five contained in an affine subspace of dimension at most two over the reals. [#2086288]
 
 ## Reduction tree
 
-The root proposition `green_74` is supplied by the upstream statement library named in the brief; it has no `statements/` file in the index. The accepted result [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Green74.green_74.lean#L212-L256) states its exact type [#2086288].
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/proofs/Green74.green_74.lean#L212-L256) [#2086288] proves the target under the explicit identification `Green74.green_74.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/proofs/Green74.green_74.lean#L205) is [#2086288]
 
-The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Green74.green_74.lean#L212-L256) [#2086288] in `proofs/Green74.green_74.lean` concludes the root directly, which is why the frontier is closed.
+```lean
+def OMA.answer : ℕ → ℕ → ℕ := fun d N ↦
+  let G := OMA.grid d N
+  let b := 2 ^ G.card + 1
+  Nat.log b (OMA.sieve G (OMA.forbidden G) b).toNat
+```
 
 ## Open hypotheses
 
-None. The frontier lists no open hypothesis for this problem, so every needed leaf has an accepted proof. [#2086288]
+No active leaf remains. The indexed result has type `Green74.green_74.answer = OMA.answer → type_of% @Green74.green_74`. [#2086288]
 
 ```lean
 theorem green_74 : ∀ d N : ℕ, maxNoFiveCoplanar d N = green_74.answer d N
@@ -22,10 +27,10 @@ theorem green_74 : ∀ d N : ℕ, maxNoFiveCoplanar d N = green_74.answer d N
 
 ## Useful lemmas
 
-The accepted file `proofs/Green74.green_74.lean` has 256 lines and uses `rw`×32, `exact`×19, `rfl`×18, `simp`×18, `refine`×9, `obtain`×7 with 33 intermediate `have` step(s). Its top-level auxiliary results include `gram_zero_iff`, `gram_diffs`, `flat_iff`, `prod_indicator`. The proof term is checked against the exact root signature. Declarations available in the accepted files include [`Point`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Green74.green_74.lean#L12), [`grid`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Green74.green_74.lean#L14), [`diffs`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Green74.green_74.lean#L17), [`flat`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Green74.green_74.lean#L20), [`forbidden`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Green74.green_74.lean#L28), [`sieve`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Green74.green_74.lean#L31). [#2086288]
+The sieve counts subsets avoiding all forbidden five-point configurations, weighted by powers of a base greater than the number of grid subsets. A maximizing subset supplies the lower power bound. Bounding each contribution by that same power and using the strict bound on the family size gives the next power as a strict upper bound. [#2086288]
 
 ## Attempts and obstacles
 
-The accepted proof settles the claim. A concrete next step is to test the same argument on the neighbouring parameters recorded in the source entry and to identify which hypothesis, if dropped, breaks the proof. [#2086288]
+For a finite coplanarity test subtract one of the five points from the other four and check that their rank is at most two. To use integer minors prove that vanishing of every three-row by three-column minor agrees with this rank condition after casting to the reals. [#2086288]
 
-**Verification (2026-12-15).** Wiki pinned index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`, live index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/Green74.green_74.lean` sha1 `0219e50fc5ffc12e1f269ce8ad7e81361b84fe8b` (sha256 `a983497ae965e4d23f0272f0f5fccc22d59d6a8c30dd42432afcbc49b4d5c26d`); all byte-identical at upstream `main` `b58d73e55d7adf2218656b76f4d2f8370f756f24`. Statement, accepted proof and reduction files read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked. [#2086288]
+**Verification (2026-12-20).** Wiki index `b992a8cc9d0182269e71b6596b3d4ef432a9d0e2` and GitHub main `4f4c5d96e295feba4422ecedcfa9b42ef09fc59c` agree on `proofs/Green74.green_74.lean` at blob `0219e50fc5ffc12e1f269ce8ad7e81361b84fe8b`. The statement quoted here comes from the pinned import in `FormalConjectures/GreensOpenProblems/74.lean#L73-L73` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `6a6ecd828de9b3274c4c961d97591dd41766b491`. No independent Lean build or desk check. [#2086288]

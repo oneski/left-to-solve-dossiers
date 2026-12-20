@@ -1,33 +1,34 @@
-# Erdős Problem 691
+# A criterion for density one of a set of multiples
 
-**Left to Solve ID** `Erdos691.erdos_691`
+**Left to Solve ID** `Erdos691.erdos_691` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos691.erdos_691)
 
-Given $A \subseteq \mathbb{N}$, let $M_A = \{n \geq 1 : a \mid n \text{ for some } a \in A\}$. Find a necessary and sufficient condition on $A$ for $M_A$ to have density $1$. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#191844]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos691.erdos_691) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4252-L4259) [#191844]
+For a set A of natural numbers, the positive integers divisible by some member of A have density one exactly when A meets some level of every admissible test. [#191844]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Erdos691.erdos_691.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4252-L4259) has status `proved`. The proof file also declares [`OMA.E691.DensityToDirichlet.countUpTo`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L32), [`OMA.E691.DensityToDirichlet.densSeq`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L35), [`OMA.E691.DensityToDirichlet.HasNatDensity`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L37), [`OMA.E691.DensityToDirichlet.coeff`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L39), [`OMA.E691.DensityToDirichlet.countingFn`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L42), [`OMA.E691.DensityToDirichlet.err`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L44) and 290 further declarations alongside the closing result declaration at [line 4252](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4252). The accepted proof file `proofs/Erdos691.erdos_691.lean` has 4259 lines (namespace `OMA.E691`, `DensityToDirichlet`, `OMA.E691.Adaptive`) and 297 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4252-L4259) occupies lines 4252–4259. Tactics appearing in that closing proof region include `intro, rw, funext, apply, exact, symm`. Declarations visible in the closing proof term include [`OMA.E691.Adaptive.erdos691`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4169), [`OMA.E691.Bridge.multiples_eq`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4182), [`OMA.E691.Bridge.density_iff`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4220), [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4250).  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#191844]
-
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#191844]
-
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4252-L4259).
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054/proofs/Erdos691.erdos_691.lean#L4252-L4259) [#191844] proves the target under the explicit identification `Erdos691.erdos_691.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054/proofs/Erdos691.erdos_691.lean#L4250) is [#191844]
 
 ```lean
-erdos_691.answer = fun A ↦ (multiples A).HasDensity 1
+noncomputable def OMA.answer : Set ℕ → Prop := fun A => OMA.E691.Adaptive.MeetsEveryTest A
 ```
 
-The statement recorded in the brief features equality. The accepted declaration has recorded signature `Erdos691.erdos_691.answer = OMA.answer → type_of% @Erdos691.erdos_691`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#191844]
+## Open hypotheses
 
-## Proof lead
+No active leaf remains. The indexed result has type `Erdos691.erdos_691.answer = OMA.answer → type_of% @Erdos691.erdos_691`. [#191844]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4252-L4259). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4252-L4259) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`OMA.E691.Adaptive.erdos691`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4169), [`OMA.E691.Bridge.multiples_eq`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4182), [`OMA.E691.Bridge.density_iff`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos691.erdos_691.lean#L4220); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#191844]
+```lean
+theorem erdos_691 :
+    erdos_691.answer = fun A ↦ (multiples A).HasDensity 1
+```
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Erdos691.erdos_691.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#191844]
+## Useful lemmas
 
-## Verification
+The proof rewrites the set of multiples, converts density to the sequence formulation for positive integers and applies the adaptive test equivalence pointwise. Test levels begin with one, are closed under positive divisors and project to previous levels by prime prefixes, subject to a mass retention bound. [#191844]
 
-Checked 2026-12-16 (UTC) against wiki pinned index `2d7e08e8f496e94fa5c41b790fac2a1101818efc` and upstream `main` `bb053066b60d23cca74093468881e8f01611d39e`. Exact accepted result path: `proofs/Erdos691.erdos_691.lean` lines 4252–4259 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Erdos691.erdos_691.lean` sha1 `19c7b3635d0303ee078af6d1ba8dc0149ffae2d6` (sha256 `d649798368519a1eac0d34eaf93192415692e9757869a8a54cacc5f9490117ff`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `bb053066b60d23cca74093468881e8f01611d39e`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#191844]
+## Attempts and obstacles
+
+To apply the contrapositive, construct one test whose every level avoids A. Check retention for each fiber separately. A large total retained mass alone does not verify the quantified test condition. [#191844]
+
+**Verification (2026-12-20).** Wiki index `4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054` and GitHub main `07aca977921b331deefc9dd2604f4016cbb9f782` agree on `proofs/Erdos691.erdos_691.lean` at blob `19c7b3635d0303ee078af6d1ba8dc0149ffae2d6`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/691.lean#L41-L42` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `c06de9be6561ab68f6704f3744679f660dff973e`. No independent Lean build or desk check. [#191844]

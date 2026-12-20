@@ -1,21 +1,35 @@
-# An exact modular formula for Green's Problem 27
+# An exact formula for the minimum size without unique sums
 
-**Left to Solve ID** `Green27.green_27.equivalent` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green27.green_27.equivalent) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/Green27.green_27.equivalent.lean#L803-L814)
+**Left to Solve ID** `Green27.green_27.equivalent` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green27.green_27.equivalent)
 
-The file proves that the answer function for Ben Green's Open Problem 27 is eventually equal along the primes to the explicit quantity m of p, the smallest size of a modular set with no uniquely representable sum. The formula is given by a modular rank computation over the initial run of candidate sizes. [#226812]
+## Summary
 
-## Reduction and accepted work
+Along primes p, find an equivalent for the minimum size of a subset of the residues mod p with at least two elements and no uniquely represented sum. The answer uses finite certificate tests. [#226812]
 
-No reduction files or intermediate leaves are recorded for this problem. The root proposition is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/Green27.green_27.equivalent.lean#L803-L814) in `proofs/Green27.green_27.equivalent.lean`, whose type is `type_of% @Green27.green_27.equivalent`. The proof encodes unordered pairs by integer row vectors and candidate matrices by differences of these rows, computes their ranks modulo p, and decides whether a size passes by checking that each row can be repaired without increasing the rank. For large p the kernel test reduces to coordinate differences, and for small p an alternating sum counts the injective vectors. A binary balanced seed construction supplies the cutoff. [#226812]
+## Reduction tree
 
-## Remaining Lean goal
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/proofs/Green27.green_27.equivalent.lean#L803-L814) [#226812] proves the target under the explicit identification `Green27.green_27.equivalent.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/proofs/Green27.green_27.equivalent.lean#L800) is [#226812]
 
-None. The exact root proposition is proved by the accepted result. [#226812]
+```lean
+noncomputable def OMA.answer : ℕ → ℝ :=
+  fun p ↦ (Green27Formula.exactSize p : ℝ)
+```
 
-## Proof lead
+## Open hypotheses
 
-A concrete next step is to make the formula effective for moderate p, where the alternating sum is expensive. The rank-repair characterization is the structural content. [#226812]
+No active leaf remains. The indexed result has type `Green27.green_27.equivalent.answer = OMA.answer → type_of% @Green27.green_27.equivalent`. [#226812]
 
-## Verification
+```lean
+theorem green_27.equivalent :
+  green_27.equivalent.answer ~[primesAtTop] m
+```
 
-**Verification (2026-12-15).** Wiki index `7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b`. Pinned Git blob `proofs/Green27.green_27.equivalent.lean` sha1 `574a102878de6070dd60a3e4d623a720ffab5d8b` (sha256 `074e1e3af337170459819b2209d77f439b2c1d04b59490c38196ea2ca7b0bce8`), byte-identical at upstream `main` `f7f083f6ee27b7622795c893f489eeea62f35b4a` and at the served declaration revision. Brief and frontier checked live; problem record title and Lean statement consulted. Accepted proof read through its full declaration structure and the principal steps of the final argument; No independent Lean build or desk check was run and no wiki write was made. [#226812]
+## Useful lemmas
+
+The exactSize formula starts at two and adds products of noCertificate flags for successive size intervals. The equality exactSize_eq_m holds for primes above two. The prime filter supplies primality and the cofinal filter supplies the strict lower bound, so eventual equality gives equivalence. [#226812]
+
+## Attempts and obstacles
+
+For an alternative certificate test prove separately that it detects a witness of the specified cardinality and that the cutoff covers a witness. A product vanishes as soon as a successful size occurs, which explains why all smaller sizes must be tested. [#226812]
+
+**Verification (2026-12-20).** Wiki index `b992a8cc9d0182269e71b6596b3d4ef432a9d0e2` and GitHub main `6251f5896ef35e9da371c13ebbee6dbd790ca11d` agree on `proofs/Green27.green_27.equivalent.lean` at blob `574a102878de6070dd60a3e4d623a720ffab5d8b`. The statement quoted here comes from the pinned import in `FormalConjectures/GreensOpenProblems/27.lean#L70-L71` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `0ab61ddf6e2a2b2e8483f8e6a52d457371934047`. No independent Lean build or desk check. [#226812]

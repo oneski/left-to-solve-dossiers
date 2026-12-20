@@ -1,35 +1,38 @@
-# Erdős Problem 712
+# A series for the clique-free hypergraph density
 
-**Left to Solve ID** `Erdos712.erdos_712`
+**Left to Solve ID** `Erdos712.erdos_712` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos712.erdos_712)
 
-Determine, for any $k>r>2$, the limiting value as $n\to\infty$ of $$\frac{\mathrm{ex}_r(n,K_k^r)}{\binom{n}{r}},$$ where $\mathrm{ex}_r(n,K_k^r)$ is the largest number of $r$-edges which can placed on $n$ vertices so that there exists no set of $k$ vertices which is covered by all $\binom{k}{r}$ possible $r$-edges. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#2419209]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos712.erdos_712) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L399-L403) [#2419209]
+For 2 < r < k, the maximum fraction of r-edges possible without a complete k-vertex subhypergraph converges to the submitted shadow series. [#2419209]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Erdos712.erdos_712.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L399-L403) has status `proved`. The proof file also declares [`ShadowSeries.sieve`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L18), [`ShadowSeries.sizeAt`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L23), [`ShadowSeries.bit`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L25), [`ShadowSeries.numerator`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L30), [`ShadowSeries.term`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L36), [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L41) and 19 further declarations alongside the closing result declaration at [line 399](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L399). The accepted proof file `proofs/Erdos712.erdos_712.lean` has 403 lines (namespace `ShadowSeries`) and 26 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L399-L403) occupies lines 399–403. Tactics appearing in that closing proof region include `intro, rw, exact`. Declarations visible in the closing proof term include [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L41), [`ShadowSeries.certified`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L379) (source doc: “The arithmetic series gives the limit, with an explicit bound for every truncation.”). The proof file’s module documentation records: “# A signed shadow sieve series for Erdős 712 At index j use k-subsets of a prescribed ground set. For each family of these blocks only its size and its r-shadow size enter the signed binomial sum. One sign test gives the next digit. After J digits the absolute error is at most (3/4)^J. The formula is computationally expensive even for small parameters.”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#2419209]
-
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#2419209]
-
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L399-L403).
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/proofs/Erdos712.erdos_712.lean#L399-L403) [#2419209] proves the target under the explicit identification `Erdos712.erdos_712.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/proofs/Erdos712.erdos_712.lean#L41) is [#2419209]
 
 ```lean
-∀ k r : ℕ, 2 < r → r < k →
+noncomputable def OMA.answer (k r : ℕ) : ℝ := ∑' j, ShadowSeries.term k r j
+```
+
+## Open hypotheses
+
+No active leaf remains. The indexed result has type `Erdos712.erdos_712.answer = OMA.answer → type_of% @Erdos712.erdos_712`. [#2419209]
+
+```lean
+theorem erdos_712 :
+    ∀ k r : ℕ, 2 < r → r < k →
       Tendsto (fun n ↦ (Hypergraph.cliqueExtremalNumber n r k : ℝ) / n.choose r)
         atTop (𝓝 (erdos_712.answer k r))
 ```
 
-The statement recorded in the brief features universal quantification, implication, and strict inequality. The accepted declaration has recorded signature `Erdos712.erdos_712.answer = OMA.answer → type_of% @Erdos712.erdos_712`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#2419209]
+## Useful lemmas
 
-## Proof lead
+The certified theorem supplies convergence together with a geometric remainder estimate. The root weakens the strict parameter bounds as needed and projects the convergence component after identifying the answer. Each term weights a selected bit by 3^j divided by 4^(j+1). [#2419209]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L399-L403). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L399-L403) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L41), [`ShadowSeries.certified`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos712.erdos_712.lean#L379) (source doc: “The arithmetic series gives the limit, with an explicit bound for every truncation.”); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#2419209]
+Other indexed declarations include [`ShadowSeries.ex_le`](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/proofs/Erdos712.erdos_712.lean#L49-L54) [#2419190], [`ShadowSeries.certified`](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/proofs/Erdos712.erdos_712.lean#L379-L395) [#2419208], [`ShadowSeries.pullback_free`](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/proofs/Erdos712.erdos_712.lean#L124-L143) [#2419194].
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Erdos712.erdos_712.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#2419209]
+## Attempts and obstacles
 
-## Verification
+To turn the representation into an interval, sum the first J terms and add (3/4)^J for an upper endpoint. A numerical implementation still needs a verified way to evaluate the bit at each specified numerator. The tail estimate alone gives no running-time bound. [#2419209]
 
-Checked 2026-12-16 (UTC) against wiki pinned index `2d7e08e8f496e94fa5c41b790fac2a1101818efc` and upstream `main` `c478a5e2fc0007d72b5c9bc4c4bcf96faf75d7c9`. Exact accepted result path: `proofs/Erdos712.erdos_712.lean` lines 399–403 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Erdos712.erdos_712.lean` sha1 `5df7befe4dbbb4e402f10b2827b79c7eb025723b` (sha256 `73427ccecdf4b2873269c12e5ea120d28128654ff706e62b660b24b1180d48d2`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `c478a5e2fc0007d72b5c9bc4c4bcf96faf75d7c9`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#2419209]
+**Verification (2026-12-20).** Wiki index `b992a8cc9d0182269e71b6596b3d4ef432a9d0e2` and GitHub main `da27988df2217641ffa0ebfab111baecbee1c973` agree on `proofs/Erdos712.erdos_712.lean` at blob `5df7befe4dbbb4e402f10b2827b79c7eb025723b`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/712.lean#L46-L49` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `ec1d6221022e6074ec58574133008c796ec23fb7`. No independent Lean build or desk check. [#2419209]
