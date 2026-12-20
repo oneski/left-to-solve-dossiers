@@ -8742,12 +8742,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A261931: a(0)=1, a(1)=2, a(2n)=6n-2, a(2n+1)=min of admissible candidates
 
-### [oeis-a262136](https://wiki.lefttosolve.com/api/task/oeis-a262136)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A262136: distinct fractional parts of alternating harmonic segments
-
 ### [oeis-a264155](https://wiki.lefttosolve.com/api/task/oeis-a264155)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -9104,12 +9098,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A291191: Representations of 2n+1 as x^2 + y^2 + z^2 + w^2 with 2^(x+y) + 2^(z+w) + 1 prime
 
-### [oeis-a292083](https://wiki.lefttosolve.com/api/task/oeis-a292083)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A292083: Odd numbers k that can be uniquely expressed as (2*p + 1)/q for some prime p and some prime q < 2*k.
-
 ### [oeis-a298799](https://wiki.lefttosolve.com/api/task/oeis-a298799)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -9145,12 +9133,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A300396: Number of ways to write n^2 as x^2 + y^2 + z^2 + w^2 with x,y,z,w nonnegative integers and z <= w such that 2*x or y is a power of 4 (including 4^0 = 1) and x + 63*y = 2^(2k+1) for some k = 0,1,2,....
-
-### [oeis-a300791](https://wiki.lefttosolve.com/api/task/oeis-a300791)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A300791: Number of ways to write n as x^2 + y^2 + z^2 + w^2, where w is a positive integer and x,y,z are nonnegative integers for which x or y or z is a square and (12*x)^2 + (15*y)^2 + (20*z)^2 is also a square.
 
 ### [oeis-a300896](https://wiki.lefttosolve.com/api/task/oeis-a300896)
 
@@ -9206,12 +9188,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A329333: exactly one odd prime among the pairwise sums of any three consecutive terms
 
-### [oeis-a331042](https://wiki.lefttosolve.com/api/task/oeis-a331042)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A331042: record inradii of integer triangles that are multiples of 1/4
-
 ### [oeis-a331164](https://wiki.lefttosolve.com/api/task/oeis-a331164)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -9247,12 +9223,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A345938: a(n) = uphi(n) / gcd(n-1, uphi(n)), where uphi is unitary totient (or unitary phi) function, A047994.
-
-### [oeis-a347009](https://wiki.lefttosolve.com/api/task/oeis-a347009)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A347009: largest m with e^(-m) > e - Sum_{k=0..n} 1/k!
 
 <!-- Page 18 of 18 -->
 
@@ -9298,12 +9268,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A356851: Smallest unused number sharing a factor with the previous Omega(a(n)) terms
 
-### [oeis-a361314](https://wiki.lefttosolve.com/api/task/oeis-a361314)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A361314: least unused number sharing a factor with the previous sum, with new adjacent sums
-
 ### [oeis-a362006](https://wiki.lefttosolve.com/api/task/oeis-a362006)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -9340,29 +9304,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: The asymptotic mean of A368916
 
-### [oeis-a371473](https://wiki.lefttosolve.com/api/task/oeis-a371473)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A371473: add n if squarefree, otherwise take the squarefree kernel
-
-### [oeis-a372916](https://wiki.lefttosolve.com/api/task/oeis-a372916)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Divisibility of record indices for lattice triangle counts
-
 ### [oeis-a376971](https://wiki.lefttosolve.com/api/task/oeis-a376971)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A376971: polycubes of size n with full symmetry
-
-### [oeis-a377903](https://wiki.lefttosolve.com/api/task/oeis-a377903)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A377903, indices of records in A302656
 
 ### [oeis-a379151](https://wiki.lefttosolve.com/api/task/oeis-a379151)
 
