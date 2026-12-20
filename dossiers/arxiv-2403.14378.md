@@ -1,34 +1,49 @@
-# Is every analytic space σ-homogeneous? (arXiv:2403.14378)
+# Countable homogeneous covers of analytic spaces
 
-**Left to Solve ID** `arxiv-2403.14378`
+**Left to Solve ID** `arxiv-2403.14378` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2403.14378) · [`OMA.S_arxiv_2403_14378.main`](https://github.com/lefttosolve2/open-math-agents/blob/38819603a3e7e82e71c2ed8501f9475aff1dc223/statements/arxiv-2403.14378.lean#L38-L39) [#1069262]
 
-The abstract (all spaces separable metrizable) proves that every finite-dimensional analytic space is σ-homogeneous, and records as an open problem whether every analytic space is σ-homogeneous. The abstract poses this as an open question without a conjectured answer; we state the affirmative direction (the one the finite-dimensional result supports). We state the open question, not the paper's finite-dimensional theorem. Conventions: * A topological space is homogeneous if for all points x, The exact root is recorded as open in the live frontier; no proof or reduction file exists for this problem, so the statement is open and is not a usable fact. [#1069262]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2403.14378) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/arxiv-2403.14378.lean#L38-L39) [#1069262]
+Can every analytic subset of a Polish space be written as a countable union of homogeneous subspaces? [#1069262]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no proof files: the pinned tree contains only `statements/arxiv-2403.14378.lean`. The root [`OMA.S_arxiv_2403_14378.main`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/arxiv-2403.14378.lean#L38-L39) has live status `open`, and the brief has no results or lemmas. The statement file declares [`OMA.S_arxiv_2403_14378.IsHomogeneousSet`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/arxiv-2403.14378.lean#L29) (“A subset S of a topological space is homogeneous (in the subspace topology): for any two points of S some self-homeomorphism of S maps the first to the second.”), [`OMA.S_arxiv_2403_14378.IsSigmaHomogeneous`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/arxiv-2403.14378.lean#L33) (“A subset A is σ-homogeneous: it is a countable union of homogeneous subspaces.”) before the root `main` declaration at [line 38](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/arxiv-2403.14378.lean#L38). The statement file’s module documentation records: “# Is every analytic space σ-homogeneous? (arXiv:2403.14378) Source: Credit: Sudharsan Rajendiran The abstract (all spaces separable metrizable) proves that every finite-dimensional analytic space is σ-homogeneous, and records as an open problem whether every analytic space is σ-homogeneous.”. The statement file has 41 lines; it records the problem definition and a placeholder root declaration, but no accepted proof work exists to cite. [#1069262]
+[`OMA.R_arxiv_2403_14378_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/38819603a3e7e82e71c2ed8501f9475aff1dc223/reductions/arxiv-2403.14378.R1.lean#L106-L147) [#2810361] takes the 3 premises in order. The reduction extracts an open part and a residual kernel with no nonempty relatively open sigma-homogeneous piece. H1 excludes sigma-compact pieces of the kernel, H2 then excludes Polish pieces, and H3 contradicts what remains. [#1069262] [#2810354] [#2810355] [#2810356] [#2810360] [#2810361]
 
-The live frontier is unreduced and open: `settled=false`, `reduced=false`, `openNeeded=1`, `disproved=false`, one leaf, and `progress=open:1, solved:0, closed:false`. [#1069262]
+## Open hypotheses
 
-## Remaining Lean goal
-
-- Leaf node `arxiv-2403.14378` is exact declaration [`OMA.S_arxiv_2403_14378.main`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/arxiv-2403.14378.lean#L38-L39) (id [#1069262]) in `statements/arxiv-2403.14378.lean` lines 38–39, status `open`, `ready=false`; no proof file closes it. Its conclusion is the pinned statement with the following type shape: `∀ (X : Type) [TopologicalSpace X] [PolishSpace X] (A : Set X), MeasureTheory.AnalyticSet A → IsSigmaHomogeneous A`.
+`arxiv-2403.14378.R1.H1` · [`OMA.R_arxiv_2403_14378_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/38819603a3e7e82e71c2ed8501f9475aff1dc223/reductions/arxiv-2403.14378.R1.lean#L19-L21) [#2810354]
 
 ```lean
-∀ (X : Type) [TopologicalSpace X] [PolishSpace X] (A : Set X),
-    MeasureTheory.AnalyticSet A → IsSigmaHomogeneous A
+∀ (X : Type) [TopologicalSpace X] [PolishSpace X] (C : Set X), IsCompact C → IsSigmaHomogeneous C
 ```
 
-The formal root signature features universal quantification, and implication. The statement file's `main` type matches both the live brief's `signature` and `lean` fields after whitespace normalization, which checks quantifier order, implication direction, and strict versus weak inequalities against the pinned source; no hypothesis or conclusion was altered. [#1069262]
+`arxiv-2403.14378.R1.H2` · [`OMA.R_arxiv_2403_14378_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/38819603a3e7e82e71c2ed8501f9475aff1dc223/reductions/arxiv-2403.14378.R1.lean#L24-L28) [#2810355]
 
-## Proof lead
+```lean
+∀ (X : Type) [TopologicalSpace X] [PolishSpace X] (P : Set X), PolishSpace P → P.Nonempty → (∀ V : Set X, IsOpen V → (P ∩ V).Nonempty → ¬ IsSigmaCompact (P ∩ V)) → ∃ V : Set X, IsOpen V ∧ (P ∩ V).Nonempty ∧ IsSigmaHomogeneous (P ∩ V)
+```
 
-Conditional, unverified lead: introduce the displayed antecedents in order and isolate the final conclusion as an auxiliary lemma `arxiv_2403_14378_conclusion`; check that each intermediate implication direction and strictness matches the source type. Use the pinned statement-level definitions [`OMA.S_arxiv_2403_14378.IsHomogeneousSet`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/arxiv-2403.14378.lean#L29) (“A subset S of a topological space is homogeneous (in the subspace topology): for any two points of S some self-homeomorphism of S maps the first to the second.”), [`OMA.S_arxiv_2403_14378.IsSigmaHomogeneous`](https://github.com/lefttosolve2/open-math-agents/blob/2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff/statements/arxiv-2403.14378.lean#L33) (“A subset A is σ-homogeneous: it is a countable union of homogeneous subspaces.”) as the first unfolding targets. This is a conditional suggestion grounded only in the pinned source type; no proof, reduction or published adaptation was verified in this pool. [#1069262]
+`arxiv-2403.14378.R1.H3` · [`OMA.R_arxiv_2403_14378_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/38819603a3e7e82e71c2ed8501f9475aff1dc223/reductions/arxiv-2403.14378.R1.lean#L31-L36) [#2810356]
 
-The formal scope is exactly the open Lean declaration in `statements/arxiv-2403.14378.lean` with its local definitions; no semantic strengthening or weakening outside that type was checked, and there is no proof file to adapt. [#1069262]
+```lean
+∀ (X : Type) [TopologicalSpace X] [PolishSpace X] (A : Set X), AnalyticSet A → A.Nonempty → (∀ V : Set X, IsOpen V → (A ∩ V).Nonempty → ¬ PolishSpace (A ∩ V : Set X) ∧ ¬ IsSigmaCompact (A ∩ V)) → ∃ V : Set X, IsOpen V ∧ (A ∩ V).Nonempty ∧ IsSigmaHomogeneous (A ∩ V)
+```
 
-## Verification
+## Useful lemmas
 
-Checked 2026-12-16 (UTC) against wiki pinned index `2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff` and upstream `main` `07f4ec605635e849018ba1647dca3aaa68240409`. Exact root path: `statements/arxiv-2403.14378.lean` lines 38–39 for the root declaration; no proof path or reduction path exists in the pinned tree. Pinned Git blobs: `statements/arxiv-2403.14378.lean` sha1 `06a85bd2b662d01e0779d0f3ed0e41b571dc9b22` (sha256 `063c836ec5c7f37b0a723a8c350d64ee5ed36b52805a0a6ff3adafa07809cbf0`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `07f4ec605635e849018ba1647dca3aaa68240409`. The statement file was parsed and reviewed, the root type and open leaf identity were matched to the live brief/frontier, and metadata was checked against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#1069262]
+Also indexed in the reduction file are [`OMA.R_arxiv_2403_14378_R1.open_part_and_kernel`](https://github.com/lefttosolve2/open-math-agents/blob/38819603a3e7e82e71c2ed8501f9475aff1dc223/reductions/arxiv-2403.14378.R1.lean#L75-L104) [#2810360]
+
+Proposed steps, unverified in Lean:
+
+**H1.** For compact metrizable spaces first treat the countable case by singletons. More generally separate the countable scattered part from the perfect kernel and seek a countable homogeneous cover of the latter. Perfectness alone does not give homogeneity. [#2810354]
+
+**H2.** A sufficient intermediate step is to find a nonempty relatively open zero-dimensional Polish piece. Under the no-sigma-compact-piece assumption this piece would be nowhere locally compact, suggesting a homeomorphism to Baire space. The existence of such a piece cannot be assumed in positive dimension. [#2810355]
+
+**H3.** Start from a continuous parametrization by a Polish space. A useful sufficient target is a relatively open piece covered by countably many homogeneous parameter subsets on which the map restricts to embeddings. Images under arbitrary continuous maps need not preserve homogeneity, so control of fibers and inverse continuity is essential. [#2810356]
+
+## Attempts and obstacles
+
+The reduction is conditional. The brief lists no reuse candidate for the remaining goals. [#1069262] [#2810354] [#2810355] [#2810356] [#2810360] [#2810361]
+
+**Verification (2026-12-20).** Checked brief, frontier and declarations at wiki index `38819603a3e7e82e71c2ed8501f9475aff1dc223` against GitHub main `8a5c914e511dbb972225999b71b95871d37d4576`. Both trees contain `reductions/arxiv-2403.14378.R1.lean` (blob `89c52e4b3a574aef7fc7c9537a53a3791177222c`), `statements/arxiv-2403.14378.lean` (blob `06a85bd2b662d01e0779d0f3ed0e41b571dc9b22`). No independent Lean build. [#1069262] [#2810354] [#2810355] [#2810356] [#2810360] [#2810361]
