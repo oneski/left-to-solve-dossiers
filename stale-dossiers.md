@@ -6542,12 +6542,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Goldbach-related conjecture: A266948(n) > 0 for all n > 1
 
-### [oeis-a269234](https://wiki.lefttosolve.com/api/task/oeis-a269234)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A269234: record (maximal) gaps between primes of the form 10k + 3
-
 ### [oeis-a275386](https://wiki.lefttosolve.com/api/task/oeis-a275386)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
