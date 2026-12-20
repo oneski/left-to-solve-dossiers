@@ -5832,12 +5832,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Can every closed embedding of the affine line in affine 3-space be rectified?
 
-### [arxiv-2210.00027](https://wiki.lefttosolve.com/api/task/arxiv-2210.00027)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The l^p norm of the Riesz-Titchmarsh discrete Hilbert transform
-
 ### [arxiv-2303.15610](https://wiki.lefttosolve.com/api/task/arxiv-2303.15610)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
