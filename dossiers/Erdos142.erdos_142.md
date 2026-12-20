@@ -1,20 +1,23 @@
-# Erdős Problem 142
+# A weighted enumeration for progression-free sets
 
-**Left to Solve ID** `Erdos142.erdos_142` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos142.erdos_142) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos142.erdos_142.lean#L388-L394)
+**Left to Solve ID** `Erdos142.erdos_142` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos142.erdos_142)
 
 ## Summary
 
-Temporary formalization of the explicit partition-function answer. Formally the root is an equality claim. The pinned statement is `theorem erdos_142 (k : ℕ) : (fun N => (r k N : ℝ)) ~[atTop] erdos_142.answer k`. The accepted solution [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos142.erdos_142.lean#L388-L394) establishes the root proposition. The accepted result is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos142.erdos_142.lean#L388-L394) in `proofs/Erdos142.erdos_142.lean`. [#121103]
+For each fixed k the maximum size of a subset of the first N positive integers avoiding nontrivial k-term arithmetic progressions is asymptotically equivalent to a normalized logarithm of a finite weighted sum. [#121103]
 
 ## Reduction tree
 
-The root proposition `erdos_142` is supplied by the upstream statement library named in the brief; it has no `statements/` file in the index. The accepted result [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos142.erdos_142.lean#L388-L394) states its exact type [#121103].
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054/proofs/Erdos142.erdos_142.lean#L388-L394) [#121103] proves the target under the explicit identification `Erdos142.erdos_142.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054/proofs/Erdos142.erdos_142.lean#L33) is [#121103]
 
-The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos142.erdos_142.lean#L388-L394) [#121103] in `proofs/Erdos142.erdos_142.lean` concludes the root directly, which is why the frontier is closed.
+```lean
+noncomputable def OMA.answer : ℕ → ℕ → ℝ := fun k N =>
+  Real.log (OMA.partition k N) / (((N : ℝ) + 1) ^ 2)
+```
 
 ## Open hypotheses
 
-None. The frontier lists no open hypothesis for this problem, so every needed leaf has an accepted proof. [#121103]
+No active leaf remains. The indexed result has type `Erdos142.erdos_142.answer = OMA.answer → type_of% @Erdos142.erdos_142`. [#121103]
 
 ```lean
 theorem erdos_142 (k : ℕ) : (fun N => (r k N : ℝ)) ~[atTop] erdos_142.answer k
@@ -22,10 +25,10 @@ theorem erdos_142 (k : ℕ) : (fun N => (r k N : ℝ)) ~[atTop] erdos_142.answer
 
 ## Useful lemmas
 
-The accepted file `proofs/Erdos142.erdos_142.lean` has 394 lines and uses `exact`×34, `rw`×20, `simp`×16, `calc`×7, `constructor`×7, `positivity`×7 with 61 intermediate `have` step(s). Its top-level auxiliary results include `edgeFree_iff_free`, `mem_validSets_iff`, `maxCard_mem_validSets`, `validSets_card_le_maxCard`. The proof term is checked against the exact root signature. Declarations available in the accepted files include [`edges`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos142.erdos_142.lean#L11), [`edgeFree`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos142.erdos_142.lean#L18), [`validSets`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos142.erdos_142.lean#L21), [`partition`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos142.erdos_142.lean#L25), [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos142.erdos_142.lean#L33), [`edgeFree_iff_free`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos142.erdos_142.lean#L36). [#121103]
+The proof substitutes the proposed formula and uses partition_equiv. The product over forbidden edges removes inadmissible sets. Each surviving set of size m has weight exp((N+1)²m), so taking the logarithm isolates the maximal exponent up to the contribution from the number of subsets. [#121103]
 
 ## Attempts and obstacles
 
-The accepted proof settles the claim. A concrete next step is to test the same argument on the neighbouring parameters recorded in the source entry and to identify which hypothesis, if dropped, breaks the proof. [#121103]
+For a quantitative version bound the partition sum below by a maximizing term and above by 2^N times that term. The normalized additive error is at most N log(2)/(N+1)². Treat a zero maximum separately before dividing. This formula still involves a powerset sum. [#121103]
 
-**Verification (2026-12-15).** Wiki pinned index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`, live index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Erdos142.erdos_142.lean` sha1 `ab51520f9cd89055eb5af1ca5d53ed6a28f5a920` (sha256 `da6c829a3b6d6915b1f4dc9d12422ee2ca8408da26203854e15735138ed9b776`); all byte-identical at upstream `main` `3ce73a190cde9e1e99d81911c6cf4ac38a4aacd7`. Statement, accepted proof and reduction files read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked. [#121103]
+**Verification (2026-12-20).** Wiki index `4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054` and GitHub main `31eabbc775559c5226f09fdbc27011705aa4ecc2` agree on `proofs/Erdos142.erdos_142.lean` at blob `ab51520f9cd89055eb5af1ca5d53ed6a28f5a920`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/142.lean#L42-L42` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `aca2f133afab04729b71bf0715fa33dcd4a603c9`. No independent Lean build or desk check. [#121103]

@@ -1,33 +1,34 @@
-# Erdős Problem 357 — littleO version
+# A lower comparison for nondecreasing distinct-sum sequences
 
-**Left to Solve ID** `Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version`
+**Left to Solve ID** `Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version)
 
-Let $h(n)$ be the maximal $k$ such that there exist integers $1 \le a_1 \leq \dotsc \leq a_k \le n$ such that all sums of the shape $\sum_{u \le i \le v} a_i$ are distinct. How does $h(n)$ grow? Can we find a (good) explicit function $g$ such that $g = o(h)$ ? The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#158782]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L94-L110) [#158782]
+For nondecreasing sequences from one through n with distinct contiguous sums, the maximal length h(n) dominates √n/log n in the little-o sense. [#158782]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L94-L110) has status `proved`. The proof file also declares [`OMA.E357.ordConnected_eq_of_card_sum`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L13), [`OMA.E357.tailSeq`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L49), [`OMA.E357.tailSeq_hasDistinctSums`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L51), [`OMA.E357.sqrt_le_h`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L75), [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L92) alongside the closing result declaration at [line 95](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L95). The accepted proof file `proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean` has 110 lines (namespace `OMA.E357`) and 6 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L94-L110) occupies lines 94–110. Tactics appearing in that closing proof region include `intro, rw, have, refine, exact_mod_cast, positivity, simpa, nlinarith, exact`. Declarations visible in the closing proof term include [`OMA.E357.sqrt_le_h`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L75), [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L92). The proof file’s module documentation records: “Erdős Problem 357 (monotone littleO version). Answer: n ↦ √n / log n. The tail sequence n - √n + 1, ..., n has ⌊√n⌋ strictly increasing terms in [1, n] whose contiguous subsums are all distinct, giving √n = O(h n) and hence √n / log n = o(h n).”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#158782]
-
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#158782]
-
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L94-L110).
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L94-L110) [#158782] proves the target under the explicit identification `Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L92) is [#158782]
 
 ```lean
-erdos_357.variants.monotone.parts.ii.littleO_version.answer =o[atTop] (fun n ↦ (h n : ℝ))
+noncomputable def OMA.answer : ℕ → ℝ := fun n ↦ √(n : ℝ) / Real.log (n : ℝ)
 ```
 
-The statement recorded in the brief features equality. The accepted declaration has recorded signature `Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.answer = OMA.answer → type_of% @Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#158782]
+## Open hypotheses
 
-## Proof lead
+No active leaf remains. The indexed result has type `Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.answer = OMA.answer → type_of% @Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version`. [#158782]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L94-L110). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L94-L110) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`OMA.E357.sqrt_le_h`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L75), [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean#L92); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#158782]
+```lean
+theorem erdos_357.variants.monotone.parts.ii.littleO_version :
+    erdos_357.variants.monotone.parts.ii.littleO_version.answer =o[atTop] (fun n ↦ (h n : ℝ))
+```
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#158782]
+## Useful lemmas
 
-## Verification
+The proof gives a square-root big-O bound against h using the integer square root and constant two. It multiplies by the reciprocal logarithm tending to zero and composes the two comparisons. [#158782]
 
-Checked 2026-12-16 (UTC) against wiki pinned index `2d7e08e8f496e94fa5c41b790fac2a1101818efc` and upstream `main` `c478a5e2fc0007d72b5c9bc4c4bcf96faf75d7c9`. Exact accepted result path: `proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean` lines 94–110 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean` sha1 `e0eed91d7504fc6cc7d807164bb23392f3d1013d` (sha256 `07d53c683e45f7d69a0b6d861690e1524d706a6aa9c472f3cdd156c14ca652fc`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `c478a5e2fc0007d72b5c9bc4c4bcf96faf75d7c9`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#158782]
+## Attempts and obstacles
+
+Compare the weak and strict formulations directly. Distinct singleton sums should force injectivity. Together with monotonicity this yields strict increase, so one can try proving equality of the two feasible length sets before taking suprema. [#158782]
+
+**Verification (2026-12-20).** Wiki index `4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054` and GitHub main `b992a8cc9d0182269e71b6596b3d4ef432a9d0e2` agree on `proofs/Erdos357.erdos_357.variants.monotone.parts.ii.littleO_version.lean` at blob `e0eed91d7504fc6cc7d807164bb23392f3d1013d`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/357.lean#L210-L211` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `b5bfd408f28bc70fff481a6227e6bf9780e940c7`. No independent Lean build or desk check. [#158782]

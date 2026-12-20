@@ -1,33 +1,37 @@
-# Erdős Problem 282 — general
+# When a restricted greedy unit-fraction expansion terminates
 
-**Left to Solve ID** `Erdos282.erdos_282.variants.general`
+**Left to Solve ID** `Erdos282.erdos_282.variants.general` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos282.erdos_282.variants.general)
 
-More generally, for which pairs $x$ and $A$ does this process terminate? The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#152576]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos282.erdos_282.variants.general) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L262-L266) [#152576]
+The submitted classification includes nonpositive inputs. For positive rational x it asks for a finite set of positive allowed denominators with reciprocal sum x and a condition excluding competing greedy choices. [#152576]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Erdos282.erdos_282.variants.general.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L262-L266) has status `proved`. The proof file also declares [`GreedyDenominators.unit`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L8), [`GreedyDenominators.weight`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L10), [`GreedyDenominators.tailWeight`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L12), [`GreedyDenominators.allowed`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L17) (“The maximal set for the prescribed finite expansion s. A positive denominator outside s is allowed exactly when its reciprocal exceeds the weight of the tail.”), [`GreedyDenominators.Fits`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L20), [`GreedyDenominators.unit_pos`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L23) and 20 further declarations alongside the closing result declaration at [line 262](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L262). The accepted proof file `proofs/Erdos282.erdos_282.variants.general.lean` has 266 lines (namespace `GreedyDenominators`) and 27 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L262-L266) occupies lines 262–266. Tactics appearing in that closing proof region include `intro, rw, simpa`. Declarations visible in the closing proof term include [`GreedyDenominators.classification`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L240), [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L257) (source doc: “For each finite set s of positive denominators, every set between s and allowed s gives a terminating pair with rational coordinate weight s.”).  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#152576]
-
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#152576]
-
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L262-L266).
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054/proofs/Erdos282.erdos_282.variants.general.lean#L262-L266) [#152576] proves the target under the explicit identification `Erdos282.erdos_282.variants.general.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054/proofs/Erdos282.erdos_282.variants.general.lean#L257) is [#152576]
 
 ```lean
-greedyUnitFractionRem A x =ᶠ[atTop] 0 ↔ (x, A) ∈ erdos_282.variants.general.answer
+def OMA.answer : Set (ℚ × Set ℕ) :=
+  {p | p.1 ≤ 0 ∨ ∃ s : Finset ℕ,
+    p.1 = GreedyDenominators.weight s ∧ 0 ∉ s ∧ (↑s : Set ℕ) ⊆ p.2 ∧
+      p.2 ⊆ GreedyDenominators.allowed s}
 ```
 
-The statement recorded in the brief features equivalence, and equality. The accepted declaration has recorded signature `Erdos282.erdos_282.variants.general.answer = OMA.answer → type_of% @Erdos282.erdos_282.variants.general`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#152576]
+## Open hypotheses
 
-## Proof lead
+No active leaf remains. The indexed result has type `Erdos282.erdos_282.variants.general.answer = OMA.answer → type_of% @Erdos282.erdos_282.variants.general`. [#152576]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L262-L266). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L262-L266) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`GreedyDenominators.classification`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L240), [`OMA.answer`](https://github.com/lefttosolve2/open-math-agents/blob/55881be5430512849883044015b6021ac5f13eb7/proofs/Erdos282.erdos_282.variants.general.lean#L257) (source doc: “For each finite set s of positive denominators, every set between s and allowed s gives a terminating pair with rational coordinate weight s.”); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#152576]
+```lean
+theorem erdos_282.variants.general (x : ℚ) (A : Set ℕ) :
+      greedyUnitFractionRem A x =ᶠ[atTop] 0 ↔ (x, A) ∈ erdos_282.variants.general.answer
+```
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Erdos282.erdos_282.variants.general.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#152576]
+## Useful lemmas
 
-## Verification
+The proof reduces the set-membership goal to GreedyDenominators.classification. For an unused positive denominator m in the allowed set the total reciprocal weight of selected denominators larger than m must be strictly smaller than 1/m. [#152576]
 
-Checked 2026-12-16 (UTC) against wiki pinned index `55881be5430512849883044015b6021ac5f13eb7` and upstream `main` `7e53799a473ebde2d840e41385c78dc8bb5b42c0`. Exact accepted result path: `proofs/Erdos282.erdos_282.variants.general.lean` lines 262–266 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Erdos282.erdos_282.variants.general.lean` sha1 `2fefd2ae647426e2a179b2ca401c838a7ecb8bae` (sha256 `6a4d7ed611fa5e4c267bd7b724d0bf3848e80c5745f6a4f76b61f3f8c04e53f7`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `7e53799a473ebde2d840e41385c78dc8bb5b42c0`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#152576]
+## Attempts and obstacles
+
+In a finite implementation sort the selected denominators and maintain the residual as a suffix sum. To exclude a smaller unused candidate check the strict inequality for its suffix. Equality is a genuine obstruction because the greedy rule accepts a denominator at the threshold. [#152576]
+
+**Verification (2026-12-20).** Wiki index `4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054` and GitHub main `31eabbc775559c5226f09fdbc27011705aa4ecc2` agree on `proofs/Erdos282.erdos_282.variants.general.lean` at blob `2fefd2ae647426e2a179b2ca401c838a7ecb8bae`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/282.lean#L75-L76` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `deea2ad70a9a91d13c9e833725d38c3c3e1b5c51`. No independent Lean build or desk check. [#152576]

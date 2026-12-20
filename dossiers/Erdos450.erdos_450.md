@@ -1,20 +1,26 @@
-# Erdős Problem 450
+# An exact threshold for uniformly sparse divisor windows
 
-**Left to Solve ID** `Erdos450.erdos_450` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos450.erdos_450) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos450.erdos_450.lean#L126-L134)
+**Left to Solve ID** `Erdos450.erdos_450` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos450.erdos_450)
 
 ## Summary
 
-For fixed `n`, membership in `HasMediumDivisor n` is periodic with period `P = lcm (Ioo n (2 * n))`. Decomposing window length `L = q * P + r` makes the excess over `ε * (L + 1)` affine in `q`, yielding a finite maximum of explicit cutoffs as `OMA.answer`. Formally the root is an equality claim. The pinned statement is `theorem erdos_450 (ε : ℝ) (hε : 0 < ε) (n : ℕ) : windowThreshold ε n = erdos_450.answer ε n`. The accepted solution [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos450.erdos_450.lean#L126-L134) establishes the root proposition. The accepted result is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos450.erdos_450.lean#L126-L134) in `proofs/Erdos450.erdos_450.lean`. [#169957]
+For positive ε and fixed n the submitted expression gives the least length beyond which every window has at most ε times its length many integers with a divisor strictly between n and 2n. The threshold may be infinite. [#169957]
 
 ## Reduction tree
 
-The root proposition `erdos_450` is supplied by the upstream statement library named in the brief; it has no `statements/` file in the index. The accepted result [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos450.erdos_450.lean#L126-L134) states its exact type [#169957].
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054/proofs/Erdos450.erdos_450.lean#L126-L134) [#169957] proves the target under the explicit identification `Erdos450.erdos_450.answer = OMA.answer`. The imported answer is a placeholder. The [submitted definition](https://github.com/lefttosolve2/open-math-agents/blob/4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054/proofs/Erdos450.erdos_450.lean#L104) is [#169957]
 
-The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos450.erdos_450.lean#L126-L134) [#169957] in `proofs/Erdos450.erdos_450.lean` concludes the root directly, which is why the frontier is closed.
+```lean
+noncomputable def OMA.answer (ε : ℝ) (n : ℕ) : ℕ∞ :=
+  let P := OMA.Window.period n
+  univ.sup fun x : Fin P => univ.sup fun r : Fin P =>
+    OMA.Window.cutoff P r (ε * P - OMA.Window.block n x P)
+      (OMA.Window.block n x r - ε * ((r : ℝ) + 1))
+```
 
 ## Open hypotheses
 
-None. The frontier lists no open hypothesis for this problem, so every needed leaf has an accepted proof. [#169957]
+No active leaf remains. The indexed result has type `Erdos450.erdos_450.answer = OMA.answer → type_of% @Erdos450.erdos_450`. [#169957]
 
 ```lean
 theorem erdos_450 (ε : ℝ) (hε : 0 < ε) (n : ℕ) :
@@ -23,10 +29,10 @@ theorem erdos_450 (ε : ℝ) (hε : 0 < ε) (n : ℕ) :
 
 ## Useful lemmas
 
-The accepted file `proofs/Erdos450.erdos_450.lean` has 136 lines and uses `omega`×15, `rw`×13, `refine`×10, `simp`×9, `exact`×6, `by_cases`×2 with 8 intermediate `have` step(s). Its top-level auxiliary results include `period_pos`, `local_eq`, `block_periodic`, `block_add`. The proof term is checked against the exact root signature. Declarations available in the accepted files include [`period`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos450.erdos_450.lean#L18), [`period_pos`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos450.erdos_450.lean#L20), [`block`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos450.erdos_450.lean#L23), [`local_eq`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos450.erdos_450.lean#L26), [`block_periodic`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos450.erdos_450.lean#L31), [`block_add`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos450.erdos_450.lean#L48). [#169957]
+The period is the least common multiple of the allowed divisors. The formula takes a supremum of cutoffs over start and remainder classes. The proof compares it with every sufficient threshold, then splits the reverse inequality into infinity and a finite witness using answer_spec. [#169957]
 
 ## Attempts and obstacles
 
-The accepted proof settles the claim. A concrete next step is to test the same argument on the neighbouring parameters recorded in the source entry and to identify which hypothesis, if dropped, breaks the proof. [#169957]
+When evaluating a particular instance, split the open window into complete periods and its residual block. Track the offset by one at the endpoints and separate zero or negative per-period slack before dividing by it. [#169957]
 
-**Verification (2026-12-15).** Wiki pinned index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`, live index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/Erdos450.erdos_450.lean` sha1 `09d87c05a694196bccace0fc2e57716b19d70d8a` (sha256 `74c8fec0195c7b3d461dc36e15cf708f86a7c7a32595b759322631dc771b8331`); all byte-identical at upstream `main` `b58d73e55d7adf2218656b76f4d2f8370f756f24`. Statement, accepted proof and reduction files read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked. [#169957]
+**Verification (2026-12-20).** Wiki index `4d2d158925c1f4d6ef7418fb6397b4e0e9ff7054` and GitHub main `07aca977921b331deefc9dd2604f4016cbb9f782` agree on `proofs/Erdos450.erdos_450.lean` at blob `09d87c05a694196bccace0fc2e57716b19d70d8a`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/450.lean#L64-L65` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `edeb508a01d3eff12609e60939521f7b9f46afe2`. No independent Lean build or desk check. [#169957]
