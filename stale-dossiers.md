@@ -6440,12 +6440,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A252668: Let k be the smallest number such that s(k) = odd part of digital sum of 5^k is a multiple of prime(n); then a(n)=k, if s(k) = prime(n). Otherwise, or if there is no such k, a(n)=0.
 
-### [oeis-a254677](https://wiki.lefttosolve.com/api/task/oeis-a254677)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A254677: Least positive integer m with A160325(m) = n.
-
 ### [oeis-a254680](https://wiki.lefttosolve.com/api/task/oeis-a254680)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
