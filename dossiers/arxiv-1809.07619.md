@@ -1,27 +1,29 @@
-# Chiral smoothings of knots
+# A single band move from the (2,9) torus knot to its mirror
 
-**Left to Solve ID** `arxiv-1809.07619`
+**Left to Solve ID** `arxiv-1809.07619` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1809.07619) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/98322fc733bb899d2443b0a6a107c8994458b8e2/statements/arxiv-1809.07619.lean#L126-L127)
 
-Abstract: *Moore and Vasquez have shown that among torus knots of the form T(2,m), T(2,5) is the only one which can be converted into its mirror image with a single smoothing, assuming that m is square free. The pinned root proposition is open in the live frontier with 1 open leaf. No accepted proof file closes it. The statement file is the only pinned source file; the open root leaf is [`main`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L126-L127). [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L126-L127) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1809.07619). [#2148497]
+## Summary
 
-## Reduction and accepted work
+Find a smooth representative ambient isotopic to the specified (2,9) knot and an embedded square meeting it exactly along the two attaching edges, so replacing those edges by the free edges gives a knot ambient isotopic to the (2,−9) parametrization. [#2148497]
 
-The root [`OMA.S_arxiv_1809_07619.main`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L126-L127) is open. There are no reduction files; the statement stands alone. The frontier is unreduced, not settled, and records 1 open leaf, listed below. Source docstrings/outlines record: statements/arxiv-1809.07619.lean: Abstract: *Moore and Vasquez have shown that among torus knots of the form T(2,m), T(2,5) is the only one which can be converted into its mirror image with a single smoothing, assuming that m is square free. Pinned declaration comments describe [`torusKnotPoint`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L72-L72) (statements/arxiv-1809.07619.lean): The standard parametrisation of the torus knot T(2,m) (for odd m) on the torus of revolution with core radius 2 and tube radius 1 around the z-axis.; [`torusKnot`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L78-L78) (statements/arxiv-1809.07619.lean): The torus knot T(2,m) as a subset of ℝ³.; [`IsSmoothKnot`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L81-L81) (statements/arxiv-1809.07619.lean): K is a smooth knot: the image of a smooth embedding of the circle ℝ / ℤ.; [`AmbientIsotopic`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L88-L88) (statements/arxiv-1809.07619.lean): A and B are ambient isotopic: a family of homeomorphisms of ℝ³, depending continuously on the time s ∈ [0,1] (together with the inverses) and starting at the identity, carries A. Pinned source declarations include [`OMA.S_arxiv_1809_07619.E3`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L68-L68) (abbrev, statements/arxiv-1809.07619.lean line 68), [`OMA.S_arxiv_1809_07619.torusKnotPoint`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L72-L72) (def, statements/arxiv-1809.07619.lean line 72), [`OMA.S_arxiv_1809_07619.torusKnot`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L78-L78) (def, statements/arxiv-1809.07619.lean line 78), [`OMA.S_arxiv_1809_07619.IsSmoothKnot`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L81-L81) (def, statements/arxiv-1809.07619.lean line 81), [`OMA.S_arxiv_1809_07619.AmbientIsotopic`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L88-L88) (def,. [#2148497]
+## Reduction tree
 
-## Remaining Lean goal
+The index lists only the statement. There is no accepted proof or reduction in the brief. The root remains open. [#2148497]
 
-- Node `arxiv-1809.07619` is declaration [`OMA.S_arxiv_1809_07619.main`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L126-L127) in `statements/arxiv-1809.07619.lean`, status open, ready false, and no accepted proof closes it.
+## Open hypotheses
+
+The sole open node is `arxiv-1809.07619`, declared as [`OMA.S_arxiv_1809_07619.main`](https://github.com/lefttosolve2/open-math-agents/blob/98322fc733bb899d2443b0a6a107c8994458b8e2/statements/arxiv-1809.07619.lean#L126-L127). [#2148497]
 
 ```lean
 ConvertibleBySingleSmoothing (torusKnot 9) (torusKnot (-9))
 ```
 
-[#2148497]
+## Useful lemmas
 
-## Proof lead
+Proposed intermediate step for [#2148497]. First verify the input parametrization after scaling time by 2π. The planar argument determines twice the original parameter modulo 2π, while the radial offset and height determine nine times it. Coprimality yields injectivity on one period, and the positive toroidal radius gives a nonzero angular velocity component.
 
-A concrete next step is to formalize a proof or a further reduction of the open leaf node `arxiv-1809.07619` ([`OMA.S_arxiv_1809_07619.main`](https://github.com/lefttosolve2/open-math-agents/blob/da08ab19f6e3bce1d135ce246a56454c87b01c93/statements/arxiv-1809.07619.lean#L126-L127) in `statements/arxiv-1809.07619.lean`, lines 126-127; statement: ConvertibleBySingleSmoothing (torusKnot 9) (torusKnot (-9))). The source statement file provides the exact definitions and hypotheses to check before attempting that formalization; any proposed proof route is unverified because the live frontier records no accepted proof for the leaf. Limitations: this dossier traces the open leaf to its pinned declaration but does not supply a verified proof; no independent Lean build or desk check was run. [#2148497]
+## Attempts and obstacles
 
-## Verification
+Reflection in the horizontal plane changes the sign of the winding parameter but does not furnish an ambient isotopy starting at identity. A diagrammatic band proposal must account for the whole square avoiding the rest of the knot and for continuity of the inverse isotopy as well. [#2148497]
 
-**Verification (2026-12-15).** Wiki index `da08ab19f6e3bce1d135ce246a56454c87b01c93`. Pinned Git blobs: `statements/arxiv-1809.07619.lean` sha1 `4af4b30bbe26b8d271088a23a5032f572b47531f` (sha256 `8216ee62e977d314c25d4892f1cf08c1a5d369a8fca8e543730473e0f9951c94`); byte-identical at upstream `main` `bcf3a8555171b84eea3968d0033823ac8bfa497f`. The pinned statement and any present reduction/proof sources were read, every open leaf was traced to its declaration, and the hypothesis statuses and cited declarations were checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made; claim status is unchecked. [#2148497]
+**Verification (2026-12-19).** Checked the live brief, frontier and declaration against `statements/arxiv-1809.07619.lean` at wiki index `98322fc733bb899d2443b0a6a107c8994458b8e2` and GitHub main `a6620bd1110496d6441de8ecbe5cc59eb1cfe145`. Both have Git blob `4af4b30bbe26b8d271088a23a5032f572b47531f`. The proposed steps have not been checked in Lean. [#2148497]
