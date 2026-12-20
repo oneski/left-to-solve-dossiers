@@ -8490,12 +8490,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A182129: iterations of n -> (sum of the decimal digits of n)^n needed to stabilize.
 
-### [oeis-a182145](https://wiki.lefttosolve.com/api/task/oeis-a182145)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A182145: the XOR of two consecutive prime gaps
-
 ### [oeis-a189045](https://wiki.lefttosolve.com/api/task/oeis-a189045)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
