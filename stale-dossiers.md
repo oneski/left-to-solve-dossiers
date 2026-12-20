@@ -6254,12 +6254,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A023192: Infinitely-recurring prime patterns on 3 consecutive integers
 
-### [oeis-a033932](https://wiki.lefttosolve.com/api/task/oeis-a033932)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A033932: Least positive m such that n! + m is prime
-
 ### [oeis-a036462](https://wiki.lefttosolve.com/api/task/oeis-a036462)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -6367,12 +6361,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A103960: Number of primes p such that prime(n)*p - 2 is prime and p <= prime(n).
-
-### [oeis-a110096](https://wiki.lefttosolve.com/api/task/oeis-a110096)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A110096: Least positive integer which, when added to each of 2^1, ..., 2^n, yields all primes; or 0 if none exists.
 
 ### [oeis-a117069](https://wiki.lefttosolve.com/api/task/oeis-a117069)
 
@@ -8363,12 +8351,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: OEIS A083137
-
-### [oeis-a090975](https://wiki.lefttosolve.com/api/task/oeis-a090975)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A090975: Least integer k such that n!+1-k is prime.
 
 ### [oeis-a093348](https://wiki.lefttosolve.com/api/task/oeis-a093348)
 
