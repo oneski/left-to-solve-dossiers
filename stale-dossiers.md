@@ -6458,12 +6458,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A231631: Least positive integer k < n with k!*(n-k) + 1 prime, or 0 if such an integer k does not exist.
 
-### [oeis-a235644](https://wiki.lefttosolve.com/api/task/oeis-a235644)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A235644: decompositions of 12n into two twin prime pairs
-
 ### [oeis-a238194](https://wiki.lefttosolve.com/api/task/oeis-a238194)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
