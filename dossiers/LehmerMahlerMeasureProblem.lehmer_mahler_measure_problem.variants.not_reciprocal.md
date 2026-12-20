@@ -1,21 +1,31 @@
-# Smyth's bound for nonreciprocal Mahler measures
+# A Mahler measure bound for nonreciprocal polynomials
 
-**Left to Solve ID** `LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/50a8d8fba500f536fddcce7a52060ac51768c12d/proofs/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal.lean#L1083-L1094)
+**Left to Solve ID** `LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal)
 
-The file proves the nonreciprocal case of Lehmer's Mahler measure problem, a theorem due to Smyth: if f is irreducible, not reciprocal, and has Mahler measure greater than one, then its Mahler measure is at least that of X cubed minus X minus one. [#238499]
+## Summary
 
-## Reduction and accepted work
+An irreducible integer polynomial f with Mahler measure above one and reverse different from f has measure at least that of X³ − X − 1. [#2660605]
 
-No reduction files or intermediate leaves are recorded for this problem. The root proposition is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/50a8d8fba500f536fddcce7a52060ac51768c12d/proofs/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal.lean#L1083-L1094) in `proofs/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal.lean`, whose type is `type_of% @LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal`. The proof ports a development of Smyth's theorem, introducing a bridge that rewrites the Mahler measure of an integer polynomial in terms of the real parts of its roots, and reduces the statement to the ported nonreciprocal Mahler bound under the hypothesis that the constant coefficient is nonzero, which is derived from irreducibility and the measure being greater than one. [#238499]
+## Reduction tree
 
-## Remaining Lean goal
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/9e096ab827687dff226d1204b8c3923a6eaf1fa3/proofs/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal.lean#L575-L591) [#2660605] proves the imported statement directly.
 
-None. The exact root proposition is proved by the accepted result. [#238499]
+## Open hypotheses
 
-## Proof lead
+No active leaf remains. The indexed result has type `type_of% @LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal`. [#2660605]
 
-A concrete next step is the reciprocal case, where the conjectured minimal measure is Lehmer's polynomial and the problem remains open. The ported bridge and bound are the reusable pieces. [#238499]
+```lean
+theorem lehmer_mahler_measure_problem.variants.not_reciprocal (f : ℤ[X]) (hi : Irreducible f)
+    (hf : mahlerMeasureZ f > 1) (hf' : f.reverse ≠ f) :
+    mahlerMeasureZ f ≥ mahlerMeasureZ (X^3 - X - 1)
+```
 
-## Verification
+## Useful lemmas
 
-**Verification (2026-12-15).** Wiki index `50a8d8fba500f536fddcce7a52060ac51768c12d`. Pinned Git blob `proofs/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal.lean` sha1 `2b08bc9f60e4a3fdc776812eea9d322b17fb2932` (sha256 `7f7e0552f8d88db758117ab155ff83b93afdc34622f65663ba232f9adca33c40`), byte-identical at upstream `main` `94dcfaf66174cf4c670276f058c21bcdbfe8fc09` and at the served declaration revision. Brief and frontier checked live; problem record title and Lean statement consulted. Accepted proof read through its full declaration structure and the principal steps of the final argument; No independent Lean build or desk check was run and no wiki write was made. [#238499]
+The proof identifies the imported measure with its auxiliary measure M and writes r for the cubic’s measure. A strict counterexample would have M(f) < r < 2, allowing cubic_bound. Factoring the difference of the cubic values yields a contradiction. [#2660605]
+
+## Attempts and obstacles
+
+Isolate strict monotonicity of x³ − x above one via the factor x² + xy + y² − 1. The comparison still needs the nonreciprocity and irreducibility hypotheses at the cubic-bound step. [#2660605]
+
+**Verification (2026-12-20).** Wiki index `9e096ab827687dff226d1204b8c3923a6eaf1fa3` and GitHub main `4750e578a07bdbee9bbcc9d57d49629b540dc374` agree on `proofs/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal.lean` at blob `91684dbbd2f46e2a59d19b9445598c9783c5d858`. The statement quoted here comes from the pinned import in `FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean#L75-L77` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `2714fcf1a40a8f740bd5c660b7d1db9b806e32a9`. No independent Lean build or desk check. [#2660605]

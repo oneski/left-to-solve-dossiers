@@ -1,25 +1,30 @@
-# Simili-cuttable triangles and the excluded part counts
+# One triangle realizing all four exceptional counts
 
-**Left to Solve ID** `Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five.lean#L3640-L3650)
+**Left to Solve ID** `Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five)
 
 ## Summary
 
-There is a triangle that can be simili-cut into n parts exactly when n is different from 0, 2, 3 and 5. The accepted proof establishes the characterisation of the admissible part counts. [#183330]
+There is a single plane triangle admitting a dissection into n pairwise similar triangles exactly when n avoids 0, 2, 3 and 5. [#183330]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five.lean#L3640-L3650) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#183330]
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/9e096ab827687dff226d1204b8c3923a6eaf1fa3/proofs/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five.lean#L3640-L3650) [#183330] proves the imported statement directly.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five.lean#L3640-L3650). [#183330]
+No active leaf remains. The indexed result has type `type_of% @Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five`. [#183330]
+
+```lean
+lemma exists_isSimiliCuttable_iff_ne_zero_two_three_five :
+    ∃ T, ∀ n, IsSimiliCuttable n T ↔ n ≠ 0 ∧ n ≠ 2 ∧ n ≠ 3 ∧ n ≠ 5
+```
 
 ## Useful lemmas
 
-The proof constructs the triangle and verifies the four excluded cases by a geometric obstruction, while giving explicit cuts for all other n. The result is stated as the existential triangle with the `IsSimiliCuttable` equivalence and no reductions. [#183330]
+The proof first chooses a triangle with the required angle independence. It rules out two, three and five pieces for that same witness, excludes the empty dissection, and applies the general construction for the allowed sizes. [#183330]
 
 ## Attempts and obstacles
 
-The construction gives one triangle for all admissible n. Determine whether a single triangle works uniformly for all n, or whether the construction depends on n; that uniformity is the natural sharpening. [#183330]
+For a reusable necessity lemma, keep angle independence as a hypothesis and combine the three positive exceptions into one disjunction. The zero case only requires nonemptiness of the triangle. [#183330]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five.lean` sha1 `fda427acdf97f3051d28a5aa30473c7e0543276a` (sha256 `ebba2bb4bea80f0e4b22b5447cdab9ccb76de5a7599298315efa1b326671fe1d`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#183330]
+**Verification (2026-12-20).** Wiki index `9e096ab827687dff226d1204b8c3923a6eaf1fa3` and GitHub main `20d91dd8a1b0176e5f8b0853a5995318d8645f12` agree on `proofs/Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five.lean` at blob `fda427acdf97f3051d28a5aa30473c7e0543276a`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/633.lean#L116-L117` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `11075412670e189a6584d65ed881311e1290f5a9`. No independent Lean build or desk check. [#183330]

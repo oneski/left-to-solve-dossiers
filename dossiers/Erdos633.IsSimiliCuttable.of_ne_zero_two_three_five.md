@@ -1,33 +1,30 @@
-# Erdős Problem 633 — of ne zero two three five
+# Cutting every triangle into similar pieces
 
-**Left to Solve ID** `Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five`
+**Left to Solve ID** `Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five)
 
-Every triangle is simili-cuttable into any number of similar triangles, except 0, 2, 3, 5. This is proved in [So09]. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#183253]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L291-L302) [#183253]
+Every real plane triangle admits a dissection into n pairwise similar triangles when n is a natural number other than 0, 2, 3 or 5. [#2677669]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L291-L302) has status `proved`. The proof file also declares [`Erdos633Short.homothety`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L10), [`Erdos633Short.homothety_inj`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L15), [`Erdos633Short.subTri`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L18), [`Erdos633Short.subTri_sim`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L22), [`Erdos633Short.subTri_comb`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L30), [`Erdos633Short.subTri_sub`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L42) and 6 further declarations alongside the closing result declaration at [line 291](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L291). The accepted proof file `proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean` has 302 lines (namespace `Erdos633Short`) and 13 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L291-L302) occupies lines 291–302. Tactics appearing in that closing proof region include `intro, have, trans, symm, subst, exact, rw, omega`. Declarations visible in the closing proof term include [`Erdos633Short.StrongCut`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L106), [`Erdos633Short.strongCut_two_mul`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L113), [`Erdos633Short.strongCut_add_three`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L255). The proof file’s module documentation records: “Shorter proof that every triangle is n-simili-cuttable for all n ∉ {0, 2, 3, 5} via barycentric homothety strips.”.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#183253]
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/9e096ab827687dff226d1204b8c3923a6eaf1fa3/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L177-L206) [#2677669] proves the imported statement directly.
 
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#183253]
+## Open hypotheses
 
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L291-L302).
+No active leaf remains. The indexed result has type `type_of% @Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five`. [#2677669]
 
 ```lean
-IsSimiliCuttable n T
+lemma IsSimiliCuttable.of_ne_zero_two_three_five (hn₀ : n ≠ 0) (hn₂ : n ≠ 2) (hn₃ : n ≠ 3)
+    (hn₅ : n ≠ 5) : IsSimiliCuttable n T
 ```
 
-The statement recorded in the brief features a single closed Lean proposition. The accepted declaration has recorded signature `type_of% @Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#183253]
+## Useful lemmas
 
-## Proof lead
+The proof returns the original triangle at one, uses the even construction for admissible even counts and writes larger odd counts as 2k + 3. Similarity to a common triangle gives pairwise similarity by symmetry and transitivity. [#2677669]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L291-L302). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L291-L302) together with the brief Lean statement and the pinned proof file. The source-level helper landmarks to inspect first are [`Erdos633Short.StrongCut`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L106), [`Erdos633Short.strongCut_two_mul`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L113), [`Erdos633Short.strongCut_add_three`](https://github.com/lefttosolve2/open-math-agents/blob/9baac9f7a8bb6649fe359ca4440551ce4a46860e/proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean#L255); check their exact binder types before reuse. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#183253]
+## Attempts and obstacles
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#183253]
+When extending the odd construction, track the three-piece increase by replacing one tile by four. Verify interior disjointness and equality of the closed unions separately. [#2677669]
 
-## Verification
-
-Checked 2026-12-16 (UTC) against wiki pinned index `9baac9f7a8bb6649fe359ca4440551ce4a46860e` and upstream `main` `2d7e08e8f496e94fa5c41b790fac2a1101818efc`. Exact accepted result path: `proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean` lines 291–302 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean` sha1 `73a8544d9bf74ae241565706e0d391e2e8ff4049` (sha256 `55feb427cdeabc737dae19b3c10d3f5a9e44511f92f2e9234edec5942f051165`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `2d7e08e8f496e94fa5c41b790fac2a1101818efc`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#183253]
+**Verification (2026-12-20).** Wiki index `9e096ab827687dff226d1204b8c3923a6eaf1fa3` and GitHub main `20d91dd8a1b0176e5f8b0853a5995318d8645f12` agree on `proofs/Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five.lean` at blob `6ee386238922cbf6a3c30d7447e7c72114d8d486`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/633.lean#L110-L111` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `11075412670e189a6584d65ed881311e1290f5a9`. No independent Lean build or desk check. [#2677669]
