@@ -6134,12 +6134,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Max-cut from Laplacian
 
-### [mo-462058](https://wiki.lefttosolve.com/api/task/mo-462058)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Recovering a binary function on a lattice by studying its sum along closed walks
-
 ### [mo-469330](https://wiki.lefttosolve.com/api/task/mo-469330)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -6271,12 +6265,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: A055183: Cumulative counting sequence: method B (noun,adjective)-pairs with first term 5.
-
-### [oeis-a067603](https://wiki.lefttosolve.com/api/task/oeis-a067603)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A067603: Least k with gcd(prime(k) + 1, prime(k + 1) + 1) = 2n
 
 ### [oeis-a070077](https://wiki.lefttosolve.com/api/task/oeis-a070077)
 
