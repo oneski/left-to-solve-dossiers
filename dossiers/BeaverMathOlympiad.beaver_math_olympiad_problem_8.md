@@ -1,42 +1,48 @@
-# Beaver Math Olympiad (BMO) — beaver math olympiad problem 8
+# A target offset for the integer pair recurrence
 
-**Left to Solve ID** `BeaverMathOlympiad.beaver_math_olympiad_problem_8`
+**Left to Solve ID** `BeaverMathOlympiad.beaver_math_olympiad_problem_8` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BeaverMathOlympiad.beaver_math_olympiad_problem_8)
 
-BMO#8) Let $(a_n)_{n \ge 1}$ and $(b_n)_{n \ge 1}$ be two sequences such that $(a_1, b_1) = (10, 12)$ and $$(a_{n+1}, b_{n+1}) = \begin{cases} (a_n - \lfloor b_n/2 \rfloor - 3, 3 \lfloor (b_n+1)/2 \rfloor + 6) & \text{if } a_n > \lfloor b_n/2 \rfloor \cr (3 a_n + 5, b_n - 2 a_n) & \text{if } a_n \le \lfloor b_n/2 \rfloor \end{cases}$$ for all positive integers $n$. The exact root is recorded as open in the live frontier; The root proposition remains open by the recorded reduction tree and proof statuses described below. [#2214265]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/BeaverMathOlympiad.beaver_math_olympiad_problem_8) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L51-L66) [#2214265]
-
-## Reduction and accepted work
-
-The pinned tree contains no standalone statement file; it has 1 reduction file(s) and 1 proof-tree file(s), and its target is `@BeaverMathOlympiad.beaver_math_olympiad_problem_8`. The pinned reduction result [`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L51-L66) has live status `proved` and cites the target `@BeaverMathOlympiad.beaver_math_olympiad_problem_8`; No standalone `statements/BeaverMathOlympiad.beaver_math_olympiad_problem_8.lean` exists in the pinned tree. The root proposition is represented by its registered target name `@BeaverMathOlympiad.beaver_math_olympiad_problem_8`; the pinned reduction result [`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L51-L66) has status `proved` and its source theorem type explicitly cites that target. Reduction file `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean` (68 lines, 4 parsed declarations) is registered as [`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L51-L66) (id [#2214265], status `proved`). Its derivation premises are [`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L45-L49) (id [#2214264], status `open`). Its `main` declaration has source type `H1 → H2 → type_of% @BeaverMathOlympiad.beaver_math_olympiad_problem_8`. Module documentation records: “# Canonical orbit and step-40 milestone reduction of BMO#8 Reduction BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1 of Beaver Math Olympiad Problem 8 (1RB0LD_0RC1RB_0RD0RA_1LE0RD_1LF---_0LA1LA, difficulty 60). Credit: @gawydion Eliminates the universally quantified parameters (a, b, a_ini, a_rec, b_ini,”. Proof-tree files: `proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.H1.lean` (9 lines, auxiliary hypothesis proof file).  [#2214265]
-
-The live frontier reports `settled=false`, `reduced=true`, `disproved=false`, `openNeeded=1`, `1` frontier leaf/leaves, and `progress=open:1, solved:1, closed:false`. A reduction node derives its target from hypotheses and never proves the target by itself. [#2214265]
-
-## Remaining Lean goal
-
-The live frontier is open and reduced: `settled=false`, `reduced=true`, `openNeeded=1`, `ready=0`, `progress=open:1, solved:1, closed:false`. The target has no standalone statement-file declaration; the proved reduction results derive it from the hypotheses, and the reductions only derive the root from hypotheses. The remaining frontier leaves are:
-
-- Leaf node `BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.H2` is declaration [`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L45-L49) (id [#2214264]) in `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean`, status `open`, `ready=false`. Source doc: “Starting from (88, 102), the BMO#8 orbit eventually satisfies a = b / 2 + 1.”.
-
-  ```lean
-  let step : ℤ × ℤ → ℤ × ℤ := fun p => if p.2 / 2 < p.1 then (p.1 - p.2 / 2 - 3, 3 * ((p.2 + 1) / 2) + 6) else (3 * p.1 + 5, p.2 - 2 * p.1) ∃ k : ℕ, (step^[k] (88, 102)).1 = (step^[k] (88, 102)).2 / 2 + 1
-  ```
-
-These open declarations are not usable facts; none is proved by the partial reduction tree.
-
+From (10,12), iterate the two branches selected by whether floor(b/2) is less than a. The target is a exactly one above this quotient. [#2214265]
 
 ```lean
-theorem beaver_math_olympiad_problem_8 : ∀ᵉ (a : ℕ → ℤ) (b : ℕ → ℤ) (a_ini : a 0 = 10) (a_rec : ∀ n, a (n + 1) = if b n / 2 < a n then a n - b n / 2 - 3 else 3 * a n + 5) (b_ini : b 0 = 12) (b_rec : ∀ n, b (n + 1) = if b n / 2 < a n then 3 * ((b n + 1) / 2) + 6 else b n - 2 * a n), ∃ i, a i = b i / 2 + 1
+theorem beaver_math_olympiad_problem_8 :
+    ∀ᵉ (a : ℕ → ℤ) (b : ℕ → ℤ)
+    (a_ini : a 0 = 10)
+    (a_rec : ∀ n, a (n + 1) =
+      if b n / 2 < a n then a n - b n / 2 - 3 else 3 * a n + 5)
+    (b_ini : b 0 = 12)
+    (b_rec : ∀ n, b (n + 1) =
+      if b n / 2 < a n then 3 * ((b n + 1) / 2) + 6 else b n - 2 * a n),
+    ∃ i, a i = b i / 2 + 1
 ```
 
-The formal root signature features universal quantification, existential quantification, implication, strict inequality, and equality. The pinned reduction result [`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L51-L66) has recorded signature `H1 → H2 → type_of% @BeaverMathOlympiad.beaver_math_olympiad_problem_8`, which matches its pinned source theorem type exactly after whitespace normalization and cites `@BeaverMathOlympiad.beaver_math_olympiad_problem_8`; the brief title and Lean metadata are complete, so the root is taken from that actual pinned declaration record and the live brief rather than inferred. [#2214265]
+## Reduction tree
 
-## Proof lead
+[`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L51-L66) [#2214265] takes the 2 premises in order. The reduction rewrites both recurrences as iteration on pairs, uses the verified state after 40 steps and adds 40 to the witness for the remaining orbit. [#2214263] [#2214264] [#2214265]
 
-The target remains open at leaf node `BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.H2`, declaration [`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L45-L49) (id [#2214264]). Conditional, unverified lead: introduce the displayed antecedents in order and isolate the final conclusion as an auxiliary lemma `BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1_H2_conclusion`; check that each intermediate implication direction and strictness matches the source type. This is an unverified structural lead derived from the pinned source; no source in the pool supplies a proof of this leaf. [#2214265]
+`BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.H1` · [`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L38-L42) [#2214263] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.H1.lean#L7) — The first premise is proved by unfolding the iterate and checking (88,102) by kernel decision.
 
-The formal scope is exactly the Lean declarations in the pinned tree (the pinned reduction/proof files listed above); no semantic strengthening or weakening outside those types was checked. [#2214265]
+## Open hypotheses
 
-## Verification
+`BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.H2` · [`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/b992a8cc9d0182269e71b6596b3d4ef432a9d0e2/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L45-L49) [#2214264]
 
-Checked 2026-12-16 (UTC) against wiki pinned index `3360c7e7a65e92b92666c4a756f54eaea3e24d8e` and upstream `main` `a4f135d013b6346ae3a50b01f6d7c46f29fcb661`. No standalone statement path exists; pinned reduction target path `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean` lines 51–66 for [`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L51-L66), no accepted solution path, reduction files `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean`, and open leaf declaration paths include [`OMA.R_BeaverMathOlympiad_beaver_math_olympiad_problem_8_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean#L45-L49). Pinned Git blobs: `proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.H1.lean` sha1 `8a75d9c830aa2aa17008bd8d2871d9b9663d962c` (sha256 `fed5635db7d97b23ebc4f0543ce13bbc5a89547990f052cb045ed18ff747eac2`); `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean` sha1 `1076a2063431c5089b10143fac91018e5a0f77c2` (sha256 `aecc6083c6ba4dbf4e7a1948ff84a0a42c269101d1721238c61e50bd2437763d`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `a4f135d013b6346ae3a50b01f6d7c46f29fcb661`. The statement, reduction and proof files were parsed and reviewed, root and result types and polarity/statuses were matched to the source, citations were matched to live declaration records, and the frontier/leaf data were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#2214265]
+```lean
+let step : ℤ × ℤ → ℤ × ℤ := fun p =>
+    if p.2 / 2 < p.1 then (p.1 - p.2 / 2 - 3, 3 * ((p.2 + 1) / 2) + 6)
+    else (3 * p.1 + 5, p.2 - 2 * p.1)
+  ∃ k : ℕ, (step^[k] (88, 102)).1 = (step^[k] (88, 102)).2 / 2 + 1
+```
+
+## Useful lemmas
+
+The imported statement is in `FormalConjectures/Other/BeaverMathOlympiad.lean#L239-L247` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `0739648221c4b16daff836cad781aa7e5e6815d3`. [#2214263] [#2214264] [#2214265]
+
+## Attempts and obstacles
+
+Proposed follow-up, unverified in Lean. [#2214263] [#2214264] [#2214265]
+
+**H2.** An exact Python search using floor division found no target at offsets 0 through 9,999 from (88,102). Lean has not checked that search. Split b into 2q+r with r zero or one. In the strict branch the new b is 3(q+r)+6, so track its parity before computing the next quotient. [#2214264]
+
+**Verification (2026-12-20).** Checked brief, frontier and declarations at wiki index `b992a8cc9d0182269e71b6596b3d4ef432a9d0e2` against GitHub main `99ad11a955b02e65d16c6d6c34843290788a6fe7`. Both trees contain `reductions/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.lean` (blob `1076a2063431c5089b10143fac91018e5a0f77c2`), `proofs/BeaverMathOlympiad.beaver_math_olympiad_problem_8.R1.H1.lean` (blob `8a75d9c830aa2aa17008bd8d2871d9b9663d962c`). No independent Lean build. [#2214263] [#2214264] [#2214265]
