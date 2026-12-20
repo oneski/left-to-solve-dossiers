@@ -1,20 +1,18 @@
-# Generic and maximal rank of 3-tensors — isGenericRank of gt critical
+# Generic rank beyond the critical third dimension
 
-**Left to Solve ID** `Arxiv.0805.3777.isGenericRank_of_gt_critical` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.0805.3777.isGenericRank_of_gt_critical) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L835-L837)
+**Left to Solve ID** `Arxiv.0805.3777.isGenericRank_of_gt_critical` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.0805.3777.isGenericRank_of_gt_critical) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/32168878ce26c1009e2f84fab88e82368fbef321/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L835-L837)
 
 ## Summary
 
-For `(m₁ - 1) (m₂ - 1) < m₃` the generic rank of a complex tensor of format `m₁ × m₂ × m₃` is `min m₃ (m₁ m₂)` (Friedland, (5.1); Catalisano, Geramita, Gimigliano 2002). Lower bound** (`Critical.lower3`). Flatten a tensor to the `m₃ × (m₁ m₂)` matrix of its slices. Formally the root is an inequality claim. The pinned statement is `theorem isGenericRank_of_gt_critical {m₁ m₂ m₃ : ℕ} (h₁ : 1 ≤ m₁) (h₁₂ : m₁ ≤ m₂) (h₂₃ : m₂ ≤ m₃) (h : (m₁ - 1) * (m₂ - 1) < m₃) : IsGenericRank [m₁, m₂, m₃] (min m₃ (m₁ * m₂))`. The accepted solution [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L835-L837) establishes the root proposition. The accepted result is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L835-L837) in `proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean`. [#3109]
+For positive ordered dimensions m₁≤m₂≤m₃ with m₃ strictly above (m₁−1)(m₂−1), the generic complex rank is the smaller of m₃ and m₁m₂. [#3109]
 
 ## Reduction tree
 
-The root proposition `isGenericRank_of_gt_critical` is supplied by the upstream statement library named in the brief; it has no `statements/` file in the index. The accepted result [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L835-L837) states its exact type [#3109].
-
-The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L835-L837) [#3109] in `proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean` concludes the root directly, which is why the frontier is closed.
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/32168878ce26c1009e2f84fab88e82368fbef321/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L835-L837) establishes `type_of% @Arxiv.«0805.3777».isGenericRank_of_gt_critical` directly via `OMA.solution`. The frontier has no intermediate reductions. [#3109]
 
 ## Open hypotheses
 
-None. The frontier lists no open hypothesis for this problem, so every needed leaf has an accepted proof. [#3109]
+None. The settled declaration is in `FormalConjectures/Arxiv/0805.3777/TensorRank.lean#L191-L193` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `8b3b1d87024b52a7d4418568fdff66740476f333`. [#3109]
 
 ```lean
 theorem isGenericRank_of_gt_critical {m₁ m₂ m₃ : ℕ} (h₁ : 1 ≤ m₁) (h₁₂ : m₁ ≤ m₂) (h₂₃ : m₂ ≤ m₃)
@@ -24,10 +22,10 @@ theorem isGenericRank_of_gt_critical {m₁ m₂ m₃ : ℕ} (h₁ : 1 ≤ m₁) 
 
 ## Useful lemmas
 
-The accepted file `proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean` has 837 lines and uses `exact`×53, `rw`×51, `obtain`×41, `rfl`×35, `simp`×26, `apply`×22 with 67 intermediate `have` step(s). Its top-level auxiliary results include [`surjectivity_polynomial`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L55-L81), `avoid_two`, [`simultaneous_surjectivity`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L96-L108), `interior_polynomial_zero_locus`. The proof term is checked against the exact root signature. Declarations available in the accepted files include [`surjectivity_polynomial`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L55), [`avoid_two`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L83), [`simultaneous_surjectivity`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L96), [`interior_polynomial_zero_locus`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L118), [`eval_substitution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L132), [`index_cons_equiv`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean#L142). [#3109]
+The proof intersects open dense loci for the matching bounds. When m₃ reaches the product, expansion in the first two coordinate directions suffices for the upper bound. Below that product it invokes the spanning construction at rank m₃. [#3109]
 
 ## Attempts and obstacles
 
-The accepted proof settles the claim. A concrete next step is to test the same argument on the neighbouring parameters recorded in the source entry and to identify which hypothesis, if dropped, breaks the proof. [#3109]
+Flatten the first two indices into one and compare matrix rank with CP rank. A full-size minor gives the target lower bound generically. The strict critical inequality enters the separate upper construction. [#3109]
 
-**Verification (2026-12-15).** Wiki pinned index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`, live index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`. Pinned Git blobs: `proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean` sha1 `70aa989464d0bc4e66a5a4e79141d0be0405ece2` (sha256 `4ef438f2447edd612d8bd1bf0d78dfa616c72088e84f05a50eee6debcac62ca8`); all byte-identical at upstream `main` `3ce73a190cde9e1e99d81911c6cf4ac38a4aacd7`. Statement, accepted proof and reduction files read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked. [#3109]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `32168878ce26c1009e2f84fab88e82368fbef321` and GitHub `main` `8800a76a7bfad42fef19c1a49ea838dc0a49b294` for `proofs/Arxiv.0805.3777.isGenericRank_of_gt_critical.lean` Git blob `70aa989464d0bc4e66a5a4e79141d0be0405ece2`. Checked declaration records and source lines. No independent Lean build or desk check. [#3109]
