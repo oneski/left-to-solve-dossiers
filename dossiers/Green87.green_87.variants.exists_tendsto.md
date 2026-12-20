@@ -1,25 +1,33 @@
-# Green 87: a limit of the conditioned permutation cycle statistic
+# Convergence of the proportion of permutations preserving a k-set
 
-**Left to Solve ID** `Green87.green_87.variants.exists_tendsto` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green87.green_87.variants.exists_tendsto) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Green87.green_87.variants.exists_tendsto.lean#L63-L181)
+**Left to Solve ID** `Green87.green_87.variants.exists_tendsto` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green87.green_87.variants.exists_tendsto) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Green87.green_87.variants.exists_tendsto.lean#L63-L181)
 
 ## Summary
 
-For the random permutation of Green's Problem 87 conditioned on the cycle containing a distinguished point, the mean length statistic has a limit as the size grows, and the answer variant `exists_tendsto` states that the required limit exists. The reduction splits the claim into the conditioned model and the summability of the increments. [#232284]
+For each fixed natural k, the fraction of permutations of n points that map some k-element subset onto itself has a real limit as n grows. [#232284]
 
 ## Reduction tree
 
-The pinned reduction files `Green87.green_87.variants.exists_tendsto.R1.lean` record the alternative derivation nodes `OMA.R_Green87_green_87_variants_exists_tendsto_R1.main`: those nodes derive the statement from the hypotheses [`OMA.R_Green87_green_87_variants_exists_tendsto_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Green87.green_87.variants.exists_tendsto.R1.lean#L11-L12), [`OMA.R_Green87_green_87_variants_exists_tendsto_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Green87.green_87.variants.exists_tendsto.R1.lean#L15-L17). The sibling proof files `Green87.green_87.variants.exists_tendsto.R1.H1.lean`, `Green87.green_87.variants.exists_tendsto.R1.H2.lean`, `Green87.green_87.variants.exists_tendsto.lean` discharge the solved hypotheses and carry the final assembly. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Green87.green_87.variants.exists_tendsto.lean#L63-L181) proves the exact statement. The frontier is settled with no open leaves. [#232284] [#962206]
+The [root proof](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Green87.green_87.variants.exists_tendsto.lean#L63-L181) establishes `type_of% @Green87.green_87.variants.exists_tendsto` [#232284]. The [R1 reduction](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/reductions/Green87.green_87.variants.exists_tendsto.R1.lean#L19-L21) derives that target from these 2 solved hypotheses [#962206].
+
+- [Green87.green_87.variants.exists_tendsto.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Green87.green_87.variants.exists_tendsto.R1.H1.lean#L425) — The permutation cycle result bounds the absolute difference between n times the current proportion and the sum of earlier proportions by k. [#962204]
+- [Green87.green_87.variants.exists_tendsto.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/Green87.green_87.variants.exists_tendsto.R1.H2.lean#L9) — The second proof derives convergence from this uniform error bound using running means. [#962205]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Green87.green_87.variants.exists_tendsto.lean#L63-L181). [#232284]
+None. The imported statement is in `FormalConjectures/GreensOpenProblems/87.lean#L56-L57` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `f204dd69ce3ab4cdaf591095a4550174c87ddcef`. [#232284]
+
+```lean
+theorem green_87.variants.exists_tendsto (k : ℕ) :
+    ∃ L : ℝ, Tendsto (fun n ↦ i n k) atTop (𝓝 L)
+```
 
 ## Useful lemmas
 
-The reduction `R1` splits into [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Green87.green_87.variants.exists_tendsto.R1.lean#L11-L12) (the orbit conditioning, proved in `R1.H1.lean` with the `Stable`, `Good`, `Full` predicates, `orbit_cycle`, `card_full`, `good_right`, and the `goodCount` transport) and [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Green87.green_87.variants.exists_tendsto.R1.lean#L15-L17) (absolute summability of the mean increments, proved in `R1.H2.lean` via a `p`-series bound). The main proof `proofs/Green87....lean` assembles the counting identity `sc_sum` with the cycle-cardinality lemmas. [#232284]
+The root starts with a recurrence comparing the sum through n with the next proportion multiplied by n+1. [#232284]
 
 ## Attempts and obstacles
 
-The reusable content is the orbit bijection `fiberEquiv` and the counting transport `count_transport`, which reduce the conditioned statistic to a sum over cycle types. The [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Green87.green_87.variants.exists_tendsto.R1.lean#L15-L17) step needs only `Summable` of a `p`-series, so the whole limit is a dominated-convergence argument on the counting measure; a follow-up target is the exact value of the limit. [#232284]
+Write Mₙ for the mean of the first n terms starting at index zero. For n positive, the error gives abs(aₙ − Mₙ) ≤ k/n, so successive means differ by at most k/(n(n+1)). Telescope this bound to prove the means are Cauchy and transfer their limit to aₙ. [#232284]
 
-**Verification (2026-12-15).** Wiki index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/Green87.green_87.variants.exists_tendsto.R1.H1.lean` sha1 `a027c9ceb41b2a873d1dd000a22b829bf7e94e32` (sha256 `15c3f746848be9a34e98d8705c40e8f227e4b2b4bd2afcd2b728f4d966d664e5`); `proofs/Green87.green_87.variants.exists_tendsto.R1.H2.lean` sha1 `4abfc616753bfe88410b2bd5eb718c74bd951394` (sha256 `b3cafe55347b76c32f9b0b5bd3f5ae7c47b02b94af6bcf09d79379f469fa1ce2`); `proofs/Green87.green_87.variants.exists_tendsto.lean` sha1 `4a3c64229335442ad77e89a4bbb1c1e4a4ea92f8` (sha256 `69a33fd9963b82d44f94aacf50c12a2d6e1f6c26517ef6f631eefd849be06e51`); `reductions/Green87.green_87.variants.exists_tendsto.R1.lean` sha1 `06e313ce691583af8d14937230cb21191a49e8a1` (sha256 `6b73b9d542369eb1163ef921edb6e1883239dd9df47745c5dc80dfe06eac5c2f`); byte-identical at upstream `main` `8f54c26e35fd6894212a51eda353571b3d1274f2`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#232284]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `48e2ceeb7d5f98211c8b160348ff0047e803762c` and GitHub `main` `7664c6ff89f0f6e8949139f791c98f52a199a9dc` for `proofs/Green87.green_87.variants.exists_tendsto.R1.H1.lean` Git blob `a027c9ceb41b2a873d1dd000a22b829bf7e94e32`, `proofs/Green87.green_87.variants.exists_tendsto.R1.H2.lean` Git blob `4abfc616753bfe88410b2bd5eb718c74bd951394`, `proofs/Green87.green_87.variants.exists_tendsto.lean` Git blob `4a3c64229335442ad77e89a4bbb1c1e4a4ea92f8`, `reductions/Green87.green_87.variants.exists_tendsto.R1.lean` Git blob `06e313ce691583af8d14937230cb21191a49e8a1`. Checked declaration records and source lines. No independent Lean build or desk check. [#232284]

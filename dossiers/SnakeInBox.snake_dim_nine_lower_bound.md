@@ -1,25 +1,32 @@
-# A snake of length 190 in the nine-dimensional cube
+# An induced path of length 190 in the nine-dimensional cube
 
-**Left to Solve ID** `SnakeInBox.snake_dim_nine_lower_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SnakeInBox.snake_dim_nine_lower_bound) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/SnakeInBox.snake_dim_nine_lower_bound.lean#L52-L69)
+**Left to Solve ID** `SnakeInBox.snake_dim_nine_lower_bound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SnakeInBox.snake_dim_nine_lower_bound) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/SnakeInBox.snake_dim_nine_lower_bound.lean#L52-L69)
 
 ## Summary
 
-There is an induced path with 190 edges in the nine-dimensional hypercube `Q_9`, so the longest snake in the box in dimension nine is at least `190`. The statement is the lower bound. [#267454]
+The cube on subsets of nine coordinates, adjacent when exactly one coordinate changes, contains an induced path of at least 190 edges. [#267454]
 
 ## Reduction tree
 
-The pinned reduction files `SnakeInBox.snake_dim_nine_lower_bound.R1.lean` record the alternative derivation nodes `OMA.R_SnakeInBox_snake_dim_nine_lower_bound_R1.main`: those nodes derive the statement from the hypotheses [`OMA.R_SnakeInBox_snake_dim_nine_lower_bound_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/SnakeInBox.snake_dim_nine_lower_bound.R1.lean#L18-L18), [`OMA.R_SnakeInBox_snake_dim_nine_lower_bound_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/SnakeInBox.snake_dim_nine_lower_bound.R1.lean#L21-L23). The sibling proof files `SnakeInBox.snake_dim_nine_lower_bound.R1.H1.lean`, `SnakeInBox.snake_dim_nine_lower_bound.R1.H2.lean`, `SnakeInBox.snake_dim_nine_lower_bound.lean` discharge the solved hypotheses and carry the final assembly. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/SnakeInBox.snake_dim_nine_lower_bound.lean#L52-L69) proves the exact statement. The frontier is settled with no open leaves. [#267454] [#2510645]
+The [root proof](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/SnakeInBox.snake_dim_nine_lower_bound.lean#L52-L69) establishes `type_of% @SnakeInBox.snake_dim_nine_lower_bound` [#267454]. The [R1 reduction](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/reductions/SnakeInBox.snake_dim_nine_lower_bound.R1.lean#L25-L28) derives that target from these 2 solved hypotheses [#2510645].
+
+- [SnakeInBox.snake_dim_nine_lower_bound.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/SnakeInBox.snake_dim_nine_lower_bound.R1.H1.lean#L230) — The first proof constructs a length-190 snake from snakeVerts, excluding the empty list by the length calculation. [#2510643]
+- [SnakeInBox.snake_dim_nine_lower_bound.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/48e2ceeb7d5f98211c8b160348ff0047e803762c/proofs/SnakeInBox.snake_dim_nine_lower_bound.R1.H2.lean#L6) — The second bounds path lengths by the size of the finite vertex space and applies le_csSup to the witness. [#2510644]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/SnakeInBox.snake_dim_nine_lower_bound.lean#L52-L69). [#267454]
+None. The imported statement is in `FormalConjectures/Wikipedia/SnakeInTheBox.lean#L152-L152` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `3d8d4ae48f72a213d902142ea10d7afbac69deb5`. [#267454]
+
+```lean
+theorem snake_dim_nine_lower_bound : 190 ≤ LongestSnakeInTheBox 9
+```
 
 ## Useful lemmas
 
-The file's reduction `R1` splits the claim into [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/SnakeInBox.snake_dim_nine_lower_bound.R1.lean#L18-L18) (the explicit 190-edge induced path) and [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/SnakeInBox.snake_dim_nine_lower_bound.R1.lean#L21-L23) (the bridge from such a path to the supremum bound), and both are proved: `R1.H1` in `proofs/...R1.H1.lean` from the beam-anchor certificate and `R1.H2` in `proofs/...R1.H2.lean`. The main proof `proofs/SnakeInBox....lean` gives the 191-edge witness of Orland–Fagan et al. from the incumbent proof. [#267454]
+The root checks the walk length in the kernel and uses indexed vertex relations. [#267454]
 
 ## Attempts and obstacles
 
-The reusable machinery is the natural-number encoding `toVert` of subsets of `Fin 9` with `testBit`, the Hamming-distance lemmas `card_symmDiff_toVert` and `adj_toVert_iff`, and the kernel-checked `checkInduced`/`checkFar` predicates. Those make any snake certificate a finite verification of a `List ℕ` against decidable predicates, so a follow-up target is the dimension-ten record with the same certificate format. [#267454]
+For a reusable certificate check 191 distinct subsets. Require consecutive subsets to differ in one coordinate and every pair separated by at least two indices to differ in at least two coordinates. The latter check excludes all chords. [#267454]
 
-**Verification (2026-12-15).** Wiki index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/SnakeInBox.snake_dim_nine_lower_bound.R1.H1.lean` sha1 `6fc0c95451784027a1a06f36d9dfb681ad05d18b` (sha256 `8731a88430ef6b6bfebfb1107d33637a19357225e4ce157a9d05bab132c5d3ce`); `proofs/SnakeInBox.snake_dim_nine_lower_bound.R1.H2.lean` sha1 `c3f8120ea409940fa26003cb3db43b2fae3a8a46` (sha256 `942d383faef2aab27b031999d51fe0e67f7b49c767e5b93254e7eec911000232`); `proofs/SnakeInBox.snake_dim_nine_lower_bound.lean` sha1 `a653f7e7be8030e52bbad85e81706292febb659b` (sha256 `fb57f93dd76fb895eede53a55acb874a58234ba510d41d919954f200d4973258`); `reductions/SnakeInBox.snake_dim_nine_lower_bound.R1.lean` sha1 `579d51af97fcf60454cb18d50ed6b8c715545808` (sha256 `1b589a474cca95023c3d42a72fc594e797e21f162add43043e2ea21565374383`); byte-identical at upstream `main` `8f54c26e35fd6894212a51eda353571b3d1274f2`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#267454]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `48e2ceeb7d5f98211c8b160348ff0047e803762c` and GitHub `main` `13cd3ba6db15488c4a3ca0d0ff4d35b7f09afbbb` for `proofs/SnakeInBox.snake_dim_nine_lower_bound.R1.H1.lean` Git blob `6fc0c95451784027a1a06f36d9dfb681ad05d18b`, `proofs/SnakeInBox.snake_dim_nine_lower_bound.R1.H2.lean` Git blob `c3f8120ea409940fa26003cb3db43b2fae3a8a46`, `proofs/SnakeInBox.snake_dim_nine_lower_bound.lean` Git blob `a653f7e7be8030e52bbad85e81706292febb659b`, `reductions/SnakeInBox.snake_dim_nine_lower_bound.R1.lean` Git blob `579d51af97fcf60454cb18d50ed6b8c715545808`. Checked declaration records and source lines. No independent Lean build or desk check. [#267454]
