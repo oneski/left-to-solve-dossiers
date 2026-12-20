@@ -6566,12 +6566,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A269234: record (maximal) gaps between primes of the form 10k + 3
 
-### [oeis-a274605](https://wiki.lefttosolve.com/api/task/oeis-a274605)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A274605: Numbers k such that there is no prime between the k-th perfect power and the (k+1)-st perfect power.
-
 ### [oeis-a275386](https://wiki.lefttosolve.com/api/task/oeis-a275386)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
