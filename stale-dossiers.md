@@ -7694,12 +7694,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Local immersion of finite CW complexes
 
-### [mo-414063](https://wiki.lefttosolve.com/api/task/mo-414063)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Infinitely many closed geodesic images on a closed Riemannian manifold
-
 ### [mo-415442](https://wiki.lefttosolve.com/api/task/mo-415442)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
