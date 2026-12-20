@@ -1,36 +1,39 @@
-# Morse-type integrals in nef classes on compact Hermitian manifolds
+# An infimum formula for the mass of a nef class
 
-**Left to Solve ID** `arxiv-1906.09614` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1906.09614) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/statements/arxiv-1906.09614.lean#L88-L93)
+**Left to Solve ID** `arxiv-1906.09614` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1906.09614) · [`OMA.S_arxiv_1906_09614.main`](https://github.com/lefttosolve2/open-math-agents/blob/378a623a9e0ed7ed8f57ba1e685e414c9b2f9a44/statements/arxiv-1906.09614.lean#L88-L93) [#2368845]
 
 ## Summary
 
-We present the compact complex manifold by a finite covering holomorphic atlas; every compact complex manifold has such a cover. In each chart, a real (1,1)-form is written `i ∑ Aₐᵦ dzᵦ ∧ dżₐ`. The overlap rule is `A ↦ Jᴴ A J`. Formally the root is a conditional implication, and it is **open**: no accepted proof or reduction closes it. The pinned statement is `∀ (X : Type*) [TopologicalSpace X] [T2Space X] [CompactSpace X] (n k : ℕ) (c : Charts X n k), isHolomorphicAtlas c → ∀ h A : Coeff n k, realForm c h → (∀ i z, z ∈ (c i).target → (h i z).PosDef) → realForm c A → closedForm c A → nef c h A → totalMass c A = sInf {r | ∃ u : X → ℝ, smoothPotential c u ∧ r = positiveMass c (representative c A u)}`. The frontier records the root itself as the only needed leaf. [#2368845]
+For a closed nef real (1,1)-form A on a compact Hermitian manifold, is the total mass equal to the infimum over smooth potentials of the mass on the positive semidefinite locus of the resulting representative? [#2368845]
 
 ## Reduction tree
 
-The root [`OMA.S_arxiv_1906_09614.main`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/statements/arxiv-1906.09614.lean#L88-L93) in [statements/arxiv-1906.09614.lean](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/statements/arxiv-1906.09614.lean#L88-L93) has status **open** and is the exact formal target of this problem [#2368845].
+[`OMA.R_arxiv_1906_09614_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/378a623a9e0ed7ed8f57ba1e685e414c9b2f9a44/reductions/arxiv-1906.09614.R1.lean#L324-L376) [#2803112] takes the 2 premises in order. The reduction handles zero dimension and the empty chart family separately and passes to a small model. H1 supplies the lower bound. For the reverse inequality the zero potential handles semipositive A, and H2 supplies arbitrarily accurate competitors otherwise. [#2368845] [#2803083] [#2803084] [#2803112]
 
 ## Open hypotheses
 
-- [`OMA.S_arxiv_1906_09614.main`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/statements/arxiv-1906.09614.lean#L88-L93) [#2368845] in `statements/arxiv-1906.09614.lean` is **open** and is a needed leaf of the current frontier. Its statement is `∀ (X : Type*) [TopologicalSpace X] [T2Space X] [CompactSpace X] (n k : ℕ) (c : Charts X n k), isHolomorphicAtlas c → ∀ h A : Coeff n k, realForm c h → (∀ i z, z ∈ (c i).target → (h i z).PosDef) → realForm c A → closedForm c A → nef c h A → totalMass c A = sInf {r | ∃ u : X → ℝ, smoothPotential c u ∧ r = positiveMass c (representative c A u)}`. It is not a fact.
-
-The root is open and depends on the needed leaves above; each needs a proof before the reduction can produce the root.
+`arxiv-1906.09614.R1.H1` · [`OMA.R_arxiv_1906_09614_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/378a623a9e0ed7ed8f57ba1e685e414c9b2f9a44/reductions/arxiv-1906.09614.R1.lean#L38-L43) [#2803083]
 
 ```lean
-∀ (X : Type*) [TopologicalSpace X] [T2Space X] [CompactSpace X]
-    (n k : ℕ) (c : Charts X n k), isHolomorphicAtlas c →
-    ∀ h A : Coeff n k, realForm c h → (∀ i z, z ∈ (c i).target → (h i z).PosDef) →
-    realForm c A → closedForm c A → nef c h A →
-    totalMass c A = sInf {r | ∃ u : X → ℝ, smoothPotential c u ∧
-      r = positiveMass c (representative c A u)}
+∀ (X : Type) [TopologicalSpace X] [T2Space X] [CompactSpace X] (n k : ℕ), 1 ≤ n → 1 ≤ k → ∀ (c : Charts X n k), isHolomorphicAtlas c → ∀ h A : Coeff n k, realForm c h → (∀ i z, z ∈ (c i).target → (h i z).PosDef) → realForm c A → closedForm c A → nef c h A → ∀ u : X → ℝ, smoothPotential c u → totalMass c A ≤ positiveMass c (representative c A u)
+```
+
+`arxiv-1906.09614.R1.H2` · [`OMA.R_arxiv_1906_09614_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/378a623a9e0ed7ed8f57ba1e685e414c9b2f9a44/reductions/arxiv-1906.09614.R1.lean#L47-L54) [#2803084]
+
+```lean
+∀ (X : Type) [TopologicalSpace X] [T2Space X] [CompactSpace X] (n k : ℕ), 1 ≤ n → 1 ≤ k → ∀ (c : Charts X n k), isHolomorphicAtlas c → ∀ h A : Coeff n k, realForm c h → (∀ i z, z ∈ (c i).target → (h i z).PosDef) → realForm c A → closedForm c A → nef c h A → ¬ (∀ i z, z ∈ (c i).target → (A i z).PosSemidef) → ∀ ε : ℝ, 0 < ε → ∃ u : X → ℝ, smoothPotential c u ∧ positiveMass c (representative c A u) ≤ totalMass c A + ε
 ```
 
 ## Useful lemmas
 
-The statement file `statements/arxiv-1906.09614.lean` declares the root with an unfinished proof and no auxiliary reduction. We present the compact complex manifold by a finite covering holomorphic atlas; every compact complex manifold has such a cover. In each chart, a real (1,1)-form is written `i ∑ Aₐᵦ dzᵦ ∧ dżₐ`. The overlap rule is `A ↦ Jᴴ A J`. There is no accepted proof file, so no tactic-level evidence exists yet; the declaration is the formal target a solver must establish. [#2368845]
+Proposed steps, unverified in Lean:
+
+**H1.** One possible intermediate statement is a comparison on a contact set where the representative is semipositive and its determinant integral dominates the total mass. Prove monotonicity of the nonnegative integral on that locus, with chart-piece integrability explicit. The contact-set estimate is additional geometric input. [#2803083]
+
+**H2.** Nefness gives a representative bounded below by −δh. On its positive locus the determinant can only increase after adding δh. It would suffice to bound the total integral of that perturbed determinant by totalMass plus ε. Uniform estimates on the mixed terms are needed because the potential varies with δ. [#2803084]
 
 ## Attempts and obstacles
 
-The concrete next step is to prove the open root [`OMA.S_arxiv_1906_09614.main`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/statements/arxiv-1906.09614.lean#L88-L93). Ideal targets are the definitions introduced in the same file and any cited source result; a first lemma should connect the statement to the parsed objects and discharge the quantified hypotheses. No proof artifact for this root is present in the index. [#2368845]
+The reduction is conditional. The brief lists no reuse candidate for the remaining goals. [#2368845] [#2803083] [#2803084] [#2803112]
 
-**Verification (2026-12-15).** Wiki pinned index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`, live index `c00e96ff94e7de150c51142b3bbc020c79116115`. Pinned Git blobs: `statements/arxiv-1906.09614.lean` sha1 `252166567b73e73ef6f4c30a7a47ab7747984afd` (sha256 `1c4ec317262e99d935e0449edb983c715bce2e0f6fbbd4df38140433f26b7a9f`); all byte-identical at upstream `main` `b58d73e55d7adf2218656b76f4d2f8370f756f24`. Statement, accepted proof and reduction files read in full; brief, frontier and declaration records checked live. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked. [#2368845]
+**Verification (2026-12-20).** Checked brief, frontier and declarations at wiki index `378a623a9e0ed7ed8f57ba1e685e414c9b2f9a44` against GitHub main `a726eb33469ca125086a5709f7ed267e22fbefff`. Both trees contain `reductions/arxiv-1906.09614.R1.lean` (blob `7230d7e16566fe08565837fd9be619a8900cfc89`), `statements/arxiv-1906.09614.lean` (blob `252166567b73e73ef6f4c30a7a47ab7747984afd`). No independent Lean build. [#2368845] [#2803083] [#2803084] [#2803112]
