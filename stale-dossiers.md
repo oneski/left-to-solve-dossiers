@@ -6206,12 +6206,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Moving Sofa Problem — ambidextrousSofaConstant eq romiksSofa area
 
-### [oeis-a006560](https://wiki.lefttosolve.com/api/task/oeis-a006560)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A006560: Arbitrarily Long Arithmetic Progressions of Consecutive Primes
-
 ### [oeis-a014945](https://wiki.lefttosolve.com/api/task/oeis-a014945)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
