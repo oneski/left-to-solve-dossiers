@@ -6164,12 +6164,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Convergence of disk metrics with prescribed negative curvature
 
-### [mo-473086](https://wiki.lefttosolve.com/api/task/mo-473086)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sumsets containing the first n squares
-
 ### [mo-486551](https://wiki.lefttosolve.com/api/task/mo-486551)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -6657,12 +6651,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The Navarrete–Orellana conjecture recorded in A309387
-
-### [oeis-a320422](https://wiki.lefttosolve.com/api/task/oeis-a320422)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A320422: tiles in a regular n-gon cut by vertex-to-edge-midpoint diagonals
 
 ### [oeis-a329413](https://wiki.lefttosolve.com/api/task/oeis-a329413)
 
