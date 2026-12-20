@@ -6452,12 +6452,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A260928: Number of positive integers k < prime(n)/2 such that k + k' is a square, where k' is the unique integer among 1, ..., prime(n)-1 such that k*k' == 1 (mod prime(n)).
 
-### [oeis-a261533](https://wiki.lefttosolve.com/api/task/oeis-a261533)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A261533: Primes p such that p+2 is prime with prime(p+2)-prime(p)=6
-
 ### [oeis-a261628](https://wiki.lefttosolve.com/api/task/oeis-a261628)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A

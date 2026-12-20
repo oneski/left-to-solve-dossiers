@@ -47148,7 +47148,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a261515`](dossiers/oeis-a261515.md) | Accepted | 2026-12-08T18:31:18Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a261515) |
 | [`oeis-a261525`](dossiers/oeis-a261525.md) | Accepted | 2026-12-11T13:42:19.973Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a261525) |
 | [`oeis-a261528`](dossiers/oeis-a261528.md) | Accepted | 2026-12-09T04:45:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a261528) |
-| [`oeis-a261533`](dossiers/oeis-a261533.md) | Accepted | 2026-12-15T20:53:30.107Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a261533) |
+| [`oeis-a261533`](dossiers/oeis-a261533.md) | Accepted | 2026-12-20T14:03:01.036Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a261533) |
 | [`oeis-a261541`](dossiers/oeis-a261541.md) | Accepted | 2026-12-12T23:24:27.431Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a261541) |
 | [`oeis-a261580`](dossiers/oeis-a261580.md) | Accepted | 2026-12-09T01:40:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a261580) |
 | [`oeis-a261583`](dossiers/oeis-a261583.md) | Accepted | 2026-12-09T07:06:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a261583) |
