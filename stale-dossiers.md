@@ -6140,12 +6140,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Convergence of disk metrics with prescribed negative curvature
 
-### [mo-486551](https://wiki.lefttosolve.com/api/task/mo-486551)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Prime ideal quotients from coefficient boxes in a number field
-
 ### [mo-486856](https://wiki.lefttosolve.com/api/task/mo-486856)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
