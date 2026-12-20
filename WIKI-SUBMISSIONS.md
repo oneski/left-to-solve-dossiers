@@ -4458,7 +4458,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`Erdos200.erdos_200`](dossiers/Erdos200.erdos_200.md) | Accepted | 2026-12-13T08:15:28.337Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos200.erdos_200) |
 | [`Erdos203.erdos_203`](dossiers/Erdos203.erdos_203.md) | Accepted | 2026-12-15T17:43:45.201Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos203.erdos_203) |
 | [`Erdos205.erdos_205.variants.odd_counterexamples`](dossiers/Erdos205.erdos_205.variants.odd_counterexamples.md) | Accepted | 2026-12-08T19:16:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos205.erdos_205.variants.odd_counterexamples) |
-| [`Erdos207.erdos_207`](dossiers/Erdos207.erdos_207.md) | Accepted | 2026-12-13T12:54:19.020Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos207.erdos_207) |
+| [`Erdos207.erdos_207`](dossiers/Erdos207.erdos_207.md) | Accepted | 2026-12-20T18:14:49.603Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos207.erdos_207) |
 | [`Erdos208.erdos_208.parts.ii`](dossiers/Erdos208.erdos_208.parts.ii.md) | Accepted | 2026-12-08T19:16:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos208.erdos_208.parts.ii) |
 | [`Erdos208.erdos_208.variants.log_bound`](dossiers/Erdos208.erdos_208.variants.log_bound.md) | Accepted | 2026-12-13T08:28:30.383Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos208.erdos_208.variants.log_bound) |
 | [`Erdos210.erdos_210.variants.green_tao`](dossiers/Erdos210.erdos_210.variants.green_tao.md) | Accepted | 2026-12-13T06:25:19.799Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos210.erdos_210.variants.green_tao) |

@@ -5874,12 +5874,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 1119
 
-### [Erdos207.erdos_207](https://wiki.lefttosolve.com/api/task/Erdos207.erdos_207)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 207
-
 ### [Erdos25.erdos_25](https://wiki.lefttosolve.com/api/task/Erdos25.erdos_25)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
