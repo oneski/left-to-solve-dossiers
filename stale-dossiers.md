@@ -7694,12 +7694,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-389233
 
-### [mo-391468](https://wiki.lefttosolve.com/api/task/mo-391468)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A connectivity property of set systems
-
 ### [mo-391898](https://wiki.lefttosolve.com/api/task/mo-391898)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
@@ -7754,23 +7748,11 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-401520
 
-### [mo-401577](https://wiki.lefttosolve.com/api/task/mo-401577)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Hausdorff dimension of the critical set of a p-harmonic function
-
 ### [mo-405699](https://wiki.lefttosolve.com/api/task/mo-405699)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
 
 **Title**: The factorial series at s = 1
-
-### [mo-407006](https://wiki.lefttosolve.com/api/task/mo-407006)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Small-fibre maps of the disk are homotopic through small-fibre maps to embeddings
 
 ### [mo-409415](https://wiki.lefttosolve.com/api/task/mo-409415)
 
