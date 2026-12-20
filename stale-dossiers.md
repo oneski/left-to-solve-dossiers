@@ -5814,12 +5814,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Return probabilities on transient transitive graphs are O(ρ^n n^(-3/2))
 
-### [arxiv-2106.14953](https://wiki.lefttosolve.com/api/task/arxiv-2106.14953)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Powerfree sums of proper divisors
-
 ### [arxiv-2109.03767](https://wiki.lefttosolve.com/api/task/arxiv-2109.03767)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
