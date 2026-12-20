@@ -6500,12 +6500,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A259678: Primes of the form p(k)^2 + p(m)^2, where k and m are positive integers, and p(.) is the partition function given by A000041.
 
-### [oeis-a260577](https://wiki.lefttosolve.com/api/task/oeis-a260577)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A260577: Numbers n with d(n + d(n)) < d(n)
-
 ### [oeis-a260928](https://wiki.lefttosolve.com/api/task/oeis-a260928)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
