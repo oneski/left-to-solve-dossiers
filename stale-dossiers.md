@@ -6538,12 +6538,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A351494: least prime p with n*(p+1)+1 the square of a prime
 
-### [oeis-a355814](https://wiki.lefttosolve.com/api/task/oeis-a355814)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A355814: least t with exactly n solutions of 1/s^2 + 1/t^2 = 1/p^2 + 1/q^2
-
 ### [oeis-a357735](https://wiki.lefttosolve.com/api/task/oeis-a357735)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
