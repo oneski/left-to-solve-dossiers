@@ -1,25 +1,35 @@
-# Erdős 1088: the minimal number of distinct distances
+# Existence of the distinct-distance threshold
 
-**Left to Solve ID** `Erdos1088.f_isLeast` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1088.f_isLeast) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1088.f_isLeast.lean#L100-L139)
+**Left to Solve ID** `Erdos1088.f_isLeast` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1088.f_isLeast)
 
 ## Summary
 
-The statement records the least value of the distinct-distance function over planar point sets, proved by a 4-uniform Ramsey argument together with an orthogonality count; the reduction splits the least-element claim into an explicit construction and a matching upper bound. [#106373]
+For each dimension d and size n, the infimum defining f d n is the least m ≥ n for which every m-point set contains n points with all pairwise distances distinct. [#2728035]
+
+```lean
+theorem f_isLeast (d n : ℕ) : IsLeast (cardSet d n) (f d n)
+```
 
 ## Reduction tree
 
-The pinned reduction files `Erdos1088.f_isLeast.R1.lean` record the alternative derivation nodes `OMA.R_Erdos1088_f_isLeast_R1.main`: those nodes derive the statement from the hypotheses [`OMA.R_Erdos1088_f_isLeast_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1088.f_isLeast.R1.lean#L10-L14), [`OMA.R_Erdos1088_f_isLeast_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1088.f_isLeast.R1.lean#L18-L22). The sibling proof files `Erdos1088.f_isLeast.R1.H1.lean`, `Erdos1088.f_isLeast.R1.H2.lean`, `Erdos1088.f_isLeast.lean` discharge the solved hypotheses and carry the final assembly. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1088.f_isLeast.lean#L100-L139) proves the exact statement. The frontier is settled with no open leaves. [#106373] [#911270]
+[`OMA.R_Erdos1088_f_isLeast_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/reductions/Erdos1088.f_isLeast.R1.lean#L24-L38) [#911270] takes the 2 premises in order. The direct argument proves the feasible set nonempty and applies Nat.sInf_mem and Nat.sInf_le. The reduction obtains a feasible size by extracting and then thinning a chain. [#911268] [#911269] [#911270] [#2728035]
+
+`Erdos1088.f_isLeast.R1.H1` · [`OMA.R_Erdos1088_f_isLeast_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/reductions/Erdos1088.f_isLeast.R1.lean#L10-L14) [#911268] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/proofs/Erdos1088.f_isLeast.R1.H1.lean#L85) — E1088.chains supplies a size m ≥ k forcing a k-point chain in dimension d. In each ordered triple the endpoint distance exceeds both other distances.
+
+`Erdos1088.f_isLeast.R1.H2` · [`OMA.R_Erdos1088_f_isLeast_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/reductions/Erdos1088.f_isLeast.R1.lean#L18-L22) [#911269] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/proofs/Erdos1088.f_isLeast.R1.H2.lean#L115) — E1088Thin.thin chooses k ≥ n uniformly in the dimension so that every such chain contains the required n-point subset.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1088.f_isLeast.lean#L100-L139). [#106373]
+No active leaf remains. The direct result [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/proofs/Erdos1088.f_isLeast.lean#L8-L108) [#2728035] proves the statement. Unsolved premises in the separate reduction are inactive.
 
 ## Useful lemmas
 
-The reduction `R1` splits into [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1088.f_isLeast.R1.lean#L10-L14) (the coordinatewise monotone chain construction, proved in `R1.H1.lean` with `monoSub`, `selectCoords`, `chain_dist`, `chains`) and [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1088.f_isLeast.R1.lean#L18-L22) (the extraction of a subset with distinct distances, proved in `R1.H2.lean` with [`avoid`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1088.f_isLeast.R1.H2.lean#L11-L24), `insert_lengths`, `thin`). The main proof `proofs/Erdos1088.f_isLeast.lean` combines a 4-uniform Ramsey lemma `ramsey` with the orthogonality argument `no_pattern`. [#106373]
+The imported statement is in `FormalConjectures/ErdosProblems/1088.lean#L58-L58` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `7d4930eaaa782370588afe582c1cec4288a8839c`. [#911268] [#911269] [#911270] [#2728035]
 
 ## Attempts and obstacles
 
-The reusable core is `ramsey` plus `no_pattern`: a fixed equality pattern among squared distances forces too many mutually orthogonal nonzero vectors, which is impossible in dimension two. That is the counting engine for the whole problem, and it transfers to the higher-dimensional analogue with the Ramsey number replaced by the corresponding dimension-dependent one. [#106373]
+Proposed follow-up, unverified in Lean. [#911268] [#911269] [#911270] [#2728035]
 
-**Verification (2026-12-15).** Wiki index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/Erdos1088.f_isLeast.R1.H1.lean` sha1 `ca821422322ff3d99473862f942a7de85a0dd116` (sha256 `601cd1f3d9eeda8b467e80de047b5d93ef0c87baf16d11891d8c5853161fe502`); `proofs/Erdos1088.f_isLeast.R1.H2.lean` sha1 `92ab788bcdbb3618071eb156a6f86e0c9042348b` (sha256 `d0936e532a44d39f89b51965e90c720507d38a60d47bc89ba6ba412bb41b7b19`); `proofs/Erdos1088.f_isLeast.lean` sha1 `ddb97aeca4aee399b4ef168cf2f5749046c2f490` (sha256 `2366b84e1a1831581357b0031a2ff2ea1d7e0fbccabb6c9f868eeee0f8855e9d`); `reductions/Erdos1088.f_isLeast.R1.lean` sha1 `64dc0e959aa163983f3470be891ae9df6f25db2c` (sha256 `a218f1e5c712fc08fe9125c8d678cdc2d853bc9b4e1896a122a2039d48aa8709`); byte-identical at upstream `main` `8f54c26e35fd6894212a51eda353571b3d1274f2`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#106373]
+Choose k from thinning before invoking chain extraction in dimension d. Transfer the subset from the range of the embedding back into the original set by the pointwise membership hypothesis.
+
+**Verification (2026-12-20).** Checked brief, frontier and declarations at wiki index `208b0d9a90c28f366f34ba43b557314416f6d2e7` against GitHub main `08cfe17579e53371030cccdecb4e28442ceb24c6`. Both trees contain `reductions/Erdos1088.f_isLeast.R1.lean` (blob `64dc0e959aa163983f3470be891ae9df6f25db2c`), `proofs/Erdos1088.f_isLeast.R1.H1.lean` (blob `ca821422322ff3d99473862f942a7de85a0dd116`), `proofs/Erdos1088.f_isLeast.R1.H2.lean` (blob `92ab788bcdbb3618071eb156a6f86e0c9042348b`), `proofs/Erdos1088.f_isLeast.lean` (blob `241b00858943815cd764d3a5a54f0fa3968e91a8`). No independent Lean build. [#911268] [#911269] [#911270] [#2728035]

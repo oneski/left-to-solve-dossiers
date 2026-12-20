@@ -1,25 +1,36 @@
-# The Lovász constant one for property B of sparse graphs
+# The sharp sparsity constant for Property B
 
-**Left to Solve ID** `Erdos1022.erdos_1022.variants.lovasz` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1022.erdos_1022.variants.lovasz) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1022.erdos_1022.variants.lovasz.lean#L74-L100)
+**Left to Solve ID** `Erdos1022.erdos_1022.variants.lovasz` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1022.erdos_1022.variants.lovasz)
 
 ## Summary
 
-The greatest constant `c` such that every graph with a sparse structure satisfies property B up to `c` is `1`, i.e. `1` is admissible and no larger constant is. The statement is the Lovász bound for Erdős Problem 1022 in its `IsGreatest` form. [#41817]
+For a finite family of edges of size at least two, require fewer than c times the size of each nonempty finite vertex set in induced edges. The largest c guaranteeing a two-coloring with no monochromatic edge is 1. [#2662959]
+
+```lean
+theorem erdos_1022.variants.lovasz :
+    IsGreatest {c : ℝ | SparseImpliesPropertyB 2 c} 1
+```
 
 ## Reduction tree
 
-The pinned reduction files `Erdos1022.erdos_1022.variants.lovasz.R1.lean` record the alternative derivation nodes `OMA.R_Erdos1022_erdos_1022_variants_lovasz_R1.main`: those nodes derive the statement from the hypotheses [`OMA.R_Erdos1022_erdos_1022_variants_lovasz_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1022.erdos_1022.variants.lovasz.R1.lean#L19-L19), [`OMA.R_Erdos1022_erdos_1022_variants_lovasz_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1022.erdos_1022.variants.lovasz.R1.lean#L22-L22). The sibling proof files `Erdos1022.erdos_1022.variants.lovasz.R1.H1.lean`, `Erdos1022.erdos_1022.variants.lovasz.R1.H2.lean`, `Erdos1022.erdos_1022.variants.lovasz.lean` discharge the solved hypotheses and carry the final assembly. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1022.erdos_1022.variants.lovasz.lean#L74-L100) proves the exact statement. The frontier is settled with no open leaves. [#41817] [#2509087]
+[`OMA.R_Erdos1022_erdos_1022_variants_lovasz_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/reductions/Erdos1022.erdos_1022.variants.lovasz.R1.lean#L24-L26) [#2509087] takes the 2 premises in order. The direct proof uses the coloring lemma L at the endpoint. The reduction pairs endpoint membership with an upper bound on every admissible constant. [#2509085] [#2509086] [#2509087] [#2662959]
+
+`Erdos1022.erdos_1022.variants.lovasz.R1.H1` · [`OMA.R_Erdos1022_erdos_1022_variants_lovasz_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/reductions/Erdos1022.erdos_1022.variants.lovasz.R1.lean#L19-L19) [#2509085] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/proofs/Erdos1022.erdos_1022.variants.lovasz.R1.H1.lean#L8) — After removing the real casts, the proof inducts on the sum of the edge sizes under the strict sparsity condition.
+
+`Erdos1022.erdos_1022.variants.lovasz.R1.H2` · [`OMA.R_Erdos1022_erdos_1022_variants_lovasz_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/reductions/Erdos1022.erdos_1022.variants.lovasz.R1.lean#L22-L22) [#2509086] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/proofs/Erdos1022.erdos_1022.variants.lovasz.R1.H2.lean#L6) — The three pairs on vertices 0, 1 and 2 satisfy the sparsity test for every c above 1 but cannot be properly two-colored.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1022.erdos_1022.variants.lovasz.lean#L74-L100). [#41817]
+No active leaf remains. The direct result [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/proofs/Erdos1022.erdos_1022.variants.lovasz.lean#L46-L65) [#2662959] proves the statement. Unsolved premises in the separate reduction are inactive.
 
 ## Useful lemmas
 
-The reduction `R1` splits the `IsGreatest` claim into [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1022.erdos_1022.variants.lovasz.R1.lean#L19-L19) (admissibility of `1`) and [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1022.erdos_1022.variants.lovasz.R1.lean#L22-L22) (maximality). Both are proved: `R1.H1` in `proofs/...R1.H1.lean` via the Lovász 1968 theorem, and `R1.H2` in `proofs/...R1.H2.lean` by the sharpness construction; the main proof file `proofs/Erdos1022....lean` assembles [`sparse_one`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1022.erdos_1022.variants.lovasz.lean#L16-L70) with the reduction to close the statement. [#41817]
+The imported statement is in `FormalConjectures/ErdosProblems/1022.lean#L81-L82` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `28a13b3216a8476474034a06735598dfeb83ee65`. [#2509085] [#2509086] [#2509087] [#2662959]
 
 ## Attempts and obstacles
 
-The reusable content is the admissibility argument [`sparse_one`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1022.erdos_1022.variants.lovasz.lean#L16-L70), which shows that a family with every nonempty `X` containing fewer than `card X` members is 2-colourable. That is the Lovász covering lemma; a follow-up target is the same constant for the hypergraph version, where the covering argument generalizes with the same counting. [#41817]
+Proposed follow-up, unverified in Lean. [#2509085] [#2509086] [#2509087] [#2662959]
 
-**Verification (2026-12-15).** Wiki index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/Erdos1022.erdos_1022.variants.lovasz.R1.H1.lean` sha1 `41d83b4ad85b84b82a07123365a756e87c5b9d66` (sha256 `8d6829e035ea5a4ac03a8c072d382032cfda1f1ef26a4106352950f61f75d712`); `proofs/Erdos1022.erdos_1022.variants.lovasz.R1.H2.lean` sha1 `1d5ffa829dfd498fe3cf611a43690fa734470ec5` (sha256 `bfd1467b87a7744297a55e20d7d205dd4382f6e5a9dd39db80b5fc51a86516df`); `proofs/Erdos1022.erdos_1022.variants.lovasz.lean` sha1 `ecce55ef3b202f587280bba29e42ccf716185341` (sha256 `6be5c90515fca25c76e38818a9e5d8ffe3be67afa11dc2df5494e6f1ae4c3aa9`); `reductions/Erdos1022.erdos_1022.variants.lovasz.R1.lean` sha1 `6b05bb126a477dc42275d6ab73c8edbd9c0607f4` (sha256 `99a3d3695dca70a34031ce3d474b88faf3613a191bb3182c34e01f59b5b121ce`); byte-identical at upstream `main` `8f54c26e35fd6894212a51eda353571b3d1274f2`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#41817]
+To isolate sharpness, first bound the induced triangle edge count by the vertex count. Strictness then follows for c above 1 by nonemptiness, while the full triangle gives equality at c = 1.
+
+**Verification (2026-12-20).** Checked brief, frontier and declarations at wiki index `208b0d9a90c28f366f34ba43b557314416f6d2e7` against GitHub main `08cfe17579e53371030cccdecb4e28442ceb24c6`. Both trees contain `reductions/Erdos1022.erdos_1022.variants.lovasz.R1.lean` (blob `6b05bb126a477dc42275d6ab73c8edbd9c0607f4`), `proofs/Erdos1022.erdos_1022.variants.lovasz.R1.H1.lean` (blob `41d83b4ad85b84b82a07123365a756e87c5b9d66`), `proofs/Erdos1022.erdos_1022.variants.lovasz.R1.H2.lean` (blob `1d5ffa829dfd498fe3cf611a43690fa734470ec5`), `proofs/Erdos1022.erdos_1022.variants.lovasz.lean` (blob `f0b31784e81562658e2b550e7eb3823181365cf8`). No independent Lean build. [#2509085] [#2509086] [#2509087] [#2662959]

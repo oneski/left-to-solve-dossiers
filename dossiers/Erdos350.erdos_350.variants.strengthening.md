@@ -1,25 +1,30 @@
-# A strengthened reciprocal-power inequality for distinct-subset-sum sets
+# A strict reciprocal-power bound from distinct subset sums
 
-**Left to Solve ID** `Erdos350.erdos_350.variants.strengthening` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos350.erdos_350.variants.strengthening) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos350.erdos_350.variants.strengthening.lean#L91-L162)
+**Left to Solve ID** `Erdos350.erdos_350.variants.strengthening` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos350.erdos_350.variants.strengthening)
 
 ## Summary
 
-If A is a finite set of positive integers with all subset sums distinct, then for every s > 0 the sum of 1/n^s over A is less than 1/(1 - 2^(-s)). The accepted proof establishes the Hanson-Steele-Stenger inequality. [#2099472]
+For a finite set of naturals with distinct subset sums and any real s > 0, the sum of (1/n)^s over the set is strictly less than 1/(1 − 2^(−s)). [#2725455]
 
 ## Reduction tree
 
-The brief statement has no separate statement file; it is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos350.erdos_350.variants.strengthening.lean#L91-L162) in the pinned proof file, with no reduction files or intermediate leaves. The frontier is settled with no open leaves. [#2099472]
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/proofs/Erdos350.erdos_350.variants.strengthening.lean#L90-L161) [#2725455] proves the imported statement directly.
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/78a5671e7ce42920894b0be3e79fa4c01eda6f02/proofs/Erdos350.erdos_350.variants.strengthening.lean#L91-L162). [#2099472]
+No active leaf remains. The indexed result has type `type_of% @Erdos350.erdos_350.variants.strengthening`. [#2725455]
+
+```lean
+theorem erdos_350.variants.strengthening (A : Finset ℕ) (hA : DecidableDistinctSubsetSums A)
+    (s : ℝ) (hs : 0 < s) : ∑ n ∈ A, (1 / n : ℝ)^s < 1 / (1 - 2^(-s))
+```
 
 ## Useful lemmas
 
-The proof orders the subset sums and compares the counting function of A with the powers of two, then evaluates the resulting geometric bound. The result is stated as the strict inequality for every s > 0 with no reductions. [#2099472]
+The proof orders the set increasingly. The first j entries give 2^j distinct nonnegative subset sums bounded by their total, so their total is at least 2^j − 1. These prefix inequalities drive the comparison with powers of two. [#2725455]
 
 ## Attempts and obstacles
 
-The bound is asymptotically sharp as s tends to 0. Determine the exact constant for each s and whether equality can be approached; the counting comparison is where the extremal sets would appear. [#2099472]
+For a sharpness family take the first k powers of two. Binary uniqueness gives distinct subset sums, and the finite geometric sums approach the bound as k increases. [#2725455]
 
-**Verification (2026-12-15).** Wiki index `78a5671e7ce42920894b0be3e79fa4c01eda6f02`. Pinned Git blobs: `proofs/Erdos350.erdos_350.variants.strengthening.lean` sha1 `eae2e593ba3be61db9101e0227e6199974351ee8` (sha256 `55642d256fd08603e6798c80ff3e4565a5c0d750372a5730cc9b403d671e5472`); byte-identical at upstream `main` `ba0478460e9ed623bcda53a5430ed42a18764d02`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#2099472]
+**Verification (2026-12-20).** Wiki index `208b0d9a90c28f366f34ba43b557314416f6d2e7` and GitHub main `4fb528ac595d1fc118f1dc4a7e01c74d5e033fc6` agree on `proofs/Erdos350.erdos_350.variants.strengthening.lean` at blob `ebc13dd94dc8c70705bbebf6f097f2fcac559783`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/350.lean#L88-L89` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `147cc64796909618fcf7f217c629f100ca02c857`. No independent Lean build or desk check. [#2725455]

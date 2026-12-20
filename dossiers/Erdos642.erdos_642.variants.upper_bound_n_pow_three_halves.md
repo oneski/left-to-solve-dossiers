@@ -1,21 +1,30 @@
-# The Chen-Erdős-Staton bound for Erdős 642
+# Bounding the edge count when cycles have few chords
 
-**Left to Solve ID** `Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves.lean#L348-L361)
+**Left to Solve ID** `Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves)
 
-The file proves the Chen-Erdős-Staton upper bound for Erdős Problem 642: the maximum number of edges in a graph in which every edge lies in a unique triangle grows at most like n to the three halves. [#184795]
+## Summary
 
-## Reduction and accepted work
+If every cycle has strictly fewer chords than its length, the maximum edge count on n vertices is O(n^(3/2)). [#2677677]
 
-No reduction files or intermediate leaves are recorded for this problem. The root proposition is proved directly by the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b/proofs/Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves.lean#L348-L361) in `proofs/Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves.lean`, whose type is `type_of% @Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves`. The proof maximizes the excess of edges over a penalty term over vertex subsets to obtain a set in which every vertex has many neighbours, then uses a longest path, its rotations at the endpoint neighbours, and a double count to build a cycle whose length is bounded by the number of chords. The contradiction with the chord bound gives the structural inequality, and a real-valued estimate converts it to the big-O statement. [#184795]
+## Reduction tree
 
-## Remaining Lean goal
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/208b0d9a90c28f366f34ba43b557314416f6d2e7/proofs/Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves.lean#L151-L162) [#2677677] proves the imported statement directly.
 
-None. The exact root proposition is proved by the accepted result. [#184795]
+## Open hypotheses
 
-## Proof lead
+No active leaf remains. The indexed result has type `type_of% @Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves`. [#2677677]
 
-A concrete next step is the matching lower bound, which would pin the exponent. The rotation and chord counting is the part that determines the constant. [#184795]
+```lean
+theorem erdos_642.variants.upper_bound_n_pow_three_halves :
+    (fun n : ℕ => (maxEdges n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ (3 / 2 : ℝ))
+```
 
-## Verification
+## Useful lemmas
 
-**Verification (2026-12-15).** Wiki index `7c5dd118c4236aa9a8020eacf4d9e21a7e62be8b`. Pinned Git blob `proofs/Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves.lean` sha1 `a99c3ff5cd0582f14518d0a74260155ab6483e53` (sha256 `ca45631f09e3eea72cf7bd29c07ecff2903533727d9f43f87d6bc9b167cf661b`), byte-identical at upstream `main` `622c3adadbaf7faf725f4037e89bd984c79b44da` and at the served declaration revision. Brief and frontier checked live; problem record title and Lean statement consulted. Accepted proof read through its full declaration structure and the principal steps of the final argument; No independent Lean build or desk check was run and no wiki write was made. [#184795]
+The proof chooses a graph attaining maxEdges and applies edges_le to bound the count by 2(⌊√n⌋ + 1)n. For n ≥ 1 both terms inside the parentheses are at most √n, giving a Big O constant of 4. [#2677677]
+
+## Attempts and obstacles
+
+Retain the integer estimate for small orders. For an eventual constant closer to 2, bound the additive 2n term by ε n^(3/2) once √n ≥ 2/ε for a fixed ε > 0. [#2677677]
+
+**Verification (2026-12-20).** Wiki index `208b0d9a90c28f366f34ba43b557314416f6d2e7` and GitHub main `4fb528ac595d1fc118f1dc4a7e01c74d5e033fc6` agree on `proofs/Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves.lean` at blob `e8ca8638a2e0c66993ee2e08b98df8fe842ba773`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/642.lean#L68-L69` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `f047f8a360de8b86ca841ffb636d392af050dc48`. No independent Lean build or desk check. [#2677677]
