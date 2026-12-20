@@ -44046,7 +44046,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`oeis-a096301`](dossiers/oeis-a096301.md) | Accepted | 2026-12-09T06:03:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a096301) |
 | [`oeis-a096303`](dossiers/oeis-a096303.md) | Accepted | 2026-12-13T13:08:45.794Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a096303) |
 | [`oeis-a096343`](dossiers/oeis-a096343.md) | Accepted | 2026-12-17T04:22:11.456Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a096343) |
-| [`oeis-a096369`](dossiers/oeis-a096369.md) | Accepted | 2026-12-15T20:55:32.016Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a096369) |
+| [`oeis-a096369`](dossiers/oeis-a096369.md) | Accepted | 2026-12-20T05:39:33.857Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a096369) |
 | [`oeis-a096380`](dossiers/oeis-a096380.md) | Accepted | 2026-12-09T07:08:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a096380) |
 | [`oeis-a096469`](dossiers/oeis-a096469.md) | Accepted | 2026-12-13T18:09:55.058Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a096469) |
 | [`oeis-a096537`](dossiers/oeis-a096537.md) | Accepted | 2026-12-15T04:15:07.360Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a096537) |

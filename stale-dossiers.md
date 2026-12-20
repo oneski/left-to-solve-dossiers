@@ -6344,12 +6344,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A088618: odd numbers arranged so that every concatenation of consecutive terms is composite
 
-### [oeis-a096369](https://wiki.lefttosolve.com/api/task/oeis-a096369)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A096369: positivity conjecture
-
 ### [oeis-a099501](https://wiki.lefttosolve.com/api/task/oeis-a099501)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
