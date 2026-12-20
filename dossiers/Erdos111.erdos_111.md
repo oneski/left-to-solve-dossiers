@@ -1,32 +1,34 @@
-# Erdős 111: monochromatic edges grow faster than linearly at chromatic cardinal aleph one
+# Bipartite deletion distance in an uncountably chromatic graph
 
-**Left to Solve ID** `Erdos111.erdos_111` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos111.erdos_111) · [Pinned accepted work](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/proofs/Erdos111.erdos_111.lean#L3237-L3245)
+**Left to Solve ID** `Erdos111.erdos_111` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos111.erdos_111) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos111.erdos_111.lean#L3237-L3245)
 
-For every graph $G$ with chromatic cardinal $\\aleph_1$, the quotient $h_G(n)/n$ tends to infinity, so every finite vertex set of size $n$ forces more than $C n$ monochromatic ordered edges for every constant $C$ once $n$ is large. [#108047]
+## Summary
 
-## Reduction and accepted work
+If a graph has chromatic cardinal ℵ₁, the maximum over induced n-vertex subgraphs of the least edge deletions needed for bipartiteness grows faster than every constant times n. [#108047]
 
-Settled through reductions. The accepted root declaration `OMA.solution` (proved) in [`proofs/Erdos111.erdos_111.lean`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/proofs/Erdos111.erdos_111.lean) rests on the reduction chain below; every reduction hypothesis is `solved` and its `main` is `proved`, so the chain closes the goal with no open leaf.
+## Reduction tree
 
-- Accepted proof [`proofs/Erdos111.erdos_111.lean`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/proofs/Erdos111.erdos_111.lean): `OMA.solution` is proved [#108047].
-- Reduction [`reductions/Erdos111.erdos_111.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/reductions/Erdos111.erdos_111.R1.lean): `OMA.R_Erdos111_erdos_111_R1.main` is proved [#911790]; 2 hypothesis all solved.
+The [root proof](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos111.erdos_111.lean#L3237-L3245) establishes `type_of% @Erdos111.erdos_111` [#108047]. The [R1 reduction](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/reductions/Erdos111.erdos_111.R1.lean#L46-L47) derives that target from these 2 solved hypotheses [#911790].
 
-The accepted top-level proof [`proofs/Erdos111.erdos_111.lean`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/proofs/Erdos111.erdos_111.lean) supplies `OMA.solution` and no indexed hypothesis remains open [#108047].
+- [Erdos111.erdos_111.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos111.erdos_111.R1.H1.lean#L93) — The first proof rounds a real threshold up to a natural C and turns a uniform lower bound on monochromatic ordered pairs into a lower bound on edge deletions. [#911788]
+- [Erdos111.erdos_111.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos111.erdos_111.R1.H2.lean#L2854) — For every C and all sufficiently large n the witness set has n vertices and more than 2Cn ordered monochromatic adjacent pairs under every Boolean coloring. [#911789]
 
-The reduction isolates a bridge `R1.H1`, which rewrites the bipartite-distance ratio using `bipartiteDistance_le_sq` and `card_ordered_le_two_mul_ncard_diff`, and the open core `R1.H2`, which asks for large vertex sets with a monochromatic-edge lower bound under every two-colouring. The accepted proof of the core develops a finite-dimensional measure-theoretic framework (`mono`, `monoCount`, `edgeCost`, `Linear`, `Rooted`) and discharges it through the imported `PlasmaE111.eventually_witness`.
+## Open hypotheses
 
-## Remaining Lean goal
-
-None. The exact root proposition is settled [#108047].
+None. The imported statement is in `FormalConjectures/ErdosProblems/111.lean#L83-L85` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `f70ecffc8139ee3c6d29c4f27caecb3d75659b49`. [#108047]
 
 ```lean
-theorem erdos_111 : ∀ (V : Type) (G : SimpleGraph V), G.chromaticCardinal = ℵ_ 1 → Filter.Tendsto (fun n : ℕ => (hG G n : ℝ) / n) Filter.atTop Filter.atTop
+theorem erdos_111 :
+    ∀ (V : Type) (G : SimpleGraph V), G.chromaticCardinal = ℵ_ 1 →
+      Filter.Tendsto (fun n : ℕ => (hG G n : ℝ) / n) Filter.atTop Filter.atTop
 ```
 
-## Proof lead
+## Useful lemmas
 
-The combinatorial core is now independent of the original graph-theoretic statement; a concrete next step is to identify the smallest quantitative exponent implied by `PlasmaE111.tendsto_of_not_countably_colorable` and compare it with the known lower bounds for the Erdős–Hajnal–Szemerédi problem. [#108047]
+The root rules out a countable coloring and transfers the divergence of an auxiliary function to hG by eventual comparison. [#108047]
 
-## Verification
+## Attempts and obstacles
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`, served brief revision `4eca970a8d48e49a091e601787a953d38ed16b0b`. Pinned Git blobs (4 file(s), all byte-identical at upstream `main` `3b53d2675c2a1a1dfaf61a293686c16c0a6699c6` by tree metadata): proofs/Erdos111.erdos_111.lean sha1 `6d21429798a61a91d89d2b261df1c4edc7696630` (sha256 `b65bd74a54c9456f180b184898ef11759f313a1cff1c5654ffef2fc19e9952c3`), proofs/Erdos111.erdos_111.R1.H1.lean sha1 `3beee104a73fbd7612faac09ed2288fda8507cee` (sha256 `06734d3a93817a3aaee4907fea1ae336b674a5544f1a24a1aa4b5ad13105301b`), proofs/Erdos111.erdos_111.R1.H2.lean sha1 `ddcc55bd7eb5c84050cddac6b2fbc7f94f16c597` (sha256 `8c76529a8d73e7ad8de84ed0989cf884185363a12d3a195263270e0d0d463046`), reductions/Erdos111.erdos_111.R1.lean sha1 `9aa378a1efb041255c0c0be27315326aa2906e36` (sha256 `5a0446513a142c6dddb9a2809c57782080488e1d0592bda4cbf122abcc9e9d05`). The brief statement, the accepted proof and every reduction declaration were read in full; brief, frontier and declaration records were checked live against a genuine public dossier 404. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked (skipped per instruction). [#108047]
+Extend a bipartition of a candidate remaining subgraph to a Boolean function on the whole vertex type. Each monochromatic unordered edge must have been deleted and accounts for exactly two ordered pairs because the graph is loopless. [#108047]
+
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2052e9da29d6fe7cbc18661739f367ce103cb1f7` and GitHub `main` `48e2ceeb7d5f98211c8b160348ff0047e803762c` for `proofs/Erdos111.erdos_111.R1.H1.lean` Git blob `3beee104a73fbd7612faac09ed2288fda8507cee`, `proofs/Erdos111.erdos_111.R1.H2.lean` Git blob `ddcc55bd7eb5c84050cddac6b2fbc7f94f16c597`, `proofs/Erdos111.erdos_111.lean` Git blob `6d21429798a61a91d89d2b261df1c4edc7696630`, `reductions/Erdos111.erdos_111.R1.lean` Git blob `9aa378a1efb041255c0c0be27315326aa2906e36`. Checked declaration records and source lines. No independent Lean build or desk check. [#108047]

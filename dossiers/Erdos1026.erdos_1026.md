@@ -1,25 +1,32 @@
-# The optimal constant one for monotone subsequence sums
+# The sharp constant for weighted monotone subsequences
 
-**Left to Solve ID** `Erdos1026.erdos_1026` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1026.erdos_1026) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1026.erdos_1026.lean#L391-L393)
+**Left to Solve ID** `Erdos1026.erdos_1026` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1026.erdos_1026) · [Lean result](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos1026.erdos_1026.lean#L391-L393)
 
 ## Summary
 
-For an injective sequence of positive reals, some monotone subsequence has sum at least `(1 - ε) * (total) / sqrt n`, and the constant `1` is optimal. The statement is `IsGreatest admissibleConstants 1`. [#41922]
+For sequences of distinct positive real numbers the largest admissible asymptotic constant multiplying the total sum divided by √n in the monotone subsequence guarantee is one. Either monotonicity direction is allowed. [#41922]
 
 ## Reduction tree
 
-The pinned reduction files `Erdos1026.erdos_1026.R1.lean` record the alternative derivation nodes `OMA.R_Erdos1026_erdos_1026_R1.main`: those nodes derive the statement from the hypotheses [`OMA.R_Erdos1026_erdos_1026_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1026.erdos_1026.R1.lean#L19-L19), [`OMA.R_Erdos1026_erdos_1026_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1026.erdos_1026.R1.lean#L22-L22). The sibling proof files `Erdos1026.erdos_1026.R1.H1.lean`, `Erdos1026.erdos_1026.R1.H2.lean`, `Erdos1026.erdos_1026.lean` discharge the solved hypotheses and carry the final assembly. The accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1026.erdos_1026.lean#L391-L393) proves the exact statement. The frontier is settled with no open leaves. [#41922] [#2509090]
+The [root proof](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos1026.erdos_1026.lean#L391-L393) establishes `type_of% @Erdos1026.erdos_1026` [#41922]. The [R1 reduction](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/reductions/Erdos1026.erdos_1026.R1.lean#L24-L26) derives that target from these 2 solved hypotheses [#2509090].
+
+- [Erdos1026.erdos_1026.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos1026.erdos_1026.R1.H1.lean#L331) — The first proof obtains a monotone subsequence sum at least the total divided by √n, then uses nonnegative total weight to insert the allowed epsilon loss. [#2509088]
+- [Erdos1026.erdos_1026.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/2052e9da29d6fe7cbc18661739f367ce103cb1f7/proofs/Erdos1026.erdos_1026.R1.H2.lean#L6) — For c > 1 the second proof takes ε = (c − 1)/2 and uses square lengths k². The required lower bound would force a sum at least (1 + ε)k, contradicting the constructed upper estimate. [#2509089]
 
 ## Open hypotheses
 
-None. The exact root proposition is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/proofs/Erdos1026.erdos_1026.lean#L391-L393). [#41922]
+None. The imported statement is in `FormalConjectures/ErdosProblems/1026.lean#L94-L94` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `7d72ace2436dd0f00c912ab98140a4eef1eb6704`. [#41922]
+
+```lean
+theorem erdos_1026 : IsGreatest admissibleConstants 1
+```
 
 ## Useful lemmas
 
-The reduction `R1` splits the claim into attainment ([`H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1026.erdos_1026.R1.lean#L19-L19)) and sharpness ([`H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Erdos1026.erdos_1026.R1.lean#L22-L22)). The attainment proof defines the maximal increasing and decreasing sums `A i`, `B i` ending at `i`, and covers the plane by pairwise disjoint rectangles `(A i - x i, A i) × (B i - x i, B i)` of area at most the product bound; the telescoping lemmas `consecutive_difference` and `sorted_sum` compute the rectangle areas. [#41922]
+The root pairs admissibility at one with a matching upper bound on every admissible constant. [#41922]
 
 ## Attempts and obstacles
 
-The reusable core is the rectangle packing: disjoint rectangles inside `(0, L) × (0, D)` have total area at most `L * D`, and the sequence terms give the two side lengths. Sharpness is an explicit construction with all monotone sums near the bound. A follow-up is the higher-dimensional analogue, where the packing becomes a box-packing estimate. [#41922]
+For the obstruction, arrange k increasing blocks of k nearly equal positive distinct values with every earlier block above every later one. An increasing subsequence stays in a block and a decreasing one uses at most one entry per block. Choose the perturbations small relative to ε. [#41922]
 
-**Verification (2026-12-15).** Wiki index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/Erdos1026.erdos_1026.R1.H1.lean` sha1 `46ea32a58dae620b37db4c955a1ab1468d93f98f` (sha256 `84b9354f8f261058cdd38c03e5394314829cdaa27a97732af3a662f5fa72e6df`); `proofs/Erdos1026.erdos_1026.R1.H2.lean` sha1 `e534a0c6dbef87aaffae63d729eba342a9b3a9cf` (sha256 `b75330c25d5267d76186bee524d273314aeca98c88529b837f7e48fb9be0640e`); `proofs/Erdos1026.erdos_1026.lean` sha1 `b9d9ca9285fca69f49f963c199624820636bcfa5` (sha256 `e7e491e6bfc55535966b89266ac7d1f3ff94d93d1e110e9797cedaee34ad1d77`); `reductions/Erdos1026.erdos_1026.R1.lean` sha1 `f3715700398a47ae8724c979ad67213a92ad3e94` (sha256 `b99c44928c74f6fa7775588a17e6c9d6501f3dc36baa43d9b61a99f4bfb4cb50`); byte-identical at upstream `main` `dbe32f24e69beca3ecd6d46b51f5c2af9ab7e6ca`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#41922]
+**Verification (2026-12-20).** The wiki brief and frontier show a settled root with no open leaves. Blob pins agree at wiki index `2052e9da29d6fe7cbc18661739f367ce103cb1f7` and GitHub `main` `4794ac2014bf05cf8a0cb38531beae5e32174cad` for `proofs/Erdos1026.erdos_1026.R1.H1.lean` Git blob `46ea32a58dae620b37db4c955a1ab1468d93f98f`, `proofs/Erdos1026.erdos_1026.R1.H2.lean` Git blob `e534a0c6dbef87aaffae63d729eba342a9b3a9cf`, `proofs/Erdos1026.erdos_1026.lean` Git blob `b9d9ca9285fca69f49f963c199624820636bcfa5`, `reductions/Erdos1026.erdos_1026.R1.lean` Git blob `f3715700398a47ae8724c979ad67213a92ad3e94`. Checked declaration records and source lines. No independent Lean build or desk check. [#41922]
