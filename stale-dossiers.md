@@ -5904,12 +5904,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 911
 
-### [Erdos940.erdos_940.variants.three_cubes](https://wiki.lefttosolve.com/api/task/Erdos940.erdos_940.variants.three_cubes)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 940 — three cubes
-
 ### [Green40.green_40.variants.all_n](https://wiki.lefttosolve.com/api/task/Green40.green_40.variants.all_n)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
