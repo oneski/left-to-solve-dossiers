@@ -1,29 +1,39 @@
-# Transcendence of the Gompertz constant
+# Transcendence and the sign of the Gompertz integral
 
-**Left to Solve ID** `Transcendental.transcendental_gompertzConstant` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Transcendental.transcendental_gompertzConstant) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L27-L28)
+**Left to Solve ID** `Transcendental.transcendental_gompertzConstant` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Transcendental.transcendental_gompertzConstant)
 
 ## Summary
 
-The Gompertz constant `-exp 1 * ∫ t in Ioi 1, exp (-t) / t` is transcendental over the rationals. The reduction `transcendental_gompertzConstant.R1` normalizes the integral by the shift `t = u + 1` ([`H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L21-L22)) and the sign symmetry of the minimal polynomial ([`H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L24-L25)), leaving the transcendence of the shifted integral ([`H3`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L27-L28)). [#2262002]
+The formal goal concerns the signed constant in the imported definition. Its transcendence reduces to that of the positive integral of exp(−u)/(1+u) on the positive half-line. [#2262003]
+
+```lean
+theorem transcendental_gompertzConstant : Transcendental ℚ gompertzConstant
+```
 
 ## Reduction tree
 
-The problem statement has no separate statement file; its pinned reduction tree is the recorded route. The pinned reduction files `Transcendental.transcendental_gompertzConstant.R1.lean` contain the proved derivation nodes `OMA.R_Transcendental_transcendental_gompertzConstant_R1.main` that derive the statement from the hypotheses [`OMA.R_Transcendental_transcendental_gompertzConstant_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L27-L28), [`OMA.R_Transcendental_transcendental_gompertzConstant_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L21-L22), [`OMA.R_Transcendental_transcendental_gompertzConstant_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L24-L25). The frontier is reduced, not settled, and records 1 open leaf, listed below. [#2262002] [#2262003]
+[`OMA.R_Transcendental_transcendental_gompertzConstant_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c7efd8f3e57cd6f861a20bd67e7c66e58bffb7a3/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L30-L34) [#2262003] takes the 3 premises in order. R1 rewrites the constant as the negative of the integral and applies stability under negation. [#2262000] [#2262001] [#2262002] [#2262003]
+
+`Transcendental.transcendental_gompertzConstant.R1.H1` · [`OMA.R_Transcendental_transcendental_gompertzConstant_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/c7efd8f3e57cd6f861a20bd67e7c66e58bffb7a3/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L21-L22) [#2262000] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/c7efd8f3e57cd6f861a20bd67e7c66e58bffb7a3/proofs/Transcendental.transcendental_gompertzConstant.R1.H1.lean#L8) — Translation by one changes the domain from t > 1 to u > 0. Pulling the exponential factor inside gives exp(1−(u+1)) = exp(−u) with the minus sign outside.
+
+`Transcendental.transcendental_gompertzConstant.R1.H2` · [`OMA.R_Transcendental_transcendental_gompertzConstant_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/c7efd8f3e57cd6f861a20bd67e7c66e58bffb7a3/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L24-L25) [#2262001] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/c7efd8f3e57cd6f861a20bd67e7c66e58bffb7a3/proofs/Transcendental.transcendental_gompertzConstant.R1.H2.lean#L10) — Composing polynomials with −X transfers evaluation at −x to evaluation at x. Applying the substitution twice recovers the original polynomials.
 
 ## Open hypotheses
 
-- Node `Transcendental.transcendental_gompertzConstant.R1.H3` is declaration [`OMA.R_Transcendental_transcendental_gompertzConstant_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L27-L28) in `reductions/Transcendental.transcendental_gompertzConstant.R1.lean`, status open, ready false, and no proof file closes it.
+`Transcendental.transcendental_gompertzConstant.R1.H3` · [`OMA.R_Transcendental_transcendental_gompertzConstant_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/c7efd8f3e57cd6f861a20bd67e7c66e58bffb7a3/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L27-L28) [#2262002]
 
 ```lean
 Transcendental ℚ (∫ (u : ℝ) in Set.Ioi 0, Real.exp (-u) / (u + 1))
-``` [#2262002]
+```
 
 ## Useful lemmas
 
-`proofs/Transcendental.transcendental_gompertzConstant.R1.H1.lean` proves the improper-integral translation to `∫ u in Ioi 0, exp (-u) / (u + 1)`, and `R1.H2.lean` proves `aeval (-x) p = aeval x (p.comp (-X))` with `p ↦ p.comp (-X)` an involution, so injectivity of `aeval x` transfers to `-x`; both are closed. The open leaf `R1.H3` states `Transcendental ℚ (∫ u in Ioi 0, exp (-u) / (u + 1))`. [#2262002]
+The imported statement is in `FormalConjectures/Wikipedia/Transcendental.lean#L162-L162` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `b71d91c8b03db970bd6a87525285903f46783674`. [#2262000] [#2262001] [#2262002] [#2262003]
 
 ## Attempts and obstacles
 
-For [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5/reductions/Transcendental.transcendental_gompertzConstant.R1.lean#L27-L28), the shifted integral is `-Ei(-1)`-like, so a proof must show that no nonzero polynomial with rational coefficients annihilates it. The standard route is Hermite–Padé approximation of `exp (-u) / (u + 1)` on `(0, ∞)` with explicit denominators, giving linear forms in `1` and the integral with a denominator bound that shrinks geometrically; the shift and sign lemmas already isolate the integral, so only the approximation lemma and its integrality estimate need formalization. [#2262002]
+Proposed follow-up, unverified in Lean. [#2262000] [#2262001] [#2262002] [#2262003]
 
-**Verification (2026-12-15).** Wiki index `5ebf619d59e01e8e6d0b0bbb6b8f079c68adf9d5`. Pinned Git blobs: `proofs/Transcendental.transcendental_gompertzConstant.R1.H1.lean` sha1 `961297dc95618bd6d2d1f1846d419823fe70c146` (sha256 `f5df50d96ed0c5b139457e90c51c06859e8a9d83229503691b17f02d2b122a85`); `proofs/Transcendental.transcendental_gompertzConstant.R1.H2.lean` sha1 `9f108f47edffc35245de5e4176caee4bf5aa3ea3` (sha256 `b274998697fd3dec36d2a8466c9204a81309746334e39924d22db0a8e05a5cc6`); `reductions/Transcendental.transcendental_gompertzConstant.R1.lean` sha1 `68aaba5fcb0a54c41357668eef101356f862494c` (sha256 `0896108567465c610177ab2d6f25f1f776e80da0a813d89442301ef1a5d08187`); byte-identical at upstream `main` `e7b7c7b5c016b59d64dcccc27a26609aa22be365`. The statement file was read in full and every reduction and proof declaration reviewed, with the reduction edges, hypothesis statuses and cited lemmas checked against the live brief and frontier. No independent Lean build or desk check was run and no wiki write was made. [#2262002]
+**H3.** As a first analytic step introduce a positive scale parameter in the denominator and derive a differential identity by integration by parts. A formal proof must justify differentiation under the integral on compact positive parameter intervals. An identity alone would still require an arithmetic argument at parameter one. [#2262002]
+
+**Verification (2026-12-20).** Checked brief, frontier and declarations at wiki index `c7efd8f3e57cd6f861a20bd67e7c66e58bffb7a3` against GitHub main `7a965d107137e3f03aa5b44d77b7de345195395f`. Both trees contain `reductions/Transcendental.transcendental_gompertzConstant.R1.lean` (blob `68aaba5fcb0a54c41357668eef101356f862494c`), `proofs/Transcendental.transcendental_gompertzConstant.R1.H1.lean` (blob `961297dc95618bd6d2d1f1846d419823fe70c146`), `proofs/Transcendental.transcendental_gompertzConstant.R1.H2.lean` (blob `9f108f47edffc35245de5e4176caee4bf5aa3ea3`). No independent Lean build. [#2262000] [#2262001] [#2262002] [#2262003]

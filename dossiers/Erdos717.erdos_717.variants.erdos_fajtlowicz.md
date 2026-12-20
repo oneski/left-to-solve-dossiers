@@ -1,37 +1,34 @@
-# Erdős Problem 717 — erdos fajtlowicz
+# Chromatic number versus clique subdivisions in almost all graphs
 
-**Left to Solve ID** `Erdos717.erdos_717.variants.erdos_fajtlowicz`
+**Left to Solve ID** `Erdos717.erdos_717.variants.erdos_fajtlowicz` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos717.erdos_717.variants.erdos_fajtlowicz)
 
-Erdős and Fajtlowicz [ErFa81, Theorem 3] showed that for almost all graphs on $n$ vertices $$\chi(G) \gg \frac{n^{1/2}}{\log n}\sigma(G).$$ As in [ErFa81, p. 141], "almost all" means all but $o(2^{\binom{n}{2}})$ labelled graphs on $n$ vertices. The exact problem statement is marked proved in the live frontier and is proved by the accepted proof result. [#195088]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos717.erdos_717.variants.erdos_fajtlowicz) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean#L6-L215) [#195088]
+For almost all labelled n-vertex graphs, the chromatic number exceeds a fixed positive constant times √n/log n times the largest order of a subdivided clique. [#2677680]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no statement file: the pinned tree contains only `proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean`. The brief supplies the problem statement and Lean statement, and the accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean#L6-L215) has status `proved`. The proof file contains only the closing result declaration at [line 6](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean#L6). The accepted proof file `proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean` has 215 lines (the root namespace) and 1 parsed declarations; the closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean#L6-L215) occupies lines 6–215. Tactics appearing in that closing proof region include `let, have, dsimp, convert, simp, obtain, simpa, rw, refine, exact`. No other local declaration name is visibly invoked by the closing proof term.  In the pinned source the closing declaration has result status `proved` and the live frontier reports the problem as settled. [#195088]
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/54eb610447ba85eccad1c2750b916d9bff561c3f/proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean#L10-L164) [#2677680] proves the imported statement directly.
 
-The live frontier is settled rather than reduced: `settled=true`, `disproved=false`, `openNeeded=0`, `leaves=[]`, and `progress=open:0, solved:0, closed:true`. [#195088]
+## Open hypotheses
 
-## Remaining Lean goal
-
-None open. The frontier has zero leaves and the brief statement is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean#L6-L215).
+No active leaf remains. The indexed result has type `type_of% @Erdos717.erdos_717.variants.erdos_fajtlowicz`. [#2677680]
 
 ```lean
-∃ C : ℝ, 0 < C ∧
+theorem erdos_717.variants.erdos_fajtlowicz :
+    ∃ C : ℝ, 0 < C ∧
       Tendsto (fun n : ℕ =>
         (Nat.card {G : SimpleGraph (Fin n) //
           ¬ (C * (Real.sqrt n / Real.log n) * (cliqueSubdivisionNumber G : ℝ) <
             (G.chromaticNumber.toNat : ℝ))} : ℝ) / 2 ^ n.choose 2) atTop (𝓝 0)
 ```
 
-The statement recorded in the brief features existential quantification, negation, conjunction, strict inequality, and equality. The accepted declaration has recorded signature `type_of% @Erdos717.erdos_717.variants.erdos_fajtlowicz`, and its source theorem type matches that recorded signature; the brief's Lean and statement metadata were checked for completeness and the result polarity was matched to the live frontier. [#195088]
+## Useful lemmas
 
-## Proof lead
+The proof counts two exceptional families. A large independent set obstructs the chromatic lower bound. A set of 4 floor(√n)+5 vertices missing at most n edges could evade the subdivision bound. Outside both families the two deterministic estimates combine, and the exceptional proportion tends to zero. [#2677680]
 
-No proof work remains for the literal statement: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean#L6-L215). For a nearby target, the concrete adaptation entry point is [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/2d7e08e8f496e94fa5c41b790fac2a1101818efc/proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean#L6-L215) together with the brief Lean statement and the pinned proof file. This is conditional reuse guidance based on the pinned source, not a new proof or a compile-checked claim. [#195088]
+## Attempts and obstacles
 
-The formal scope is exactly the brief statement and the accepted proof declaration in `proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean`; no semantic strengthening or weakening outside that type was checked, and no statement file or reduction file exists for this problem. [#195088]
+To reuse the second estimate, take the branch vertices of a subdivision. Every missing edge needs an internal vertex on its connecting path, and those vertices must be distinct. This translates the geometric subdivision condition into an edge-count restriction on a fixed vertex subset. [#2677680]
 
-## Verification
-
-Checked 2026-12-16 (UTC) against wiki pinned index `2d7e08e8f496e94fa5c41b790fac2a1101818efc` and upstream `main` `39b406f982ae5035e95766e089e30f28d0c22e67`. Exact accepted result path: `proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean` lines 6–215 for the closing result declaration; no statement path or reduction path exists in the pinned tree. Pinned Git blobs: `proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean` sha1 `2adfcadf5ca895ba44e391639eeaeb0e5a21453e` (sha256 `298a2c20b522d6f5f328a1eb5a039aac718571f36bc5b0490ccd4e795d2eb542`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `39b406f982ae5035e95766e089e30f28d0c22e67`. The proof file was parsed and reviewed, the result name, type and polarity were matched to the source and brief, citations were matched to live declaration records, and the frontier was reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#195088]
+**Verification (2026-12-20).** Wiki index `54eb610447ba85eccad1c2750b916d9bff561c3f` and GitHub main `c7efd8f3e57cd6f861a20bd67e7c66e58bffb7a3` agree on `proofs/Erdos717.erdos_717.variants.erdos_fajtlowicz.lean` at blob `c187cb27fa3acde18f65543ac8dad82dbd2a2bcb`. The statement quoted here comes from the pinned import in `FormalConjectures/ErdosProblems/717.lean#L137-L142` at Formal Conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, blob `2497abd868bb3c657196a8e0860267284f1d5446`. No independent Lean build or desk check. [#2677680]
