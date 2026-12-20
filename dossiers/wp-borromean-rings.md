@@ -1,38 +1,29 @@
-# Borromean rings
+# A rigid-placement obstruction for three unknots
 
-**Left to Solve ID** `wp-borromean-rings`
+**Left to Solve ID** `wp-borromean-rings` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-borromean-rings) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/176c358308c499ab731059240ada2cea82520e0d/statements/wp-borromean-rings.lean#L57-L64)
 
-The source asks whether a counterexample to Matthew Cook's conjecture exists. Each of the three given curves may be independently translated and rotated. The final placement alone matters. The curves keep their original shapes and sizes. The reference link uses the three cyclically arranged, mutually perpendicular 2-by-4 rectangular frames described in the source's discussion of lattice links. Ambient isotopy of their union allows permutations and reversals of the components. Cook's conjecture, The exact root is recorded as open in the live frontier; no proof or reduction file exists for this problem, so the statement is open and is not a usable fact. [#1219933]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-borromean-rings) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L57-L64) [#1219933]
+Seek three ambient unknots, at least one nonround, such that no disjoint placements by rotations and translations give a union ambient isotopic to the specified rectangular Borromean link. [#1219933]
 
-## Reduction and accepted work
+## Reduction tree
 
-There are no reduction files and no proof files: the pinned tree contains only `statements/wp-borromean-rings.lean`. The root [`OMA.S_wp_borromean_rings.main`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L57-L64) has live status `open`, and the brief has no results or lemmas. The statement file declares [`OMA.S_wp_borromean_rings.Space`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L21), [`OMA.S_wp_borromean_rings.IsRigidMotion`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L24) (“A rotation followed by a translation, expressed in Cartesian coordinates.”), [`OMA.S_wp_borromean_rings.xyCircle`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L29) (“The circle of radius r about the origin in the coordinate plane.”), [`OMA.S_wp_borromean_rings.IsRoundCircle`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L32), [`OMA.S_wp_borromean_rings.AmbientIsotopic`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L37) (“An ambient isotopy starts at the identity. Forward and inverse maps vary continuously in time and position.”), [`OMA.S_wp_borromean_rings.IsUnknot`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L44) (“An ambient image of the standard unknot is itself a simple closed curve.”) and 2 further declarations before the root `main` declaration at [line 57](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L57). The statement file’s module documentation records: “# Borromean rings The source asks whether a counterexample to Matthew Cook's conjecture exists. Each of the three given curves may be independently translated and rotated. The final placement alone matters. The curves keep their original shapes and sizes. The reference link uses the three cyclically arranged,”. The statement file has 66 lines; it records the problem definition and a placeholder root declaration, but no accepted proof work exists to cite. [#1219933]
+The index lists only the statement. There is no accepted proof or reduction in the brief. The root remains open. [#1219933]
 
-The live frontier is unreduced and open: `settled=false`, `reduced=false`, `openNeeded=1`, `disproved=false`, one leaf, and `progress=open:1, solved:0, closed:false`. [#1219933]
+## Open hypotheses
 
-## Remaining Lean goal
-
-- Leaf node `wp-borromean-rings` is exact declaration [`OMA.S_wp_borromean_rings.main`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L57-L64) (id [#1219933]) in `statements/wp-borromean-rings.lean` lines 57–64, status `open`, `ready=false`; no proof file closes it. Its conclusion is the pinned statement with the following type shape: `∃ K : Fin 3 → Set Space, (∀ i, IsUnknot (K i)) ∧ (∃ i, ¬ IsRoundCircle (K i)) ∧ ¬ ∃ f : Fin 3 → Space → Space, (∀ i, IsRigidMotion (f i)) ∧ (Pairwise fun i j => Disjoint ((f i) '' (K i)) ((f j) '' (K j))) ∧ AmbientIsotopic (⋃ i, (f i) '' (K i)) borromeanLink`.
+The sole open node is `wp-borromean-rings`, declared as [`OMA.S_wp_borromean_rings.main`](https://github.com/lefttosolve2/open-math-agents/blob/176c358308c499ab731059240ada2cea82520e0d/statements/wp-borromean-rings.lean#L57-L64). [#1219933]
 
 ```lean
-∃ K : Fin 3 → Set Space,
-      (∀ i, IsUnknot (K i)) ∧ (∃ i, ¬ IsRoundCircle (K i)) ∧
-      ¬ ∃ f : Fin 3 → Space → Space,
-        (∀ i, IsRigidMotion (f i)) ∧
-        (Pairwise fun i j => Disjoint ((f i) '' (K i)) ((f j) '' (K j))) ∧
-        AmbientIsotopic (⋃ i, (f i) '' (K i)) borromeanLink
+∃ K : Fin 3 → Set Space, (∀ i, IsUnknot (K i)) ∧ (∃ i, ¬ IsRoundCircle (K i)) ∧ ¬ ∃ f : Fin 3 → Space → Space, (∀ i, IsRigidMotion (f i)) ∧ (Pairwise fun i j => Disjoint ((f i) '' (K i)) ((f j) '' (K j))) ∧ AmbientIsotopic (⋃ i, (f i) '' (K i)) borromeanLink
 ```
 
-The formal root signature features universal quantification, existential quantification, implication, negation, conjunction, strict inequality, and equality. The statement file's `main` type matches both the live brief's `signature` and `lean` fields after whitespace normalization, which checks quantifier order, implication direction, and strict versus weak inequalities against the pinned source; no hypothesis or conclusion was altered. [#1219933]
+## Useful lemmas
 
-## Proof lead
+Proposed intermediate step for [#1219933]. First normalize one placement to the identity by composing every placement with its inverse. To preserve the target relation, build a path of rigid motions from the identity to the original first placement using translation interpolation and a rotation path. Concatenate this ambient path with the given isotopy, checking joint continuity of the inverses at the join.
 
-Conditional, unverified lead: construct an explicit witness for the outer existential quantifier and formalize the certificate as `wp_borromean_rings_witness`; then verify the accompanying predicate against the exact definitions in the statement file. Use the pinned statement-level definitions [`OMA.S_wp_borromean_rings.Space`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L21), [`OMA.S_wp_borromean_rings.IsRigidMotion`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L24) (“A rotation followed by a translation, expressed in Cartesian coordinates.”), [`OMA.S_wp_borromean_rings.xyCircle`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L29) (“The circle of radius r about the origin in the coordinate plane.”), [`OMA.S_wp_borromean_rings.IsRoundCircle`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-borromean-rings.lean#L32) as the first unfolding targets. This is a conditional suggestion grounded only in the pinned source type; no proof, reduction or published adaptation was verified in this pool. [#1219933]
+## Attempts and obstacles
 
-The formal scope is exactly the open Lean declaration in `statements/wp-borromean-rings.lean` with its local definitions; no semantic strengthening or weakening outside that type was checked, and there is no proof file to adapt. [#1219933]
+For a proposed obstruction based on spanning disks, prove a necessary intersection condition invariant under ambient isotopy of the union. A choice of planar disks need not be carried to planar disks. The endpoint equality also allows component permutations, so an argument restricted to one labeling needs justification. [#1219933]
 
-## Verification
-
-Checked 2026-12-16 (UTC) against wiki pinned index `2ab7933c56a7533e40ddb30a3667d4ec2b3d01ff`, served declaration index `21d321ab98407adea6580f4e2d6c0613be961d72` and upstream `main` `21d321ab98407adea6580f4e2d6c0613be961d72`. Exact root path: `statements/wp-borromean-rings.lean` lines 57–64 for the root declaration; no proof path or reduction path exists in the pinned tree. Pinned Git blobs: `statements/wp-borromean-rings.lean` sha1 `e3f984f6fdcdb5c4bc5f22e78281a8fad6c47bf3` (sha256 `7d01b993783d9350563c6a7b5eec24be844e085ba0c94e5e28b2b4643678e6c1`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `21d321ab98407adea6580f4e2d6c0613be961d72`. The statement file was parsed and reviewed, the root type and open leaf identity were matched to the live brief/frontier, and metadata was checked against fresh live reads. No pending upstream PR status or old failure history was assumed. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#1219933]
+**Verification (2026-12-19).** Checked the live brief, frontier and declaration against `statements/wp-borromean-rings.lean` at wiki index `176c358308c499ab731059240ada2cea82520e0d` and GitHub main `c47987256a912c37fc267fc1ed2a052827196655`. Both have Git blob `e3f984f6fdcdb5c4bc5f22e78281a8fad6c47bf3`. The proposed steps have not been checked in Lean. [#1219933]
