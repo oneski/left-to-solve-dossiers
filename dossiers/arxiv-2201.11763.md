@@ -1,45 +1,41 @@
-# The chromatic quasisymmetric function distinguishes directed trees
+# Recovering directed trees from ascent-weighted colorings
 
-**Left to Solve ID** `arxiv-2201.11763`
+**Left to Solve ID** `arxiv-2201.11763` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2201.11763) · [`OMA.S_arxiv_2201_11763.main`](https://github.com/lefttosolve2/open-math-agents/blob/e88ab689f66c7b4ad5f71b13dbbc24431d2a89ae/statements/arxiv-2201.11763.lean#L42-L46) [#2128045]
 
-Conjecture from J.-C. Aval, K. Djenabou, P. R. W. McNamara, Quasisymmetric functions distinguishing trees (arXiv:2201.11763): as a quasisymmetric analogue of Stanley's tree conjecture, the chromatic quasisymmetric function of Shareshian-Wachs and Ellzey distinguishes directed trees, i.e. two directed trees with the same chromatic quasisymmetric function are isomorphic. The exact root is recorded as open in the live frontier; The root proposition remains open by the recorded reduction tree and proof statuses described below. [#2128045] [#2526612]
+## Summary
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2201.11763) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/statements/arxiv-2201.11763.lean#L42-L46) [#2128045]
+For two finite oriented trees, equality of the chromatic quasisymmetric polynomials for every finite color alphabet is conjectured to imply a direction-preserving isomorphism. The statistic counts ascents along directed edges in a proper coloring. [#2128045]
 
-## Reduction and accepted work
+## Reduction tree
 
-The pinned tree contains `statements/arxiv-2201.11763.lean` with 1 reduction file(s) and 0 proof-tree file(s). The root [`OMA.S_arxiv_2201_11763.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/statements/arxiv-2201.11763.lean#L42-L46) has live status `open`; The statement file declares [`OMA.S_arxiv_2201_11763.IsDirTree`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/statements/arxiv-2201.11763.lean#L26) (“D is a directed tree: an orientation (asymmetric relation) whose underlying graph is a tree.”), [`OMA.S_arxiv_2201_11763.asc`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/statements/arxiv-2201.11763.lean#L31) (“The number of ascents of a coloring κ: arcs u → v of D with κ u < κ v.”), [`OMA.S_arxiv_2201_11763.chromQuasi`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/statements/arxiv-2201.11763.lean#L37) (“The chromatic quasisymmetric function of D specialized to N variables, with coefficients in ℤ[t]: the sum over proper colorings κ : Fin n → Fin N of t^{asc(κ)} ...”) before the root `main` declaration at [line 42](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/statements/arxiv-2201.11763.lean#L42). Reduction file `reductions/arxiv-2201.11763.R1.lean` (218 lines, 14 parsed declarations) is registered as [`OMA.R_arxiv_2201_11763_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/arxiv-2201.11763.R1.lean#L214-L216) (id [#2526612], status `proved`). Its derivation premises are [`OMA.R_arxiv_2201_11763_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/arxiv-2201.11763.R1.lean#L9-L16) (id [#2526599], status `open`), [`OMA.R_arxiv_2201_11763_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/arxiv-2201.11763.R1.lean#L20-L35) (id [#2526600], status `open`). It also carries 1 proved lemma record(s). Its `main` declaration has source type `H1 → H2 → type_of% @OMA.S_arxiv_2201_11763.main`.  [#2128045] [#2526612]
+[`OMA.R_arxiv_2201_11763_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e88ab689f66c7b4ad5f71b13dbbc24431d2a89ae/reductions/arxiv-2201.11763.R1.lean#L214-L216) [#2526612] takes the 2 hypotheses below as premises. The all-distinct color profile first forces equal vertex counts by total degree. With n colors, substituting one for the ascent variable gives the ordinary profile counts. Its coefficients of degrees zero and one count strictly descending colorings and colorings with one exceptional ascending edge. The reduction uses H1 for the underlying tree and H2 for its orientation. [#2128045] [#2526599] [#2526600] [#2526611] [#2526612]
 
-The live frontier reports `settled=false`, `reduced=true`, `disproved=false`, `openNeeded=2`, `2` frontier leaf/leaves, and `progress=open:3, solved:0, closed:false`. A reduction node derives its target from hypotheses and never proves the target by itself. [#2128045] [#2526612]
+## Open hypotheses
 
-## Remaining Lean goal
-
-The live frontier is open and reduced: `settled=false`, `reduced=true`, `openNeeded=2`, `ready=0`, `progress=open:3, solved:0, closed:false`. The root statement declaration itself is recorded open; the reductions only derive the root from hypotheses. The remaining frontier leaves are:
-
-- Leaf node `arxiv-2201.11763.R1.H1` is declaration [`OMA.R_arxiv_2201_11763_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/arxiv-2201.11763.R1.lean#L9-L16) (id [#2526599]) in `reductions/arxiv-2201.11763.R1.lean`, status `open`, `ready=false`. Source doc: “Recover an ordinary tree from the distribution of sizes of ordered stable partitions.”.
-
-  ```lean
-  ∀ (n : ℕ) (G H : SimpleGraph (Fin n)), G.IsTree → H.IsTree → (∀ p : Fin n →₀ ℕ, #{c : Fin n → Fin n | (∀ u v, G.Adj u v → c u ≠ c v) ∧ (∑ v, Finsupp.single (c v) (1 : ℕ)) = p} = #{c : Fin n → Fin n | (∀ u v, H.Adj u v → c u ≠ c v) ∧ (∑ v, Finsupp.single (c v) (1 : ℕ)) = p}) → Nonempty (G ≃g H)
-  ```
-- Leaf node `arxiv-2201.11763.R1.H2` is declaration [`OMA.R_arxiv_2201_11763_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/arxiv-2201.11763.R1.lean#L20-L35) (id [#2526600]) in `reductions/arxiv-2201.11763.R1.lean`, status `open`, `ready=false`. Source doc: “On one fixed tree, distinguish orientations by strict descending maps and the aggregate of the same statistic over all ways to reverse a single edge.”.
-
-These open declarations are not usable facts; none is proved by the partial reduction tree.
-
+`arxiv-2201.11763.R1.H1` · [`OMA.R_arxiv_2201_11763_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e88ab689f66c7b4ad5f71b13dbbc24431d2a89ae/reductions/arxiv-2201.11763.R1.lean#L9-L16) [#2526599]
 
 ```lean
-∀ (n m : ℕ) (D : Fin n → Fin n → Prop) (E : Fin m → Fin m → Prop),
-      IsDirTree D → IsDirTree E → (∀ N : ℕ, chromQuasi D N = chromQuasi E N) →
-        ∃ e : Fin n ≃ Fin m, ∀ u v, D u v ↔ E (e u) (e v)
+∀ (n : ℕ) (G H : SimpleGraph (Fin n)), G.IsTree → H.IsTree → (∀ p : Fin n →₀ ℕ, #{c : Fin n → Fin n | (∀ u v, G.Adj u v → c u ≠ c v) ∧ (∑ v, Finsupp.single (c v) (1 : ℕ)) = p} = #{c : Fin n → Fin n | (∀ u v, H.Adj u v → c u ≠ c v) ∧ (∑ v, Finsupp.single (c v) (1 : ℕ)) = p}) → Nonempty (G ≃g H)
 ```
 
-The formal root signature features universal quantification, existential quantification, implication, equivalence, and equality. The statement file's `main` type matches both the live brief's `signature` and `lean` fields after whitespace normalization, which checks the quantifier order, implication direction, and strict versus weak inequalities against the pinned source; no hypothesis or conclusion was altered. [#2128045] [#2526612]
+`arxiv-2201.11763.R1.H2` · [`OMA.R_arxiv_2201_11763_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e88ab689f66c7b4ad5f71b13dbbc24431d2a89ae/reductions/arxiv-2201.11763.R1.lean#L20-L35) [#2526600]
 
-## Proof lead
+```lean
+∀ (n : ℕ) (D E : Fin n → Fin n → Prop), IsDirTree D → IsDirTree E → Nonempty (SimpleGraph.fromRel D ≃g SimpleGraph.fromRel E) → (∀ p : Fin n →₀ ℕ, #{c : Fin n → Fin n | (∀ u v, D u v → c v < c u) ∧ (∑ v, Finsupp.single (c v) (1 : ℕ)) = p} = #{c : Fin n → Fin n | (∀ u v, E u v → c v < c u) ∧ (∑ v, Finsupp.single (c v) (1 : ℕ)) = p}) → (∀ p : Fin n →₀ ℕ, (∑ a : Fin n × Fin n, #{c : Fin n → Fin n | (D a.1 a.2 ∧ c a.1 < c a.2 ∧ ∀ u v, D u v → (u,v) ≠ a → c v < c u) ∧ (∑ v, Finsupp.single (c v) (1 : ℕ)) = p}) = (∑ a : Fin n × Fin n, #{c : Fin n → Fin n | (E a.1 a.2 ∧ c a.1 < c a.2 ∧ ∀ u v, E u v → (u,v) ≠ a → c v < c u) ∧ (∑ v, Finsupp.single (c v) (1 : ℕ)) = p})) → ∃ e : Fin n ≃ Fin n, ∀ u v, D u v ↔ E (e u) (e v)
+```
 
-The target remains open at leaf node `arxiv-2201.11763.R1.H1`, declaration [`OMA.R_arxiv_2201_11763_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/arxiv-2201.11763.R1.lean#L9-L16) (id [#2526599]). Conditional, unverified lead: introduce the displayed antecedents in order and isolate the final conclusion as an auxiliary lemma `arxiv_2201_11763_R1_H1_conclusion`; check that each intermediate implication direction and strictness matches the source type. This is an unverified structural lead derived from the pinned source; no source in the pool supplies a proof of this leaf. [#2128045] [#2526612]
+## Useful lemmas
 
-The formal scope is exactly the Lean declarations in the pinned tree (`statements/arxiv-2201.11763.lean` and the reduction/proof files listed above); no semantic strengthening or weakening outside those types was checked. [#2128045] [#2526612]
+The reduction uses [`OMA.R_arxiv_2201_11763_R1.oneAlphabet`](https://github.com/lefttosolve2/open-math-agents/blob/e88ab689f66c7b4ad5f71b13dbbc24431d2a89ae/reductions/arxiv-2201.11763.R1.lean#L194-L210) [#2526611]
 
-## Verification
+Proposed steps, unverified in Lean:
 
-Checked 2026-12-16 (UTC) against wiki pinned index `3360c7e7a65e92b92666c4a756f54eaea3e24d8e` and upstream `main` `a4f135d013b6346ae3a50b01f6d7c46f29fcb661`. Exact root path `statements/arxiv-2201.11763.lean` lines 42–46 for the root declaration, no accepted solution path, reduction files `reductions/arxiv-2201.11763.R1.lean`, and open leaf declaration paths include [`OMA.R_arxiv_2201_11763_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/arxiv-2201.11763.R1.lean#L9-L16), [`OMA.R_arxiv_2201_11763_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/arxiv-2201.11763.R1.lean#L20-L35). Pinned Git blobs: `reductions/arxiv-2201.11763.R1.lean` sha1 `3719d302a57cf2d1ac70a3a5027cf1a312185ee5` (sha256 `9f2d8d52157f573919a031e61de049f715a10f041b925aea33d38ccb9fbdca91`); `statements/arxiv-2201.11763.lean` sha1 `5e82dbee42299b86a356b415aa78a5b68f026cfb` (sha256 `2bd026bbc49273b804f9c861f46adae6453b0f2097824938fdf7e31d1a25b0b8`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `a4f135d013b6346ae3a50b01f6d7c46f29fcb661`. The statement, reduction and proof files were parsed and reviewed, root and result types and polarity/statuses were matched to the source, citations were matched to live declaration records, and the frontier/leaf data were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#2128045] [#2526612]
+**H1.** As a first invariant, restrict to profiles with one repeated color of multiplicity r and all other used colors singletons. Sum over the repeated color class to recover the number of independent r-sets after dividing out the assignments of the remaining distinct labels. This extracts only part of the data. A reconstruction argument from all profiles is still needed. [#2526599]
+
+**H2.** Transport both orientations to the same undirected tree and compare the descending counts for each profile. Reversing a single edge makes a coloring with exactly that ascent descending. Thus the linear coefficient is a sum of descending counts for the edge reversals. It does not label the reversed edge. Try distinguishing orientation orbits under tree automorphisms using these two tables together. [#2526600]
+
+## Attempts and obstacles
+
+The reduction is conditional. No leaf proof or matching reuse result appears in this brief. [#2128045] [#2526599] [#2526600] [#2526611] [#2526612]
+
+**Verification (2026-12-19).** Checked brief, frontier and declarations at wiki index `e88ab689f66c7b4ad5f71b13dbbc24431d2a89ae` against GitHub main `fe22134b06f8af1f04e427da35e1772c470bdc2d`. Both trees contain `statements/arxiv-2201.11763.lean` (blob `5e82dbee42299b86a356b415aa78a5b68f026cfb`), `reductions/arxiv-2201.11763.R1.lean` (blob `3719d302a57cf2d1ac70a3a5027cf1a312185ee5`). No independent Lean build. [#2128045] [#2526599] [#2526600] [#2526611] [#2526612]
