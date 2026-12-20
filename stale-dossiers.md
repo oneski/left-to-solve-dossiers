@@ -6248,12 +6248,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A070077: gcd of the n-th squarefree and n-th cubefree numbers
 
-### [oeis-a073008](https://wiki.lefttosolve.com/api/task/oeis-a073008)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A073008: Decimal expansion of the Traveling Salesman constant.
-
 ### [oeis-a076768](https://wiki.lefttosolve.com/api/task/oeis-a076768)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
