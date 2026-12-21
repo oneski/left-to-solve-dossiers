@@ -6448,12 +6448,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A282226: Least nonnegative integer m which can be written in exactly n ways as x^2 + y^2 + z^2 + w^2 with both x and x + 24*y squares, where x,y,z,w are nonnegative integers with z <= w.
 
-### [oeis-a282561](https://wiki.lefttosolve.com/api/task/oeis-a282561)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A282561: Number of ways to write n as x^2 + y^2 + z^2 + w^2 with x,y,z,w nonnegative integers such that both 2*x - y and 4*z^2 + 724*z*w + w^2 are squares.
-
 ### [oeis-a293833](https://wiki.lefttosolve.com/api/task/oeis-a293833)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
