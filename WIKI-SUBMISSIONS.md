@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,269 accepted directly · 2,677 imported · 52,946 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,270 accepted directly · 2,677 imported · 52,947 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -40490,6 +40490,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`opg-extremal-problem-on-the-number-of-tree-endomorphism`](dossiers/opg-extremal-problem-on-the-number-of-tree-endomorphism.md) | Accepted | 2026-12-14T18:09:28.891Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-extremal-problem-on-the-number-of-tree-endomorphism) |
 | [`opg-finite-satisfiability-of-positive-horn-logic-entailment`](dossiers/opg-finite-satisfiability-of-positive-horn-logic-entailment.md) | Accepted | 2026-12-14T18:09:35.283Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-finite-satisfiability-of-positive-horn-logic-entailment) |
 | [`opg-fixed-point-logic-with-counting`](dossiers/opg-fixed-point-logic-with-counting.md) | Accepted | 2026-12-14T18:09:41.766Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-fixed-point-logic-with-counting) |
+| [`opg-forcing-a-2-regular-minor`](dossiers/opg-forcing-a-2-regular-minor.md) | Accepted | 2026-12-21T16:07:24.745Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-forcing-a-2-regular-minor) |
 | [`opg-funcolidal-products-inside-an-inward-reloid`](dossiers/opg-funcolidal-products-inside-an-inward-reloid.md) | Accepted | 2026-12-14T18:09:48.625Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-funcolidal-products-inside-an-inward-reloid) |
 | [`opg-gaos-theorem-for-nonabelian-groups`](dossiers/opg-gaos-theorem-for-nonabelian-groups.md) | Accepted | 2026-12-13T13:15:41.248Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-gaos-theorem-for-nonabelian-groups) |
 | [`opg-generalized-path-connectedness-in-proximity-spaces`](dossiers/opg-generalized-path-connectedness-in-proximity-spaces.md) | Accepted | 2026-12-14T18:09:55.265Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-generalized-path-connectedness-in-proximity-spaces) |

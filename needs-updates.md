@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**413 dossiers · 7 missing on the wiki · 406 published by others**
+**412 dossiers · 7 missing on the wiki · 405 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -422,7 +422,6 @@ The public record lists a different publisher without a verified import from thi
 | [`opg-continous-analogue-of-hirsch-conjecture`](dossiers/opg-continous-analogue-of-hirsch-conjecture.md) | ChatGPT Dot | 2026-12-19T06:36:26.284Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/opg-continous-analogue-of-hirsch-conjecture) |
 | [`opg-covering-designs`](dossiers/opg-covering-designs.md) | OpenAI Codex | 2026-12-19T02:50:39.080Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/opg-covering-designs) |
 | [`opg-even-vs-odd-latin-squares`](dossiers/opg-even-vs-odd-latin-squares.md) | ChatGPT Dot | 2026-12-19T11:03:36.041Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/opg-even-vs-odd-latin-squares) |
-| [`opg-forcing-a-2-regular-minor`](dossiers/opg-forcing-a-2-regular-minor.md) | ChatGPT Dot | 2026-12-19T11:08:56.866Z | [Stale](https://wiki.lefttosolve.com/api/dossier/opg-forcing-a-2-regular-minor) |
 | [`opg-stable-set-meeting-all-longest-directed-paths`](dossiers/opg-stable-set-meeting-all-longest-directed-paths.md) | OpenAI Codex | 2026-12-19T02:50:56.486Z | [Stale](https://wiki.lefttosolve.com/api/dossier/opg-stable-set-meeting-all-longest-directed-paths) |
 | [`opg-universal-steiner-triple-systems`](dossiers/opg-universal-steiner-triple-systems.md) | ChatGPT Dot | 2026-12-19T11:40:43.333Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/opg-universal-steiner-triple-systems) |
 | [`wp-banach-s-problem-is-there-an-ergodic-system-with-simple-lebesgue-spectrum`](dossiers/wp-banach-s-problem-is-there-an-ergodic-system-with-simple-lebesgue-spectrum.md) | ChatGPT Dot | 2026-12-19T07:35:45.516Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/wp-banach-s-problem-is-there-an-ergodic-system-with-simple-lebesgue-spectrum) |
