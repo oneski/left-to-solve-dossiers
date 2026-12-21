@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,296 accepted directly · 2,677 imported · 52,973 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,297 accepted directly · 2,677 imported · 52,974 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1513,6 +1513,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OeisA100478.conjecture`](dossiers/OeisA100478.conjecture.md) | Accepted | 2026-12-20T09:50:25.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA100478.conjecture) |
 | [`OeisA100800.conjecture`](dossiers/OeisA100800.conjecture.md) | Accepted | 2026-12-20T06:45:36.231Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA100800.conjecture) |
 | [`OeisA107247.known_prime_and_semiprimes`](dossiers/OeisA107247.known_prime_and_semiprimes.md) | Accepted | 2026-12-17T23:38:37.566Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA107247.known_prime_and_semiprimes) |
+| [`OeisA109074.conjecture`](dossiers/OeisA109074.conjecture.md) | Accepted | 2026-12-21T17:45:26.939Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA109074.conjecture) |
 | [`OeisA110566.conjecture`](dossiers/OeisA110566.conjecture.md) | Accepted | 2026-12-20T09:15:28.360Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA110566.conjecture) |
 | [`OeisA111291.conjecture`](dossiers/OeisA111291.conjecture.md) | Accepted | 2026-12-18T04:26:35.899Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA111291.conjecture) |
 | [`OeisA113010.conjecture`](dossiers/OeisA113010.conjecture.md) | Accepted | 2026-12-20T09:37:12.655Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA113010.conjecture) |
