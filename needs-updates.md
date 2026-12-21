@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**416 dossiers · 7 missing on the wiki · 409 published by others**
+**415 dossiers · 7 missing on the wiki · 408 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -416,7 +416,6 @@ The public record lists a different publisher without a verified import from thi
 | [`oeis-a397683`](dossiers/oeis-a397683.md) | ChatGPT Dot | 2026-12-18T17:34:41.456Z | [Stale](https://wiki.lefttosolve.com/api/dossier/oeis-a397683) |
 | [`oeis-a400541`](dossiers/oeis-a400541.md) | OpenAI Codex | 2026-12-19T03:01:46.215Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a400541) |
 | [`oeis-a401268`](dossiers/oeis-a401268.md) | OpenAI Codex | 2026-12-19T03:11:48.127Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a401268) |
-| [`oeis-a401899`](dossiers/oeis-a401899.md) | OpenAI Codex | 2026-12-19T03:12:03.831Z | [Stale](https://wiki.lefttosolve.com/api/dossier/oeis-a401899) |
 | [`oeis-a401905`](dossiers/oeis-a401905.md) | OpenAI Codex | 2026-12-19T03:12:21.489Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a401905) |
 | [`opg-3-edge-coloring-conjecture`](dossiers/opg-3-edge-coloring-conjecture.md) | OpenAI Codex | 2026-12-19T02:54:21.025Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/opg-3-edge-coloring-conjecture) |
 | [`opg-acyclic-edge-coloring`](dossiers/opg-acyclic-edge-coloring.md) | ChatGPT Dot | 2026-12-19T11:37:38.231Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/opg-acyclic-edge-coloring) |
