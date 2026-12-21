@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,288 accepted directly · 2,677 imported · 52,965 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,289 accepted directly · 2,677 imported · 52,966 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1453,6 +1453,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Mandelbrot.MLC_general_exponent`](dossiers/Mandelbrot.MLC_general_exponent.md) | Accepted | 2026-12-15T05:41:02.586Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mandelbrot.MLC_general_exponent) |
 | [`Mandelbrot.density_of_hyperbolicity`](dossiers/Mandelbrot.density_of_hyperbolicity.md) | Accepted | 2026-12-12T16:45:18.753Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mandelbrot.density_of_hyperbolicity) |
 | [`ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture`](dossiers/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.md) | Accepted | 2026-12-21T17:15:04.540Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture) |
+| [`ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy`](dossiers/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy.md) | Accepted | 2026-12-21T17:22:01.015Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy) |
 | [`ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.quadratic`](dossiers/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.quadratic.md) | Accepted | 2026-12-18T04:05:19.155Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.quadratic) |
 | [`Margulis.conjecture_1_1`](dossiers/Margulis.conjecture_1_1.md) | Accepted | 2026-12-20T09:35:23.951Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Margulis.conjecture_1_1) |
 | [`Mathoverflow10799.discrete_isoperimetric_inequality`](dossiers/Mathoverflow10799.discrete_isoperimetric_inequality.md) | Accepted | 2026-12-18T01:08:42.555Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mathoverflow10799.discrete_isoperimetric_inequality) |

@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**394 dossiers · 7 missing on the wiki · 387 published by others**
+**393 dossiers · 7 missing on the wiki · 386 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -168,7 +168,6 @@ The public record lists a different publisher without a verified import from thi
 | [`LatinSquare.growthRateZn`](dossiers/LatinSquare.growthRateZn.md) | ChatGPT Dot | 2026-12-18T18:05:48.808Z | [Stale](https://wiki.lefttosolve.com/api/dossier/LatinSquare.growthRateZn) |
 | [`LatinSquare.numTransversalsZn`](dossiers/LatinSquare.numTransversalsZn.md) | ChatGPT Dot | 2026-12-18T17:46:03.342Z | [Stale](https://wiki.lefttosolve.com/api/dossier/LatinSquare.numTransversalsZn) |
 | [`LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017`](dossiers/LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017.md) | OpenAI Codex | 2026-12-19T02:51:58.313Z | [Stale](https://wiki.lefttosolve.com/api/dossier/LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017) |
-| [`ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy`](dossiers/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy.md) | OpenAI Codex | 2026-12-19T03:14:21.329Z | [Stale](https://wiki.lefttosolve.com/api/dossier/ManickamMiklosSinghiConjecture.manickam_miklos_singhi_conjecture.variants.pokrovskiy) |
 | [`Mills.exists_least`](dossiers/Mills.exists_least.md) | OpenAI Codex | 2026-12-19T03:14:36.807Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Mills.exists_least) |
 | [`MoserWorm.mosers_worm_problem_upper_bound`](dossiers/MoserWorm.mosers_worm_problem_upper_bound.md) | OpenAI Codex | 2026-12-19T03:16:49.118Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/MoserWorm.mosers_worm_problem_upper_bound) |
 | [`OeisA108569.conjecture`](dossiers/OeisA108569.conjecture.md) | ChatGPT Dot | 2026-12-18T23:12:02.901Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA108569.conjecture) |
