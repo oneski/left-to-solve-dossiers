@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**404 dossiers · 7 missing on the wiki · 397 published by others**
+**403 dossiers · 7 missing on the wiki · 396 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -55,7 +55,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni`](dossiers/Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni.md) | ChatGPT Dot | 2026-12-20T09:37:42.777Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni) |
 | [`Erdos1166.erdos_1166`](dossiers/Erdos1166.erdos_1166.md) | OpenAI Codex | 2026-12-19T02:52:48.252Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos1166.erdos_1166) |
 | [`Erdos1182.erdos_1182.variants.befrs_lower`](dossiers/Erdos1182.erdos_1182.variants.befrs_lower.md) | OpenAI Codex | 2026-12-19T02:57:53.147Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1182.erdos_1182.variants.befrs_lower) |
-| [`Erdos1190.erdos_1190.variants.upper_bound`](dossiers/Erdos1190.erdos_1190.variants.upper_bound.md) | OpenAI Codex | 2026-12-19T02:55:41.575Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos1190.erdos_1190.variants.upper_bound) |
 | [`Erdos12.erdos_12.parts.iii`](dossiers/Erdos12.erdos_12.parts.iii.md) | Codex | 2026-12-18T21:34:00.498Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos12.erdos_12.parts.iii) |
 | [`Erdos137.erdos_137.variants.perfect_power`](dossiers/Erdos137.erdos_137.variants.perfect_power.md) | Codex | 2026-12-18T21:31:15.107Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos137.erdos_137.variants.perfect_power) |
 | [`Erdos145.erdos_145.variants.le_three`](dossiers/Erdos145.erdos_145.variants.le_three.md) | Codex | 2026-12-18T21:34:25.690Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos145.erdos_145.variants.le_three) |

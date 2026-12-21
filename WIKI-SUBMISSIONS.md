@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,278 accepted directly · 2,677 imported · 52,955 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,279 accepted directly · 2,677 imported · 52,956 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -367,6 +367,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos1190.erdos_1190.variants.lower_bound`](dossiers/Erdos1190.erdos_1190.variants.lower_bound.md) | Accepted | 2026-12-18T04:07:36.810Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1190.erdos_1190.variants.lower_bound) |
 | [`Erdos1190.erdos_1190.variants.lt_one`](dossiers/Erdos1190.erdos_1190.variants.lt_one.md) | Accepted | 2026-12-18T04:31:39.834Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1190.erdos_1190.variants.lt_one) |
 | [`Erdos1190.erdos_1190.variants.tendsto_zero`](dossiers/Erdos1190.erdos_1190.variants.tendsto_zero.md) | Accepted | 2026-12-18T00:39:35.986Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1190.erdos_1190.variants.tendsto_zero) |
+| [`Erdos1190.erdos_1190.variants.upper_bound`](dossiers/Erdos1190.erdos_1190.variants.upper_bound.md) | Accepted | 2026-12-21T16:18:36.111Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1190.erdos_1190.variants.upper_bound) |
 | [`Erdos1191.erdos_1191.parts.i`](dossiers/Erdos1191.erdos_1191.parts.i.md) | Accepted | 2026-12-16T18:34:24.569Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1191.erdos_1191.parts.i) |
 | [`Erdos1191.erdos_1191.variants.liminf_le`](dossiers/Erdos1191.erdos_1191.variants.liminf_le.md) | Accepted | 2026-12-18T03:42:21.222Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1191.erdos_1191.variants.liminf_le) |
 | [`Erdos1192.erdos_1192.variants.renyi`](dossiers/Erdos1192.erdos_1192.variants.renyi.md) | Accepted | 2026-12-19T12:36:04.191Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1192.erdos_1192.variants.renyi) |
