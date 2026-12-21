@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,286 accepted directly · 2,677 imported · 52,963 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,287 accepted directly · 2,677 imported · 52,964 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -236,6 +236,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos1069.erdos_1069.variants.lattice`](dossiers/Erdos1069.erdos_1069.variants.lattice.md) | Accepted | 2026-12-17T23:45:22.521Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1069.erdos_1069.variants.lattice) |
 | [`Erdos107.erdos_107`](dossiers/Erdos107.erdos_107.md) | Accepted | 2026-12-13T20:25:34.594Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos107.erdos_107) |
 | [`Erdos107.variants.ersz_bounds`](dossiers/Erdos107.variants.ersz_bounds.md) | Accepted | 2026-12-18T03:13:02.836Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos107.variants.ersz_bounds) |
+| [`Erdos107.variants.hmpt_bound`](dossiers/Erdos107.variants.hmpt_bound.md) | Accepted | 2026-12-21T16:53:53.492Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos107.variants.hmpt_bound) |
 | [`Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki_graphs`](dossiers/Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki_graphs.md) | Accepted | 2026-12-18T04:09:02.353Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki_graphs) |
 | [`Erdos1070.erdos_1070.variants.moser_spindle`](dossiers/Erdos1070.erdos_1070.variants.moser_spindle.md) | Accepted | 2026-12-19T12:28:35.236Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1070.erdos_1070.variants.moser_spindle) |
 | [`Erdos1072.erdos_1072.parts.i`](dossiers/Erdos1072.erdos_1072.parts.i.md) | Accepted | 2026-12-12T16:51:33.392Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1072.erdos_1072.parts.i) |
