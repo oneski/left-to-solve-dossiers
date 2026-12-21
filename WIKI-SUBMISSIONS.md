@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,301 accepted directly · 2,677 imported · 52,978 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,302 accepted directly · 2,677 imported · 52,979 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -687,6 +687,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos423.erdos_423.variants.infinite_complement`](dossiers/Erdos423.erdos_423.variants.infinite_complement.md) | Accepted | 2026-12-19T12:53:25.831Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos423.erdos_423.variants.infinite_complement) |
 | [`Erdos423.erdos_423.variants.lower_bound`](dossiers/Erdos423.erdos_423.variants.lower_bound.md) | Accepted | 2026-12-20T09:44:37.662Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos423.erdos_423.variants.lower_bound) |
 | [`Erdos423.erdos_423.variants.unbounded`](dossiers/Erdos423.erdos_423.variants.unbounded.md) | Accepted | 2026-12-18T04:26:16.219Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos423.erdos_423.variants.unbounded) |
+| [`Erdos423.erdos_423.variants.upper_bound`](dossiers/Erdos423.erdos_423.variants.upper_bound.md) | Accepted | 2026-12-21T18:18:40.237Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos423.erdos_423.variants.upper_bound) |
 | [`Erdos427.erdos_427.variants.shiu`](dossiers/Erdos427.erdos_427.variants.shiu.md) | Accepted | 2026-12-15T23:24:16.125Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos427.erdos_427.variants.shiu) |
 | [`Erdos43.erdos_43.parts.i`](dossiers/Erdos43.erdos_43.parts.i.md) | Accepted | 2026-12-18T00:37:18.975Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos43.erdos_43.parts.i) |
 | [`Erdos43.erdos_43.parts.ii`](dossiers/Erdos43.erdos_43.parts.ii.md) | Accepted | 2026-12-18T04:49:05.062Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos43.erdos_43.parts.ii) |

@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**381 dossiers · 7 missing on the wiki · 374 published by others**
+**380 dossiers · 7 missing on the wiki · 373 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -80,7 +80,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos393.erdos_393.variants.bui_pratt_zaharescu`](dossiers/Erdos393.erdos_393.variants.bui_pratt_zaharescu.md) | ChatGPT Dot | 2026-12-20T02:32:04.873Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos393.erdos_393.variants.bui_pratt_zaharescu) |
 | [`Erdos402.erdos_402.variants.szegedy_zaharescu_weak`](dossiers/Erdos402.erdos_402.variants.szegedy_zaharescu_weak.md) | ChatGPT Dot | 2026-12-18T17:23:14.435Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos402.erdos_402.variants.szegedy_zaharescu_weak) |
 | [`Erdos420.erdos_420.variants.pow_four_ninths`](dossiers/Erdos420.erdos_420.variants.pow_four_ninths.md) | ChatGPT Dot | 2026-12-18T20:07:54.754Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos420.erdos_420.variants.pow_four_ninths) |
-| [`Erdos423.erdos_423.variants.upper_bound`](dossiers/Erdos423.erdos_423.variants.upper_bound.md) | ChatGPT Dot | 2026-12-19T06:36:55.901Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos423.erdos_423.variants.upper_bound) |
 | [`Erdos436.erdos_436.variants.five_two`](dossiers/Erdos436.erdos_436.variants.five_two.md) | ChatGPT Dot | 2026-12-18T20:15:31.466Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos436.erdos_436.variants.five_two) |
 | [`Erdos436.erdos_436.variants.seven_two`](dossiers/Erdos436.erdos_436.variants.seven_two.md) | OpenAI Codex | 2026-12-19T02:57:00.463Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos436.erdos_436.variants.seven_two) |
 | [`Erdos436.erdos_436.variants.six_two`](dossiers/Erdos436.erdos_436.variants.six_two.md) | Codex | 2026-12-18T21:23:36.980Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos436.erdos_436.variants.six_two) |
