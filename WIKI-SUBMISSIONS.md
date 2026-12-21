@@ -40602,7 +40602,7 @@ from this repository. The wiki may already have a dossier from elsewhere.
 | [`arxiv-1809.10759`](dossiers/arxiv-1809.10759.md) | Accepted | 2026-12-09T07:18:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1809.10759) |
 | [`arxiv-1809.10938`](dossiers/arxiv-1809.10938.md) | Accepted | 2026-12-09T06:30:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1809.10938) |
 | [`arxiv-1810.01210`](dossiers/arxiv-1810.01210.md) | Accepted | 2026-12-17T17:53:07.308Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1810.01210) |
-| [`arxiv-1810.05630`](dossiers/arxiv-1810.05630.md) | Accepted | 2026-12-13T05:18:30.555Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1810.05630) |
+| [`arxiv-1810.05630`](dossiers/arxiv-1810.05630.md) | Accepted | 2026-12-21T03:14:56.699Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1810.05630) |
 | [`arxiv-1810.06660`](dossiers/arxiv-1810.06660.md) | Accepted | 2026-12-13T15:06:20.692Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1810.06660) |
 | [`arxiv-1810.12433`](dossiers/arxiv-1810.12433.md) | Accepted | 2026-12-15T16:17:14.310Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1810.12433) |
 | [`arxiv-1811.01800`](dossiers/arxiv-1811.01800.md) | Accepted | 2026-12-15T03:15:45.970Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1811.01800) |

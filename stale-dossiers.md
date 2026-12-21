@@ -5778,12 +5778,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Is `∑ n / L(2n)` transcendental?
 
-### [arxiv-1810.05630](https://wiki.lefttosolve.com/api/task/arxiv-1810.05630)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Long-time Strichartz estimates on generic tori
-
 ### [arxiv-1905.07494](https://wiki.lefttosolve.com/api/task/arxiv-1905.07494)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
