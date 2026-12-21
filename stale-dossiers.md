@@ -7810,12 +7810,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: mo-476604
 
-### [mo-481310](https://wiki.lefttosolve.com/api/task/mo-481310)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The greedy sequence A377362
-
 ### [mo-482706](https://wiki.lefttosolve.com/api/task/mo-482706)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
