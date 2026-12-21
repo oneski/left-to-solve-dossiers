@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,285 accepted directly · 2,677 imported · 52,962 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,286 accepted directly · 2,677 imported · 52,963 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -777,6 +777,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos560.erdos_560.variants.upper_bound`](dossiers/Erdos560.erdos_560.variants.upper_bound.md) | Accepted | 2026-12-18T00:47:46.186Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos560.erdos_560.variants.upper_bound) |
 | [`Erdos566.erdos_566`](dossiers/Erdos566.erdos_566.md) | Accepted | 2026-12-20T10:43:25.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos566.erdos_566) |
 | [`Erdos569.erdos_569`](dossiers/Erdos569.erdos_569.md) | Accepted | 2026-12-20T10:17:57.035Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos569.erdos_569) |
+| [`Erdos570.erdos_570`](dossiers/Erdos570.erdos_570.md) | Accepted | 2026-12-21T16:49:06.172Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos570.erdos_570) |
 | [`Erdos572.erdos_572`](dossiers/Erdos572.erdos_572.md) | Accepted | 2026-12-12T16:54:57.867Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos572.erdos_572) |
 | [`Erdos573.erdos_573.variants.c4_c5`](dossiers/Erdos573.erdos_573.variants.c4_c5.md) | Accepted | 2026-12-18T03:27:30.491Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos573.erdos_573.variants.c4_c5) |
 | [`Erdos573.erdos_573.variants.kst`](dossiers/Erdos573.erdos_573.variants.kst.md) | Accepted | 2026-12-18T03:58:40.987Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos573.erdos_573.variants.kst) |

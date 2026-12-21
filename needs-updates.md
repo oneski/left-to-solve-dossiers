@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**397 dossiers · 7 missing on the wiki · 390 published by others**
+**396 dossiers · 7 missing on the wiki · 389 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -101,7 +101,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos551.erdos_551.variants.sufficiently_large`](dossiers/Erdos551.erdos_551.variants.sufficiently_large.md) | ChatGPT Dot | 2026-12-19T02:37:31.350Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos551.erdos_551.variants.sufficiently_large) |
 | [`Erdos554.erdos_554.variants.jenssen_skokan`](dossiers/Erdos554.erdos_554.variants.jenssen_skokan.md) | ChatGPT Dot | 2026-12-19T07:09:51.736Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos554.erdos_554.variants.jenssen_skokan) |
 | [`Erdos556.erdos_556.variants.luczak_asymptotic`](dossiers/Erdos556.erdos_556.variants.luczak_asymptotic.md) | ChatGPT Dot | 2026-12-20T05:33:28.065Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos556.erdos_556.variants.luczak_asymptotic) |
-| [`Erdos570.erdos_570`](dossiers/Erdos570.erdos_570.md) | ChatGPT Dot | 2026-12-18T20:52:33.938Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos570.erdos_570) |
 | [`Erdos599.erdos_599`](dossiers/Erdos599.erdos_599.md) | ChatGPT Dot | 2026-12-18T20:37:59.487Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos599.erdos_599) |
 | [`Erdos6.erdos_6.variants.decreasing`](dossiers/Erdos6.erdos_6.variants.decreasing.md) | ChatGPT Dot | 2026-12-18T20:09:01.133Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos6.erdos_6.variants.decreasing) |
 | [`Erdos6.erdos_6.variants.increasing`](dossiers/Erdos6.erdos_6.variants.increasing.md) | ChatGPT Dot | 2026-12-18T18:04:46.640Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos6.erdos_6.variants.increasing) |
