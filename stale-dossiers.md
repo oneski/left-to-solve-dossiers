@@ -5940,12 +5940,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Ergodic actions with co-finite stabilizers
 
-### [mo-149326](https://wiki.lefttosolve.com/api/task/mo-149326)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Second duals of Grothendieck spaces
-
 ### [mo-157366](https://wiki.lefttosolve.com/api/task/mo-157366)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
