@@ -6460,12 +6460,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A364654: numbers which are the sum or difference of two seventh powers
 
-### [oeis-a375281](https://wiki.lefttosolve.com/api/task/oeis-a375281)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A375281: distinct omega, primorial kernel of adjacent products
-
 ### [oeis-a375351](https://wiki.lefttosolve.com/api/task/oeis-a375351)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
