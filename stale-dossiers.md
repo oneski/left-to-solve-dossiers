@@ -5152,12 +5152,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Catalan injections into unlabelled polyhedral graphs
 
-### [mo-470827](https://wiki.lefttosolve.com/api/task/mo-470827)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Are 0-additive sequences always regular?
-
 ### [mo-487456](https://wiki.lefttosolve.com/api/task/mo-487456)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
