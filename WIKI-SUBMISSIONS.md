@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,299 accepted directly · 2,677 imported · 52,976 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,300 accepted directly · 2,677 imported · 52,977 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -644,6 +644,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos372.erdos_372`](dossiers/Erdos372.erdos_372.md) | Accepted | 2026-12-20T09:27:39.863Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos372.erdos_372) |
 | [`Erdos373.erdos_373.variants.of_limit`](dossiers/Erdos373.erdos_373.variants.of_limit.md) | Accepted | 2026-12-18T03:34:10.530Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos373.erdos_373.variants.of_limit) |
 | [`Erdos373.erdos_373.variants.of_lower_bound`](dossiers/Erdos373.erdos_373.variants.of_lower_bound.md) | Accepted | 2026-12-18T01:31:13.494Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos373.erdos_373.variants.of_lower_bound) |
+| [`Erdos375.erdos_375.variants.bounded_gap`](dossiers/Erdos375.erdos_375.variants.bounded_gap.md) | Accepted | 2026-12-21T17:50:17.544Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos375.erdos_375.variants.bounded_gap) |
 | [`Erdos376.erdos_376.variants.prime`](dossiers/Erdos376.erdos_376.variants.prime.md) | Accepted | 2026-12-18T03:46:02.994Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos376.erdos_376.variants.prime) |
 | [`Erdos377.erdos_377.variants.ae`](dossiers/Erdos377.erdos_377.variants.ae.md) | Accepted | 2026-12-18T03:39:21.489Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos377.erdos_377.variants.ae) |
 | [`Erdos377.erdos_377.variants.limit.i`](dossiers/Erdos377.erdos_377.variants.limit.i.md) | Accepted | 2026-12-18T00:50:38.175Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos377.erdos_377.variants.limit.i) |
