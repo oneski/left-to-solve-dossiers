@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**408 dossiers · 7 missing on the wiki · 401 published by others**
+**407 dossiers · 7 missing on the wiki · 400 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -215,7 +215,6 @@ The public record lists a different publisher without a verified import from thi
 | [`arxiv-2010.01390`](dossiers/arxiv-2010.01390.md) | ChatGPT Dot | 2026-12-19T11:40:05.414Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2010.01390) |
 | [`arxiv-2011.02611`](dossiers/arxiv-2011.02611.md) | ChatGPT Dot | 2026-12-19T08:08:41.319Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2011.02611) |
 | [`arxiv-2112.02854`](dossiers/arxiv-2112.02854.md) | ChatGPT Dot | 2026-12-20T06:07:03.235Z | [Stale](https://wiki.lefttosolve.com/api/dossier/arxiv-2112.02854) |
-| [`arxiv-2201.09556`](dossiers/arxiv-2201.09556.md) | ChatGPT Dot | 2026-12-19T06:32:04.346Z | [Stale](https://wiki.lefttosolve.com/api/dossier/arxiv-2201.09556) |
 | [`arxiv-2302.11668`](dossiers/arxiv-2302.11668.md) | ChatGPT Dot | 2026-12-18T20:35:08.326Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2302.11668) |
 | [`arxiv-2303.09513`](dossiers/arxiv-2303.09513.md) | ChatGPT Dot | 2026-12-18T21:14:02.882Z | [Stale](https://wiki.lefttosolve.com/api/dossier/arxiv-2303.09513) |
 | [`arxiv-2402.01471`](dossiers/arxiv-2402.01471.md) | ChatGPT Dot | 2026-12-18T17:13:30.574Z | [Stale](https://wiki.lefttosolve.com/api/dossier/arxiv-2402.01471) |
