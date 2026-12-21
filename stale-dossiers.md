@@ -6056,12 +6056,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Eigenvalues of two positive-definite Toeplitz matrices
 
-### [mo-425917](https://wiki.lefttosolve.com/api/task/mo-425917)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Is the Beta distribution decomposable for `α, β ≥ 1`?
-
 ### [mo-429329](https://wiki.lefttosolve.com/api/task/mo-429329)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
