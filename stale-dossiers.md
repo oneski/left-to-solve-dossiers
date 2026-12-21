@@ -5844,12 +5844,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: arxiv-2610.34772
 
-### [BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n](https://wiki.lefttosolve.com/api/task/BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Maximum degree three, for large $n$ (Csaba–Shokoufandeh–Szemerédi 2003).
-
 ### [burdzy-kendall-shy-couplings-rigid](https://wiki.lefttosolve.com/api/task/burdzy-kendall-shy-couplings-rigid)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
