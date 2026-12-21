@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,289 accepted directly · 2,677 imported · 52,966 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,290 accepted directly · 2,677 imported · 52,967 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -867,6 +867,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos651.erdos_651.variants.antitone`](dossiers/Erdos651.erdos_651.variants.antitone.md) | Accepted | 2026-12-18T01:43:38.496Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos651.erdos_651.variants.antitone) |
 | [`Erdos651.erdos_651.variants.planar`](dossiers/Erdos651.erdos_651.variants.planar.md) | Accepted | 2026-12-18T04:50:39.986Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos651.erdos_651.variants.planar) |
 | [`Erdos651.erdos_651.variants.pohoata_zakharov`](dossiers/Erdos651.erdos_651.variants.pohoata_zakharov.md) | Accepted | 2026-12-20T07:04:27.324Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos651.erdos_651.variants.pohoata_zakharov) |
+| [`Erdos651.erdos_651.variants.subexponential`](dossiers/Erdos651.erdos_651.variants.subexponential.md) | Accepted | 2026-12-21T17:22:29.971Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos651.erdos_651.variants.subexponential) |
 | [`Erdos651.nonempty_cardSet`](dossiers/Erdos651.nonempty_cardSet.md) | Accepted | 2026-12-19T13:05:16.911Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos651.nonempty_cardSet) |
 | [`Erdos652.erdos_652`](dossiers/Erdos652.erdos_652.md) | Accepted | 2026-12-18T04:46:50.590Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos652.erdos_652) |
 | [`Erdos652.erdos_652.variants.elekes`](dossiers/Erdos652.erdos_652.variants.elekes.md) | Accepted | 2026-12-18T04:31:19.402Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos652.erdos_652.variants.elekes) |
