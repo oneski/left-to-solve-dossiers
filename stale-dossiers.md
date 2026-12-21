@@ -6464,12 +6464,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A275386: concatenating |a(n) - a(n+1)| and a(n+1) gives a prime
 
-### [oeis-a280185](https://wiki.lefttosolve.com/api/task/oeis-a280185)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A280185: n minus the digit sum of the n-th Fibonacci number
-
 <!-- Page 12 of 18 -->
 
 ### [oeis-a282192](https://wiki.lefttosolve.com/api/task/oeis-a282192)
