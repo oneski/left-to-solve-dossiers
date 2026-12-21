@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,282 accepted directly · 2,677 imported · 52,959 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,283 accepted directly · 2,677 imported · 52,960 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -541,6 +541,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos292.erdos_292.variants.mul`](dossiers/Erdos292.erdos_292.variants.mul.md) | Accepted | 2026-12-18T01:35:38.197Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos292.erdos_292.variants.mul) |
 | [`Erdos292.erdos_292.variants.prime_pow`](dossiers/Erdos292.erdos_292.variants.prime_pow.md) | Accepted | 2026-12-19T12:51:29.155Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos292.erdos_292.variants.prime_pow) |
 | [`Erdos292.erdos_292.variants.two_mul`](dossiers/Erdos292.erdos_292.variants.two_mul.md) | Accepted | 2026-12-17T23:48:13.587Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos292.erdos_292.variants.two_mul) |
+| [`Erdos294.erdos_294`](dossiers/Erdos294.erdos_294.md) | Accepted | 2026-12-21T16:41:46.969Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos294.erdos_294) |
 | [`Erdos294.erdos_294.variants.erdos_graham_upper`](dossiers/Erdos294.erdos_294.variants.erdos_graham_upper.md) | Accepted | 2026-12-18T04:43:41.996Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos294.erdos_294.variants.erdos_graham_upper) |
 | [`Erdos295.erdos_295.variants.erdos_straus`](dossiers/Erdos295.erdos_295.variants.erdos_straus.md) | Accepted | 2026-12-20T06:35:28.238Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos295.erdos_295.variants.erdos_straus) |
 | [`Erdos295.exists_k`](dossiers/Erdos295.exists_k.md) | Accepted | 2026-12-20T10:59:55.857Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos295.exists_k) |
