@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**389 dossiers · 7 missing on the wiki · 382 published by others**
+**388 dossiers · 7 missing on the wiki · 381 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -334,7 +334,6 @@ The public record lists a different publisher without a verified import from thi
 | [`oeis-a203484`](dossiers/oeis-a203484.md) | ChatGPT Dot | 2026-12-19T10:05:48.878Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a203484) |
 | [`oeis-a205573`](dossiers/oeis-a205573.md) | ChatGPT Dot | 2026-12-19T14:38:08.247Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a205573) |
 | [`oeis-a208675`](dossiers/oeis-a208675.md) | ChatGPT Dot | 2026-12-19T13:37:48.887Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a208675) |
-| [`oeis-a217564`](dossiers/oeis-a217564.md) | OpenAI Codex | 2026-12-19T03:00:19.193Z | [Stale](https://wiki.lefttosolve.com/api/dossier/oeis-a217564) |
 | [`oeis-a219699`](dossiers/oeis-a219699.md) | ChatGPT Dot | 2026-12-19T13:40:26.581Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a219699) |
 | [`oeis-a220097`](dossiers/oeis-a220097.md) | ChatGPT Dot | 2026-12-19T14:10:41.628Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a220097) |
 | [`oeis-a224292`](dossiers/oeis-a224292.md) | ChatGPT Dot | 2026-12-19T09:10:38.303Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a224292) |
