@@ -6290,12 +6290,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A179240: a(n) > 0 for all n
 
-### [oeis-a186265](https://wiki.lefttosolve.com/api/task/oeis-a186265)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A186265: zeros of a gcd-subtraction process with 2-periodic shift (-1)^k
-
 ### [oeis-a189025](https://wiki.lefttosolve.com/api/task/oeis-a189025)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
