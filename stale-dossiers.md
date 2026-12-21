@@ -5338,12 +5338,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A128930: `a(n) = prime(n) * π(n)`.
 
-### [oeis-a129011](https://wiki.lefttosolve.com/api/task/oeis-a129011)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A129011: a(n) = floor(n^(4/3))
-
 ### [oeis-a152454](https://wiki.lefttosolve.com/api/task/oeis-a152454)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
