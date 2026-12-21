@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,291 accepted directly · 2,677 imported · 52,968 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,292 accepted directly · 2,677 imported · 52,969 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -335,6 +335,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos116.erdos_116.variants.upper`](dossiers/Erdos116.erdos_116.variants.upper.md) | Accepted | 2026-12-20T09:46:51.011Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos116.erdos_116.variants.upper) |
 | [`Erdos1160.erdos_1160.variants.sum`](dossiers/Erdos1160.erdos_1160.variants.sum.md) | Accepted | 2026-12-13T19:56:59.490Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1160.erdos_1160.variants.sum) |
 | [`Erdos1162.erdos_1162.variants.pyber`](dossiers/Erdos1162.erdos_1162.variants.pyber.md) | Accepted | 2026-12-20T06:29:27.529Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1162.erdos_1162.variants.pyber) |
+| [`Erdos1164.erdos_1164`](dossiers/Erdos1164.erdos_1164.md) | Accepted | 2026-12-21T17:28:25.972Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1164.erdos_1164) |
 | [`Erdos1166.erdos_1166.variants.dembo_peres_rosen_zeitouni`](dossiers/Erdos1166.erdos_1166.variants.dembo_peres_rosen_zeitouni.md) | Accepted | 2026-12-20T07:39:08.471Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1166.erdos_1166.variants.dembo_peres_rosen_zeitouni) |
 | [`Erdos1166.erdos_1166.variants.erdos_taylor`](dossiers/Erdos1166.erdos_1166.variants.erdos_taylor.md) | Accepted | 2026-12-20T11:06:21.859Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1166.erdos_1166.variants.erdos_taylor) |
 | [`Erdos1168.erdos_1168.variants.under_GCH`](dossiers/Erdos1168.erdos_1168.variants.under_GCH.md) | Accepted | 2026-12-20T10:59:32.737Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1168.erdos_1168.variants.under_GCH) |
