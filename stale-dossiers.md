@@ -4918,12 +4918,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Erdős Problem 84
 
-### [Erdos1094.erdos_1094](https://wiki.lefttosolve.com/api/task/Erdos1094.erdos_1094)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Erdős Problem 1094
-
 ### [Erdos153.erdos_153](https://wiki.lefttosolve.com/api/task/Erdos153.erdos_153)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
