@@ -5374,12 +5374,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A205493: third row or column of the zig-zag Eulerian table A205497
 
-### [oeis-a217721](https://wiki.lefttosolve.com/api/task/oeis-a217721)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A217721: Number of primes between n^2 - log_2(n)^2 and n^2 (inclusive).
-
 ### [oeis-a219303](https://wiki.lefttosolve.com/api/task/oeis-a219303)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
