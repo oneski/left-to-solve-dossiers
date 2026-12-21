@@ -6460,12 +6460,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A364654: numbers which are the sum or difference of two seventh powers
 
-### [oeis-a375351](https://wiki.lefttosolve.com/api/task/oeis-a375351)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A375351: Least squarefree integer m > 1 such that the product of all those (p + 4)/(p + 2) (with p a prime divisor of m) equals (2*n + 1)/(2*n - 1).
-
 ### [oeis-a386424](https://wiki.lefttosolve.com/api/task/oeis-a386424)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
