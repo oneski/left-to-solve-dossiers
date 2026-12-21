@@ -6188,12 +6188,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A046869: Good primes (version 1): prime(n)^2 > prime(n-1)*prime(n+1).
 
-### [oeis-a055183](https://wiki.lefttosolve.com/api/task/oeis-a055183)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A055183: Cumulative counting sequence: method B (noun,adjective)-pairs with first term 5.
-
 ### [oeis-a070077](https://wiki.lefttosolve.com/api/task/oeis-a070077)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
