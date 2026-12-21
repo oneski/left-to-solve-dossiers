@@ -5134,12 +5134,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Maximum cuts in planar graphs and triangulations
 
-### [mo-417861](https://wiki.lefttosolve.com/api/task/mo-417861)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Sensitivity of terminal positivity to a diffusion coefficient
-
 ### [mo-420865](https://wiki.lefttosolve.com/api/task/mo-420865)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
