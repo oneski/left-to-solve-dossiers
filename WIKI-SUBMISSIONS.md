@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,290 accepted directly · 2,677 imported · 52,967 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,291 accepted directly · 2,677 imported · 52,968 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1440,6 +1440,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`KummerVandiver.kummer_vandiver`](dossiers/KummerVandiver.kummer_vandiver.md) | Accepted | 2026-12-12T16:53:19.122Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/KummerVandiver.kummer_vandiver) |
 | [`LamLitt.lam_litt.variants.eisenstein`](dossiers/LamLitt.lam_litt.variants.eisenstein.md) | Accepted | 2026-12-18T00:31:14.432Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LamLitt.lam_litt.variants.eisenstein) |
 | [`LamLitt.lam_litt.variants.integrality_implies_algebraicity`](dossiers/LamLitt.lam_litt.variants.integrality_implies_algebraicity.md) | Accepted | 2026-12-20T09:35:12.205Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LamLitt.lam_litt.variants.integrality_implies_algebraicity) |
+| [`LatinSquare.growthRateZn`](dossiers/LatinSquare.growthRateZn.md) | Accepted | 2026-12-21T17:27:25.175Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LatinSquare.growthRateZn) |
 | [`LatinSquare.maxTransversalsBound`](dossiers/LatinSquare.maxTransversalsBound.md) | Accepted | 2026-12-18T03:17:45.462Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LatinSquare.maxTransversalsBound) |
 | [`LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal`](dossiers/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal.md) | Accepted | 2026-12-20T10:53:47.222Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.not_reciprocal) |
 | [`LeinsterGroup.cyclic_of_perfect_is_leinster`](dossiers/LeinsterGroup.cyclic_of_perfect_is_leinster.md) | Accepted | 2026-12-18T04:37:01.838Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LeinsterGroup.cyclic_of_perfect_is_leinster) |

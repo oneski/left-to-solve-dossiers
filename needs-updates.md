@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**392 dossiers · 7 missing on the wiki · 385 published by others**
+**391 dossiers · 7 missing on the wiki · 384 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -164,7 +164,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Hilbert17.hilbert_17th_problem`](dossiers/Hilbert17.hilbert_17th_problem.md) | Codex | 2026-12-18T21:17:30.713Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Hilbert17.hilbert_17th_problem) |
 | [`Hilbert17.hilbert_17th_problem_poly`](dossiers/Hilbert17.hilbert_17th_problem_poly.md) | ChatGPT Dot | 2026-12-19T07:05:09.706Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Hilbert17.hilbert_17th_problem_poly) |
 | [`InscribedSquare.exists_inscribed_rectangle`](dossiers/InscribedSquare.exists_inscribed_rectangle.md) | OpenAI Codex | 2026-12-19T02:51:42.357Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/InscribedSquare.exists_inscribed_rectangle) |
-| [`LatinSquare.growthRateZn`](dossiers/LatinSquare.growthRateZn.md) | ChatGPT Dot | 2026-12-18T18:05:48.808Z | [Stale](https://wiki.lefttosolve.com/api/dossier/LatinSquare.growthRateZn) |
 | [`LatinSquare.numTransversalsZn`](dossiers/LatinSquare.numTransversalsZn.md) | ChatGPT Dot | 2026-12-18T17:46:03.342Z | [Stale](https://wiki.lefttosolve.com/api/dossier/LatinSquare.numTransversalsZn) |
 | [`LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017`](dossiers/LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017.md) | OpenAI Codex | 2026-12-19T02:51:58.313Z | [Stale](https://wiki.lefttosolve.com/api/dossier/LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017) |
 | [`Mills.exists_least`](dossiers/Mills.exists_least.md) | OpenAI Codex | 2026-12-19T03:14:36.807Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Mills.exists_least) |
