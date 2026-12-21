@@ -6164,12 +6164,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A014945: Numbers k such that k divides 4^k - 1.
 
-### [oeis-a020495](https://wiki.lefttosolve.com/api/task/oeis-a020495)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A020495: Hardy and Littlewood's Conjecture H (numbers neither square nor square + prime)
-
 ### [oeis-a023192](https://wiki.lefttosolve.com/api/task/oeis-a023192)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
