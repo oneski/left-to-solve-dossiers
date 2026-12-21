@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,277 accepted directly · 2,677 imported · 52,954 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,278 accepted directly · 2,677 imported · 52,955 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -252,6 +252,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos1085.erdos_1085.variants.upper_d2`](dossiers/Erdos1085.erdos_1085.variants.upper_d2.md) | Accepted | 2026-12-18T00:28:11.265Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1085.erdos_1085.variants.upper_d2) |
 | [`Erdos1085.erdos_1085.variants.upper_d4_erdos`](dossiers/Erdos1085.erdos_1085.variants.upper_d4_erdos.md) | Accepted | 2026-12-18T04:48:53.936Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1085.erdos_1085.variants.upper_d4_erdos) |
 | [`Erdos1085.erdos_1085.variants.upper_lower_d5_odd`](dossiers/Erdos1085.erdos_1085.variants.upper_lower_d5_odd.md) | Accepted | 2026-12-18T04:08:49.138Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1085.erdos_1085.variants.upper_lower_d5_odd) |
+| [`Erdos1086.erdos_1086.variants.raz_sharir`](dossiers/Erdos1086.erdos_1086.variants.raz_sharir.md) | Accepted | 2026-12-21T16:16:07.776Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1086.erdos_1086.variants.raz_sharir) |
 | [`Erdos1087.erdos_1087.variants.lower`](dossiers/Erdos1087.erdos_1087.variants.lower.md) | Accepted | 2026-12-18T04:49:36.230Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1087.erdos_1087.variants.lower) |
 | [`Erdos1087.erdos_1087.variants.upper`](dossiers/Erdos1087.erdos_1087.variants.upper.md) | Accepted | 2026-12-18T02:09:27.567Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1087.erdos_1087.variants.upper) |
 | [`Erdos1088.erdos_1088`](dossiers/Erdos1088.erdos_1088.md) | Accepted | 2026-12-20T06:24:48.621Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1088.erdos_1088) |
