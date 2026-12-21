@@ -9106,12 +9106,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A379402: Type 2 runlength index array of A039701 (primes mod 3)
 
-### [oeis-a379446](https://wiki.lefttosolve.com/api/task/oeis-a379446)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: OEIS A379446: number of ones in the binary expansion of 10^(10^n)
-
 ### [oeis-a379643](https://wiki.lefttosolve.com/api/task/oeis-a379643)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
