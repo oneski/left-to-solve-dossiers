@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,280 accepted directly · 2,677 imported · 52,957 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,281 accepted directly · 2,677 imported · 52,958 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1376,6 +1376,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Green85.green_85_loose`](dossiers/Green85.green_85_loose.md) | Accepted | 2026-12-18T01:54:15.289Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green85.green_85_loose) |
 | [`Green87.green_87.variants.exists_tendsto`](dossiers/Green87.green_87.variants.exists_tendsto.md) | Accepted | 2026-12-20T06:49:45.581Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green87.green_87.variants.exists_tendsto) |
 | [`Green9.green_9_i`](dossiers/Green9.green_9_i.md) | Accepted | 2026-12-18T03:09:17.164Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green9.green_9_i) |
+| [`Green91.green_91`](dossiers/Green91.green_91.md) | Accepted | 2026-12-21T16:31:09.884Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green91.green_91) |
 | [`Green93.green_93`](dossiers/Green93.green_93.md) | Accepted | 2026-12-18T02:08:27.761Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green93.green_93) |
 | [`Green93.green_93.variants.breuillard_varju`](dossiers/Green93.green_93.variants.breuillard_varju.md) | Accepted | 2026-12-19T22:03:43.646Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green93.green_93.variants.breuillard_varju) |
 | [`Green93.green_93.variants.konyagin`](dossiers/Green93.green_93.variants.konyagin.md) | Accepted | 2026-12-18T02:54:55.484Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green93.green_93.variants.konyagin) |

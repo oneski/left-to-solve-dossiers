@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**402 dossiers · 7 missing on the wiki · 395 published by others**
+**401 dossiers · 7 missing on the wiki · 394 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -162,7 +162,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Green68.green_68.variants.voloch`](dossiers/Green68.green_68.variants.voloch.md) | OpenAI Codex | 2026-12-19T03:15:43.166Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Green68.green_68.variants.voloch) |
 | [`Green75.green_75.variants.pinchasi`](dossiers/Green75.green_75.variants.pinchasi.md) | OpenAI Codex | 2026-12-19T03:16:00.406Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green75.green_75.variants.pinchasi) |
 | [`Green87.green_87.variants.order`](dossiers/Green87.green_87.variants.order.md) | OpenAI Codex | 2026-12-19T02:37:24.078Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green87.green_87.variants.order) |
-| [`Green91.green_91`](dossiers/Green91.green_91.md) | ChatGPT Dot | 2026-12-19T02:34:50.042Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Green91.green_91) |
 | [`Green91.green_91.variants.fknss`](dossiers/Green91.green_91.variants.fknss.md) | OpenAI Codex | 2026-12-19T03:16:19.456Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green91.green_91.variants.fknss) |
 | [`Green92.green_92.variants.chase_lower`](dossiers/Green92.green_92.variants.chase_lower.md) | Codex | 2026-12-18T21:25:16.815Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green92.green_92.variants.chase_lower) |
 | [`Green92.green_92.variants.chase_upper`](dossiers/Green92.green_92.variants.chase_upper.md) | ChatGPT Dot | 2026-12-20T02:32:26.320Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Green92.green_92.variants.chase_upper) |
