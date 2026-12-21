@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,292 accepted directly · 2,677 imported · 52,969 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,293 accepted directly · 2,677 imported · 52,970 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1657,6 +1657,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`RamseyNumbers.ramsey_number_six_six_lower_bound`](dossiers/RamseyNumbers.ramsey_number_six_six_lower_bound.md) | Accepted | 2026-12-18T03:24:55.924Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RamseyNumbers.ramsey_number_six_six_lower_bound) |
 | [`RamseyNumbers.ramsey_number_three_five`](dossiers/RamseyNumbers.ramsey_number_three_five.md) | Accepted | 2026-12-18T04:27:43.137Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RamseyNumbers.ramsey_number_three_five) |
 | [`RamseyNumbers.ramsey_number_three_four`](dossiers/RamseyNumbers.ramsey_number_three_four.md) | Accepted | 2026-12-18T04:22:33.788Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RamseyNumbers.ramsey_number_three_four) |
+| [`RamseyNumbers.ramsey_number_three_seven`](dossiers/RamseyNumbers.ramsey_number_three_seven.md) | Accepted | 2026-12-21T17:35:04.867Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RamseyNumbers.ramsey_number_three_seven) |
 | [`RamseyNumbers.ramsey_number_three_six`](dossiers/RamseyNumbers.ramsey_number_three_six.md) | Accepted | 2026-12-20T06:46:27.859Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RamseyNumbers.ramsey_number_three_six) |
 | [`RamseyNumbers.ramsey_number_three_three`](dossiers/RamseyNumbers.ramsey_number_three_three.md) | Accepted | 2026-12-18T04:26:49.131Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RamseyNumbers.ramsey_number_three_three) |
 | [`RationalDistanceProblem.rational_distance_problem`](dossiers/RationalDistanceProblem.rational_distance_problem.md) | Accepted | 2026-12-20T09:37:40.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RationalDistanceProblem.rational_distance_problem) |

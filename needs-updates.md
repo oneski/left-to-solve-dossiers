@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**390 dossiers · 7 missing on the wiki · 383 published by others**
+**389 dossiers · 7 missing on the wiki · 382 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -179,7 +179,6 @@ The public record lists a different publisher without a verified import from thi
 | [`OeisA240088.conjecture`](dossiers/OeisA240088.conjecture.md) | OpenAI Codex | 2026-12-19T03:13:52.776Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA240088.conjecture) |
 | [`OeisA250131.conjecture_1`](dossiers/OeisA250131.conjecture_1.md) | ChatGPT Dot | 2026-12-19T00:09:34.786Z | [Stale](https://wiki.lefttosolve.com/api/dossier/OeisA250131.conjecture_1) |
 | [`PartitionParity.bellaiche_nicolas.even`](dossiers/PartitionParity.bellaiche_nicolas.even.md) | OpenAI Codex | 2026-12-19T02:36:15.077Z | [Stale](https://wiki.lefttosolve.com/api/dossier/PartitionParity.bellaiche_nicolas.even) |
-| [`RamseyNumbers.ramsey_number_three_seven`](dossiers/RamseyNumbers.ramsey_number_three_seven.md) | ChatGPT Dot | 2026-12-19T02:36:07.773Z | [Stale](https://wiki.lefttosolve.com/api/dossier/RamseyNumbers.ramsey_number_three_seven) |
 | [`ReconstructionConjecture.reconstruction_conjecture.variants.tree`](dossiers/ReconstructionConjecture.reconstruction_conjecture.variants.tree.md) | ChatGPT Dot | 2026-12-18T18:43:40.131Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/ReconstructionConjecture.reconstruction_conjecture.variants.tree) |
 | [`RegularPrimes.isRegularPrime_iff_Bernoulli`](dossiers/RegularPrimes.isRegularPrime_iff_Bernoulli.md) | ChatGPT Dot | 2026-12-18T17:09:42.253Z | [Stale](https://wiki.lefttosolve.com/api/dossier/RegularPrimes.isRegularPrime_iff_Bernoulli) |
 | [`SumnerUniversalTournamentConjecture.sumner_conjecture`](dossiers/SumnerUniversalTournamentConjecture.sumner_conjecture.md) | ChatGPT Dot | 2026-12-18T17:09:06.824Z | [Stale](https://wiki.lefttosolve.com/api/dossier/SumnerUniversalTournamentConjecture.sumner_conjecture) |
