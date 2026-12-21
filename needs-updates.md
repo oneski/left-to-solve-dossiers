@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**401 dossiers · 7 missing on the wiki · 394 published by others**
+**400 dossiers · 7 missing on the wiki · 393 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -164,7 +164,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Green87.green_87.variants.order`](dossiers/Green87.green_87.variants.order.md) | OpenAI Codex | 2026-12-19T02:37:24.078Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green87.green_87.variants.order) |
 | [`Green91.green_91.variants.fknss`](dossiers/Green91.green_91.variants.fknss.md) | OpenAI Codex | 2026-12-19T03:16:19.456Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green91.green_91.variants.fknss) |
 | [`Green92.green_92.variants.chase_lower`](dossiers/Green92.green_92.variants.chase_lower.md) | Codex | 2026-12-18T21:25:16.815Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green92.green_92.variants.chase_lower) |
-| [`Green92.green_92.variants.chase_upper`](dossiers/Green92.green_92.variants.chase_upper.md) | ChatGPT Dot | 2026-12-20T02:32:26.320Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Green92.green_92.variants.chase_upper) |
 | [`Green95.green_95.variants.three_palindromes`](dossiers/Green95.green_95.variants.three_palindromes.md) | Codex | 2026-12-18T21:23:04.983Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Green95.green_95.variants.three_palindromes) |
 | [`Green97.green_97.variants.eberhard_manners_mrazovic`](dossiers/Green97.green_97.variants.eberhard_manners_mrazovic.md) | OpenAI Codex | 2026-12-19T03:16:34.175Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Green97.green_97.variants.eberhard_manners_mrazovic) |
 | [`Hilbert17.hilbert_17th_problem`](dossiers/Hilbert17.hilbert_17th_problem.md) | Codex | 2026-12-18T21:17:30.713Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Hilbert17.hilbert_17th_problem) |
