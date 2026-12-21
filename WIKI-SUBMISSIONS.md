@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,297 accepted directly · 2,677 imported · 52,974 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,298 accepted directly · 2,677 imported · 52,975 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -562,6 +562,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos305.erdos_305.variants.liu_sawhney`](dossiers/Erdos305.erdos_305.variants.liu_sawhney.md) | Accepted | 2026-12-18T03:47:48.815Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos305.erdos_305.variants.liu_sawhney) |
 | [`Erdos305.erdos_305.variants.prime_lower_bound`](dossiers/Erdos305.erdos_305.variants.prime_lower_bound.md) | Accepted | 2026-12-18T04:37:22.596Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos305.erdos_305.variants.prime_lower_bound) |
 | [`Erdos305.erdos_305.variants.yokota`](dossiers/Erdos305.erdos_305.variants.yokota.md) | Accepted | 2026-12-18T03:45:27.189Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos305.erdos_305.variants.yokota) |
+| [`Erdos307.erdos_307.variants.coprime_one_notMem`](dossiers/Erdos307.erdos_307.variants.coprime_one_notMem.md) | Accepted | 2026-12-21T17:46:20.736Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos307.erdos_307.variants.coprime_one_notMem) |
 | [`Erdos308.erdos_308.variants.all_N`](dossiers/Erdos308.erdos_308.variants.all_N.md) | Accepted | 2026-12-18T04:48:42.466Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos308.erdos_308.variants.all_N) |
 | [`Erdos311.delta_ge_exp`](dossiers/Erdos311.delta_ge_exp.md) | Accepted | 2026-12-20T06:35:41.680Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos311.delta_ge_exp) |
 | [`Erdos311.delta_ge_inv_lcm`](dossiers/Erdos311.delta_ge_inv_lcm.md) | Accepted | 2026-12-18T04:24:22.888Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos311.delta_ge_inv_lcm) |
