@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**409 dossiers · 7 missing on the wiki · 402 published by others**
+**408 dossiers · 7 missing on the wiki · 401 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -125,7 +125,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos69.erdos_69`](dossiers/Erdos69.erdos_69.md) | ChatGPT Dot | 2026-12-18T17:05:43.973Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos69.erdos_69) |
 | [`Erdos692.erdos_692.variants.cambie_local_maxima`](dossiers/Erdos692.erdos_692.variants.cambie_local_maxima.md) | ChatGPT Dot | 2026-12-19T03:37:03.752Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos692.erdos_692.variants.cambie_local_maxima) |
 | [`Erdos694.erdos_694`](dossiers/Erdos694.erdos_694.md) | ChatGPT Dot | 2026-12-18T17:36:21.707Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos694.erdos_694) |
-| [`Erdos696.erdos_696`](dossiers/Erdos696.erdos_696.md) | ChatGPT Dot | 2026-12-19T04:06:36.698Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos696.erdos_696) |
 | [`Erdos707.erdos_707.variants.small_sidon_sets`](dossiers/Erdos707.erdos_707.variants.small_sidon_sets.md) | ChatGPT Dot | 2026-12-20T04:04:08.943Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos707.erdos_707.variants.small_sidon_sets) |
 | [`Erdos710.erdos_710.variants.lower_bound`](dossiers/Erdos710.erdos_710.variants.lower_bound.md) | Codex | 2026-12-18T21:20:32.442Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos710.erdos_710.variants.lower_bound) |
 | [`Erdos724.erdos_724.variants.beth`](dossiers/Erdos724.erdos_724.variants.beth.md) | ChatGPT Dot | 2026-12-19T11:09:41.840Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos724.erdos_724.variants.beth) |

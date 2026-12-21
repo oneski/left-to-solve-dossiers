@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,273 accepted directly · 2,677 imported · 52,950 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,274 accepted directly · 2,677 imported · 52,951 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -900,6 +900,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos692.erdos_692.parts.ii`](dossiers/Erdos692.erdos_692.parts.ii.md) | Accepted | 2026-12-20T09:10:03.546Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos692.erdos_692.parts.ii) |
 | [`Erdos692.erdos_692.variants.erdos_upper_bound`](dossiers/Erdos692.erdos_692.variants.erdos_upper_bound.md) | Accepted | 2026-12-18T03:11:07.030Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos692.erdos_692.variants.erdos_upper_bound) |
 | [`Erdos695.erdos_695.variants.upperBound`](dossiers/Erdos695.erdos_695.variants.upperBound.md) | Accepted | 2026-12-13T14:40:01.226Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos695.erdos_695.variants.upperBound) |
+| [`Erdos696.erdos_696`](dossiers/Erdos696.erdos_696.md) | Accepted | 2026-12-21T16:10:57.971Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos696.erdos_696) |
 | [`Erdos697.density_exists`](dossiers/Erdos697.density_exists.md) | Accepted | 2026-12-17T23:44:43.304Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos697.density_exists) |
 | [`Erdos70.erdos_70.variants.erdos_rado`](dossiers/Erdos70.erdos_70.variants.erdos_rado.md) | Accepted | 2026-12-18T03:17:27.101Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos70.erdos_70.variants.erdos_rado) |
 | [`Erdos70.erdos_70.variants.omega_times_two_four`](dossiers/Erdos70.erdos_70.variants.omega_times_two_four.md) | Accepted | 2026-12-20T11:15:22.410Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos70.erdos_70.variants.omega_times_two_four) |
