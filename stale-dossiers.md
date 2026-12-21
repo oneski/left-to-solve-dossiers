@@ -6176,12 +6176,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: A023192: Infinitely-recurring prime patterns on 3 consecutive integers
 
-### [oeis-a036462](https://wiki.lefttosolve.com/api/task/oeis-a036462)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A036462: Conjecturally, a power of 2 written in base 3 cannot have this many 0's.
-
 ### [oeis-a046869](https://wiki.lefttosolve.com/api/task/oeis-a046869)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
