@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,270 accepted directly · 2,677 imported · 52,947 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,271 accepted directly · 2,677 imported · 52,948 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4290,6 +4290,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`erdos-1097`](dossiers/erdos-1097.md) | Accepted | 2026-12-15T09:19:47.262Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1097) |
 | [`erdos-1112`](dossiers/erdos-1112.md) | Accepted | 2026-12-15T21:11:23.315Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1112) |
 | [`erdos-1117`](dossiers/erdos-1117.md) | Accepted | 2026-12-17T18:58:36.874Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1117) |
+| [`erdos-112`](dossiers/erdos-112.md) | Accepted | 2026-12-21T16:08:09.548Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-112) |
 | [`erdos-1120`](dossiers/erdos-1120.md) | Accepted | 2026-12-17T22:46:10.362Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1120) |
 | [`erdos-1131`](dossiers/erdos-1131.md) | Accepted | 2026-12-17T18:58:56.833Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1131) |
 | [`erdos-1150`](dossiers/erdos-1150.md) | Accepted | 2026-12-19T07:10:36.418Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1150) |

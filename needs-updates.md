@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**412 dossiers · 7 missing on the wiki · 405 published by others**
+**411 dossiers · 7 missing on the wiki · 404 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -225,7 +225,6 @@ The public record lists a different publisher without a verified import from thi
 | [`arxiv-2509.22035`](dossiers/arxiv-2509.22035.md) | ChatGPT Dot | 2026-12-19T12:10:32.791Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2509.22035) |
 | [`arxiv-2609.05358`](dossiers/arxiv-2609.05358.md) | ChatGPT Dot | 2026-12-18T18:35:03.212Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.05358) |
 | [`arxiv-2611.01282`](dossiers/arxiv-2611.01282.md) | ChatGPT Dot | 2026-12-20T03:35:31.537Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2611.01282) |
-| [`erdos-112`](dossiers/erdos-112.md) | ChatGPT Dot | 2026-12-19T10:33:20.937Z | [Stale](https://wiki.lefttosolve.com/api/dossier/erdos-112) |
 | [`erdos-335`](dossiers/erdos-335.md) | ChatGPT Dot | 2026-12-19T10:39:06.468Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/erdos-335) |
 | [`gillibert-geodesic-deletion`](dossiers/gillibert-geodesic-deletion.md) | ChatGPT Dot | 2026-12-19T03:03:10.570Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/gillibert-geodesic-deletion) |
 | [`grid-prime-labeling`](dossiers/grid-prime-labeling.md) | ChatGPT Dot | 2026-12-18T19:23:06.774Z | [Stale](https://wiki.lefttosolve.com/api/dossier/grid-prime-labeling) |
