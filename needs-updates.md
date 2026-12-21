@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**406 dossiers · 7 missing on the wiki · 399 published by others**
+**405 dossiers · 7 missing on the wiki · 398 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -49,7 +49,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos1086.erdos_1086.variants.raz_sharir`](dossiers/Erdos1086.erdos_1086.variants.raz_sharir.md) | OpenAI Codex | 2026-12-19T02:55:09.017Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos1086.erdos_1086.variants.raz_sharir) |
 | [`Erdos1099.erdos_1099.variants.lcm`](dossiers/Erdos1099.erdos_1099.variants.lcm.md) | ChatGPT Dot | 2026-12-18T19:50:14.000Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1099.erdos_1099.variants.lcm) |
 | [`Erdos1109.erdos_1109.variants.konyagin_upper`](dossiers/Erdos1109.erdos_1109.variants.konyagin_upper.md) | ChatGPT Dot | 2026-12-18T18:50:20.791Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1109.erdos_1109.variants.konyagin_upper) |
-| [`Erdos1110.erdos_1110`](dossiers/Erdos1110.erdos_1110.md) | ChatGPT Dot | 2026-12-19T02:38:32.357Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos1110.erdos_1110) |
 | [`Erdos1133.erdos_1133.variants.weaker`](dossiers/Erdos1133.erdos_1133.variants.weaker.md) | OpenAI Codex | 2026-12-19T02:55:26.359Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1133.erdos_1133.variants.weaker) |
 | [`Erdos1140.erdos_1140`](dossiers/Erdos1140.erdos_1140.md) | ChatGPT Dot | 2026-12-18T20:50:59.978Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos1140.erdos_1140) |
 | [`Erdos1140.erdos_1140.variants.at_most_one_exception`](dossiers/Erdos1140.erdos_1140.variants.at_most_one_exception.md) | ChatGPT Dot | 2026-12-18T17:50:42.442Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos1140.erdos_1140.variants.at_most_one_exception) |

@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,276 accepted directly · 2,677 imported · 52,953 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,277 accepted directly · 2,677 imported · 52,954 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -285,6 +285,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos111.erdos_111.variants.erdos_conjecture`](dossiers/Erdos111.erdos_111.variants.erdos_conjecture.md) | Accepted | 2026-12-18T01:20:34.248Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos111.erdos_111.variants.erdos_conjecture) |
 | [`Erdos111.erdos_111.variants.lower_bound`](dossiers/Erdos111.erdos_111.variants.lower_bound.md) | Accepted | 2026-12-18T01:56:36.897Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos111.erdos_111.variants.lower_bound) |
 | [`Erdos111.erdos_111.variants.upper_bound_existence`](dossiers/Erdos111.erdos_111.variants.upper_bound_existence.md) | Accepted | 2026-12-17T23:46:42.848Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos111.erdos_111.variants.upper_bound_existence) |
+| [`Erdos1110.erdos_1110`](dossiers/Erdos1110.erdos_1110.md) | Accepted | 2026-12-21T16:15:20.935Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1110.erdos_1110) |
 | [`Erdos1111.erdos_1111.variants.el_zahar_erdos`](dossiers/Erdos1111.erdos_1111.variants.el_zahar_erdos.md) | Accepted | 2026-12-18T02:06:50.859Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1111.erdos_1111.variants.el_zahar_erdos) |
 | [`Erdos1111.erdos_1111.variants.nguyen_scott_seymour`](dossiers/Erdos1111.erdos_1111.variants.nguyen_scott_seymour.md) | Accepted | 2026-12-18T03:55:26.152Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1111.erdos_1111.variants.nguyen_scott_seymour) |
 | [`Erdos1111.erdos_1111.variants.three_three`](dossiers/Erdos1111.erdos_1111.variants.three_three.md) | Accepted | 2026-12-18T04:40:28.204Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1111.erdos_1111.variants.three_three) |
