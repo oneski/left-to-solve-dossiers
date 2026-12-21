@@ -4876,12 +4876,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Roman B. Popovych Conjecture.
 
-### [arxiv-2210.03789](https://wiki.lefttosolve.com/api/task/arxiv-2210.03789)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The VC-dimension of quadratic residues in finite fields
-
 ### [arxiv-2501.17383](https://wiki.lefttosolve.com/api/task/arxiv-2501.17383)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
