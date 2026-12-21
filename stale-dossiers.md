@@ -6176,12 +6176,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: Subgroups of M-groups
 
-### [MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area](https://wiki.lefttosolve.com/api/task/MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: Moving Sofa Problem — ambidextrousSofaConstant eq romiksSofa area
-
 ### [oeis-a014945](https://wiki.lefttosolve.com/api/task/oeis-a014945)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
