@@ -6206,12 +6206,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A079104: permutations with the minimum number of monotone 4-subsequences
 
-### [oeis-a079321](https://wiki.lefttosolve.com/api/task/oeis-a079321)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: A079321: Composite numbers of the form 1^1 * 2^2 * 3^3 * 4^4 * ... * n^n + 1.
-
 ### [oeis-a082769](https://wiki.lefttosolve.com/api/task/oeis-a082769)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
