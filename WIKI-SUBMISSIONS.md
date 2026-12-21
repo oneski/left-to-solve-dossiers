@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,268 accepted directly · 2,677 imported · 52,945 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,269 accepted directly · 2,677 imported · 52,946 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -40781,6 +40781,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-thomson-problem`](dossiers/wp-thomson-problem.md) | Accepted | 2026-12-16T00:57:19.792Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-thomson-problem) |
 | [`wp-torsion-conjecture`](dossiers/wp-torsion-conjecture.md) | Accepted | 2026-12-12T14:55:13.862Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-torsion-conjecture) |
 | [`wp-tripod-packing`](dossiers/wp-tripod-packing.md) | Accepted | 2026-12-15T09:16:28.986Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-tripod-packing) |
+| [`wp-turan-s-brick-factory-problem`](dossiers/wp-turan-s-brick-factory-problem.md) | Accepted | 2026-12-21T16:05:24.496Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-turan-s-brick-factory-problem) |
 | [`wp-unique-games-conjecture`](dossiers/wp-unique-games-conjecture.md) | Accepted | 2026-12-13T15:43:24.733Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-unique-games-conjecture) |
 | [`wp-universal-point-sets-of-subquadratic-size-for-planar-graphs`](dossiers/wp-universal-point-sets-of-subquadratic-size-for-planar-graphs.md) | Accepted | 2026-12-16T10:04:17.311Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-universal-point-sets-of-subquadratic-size-for-planar-graphs) |
 | [`wp-unknotting-problem`](dossiers/wp-unknotting-problem.md) | Accepted | 2026-12-20T01:01:12.273Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-unknotting-problem) |
