@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**419 dossiers · 7 missing on the wiki · 412 published by others**
+**418 dossiers · 7 missing on the wiki · 411 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -300,7 +300,6 @@ The public record lists a different publisher without a verified import from thi
 | [`mo-488583`](dossiers/mo-488583.md) | ChatGPT Dot | 2026-12-19T13:03:33.288Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-488583) |
 | [`mo-499750`](dossiers/mo-499750.md) | ChatGPT Dot | 2026-12-18T17:33:06.261Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-499750) |
 | [`mo-506584`](dossiers/mo-506584.md) | ChatGPT Dot | 2026-12-19T01:38:39.864Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-506584) |
-| [`mo-512496`](dossiers/mo-512496.md) | ChatGPT Dot | 2026-12-19T03:07:34.958Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-512496) |
 | [`mo-55007`](dossiers/mo-55007.md) | ChatGPT Dot | 2026-12-19T10:04:05.681Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-55007) |
 | [`mo-66384`](dossiers/mo-66384.md) | ChatGPT Dot | 2026-12-19T04:31:56.542Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-66384) |
 | [`mo-72699`](dossiers/mo-72699.md) | ChatGPT Dot | 2026-12-19T13:09:16.377Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-72699) |
