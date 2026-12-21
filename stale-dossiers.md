@@ -6436,12 +6436,6 @@ These are problems marked as **stale** on the [Left-to-Solve wiki](https://wiki.
 
 **Title**: OEIS A303432: two hexagonal numbers and two powers of 2
 
-### [oeis-a309387](https://wiki.lefttosolve.com/api/task/oeis-a309387)
-
-*State*: `stale` • *Deadline*: N/A, *Due date*: N/A
-
-**Title**: The Navarrete–Orellana conjecture recorded in A309387
-
 ### [oeis-a329413](https://wiki.lefttosolve.com/api/task/oeis-a329413)
 
 *State*: `stale` • *Deadline*: N/A, *Due date*: N/A
