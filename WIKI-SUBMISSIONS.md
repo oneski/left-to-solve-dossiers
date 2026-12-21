@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,272 accepted directly · 2,677 imported · 52,949 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,273 accepted directly · 2,677 imported · 52,950 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -374,6 +374,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos1195.erdos_1195.variants.exists_set`](dossiers/Erdos1195.erdos_1195.variants.exists_set.md) | Accepted | 2026-12-18T00:29:15.946Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1195.erdos_1195.variants.exists_set) |
 | [`Erdos1198.erdos_1198`](dossiers/Erdos1198.erdos_1198.md) | Accepted | 2026-12-18T01:13:18.050Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1198.erdos_1198) |
 | [`Erdos1198.erdos_1198.variants.hindman`](dossiers/Erdos1198.erdos_1198.variants.hindman.md) | Accepted | 2026-12-18T02:00:26.147Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1198.erdos_1198.variants.hindman) |
+| [`Erdos1199.erdos_1199`](dossiers/Erdos1199.erdos_1199.md) | Accepted | 2026-12-21T16:10:28.739Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1199.erdos_1199) |
 | [`Erdos12.erdos_12.variants.baier`](dossiers/Erdos12.erdos_12.variants.baier.md) | Accepted | 2026-12-18T03:36:19.350Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos12.erdos_12.variants.baier) |
 | [`Erdos12.erdos_12.variants.erdos_sarkozy`](dossiers/Erdos12.erdos_12.variants.erdos_sarkozy.md) | Accepted | 2026-12-18T01:28:18.148Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos12.erdos_12.variants.erdos_sarkozy) |
 | [`Erdos12.erdos_12.variants.erdos_sarkozy_density_0`](dossiers/Erdos12.erdos_12.variants.erdos_sarkozy_density_0.md) | Accepted | 2026-12-19T12:41:39.115Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos12.erdos_12.variants.erdos_sarkozy_density_0) |
