@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,279 accepted directly · 2,677 imported · 52,956 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,280 accepted directly · 2,677 imported · 52,957 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -696,6 +696,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos441.erdos_441.variants.lower_bound`](dossiers/Erdos441.erdos_441.variants.lower_bound.md) | Accepted | 2026-12-18T00:34:19.627Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos441.erdos_441.variants.lower_bound) |
 | [`Erdos445.erdos_445.variants.heilbronn`](dossiers/Erdos445.erdos_445.variants.heilbronn.md) | Accepted | 2026-12-18T03:23:11.061Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos445.erdos_445.variants.heilbronn) |
 | [`Erdos447.erdos_447.parts.i`](dossiers/Erdos447.erdos_447.parts.i.md) | Accepted | 2026-12-19T14:09:37.498Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos447.erdos_447.parts.i) |
+| [`Erdos448.erdos_448.variants.erdos_tenenbaum`](dossiers/Erdos448.erdos_448.variants.erdos_tenenbaum.md) | Accepted | 2026-12-21T16:30:02.414Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos448.erdos_448.variants.erdos_tenenbaum) |
 | [`Erdos448.erdos_448.variants.ford`](dossiers/Erdos448.erdos_448.variants.ford.md) | Accepted | 2026-12-20T07:07:29.207Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos448.erdos_448.variants.ford) |
 | [`Erdos450.erdos_450`](dossiers/Erdos450.erdos_450.md) | Accepted | 2026-12-20T09:08:12.192Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos450.erdos_450) |
 | [`Erdos454.erdos_454.variants.two_le_limsup`](dossiers/Erdos454.erdos_454.variants.two_le_limsup.md) | Accepted | 2026-12-19T23:23:52.423Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos454.erdos_454.variants.two_le_limsup) |

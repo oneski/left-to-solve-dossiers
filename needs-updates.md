@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**403 dossiers · 7 missing on the wiki · 396 published by others**
+**402 dossiers · 7 missing on the wiki · 395 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -93,7 +93,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos436.erdos_436.variants.six_two`](dossiers/Erdos436.erdos_436.variants.six_two.md) | Codex | 2026-12-18T21:23:36.980Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos436.erdos_436.variants.six_two) |
 | [`Erdos437.erdos_437.variants.tao`](dossiers/Erdos437.erdos_437.variants.tao.md) | OpenAI Codex | 2026-12-19T02:56:41.161Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos437.erdos_437.variants.tao) |
 | [`Erdos442.erdos_442.variants.tao`](dossiers/Erdos442.erdos_442.variants.tao.md) | ChatGPT Dot | 2026-12-20T03:03:17.431Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos442.erdos_442.variants.tao) |
-| [`Erdos448.erdos_448.variants.erdos_tenenbaum`](dossiers/Erdos448.erdos_448.variants.erdos_tenenbaum.md) | OpenAI Codex | 2026-12-19T02:55:56.078Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos448.erdos_448.variants.erdos_tenenbaum) |
 | [`Erdos46.erdos_46.variants.infinitely_many_disjoint`](dossiers/Erdos46.erdos_46.variants.infinitely_many_disjoint.md) | Codex | 2026-12-18T21:23:22.078Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos46.erdos_46.variants.infinitely_many_disjoint) |
 | [`Erdos470.erdos_470.variants.odd_weird_prime_div`](dossiers/Erdos470.erdos_470.variants.odd_weird_prime_div.md) | ChatGPT Dot | 2026-12-18T16:22:01.993Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos470.erdos_470.variants.odd_weird_prime_div) |
 | [`Erdos470.erdos_470.variants.weird_pos_density`](dossiers/Erdos470.erdos_470.variants.weird_pos_density.md) | Codex | 2026-12-18T21:32:13.098Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos470.erdos_470.variants.weird_pos_density) |
