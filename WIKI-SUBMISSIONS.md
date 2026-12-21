@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,283 accepted directly · 2,677 imported · 52,960 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,284 accepted directly · 2,677 imported · 52,961 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1205,6 +1205,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos967.erdos_967.variants.tauberian`](dossiers/Erdos967.erdos_967.variants.tauberian.md) | Accepted | 2026-12-20T06:44:13.389Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos967.erdos_967.variants.tauberian) |
 | [`Erdos967.erdos_967.variants.yip`](dossiers/Erdos967.erdos_967.variants.yip.md) | Accepted | 2026-12-18T01:40:30.674Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos967.erdos_967.variants.yip) |
 | [`Erdos968.erdos_968.variants.decreasing_steps_pos_lower_density`](dossiers/Erdos968.erdos_968.variants.decreasing_steps_pos_lower_density.md) | Accepted | 2026-12-18T01:13:49.589Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos968.erdos_968.variants.decreasing_steps_pos_lower_density) |
+| [`Erdos968.erdos_968.variants.infinite_decreasingTriples`](dossiers/Erdos968.erdos_968.variants.infinite_decreasingTriples.md) | Accepted | 2026-12-21T16:44:18.391Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos968.erdos_968.variants.infinite_decreasingTriples) |
 | [`Erdos968.erdos_968.variants.sum_abs_diff_isTheta_log_sq`](dossiers/Erdos968.erdos_968.variants.sum_abs_diff_isTheta_log_sq.md) | Accepted | 2026-12-18T01:10:30.142Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos968.erdos_968.variants.sum_abs_diff_isTheta_log_sq) |
 | [`Erdos969.erdos_969.variants.prime_number_theorem`](dossiers/Erdos969.erdos_969.variants.prime_number_theorem.md) | Accepted | 2026-12-20T06:18:45.508Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos969.erdos_969.variants.prime_number_theorem) |
 | [`Erdos97.erdos_97`](dossiers/Erdos97.erdos_97.md) | Accepted | 2026-12-20T09:33:24.529Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos97.erdos_97) |
