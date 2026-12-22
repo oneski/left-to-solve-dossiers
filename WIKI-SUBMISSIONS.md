@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,302 accepted directly · 2,677 imported · 52,979 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,303 accepted directly · 2,677 imported · 52,980 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -174,6 +174,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos1010.erdos_1010.variants.erdos`](dossiers/Erdos1010.erdos_1010.variants.erdos.md) | Accepted | 2026-12-18T02:49:50.206Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1010.erdos_1010.variants.erdos) |
 | [`Erdos1010.erdos_1010.variants.rademacher`](dossiers/Erdos1010.erdos_1010.variants.rademacher.md) | Accepted | 2026-12-20T10:47:15.315Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1010.erdos_1010.variants.rademacher) |
 | [`Erdos1013.erdos_1013.variants.graver_yackel`](dossiers/Erdos1013.erdos_1013.variants.graver_yackel.md) | Accepted | 2026-12-18T02:47:06.775Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1013.erdos_1013.variants.graver_yackel) |
+| [`Erdos1013.erdos_1013.variants.lower`](dossiers/Erdos1013.erdos_1013.variants.lower.md) | Accepted | 2026-12-22T01:57:50.234Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1013.erdos_1013.variants.lower) |
 | [`Erdos1013.erdos_1013.variants.upper`](dossiers/Erdos1013.erdos_1013.variants.upper.md) | Accepted | 2026-12-21T17:49:45.276Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1013.erdos_1013.variants.upper) |
 | [`Erdos1014.erdos_1014.variants.upper_bound`](dossiers/Erdos1014.erdos_1014.variants.upper_bound.md) | Accepted | 2026-12-18T00:44:51.048Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1014.erdos_1014.variants.upper_bound) |
 | [`Erdos1017.erdos_1017.lower_bound`](dossiers/Erdos1017.erdos_1017.lower_bound.md) | Accepted | 2026-12-20T09:01:28.820Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1017.erdos_1017.lower_bound) |

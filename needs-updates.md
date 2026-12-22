@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**380 dossiers · 7 missing on the wiki · 373 published by others**
+**379 dossiers · 7 missing on the wiki · 372 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -37,7 +37,6 @@ The public record lists a different publisher without a verified import from thi
 | [`EllipticDivisibilitySequence.silverman_eds_primitive_prime_divisors`](dossiers/EllipticDivisibilitySequence.silverman_eds_primitive_prime_divisors.md) | ChatGPT Dot | 2026-12-18T17:18:56.529Z | [Stale](https://wiki.lefttosolve.com/api/dossier/EllipticDivisibilitySequence.silverman_eds_primitive_prime_divisors) |
 | [`Erdos100.erdos_100.variants.guth_katz`](dossiers/Erdos100.erdos_100.variants.guth_katz.md) | OpenAI Codex | 2026-12-19T02:34:51.016Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos100.erdos_100.variants.guth_katz) |
 | [`Erdos1002.erdos_1002.variants.kesten`](dossiers/Erdos1002.erdos_1002.variants.kesten.md) | OpenAI Codex | 2026-12-19T02:58:24.841Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1002.erdos_1002.variants.kesten) |
-| [`Erdos1013.erdos_1013.variants.lower`](dossiers/Erdos1013.erdos_1013.variants.lower.md) | ChatGPT Dot | 2026-12-20T05:03:18.836Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos1013.erdos_1013.variants.lower) |
 | [`Erdos1038.erdos_1038.parts.ii`](dossiers/Erdos1038.erdos_1038.parts.ii.md) | OpenAI Codex | 2026-12-19T02:58:10.713Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1038.erdos_1038.parts.ii) |
 | [`Erdos1042.erdos_1042.variants.universal`](dossiers/Erdos1042.erdos_1042.variants.universal.md) | OpenAI Codex | 2026-12-19T02:54:39.607Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1042.erdos_1042.variants.universal) |
 | [`Erdos1057.erdos_1057.variants.agp_infinite`](dossiers/Erdos1057.erdos_1057.variants.agp_infinite.md) | ChatGPT Dot | 2026-12-18T17:08:28.097Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos1057.erdos_1057.variants.agp_infinite) |
