@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,313 accepted directly · 2,677 imported · 52,990 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,314 accepted directly · 2,677 imported · 52,991 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1265,6 +1265,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`GaussCircleProblem.exact_form_floor`](dossiers/GaussCircleProblem.exact_form_floor.md) | Accepted | 2026-12-19T13:40:14.472Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GaussCircleProblem.exact_form_floor) |
 | [`Gerstenhaber.finrank_adjoin_pair_le`](dossiers/Gerstenhaber.finrank_adjoin_pair_le.md) | Accepted | 2026-12-18T00:57:24.709Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Gerstenhaber.finrank_adjoin_pair_le) |
 | [`Gourevitch.gourevitch_series_identity`](dossiers/Gourevitch.gourevitch_series_identity.md) | Accepted | 2026-12-18T03:55:06.250Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Gourevitch.gourevitch_series_identity) |
+| [`Green100.green_100.parts.i`](dossiers/Green100.green_100.parts.i.md) | Accepted | 2026-12-22T05:28:18.437Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green100.green_100.parts.i) |
 | [`Green100.green_100.variants.higman_isHyperlinear`](dossiers/Green100.green_100.variants.higman_isHyperlinear.md) | Accepted | 2026-12-20T09:31:20.370Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green100.green_100.variants.higman_isHyperlinear) |
 | [`Green100.green_100.variants.residuallyFinite_isSofic`](dossiers/Green100.green_100.variants.residuallyFinite_isSofic.md) | Accepted | 2026-12-18T04:30:14.659Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green100.green_100.variants.residuallyFinite_isSofic) |
 | [`Green100.green_100.variants.sofic_isHyperlinear`](dossiers/Green100.green_100.variants.sofic_isHyperlinear.md) | Accepted | 2026-12-20T10:49:49.109Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green100.green_100.variants.sofic_isHyperlinear) |

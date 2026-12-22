@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**369 dossiers · 7 missing on the wiki · 362 published by others**
+**368 dossiers · 7 missing on the wiki · 361 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -136,7 +136,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos978.erdos_978.variants.sub_two`](dossiers/Erdos978.erdos_978.variants.sub_two.md) | ChatGPT Dot | 2026-12-20T01:38:00.341Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos978.erdos_978.variants.sub_two) |
 | [`Erdos999.erdos_999`](dossiers/Erdos999.erdos_999.md) | ChatGPT Dot | 2026-12-20T10:02:09.041Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos999.erdos_999) |
 | [`Fermat.fermat_number_are_composite`](dossiers/Fermat.fermat_number_are_composite.md) | OpenAI Codex | 2026-12-19T03:15:07.977Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Fermat.fermat_number_are_composite) |
-| [`Green100.green_100.parts.i`](dossiers/Green100.green_100.parts.i.md) | ChatGPT Dot | 2026-12-19T03:05:21.431Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Green100.green_100.parts.i) |
 | [`Green100.green_100.variants.operator_norm`](dossiers/Green100.green_100.variants.operator_norm.md) | ChatGPT Dot | 2026-12-18T17:15:28.012Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Green100.green_100.variants.operator_norm) |
 | [`Green14.W_3_10`](dossiers/Green14.W_3_10.md) | ChatGPT Dot | 2026-12-20T08:37:38.475Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_10) |
 | [`Green14.W_3_12`](dossiers/Green14.W_3_12.md) | ChatGPT Dot | 2026-12-19T01:38:20.745Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_12) |
