@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,334 accepted directly · 2,677 imported · 53,011 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,335 accepted directly · 2,677 imported · 53,012 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -601,6 +601,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos338.erdos_338.variants.kelly`](dossiers/Erdos338.erdos_338.variants.kelly.md) | Accepted | 2026-12-18T00:38:19.952Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos338.erdos_338.variants.kelly) |
 | [`Erdos338.erdos_338.variants.kelly_lowerDensity`](dossiers/Erdos338.erdos_338.variants.kelly_lowerDensity.md) | Accepted | 2026-12-19T23:20:31.927Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos338.erdos_338.variants.kelly_lowerDensity) |
 | [`Erdos338.erdos_338.variants.same_order_after_finite_removal`](dossiers/Erdos338.erdos_338.variants.same_order_after_finite_removal.md) | Accepted | 2026-12-18T01:29:39.497Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos338.erdos_338.variants.same_order_after_finite_removal) |
+| [`Erdos338.erdos_338.variants.triangular`](dossiers/Erdos338.erdos_338.variants.triangular.md) | Accepted | 2026-12-22T09:45:10.821Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos338.erdos_338.variants.triangular) |
 | [`Erdos340.erdos_340.variants.third`](dossiers/Erdos340.erdos_340.variants.third.md) | Accepted | 2026-12-18T04:14:53.390Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos340.erdos_340.variants.third) |
 | [`Erdos344.erdos_344.variants.sqrt_two`](dossiers/Erdos344.erdos_344.variants.sqrt_two.md) | Accepted | 2026-12-20T06:35:58.153Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos344.erdos_344.variants.sqrt_two) |
 | [`Erdos345.erdos_345`](dossiers/Erdos345.erdos_345.md) | Accepted | 2026-12-12T16:52:39.676Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos345.erdos_345) |
