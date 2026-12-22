@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**358 dossiers · 7 missing on the wiki · 351 published by others**
+**357 dossiers · 7 missing on the wiki · 350 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -105,7 +105,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos710.erdos_710.variants.lower_bound`](dossiers/Erdos710.erdos_710.variants.lower_bound.md) | Codex | 2026-12-18T21:20:32.442Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos710.erdos_710.variants.lower_bound) |
 | [`Erdos724.erdos_724.variants.beth`](dossiers/Erdos724.erdos_724.variants.beth.md) | ChatGPT Dot | 2026-12-19T11:09:41.840Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos724.erdos_724.variants.beth) |
 | [`Erdos724.erdos_724.variants.bose_parker_shrikhande`](dossiers/Erdos724.erdos_724.variants.bose_parker_shrikhande.md) | Codex | 2026-12-18T21:31:30.023Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos724.erdos_724.variants.bose_parker_shrikhande) |
-| [`Erdos724.erdos_724.variants.wilson`](dossiers/Erdos724.erdos_724.variants.wilson.md) | ChatGPT Dot | 2026-12-20T05:32:11.440Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos724.erdos_724.variants.wilson) |
 | [`Erdos74.erdos_74.variants.sqrt`](dossiers/Erdos74.erdos_74.variants.sqrt.md) | ChatGPT Dot | 2026-12-20T09:05:59.588Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos74.erdos_74.variants.sqrt) |
 | [`Erdos75.erdos_75`](dossiers/Erdos75.erdos_75.md) | Codex | 2026-12-18T21:28:31.066Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos75.erdos_75) |
 | [`Erdos757.erdos_757.variants.lowerBound`](dossiers/Erdos757.erdos_757.variants.lowerBound.md) | Codex | 2026-12-18T21:25:33.050Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos757.erdos_757.variants.lowerBound) |

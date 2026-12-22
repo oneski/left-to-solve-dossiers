@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,324 accepted directly · 2,677 imported · 53,001 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,325 accepted directly · 2,677 imported · 53,002 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -961,6 +961,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos723.erdos_723.variants.leq_11`](dossiers/Erdos723.erdos_723.variants.leq_11.md) | Accepted | 2026-12-13T20:25:42.138Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos723.erdos_723.variants.leq_11) |
 | [`Erdos723.erdos_723.variants.prime_power_is_projplane_order`](dossiers/Erdos723.erdos_723.variants.prime_power_is_projplane_order.md) | Accepted | 2026-12-19T13:09:22.368Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos723.erdos_723.variants.prime_power_is_projplane_order) |
 | [`Erdos724.erdos_724.variants.chowla_erdos_straus`](dossiers/Erdos724.erdos_724.variants.chowla_erdos_straus.md) | Accepted | 2026-12-18T03:09:58.977Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos724.erdos_724.variants.chowla_erdos_straus) |
+| [`Erdos724.erdos_724.variants.wilson`](dossiers/Erdos724.erdos_724.variants.wilson.md) | Accepted | 2026-12-22T07:08:35.948Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos724.erdos_724.variants.wilson) |
 | [`Erdos725.erdos_725.variants.yamamoto`](dossiers/Erdos725.erdos_725.variants.yamamoto.md) | Accepted | 2026-12-18T01:21:01.956Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos725.erdos_725.variants.yamamoto) |
 | [`Erdos727.erdos_727`](dossiers/Erdos727.erdos_727.md) | Accepted | 2026-12-12T16:56:39.069Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos727.erdos_727) |
 | [`Erdos727.erdos_727.variants.k_1`](dossiers/Erdos727.erdos_727.variants.k_1.md) | Accepted | 2026-12-18T02:04:52.328Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos727.erdos_727.variants.k_1) |
