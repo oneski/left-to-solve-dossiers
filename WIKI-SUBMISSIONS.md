@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,325 accepted directly · 2,677 imported · 53,002 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,326 accepted directly · 2,677 imported · 53,003 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1200,6 +1200,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos940.erdos_940.variants.two`](dossiers/Erdos940.erdos_940.variants.two.md) | Accepted | 2026-12-18T03:44:06.485Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos940.erdos_940.variants.two) |
 | [`Erdos942.erdos_942.variants.density`](dossiers/Erdos942.erdos_942.variants.density.md) | Accepted | 2026-12-18T00:24:04.826Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos942.erdos_942.variants.density) |
 | [`Erdos942.erdos_942.variants.limsup`](dossiers/Erdos942.erdos_942.variants.limsup.md) | Accepted | 2026-12-18T01:34:20.841Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos942.erdos_942.variants.limsup) |
+| [`Erdos944.erdos_944`](dossiers/Erdos944.erdos_944.md) | Accepted | 2026-12-22T07:15:36.860Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos944.erdos_944) |
 | [`Erdos944.erdos_944.variants.dirac_conjecture`](dossiers/Erdos944.erdos_944.variants.dirac_conjecture.md) | Accepted | 2026-12-18T00:55:14.333Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos944.erdos_944.variants.dirac_conjecture) |
 | [`Erdos944.erdos_944.variants.dirac_conjecture.k_eq_5`](dossiers/Erdos944.erdos_944.variants.dirac_conjecture.k_eq_5.md) | Accepted | 2026-12-19T23:27:34.421Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos944.erdos_944.variants.dirac_conjecture.k_eq_5) |
 | [`Erdos944.erdos_944.variants.dirac_conjecture.k_ge_five`](dossiers/Erdos944.erdos_944.variants.dirac_conjecture.k_ge_five.md) | Accepted | 2026-12-18T00:45:09.086Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos944.erdos_944.variants.dirac_conjecture.k_ge_five) |

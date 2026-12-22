@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**357 dossiers · 7 missing on the wiki · 350 published by others**
+**356 dossiers · 7 missing on the wiki · 349 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -120,7 +120,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos917.erdos_917.variants.lower_construction`](dossiers/Erdos917.erdos_917.variants.lower_construction.md) | ChatGPT Dot | 2026-12-19T10:36:09.238Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos917.erdos_917.variants.lower_construction) |
 | [`Erdos92.erdos_92.variants.weak`](dossiers/Erdos92.erdos_92.variants.weak.md) | ChatGPT Dot | 2026-12-19T08:08:27.940Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos92.erdos_92.variants.weak) |
 | [`Erdos930.erdos_930.variants.consecutive_integers`](dossiers/Erdos930.erdos_930.variants.consecutive_integers.md) | ChatGPT Dot | 2026-12-18T18:30:41.864Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos930.erdos_930.variants.consecutive_integers) |
-| [`Erdos944.erdos_944`](dossiers/Erdos944.erdos_944.md) | Codex | 2026-12-18T21:29:19.961Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos944.erdos_944) |
 | [`Erdos946.erdos_946.variants.heathbrown_lower_bound`](dossiers/Erdos946.erdos_946.variants.heathbrown_lower_bound.md) | ChatGPT Dot | 2026-12-20T02:08:35.994Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos946.erdos_946.variants.heathbrown_lower_bound) |
 | [`Erdos946.erdos_946.variants.spiro_5040`](dossiers/Erdos946.erdos_946.variants.spiro_5040.md) | ChatGPT Dot | 2026-12-20T02:05:24.467Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos946.erdos_946.variants.spiro_5040) |
 | [`Erdos95.erdos_95.variants.guth_katz`](dossiers/Erdos95.erdos_95.variants.guth_katz.md) | ChatGPT Dot | 2026-12-19T07:07:13.564Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos95.erdos_95.variants.guth_katz) |
