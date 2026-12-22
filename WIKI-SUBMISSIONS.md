@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,332 accepted directly · 2,677 imported · 53,009 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,333 accepted directly · 2,677 imported · 53,010 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -462,6 +462,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos188.erdos_188.variants.estimate`](dossiers/Erdos188.erdos_188.variants.estimate.md) | Accepted | 2026-12-18T03:19:31.651Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos188.erdos_188.variants.estimate) |
 | [`Erdos188.erdos_188.variants.nonempty`](dossiers/Erdos188.erdos_188.variants.nonempty.md) | Accepted | 2026-12-18T00:58:48.770Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos188.erdos_188.variants.nonempty) |
 | [`Erdos189.erdos_189.variants.square`](dossiers/Erdos189.erdos_189.variants.square.md) | Accepted | 2026-12-18T01:47:19.513Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos189.erdos_189.variants.square) |
+| [`Erdos19.erdos_19.variants.kahn`](dossiers/Erdos19.erdos_19.variants.kahn.md) | Accepted | 2026-12-22T08:57:11.003Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos19.erdos_19.variants.kahn) |
 | [`Erdos19.erdos_19.variants.lt_ten`](dossiers/Erdos19.erdos_19.variants.lt_ten.md) | Accepted | 2026-12-18T00:07:08.235Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos19.erdos_19.variants.lt_ten) |
 | [`Erdos191.erdos_191.variants.conlon_fox_sudakov`](dossiers/Erdos191.erdos_191.variants.conlon_fox_sudakov.md) | Accepted | 2026-12-19T12:44:45.760Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos191.erdos_191.variants.conlon_fox_sudakov) |
 | [`Erdos191.erdos_191.variants.rodl_upper`](dossiers/Erdos191.erdos_191.variants.rodl_upper.md) | Accepted | 2026-12-17T23:40:15.921Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos191.erdos_191.variants.rodl_upper) |
