@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**379 dossiers · 7 missing on the wiki · 372 published by others**
+**378 dossiers · 7 missing on the wiki · 371 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -87,7 +87,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos46.erdos_46.variants.infinitely_many_disjoint`](dossiers/Erdos46.erdos_46.variants.infinitely_many_disjoint.md) | Codex | 2026-12-18T21:23:22.078Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos46.erdos_46.variants.infinitely_many_disjoint) |
 | [`Erdos470.erdos_470.variants.odd_weird_prime_div`](dossiers/Erdos470.erdos_470.variants.odd_weird_prime_div.md) | ChatGPT Dot | 2026-12-18T16:22:01.993Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos470.erdos_470.variants.odd_weird_prime_div) |
 | [`Erdos470.erdos_470.variants.weird_pos_density`](dossiers/Erdos470.erdos_470.variants.weird_pos_density.md) | Codex | 2026-12-18T21:32:13.098Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos470.erdos_470.variants.weird_pos_density) |
-| [`Erdos494.erdos_494.variants.gordon_fraenkel_straus`](dossiers/Erdos494.erdos_494.variants.gordon_fraenkel_straus.md) | ChatGPT Dot | 2026-12-19T04:04:51.777Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos494.erdos_494.variants.gordon_fraenkel_straus) |
 | [`Erdos499.vanDerWaerden`](dossiers/Erdos499.vanDerWaerden.md) | ChatGPT Dot | 2026-12-20T07:39:45.214Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos499.vanDerWaerden) |
 | [`Erdos50.erdos_50_singular`](dossiers/Erdos50.erdos_50_singular.md) | ChatGPT Dot | 2026-12-20T01:33:45.356Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos50.erdos_50_singular) |
 | [`Erdos551.erdos_551.variants.sufficiently_large`](dossiers/Erdos551.erdos_551.variants.sufficiently_large.md) | ChatGPT Dot | 2026-12-19T02:37:31.350Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos551.erdos_551.variants.sufficiently_large) |

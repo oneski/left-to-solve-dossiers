@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,303 accepted directly · 2,677 imported · 52,980 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,304 accepted directly · 2,677 imported · 52,981 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -723,6 +723,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos481.erdos_481`](dossiers/Erdos481.erdos_481.md) | Accepted | 2026-12-19T12:54:07.684Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos481.erdos_481) |
 | [`Erdos482.erdos_482.variants.stoll_explicit`](dossiers/Erdos482.erdos_482.variants.stoll_explicit.md) | Accepted | 2026-12-18T01:27:29.482Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos482.erdos_482.variants.stoll_explicit) |
 | [`Erdos489.erdos_489.variants.squarefree`](dossiers/Erdos489.erdos_489.variants.squarefree.md) | Accepted | 2026-12-19T14:09:53.721Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos489.erdos_489.variants.squarefree) |
+| [`Erdos494.erdos_494.variants.gordon_fraenkel_straus`](dossiers/Erdos494.erdos_494.variants.gordon_fraenkel_straus.md) | Accepted | 2026-12-22T02:10:27.629Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos494.erdos_494.variants.gordon_fraenkel_straus) |
 | [`Erdos494.erdos_494.variants.product`](dossiers/Erdos494.erdos_494.variants.product.md) | Accepted | 2026-12-18T04:33:53.258Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos494.erdos_494.variants.product) |
 | [`Erdos499.erdos_499.variants.one_le`](dossiers/Erdos499.erdos_499.variants.one_le.md) | Accepted | 2026-12-18T04:35:33.514Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos499.erdos_499.variants.one_le) |
 | [`Erdos5.erdos_5.variants.erdos_ricci`](dossiers/Erdos5.erdos_5.variants.erdos_ricci.md) | Accepted | 2026-12-18T00:46:31.990Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos5.erdos_5.variants.erdos_ricci) |
