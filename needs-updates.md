@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**362 dossiers · 7 missing on the wiki · 355 published by others**
+**361 dossiers · 7 missing on the wiki · 354 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -145,7 +145,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Hilbert17.hilbert_17th_problem`](dossiers/Hilbert17.hilbert_17th_problem.md) | Codex | 2026-12-18T21:17:30.713Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Hilbert17.hilbert_17th_problem) |
 | [`Hilbert17.hilbert_17th_problem_poly`](dossiers/Hilbert17.hilbert_17th_problem_poly.md) | ChatGPT Dot | 2026-12-19T07:05:09.706Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Hilbert17.hilbert_17th_problem_poly) |
 | [`InscribedSquare.exists_inscribed_rectangle`](dossiers/InscribedSquare.exists_inscribed_rectangle.md) | OpenAI Codex | 2026-12-19T02:51:42.357Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/InscribedSquare.exists_inscribed_rectangle) |
-| [`LatinSquare.numTransversalsZn`](dossiers/LatinSquare.numTransversalsZn.md) | ChatGPT Dot | 2026-12-18T17:46:03.342Z | [Stale](https://wiki.lefttosolve.com/api/dossier/LatinSquare.numTransversalsZn) |
 | [`Mills.exists_least`](dossiers/Mills.exists_least.md) | OpenAI Codex | 2026-12-19T03:14:36.807Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Mills.exists_least) |
 | [`MoserWorm.mosers_worm_problem_upper_bound`](dossiers/MoserWorm.mosers_worm_problem_upper_bound.md) | OpenAI Codex | 2026-12-19T03:16:49.118Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/MoserWorm.mosers_worm_problem_upper_bound) |
 | [`OeisA108569.conjecture`](dossiers/OeisA108569.conjecture.md) | ChatGPT Dot | 2026-12-18T23:12:02.901Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA108569.conjecture) |
