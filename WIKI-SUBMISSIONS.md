@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,308 accepted directly · 2,677 imported · 52,985 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,309 accepted directly · 2,677 imported · 52,986 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -575,6 +575,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos319.erdos_319`](dossiers/Erdos319.erdos_319.md) | Accepted | 2026-12-20T09:03:19.334Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos319.erdos_319) |
 | [`Erdos319.erdos_319.variants.isTheta`](dossiers/Erdos319.erdos_319.variants.isTheta.md) | Accepted | 2026-12-18T03:23:23.826Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos319.erdos_319.variants.isTheta) |
 | [`Erdos32.erdos_32.variants.liminf_gt_one`](dossiers/Erdos32.erdos_32.variants.liminf_gt_one.md) | Accepted | 2026-12-18T03:04:52.392Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos32.erdos_32.variants.liminf_gt_one) |
+| [`Erdos32.erdos_32.variants.log_squared`](dossiers/Erdos32.erdos_32.variants.log_squared.md) | Accepted | 2026-12-22T04:03:09.972Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos32.erdos_32.variants.log_squared) |
 | [`Erdos32.erdos_32.variants.ruzsa`](dossiers/Erdos32.erdos_32.variants.ruzsa.md) | Accepted | 2026-12-17T23:47:17.947Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos32.erdos_32.variants.ruzsa) |
 | [`Erdos321.erdos_321`](dossiers/Erdos321.erdos_321.md) | Accepted | 2026-12-20T09:03:30.649Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos321.erdos_321) |
 | [`Erdos321.erdos_321.variants.isBigO`](dossiers/Erdos321.erdos_321.variants.isBigO.md) | Accepted | 2026-12-20T10:16:22.350Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos321.erdos_321.variants.isBigO) |

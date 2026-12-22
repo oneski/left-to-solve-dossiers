@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**374 dossiers · 7 missing on the wiki · 367 published by others**
+**373 dossiers · 7 missing on the wiki · 366 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -70,7 +70,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos299.erdos_299.variants.density`](dossiers/Erdos299.erdos_299.variants.density.md) | ChatGPT Dot | 2026-12-18T17:52:51.534Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos299.erdos_299.variants.density) |
 | [`Erdos30.erdos_30.variants.O_one`](dossiers/Erdos30.erdos_30.variants.O_one.md) | OpenAI Codex | 2026-12-19T02:35:54.502Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos30.erdos_30.variants.O_one) |
 | [`Erdos308.erdos_308.variants.croot`](dossiers/Erdos308.erdos_308.variants.croot.md) | Codex | 2026-12-18T21:26:07.486Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos308.erdos_308.variants.croot) |
-| [`Erdos32.erdos_32.variants.log_squared`](dossiers/Erdos32.erdos_32.variants.log_squared.md) | ChatGPT Dot | 2026-12-20T09:06:47.606Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos32.erdos_32.variants.log_squared) |
 | [`Erdos338.erdos_338.variants.squares`](dossiers/Erdos338.erdos_338.variants.squares.md) | Codex | 2026-12-18T21:30:58.814Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos338.erdos_338.variants.squares) |
 | [`Erdos338.erdos_338.variants.triangular`](dossiers/Erdos338.erdos_338.variants.triangular.md) | ChatGPT Dot | 2026-12-18T17:03:31.207Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos338.erdos_338.variants.triangular) |
 | [`Erdos36.minimum_overlap.variants.lower.white_2022`](dossiers/Erdos36.minimum_overlap.variants.lower.white_2022.md) | ChatGPT Dot | 2026-12-20T08:02:24.787Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos36.minimum_overlap.variants.lower.white_2022) |
