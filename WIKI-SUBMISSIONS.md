@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,311 accepted directly · 2,677 imported · 52,988 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,312 accepted directly · 2,677 imported · 52,989 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -771,6 +771,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos541.erdos_541.variants.large_primes`](dossiers/Erdos541.erdos_541.variants.large_primes.md) | Accepted | 2026-12-18T03:24:12.479Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos541.erdos_541.variants.large_primes) |
 | [`Erdos542.erdos_542.variants.chen`](dossiers/Erdos542.erdos_542.variants.chen.md) | Accepted | 2026-12-18T02:48:37.298Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos542.erdos_542.variants.chen) |
 | [`Erdos542.erdos_542.variants.log_power`](dossiers/Erdos542.erdos_542.variants.log_power.md) | Accepted | 2026-12-19T13:36:23.566Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos542.erdos_542.variants.log_power) |
+| [`Erdos551.erdos_551.variants.sufficiently_large`](dossiers/Erdos551.erdos_551.variants.sufficiently_large.md) | Accepted | 2026-12-22T04:18:48.478Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos551.erdos_551.variants.sufficiently_large) |
 | [`Erdos552.erdos_552.parts.i`](dossiers/Erdos552.erdos_552.parts.i.md) | Accepted | 2026-12-20T09:09:29.634Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos552.erdos_552.parts.i) |
 | [`Erdos554.erdos_554`](dossiers/Erdos554.erdos_554.md) | Accepted | 2026-12-12T16:51:25.257Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos554.erdos_554) |
 | [`Erdos554.erdos_554.variants.acjmr`](dossiers/Erdos554.erdos_554.variants.acjmr.md) | Accepted | 2026-12-19T13:04:45.957Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos554.erdos_554.variants.acjmr) |
