@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,321 accepted directly · 2,677 imported · 52,998 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,322 accepted directly · 2,677 imported · 52,999 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -669,6 +669,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos4.erdos_4.variants.rankin`](dossiers/Erdos4.erdos_4.variants.rankin.md) | Accepted | 2026-12-20T06:38:04.481Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos4.erdos_4.variants.rankin) |
 | [`Erdos40.erdos_40`](dossiers/Erdos40.erdos_40.md) | Accepted | 2026-12-20T10:17:44.678Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos40.erdos_40) |
 | [`Erdos400.erdos_400.variants.upper_bound`](dossiers/Erdos400.erdos_400.variants.upper_bound.md) | Accepted | 2026-12-18T00:19:34.512Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos400.erdos_400.variants.upper_bound) |
+| [`Erdos402.erdos_402.variants.szegedy_zaharescu_weak`](dossiers/Erdos402.erdos_402.variants.szegedy_zaharescu_weak.md) | Accepted | 2026-12-22T06:49:16.943Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos402.erdos_402.variants.szegedy_zaharescu_weak) |
 | [`Erdos405.erdos_405`](dossiers/Erdos405.erdos_405.md) | Accepted | 2026-12-18T00:07:45.300Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos405.erdos_405) |
 | [`Erdos408.erdos_408.variants.ford_konyagin_luca`](dossiers/Erdos408.erdos_408.variants.ford_konyagin_luca.md) | Accepted | 2026-12-19T23:21:31.101Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos408.erdos_408.variants.ford_konyagin_luca) |
 | [`Erdos408.erdos_408.variants.pillai`](dossiers/Erdos408.erdos_408.variants.pillai.md) | Accepted | 2026-12-18T03:47:08.287Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos408.erdos_408.variants.pillai) |
