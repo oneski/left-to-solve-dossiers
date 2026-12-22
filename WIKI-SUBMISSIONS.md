@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,327 accepted directly · 2,677 imported · 53,004 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,328 accepted directly · 2,677 imported · 53,005 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1602,6 +1602,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OeisA212334.conjecture_1`](dossiers/OeisA212334.conjecture_1.md) | Accepted | 2026-12-19T13:34:15.504Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA212334.conjecture_1) |
 | [`OeisA212334.conjecture_2`](dossiers/OeisA212334.conjecture_2.md) | Accepted | 2026-12-18T02:54:22.893Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA212334.conjecture_2) |
 | [`OeisA217703.conjecture_2`](dossiers/OeisA217703.conjecture_2.md) | Accepted | 2026-12-18T03:20:30.267Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA217703.conjecture_2) |
+| [`OeisA218585.conjecture_4`](dossiers/OeisA218585.conjecture_4.md) | Accepted | 2026-12-22T07:23:28.144Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA218585.conjecture_4) |
 | [`OeisA219055.conjecture_2`](dossiers/OeisA219055.conjecture_2.md) | Accepted | 2026-12-12T18:02:25.876Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA219055.conjecture_2) |
 | [`OeisA226163.conjecture`](dossiers/OeisA226163.conjecture.md) | Accepted | 2026-12-19T13:34:29.714Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA226163.conjecture) |
 | [`OeisA227923.conjecture_1`](dossiers/OeisA227923.conjecture_1.md) | Accepted | 2026-12-12T16:47:38.680Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA227923.conjecture_1) |

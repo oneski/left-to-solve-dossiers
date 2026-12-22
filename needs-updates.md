@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**355 dossiers · 7 missing on the wiki · 348 published by others**
+**354 dossiers · 7 missing on the wiki · 347 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -147,7 +147,6 @@ The public record lists a different publisher without a verified import from thi
 | [`OeisA111291.colton_conjecture`](dossiers/OeisA111291.colton_conjecture.md) | ChatGPT Dot | 2026-12-20T01:39:50.038Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA111291.colton_conjecture) |
 | [`OeisA2.density_one`](dossiers/OeisA2.density_one.md) | OpenAI Codex | 2026-12-19T02:58:40.508Z | [Stale](https://wiki.lefttosolve.com/api/dossier/OeisA2.density_one) |
 | [`OeisA218585.conjecture_3`](dossiers/OeisA218585.conjecture_3.md) | OpenAI Codex | 2026-12-19T03:12:54.053Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA218585.conjecture_3) |
-| [`OeisA218585.conjecture_4`](dossiers/OeisA218585.conjecture_4.md) | ChatGPT Dot | 2026-12-18T17:48:58.821Z | [Stale](https://wiki.lefttosolve.com/api/dossier/OeisA218585.conjecture_4) |
 | [`OeisA218656.conjecture_4`](dossiers/OeisA218656.conjecture_4.md) | ChatGPT Dot | 2026-12-18T19:21:55.622Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA218656.conjecture_4) |
 | [`OeisA238568.conjecture_3`](dossiers/OeisA238568.conjecture_3.md) | OpenAI Codex | 2026-12-19T03:13:13.391Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA238568.conjecture_3) |
 | [`OeisA240088.conjecture`](dossiers/OeisA240088.conjecture.md) | OpenAI Codex | 2026-12-19T03:13:52.776Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA240088.conjecture) |
