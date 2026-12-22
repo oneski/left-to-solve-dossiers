@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,328 accepted directly · 2,677 imported · 53,005 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,329 accepted directly · 2,677 imported · 53,006 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5117,6 +5117,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`erdos-956`](dossiers/erdos-956.md) | Accepted | 2026-12-17T03:55:50.674Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-956) |
 | [`gillibert-equal-halves`](dossiers/gillibert-equal-halves.md) | Accepted | 2026-12-17T19:00:18.448Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/gillibert-equal-halves) |
 | [`graham-haggkvist-conjecture`](dossiers/graham-haggkvist-conjecture.md) | Accepted | 2026-12-20T03:10:33.203Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/graham-haggkvist-conjecture) |
+| [`grid-prime-labeling`](dossiers/grid-prime-labeling.md) | Accepted | 2026-12-22T07:47:14.533Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/grid-prime-labeling) |
 | [`itp-courtade-kumar`](dossiers/itp-courtade-kumar.md) | Accepted | 2026-12-20T07:13:28.074Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/itp-courtade-kumar) |
 | [`itp-deletion-channel`](dossiers/itp-deletion-channel.md) | Accepted | 2026-12-20T08:11:15.402Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/itp-deletion-channel) |
 | [`itp-entropy-region`](dossiers/itp-entropy-region.md) | Accepted | 2026-12-17T19:00:29.096Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/itp-entropy-region) |
