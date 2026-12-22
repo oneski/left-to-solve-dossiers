@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**366 dossiers · 7 missing on the wiki · 359 published by others**
+**365 dossiers · 7 missing on the wiki · 358 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -130,7 +130,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos946.erdos_946.variants.spiro_5040`](dossiers/Erdos946.erdos_946.variants.spiro_5040.md) | ChatGPT Dot | 2026-12-20T02:05:24.467Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos946.erdos_946.variants.spiro_5040) |
 | [`Erdos95.erdos_95.variants.guth_katz`](dossiers/Erdos95.erdos_95.variants.guth_katz.md) | ChatGPT Dot | 2026-12-19T07:07:13.564Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos95.erdos_95.variants.guth_katz) |
 | [`Erdos955.erdos_955.variants.pollack_pomerance_thompson_bound`](dossiers/Erdos955.erdos_955.variants.pollack_pomerance_thompson_bound.md) | OpenAI Codex | 2026-12-19T02:56:26.716Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos955.erdos_955.variants.pollack_pomerance_thompson_bound) |
-| [`Erdos968.erdos_968.variants.infinite_increasingTriples`](dossiers/Erdos968.erdos_968.variants.infinite_increasingTriples.md) | ChatGPT Dot | 2026-12-18T21:11:21.549Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos968.erdos_968.variants.infinite_increasingTriples) |
 | [`Erdos969.erdos_969.variants.evelyn_linfoot`](dossiers/Erdos969.erdos_969.variants.evelyn_linfoot.md) | Codex | 2026-12-18T21:25:50.057Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos969.erdos_969.variants.evelyn_linfoot) |
 | [`Erdos978.erdos_978.variants.sub_two`](dossiers/Erdos978.erdos_978.variants.sub_two.md) | ChatGPT Dot | 2026-12-20T01:38:00.341Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos978.erdos_978.variants.sub_two) |
 | [`Erdos999.erdos_999`](dossiers/Erdos999.erdos_999.md) | ChatGPT Dot | 2026-12-20T10:02:09.041Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos999.erdos_999) |
