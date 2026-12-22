@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,312 accepted directly · 2,677 imported · 52,989 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,313 accepted directly · 2,677 imported · 52,990 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -52,6 +52,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Arxiv.2107.00295.independentDominationOdd`](dossiers/Arxiv.2107.00295.independentDominationOdd.md) | Accepted | 2026-12-20T06:16:14.414Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2107.00295.independentDominationOdd) |
 | [`Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one`](dossiers/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one.md) | Accepted | 2026-12-20T05:34:15.707Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one) |
 | [`Arxiv.2501.03234.conjecture_4_2`](dossiers/Arxiv.2501.03234.conjecture_4_2.md) | Accepted | 2026-12-15T05:40:43.889Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2501.03234.conjecture_4_2) |
+| [`Arxiv.2507.17780.tx_graffiti_conjecture_1`](dossiers/Arxiv.2507.17780.tx_graffiti_conjecture_1.md) | Accepted | 2026-12-22T04:21:31.888Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2507.17780.tx_graffiti_conjecture_1) |
 | [`Arxiv.2507.17780.tx_graffiti_conjecture_2`](dossiers/Arxiv.2507.17780.tx_graffiti_conjecture_2.md) | Accepted | 2026-12-20T05:34:37.102Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2507.17780.tx_graffiti_conjecture_2) |
 | [`Arxiv.2602.05192.finiteAdditiveConvolution_degree`](dossiers/Arxiv.2602.05192.finiteAdditiveConvolution_degree.md) | Accepted | 2026-12-20T05:31:00.943Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2602.05192.finiteAdditiveConvolution_degree) |
 | [`Arxiv.2602.05192.four_2`](dossiers/Arxiv.2602.05192.four_2.md) | Accepted | 2026-12-20T05:39:41.493Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.2602.05192.four_2) |

@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**370 dossiers · 7 missing on the wiki · 363 published by others**
+**369 dossiers · 7 missing on the wiki · 362 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -26,7 +26,6 @@ The public record lists a different publisher without a verified import from thi
 | --- | --- | --- | --- |
 | [`AlspachConjecture.alspach_conjecture.variants.long_cycles`](dossiers/AlspachConjecture.alspach_conjecture.variants.long_cycles.md) | ChatGPT Dot | 2026-12-19T02:10:32.694Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/AlspachConjecture.alspach_conjecture.variants.long_cycles) |
 | [`Arxiv.0805.3777.isGenericRank_cube`](dossiers/Arxiv.0805.3777.isGenericRank_cube.md) | ChatGPT Dot | 2026-12-19T06:04:55.157Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Arxiv.0805.3777.isGenericRank_cube) |
-| [`Arxiv.2507.17780.tx_graffiti_conjecture_1`](dossiers/Arxiv.2507.17780.tx_graffiti_conjecture_1.md) | ChatGPT Dot | 2026-12-19T06:06:41.445Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Arxiv.2507.17780.tx_graffiti_conjecture_1) |
 | [`Arxiv.2605.02731.dean_conjecture.variants.five`](dossiers/Arxiv.2605.02731.dean_conjecture.variants.five.md) | ChatGPT Dot | 2026-12-20T07:36:24.119Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Arxiv.2605.02731.dean_conjecture.variants.five) |
 | [`Arxiv.2607.27197.maxwell_conjecture.variants.three_equal_magnitudes`](dossiers/Arxiv.2607.27197.maxwell_conjecture.variants.three_equal_magnitudes.md) | ChatGPT Dot | 2026-12-19T06:08:49.528Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Arxiv.2607.27197.maxwell_conjecture.variants.three_equal_magnitudes) |
 | [`Bloch.blochConstant_upper_bound`](dossiers/Bloch.blochConstant_upper_bound.md) | ChatGPT Dot | 2026-12-20T08:03:20.464Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Bloch.blochConstant_upper_bound) |
