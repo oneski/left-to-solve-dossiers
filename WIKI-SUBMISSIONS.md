@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,314 accepted directly · 2,677 imported · 52,991 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,315 accepted directly · 2,677 imported · 52,992 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1462,6 +1462,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`LeinsterGroup.exists_nonabelian_leinster_group`](dossiers/LeinsterGroup.exists_nonabelian_leinster_group.md) | Accepted | 2026-12-18T04:25:38.625Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LeinsterGroup.exists_nonabelian_leinster_group) |
 | [`LinearArboricityConjecture.linear_arboricity_conjecture`](dossiers/LinearArboricityConjecture.linear_arboricity_conjecture.md) | Accepted | 2026-12-12T17:09:43.144Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LinearArboricityConjecture.linear_arboricity_conjecture) |
 | [`LinearArboricityConjecture.linear_arboricity_conjecture.variants.cubic`](dossiers/LinearArboricityConjecture.linear_arboricity_conjecture.variants.cubic.md) | Accepted | 2026-12-18T01:08:22.813Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LinearArboricityConjecture.linear_arboricity_conjecture.variants.cubic) |
+| [`LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017`](dossiers/LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017.md) | Accepted | 2026-12-22T05:32:43.329Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017) |
 | [`LovaszConjecture.lovasz_conjecture.variants.babai`](dossiers/LovaszConjecture.lovasz_conjecture.variants.babai.md) | Accepted | 2026-12-19T13:40:29.168Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LovaszConjecture.lovasz_conjecture.variants.babai) |
 | [`LovaszPlummerConjecture.sheehan_conjecture.variants.thomassen`](dossiers/LovaszPlummerConjecture.sheehan_conjecture.variants.thomassen.md) | Accepted | 2026-12-20T08:54:34.608Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LovaszPlummerConjecture.sheehan_conjecture.variants.thomassen) |
 | [`Mahler32.mahler_conjecture.variants.consequence`](dossiers/Mahler32.mahler_conjecture.variants.consequence.md) | Accepted | 2026-12-20T09:49:44.917Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mahler32.mahler_conjecture.variants.consequence) |
