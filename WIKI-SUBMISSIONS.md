@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,309 accepted directly · 2,677 imported · 52,986 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,310 accepted directly · 2,677 imported · 52,987 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1110,6 +1110,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos876.erdos_876.variants.density_zero`](dossiers/Erdos876.erdos_876.variants.density_zero.md) | Accepted | 2026-12-18T04:16:56.018Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos876.erdos_876.variants.density_zero) |
 | [`Erdos876.erdos_876.variants.recip_sum_bounds`](dossiers/Erdos876.erdos_876.variants.recip_sum_bounds.md) | Accepted | 2026-12-20T06:55:51.023Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos876.erdos_876.variants.recip_sum_bounds) |
 | [`Erdos876.erdos_876.variants.recip_sum_lt`](dossiers/Erdos876.erdos_876.variants.recip_sum_lt.md) | Accepted | 2026-12-19T13:14:12.828Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos876.erdos_876.variants.recip_sum_lt) |
+| [`Erdos877.erdos_877.variants.balogh_liu_sharifzadeh_treglown`](dossiers/Erdos877.erdos_877.variants.balogh_liu_sharifzadeh_treglown.md) | Accepted | 2026-12-22T04:12:49.903Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos877.erdos_877.variants.balogh_liu_sharifzadeh_treglown) |
 | [`Erdos877.erdos_877.variants.cameron_erdos`](dossiers/Erdos877.erdos_877.variants.cameron_erdos.md) | Accepted | 2026-12-18T00:37:40.966Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos877.erdos_877.variants.cameron_erdos) |
 | [`Erdos878.erdos_878.parts.iii_all`](dossiers/Erdos878.erdos_878.parts.iii_all.md) | Accepted | 2026-12-18T01:35:18.522Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos878.erdos_878.parts.iii_all) |
 | [`Erdos878.erdos_878.parts.vi`](dossiers/Erdos878.erdos_878.parts.vi.md) | Accepted | 2026-12-12T16:48:39.703Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos878.erdos_878.parts.vi) |

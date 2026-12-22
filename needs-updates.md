@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**373 dossiers · 7 missing on the wiki · 366 published by others**
+**372 dossiers · 7 missing on the wiki · 365 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -120,7 +120,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos824.erdos_824.variants.pollack_pomerance`](dossiers/Erdos824.erdos_824.variants.pollack_pomerance.md) | OpenAI Codex | 2026-12-19T02:56:10.266Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos824.erdos_824.variants.pollack_pomerance) |
 | [`Erdos865.erdos_865.variants.sos`](dossiers/Erdos865.erdos_865.variants.sos.md) | ChatGPT Dot | 2026-12-18T17:47:33.400Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos865.erdos_865.variants.sos) |
 | [`Erdos875.erdos_875.variants.deshouillers_freiman`](dossiers/Erdos875.erdos_875.variants.deshouillers_freiman.md) | ChatGPT Dot | 2026-12-18T17:17:21.337Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos875.erdos_875.variants.deshouillers_freiman) |
-| [`Erdos877.erdos_877.variants.balogh_liu_sharifzadeh_treglown`](dossiers/Erdos877.erdos_877.variants.balogh_liu_sharifzadeh_treglown.md) | ChatGPT Dot | 2026-12-19T07:39:28.549Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos877.erdos_877.variants.balogh_liu_sharifzadeh_treglown) |
 | [`Erdos883.erdos_883.parts.i`](dossiers/Erdos883.erdos_883.parts.i.md) | Codex | 2026-12-18T21:26:23.553Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos883.erdos_883.parts.i) |
 | [`Erdos889.erdos_889.variants.v1_eq_1_finite`](dossiers/Erdos889.erdos_889.variants.v1_eq_1_finite.md) | ChatGPT Dot | 2026-12-19T01:06:35.227Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos889.erdos_889.variants.v1_eq_1_finite) |
 | [`Erdos90.erdos_90.variants.sawin_explicit`](dossiers/Erdos90.erdos_90.variants.sawin_explicit.md) | ChatGPT Dot | 2026-12-18T17:20:49.369Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos90.erdos_90.variants.sawin_explicit) |
