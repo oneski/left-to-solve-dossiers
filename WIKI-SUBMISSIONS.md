@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,333 accepted directly · 2,677 imported · 53,010 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,334 accepted directly · 2,677 imported · 53,011 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -716,6 +716,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos454.erdos_454.variants.two_le_limsup`](dossiers/Erdos454.erdos_454.variants.two_le_limsup.md) | Accepted | 2026-12-19T23:23:52.423Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos454.erdos_454.variants.two_le_limsup) |
 | [`Erdos455.erdos_455.variants.liminf`](dossiers/Erdos455.erdos_455.variants.liminf.md) | Accepted | 2026-12-18T00:48:09.927Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos455.erdos_455.variants.liminf) |
 | [`Erdos456.erdos_456.variants.m_div_n`](dossiers/Erdos456.erdos_456.variants.m_div_n.md) | Accepted | 2026-12-19T12:53:40.223Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos456.erdos_456.variants.m_div_n) |
+| [`Erdos46.erdos_46.variants.infinitely_many_disjoint`](dossiers/Erdos46.erdos_46.variants.infinitely_many_disjoint.md) | Accepted | 2026-12-22T09:01:01.197Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos46.erdos_46.variants.infinitely_many_disjoint) |
 | [`Erdos46.erdos_46.variants.positive_rat`](dossiers/Erdos46.erdos_46.variants.positive_rat.md) | Accepted | 2026-12-20T06:40:34.601Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos46.erdos_46.variants.positive_rat) |
 | [`Erdos466.erdos_466.variants.graham`](dossiers/Erdos466.erdos_466.variants.graham.md) | Accepted | 2026-12-18T00:05:13.806Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos466.erdos_466.variants.graham) |
 | [`Erdos466.erdos_466.variants.sarkozy`](dossiers/Erdos466.erdos_466.variants.sarkozy.md) | Accepted | 2026-12-18T04:32:02.864Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos466.erdos_466.variants.sarkozy) |
