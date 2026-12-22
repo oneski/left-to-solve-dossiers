@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,330 accepted directly · 2,677 imported · 53,007 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,331 accepted directly · 2,677 imported · 53,008 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -880,6 +880,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos65.erdos_65.variants.liu_montgomery`](dossiers/Erdos65.erdos_65.variants.liu_montgomery.md) | Accepted | 2026-12-18T01:08:01.465Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos65.erdos_65.variants.liu_montgomery) |
 | [`Erdos650.erdos_650.variants.erdos_selfridge`](dossiers/Erdos650.erdos_650.variants.erdos_selfridge.md) | Accepted | 2026-12-18T01:59:21.343Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos650.erdos_650.variants.erdos_selfridge) |
 | [`Erdos650.erdos_650.variants.erdos_suranyi`](dossiers/Erdos650.erdos_650.variants.erdos_suranyi.md) | Accepted | 2026-12-18T00:16:18.871Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos650.erdos_650.variants.erdos_suranyi) |
+| [`Erdos651.erdos_651`](dossiers/Erdos651.erdos_651.md) | Accepted | 2026-12-22T07:59:31.592Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos651.erdos_651) |
 | [`Erdos651.erdos_651.variants.antitone`](dossiers/Erdos651.erdos_651.variants.antitone.md) | Accepted | 2026-12-18T01:43:38.496Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos651.erdos_651.variants.antitone) |
 | [`Erdos651.erdos_651.variants.planar`](dossiers/Erdos651.erdos_651.variants.planar.md) | Accepted | 2026-12-18T04:50:39.986Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos651.erdos_651.variants.planar) |
 | [`Erdos651.erdos_651.variants.pohoata_zakharov`](dossiers/Erdos651.erdos_651.variants.pohoata_zakharov.md) | Accepted | 2026-12-20T07:04:27.324Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos651.erdos_651.variants.pohoata_zakharov) |
