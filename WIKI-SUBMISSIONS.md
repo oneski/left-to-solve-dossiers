@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,319 accepted directly · 2,677 imported · 52,996 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,320 accepted directly · 2,677 imported · 52,997 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1099,6 +1099,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos860.erdos_860.variants.ruzsa`](dossiers/Erdos860.erdos_860.variants.ruzsa.md) | Accepted | 2026-12-18T04:50:49.670Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos860.erdos_860.variants.ruzsa) |
 | [`Erdos862.erdos_862.variants.lower_bound`](dossiers/Erdos862.erdos_862.variants.lower_bound.md) | Accepted | 2026-12-18T02:48:18.926Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos862.erdos_862.variants.lower_bound) |
 | [`Erdos864.erdos_864.variants.lower_bound`](dossiers/Erdos864.erdos_864.variants.lower_bound.md) | Accepted | 2026-12-18T01:28:39.013Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos864.erdos_864.variants.lower_bound) |
+| [`Erdos865.erdos_865.variants.sos`](dossiers/Erdos865.erdos_865.variants.sos.md) | Accepted | 2026-12-22T06:34:51.405Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos865.erdos_865.variants.sos) |
 | [`Erdos865.erdos_865.variants.upper_bound`](dossiers/Erdos865.erdos_865.variants.upper_bound.md) | Accepted | 2026-12-19T13:36:08.922Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos865.erdos_865.variants.upper_bound) |
 | [`Erdos867.erdos_867.variants.coppersmith_phillips_lower_bound`](dossiers/Erdos867.erdos_867.variants.coppersmith_phillips_lower_bound.md) | Accepted | 2026-12-19T13:13:59.615Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos867.erdos_867.variants.coppersmith_phillips_lower_bound) |
 | [`Erdos867.erdos_867.variants.coppersmith_phillips_upper_bound`](dossiers/Erdos867.erdos_867.variants.coppersmith_phillips_upper_bound.md) | Accepted | 2026-12-18T01:16:25.536Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos867.erdos_867.variants.coppersmith_phillips_upper_bound) |

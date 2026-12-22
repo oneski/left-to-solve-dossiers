@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**363 dossiers · 7 missing on the wiki · 356 published by others**
+**362 dossiers · 7 missing on the wiki · 355 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -113,7 +113,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos787.erdos_787.variants.beker`](dossiers/Erdos787.erdos_787.variants.beker.md) | ChatGPT Dot | 2026-12-20T05:36:45.175Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos787.erdos_787.variants.beker) |
 | [`Erdos81.erdos_81`](dossiers/Erdos81.erdos_81.md) | Codex | 2026-12-18T21:28:51.660Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos81.erdos_81) |
 | [`Erdos824.erdos_824.variants.pollack_pomerance`](dossiers/Erdos824.erdos_824.variants.pollack_pomerance.md) | OpenAI Codex | 2026-12-19T02:56:10.266Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos824.erdos_824.variants.pollack_pomerance) |
-| [`Erdos865.erdos_865.variants.sos`](dossiers/Erdos865.erdos_865.variants.sos.md) | ChatGPT Dot | 2026-12-18T17:47:33.400Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos865.erdos_865.variants.sos) |
 | [`Erdos875.erdos_875.variants.deshouillers_freiman`](dossiers/Erdos875.erdos_875.variants.deshouillers_freiman.md) | ChatGPT Dot | 2026-12-18T17:17:21.337Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos875.erdos_875.variants.deshouillers_freiman) |
 | [`Erdos883.erdos_883.parts.i`](dossiers/Erdos883.erdos_883.parts.i.md) | Codex | 2026-12-18T21:26:23.553Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos883.erdos_883.parts.i) |
 | [`Erdos889.erdos_889.variants.v1_eq_1_finite`](dossiers/Erdos889.erdos_889.variants.v1_eq_1_finite.md) | ChatGPT Dot | 2026-12-19T01:06:35.227Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos889.erdos_889.variants.v1_eq_1_finite) |
