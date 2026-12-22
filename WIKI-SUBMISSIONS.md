@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,326 accepted directly · 2,677 imported · 53,003 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,327 accepted directly · 2,677 imported · 53,004 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -783,6 +783,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos554.erdos_554.variants.upper_bound`](dossiers/Erdos554.erdos_554.variants.upper_bound.md) | Accepted | 2026-12-19T13:01:23.307Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos554.erdos_554.variants.upper_bound) |
 | [`Erdos554.multicolourGraphRamsey_one_cycleGraph_five`](dossiers/Erdos554.multicolourGraphRamsey_one_cycleGraph_five.md) | Accepted | 2026-12-19T23:24:08.774Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos554.multicolourGraphRamsey_one_cycleGraph_five) |
 | [`Erdos556.erdos_556.variants.kss_large_odd`](dossiers/Erdos556.erdos_556.variants.kss_large_odd.md) | Accepted | 2026-12-20T08:53:52.846Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos556.erdos_556.variants.kss_large_odd) |
+| [`Erdos556.erdos_556.variants.luczak_asymptotic`](dossiers/Erdos556.erdos_556.variants.luczak_asymptotic.md) | Accepted | 2026-12-22T07:20:23.096Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos556.erdos_556.variants.luczak_asymptotic) |
 | [`Erdos556.erdos_556.variants.odd_lower_bound`](dossiers/Erdos556.erdos_556.variants.odd_lower_bound.md) | Accepted | 2026-12-18T00:21:38.711Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos556.erdos_556.variants.odd_lower_bound) |
 | [`Erdos559.erdos_559.variants.rodl_szemeredi`](dossiers/Erdos559.erdos_559.variants.rodl_szemeredi.md) | Accepted | 2026-12-18T00:33:57.066Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos559.erdos_559.variants.rodl_szemeredi) |
 | [`Erdos559.erdos_559.variants.tikhomirov`](dossiers/Erdos559.erdos_559.variants.tikhomirov.md) | Accepted | 2026-12-18T00:39:19.301Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos559.erdos_559.variants.tikhomirov) |
