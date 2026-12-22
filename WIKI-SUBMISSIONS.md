@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,315 accepted directly · 2,677 imported · 52,992 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,316 accepted directly · 2,677 imported · 52,993 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -684,6 +684,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos416.erdos_416.variants.Pillai`](dossiers/Erdos416.erdos_416.variants.Pillai.md) | Accepted | 2026-12-18T03:09:01.879Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos416.erdos_416.variants.Pillai) |
 | [`Erdos418.erdos_418.variants.sigma`](dossiers/Erdos418.erdos_418.variants.sigma.md) | Accepted | 2026-12-19T12:53:05.522Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos418.erdos_418.variants.sigma) |
 | [`Erdos418.erdos_418.variants.soln`](dossiers/Erdos418.erdos_418.variants.soln.md) | Accepted | 2026-12-18T02:06:12.187Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos418.erdos_418.variants.soln) |
+| [`Erdos420.erdos_420.variants.pow_four_ninths`](dossiers/Erdos420.erdos_420.variants.pow_four_ninths.md) | Accepted | 2026-12-22T05:37:29.541Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos420.erdos_420.variants.pow_four_ninths) |
 | [`Erdos420.erdos_420.variants.rankin_frequently_lt_two`](dossiers/Erdos420.erdos_420.variants.rankin_frequently_lt_two.md) | Accepted | 2026-12-19T23:23:35.378Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos420.erdos_420.variants.rankin_frequently_lt_two) |
 | [`Erdos422.erdos_422.variants.growth_rate`](dossiers/Erdos422.erdos_422.variants.growth_rate.md) | Accepted | 2026-12-20T09:07:45.987Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos422.erdos_422.variants.growth_rate) |
 | [`Erdos423.erdos_423`](dossiers/Erdos423.erdos_423.md) | Accepted | 2026-12-17T04:16:17.537Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos423.erdos_423) |
