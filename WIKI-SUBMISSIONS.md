@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,318 accepted directly · 2,677 imported · 52,995 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,319 accepted directly · 2,677 imported · 52,996 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -825,6 +825,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos597.erdos_597.variants.finite`](dossiers/Erdos597.erdos_597.variants.finite.md) | Accepted | 2026-12-20T10:21:44.153Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos597.erdos_597.variants.finite) |
 | [`Erdos599.erdos_599.variants.aharoni_berger`](dossiers/Erdos599.erdos_599.variants.aharoni_berger.md) | Accepted | 2026-12-20T09:17:04.657Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos599.erdos_599.variants.aharoni_berger) |
 | [`Erdos6.erdos_6.variants.decreasing`](dossiers/Erdos6.erdos_6.variants.decreasing.md) | Accepted | 2026-12-22T06:16:57.254Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos6.erdos_6.variants.decreasing) |
+| [`Erdos6.erdos_6.variants.increasing`](dossiers/Erdos6.erdos_6.variants.increasing.md) | Accepted | 2026-12-22T06:34:06.004Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos6.erdos_6.variants.increasing) |
 | [`Erdos60.erdos_60.variants.he_ma_yang`](dossiers/Erdos60.erdos_60.variants.he_ma_yang.md) | Accepted | 2026-12-18T03:05:50.938Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos60.erdos_60.variants.he_ma_yang) |
 | [`Erdos600.erdos_600.variants.ruzsa_szemeredi_upper_bound`](dossiers/Erdos600.erdos_600.variants.ruzsa_szemeredi_upper_bound.md) | Accepted | 2026-12-18T01:58:49.719Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos600.erdos_600.variants.ruzsa_szemeredi_upper_bound) |
 | [`Erdos601.erdos_601.variants.omega_1_omega_plus_2`](dossiers/Erdos601.erdos_601.variants.omega_1_omega_plus_2.md) | Accepted | 2026-12-20T11:07:01.069Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos601.erdos_601.variants.omega_1_omega_plus_2) |
