@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,424 accepted directly · 2,590 imported · 53,014 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,425 accepted directly · 2,590 imported · 53,015 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -344,6 +344,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos1168.erdos_1168.variants.under_GCH`](dossiers/Erdos1168.erdos_1168.variants.under_GCH.md) | Accepted | 2026-12-20T10:59:32.737Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1168.erdos_1168.variants.under_GCH) |
 | [`Erdos1171.erdos_1171.variants.k_one`](dossiers/Erdos1171.erdos_1171.variants.k_one.md) | Accepted | 2026-12-17T23:55:28.700Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1171.erdos_1171.variants.k_one) |
 | [`Erdos1171.erdos_1171.variants.mono_k`](dossiers/Erdos1171.erdos_1171.variants.mono_k.md) | Accepted | 2026-12-17T23:40:35.204Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1171.erdos_1171.variants.mono_k) |
+| [`Erdos1173.erdos_1173`](dossiers/Erdos1173.erdos_1173.md) | Accepted | 2026-12-23T11:21:50.945Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1173.erdos_1173) |
 | [`Erdos1177.erdos_1177.parts.i`](dossiers/Erdos1177.erdos_1177.parts.i.md) | Accepted | 2026-12-19T13:52:16.431Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1177.erdos_1177.parts.i) |
 | [`Erdos1177.erdos_1177.parts.ii`](dossiers/Erdos1177.erdos_1177.parts.ii.md) | Accepted | 2026-12-18T01:26:31.448Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1177.erdos_1177.parts.ii) |
 | [`Erdos1177.erdos_1177.parts.iii`](dossiers/Erdos1177.erdos_1177.parts.iii.md) | Accepted | 2026-12-18T03:49:03.236Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1177.erdos_1177.parts.iii) |
