@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,683 accepted directly · 2,569 imported · 53,252 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,684 accepted directly · 2,568 imported · 53,252 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -53020,7 +53020,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a335038`](dossiers/oeis-a335038.md) | Imported | 2026-12-21T12:44:32.558Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a335038) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/oeis-a335038.md) |
 | [`oeis-a335084`](dossiers/oeis-a335084.md) | Imported | 2026-12-21T12:44:33.321Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a335084) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/oeis-a335084.md) |
 | [`oeis-a335085`](dossiers/oeis-a335085.md) | Imported | 2026-12-21T12:44:34.221Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a335085) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/oeis-a335085.md) |
-| [`oeis-a335159`](dossiers/oeis-a335159.md) | Imported | 2026-12-21T12:44:35.048Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a335159) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/oeis-a335159.md) |
+| [`oeis-a335159`](dossiers/oeis-a335159.md) | Accepted | 2026-12-23T15:54:26.636Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a335159) · Site-admin import 2026-12-21T12:44:35.048Z · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/oeis-a335159.md) |
 | [`oeis-a335379`](dossiers/oeis-a335379.md) | Imported | 2026-12-21T12:04:00.675Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a335379) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/oeis-a335379.md) |
 | [`oeis-a336276`](dossiers/oeis-a336276.md) | Imported | 2026-12-21T12:44:36.755Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a336276) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/oeis-a336276.md) |
 | [`oeis-a336277`](dossiers/oeis-a336277.md) | Imported | 2026-12-21T12:13:44.915Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a336277) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/oeis-a336277.md) |
