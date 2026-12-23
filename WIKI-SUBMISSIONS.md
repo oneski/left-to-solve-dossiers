@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,376 accepted directly · 2,638 imported · 53,014 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,377 accepted directly · 2,637 imported · 53,014 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -50894,7 +50894,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-167899`](dossiers/mo-167899.md) | Imported | 2026-12-21T12:20:52.487Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/mo-167899) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/mo-167899.md) |
 | [`mo-167906`](dossiers/mo-167906.md) | Imported | 2026-12-21T12:20:53.297Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/mo-167906) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/mo-167906.md) |
 | [`mo-168078`](dossiers/mo-168078.md) | Imported | 2026-12-21T12:08:31.195Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/mo-168078) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/mo-168078.md) |
-| [`mo-16813`](dossiers/mo-16813.md) | Imported | 2026-12-21T12:20:54.145Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/mo-16813) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/mo-16813.md) |
+| [`mo-16813`](dossiers/mo-16813.md) | Accepted | 2026-12-23T04:18:58.515Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/mo-16813) · Site-admin import 2026-12-21T12:20:54.145Z · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/mo-16813.md) |
 | [`mo-168463`](dossiers/mo-168463.md) | Imported | 2026-12-21T12:20:55.096Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/mo-168463) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/mo-168463.md) |
 | [`mo-168584`](dossiers/mo-168584.md) | Imported | 2026-12-21T12:20:55.877Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/mo-168584) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/mo-168584.md) |
 | [`mo-171757`](dossiers/mo-171757.md) | Imported | 2026-12-21T12:20:56.692Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/mo-171757) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/mo-171757.md) |
