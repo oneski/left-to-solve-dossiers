@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**50,799 accepted directly · 2,554 imported · 53,353 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**50,800 accepted directly · 2,553 imported · 53,353 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -51075,7 +51075,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2010.11112`](dossiers/arxiv-2010.11112.md) | Imported | 2026-12-21T12:15:04.097Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2010.11112) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/arxiv-2010.11112.md) |
 | [`arxiv-2102.11836`](dossiers/arxiv-2102.11836.md) | Imported | 2026-12-21T12:15:05.101Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2102.11836) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/arxiv-2102.11836.md) |
 | [`arxiv-2103.07411`](dossiers/arxiv-2103.07411.md) | Imported | 2026-12-21T12:06:19.473Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2103.07411) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/arxiv-2103.07411.md) |
-| [`arxiv-2103.10004`](dossiers/arxiv-2103.10004.md) | Imported | 2026-12-21T12:15:05.926Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2103.10004) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/arxiv-2103.10004.md) |
+| [`arxiv-2103.10004`](dossiers/arxiv-2103.10004.md) | Accepted | 2026-12-23T20:28:36.726Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2103.10004) · Site-admin import 2026-12-21T12:15:05.926Z · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/arxiv-2103.10004.md) |
 | [`arxiv-2104.15128`](dossiers/arxiv-2104.15128.md) | Imported | 2026-12-21T12:06:20.341Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2104.15128) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/arxiv-2104.15128.md) |
 | [`arxiv-2105.08580`](dossiers/arxiv-2105.08580.md) | Imported | 2026-12-21T12:01:06.515Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2105.08580) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/arxiv-2105.08580.md) |
 | [`arxiv-2107.08587`](dossiers/arxiv-2107.08587.md) | Imported | 2026-12-21T12:15:06.765Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2107.08587) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/arxiv-2107.08587.md) |
