@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**51,042 accepted directly · 2,548 imported · 53,590 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**51,043 accepted directly · 2,548 imported · 53,591 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -101,6 +101,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Bugeaud06.pollington_de_mathan`](dossiers/Bugeaud06.pollington_de_mathan.md) | Accepted | 2026-12-18T02:54:07.783Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud06.pollington_de_mathan) |
 | [`Bugeaud06.problem_10_6_variant_1`](dossiers/Bugeaud06.problem_10_6_variant_1.md) | Accepted | 2026-12-18T00:35:54.490Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud06.problem_10_6_variant_1) |
 | [`Bugeaud08.problem_10_8.variants.quadratic`](dossiers/Bugeaud08.problem_10_8.variants.quadratic.md) | Accepted | 2026-12-18T04:21:48.625Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud08.problem_10_8.variants.quadratic) |
+| [`Bugeaud09.problem_10_9`](dossiers/Bugeaud09.problem_10_9.md) | Accepted | 2026-12-24T00:16:48.880Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud09.problem_10_9) |
 | [`Bugeaud09.problem_10_9.variants.dimH_lt_one`](dossiers/Bugeaud09.problem_10_9.variants.dimH_lt_one.md) | Accepted | 2026-12-18T01:44:48.400Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud09.problem_10_9.variants.dimH_lt_one) |
 | [`Bugeaud09.problem_10_9.variants.measure_zero`](dossiers/Bugeaud09.problem_10_9.variants.measure_zero.md) | Accepted | 2026-12-19T13:41:05.092Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud09.problem_10_9.variants.measure_zero) |
 | [`Bugeaud53.problem_10_53`](dossiers/Bugeaud53.problem_10_53.md) | Accepted | 2026-12-18T00:15:23.640Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud53.problem_10_53) |
