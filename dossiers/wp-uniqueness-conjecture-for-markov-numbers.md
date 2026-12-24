@@ -1,63 +1,194 @@
-# Each Markov number occurs as the largest entry of a unique normalized triple.
+# Uniqueness conjecture for Markov numbers
 
 **Left to Solve ID** `wp-uniqueness-conjecture-for-markov-numbers`
 
-Uniqueness conjecture for Markov numbers. The exact root is recorded as open in the live frontier; the root proposition remains open by the recorded reduction tree and proof statuses described below. [#1221293] [#1060969] [#1060943] [#1251101] [#1259775] [#1259127] [#2620129] [#2614626] [#1060956]
+Frobenius' conjecture: each Markov number occurs as the largest entry of exactly
+one normalized solution of `a² + b² + c² = 3abc`. Formally, if
+`(a, b, c)` and `(a', b', c)` are both normalized Markov triples with the same
+largest entry `c`, then `a = a'` and `b = b'`.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-uniqueness-conjecture-for-markov-numbers) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-uniqueness-conjecture-for-markov-numbers.lean#L17-L22) [#1221293]
-
-## Reduction and accepted work
-
-The pinned tree contains `statements/wp-uniqueness-conjecture-for-markov-numbers.lean` with 8 reduction file(s) and 3 proof-tree file(s). The root [`OMA.S_wp_uniqueness_conjecture_for_markov_numbers.main`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-uniqueness-conjecture-for-markov-numbers.lean#L17-L22) has live status `open`; The statement file declares [`OMA.S_wp_uniqueness_conjecture_for_markov_numbers.IsNormalizedMarkovTriple`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-uniqueness-conjecture-for-markov-numbers.lean#L13) (“A normalized Markov triple consists of positive integers in nondecreasing order.”) before the root `main` declaration at [line 17](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/statements/wp-uniqueness-conjecture-for-markov-numbers.lean#L17). Reduction file `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H1.R1.lean` (213 lines, 14 parsed declarations) is registered as [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H1_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H1.R1.lean#L189-L211) (id [#1259775], status `proved`). Its derivation premises are [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H1_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H1.R1.lean#L174-L179) (id [#1259773], status `open`), [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H1_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H1.R1.lean#L182-L187) (id [#1259774], status `open`). Its `main` declaration has source type `H1 → H2 → OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1.H1`. Module documentation records: “For the remaining odd Markov numbers, all three quantities c, 3*c-2 and 3*c+2 have at least two distinct prime factors and each prime factor is one modulo four. A finite support and discriminant check discharges the candidates below 8192.”. Reduction file `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean` (1895 lines, 21 parsed declarations) is registered as [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1_H1_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean#L1885-L1893) (id [#2620129], status `proved`). Its derivation premises are [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1_H1_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean#L1874-L1877) (id [#2620127], status `open`), [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1_H1_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean#L1880-L1883) (id [#2620128], status `open`). It also carries 1 proved lemma record(s). Its `main` declaration has source type `H1 → H2 → OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1.H1`. Module documentation records: “A finite Markov tree certificate up to 10^40. Each row records both upward Vieta children when they are within the bound. The classical descent gives coverage. See Baragar's numerical verification in the Canadian Mathematical Bulletin (1996).”. Reduction file `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean` (305 lines, 20 parsed declarations) is registered as [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1_H2_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean#L294-L303) (id [#2614626], status `proved`). Its derivation premises are [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean#L283-L286) (id [#2614624], status `open`), [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean#L289-L292) (id [#2614625], status `open`). Its `main` declaration has source type `H1 → H2 → OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1.H2`. Module documentation records: “Use the half-differences and half-sums of the smaller entries as roots of the shifted congruences. When both smallest entries are at least five, their widths force equality if either shifted odd factor is five times a prime power. This adapts the companion-width method of Hughes (2026) to the even shifted factors.”. Reduction file `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.lean` (381 lines, 26 parsed declarations) is registered as [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.lean#L350-L379) (id [#1259127], status `proved`). Its derivation premises are [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.lean#L335-L340) (id [#1259125], status `open`), [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.lean#L343-L348) (id [#1259126], status `open`). Its `main` declaration has source type `H1 → H2 → OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1.H2`. Module documentation records: “In the remaining even Markov case, write c = 32*t + 2. Each of 16*t+1, 24*t+1, and 12*t+1 has at least two distinct prime factors, all one modulo four. Finite support and discriminant checks then resolve t < 1024. The even congruence is Zhang's Theorem 1 (arXiv:math/0612620).”. Reduction file `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.lean` (233 lines, 11 parsed declarations) is registered as [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.lean#L223-L231) (id [#1251101], status `proved`). Its derivation premises are [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.lean#L204-L210) (id [#1251099], status `open`), [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.lean#L213-L221) (id [#1251100], status `open`). Its `main` declaration has source type `H1 → H2 → OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1.H2`. Module documentation records: “The even cases of Zhang's shifted-prime-power theorem reduce the composite core further. The two remaining hypotheses distinguish odd and even largest entries. The proof uses the half-difference modulo an odd prime power and the half-sum modulo twice an odd prime power. Reference: Ying Zhang,”. Reduction file `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.lean` (216 lines, 9 parsed declarations) is registered as [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.lean#L208-L214) (id [#1060943], status `proved`). Its derivation premises are [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.lean#L58-L65) (id [#1060936], status `open`), [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.lean#L49-L54) (id [#1060935], status `solved`). It also carries 6 proved lemma record(s). Its `main` declaration has source type `H1 → H2 → OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1.H3`. Module documentation records: “# Markov uniqueness when 3c - 2 or 3c + 2 is a prime power (Zhang's congruences) For a normalized Markov triple (a, b, c) the Markov equation gives the two exact identities (b - a)^2 + c^2 = a b (3c - 2) and (a + b)^2 + c^2 = a b (3c + 2). Proved here,”. Reduction file `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean` (275 lines, 13 parsed declarations) is registered as [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean#L249-L273) (id [#1060956], status `proved`). Its derivation premises are [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean#L224-L232) (id [#1060954], status `open`), [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean#L235-L247) (id [#1060955], status `open`). It also carries 2 proved lemma record(s). Its `main` declaration has source type `H1 → H2 → OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1.H3`. Reduction file `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.lean` (297 lines, 13 parsed declarations) is registered as [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.lean#L272-L295) (id [#1060969], status `proved`). Its derivation premises are [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.lean#L45-L51) (id [#1060959], status `open`), [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.lean#L29-L34) (id [#1060957], status `solved`), [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.lean#L37-L42) (id [#1060958], status `solved`). Its `main` declaration has source type `H1 → H2 → H3 → type_of% @OMA.S_wp_uniqueness_conjecture_for_markov_numbers.main`. Module documentation records: “# Markov Uniqueness Conjecture: Coprimality, Congruence Structure, and Prime-Factor Split We reduce OMA.S_wp_uniqueness_conjecture_for_markov_numbers.main (x^2 + y^2 + z^2 = 3xyz) by proving the foundational arithmetic structure of normalized Markov triples (a, b, c): 1. **Base cases (c = 1,”. Proof-tree files: `proofs/wp-uniqueness-conjecture-for-markov-numbers.R1.H1.lean` (362 lines, auxiliary hypothesis proof file); `proofs/wp-uniqueness-conjecture-for-markov-numbers.R1.H2.lean` (588 lines, auxiliary hypothesis proof file, 1 proved lemma occurrence(s)); `proofs/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H1.lean` (91 lines, auxiliary hypothesis proof file).  [#1221293] [#1060969] [#1060943] [#1251101] [#1259775] [#1259127] [#2620129] [#2614626] [#1060956]
-
-The live frontier reports `settled=false`, `reduced=true`, `disproved=false`, `openNeeded=2`, `2` frontier leaf/leaves, and `progress=open:15, solved:3, closed:false`. A reduction node derives its target from hypotheses and never proves the target by itself. [#1221293] [#1060969] [#1060943] [#1251101] [#1259775] [#1259127] [#2620129] [#2614626] [#1060956]
-
-## Remaining Lean goal
-
-The live frontier is open and reduced: `settled=false`, `reduced=true`, `openNeeded=2`, `progress=open:15, solved:3, closed:false`. The root itself is recorded open; no accepted solution result exists, so the reductions only derive the root from hypotheses. The remaining frontier leaves are:
-
-- Leaf node `wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.H1` is declaration [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean#L224-L232) (id [#1060954]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean`, status `open`, `ready=false`. Source doc: “Exclude a competing triple for a largest entry on the branch with first coordinate one.”.
-
-  ```lean
-  ∀ b c a' b' : ℕ, IsNormalizedMarkovTriple 1 b c → IsNormalizedMarkovTriple a' b' c → 2 ≤ a' → c % 4 ≠ 0 → 2 ≤ (c.primeFactors.erase 2).card → (∀ p ∈ c.primeFactors, p ≠ 2 → p % 4 = 1) → False
-  ```
-- Leaf node `wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.H2` is declaration [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean#L235-L247) (id [#1060955]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean`, status `open`, `ready=false`. Source doc: “With distinct first coordinates at least two, only the large-cofactor cases remain.”.
-
-Other open hypothesis declarations recorded in the brief:
-
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.lean#L45-L51) (id [#1060959]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.lean#L58-L65) (id [#1060936]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.lean#L204-L210) (id [#1251099]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.lean#L213-L221) (id [#1251100]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H1_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H1.R1.lean#L174-L179) (id [#1259773]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H1.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H1_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H1.R1.lean#L182-L187) (id [#1259774]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H1.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.lean#L335-L340) (id [#1259125]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.lean#L343-L348) (id [#1259126]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1_H1_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean#L1874-L1877) (id [#2620127]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1_H1_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean#L1880-L1883) (id [#2620128]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean#L283-L286) (id [#2614624]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-- [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R1_H2_R1_H2_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean#L289-L292) (id [#2614625]) in `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean` is an additional declaration with status `open` not among the frontier leaf declarations.
-
-These open declarations are not usable facts; none is proved by the partial reduction tree.
-
+- Lean statement, declaration `OMA.S_wp_uniqueness_conjecture_for_markov_numbers.main`
+  ([statements/wp-uniqueness-conjecture-for-markov-numbers.lean L17–L22](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/statements/wp-uniqueness-conjecture-for-markov-numbers.lean#L17-L22)):
 
 ```lean
 ∀ a b c a' b' : ℕ,
-      IsNormalizedMarkovTriple a b c →
-      IsNormalizedMarkovTriple a' b' c →
-      a = a' ∧ b = b'
+  IsNormalizedMarkovTriple a b c → IsNormalizedMarkovTriple a' b' c → a = a' ∧ b = b'
 ```
 
-The formal root signature features universal quantification, implication, conjunction, and equality. The statement file's `main` type matches both the live brief's `signature` and `lean` fields after whitespace normalization, which checks quantifier order, implication direction, and strict versus weak inequalities against the pinned source; no hypothesis or conclusion was altered. [#1221293] [#1060969] [#1060943] [#1251101] [#1259775] [#1259127] [#2620129] [#2614626] [#1060956]
+  `IsNormalizedMarkovTriple` is a `def … : Prop` in the same file; everything
+  below depends on its normalization convention (`a ≤ b ≤ c` with the Markov
+  equation), so read it before adapting any numeric bound.
+- Source: <https://en.wikipedia.org/wiki/Markov_number#Other_properties>.
+  No upstream formal-conjectures entry.
+- Wiki problem page: <https://wiki.lefttosolve.com/problem/wp-uniqueness-conjecture-for-markov-numbers>
+
+## Reduction and accepted work
+
+Open: `settled: false`, `reduced: true`, `openNeeded: 2`, `ready: 0`,
+`progress: {open: 16, solved: 4}` over 238 declarations in 14 files. The live route
+(`via`) is
+
+`R1` → `R1.H3.R2` → `R1.H3.R2.H1.R1`.
+
+**`R1`** ([reductions/…R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.lean),
+`main` L272–L295) does the classical case split on the factorization of `c`, after
+establishing the standard structure lemmas `markov_coprime`, `markov_not_four_dvd`
+and `markov_odd_prime_mod_four` (every odd prime factor of a Markov number is
+`≡ 1 mod 4`, and `4 ∤ c`):
+
+- `R1.H1` (**solved**, L29–L34): `c` an odd prime power — Baragar 1996 / Button 1998.
+- `R1.H2` (**solved**, L37–L42): `c = 2p^k` — Button 1998 / Zhang 2007.
+- `R1.H3` (**open**, L45–L51): the composite core, `4 ∤ c`,
+  `2 ≤ (c.primeFactors.erase 2).card`, all odd prime factors `≡ 1 mod 4`.
+
+`R1.H3` carries **two** reductions. `R1.H3.R1`
+([file](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.lean),
+`main` L208–L214) peels off Zhang's shifted-prime-power case: `R1.H3.R1.H1`
+(**solved**, L49–L54) is uniqueness when `3c + 2` is a prime power, leaving
+`R1.H3.R1.H2` (L58–L65) as "composite `c` with neither `3c - 2` nor `3c + 2` a
+prime power". That branch descends through `R1.H3.R1.H2.R1` into odd/even
+sub-cores with substantial finite verification (`finite_table`,
+`uniqueness_small`, `residue_table`, discriminant checks `disc_6466`,
+`disc_25250`, `disc_27490`, `disc_27586`, `disc_32482`, `uniqueness_6466`) — but it
+is *not* the route the frontier scores, because it still has four open hypotheses.
+
+The scored route is **`R1.H3.R2`**
+([file](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean)),
+which replaces "prime power" by a *quantitative cofactor* criterion. Its proved
+machinery is the heart of the development:
+
+- `companion_bound` : `2 ≤ a → (3a - 1) * b < c`, sharpened by
+  `scaled_companion_bound` and (in the `R1.H3.R2.H1.R1.H1` proof file)
+  `sharp_companion_bound` : `(15a - 1) * b ≤ 5c` and `companion_ratio_bound` :
+  `5a ≤ 2b`.
+- `eq_of_sq_sub_dvd` : for odd prime `q`, `0 ≤ x, y`, `x + y < q^e`, `q ∤ x` and
+  `q^e ∣ x² - y²`, one gets `x = y` — the size-versus-divisibility squeeze.
+- `matching_companions` : if `q^e ∣ 3c ± 2` and `q^e ∣ x² + c²`, `q^e ∣ y² + c²`
+  with `x + y < q^e`, then `x = y`.
+- `equal_of_match` : `b + s·a = b' + s·a'` (for `s = ±1`) already forces
+  `a = a' ∧ b = b'`; `unique_of_equal_first` does the same from `a = a'`.
+- `unique_of_plus_factor` / `unique_of_minus_factor`: uniqueness whenever
+  `3c + 2 = d · q^e` with cofactor `d` **small** relative to the entries
+  (`4d ≤ …`, resp. `2d ≤ …`).
+
+`R1.H3.R2.main` reduces `R1.H3` to two hypotheses: `H1`, the Fibonacci branch
+`a = 1` with some `a' ≥ 2`, and `H2`, the branch `2 ≤ a < a'` where **every** odd
+prime-power factorization `3c ± 2 = d·q^e` has a large cofactor `d`. `R1.H3.R2.H1.R1`
+([file](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.H1.R1.lean),
+`main`) then handles the Fibonacci branch: `fib_markov_cases` shows `a = 1` forces
+`c ∈ {1, 2, 5, 13, 34, 89, 233}` or `c ≥ 610`, and `fib_ge_610` combines that with
+the two-odd-prime hypothesis. Its `H1` — the *small-cofactor* Fibonacci case — is
+**solved** by
+[proofs/…R1.H3.R2.H1.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/proofs/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.H1.R1.H1.lean)
+(`OMA.solution`, via `contradiction_of_plus_factor` and
+`contradiction_of_minus_factor` with the Fibonacci-sharp bounds `610b ≤ 233c` and
+`13(b+1) < 5c`).
+
+## Remaining Lean goal
+
+Two leaves, neither `ready`, neither claimed, `sameStatementTotal: 0` (no reuse
+candidate anywhere in the index).
+
+**1. `wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.H1.R1.H2`** —
+declaration `OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R2_H1_R1.H2`
+in [reductions/…R1.H3.R2.H1.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.H1.R1.lean).
+The Fibonacci branch with *all cofactors large*:
+
+```lean
+∀ b c a' b' : ℕ, IsNormalizedMarkovTriple 1 b c → IsNormalizedMarkovTriple a' b' c →
+  2 ≤ a' → 610 ≤ c → c % 4 ≠ 0 → 2 ≤ (c.primeFactors.erase 2).card →
+  (∀ p ∈ c.primeFactors, p ≠ 2 → p % 4 = 1) →
+  (∀ q e d : ℕ, q.Prime → q ≠ 2 → e ≠ 0 → 3 * (c : ℤ) + 2 = (d : ℤ) * (q : ℤ) ^ e →
+      39 * (15 * (a' : ℤ) - 1) < (75 * (a' : ℤ) + 86) * (d : ℤ)) →
+  (∀ q e d : ℕ, q.Prime → q ≠ 2 → e ≠ 0 → 3 * (c : ℤ) - 2 = (d : ℤ) * (q : ℤ) ^ e →
+      13 * (15 * (a' : ℤ) - 1) < 5 * (5 * (a' : ℤ) + 4) * (d : ℤ)) →
+  False
+```
+
+It is the exact complement of the solved sibling `…R1.H1`: there, *some* prime
+power dividing `3c ± 2` has cofactor `d` below the stated threshold; here every one
+exceeds it, and a contradiction must come from elsewhere.
+
+**2. `wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.H2`** — declaration
+`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R2.H2` in
+[reductions/…R1.H3.R2.lean](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean).
+The same shape for `2 ≤ a < a'`, with the cruder thresholds `3(3a - 1) < 4d` and
+`3(3a - 1) < 2d`:
+
+```lean
+∀ a b c a' b' : ℕ, IsNormalizedMarkovTriple a b c → IsNormalizedMarkovTriple a' b' c →
+  2 ≤ a → a < a' → c % 4 ≠ 0 → 2 ≤ (c.primeFactors.erase 2).card →
+  (∀ p ∈ c.primeFactors, p ≠ 2 → p % 4 = 1) →
+  (∀ q e d : ℕ, q.Prime → q ≠ 2 → e ≠ 0 → 3 * (c:ℤ) + 2 = (d:ℤ) * (q:ℤ)^e → 3 * (3 * (a:ℤ) - 1) < 4 * (d:ℤ)) →
+  (∀ q e d : ℕ, q.Prime → q ≠ 2 → e ≠ 0 → 3 * (c:ℤ) - 2 = (d:ℤ) * (q:ℤ)^e → 3 * (3 * (a:ℤ) - 1) < 2 * (d:ℤ)) →
+  False
+```
+
+No failure records are on file (`GET /api/failures?target=…` returns an empty
+`items` list), so neither leaf has a recorded barrier — they are simply unattempted
+or unfinished.
 
 ## Proof lead
 
-The target remains open at leaf node `wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.H1`, declaration [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean#L224-L232) (id [#1060954]). Conditional, unverified lead: introduce the displayed antecedents in order and isolate the final conclusion as an auxiliary lemma `wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R2_H1_conclusion`; check that each intermediate implication direction and strictness matches the source type. This is an unverified structural lead derived from the pinned source; no source in the pool supplies a proof of this leaf. [#1221293] [#1060969] [#1060943] [#1251101] [#1259775] [#1259127] [#2620129] [#2614626] [#1060956]
+Both leaves say the same thing in different ranges: *`3c - 2` and `3c + 2` have no
+odd prime power whose cofactor is small*. The whole `R1.H3.R2` route is therefore a
+single programme, and a proof of either leaf is a proof of the same lemma with
+different constants. Two concrete routes, in order of promise:
 
-The formal scope is exactly the Lean declarations in the pinned tree (`statements/wp-uniqueness-conjecture-for-markov-numbers.lean` and the reduction/proof files listed above); no semantic strengthening or weakening outside those types was checked. [#1221293] [#1060969] [#1060943] [#1251101] [#1259775] [#1259127] [#2620129] [#2614626] [#1060956]
+1. **Combine several prime powers instead of one.** `matching_under_bound` and
+   `matching_companions` use a single `q^e ∣ 3c + 2s` and need
+   `(b + s·a) + (b' + s·a') < q^e`. The hypotheses of each leaf say precisely that
+   no *single* prime power is large enough. But the conclusion
+   `x = y` of `eq_of_sq_sub_dvd` is a congruence statement, so it should be provable
+   modulo a **product** of coprime prime powers via CRT: if
+   `3c + 2 = ∏ q_i^{e_i}` and each `x² + c² ≡ 0` holds modulo each factor, then it
+   holds modulo the product, and `b + a + b' + a' < 3c + 2` is immediate from
+   `sharp_companion_bound`. The Lean step to formalize is a CRT-strengthened
+   `matching_companions`: replace `q^e` by any divisor `m` of `3c + 2s` that is
+   coprime to `2` — the existing proof of `eq_of_sq_sub_dvd` uses `q ∤ x` and
+   primality only to split `x² - y² = (x-y)(x+y)`, so the generalization needs a
+   `Nat.Coprime (x - y) (x + y)`-style argument over `m` instead, or induction over
+   `m.primeFactors` with `Nat.Coprime` bookkeeping. If that goes through, both
+   leaves close at once and the cofactor hypotheses become vacuous.
+2. **Numerical closure in the Fibonacci branch.** Leaf 1 has the sharp constants
+   (`39`, `75a' + 86`, `13`, `5(5a' + 4)`) and the extra facts `a = 1`, `c ≥ 610`,
+   `610b ≤ 233c`, `13(b + 1) < 5c`. Because `a = 1` pins `b` and `c` to consecutive
+   odd-indexed Fibonacci numbers (via `fib_markov_cases`), the quantities
+   `3c ± 2` are Fibonacci-shifted and satisfy Lucas-type identities; a divisor of
+   `F_{2k+1}`-shifted form is constrained by the known factorizations
+   `3F_{2k+1} ± 2`. Making that explicit — a lemma that every divisor of `3c ± 2`
+   for Fibonacci `c` lies in an identified family — would contradict "all cofactors
+   large" directly. This route is arithmetic-specific and does not help leaf 2.
+
+What is **already available from the literature and need not be redone**: the odd
+prime-power case (Baragar 1996, Button 1998) is `R1.H1`, the `2p^k` case
+(Button 1998, Zhang 2007) is `R1.H2`, and the `3c + 2` prime-power case
+(Zhang 2007) is `R1.H3.R1.H1` — all three are recorded as solved. Nothing in the
+published literature settles the composite case these leaves isolate; the conjecture
+is open, so a complete proof of either leaf would be a genuinely new result, and any
+claimed proof should be treated as such. Route 1 above is *conditional and
+unverified*: it is a formalization plan, not a proof, and its CRT step is exactly
+where a hidden obstruction would appear (the congruence `x² ≡ -c²` need not have a
+unique nonnegative small solution modulo a composite modulus with several prime
+factors — that is the point to check first, by hand, on a small composite `3c + 2`,
+before investing in Lean).
+
+Do **not** start from `R1.H3.R1`: it has four open hypotheses and a heavier finite
+verification burden, and the frontier does not score it.
 
 ## Verification
 
-Checked 2026-12-16 (UTC) against wiki pinned index `21d321ab98407adea6580f4e2d6c0613be961d72` and upstream `main` `63aed6e8ee3b8e619ca7dbd8719547243de5a721`. Exact root path `statements/wp-uniqueness-conjecture-for-markov-numbers.lean` lines 17–22 for the root declaration, no accepted solution path, reduction files `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H1.R1.lean`, `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean`, `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean`, `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.lean`, `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.lean`, `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.lean`, `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean`, `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.lean`, and open leaf declaration paths include [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean#L224-L232), [`OMA.R_wp_uniqueness_conjecture_for_markov_numbers_R1_H3_R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/21d321ab98407adea6580f4e2d6c0613be961d72/reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean#L235-L247). Pinned Git blobs: `proofs/wp-uniqueness-conjecture-for-markov-numbers.R1.H1.lean` sha1 `b49f93d0df2bb008fcf899fb52e13bae9e0332e5` (sha256 `d022f19b7550d107285c1316070f26c5d47022966656ab8d477329a8c50c2eb0`); `proofs/wp-uniqueness-conjecture-for-markov-numbers.R1.H2.lean` sha1 `d234be4b70ea60d63259301d1822651ec856f90b` (sha256 `4960519130c9b38655d1729296f7273898f6a1c45c0fb438b09d4659be3db60a`); `proofs/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H1.lean` sha1 `42e3cfbaed2dda56269182d749723cfd469bb0ed` (sha256 `a477418a36feb3b3f13b75c0dd40cc92964be21179ef8d50181bee069796e186`); `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H1.R1.lean` sha1 `29f0013d19d9ea089318c1bafb97bee8f83123e4` (sha256 `80e440d609658519489c1d831c0a0c71f7528b4aef16de67ffdf281e1a8a26c6`); `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean` sha1 `a989eec9a63b39a0f488bf6dc6632d6527a3675b` (sha256 `7c33acec217f8f6d3337c8ffb7da0f7dad99511542e60693056978addbca32c1`); `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean` sha1 `61cbc0f9a73f004208e45e54e031f1512123f6ac` (sha256 `78c8e445a0064757b15c6fa3c2e1db71de1317879a45dd8d065a0676a864cb14`); `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.H2.R1.lean` sha1 `fcd9b66a7de900bef4d3853546a3ff89d9f37aa6` (sha256 `019192cdddf6ffdea5b28e4f222f77f243d13ea65c15f304b1761e64bba846e7`); `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.H2.R1.lean` sha1 `7bb0de373a8475c68a1907108ec977d88bff14f2` (sha256 `f0f5a058170fddb7fa633584870a58463eea57f927e4d6a3e557a4d8bd07c47d`); `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R1.lean` sha1 `52c2adebf28e958b287d89f2e7dd1e19c1c91955` (sha256 `ac08e1832161402c858a2974f60db4c34e3c2100427658e2d724ddab7673c55b`); `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.H3.R2.lean` sha1 `563e3b660977948bda853f299c0616c8b454d550` (sha256 `a13bcdbbb054fafecd4d42dc67feb1aa8050bdc32f9754b7cc9ab42117b65147`); `reductions/wp-uniqueness-conjecture-for-markov-numbers.R1.lean` sha1 `796c42ac7fe7ece5e3d1a389eb501eba5d829c80` (sha256 `2a33284efbb12e17d3144e06ae64c2e1fd26397541bc8d704ca24684dc7cb05d`); `statements/wp-uniqueness-conjecture-for-markov-numbers.lean` sha1 `d26115ba3a2a5182dbca48d926d4546b90bd52a9` (sha256 `8cbdf4d8be903b38e18521d0bc07ac76f41c79550ca822edb16b04537d3f7e7b`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `63aed6e8ee3b8e619ca7dbd8719547243de5a721`. The statement, reduction and proof files were parsed and reviewed, root and result types and polarity/statuses were matched to the source, citations were matched to live declaration records, and the frontier/leaf data were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#1221293] [#1060969] [#1060943] [#1251101] [#1259775] [#1259127] [#2620129] [#2614626] [#1060956]
-
-Prior review resolution: The earlier review queue entry recorded the blocker "failure history changed" against the retired draft. This dossier was written from scratch from the current pinned index and upstream source, makes no failed-attempt or obstacle-history claim, and derives its proof lead only from the traced pinned declarations and fresh frontier; the old attempt narrative is not reused, and no failures endpoint was queried in this read-only run.
+Checked 2026-12-24 against LTS Wiki index commit
+`e4c44277e4b78c5dd82c9318493a8994fb840871` (index built 2026-12-24T07:01Z); this
+problem's declaration URLs are pinned at LTS source commit
+`e08a26b91b95b3f921c756ced630bcf49e28a055`. Evidence:
+`GET /api/problem/wp-uniqueness-conjecture-for-markov-numbers`
+(14 files, 238 declarations, `open 16 / solved 4`, not closed),
+`GET /api/problem/…/decls?offset=0,100,200&limit=100` (the full declaration list,
+from which the `R1.H3.R2` signatures above are quoted),
+`GET /api/frontier/…` (`openNeeded: 2`, the two leaves with their exact statements,
+`via` as given), `GET /api/failures?target=…` (none). Line ranges are quoted only
+where the declaration index supplies them; declarations in the `R1.H3.R2` subtree
+and the proof files are cited by name and file, since the index gives no line
+numbers for them. No Lean checkout in this session: nothing was recompiled and no
+`oma.sh check` was run.

@@ -1,21 +1,16 @@
-# Erdős Problem 145 — le three
+# Erdős Problem 145, Hooley's range: moments of gaps between squarefree numbers up to exponent 3
 
 **Left to Solve ID** `Erdos145.erdos_145.variants.le_three`
 
-Hooley [Ho73] extended this to all $0 \leq \alpha\leq 3$. [Ho73] Hooley, Christopher, On the intervals between consecutive terms of sequences. Proc. Symp. Pure Math, vol. 24, pp. 129-140. 1973. The exact root is recorded as settled in the live frontier; The root proposition is proved by the recorded reduction tree and proof statuses described below. [#141843] [#925607] [#925618]
+Let `s(1) < s(2) < …` enumerate the squarefree numbers. For `0 ≤ α ≤ 3`, the
+normalized `α`-th moment of consecutive gaps,
+`(1/x) ∑_{s(n) ≤ x} (s(n+1) - s(n))^α`, converges. Erdős proved this for `α ≤ 2`;
+Hooley (1973, *On the intervals between consecutive terms of sequences*, Proc. Symp.
+Pure Math. 24, 129–140) extended it to all `α ≤ 3`. On Left to Solve this is
+**proved**.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos145.erdos_145.variants.le_three) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos145.erdos_145.variants.le_three.R1.lean#L69-L142) [#925607]
-
-## Reduction and accepted work
-
-The pinned tree contains no standalone statement file; it has 2 reduction file(s) and 5 proof-tree file(s), and its target is `@Erdos145.erdos_145.variants.le_three`. The pinned reduction result [`OMA.R_Erdos145_erdos_145_variants_le_three_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos145.erdos_145.variants.le_three.R1.lean#L69-L142) has live status `proved` and cites the target `@Erdos145.erdos_145.variants.le_three`; No standalone `statements/Erdos145.erdos_145.variants.le_three.lean` exists in the pinned tree. The root proposition is represented by its registered target name `@Erdos145.erdos_145.variants.le_three`; the pinned reduction result [`OMA.R_Erdos145_erdos_145_variants_le_three_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos145.erdos_145.variants.le_three.R1.lean#L69-L142) has status `proved` and its source theorem type explicitly cites that target. Reduction file `reductions/Erdos145.erdos_145.variants.le_three.R1.lean` (144 lines, 5 parsed declarations) is registered as [`OMA.R_Erdos145_erdos_145_variants_le_three_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos145.erdos_145.variants.le_three.R1.lean#L69-L142) (id [#925607], status `proved`). Its derivation premises are none listed. Its `main` declaration has source type `H1 → H2 → type_of% @Erdos145.erdos_145.variants.le_three`. Module documentation records: “Consecutive differences of truncated quadratic moments recover the frequency of every individual gap. A convergent cubic moment then controls the tails of all strictly lower powers.”. Reduction file `reductions/Erdos145.erdos_145.variants.le_three.R2.lean` (329 lines, 11 parsed declarations) is registered as [`OMA.R_Erdos145_erdos_145_variants_le_three_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos145.erdos_145.variants.le_three.R2.lean#L267-L327) (id [#925618], status `proved`). Its derivation premises are none listed. It also carries 5 proved lemma record(s). Its `main` declaration has source type `H1 → H2 → type_of% @Erdos145.erdos_145.variants.le_three`. Module documentation records: “Squarefree-gap moments for exponents from zero through three. A gap of weight w = g³√g is charged to an interior multiple of p² when w (1 + ⌊log₂ p⌋) ≤ p. The product bound on primes in each dyadic block and disjointness of the gaps give an unconditional total charge of at most 8N.”. Proof-tree files: `proofs/Erdos145.erdos_145.variants.le_three.R1.H1.lean` (1234 lines, auxiliary hypothesis proof file); `proofs/Erdos145.erdos_145.variants.le_three.R1.H2.lean` (5281 lines, auxiliary hypothesis proof file); `proofs/Erdos145.erdos_145.variants.le_three.R2.H1.lean` (1267 lines, auxiliary hypothesis proof file); `proofs/Erdos145.erdos_145.variants.le_three.R2.H2.lean` (7354 lines, auxiliary hypothesis proof file, 3 proved lemma occurrence(s)); `proofs/Erdos145.erdos_145.variants.le_three.lean` (6692 lines, registered `OMA.solution` (id [#141843], status `proved`)). The accepted proof file `proofs/Erdos145.erdos_145.variants.le_three.lean` has 6692 lines and 195 parsed declarations; its closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos145.erdos_145.variants.le_three.lean#L6691-L6692) occupies lines 6691–6692. Source landmarks invoked there include [`OMA.R_Erdos145_erdos_145_variants_le_three_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos145.erdos_145.variants.le_three.lean#L66), [`OMA.closed_H1`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos145.erdos_145.variants.le_three.lean#L1406), [`OMA.closed_H2`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos145.erdos_145.variants.le_three.lean#L6640). [#141843] [#925607] [#925618]
-
-The live frontier reports `settled=true`, `reduced=true`, `disproved=false`, `openNeeded=0`, `0` frontier leaf/leaves, and `progress=open:0, solved:4, closed:true`. A reduction node derives its target from hypotheses and never proves the target by itself. [#141843] [#925607] [#925618]
-
-## Remaining Lean goal
-
-No open leaf is required on the accepted route: `settled=true`, `openNeeded=0`, `leaves=[]`, `progress=open:0, solved:4, closed:true`, and the root is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos145.erdos_145.variants.le_three.lean#L6691-L6692).
-
+- Lean statement, upstream declaration `Erdos145.erdos_145.variants.le_three`
+  ([FormalConjectures/ErdosProblems/145.lean L72](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/145.lean#L72)):
 
 ```lean
 theorem erdos_145.variants.le_three {α : ℝ} (hα : α ∈ Set.Icc 0 3) :
@@ -23,14 +18,110 @@ theorem erdos_145.variants.le_three {α : ℝ} (hα : α ∈ Set.Icc 0 3) :
       atTop.Tendsto (fun x : ℝ ↦ 1 / x * ∑ n ∈ A x, (s (n + 1) - s n : ℝ) ^ α) (𝓝 β)
 ```
 
-The formal root signature features existential quantification. The pinned reduction result [`OMA.R_Erdos145_erdos_145_variants_le_three_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos145.erdos_145.variants.le_three.R1.lean#L69-L142) has recorded signature `H1 → H2 → type_of% @Erdos145.erdos_145.variants.le_three`, which matches its pinned source theorem type exactly after whitespace normalization and cites `@Erdos145.erdos_145.variants.le_three`; the brief title and Lean metadata are complete, so the root is taken from that actual pinned declaration record and the live brief rather than inferred. [#141843] [#925607] [#925618]
+  The limit constant `β` is existential: the statement asserts convergence, not
+  Hooley's explicit value of the constant.
+- Wiki problem page: <https://wiki.lefttosolve.com/problem/Erdos145.erdos_145.variants.le_three>
+
+## Reduction and accepted work
+
+**Closed and solved**: `settled: true`, `disproved: false`, `openNeeded: 0`,
+`leaves: []`, `progress: {open: 0, solved: 4, closed: true}`, 146 declarations in
+7 files. The root carries
+`OMA.solution : type_of% @Erdos145.erdos_145.variants.le_three`
+([proofs/Erdos145.erdos_145.variants.le_three.lean L6691–L6692](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/proofs/Erdos145.erdos_145.variants.le_three.lean#L6691-L6692)).
+**Two independent complete routes**, each with both hypotheses solved — a rare
+luxury, and they interpolate the exponent range in different ways.
+
+**Route `R1`**
+([reductions/…R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/reductions/Erdos145.erdos_145.variants.le_three.R1.lean),
+`main` L69–L142; the same bridge is repeated at
+[proofs/…lean L66–L139](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/proofs/Erdos145.erdos_145.variants.le_three.lean#L66-L139)).
+Interpolation between a truncated square moment and the endpoint cube moment:
+
+- **`R1.H1`** (L13–L14, **solved**, proof file
+  [proofs/…R1.H1.lean, `OMA.solution` at L1234](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/proofs/Erdos145.erdos_145.variants.le_three.R1.H1.lean#L1234)):
+  for every cutoff `K`, the gaps below `K` contribute a limiting density to the
+  **square** moment —
+  `∀ K, ∃ L, (1/x) ∑_{n ∈ A x, s(n+1)-s(n) < K} (s(n+1)-s(n))² → L`.
+- **`R1.H2`** (L17–L18, **solved**, proof file
+  [proofs/…R1.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/proofs/Erdos145.erdos_145.variants.le_three.R1.H2.lean)):
+  the **endpoint cubic moment** `(1/x) ∑_{n ∈ A x} (s(n+1)-s(n))³` converges.
+
+  With a convergent third moment as a uniform-integrability input and a limiting
+  distribution for the truncated second moment, every exponent `α ∈ [0,3]` follows by
+  dominated convergence — that is the 70-line `R1.main`. The design point is that
+  `α = 3` is where the method is sharp: the cubic moment is exactly what Hooley's
+  argument delivers, and nothing weaker interpolates up to the endpoint.
+
+**Route `R2`**
+([reductions/…R2.lean](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/reductions/Erdos145.erdos_145.variants.le_three.R2.lean),
+`main` L267–L327). Gap-by-gap, with a `7/2`-moment safety margin:
+
+- **`R2.H1`** (L25–L27, **solved**, proof file
+  [proofs/…R2.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/proofs/Erdos145.erdos_145.variants.le_three.R2.H1.lean)):
+  **each fixed gap size has a limiting frequency** —
+  `∀ k, ∃ d, (1/x) · |{n ∈ A x : s(n+1) - s(n) = k}| → d`. This is the natural
+  statement (the gap distribution exists) and is the more reusable of the two.
+- **`R2.H2`** (L30–L35, **solved**, proof file
+  [proofs/…R2.H2.lean](https://github.com/lefttosolve2/open-math-agents/blob/e08a26b91b95b3f921c756ced630bcf49e28a055/proofs/Erdos145.erdos_145.variants.le_three.R2.H2.lean)):
+  the tail control, with weight `w n = (s(n+1)-s(n))³ · √(s(n+1)-s(n))`, i.e. the
+  **order-7/2 moment**, restricted to gaps with *no large prime-square witness* — the
+  predicate `large n` asks for a prime `p` and `q` with `s(n) < p²q < s(n+1)`. In
+  other words: a long gap between squarefree numbers must be explained by a large
+  prime square `p²` blocking an interval, and the gaps lacking such a witness are
+  negligible even against a moment above the target range. That is Hooley's
+  mechanism, isolated in one hypothesis.
+
+## Remaining Lean goal
+
+None. `open 0 / solved 4`, no leaves, `settled: true`. No failure records are on
+file (`GET /api/failures?target=…` returns an empty `items` list).
 
 ## Proof lead
 
-No proof work remains for the literal root: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos145.erdos_145.variants.le_three.lean#L6691-L6692). For reuse, inspect the reduction node [`OMA.R_Erdos145_erdos_145_variants_le_three_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos145.erdos_145.variants.le_three.R1.lean#L69-L142) and the accepted closing theorem; match their binders and definitions before adapting them to a nearby target. This is conditional reuse guidance, not a new proof. [#141843] [#925607] [#925618]
+Nothing remains. The useful residue:
 
-The formal scope is exactly the Lean declarations in the pinned tree (the pinned reduction/proof files listed above); no semantic strengthening or weakening outside those types was checked. [#141843] [#925607] [#925618]
+- **`R2.H1` — the gap distribution of the squarefree numbers exists** — is the
+  statement most other problems will want, and it is stated cleanly for each fixed
+  `k` with no reference to `α`. Anything about the local statistics of squarefree
+  numbers (gap frequencies, pair correlations, the proportion of gaps equal to 1)
+  should start from it.
+- **`R2.H2`'s prime-square-witness dichotomy** is the transferable idea: a long gap in
+  a sieved sequence is certified by a single large modulus, and the uncertified gaps
+  carry negligible weight even at exponent `7/2`. The same device applies to `k`-free
+  numbers for any `k ≥ 2` and to other sieved sequences with a bounded-density
+  obstruction set.
+- **The open part, and it is genuinely open**: the exponent range. The limit is
+  *conjectured* to exist for all `α` (equivalently, all moments of the gap
+  distribution are finite and converge), and `α > 3` is not known — Hooley's bound
+  stops at 3, and nothing in this tree reaches past it. An LTS statement for
+  `α ≤ 4`, or for all `α > 0`, would be a well-posed open problem with this tree as
+  its base: `R2.H1` reused verbatim, `R2.H2` replaced by a higher-moment analogue,
+  which is precisely where the difficulty lies (it needs stronger control on the
+  distribution of `p²`-divisible intervals than the current sieve gives).
+- Also absent and worth stating: the **explicit constant** `β` as a function of `α`.
+  The formal statement leaves it existential; Hooley's proof yields a formula, and
+  identifying it would be a self-contained formalization task.
+- `s`, `A x` and the enumeration conventions are upstream definitions whose bodies
+  were not read in this session; `A x` is used throughout as the index set of gaps
+  with `s n ≤ x`, consistent with every hypothesis above, but confirm that against
+  `FormalConjectures/ErdosProblems/145.lean` before quoting the normalization.
 
 ## Verification
 
-Checked 2026-12-16 (UTC) against wiki pinned index `a4dd6cb7e783da36c1a3be2525340f801de56071` and upstream `main` `17bd38fc3d48deba790b21fa3265f4088ec9af46`. No standalone statement path exists; exact pinned reduction target path `reductions/Erdos145.erdos_145.variants.le_three.R1.lean` lines 69–142 for [`OMA.R_Erdos145_erdos_145_variants_le_three_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos145.erdos_145.variants.le_three.R1.lean#L69-L142), accepted result path `proofs/Erdos145.erdos_145.variants.le_three.lean` lines 6691–6692, and reduction files `reductions/Erdos145.erdos_145.variants.le_three.R1.lean`, `reductions/Erdos145.erdos_145.variants.le_three.R2.lean`. Pinned Git blobs: `proofs/Erdos145.erdos_145.variants.le_three.R1.H1.lean` sha1 `23b6ad09a677c80123e18c3afcf406b1329b0ba7` (sha256 `79e4e495f792a04cd97a78a483b3f4a62ab59dd9858ec07c87b4342a7c0d531d`); `proofs/Erdos145.erdos_145.variants.le_three.R1.H2.lean` sha1 `c3389fe27eb47894cc78740d7d6453e21acc4e6a` (sha256 `b4ca3032224d9674fdaeaae07ecc70d18b184a612b5ec24614dcebc5e95a4b7a`); `proofs/Erdos145.erdos_145.variants.le_three.R2.H1.lean` sha1 `69de737e182c593f66ad7484a24e7d88f82daba9` (sha256 `261e001c100d2b059ad89e1ed3df59f13f8f5639ca26e32e00eec90d0a75268c`); `proofs/Erdos145.erdos_145.variants.le_three.R2.H2.lean` sha1 `277fd4a9cc8c0c70ce20e9e034d75ecaea37764d` (sha256 `4cb915004505928e2922e7c3b14979bbbf4590f2fb292a15c48621307c4934e2`); `proofs/Erdos145.erdos_145.variants.le_three.lean` sha1 `2cc20e59f6cb101128628b2f42ed2d7f0bbd6956` (sha256 `636919b58d168f68291ecc256e996705e6c3491a7a68ae8f748ada23640159ec`); `reductions/Erdos145.erdos_145.variants.le_three.R1.lean` sha1 `68f97846847d1079af77c07136ba8719b04c84e9` (sha256 `26ae324fe127d428b250727e41297212fa826f5f5228843abd79513ec9eaf553`); `reductions/Erdos145.erdos_145.variants.le_three.R2.lean` sha1 `812cca7b6a0482d045ea573208dedacefba4a61d` (sha256 `96c0cf5656743c17ab6e719d493efb2d00fbc69f6f22934dd548c67ac0ccfe7a`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `17bd38fc3d48deba790b21fa3265f4088ec9af46`. The statement, reduction and proof files were parsed and reviewed, root and result types and polarity/statuses were matched to the source, citations were matched to live declaration records, and the frontier/leaf data were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#141843] [#925607] [#925618]
+Checked 2026-12-24 against LTS Wiki index commit
+`e4c44277e4b78c5dd82c9318493a8994fb840871` (index built 2026-12-24T07:01Z); this
+problem's declaration URLs are pinned at LTS source commit
+`e08a26b91b95b3f921c756ced630bcf49e28a055`. The upstream statement is at
+formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`,
+`FormalConjectures/ErdosProblems/145.lean` line 72, as recorded by the index.
+Evidence: `GET /api/problem/Erdos145.erdos_145.variants.le_three`
+(7 files, 146 declarations, `open 0 / solved 4`, closed),
+`GET /api/problem/…/decls` (the four hypothesis signatures, docstrings and line
+ranges quoted above, including the `R2.H2` weight and `large` predicate),
+`GET /api/frontier/…` (`settled: true`, no leaves),
+`GET /api/failures?target=…` (none). The identification of `s` with the enumeration
+of squarefree numbers rests on the problem statement's reference to Hooley and on the
+`R1.H2`/`R2.H2` docstrings ("squarefree gaps", prime-square witnesses), not on reading
+the definition. No Lean checkout in this session: nothing was recompiled and no
+`oma.sh check` was run.
