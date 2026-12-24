@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**51,121 accepted directly · 2,547 imported · 53,668 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**51,124 accepted directly · 2,547 imported · 53,671 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -15217,6 +15217,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-311812`](dossiers/mo-311812.md) | Accepted | 2026-12-13T07:02:56.256Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-311812) |
 | [`mo-311820`](dossiers/mo-311820.md) | Accepted | 2026-12-23T15:35:22.210Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-311820) |
 | [`mo-311826`](dossiers/mo-311826.md) | Accepted | 2026-12-13T07:03:04.623Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-311826) |
+| [`mo-311837`](dossiers/mo-311837.md) | Accepted | 2026-12-24T02:04:04.828Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-311837) |
 | [`mo-311838`](dossiers/mo-311838.md) | Accepted | 2026-12-13T07:05:09.441Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-311838) |
 | [`mo-311851`](dossiers/mo-311851.md) | Accepted | 2026-12-13T07:05:16.237Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-311851) |
 | [`mo-311875`](dossiers/mo-311875.md) | Accepted | 2026-12-13T07:05:22.110Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-311875) |
@@ -15264,6 +15265,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-312462`](dossiers/mo-312462.md) | Accepted | 2026-12-13T07:10:53.462Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-312462) |
 | [`mo-312483`](dossiers/mo-312483.md) | Accepted | 2026-12-13T07:11:02.175Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-312483) |
 | [`mo-312486`](dossiers/mo-312486.md) | Accepted | 2026-12-13T07:11:10.616Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-312486) |
+| [`mo-312514`](dossiers/mo-312514.md) | Accepted | 2026-12-24T02:04:31.113Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-312514) |
 | [`mo-312554`](dossiers/mo-312554.md) | Accepted | 2026-12-16T19:27:27.767Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-312554) |
 | [`mo-312560`](dossiers/mo-312560.md) | Accepted | 2026-12-23T23:48:33.217Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-312560) |
 | [`mo-312603`](dossiers/mo-312603.md) | Accepted | 2026-12-13T07:11:26.870Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-312603) |
@@ -15309,6 +15311,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-313306`](dossiers/mo-313306.md) | Accepted | 2026-12-13T07:17:15.839Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-313306) |
 | [`mo-313322`](dossiers/mo-313322.md) | Accepted | 2026-12-13T07:17:24.748Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-313322) |
 | [`mo-313333`](dossiers/mo-313333.md) | Accepted | 2026-12-13T07:17:33.915Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-313333) |
+| [`mo-313338`](dossiers/mo-313338.md) | Accepted | 2026-12-24T02:04:48.254Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-313338) |
 | [`mo-313368`](dossiers/mo-313368.md) | Accepted | 2026-12-13T07:17:45.985Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-313368) |
 | [`mo-313369`](dossiers/mo-313369.md) | Accepted | 2026-12-13T07:17:54.382Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-313369) |
 | [`mo-313378`](dossiers/mo-313378.md) | Accepted | 2026-12-13T07:18:02.765Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-313378) |
