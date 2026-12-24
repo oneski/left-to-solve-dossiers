@@ -2,4 +2,4 @@
 
 **0 dossiers awaiting an initial audit.**
 
-This list covers repository dossiers absent from [WIKI-SUBMISSIONS.md](WIKI-SUBMISSIONS.md), [needs-updates.md](needs-updates.md), and [needs-reaudit.md](needs-reaudit.md).
+Dossiers already checked against current wiki entries by other publishers need no initial audit. For unreviewed dossiers, this list covers entries absent from [WIKI-SUBMISSIONS.md](WIKI-SUBMISSIONS.md), [needs-updates.md](needs-updates.md), and [needs-reaudit.md](needs-reaudit.md).

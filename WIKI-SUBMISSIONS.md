@@ -4,7 +4,7 @@
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
-On December 21, 2026, we checked the former Ready queue against the public wiki. For each import we verified the problem ID, the wiki's import credit, the cited revision and file path, and the Git file at that revision. The wiki adapted the Markdown. The source link identifies the original draft. See [Needs updates](needs-updates.md) for entries without a submission from this repository.
+On December 21, 2026, we checked the former Ready queue against the public wiki. For each import we verified the problem ID, the wiki's import credit, the cited revision and file path, and the Git file at that revision. The wiki adapted the Markdown. The source link identifies the original draft. See [Needs updates](needs-updates.md) for drafts with missing or stale wiki dossiers. Current dossiers by other publishers are excluded from both the queue and our submitted total.
 
 | Dossier | Status | Last attempt or import (UTC) | Evidence or next step |
 | --- | --- | --- | --- |
