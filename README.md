@@ -1,11 +1,11 @@
 # left-to-solve-dossiers
 
 
-**54,416 dossiers out of 55,022 · 98.9% coverage** · [Browse the collection](dossiers/)
+**54,441 dossiers out of 55,022 · 98.9% coverage** · [Browse the collection](dossiers/)
 
-**54,071 submitted out of 54,416 repo dossiers · 99.4%** · [Wiki submission status](WIKI-SUBMISSIONS.md)
+**54,096 submitted out of 54,441 repo dossiers · 99.4%** · [Wiki submission status](WIKI-SUBMISSIONS.md)
 
-The submitted total includes 51,524 direct submissions and 2,547 site-admin imports. The other 345 drafts are in [Needs updates](needs-updates.md).
+The submitted total includes 51,549 direct submissions and 2,547 site-admin imports. The other 345 drafts are in [Needs updates](needs-updates.md).
 
 On December 21, 2026, the [wiki task list](https://wiki.lefttosolve.com/api/tasks?state=missing) showed 1,615 missing dossiers. Seven have drafts in this repository and 1,608 have no local file. Another 55 problems have a wiki dossier but no local file.
 
