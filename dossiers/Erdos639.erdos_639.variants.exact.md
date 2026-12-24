@@ -1,33 +1,79 @@
-# Erdős 639: the exact maximum number of uncovered edges
+# Erdős Problem 639, exact value: the maximum number of uncovered edges
 
-**Left to Solve ID** `Erdos639.erdos_639.variants.exact` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos639.erdos_639.variants.exact) · [Pinned accepted work](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/Erdos639.erdos_639.variants.exact.lean#L596-L621)
+**Left to Solve ID** `Erdos639.erdos_639.variants.exact`
 
-The maximum, over two-colourings of the complete graph on $n$ vertices, of the number of uncovered edges is $\\binom n2$ for $n\\le5$, $10$ for $n=6$, and $\\lfloor n^2/4\\rfloor$ for $n\\ge7$, with attainment in each case; the statement is `IsGreatest`. [#183426]
+For a 2-colouring `C` of the edges of `K_n` (equivalently a map
+`Sym2 (Fin n) → Fin 2`), `uncoveredEdges C` is the set of edges not covered in
+the sense of Erdős 639. Keevash and Sudakov determined the maximum of
+`|uncoveredEdges C|` exactly: `C(n,2)` for `n ≤ 5`, `10` for `n = 6`, and
+`⌊n²/4⌋` for `n ≥ 7`. The Lean target states this as `IsGreatest`, so it asserts
+both the upper bound and its attainment.
+
+- Lean statement:
+  ```lean
+  theorem erdos_639.variants.exact :
+      ∀ n : ℕ, IsGreatest
+        (Set.range fun C : Sym2 (Fin n) → Fin 2 => (uncoveredEdges C).ncard)
+        (if n ≤ 5 then n.choose 2 else if n = 6 then 10 else n ^ 2 / 4)
+  ```
+  ([upstream `FormalConjectures/ErdosProblems/639.lean:81`](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/639.lean#L81))
+- Wiki problem page: <https://wiki.lefttosolve.com/problem/Erdos639.erdos_639.variants.exact>
 
 ## Reduction and accepted work
 
-Settled through reductions. The accepted root declaration `OMA.solution` (proved) in [`proofs/Erdos639.erdos_639.variants.exact.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/Erdos639.erdos_639.variants.exact.lean) rests on the reduction chain below; every reduction hypothesis is `solved` and its `main` is `proved`, so the chain closes the goal with no open leaf.
+**Closed on Left to Solve**: settled, not disproved, `open 0 / solved 5` over 165
+declarations in 8 files. Two orthogonal decompositions of the same target exist,
+and both are fully discharged.
 
-- Accepted proof [`proofs/Erdos639.erdos_639.variants.exact.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/Erdos639.erdos_639.variants.exact.lean): `OMA.solution` is proved [#183426].
-- Reduction [`reductions/Erdos639.erdos_639.variants.exact.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/Erdos639.erdos_639.variants.exact.R1.lean): `OMA.R_Erdos639_erdos_639_variants_exact_R1.main` is proved [#2510201]; 2 hypothesis all solved.
-- Reduction [`reductions/Erdos639.erdos_639.variants.exact.R2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/Erdos639.erdos_639.variants.exact.R2.lean): `OMA.R_Erdos639_erdos_639_variants_exact_R2.main` is proved [#2510205]; 3 hypothesis, 1 still open.
-
-The accepted top-level proof [`proofs/Erdos639.erdos_639.variants.exact.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/Erdos639.erdos_639.variants.exact.lean) supplies `OMA.solution` and no indexed hypothesis remains open [#183426].
-
-The reduction splits the attainment `H1` and the extremal bound `H2` in one file, and the three regimes `H1`–`H3` in another. The proof files supply the $C_5$ colouring `c5Color` and the balanced bipartite colouring `bipColor` with `bipColor_mk`, together with the core bounds `apex_color`, `four_core_bound_oriented` and `two_triangles_six`.
+- `R1` splits along the `IsGreatest` conjunction
+  ([`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos639.erdos_639.variants.exact.R1.lean#L29-L34)):
+  `H1` is attainment — the recorded value lies in the range, i.e. some colouring
+  achieves it
+  ([L19–L22](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos639.erdos_639.variants.exact.R1.lean#L19-L22)) —
+  and `H2` is the extremal bound, `(uncoveredEdges C).ncard ≤ …` for every `C`
+  ([L25–L27](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos639.erdos_639.variants.exact.R1.lean#L25-L27)).
+  Each is proved in its own file (`proofs/…R1.H1.lean`, `proofs/…R1.H2.lean`).
+- `R2` splits along the three regimes instead
+  ([`R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos639.erdos_639.variants.exact.R2.lean#L32-L49)):
+  `H1` for `n ≤ 5` (value `C(n,2)`), `H2` the exceptional `n = 6` (value 10),
+  `H3` the general regime `n ≥ 7` (value `⌊n²/4⌋`), each as its own `IsGreatest`
+  claim. This is the decomposition to read first, because it makes the case
+  structure of Keevash–Sudakov Theorem 1.1 explicit; the `n = 6` branch is a
+  single finite statement over `Sym2 (Fin 6)`.
+- The root also has a direct proof,
+  [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/proofs/Erdos639.erdos_639.variants.exact.lean#L596-L621).
 
 ## Remaining Lean goal
 
-None. The exact root proposition is settled [#183426].
-
-```lean
-theorem erdos_639.variants.exact : ∀ n : ℕ, IsGreatest (Set.range fun C : Sym2 (Fin n) → Fin 2 => (uncoveredEdges C).ncard) (if n ≤ 5 then n.choose 2 else if n = 6 then 10 else n ^ 2 / 4)
-``` Auxiliary reduction hypotheses that the wiki still lists open (not needed by the accepted root proof): [`OMA.R_Erdos639_erdos_639_variants_exact_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/Erdos639.erdos_639.variants.exact.R2.lean#L19-L21) [#2510202].
+None. `GET /api/frontier/Erdos639.erdos_639.variants.exact` returns
+`settled: true`, `openNeeded: 0`, no leaves, and
+`progress: {open: 0, solved: 5, closed: true}`; the problem has no open
+declaration in the index.
 
 ## Proof lead
 
-One auxiliary hypothesis is still open in the R1 branch while the root is settled through the R2 regime split. A concrete next step is to close that auxiliary attainment leaf by reusing `bipColor` at $n\\ge7$, which would make both reduction branches complete. [#183426]
+- The reusable pieces are structural rather than deep: `R1`'s split of
+  `IsGreatest` into attainment plus bound, and `R2`'s split into small/exceptional/
+  general regimes, are the two decompositions any other exact-extremal-value
+  problem in this corpus should start from. `R2.H2` shows the preferred shape for
+  a single exceptional size — a standalone `IsGreatest` over `Fin 6` rather than a
+  case inside a universally quantified statement, which keeps the finite search
+  isolated.
+- For new work, the natural target is the construction side in higher
+  uniformity or more colours: the `⌊n²/4⌋` extremal colouring is a balanced
+  complete bipartite pattern, and no variant for `r ≥ 3` colours appears in this
+  problem's tree. Formalizing the `r`-colour analogue would reuse `R1.H1`'s
+  attainment technique directly (exhibit the colouring, compute `ncard`) while
+  the bound side needs a new argument.
+- Do not claim this problem; it is closed twice over.
 
 ## Verification
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`, served brief revision `990ca035d0caa5383218a5eefe5b1421950d6398`. Pinned Git blobs (7 file(s), all byte-identical at upstream `main` `3b53d2675c2a1a1dfaf61a293686c16c0a6699c6` by tree metadata): proofs/Erdos639.erdos_639.variants.exact.lean sha1 `754a1cc4104428bd6ccec8ca5a02f3a9548f6b19` (sha256 `9aee0277ea7b5ff6018e4c5cfbc5c6ab5393caaf164aa7ec43f089a6d20206b2`), proofs/Erdos639.erdos_639.variants.exact.R1.H1.lean sha1 `3de50454b81ab981c048011f203e832f62cfbe7b` (sha256 `fe62bd32b9a4d5f055c350b10e46bd16bc09075a4c030a9000c5475a9a3a9889`), proofs/Erdos639.erdos_639.variants.exact.R1.H2.lean sha1 `dbce6897d8b853ce0c4297f8150a01d456bdf02a` (sha256 `33dc2d647e0a87dcff2e67535026b25a52cf86895043e66299cb663692b58b5f`), proofs/Erdos639.erdos_639.variants.exact.R2.H2.lean sha1 `8fdced3fc81950ca21c519d6825e91985a6f5c53` (sha256 `273bf0857115bfae8b5139ab42a3b7cfb9a4ca26693eb69789b859390f75d106`), proofs/Erdos639.erdos_639.variants.exact.R2.H3.lean sha1 `62ada0180df3e756d8fe7710be1cd5cb9c78d34b` (sha256 `e90a347bbc5f889aaab7305430b3e28ab91053b3aa38d0ebea8c06fc2a128159`) and 2 more recorded in the audit. The brief statement, the accepted proof and every reduction declaration were read in full; brief, frontier and declaration records were checked live against a genuine public dossier 404. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked (skipped per instruction). [#183426]
+Checked 2026-12-24 against LTS Wiki index commit
+`e4c44277e4b78c5dd82c9318493a8994fb840871` (built 2026-12-24T07:01Z; upstream
+formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`).
+Evidence: `GET /api/problem/Erdos639.erdos_639.variants.exact` (8 files, 165
+declarations), `GET /api/frontier/…` (settled, no leaves),
+`GET /api/failures?target=…` (none recorded). No Lean checkout in this session;
+nothing was recompiled and no `oma.sh check` was run. Line references are the
+pinned GitHub ranges above.

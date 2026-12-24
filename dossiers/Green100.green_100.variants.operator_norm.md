@@ -1,35 +1,91 @@
-# Ben Green's Open Problem 100 — operator norm
+# Ben Green's Open Problem 100, operator-norm variant: not every group is operator-norm matricially approximable
 
 **Left to Solve ID** `Green100.green_100.variants.operator_norm`
 
-Suppose that $G$ is a group. Is the following true? For every finite set $A \subset G$ containing the identity $e_G$ and for every $\varepsilon > 0$, there is some unitary group $U(n)$ and a map $\phi : A \to U(n)$ such that $\phi(e_G) = I_n$, such that $\phi$ is an 'approximate homomorphism' in the sense that $\/\phi(a_1 a_2) - \phi(a_1)\phi(a_2)\/ < \varepsilon$ for all $a_1, a_2 \in A$ such that $a_1 a_2 \in A$, whilst $\phi$ is 'nontrivial' in the sense that $\/\phi(a) - I_n\/ \ge 1$ for all $a \in A$, The exact root is recorded as settled in the live frontier; The root proposition is proved by the recorded reduction tree and proof statuses described below. [#1295282] [#959161] [#959151] [#959147] [#959155] [#959165]
+Green asks whether every group `G` is approximable by unitary matrices in the
+following sense: for every finite `A ⊆ G` with `e_G ∈ A` and every `ε > 0` there
+are `n` and `φ : A → U(n)` with `φ(e_G) = I_n`,
+`‖φ(a₁a₂) − φ(a₁)φ(a₂)‖ < ε` on `A × A`, and `φ(a)` far from the identity for
+`a ≠ e_G`. With the *operator norm* this is the question of operator-norm
+(matricial / MF-type) approximation, and the Lean target is its **negation**:
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Green100.green_100.variants.operator_norm) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Green100.green_100.variants.operator_norm.R1.lean#L109-L134) [#959161]
+- Lean statement:
+  `theorem green_100.variants.operator_norm : ¬ ∀ (G : Type) [Group G], OperatorNormApprox G`
+  ([upstream `FormalConjectures/GreensOpenProblems/100.lean:180`](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/100.lean#L180))
+- Wiki problem page: <https://wiki.lefttosolve.com/problem/Green100.green_100.variants.operator_norm>
 
 ## Reduction and accepted work
 
-The pinned tree contains no standalone statement file; it has 5 reduction file(s) and 15 proof-tree file(s), and its target is `@Green100.green_100.variants.operator_norm`. The pinned reduction result [`OMA.R_Green100_green_100_variants_operator_norm_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Green100.green_100.variants.operator_norm.R1.lean#L109-L134) has live status `proved` and cites the target `@Green100.green_100.variants.operator_norm`; No standalone `statements/Green100.green_100.variants.operator_norm.lean` exists in the pinned tree. The root proposition is represented by its registered target name `@Green100.green_100.variants.operator_norm`; the pinned reduction result [`OMA.R_Green100_green_100_variants_operator_norm_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Green100.green_100.variants.operator_norm.R1.lean#L109-L134) has status `proved` and its source theorem type explicitly cites that target. Reduction file `reductions/Green100.green_100.variants.operator_norm.R1.H1.R1.H1.R1.lean` (809 lines, 10 parsed declarations) is registered as [`R_Green100_green_100_variants_operator_norm_R1_H1_R1_H1_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Green100.green_100.variants.operator_norm.R1.H1.R1.H1.R1.lean#L624-L807) (id [#959147]); no open premises; 2 solved premise(s). Reduction file `reductions/Green100.green_100.variants.operator_norm.R1.H1.R1.lean` (50 lines, 4 parsed declarations) is registered as [`R_Green100_green_100_variants_operator_norm_R1_H1_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Green100.green_100.variants.operator_norm.R1.H1.R1.lean#L31-L47) (id [#959151]); no open premises; 3 solved premise(s). Reduction file `reductions/Green100.green_100.variants.operator_norm.R1.H3.R1.lean` (53 lines, 4 parsed declarations) is registered as [`R_Green100_green_100_variants_operator_norm_R1_H3_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Green100.green_100.variants.operator_norm.R1.H3.R1.lean#L42-L51) (id [#959155]); no open premises; 3 solved premise(s). Reduction file `reductions/Green100.green_100.variants.operator_norm.R1.lean` (137 lines, 6 parsed declarations) is registered as [`R_Green100_green_100_variants_operator_norm_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Green100.green_100.variants.operator_norm.R1.lean#L109-L134) (id [#959161]); no open premises; 3 solved premise(s). Reduction file `reductions/Green100.green_100.variants.operator_norm.R2.lean` (70 lines, 4 parsed declarations) is registered as [`R_Green100_green_100_variants_operator_norm_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Green100.green_100.variants.operator_norm.R2.lean#L50-L68) (id [#959165]); no open premises; 3 solved premise(s). Proof-tree files: `proofs/Green100.green_100.variants.operator_norm.lean` (4891 lines, registered `OMA.solution` (id [#1295282], status `proved`), 16 proved lemma occurrence(s)); 14 further auxiliary hypothesis proof files recorded in the batch audit. The accepted proof file `proofs/Green100.green_100.variants.operator_norm.lean` has 4891 lines and 226 parsed declarations; its closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Green100.green_100.variants.operator_norm.lean#L4889-L4891) occupies lines 4889–4891. Source landmarks invoked there include [`OMA.R_Green100_green_100_variants_operator_norm_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Green100.green_100.variants.operator_norm.lean#L55), [`Green100R2H1.Triangle.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Green100.green_100.variants.operator_norm.lean#L958), [`green100CompressionWitnessProof`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Green100.green_100.variants.operator_norm.lean#L974), [`green100HilbertSchmidtTransportProof`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Green100.green_100.variants.operator_norm.lean#L3059). The proof file documentation records: “Combined operator-norm obstruction for Green's problem 100, assembled from the merged compression witness, Hilbert–Schmidt transport, and spectral-corner amplification proofs. Credits to the original child-proof authors.”. [#1295282] [#959161] [#959151] [#959147] [#959155] [#959165]
+**Closed on Left to Solve**: settled, not disproved, `open 0 / solved 14` over 269
+declarations in 20 files. Since the target is a negation, closing it means a
+counterexample group was constructed in Lean.
 
-The live frontier reports `settled=true`, `reduced=true`, `disproved=false`, `openNeeded=0`, `0` frontier leaf/leaves, and `progress=open:0, solved:14, closed:true`. A reduction node derives its target from hypotheses and never proves the target by itself. [#1295282] [#959161] [#959151] [#959147] [#959155] [#959165]
+[`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green100.green_100.variants.operator_norm.R1.lean#L109-L134)
+takes three hypotheses:
+
+- `R1.H1` — existence of a countable group `G` with a finitely generated subgroup
+  `Γ` whose isometric Hilbert-space representations have a cohomological rigidity
+  property (the statement quantifies over `ρ : Γ →* (E ≃ₗᵢ[ℂ] E)` and cocycles
+  `c : Γ → E`)
+  ([L67–L71](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green100.green_100.variants.operator_norm.R1.lean#L67-L71));
+- `R1.H2` — a transfer step through a countable `G`-set and a quotient
+  `r : G →* W`
+  ([L75–L91](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green100.green_100.variants.operator_norm.R1.lean#L75-L91));
+- `R1.H3` — the obstruction: such rigidity contradicts operator-norm
+  approximability
+  ([L95–L107](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green100.green_100.variants.operator_norm.R1.lean#L95-L107)),
+  reduced further in `R1.H3.R1`.
+
+The construction lives under `R1.H1`
+([`R1.H1.R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green100.green_100.variants.operator_norm.R1.H1.R1.lean#L31-L47)):
+
+- `H1` is the affine lattice of Eckhardt's Example 3.2 —
+  `Multiplicative (Fin 3 → ℤ) ⋊ L` with `L` acting through `SL₃(ℤ)`, finitely
+  generated ([L10–L15](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green100.green_100.variants.operator_norm.R1.H1.R1.lean#L10-L15));
+- `H2` embeds any countable group with a proper self-embedding into a countable
+  group where that embedding becomes a contracting conjugation — an ascending HNN
+  extension ([L19–L23](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green100.green_100.variants.operator_norm.R1.H1.R1.lean#L19-L23));
+- `H3` supplies the proper self-embedding by doubling the translation coordinates
+  ([L27–L29](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green100.green_100.variants.operator_norm.R1.H1.R1.lean#L27-L29)).
+
+Beneath that, `R1.H1.R1.H1.R1` handles the concrete group theory: a uniform bound
+on the number of elementary transvections needed to write any element of
+`SL₃(ℤ)`, and the `SL₂(ℤ)`-action bookkeeping. A second root reduction `R2` and a
+direct proof (`proofs/Green100.green_100.variants.operator_norm.lean`) both exist.
 
 ## Remaining Lean goal
 
-No open leaf is required on the accepted route: `settled=true`, `openNeeded=0`, `leaves=[]`, `progress=open:0, solved:14, closed:true`, and the root is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Green100.green_100.variants.operator_norm.lean#L4889-L4891).
-
-
-```lean
-theorem green_100.variants.operator_norm :
-    ¬ ∀ (G : Type) [Group G], OperatorNormApprox G
-```
-
-The formal root signature features universal quantification, and negation. The pinned reduction result [`OMA.R_Green100_green_100_variants_operator_norm_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Green100.green_100.variants.operator_norm.R1.lean#L109-L134) has recorded signature `H1 → H2 → H3 → type_of% @Green100.green_100.variants.operator_norm`, which matches its pinned source theorem type exactly after whitespace normalization and cites `@Green100.green_100.variants.operator_norm`; the brief title and Lean metadata are complete, so the root is taken from that actual pinned declaration record and the live brief rather than inferred. [#1295282] [#959161] [#959151] [#959147] [#959155] [#959165]
+None. `GET /api/frontier/Green100.green_100.variants.operator_norm` returns
+`settled: true`, `openNeeded: 0`, empty `leaves`, and
+`progress: {open: 0, solved: 14, closed: true}`; no open declarations remain.
 
 ## Proof lead
 
-No proof work remains for the literal root: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Green100.green_100.variants.operator_norm.lean#L4889-L4891). For reuse, inspect the reduction node [`OMA.R_Green100_green_100_variants_operator_norm_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Green100.green_100.variants.operator_norm.R1.lean#L109-L134) and the accepted closing theorem; match their binders and definitions before adapting them to a nearby target. This is conditional reuse guidance, not a new proof. [#1295282] [#959161] [#959151] [#959147] [#959155] [#959165]
-
-The formal scope is exactly the Lean declarations in the pinned tree (the pinned reduction/proof files listed above); no semantic strengthening or weakening outside those types was checked. [#1295282] [#959161] [#959151] [#959147] [#959155] [#959165]
+- The counterexample settles the operator-norm version only. The sibling variants
+  of Green 100 for other norms — in particular the Hilbert–Schmidt / normalized
+  trace-norm version, where the analogous question is about sofic or hyperlinear
+  approximation — are *not* settled by this work, and that is the honest next
+  target. The group built here (Eckhardt's affine lattice inside an ascending HNN
+  extension) is specifically designed against operator-norm approximation via
+  property-(T)-style cohomological rigidity, and that argument does not transfer
+  to the trace norm.
+- Reusable artefacts: the ascending-HNN packaging (`R1.H1.R1.H2`), stated for an
+  arbitrary countable group with a proper self-embedding, and the bounded
+  transvection decomposition for `SL₃(ℤ)` under `R1.H1.R1.H1.R1` — both are
+  general group theory and are the kind of lemma other LTS problems about
+  finitely generated matrix groups will need.
+- Anyone writing a related statement should copy the `OperatorNormApprox`
+  formulation's quantifier order from the upstream file rather than restating it;
+  the reductions here depend on the "far from identity" clause being uniform over
+  `A`.
 
 ## Verification
 
-Checked 2026-12-16 (UTC) against wiki pinned index `c808956a075f7791e1748f4bafeb57b167fd0934` and upstream `main` `d165c9183c34fe569fc94bc8c5b36318034c50a0`. No standalone statement path exists; exact pinned reduction target path `reductions/Green100.green_100.variants.operator_norm.R1.lean` lines 109–134 for [`OMA.R_Green100_green_100_variants_operator_norm_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Green100.green_100.variants.operator_norm.R1.lean#L109-L134), accepted result path `proofs/Green100.green_100.variants.operator_norm.lean` lines 4889–4891, and reduction files `reductions/Green100.green_100.variants.operator_norm.R1.H1.R1.H1.R1.lean`, `reductions/Green100.green_100.variants.operator_norm.R1.H1.R1.lean`, `reductions/Green100.green_100.variants.operator_norm.R1.H3.R1.lean`, `reductions/Green100.green_100.variants.operator_norm.R1.lean`, `reductions/Green100.green_100.variants.operator_norm.R2.lean`. Pinned Git blobs: `proofs/Green100.green_100.variants.operator_norm.R1.H1.R1.H1.R1.H1.lean` sha1 `86dae694f0f374ce9ad5c00de098386bd016ca94` (sha256 `55e63802b71ab4cbae4e19485ddddeb187ff1384d0cf29f4ff1ed96577187db8`); `proofs/Green100.green_100.variants.operator_norm.R1.H1.R1.H1.R1.H2.lean` sha1 `23487672bb1d32a0fd54fc4ba4f278325a86bac0` (sha256 `839d29a0b0c301dab63f8264eafdc0e59178eff10f4809941775831e9c04a10c`); `proofs/Green100.green_100.variants.operator_norm.R1.H1.R1.H1.lean` sha1 `7e611c3967cbeb4646f6159a062ea6041ef3efae` (sha256 `00fc61910712f703cb1a90799d082992eab5988af0b21792f33ada8576b19401`); `proofs/Green100.green_100.variants.operator_norm.R1.H1.R1.H2.lean` sha1 `c406c5f9bcc56762b1f495e152ef214955339dab` (sha256 `a4e63fd3464582b4fdf99919e1e21a64f18cf13e7b4cf9d32db7bad5b0b0b52d`); `proofs/Green100.green_100.variants.operator_norm.R1.H1.R1.H3.lean` sha1 `d2aaba218824eb22fd1596b0834de8b0a4f91da9` (sha256 `fcf46234bc4c8a25e58c331ab24c27e5d012de41e9be8dce1691b78ee5dc0327`); 15 further pinned files recorded in the batch audit; these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `d165c9183c34fe569fc94bc8c5b36318034c50a0`. The statement, reduction and proof files were parsed and reviewed, root and result types and polarity/statuses were matched to the source, citations were matched to live declaration records, and the frontier/leaf data were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#1295282] [#959161] [#959151] [#959147] [#959155] [#959165]
+Checked 2026-12-24 against LTS Wiki index commit
+`e4c44277e4b78c5dd82c9318493a8994fb840871` (built 2026-12-24T07:01Z; upstream
+formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`).
+Evidence: `GET /api/problem/Green100.green_100.variants.operator_norm` (20 files,
+269 declarations), `GET /api/frontier/…` (settled, no leaves),
+`GET /api/failures?target=…` (none recorded). No Lean checkout in this session;
+nothing was recompiled and no `oma.sh check` was run. Line references are the
+pinned GitHub ranges above.

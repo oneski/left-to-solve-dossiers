@@ -1,40 +1,80 @@
-# Cilleruelo, Luca and Baxter. — three palindromes
+# Ben Green's Open Problem 95, three-palindromes variant: every positive integer is a sum of three base-g palindromes for g ≥ 5
 
 **Left to Solve ID** `Green95.green_95.variants.three_palindromes`
 
-**Cilleruelo, Luca and Baxter.** Let $g \ge 5$. Then every positive integer is a sum of three base-$g$ palindromes [CLB18, Theorem 1.2]. Here $0$ counts as a palindrome, as in [CLB18], so this says that every positive integer is a sum of at most three positive palindromes. The exact root is recorded as settled in the live frontier; The root proposition is proved by the recorded reduction tree and proof statuses described below. [#233372] [#962459] [#962456] [#2343329]
+Cilleruelo, Luca and Baxter (Theorem 1.2) proved that for every base `g ≥ 5`,
+every positive integer is the sum of three base-`g` palindromes, where `0` counts
+as a palindrome — so the statement says "at most three positive palindromes".
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Green95.green_95.variants.three_palindromes) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Green95.green_95.variants.three_palindromes.R1.lean#L39-L43) [#962459]
+- Lean statement:
+  ```lean
+  theorem green_95.variants.three_palindromes :
+      ∀ g : ℕ, 5 ≤ g → ∀ n : ℕ, 0 < n →
+        ∃ p q r, IsPalindrome g p ∧ IsPalindrome g q ∧ IsPalindrome g r ∧ p + q + r = n
+  ```
+  ([upstream `FormalConjectures/GreensOpenProblems/95.lean:102`](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/95.lean#L102))
+- Wiki problem page: <https://wiki.lefttosolve.com/problem/Green95.green_95.variants.three_palindromes>
 
 ## Reduction and accepted work
 
-The pinned tree contains no standalone statement file; it has 3 reduction file(s) and 7 proof-tree file(s), and its target is `@Green95.green_95.variants.three_palindromes`. The pinned reduction result [`OMA.R_Green95_green_95_variants_three_palindromes_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Green95.green_95.variants.three_palindromes.R1.lean#L39-L43) has live status `proved` and cites the target `@Green95.green_95.variants.three_palindromes`; No standalone `statements/Green95.green_95.variants.three_palindromes.lean` exists in the pinned tree. The root proposition is represented by its registered target name `@Green95.green_95.variants.three_palindromes`; the pinned reduction result [`OMA.R_Green95_green_95_variants_three_palindromes_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Green95.green_95.variants.three_palindromes.R1.lean#L39-L43) has status `proved` and its source theorem type explicitly cites that target. Reduction file `reductions/Green95.green_95.variants.three_palindromes.R1.H2.R1.lean` (171 lines, 12 parsed declarations) is registered as [`OMA.R_Green95_green_95_variants_three_palindromes_R1_H2_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Green95.green_95.variants.three_palindromes.R1.H2.R1.lean#L164-L170) (id [#962456], status `proved`). Its derivation premises are none listed. Its `main` declaration has source type `H1 → H2 → OMA.R_Green95_green_95_variants_three_palindromes_R1.H2`. Module documentation records: “The short expansions follow Cilleruelo, Luca and Baxter, Lemmas 4.2–4.4. Through three digits, record the exceptions to the two-palindrome construction. One more outer pair of digits then suffices through four digits.”. Reduction file `reductions/Green95.green_95.variants.three_palindromes.R1.H2.R2.lean` (38 lines, 4 parsed declarations) is registered as [`OMA.R_Green95_green_95_variants_three_palindromes_R1_H2_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Green95.green_95.variants.three_palindromes.R1.H2.R2.lean#L30-L36) (id [#2343329], status `proved`). Its derivation premises are [`OMA.R_Green95_green_95_variants_three_palindromes_R1_H2_R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Green95.green_95.variants.three_palindromes.R1.H2.R2.lean#L26-L28) (id [#2343328], status `open`). Its `main` declaration has source type `H1 → H2 → H3 → OMA.R_Green95_green_95_variants_three_palindromes_R1.H2`. Module documentation records: “Soft split of the induction step by the size of n relative to the base g. This is sibling reduction R2; R1.H2.R1 stays on main unchanged.”. Reduction file `reductions/Green95.green_95.variants.three_palindromes.R1.lean` (45 lines, 3 parsed declarations) is registered as [`OMA.R_Green95_green_95_variants_three_palindromes_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Green95.green_95.variants.three_palindromes.R1.lean#L39-L43) (id [#962459], status `proved`). Its derivation premises are none listed. Its `main` declaration has source type `H1 → H2 → type_of% @Green95.green_95.variants.three_palindromes`. Module documentation records: “# Every positive integer is a sum of three base-g palindromes, split at the single-digit range The theorem of Cilleruelo, Luca and Baxter is proved by strong induction on the number of base-g digits of n, feeding a base case into a digit-by-digit construction.”. Proof-tree files: `proofs/Green95.green_95.variants.three_palindromes.R1.H1.lean` (17 lines, auxiliary hypothesis proof file); `proofs/Green95.green_95.variants.three_palindromes.R1.H2.R1.H1.lean` (691 lines, auxiliary hypothesis proof file); `proofs/Green95.green_95.variants.three_palindromes.R1.H2.R1.H2.lean` (555 lines, auxiliary hypothesis proof file, 2 proved lemma occurrence(s)); `proofs/Green95.green_95.variants.three_palindromes.R1.H2.R2.H1.lean` (42 lines, auxiliary hypothesis proof file); `proofs/Green95.green_95.variants.three_palindromes.R1.H2.R2.H2.lean` (42 lines, auxiliary hypothesis proof file); `proofs/Green95.green_95.variants.three_palindromes.R1.H2.lean` (1301 lines, auxiliary hypothesis proof file, 2 proved lemma occurrence(s)); `proofs/Green95.green_95.variants.three_palindromes.lean` (1333 lines, registered `OMA.solution` (id [#233372], status `proved`), 2 proved lemma occurrence(s)). The accepted proof file `proofs/Green95.green_95.variants.three_palindromes.lean` has 1333 lines and 120 parsed declarations; its closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Green95.green_95.variants.three_palindromes.lean#L1332-L1333) occupies lines 1332–1333. Source landmarks invoked there include [`OMA.R_Green95_green_95_variants_three_palindromes_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Green95.green_95.variants.three_palindromes.lean#L20), [`h1_proof`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Green95.green_95.variants.three_palindromes.lean#L28), [`OMA.R_Green95_green_95_variants_three_palindromes_R1_H2_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Green95.green_95.variants.three_palindromes.lean#L196), [`h2_proof`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Green95.green_95.variants.three_palindromes.lean#L1329). The proof file documentation records: “# Every positive integer is a sum of three base-g palindromes (Cilleruelo, Luca, Baxter)”. [#233372] [#962459] [#962456] [#2343329]
+**Closed on Left to Solve**: settled, not disproved, `openNeeded: 0`,
+`progress: {open: 1, solved: 6, closed: true}` over 145 declarations in 10 files.
 
-The live frontier reports `settled=true`, `reduced=true`, `disproved=false`, `openNeeded=0`, `0` frontier leaf/leaves, and `progress=open:1, solved:6, closed:true`. A reduction node derives its target from hypotheses and never proves the target by itself. [#233372] [#962459] [#962456] [#2343329]
+[`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green95.green_95.variants.three_palindromes.R1.lean#L39-L43)
+splits at the base: `H1` is the single-digit range `0 < n < g`, where every `n` is
+itself a palindrome
+([L30–L32](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green95.green_95.variants.three_palindromes.R1.lean#L30-L32)),
+and `H2` is everything from `g` upwards
+([L35–L37](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green95.green_95.variants.three_palindromes.R1.lean#L35-L37)).
+`H2` has **two** independent further reductions, which is the useful part of this
+tree:
+
+- `R1.H2.R1` cuts by powers of the base: `g⁴ ≤ n < g⁶` and `n ≥ g⁶`
+  ([L158–L162](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green95.green_95.variants.three_palindromes.R1.H2.R1.lean#L158-L162)),
+  mirroring the paper's split between the finitely many short cases and the
+  general digit-by-digit construction;
+- `R1.H2.R2` cuts by small multiples of the base instead: `g ≤ n < 2g`,
+  `2g ≤ n < 4g`, and `n ≥ 4g`
+  ([L16–L28](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green95.green_95.variants.three_palindromes.R1.H2.R2.lean#L16-L28)).
+
+The two small ranges of `R1.H2.R2` are solved; its large range `n ≥ 4g` is the one
+declaration still `open`. The root is closed by the `R1.H2.R1` route together with
+the direct proof
+(`proofs/Green95.green_95.variants.three_palindromes.lean`, with a companion
+`proofs/…R1.H2.lean` of the same length), so the open node is an alternative.
 
 ## Remaining Lean goal
 
-No open leaf is required on the accepted route: `settled=true`, `openNeeded=0`, `leaves=[]`, `progress=open:1, solved:6, closed:true`, and the root is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Green95.green_95.variants.three_palindromes.lean#L1332-L1333).
-
-The following open hypothesis declarations are still recorded in the brief; they are not open frontier leaves because the frontier has no needed leaves, and they must not be cited as proved:
-
-- [`OMA.R_Green95_green_95_variants_three_palindromes_R1_H2_R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Green95.green_95.variants.three_palindromes.R1.H2.R2.lean#L26-L28) (id [#2343328]) in `reductions/Green95.green_95.variants.three_palindromes.R1.H2.R2.lean` is recorded with status `open` (unused open premise of an alternative reduction, not needed on the accepted closed route). Its recorded type begins `Prop := ∀ g : ℕ, 5 ≤ g → ∀ n : ℕ, 4 * g ≤ n → ∃ p q r, IsPalindrome g p ∧ IsPalindrome g q ∧ IsPalindrome g r ∧ p + q + r = n`. Source doc: “Large range: n ≥ 4g.”.
-
-
-```lean
-theorem green_95.variants.three_palindromes :
-    ∀ g : ℕ, 5 ≤ g → ∀ n : ℕ, 0 < n →
-      ∃ p q r, IsPalindrome g p ∧ IsPalindrome g q ∧ IsPalindrome g r ∧ p + q + r = n
-```
-
-The formal root signature features universal quantification, existential quantification, implication, conjunction, non-strict inequality, strict inequality, and equality. The pinned reduction result [`OMA.R_Green95_green_95_variants_three_palindromes_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Green95.green_95.variants.three_palindromes.R1.lean#L39-L43) has recorded signature `H1 → H2 → type_of% @Green95.green_95.variants.three_palindromes`, which matches its pinned source theorem type exactly after whitespace normalization and cites `@Green95.green_95.variants.three_palindromes`; the brief title and Lean metadata are complete, so the root is taken from that actual pinned declaration record and the live brief rather than inferred. [#233372] [#962459] [#962456] [#2343329]
+None required. `GET /api/frontier/…` returns `settled: true`, `openNeeded: 0`, no
+leaves. The single open declaration is
+`OMA.R_Green95_green_95_variants_three_palindromes_R1_H2_R2.H3`
+([pinned](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Green95.green_95.variants.three_palindromes.R1.H2.R2.lean#L26-L28)),
+the `n ≥ 4g` case of the second decomposition — a restatement of essentially the
+whole theorem, not a residual lemma, so finishing it adds nothing.
 
 ## Proof lead
 
-No proof work remains for the literal root: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/proofs/Green95.green_95.variants.three_palindromes.lean#L1332-L1333). A concrete alternative next step for the still-open route is to target the recorded open declaration [`OMA.R_Green95_green_95_variants_three_palindromes_R1_H2_R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Green95.green_95.variants.three_palindromes.R1.H2.R2.lean#L26-L28) (id [#2343328], `reductions/Green95.green_95.variants.three_palindromes.R1.H2.R2.lean`); the frontier keeps the accepted root closed without it. Its source doc reads: “Large range: n ≥ 4g.”. Check its exact recorded type before formalizing a replacement lemma, and treat this as conditional guidance rather than a recorded proof. [#233372] [#962459] [#962456] [#2343329]
-
-The formal scope is exactly the Lean declarations in the pinned tree (the pinned reduction/proof files listed above); no semantic strengthening or weakening outside those types was checked. [#233372] [#962459] [#962456] [#2343329]
+- Do not claim this problem. The genuine open neighbours are the bases Cilleruelo–
+  Luca–Baxter leave out: `g = 2, 3, 4`, where three palindromes are known *not* to
+  suffice for all `n` in general and the correct number is larger (the literature
+  settles base 2 with four palindromes, by Rajasekaran, Shallit and Smith). A
+  variant for small bases is new work, and none of the leaves here transfer: every
+  solved step assumes `5 ≤ g` so that each digit can absorb a carry.
+- Reusable: the range decomposition pattern. `R1.H2.R1`'s split at `g⁴` and `g⁶` is
+  the shape to copy for any digit-construction argument — the short range is a
+  finite computation in `g`, the long range is the inductive construction. The
+  `R1.H2.R2` split by `2g, 4g` turned out to be the dead end, which is itself
+  worth knowing before re-deriving it.
+- If a quantitative variant is wanted, note that nothing here exposes an algorithm
+  or a bound on the palindromes' lengths; the statements are pure existence.
 
 ## Verification
 
-Checked 2026-12-16 (UTC) against wiki pinned index `3360c7e7a65e92b92666c4a756f54eaea3e24d8e` and upstream `main` `8c76cfe1dcb3be2894f4a158783c3d6110f37777`. No standalone statement path exists; exact pinned reduction target path `reductions/Green95.green_95.variants.three_palindromes.R1.lean` lines 39–43 for [`OMA.R_Green95_green_95_variants_three_palindromes_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3360c7e7a65e92b92666c4a756f54eaea3e24d8e/reductions/Green95.green_95.variants.three_palindromes.R1.lean#L39-L43), accepted result path `proofs/Green95.green_95.variants.three_palindromes.lean` lines 1332–1333, and reduction files `reductions/Green95.green_95.variants.three_palindromes.R1.H2.R1.lean`, `reductions/Green95.green_95.variants.three_palindromes.R1.H2.R2.lean`, `reductions/Green95.green_95.variants.three_palindromes.R1.lean`. Pinned Git blobs: `proofs/Green95.green_95.variants.three_palindromes.R1.H1.lean` sha1 `777aa58e0dffe3da79ff274f5ac00eeed081765e` (sha256 `1c4590e1a61fcb2bb77956e77b2e36c986f80c9c178f21d75285feb0344969c4`); `proofs/Green95.green_95.variants.three_palindromes.R1.H2.R1.H1.lean` sha1 `13e903c0340df283d345b4287dd5377b631a756e` (sha256 `0a4b1f0868f430edf77d51ba0c8319f03586ba76def2c07e04efe9394a1b7efc`); `proofs/Green95.green_95.variants.three_palindromes.R1.H2.R1.H2.lean` sha1 `3891b437a2c8d2e76099948c53efcb794e1545ca` (sha256 `63affacd606785174086f345fa980d6121a4c1d0da83dcf4d66af68cae69d395`); `proofs/Green95.green_95.variants.three_palindromes.R1.H2.R2.H1.lean` sha1 `ca5ffca38f37fd00fbe78bb4ac6e1a9a2babf931` (sha256 `623f9c4eea3ae63eb6490ed37369c33fffc5732125cecb5d9159d8b060580a5e`); `proofs/Green95.green_95.variants.three_palindromes.R1.H2.R2.H2.lean` sha1 `386685f2cbfcf9f6d3adea24a9b05b5f74aa13de` (sha256 `7d820402cd8042ede82570d8c316b5c49958de1f84130a267ae76716aa8256a6`); `proofs/Green95.green_95.variants.three_palindromes.R1.H2.lean` sha1 `df42079c22ca1b76110d9faf24c6c7c3912d19ba` (sha256 `d0cbbf9c74a4ba52b16ba72056aeef5f4aa51118bbced0f886ffce9a4d541b90`); `proofs/Green95.green_95.variants.three_palindromes.lean` sha1 `27acf5268e654de2b3c438d7de4b04e6e9f7dcb2` (sha256 `1cac603e0be1e07be73df41f2efb1b2620b1cafff3ae010d01aa24e3c87bac56`); `reductions/Green95.green_95.variants.three_palindromes.R1.H2.R1.lean` sha1 `04306465601a890b567e1ad3de3b8078da145615` (sha256 `3721ecb42ba94376e7406a516ec3c3a29bd6c882c9a374b18a12dbc65bdf7cdc`); `reductions/Green95.green_95.variants.three_palindromes.R1.H2.R2.lean` sha1 `cc9a19fab08d2c308d909121d2413340ee2f1ccc` (sha256 `395086f6577dbc7ff6b04343d4af9c9b9fd28dcf5d2eb83ce82794a18d3be4e9`); `reductions/Green95.green_95.variants.three_palindromes.R1.lean` sha1 `310499ac56cde30aeecf3881f1f1b606e71b8522` (sha256 `b6845b07aae21c3ccee1040353d346d2542017d3a7786c5b7c39ccee3a5d25b7`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `8c76cfe1dcb3be2894f4a158783c3d6110f37777`. The statement, reduction and proof files were parsed and reviewed, root and result types and polarity/statuses were matched to the source, citations were matched to live declaration records, and the frontier/leaf data were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#233372] [#962459] [#962456] [#2343329]
+Checked 2026-12-24 against LTS Wiki index commit
+`e4c44277e4b78c5dd82c9318493a8994fb840871` (built 2026-12-24T07:01Z; upstream
+formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`).
+Evidence: `GET /api/problem/Green95.green_95.variants.three_palindromes` (10 files,
+145 declarations, `open 1 / solved 6`, closed), `GET /api/frontier/…` (settled, no
+leaves), `GET /api/failures?target=…` (none recorded). No Lean checkout in this
+session; nothing was recompiled and no `oma.sh check` was run. Line references are
+the pinned GitHub ranges above.

@@ -1,36 +1,87 @@
-# Erdős 299: unit-fraction representations in positive-density sets
+# Erdős Problem 299, density variant: every set of positive upper density contains a unit-fraction subsum equal to 1
 
-**Left to Solve ID** `Erdos299.erdos_299.variants.density` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos299.erdos_299.variants.density) · [Pinned accepted work](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/Erdos299.erdos_299.variants.density.lean#L4362-L4368)
+**Left to Solve ID** `Erdos299.erdos_299.variants.density`
 
-Every set $A$ of positive upper density with $0\\notin A$ contains a finite subset $S$ whose reciprocal sum is exactly one, the Bloom density version of Erdős 299. [#155121]
+If `A ⊆ ℕ` (not containing 0) has positive upper density, then some finite
+`S ⊆ A` satisfies `∑_{n ∈ S} 1/n = 1`. This is the density form of Erdős 299; it
+follows from Bloom's 2021 solution of the Erdős–Graham unit-fraction problem, and
+it shows that the corresponding question fails for bounded-gap sequences in the
+stronger sense recorded in the problem statement.
+
+- Lean statement:
+  ```lean
+  theorem erdos_299.variants.density : ∀ (A : Set ℕ), 0 ∉ A → 0 < A.upperDensity →
+      ∃ S : Finset ℕ, ↑S ⊆ A ∧ ∑ n ∈ S, (1 : ℝ) / n = 1
+  ```
+  ([upstream `FormalConjectures/ErdosProblems/299.lean:61`](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/299.lean#L61))
+- Wiki problem page: <https://wiki.lefttosolve.com/problem/Erdos299.erdos_299.variants.density>
 
 ## Reduction and accepted work
 
-Settled through reductions. The accepted root declaration `OMA.solution` (proved) in [`proofs/Erdos299.erdos_299.variants.density.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/Erdos299.erdos_299.variants.density.lean) rests on the reduction chain below; every reduction hypothesis is `solved` and its `main` is `proved`, so the chain closes the goal with no open leaf.
+**Closed on Left to Solve**: settled, not disproved, `open 0 / solved 12` over
+402 declarations in 18 files. The route is a formalization of Bloom's argument,
+five reductions deep, and it is the most substantial unit-fraction development in
+the index.
 
-- Accepted proof [`proofs/Erdos299.erdos_299.variants.density.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/Erdos299.erdos_299.variants.density.lean): `OMA.solution` is proved [#155121].
-- Reduction [`reductions/Erdos299.erdos_299.variants.density.R1.H1.R1.H2.R1.H3.R1.H1.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/Erdos299.erdos_299.variants.density.R1.H1.R1.H2.R1.H3.R1.H1.R1.lean): `OMA.R_Erdos299_erdos_299_variants_density_R1_H1_R1_H2_R1_H3_R1_H1_R1.main` is proved [#930692]; 2 hypothesis all solved.
-- Reduction [`reductions/Erdos299.erdos_299.variants.density.R1.H1.R1.H2.R1.H3.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/Erdos299.erdos_299.variants.density.R1.H1.R1.H2.R1.H3.R1.lean): `OMA.R_Erdos299_erdos_299_variants_density_R1_H1_R1_H2_R1_H3_R1.main` is proved [#930696]; 2 hypothesis all solved.
-- Reduction [`reductions/Erdos299.erdos_299.variants.density.R1.H1.R1.H2.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/Erdos299.erdos_299.variants.density.R1.H1.R1.H2.R1.lean): `OMA.R_Erdos299_erdos_299_variants_density_R1_H1_R1_H2_R1.main` is proved [#930701]; 4 hypothesis all solved.
-- Reduction [`reductions/Erdos299.erdos_299.variants.density.R1.H1.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/Erdos299.erdos_299.variants.density.R1.H1.R1.lean): `OMA.R_Erdos299_erdos_299_variants_density_R1_H1_R1.main` is proved [#930704]; 2 hypothesis all solved.
-- Reduction [`reductions/Erdos299.erdos_299.variants.density.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/Erdos299.erdos_299.variants.density.R1.lean): `OMA.R_Erdos299_erdos_299_variants_density_R1.main` is proved [#930707]; 2 hypothesis all solved.
+[`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos299.erdos_299.variants.density.R1.lean#L21-L29)
+splits the target into
 
-The accepted top-level proof [`proofs/Erdos299.erdos_299.variants.density.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/Erdos299.erdos_299.variants.density.lean) supplies `OMA.solution` and no indexed hypothesis remains open [#155121].
+- `R1.H1` — bounded-denominator extraction: there is a *finite* set `D` of
+  denominators such that for every `N` some finite `S ⊆ A ∩ [N, ∞)` has
+  `∑_{n∈S} 1/n = 1/d` for some `d ∈ D`
+  ([L9–L12](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos299.erdos_299.variants.density.R1.lean#L9-L12));
+- `R1.H2` — a repetition principle: a value attainable arbitrarily far out can be
+  realized `k` times on disjoint blocks, hence `d` copies of `1/d` give 1
+  ([L15–L19](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos299.erdos_299.variants.density.R1.lean#L15-L19)).
 
-The reduction is deep: three reduction layers and thirteen proof files. `R1` splits a bounded-denominator extraction `H1` and a repetition lemma `H2`; `H1` is refined into the mass-pruning, forcing, prime-power mass, circle-method and arithmetic-regularity steps. The proof files develop the Bernoulli-style estimates, the Mertens bounds (`sum_log_div_le_nat`, `sum_log_div_ge_nat`), the cofactor extraction, `powers` for maximal prime powers, and the exact reciprocal-sum algebra `recipSum`.
+`R1.H1` is reduced
+([`R1.H1.R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos299.erdos_299.variants.density.R1.H1.R1.lean#L40-L100))
+into (a) a pruning step showing the integers failing the prime-power, prime-factor
+count and divisor conditions occupy an arbitrarily small proportion of a long
+interval, and (b) the core extraction from an arithmetically regular finite set
+with enough reciprocal mass, both stated with the regularity threshold
+`N^{1 − 1/log log N}`. The core is then reduced again
+(`R1.H1.R1.H2.R1`) into a four-way case analysis on reciprocal mass — the
+mass-pruning lemma with a fixed bound on the target divisor, two forcing
+alternatives for balanced sets, and the circle-method extraction from a balanced
+set with good short intervals — and that last branch is reduced twice more
+(`…H3.R1`, `…H3.R1.H1.R1`). Every leaf is `solved`, each with its own proof file;
+the root additionally has a direct proof
+(`proofs/Erdos299.erdos_299.variants.density.lean`, "Rational reciprocal
+extraction from positive upper density").
 
 ## Remaining Lean goal
 
-None. The exact root proposition is settled [#155121].
-
-```lean
-theorem erdos_299.variants.density : ∀ (A : Set ℕ), 0 ∉ A → 0 < A.upperDensity → ∃ S : Finset ℕ, ↑S ⊆ A ∧ ∑ n ∈ S, (1 : ℝ) / n = 1
-```
+None. `GET /api/frontier/Erdos299.erdos_299.variants.density` returns
+`settled: true`, `openNeeded: 0`, no leaves, and
+`progress: {open: 0, solved: 12, closed: true}`; no declaration of this problem is
+`open`.
 
 ## Proof lead
 
-All twelve hypotheses are solved. A concrete next step is to extract the effective threshold from the circle-method extraction, which would make the representation theorem quantitative in the density. [#155121]
+- The reusable core is the chain under `R1.H1`: a Lean-level version of Bloom's
+  machinery (smooth-number pruning, balanced sets, the short-interval circle
+  method applied to reciprocals). Any other Erdős–Graham-style problem —
+  colouring versions, `∑ 1/n = 1` for sets of positive density in a residue
+  class, or the `k`-fold variants — should start by copying these leaves via
+  `api/decl/<id>` rather than rebuilding them.
+- `R1.H2` (a finite sum attainable arbitrarily far out is attainable `k` times) is
+  a general, parameter-free lemma stated for arbitrary weights `w : ℕ → ℝ`; it is
+  the right tool for any "repeat a configuration disjointly" step.
+- The open direction worth new work is the *quantitative* one: Bloom's proof gives
+  no reasonable bound on `max S` in terms of the density of `A`, and nothing in
+  this tree states such a bound. A variant fixing the density `δ` and asking for
+  `S ⊆ A ∩ [1, N(δ)]` would be new and would reuse the same leaves with explicit
+  parameters, which the current statements deliberately hide behind
+  `∀ᶠ N in atTop`.
 
 ## Verification
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`, served brief revision `990ca035d0caa5383218a5eefe5b1421950d6398`. Pinned Git blobs (18 file(s), all byte-identical at upstream `main` `3b53d2675c2a1a1dfaf61a293686c16c0a6699c6` by tree metadata): proofs/Erdos299.erdos_299.variants.density.lean sha1 `752d3b8d455ed3d9bce0796102a4ed2e629a4db6` (sha256 `0b263959ad3f08a4c8951e5ac7e4d001804ebb7c76c17774fd52d02b0d66b3a6`), proofs/Erdos299.erdos_299.variants.density.R1.H1.R1.H1.lean sha1 `1daa2b83c44c9b926cc49cf5bf1dbad6dfdeda0e` (sha256 `42ad50b5bafbc7c99da24cf19e298e6c7fbd1b5f89eee10e94182c26dfa78765`), proofs/Erdos299.erdos_299.variants.density.R1.H1.R1.H2.R1.H1.lean sha1 `b2d3f5a92b81c706695e32ca858afe53b8777e5c` (sha256 `0792fa03d6921e810e4662dbf7a2f75af500f9e6cb83268347ea97f8cac15d07`), proofs/Erdos299.erdos_299.variants.density.R1.H1.R1.H2.R1.H2.lean sha1 `37e3c0536a5a5b10fdf44e0602ba793406460981` (sha256 `49a426bac753eae50c61936cd1f43173e91449439558cd01e15eebd20325ea0b`), proofs/Erdos299.erdos_299.variants.density.R1.H1.R1.H2.R1.H3.R1.H1.R1.H1.lean sha1 `5e53763c18e91a88a4c3d959ab463f6e307a8423` (sha256 `f25383225703499f19d427cc6ff02811b01a26f3fd3ab21a0071bde2de469637`) and 13 more recorded in the audit. The brief statement, the accepted proof and every reduction declaration were read in full; brief, frontier and declaration records were checked live against a genuine public dossier 404. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked (skipped per instruction). [#155121]
+Checked 2026-12-24 against LTS Wiki index commit
+`e4c44277e4b78c5dd82c9318493a8994fb840871` (built 2026-12-24T07:01Z; upstream
+formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`).
+Evidence: `GET /api/problem/Erdos299.erdos_299.variants.density` (18 files, 402
+declarations), `GET /api/frontier/…` (settled, no leaves),
+`GET /api/failures?target=…` (none recorded). No Lean checkout in this session;
+nothing was recompiled and no `oma.sh check` was run. Line references are the
+pinned GitHub ranges above.

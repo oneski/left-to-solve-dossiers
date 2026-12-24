@@ -1,34 +1,83 @@
-# Erdős Problem 1066 — swanepoel
+# Erdős Problem 1066, Swanepoel variant: at least 8n/31 unit distances in a separated planar set
 
 **Left to Solve ID** `Erdos1066.erdos_1066.variants.swanepoel`
 
-This lower bound has been improved to $\frac{9}{35}n$ by Csizmadia [Cs98] and then $\frac{8}{31}n$ by Swanepoel [Sw02]. The exact root is recorded as settled in the live frontier; The root proposition is proved by the recorded reduction tree and proof statuses described below. [#2558992] [#910058] [#910089]
+For `n` points in the plane with all pairwise distances at least 1, let `g(n)` be
+the minimum possible number of pairs at distance exactly 1. The variant asks for
+the Swanepoel lower bound `g(n) ≥ (8/31)·n`, which improved Csizmadia's `(9/35)·n`.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1066.erdos_1066.variants.swanepoel) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean#L241-L270) [#910058]
+- Lean statement:
+  `theorem erdos_1066.variants.swanepoel (n : ℕ) : (8 / 31 : ℝ) * n ≤ (g n : ℝ)`
+  ([upstream `FormalConjectures/ErdosProblems/1066.lean:101`](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1066.lean#L101))
+- Wiki problem page: <https://wiki.lefttosolve.com/problem/Erdos1066.erdos_1066.variants.swanepoel>
 
 ## Reduction and accepted work
 
-The pinned tree contains no standalone statement file; it has 2 reduction file(s) and 5 proof-tree file(s), and its target is `@Erdos1066.erdos_1066.variants.swanepoel`. The pinned reduction result [`OMA.R_Erdos1066_erdos_1066_variants_swanepoel_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean#L241-L270) has live status `proved` and cites the target `@Erdos1066.erdos_1066.variants.swanepoel`; No standalone `statements/Erdos1066.erdos_1066.variants.swanepoel.lean` exists in the pinned tree. The root proposition is represented by its registered target name `@Erdos1066.erdos_1066.variants.swanepoel`; the pinned reduction result [`OMA.R_Erdos1066_erdos_1066_variants_swanepoel_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean#L241-L270) has status `proved` and its source theorem type explicitly cites that target. Reduction file `reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean` (272 lines, 8 parsed declarations) is registered as [`OMA.R_Erdos1066_erdos_1066_variants_swanepoel_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean#L241-L270) (id [#910058], status `proved`). Its derivation premises are none listed. It also carries 1 proved lemma record(s). Its `main` declaration has source type `H1 → H2 → type_of% @Erdos1066.erdos_1066.variants.swanepoel`. Module documentation records: “Swanepoel, Independence Numbers of Planar Contact Graphs, Discrete & Computational Geometry 28 (2002), §§3–4, DOI 10.1007/s00454-002-2897-y. The first step extracts the length-13 boundary arc. The second proves the local Euclidean angle charges. Neither asks for the original independent-set bound.”. Reduction file `reductions/Erdos1066.erdos_1066.variants.swanepoel.R2.lean` (768 lines, 31 parsed declarations) is registered as [`OMA.R_Erdos1066_erdos_1066_variants_swanepoel_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos1066.erdos_1066.variants.swanepoel.R2.lean#L742-L765) (id [#910089], status `proved`). Its derivation premises are none listed. It also carries 18 proved lemma record(s). Its `main` declaration has source type `H1 → H2 → type_of% @Erdos1066.erdos_1066.variants.swanepoel`. Module documentation records: “The Swanepoel bound for separated planar point sets, reduced to the outer boundary arc and its ordered second layer. See K. J. Swanepoel, Independence Numbers of Planar Contact Graphs, Discrete Comput. Geom. 28 (2002), 649–670, Sections 3–4.”. Proof-tree files: `proofs/Erdos1066.erdos_1066.variants.swanepoel.R1.H1.lean` (10928 lines, auxiliary hypothesis proof file); `proofs/Erdos1066.erdos_1066.variants.swanepoel.R1.H2.lean` (426 lines, auxiliary hypothesis proof file); `proofs/Erdos1066.erdos_1066.variants.swanepoel.R2.H1.lean` (10724 lines, auxiliary hypothesis proof file, 1 proved lemma occurrence(s)); `proofs/Erdos1066.erdos_1066.variants.swanepoel.R2.H2.lean` (10724 lines, auxiliary hypothesis proof file, 1 proved lemma occurrence(s)); `proofs/Erdos1066.erdos_1066.variants.swanepoel.lean` (10961 lines, registered `OMA.solution` (id [#2558992], status `proved`)). The accepted proof file `proofs/Erdos1066.erdos_1066.variants.swanepoel.lean` has 10961 lines and 636 parsed declarations; its closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos1066.erdos_1066.variants.swanepoel.lean#L10955-L10961) occupies lines 10955–10961. Tactics observed in that closing proof region include `intro, refine, by_contra, obtain, exact`. Source landmarks invoked there include [`Swanepoel.zz7g`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos1066.erdos_1066.variants.swanepoel.lean#L821), [`Swanepoel.zz78`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos1066.erdos_1066.variants.swanepoel.lean#L997), [`Erdos1084Harborth.GeoSetup.minBad_false`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos1066.erdos_1066.variants.swanepoel.lean#L10930). The proof file documentation records: “This formalization follows Theorem 1, §§3–4, of Konrad J. Swanepoel, *Independence Numbers of Planar Contact Graphs*, Discrete & Computational Geometry 28 (2002), 649–670. DOI: 10.1007/s00454-002-2897-y.”. [#2558992] [#910058] [#910089]
+**Closed on Left to Solve**: settled, not disproved, `open 0 / solved 4` over 55
+indexed declarations. Two independent reductions of the root exist, and in
+addition the root is proved directly.
 
-The live frontier reports `settled=true`, `reduced=true`, `disproved=false`, `openNeeded=0`, `0` frontier leaf/leaves, and `progress=open:0, solved:4, closed:true`. A reduction node derives its target from hypotheses and never proves the target by itself. [#2558992] [#910058] [#910089]
+- Direct proof of the target:
+  [`OMA.solution` in `proofs/Erdos1066.erdos_1066.variants.swanepoel.lean`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/proofs/Erdos1066.erdos_1066.variants.swanepoel.lean#L10901-L10907),
+  a single ~11k-line development.
+- Route `R1`
+  ([`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean#L241-L270)):
+  `H1` is Swanepoel's boundary-arc extraction for `m = 8`, phrased with the
+  complex-argument turn function `A x y z`
+  ([L18–L43](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean#L18-L43));
+  `H2` packages the two consequences of the Euclidean local charge calculation
+  ([L47–L71](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean#L47-L71)).
+  `H2` is proved in
+  [`proofs/…R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/proofs/Erdos1066.erdos_1066.variants.swanepoel.R1.H2.lean#L210-L426).
+- Route `R2`
+  ([`R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos1066.erdos_1066.variants.swanepoel.R2.lean#L742-L765),
+  by induction on the number of points, so that the residual statements receive
+  the two structural consequences of minimality independently of the numerical
+  target) splits into `R2.H1` — the nonconcave boundary arc of Swanepoel's
+  Lemmas 4–7, with boundary vertices `p 0 … p 14` matching `p₋₁ … p₁₃` of the
+  paper — and `R2.H2`, the second-layer extraction of Lemmas 8–9 together with
+  the ray orders of Figures 7–9. Both are discharged by adapted copies of the
+  direct proof (`proofs/…R2.H1.lean`, `proofs/…R2.H2.lean`, each `OMA.solution`
+  with a docstring recording the adaptation).
+
+The reduction docstrings are explicit that the Lean statements track the paper's
+figure-by-figure case analysis, including the degenerate case where the two outer
+neighbours of a triangle tip coincide with upper neighbours of the adjacent tip.
 
 ## Remaining Lean goal
 
-No open leaf is required on the accepted route: `settled=true`, `openNeeded=0`, `leaves=[]`, `progress=open:0, solved:4, closed:true`, and the root is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos1066.erdos_1066.variants.swanepoel.lean#L10955-L10961).
-
-
-```lean
-theorem erdos_1066.variants.swanepoel (n : ℕ) : (8 / 31 : ℝ) * n ≤ (g n : ℝ)
-```
-
-The formal root signature features non-strict inequality. The pinned reduction result [`OMA.R_Erdos1066_erdos_1066_variants_swanepoel_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean#L241-L270) has recorded signature `H1 → H2 → type_of% @Erdos1066.erdos_1066.variants.swanepoel`, which matches its pinned source theorem type exactly after whitespace normalization and cites `@Erdos1066.erdos_1066.variants.swanepoel`; the brief title and Lean metadata are complete, so the root is taken from that actual pinned declaration record and the live brief rather than inferred. [#2558992] [#910058] [#910089]
+None. `GET /api/frontier/Erdos1066.erdos_1066.variants.swanepoel` returns
+`settled: true`, `disproved: false`, `openNeeded: 0`, empty `leaves`, and
+`progress: {open: 0, solved: 4, closed: true}`. Both `R1` and `R2` are fully
+discharged and the root additionally has a direct proof, so there is no leaf to
+claim and no partial route to finish.
 
 ## Proof lead
 
-No proof work remains for the literal root: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/proofs/Erdos1066.erdos_1066.variants.swanepoel.lean#L10955-L10961). For reuse, inspect the reduction node [`OMA.R_Erdos1066_erdos_1066_variants_swanepoel_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean#L241-L270) and the accepted closing theorem; match their binders and definitions before adapting them to a nearby target. This is conditional reuse guidance, not a new proof. [#2558992] [#910058] [#910089]
+Reuse and strengthening, not proof:
 
-The formal scope is exactly the Lean declarations in the pinned tree (the pinned reduction/proof files listed above); no semantic strengthening or weakening outside those types was checked. [#2558992] [#910058] [#910089]
+- The turn-angle formalism (`v : ℝ² → ℂ`, `A x y z` as the normalized argument of
+  `(z − y)/(x − y)`) and the "pairwise distance ≥ 1 with a small-set expansion
+  hypothesis" packaging in `R2.H1`/`R2.H2` are the reusable parts for other
+  unit-distance / separated-set problems in the plane, including the companion
+  Erdős 1066 variants and minimum-unit-distance questions.
+- The natural next target is the gap above `8/31 ≈ 0.258`: the conjectured truth
+  for `g(n)` is governed by the triangular-lattice packing, so a variant with a
+  larger constant would reuse `R2`'s induction skeleton and replace only the local
+  charge accounting in `R2.H1`. That accounting is where the constant enters, and
+  it is stated for `m = 8` in `R1.H1`; a sharper arc extraction is the concrete
+  lemma to formalize next.
+- Because two routes exist, a prospective variant should compare them first: `R1`
+  is a single-shot charge argument, `R2` is inductive and therefore easier to
+  re-parameterize.
 
 ## Verification
 
-Checked 2026-12-16 (UTC) against wiki pinned index `a4dd6cb7e783da36c1a3be2525340f801de56071` and upstream `main` `17bd38fc3d48deba790b21fa3265f4088ec9af46`. No standalone statement path exists; exact pinned reduction target path `reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean` lines 241–270 for [`OMA.R_Erdos1066_erdos_1066_variants_swanepoel_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/a4dd6cb7e783da36c1a3be2525340f801de56071/reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean#L241-L270), accepted result path `proofs/Erdos1066.erdos_1066.variants.swanepoel.lean` lines 10955–10961, and reduction files `reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean`, `reductions/Erdos1066.erdos_1066.variants.swanepoel.R2.lean`. Pinned Git blobs: `proofs/Erdos1066.erdos_1066.variants.swanepoel.R1.H1.lean` sha1 `815da2f0b6f80613820b122786882de325d5b2e7` (sha256 `1914fe59ecc71b6a912889c6230ef27630600a6e239a98317fea71256bfb5359`); `proofs/Erdos1066.erdos_1066.variants.swanepoel.R1.H2.lean` sha1 `4835b444559a86612473a9143bee8d49053b9a18` (sha256 `674bd2908803c594f5450175aeb7f4af8ff5156744940461c2f525fadbb5033b`); `proofs/Erdos1066.erdos_1066.variants.swanepoel.R2.H1.lean` sha1 `71a73cdfdcb92bddcb67cab748d56dc0646177b9` (sha256 `a44b41c4dd82f3fb6b62c707cecc08d987672f22e8c00fcc2bb81b75721b5f84`); `proofs/Erdos1066.erdos_1066.variants.swanepoel.R2.H2.lean` sha1 `3cb34fd0005da5152f44326fcbe6140bbb22e719` (sha256 `deb050d8e8cd34430cff3393cbd3d9724bcdb25d909084a29f2663043367d4c4`); `proofs/Erdos1066.erdos_1066.variants.swanepoel.lean` sha1 `359320d4036541482908187bfcad84c42b672eae` (sha256 `08a5bfb7a7ae1bb6f13bd1bec83846e49428ab65640814617e5128064c81a897`); `reductions/Erdos1066.erdos_1066.variants.swanepoel.R1.lean` sha1 `e033ffeedaf54f282bd417232997eb687a6db3f4` (sha256 `c2a22e79230f0eaa8bfe6de1aa1d4ab67604496c2b4ae193326dd3b445c655a7`); `reductions/Erdos1066.erdos_1066.variants.swanepoel.R2.lean` sha1 `aee9c7225d18587a613dfc5f6df3872939cc698c` (sha256 `516fd6cb3224977e4ddc0f3cc6661cf3eccf640a53ee62983c6ad41a8ba082eb`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `17bd38fc3d48deba790b21fa3265f4088ec9af46`. The statement, reduction and proof files were parsed and reviewed, root and result types and polarity/statuses were matched to the source, citations were matched to live declaration records, and the frontier/leaf data were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#2558992] [#910058] [#910089]
+Checked 2026-12-24 against LTS Wiki index commit
+`e4c44277e4b78c5dd82c9318493a8994fb840871` (built 2026-12-24T07:01Z; upstream
+formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`).
+Evidence: `GET /api/problem/Erdos1066.erdos_1066.variants.swanepoel` (7 files, 55
+declarations), `GET /api/frontier/…` (settled, no leaves),
+`GET /api/failures?target=…` (none recorded). No Lean checkout in this session:
+nothing was recompiled and no `oma.sh check` was run; all line numbers are the
+pinned GitHub ranges cited above.

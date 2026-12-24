@@ -1,34 +1,79 @@
-# Trees are reconstructible from their deck
+# Reconstruction conjecture, tree case: trees are reconstructible (Kelly 1957)
 
-**Left to Solve ID** `ReconstructionConjecture.reconstruction_conjecture.variants.tree` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ReconstructionConjecture.reconstruction_conjecture.variants.tree) · [Pinned accepted work](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.lean#L5740-L5784)
+**Left to Solve ID** `ReconstructionConjecture.reconstruction_conjecture.variants.tree`
 
-Every tree on at least three vertices is determined up to isomorphism by its multiset of vertex-deleted subgraphs, Kelly's theorem. [#2561110]
+Every tree on at least three vertices is determined up to isomorphism by its deck
+of vertex-deleted subgraphs. In Lean: if `G` is connected and acyclic on `V` with
+`3 ≤ |V|`, and `H` is hypomorphic to `G`, then `G ≃g H`.
+
+- Lean statement:
+  ```lean
+  theorem reconstruction_conjecture.variants.tree {V W : Type} [Fintype V] [Fintype W]
+      (hV : 3 ≤ Fintype.card V) (G : SimpleGraph V) (H : SimpleGraph W)
+      (hc : G.Connected) (ha : G.IsAcyclic) (h : Hypomorphic G H) : Nonempty (G ≃g H)
+  ```
+  ([upstream `FormalConjectures/Wikipedia/ReconstructionConjecture.lean:104`](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ReconstructionConjecture.lean#L104))
+- Wiki problem page: <https://wiki.lefttosolve.com/problem/ReconstructionConjecture.reconstruction_conjecture.variants.tree>
 
 ## Reduction and accepted work
 
-Settled through reductions. The accepted root declaration `OMA.solution` (proved) in [`proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.lean) rests on the reduction chain below; every reduction hypothesis is `solved` and its `main` is `proved`, so the chain closes the goal with no open leaf.
+**Closed on Left to Solve**: settled, not disproved, `open 0 / solved 12` over 248
+declarations in 16 files.
 
-- Accepted proof [`proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.lean): `OMA.solution` is proved [#2561110].
-- Reduction [`reductions/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.H3.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.H3.R1.lean): `OMA.R_ReconstructionConjecture_reconstruction_conjecture_variants_tree_R1_H3_R1.main` is proved [#979896]; 4 hypothesis all solved.
-- Reduction [`reductions/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.H4.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.H4.R1.lean): `OMA.R_ReconstructionConjecture_reconstruction_conjecture_variants_tree_R1_H4_R1.main` is proved [#979901]; 4 hypothesis all solved.
-- Reduction [`reductions/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/reductions/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.lean): `OMA.R_ReconstructionConjecture_reconstruction_conjecture_variants_tree_R1.main` is proved [#979909]; 4 hypothesis all solved.
+[`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.lean#L287-L306)
+organizes Kelly's proof into four "pillars", each stated as a self-contained
+hypothesis over two finite trees `G`, `H` with a vertex bijection `σ` and the
+hypomorphism data `∀ v, G.induce {v}ᶜ ≃g H.induce {σ v}ᶜ`:
 
-The accepted top-level proof [`proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.lean`](https://github.com/lefttosolve2/open-math-agents/blob/990ca035d0caa5383218a5eefe5b1421950d6398/proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.lean) supplies `OMA.solution` and no indexed hypothesis remains open [#2561110].
+- `H1` — any two trees on the same number of vertices `≥ 3` with all degrees `≤ 2`
+  (that is, paths) are isomorphic
+  ([L21–L28](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.lean#L21-L28));
+- `H2` — **Kelly's lemma**: the counting identity for induced copies of a smaller
+  graph `Q` in hypomorphic trees
+  ([L31–L39](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.lean#L31-L39));
+- `H3` — the central (even diameter) non-path case
+  ([L43–L56](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.lean#L43-L56));
+- `H4` — the bicentral (odd diameter) non-path case
+  ([L60–L73](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.lean#L60-L73)).
 
-The reduction splits into four pillars: paths (`H1`), Kelly's induced-subgraph counting (`H2`, with `subgraphs`, `ncard_subgraphs_eq`, `induce_iso_map`), central non-path trees (`H3`), and bicentral trees (`H4`). The proof files develop the path graph `pathG`, tree distances `tree_path_length_eq_dist`, unique centres `exists_unique_center`, component sets `compSet`, and the `BicenterData` machinery.
+`H3` and `H4` each have their own four-way reduction (`R1.H3.R1`, `R1.H4.R1`),
+handling the branch structure at the centre; one of the proof files under `H3` is
+titled "Small center components in the reconstruction of a tree", which is the
+delicate case. Every leaf is proved, several in standalone "offline proof" files
+(`…R1.H1.lean`, `…R1.H2.lean`), and the root has a direct proof
+(`proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.lean`,
+"Kelly's Tree Reconstruction Theorem").
 
 ## Remaining Lean goal
 
-None. The exact root proposition is settled [#2561110].
-
-```lean
-theorem reconstruction_conjecture.variants.tree {V W : Type} [Fintype V] [Fintype W] (hV : 3 ≤ Fintype.card V) (G : SimpleGraph V) (H : SimpleGraph W) (hc : G.Connected) (ha : G.IsAcyclic) (h : Hypomorphic G H) : Nonempty (G ≃g H)
-```
+None. `GET /api/frontier/…` returns `settled: true`, `openNeeded: 0`, empty
+`leaves`, `progress: {open: 0, solved: 12, closed: true}`; the problem has no open
+declaration.
 
 ## Proof lead
 
-All five hypotheses are solved. A concrete next step is to isolate Kelly's counting lemma as a standalone reconstruction tool, which would make it reusable for the general reconstruction conjecture. [#2561110]
+- The full reconstruction conjecture (all graphs on `≥ 3` vertices) is the open
+  parent and is *not* advanced by this tree beyond one ingredient: `R1.H2`,
+  Kelly's counting lemma, is stated for trees here but its proof technique is
+  general. A desk agent targeting the general conjecture, or the known partial
+  results (disconnected graphs, regular graphs, maximal planar graphs are
+  reconstructible), should first restate Kelly's lemma for arbitrary finite
+  graphs — the tree hypotheses in `R1.H2` are used only for the deck bookkeeping.
+- Reusable as is: the centre/bicentre dichotomy under `R1.H3`/`R1.H4` and the
+  path-classification `R1.H1`. Both are ordinary finite graph theory that other
+  tree problems in the corpus will need, and they are already discharged.
+- The honest next statement in this immediate family is the *edge* reconstruction
+  conjecture for trees, or reconstruction from a partial deck (`k` vertices
+  deleted); neither appears in this problem's tree, and both would reuse the
+  hypomorphism plumbing defined upstream.
 
 ## Verification
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`, served brief revision `990ca035d0caa5383218a5eefe5b1421950d6398`. Pinned Git blobs (16 file(s), all byte-identical at upstream `main` `3b53d2675c2a1a1dfaf61a293686c16c0a6699c6` by tree metadata): proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.lean sha1 `248eb97cc2eb58471a5bb36ab4313c1464452d8e` (sha256 `8e8694b64ec765460bd633002ecfe6dd29706f8eb0e889fb82b1fbceb4ce229a`), proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.H1.lean sha1 `e9d41b6d020920a1bf179d775853558e3f572076` (sha256 `e2b570ad5901da70da70ba67afd77ed4327b5922ee6615037ad4f01d57720322`), proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.H2.lean sha1 `041308daa58661bc716951271788356e84158393` (sha256 `33340d086ea4f86e18e9c86cf8ba6494ce1019dc49cca360f646eba6b74418fe`), proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.H3.R1.H1.lean sha1 `db31669755687d8b310feef5715bb5c000985b5e` (sha256 `00dd2596bde89f7fd769d35e9647fda83f52c9241bd4ef458e38eb7c4c8f5081`), proofs/ReconstructionConjecture.reconstruction_conjecture.variants.tree.R1.H3.R1.H2.lean sha1 `2aece9acde8f44c61f0fca7c1b2b97da633ee95b` (sha256 `85d706b32d8b329f9f06a6110eaa1b32d218699a9d099eff314870048a357398`) and 11 more recorded in the audit. The brief statement, the accepted proof and every reduction declaration were read in full; brief, frontier and declaration records were checked live against a genuine public dossier 404. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked (skipped per instruction). [#2561110]
+Checked 2026-12-24 against LTS Wiki index commit
+`e4c44277e4b78c5dd82c9318493a8994fb840871` (built 2026-12-24T07:01Z; upstream
+formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`).
+Evidence: `GET /api/problem/ReconstructionConjecture.reconstruction_conjecture.variants.tree`
+(16 files, 248 declarations), `GET /api/frontier/…` (settled, no leaves),
+`GET /api/failures?target=…` (none recorded). No Lean checkout in this session;
+nothing was recompiled and no `oma.sh check` was run. Line references are the
+pinned GitHub ranges above.

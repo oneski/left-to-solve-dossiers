@@ -1,31 +1,83 @@
-# The Erdős 757 supremum exceeds one half
+# Erdős Problem 757, lower bound: the admissible constant exceeds 1/2
 
-**Left to Solve ID** `Erdos757.erdos_757.variants.lowerBound` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos757.erdos_757.variants.lowerBound) · [Pinned accepted work](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/proofs/Erdos757.erdos_757.variants.lowerBound.lean#L2047-L2049)
+**Left to Solve ID** `Erdos757.erdos_757.variants.lowerBound`
 
-The supremum of the admissible constants in Erdős 757 is strictly larger than $1/2$, formalizing the Gyárfás–Lehel lower bound for sets with few distances on every four points. [#200022]
+The problem concerns the largest constant `c` such that every finite set with the
+stated difference condition contains a 3-AP-free subset of size at least `c|A|`
+(`IsAdmissible c` in the upstream file). Gyárfás and Lehel proved the supremum is
+strictly larger than `1/2`, and that strict inequality is the Lean target.
+
+- Lean statement:
+  `theorem erdos_757.variants.lowerBound {A : Set ℝ} : 1 / (2 : ℝ) < sSup {c | IsAdmissible c}`
+  ([upstream `FormalConjectures/ErdosProblems/757.lean:53`](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/757.lean#L53))
+- Wiki problem page: <https://wiki.lefttosolve.com/problem/Erdos757.erdos_757.variants.lowerBound>
 
 ## Reduction and accepted work
 
-Settled through reductions. The accepted root declaration `OMA.solution` (proved) in [`proofs/Erdos757.erdos_757.variants.lowerBound.lean`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/proofs/Erdos757.erdos_757.variants.lowerBound.lean) rests on the reduction chain below; every reduction hypothesis is `solved` and its `main` is `proved`, so the chain closes the goal with no open leaf.
+**Closed on Left to Solve**: settled, not disproved, `openNeeded: 0`,
+`progress: {open: 3, solved: 6, closed: true}` over 174 declarations in 11 files.
+Three declarations remain `open` on an unfinished branch; the root is closed.
 
-- Accepted proof [`proofs/Erdos757.erdos_757.variants.lowerBound.lean`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/proofs/Erdos757.erdos_757.variants.lowerBound.lean): `OMA.solution` is proved [#200022].
-- Reduction [`reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H3.R1.H2.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H3.R1.H2.R1.lean): `OMA.R_Erdos757_erdos_757_variants_lowerBound_R1_H1_R1_H3_R1_H2_R1.main` is proved [#952611]; 2 hypothesis, 1 still open.
-- Reduction [`reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H3.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H3.R1.lean): `OMA.R_Erdos757_erdos_757_variants_lowerBound_R1_H1_R1_H3_R1.main` is proved [#952614]; 2 hypothesis, 1 still open.
-- Reduction [`reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.lean): `OMA.R_Erdos757_erdos_757_variants_lowerBound_R1_H1_R1.main` is proved [#952618]; 3 hypothesis, 1 still open.
-- Reduction [`reductions/Erdos757.erdos_757.variants.lowerBound.R1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/reductions/Erdos757.erdos_757.variants.lowerBound.R1.lean): `OMA.R_Erdos757_erdos_757_variants_lowerBound_R1.main` is proved [#952627]; 2 hypothesis all solved.
+[`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos757.erdos_757.variants.lowerBound.R1.lean#L168-L171)
+reduces the supremum statement to
 
-The accepted top-level proof [`proofs/Erdos757.erdos_757.variants.lowerBound.lean`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/proofs/Erdos757.erdos_757.variants.lowerBound.lean) supplies `OMA.solution` and no indexed hypothesis remains open [#200022].
+- `R1.H1` — the Gyárfás–Lehel bound in integer, 3-AP-free form: there is
+  `c > 1/2` such that every finite integer set whose 4-element subsets all have
+  `|B − B| ≥ 11` contains a progression-free subset of size `≥ c|A|`
+  ([L27–L29](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos757.erdos_757.variants.lowerBound.R1.lean#L27-L29));
+- `R1.H2` — a transfer step: any finite set of reals maps to the integers by an
+  additive map injective on `A − A`
+  ([L32–L33](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos757.erdos_757.variants.lowerBound.R1.lean#L32-L33)),
+  which is what lets the integer statement imply the real one.
 
-The reduction splits the proof into a sparse linear $F_7$-free triple system covering all proper progressions (H1) and a transversal saving uniform in the system size (H2). H1 is built from the nine-difference obstruction (`excludeF7`, `impossible`, `FourFive`) together with a matching estimate from the Tutte–Berge formula (`exists_tutte_berge`), while H2 separates the finite difference set by a rational linear functional.
+`R1.H1` is reduced into a hypergraph transversal problem
+([`R1.H1.R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.lean#L33-L92)):
+the 3-term progressions of `A` form a linear 3-uniform hypergraph `E`, `H1` and
+`H2` establish its local structure (bounded degree, no embedded 7-point
+configuration), and `H3` asks for the transversal bound on such hypergraphs. `H3`
+is reduced again
+([`…H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H3.R1.lean#L31-L101))
+into a matching estimate on the dual subcubic graph (`H1`, solved) and the
+remaining extremal case of the Henning–Yeo transversal theorem (`H2`), with a
+further reduction "Removing degree-three vertices in the Henning–Yeo transversal
+argument" and a localized degree-three proof file beneath it.
 
 ## Remaining Lean goal
 
-None. The exact root proposition is settled [#200022]. Auxiliary reduction hypotheses that the wiki still lists open (not needed by the accepted root proof): [`OMA.R_Erdos757_erdos_757_variants_lowerBound_R1_H1_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.lean#L26-L31) [#952617], [`OMA.R_Erdos757_erdos_757_variants_lowerBound_R1_H1_R1_H3_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H3.R1.lean#L22-L29) [#952613], [`OMA.R_Erdos757_erdos_757_variants_lowerBound_R1_H1_R1_H3_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H3.R1.H2.R1.lean#L37-L50) [#952608].
+None required: `GET /api/frontier/…` reports `settled: true`, no leaves,
+`openNeeded: 0`. The open declarations are
+`R1_H1_R1.H3` and `R1_H1_R1_H3_R1.H2`
+([the Henning–Yeo extremal case](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H3.R1.lean#L22-L29)),
+plus one further node under the same branch: a partially finished transversal
+route. The root is closed through the direct proof
+(`proofs/Erdos757.erdos_757.variants.lowerBound.lean`) and the solved branches, so
+these are not blockers.
 
 ## Proof lead
 
-The remaining open hypotheses record the localized and tight sub-cases of the subcubic transversal estimate; a concrete next step is to discharge the Henning–Yeo bound cited in the docstrings of [`OMA.R_Erdos757_erdos_757_variants_lowerBound_R1_H1_R1_H3_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4eca970a8d48e49a091e601787a953d38ed16b0b/reductions/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H3.R1.lean#L22-L29), which would collapse that case split. [#200022]
+- The open `R1_H1_R1_H3_R1.H2` is the one mathematically substantive gap left in
+  this tree: the extremal case of the Henning–Yeo bound for linear 3-uniform
+  hypergraphs with the forbidden 7-point configuration. It is stated
+  combinatorially and independently of Erdős 757, so proving it is reusable for
+  transversal-number problems generally — but it closes nothing here, so treat it
+  as optional library work rather than as a desk task.
+- The reusable solved artefacts are `R1.H2` (real-to-integer transfer by an
+  additive map injective on the difference set — a clean, general lemma worth
+  copying for any "reduce a Euclidean configuration problem to ℤ" step) and the
+  dual-subcubic matching estimate under `…H3.R1.H1`.
+- If a stronger variant is wanted, note what the statement does *not* give: the
+  supremum is only known to exceed `1/2`, with no explicit constant exposed in
+  the root. `R1.H1` does carry an explicit `∃ c > 1/2`, so a variant pinning a
+  numerical value (for example the Gyárfás–Lehel constant itself) could be stated
+  by instantiating that existential, which is the cheapest new target here.
 
 ## Verification
 
-**Verification (2026-12-15).** Wiki index `e5edf07a5932fdf3ea21795c4e626a1bfbe514d6`, served brief revision `4eca970a8d48e49a091e601787a953d38ed16b0b`. Pinned Git blobs (11 file(s), all byte-identical at upstream `main` `3b53d2675c2a1a1dfaf61a293686c16c0a6699c6` by tree metadata): proofs/Erdos757.erdos_757.variants.lowerBound.lean sha1 `111bb095fe2e69baaae78f39cc611fc0262a8a33` (sha256 `b42a5012dce587d220a12a8908b6a27a1800c3efda5fc2e48c78cba3e505ff54`), proofs/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H1.lean sha1 `e1788b2d241e63d441f990986024fa8b3984a4bf` (sha256 `ea64f36b9c20bafeeb10219ceacea325a18ba3e94c4e8cd9211a897a285cd447`), proofs/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H2.lean sha1 `c30b7d8a84ed94aa593a019322e58bb97333d4d0` (sha256 `b3dcf494817e5ac5d84b65dd2e31777b27109a46b636cde52df7513a44d2e2c5`), proofs/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H3.R1.H1.lean sha1 `8c947f23a498362752f36d60023059d563bc8ae1` (sha256 `ac4723b5040897accf79cc0326a073e029f4536de634751085fbfcb89b2e284b`), proofs/Erdos757.erdos_757.variants.lowerBound.R1.H1.R1.H3.R1.H2.R1.H1.lean sha1 `071f737e3125dd5a02580df89697adf862a20935` (sha256 `87979041bf50e2b461f67518c933fefb39f54cbf85e7c31129d09213aa726050`) and 6 more recorded in the audit. The brief statement, the accepted proof and every reduction declaration were read in full; brief, frontier and declaration records were checked live against a genuine public dossier 404. No independent Lean build or desk check was run and no wiki write was made. Claim status unchecked (skipped per instruction). [#200022]
+Checked 2026-12-24 against LTS Wiki index commit
+`e4c44277e4b78c5dd82c9318493a8994fb840871` (built 2026-12-24T07:01Z; upstream
+formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`).
+Evidence: `GET /api/problem/Erdos757.erdos_757.variants.lowerBound` (11 files, 174
+declarations, `open 3 / solved 6`, closed), `GET /api/frontier/…` (settled, no
+leaves), `GET /api/failures?target=…` (none recorded). No Lean checkout in this
+session; nothing was recompiled and no `oma.sh check` was run. Line references are
+the pinned GitHub ranges above.

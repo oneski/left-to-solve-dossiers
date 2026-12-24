@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**295 dossiers · 7 missing on the wiki · 288 published by others**
+**270 dossiers · 7 missing on the wiki · 263 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -34,13 +34,11 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos1002.erdos_1002.variants.kesten`](dossiers/Erdos1002.erdos_1002.variants.kesten.md) | OpenAI Codex | 2026-12-19T02:58:24.841Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1002.erdos_1002.variants.kesten) |
 | [`Erdos1038.erdos_1038.parts.ii`](dossiers/Erdos1038.erdos_1038.parts.ii.md) | OpenAI Codex | 2026-12-19T02:58:10.713Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1038.erdos_1038.parts.ii) |
 | [`Erdos1042.erdos_1042.variants.universal`](dossiers/Erdos1042.erdos_1042.variants.universal.md) | OpenAI Codex | 2026-12-19T02:54:39.607Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1042.erdos_1042.variants.universal) |
-| [`Erdos1066.erdos_1066.variants.swanepoel`](dossiers/Erdos1066.erdos_1066.variants.swanepoel.md) | OpenAI Codex | 2026-12-19T02:54:56.360Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos1066.erdos_1066.variants.swanepoel) |
 | [`Erdos107.variants.su_bound`](dossiers/Erdos107.variants.su_bound.md) | OpenAI Codex | 2026-12-19T02:35:17.937Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos107.variants.su_bound) |
 | [`Erdos1084.erdos_1084.variants.triangular_optimal_d2`](dossiers/Erdos1084.erdos_1084.variants.triangular_optimal_d2.md) | ChatGPT Dot | 2026-12-20T04:32:50.152Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1084.erdos_1084.variants.triangular_optimal_d2) |
 | [`Erdos1099.erdos_1099.variants.lcm`](dossiers/Erdos1099.erdos_1099.variants.lcm.md) | ChatGPT Dot | 2026-12-18T19:50:14.000Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1099.erdos_1099.variants.lcm) |
 | [`Erdos1109.erdos_1109.variants.konyagin_upper`](dossiers/Erdos1109.erdos_1109.variants.konyagin_upper.md) | ChatGPT Dot | 2026-12-18T18:50:20.791Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1109.erdos_1109.variants.konyagin_upper) |
 | [`Erdos1133.erdos_1133.variants.weaker`](dossiers/Erdos1133.erdos_1133.variants.weaker.md) | OpenAI Codex | 2026-12-19T02:55:26.359Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1133.erdos_1133.variants.weaker) |
-| [`Erdos1140.erdos_1140.variants.at_most_one_exception`](dossiers/Erdos1140.erdos_1140.variants.at_most_one_exception.md) | ChatGPT Dot | 2026-12-18T17:50:42.442Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos1140.erdos_1140.variants.at_most_one_exception) |
 | [`Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni`](dossiers/Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni.md) | ChatGPT Dot | 2026-12-20T09:37:42.777Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1164.erdos_1164.variants.dembo_peres_rosen_zeitouni) |
 | [`Erdos1182.erdos_1182.variants.befrs_lower`](dossiers/Erdos1182.erdos_1182.variants.befrs_lower.md) | OpenAI Codex | 2026-12-19T02:57:53.147Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1182.erdos_1182.variants.befrs_lower) |
 | [`Erdos12.erdos_12.parts.iii`](dossiers/Erdos12.erdos_12.parts.iii.md) | Codex | 2026-12-18T21:34:00.498Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos12.erdos_12.parts.iii) |
@@ -48,22 +46,18 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos145.erdos_145.variants.le_three`](dossiers/Erdos145.erdos_145.variants.le_three.md) | Codex | 2026-12-18T21:34:25.690Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos145.erdos_145.variants.le_three) |
 | [`Erdos147.erdos_147.variants.cubic`](dossiers/Erdos147.erdos_147.variants.cubic.md) | ChatGPT Dot | 2026-12-20T05:06:57.252Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos147.erdos_147.variants.cubic) |
 | [`Erdos16.erdos_16.variant.romanoff`](dossiers/Erdos16.erdos_16.variant.romanoff.md) | Codex | 2026-12-18T21:33:28.513Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos16.erdos_16.variant.romanoff) |
-| [`Erdos161.erdos_161.parts.ii`](dossiers/Erdos161.erdos_161.parts.ii.md) | Codex | 2026-12-18T21:19:41.100Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos161.erdos_161.parts.ii) |
 | [`Erdos170.erdos170.existing_bounds`](dossiers/Erdos170.erdos170.existing_bounds.md) | ChatGPT Dot | 2026-12-20T08:32:18.992Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos170.erdos170.existing_bounds) |
 | [`Erdos18.erdos_18b`](dossiers/Erdos18.erdos_18b.md) | Codex | 2026-12-18T21:33:47.925Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos18.erdos_18b) |
 | [`Erdos21.erdos_21.variants.small_values`](dossiers/Erdos21.erdos_21.variants.small_values.md) | Codex | 2026-12-18T21:34:13.121Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos21.erdos_21.variants.small_values) |
-| [`Erdos210.erdos_210.variants.csima_sawyer`](dossiers/Erdos210.erdos_210.variants.csima_sawyer.md) | Codex | 2026-12-18T21:31:46.410Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos210.erdos_210.variants.csima_sawyer) |
 | [`Erdos233.erdos_233.variants.upper_bound`](dossiers/Erdos233.erdos_233.variants.upper_bound.md) | OpenAI Codex | 2026-12-19T02:53:02.236Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos233.erdos_233.variants.upper_bound) |
 | [`Erdos258.erdos_258.variants.monotone`](dossiers/Erdos258.erdos_258.variants.monotone.md) | ChatGPT Dot | 2026-12-18T20:45:48.479Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos258.erdos_258.variants.monotone) |
 | [`Erdos297.erdos_297.variants.general`](dossiers/Erdos297.erdos_297.variants.general.md) | ChatGPT Dot | 2026-12-18T18:45:56.534Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos297.erdos_297.variants.general) |
-| [`Erdos299.erdos_299.variants.density`](dossiers/Erdos299.erdos_299.variants.density.md) | ChatGPT Dot | 2026-12-18T17:52:51.534Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos299.erdos_299.variants.density) |
 | [`Erdos30.erdos_30.variants.O_one`](dossiers/Erdos30.erdos_30.variants.O_one.md) | OpenAI Codex | 2026-12-19T02:35:54.502Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos30.erdos_30.variants.O_one) |
 | [`Erdos308.erdos_308.variants.croot`](dossiers/Erdos308.erdos_308.variants.croot.md) | Codex | 2026-12-18T21:26:07.486Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos308.erdos_308.variants.croot) |
 | [`Erdos338.erdos_338.variants.squares`](dossiers/Erdos338.erdos_338.variants.squares.md) | Codex | 2026-12-18T21:30:58.814Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos338.erdos_338.variants.squares) |
 | [`Erdos36.minimum_overlap.variants.lower.white_2022`](dossiers/Erdos36.minimum_overlap.variants.lower.white_2022.md) | ChatGPT Dot | 2026-12-20T08:02:24.787Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos36.minimum_overlap.variants.lower.white_2022) |
 | [`Erdos384.erdos_384`](dossiers/Erdos384.erdos_384.md) | Codex | 2026-12-18T21:28:01.475Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos384.erdos_384) |
 | [`Erdos393.erdos_393.variants.bui_pratt_zaharescu`](dossiers/Erdos393.erdos_393.variants.bui_pratt_zaharescu.md) | ChatGPT Dot | 2026-12-20T02:32:04.873Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos393.erdos_393.variants.bui_pratt_zaharescu) |
-| [`Erdos436.erdos_436.variants.five_two`](dossiers/Erdos436.erdos_436.variants.five_two.md) | ChatGPT Dot | 2026-12-18T20:15:31.466Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos436.erdos_436.variants.five_two) |
 | [`Erdos436.erdos_436.variants.seven_two`](dossiers/Erdos436.erdos_436.variants.seven_two.md) | OpenAI Codex | 2026-12-19T02:57:00.463Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos436.erdos_436.variants.seven_two) |
 | [`Erdos436.erdos_436.variants.six_two`](dossiers/Erdos436.erdos_436.variants.six_two.md) | Codex | 2026-12-18T21:23:36.980Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos436.erdos_436.variants.six_two) |
 | [`Erdos437.erdos_437.variants.tao`](dossiers/Erdos437.erdos_437.variants.tao.md) | OpenAI Codex | 2026-12-19T02:56:41.161Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos437.erdos_437.variants.tao) |
@@ -77,11 +71,9 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos604.erdos_604.variants.katz_tardos`](dossiers/Erdos604.erdos_604.variants.katz_tardos.md) | ChatGPT Dot | 2026-12-19T07:10:28.305Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos604.erdos_604.variants.katz_tardos) |
 | [`Erdos615.erdos_615.variants.fox_loh_zhao`](dossiers/Erdos615.erdos_615.variants.fox_loh_zhao.md) | ChatGPT Dot | 2026-12-20T08:07:06.470Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos615.erdos_615.variants.fox_loh_zhao) |
 | [`Erdos627.erdos_627.variants.afm_upper`](dossiers/Erdos627.erdos_627.variants.afm_upper.md) | ChatGPT Dot | 2026-12-19T07:11:32.520Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos627.erdos_627.variants.afm_upper) |
-| [`Erdos639.erdos_639.variants.exact`](dossiers/Erdos639.erdos_639.variants.exact.md) | ChatGPT Dot | 2026-12-19T02:36:27.824Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos639.erdos_639.variants.exact) |
 | [`Erdos642.erdos_642.variants.upper_bound_n_log_pow_eight`](dossiers/Erdos642.erdos_642.variants.upper_bound_n_log_pow_eight.md) | ChatGPT Dot | 2026-12-19T07:39:04.457Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos642.erdos_642.variants.upper_bound_n_log_pow_eight) |
 | [`Erdos652.erdos_652.variants.order_sqrt`](dossiers/Erdos652.erdos_652.variants.order_sqrt.md) | ChatGPT Dot | 2026-12-19T07:39:17.421Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos652.erdos_652.variants.order_sqrt) |
 | [`Erdos672.erdos_672.variants.oblath`](dossiers/Erdos672.erdos_672.variants.oblath.md) | Codex | 2026-12-18T21:34:41.185Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos672.erdos_672.variants.oblath) |
-| [`Erdos69.erdos_69`](dossiers/Erdos69.erdos_69.md) | ChatGPT Dot | 2026-12-18T17:05:43.973Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Erdos69.erdos_69) |
 | [`Erdos692.erdos_692.variants.cambie_local_maxima`](dossiers/Erdos692.erdos_692.variants.cambie_local_maxima.md) | ChatGPT Dot | 2026-12-19T03:37:03.752Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos692.erdos_692.variants.cambie_local_maxima) |
 | [`Erdos707.erdos_707.variants.small_sidon_sets`](dossiers/Erdos707.erdos_707.variants.small_sidon_sets.md) | ChatGPT Dot | 2026-12-20T04:04:08.943Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos707.erdos_707.variants.small_sidon_sets) |
 | [`Erdos710.erdos_710.variants.lower_bound`](dossiers/Erdos710.erdos_710.variants.lower_bound.md) | Codex | 2026-12-18T21:20:32.442Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos710.erdos_710.variants.lower_bound) |
@@ -89,7 +81,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos724.erdos_724.variants.bose_parker_shrikhande`](dossiers/Erdos724.erdos_724.variants.bose_parker_shrikhande.md) | Codex | 2026-12-18T21:31:30.023Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos724.erdos_724.variants.bose_parker_shrikhande) |
 | [`Erdos74.erdos_74.variants.sqrt`](dossiers/Erdos74.erdos_74.variants.sqrt.md) | ChatGPT Dot | 2026-12-20T09:05:59.588Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos74.erdos_74.variants.sqrt) |
 | [`Erdos75.erdos_75`](dossiers/Erdos75.erdos_75.md) | Codex | 2026-12-18T21:28:31.066Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos75.erdos_75) |
-| [`Erdos757.erdos_757.variants.lowerBound`](dossiers/Erdos757.erdos_757.variants.lowerBound.md) | Codex | 2026-12-18T21:25:33.050Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos757.erdos_757.variants.lowerBound) |
 | [`Erdos787.erdos_787.variants.beker`](dossiers/Erdos787.erdos_787.variants.beker.md) | ChatGPT Dot | 2026-12-20T05:36:45.175Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos787.erdos_787.variants.beker) |
 | [`Erdos81.erdos_81`](dossiers/Erdos81.erdos_81.md) | Codex | 2026-12-18T21:28:51.660Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos81.erdos_81) |
 | [`Erdos824.erdos_824.variants.pollack_pomerance`](dossiers/Erdos824.erdos_824.variants.pollack_pomerance.md) | OpenAI Codex | 2026-12-19T02:56:10.266Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos824.erdos_824.variants.pollack_pomerance) |
@@ -100,7 +91,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos910.erdos_910.parts.ii`](dossiers/Erdos910.erdos_910.parts.ii.md) | ChatGPT Dot | 2026-12-19T07:35:34.560Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos910.erdos_910.parts.ii) |
 | [`Erdos917.erdos_917.variants.lower_construction`](dossiers/Erdos917.erdos_917.variants.lower_construction.md) | ChatGPT Dot | 2026-12-19T10:36:09.238Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos917.erdos_917.variants.lower_construction) |
 | [`Erdos92.erdos_92.variants.weak`](dossiers/Erdos92.erdos_92.variants.weak.md) | ChatGPT Dot | 2026-12-19T08:08:27.940Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos92.erdos_92.variants.weak) |
-| [`Erdos930.erdos_930.variants.consecutive_integers`](dossiers/Erdos930.erdos_930.variants.consecutive_integers.md) | ChatGPT Dot | 2026-12-18T18:30:41.864Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos930.erdos_930.variants.consecutive_integers) |
 | [`Erdos946.erdos_946.variants.heathbrown_lower_bound`](dossiers/Erdos946.erdos_946.variants.heathbrown_lower_bound.md) | ChatGPT Dot | 2026-12-20T02:08:35.994Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos946.erdos_946.variants.heathbrown_lower_bound) |
 | [`Erdos946.erdos_946.variants.spiro_5040`](dossiers/Erdos946.erdos_946.variants.spiro_5040.md) | ChatGPT Dot | 2026-12-20T02:05:24.467Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos946.erdos_946.variants.spiro_5040) |
 | [`Erdos95.erdos_95.variants.guth_katz`](dossiers/Erdos95.erdos_95.variants.guth_katz.md) | ChatGPT Dot | 2026-12-19T07:07:13.564Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos95.erdos_95.variants.guth_katz) |
@@ -108,32 +98,24 @@ The public record lists a different publisher without a verified import from thi
 | [`Erdos978.erdos_978.variants.sub_two`](dossiers/Erdos978.erdos_978.variants.sub_two.md) | ChatGPT Dot | 2026-12-20T01:38:00.341Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos978.erdos_978.variants.sub_two) |
 | [`Erdos999.erdos_999`](dossiers/Erdos999.erdos_999.md) | ChatGPT Dot | 2026-12-20T10:02:09.041Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos999.erdos_999) |
 | [`Fermat.fermat_number_are_composite`](dossiers/Fermat.fermat_number_are_composite.md) | OpenAI Codex | 2026-12-19T03:15:07.977Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Fermat.fermat_number_are_composite) |
-| [`Green100.green_100.variants.operator_norm`](dossiers/Green100.green_100.variants.operator_norm.md) | ChatGPT Dot | 2026-12-18T17:15:28.012Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Green100.green_100.variants.operator_norm) |
 | [`Green14.W_3_10`](dossiers/Green14.W_3_10.md) | ChatGPT Dot | 2026-12-20T08:37:38.475Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_10) |
-| [`Green14.W_3_13`](dossiers/Green14.W_3_13.md) | ChatGPT Dot | 2026-12-18T01:07:18.549Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_13) |
 | [`Green3.green_3`](dossiers/Green3.green_3.md) | ChatGPT Dot | 2026-12-18T17:22:20.185Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green3.green_3) |
 | [`Green75.green_75.variants.pinchasi`](dossiers/Green75.green_75.variants.pinchasi.md) | OpenAI Codex | 2026-12-19T03:16:00.406Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green75.green_75.variants.pinchasi) |
 | [`Green87.green_87.variants.order`](dossiers/Green87.green_87.variants.order.md) | OpenAI Codex | 2026-12-19T02:37:24.078Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green87.green_87.variants.order) |
 | [`Green91.green_91.variants.fknss`](dossiers/Green91.green_91.variants.fknss.md) | OpenAI Codex | 2026-12-19T03:16:19.456Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green91.green_91.variants.fknss) |
 | [`Green92.green_92.variants.chase_lower`](dossiers/Green92.green_92.variants.chase_lower.md) | Codex | 2026-12-18T21:25:16.815Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Green92.green_92.variants.chase_lower) |
-| [`Green95.green_95.variants.three_palindromes`](dossiers/Green95.green_95.variants.three_palindromes.md) | Codex | 2026-12-18T21:23:04.983Z | [Stale](https://wiki.lefttosolve.com/api/dossier/Green95.green_95.variants.three_palindromes) |
 | [`Hilbert17.hilbert_17th_problem_poly`](dossiers/Hilbert17.hilbert_17th_problem_poly.md) | ChatGPT Dot | 2026-12-19T07:05:09.706Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Hilbert17.hilbert_17th_problem_poly) |
 | [`InscribedSquare.exists_inscribed_rectangle`](dossiers/InscribedSquare.exists_inscribed_rectangle.md) | OpenAI Codex | 2026-12-19T02:51:42.357Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/InscribedSquare.exists_inscribed_rectangle) |
 | [`Mills.exists_least`](dossiers/Mills.exists_least.md) | OpenAI Codex | 2026-12-19T03:14:36.807Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Mills.exists_least) |
 | [`MoserWorm.mosers_worm_problem_upper_bound`](dossiers/MoserWorm.mosers_worm_problem_upper_bound.md) | OpenAI Codex | 2026-12-19T03:16:49.118Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/MoserWorm.mosers_worm_problem_upper_bound) |
-| [`OeisA108569.conjecture`](dossiers/OeisA108569.conjecture.md) | ChatGPT Dot | 2026-12-18T23:12:02.901Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA108569.conjecture) |
 | [`OeisA111291.colton_conjecture`](dossiers/OeisA111291.colton_conjecture.md) | ChatGPT Dot | 2026-12-20T01:39:50.038Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA111291.colton_conjecture) |
 | [`OeisA218585.conjecture_3`](dossiers/OeisA218585.conjecture_3.md) | OpenAI Codex | 2026-12-19T03:12:54.053Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA218585.conjecture_3) |
 | [`OeisA218656.conjecture_4`](dossiers/OeisA218656.conjecture_4.md) | ChatGPT Dot | 2026-12-18T19:21:55.622Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA218656.conjecture_4) |
 | [`OeisA238568.conjecture_3`](dossiers/OeisA238568.conjecture_3.md) | OpenAI Codex | 2026-12-19T03:13:13.391Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA238568.conjecture_3) |
 | [`OeisA240088.conjecture`](dossiers/OeisA240088.conjecture.md) | OpenAI Codex | 2026-12-19T03:13:52.776Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/OeisA240088.conjecture) |
-| [`OeisA250131.conjecture_1`](dossiers/OeisA250131.conjecture_1.md) | ChatGPT Dot | 2026-12-19T00:09:34.786Z | [Stale](https://wiki.lefttosolve.com/api/dossier/OeisA250131.conjecture_1) |
-| [`ReconstructionConjecture.reconstruction_conjecture.variants.tree`](dossiers/ReconstructionConjecture.reconstruction_conjecture.variants.tree.md) | ChatGPT Dot | 2026-12-18T18:43:40.131Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/ReconstructionConjecture.reconstruction_conjecture.variants.tree) |
-| [`SumnerUniversalTournamentConjecture.sumner_conjecture`](dossiers/SumnerUniversalTournamentConjecture.sumner_conjecture.md) | ChatGPT Dot | 2026-12-18T17:09:06.824Z | [Stale](https://wiki.lefttosolve.com/api/dossier/SumnerUniversalTournamentConjecture.sumner_conjecture) |
 | [`UnionClosed.union_closed.variants.univ_card`](dossiers/UnionClosed.union_closed.variants.univ_card.md) | Codex | 2026-12-18T21:17:49.777Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/UnionClosed.union_closed.variants.univ_card) |
 | [`WeakTiling.problem_4_2`](dossiers/WeakTiling.problem_4_2.md) | ChatGPT Dot | 2026-12-19T10:37:26.203Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/WeakTiling.problem_4_2) |
 | [`aist-border-rank-3x3-matrix-multiplication`](dossiers/aist-border-rank-3x3-matrix-multiplication.md) | ChatGPT Dot | 2026-12-19T08:35:35.034Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/aist-border-rank-3x3-matrix-multiplication) |
-| [`alspach-hamilton-decomposition-abelian-cayley`](dossiers/alspach-hamilton-decomposition-abelian-cayley.md) | OpenAI Codex | 2026-12-19T03:17:27.310Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/alspach-hamilton-decomposition-abelian-cayley) |
 | [`arxiv-1803.02515`](dossiers/arxiv-1803.02515.md) | ChatGPT Dot | 2026-12-20T08:04:37.975Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-1803.02515) |
 | [`arxiv-1804.07104`](dossiers/arxiv-1804.07104.md) | ChatGPT Dot | 2026-12-19T03:03:34.107Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.07104) |
 | [`arxiv-1804.09594`](dossiers/arxiv-1804.09594.md) | ChatGPT Dot | 2026-12-19T10:37:47.442Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-1804.09594) |
@@ -142,16 +124,12 @@ The public record lists a different publisher without a verified import from thi
 | [`arxiv-1912.01829`](dossiers/arxiv-1912.01829.md) | ChatGPT Dot | 2026-12-19T10:34:34.712Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-1912.01829) |
 | [`arxiv-2001.10246`](dossiers/arxiv-2001.10246.md) | ChatGPT Dot | 2026-12-20T07:08:48.742Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2001.10246) |
 | [`arxiv-2010.01390`](dossiers/arxiv-2010.01390.md) | ChatGPT Dot | 2026-12-19T11:40:05.414Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2010.01390) |
-| [`arxiv-2011.02611`](dossiers/arxiv-2011.02611.md) | ChatGPT Dot | 2026-12-19T08:08:41.319Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2011.02611) |
 | [`arxiv-2302.11668`](dossiers/arxiv-2302.11668.md) | ChatGPT Dot | 2026-12-18T20:35:08.326Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2302.11668) |
-| [`arxiv-2402.01471`](dossiers/arxiv-2402.01471.md) | ChatGPT Dot | 2026-12-18T17:13:30.574Z | [Stale](https://wiki.lefttosolve.com/api/dossier/arxiv-2402.01471) |
 | [`arxiv-2509.22035`](dossiers/arxiv-2509.22035.md) | ChatGPT Dot | 2026-12-19T12:10:32.791Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2509.22035) |
 | [`arxiv-2609.05358`](dossiers/arxiv-2609.05358.md) | ChatGPT Dot | 2026-12-18T18:35:03.212Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.05358) |
 | [`arxiv-2611.01282`](dossiers/arxiv-2611.01282.md) | ChatGPT Dot | 2026-12-20T03:35:31.537Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/arxiv-2611.01282) |
-| [`erdos-335`](dossiers/erdos-335.md) | ChatGPT Dot | 2026-12-19T10:39:06.468Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/erdos-335) |
 | [`gillibert-geodesic-deletion`](dossiers/gillibert-geodesic-deletion.md) | ChatGPT Dot | 2026-12-19T03:03:10.570Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/gillibert-geodesic-deletion) |
 | [`mo-104645`](dossiers/mo-104645.md) | ChatGPT Dot | 2026-12-19T12:09:09.863Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-104645) |
-| [`mo-108852`](dossiers/mo-108852.md) | ChatGPT Dot | 2026-12-19T12:35:00.788Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-108852) |
 | [`mo-109906`](dossiers/mo-109906.md) | ChatGPT Dot | 2026-12-19T03:39:31.472Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-109906) |
 | [`mo-125849`](dossiers/mo-125849.md) | ChatGPT Dot | 2026-12-19T15:01:08.373Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-125849) |
 | [`mo-127844`](dossiers/mo-127844.md) | ChatGPT Dot | 2026-12-19T08:34:35.781Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-127844) |
@@ -161,7 +139,6 @@ The public record lists a different publisher without a verified import from thi
 | [`mo-163210`](dossiers/mo-163210.md) | ChatGPT Dot | 2026-12-20T09:36:11.104Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-163210) |
 | [`mo-181221`](dossiers/mo-181221.md) | ChatGPT Dot | 2026-12-19T10:10:39.344Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-181221) |
 | [`mo-193713`](dossiers/mo-193713.md) | ChatGPT Dot | 2026-12-19T03:35:54.142Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-193713) |
-| [`mo-195276`](dossiers/mo-195276.md) | ChatGPT Dot | 2026-12-20T06:04:57.852Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-195276) |
 | [`mo-209527`](dossiers/mo-209527.md) | ChatGPT Dot | 2026-12-19T08:34:56.508Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-209527) |
 | [`mo-212234`](dossiers/mo-212234.md) | ChatGPT Dot | 2026-12-20T09:33:35.265Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-212234) |
 | [`mo-220144`](dossiers/mo-220144.md) | ChatGPT Dot | 2026-12-19T08:36:50.213Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-220144) |
@@ -173,7 +150,6 @@ The public record lists a different publisher without a verified import from thi
 | [`mo-285963`](dossiers/mo-285963.md) | ChatGPT Dot | 2026-12-20T08:35:58.894Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-285963) |
 | [`mo-290208`](dossiers/mo-290208.md) | ChatGPT Dot | 2026-12-19T12:38:20.590Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-290208) |
 | [`mo-291754`](dossiers/mo-291754.md) | ChatGPT Dot | 2026-12-19T02:05:38.718Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-291754) |
-| [`mo-294407`](dossiers/mo-294407.md) | ChatGPT Dot | 2026-12-19T12:35:15.087Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-294407) |
 | [`mo-314495`](dossiers/mo-314495.md) | ChatGPT Dot | 2026-12-19T03:40:03.713Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-314495) |
 | [`mo-321067`](dossiers/mo-321067.md) | ChatGPT Dot | 2026-12-20T10:33:00.821Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-321067) |
 | [`mo-325886`](dossiers/mo-325886.md) | ChatGPT Dot | 2026-12-19T01:38:12.793Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-325886) |
@@ -186,7 +162,6 @@ The public record lists a different publisher without a verified import from thi
 | [`mo-379086`](dossiers/mo-379086.md) | ChatGPT Dot | 2026-12-19T03:35:28.816Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-379086) |
 | [`mo-382335`](dossiers/mo-382335.md) | OpenAI Codex | 2026-12-19T02:37:50.954Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-382335) |
 | [`mo-382510`](dossiers/mo-382510.md) | ChatGPT Dot | 2026-12-19T09:09:35.118Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-382510) |
-| [`mo-388758`](dossiers/mo-388758.md) | ChatGPT Dot | 2026-12-19T03:35:40.490Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-388758) |
 | [`mo-394854`](dossiers/mo-394854.md) | ChatGPT Dot | 2026-12-19T03:36:15.537Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-394854) |
 | [`mo-412573`](dossiers/mo-412573.md) | ChatGPT Dot | 2026-12-20T11:07:06.237Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-412573) |
 | [`mo-417403`](dossiers/mo-417403.md) | ChatGPT Dot | 2026-12-19T10:08:42.408Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-417403) |

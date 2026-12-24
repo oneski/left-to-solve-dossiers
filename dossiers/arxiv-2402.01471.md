@@ -1,41 +1,104 @@
 # The Freiman–Lev conjecture on restricted sumsets
 
-**Left to Solve ID** `arxiv-2402.01471` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2402.01471) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/statements/arxiv-2402.01471.lean#L30-L35)
+**Left to Solve ID** `arxiv-2402.01471`
 
-Freiman and Lev conjecture lower bounds for the restricted sumset `2^A` of a set of `k > 7` integers in `[0, l]` containing 0 and `l` with gcd one: `l + k - 2` when `l ≤ 2k - 5` and `3k - 7` when `l ≥ 2k - 4`. The Lean root states both branches, and the wiki records an open reduction tree with twenty open leaves and sixty-one solved nodes. [#1069129]
+For a finite set `A` of integers let `2^A` (here `restrictedSumset A`) be the set
+of sums of two *distinct* elements. Normalizing so that `0 ∈ A`, `l = max A`, and
+`gcd(A) = 1`, the Freiman–Lev conjecture says that for `k = |A| > 7`:
+`|2^A| ≥ l + k − 2` when `l + 5 ≤ 2k` (small diameter), and `|2^A| ≥ 3k − 7` when
+`2k ≤ l + 4` (large diameter). The source is Wang and Tang, *Restricted sumsets in
+Z* (<https://arxiv.org/abs/2402.01471>).
+
+- Lean statement, declaration `OMA.S_arxiv_2402_01471.main`
+  ([statements/arxiv-2402.01471.lean L30–L34](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/statements/arxiv-2402.01471.lean#L30-L34)),
+  status `open`; no upstream formal-conjectures entry.
+- Wiki problem page: <https://wiki.lefttosolve.com/problem/arxiv-2402.01471>
 
 ## Reduction and accepted work
 
-The root proposition is open: accepted reductions reduce it, but at least one indexed hypothesis remains unproved, so no accepted proof closes the root.
+Not settled, but very far advanced: `progress: {open: 19, solved: 62}` over
+**1571 declarations in 86 files**, with `activity: 86`. Three root reductions.
 
-The indexed accepted route has 23 reduction declarations and 0 proof file(s):
-- [`OMA.R_arxiv_2402_01471_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R1.lean) (proved): `H1 → H2 → type_of% @OMA.S_arxiv_2402_01471.main` [#989480]
-- [`OMA.R_arxiv_2402_01471_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.lean) (proved): `H1 → H2 → H3 → H4 → type_of% @OMA.S_arxiv_2402_01471.main` [#989609]
-- [`OMA.R_arxiv_2402_01471_R3.main`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R3.lean) (proved): `H1 → H2 → H3 → H4 → type_of% @OMA.S_arxiv_2402_01471.main` [#989688]
-- [`OMA.R_arxiv_2402_01471_R2_H4_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.H4.R1.lean) (proved): `H1 → H2 → H3 → H4 → OMA.R_arxiv_2402_01471_R2.H4` [#989602]
-- [`OMA.R_arxiv_2402_01471_R3_H4_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R3.H4.R1.lean) (proved): `H1 → H2 → H3 → H4 → OMA.R_arxiv_2402_01471_R3.H4` [#989679]
-- [`OMA.R_arxiv_2402_01471_R2_H4_R1_H2_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.H4.R1.H2.R1.lean) (proved): `H1 → H2 → H3 → H4 → OMA.R_arxiv_2402_01471_R2_H4_R1.H2` [#989503]
-- [`OMA.R_arxiv_2402_01471_R2_H4_R1_H3_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.H4.R1.H3.R1.lean) (proved): `H1 → H2 → OMA.R_arxiv_2402_01471_R2_H4_R1.H3` [#989522]
-- [`OMA.R_arxiv_2402_01471_R2_H4_R1_H4_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.H4.R1.H4.R1.lean) (proved): `H1 → H2 → OMA.R_arxiv_2402_01471_R2_H4_R1.H4` [#989539] [#1069129]
-
-The indexed reductions split the root by the size of `l` relative to `k` and by the position of the second-largest element, producing a substantial tree whose frontier still has open leaves such as [`OMA.R_arxiv_2402_01471_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R1.lean#L92-L95) and [`OMA.R_arxiv_2402_01471_R2.H4`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.lean#L49-L52). No accepted proof of the root is indexed, so the solved nodes are intermediate implications rather than a closure.
+- `R1` splits by regime only: `H1` small diameter (solved), `H2` large diameter
+  (open).
+- **`R2`
+  ([`main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/arxiv-2402.01471.R2.lean#L101-L118))
+  is the frontier's route**, splitting into four regimes:
+  `H1` small diameter `l ≤ 2k − 5` (**solved**), `H2` the boundary diameters
+  `2k − 4 ≤ l ≤ 2k − 3` (**solved**), `H3` large diameter with second-largest
+  element `a_{k−2} < 2k − 4` (**solved**), and `H4` large diameter with
+  `a_{k−2} ≥ 2k − 4` (open)
+  ([L31–L52](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/arxiv-2402.01471.R2.lean#L31-L52)).
+- `H4` is reduced by `R2.H4.R1` into four parts, of which `H1` and `H3` are solved
+  — `H3` carries the residual classes `k = 12` and `k = 13` — while `H2` ("the
+  base: `H4` for `8 ≤ k ≤ 11`, given the other three regimes") and `H4` ("the
+  induction: `H4` for every `k ≥ 14`") are open but each has its own further
+  reduction whose hypotheses are themselves `solved`:
+  - `R2.H4.R1.H2.R1`, and
+  - `R2.H4.R1.H4.R1`, whose `H1` is the seed exclusion (Theorems 32 and 34 of the
+    paper) and whose `H2` is the boundary-equality classification (Theorem 43) for
+    a primitive prefix of size `p ≥ 9` — both solved.
+- The supporting lemma layer is extensive and explicitly keyed to the paper:
+  `restricted_insert` (Lemma 2), `reflection_h3` (Lemma 4, with its regime
+  dependency made explicit), `mixed_sum_card` (Lemma 5),
+  `generated_pair_earlier` (Lemma 6), the exceptional families `family_one`
+  (Lemma 7), `four_exposed_or_family` (Lemma 8), `family_two_sumset` (Lemma 9),
+  and the induction machinery `usable_induction` (Lemma 10, noting that no
+  statement at cardinality seven is assumed), `peeling` (Lemma 11),
+  `second_deletion_gcd` / `four_new_sums` / `four_new_branch` (Lemma 12 in its
+  branches) and `nonspecial_diameter` (the numerical part of Lemma 27).
+- `R3` is a third decomposition; its `H4` branch is where most of the remaining
+  `open` declarations sit (`R3.H4`, `R3.H4.R1.H1`–`H4` and their descendants).
 
 ## Remaining Lean goal
 
-The frontier reports open hypotheses at progress `{"open": 20, "solved": 61, "closed": false}`; the unproved reduction hypotheses are listed below. Open leaf **`OMA.R_arxiv_2402_01471_R1.H2`** — [declaration record](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R1.lean#L92-L95) in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R1.lean). [#989479]
+**The frontier reports `openNeeded: 0` and an empty `leaves` list while
+`settled: false` and the root declaration `OMA.S_arxiv_2402_01471.main` is still
+`open`.** Read literally: along the `via` route
+(`R2` → `R2.H4.R1` → `R2.H4.R1.H2.R1`, `R2.H4.R1.H4.R1`) every *leaf* is already
+solved, yet the root is not recorded as closed. So what is missing is not a
+mathematical leaf but the propagation: the two intermediate nodes
 
-```lean
-Prop := ∀ (A : Finset ℕ) (l : ℕ), 7 < A.card → A.card ≤ l → 0 ∈ A → l ∈ A → (∀ a ∈ A, a ≤ l) → A.gcd id = 1 → 2 * A.card ≤ l + 4 → 3 * A.card - 7 ≤ (restrictedSumset A).card
-``` Open leaf **`OMA.R_arxiv_2402_01471_R2.H4`** — [declaration record](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.lean#L49-L52) in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.lean). [#989606]
+- `OMA.R_arxiv_2402_01471_R2_H4_R1.H2` — `H4` for `8 ≤ k ≤ 11`
+  ([pinned](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/arxiv-2402.01471.R2.H4.R1.lean)), and
+- `OMA.R_arxiv_2402_01471_R2_H4_R1.H4` — `H4` for every `k ≥ 14`
 
-```lean
-Prop := ∀ (A : Finset ℕ) (l : ℕ), 7 < A.card → 0 ∈ A → l ∈ A → (∀ a ∈ A, a ≤ l) → A.gcd id = 1 → 2 * A.card ≤ l + 2 → (∃ a ∈ A, a ≠ l ∧ 2 * A.card ≤ a + 4) → 3 * A.card - 7 ≤ (OMA.S_arxiv_2402_01471.restrictedSumset A).card
-``` Open leaf **`OMA.R_arxiv_2402_01471_R2_H4_R1.H2`** — [declaration record](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.H4.R1.lean#L31-L40) in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.H4.R1.lean). [#989541] Open leaf **`OMA.R_arxiv_2402_01471_R2_H4_R1.H4`** — [declaration record](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.H4.R1.lean#L58-L70) in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R2.H4.R1.lean). [#989543] Open leaf **`OMA.R_arxiv_2402_01471_R3.H4`** — [declaration record](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R3.lean#L65-L73) in [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R3.lean). [#989683]
+still carry status `open` even though each has a reduction below it whose
+hypotheses are solved, and consequently `R2.H4` and the root remain open. Treat
+this as a status discrepancy to resolve before claiming anything: check
+`GET /api/decl/<id>` for the two reduction `main` theorems
+(`R2_H4_R1_H2_R1.main`, `R2_H4_R1_H4_R1.main`) and whether they are `proved` or
+`unverified` in the current index build.
 
 ## Proof lead
 
-A concrete next step is to attack the open leaf [`OMA.R_arxiv_2402_01471_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9a2f8ac6d537f83cfeda4ca79257da8d41c637d1/reductions/arxiv-2402.01471.R1.lean#L92-L95), the branch with `2k ≤ l + 4`, by the standard restricted-sumset method: take a maximal arithmetic progression in `A`, count distinct pair sums, and use the gcd condition to rule out the exceptional progression case; the first lemma should bound the number of pairs with equal sums. [#1069129]
+1. **First action is verification, not mathematics.** Re-read the problem and
+   frontier endpoints after the next index build; if `openNeeded` is still 0 with
+   the root open, the two reduction assemblies above are the thing to check in a
+   Lean checkout (they may fail to compile, or their `main` may be recorded
+   `unverified`, which would explain why solvedness does not propagate).
+2. If a genuine gap exists, it is in one of the two `H4` sub-assemblies. The base
+   case `8 ≤ k ≤ 11` is a bounded computation over normalized sets with
+   `0 ∈ A`, `gcd = 1`, large diameter, and `a_{k−2} ≥ 2k − 4`; the induction
+   `k ≥ 14` works by peeling (Lemma 11) with the two-deletion gcd count
+   (Lemma 12) and needs the `k = 12, 13` residual classes, which `R2.H4.R1.H3`
+   already supplies. All these ingredients are `solved`, so the remaining work is
+   assembly rather than new ideas.
+3. Do **not** start from `R1` or `R3`: `R1.H2` is the whole large-diameter case in
+   one statement, and `R3`'s `H4` subtree holds the bulk of the unfinished nodes.
+   `R2` is the only route whose leaves are complete.
 
 ## Verification
 
-**Verification (2026-12-15).** Wiki index `0441e3862bd9656e2bd79e1929a1f1a6dc3c648c`, served brief revision `9a2f8ac6d537f83cfeda4ca79257da8d41c637d1`. Pinned Git blobs: `statements/arxiv-2402.01471.lean` sha1 `84f7985b1f5c2c7d998351b7f25e6ff9201e782b` (sha256 `4c0857ccdf71db702ea651baf3e6f228e704689b460c2628c3d4a705d2855080`) and the 84 indexed proof/reduction blob(s), all byte-identical at upstream `main` `cc8ad009f0b3d38816d2aec513bb619ad4a45215` by tree metadata. The statement was read in full; the indexed proof and reduction declarations were checked against the wiki records; brief, frontier and declaration records were checked live. No independent Lean build or desk check was run and no wiki write was made. [#1069129]
+Checked 2026-12-24 against LTS Wiki index commit
+`e4c44277e4b78c5dd82c9318493a8994fb840871` (index built 2026-12-24T07:01Z).
+Evidence: `GET /api/problem/arxiv-2402.01471` (86 files, 1571 declarations,
+`open 19 / solved 62`, not closed) together with
+`GET /api/problem/arxiv-2402.01471/decls?offset=…&limit=100` for offsets 100–1500,
+which is how the full list of `open` declarations above was obtained;
+`GET /api/frontier/arxiv-2402.01471` (`settled: false`, `openNeeded: 0`, `ready: 0`,
+empty `leaves`, `via` as quoted); `GET /api/failures?target=arxiv-2402.01471`
+(none recorded). No upstream formal-conjectures file exists. No Lean checkout was
+available in this session, so the suspected propagation problem was **not**
+confirmed by compiling anything; it is reported exactly as the index presents it.
+Line references are the pinned GitHub ranges above.
