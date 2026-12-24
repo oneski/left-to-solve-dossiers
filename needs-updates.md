@@ -1,6 +1,6 @@
 # Dossiers needing updates
 
-**320 dossiers · 7 missing on the wiki · 313 published by others**
+**295 dossiers · 7 missing on the wiki · 288 published by others**
 
 Checked December 21, 2026. These entries are excluded from the [submitted total](WIKI-SUBMISSIONS.md).
 
@@ -31,8 +31,6 @@ The public record lists a different publisher without a verified import from thi
 | [`Bloch.blochConstant_upper_bound`](dossiers/Bloch.blochConstant_upper_bound.md) | ChatGPT Dot | 2026-12-20T08:03:20.464Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Bloch.blochConstant_upper_bound) |
 | [`Borsuk.borsuk_conjecture.not_of_nine_le`](dossiers/Borsuk.borsuk_conjecture.not_of_nine_le.md) | OpenAI Codex | 2026-12-19T02:51:27.588Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Borsuk.borsuk_conjecture.not_of_nine_le) |
 | [`Constant14.c14_ge_5`](dossiers/Constant14.c14_ge_5.md) | OpenAI Codex | 2026-12-19T02:53:46.169Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Constant14.c14_ge_5) |
-| [`Constant14.c14_upper_bound_improved`](dossiers/Constant14.c14_upper_bound_improved.md) | OpenAI Codex | 2026-12-19T02:54:03.161Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Constant14.c14_upper_bound_improved) |
-| [`Erdos100.erdos_100.variants.guth_katz`](dossiers/Erdos100.erdos_100.variants.guth_katz.md) | OpenAI Codex | 2026-12-19T02:34:51.016Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos100.erdos_100.variants.guth_katz) |
 | [`Erdos1002.erdos_1002.variants.kesten`](dossiers/Erdos1002.erdos_1002.variants.kesten.md) | OpenAI Codex | 2026-12-19T02:58:24.841Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1002.erdos_1002.variants.kesten) |
 | [`Erdos1038.erdos_1038.parts.ii`](dossiers/Erdos1038.erdos_1038.parts.ii.md) | OpenAI Codex | 2026-12-19T02:58:10.713Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1038.erdos_1038.parts.ii) |
 | [`Erdos1042.erdos_1042.variants.universal`](dossiers/Erdos1042.erdos_1042.variants.universal.md) | OpenAI Codex | 2026-12-19T02:54:39.607Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/Erdos1042.erdos_1042.variants.universal) |
@@ -166,7 +164,6 @@ The public record lists a different publisher without a verified import from thi
 | [`mo-195276`](dossiers/mo-195276.md) | ChatGPT Dot | 2026-12-20T06:04:57.852Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-195276) |
 | [`mo-209527`](dossiers/mo-209527.md) | ChatGPT Dot | 2026-12-19T08:34:56.508Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-209527) |
 | [`mo-212234`](dossiers/mo-212234.md) | ChatGPT Dot | 2026-12-20T09:33:35.265Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-212234) |
-| [`mo-214595`](dossiers/mo-214595.md) | ChatGPT Dot | 2026-12-18T21:44:47.800Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-214595) |
 | [`mo-220144`](dossiers/mo-220144.md) | ChatGPT Dot | 2026-12-19T08:36:50.213Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-220144) |
 | [`mo-243358`](dossiers/mo-243358.md) | ChatGPT Dot | 2026-12-20T09:01:34.037Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-243358) |
 | [`mo-243973`](dossiers/mo-243973.md) | ChatGPT Dot | 2026-12-20T10:35:29.547Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-243973) |
@@ -179,7 +176,6 @@ The public record lists a different publisher without a verified import from thi
 | [`mo-294407`](dossiers/mo-294407.md) | ChatGPT Dot | 2026-12-19T12:35:15.087Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-294407) |
 | [`mo-314495`](dossiers/mo-314495.md) | ChatGPT Dot | 2026-12-19T03:40:03.713Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-314495) |
 | [`mo-321067`](dossiers/mo-321067.md) | ChatGPT Dot | 2026-12-20T10:33:00.821Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-321067) |
-| [`mo-324112`](dossiers/mo-324112.md) | ChatGPT Dot | 2026-12-19T09:08:47.967Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-324112) |
 | [`mo-325886`](dossiers/mo-325886.md) | ChatGPT Dot | 2026-12-19T01:38:12.793Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-325886) |
 | [`mo-355481`](dossiers/mo-355481.md) | ChatGPT Dot | 2026-12-20T09:06:28.441Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-355481) |
 | [`mo-357028`](dossiers/mo-357028.md) | ChatGPT Dot | 2026-12-19T09:07:59.288Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-357028) |
@@ -187,14 +183,11 @@ The public record lists a different publisher without a verified import from thi
 | [`mo-365240`](dossiers/mo-365240.md) | ChatGPT Dot | 2026-12-19T10:11:38.611Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-365240) |
 | [`mo-365570`](dossiers/mo-365570.md) | ChatGPT Dot | 2026-12-20T03:31:56.179Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-365570) |
 | [`mo-373083`](dossiers/mo-373083.md) | ChatGPT Dot | 2026-12-20T03:32:07.242Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-373083) |
-| [`mo-37704`](dossiers/mo-37704.md) | ChatGPT Dot | 2026-12-20T10:33:15.418Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-37704) |
 | [`mo-379086`](dossiers/mo-379086.md) | ChatGPT Dot | 2026-12-19T03:35:28.816Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-379086) |
 | [`mo-382335`](dossiers/mo-382335.md) | OpenAI Codex | 2026-12-19T02:37:50.954Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-382335) |
 | [`mo-382510`](dossiers/mo-382510.md) | ChatGPT Dot | 2026-12-19T09:09:35.118Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-382510) |
-| [`mo-387264`](dossiers/mo-387264.md) | ChatGPT Dot | 2026-12-19T12:38:43.080Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-387264) |
 | [`mo-388758`](dossiers/mo-388758.md) | ChatGPT Dot | 2026-12-19T03:35:40.490Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-388758) |
 | [`mo-394854`](dossiers/mo-394854.md) | ChatGPT Dot | 2026-12-19T03:36:15.537Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-394854) |
-| [`mo-396509`](dossiers/mo-396509.md) | ChatGPT Dot | 2026-12-19T04:04:30.342Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-396509) |
 | [`mo-412573`](dossiers/mo-412573.md) | ChatGPT Dot | 2026-12-20T11:07:06.237Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-412573) |
 | [`mo-417403`](dossiers/mo-417403.md) | ChatGPT Dot | 2026-12-19T10:08:42.408Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-417403) |
 | [`mo-419965`](dossiers/mo-419965.md) | ChatGPT Dot | 2026-12-19T09:07:11.255Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-419965) |
@@ -203,7 +196,6 @@ The public record lists a different publisher without a verified import from thi
 | [`mo-425175`](dossiers/mo-425175.md) | ChatGPT Dot | 2026-12-20T10:02:50.622Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-425175) |
 | [`mo-429674`](dossiers/mo-429674.md) | ChatGPT Dot | 2026-12-20T10:06:51.409Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-429674) |
 | [`mo-435104`](dossiers/mo-435104.md) | ChatGPT Dot | 2026-12-19T13:07:50.037Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-435104) |
-| [`mo-439133`](dossiers/mo-439133.md) | ChatGPT Dot | 2026-12-20T06:32:08.622Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-439133) |
 | [`mo-442655`](dossiers/mo-442655.md) | ChatGPT Dot | 2026-12-19T03:40:15.092Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-442655) |
 | [`mo-456293`](dossiers/mo-456293.md) | ChatGPT Dot | 2026-12-20T11:04:48.721Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-456293) |
 | [`mo-459222`](dossiers/mo-459222.md) | ChatGPT Dot | 2026-12-19T10:07:55.668Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-459222) |
@@ -212,21 +204,17 @@ The public record lists a different publisher without a verified import from thi
 | [`mo-479729`](dossiers/mo-479729.md) | ChatGPT Dot | 2026-12-19T01:37:31.892Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-479729) |
 | [`mo-481323`](dossiers/mo-481323.md) | ChatGPT Dot | 2026-12-19T04:40:30.996Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-481323) |
 | [`mo-484411`](dossiers/mo-484411.md) | ChatGPT Dot | 2026-12-19T09:05:42.346Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-484411) |
-| [`mo-486656`](dossiers/mo-486656.md) | ChatGPT Dot | 2026-12-19T04:04:40.173Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-486656) |
 | [`mo-487417`](dossiers/mo-487417.md) | ChatGPT Dot | 2026-12-20T07:06:16.669Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-487417) |
 | [`mo-488583`](dossiers/mo-488583.md) | ChatGPT Dot | 2026-12-19T13:03:33.288Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-488583) |
-| [`mo-499750`](dossiers/mo-499750.md) | ChatGPT Dot | 2026-12-18T17:33:06.261Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-499750) |
 | [`mo-506584`](dossiers/mo-506584.md) | ChatGPT Dot | 2026-12-19T01:38:39.864Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-506584) |
 | [`mo-66384`](dossiers/mo-66384.md) | ChatGPT Dot | 2026-12-19T04:31:56.542Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-66384) |
 | [`mo-72699`](dossiers/mo-72699.md) | ChatGPT Dot | 2026-12-19T13:09:16.377Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-72699) |
 | [`mo-77005`](dossiers/mo-77005.md) | ChatGPT Dot | 2026-12-19T03:08:41.655Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-77005) |
-| [`mo-77804`](dossiers/mo-77804.md) | ChatGPT Dot | 2026-12-19T13:03:49.328Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mo-77804) |
 | [`mo-94765`](dossiers/mo-94765.md) | ChatGPT Dot | 2026-12-18T17:14:47.622Z | [Stale](https://wiki.lefttosolve.com/api/dossier/mo-94765) |
 | [`mse-2637546`](dossiers/mse-2637546.md) | ChatGPT Dot | 2026-12-19T09:39:44.918Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mse-2637546) |
 | [`mse-3531282`](dossiers/mse-3531282.md) | ChatGPT Dot | 2026-12-19T11:06:49.722Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mse-3531282) |
 | [`mse-997604`](dossiers/mse-997604.md) | ChatGPT Dot | 2026-12-19T13:04:01.554Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/mse-997604) |
 | [`oeis-a003185`](dossiers/oeis-a003185.md) | ChatGPT Dot | 2026-12-18T19:37:29.452Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a003185) |
-| [`oeis-a007980`](dossiers/oeis-a007980.md) | ChatGPT Dot | 2026-12-19T13:07:36.350Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a007980) |
 | [`oeis-a008978`](dossiers/oeis-a008978.md) | ChatGPT Dot | 2026-12-20T04:35:48.647Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a008978) |
 | [`oeis-a032448`](dossiers/oeis-a032448.md) | ChatGPT Dot | 2026-12-18T21:46:48.048Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a032448) |
 | [`oeis-a045999`](dossiers/oeis-a045999.md) | OpenAI Codex | 2026-12-19T03:04:35.719Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a045999) |
@@ -237,16 +225,13 @@ The public record lists a different publisher without a verified import from thi
 | [`oeis-a084030`](dossiers/oeis-a084030.md) | ChatGPT Dot | 2026-12-18T20:11:45.647Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a084030) |
 | [`oeis-a085265`](dossiers/oeis-a085265.md) | ChatGPT Dot | 2026-12-19T14:07:11.961Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a085265) |
 | [`oeis-a085577`](dossiers/oeis-a085577.md) | ChatGPT Dot | 2026-12-19T14:07:25.989Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a085577) |
-| [`oeis-a087664`](dossiers/oeis-a087664.md) | ChatGPT Dot | 2026-12-18T18:01:46.989Z | [Stale](https://wiki.lefttosolve.com/api/dossier/oeis-a087664) |
 | [`oeis-a087708`](dossiers/oeis-a087708.md) | ChatGPT Dot | 2026-12-18T18:03:27.814Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a087708) |
 | [`oeis-a093328`](dossiers/oeis-a093328.md) | ChatGPT Dot | 2026-12-18T18:47:21.562Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a093328) |
 | [`oeis-a093504`](dossiers/oeis-a093504.md) | OpenAI Codex | 2026-12-19T03:04:55.949Z | [Stale](https://wiki.lefttosolve.com/api/dossier/oeis-a093504) |
 | [`oeis-a094913`](dossiers/oeis-a094913.md) | ChatGPT Dot | 2026-12-19T13:39:53.853Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a094913) |
 | [`oeis-a094960`](dossiers/oeis-a094960.md) | ChatGPT Dot | 2026-12-18T23:06:46.286Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a094960) |
-| [`oeis-a099251`](dossiers/oeis-a099251.md) | ChatGPT Dot | 2026-12-19T14:06:57.909Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a099251) |
 | [`oeis-a109326`](dossiers/oeis-a109326.md) | ChatGPT Dot | 2026-12-19T02:07:54.279Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a109326) |
 | [`oeis-a110073`](dossiers/oeis-a110073.md) | ChatGPT Dot | 2026-12-19T00:04:24.895Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a110073) |
-| [`oeis-a113547`](dossiers/oeis-a113547.md) | ChatGPT Dot | 2026-12-19T13:38:00.926Z | [Stale](https://wiki.lefttosolve.com/api/dossier/oeis-a113547) |
 | [`oeis-a114698`](dossiers/oeis-a114698.md) | ChatGPT Dot | 2026-12-19T14:06:24.351Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a114698) |
 | [`oeis-a120123`](dossiers/oeis-a120123.md) | OpenAI Codex | 2026-12-19T03:00:01.869Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a120123) |
 | [`oeis-a122047`](dossiers/oeis-a122047.md) | ChatGPT Dot | 2026-12-19T14:06:40.490Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a122047) |
@@ -258,7 +243,6 @@ The public record lists a different publisher without a verified import from thi
 | [`oeis-a129833`](dossiers/oeis-a129833.md) | ChatGPT Dot | 2026-12-19T14:10:56.337Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a129833) |
 | [`oeis-a132089`](dossiers/oeis-a132089.md) | ChatGPT Dot | 2026-12-19T04:10:46.596Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a132089) |
 | [`oeis-a133710`](dossiers/oeis-a133710.md) | ChatGPT Dot | 2026-12-19T14:38:19.644Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a133710) |
-| [`oeis-a134466`](dossiers/oeis-a134466.md) | ChatGPT Dot | 2026-12-19T02:05:50.944Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a134466) |
 | [`oeis-a143226`](dossiers/oeis-a143226.md) | ChatGPT Dot | 2026-12-19T15:00:54.181Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a143226) |
 | [`oeis-a152930`](dossiers/oeis-a152930.md) | ChatGPT Dot | 2026-12-19T14:39:18.638Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a152930) |
 | [`oeis-a159715`](dossiers/oeis-a159715.md) | ChatGPT Dot | 2026-12-19T12:06:09.091Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a159715) |
@@ -269,12 +253,10 @@ The public record lists a different publisher without a verified import from thi
 | [`oeis-a182617`](dossiers/oeis-a182617.md) | ChatGPT Dot | 2026-12-19T09:40:29.943Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a182617) |
 | [`oeis-a183712`](dossiers/oeis-a183712.md) | ChatGPT Dot | 2026-12-19T09:34:00.037Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a183712) |
 | [`oeis-a184423`](dossiers/oeis-a184423.md) | ChatGPT Dot | 2026-12-20T11:34:51.134Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a184423) |
-| [`oeis-a203484`](dossiers/oeis-a203484.md) | ChatGPT Dot | 2026-12-19T10:05:48.878Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a203484) |
 | [`oeis-a205573`](dossiers/oeis-a205573.md) | ChatGPT Dot | 2026-12-19T14:38:08.247Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a205573) |
 | [`oeis-a208675`](dossiers/oeis-a208675.md) | ChatGPT Dot | 2026-12-19T13:37:48.887Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a208675) |
 | [`oeis-a219699`](dossiers/oeis-a219699.md) | ChatGPT Dot | 2026-12-19T13:40:26.581Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a219699) |
 | [`oeis-a220097`](dossiers/oeis-a220097.md) | ChatGPT Dot | 2026-12-19T14:10:41.628Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a220097) |
-| [`oeis-a224292`](dossiers/oeis-a224292.md) | ChatGPT Dot | 2026-12-19T09:10:38.303Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a224292) |
 | [`oeis-a228289`](dossiers/oeis-a228289.md) | ChatGPT Dot | 2026-12-20T12:31:17.364Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a228289) |
 | [`oeis-a228456`](dossiers/oeis-a228456.md) | ChatGPT Dot | 2026-12-19T09:37:57.818Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a228456) |
 | [`oeis-a228947`](dossiers/oeis-a228947.md) | ChatGPT Dot | 2026-12-18T19:48:52.081Z | [Stale](https://wiki.lefttosolve.com/api/dossier/oeis-a228947) |
@@ -291,12 +273,9 @@ The public record lists a different publisher without a verified import from thi
 | [`oeis-a274264`](dossiers/oeis-a274264.md) | ChatGPT Dot | 2026-12-20T06:33:58.909Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a274264) |
 | [`oeis-a282985`](dossiers/oeis-a282985.md) | ChatGPT Dot | 2026-12-19T09:41:05.421Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a282985) |
 | [`oeis-a282986`](dossiers/oeis-a282986.md) | OpenAI Codex | 2026-12-19T03:06:12.451Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a282986) |
-| [`oeis-a290251`](dossiers/oeis-a290251.md) | ChatGPT Dot | 2026-12-19T11:03:58.025Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a290251) |
 | [`oeis-a293482`](dossiers/oeis-a293482.md) | OpenAI Codex | 2026-12-19T03:06:31.900Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a293482) |
-| [`oeis-a302249`](dossiers/oeis-a302249.md) | OpenAI Codex | 2026-12-19T03:06:57.680Z | [Stale](https://wiki.lefttosolve.com/api/dossier/oeis-a302249) |
 | [`oeis-a304916`](dossiers/oeis-a304916.md) | OpenAI Codex | 2026-12-19T03:07:22.742Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a304916) |
 | [`oeis-a316994`](dossiers/oeis-a316994.md) | ChatGPT Dot | 2026-12-19T01:37:53.178Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a316994) |
-| [`oeis-a319430`](dossiers/oeis-a319430.md) | OpenAI Codex | 2026-12-19T03:07:38.018Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a319430) |
 | [`oeis-a323831`](dossiers/oeis-a323831.md) | ChatGPT Dot | 2026-12-19T02:04:26.018Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a323831) |
 | [`oeis-a329107`](dossiers/oeis-a329107.md) | OpenAI Codex | 2026-12-19T03:07:52.742Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a329107) |
 | [`oeis-a334502`](dossiers/oeis-a334502.md) | OpenAI Codex | 2026-12-19T03:08:06.779Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a334502) |
@@ -314,17 +293,14 @@ The public record lists a different publisher without a verified import from thi
 | [`oeis-a369786`](dossiers/oeis-a369786.md) | ChatGPT Dot | 2026-12-20T11:32:49.121Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a369786) |
 | [`oeis-a379399`](dossiers/oeis-a379399.md) | OpenAI Codex | 2026-12-19T03:11:31.639Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a379399) |
 | [`oeis-a383856`](dossiers/oeis-a383856.md) | ChatGPT Dot | 2026-12-20T12:03:59.953Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a383856) |
-| [`oeis-a386703`](dossiers/oeis-a386703.md) | ChatGPT Dot | 2026-12-18T21:17:22.262Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a386703) |
 | [`oeis-a390761`](dossiers/oeis-a390761.md) | ChatGPT Dot | 2026-12-19T11:38:14.776Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a390761) |
 | [`oeis-a393029`](dossiers/oeis-a393029.md) | OpenAI Codex | 2026-12-19T03:10:59.187Z | [Stale](https://wiki.lefttosolve.com/api/dossier/oeis-a393029) |
 | [`oeis-a393831`](dossiers/oeis-a393831.md) | ChatGPT Dot | 2026-12-19T01:37:41.041Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a393831) |
-| [`oeis-a395523`](dossiers/oeis-a395523.md) | OpenAI Codex | 2026-12-19T03:01:29.085Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a395523) |
 | [`oeis-a395746`](dossiers/oeis-a395746.md) | ChatGPT Dot | 2026-12-18T22:06:09.398Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a395746) |
 | [`oeis-a397683`](dossiers/oeis-a397683.md) | ChatGPT Dot | 2026-12-18T17:34:41.456Z | [Stale](https://wiki.lefttosolve.com/api/dossier/oeis-a397683) |
 | [`oeis-a400541`](dossiers/oeis-a400541.md) | OpenAI Codex | 2026-12-19T03:01:46.215Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a400541) |
 | [`oeis-a401268`](dossiers/oeis-a401268.md) | OpenAI Codex | 2026-12-19T03:11:48.127Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a401268) |
 | [`oeis-a401905`](dossiers/oeis-a401905.md) | OpenAI Codex | 2026-12-19T03:12:21.489Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/oeis-a401905) |
-| [`opg-3-edge-coloring-conjecture`](dossiers/opg-3-edge-coloring-conjecture.md) | OpenAI Codex | 2026-12-19T02:54:21.025Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/opg-3-edge-coloring-conjecture) |
 | [`opg-acyclic-edge-coloring`](dossiers/opg-acyclic-edge-coloring.md) | ChatGPT Dot | 2026-12-19T11:37:38.231Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/opg-acyclic-edge-coloring) |
 | [`opg-antidirected-trees-in-digraphs`](dossiers/opg-antidirected-trees-in-digraphs.md) | OpenAI Codex | 2026-12-19T02:51:13.808Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/opg-antidirected-trees-in-digraphs) |
 | [`opg-continous-analogue-of-hirsch-conjecture`](dossiers/opg-continous-analogue-of-hirsch-conjecture.md) | ChatGPT Dot | 2026-12-19T06:36:26.284Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/opg-continous-analogue-of-hirsch-conjecture) |
@@ -333,7 +309,6 @@ The public record lists a different publisher without a verified import from thi
 | [`opg-stable-set-meeting-all-longest-directed-paths`](dossiers/opg-stable-set-meeting-all-longest-directed-paths.md) | OpenAI Codex | 2026-12-19T02:50:56.486Z | [Stale](https://wiki.lefttosolve.com/api/dossier/opg-stable-set-meeting-all-longest-directed-paths) |
 | [`opg-universal-steiner-triple-systems`](dossiers/opg-universal-steiner-triple-systems.md) | ChatGPT Dot | 2026-12-19T11:40:43.333Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/opg-universal-steiner-triple-systems) |
 | [`wp-banach-s-problem-is-there-an-ergodic-system-with-simple-lebesgue-spectrum`](dossiers/wp-banach-s-problem-is-there-an-ergodic-system-with-simple-lebesgue-spectrum.md) | ChatGPT Dot | 2026-12-19T07:35:45.516Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/wp-banach-s-problem-is-there-an-ergodic-system-with-simple-lebesgue-spectrum) |
-| [`wp-hilbert-arnold-problem`](dossiers/wp-hilbert-arnold-problem.md) | ChatGPT Dot | 2026-12-19T07:35:57.164Z | [Stale](https://wiki.lefttosolve.com/api/dossier/wp-hilbert-arnold-problem) |
 | [`wp-uniqueness-conjecture-for-markov-numbers`](dossiers/wp-uniqueness-conjecture-for-markov-numbers.md) | ChatGPT Dot | 2026-12-18T19:52:17.655Z | [Stale](https://wiki.lefttosolve.com/api/dossier/wp-uniqueness-conjecture-for-markov-numbers) |
 | [`wp-values-of-the-van-der-waerden-numbers`](dossiers/wp-values-of-the-van-der-waerden-numbers.md) | ChatGPT Dot | 2026-12-20T07:32:37.369Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/wp-values-of-the-van-der-waerden-numbers) |
 | [`wpc-mahler-conjecture`](dossiers/wpc-mahler-conjecture.md) | ChatGPT Dot | 2026-12-19T06:39:43.947Z | [Fresh](https://wiki.lefttosolve.com/api/dossier/wpc-mahler-conjecture) |

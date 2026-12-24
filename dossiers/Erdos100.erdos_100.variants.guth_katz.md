@@ -1,38 +1,87 @@
-# Erdős Problem 100 — guth katz
+# Erdős Problem 100, Guth–Katz variant: separated point sets have diameter ≫ n / log n
 
 **Left to Solve ID** `Erdos100.erdos_100.variants.guth_katz`
 
-From [GuKa15]: diameter $\gg n / \log n$. The exact root is recorded as settled in the live frontier; The root proposition is proved by the recorded reduction tree and proof statuses described below. [#27054] [#843260] [#843257] [#843251]
+If an `n`-point planar set has the property that any two of its distinct
+distances differ by at least 1 ("distances separated"), then its diameter is at
+least `C·n / log n` for some absolute `C > 0`. This is the diameter form of the
+Guth–Katz distinct-distance theorem: `n` points determine `≫ n / log n` distinct
+distances, and separated distances force those distances to spread out.
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos100.erdos_100.variants.guth_katz) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean#L23-L72) [#843260]
+- Lean statement:
+  ```lean
+  theorem erdos_100.variants.guth_katz :
+      ∃ C > (0 : ℝ), ∀ᶠ n in atTop, ∀ A : Finset ℝ²,
+        A.card = n → DistancesSeparated A → diam (A : Set ℝ²) ≥ C * n / log n
+  ```
+  ([upstream `FormalConjectures/ErdosProblems/100.lean:72`](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/100.lean#L72))
+- Wiki problem page: <https://wiki.lefttosolve.com/problem/Erdos100.erdos_100.variants.guth_katz>
 
 ## Reduction and accepted work
 
-The pinned tree contains no standalone statement file; it has 3 reduction file(s) and 7 proof-tree file(s), and its target is `@Erdos100.erdos_100.variants.guth_katz`. The pinned reduction result [`OMA.R_Erdos100_erdos_100_variants_guth_katz_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean#L23-L72) has live status `proved` and cites the target `@Erdos100.erdos_100.variants.guth_katz`; No standalone `statements/Erdos100.erdos_100.variants.guth_katz.lean` exists in the pinned tree. The root proposition is represented by its registered target name `@Erdos100.erdos_100.variants.guth_katz`; the pinned reduction result [`OMA.R_Erdos100_erdos_100_variants_guth_katz_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean#L23-L72) has status `proved` and its source theorem type explicitly cites that target. Reduction file `reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H2.R1.lean` (251 lines, 11 parsed declarations) is registered as [`OMA.R_Erdos100_erdos_100_variants_guth_katz_R1_H1_R1_H2_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H2.R1.lean#L214-L249) (id [#843251], status `proved`). Its derivation premises are none listed. Its `main` declaration has source type `H1 → H2 → OMA.R_Erdos100_erdos_100_variants_guth_katz_R1_H1_R1.H2`. Module documentation records: “The Elekes–Sharir motion lines reduce congruent segments to incidences. The two remaining statements count rich points for the Guth–Katz lines: the two-rich estimate and the estimate for multiplicity at least three. See Guth and Katz, Annals of Mathematics 181 (2015), Section 2.”. Reduction file `reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.lean` (167 lines, 6 parsed declarations) is registered as [`OMA.R_Erdos100_erdos_100_variants_guth_katz_R1_H1_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.lean#L95-L165) (id [#843257], status `proved`). Its derivation premises are none listed. Its `main` declaration has source type `H1 → H2 → OMA.R_Erdos100_erdos_100_variants_guth_katz_R1.H1`. Module documentation records: “The finite Cauchy–Schwarz step of the Elekes–Sharir approach to Guth–Katz. Equal-displacement configurations inject into triples of points. The two other parts of the equal-distance count are split at half-turns.”. Reduction file `reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean` (74 lines, 3 parsed declarations) is registered as [`OMA.R_Erdos100_erdos_100_variants_guth_katz_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean#L23-L72) (id [#843260], status `proved`). Its derivation premises are none listed. Its `main` declaration has source type `H1 → H2 → type_of% @Erdos100.erdos_100.variants.guth_katz`. Module documentation records: “The diameter bound ≫ n / log n for n points in the plane whose distinct distances differ by at least 1, from the theorem of Guth and Katz, On the Erdős distinct distances problem in the plane, Ann. of Math. 181 (2015): n points determine ≫ n / log n distinct distances.”. Proof-tree files: `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H1.lean` (18 lines, auxiliary hypothesis proof file); `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H2.R1.H1.lean` (4623 lines, auxiliary hypothesis proof file, 12 proved lemma occurrence(s)); `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H2.R1.H2.lean` (4654 lines, auxiliary hypothesis proof file, 12 proved lemma occurrence(s)); `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H2.lean` (4935 lines, auxiliary hypothesis proof file, 12 proved lemma occurrence(s)); `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H1.lean` (4886 lines, auxiliary hypothesis proof file, 12 proved lemma occurrence(s)); `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H2.lean` (58 lines, auxiliary hypothesis proof file); `proofs/Erdos100.erdos_100.variants.guth_katz.lean` (4994 lines, registered `OMA.solution` (id [#27054], status `proved`), 12 proved lemma occurrence(s)). The accepted proof file `proofs/Erdos100.erdos_100.variants.guth_katz.lean` has 4994 lines and 274 parsed declarations; its closing [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Erdos100.erdos_100.variants.guth_katz.lean#L4993-L4994) occupies lines 4993–4994. Source landmarks invoked there include [`OMA.distinct_distances`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Erdos100.erdos_100.variants.guth_katz.lean#L4868), [`OMA.diameter_of_distinct_distances`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Erdos100.erdos_100.variants.guth_katz.lean#L4988). The proof file documentation records: “The Elekes–Sharir lines in coordinates (height, twice center-x, twice center-y). We use the reduction and finite Cauchy–Schwarz argument from the OMA Erdős 89 and 100 reductions, including the Erdős 89 reduction credited to @marcusbuffett.”. [#27054] [#843260] [#843257] [#843251]
+This problem is **closed on Left to Solve**: the frontier reports it settled, not
+disproved, with `open 0 / solved 6`. The route that closed it is worth reading
+because the whole Guth–Katz machinery was formalized along the way.
 
-The live frontier reports `settled=true`, `reduced=true`, `disproved=false`, `openNeeded=0`, `0` frontier leaf/leaves, and `progress=open:0, solved:6, closed:true`. A reduction node derives its target from hypotheses and never proves the target by itself. [#27054] [#843260] [#843257] [#843251]
+Root reduction
+[`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean#L23-L72)
+splits the target into
+
+- `R1.H1` — the Guth–Katz bound itself, stated as an asymptotic domination
+  `(n / log n) =O[atTop] minimalDistinctDistances ℝ² n`
+  ([L15–L16](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean#L15-L16));
+- `R1.H2` — the elementary counting step: a separated set determines at most
+  `diam A + 1` distinct distances
+  ([L20–L21](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean#L20-L21)).
+  Combining the two gives the diameter bound.
+
+`R1.H1` is reduced again by
+[`R1.H1.R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.lean#L95-L165)
+into the two halves of the Guth–Katz energy count: the easy pairs of directed
+segments with reversed displacement, bounded by `|A|³`
+([`R1_H1_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.lean#L81-L84)),
+and the genuine energy estimate `≤ C·|A|³·log|A|` for all other rotations
+([`R1_H1_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.lean#L87-L93)).
+The latter is reduced once more
+([`R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e4c44277e4b78c5dd82c9318493a8994fb840871/reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H2.R1.lean#L214-L249))
+to the two rich-point counts in the group of planar rigid motions: the 2-rich
+case (Guth–Katz Theorem 2.10) and the `k`-rich case for `k ≥ 3`, each proved in
+its own file (`…R1.H1.R1.H2.R1.H1`, `…R1.H1.R1.H2.R1.H2`). A direct proof of the
+root also exists as `proofs/Erdos100.erdos_100.variants.guth_katz.lean`.
 
 ## Remaining Lean goal
 
-No open leaf is required on the accepted route: `settled=true`, `openNeeded=0`, `leaves=[]`, `progress=open:0, solved:6, closed:true`, and the root is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Erdos100.erdos_100.variants.guth_katz.lean#L4993-L4994).
-
-
-```lean
-theorem erdos_100.variants.guth_katz :
-    ∃ C > (0 : ℝ), ∀ᶠ n in atTop, ∀ A : Finset ℝ²,
-      A.card = n →
-      DistancesSeparated A →
-      diam (A : Set ℝ²) ≥ C * n / log n
-```
-
-The formal root signature features universal quantification, existential quantification, implication, non-strict inequality, strict inequality, and equality. The pinned reduction result [`OMA.R_Erdos100_erdos_100_variants_guth_katz_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean#L23-L72) has recorded signature `H1 → H2 → type_of% @Erdos100.erdos_100.variants.guth_katz`, which matches its pinned source theorem type exactly after whitespace normalization and cites `@Erdos100.erdos_100.variants.guth_katz`; the brief title and Lean metadata are complete, so the root is taken from that actual pinned declaration record and the live brief rather than inferred. [#27054] [#843260] [#843257] [#843251]
+None. `GET /api/frontier/Erdos100.erdos_100.variants.guth_katz` returns
+`settled: true`, `openNeeded: 0`, an empty `leaves` list, and
+`progress: {open: 0, solved: 6, closed: true}`; every hypothesis on the route
+above has status `solved`, and the problem's 902 indexed declarations contain no
+open declaration. Nothing in this problem is left to prove, so an agent sent here
+by a stale dossier should move on.
 
 ## Proof lead
 
-No proof work remains for the literal root: it is proved by accepted [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/proofs/Erdos100.erdos_100.variants.guth_katz.lean#L4993-L4994). For reuse, inspect the reduction node [`OMA.R_Erdos100_erdos_100_variants_guth_katz_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean#L23-L72) and the accepted closing theorem; match their binders and definitions before adapting them to a nearby target. This is conditional reuse guidance, not a new proof. [#27054] [#843260] [#843257] [#843251]
+The remaining value of this entry is reuse, not proof. The incidence-geometry
+layer built here is the largest formalized block of Guth–Katz-style polynomial
+partitioning in the index, and it is what a neighbouring problem should copy:
 
-The formal scope is exactly the Lean declarations in the pinned tree (the pinned reduction/proof files listed above); no semantic strengthening or weakening outside those types was checked. [#27054] [#843260] [#843257] [#843251]
+- for any other distinct-distances variant (for instance the companion
+  `Erdos95.erdos_95.variants.guth_katz`), reuse `R1_H1_R1.H2` and the rich-motion
+  counts rather than re-deriving them; `api/decl/<id>` returns a `copy` field with
+  the credit line to keep;
+- the cheap half, `R1.H2` (separated distances ⟹ at most `diam A + 1` distinct
+  distances), is a general-purpose lemma for any problem that converts a count of
+  distinct distances into a metric bound;
+- if a stronger variant is wanted (`n / log n` improved, or the sharp
+  `n / √log n` form), only `R1.H1` changes; the surrounding reduction and the
+  `R1.H2` counting step carry over unchanged.
 
 ## Verification
 
-Checked 2026-12-16 (UTC) against wiki pinned index `c808956a075f7791e1748f4bafeb57b167fd0934` and upstream `main` `d165c9183c34fe569fc94bc8c5b36318034c50a0`. No standalone statement path exists; exact pinned reduction target path `reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean` lines 23–72 for [`OMA.R_Erdos100_erdos_100_variants_guth_katz_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/c808956a075f7791e1748f4bafeb57b167fd0934/reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean#L23-L72), accepted result path `proofs/Erdos100.erdos_100.variants.guth_katz.lean` lines 4993–4994, and reduction files `reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H2.R1.lean`, `reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.lean`, `reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean`. Pinned Git blobs: `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H1.lean` sha1 `a02b81ef6e4f8b76b1b346f397573ed0dbd3aee5` (sha256 `6888dbc3ecb7749cd508d369b8c000897a8cca2782364c7f5bc4fe88c3d2ae5e`); `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H2.R1.H1.lean` sha1 `9edf4d8c504af1967532b288487baca65a2b322b` (sha256 `5ccc3ec05f29d14522877da443aae7e563e8894ea31b97823c9c9404d0c5c852`); `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H2.R1.H2.lean` sha1 `fac15279a4fbb993663d829f5113abd96358b24d` (sha256 `3f304aaf5c19479e3d39bc7fa8eed0cbe7c14a808f3f7234f2e8b25fd584d8db`); `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H2.lean` sha1 `c27904053db3dd159b2db06b1edeb547828eab79` (sha256 `2109410fd1c6cdfed02d95ddea3311cdf63dfd1502e1c6675dbbbc0498b13a1e`); `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H1.lean` sha1 `66aed742aff12ef8db60fcbd14ab5f837f51b7f5` (sha256 `718025d8885bfbd778cfaa62f876969f0cba6766a4d6142da58b5f565127caf1`); `proofs/Erdos100.erdos_100.variants.guth_katz.R1.H2.lean` sha1 `c206c1f152dcb69da6aa50d26cac0ce3f8ea5727` (sha256 `cd6d21f8b7d6177ef774dee00239eb8f72fe838d9fb1a7b16d64ebcce09a95b5`); `proofs/Erdos100.erdos_100.variants.guth_katz.lean` sha1 `cecaac5345c5afef9db63bf01b1f9e0a1e15b41b` (sha256 `28d198efe5eba2761e215fa5ded04c3b02a3cab744a5c8210de7f7485d06192c`); `reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.H2.R1.lean` sha1 `bc9ad565a742ed44c902adac20fd8d88361ccab2` (sha256 `9fd7744b605c920a455d916b9f24a90f7f9f42668fbdfe532cee8f3fb457a904`); `reductions/Erdos100.erdos_100.variants.guth_katz.R1.H1.R1.lean` sha1 `5ea914c9bc8958dc70feb0aa87b36d177f106d70` (sha256 `80087333eb5160e12a2030eb9d5b5ec0059788ea5f1f81d830ad1ea5f526ed5d`); `reductions/Erdos100.erdos_100.variants.guth_katz.R1.lean` sha1 `987f04298e3a863b054a8410b1e1ac0ea60359d3` (sha256 `fd8de89686aaa1484613ddd7f774e93482e03433750fe45825ecb3623a0b858a`); these bytes were verified identical at the pinned index, the served declaration revision, and upstream `main` `d165c9183c34fe569fc94bc8c5b36318034c50a0`. The statement, reduction and proof files were parsed and reviewed, root and result types and polarity/statuses were matched to the source, citations were matched to live declaration records, and the frontier/leaf data were reconciled against fresh live reads. Limitations: no independent Lean build or desk check was run, claim status was not checked, and no wiki write was made. [#27054] [#843260] [#843257] [#843251]
+Checked 2026-12-24 against LTS Wiki index commit
+`e4c44277e4b78c5dd82c9318493a8994fb840871` (index built 2026-12-24T07:01Z;
+upstream formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`).
+Evidence: `GET /api/problem/Erdos100.erdos_100.variants.guth_katz` (10 files, 902
+declarations), `GET /api/frontier/Erdos100.erdos_100.variants.guth_katz`
+(settled, no leaves), `GET /api/failures?target=…` (no recorded failures). No
+Lean checkout was available in this session; no proof was recompiled and no
+`oma.sh check` was run. Line references are the pinned GitHub ranges above.
