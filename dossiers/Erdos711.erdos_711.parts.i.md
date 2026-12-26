@@ -1,75 +1,52 @@
 ## Summary
 
-**Erdős Problem 711 — i** · Left to Solve ID `Erdos711.erdos_711.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos711.erdos_711.parts.i) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R3.lean#L31-L31) [#949172]
+Erdős Problem 711 — i
 
-The task asks for distinct representatives divisible by their indices in a short interval after an arbitrary starting point. [#949172]
+**Left to Solve ID** `Erdos711.erdos_711.parts.i`
+
+Let f(n, m) be the least L such that the interval (m, m + L) contains distinct integers a₁, …, a_n with k ∣ a_k for each k. Erdős asked for a proof that max_m f(n, m) ≤ n^(1+o(1)). Erdős and Pomerance obtained polynomial bounds with a larger exponent.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos711.erdos_711.parts.i) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos711.erdos_711.parts.i) · [Erdős Problem 711](https://www.erdosproblems.com/711)
+
+```lean
+theorem erdos_711.parts.i : ∃ error : ℕ → ℝ,
+    error =o[atTop] (fun _ ↦ (1 : ℝ)) ∧ ∀ᶠ n in atTop, ∀ m, ∃ L,
+      HasDivisibleDistinctTuple n m L ∧ (L : ℝ) ≤ Real.rpow n (1 + error n)
+```
+
+Current route · [`Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.lean#L9-L14) [#3477735] [`Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.lean#L16-L21) [#3477736]
 
 ## Reduction tree
 
-Frontier route [`Erdos711.erdos_711.parts.i.R3`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R3.lean#L31-L31) [#949172] derives `Erdos711.erdos_711.parts.i` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R3.lean#L20-L24) [#949170], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R3.lean#L27-L29) [#949171]. [#949172]
-Additional reduction [`Erdos711.erdos_711.parts.i.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R1.lean#L289-L363) [#949106] derives `Erdos711.erdos_711.parts.i` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R1.lean#L267-L275) [#949104], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R1.lean#L278-L287) [#949105]. [#949172]
-Additional reduction [`Erdos711.erdos_711.parts.i.R2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.lean#L129-L180) [#949169] derives `Erdos711.erdos_711.parts.i` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.lean#L17-L22) [#949163], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.lean#L25-L30) [#949164]. [#949172]
-Additional reduction [`Erdos711.erdos_711.parts.i.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R1.H1.R1.lean#L153-L196) [#949099] derives `Erdos711.erdos_711.parts.i.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R1.H1.R1.lean#L129-L137) [#949097], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R1.H1.R1.lean#L140-L151) [#949098]. [#949104]
-Additional reduction [`Erdos711.erdos_711.parts.i.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H1.R1.lean#L128-L151) [#949112] derives `Erdos711.erdos_711.parts.i.R2.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H1.R1.lean#L110-L117) [#949110], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H1.R1.lean#L120-L126) [#949111]. [#949163]
-Additional reduction [`Erdos711.erdos_711.parts.i.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.lean#L147-L217) [#949152] derives `Erdos711.erdos_711.parts.i.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.lean#L18-L20) [#949147], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.lean#L23-L30) [#949148]. [#949164]
-Additional reduction [`Erdos711.erdos_711.parts.i.R2.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R2.lean#L280-L365) [#949162] derives `Erdos711.erdos_711.parts.i.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R2.lean#L21-L25) [#949153], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R2.lean#L28-L37) [#949154]. [#949164]
-Additional reduction [`Erdos711.erdos_711.parts.i.R2.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H1.R1.H1.R1.lean#L74-L121) [#2278191] derives `Erdos711.erdos_711.parts.i.R2.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H1.R1.H1.R1.lean#L47-L58) [#2278189], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H1.R1.H1.R1.lean#L61-L72) [#2278190]. [#949110]
-Additional reduction [`Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.lean#L259-L273) [#949141] derives `Erdos711.erdos_711.parts.i.R2.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.lean#L13-L17) [#949133], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.lean#L19-L26) [#949134]. [#949148]
-Additional reduction [`Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R2.lean#L131-L169) [#949146] derives `Erdos711.erdos_711.parts.i.R2.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R2.lean#L13-L18) [#949142], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R2.lean#L20-L29) [#949143]. [#949148]
-Additional reduction [`Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.lean#L227-L271) [#949132] derives `Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.lean#L22-L26) [#949123], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.lean#L29-L43) [#949124]. [#949134]
-Additional reduction [`Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.H2.R1.lean#L187-L268) [#949122] derives `Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.H2.R1.lean#L18-L35) [#949113], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.H2.R1.lean#L38-L57) [#949114]. [#949124]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos711.erdos_711.parts.i.R3.H1.lean#L6)  establishes [`Erdos711.erdos_711.parts.i.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R3.lean#L20-L24) [#949170]. Its target is `(∀ j : ℕ, 1 ≤ j → ∃ N : ℕ, ∀ n ≥ N, ∀ m, ∃ L, Erdos711.HasDivisibleDistinctTuple n m L ∧ L ^ j ≤ n ^ (j + 1)) → ∃ error : ℕ → ℝ, error =o[atTop] (fun _ ↦ (1 : ℝ)) ∧ ∀ᶠ n in atTop, ∀ m, ∃ L, Erdos711.HasDivisibleDistinctTuple n m L ∧ (L : ℝ) ≤ Real.rpow n (1 + error n)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos711.erdos_711.parts.i.R2.H1.R1.H2.lean#L11)  establishes [`Erdos711.erdos_711.parts.i.R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H1.R1.lean#L120-L126) [#949111].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H1.lean#L105)  establishes [`Erdos711.erdos_711.parts.i.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.lean#L18-L20) [#949147]. Its target is `∀ δ : ℝ, 0 < δ → ∀ᶠ n : ℕ in atTop, ∀ y : ℕ, 0 < y → y ≤ n ^ 3 → (y.divisors.card : ℝ) ≤ (n : ℝ) ^ δ`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos711.erdos_711.parts.i.R2.H2.R2.H1.lean#L6)  establishes [`Erdos711.erdos_711.parts.i.R2.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R2.lean#L21-L25) [#949153]. Its target is `∀ (U Y : Finset ℕ) (q D : ℕ), (∀ d ∈ U, q ≤ (Y.filter (d ∣ ·)).card) → (∀ x ∈ Y, ∀ y ∈ Y, x < y → (y - x).divisors.card ≤ D) → U.card * (q * (q - 1)) ≤ Y.card * (Y.card - 1) * D`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H1.lean#L6)  establishes [`Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.lean#L13-L17) [#949133]. Its target is `∀ δ : ℝ, 0 < δ → δ ≤ 1/2 → ∀ᶠ n : ℕ in atTop, let q := ⌊(n:ℝ)^δ⌋₊ let b := ⌊(n:ℝ)^(δ/4)⌋₊ ∀ r : ℕ, ∀ C ⊆ Icc (r+1) (r+n*q), C.card ≤ b → ∃ K : ℕ, 0 < K ∧ 2*K ≤ q ∧ Set.InjOn (fun c : ℕ => c%K) (C : Set ℕ)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R2.H1.lean#L34)  establishes [`Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R2.lean#L13-L18) [#949142].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.H1.lean#L56)  establishes [`Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.lean#L22-L26) [#949123]. Its target is `∀ (U : Finset ℕ) (T : ℕ → Finset ℕ), (U.biUnion T).card < U.card → ∃ V ⊆ U, V.Nonempty ∧ (V.biUnion T).card + 1 = V.card ∧ (∀ W ⊂ V, W.card ≤ (W.biUnion T).card) ∧ (∀ d ∈ V, (V.erase d).biUnion T = V.biUnion T)`.
+The cheapest root reduction [`R3`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos711.erdos_711.parts.i.R3.lean#L31-L31) [#949172] has two inputs.
+
+- The bridge `R3.H1` [#949170] is solved. Bounds L^j ≤ n^(j+1) for each fixed j give L ≤ n^(1+o(1)). What remains is the integer core `R3.H2` [#949171].
+- [`R3.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos711.erdos_711.parts.i.R3.H2.R1.lean#L54-L113) [#3206740] turns the core into a Hall-type selection problem. Its combinatorial half `R3.H2.R1.H1` [#3206738] is solved: distinct representatives exist when, for each block J_v of a partition, every set D of indices has at least |D|/b neighbours inside J_v. The remaining half, `R3.H2.R1.H2` [#3206739], supplies the expansion through a prime modulus p > n and progressions of length k.
+- [`R3.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.lean#L23-L27) [#3477737] merely splits j ≤ 301 from j > 301. Both parts are still infinite asymptotic statements, so this split brings no progress.
 
 ## Open hypotheses
 
-The selected route has 1 open leaf. [#949172]
+Two leaves remain, identical except for the range of j.
 
-[`Erdos711.erdos_711.parts.i.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/40cbb159d0bbac685afa86130567b8e8a248b37c/reductions/Erdos711.erdos_711.parts.i.R3.lean#L27-L29) [#949171]
+- **`Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.H1`** · [#3477735] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.lean#L9-L14): 1 ≤ j ≤ 301.
+- **`Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.H2`** · [#3477736] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.lean#L16-L21): j > 301.
 
 ```lean
-∀ j : ℕ, 1 ≤ j → ∃ N : ℕ, ∀ n ≥ N, ∀ m, ∃ L, Erdos711.HasDivisibleDistinctTuple n m L ∧ L ^ j ≤ n ^ (j + 1)
+∀ j : ℕ, 301 < j → ∃ N : ℕ, ∀ n ≥ N, ∃ p k b : ℕ, n < p ∧ 0 < k ∧ 0 < b ∧ (n*k*b+1)^j ≤ n^(j+1) ∧ ∀ (D : Finset (Fin n)) (A : Finset ℕ), (∀ z ∈ A, z < p) → (∀ i ∈ D, ∃ a : ℕ, ∀ t : ℕ, t < k → (a+t*(i.val+1))%p ∈ A) → D.card ≤ b*A.card
 ```
+
+In words: for large n there are p > n, k and b with k·b ≲ n^(1/j), such that whenever A ⊆ ℤ/p contains a k-term progression with common difference d for every d ∈ D ⊆ [1, n], we have |D| ≤ b·|A|.
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Build a bipartite graph from indices to interval multiples and apply Hall’s criterion. Bound overlaps for a subset of indices by counting multiples of pairwise least common multiples. [#949171]
+Proposed steps for [`Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.lean#L9-L14) [#3477735] [`Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.lean#L16-L21) [#3477736] (unverified)
+
+1. **k must grow with j.** For k = 2, the set A = [0, s) ∪ s·[0, s) has |A| ≈ 2s and contains a 2-term progression for every difference up to s². That forces b ≳ √n/2, which is incompatible with k·b ≤ n^(1/j) once j ≥ 2. So any proof needs k ≥ 3, and in fact k growing with j.
+2. **Target inequality.** A random subset of [0, M] of density M^(−1/k) contains k-term progressions of every difference up to about M. This suggests the best possible bound is |A| ≥ c_k·|D|^(1−1/k). If that holds in ℤ/p for |D| ≤ n < p, the leaf follows with b ≈ n^(1/k)/c_k by taking k ≈ 2j. Proving it is a Kakeya-type problem for progressions. It is conditional and unverified. The trivial bound |A|² ≥ |D|, from the first two terms of each progression, is far too weak.
+3. **Merge the leaves.** Prove the j-uniform statement directly and drop the 301 split, so that a single lemma closes both leaves.
 
 ## Attempts and obstacles
 
-The interval starts at arbitrary m. Floor-function errors must be uniform in m and small enough for the prescribed power bound on L. [#949171]
+The remaining obligations on this route are [`Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.lean#L9-L14) [#3477735] [`Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos711.erdos_711.parts.i.R3.H2.R1.H2.R1.lean#L16-L21) [#3477736]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `40cbb159d0bbac685afa86130567b8e8a248b37c`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#949172]
-
-Pending work by proof path
-
-- `proofs/Erdos711.erdos_711.parts.i.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R3.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R3.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R1.H1.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R1.H1.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H1.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H1.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R2.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R2.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R2.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R2.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:34:14.476Z
-- `proofs/Erdos711.erdos_711.parts.i.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:34:14.476Z
+Verified 2026-12-26 against wiki index `f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45` using the brief, frontier and pinned declaration records.
