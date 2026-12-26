@@ -1,53 +1,40 @@
 ## Summary
 
-**RiemannHypothesis** · Left to Solve ID `RiemannHypothesis.lagarias_criterion_rhs` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/RiemannHypothesis.lagarias_criterion_rhs) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.lean#L66-L70) [#980084]
+RiemannHypothesis
 
-A route to the Lagarias criterion asks for an analytic bound at integers with tightly constrained prime exponents. [#980084]
+**Left to Solve ID** `RiemannHypothesis.lagarias_criterion_rhs`
+
+Lagarias' criterion: the Riemann hypothesis is equivalent to σ(n) < H_n + exp(H_n)·log H_n for every n > 1. This node is the direction "RH ⇒ inequality", stated unconditionally. So it contains RH itself as a hypothesis to discharge.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/RiemannHypothesis.lagarias_criterion_rhs) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/RiemannHypothesis.lagarias_criterion_rhs)
+
+Current route · [`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L39-L40) [#3524364] [`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L44-L47) [#3524365] [`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L50-L51) [#3524366]
 
 ## Reduction tree
 
-Frontier route [`RiemannHypothesis.lagarias_criterion_rhs.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.lean#L66-L70) [#980084] derives `RiemannHypothesis.lagarias_criterion_rhs` from H1, H2, H3. [#980084]
-Frontier route [`RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.lean#L269-L297) [#980079] derives `RiemannHypothesis.lagarias_criterion_rhs.R1.H2` from H1, H2, H3. [#980081]
-Frontier route [`RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3.R1.lean#L62-L69) [#980063] derives `RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3` from H1, H2. [#980066]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H3.lean#L228) establishes [`RiemannHypothesis.lagarias_criterion_rhs.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.lean#L37-L38) [#980082]. Its target is `∀ n : ℕ, 1 < n → n ≤ 5040 → σ 1 n < harmonic n + exp (harmonic n) * log (harmonic n)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H1.lean#L45) establishes [`RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.lean#L33-L34) [#980064]. Its target is `∀ n : ℕ, n ≠ 0 → n ≤ 5040 → (σ 1 n * 55440) ^ 28 * 55440 < (σ 1 55440 * n) ^ 28 * n`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H2.lean#L430) establishes [`RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.lean#L37-L38) [#980065]. Its target is `∀ n : ℕ, 5040 < n → n < 131072 → 4 ≤ n.primeFactors.card → (σ 1 n : ℝ) < exp eulerMascheroniConstant * n * log (log n)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3.R1.H1.lean#L227) establishes [`RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3.R1.lean#L27-L42) [#980061].
+The only route [`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.lean#L66-L70) [#980084] splits into two parts:
+
+- **RH.** `R1.H1` [#980080], reduced by [`R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L181-L194) [#3524374] into three zero-free regions (below).
+- **Robin's theorem.** `R1.H2` [#980081]: RH ⇒ σ(n) < e^γ·n·log log n for n > 5040. It is reduced through [`R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R2.lean#L29-L37) [#3331190] to explicit integrals of θ(y) − y and a Hadamard-product bound. **Every hypothesis below it is solved, so the brief lists the node with cost 0, yet its status is open.** These are cost-0 wiring nodes waiting to be assembled.
 
 ## Open hypotheses
 
-The following route has 2 open leaves. [#980084]
+Three leaves remain, all under [`R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L181-L194) [#3524374]:
 
-[`RiemannHypothesis.lagarias_criterion_rhs.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.lean#L29-L29) [#980080]
-
-```lean
-RiemannHypothesis
-```
-
-[`RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3.R1.lean#L46-L60) [#980062]
-
-```lean
-RiemannHypothesis → ∀ m P : ℕ, 5040 < m → P.Prime → 7 ≤ P → m.primeFactors = Nat.primesLE P → ∀ e : ℝ, 0 < e → e ≤ (1 : ℝ) / 28 → (∀ p ∈ Nat.primesLE P, 1 ≤ m.factorization p ∧ ((p : ℝ) ^ (m.factorization p + 2) - 1) / ((p : ℝ) ^ (m.factorization p + 1) - 1) ≤ (p : ℝ) ^ (1 + e) ∧ (p : ℝ) ^ (1 + e) ≤ ((p : ℝ) ^ (m.factorization p + 1) - 1) / ((p : ℝ) ^ (m.factorization p) - 1)) → (∀ q : ℕ, q.Prime → P < q → 1 + 1 / (q : ℝ) ≤ (q : ℝ) ^ e) → (∏ p ∈ Nat.primesLE P, ((p : ℝ) / ((p : ℝ) - 1))) * (∏ p ∈ Nat.primesLE P, (1 - ((p : ℝ) ^ (m.factorization p + 1))⁻¹)) < exp eulerMascheroniConstant * Real.log (∑ p ∈ Nat.primesLE P, (m.factorization p : ℝ) * Real.log (p : ℝ))
-```
+- **`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H1`** · [#3524364] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L39-L40): ζ(x) ≠ 0 for real 1/2 < x < 1. **This is a classical fact.**
+- **`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H2`** · [#3524365] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L44-L47): assuming a zero-free collar [1 − ε, 1] × [0, 14], ζ has no zeros in the box 1/2 < Re ρ < 1 − ε, 0 < Im ρ ≤ 14. **This is a true finite statement:** the first zero has height 14.1347…
+- **`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H3`** · [#3524366] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L50-L51): no zeros with 1/2 < Re ρ < 1 and Im ρ > 14. **This is the Riemann hypothesis.**
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Convert the two inequalities at each prime into bounds for the increments of log sigma relative to log m. Sum over the initial prime support and track the last included and first omitted prime separately. [#980080] [#980062]
+Proposed steps for [`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L39-L40) [#3524364] [`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L44-L47) [#3524365] [`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L50-L51) [#3524366] (unverified)
+
+1. **Prove the real-axis leaf now.** For x > 0 the Dirichlet eta function η(x) = Σ (−1)^(n−1)·n^(−x) is an alternating series with decreasing terms, so η(x) > 0. Also η(x) = (1 − 2^(1−x))·ζ(x), and 1 − 2^(1−x) < 0 for x < 1. Hence ζ(x) < 0 on (0, 1). In Lean, the identity follows from Mathlib's `riemannZeta` Dirichlet-series lemmas for Re s > 1 by analytic continuation, through the identity theorem on the connected domain, or by any existing `riemannZeta`-on-reals lemma. Search Mathlib for `riemannZeta_neg`-style or `zeta_eq_tsum` lemmas first.
+2. **The box leaf is a certified computation.** Use the argument principle or Backlund's method on the rectangle with height ≤ 14: count zeros via the change in arg ξ, with interval-arithmetic bounds on ζ along the contour. The collar hypothesis removes the pole neighbourhood. This is significant engineering but finite and unconditional.
+3. **Assemble the cost-0 Robin branch.** Assembling it lowers the open count without new mathematics. The route is then formally "RH ⇒ Lagarias" with the RH leaf as the only genuine obstruction. That leaf is open, and no unconditional progress is expected.
 
 ## Attempts and obstacles
 
-This estimate explicitly takes the Riemann hypothesis as input. Completing it would still leave the independent hypothesis leaf. [#980080] [#980062]
+The remaining obligations on this route are [`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L39-L40) [#3524364] [`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L44-L47) [#3524365] [`RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R1.lean#L50-L51) [#3524366]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#980084]
-
-Pending work by proof path
-
-- `proofs/RiemannHypothesis.lagarias_criterion_rhs.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H2.R1.H3.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Verified 2026-12-26 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.

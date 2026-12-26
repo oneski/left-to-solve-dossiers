@@ -1,73 +1,40 @@
 ## Summary
 
-**Union-closed sets conjecture** · Left to Solve ID `UnionClosed.union_closed` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/UnionClosed.union_closed) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.lean#L64-L150) [#982503]
+Union-closed sets conjecture
 
-A union-closed family containing a nonempty set should have a coordinate present in at least half its members. [#982503]
+**Left to Solve ID** `UnionClosed.union_closed`
+
+Frankl's union-closed sets conjecture: every finite union-closed family A ≠ {∅} of sets has an element lying in at least half of the members. Gilmer (2022) proved a constant fraction 0.01. Refinements of his entropy method reached (3 − √5)/2 ≈ 0.38 (Alweiss–Huang–Sellke, Chase–Lovett, Sawin). The constant 1/2 is open.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/UnionClosed.union_closed) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/UnionClosed.union_closed) · [Wikipedia: union-closed sets conjecture](https://en.wikipedia.org/wiki/Union-closed_sets_conjecture)
+
+Current route · [`UnionClosed.union_closed.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/UnionClosed.union_closed.R1.H3.R1.lean#L30-L40) [#982483]
 
 ## Reduction tree
 
-Frontier route [`UnionClosed.union_closed.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.lean#L64-L150) [#982503] derives `UnionClosed.union_closed` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.lean#L25-L28) [#982499], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.lean#L31-L35) [#982500], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.lean#L38-L42) [#982501]. [#982503]
-Frontier route [`UnionClosed.union_closed.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R1.lean#L44-L55) [#982484] derives `UnionClosed.union_closed.R1.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R1.lean#L20-L28) [#982482], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R1.lean#L30-L40) [#982483]. [#982501]
-Additional reduction [`UnionClosed.union_closed.R2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.lean#L48-L134) [#982510] derives `UnionClosed.union_closed` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.lean#L22-L28) [#982507], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.lean#L31-L37) [#982508]. [#982503]
-Additional reduction [`UnionClosed.union_closed.R3`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R3.lean#L167-L246) [#2150013] derives `UnionClosed.union_closed` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R3.lean#L11-L15) [#2150009], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R3.lean#L18-L23) [#2150010]. [#982503]
-Additional reduction [`UnionClosed.union_closed.R1.H3.R2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R2.lean#L31-L39) [#982487] derives `UnionClosed.union_closed.R1.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R2.lean#L15-L19) [#982485], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R2.lean#L21-L27) [#982486]. [#982501]
-Additional reduction [`UnionClosed.union_closed.R1.H3.R3`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R3.lean#L122-L140) [#982498] derives `UnionClosed.union_closed.R1.H3` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R3.lean#L107-L112) [#982496], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R3.lean#L115-L120) [#982497]. [#982501]
-Additional reduction [`UnionClosed.union_closed.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.H2.R1.lean#L39-L44) [#982506] derives `UnionClosed.union_closed.R2.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.H2.R1.lean#L17-L26) [#982504], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.H2.R1.lean#L28-L37) [#982505]. [#982508]
-Additional reduction [`UnionClosed.union_closed.R1.H3.R3.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R3.H1.R1.lean#L39-L40) [#982490] derives `UnionClosed.union_closed.R1.H3.R3.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R3.H1.R1.lean#L20-L30) [#982488], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R3.H1.R1.lean#L32-L37) [#982489]. [#982496]
-Additional reduction [`UnionClosed.union_closed.R1.H3.R3.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R3.H2.R1.lean#L56-L60) [#982493] derives `UnionClosed.union_closed.R1.H3.R3.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R3.H2.R1.lean#L34-L45) [#982491], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R3.H2.R1.lean#L48-L54) [#982492]. [#982497]
-Additional reduction [`UnionClosed.union_closed.R2.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.H2.R1.H2.R1.lean#L50-L53) [#2343335] derives `UnionClosed.union_closed.R2.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.H2.R1.H2.R1.lean#L23-L38) [#2343333], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.H2.R1.H2.R1.lean#L40-L48) [#2343334]. [#982505]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/UnionClosed.union_closed.R1.H1.lean#L4)  establishes [`UnionClosed.union_closed.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.lean#L25-L28) [#982499]. Its target is `∀ (m : ℕ) (A : Finset (Finset (Fin m))) (x : Fin m), UnionClosed.IsUnionClosed A → {x} ∈ A → (1 / 2 : ℚ) * A.card ≤ (A.filter (fun X => x ∈ X)).card`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/UnionClosed.union_closed.R1.H2.lean#L3)  establishes [`UnionClosed.union_closed.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.lean#L31-L35) [#982500]. Its target is `∀ (m : ℕ) (A : Finset (Finset (Fin m))) (x y : Fin m), x ≠ y → UnionClosed.IsUnionClosed A → {x, y} ∈ A → (1 / 2 : ℚ) * A.card ≤ (A.filter (fun X => x ∈ X)).card ∨ (1 / 2 : ℚ) * A.card ≤ (A.filter (fun X => y ∈ X)).card`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/UnionClosed.union_closed.R2.H1.lean#L841)  establishes [`UnionClosed.union_closed.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.lean#L22-L28) [#982507].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/UnionClosed.union_closed.R3.H1.lean#L3)  establishes [`UnionClosed.union_closed.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R3.lean#L11-L15) [#2150009]. Its target is `∀ (m : ℕ) (A : Finset (Finset (Fin m))), UnionClosed.IsUnionClosed A → ∅ ∈ A → (∃ X ∈ A, X ≠ ∅) → (∃ i j : Fin m, ∀ X ∈ A, X ≠ ∅ → i ∈ X ∨ j ∈ X) → ∃ i : Fin m, (1 / 2 : ℚ) * A.card ≤ (A.filter (fun X => i ∈ X)).card`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/UnionClosed.union_closed.R1.H3.R1.H1.lean#L312)  establishes [`UnionClosed.union_closed.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R1.lean#L20-L28) [#982482].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/UnionClosed.union_closed.R1.H3.R2.H1.lean#L183)  establishes [`UnionClosed.union_closed.R1.H3.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R2.lean#L15-L19) [#982485].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/UnionClosed.union_closed.R2.H2.R1.H1.lean#L10)  establishes [`UnionClosed.union_closed.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.H2.R1.lean#L17-L26) [#982504].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/UnionClosed.union_closed.R1.H3.R3.H1.R1.H1.lean#L12)  establishes [`UnionClosed.union_closed.R1.H3.R3.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R3.H1.R1.lean#L20-L30) [#982488].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/UnionClosed.union_closed.R1.H3.R3.H2.R1.H1.lean#L36)  establishes [`UnionClosed.union_closed.R1.H3.R3.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R3.H2.R1.lean#L34-L45) [#982491].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/proofs/UnionClosed.union_closed.R2.H2.R1.H2.R1.H1.lean#L205)  establishes [`UnionClosed.union_closed.R2.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R2.H2.R1.H2.R1.lean#L23-L38) [#2343333].
+The route [`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/UnionClosed.union_closed.R1.lean#L64-L150) [#982503], with cost 1, removes the classical easy cases:
+
+- a member with one element (`R1.H1` [#982499], solved);
+- a member with two elements (`R1.H2` [#982500], solved). Both are due to Sarvate–Renaud.
+
+The remainder `R1.H3` [#982501] is reduced by [`R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/UnionClosed.union_closed.R1.H3.R1.lean#L44-L55) [#982484]. Its solved lemma `R1.H3.R1.H1` [#982482] says the following. If a 3-element member S = e(Fin 3) is present and every element of S is in fewer than half the members, then at least 6 members (3 if |A| is odd) are "bad": disjoint from S, with a trace pattern on S that is a proper down-set plus S.
 
 ## Open hypotheses
 
-The selected route has 1 open leaf. [#982503]
-
-[`UnionClosed.union_closed.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/92899a75162ce1db450d1b43fbf884174655018d/reductions/UnionClosed.union_closed.R1.H3.R1.lean#L30-L40) [#982483]
-
-```lean
-∀ (m : ℕ) (A : Finset (Finset (Fin m))), A ≠ {∅} → UnionClosed.IsUnionClosed A → (∀ X ∈ A, X.card ≠ 1 ∧ X.card ≠ 2) → (∃ X ∈ A, X ≠ ∅) → (∀ e : Fin 3 ↪ Fin m, (univ : Finset (Fin 3)).map e ∈ A → let S := (univ : Finset (Fin 3)).map e let tr := fun X : Finset (Fin m) => (univ : Finset (Fin 3)).filter (fun i => e i ∈ X) let patterns := fun B : Finset (Fin m) => (A.filter (fun X => X \ S = B)).image tr let bad := A.filter fun B => Disjoint B S ∧ ∃ T ∈ (univ : Finset (Finset (Fin 3))), T.Nonempty ∧ T ≠ univ ∧ patterns B = insert univ T.powerset (if A.card % 2 = 0 then 6 else 3) ≤ bad.card) → ∃ i : Fin m, (1 / 2 : ℚ) * A.card ≤ (A.filter (fun X => i ∈ X)).card
-```
+One leaf remains: **`UnionClosed.union_closed.R1.H3.R1.H2`** · [#982483] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/UnionClosed.union_closed.R1.H3.R1.lean#L30-L40). It is the conjecture for union-closed A with no member of size 1 or 2, under the extra hypothesis that every 3-element member S has at least 6 (or 3) bad members. The conclusion is ∃ i, |A|/2 ≤ #{X ∈ A : i ∈ X}.
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For a chosen trace T partition the family by intersection with T. Union maps pairs of fibers into the fiber of the union. Compare the resulting cardinal inequalities with the lower bounds on bad traces. [#982483]
+Proposed steps for [`UnionClosed.union_closed.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/UnionClosed.union_closed.R1.H3.R1.lean#L30-L40) [#982483] (unverified)
+
+1. **The leaf is essentially the full conjecture.** The bad-member hypothesis is the contrapositive of the solved lemma, so it is automatically satisfied by any counterexample. No unconditional proof is expected. Useful accepted work should target slices.
+2. **Slices with existing proofs.**
+   - **Small ground sets.** The conjecture is known for universes of at most 12 elements (Vaughan; Marković). Marić, Živković and Vučković formalised the case m ≤ 11 in Isabelle/HOL using FC-families. Porting their FC-family machinery (Poonen's theorem) gives Lean siblings of the form "A contains a known FC-family ⇒ conclusion", for example three 3-subsets of a 4-set.
+   - **Large families.** The conjecture holds when |A| ≥ (2/3)·2^m (Balla–Bollobás–Eccles, later improved). Formalising this is a self-contained combinatorial project.
+3. **A weaker formal target.** Gilmer's entropy argument with the 0.38 constant is short on paper (two pages plus an entropy inequality). Mathlib has Shannon entropy only partially. A Lean proof of "∃ i in at least 0.01·|A| members" would be a notable formalisation, but it does not close this leaf, whose constant is 1/2.
 
 ## Attempts and obstacles
 
-Union is not injective in either argument in general. Control collisions before using a product of fiber sizes as a lower bound. [#982483]
+The remaining obligations on this route are [`UnionClosed.union_closed.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/UnionClosed.union_closed.R1.H3.R1.lean#L30-L40) [#982483]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `92899a75162ce1db450d1b43fbf884174655018d`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `0a59e6ae86ce0a33508aa3042df99402002c59a7`. Source review only, without a local Lean run. [#982503]
-
-Pending work by proof path
-
-- `proofs/UnionClosed.union_closed.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H3.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R2.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R2.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R3.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R3.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H3.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H3.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H3.R2.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H3.R2.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H3.R3.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H3.R3.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R2.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R2.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H3.R3.H1.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H3.R3.H1.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H3.R3.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R1.H3.R3.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R2.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T16:18:47.498Z
-- `proofs/UnionClosed.union_closed.R2.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T16:18:47.498Z
+Verified 2026-12-26 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
