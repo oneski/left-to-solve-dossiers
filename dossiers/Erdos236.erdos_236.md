@@ -1,48 +1,45 @@
 ## Summary
 
-**Erdős Problem 236** · Left to Solve ID `Erdos236.erdos_236` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos236.erdos_236) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R1.lean#L41-L43) [#929303]
+Representations `n = p + 2^k` are `o(log n)`
 
-Only a vanishing fraction of possible exponents should leave a prime after subtracting a power of two from n. [#929303]
+**Left to Solve ID** `Erdos236.erdos_236`
+
+Let `f(n)` count solutions of `n = p + 2^k` with `p` prime and `k ≥ 0`. The problem asks to show that `f(n) = o(log n)`.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos236.erdos_236) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos236.erdos_236) · [Erdős Problems 236](https://www.erdosproblems.com/236)
+
+Current route · [`Erdos236.erdos_236.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos236.erdos_236.R1.H2.R1.lean#L28-L32) [#3529051]
 
 ## Reduction tree
 
-Frontier route [`Erdos236.erdos_236.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R1.lean#L41-L43) [#929303] derives `Erdos236.erdos_236` from H1, H2. [#929303]
-Additional reduction [`Erdos236.erdos_236.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R2.lean#L26-L27) [#929306] derives `Erdos236.erdos_236` from H1, H2. [#929303]
-Additional reduction [`Erdos236.erdos_236.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R3.lean#L773-L815) [#929330] derives `Erdos236.erdos_236` from H1, H2. [#929303]
-Additional reduction [`Erdos236.erdos_236.R5`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R5.lean#L756-L798) [#929354] derives `Erdos236.erdos_236` from H1, H2. [#929303]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos236.erdos_236.R1.H1.lean#L4) establishes [`Erdos236.erdos_236.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R1.lean#L27-L31) [#929301]. Its target is `(∀ K : ℕ, 1 ≤ K → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → K * ((Finset.range (Nat.log 2 n + 1)).filter (fun k => ∃ p : ℕ, p.Prime ∧ p + 2 ^ k = n)).card ≤ Nat.log 2 n) → (fun n : ℕ => (Erdos236.f n : ℝ)) =o[atTop] (fun n : ℕ => Real.log (n : ℝ))`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos236.erdos_236.R2.H1.lean#L10) establishes [`Erdos236.erdos_236.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R2.lean#L18-L20) [#929304]. Its target is `(∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, M * Erdos236.f n ≤ Nat.log 2 n) → (fun n => (Erdos236.f n : ℝ)) =o[atTop] (fun n => Real.log (n : ℝ))`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos236.erdos_236.R3.H1.lean#L10) establishes [`Erdos236.erdos_236.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R3.lean#L756-L760) [#929327]. Its target is `∀ C : ℕ, 1 ≤ C → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → (∀ p : ℕ, p.Prime → p ≤ Nat.log 2 (Nat.log 2 n + 1) / 4 → ∃ a : ℕ, (n : ZMod (Nat.minFac (2 ^ p - 1))) = (2 : ZMod (Nat.minFac (2 ^ p - 1))) ^ a) → C * Erdos236.f n ≤ Nat.log 2 n`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos236.erdos_236.R5.H1.lean#L3) establishes [`Erdos236.erdos_236.R5.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R5.lean#L739-L743) [#929351]. Its target is `∀ C : ℕ, 1 ≤ C → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → (∀ p : ℕ, p.Prime → p ≤ Nat.log 2 (Nat.log 2 n + 1) / 4 → ∃ a : ℕ, (n : ZMod (Nat.minFac (2 ^ p - 1))) = (2 : ZMod (Nat.minFac (2 ^ p - 1))) ^ a) → C * Erdos236.f n ≤ Nat.log 2 n`.
+The cheapest remaining route is [`R1`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos236.erdos_236.R1.lean#L41-L43) [#929303]. The bridge from a pure-`ℕ` sublinear bound on the number of representations to the little-o statement is solved as `R1.H1` [#929301]. The remaining core is reduced further by a finite packing lemma (`R1.H2.R1.H1` [#3529050]). What remains is a bound on pairs of nearby exponents that both produce primes.
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#929303]
+One leaf remains.
 
-[`Erdos236.erdos_236.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos236.erdos_236.R1.lean#L36-L39) [#929302]
+- **`Erdos236.erdos_236.R1.H2.R1.H2`** · [#3529051] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos236.erdos_236.R1.H2.R1.lean#L28-L32)
 
 ```lean
-∀ K : ℕ, 1 ≤ K → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → K * ((Finset.range (Nat.log 2 n + 1)).filter (fun k => ∃ p : ℕ, p.Prime ∧ p + 2 ^ k = n)).card ≤ Nat.log 2 n
+∀ d : ℕ, 1 ≤ d → ∀ B : ℕ, 1 ≤ B → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → B * ((range (Nat.log 2 n + 1)).filter (fun k => ∃ p : ℕ, p.Prime ∧ (p + (2 ^ d - 1) * 2 ^ k).Prime ∧ p + 2 ^ (k + d) = n)).card ≤ Nat.log 2 n
 ```
+
+For each fixed gap `d`, the leaf bounds the number of exponents `k` for which both `p` and `p + (2^d − 1) 2^k` are prime on the same representation line.
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For each small odd prime record the exponent class making the difference divisible by it. Combine the available classes on a common period and bound uncovered positions plus the exceptional equalities to the divisor. [#929302]
+Proposed steps for [`Erdos236.erdos_236.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos236.erdos_236.R1.H2.R1.lean#L28-L32) [#3529051] (unverified)
+
+If two representations `n = p + 2^k = q + 2^{k+d}` exist, then `p` and `p + (2^d − 1) 2^k` are both prime. The packing lemma already shows that many representations force many such nearby pairs.
+
+1. For fixed `d`, the shift `(2^d − 1) 2^k` is a fixed odd multiple of a power of two. The pair `(p, p + c 2^k)` is a prime pair with a structured difference. Sieve methods give an upper bound of order `n / (log n)^2` for the number of such primes `p`, but the leaf only needs a bound of order `(log n)/B` on the number of admissible exponents.
+2. Formalize the change of variables `p = n − 2^{k+d}`. Then the two primality conditions become primality of `n − 2^{k+d}` and of `n − 2^k`. There are only `O(log n)` candidate exponents, so the leaf is a sparse primality statement.
+3. The constant `B` is arbitrary, so a bound `o(log n)` for each fixed `d` is enough. Keep `d` fixed throughout, as the declaration requires.
+
+These steps are unverified.
 
 ## Attempts and obstacles
 
-Some residues of n are outside the subgroup generated by two. The coverage estimate must hold uniformly over those missing classes. [#929302]
+The remaining obligations on this route are [`Erdos236.erdos_236.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Erdos236.erdos_236.R1.H2.R1.lean#L28-L32) [#3529051]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#929303]
-
-Pending work by proof path
-
-- `proofs/Erdos236.erdos_236.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos236.erdos_236.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos236.erdos_236.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos236.erdos_236.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos236.erdos_236.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos236.erdos_236.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos236.erdos_236.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos236.erdos_236.R5.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos236.erdos_236.R5.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Verified 2026-12-26 against wiki index `f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45` using the brief, frontier and pinned declaration records.
