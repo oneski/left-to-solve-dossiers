@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**57,113 accepted directly · 2,547 imported · 59,660 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**57,138 accepted directly · 2,547 imported · 59,685 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4725,6 +4725,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`e-topp29-ham-tetra`](dossiers/e-topp29-ham-tetra.md) | Accepted | 2026-12-25T22:49:57.234Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-topp29-ham-tetra) |
 | [`e-topp46-3d-orth-2bend`](dossiers/e-topp46-3d-orth-2bend.md) | Accepted | 2026-12-26T13:10:52.269Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-topp46-3d-orth-2bend) |
 | [`e-topp54-solid-grid-tsp`](dossiers/e-topp54-solid-grid-tsp.md) | Accepted | 2026-12-25T22:37:55.482Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-topp54-solid-grid-tsp) |
+| [`e-topp77-zipper`](dossiers/e-topp77-zipper.md) | Accepted | 2026-12-26T17:54:07.593Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-topp77-zipper) |
 | [`e-untangling-exponent`](dossiers/e-untangling-exponent.md) | Accepted | 2026-12-26T04:38:08.602Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-untangling-exponent) |
 | [`e-worst-case-triangulation-dilation`](dossiers/e-worst-case-triangulation-dilation.md) | Accepted | 2026-12-26T05:14:24.238Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-worst-case-triangulation-dilation) |
 | [`efr-near-quadratic-17-14`](dossiers/efr-near-quadratic-17-14.md) | Accepted | 2026-12-24T03:34:20.705Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/efr-near-quadratic-17-14) |
@@ -5710,6 +5711,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`metric-tsp-subtour-lp-integrality-gap`](dossiers/metric-tsp-subtour-lp-integrality-gap.md) | Accepted | 2026-12-25T02:56:26.677Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/metric-tsp-subtour-lp-integrality-gap) |
 | [`minc-lieb-permanental-dominance-conjecture`](dossiers/minc-lieb-permanental-dominance-conjecture.md) | Accepted | 2026-12-19T21:47:40.647Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-lieb-permanental-dominance-conjecture) |
 | [`minc-lih-wang-permanent-convexity-inequality`](dossiers/minc-lih-wang-permanent-convexity-inequality.md) | Accepted | 2026-12-24T04:48:13.981Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-lih-wang-permanent-convexity-inequality) |
+| [`minc-normalized-minimum-permanent-monotonicity`](dossiers/minc-normalized-minimum-permanent-monotonicity.md) | Accepted | 2026-12-26T17:53:03.636Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-normalized-minimum-permanent-monotonicity) |
 | [`minc-ryser-design-minimum-permanent`](dossiers/minc-ryser-design-minimum-permanent.md) | Accepted | 2026-12-19T21:34:17.744Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-ryser-design-minimum-permanent) |
 | [`minc-wang-nonvanishing-hadamard-permanent`](dossiers/minc-wang-nonvanishing-hadamard-permanent.md) | Accepted | 2026-12-26T16:27:43.066Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-wang-nonvanishing-hadamard-permanent) |
 | [`minimal-lattice-length-six-crossing-knots`](dossiers/minimal-lattice-length-six-crossing-knots.md) | Accepted | 2026-12-25T22:37:30.032Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimal-lattice-length-six-crossing-knots) |
@@ -6410,6 +6412,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-11865`](dossiers/mo-11865.md) | Accepted | 2026-12-24T00:09:36.675Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-11865) |
 | [`mo-118659`](dossiers/mo-118659.md) | Accepted | 2026-12-12T20:12:59.758Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118659) |
 | [`mo-118664`](dossiers/mo-118664.md) | Accepted | 2026-12-13T22:59:58.050Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118664) |
+| [`mo-118672`](dossiers/mo-118672.md) | Accepted | 2026-12-26T17:53:21.377Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118672) |
 | [`mo-118758`](dossiers/mo-118758.md) | Accepted | 2026-12-12T20:13:05.047Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118758) |
 | [`mo-118819`](dossiers/mo-118819.md) | Accepted | 2026-12-12T20:13:08.738Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118819) |
 | [`mo-118879`](dossiers/mo-118879.md) | Accepted | 2026-12-12T20:13:13.536Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118879) |
@@ -6608,6 +6611,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-123347`](dossiers/mo-123347.md) | Accepted | 2026-12-25T22:52:26.104Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-123347) |
 | [`mo-123348`](dossiers/mo-123348.md) | Accepted | 2026-12-15T03:44:18.312Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-123348) |
 | [`mo-123357`](dossiers/mo-123357.md) | Accepted | 2026-12-26T04:38:09.915Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-123357) |
+| [`mo-123363`](dossiers/mo-123363.md) | Accepted | 2026-12-26T17:53:21.910Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-123363) |
 | [`mo-123377`](dossiers/mo-123377.md) | Accepted | 2026-12-12T20:29:02.415Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-123377) |
 | [`mo-123415`](dossiers/mo-123415.md) | Accepted | 2026-12-23T12:28:30.338Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-123415) |
 | [`mo-123463`](dossiers/mo-123463.md) | Accepted | 2026-12-16T02:06:24.043Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-123463) |
@@ -13482,6 +13486,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-257333`](dossiers/mo-257333.md) | Accepted | 2026-12-13T04:32:09.656Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-257333) |
 | [`mo-257346`](dossiers/mo-257346.md) | Accepted | 2026-12-26T13:09:09.319Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-257346) |
 | [`mo-257355`](dossiers/mo-257355.md) | Accepted | 2026-12-23T23:29:34.264Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-257355) |
+| [`mo-257383`](dossiers/mo-257383.md) | Accepted | 2026-12-26T17:52:44.945Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-257383) |
 | [`mo-257393`](dossiers/mo-257393.md) | Accepted | 2026-12-13T04:32:13.883Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-257393) |
 | [`mo-257399`](dossiers/mo-257399.md) | Accepted | 2026-12-13T04:32:18.183Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-257399) |
 | [`mo-257413`](dossiers/mo-257413.md) | Accepted | 2026-12-13T04:32:22.491Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-257413) |
@@ -14509,6 +14514,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-270518`](dossiers/mo-270518.md) | Accepted | 2026-12-17T15:08:22.622Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-270518) |
 | [`mo-270551`](dossiers/mo-270551.md) | Accepted | 2026-12-13T15:06:58.045Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-270551) |
 | [`mo-270572`](dossiers/mo-270572.md) | Accepted | 2026-12-13T15:07:02.788Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-270572) |
+| [`mo-270580`](dossiers/mo-270580.md) | Accepted | 2026-12-26T17:53:58.963Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-270580) |
 | [`mo-270587`](dossiers/mo-270587.md) | Accepted | 2026-12-17T05:11:52.475Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-270587) |
 | [`mo-270592`](dossiers/mo-270592.md) | Accepted | 2026-12-19T14:42:56.022Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-270592) |
 | [`mo-270672`](dossiers/mo-270672.md) | Accepted | 2026-12-13T15:07:39.328Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-270672) |
@@ -16013,6 +16019,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-291673`](dossiers/mo-291673.md) | Accepted | 2026-12-16T00:11:37.151Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-291673) |
 | [`mo-291702`](dossiers/mo-291702.md) | Accepted | 2026-12-15T15:54:34.215Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-291702) |
 | [`mo-291705`](dossiers/mo-291705.md) | Accepted | 2026-12-19T06:17:42.392Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-291705) |
+| [`mo-291716`](dossiers/mo-291716.md) | Accepted | 2026-12-26T17:53:11.918Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-291716) |
 | [`mo-291727`](dossiers/mo-291727.md) | Accepted | 2026-12-15T00:44:05.411Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-291727) |
 | [`mo-291748`](dossiers/mo-291748.md) | Accepted | 2026-12-15T16:23:53.572Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-291748) |
 | [`mo-291758`](dossiers/mo-291758.md) | Accepted | 2026-12-15T19:01:57.220Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-291758) |
@@ -19698,6 +19705,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-339522`](dossiers/mo-339522.md) | Accepted | 2026-12-13T10:54:50.049Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-339522) |
 | [`mo-339524`](dossiers/mo-339524.md) | Accepted | 2026-12-26T03:20:38.799Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-339524) |
 | [`mo-339532`](dossiers/mo-339532.md) | Accepted | 2026-12-13T10:54:55.539Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-339532) |
+| [`mo-339537`](dossiers/mo-339537.md) | Accepted | 2026-12-26T17:54:05.980Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-339537) |
 | [`mo-339538`](dossiers/mo-339538.md) | Accepted | 2026-12-13T10:55:00.362Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-339538) |
 | [`mo-339557`](dossiers/mo-339557.md) | Accepted | 2026-12-13T10:55:06.187Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-339557) |
 | [`mo-339573`](dossiers/mo-339573.md) | Accepted | 2026-12-17T19:27:35.349Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-339573) |
@@ -20426,6 +20434,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-350384`](dossiers/mo-350384.md) | Accepted | 2026-12-25T22:46:30.974Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-350384) |
 | [`mo-350392`](dossiers/mo-350392.md) | Accepted | 2026-12-13T12:08:14.896Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-350392) |
 | [`mo-350404`](dossiers/mo-350404.md) | Accepted | 2026-12-16T15:42:50.254Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-350404) |
+| [`mo-350425`](dossiers/mo-350425.md) | Accepted | 2026-12-26T17:54:25.519Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-350425) |
 | [`mo-350431`](dossiers/mo-350431.md) | Accepted | 2026-12-17T06:07:58.463Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-350431) |
 | [`mo-350434`](dossiers/mo-350434.md) | Accepted | 2026-12-13T12:08:25.777Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-350434) |
 | [`mo-350445`](dossiers/mo-350445.md) | Accepted | 2026-12-19T15:01:46.506Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-350445) |
@@ -24237,6 +24246,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-401695`](dossiers/mo-401695.md) | Accepted | 2026-12-17T07:06:00.983Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401695) |
 | [`mo-401697`](dossiers/mo-401697.md) | Accepted | 2026-12-18T21:37:17.904Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401697) |
 | [`mo-401707`](dossiers/mo-401707.md) | Accepted | 2026-12-16T23:17:38.139Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401707) |
+| [`mo-401743`](dossiers/mo-401743.md) | Accepted | 2026-12-26T17:54:24.695Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401743) |
 | [`mo-401749`](dossiers/mo-401749.md) | Accepted | 2026-12-19T10:10:04.258Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401749) |
 | [`mo-401750`](dossiers/mo-401750.md) | Accepted | 2026-12-19T06:21:59.375Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401750) |
 | [`mo-401757`](dossiers/mo-401757.md) | Accepted | 2026-12-26T12:27:08.366Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-401757) |
@@ -24549,6 +24559,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-405101`](dossiers/mo-405101.md) | Accepted | 2026-12-19T01:26:03.807Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-405101) |
 | [`mo-405102`](dossiers/mo-405102.md) | Accepted | 2026-12-26T02:22:49.433Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-405102) |
 | [`mo-405111`](dossiers/mo-405111.md) | Accepted | 2026-12-14T17:56:14.685Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-405111) |
+| [`mo-405122`](dossiers/mo-405122.md) | Accepted | 2026-12-26T17:54:19.572Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-405122) |
 | [`mo-405126`](dossiers/mo-405126.md) | Accepted | 2026-12-15T20:45:16.029Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-405126) |
 | [`mo-405127`](dossiers/mo-405127.md) | Accepted | 2026-12-16T03:12:15.675Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-405127) |
 | [`mo-405131`](dossiers/mo-405131.md) | Accepted | 2026-12-16T10:50:36.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-405131) |
@@ -24733,6 +24744,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-407530`](dossiers/mo-407530.md) | Accepted | 2026-12-16T06:59:06.620Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-407530) |
 | [`mo-407533`](dossiers/mo-407533.md) | Accepted | 2026-12-16T03:33:00.873Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-407533) |
 | [`mo-407554`](dossiers/mo-407554.md) | Accepted | 2026-12-17T01:43:50.546Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-407554) |
+| [`mo-407579`](dossiers/mo-407579.md) | Accepted | 2026-12-26T17:53:51.630Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-407579) |
 | [`mo-40758`](dossiers/mo-40758.md) | Accepted | 2026-12-16T10:08:20.779Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-40758) |
 | [`mo-407582`](dossiers/mo-407582.md) | Accepted | 2026-12-17T00:15:00.397Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-407582) |
 | [`mo-407607`](dossiers/mo-407607.md) | Accepted | 2026-12-16T05:07:53.225Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-407607) |
@@ -26677,6 +26689,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-432371`](dossiers/mo-432371.md) | Accepted | 2026-12-14T23:59:59.930Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432371) |
 | [`mo-432381`](dossiers/mo-432381.md) | Accepted | 2026-12-17T08:10:43.320Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432381) |
 | [`mo-432388`](dossiers/mo-432388.md) | Accepted | 2026-12-12T14:51:24.058Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432388) |
+| [`mo-432398`](dossiers/mo-432398.md) | Accepted | 2026-12-26T17:54:18.606Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432398) |
 | [`mo-432424`](dossiers/mo-432424.md) | Accepted | 2026-12-26T04:46:26.753Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432424) |
 | [`mo-432449`](dossiers/mo-432449.md) | Accepted | 2026-12-15T21:30:44.856Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432449) |
 | [`mo-432452`](dossiers/mo-432452.md) | Accepted | 2026-12-19T15:11:04.658Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432452) |
@@ -26712,6 +26725,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-432812`](dossiers/mo-432812.md) | Accepted | 2026-12-17T08:11:57.950Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432812) |
 | [`mo-432845`](dossiers/mo-432845.md) | Accepted | 2026-12-16T00:07:36.310Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432845) |
 | [`mo-432849`](dossiers/mo-432849.md) | Accepted | 2026-12-15T16:38:19.194Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432849) |
+| [`mo-432850`](dossiers/mo-432850.md) | Accepted | 2026-12-26T17:53:51.817Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432850) |
 | [`mo-432854`](dossiers/mo-432854.md) | Accepted | 2026-12-16T13:48:10.179Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432854) |
 | [`mo-432889`](dossiers/mo-432889.md) | Accepted | 2026-12-26T04:43:18.542Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432889) |
 | [`mo-432901`](dossiers/mo-432901.md) | Accepted | 2026-12-17T20:12:33.196Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-432901) |
@@ -27484,6 +27498,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-443033`](dossiers/mo-443033.md) | Accepted | 2026-12-17T20:25:41.774Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-443033) |
 | [`mo-443048`](dossiers/mo-443048.md) | Accepted | 2026-12-15T21:55:28.202Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-443048) |
 | [`mo-443051`](dossiers/mo-443051.md) | Accepted | 2026-12-15T22:49:10.604Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-443051) |
+| [`mo-443059`](dossiers/mo-443059.md) | Accepted | 2026-12-26T17:54:12.852Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-443059) |
 | [`mo-443065`](dossiers/mo-443065.md) | Accepted | 2026-12-16T22:14:29.278Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-443065) |
 | [`mo-443075`](dossiers/mo-443075.md) | Accepted | 2026-12-26T05:15:38.361Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-443075) |
 | [`mo-443076`](dossiers/mo-443076.md) | Accepted | 2026-12-16T04:32:24.791Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-443076) |
@@ -27574,6 +27589,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-44431`](dossiers/mo-44431.md) | Accepted | 2026-12-17T08:37:29.928Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-44431) |
 | [`mo-444316`](dossiers/mo-444316.md) | Accepted | 2026-12-19T05:07:55.320Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-444316) |
 | [`mo-444332`](dossiers/mo-444332.md) | Accepted | 2026-12-19T07:55:10.844Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-444332) |
+| [`mo-444333`](dossiers/mo-444333.md) | Accepted | 2026-12-26T17:54:13.701Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-444333) |
 | [`mo-444337`](dossiers/mo-444337.md) | Accepted | 2026-12-19T07:17:10.099Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-444337) |
 | [`mo-444343`](dossiers/mo-444343.md) | Accepted | 2026-12-20T03:56:03.955Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-444343) |
 | [`mo-444387`](dossiers/mo-444387.md) | Accepted | 2026-12-16T11:31:40.088Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-444387) |
@@ -27727,6 +27743,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-446096`](dossiers/mo-446096.md) | Accepted | 2026-12-15T12:39:25.393Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-446096) |
 | [`mo-446097`](dossiers/mo-446097.md) | Accepted | 2026-12-15T16:11:39.440Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-446097) |
 | [`mo-446100`](dossiers/mo-446100.md) | Accepted | 2026-12-19T11:04:21.238Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-446100) |
+| [`mo-446127`](dossiers/mo-446127.md) | Accepted | 2026-12-26T17:54:19.003Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-446127) |
 | [`mo-446138`](dossiers/mo-446138.md) | Accepted | 2026-12-14T23:16:36.763Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-446138) |
 | [`mo-446144`](dossiers/mo-446144.md) | Accepted | 2026-12-20T11:32:53.834Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-446144) |
 | [`mo-446152`](dossiers/mo-446152.md) | Accepted | 2026-12-15T20:42:22.033Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-446152) |
@@ -30855,6 +30872,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-487326`](dossiers/mo-487326.md) | Accepted | 2026-12-17T20:55:34.516Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-487326) |
 | [`mo-487334`](dossiers/mo-487334.md) | Accepted | 2026-12-16T14:39:33.894Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-487334) |
 | [`mo-487343`](dossiers/mo-487343.md) | Accepted | 2026-12-26T17:07:51.446Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-487343) |
+| [`mo-487346`](dossiers/mo-487346.md) | Accepted | 2026-12-26T17:53:57.852Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-487346) |
 | [`mo-487354`](dossiers/mo-487354.md) | Accepted | 2026-12-26T04:43:12.443Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-487354) |
 | [`mo-487358`](dossiers/mo-487358.md) | Accepted | 2026-12-15T06:53:49.301Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-487358) |
 | [`mo-487359`](dossiers/mo-487359.md) | Accepted | 2026-12-25T22:04:06.845Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-487359) |
@@ -31104,6 +31122,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-490448`](dossiers/mo-490448.md) | Accepted | 2026-12-26T04:48:43.067Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490448) |
 | [`mo-490469`](dossiers/mo-490469.md) | Accepted | 2026-12-26T05:19:21.135Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490469) |
 | [`mo-490476`](dossiers/mo-490476.md) | Accepted | 2026-12-17T10:17:52.943Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490476) |
+| [`mo-490521`](dossiers/mo-490521.md) | Accepted | 2026-12-26T17:53:52.667Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490521) |
 | [`mo-490539`](dossiers/mo-490539.md) | Accepted | 2026-12-26T12:35:42.764Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490539) |
 | [`mo-490542`](dossiers/mo-490542.md) | Accepted | 2026-12-26T13:42:44.592Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490542) |
 | [`mo-490545`](dossiers/mo-490545.md) | Accepted | 2026-12-15T18:59:18.076Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-490545) |
@@ -31339,6 +31358,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-495171`](dossiers/mo-495171.md) | Accepted | 2026-12-17T10:27:42.505Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-495171) |
 | [`mo-495185`](dossiers/mo-495185.md) | Accepted | 2026-12-14T23:34:51.141Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-495185) |
 | [`mo-495186`](dossiers/mo-495186.md) | Accepted | 2026-12-15T08:59:45.092Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-495186) |
+| [`mo-495194`](dossiers/mo-495194.md) | Accepted | 2026-12-26T17:54:13.484Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-495194) |
 | [`mo-495205`](dossiers/mo-495205.md) | Accepted | 2026-12-17T04:00:54.627Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-495205) |
 | [`mo-495211`](dossiers/mo-495211.md) | Accepted | 2026-12-26T16:58:15.995Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-495211) |
 | [`mo-495219`](dossiers/mo-495219.md) | Accepted | 2026-12-26T05:40:16.495Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-495219) |
@@ -31710,6 +31730,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-499711`](dossiers/mo-499711.md) | Accepted | 2026-12-17T22:22:21.774Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-499711) |
 | [`mo-499712`](dossiers/mo-499712.md) | Accepted | 2026-12-24T03:23:00.890Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-499712) |
 | [`mo-499727`](dossiers/mo-499727.md) | Accepted | 2026-12-16T12:34:22.051Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-499727) |
+| [`mo-499742`](dossiers/mo-499742.md) | Accepted | 2026-12-26T17:54:25.295Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-499742) |
 | [`mo-499743`](dossiers/mo-499743.md) | Accepted | 2026-12-26T12:14:23.083Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-499743) |
 | [`mo-499752`](dossiers/mo-499752.md) | Accepted | 2026-12-16T11:14:41.181Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-499752) |
 | [`mo-499756`](dossiers/mo-499756.md) | Accepted | 2026-12-19T00:35:40.575Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-499756) |
@@ -33390,6 +33411,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-72978`](dossiers/mo-72978.md) | Accepted | 2026-12-16T09:57:21.071Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72978) |
 | [`mo-72990`](dossiers/mo-72990.md) | Accepted | 2026-12-19T08:24:24.100Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72990) |
 | [`mo-73004`](dossiers/mo-73004.md) | Accepted | 2026-12-19T22:32:59.269Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-73004) |
+| [`mo-73010`](dossiers/mo-73010.md) | Accepted | 2026-12-26T17:54:05.580Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-73010) |
 | [`mo-73015`](dossiers/mo-73015.md) | Accepted | 2026-12-16T13:14:44.998Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-73015) |
 | [`mo-73019`](dossiers/mo-73019.md) | Accepted | 2026-12-17T11:19:39.429Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-73019) |
 | [`mo-73027`](dossiers/mo-73027.md) | Accepted | 2026-12-14T18:27:54.237Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-73027) |
@@ -33484,6 +33506,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-75849`](dossiers/mo-75849.md) | Accepted | 2026-12-26T12:57:04.441Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-75849) |
 | [`mo-75850`](dossiers/mo-75850.md) | Accepted | 2026-12-15T20:53:49.365Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-75850) |
 | [`mo-75941`](dossiers/mo-75941.md) | Accepted | 2026-12-17T11:21:34.414Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-75941) |
+| [`mo-75965`](dossiers/mo-75965.md) | Accepted | 2026-12-26T17:53:58.233Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-75965) |
 | [`mo-75991`](dossiers/mo-75991.md) | Accepted | 2026-12-25T03:07:55.575Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-75991) |
 | [`mo-76009`](dossiers/mo-76009.md) | Accepted | 2026-12-17T02:08:22.036Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-76009) |
 | [`mo-76030`](dossiers/mo-76030.md) | Accepted | 2026-12-17T11:21:43.257Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-76030) |
@@ -47222,6 +47245,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`select-8th-of-16`](dossiers/select-8th-of-16.md) | Accepted | 2026-12-26T05:09:40.651Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/select-8th-of-16) |
 | [`self-orthogonal-mds-codes-length-q-plus-one`](dossiers/self-orthogonal-mds-codes-length-q-plus-one.md) | Accepted | 2026-12-26T12:16:34.243Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/self-orthogonal-mds-codes-length-q-plus-one) |
 | [`semi-minimal-synchronizing-dfa-alphabet-size`](dossiers/semi-minimal-synchronizing-dfa-alphabet-size.md) | Accepted | 2026-12-25T04:49:01.245Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/semi-minimal-synchronizing-dfa-alphabet-size) |
+| [`shannon-capacity-computable`](dossiers/shannon-capacity-computable.md) | Accepted | 2026-12-26T17:53:12.837Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/shannon-capacity-computable) |
 | [`sharp-counting-progression-free-subsets`](dossiers/sharp-counting-progression-free-subsets.md) | Accepted | 2026-12-24T05:48:42.020Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sharp-counting-progression-free-subsets) |
 | [`sharp-one-mode-wigner-husimi-inequality-at-renyi-order-one-h-p-0005`](dossiers/sharp-one-mode-wigner-husimi-inequality-at-renyi-order-one-h-p-0005.md) | Accepted | 2026-12-26T12:09:46.627Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sharp-one-mode-wigner-husimi-inequality-at-renyi-order-one-h-p-0005) |
 | [`sharp-planar-delaunay-stretch-factor`](dossiers/sharp-planar-delaunay-stretch-factor.md) | Accepted | 2026-12-25T03:21:33.668Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sharp-planar-delaunay-stretch-factor) |
@@ -47298,6 +47322,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`three-dimensional-euclidean-tsp-two-opt-ratio`](dossiers/three-dimensional-euclidean-tsp-two-opt-ratio.md) | Accepted | 2026-12-26T17:13:27.391Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/three-dimensional-euclidean-tsp-two-opt-ratio) |
 | [`three-equal-sums-of-cubes`](dossiers/three-equal-sums-of-cubes.md) | Accepted | 2026-12-25T02:55:21.913Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/three-equal-sums-of-cubes) |
 | [`three-small-salem-numbers-is-there-an-integral-interlacer-af-p-0126`](dossiers/three-small-salem-numbers-is-there-an-integral-interlacer-af-p-0126.md) | Accepted | 2026-12-26T17:16:37.386Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/three-small-salem-numbers-is-there-an-integral-interlacer-af-p-0126) |
+| [`timpanella-permutation-trinomial-ea-classes`](dossiers/timpanella-permutation-trinomial-ea-classes.md) | Accepted | 2026-12-26T17:53:03.243Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/timpanella-permutation-trinomial-ea-classes) |
 | [`topp-1-steiner-triangulation-attainment`](dossiers/topp-1-steiner-triangulation-attainment.md) | Accepted | 2026-12-26T14:56:26.027Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/topp-1-steiner-triangulation-attainment) |
 | [`topp-2-quadratic-kinetic-voronoi`](dossiers/topp-2-quadratic-kinetic-voronoi.md) | Accepted | 2026-12-25T22:56:34.850Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/topp-2-quadratic-kinetic-voronoi) |
 | [`toroidal-queen-domination-number`](dossiers/toroidal-queen-domination-number.md) | Accepted | 2026-12-26T05:03:08.015Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/toroidal-queen-domination-number) |
