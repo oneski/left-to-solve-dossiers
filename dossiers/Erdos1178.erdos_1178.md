@@ -1,32 +1,43 @@
-# Erdős Problem 1178
-
-**Left to Solve ID** `Erdos1178.erdos_1178` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1178.erdos_1178)
-
 ## Summary
 
-Bound the extremal size of the specified uniform hypergraphs avoiding small dense configurations. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos1178.erdos_1178) and the pinned reduction target below.
+The Brown–Erdős–Sós threshold
 
-`theorem erdos_1178 : ∀ r e : ℕ, 3 ≤ r → 3 ≤ e → Hypergraph.sparseConfigurationThreshold r e = (((r - 2) * e + 3 : ℕ) : ℕ∞)`
+**Left to Solve ID** `Erdos1178.erdos_1178`
+
+For `r ≥ 3` and `e ≥ 3`, let `d_r(e)` be the least number of vertices such that every `r`-uniform hypergraph on `n` vertices with `o(n²)` edges contains a subgraph with `e` edges on at most that many vertices. The indexed claim is `d_r(e) = (r − 2)e + 3`.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1178.erdos_1178) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos1178.erdos_1178) · [Erdős Problems 1178](https://www.erdosproblems.com/1178)
+
+Current route · [`Erdos1178.erdos_1178.R1.H3.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1178.erdos_1178.R1.H3.R2.lean#L41-L46) [#3723866]
 
 ## Reduction tree
 
-The route separates a union-size estimate from a subquadratic bound under pairwise intersection restrictions. [Erdos1178.erdos_1178.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R1.lean#L40-L55) [#914365] derives its target conditionally from `H1 → H2 → H3`. [Erdos1178.erdos_1178.R1.H3.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R1.H3.R1.lean#L267-L287) [#914361] derives its target conditionally from `H1 → H2 → OMA.R_Erdos1178_erdos_1178_R1.H3`. [Erdos1178.erdos_1178.R1.H3.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R1.H3.R1.H2.R1.lean#L324-L374) [#914352] derives its target conditionally from `H1 → H2 → OMA.R_Erdos1178_erdos_1178_R1_H3_R1.H2`. [Erdos1178.erdos_1178.R2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R2.lean#L21-L33) [#914368] derives its target conditionally from `H1 → H2`. [Erdos1178.erdos_1178.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R2.H2.R1.lean#L665-L670) [#2615609] derives its target conditionally from `H1 → H2 → OMA.R_Erdos1178_erdos_1178_R2.H2`. [Accepted proof of Erdos1178.erdos_1178.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/Erdos1178.erdos_1178.R1.H1.lean#L279-L288) [#914362] [Accepted proof of Erdos1178.erdos_1178.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/Erdos1178.erdos_1178.R2.H1.lean#L592-L604) [#914366] [Accepted proof of Erdos1178.erdos_1178.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/Erdos1178.erdos_1178.R1.H2.lean#L273-L283) [#914363]
+The cheapest remaining route is [`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1178.erdos_1178.R1.lean#L40-L55) [#914365]. The matching lower bound is solved as `R1.H1` [#914362]. The case `e = 3` is solved as `R1.H2` [#914363]. Greedy packing under bounded pair degrees is solved as `R1.H3.R2.H1` [#3723865]. The remaining leaf is the linear triple-system case of the upper bound for `e ≥ 4`.
 
 ## Open hypotheses
 
-- [`Erdos1178.erdos_1178.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R2.H2.R1.lean#L543-L550) [#2615604]
+One leaf remains.
 
-  `∀ r e n : ℕ, 3 ≤ r → 3 ≤ e → let v := (r-2)*e+3 v+(r-2) ≤ n → ∀ G : Finset (Finset (Fin n)), G.IsUniform r → ¬ G.ContainsSubgraph (v+(r-2)) (e+1) → ∀ B : Finset (Finset (Finset (Fin n))), (B : Set (Finset (Finset (Fin n)))).Pairwise Disjoint → B.biUnion id ⊆ G → (∀ t ∈ B, t.card=e ∧ (t.biUnion id).card < v) → (B.biUnion id).card ≤ e*n`
-- [`Erdos1178.erdos_1178.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R2.H2.R1.lean#L554-L567) [#2615605]
+- **`Erdos1178.erdos_1178.R1.H3.R2.H2`** · [#3723866] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1178.erdos_1178.R1.H3.R2.lean#L41-L46)
 
-  `∀ r e : ℕ, 3 ≤ r → 3 ≤ e → let v := (r-2)*e+3 (fun n ↦ (Hypergraph.configurationExtremalNumber n r v e : ℝ)) =o[atTop] (fun n ↦ (n : ℝ)^2) → ∀ F : Finset (Finset (Fin v)), ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, ∀ B : Finset (Finset (Finset (Fin n))), let G := B.biUnion id G.IsUniform r → ¬ G.ContainsSubgraph (v+(r-2)) (e+1) → (B : Set (Finset (Finset (Fin n)))).Pairwise Disjoint → (∀ t ∈ B, t.card=e ∧ (t.biUnion id).card=v ∧ ∃ f : Fin v ↪ Fin n, t=F.image (fun a => a.map f)) → (∀ t ∈ B, ∀ a ∈ G, a ∉ t → (a ∩ t.biUnion id).card ≤ 1) → (B.card : ℝ) ≤ ε*(n : ℝ)^2`
+```lean
+∀ e : ℕ, 4 ≤ e → ∀ k : ℕ, ∀ᶠ n : ℕ in atTop, ∀ T : Finset (Finset (Fin n)), (∀ A ∈ T, A.card = 3) → (∀ A ∈ T, ∀ B ∈ T, A ≠ B → (A ∩ B).card ≤ 1) → n ^ 2 < k * T.card → ∃ U ⊆ T, U.card = e ∧ (U.biUnion id).card ≤ e + 3
+```
 
 ## Useful lemmas
 
-The selected route uses `Erdos1178.erdos_1178.R2`, `Erdos1178.erdos_1178.R2.H2.R1`. Other indexed declarations include [H3 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R1.lean#L35-L38) [#914364], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R1.H3.R1.lean#L13-L16) [#914353], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R1.H3.R1.lean#L20-L26) [#914354], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R1.H3.R1.H2.R1.lean#L301-L310) [#914350], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R1.H3.R1.H2.R1.lean#L313-L322) [#914351], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R2.lean#L16-L19) [#914367], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R1.lean#L23-L26) [#914362], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R1.lean#L29-L32) [#914363], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/Erdos1178.erdos_1178.R2.lean#L10-L12) [#914366]. [#914365] [#914361] [#914352] [#914368] [#2615609]
+Proposed steps for [`Erdos1178.erdos_1178.R1.H3.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1178.erdos_1178.R1.H3.R2.lean#L41-L46) [#3723866] (unverified)
+
+The leaf is the `r = 3` case of the Brown–Erdős–Sós conjecture for linear triple systems: a linear triple system with more than `n²/k` edges contains `e` edges spanning at most `e + 3` vertices.
+
+1. The case `e = 3` is the Ruzsa–Szemerédi theorem already recorded as solved. The remaining values start at `e = 4`, where the target span is at most 7 vertices.
+2. The solved greedy packing lemma handles the case of bounded pair degrees. The remaining linear systems can have unbounded pair degrees. A proof needs a different counting or regularity argument for that regime.
+3. After the leaf closes, the parent reduction lifts the triple-system bound to general uniformity `r` and combines it with the solved lower bound.
+
+These steps are unverified.
 
 ## Attempts and obstacles
 
-Proposed approach, unverified. First build a maximal collection of edges sharing no pair of vertices. Charge each discarded edge to a repeated pair and use the forbidden-configuration condition to limit the total loss. The dependence on the number of edges must stay uniform in n. [#2615604] [#2615605]
+The remaining obligations on this route are [`Erdos1178.erdos_1178.R1.H3.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1178.erdos_1178.R1.H3.R2.lean#L41-L46) [#3723866]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Reviewed 2026-12-15 UTC at wiki index `c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5`. The cited source files agree with upstream main `2a5dfc58728a230912014aef00ddf613d8cc4fb6`. Checked `proofs/Erdos1178.erdos_1178.lean`, `proofs/Erdos1178.erdos_1178.R2.H2.R1.H1.lean`, `proofs/Erdos1178.erdos_1178.R2.H2.R1.H2.lean`. Source review only, without local Lean execution.
+Verified 2026-12-26 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
