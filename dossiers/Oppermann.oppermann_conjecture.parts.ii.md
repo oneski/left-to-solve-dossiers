@@ -1,61 +1,51 @@
 ## Summary
 
-**Oppermann's Conjecture — ii** · Left to Solve ID `Oppermann.oppermann_conjecture.parts.ii` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Oppermann.oppermann_conjecture.parts.ii) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.lean#L24-L28) [#977135]
+Oppermann primes between `x^2` and `x(x+1)`
 
-Find a prime strictly between x² and x(x+1) in the remaining ranges. [#977135]
+**Left to Solve ID** `Oppermann.oppermann_conjecture.parts.ii`
+
+Oppermann's conjecture has two halves. This variant asks for a prime strictly between `x^2` and `x(x+1)` for every integer `x ≥ 2`.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Oppermann.oppermann_conjecture.parts.ii) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/Oppermann.oppermann_conjecture.parts.ii)
+
+Current route · [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.lean#L24-L26) [#2179627] [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.lean#L21-L26) [#977127]
 
 ## Reduction tree
 
-Frontier route [`Oppermann.oppermann_conjecture.parts.ii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.lean#L24-L28) [#977135] derives `Oppermann.oppermann_conjecture.parts.ii` from H1, H2. [#977135]
-Frontier route [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.lean#L28-L75) [#977128] derives `Oppermann.oppermann_conjecture.parts.ii.R1.H2` from H1, H2. [#977134]
-Frontier route [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.lean#L19-L23) [#977125] derives `Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1` from H1, H2. [#977126]
-Frontier route [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.lean#L28-L32) [#2179628] derives `Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2` from H1, H2. [#977124]
-Additional reduction [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.lean#L28-L37) [#977132] derives `Oppermann.oppermann_conjecture.parts.ii.R1.H2` from H1, H2, H3. [#977134]
-Additional reduction [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R3.lean#L239-L263) [#2281662] derives `Oppermann.oppermann_conjecture.parts.ii.R1.H2` from H1, H2. [#977134]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H1.lean#L111) establishes [`Oppermann.oppermann_conjecture.parts.ii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.lean#L17-L18) [#977133]. Its target is `∀ x : ℕ, 2 ≤ x → x ≤ 1000 → ∃ p ∈ Finset.Ioo (x ^ 2) (x * (x + 1)), p.Prime`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.H3.lean#L155) establishes [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.lean#L23-L26) [#977131]. Its target is `∀ x : ℕ, 1000 < x → (∑ n ∈ Ioo (x ^ 2) (x * (x + 1)) with ¬ n.Prime, (vonMangoldt n) ^ 2) ≤ (Real.log (↑(x * (x + 1)) : ℝ)) ^ 2 / 2`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H1.lean#L6) establishes [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.lean#L12-L13) [#977123]. Its target is `∀ x : ℕ, 1000 < x → x ≤ 70500000000000 → x ≤ 2500 → ∃ p ∈ Ioo (x ^ 2) (x * (x + 1)), p.Prime`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.H1.lean#L516) establishes [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.lean#L19-L21) [#2179626]. Its target is `∀ x : ℕ, 1000 < x → x ≤ 10000 → 2500 < x → ∃ p ∈ Ioo (x ^ 2) (x * (x + 1)), p.Prime`.
+The only root route is [`R1`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.lean#L24-L28) [#977135]. The verified range at the root is solved as `R1.H1` [#977133]. The open remainder is split into a published finite verification above the parent range, already closed through `x ≤ 10000`, and an analytic tail.
+
+The remaining finite leaf is the interval `10000 < x ≤ 70500000000000`. The remaining analytic leaf converts a long prime gap beyond that verified range into a violation of the upper endpoint `x(x+1)`.
 
 ## Open hypotheses
 
-The following route has 2 open leaves. [#977135]
+Two leaves remain.
 
-[`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.lean#L21-L26) [#977127]
-
-```lean
-∀ p q : ℕ, p.Prime → q.Prime → p < q → (∀ r : ℕ, p < r → r < q → ¬r.Prime) → let x := p.sqrt + 1 70500000000000 < x → x ^ 2 < q → x < q - p → q < x * (x + 1)
-```
-
-[`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.lean#L24-L26) [#2179627]
+- **`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.H2`** · [#2179627] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.lean#L24-L26)
 
 ```lean
 ∀ x : ℕ, 10000 < x → x ≤ 70500000000000 → ∃ p ∈ Ioo (x ^ 2) (x * (x + 1)), p.Prime
 ```
 
+- **`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H2`** · [#977127] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.lean#L21-L26)
+
+```lean
+∀ p q : ℕ, p.Prime → q.Prime → p < q → (∀ r : ℕ, p < r → r < q → ¬r.Prime) → let x := p.sqrt + 1; 70500000000000 < x → x ^ 2 < q → x < q - p → q < x * (x + 1)
+```
+
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For the finite range generate a chain of certified primes with overlapping intervals of admissible x. Compute each interval by exact square roots and a binary search for the first x with x(x+1)>p. [#2179627] [#977127]
+Proposed steps for [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.lean#L24-L26) [#2179627] [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.lean#L21-L26) [#977127] (unverified)
+
+The finite leaf is a computation of size about `7·10^13` square indices. That is too large for a naive Lean `decide`, so the useful certificate is a segmented sieve with a recorded witness prime for each `x`.
+
+1. For the finite leaf, produce a table of the least prime in `(x^2, x(x+1))` on successive blocks of `x`. Each block can be checked independently once the sieve is formalized.
+2. For the analytic leaf, the hypotheses say that a prime gap `(p, q)` is longer than the square index `x = ⌊√p⌋ + 1` and that `q` lies above `x^2`. The conclusion is that `q` still falls below `x(x+1)`. The missing lemma is a comparison of the gap length with the length of the Oppermann interval, which is `x`.
+3. Known bounds on prime gaps of size `x^θ` with `θ < 1` would close the analytic leaf for large `x`. The brief does not record such a bound as an accepted input, so any import must be formalized before it can be used.
+
+These steps are unverified.
 
 ## Attempts and obstacles
 
-Both endpoints are open. For the unbounded branch a finite chain must be supplemented by a uniform consecutive-gap argument. [#2179627] [#977127]
+The remaining obligations on this route are [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.lean#L24-L26) [#2179627] [`Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45/reductions/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.lean#L21-L26) [#977127]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#977135]
-
-Pending work by proof path
-
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R2.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Oppermann.oppermann_conjecture.parts.ii.R1.H2.R1.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Verified 2026-12-26 against wiki index `f874f76f2cdb5cbafe074ed0b2e14965ee0b8c45` using the brief, frontier and pinned declaration records.
