@@ -1,34 +1,46 @@
 ## Summary
 
-**5-flow conjecture** · Left to Solve ID `opg-5-flow-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-5-flow-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/statements/opg-5-flow-conjecture.lean#L42-L45) [#1218387]
+5-flow conjecture
 
-The five-flow problem reduces to constructing bounded conserved integer edge values on constrained cubic graphs. [#1218387]
+**Left to Solve ID** `opg-5-flow-conjecture`
+
+Tutte's 5-flow conjecture says that every bridgeless graph has a nowhere-zero 5-flow. The formal target states it for finite multigraphs.
+
+```lean
+theorem main :
+    ∀ (V E : Type) [Fintype V] [Fintype E] [DecidableEq V] (tail head : E → V),
+      Bridgeless tail head → ∃ f : E → ℤ, IsNowhereZeroFlow tail head 5 f
+```
+
+[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/statements/opg-5-flow-conjecture.lean#L42-L45) [#1218387] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-5-flow-conjecture) · [Frontier](https://wiki.lefttosolve.com/api/frontier/opg-5-flow-conjecture)
+
+Current route · [`opg-5-flow-conjecture.R2.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/opg-5-flow-conjecture.R2.H2.R1.lean#L83-L102) [#2343450]
 
 ## Reduction tree
 
-Frontier route [`opg-5-flow-conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R2.lean#L50-L57) [#1055489] derives `opg-5-flow-conjecture` from H1, H2. [#1218387]
-Frontier route [`opg-5-flow-conjecture.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R2.H2.R1.lean#L104-L123) [#2343451] derives `opg-5-flow-conjecture.R2.H2` from H1, H2, H3. [#1055488]
-Additional reduction [`opg-5-flow-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R1.lean#L224-L234) [#1055483] derives `opg-5-flow-conjecture` from H1, H2. [#1218387]
-Additional reduction [`opg-5-flow-conjecture.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R3.lean#L39-L50) [#1055492] derives `opg-5-flow-conjecture` from H1, H2. [#1218387]
-Additional reduction [`opg-5-flow-conjecture.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R1.H1.R1.lean#L723-L734) [#1055462] derives `opg-5-flow-conjecture.R1.H1` from H1, H2. [#1055481]
-Additional reduction [`opg-5-flow-conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R1.H2.R1.lean#L596-L605) [#1055476] derives `opg-5-flow-conjecture.R1.H2` from H1, H2. [#1055482]
-Additional reduction [`opg-5-flow-conjecture.R2.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R2.H1.R1.lean#L49-L52) [#1055486] derives `opg-5-flow-conjecture.R2.H1` from H1, H2. [#1055487]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-5-flow-conjecture.R2.H1.lean#L1338) establishes [`opg-5-flow-conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R2.lean#L32-L38) [#1055487].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-5-flow-conjecture.R3.H1.lean#L195) establishes [`opg-5-flow-conjecture.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R3.lean#L20-L27) [#1055490].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-5-flow-conjecture.R1.H2.R1.H1.lean#L1567) establishes [`opg-5-flow-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R1.H2.R1.lean#L575-L583) [#1055474].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-5-flow-conjecture.R2.H1.R1.H1.lean#L495) establishes [`opg-5-flow-conjecture.R2.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R2.H1.R1.lean#L26-L33) [#1055484].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-5-flow-conjecture.R2.H1.R1.H2.lean#L1172) establishes [`opg-5-flow-conjecture.R2.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R2.H1.R1.lean#L37-L47) [#1055485].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-5-flow-conjecture.R2.H2.R1.H1.lean#L4581) establishes [`opg-5-flow-conjecture.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R2.H2.R1.lean#L38-L57) [#2343448].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/opg-5-flow-conjecture.R2.H2.R1.H2.lean#L466) establishes [`opg-5-flow-conjecture.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R2.H2.R1.lean#L60-L79) [#2343449].
+`R2` [#1055489] uses Jaeger's theorem that 4-edge-connected multigraphs have nowhere-zero 4-flows (`R2.H1` [#1055487]) and leaves graphs that are not 4-edge-connected. `R2.H2.R1` [#2343451] reduces a minimal counterexample to a core graph: cubic, with 3-edge-colourable cores handled directly (`R2.H2.R1.H2` [#2343449]). It leaves cubic core graphs without a 3-edge-colouring, snarks of girth at least 8.
+
+The cheapest route in the frontier index has 2 reductions. A reduction only derives its target from its hypotheses.
+
+- [`R2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/opg-5-flow-conjecture.R2.lean#L50-L57) [#1055489]
+  - `H1` [#1055487] solved, [proof](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/proofs/opg-5-flow-conjecture.R2.H1.lean). Jaeger (1979): a 4-edge-connected multigraph has a nowhere-zero 4-flow, hence a 5-flow.
+  - `H2` [#1055488] reduced further. The open remainder of the conjecture: the multigraph is not 4-edge-connected.
+- [`R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/opg-5-flow-conjecture.R2.H2.R1.lean#L104-L123) [#2343451]
+  - `H1` [#2343448] solved, [proof](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/proofs/opg-5-flow-conjecture.R2.H2.R1.H1.lean). Minimal counterexample: if every bridgeless multigraph with smaller `|V| + |E|` has a nowhere-zero 5-flow, then `G` has one, or `G` is a core graph …
+  - `H2` [#2343449] solved, [proof](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/proofs/opg-5-flow-conjecture.R2.H2.R1.H2.lean). A 3-edge-colourable core graph has a nowhere-zero 5-flow.
+  - `H3` [#2343450] **open leaf**. A core graph with no proper 3-edge-colouring (a snark of girth at least 8) has a nowhere-zero 5-flow.
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#1218387]
+The frontier needs 1 open leaf, with no claim recorded on it.
 
-[`opg-5-flow-conjecture.R2.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/opg-5-flow-conjecture.R2.H2.R1.lean#L83-L102) [#2343450]
+**`opg-5-flow-conjecture.R2.H2.R1.H3`** · [#2343450] · [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/opg-5-flow-conjecture.R2.H2.R1.lean#L83-L102)
+
+A core graph with no proper 3-edge-colouring (a snark of girth at least 8) has a nowhere-zero 5-flow.
 
 ```lean
-∀ (V E : Type) [Fintype V] [Fintype E] [DecidableEq V] (tail head : E → V),
+def H3 : Prop :=
+  ∀ (V E : Type) [Fintype V] [Fintype E] [DecidableEq V] (tail head : E → V),
     Bridgeless tail head →
     (∀ e : E, tail e ≠ head e) →
     (∀ e₁ e₂ : E, e₁ ≠ e₂ →
@@ -49,31 +61,18 @@ The following route has 1 open leaf. [#1218387]
     ∃ f : E → ℤ, IsNowhereZeroFlow tail head 5 f
 ```
 
+The index offers no ready reuse proof for this leaf, so there was nothing to compare.
+
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Choose a spanning tree and free values on chords. Recover each tree value from its fundamental cut, then search assignments avoiding zero and excessive magnitude simultaneously on all cuts. [#2343450]
+Proposed steps for [`opg-5-flow-conjecture.R2.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/opg-5-flow-conjecture.R2.H2.R1.lean#L83-L102) [#2343450] (unverified)
+
+The leaf is the core of the conjecture, open since Tutte (1954). Seymour's theorem gives a nowhere-zero 6-flow for every bridgeless graph, and the leaf asks for one more step. Known structural results strengthen the leaf's hypotheses without closing it. Kochol showed that a smallest counterexample is cyclically 6-edge-connected and has girth at least 11, using computer-assisted reducibility arguments. Adding those hypotheses would narrow the frontier, but formalizing Kochol's reductions is a substantial computational project. A smaller step is to check the leaf's hypothesis list against the pinned declaration and confirm that "core graph" encodes cyclic 4-edge-connectivity and girth at least 8 as the reduction states. Then known families of snarks (flower snarks, Goldberg snarks) could be verified to have 5-flows in Lean as sanity checks of the definitions. A proof of the leaf is not in reach.
+
+Nothing in this lead was checked in Lean. The [failure index](https://wiki.lefttosolve.com/api/failures?target=opg-5-flow-conjecture) returned no reports.
 
 ## Attempts and obstacles
 
-A modular nonzero assignment needs an integral lift satisfying exact conservation in the prescribed edge orientations. [#2343450]
+The remaining obligations on this route are [`opg-5-flow-conjecture.R2.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/opg-5-flow-conjecture.R2.H2.R1.lean#L83-L102) [#2343450]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1218387]
-
-Pending work by proof path
-
-- `proofs/opg-5-flow-conjecture.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R2.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R2.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R2.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R2.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/opg-5-flow-conjecture.R2.H2.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+Verified 2026-12-26 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
