@@ -1,42 +1,29 @@
-# Erdos Problem 830, Part 1
+## Summary
 
-**Left to Solve ID** `Erdos830.erdos_830.parts.i`
+Are there infinitely many pairs of amicable numbers?
 
-**Erdos Problem 830, Part 1**
-We say that $a,b\in \mathbb{N}$ are an amicable pair if $\sigma(a)=\sigma(b)=a+b$. Are there
-infinitely many amicable pairs?
+**Left to Solve ID** `Erdos830.erdos_830.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos830.erdos_830.parts.i) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/data/catalog.json)
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos830.erdos_830.parts.i) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/830.lean#L51).
+## Reduction tree
 
-## Reduction and accepted work
+The implications [#953680] and [#3495043] reduce this to [#3495042], seeking large u with compatible positive v and two prime factors determined by the divisor sums A and B.
 
-- [Erdos830.erdos_830.parts.i.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos830.erdos_830.parts.i.R1.lean). Its checked implication is `H1 → H2 → type_of% @Erdos830.erdos_830.parts.i`; it composes hypotheses and is not a proof of the open input.
-- Accepted sibling [Erdos830.erdos_830.parts.i.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos830.erdos_830.parts.i.R1.H1.lean): Eliminating the second member `b = ∑ d ∈ a.properDivisors, d` of an amicable pair via
-`σ 1 n = n + ∑ d ∈ n.properDivisors, d` (for `n ≥ 1`) and projecting onto the first coordinate
-eliminates `IsAmicable`, `ArithmeticFunction.sigma`, `b`, and `Set.Infinite`, reducing Erdős
-Problem 830(i) to unbounded period-2 orbits of the proper-divisor sum function.
+[Reduction #953680](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos830.erdos_830.parts.i.R1.lean#L22-L23) · [Reduction #3495043](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos830.erdos_830.parts.i.R1.H2.R1.lean#L25-L55)
 
-## Remaining Lean goal
+## Open hypotheses
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/921403)
-
-**`Erdos830.erdos_830.parts.i.R1.H2`** — [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos830.erdos_830.parts.i.R1.lean#L17-L20) (`OMA.R_Erdos830_erdos_830_parts_i_R1.H2`).
-
-For every `N`, there exists `a ≥ max N 1` such that `s(a) ≠ a` and `s(s(a)) = a`, where
-`s(n) = ∑ d ∈ n.properDivisors, d`.
+[`Erdos830.erdos_830.parts.i.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos830.erdos_830.parts.i.R1.H2.R1.lean#L15-L23) [#3495042]
 
 ```lean
-∀ N : ℕ, ∃ a : ℕ, N ≤ a ∧ 1 ≤ a ∧ a ≠ (∑ d ∈ a.properDivisors, d) ∧ ∑ d ∈ (∑ d ∈ a.properDivisors, d).properDivisors, d = a
+∀ N : ℕ, ∃ u v D p q : ℕ, N ≤ u ∧ 0 < u ∧ 0 < v ∧ 0 < D ∧ Nat.Prime p ∧ Nat.Prime q ∧ Nat.Coprime u p ∧ Nat.Coprime v q ∧ u*p < v*q ∧ let A := ∑ d ∈ u.divisors, d let B := ∑ d ∈ v.divisors, d D + A*B = u*B + v*A ∧ D*(p+1) = B*(u+v) ∧ D*(q+1) = A*(u+v)
 ```
 
-The supplied frontier reports no ready reuse proof for this leaf. No adapted `OMA.solution` was proposed or downloaded, and `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+Proposed, unverified. In [#3495042] compute D as the integer uB+vA−AB before converting to naturals. Positivity amounts to u/A+v/B > 1. The two displayed equalities uniquely force p+1 = B(u+v)/D and q+1 = A(u+v)/D. Combine the two exact divisions into D dividing gcd(A,B)(u+v). Apply this test before primality and the coprimality conditions. Finally u p < v q becomes (uB−vA)(u+v) < (u−v)D after clearing positive D in the integers. These filters describe a search but do not guarantee solutions at arbitrarily large u.
 
-Construct infinitely many amicable numbers using a verified parametric family of amicable pairs. Prove distinctness, proper-divisor sums in both directions, and unboundedness of the first coordinate. A family conditional on simultaneous primality does not prove the unconditional leaf without that primality input. This is a proposed route, not a verified proof or a checked published-result match.
+## Attempts and obstacles
 
-## Verification
+The root and current leaves have no indexed failure reports.
 
-Checked 2026-12-07. Wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z); formal-conjectures source revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The wiki dossier endpoint returned no dossier; no local dossier existed when this file was created. Used the shared throttled `get.py` for dossier and problem records.
-
-Upstream main snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: checked exact paths `proofs/Erdos830.erdos_830.parts.i.lean`, `proofs/Erdos830.erdos_830.parts.i.R1.H2.lean` against the supplied proofs-tree listing; none was present. This is a path-presence check, not a source compilation or a pending-submission audit. Problem record returned 9 of 9 declarations; pinned declaration records above are the evidence used where full Lean sources were not downloaded. Desk availability and pending submissions were not checked.
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.
