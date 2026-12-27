@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,558 accepted directly · 2,547 imported · 62,105 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,559 accepted directly · 2,547 imported · 62,106 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5892,6 +5892,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`greenberg-mu-zero-good-ordinary-irreducible`](dossiers/greenberg-mu-zero-good-ordinary-irreducible.md) | Accepted | 2026-12-26T13:05:04.356Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/greenberg-mu-zero-good-ordinary-irreducible) |
 | [`grid-prime-labeling`](dossiers/grid-prime-labeling.md) | Accepted | 2026-12-22T07:47:14.533Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/grid-prime-labeling) |
 | [`gromov-conjugate-radius-scalar-curvature-bound`](dossiers/gromov-conjugate-radius-scalar-curvature-bound.md) | Accepted | 2026-12-26T18:59:58.357Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/gromov-conjugate-radius-scalar-curvature-bound) |
+| [`grothendieck-s-birational-section-conjecture-over-finitely-g-p-0002`](dossiers/grothendieck-s-birational-section-conjecture-over-finitely-g-p-0002.md) | Accepted | 2026-12-27T07:26:03.579Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/grothendieck-s-birational-section-conjecture-over-finitely-g-p-0002) |
 | [`grothendieck-serre-conjecture`](dossiers/grothendieck-serre-conjecture.md) | Accepted | 2026-12-26T04:52:38.856Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/grothendieck-serre-conjecture) |
 | [`hadamard-expander`](dossiers/hadamard-expander.md) | Accepted | 2026-12-25T23:33:26.094Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/hadamard-expander) |
 | [`hadwiger-s-conjecture-for-t-7-p-0114`](dossiers/hadwiger-s-conjecture-for-t-7-p-0114.md) | Accepted | 2026-12-26T12:58:54.347Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/hadwiger-s-conjecture-for-t-7-p-0114) |
