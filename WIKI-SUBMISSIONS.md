@@ -50107,7 +50107,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2106.13129`](dossiers/arxiv-2106.13129.md) | Accepted | 2026-12-10T10:11:42.505Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2106.13129) |
 | [`arxiv-2106.14953`](dossiers/arxiv-2106.14953.md) | Accepted | 2026-12-20T08:22:14.820Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2106.14953) |
 | [`arxiv-2107.00735`](dossiers/arxiv-2107.00735.md) | Accepted | 2026-12-17T17:07:24.172Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2107.00735) |
-| [`arxiv-2107.03197`](dossiers/arxiv-2107.03197.md) | Accepted | 2026-12-13T07:10:44.824Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2107.03197) |
+| [`arxiv-2107.03197`](dossiers/arxiv-2107.03197.md) | Accepted | 2026-12-27T12:09:16.418Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2107.03197) |
 | [`arxiv-2107.04516`](dossiers/arxiv-2107.04516.md) | Accepted | 2026-12-12T22:32:52.806Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2107.04516) |
 | [`arxiv-2107.05744`](dossiers/arxiv-2107.05744.md) | Accepted | 2026-12-15T04:36:24.057Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2107.05744) |
 | [`arxiv-2107.09838`](dossiers/arxiv-2107.09838.md) | Accepted | 2026-12-16T22:39:02.143Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2107.09838) |
