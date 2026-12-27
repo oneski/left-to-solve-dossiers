@@ -53257,7 +53257,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mse-3206134`](dossiers/mse-3206134.md) | Accepted | 2026-12-13T06:57:40.151Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3206134) |
 | [`mse-3230707`](dossiers/mse-3230707.md) | Accepted | 2026-12-09T07:56:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3230707) |
 | [`mse-3257042`](dossiers/mse-3257042.md) | Accepted | 2026-12-09T07:25:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3257042) |
-| [`mse-3257373`](dossiers/mse-3257373.md) | Accepted | 2026-12-08T21:38:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3257373) |
+| [`mse-3257373`](dossiers/mse-3257373.md) | Accepted | 2026-12-27T11:00:34.133Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3257373) |
 | [`mse-3261953`](dossiers/mse-3261953.md) | Accepted | 2026-12-08T18:05:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3261953) |
 | [`mse-3271457`](dossiers/mse-3271457.md) | Accepted | 2026-12-08T21:38:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3271457) |
 | [`mse-3286093`](dossiers/mse-3286093.md) | Accepted | 2026-12-26T22:34:27.186Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3286093) |
