@@ -1,32 +1,50 @@
-# Dirichlet divisor problem
-
-**Left to Solve ID** `DirichletDivisorProblem.dirichlet_divisor_problem` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/DirichletDivisorProblem.dirichlet_divisor_problem)
-
 ## Summary
 
-Bound the divisor summatory error at the quarter-power exponent with arbitrary positive loss. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/DirichletDivisorProblem.dirichlet_divisor_problem) and the pinned reduction target below.
+Dirichlet divisor problem
 
-`theorem dirichlet_divisor_problem : ∀ ε > (0 : ℝ), divisorError =O[atTop] fun x => x ^ ((1 : ℝ) / 4 + ε)`
+**Left to Solve ID** `DirichletDivisorProblem.dirichlet_divisor_problem`
+
+The Dirichlet divisor problem asks whether the error `Δ(x)` in `∑_{n ≤ x} d(n) = x log x + (2γ-1)x + Δ(x)` satisfies `Δ(x) = O(x^{1/4+ε})` for every `ε > 0`.
+
+```lean
+∀ ε > (0 : ℝ),
+  (fun x : ℝ =>
+    ∑ n ∈ Finset.Icc 1 ⌊Real.sqrt x⌋₊,
+      ((n.divisors.card : ℝ) / (n : ℝ) ^ ((3 : ℝ) / 4)) *
+        Real.cos (4 * Real.pi * Real.sqrt ((n : ℝ) * x) - Real.pi / 4))
+    =O[atTop] fun x => x ^ ε
+```
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/DirichletDivisorProblem.dirichlet_divisor_problem) · [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.lean#L522-L580)
+
+The brief lists no statements file. The displayed Lean is the Voronoï form of the remaining core recorded in the published dossier.
+
+Current route · [`DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.lean#L16-L20) [#2610278] [`DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.lean#L22-L26) [#2610279]
 
 ## Reduction tree
 
-The two estimates concern even moments of sampled oscillatory sums on the indicated grid. [DirichletDivisorProblem.dirichlet_divisor_problem.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.lean#L522-L580) [#841896] derives its target conditionally from `H1 → H2`. [DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.R1.lean#L77-L112) [#841881] derives its target conditionally from `H1 → H2 → H3 → OMA.R_DirichletDivisorProblem_dirichlet_divisor_problem_R1.H1`. [DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.lean#L101-L147) [#2610284] derives its target conditionally from `H1 → H2 → OMA.R_DirichletDivisorProblem_dirichlet_divisor_problem_R1.H2`. [Accepted proof of DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.lean#L7120-L7121) [#841882] [Accepted proof of DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.R1.H3.lean#L2445-L2556) [#841880] [Accepted proof of DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.R1.H2.lean#L1128-L1306) [#841879] [Accepted proof of DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.R1.H1.lean#L2992-L3131) [#841878]
+The only root reduction is [`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.lean#L522-L580) [#841896] with two open leaves. Voronoï's truncated formula connecting Dirichlet's sawtooth sum to the cosine expansion is solved [#841882]. The remaining work is square-root cancellation in that truncated sum, split into cosine and sine moment bounds. A reduction only derives its target from its hypotheses.
 
 ## Open hypotheses
 
-- [`DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.lean#L16-L20) [#2610278]
+**`DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H1`** · [#2610278] · [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.lean#L16-L20)
 
-  `∀ k : ℕ, 0 < k → ∀ᶠ N : ℕ in atTop, (∑ j ∈ range (N^2), |∑ n ∈ Icc 1 N, ((n.divisors.card : ℝ) / (n : ℝ) ^ ((3 : ℝ) / 4)) * cos (4 * π * √(n : ℝ) * (N + (j : ℝ) / (N : ℝ)^2))| ^ (2*k)) ≤ (N : ℝ)^3`
-- [`DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.lean#L22-L26) [#2610279]
+Even moments of the truncated cosine sum, sampled on a grid of size `N^2`, are at most `N^3` for large `N`.
 
-  `∀ k : ℕ, 0 < k → ∀ᶠ N : ℕ in atTop, (∑ j ∈ range (N^2), |∑ n ∈ Icc 1 N, ((n.divisors.card : ℝ) / (n : ℝ) ^ ((3 : ℝ) / 4)) * sin (4 * π * √(n : ℝ) * (N + (j : ℝ) / (N : ℝ)^2))| ^ (2*k)) ≤ (N : ℝ)^3`
+**`DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H2`** · [#2610279] · [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.lean#L22-L26)
+
+The same moment bound for the corresponding sine sum.
+
+The brief lists no ready reuse proof.
 
 ## Useful lemmas
 
-The selected route uses `DirichletDivisorProblem.dirichlet_divisor_problem.R1`, `DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.lean#L46-L52) [#841883], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.lean#L35-L43) [#841882], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.R1.lean#L33-L42) [#841878], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.R1.lean#L46-L59) [#841879], [H3 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H1.R1.lean#L63-L75) [#841880]. [#841896] [#841881] [#2610284]
+Proposed steps for [`DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.lean#L16-L20) [#2610278] [`DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.lean#L22-L26) [#2610279] (unverified)
+
+Voronoï's formula reduces the divisor error to an oscillatory sum of length `√x`. Square-root cancellation in that sum is equivalent to the conjectured exponent `1/4`. The remaining leaves ask for high even moments of the cosine and sine sums on a fine grid. The next step is a van der Corput or Huxley estimate for the exponential sum `∑ d(n) n^{-3/4} e(2 √(n x))`, then a conversion from moment bounds to a pointwise bound. These suggestions are unverified. The current best unconditional exponent is strictly larger than `1/4`.
 
 ## Attempts and obstacles
 
-Proposed approach, unverified. Expand the moment into two k-tuples and interchange the finite sums. Sum the phase over j as a geometric progression, separating exact resonance before bounding small nonzero phase differences. [#2610278] [#2610279]
+The remaining obligations on this route are [`DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.lean#L16-L20) [#2610278] [`DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.lean#L22-L26) [#2610279]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Reviewed 2026-12-15 UTC at wiki index `c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5`. The cited source files agree with upstream main `2a5dfc58728a230912014aef00ddf613d8cc4fb6`. Checked `proofs/DirichletDivisorProblem.dirichlet_divisor_problem.lean`, `proofs/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H1.lean`, `proofs/DirichletDivisorProblem.dirichlet_divisor_problem.R1.H2.R1.H2.lean`. Source review only, without local Lean execution.
+Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
