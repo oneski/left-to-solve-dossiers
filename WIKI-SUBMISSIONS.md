@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,597 accepted directly · 2,547 imported · 62,144 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,598 accepted directly · 2,547 imported · 62,145 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -780,6 +780,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos504.erdos_504`](dossiers/Erdos504.erdos_504.md) | Accepted | 2026-12-20T07:04:10.752Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos504.erdos_504) |
 | [`Erdos504.erdos_504.variants.endpoint`](dossiers/Erdos504.erdos_504.variants.endpoint.md) | Accepted | 2026-12-18T00:00:36.861Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos504.erdos_504.variants.endpoint) |
 | [`Erdos505.erdos_505.small_dim`](dossiers/Erdos505.erdos_505.small_dim.md) | Accepted | 2026-12-18T04:10:03.863Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos505.erdos_505.small_dim) |
+| [`Erdos506.erdos_506`](dossiers/Erdos506.erdos_506.md) | Accepted | 2026-12-27T07:50:01.187Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos506.erdos_506) |
 | [`Erdos506.erdos_506.variants.large_n`](dossiers/Erdos506.erdos_506.variants.large_n.md) | Accepted | 2026-12-18T01:22:15.691Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos506.erdos_506.variants.large_n) |
 | [`Erdos506.erdos_506.variants.segre_n_eq_eight`](dossiers/Erdos506.erdos_506.variants.segre_n_eq_eight.md) | Accepted | 2026-12-18T00:53:19.934Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos506.erdos_506.variants.segre_n_eq_eight) |
 | [`Erdos507.erdos_507.variants.lower_erdos`](dossiers/Erdos507.erdos_507.variants.lower_erdos.md) | Accepted | 2026-12-18T00:13:07.480Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos507.erdos_507.variants.lower_erdos) |
