@@ -5102,7 +5102,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos1113.erdos_1113`](dossiers/Erdos1113.erdos_1113.md) | Accepted | 2026-12-09T12:26:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1113.erdos_1113) |
 | [`Erdos1113.erdos_1113.variants.filaseta_finch_kozek`](dossiers/Erdos1113.erdos_1113.variants.filaseta_finch_kozek.md) | Accepted | 2026-12-27T00:11:46.405Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1113.erdos_1113.variants.filaseta_finch_kozek) |
 | [`Erdos1119.erdos_1119`](dossiers/Erdos1119.erdos_1119.md) | Accepted | 2026-12-09T12:26:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1119.erdos_1119) |
-| [`Erdos1122.erdos_1122`](dossiers/Erdos1122.erdos_1122.md) | Accepted | 2026-12-09T12:26:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1122.erdos_1122) |
+| [`Erdos1122.erdos_1122`](dossiers/Erdos1122.erdos_1122.md) | Accepted | 2026-12-27T12:11:23.512Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1122.erdos_1122) |
 | [`Erdos114.erdos_114`](dossiers/Erdos114.erdos_114.md) | Accepted | 2026-12-13T20:26:27.432Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos114.erdos_114) |
 | [`Erdos1142.erdos_1142`](dossiers/Erdos1142.erdos_1142.md) | Accepted | 2026-12-09T12:26:14Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1142.erdos_1142) |
 | [`Erdos1154.erdos_1154.parts.i`](dossiers/Erdos1154.erdos_1154.parts.i.md) | Accepted | 2026-12-13T08:23:46.255Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1154.erdos_1154.parts.i) |
