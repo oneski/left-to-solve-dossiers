@@ -49157,7 +49157,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OeisA7468.conjecture`](dossiers/OeisA7468.conjecture.md) | Accepted | 2026-12-13T14:30:58.396Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA7468.conjecture) |
 | [`OeisA76495.conjecture`](dossiers/OeisA76495.conjecture.md) | Accepted | 2026-12-27T08:52:49.999Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA76495.conjecture) |
 | [`OeisA77408.conjecture`](dossiers/OeisA77408.conjecture.md) | Accepted | 2026-12-27T00:22:24.470Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA77408.conjecture) · SHA-256 `d22605bb7a27d24874a06a744ce199a7b0a4b36f34b3e0864b0dd59e45b53a05` |
-| [`OeisA78680.conjecture`](dossiers/OeisA78680.conjecture.md) | Accepted | 2026-12-15T21:21:46.842Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA78680.conjecture) |
+| [`OeisA78680.conjecture`](dossiers/OeisA78680.conjecture.md) | Accepted | 2026-12-27T09:11:07.579Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA78680.conjecture) |
 | [`OeisA78729.conjecture`](dossiers/OeisA78729.conjecture.md) | Accepted | 2026-12-13T13:13:09.289Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA78729.conjecture) |
 | [`OeisA7918.conjecture1`](dossiers/OeisA7918.conjecture1.md) | Accepted | 2026-12-15T17:58:33.608Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA7918.conjecture1) |
 | [`OeisA7918.conjecture2`](dossiers/OeisA7918.conjecture2.md) | Accepted | 2026-12-08T20:18:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA7918.conjecture2) |
