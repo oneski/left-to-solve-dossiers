@@ -61781,7 +61781,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a393029`](dossiers/oeis-a393029.md) | Accepted | 2026-12-24T08:23:40.618Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a393029) |
 | [`oeis-a397683`](dossiers/oeis-a397683.md) | Accepted | 2026-12-24T08:23:52.830Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a397683) |
 | [`opg-stable-set-meeting-all-longest-directed-paths`](dossiers/opg-stable-set-meeting-all-longest-directed-paths.md) | Accepted | 2026-12-24T08:24:04.604Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-stable-set-meeting-all-longest-directed-paths) |
-| [`wp-uniqueness-conjecture-for-markov-numbers`](dossiers/wp-uniqueness-conjecture-for-markov-numbers.md) | Accepted | 2026-12-24T08:24:14.687Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-uniqueness-conjecture-for-markov-numbers) |
+| [`wp-uniqueness-conjecture-for-markov-numbers`](dossiers/wp-uniqueness-conjecture-for-markov-numbers.md) | Accepted | 2026-12-27T04:35:04.783Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-uniqueness-conjecture-for-markov-numbers) |
 | [`mo-382335`](dossiers/mo-382335.md) | Accepted | 2026-12-24T08:24:45.597Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-382335) |
 | [`mo-417403`](dossiers/mo-417403.md) | Accepted | 2026-12-24T08:24:56.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-417403) |
 | [`mo-442655`](dossiers/mo-442655.md) | Accepted | 2026-12-24T08:25:09.556Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-442655) |
