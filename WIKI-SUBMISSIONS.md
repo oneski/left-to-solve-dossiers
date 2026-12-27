@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,561 accepted directly · 2,547 imported · 62,108 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,562 accepted directly · 2,547 imported · 62,109 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -6023,6 +6023,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`march-young-kinetic-energy-upper-bound-three-dimensions`](dossiers/march-young-kinetic-energy-upper-bound-three-dimensions.md) | Accepted | 2026-12-26T20:26:19.372Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/march-young-kinetic-energy-upper-bound-three-dimensions) |
 | [`matching-pennies-pairwise-shared-dice`](dossiers/matching-pennies-pairwise-shared-dice.md) | Accepted | 2026-12-26T20:57:22.718Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/matching-pennies-pairwise-shared-dice) |
 | [`matsuzawa-height-decay-on-dense-orbits`](dossiers/matsuzawa-height-decay-on-dense-orbits.md) | Accepted | 2026-12-26T16:15:12.457Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/matsuzawa-height-decay-on-dense-orbits) |
+| [`max-minimal-dominating-sets`](dossiers/max-minimal-dominating-sets.md) | Accepted | 2026-12-27T07:27:35.907Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/max-minimal-dominating-sets) |
 | [`maximal-crystal-field-splitting-j-four`](dossiers/maximal-crystal-field-splitting-j-four.md) | Accepted | 2026-12-25T23:25:47.472Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/maximal-crystal-field-splitting-j-four) |
 | [`maximal-ef1-allocation-three-agents-conflict-graphs`](dossiers/maximal-ef1-allocation-three-agents-conflict-graphs.md) | Accepted | 2026-12-27T07:24:45.250Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/maximal-ef1-allocation-three-agents-conflict-graphs) |
 | [`maximum-axis-parallel-square-free-grid-subsets`](dossiers/maximum-axis-parallel-square-free-grid-subsets.md) | Accepted | 2026-12-27T04:21:25.799Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/maximum-axis-parallel-square-free-grid-subsets) |
