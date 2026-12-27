@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,564 accepted directly · 2,547 imported · 62,111 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,565 accepted directly · 2,547 imported · 62,112 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1536,6 +1536,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017`](dossiers/LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017.md) | Accepted | 2026-12-22T05:32:43.329Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017) |
 | [`LovaszConjecture.lovasz_conjecture.variants.babai`](dossiers/LovaszConjecture.lovasz_conjecture.variants.babai.md) | Accepted | 2026-12-19T13:40:29.168Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LovaszConjecture.lovasz_conjecture.variants.babai) |
 | [`LovaszPlummerConjecture.sheehan_conjecture.variants.thomassen`](dossiers/LovaszPlummerConjecture.sheehan_conjecture.variants.thomassen.md) | Accepted | 2026-12-20T08:54:34.608Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LovaszPlummerConjecture.sheehan_conjecture.variants.thomassen) |
+| [`MagicSquares.exists_semi_magic_square_cubes`](dossiers/MagicSquares.exists_semi_magic_square_cubes.md) | Accepted | 2026-12-27T07:28:48.990Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MagicSquares.exists_semi_magic_square_cubes) |
 | [`Mahler32.mahler_conjecture.variants.consequence`](dossiers/Mahler32.mahler_conjecture.variants.consequence.md) | Accepted | 2026-12-20T09:49:44.917Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mahler32.mahler_conjecture.variants.consequence) |
 | [`Mahler32.mahler_conjecture.variants.flatto_lagarias_pollington`](dossiers/Mahler32.mahler_conjecture.variants.flatto_lagarias_pollington.md) | Accepted | 2026-12-19T13:32:34.894Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mahler32.mahler_conjecture.variants.flatto_lagarias_pollington) |
 | [`Mandelbrot.MLC_general_exponent`](dossiers/Mandelbrot.MLC_general_exponent.md) | Accepted | 2026-12-27T00:26:58.995Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mandelbrot.MLC_general_exponent) |
