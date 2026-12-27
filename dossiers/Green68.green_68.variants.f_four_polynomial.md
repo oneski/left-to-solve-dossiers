@@ -1,33 +1,29 @@
-# Ben Green's Open Problem 68 — f four polynomial
+## Summary
 
-**Left to Solve ID** `Green68.green_68.variants.f_four_polynomial`
+Bound the size of a subset of four-dimensional prime-field space with no three collinear points by a constant times p to the power 2+ε.
 
-The problem seeks a uniform polynomial-type upper bound for the largest four-dimensional finite-field sets with no three collinear. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/68.lean#L151) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green68.green_68.variants.f_four_polynomial)
+**Left to Solve ID** `Green68.green_68.variants.f_four_polynomial` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green68.green_68.variants.f_four_polynomial) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/data/catalog.json)
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected route derives the root conditionally from its hypotheses; the reduction theorem alone does not close the problem. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green68.green_68.variants.f_four_polynomial.R1.lean)
+The reduction [#961978] asks for [#961977], a family of natural-number estimates indexed by j. The constant may depend on j but must work for every prime.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Green68.green_68.variants.f_four_polynomial.R1.H1.lean).
+[Reduction #961978](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Green68.green_68.variants.f_four_polynomial.R1.lean#L28-L29)
 
-The accepted inputs contribute:
+## Open hypotheses
 
-- [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green68.green_68.variants.f_four_polynomial.R1.lean#L17-L21): Bridge: the integer bounds for every `j` give the real `ε` statement.
-
-## Remaining Lean goal
-
-- `Green68.green_68.variants.f_four_polynomial.R1.H2` · [Lean declaration 929534](https://wiki.lefttosolve.com/api/decl/929534) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green68.green_68.variants.f_four_polynomial.R1.lean#L24-L26).
+[`Green68.green_68.variants.f_four_polynomial.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Green68.green_68.variants.f_four_polynomial.R1.lean#L24-L26) [#961977]
 
 ```lean
 ∀ j : ℕ, 0 < j → ∃ C : ℕ, ∀ (p : ℕ) [Fact p.Prime], Green68.maxNoThreeCollinear 4 p ^ j ≤ C ^ j * p ^ (2 * j + 1)
 ```
 
-For `Green68.green_68.variants.f_four_polynomial.R1.H2`: Integer core: for every `j ≥ 1`, `f(p)^j ≤ C^j p^(2j+1)` for every prime `p`.
+## Useful lemmas
 
-## Proof lead
+Proposed, unverified. For [#961977] begin with j = 1. Project onto the first three coordinates. Any three distinct points of one fiber lie on the affine line parallel to the fourth coordinate axis. Thus each fiber has size at most two. Sum over the p³ possible triples and transfer the bound through the supremum definition, giving C = 2 for this exponent. For larger j the same argument loses p^(j−1). To improve it, count pairs grouped by their common projection for several choices of direction, retaining which fibers belong to the same original set.
 
-Apply a polynomial-method bound to sets with no three collinear in four-dimensional finite geometry, tracking dependence on j. The desired constant C is independent of both prime p and j; prove an estimate C^j*p^(2j+1), not a fixed-field asymptotic. This is an unverified research lead.
+## Attempts and obstacles
 
-## Verification
+The projective example in the reports exhibits structured secants determined by products of parameters. The two-layer argument also needs small complements in both layers. A density that decays with p does not provide this hypothesis.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Green68.green_68.variants.f_four_polynomial.lean`, `proofs/Green68.green_68.variants.f_four_polynomial.R1.H2.lean`. The checks cover the indexed declaration records and exact proof paths in the supplied complete upstream tree. Full Lean sources were not downloaded or compiled; the linked pinned declarations are the evidence used. No reuse proof was proposed or checked with `oma.sh check`. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Green68.green_68.variants.f_four_polynomial)
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.
