@@ -1,20 +1,28 @@
 ## Summary
 
-**Erdős Problem 218 — ge** · Left to Solve ID `Erdos218.erdos_218.variants.ge` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos218.erdos_218.variants.ge) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos218.erdos_218.variants.ge.R1.lean#L67-L96) [#928429]
+Density of nondecreasing consecutive prime gaps
 
-The frontier asks for density one half for indices where a prime gap is at most its successor. [#928429]
+**Left to Solve ID** `Erdos218.erdos_218.variants.ge`
+
+Let d_n = p_{n+1} − p_n. This variant asks whether the set of n with d_n ≤ d_{n+1} has density 1/2.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos218.erdos_218.variants.ge) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos218.erdos_218.variants.ge) · [Erdős Problems 218](https://www.erdosproblems.com/218)
+
+```lean
+{n | primeGap n ≤ primeGap (n + 1)}.HasDensity (1 / 2)
+```
+
+Current route · [`Erdos218.erdos_218.variants.ge.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos218.erdos_218.variants.ge.R1.lean#L32-L33) [#928425]
 
 ## Reduction tree
 
-Frontier route [`Erdos218.erdos_218.variants.ge.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos218.erdos_218.variants.ge.R1.lean#L67-L96) [#928429] derives `Erdos218.erdos_218.variants.ge` from H1, H2. [#928429]
-Additional reduction [`Erdos218.erdos_218.variants.ge.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos218.erdos_218.variants.ge.R2.lean#L96-L170) [#2201003] derives `Erdos218.erdos_218.variants.ge` from H1, H2. [#928429]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos218.erdos_218.variants.ge.R1.H2.lean#L2303) establishes [`Erdos218.erdos_218.variants.ge.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos218.erdos_218.variants.ge.R1.lean#L37-L38) [#928426]. Its target is `{n | primeGap n = primeGap (n + 1)}.HasDensity 0`.
+[`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos218.erdos_218.variants.ge.R1.lean#L67-L96) [#928429] splits the comparison into the weak inequality and the equality case. Equal consecutive gaps have density zero, `R1.H2` [#928426], by an upper-bound sieve for prime triples (p, p+d, p+2d) uniform in d. The proof uses Mertens estimates already formalized on this problem, including `sum_log_div_le_nat` [#149975] and Mertens’ second theorem [#149982].
+
+The remaining leaf is the density-1/2 statement itself, which the docstring identifies with the sibling variant `erdos_218.variants.le`. Once equal gaps have density zero, the two weak inequalities partition a density-one set, so density 1/2 for one direction is equivalent to density 1/2 for the other.
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#928429]
-
-[`Erdos218.erdos_218.variants.ge.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos218.erdos_218.variants.ge.R1.lean#L32-L33) [#928425]
+**`Erdos218.erdos_218.variants.ge.R1.H1`** · [#928425] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos218.erdos_218.variants.ge.R1.lean#L32-L33)
 
 ```lean
 {n | primeGap n ≤ primeGap (n + 1)}.HasDensity (1 / 2)
@@ -22,18 +30,16 @@ The following route has 1 open leaf. [#928429]
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Split the count into strict rises, falls and ties. Prove that ties have density zero and that swapping the two normalized gaps preserves the limiting distribution away from the diagonal. [#928425]
+Proposed steps for [`Erdos218.erdos_218.variants.ge.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos218.erdos_218.variants.ge.R1.lean#L32-L33) [#928425] (unverified)
+
+The equality case is solved, so the leaf is equivalent to showing that d_n < d_{n+1} and d_n > d_{n+1} have the same density. That is a symmetry statement for consecutive prime gaps.
+
+No proof of this symmetry is known. The prime number theorem gives the average gap log n, but it does not compare consecutive gaps. A conditional lead is to assume a Hardy–Littlewood prime-tuple asymptotic strong enough to count triples (p_n, p_{n+1}, p_{n+2}) with prescribed gap pairs (a,b) for a, b ≤ (log n)^C, then compare the sums over a ≤ b and a ≥ b. The already solved uniform sieve for equal gaps is the a = b slice of that count.
+
+A computational check of the proportion of n ≤ 10^8 with d_n ≤ d_{n+1} would test the conjectured density; it would not prove it. These leads are unverified.
 
 ## Attempts and obstacles
 
-Identical marginal distributions do not imply swap symmetry. Ties contribute to the weak inequality and cannot be discarded without a bound. [#928425]
+The remaining obligations on this route are [`Erdos218.erdos_218.variants.ge.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos218.erdos_218.variants.ge.R1.lean#L32-L33) [#928425]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#928429]
-
-Pending work by proof path
-
-- `proofs/Erdos218.erdos_218.variants.ge.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos218.erdos_218.variants.ge.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos218.erdos_218.variants.ge.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos218.erdos_218.variants.ge.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos218.erdos_218.variants.ge.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
