@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,599 accepted directly · 2,547 imported · 62,146 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,600 accepted directly · 2,547 imported · 62,147 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1137,6 +1137,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos834.erdos_834.parts.ii`](dossiers/Erdos834.erdos_834.parts.ii.md) | Accepted | 2026-12-19T13:13:32.119Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos834.erdos_834.parts.ii) |
 | [`Erdos835.chromaticNumber_johnson_2k_k_lower_bound`](dossiers/Erdos835.chromaticNumber_johnson_2k_k_lower_bound.md) | Accepted | 2026-12-19T13:13:46.140Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos835.chromaticNumber_johnson_2k_k_lower_bound) |
 | [`Erdos835.johnsonGraph_2k_k_chromaticNumber_known_cases`](dossiers/Erdos835.johnsonGraph_2k_k_chromaticNumber_known_cases.md) | Accepted | 2026-12-18T03:53:33.739Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos835.johnsonGraph_2k_k_chromaticNumber_known_cases) |
+| [`Erdos837.erdos_837`](dossiers/Erdos837.erdos_837.md) | Accepted | 2026-12-27T07:51:02.390Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos837.erdos_837) |
 | [`Erdos838.erdos_838.variants.erdos_bounds`](dossiers/Erdos838.erdos_838.variants.erdos_bounds.md) | Accepted | 2026-12-18T00:50:24.846Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos838.erdos_838.variants.erdos_bounds) |
 | [`Erdos840.erdos_840.variants.erdos_freud_lower`](dossiers/Erdos840.erdos_840.variants.erdos_freud_lower.md) | Accepted | 2026-12-18T01:11:09.353Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos840.erdos_840.variants.erdos_freud_lower) |
 | [`Erdos840.erdos_840.variants.pikhurko`](dossiers/Erdos840.erdos_840.variants.pikhurko.md) | Accepted | 2026-12-18T02:04:35.015Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos840.erdos_840.variants.pikhurko) |
