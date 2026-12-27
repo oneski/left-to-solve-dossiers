@@ -1,44 +1,46 @@
 ## Summary
 
-**Erdős Problem 406 — one two** · Left to Solve ID `Erdos406.erdos_406.variants.one_two` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos406.erdos_406.variants.one_two) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos406.erdos_406.variants.one_two.R1.lean#L27-L38) [#939699]
+Powers of two with ternary digits in \(\{1,2\}\)
 
-A first long block of nonzero low ternary digits in a power of two should force an earlier shorter block. [#939699]
+**Left to Solve ID** `Erdos406.erdos_406.variants.one_two`
+
+The problem asks whether only finitely many powers of two have no digit 0 in base 3. This variant is the descent form of that claim.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos406.erdos_406.variants.one_two) · [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos406.erdos_406.variants.one_two)
+
+Current route · [`Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.lean#L18-L23) [#939684]
 
 ## Reduction tree
 
-Frontier route [`Erdos406.erdos_406.variants.one_two.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos406.erdos_406.variants.one_two.R1.lean#L27-L38) [#939699] derives `Erdos406.erdos_406.variants.one_two` from H1, H2. [#939699]
-Frontier route [`Erdos406.erdos_406.variants.one_two.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos406.erdos_406.variants.one_two.R1.H2.R1.lean#L159-L199) [#939696] derives `Erdos406.erdos_406.variants.one_two.R1.H2` from H1, H2. [#939698]
-Frontier route [`Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.lean#L25-L58) [#939685] derives `Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2` from H1, H2. [#939692]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos406.erdos_406.variants.one_two.R1.H1.lean#L8) establishes [`Erdos406.erdos_406.variants.one_two.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos406.erdos_406.variants.one_two.R1.lean#L20-L21) [#939697]. Its target is `∀ k : ℕ, 15 < k → k ≤ 1000 → ¬ Nat.digits 3 (2 ^ k) ⊆ [1, 2]`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H1.lean#L11) establishes [`Erdos406.erdos_406.variants.one_two.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos406.erdos_406.variants.one_two.R1.H2.R1.lean#L107-L108) [#939691]. Its target is `∀ a b : Fin 64, ∃ i : Fin 32, (2^(64*a.val+b.val)/3^i.val)%3 = 0`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.H1.lean#L68) establishes [`Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.lean#L14-L15) [#939683]. Its target is `∀ k : ℕ, 4096 ≤ k → k < 164572 → ∃ i < 64, (2^k / 3^i)%3 = 0`.
+`R1` [#939699] checks that no \(2^k\) with \(15<k\le 1000\) has all ternary digits in \(\{1,2\}\) [#939697]. A base-64 certificate covers exponents below 4096 [#939691]. The window \(4096\le k<164572\) is solved [#939683]. On `R2`, ten residue classes are shown to have a zero among the three least significant ternary digits [#3457982].
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#939699]
-
-[`Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.lean#L18-L23) [#939684]
+**`Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.H2`** · [#939684] · [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.lean)
 
 ```lean
-∀ j t : ℕ, 6 ≤ j → let r := 2^j t < 2*3^(r-1) → (∀ i < 2*r, (2^t / 3^i)%3 ≠ 0) → (∀ s < t, ∃ i < 2*r, (2^s / 3^i)%3 = 0) → ∃ l, 2*l ≤ t ∧ ∀ i < r, (2^l / 3^i)%3 ≠ 0
+∀ j t : ℕ, 6 ≤ j →
+  let r := 2 ^ j
+  t < 2 * 3 ^ (r - 1) →
+    (∀ i < 2 * r, (2 ^ t / 3 ^ i) % 3 ≠ 0) →
+      (∀ s < t, ∃ i < 2 * r, (2 ^ s / 3 ^ i) % 3 = 0) →
+        ∃ l, 2 * l ≤ t ∧ ∀ i < r, (2 ^ l / 3 ^ i) % 3 ≠ 0
 ```
+
+If \(t\) is the first exponent whose first \(2r\) ternary digits avoid 0, then some \(l\le t/2\) already avoids 0 in the first \(r\) digits. No reuse proof is offered.
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Enumerate exponents giving nonzero digits modulo 3^r and track their three lifts at each higher precision. Compare the earliest surviving exponent for r digits with the one for 2r digits. [#939684]
+Proposed steps for [`Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.lean#L18-L23) [#939684] (unverified)
+
+The descent says a minimal bad exponent cannot be large: it produces a smaller bad exponent. Combined with the solved finite checks, that would give finiteness.
+
+The mechanism is the lifting of \(2^t=(2^{t/2})^2\) in base 3. Squaring a digit string with no zero can create a zero by carry. A concrete next lemma is a carry analysis for the first \(r\) digits of a square in base 3: if \(2^t\) avoids 0 in \(2r\) digits, then \(2^{\lfloor t/2\rfloor}\) avoids 0 in \(r\) digits, or a zero appears earlier than \(t\).
+
+This carry analysis is unverified.
 
 ## Attempts and obstacles
 
-Projection gives only the weak bound l ≤ t. The factor two requires excluding unusually early lifts of the short survivors. [#939684]
+The remaining obligations on this route are [`Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.lean#L18-L23) [#939684]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#939699]
-
-Pending work by proof path
-
-- `proofs/Erdos406.erdos_406.variants.one_two.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos406.erdos_406.variants.one_two.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos406.erdos_406.variants.one_two.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos406.erdos_406.variants.one_two.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
