@@ -5593,7 +5593,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Green14.W_3_17`](dossiers/Green14.W_3_17.md) | Accepted | 2026-12-13T15:05:01.182Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_17) |
 | [`Green14.W_3_18`](dossiers/Green14.W_3_18.md) | Accepted | 2026-12-13T16:01:45.898Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_18) |
 | [`Green14.W_3_19`](dossiers/Green14.W_3_19.md) | Accepted | 2026-12-15T23:43:20.478Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_19) |
-| [`Green14.W_3_20`](dossiers/Green14.W_3_20.md) | Accepted | 2026-12-13T12:58:33.317Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_20) |
+| [`Green14.W_3_20`](dossiers/Green14.W_3_20.md) | Accepted | 2026-12-27T11:49:47.542Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_20) |
 | [`Green14.W_3_21_eq`](dossiers/Green14.W_3_21_eq.md) | Accepted | 2026-12-08T19:45:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_21_eq) |
 | [`Green14.W_3_22_eq`](dossiers/Green14.W_3_22_eq.md) | Accepted | 2026-12-08T19:46:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_22_eq) |
 | [`Green14.W_3_24_eq`](dossiers/Green14.W_3_24_eq.md) | Accepted | 2026-12-09T03:42:58.618Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_24_eq) |
