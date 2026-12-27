@@ -61757,7 +61757,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a386703`](dossiers/oeis-a386703.md) | Accepted | 2026-12-24T07:43:04.266Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a386703) |
 | [`oeis-a395523`](dossiers/oeis-a395523.md) | Accepted | 2026-12-24T07:43:14.482Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395523) |
 | [`opg-3-edge-coloring-conjecture`](dossiers/opg-3-edge-coloring-conjecture.md) | Accepted | 2026-12-24T07:43:25.493Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-3-edge-coloring-conjecture) |
-| [`wp-hilbert-arnold-problem`](dossiers/wp-hilbert-arnold-problem.md) | Accepted | 2026-12-24T07:43:33.875Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hilbert-arnold-problem) |
+| [`wp-hilbert-arnold-problem`](dossiers/wp-hilbert-arnold-problem.md) | Accepted | 2026-12-27T04:42:27.005Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hilbert-arnold-problem) |
 | [`Constant14.c14_upper_bound_improved`](dossiers/Constant14.c14_upper_bound_improved.md) | Accepted | 2026-12-24T07:59:29.723Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Constant14.c14_upper_bound_improved) |
 | [`Erdos100.erdos_100.variants.guth_katz`](dossiers/Erdos100.erdos_100.variants.guth_katz.md) | Accepted | 2026-12-24T07:59:39.538Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos100.erdos_100.variants.guth_katz) |
 | [`Erdos1066.erdos_1066.variants.swanepoel`](dossiers/Erdos1066.erdos_1066.variants.swanepoel.md) | Accepted | 2026-12-24T08:00:00.097Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1066.erdos_1066.variants.swanepoel) |
