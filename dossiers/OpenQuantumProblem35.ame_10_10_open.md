@@ -1,36 +1,39 @@
-# Open Quantum Problem 35: existence of absolutely maximally entangled pure states — ame 10 10 open
-
-**Left to Solve ID** `OpenQuantumProblem35.ame_10_10_open` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OpenQuantumProblem35.ame_10_10_open)
-
 ## Summary
 
-Establish existence of an absolutely maximally entangled state on ten systems of local dimension ten. [Imported statement](https://wiki.lefttosolve.com/api/brief/OpenQuantumProblem35.ame_10_10_open)
+Absolutely maximally entangled states on ten ten-level systems
+
+**Left to Solve ID** `OpenQuantumProblem35.ame_10_10_open`
+
+Open Quantum Problem 35 asks which local dimensions admit absolutely maximally entangled pure states. This instance asks whether an AME state exists on ten systems of local dimension ten.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/OpenQuantumProblem35.ame_10_10_open) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/OpenQuantumProblem35.ame_10_10_open)
+
+Current route · [`OpenQuantumProblem35.ame_10_10_open.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L28-L39) [#976973]
 
 ## Reduction tree
 
-The current route uses OpenQuantumProblem35.ame_10_10_open.R1. Its remaining leaves are listed below.
+[`R1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L219-L246) [#976982] reduces AME existence to a Weyl-moment criterion. The general Heisenberg–Weyl character criterion is proved [#976974].
 
-[`OpenQuantumProblem35.ame_10_10_open.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L219-L246) [#976982] is conditional on `H1 → H2 → type_of% @OpenQuantumProblem35.ame_10_10_open`.
-[`OpenQuantumProblem35.ame_10_10_open.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R2.lean#L104-L108) [#2465878] is conditional on `H1 → H2 → type_of% @OpenQuantumProblem35.ame_10_10_open`.
-[Proof of OpenQuantumProblem35.ame_10_10_open.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/proofs/OpenQuantumProblem35.ame_10_10_open.R1.H2.lean#L171-L189) [#976974]
-[Proof of OpenQuantumProblem35.ame_10_10_open.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/proofs/OpenQuantumProblem35.ame_10_10_open.R2.H2.lean#L10-L114) [#2465874]
+The remaining leaf is the moment condition for AME(10, 10).
 
 ## Open hypotheses
 
-- [`OpenQuantumProblem35.ame_10_10_open.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L28-L39) [#976973]
+**`OpenQuantumProblem35.ame_10_10_open.R1.H1`** · [#976973] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L28-L39)
 
-  `∃ ψ : StateVector 10 10, IsNormalized ψ ∧ ∀ (a b : Config 10 10), let wt := (Finset.univ.filter fun j : Fin 10 => (a j).1 ≠ 0 ∨ (b j).1 ≠ 0).card 1 ≤ wt → wt ≤ 5 → ∑ x : Config 10 10, star (ψ x) * (∏ j : Fin 10, Complex.exp (2 * Real.pi * Complex.I * (((b j).1 * (x j).1 : ℕ) : ℂ) / (10 : ℂ))) * ψ (fun j => ⟨((x j).1 + (a j).1) % 10, Nat.mod_lt _ (by decide)⟩) = 0`
+There exists a normalized state on ten systems of dimension ten whose expectation vanishes for every nontrivial Heisenberg–Weyl operator of Hamming weight at most 5.
 
 ## Useful lemmas
 
-The accepted R1.H2 converts vanishing low-weight displacement expectations into the required marginal condition. The missing object is a single normalized state satisfying every weight-one through weight-five test.
+Proposed steps for [`OpenQuantumProblem35.ame_10_10_open.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L28-L39) [#976973] (unverified)
 
-- [`OpenQuantumProblem35.ame_10_10_open.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R2.lean#L44-L48) [#2465873] (open) `∃ C : Finset (Config 10 10), C.card = 10 ^ 5 ∧ ∀ c ∈ C, ∀ c' ∈ C, c ≠ c' → 6 ≤ (Finset.univ.filter (fun i : Fin 10 => c i ≠ c' i)).card`
-- [`OpenQuantumProblem35.ame_10_10_open.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L42-L56) [#976974] (solved) `∀ (n d m : ℕ) (hd : 2 ≤ d) (hm : m ≤ n) (ψ : StateVector n d), IsNormalized ψ → (∀ (a b : Config m d), (∃ i : Fin m, (a i).1 ≠ 0 ∨ (b i).1 ≠ 0) → ∑ x : Config n d, star (ψ x) * (∏ i : Fin m, Complex.exp (2 * Real.pi * Complex.I * (((b i).1 * (x (leftIndex hm i)).1 : ℕ) : ℂ) / (d : ℂ))) * ψ (fun j => if hj : j.1 < m then ⟨((x j).1 + (a ⟨j.1, hj⟩).1) % d, Nat.mod_lt _ (by omega)⟩ else x j) = 0) → HasMaximallyMixedFirstReduction (n := n) (d := d) m hm ψ`
-- [`OpenQuantumProblem35.ame_10_10_open.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4651e135645a3d1c35b01eb0e33b299d218f52c6/reductions/OpenQuantumProblem35.ame_10_10_open.R2.lean#L53-L59) [#2465874] (solved) `∀ (C : Finset (Config 10 10)), C.card = 10 ^ 5 → (∀ c ∈ C, ∀ c' ∈ C, c ≠ c' → 6 ≤ (Finset.univ.filter (fun i : Fin 10 => c i ≠ c' i)).card) → ∀ π : Equiv.Perm (Fin 10), HasMaximallyMixedFirstReduction (n := 10) (d := 10) (10 / 2) (Nat.div_le_self 10 2) (permuteState π (mkStateVector fun x : Config 10 10 => if x ∈ C then ((Real.sqrt (10 ^ 5 : ℝ))⁻¹ : ℂ) else 0))`
+A state satisfying the recorded Weyl moments is absolutely maximally entangled. The remaining work is to construct such a state or to rule it out.
+
+A computational search can test candidate stabilizer or code states of these parameters. These leads are unverified.
 
 ## Attempts and obstacles
 
-Proposed certificate. For a support with phases given by tenth roots, group each shifted overlap by its phase exponent modulo ten. Equal counts at residues r and r+5 suffice for cancellation. Verify normalization independently and include the pure phase tests with zero shift. No such support is certified here.
+The remaining obligations on this route are [`OpenQuantumProblem35.ame_10_10_open.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean#L28-L39) [#976973]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Reviewed 2026-12-16 at wiki index `4651e135645a3d1c35b01eb0e33b299d218f52c6` against upstream main `beff336c0615e4982f861e6bb4916f6e7bdcd50a`. Checked paths `proofs/OpenQuantumProblem35.ame_10_10_open.R1.H1.lean` `proofs/OpenQuantumProblem35.ame_10_10_open.R1.H2.lean` `proofs/OpenQuantumProblem35.ame_10_10_open.R2.H2.lean` `proofs/OpenQuantumProblem35.ame_10_10_open.lean` `reductions/OpenQuantumProblem35.ame_10_10_open.R1.lean` `reductions/OpenQuantumProblem35.ame_10_10_open.R2.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.
+Verified 2026-12-27 against wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125` using the brief, frontier and pinned declaration records.
+
+Earlier wiki dossier by oneski / T3 Code · Astra 100.
