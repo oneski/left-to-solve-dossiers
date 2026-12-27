@@ -1,43 +1,35 @@
-# Erdős Problem 5 — merikoski measure
+## Summary
 
-**Left to Solve ID** `Erdos5.erdos_5.variants.merikoski_measure`
+The set of limiting normalized prime gaps should occupy measure at least T/3 inside [0,T] for every positive T.
 
-The $1/3$ claim itself [Me20, Corollary 2]: $\lambda([0,T]\cap S)\geq T/3$ for all $T>0$.
+**Left to Solve ID** `Erdos5.erdos_5.variants.merikoski_measure` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos5.erdos_5.variants.merikoski_measure) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/data/catalog.json)
 
-Unlike the $1/8$ of [BFM16], this bound holds uniformly in $T$ with no error term.
+## Reduction tree
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/5.lean#L187) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos5.erdos_5.variants.merikoski_measure)
+The first implication [#942192] includes the logarithmic normalization [#942190]. The final split [#3002002] has the local rescaling estimate [#3002000] and approximation of four ordered real parameters by ordered rationals [#3002001]. What remains is a block of prime indices approximating the labeled positions for arbitrary ordered rational parameters.
 
-## Reduction and accepted work
+Further conditional steps in frontier order — [#942188].
 
-The batch frontier selects the following reduction route (each reduction is conditional on its hypotheses):
+The reuse entries in this brief target declarations outside this route. No reuse proof is proposed for the leaves below.
 
-- [`Erdos5.erdos_5.variants.merikoski_measure.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos5.erdos_5.variants.merikoski_measure.R1.lean): `H1 → H2 → type_of% @Erdos5.erdos_5.variants.merikoski_measure`.
-- [`Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.lean): `H1 → H2 → OMA.R_Erdos5_erdos_5_variants_merikoski_measure_R1.H1`.
+[Reduction #942188](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.lean#L32-L36) · [Proof for #942190](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H2.lean) · [Reduction #942192](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos5.erdos_5.variants.merikoski_measure.R1.lean#L53-L105) · [Proof for #3002000](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R1.H2.lean) · [Proof for #3002001](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R1.H3.lean) · [Reduction #3002002](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R1.lean#L41-L82)
 
-Accepted sibling proof files on this route:
+## Open hypotheses
 
-- [`Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H2.lean) discharges this sibling obligation: `Prop := ∀ x : ℝ, x ∈ limitPointSet → ∃ n : ℕ → ℕ, StrictMono n ∧ Tendsto (fun k => (primeGap (n k) : ℝ) / log (Nat.nth Nat.Prime (n k))) atTop (𝓝 x)`.
-- [`Erdos5.erdos_5.variants.merikoski_measure.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H2.lean) discharges this sibling obligation: `Prop := Tendsto (fun n : ℕ => log (Nat.nth Nat.Prime n) / log n) atTop (𝓝 1)`.
-
-## Remaining Lean goal
-
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/910323)
-
-Open leaf: [`Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.lean#L21-L22), declaration `OMA.R_Erdos5_erdos_5_variants_merikoski_measure_R1_H1_R1.H1`. Its exact assumptions and conclusion are:
+[`Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.R1.lean#L21-L25) [#3001999]
 
 ```lean
-∀ β : Fin 4 → ℝ, Monotone β → ∃ i j, i < j ∧ β j - β i ∈ limitPointSet
+∀ β : Fin 4 → ℚ, StrictMono β → ∀ ε : ℝ, 0 < ε → ∀ M : ℕ, ∃ N ≥ M, ∃ (x : ℝ) (a b : ℕ) (c : ℕ → Fin 4), N ≤ a ∧ a < b ∧ b ≤ 2 * N ∧ c a < c b ∧ ∀ k : ℕ, a ≤ k → k ≤ b → |(((Nat.nth Nat.Prime k : ℝ) - x) / log N) - β (c k)| < ε
 ```
 
-The frontier also records the same statement at `Erdos5.erdos_5.variants.hildebrand_maier_measure.R4.H1`; these are open matches, not accepted proofs.
+## Useful lemmas
 
-The batch reports no ready reuse proof for this leaf. No adapted `OMA.solution` was downloaded or checked, and no namespace or sibling-goal equivalence is asserted.
+Proposed, unverified. In [#3001999] the endpoint labels strictly increase. Hence there must be adjacent indices l and l + 1 with a strict increase. Conversely such a pair alone supplies the entire block by choosing those endpoints. In the forward direction, if there were no adjacent rise, induction would make the last label at most the first.
 
-## Proof lead
+This gives a two-sided reformulation for all tolerances. A successful pair approximates one of the six positive differences of β within twice the tolerance after normalizing its prime gap by log N. Conversely, given a gap within ε of such a difference with N ≥ 2, center x so that the first normalized prime hits its label exactly. Then the second error is below ε. The unresolved existence statement must still work for arbitrarily large N.
 
-Formalize a four-point difference theorem for the exact set limitPointSet, preserving non-strict monotonicity and allowing repeated β values. Identify and prove the sieve/limit-point input before using the finite difference selection; that input is unverified. This is a proposed route; no new computation or Lean check was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+The root and current leaves have no indexed failure reports.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). The wiki dossier endpoint returned no dossier, and the shared local destination was absent before writing. Upstream `main` proof-tree snapshot: `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`. Exact paths checked: `proofs/Erdos5.erdos_5.variants.merikoski_measure.lean`, `proofs/Erdos5.erdos_5.variants.merikoski_measure.R1.H1.R1.H1.lean`. All were absent in that snapshot. The problem record and batch frontier supply the declaration evidence; full Lean sources were not compiled. Pending submissions and live desk availability were not checked. No claim or submission was made.
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.
