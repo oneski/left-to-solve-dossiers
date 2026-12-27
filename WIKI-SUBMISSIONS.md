@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,585 accepted directly · 2,547 imported · 62,132 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,586 accepted directly · 2,547 imported · 62,133 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -49761,6 +49761,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`two-connected-polyominoes-translations`](dossiers/two-connected-polyominoes-translations.md) | Accepted | 2026-12-26T20:41:00.804Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/two-connected-polyominoes-translations) |
 | [`two-head-two-way-nondeterminism`](dossiers/two-head-two-way-nondeterminism.md) | Accepted | 2026-12-26T17:45:25.732Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/two-head-two-way-nondeterminism) |
 | [`two-input-perfect-ququart-advantage`](dossiers/two-input-perfect-ququart-advantage.md) | Accepted | 2026-12-26T20:01:53.452Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/two-input-perfect-ququart-advantage) |
+| [`two-ququint-maximal-stabilizer-entropy`](dossiers/two-ququint-maximal-stabilizer-entropy.md) | Accepted | 2026-12-27T07:42:01.739Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/two-ququint-maximal-stabilizer-entropy) |
 | [`two-rule-termination`](dossiers/two-rule-termination.md) | Accepted | 2026-12-26T21:20:04.926Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/two-rule-termination) |
 | [`two-source-log-entropy`](dossiers/two-source-log-entropy.md) | Accepted | 2026-12-25T04:40:10.307Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/two-source-log-entropy) |
 | [`type-ii-code-72`](dossiers/type-ii-code-72.md) | Accepted | 2026-12-25T23:06:46.798Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/type-ii-code-72) |
