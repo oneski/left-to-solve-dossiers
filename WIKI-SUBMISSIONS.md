@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,567 accepted directly · 2,547 imported · 62,114 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,568 accepted directly · 2,547 imported · 62,115 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -49677,6 +49677,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`symplectic-zauner-conjecture`](dossiers/symplectic-zauner-conjecture.md) | Accepted | 2026-12-27T05:30:58.211Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/symplectic-zauner-conjecture) |
 | [`sync-aperiodic-strong-n-1`](dossiers/sync-aperiodic-strong-n-1.md) | Accepted | 2026-12-25T04:52:57.306Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sync-aperiodic-strong-n-1) |
 | [`sync-avoiding-word-2n-2`](dossiers/sync-avoiding-word-2n-2.md) | Accepted | 2026-12-26T05:37:28.617Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sync-avoiding-word-2n-2) |
+| [`sync-cardoso-subset-bound`](dossiers/sync-cardoso-subset-bound.md) | Accepted | 2026-12-27T07:30:59.768Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sync-cardoso-subset-bound) |
 | [`sync-eulerian-half-square`](dossiers/sync-eulerian-half-square.md) | Accepted | 2026-12-26T12:29:00.668Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sync-eulerian-half-square) |
 | [`sync-merge-given-state-linear`](dossiers/sync-merge-given-state-linear.md) | Accepted | 2026-12-25T22:07:07.606Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sync-merge-given-state-linear) |
 | [`sync-random-sqrt-n`](dossiers/sync-random-sqrt-n.md) | Accepted | 2026-12-25T22:39:01.153Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sync-random-sqrt-n) |
