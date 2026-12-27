@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,217 accepted directly · 2,547 imported · 61,764 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,220 accepted directly · 2,547 imported · 61,767 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5886,6 +5886,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`is-there-an-island-of-non-primes-with-more-than-13-cells-in-p-0135`](dossiers/is-there-an-island-of-non-primes-with-more-than-13-cells-in-p-0135.md) | Accepted | 2026-12-24T04:49:28.002Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-there-an-island-of-non-primes-with-more-than-13-cells-in-p-0135) |
 | [`isbell-gordon-game-cyclic-primes`](dossiers/isbell-gordon-game-cyclic-primes.md) | Accepted | 2026-12-24T05:12:44.996Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/isbell-gordon-game-cyclic-primes) |
 | [`isoperimetric-fourier-zeros-convex-bodies`](dossiers/isoperimetric-fourier-zeros-convex-bodies.md) | Accepted | 2026-12-24T06:07:56.472Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/isoperimetric-fourier-zeros-convex-bodies) |
+| [`isospectral-spherical-space-forms-smallest-dimension`](dossiers/isospectral-spherical-space-forms-smallest-dimension.md) | Accepted | 2026-12-27T04:20:51.753Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/isospectral-spherical-space-forms-smallest-dimension) |
 | [`isospectral-two-point-planar-crystals-are-congruent`](dossiers/isospectral-two-point-planar-crystals-are-congruent.md) | Accepted | 2026-12-25T04:28:34.004Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/isospectral-two-point-planar-crystals-are-congruent) |
 | [`itp-courtade-kumar`](dossiers/itp-courtade-kumar.md) | Accepted | 2026-12-20T07:13:28.074Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/itp-courtade-kumar) |
 | [`itp-deletion-channel`](dossiers/itp-deletion-channel.md) | Accepted | 2026-12-20T08:11:15.402Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/itp-deletion-channel) |
@@ -5953,6 +5954,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`matching-pennies-pairwise-shared-dice`](dossiers/matching-pennies-pairwise-shared-dice.md) | Accepted | 2026-12-26T20:57:22.718Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/matching-pennies-pairwise-shared-dice) |
 | [`matsuzawa-height-decay-on-dense-orbits`](dossiers/matsuzawa-height-decay-on-dense-orbits.md) | Accepted | 2026-12-26T16:15:12.457Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/matsuzawa-height-decay-on-dense-orbits) |
 | [`maximal-crystal-field-splitting-j-four`](dossiers/maximal-crystal-field-splitting-j-four.md) | Accepted | 2026-12-25T23:25:47.472Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/maximal-crystal-field-splitting-j-four) |
+| [`maximum-axis-parallel-square-free-grid-subsets`](dossiers/maximum-axis-parallel-square-free-grid-subsets.md) | Accepted | 2026-12-27T04:21:25.799Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/maximum-axis-parallel-square-free-grid-subsets) |
 | [`maximum-seven-qubit-distance-two-code`](dossiers/maximum-seven-qubit-distance-two-code.md) | Accepted | 2026-12-25T04:21:02.694Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/maximum-seven-qubit-distance-two-code) |
 | [`mayhew-royle-conjecture-for-vector-configurations-every-m-r-p-0099`](dossiers/mayhew-royle-conjecture-for-vector-configurations-every-m-r-p-0099.md) | Accepted | 2026-12-25T23:44:21.508Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mayhew-royle-conjecture-for-vector-configurations-every-m-r-p-0099) |
 | [`median-comparisons`](dossiers/median-comparisons.md) | Accepted | 2026-12-26T19:28:44.425Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/median-comparisons) |
@@ -30986,6 +30988,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-469042`](dossiers/mo-469042.md) | Accepted | 2026-12-19T04:08:47.809Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-469042) |
 | [`mo-469066`](dossiers/mo-469066.md) | Accepted | 2026-12-15T09:09:07.160Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-469066) |
 | [`mo-469072`](dossiers/mo-469072.md) | Accepted | 2026-12-15T20:34:15.419Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-469072) |
+| [`mo-469093`](dossiers/mo-469093.md) | Accepted | 2026-12-27T04:21:45.623Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-469093) |
 | [`mo-469101`](dossiers/mo-469101.md) | Accepted | 2026-12-25T22:09:26.240Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-469101) |
 | [`mo-469142`](dossiers/mo-469142.md) | Accepted | 2026-12-17T09:29:07.823Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-469142) |
 | [`mo-469151`](dossiers/mo-469151.md) | Accepted | 2026-12-16T05:06:13.829Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-469151) |
