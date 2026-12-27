@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,182 accepted directly · 2,547 imported · 61,729 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,183 accepted directly · 2,547 imported · 61,730 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -49440,6 +49440,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-maulik-nekrasov-okounkov-pandharipande-conjecture`](dossiers/wp-maulik-nekrasov-okounkov-pandharipande-conjecture.md) | Accepted | 2026-12-20T11:31:45.663Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-maulik-nekrasov-okounkov-pandharipande-conjecture) |
 | [`wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio`](dossiers/wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio.md) | Accepted | 2026-12-15T04:28:49.917Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio) |
 | [`wp-more-than-seven-faces`](dossiers/wp-more-than-seven-faces.md) | Accepted | 2026-12-20T11:25:34.679Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-more-than-seven-faces) |
+| [`wp-nagata-s-conjecture-on-curves`](dossiers/wp-nagata-s-conjecture-on-curves.md) | Accepted | 2026-12-27T03:54:50.572Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-nagata-s-conjecture-on-curves) |
 | [`wp-novikov-conjecture`](dossiers/wp-novikov-conjecture.md) | Accepted | 2026-12-12T18:39:48.081Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-novikov-conjecture) |
 | [`wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes`](dossiers/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.md) | Accepted | 2026-12-15T20:58:19.083Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes) |
 | [`wp-property-b`](dossiers/wp-property-b.md) | Accepted | 2026-12-15T09:19:40.312Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-property-b) |
