@@ -1,50 +1,39 @@
 ## Summary
 
-**arxiv-2509.21253**
+A lattice percolation estimate
 
 **Left to Solve ID** `arxiv-2509.21253`
 
-The indexed record has no separate prose; the formal root is the Lean statement below.
+The remaining leaves are a monotone functional inequality and a critical-parameter estimate on the lattice in dimension greater than 6.
 
-Root statement:
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2509.21253) · [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2509.21253)
 
-```lean
-∀ d : ℕ, 6 < d → ∀ radius : ℝ, 1 ≤ radius → ∀ p : UnitInterval, (p : ℝ) = criticalParameter d radius → let far
-```
-
-The indexed root declaration is open. [#1073042]
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/arxiv-2509.21253.lean#L47-L57) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2509.21253)
+Current route · [`arxiv-2509.21253.R1.H3.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/arxiv-2509.21253.R1.H3.R1.lean#L26-L50) [#3106086] [`arxiv-2509.21253.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/arxiv-2509.21253.R1.lean#L82-L97) [#3106101]
 
 ## Reduction tree
 
-The frontier response lists no intermediate `via` nodes. The open leaves below are the recorded route.
+`R1` absorbs a next-generation charge and telescopes drops [#3106098], and normalizes a finite measure with a linear energy bound [#3106099].
 
 ## Open hypotheses
 
-Open leaves on the cheapest frontier path (1). `ready` is the wiki reuse flag, not a checked proof.
+**`arxiv-2509.21253.R1.H3.R1.H3`** · [#3106086] — a monotone subadditive functional inequality for \(d>6\).
 
-- `arxiv-2509.21253` · `OMA.S_arxiv_2509_21253.main` · [#1073042] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/arxiv-2509.21253.lean#L47-L57)
-  File `statements/arxiv-2509.21253.lean`.
+**`arxiv-2509.21253.R1.H4`** · [#3106101] — a far-field estimate at the critical parameter.
 
-```lean
-∀ d : ℕ, 6 < d → ∀ radius : ℝ, 1 ≤ radius → ∀ p : UnitInterval, (p : ℝ) = criticalParameter d radius → let far
-```
+No reuse proof is offered.
 
 ## Useful lemmas
 
-The fetched declaration pages contain no proved lemma outside the statement file.
+Proposed steps for [`arxiv-2509.21253.R1.H3.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/arxiv-2509.21253.R1.H3.R1.lean#L26-L50) [#3106086] [`arxiv-2509.21253.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/arxiv-2509.21253.R1.lean#L82-L97) [#3106101] (unverified)
+
+In dimension greater than 6, lace expansion gives detailed control of percolation. The solved telescoping lemma already handles one generation of the expansion.
+
+A concrete next step is to close the lace expansion: bound the irreducible diagrams and insert the solved energy normalisation [#3106099]. The open leaves are the remaining expansion estimates.
+
+This is unverified.
 
 ## Attempts and obstacles
 
-The failure index for target `arxiv-2509.21253` returned no reports.
-`arxiv-2509.21253` has ready=false. No reuse proof was compared.
+The remaining obligations on this route are [`arxiv-2509.21253.R1.H3.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/arxiv-2509.21253.R1.H3.R1.lean#L26-L50) [#3106086] [`arxiv-2509.21253.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/arxiv-2509.21253.R1.lean#L82-L97) [#3106101]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
-
-### Original verification
-
-Verified 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-2509.21253.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-2509.21253.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
-
-### Prep check
-
-Wiki index for declaration citations `83251062880d8f1cc36de07b8b51e7ed4f53f169`. Checked exact root and open-leaf proof paths on upstream main `73932651abc8c600379b0ce41170b6631388b4e4`.
+Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.

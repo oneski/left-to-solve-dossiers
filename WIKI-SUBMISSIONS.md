@@ -2989,7 +2989,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2206.12057`](dossiers/arxiv-2206.12057.md) | Accepted | 2026-12-14T23:10:57.306Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2206.12057) |
 | [`arxiv-2206.12979`](dossiers/arxiv-2206.12979.md) | Accepted | 2026-12-15T21:51:45.675Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2206.12979) |
 | [`arxiv-2206.15277`](dossiers/arxiv-2206.15277.md) | Accepted | 2026-12-16T23:41:48.996Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2206.15277) |
-| [`arxiv-2206.15373`](dossiers/arxiv-2206.15373.md) | Accepted | 2026-12-19T23:36:41.129Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2206.15373) |
+| [`arxiv-2206.15373`](dossiers/arxiv-2206.15373.md) | Accepted | 2026-12-27T01:23:11.765Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2206.15373) |
 | [`arxiv-2207.00045`](dossiers/arxiv-2207.00045.md) | Accepted | 2026-12-14T23:11:04.149Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2207.00045) |
 | [`arxiv-2207.00802`](dossiers/arxiv-2207.00802.md) | Accepted | 2026-12-15T17:14:10.190Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2207.00802) |
 | [`arxiv-2207.01224`](dossiers/arxiv-2207.01224.md) | Accepted | 2026-12-17T18:42:26.169Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2207.01224) |
@@ -5195,7 +5195,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos390.erdos_390`](dossiers/Erdos390.erdos_390.md) | Accepted | 2026-12-08T19:23:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos390.erdos_390) |
 | [`Erdos393.erdos_393`](dossiers/Erdos393.erdos_393.md) | Accepted | 2026-12-13T15:51:24.295Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos393.erdos_393) |
 | [`Erdos393.erdos_393.variants.infinitely_often_one`](dossiers/Erdos393.erdos_393.variants.infinitely_often_one.md) | Accepted | 2026-12-13T14:41:17.785Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos393.erdos_393.variants.infinitely_often_one) |
-| [`Erdos394.erdos_394.variants.factorial_gap_conjecture`](dossiers/Erdos394.erdos_394.variants.factorial_gap_conjecture.md) | Accepted | 2026-12-09T03:16:17.539Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos394.erdos_394.variants.factorial_gap_conjecture) |
+| [`Erdos394.erdos_394.variants.factorial_gap_conjecture`](dossiers/Erdos394.erdos_394.variants.factorial_gap_conjecture.md) | Accepted | 2026-12-27T01:24:24.698Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos394.erdos_394.variants.factorial_gap_conjecture) |
 | [`Erdos398.erdos_398`](dossiers/Erdos398.erdos_398.md) | Accepted | 2026-12-10T18:11:58.225Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos398.erdos_398) |
 | [`Erdos40.erdos_40.variants.weaker`](dossiers/Erdos40.erdos_40.variants.weaker.md) | Accepted | 2026-12-16T18:31:54.076Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos40.erdos_40.variants.weaker) |
 | [`Erdos400.erdos_400.parts.i`](dossiers/Erdos400.erdos_400.parts.i.md) | Accepted | 2026-12-08T19:23:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos400.erdos_400.parts.i) |
@@ -49957,7 +49957,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2509.14682`](dossiers/arxiv-2509.14682.md) | Accepted | 2026-12-09T17:37:53.731Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2509.14682) |
 | [`arxiv-2509.18788`](dossiers/arxiv-2509.18788.md) | Accepted | 2026-12-08T20:35:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2509.18788) |
 | [`arxiv-2509.20144`](dossiers/arxiv-2509.20144.md) | Accepted | 2026-12-09T06:55:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2509.20144) |
-| [`arxiv-2509.21253`](dossiers/arxiv-2509.21253.md) | Accepted | 2026-12-09T20:16:34.763Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2509.21253) |
+| [`arxiv-2509.21253`](dossiers/arxiv-2509.21253.md) | Accepted | 2026-12-27T01:23:38.954Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2509.21253) |
 | [`arxiv-2509.23989`](dossiers/arxiv-2509.23989.md) | Accepted | 2026-12-09T05:20:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2509.23989) |
 | [`arxiv-2510.00020`](dossiers/arxiv-2510.00020.md) | Accepted | 2026-12-10T04:20:25.489Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2510.00020) · SHA-256 `3ca1801c022817dd6302ad7414389f624265a751fe011305967531bfa7f15a3d` |
 | [`arxiv-2510.00756`](dossiers/arxiv-2510.00756.md) | Accepted | 2026-12-09T15:29:15.793Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2510.00756) |
@@ -58900,7 +58900,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-superpermutation`](dossiers/wp-superpermutation.md) | Accepted | 2026-12-18T14:25:25.900Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-superpermutation) |
 | [`wp-supersingular-primes`](dossiers/wp-supersingular-primes.md) | Accepted | 2026-12-10T13:31:47.141Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-supersingular-primes) |
 | [`wp-szpiro-s-conjecture`](dossiers/wp-szpiro-s-conjecture.md) | Accepted | 2026-12-09T04:40:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-szpiro-s-conjecture) |
-| [`wp-szymanski-s-conjecture`](dossiers/wp-szymanski-s-conjecture.md) | Accepted | 2026-12-15T04:47:40.710Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-szymanski-s-conjecture) |
+| [`wp-szymanski-s-conjecture`](dossiers/wp-szymanski-s-conjecture.md) | Accepted | 2026-12-27T01:22:17.192Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-szymanski-s-conjecture) |
 | [`wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24`](dossiers/wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24.md) | Accepted | 2026-12-09T06:41:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24) |
 | [`wp-tate-conjecture`](dossiers/wp-tate-conjecture.md) | Accepted | 2026-12-15T17:35:12.556Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-tate-conjecture) |
 | [`wp-triangular-billiards-does-every-triangle-have-a-periodic-billiards-path`](dossiers/wp-triangular-billiards-does-every-triangle-have-a-periodic-billiards-path.md) | Accepted | 2026-12-16T18:13:36.351Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-triangular-billiards-does-every-triangle-have-a-periodic-billiards-path) |
