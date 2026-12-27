@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,571 accepted directly · 2,547 imported · 62,118 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,572 accepted directly · 2,547 imported · 62,119 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5804,6 +5804,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`finance-rough-cev-critical-uniqueness`](dossiers/finance-rough-cev-critical-uniqueness.md) | Accepted | 2026-12-27T04:52:24.608Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-rough-cev-critical-uniqueness) |
 | [`finance-rough-volatility-strict-martingale`](dossiers/finance-rough-volatility-strict-martingale.md) | Accepted | 2026-12-26T14:48:19.005Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-rough-volatility-strict-martingale) |
 | [`finance-sabr-right-wing-correction`](dossiers/finance-sabr-right-wing-correction.md) | Accepted | 2026-12-27T04:52:41.937Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-sabr-right-wing-correction) |
+| [`finance-secretary-trading-weak-ratio`](dossiers/finance-secretary-trading-weak-ratio.md) | Accepted | 2026-12-27T07:32:57.068Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-secretary-trading-weak-ratio) |
 | [`finance-skewed-cauchy-diversification-order`](dossiers/finance-skewed-cauchy-diversification-order.md) | Accepted | 2026-12-26T14:33:43.385Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-skewed-cauchy-diversification-order) |
 | [`finance-solvency-game-computable-strategy`](dossiers/finance-solvency-game-computable-strategy.md) | Accepted | 2026-12-26T19:14:34.995Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-solvency-game-computable-strategy) |
 | [`finance-two-bidder-uniform-auction`](dossiers/finance-two-bidder-uniform-auction.md) | Accepted | 2026-12-26T17:27:15.488Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-two-bidder-uniform-auction) |
