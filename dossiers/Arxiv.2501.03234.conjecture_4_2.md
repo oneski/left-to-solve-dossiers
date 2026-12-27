@@ -1,29 +1,31 @@
-# Arxiv.2501.03234.conjecture_4_2
-
-**Left to Solve ID** `Arxiv.2501.03234.conjecture_4_2` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2501.03234.conjecture_4_2)
-
 ## Summary
 
-Show that the companion sum S exceeds twice the prime above 233. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Arxiv.2501.03234.conjecture_4_2) and the pinned reduction target below.
+The target asks whether the alternating double sum S(p) exceeds twice p for each odd prime above 233.
 
-`Arxiv.2501.03234.conjecture_4_2`
+**Left to Solve ID** `Arxiv.2501.03234.conjecture_4_2` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Arxiv.2501.03234.conjecture_4_2) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/data/catalog.json)
 
 ## Reduction tree
 
-Primes below 100000 and an odd harmonic lower bound are handled. In the remaining implication both twice S and four times p are below the same harmonic sum. Those comparisons do not order them. [Arxiv.2501.03234.conjecture_4_2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.lean#L112-L129) [#832822] derives its target conditionally from `H1 → H2`. [Arxiv.2501.03234.conjecture_4_2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.lean#L34-L48) [#832795] derives its target conditionally from `H1 → H2 → OMA.R_Arxiv_2501_03234_conjecture_4_2_R1.H2`. [Arxiv.2501.03234.conjecture_4_2.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R2.lean#L313-L326) [#832814] derives its target conditionally from `H1 → H2 → OMA.R_Arxiv_2501_03234_conjecture_4_2_R1.H2`. [Arxiv.2501.03234.conjecture_4_2.R1.H2.R3](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R3.lean#L594-L628) [#2271297] derives its target conditionally from `H1 → H2 → OMA.R_Arxiv_2501_03234_conjecture_4_2_R1.H2`. [Accepted proof of Arxiv.2501.03234.conjecture_4_2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/Arxiv.2501.03234.conjecture_4_2.R1.H1.lean#L3663-L3664) [#832815] [Accepted proof of Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H2.lean#L4-L6) [#832794]
+The finite range below 100000 is covered by [#832815] in [#832822]. The harmonic estimate [#832794] feeds [#832795]. The later branch [#3602008] with p ≤ 300 [#3602006] is vacuous under p ≥ 100000. In [#3602007] the two harmonic inequalities are both upper comparisons against the same sum, so transitivity cannot give the desired lower bound.
+
+[Proof for #832794](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H2.lean) · [Reduction #832795](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.lean#L34-L48) · [Proof for #832815](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/Arxiv.2501.03234.conjecture_4_2.R1.H1.lean) · [Reduction #832822](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Arxiv.2501.03234.conjecture_4_2.R1.lean#L112-L129) · [Proof for #3602006](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H1.R1.H1.lean) · [Reduction #3602008](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H1.R1.lean#L23-L27)
 
 ## Open hypotheses
 
-- [`Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.lean#L23-L27) [#832793]
+[`Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H1.R1.lean#L17-L21) [#3602007]
 
-  `∀ p : ℕ, p.Prime → 100000 ≤ p → 2 * ((Arxiv.«2501.03234».S p : ℤ) : ℚ) < ∑ a ∈ (Ico 1 p).filter Odd, (p : ℚ) / a → 4 * (p : ℚ) < ∑ a ∈ (Ico 1 p).filter Odd, (p : ℚ) / a → 2 * (p : ℤ) < Arxiv.«2501.03234».S p`
+```lean
+∀ p : ℕ, 300 < p → p.Prime → 100000 ≤ p → 2 * ((Arxiv.«2501.03234».S p : ℤ) : ℚ) < ∑ a ∈ (Ico 1 p).filter Odd, (p : ℚ) / a → 4 * (p : ℚ) < ∑ a ∈ (Ico 1 p).filter Odd, (p : ℚ) / a → 2 * (p : ℤ) < Arxiv.«2501.03234».S p
+```
 
 ## Useful lemmas
 
-The selected route uses `Arxiv.2501.03234.conjecture_4_2.R1`, `Arxiv.2501.03234.conjecture_4_2.R1.H2.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.lean#L41-L44) [#832816], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R2.lean#L14-L18) [#832796], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R2.lean#L20-L24) [#832797], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R3.lean#L23-L28) [#2271266], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R3.lean#L31-L37) [#2271267], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.lean#L36-L37) [#832815], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.lean#L31-L32) [#832794]. [#832822] [#832795] [#832814] [#2271297]
+Proposed, unverified. Expand [S and its inner sum](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.lean). For fixed j, pair h with p − h. Primality and 1 ≤ h,j < p make hj/p nonintegral. The paired floors add to j − 1. Hence for even j the signs cancel, while for odd j they agree.
+
+For odd j group h by t = floor(hj/p). Each group size is a difference of two rounded endpoints, after removing h = 0. The unrounded interval lengths contribute p/j to the alternating sum because there are j blocks. The next target is a lower bound for the aggregate signed rounding error, including the removed endpoint for every j.
 
 ## Attempts and obstacles
 
-Proposed approach, unverified. Write the harmonic sum as H. To deduce the strict target it suffices to bound the loss H−2S strictly below H−4p. Group the signed residue contributions into complete blocks and bound the unpaired ends. A separate estimate of this loss is necessary even with H greater than 4p. [#832793]
+The reports flag a square-root cancellation requirement for the character approach and uncontrolled off-diagonal correlations in the short sums. Bounding each block error independently would also be too costly here. The pairing identity reduces the bookkeeping but gives no uniform saving.
 
-Reviewed 2026-12-15 UTC at wiki index `b685455f3de84776c1fc04cdcbd19151351a4030`. The source inventory and Git blobs agree with upstream main `1025069b9fd8922c0fd0dcbdf26ab656bee4cfbd`. Checked `proofs/Arxiv.2501.03234.conjecture_4_2.lean`, `proofs/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H1.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.
