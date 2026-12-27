@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,598 accepted directly · 2,547 imported · 62,145 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,599 accepted directly · 2,547 imported · 62,146 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -917,6 +917,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos64.erdos_64`](dossiers/Erdos64.erdos_64.md) | Accepted | 2026-12-13T20:25:27.332Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos64.erdos_64) |
 | [`Erdos640.erdos_640`](dossiers/Erdos640.erdos_640.md) | Accepted | 2026-12-12T16:55:02.240Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos640.erdos_640) |
 | [`Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves`](dossiers/Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves.md) | Accepted | 2026-12-20T10:48:46.341Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves) |
+| [`Erdos643.erdos_643.parts.i`](dossiers/Erdos643.erdos_643.parts.i.md) | Accepted | 2026-12-27T07:50:32.099Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos643.erdos_643.parts.i) |
 | [`Erdos643.erdos_643.parts.ii`](dossiers/Erdos643.erdos_643.parts.ii.md) | Accepted | 2026-12-12T18:34:58.113Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos643.erdos_643.parts.ii) |
 | [`Erdos644.erdos_644.parts.ii`](dossiers/Erdos644.erdos_644.parts.ii.md) | Accepted | 2026-12-13T08:33:04.409Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos644.erdos_644.parts.ii) |
 | [`Erdos647.erdos_647.variants.infinite`](dossiers/Erdos647.erdos_647.variants.infinite.md) | Accepted | 2026-12-26T23:55:50.975Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos647.erdos_647.variants.infinite) |
