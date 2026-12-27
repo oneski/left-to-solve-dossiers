@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,560 accepted directly · 2,547 imported · 62,107 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,561 accepted directly · 2,547 imported · 62,108 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -49614,6 +49614,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`shellsort-worst-case-pratt`](dossiers/shellsort-worst-case-pratt.md) | Accepted | 2026-12-26T17:27:07.314Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/shellsort-worst-case-pratt) |
 | [`shortest-double-stranded-dna-all-kmers-even`](dossiers/shortest-double-stranded-dna-all-kmers-even.md) | Accepted | 2026-12-26T21:10:00.366Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/shortest-double-stranded-dna-all-kmers-even) |
 | [`shuffle-square-two-cuts`](dossiers/shuffle-square-two-cuts.md) | Accepted | 2026-12-25T23:07:04.890Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/shuffle-square-two-cuts) |
+| [`shuffle-squares-4-avoidable`](dossiers/shuffle-squares-4-avoidable.md) | Accepted | 2026-12-27T07:27:09.204Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/shuffle-squares-4-avoidable) |
 | [`sidon-extraction-with-two-representations-per-difference`](dossiers/sidon-extraction-with-two-representations-per-difference.md) | Accepted | 2026-12-27T05:53:31.297Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sidon-extraction-with-two-representations-per-difference) |
 | [`sierpinski-pentagon-cycle-entry-conjecture`](dossiers/sierpinski-pentagon-cycle-entry-conjecture.md) | Accepted | 2026-12-26T14:50:38.475Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sierpinski-pentagon-cycle-entry-conjecture) |
 | [`similar-2x2-implies-sse`](dossiers/similar-2x2-implies-sse.md) | Accepted | 2026-12-25T22:16:34.882Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/similar-2x2-implies-sse) |
