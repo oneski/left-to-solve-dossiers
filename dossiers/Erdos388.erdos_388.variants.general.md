@@ -1,41 +1,43 @@
 ## Summary
 
-**Erdős Problem 388 — general** · Left to Solve ID `Erdos388.erdos_388.variants.general` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos388.erdos_388.variants.general) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos388.erdos_388.variants.general.R1.lean#L31-L46) [#932855]
+Finitely many weighted equal products of consecutive blocks
 
-Bound the remaining weighted equalities between two disjoint products of consecutive integers for fixed positive multipliers. [#932855]
+**Left to Solve ID** `Erdos388.erdos_388.variants.general`
+
+Erdős problem 388 asks about equal products of consecutive integers. This general variant says that for fixed positive a and b, the equation a ∏_{i=1}^{k₁} (m₁+i) = b ∏_{j=1}^{k₂} (m₂+j) has only finitely many solutions with k₁, k₂ > 2 and the first block lying entirely below the second.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos388.erdos_388.variants.general) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos388.erdos_388.variants.general) · [Catalog statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/388.lean)
+
+```lean
+theorem erdos_388.variants.general (a b : ℕ) (ha : 0 < a) (hb : 0 < b) :
+  {(m₁, k₁, m₂, k₂) : ℕ × ℕ × ℕ × ℕ | 2 < k₁ ∧ 2 < k₂ ∧ m₁ + k₁ ≤ m₂ ∧
+    a * ∏ i ∈ Finset.Icc 1 k₁, (m₁ + i) = b * ∏ j ∈ Finset.Icc 1 k₂, (m₂ + j)}.Finite
+```
+
+Current route · [`Erdos388.erdos_388.variants.general.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.H2.R1.lean#L22-L27) [#3470966]
 
 ## Reduction tree
 
-Since the previous review at `e0dfb0cc794637d33127087327143083939f1fb4`, upstream revised [proof `Erdos388.erdos_388.variants.general.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/Erdos388.erdos_388.variants.general.R1.H1.lean), [proof `Erdos388.erdos_388.variants.general.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/Erdos388.erdos_388.variants.general.R1.H2.R1.H1.lean). [#932855]
-Frontier route [`Erdos388.erdos_388.variants.general.R1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos388.erdos_388.variants.general.R1.lean#L31-L46) [#932855] derives `Erdos388.erdos_388.variants.general` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos388.erdos_388.variants.general.R1.lean#L15-L20) [#932853], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos388.erdos_388.variants.general.R1.lean#L22-L27) [#932854]. [#932855]
-Frontier route [`Erdos388.erdos_388.variants.general.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.lean#L34-L43) [#932852] derives `Erdos388.erdos_388.variants.general.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.lean#L22-L24) [#932850], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.lean#L27-L32) [#932851]. [#932854]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/Erdos388.erdos_388.variants.general.R1.H1.lean#L9)  establishes [`Erdos388.erdos_388.variants.general.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos388.erdos_388.variants.general.R1.lean#L15-L20) [#932853]. Its target is `∀ a b m₁ k₁ m₂ k₂ : ℕ, 0 < a → 0 < b → 2 < k₁ → 2 < k₂ → m₁ + k₁ ≤ m₂ → a * (∏ i ∈ Icc 1 k₁, (m₁ + i)) = b * (∏ j ∈ Icc 1 k₂, (m₂ + j)) → (m₂ < a → k₂ ≤ a * a ^ a) ∧ (a ≤ m₂ → k₂ < m₂ ∧ ∀ p ∈ (∏ j ∈ Icc 1 k₂, (m₂ + j)).primeFactors, p ≤ m₂)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/Erdos388.erdos_388.variants.general.R1.H2.R1.H1.lean#L7)  establishes [`Erdos388.erdos_388.variants.general.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.lean#L22-L24) [#932850]. Its target is `∀ a b m₁ k₁ m₂ k₂ : ℕ, 0 < a → 0 < b → 2 < k₁ → 2 < k₂ → m₁ + k₁ ≤ m₂ → a ≤ m₂ → k₁ < k₂ → a * (∏ i ∈ Icc 1 k₁, (m₁ + i)) ≠ b * (∏ j ∈ Icc 1 k₂, (m₂ + j))`.
+[`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos388.erdos_388.variants.general.R1.lean#L31-L46) [#932855] first records size constraints on any solution [#932853]. A longer upper block is impossible once a ≤ m₂ [#932850]. A valuation obstruction for a factorial dividing a scaled binomial coefficient is solved [#3470965].
+
+The remaining leaf bounds the upper start when the lower block is at least as long as the upper one and the length difference is at most a logarithmic error.
 
 ## Open hypotheses
 
-The selected route has 1 open leaf. [#932855]
+**`Erdos388.erdos_388.variants.general.R1.H2.R1.H2.R1.H2`** · [#3470966] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.H2.R1.lean#L22-L27)
 
-[`Erdos388.erdos_388.variants.general.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.lean#L27-L32) [#932851]
-
-```lean
-∀ a b : ℕ, 0 < a → 0 < b → {(m₁, k₁, m₂, k₂) : ℕ × ℕ × ℕ × ℕ | 2 < k₁ ∧ 2 < k₂ ∧ k₂ ≤ k₁ ∧ m₁ + k₁ ≤ m₂ ∧ a ≤ m₂ ∧ k₂ < m₂ ∧ (∀ p ∈ (∏ j ∈ Icc 1 k₂, (m₂ + j)).primeFactors, p ≤ m₂) ∧ a * (∏ i ∈ Icc 1 k₁, (m₁ + i)) = b * (∏ j ∈ Icc 1 k₂, (m₂ + j))}.Finite
-```
+For fixed positive a, b there is B such that every solution with 2 < l ≤ k, m+k ≤ n, a ≤ n, l < n, and k bounded by l plus a logarithmic term in n, and with every prime factor of the upper product at most n, must satisfy n ≤ B.
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For each prime beyond the longer block length, at most one position per block contributes. Separate primes dividing the fixed multipliers and pair the remaining large prime powers across the two blocks. Each paired divisor divides the difference of the corresponding entries. [#932851]
+Proposed steps for [`Erdos388.erdos_388.variants.general.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.H2.R1.lean#L22-L27) [#3470966] (unverified)
+
+The equation rearranges as a ratio of binomial coefficients, up to the fixed multipliers a and b. The solved valuation obstruction already rules out a large length gap. The remaining case is when the two lengths are nearly equal.
+
+A concrete next step is to compare the two products termwise: if k = l, the lower block is strictly smaller than the upper block once the blocks are disjoint and large, so equality with fixed a, b can hold for only finitely many starts. These leads are unverified.
 
 ## Attempts and obstacles
 
-The available smoothness bound is relative to the second starting point. A uniform argument must control the unmatched small-prime contribution as the two lengths grow, including equal lengths. [#932851]
+The remaining obligations on this route are [`Erdos388.erdos_388.variants.general.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos388.erdos_388.variants.general.R1.H2.R1.H2.R1.lean#L22-L27) [#3470966]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `52405a78d7cd85cbef6b4d33687008fe5301ec9f`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `5fecc7c286ef260e0717edc650216d195be2e1da`. Source review only, without a local Lean run. [#932855]
-
-Pending work by proof path
-
-- `proofs/Erdos388.erdos_388.variants.general.lean` — no entry at 2026-12-13T19:10:57.530Z
-- `proofs/Erdos388.erdos_388.variants.general.R1.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
-- `proofs/Erdos388.erdos_388.variants.general.R1.H2.lean` — no entry at 2026-12-13T19:10:57.530Z
-- `proofs/Erdos388.erdos_388.variants.general.R1.H2.R1.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
-- `proofs/Erdos388.erdos_388.variants.general.R1.H2.R1.H2.lean` — no entry at 2026-12-13T19:10:57.530Z
+Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.

@@ -1,48 +1,51 @@
 ## Summary
 
-**Simple zeros of the Riemann zeta function on the critical line — simple prop lt** · Left to Solve ID `DirichletCharacter.simple_prop_lt` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/DirichletCharacter.simple_prop_lt) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R2.lean#L37-L39) [#841849]
+A simple-zero proportion above the Montgomery–Taylor bound
 
-Seek a lower proportion of simple zeros strictly above the stated Montgomery–Taylor threshold for every primitive character. [#841849]
+**Left to Solve ID** `DirichletCharacter.simple_prop_lt`
+
+The target asks whether, for every primitive Dirichlet character χ, the proportion of simple zeros of L(s, χ) on the critical line is unconditionally larger than the Montgomery–Taylor threshold 2 − c_MT^{−1} ≈ 0.6725.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/DirichletCharacter.simple_prop_lt) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/DirichletCharacter.simple_prop_lt) · [Catalog statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DirichletCharacter.lean)
+
+```lean
+theorem simple_prop_lt (hχ : χ.IsPrimitive) :
+    ∃ c > 2 - montgomeryTaylorConst⁻¹, ∃ o : ℝ → ℝ,
+      o =o[atTop] (1 : ℝ → ℝ) ∧
+      ∀ T > 0, (c - o T) * N (LFunction χ) T (2 * T) ≤ Ns (LFunction χ) T (2 * T)
+```
+
+Current route · [`DirichletCharacter.simple_prop_lt.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletCharacter.simple_prop_lt.R2.lean#L31-L35) [#841848]
 
 ## Reduction tree
 
-Since the previous review at `57889e416bae2215a96fde189ed823321b3e04f6`, upstream added [reduction `DirichletCharacter.simple_prop_lt.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.H1.R1.H2.R1.lean). [#841849]
-Frontier route [`DirichletCharacter.simple_prop_lt.R2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R2.lean#L37-L39) [#841849] derives `DirichletCharacter.simple_prop_lt` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R2.lean#L22-L28) [#841847], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R2.lean#L31-L35) [#841848]. [#841849]
-Additional reduction [`DirichletCharacter.simple_prop_lt.R1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.lean#L334-L409) [#841846] derives `DirichletCharacter.simple_prop_lt` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.lean#L32-L48) [#841833], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.lean#L51-L55) [#841834]. [#841849]
-Additional reduction [`DirichletCharacter.simple_prop_lt.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.H1.R1.lean#L106-L130) [#841832] derives `DirichletCharacter.simple_prop_lt.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.H1.R1.lean#L88-L92) [#841830], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.H1.R1.lean#L96-L104) [#841831]. [#841833]
-Additional reduction [`DirichletCharacter.simple_prop_lt.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.H1.R1.H2.R1.lean#L249-L309) [#2547515] derives `DirichletCharacter.simple_prop_lt.R1.H1.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.H1.R1.H2.R1.lean#L28-L38) [#2547506], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.H1.R1.H2.R1.lean#L40-L43) [#2547507]. [#841831]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/DirichletCharacter.simple_prop_lt.R1.H2.lean#L8661)  establishes [`DirichletCharacter.simple_prop_lt.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.lean#L51-L55) [#841834]. Its target is `∀ (M : ℕ) [NeZero M] (χ : DirichletCharacter ℂ M), χ.IsPrimitive → ∀ B : ℝ, ∀ᶠ T : ℝ in atTop, B ≤ N (DirichletCharacter.LFunction χ) T (2 * T) ∧ T * (Real.log T / (2 * Real.pi)) ≤ 3 / 2 * N (DirichletCharacter.LFunction χ) T (2 * T)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/DirichletCharacter.simple_prop_lt.R2.H1.lean#L10)  establishes [`DirichletCharacter.simple_prop_lt.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R2.lean#L22-L28) [#841847].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/proofs/DirichletCharacter.simple_prop_lt.R1.H1.R1.H1.lean#L95)  establishes [`DirichletCharacter.simple_prop_lt.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R1.H1.R1.lean#L88-L92) [#841830].
+The cheapest route is [`R2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletCharacter.simple_prop_lt.R2.lean#L37-L39) [#841849]. The bridge `R2.H1` [#841847] shows that a rational proportion a/b above the Montgomery–Taylor threshold, attained up to 1/j for every j, implies the target.
+
+The remaining leaf is that integer core: for every primitive χ there exist a, b with a/b above the threshold such that j a N ≤ j b N_s + b N eventually, for every j ≥ 1. Analytic continuation of L away from 1 and positivity of the order of vanishing are already available on an older route.
 
 ## Open hypotheses
 
-The selected route has 1 open leaf. [#841849]
-
-[`DirichletCharacter.simple_prop_lt.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/52405a78d7cd85cbef6b4d33687008fe5301ec9f/reductions/DirichletCharacter.simple_prop_lt.R2.lean#L31-L35) [#841848]
+**`DirichletCharacter.simple_prop_lt.R2.H2`** · [#841848] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletCharacter.simple_prop_lt.R2.lean#L31-L35)
 
 ```lean
-∀ (M : ℕ) [NeZero M] (χ : DirichletCharacter ℂ M), χ.IsPrimitive → ∃ a b : ℕ, 0 < b ∧ 2 - montgomeryTaylorConst⁻¹ < (a : ℝ) / b ∧ ∀ j : ℕ, 1 ≤ j → ∃ T₀ : ℝ, ∀ T ≥ T₀, j * a * N (DirichletCharacter.LFunction χ) T (2 * T) ≤ j * b * Ns (DirichletCharacter.LFunction χ) T (2 * T) + b * N (DirichletCharacter.LFunction χ) T (2 * T)
+∀ (M : ℕ) [NeZero M] (χ : DirichletCharacter ℂ M), χ.IsPrimitive →
+  ∃ a b : ℕ, 0 < b ∧ 2 - montgomeryTaylorConst⁻¹ < (a : ℝ) / b ∧
+    ∀ j : ℕ, 1 ≤ j → ∃ T₀ : ℝ, ∀ T ≥ T₀,
+      j * a * N (DirichletCharacter.LFunction χ) T (2 * T) ≤
+        j * b * Ns (DirichletCharacter.LFunction χ) T (2 * T) +
+          b * N (DirichletCharacter.LFunction χ) T (2 * T)
 ```
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Obtain a lower bound with a fixed positive margin above the threshold, then choose a rational a/b strictly inside that margin. For each j absorb the error into b times the total zero count after multiplying through by j·b. [#841848]
+Proposed steps for [`DirichletCharacter.simple_prop_lt.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletCharacter.simple_prop_lt.R2.lean#L31-L35) [#841848] (unverified)
+
+The Montgomery–Taylor bound is a pair-correlation estimate under additional hypotheses. An unconditional improvement needs a mollified second-moment argument that produces a rational proportion strictly above 2 − c_MT^{−1}.
+
+A concrete next step is to fix a rational a/b just above the threshold and prove the displayed inequality for that pair, using a mollifier adapted to L(s, χ). These leads are unverified. The brief has no statements file.
 
 ## Attempts and obstacles
 
-Keep a and b fixed before choosing j. Only the height cutoff may depend on j. Work with the cross-multiplied inequality so a window containing no zeros needs no division. [#841848]
+The remaining obligations on this route are [`DirichletCharacter.simple_prop_lt.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/DirichletCharacter.simple_prop_lt.R2.lean#L31-L35) [#841848]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `52405a78d7cd85cbef6b4d33687008fe5301ec9f`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `5fecc7c286ef260e0717edc650216d195be2e1da`. Source review only, without a local Lean run. [#841849]
-
-Pending work by proof path
-
-- `proofs/DirichletCharacter.simple_prop_lt.lean` — no entry at 2026-12-13T19:10:57.530Z
-- `proofs/DirichletCharacter.simple_prop_lt.R1.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
-- `proofs/DirichletCharacter.simple_prop_lt.R1.H2.lean` — pending listing for PR #163363 (unverified, excluded from proof evidence) at 2026-12-13T19:10:57.530Z
-- `proofs/DirichletCharacter.simple_prop_lt.R2.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
-- `proofs/DirichletCharacter.simple_prop_lt.R2.H2.lean` — no entry at 2026-12-13T19:10:57.530Z
-- `proofs/DirichletCharacter.simple_prop_lt.R1.H1.R1.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
-- `proofs/DirichletCharacter.simple_prop_lt.R1.H1.R1.H2.lean` — no entry at 2026-12-13T19:10:57.530Z
-- `proofs/DirichletCharacter.simple_prop_lt.R1.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T19:10:57.530Z
-- `proofs/DirichletCharacter.simple_prop_lt.R1.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T19:10:57.530Z
+Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
