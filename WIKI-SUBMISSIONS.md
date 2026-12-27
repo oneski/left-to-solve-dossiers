@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,588 accepted directly · 2,547 imported · 62,135 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,589 accepted directly · 2,547 imported · 62,136 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -49603,6 +49603,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`ren-forest-tail-reduction`](dossiers/ren-forest-tail-reduction.md) | Accepted | 2026-12-26T20:57:08.836Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ren-forest-tail-reduction) |
 | [`reset-word-in-nc`](dossiers/reset-word-in-nc.md) | Accepted | 2026-12-26T21:10:32.018Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/reset-word-in-nc) |
 | [`resolution-weak-automatability`](dossiers/resolution-weak-automatability.md) | Accepted | 2026-12-25T04:05:24.022Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/resolution-weak-automatability) |
+| [`reversible-3-states-3-symbols`](dossiers/reversible-3-states-3-symbols.md) | Accepted | 2026-12-27T07:44:06.476Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/reversible-3-states-3-symbols) |
 | [`reversible-3-states-fewer-600`](dossiers/reversible-3-states-fewer-600.md) | Accepted | 2026-12-25T04:03:13.204Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/reversible-3-states-fewer-600) |
 | [`reversible-4-states-2-symbols`](dossiers/reversible-4-states-2-symbols.md) | Accepted | 2026-12-25T03:43:25.837Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/reversible-4-states-2-symbols) |
 | [`rich-words-threshold-five`](dossiers/rich-words-threshold-five.md) | Accepted | 2026-12-26T20:40:48.436Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/rich-words-threshold-five) |
