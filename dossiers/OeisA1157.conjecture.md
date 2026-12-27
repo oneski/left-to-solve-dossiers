@@ -1,44 +1,35 @@
-# Sum of squares of divisors of $n$
+## Summary
 
-**Left to Solve ID** `OeisA1157.conjecture`
+For any fixed integer exponent k at least two, distinct positive integers should give different fractional parts after dividing the sum of kth powers of divisors by the kth power of the input.
 
-Distinguish fractional parts of normalized divisor-power sums within each parity class. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OEIS/1157.lean#L58) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OeisA1157.conjecture)
+**Left to Solve ID** `OeisA1157.conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/OeisA1157.conjecture) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/data/catalog.json)
 
-Root Lean target:
+## Reduction tree
 
-```lean
-theorem conjecture :
-  ∀ k : ℕ, 2 ≤ k →
-    ∀ n₁ n₂ : ℕ, 0 < n₁ → 0 < n₂ → n₁ ≠ n₂ →
-      Int.fract (↑((sigma k) n₁) / (↑n₁ ^ k : ℚ)) ≠
-        Int.fract (↑((sigma k) n₂) / (↑n₂ ^ k : ℚ))
-```
+The parity split [#968048] leaves two injectivity questions. Both inputs are odd in [#968037] and both are even in [#968038]. Neither hypothesis imposes an order by divisibility.
 
-## Reduction and accepted work
+[Reduction #968048](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/OeisA1157.conjecture.R3.lean#L176-L182)
 
-The frontier combines the following conditional reductions. [R3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OeisA1157.conjecture.R3.lean)
+## Open hypotheses
 
-The selected route lists its open inputs below.
-
-Reduction composition: [OeisA1157.conjecture.R3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/OeisA1157.conjecture.R3.lean#L176-L182) has conditional conclusion `H1 → H2 → type_of% @OeisA1157.conjecture`. These implications require the open inputs below; they are not standalone proofs of the root.
-
-## Remaining Lean goal
-
-- `OeisA1157.conjecture.R3.H1` · [Lean declaration 935358](https://wiki.lefttosolve.com/api/decl/935358).
+[`OeisA1157.conjecture.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/OeisA1157.conjecture.R3.lean#L14-L17) [#968037]
 
 ```lean
 ∀ k : ℕ, 2 ≤ k → ∀ n m : ℕ, 0 < n → 0 < m → n ≠ m → Odd n → Odd m → Int.fract ((sigma k n : ℚ) / (n : ℚ) ^ k) ≠ Int.fract ((sigma k m : ℚ) / (m : ℚ) ^ k)
 ```
-- `OeisA1157.conjecture.R3.H2` · [Lean declaration 935359](https://wiki.lefttosolve.com/api/decl/935359).
+
+[`OeisA1157.conjecture.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/OeisA1157.conjecture.R3.lean#L20-L23) [#968038]
 
 ```lean
 ∀ k : ℕ, 2 ≤ k → ∀ n m : ℕ, 0 < n → 0 < m → n ≠ m → Even n → Even m → Int.fract ((sigma k n : ℚ) / (n : ℚ) ^ k) ≠ Int.fract ((sigma k m : ℚ) / (m : ℚ) ^ k)
 ```
 
-## Proof lead
+## Useful lemmas
 
-Rewrite sigma(k,n)/n^k as the reciprocal divisor sum and compare its reduced denominator at a prime where n,m have different valuations. Equality of fractional parts only gives an integral difference, so bound that difference or use a valuation argument that survives subtracting an integer. This is an unverified research lead.
+Proposed, unverified. In both leaves replace the normalized sum by the sum of reciprocal kth powers over divisors via the involution d ↦ n/d. Separate the unit term. Each remaining summand for d ≥ 2 is bounded by 1/(d(d−1)), so the whole remainder is at most 1 − 1/n by telescoping through n, including the empty case n = 1. Thus the remainder itself is the fractional part. If n properly divides m, embed the divisor set into that of m and use the strictly positive new contribution from m. Prove this strict comparison first. It reduces each parity case to incomparable divisor sets where the two unmatched tails need a new argument.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/OeisA1157.conjecture.lean`, `proofs/OeisA1157.conjecture.R3.H1.lean`, `proofs/OeisA1157.conjecture.R3.H2.lean`. Source review used the wiki problem record (declaration signatures, statuses, definition names and pinned source links); full Lean source files were not downloaded. No reuse proof is proposed, and `oma.sh check` was not run. No computations were executed or Lean-certified. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/OeisA1157.conjecture)
+The reports identify a concentration of valuation supply at one small prime power, defeating a count based on two bases. They also give unequal rational values that agree at several chosen valuations. Agreement at a prescribed finite set of primes cannot settle the remaining comparison.
+
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.
