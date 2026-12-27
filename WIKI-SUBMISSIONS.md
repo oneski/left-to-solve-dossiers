@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,577 accepted directly · 2,547 imported · 62,124 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,578 accepted directly · 2,547 imported · 62,125 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -6021,6 +6021,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`loose-triangle-clique-sharp-logarithmic-factor`](dossiers/loose-triangle-clique-sharp-logarithmic-factor.md) | Accepted | 2026-12-26T18:19:25.583Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/loose-triangle-clique-sharp-logarithmic-factor) |
 | [`low-dimensional-grunewald-ohalloran-conjecture`](dossiers/low-dimensional-grunewald-ohalloran-conjecture.md) | Accepted | 2026-12-25T23:27:40.286Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/low-dimensional-grunewald-ohalloran-conjecture) |
 | [`ls-simulates-cp`](dossiers/ls-simulates-cp.md) | Accepted | 2026-12-26T13:24:31.221Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ls-simulates-cp) |
+| [`ltf-degree1-weight-bks`](dossiers/ltf-degree1-weight-bks.md) | Accepted | 2026-12-27T07:36:31.821Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ltf-degree1-weight-bks) |
 | [`lucys-moonlight-bb6`](dossiers/lucys-moonlight-bb6.md) | Accepted | 2026-12-25T23:55:18.824Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/lucys-moonlight-bb6) |
 | [`madlener-otto-conjecture`](dossiers/madlener-otto-conjecture.md) | Accepted | 2026-12-27T05:07:49.289Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/madlener-otto-conjecture) |
 | [`majority-not-in-acc0`](dossiers/majority-not-in-acc0.md) | Accepted | 2026-12-26T18:23:03.141Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/majority-not-in-acc0) |
