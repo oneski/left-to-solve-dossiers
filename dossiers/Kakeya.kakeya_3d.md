@@ -1,27 +1,33 @@
-# Kakeya problem — kakeya 3d
+## Summary
 
-**Left to Solve ID** `Kakeya.kakeya_3d`
+Every three-dimensional Kakeya set should have Hausdorff dimension three. On the selected route it suffices to bound the dimension from below at each intermediate exponent.
 
-Show that three-dimensional Kakeya sets have Hausdorff dimension three. The remaining leaf localizes the required statement to a positive-measure family of directions with bounded segment starting points. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Kakeya.lean#L83) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Kakeya.kakeya_3d)
+**Left to Solve ID** `Kakeya.kakeya_3d` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Kakeya.kakeya_3d) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/data/catalog.json)
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected route reduces the root to the open inputs below. Already solved inputs: [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Kakeya.kakeya_3d.R1.lean#L27-L32): Direction-pigeonholing onto a bounded base ball: every Kakeya set in `R^3` admits a radius `R` such that the set of unit directions whose segments lie in `S` with basepoint in `closedBall 0 R` has strictly positive 2-dimensional Hausdorff measure. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Kakeya.kakeya_3d.R1.lean)
+The R2 implication [#2868626] already has the planar statement [#2868616]. Its other input [#2868617] quantifies over arbitrary Kakeya sets in three-dimensional Euclidean space and every extended-real s strictly between two and three.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Kakeya.kakeya_3d.R1.H1.lean).
+The [downloaded reuse proof](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/Kakeya.kakeya_3d.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H4.lean) concludes H4 in a nested R1 namespace. Its local predicate concerns finite families of directions and shaded tubes at scale δ. It combines sparse and dense cases and does not conclude the R2 Hausdorff-dimension inequality. No oma.sh check was run.
 
-## Remaining Lean goal
+[Proof for #2868616](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/Kakeya.kakeya_3d.R2.H1.lean) · [Reduction #2868626](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Kakeya.kakeya_3d.R2.lean#L78-L89)
 
-- `Kakeya.kakeya_3d.R1.H2` · [Lean declaration 931598](https://wiki.lefttosolve.com/api/decl/931598).
+## Open hypotheses
+
+[`Kakeya.kakeya_3d.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Kakeya.kakeya_3d.R2.lean#L31-L32) [#2868617]
 
 ```lean
-∀ (R : ℕ) (S : Set (EuclideanSpace ℝ (Fin 3))), 0 < MeasureTheory.Measure.hausdorffMeasure (2 : ℝ) {v : EuclideanSpace ℝ (Fin 3) | ‖v‖ = 1 ∧ ∃ a ∈ Metric.closedBall (0 : EuclideanSpace ℝ (Fin 3)) (R : ℝ), affineSegment ℝ a (a + v) ⊆ S} → (3 : ENNReal) ≤ dimH S
+∀ S : Set (EuclideanSpace ℝ (Fin 3)), Kakeya.IsKakeya S → ∀ s : ENNReal, 2 < s → s < 3 → s ≤ dimH S
 ```
 
-## Proof lead
+## Useful lemmas
 
-Formalize a restricted-direction Kakeya theorem: a positive two-dimensional measure set of unit directions, each realized by a unit segment with bounded starting point, forces dimension three. Check how a full-direction theorem is localized to these directions; merely countably many directions or a weaker dimension lower bound will not close it. No new computation or Lean check was performed for this dossier. Pending submissions and desk availability were not checked. This is an unverified research lead.
+Proposed, unverified. Fix s as in [#2868617]. Convert it to a finite real using the upper bound and choose t strictly between s and three. For a hypothetical cover at very small scales, group the covering balls by dyadic radius. On each unit segment, some scale j must account for a proportion at least c/(j + 1)² of its length, by summability and subadditivity.
 
-## Verification
+Use outer measure for direction classes until measurability of the choice of segments has been addressed. A second summable pigeonhole step should isolate a common scale with a quantitatively large class of directions. The missing input is a shaded tube union estimate at exponent t strong enough that the slack t − s absorbs both polynomial losses in j.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Kakeya.kakeya_3d.lean`, `proofs/Kakeya.kakeya_3d.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Kakeya.kakeya_3d)
+## Attempts and obstacles
+
+The root and current leaves have no indexed failure reports.
+
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.
