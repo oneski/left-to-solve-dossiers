@@ -1,45 +1,51 @@
-# opg-hoand-reed-conjecture
-
-**Left to Solve ID** `opg-hoand-reed-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-hoand-reed-conjecture)
-
 ## Summary
 
-The goal is a sequence of directed cycles in a loopless digraph of prescribed minimum outdegree, each meeting the preceding union in at most one vertex. [`OMA.S_opg_hoand_reed_conjecture.main`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/statements/opg-hoand-reed-conjecture.lean#L36-L41) [#1219120]
+Hoàng–Reed conjecture
+
+**Left to Solve ID** `opg-hoand-reed-conjecture`
+
+Every finite nonempty loopless digraph with minimum outdegree at least \(k\) contains \(k\) directed cycles such that the \(j\)th cycle meets the union of the previous ones in at most one vertex.
+
+```lean
+∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj] (k : ℕ),
+  (∀ v, ¬ G.Adj v v) → (∀ v, k ≤ outdegree G v) →
+    ∃ (len : Fin k → ℕ) (C : (j : Fin k) → Fin (len j) → V),
+      (∀ j, IsDirectedCycle G (C j)) ∧
+        ∀ j : Fin k, (Set.range (C j) ∩ ⋃ (i : Fin k) (_ : i < j), Set.range (C i)).ncard ≤ 1
+```
+
+[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/statements/opg-hoand-reed-conjecture.lean) [#1219120] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-hoand-reed-conjecture) · [Frontier](https://wiki.lefttosolve.com/api/frontier/opg-hoand-reed-conjecture)
+
+Current route · [`opg-hoand-reed-conjecture.R4.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-hoand-reed-conjecture.R4.lean#L132-L138) [#2617885]
 
 ## Reduction tree
 
-The current route uses opg-hoand-reed-conjecture.R2. Its remaining leaves are listed below.
+The following implications compose from the last subgoals back to the root. Each reduction is conditional on its inputs.
 
-[`opg-hoand-reed-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R1.lean#L86-L101) [#1057031] is conditional on `H1 → H2 → type_of% @OMA.S_opg_hoand_reed_conjecture.main`.
-[`opg-hoand-reed-conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R1.H2.R1.lean#L484-L506) [#1057027] is conditional on `H1 → H2 → OMA.R_opg_hoand_reed_conjecture_R1.H2`.
-[`opg-hoand-reed-conjecture.R2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R2.lean#L50-L64) [#1057034] is conditional on `H1 → H2 → type_of% @OMA.S_opg_hoand_reed_conjecture.main`.
-[`opg-hoand-reed-conjecture.R3`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R3.lean#L270-L277) [#2569428] is conditional on `H1 → H2 → type_of% @OMA.S_opg_hoand_reed_conjecture.main`.
-[`opg-hoand-reed-conjecture.R4`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R4.lean#L140-L160) [#2617886] is conditional on `H1 → H2 → type_of% @OMA.S_opg_hoand_reed_conjecture.main`.
-[Proof of opg-hoand-reed-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/proofs/opg-hoand-reed-conjecture.R1.H1.lean#L419-L422) [#1057029]
-[Proof of opg-hoand-reed-conjecture.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/proofs/opg-hoand-reed-conjecture.R2.H1.lean#L26-L65) [#1057032]
+- [`opg-hoand-reed-conjecture.R4`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-hoand-reed-conjecture.R4.lean#L140-L160) [#2617886] takes `H1 → H2 → type_of% @OMA.S_opg_hoand_reed_conjecture.main`.
 
 ## Open hypotheses
 
-- [`opg-hoand-reed-conjecture.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R2.lean#L36-L48) [#1057033]
+[`opg-hoand-reed-conjecture.R4.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-hoand-reed-conjecture.R4.lean#L132-L138) [#2617885]
 
-  `∀ (k : ℕ), 1 ≤ k → ∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj], (∀ v, ¬ G.Adj v v) → (∀ v, k + 1 ≤ OMA.S_opg_hoand_reed_conjecture.outdegree G v) → (∃ (len : Fin k → ℕ) (C : (j : Fin k) → Fin (len j) → V), (∀ j, OMA.S_opg_hoand_reed_conjecture.IsDirectedCycle G (C j)) ∧ ∀ j : Fin k, (Set.range (C j) ∩ ⋃ (i : Fin k) (_ : i < j), Set.range (C i)).ncard ≤ 1) → (∃ (len : Fin (k + 1) → ℕ) (C : (j : Fin (k + 1)) → Fin (len j) → V), (∀ j, OMA.S_opg_hoand_reed_conjecture.IsDirectedCycle G (C j)) ∧ ∀ j : Fin (k + 1), (Set.range (C j) ∩ ⋃ (i : Fin (k + 1)) (_ : i < j), Set.range (C i)).ncard ≤ 1)`
+```lean
+∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj] (k : ℕ), 3 ≤ k → k + 1 ≤ Fintype.card V → (∀ v, ¬ G.Adj v v) → (∀ v, k ≤ outdegree G v) → ∃ (len : Fin k → ℕ) (C : (j : Fin k) → Fin (len j) → V), (∀ j, IsDirectedCycle G (C j)) ∧ ∀ j : Fin k, (Set.range (C j) ∩ ⋃ (i : Fin k) (_ : i < j), Set.range (C i)).ncard ≤ 1
+```
 
 ## Useful lemmas
 
-R2.H1 gives the first cycle. H2 asks for k + 1 cycles under the stronger degree bound, assuming that a family of k already exists.
+Proposed steps for [`opg-hoand-reed-conjecture.R4.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-hoand-reed-conjecture.R4.lean#L132-L138) [#2617885] (unverified)
 
-- [`opg-hoand-reed-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R1.lean#L79-L84) [#1057030] (open) `∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj] (k : ℕ), 3 ≤ k → (∀ v, ¬ G.Adj v v) → (∀ v, k ≤ outdegree G v) → ∃ (len : Fin k → ℕ) (C : (j : Fin k) → Fin (len j) → V), (∀ j, IsDirectedCycle G (C j)) ∧ ∀ j : Fin k, (Set.range (C j) ∩ ⋃ (i : Fin k) (_ : i < j), Set.range (C i)).ncard ≤ 1`
-- [`opg-hoand-reed-conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R1.H2.R1.lean#L469-L472) [#1057025] (open) `∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj] (k : ℕ), 3 ≤ k → (∀ v, ¬ G.Adj v v) → (∀ v, k ≤ outdegree G v) → (digonGraph G).edgeSet = ∅ → CyclePacking G k`
-- [`opg-hoand-reed-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R1.H2.R1.lean#L476-L482) [#1057026] (open) `∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj] (k : ℕ), 3 ≤ k → (∀ v, ¬ G.Adj v v) → (∀ v, k ≤ outdegree G v) → (digonGraph G).edgeSet.Nonempty → (digonGraph G).support.ncard ≤ 2 * k - 2 → (∀ T : Finset V, ((digonGraph G).induce (T : Set V)).Preconnected → T.card < k) → (∀ F : SimpleGraph V, F ≤ digonGraph G → F.IsAcyclic → F.edgeSet.ncard < k) → CyclePacking G k`
-- [`opg-hoand-reed-conjecture.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R3.lean#L195-L208) [#2569425] (open) `∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj] (k : ℕ), (∀ v, ¬ G.Adj v v) → (∀ v, k ≤ outdegree G v) → (∀ S : Finset V, S.Nonempty → S.card < Fintype.card V → ∃ v ∈ S, (S.filter fun w => G.Adj v w).card < k) → (∀ (S T : Finset V) (r s : ℕ), S.Nonempty → T.Nonempty → 0 < r → 0 < s → r + s = k → (∀ v ∈ S, r ≤ (S.filter fun w => G.Adj v w).card) → (∀ v ∈ T, s ≤ (T.filter fun w => G.Adj v w).card) → 2 ≤ ((S : Set V) ∩ (T : Set V)).ncard) → (¬ ∃ a b c, G.Adj a b ∧ G.Adj b c ∧ G.Adj c a) → ∃ (len : Fin k → ℕ) (C : (j : Fin k) → Fin (len j) → V), (∀ j, IsDirectedCycle G (C j)) ∧ ∀ j : Fin k, (Set.range (C j) ∩ ⋃ (i : Fin k) (_ : i < j), Set.range (C i)).ncard ≤ 1`
-- [`opg-hoand-reed-conjecture.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R3.lean#L210-L223) [#2569426] (open) `∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj] (k : ℕ), (∀ v, ¬ G.Adj v v) → (∀ v, k ≤ outdegree G v) → (∀ S : Finset V, S.Nonempty → S.card < Fintype.card V → ∃ v ∈ S, (S.filter fun w => G.Adj v w).card < k) → (∀ (S T : Finset V) (r s : ℕ), S.Nonempty → T.Nonempty → 0 < r → 0 < s → r + s = k → (∀ v ∈ S, r ≤ (S.filter fun w => G.Adj v w).card) → (∀ v ∈ T, s ≤ (T.filter fun w => G.Adj v w).card) → 2 ≤ ((S : Set V) ∩ (T : Set V)).ncard) → (∃ a b c, G.Adj a b ∧ G.Adj b c ∧ G.Adj c a) → ∃ (len : Fin k → ℕ) (C : (j : Fin k) → Fin (len j) → V), (∀ j, IsDirectedCycle G (C j)) ∧ ∀ j : Fin k, (Set.range (C j) ∩ ⋃ (i : Fin k) (_ : i < j), Set.range (C i)).ncard ≤ 1`
-- [`opg-hoand-reed-conjecture.R4.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R4.lean#L124-L129) [#2617884] (open) `∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj], 3 ≤ Fintype.card V → (∀ v, ¬ G.Adj v v) → (∀ v, 2 ≤ outdegree G v) → ∃ (len : Fin 2 → ℕ) (C : (j : Fin 2) → Fin (len j) → V), (∀ j, IsDirectedCycle G (C j)) ∧ ∀ j : Fin 2, (Set.range (C j) ∩ ⋃ (i : Fin 2) (_ : i < j), Set.range (C i)).ncard ≤ 1`
-- [`opg-hoand-reed-conjecture.R4.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R4.lean#L132-L138) [#2617885] (open) `∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj] (k : ℕ), 3 ≤ k → k + 1 ≤ Fintype.card V → (∀ v, ¬ G.Adj v v) → (∀ v, k ≤ outdegree G v) → ∃ (len : Fin k → ℕ) (C : (j : Fin k) → Fin (len j) → V), (∀ j, IsDirectedCycle G (C j)) ∧ ∀ j : Fin k, (Set.range (C j) ∩ ⋃ (i : Fin k) (_ : i < j), Set.range (C i)).ncard ≤ 1`
-- [`opg-hoand-reed-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R1.lean#L72-L77) [#1057029] (solved) `∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj], (∀ v, ¬ G.Adj v v) → (∀ v, 2 ≤ outdegree G v) → ∃ (len : Fin 2 → ℕ) (C : (j : Fin 2) → Fin (len j) → V), (∀ j, IsDirectedCycle G (C j)) ∧ ∀ j : Fin 2, (Set.range (C j) ∩ ⋃ (i : Fin 2) (_ : i < j), Set.range (C i)).ncard ≤ 1`
-- [`opg-hoand-reed-conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-hoand-reed-conjecture.R2.lean#L26-L33) [#1057032] (solved) `∀ (V : Type) [Fintype V] [Nonempty V] (G : Digraph V) [DecidableRel G.Adj], (∀ v, ¬ G.Adj v v) → (∀ v, 1 ≤ OMA.S_opg_hoand_reed_conjecture.outdegree G v) → ∃ (len : Fin 1 → ℕ) (C : (j : Fin 1) → Fin (len j) → V), (∀ j, OMA.S_opg_hoand_reed_conjecture.IsDirectedCycle G (C j)) ∧ ∀ j : Fin 1, (Set.range (C j) ∩ ⋃ (i : Fin 1) (_ : i < j), Set.range (C i)).ncard ≤ 1`
+The solved \(k=2\) case supplies two cycles meeting in at most one vertex. For \(k=3\), delete one vertex of a first cycle and seek a Hoàng–Reed pair in a subdigraph whose outdegrees drop by at most one. The difficulty is that deleting a vertex can destroy the outdegree hypothesis unless the first cycle is chosen carefully.
+
+A concrete next lemma is: if \(\delta^+(G)\ge 3\), there is a directed cycle \(C\) such that \(G-V(C)\) still has a vertex of outdegree at least 2, or else \(G\) itself contains three cycles with the required intersections. Induction on \(k\) then becomes available.
+
+This lead is unverified.
 
 ## Attempts and obstacles
 
-If the complement of the current union has positive minimum internal outdegree, follow successors to obtain a disjoint cycle. Otherwise some outside vertex points only into the union, or the union is spanning. Try minimizing the union over qualifying families to control those cases. The new family may replace earlier cycles.
+The remaining obligations on this route are [`opg-hoand-reed-conjecture.R4.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-hoand-reed-conjecture.R4.lean#L132-L138) [#2617885]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Reviewed 2026-12-16 at wiki index `3e41be0aba4e4c6948a5cc3737975a2216aea20a` against upstream main `7d4173b7193412f0042136167cac0e7d5af456d6`. Checked paths `proofs/opg-hoand-reed-conjecture.R1.H1.lean` `proofs/opg-hoand-reed-conjecture.R2.H1.lean` `proofs/opg-hoand-reed-conjecture.R2.H2.lean` `proofs/opg-hoand-reed-conjecture.lean` `reductions/opg-hoand-reed-conjecture.R1.H2.R1.lean` `reductions/opg-hoand-reed-conjecture.R1.lean` `reductions/opg-hoand-reed-conjecture.R2.lean` `reductions/opg-hoand-reed-conjecture.R3.lean` `reductions/opg-hoand-reed-conjecture.R4.lean` `statements/opg-hoand-reed-conjecture.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.
+Verified 2026-12-27 against wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125` using the brief, frontier and pinned declaration records.
+
+Earlier wiki dossier by oneski / T3 Code · Astra B.
