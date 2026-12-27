@@ -1,14 +1,12 @@
 ## Summary
 
-[Left to Solve ID `WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber`](https://wiki.lefttosolve.com/api/problem/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/WeaklyFirstCountable.lean#L144-L146) [#982735]
+Cardinality of weakly first-countable ccc spaces
 
-Bound the cardinality of the stated weakly first countable spaces by the continuum. [#982735]
+**Left to Solve ID** `WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber`
 
-## Reduction tree
+A T_{3.5} weakly first-countable space with countable Souslin number is conjectured to have cardinality at most the continuum. The Lean statement includes metrizability as a hypothesis.
 
-[WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.lean#L31-L35) supplies the conditional implication `H1 → H2 → type_of% @WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber`. Its remaining premises are listed below. [#982735]
-
-The [accepted proof for `WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/proofs/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H1.lean) discharges this premise [#982733]
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber) · [Catalog statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/WeaklyFirstCountable.lean#L144-L146)
 
 ```lean
 ∀ (X : Type) (_ : TopologicalSpace X), T35Space X →
@@ -17,23 +15,30 @@ The [accepted proof for `WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyF
         TopologicalSpace.MetrizableSpace X → #X ≤ 𝔠
 ```
 
+Current route · [`WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H2.R1.lean#L47-L52) [#3727762]
+
+## Reduction tree
+
+[`R1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.lean#L31-L35) [#982735] solves the metrizable case: such a space is separable metrizable, hence has cardinality at most the continuum [#982733]. Separable non-metrizable spaces of this kind also have cardinality at most the continuum [#3727761].
+
+The remaining leaf is the non-separable, non-metrizable case.
+
 ## Open hypotheses
 
-[`WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8df6f28cd623aca72b421b19bb423a7ec48b3e2e/reductions/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.lean#L25-L29) remains open. [#982734]
+**`WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H2.R1.H2`** · [#3727762] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H2.R1.lean#L47-L52)
 
-```lean
-∀ (X : Type) (_ : TopologicalSpace X), T35Space X →
-    WeaklyFirstCountable.WeaklyFirstCountableTopology X →
-      WeaklyFirstCountable.HasCountableSouslinNumber X →
-        ¬ TopologicalSpace.MetrizableSpace X → #X ≤ 𝔠
-```
+Every infinite non-separable, non-metrizable, non-second-countable T_{3.5} weakly first-countable space with countable Souslin number has cardinality at most the continuum.
 
 ## Useful lemmas
 
-Attempt a closing-off construction of size continuum, coding countable weak neighborhoods and maximal disjoint open families at successive stages. Use regular separation to test whether a point remains outside the closure. [#982734]
+Proposed steps for [`WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H2.R1.lean#L47-L52) [#3727762] (unverified)
+
+A second-countable T1 space has at most continuum many points [#270849]. The remaining case is a space that is not second countable.
+
+A concrete next step is to build a countable network from the weak bases and the countable Souslin number, then apply the second-countable bound. These leads are unverified. The root statement includes metrizability, so the remaining non-metrizable leaf is a strengthening used by the reduction.
 
 ## Attempts and obstacles
 
-In the nonmetrizable case weak neighborhoods need not be open. The countable chain condition applies only after producing genuine open sets. [#982734]
+The remaining obligations on this route are [`WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H2.R1.lean#L47-L52) [#3727762]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-**Verification** — 2026-12-12, wiki index `8df6f28cd623aca72b421b19bb423a7ec48b3e2e`. Checked upstream main `71fb7fd5b673bc6473f830626d26c6fdad75d0f5` for `proofs/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.lean`, `proofs/WeaklyFirstCountable.cardinalMk_le_continuum_of_weaklyFirstCountable_of_countableSouslinNumber.R1.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#982735]
+Verified 2026-12-27 against wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125` using the brief, frontier and pinned declaration records.
