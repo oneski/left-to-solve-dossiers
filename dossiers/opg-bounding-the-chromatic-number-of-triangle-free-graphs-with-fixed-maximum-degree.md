@@ -1,27 +1,42 @@
-# opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree
-
-**Left to Solve ID** `opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree)
-
 ## Summary
 
-Bound the chromatic number of triangle-free graphs in terms of maximum degree. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/statements/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.lean#L19-L22) [#1218601]
+Chromatic number of triangle-free graphs of bounded degree
+
+**Left to Solve ID** `opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree`
+
+The Kostochka–Reed conjecture, in the form recorded here, says that a triangle-free graph of maximum degree Δ has chromatic number at most ⌊(Δ+1)/2⌋ + 2.
+
+[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/statements/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.lean#L19-L22) [#1218601] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree)
+
+```lean
+∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj],
+  G.CliqueFree 3 → G.chromaticNumber ≤ (((G.maxDegree + 1) / 2 + 2 : ℕ) : ℕ∞)
+```
+
+Current route · [`opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.lean#L1265-L1275) [#2490338]
 
 ## Reduction tree
 
-The large-degree critical case from 524 onward is proved. The remaining critical graphs have a degree parameter from six through 523 and colorings after each vertex deletion. [opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.lean#L1277-L1446) [#2490339] derives its target conditionally from `H1 → H2`. [opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R2](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R2.lean#L1455-L1471) [#2468167] derives its target conditionally from `H1 → H2`. [opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R2.H2.R1.lean#L589-L597) [#2601277] derives its target conditionally from `H1 → H2 → OMA.R_opg_bounding_the_chromatic_number_of_triangle_free_graphs_with_fixed_maximum_degree_R2.H2`. [Accepted proof of opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/proofs/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.H1.lean#L307-L318) [#2490337]
+[`R1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.lean#L1277-L1446) [#2490339] reduces the claim to vertex-critical candidates. The high-degree regime Δ ≥ 524 is solved from Kang and Rosenfeld, Electron. J. Combin. 2025 [#2490337].
+
+The remaining leaf is the bounded-degree core 6 ≤ Δ ≤ 523: every finite connected triangle-free vertex-critical candidate with the recorded degree bounds is (⌊(Δ+1)/2⌋ + 2)-colorable.
 
 ## Open hypotheses
 
-- [`opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.lean#L1265-L1275) [#2490338]
+**`opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.H2`** · [#2490338] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.lean#L1265-L1275)
 
-  `∀ (m Δ : ℕ) (H : SimpleGraph (Fin m)) [DecidableRel H.Adj], 6 ≤ Δ → Δ ≤ 523 → H.CliqueFree 3 → H.Connected → H.maxDegree ≤ Δ → (Δ + 1) / 2 + 3 ≤ H.maxDegree → (∀ x : Fin m, (Δ + 1) / 2 + 2 ≤ H.degree x) → (∀ x : Fin m, ∃ c : Fin m → Fin ((Δ + 1) / 2 + 2), ∀ u w : Fin m, u ≠ x → w ≠ x → H.Adj u w → c u ≠ c w) → H.Colorable ((Δ + 1) / 2 + 2)`
+For 6 ≤ Δ ≤ 523, every finite connected triangle-free graph H on Fin m with ⌊(Δ+1)/2⌋ + 3 ≤ Δ(H) ≤ Δ, minimum degree at least ⌊(Δ+1)/2⌋ + 2, and with H − x colorable for every vertex x, is itself (⌊(Δ+1)/2⌋ + 2)-colorable.
 
 ## Useful lemmas
 
-The selected route uses `opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R2.lean#L1445-L1447) [#2468165], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R2.lean#L1450-L1453) [#2468166], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R2.H2.R1.lean#L579-L581) [#2601275], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R2.H2.R1.lean#L584-L587) [#2601276], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/b685455f3de84776c1fc04cdcbd19151351a4030/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.lean#L1249-L1259) [#2490337]. [#1218601] [#2490339] [#2468167] [#2601277]
+Proposed steps for [`opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.lean#L1265-L1275) [#2490338] (unverified)
+
+Vertex-critical graphs are the usual reduction for chromatic bounds. The high-degree case is already imported from Kang–Rosenfeld. The remaining degrees are finite in number but the graphs are not.
+
+A concrete next step is to treat the smallest remaining degree Δ = 6, where the bound is 5-colorability of triangle-free graphs of maximum degree 6 that are vertex-critical. These leads are unverified.
 
 ## Attempts and obstacles
 
-Proposed approach, unverified. Delete a vertex of minimum degree and count the colors appearing just once on its neighbors. If two singleton colors are in different components of the corresponding two-color graph, swapping one component frees a color. Thus a counterexample forces connecting paths for every such pair. Triangle freeness prevents direct neighbor edges but does not preclude longer paths. [#2490338]
+The remaining obligations on this route are [`opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.lean#L1265-L1275) [#2490338]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Reviewed 2026-12-15 UTC at wiki index `b685455f3de84776c1fc04cdcbd19151351a4030`. The source inventory and Git blobs agree with upstream main `1025069b9fd8922c0fd0dcbdf26ab656bee4cfbd`. Checked `proofs/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.lean`, `proofs/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.R1.H2.lean`. No pending match for these paths at 2026-12-15T05:24:44.418Z. Source review only, without local Lean execution.
+Verified 2026-12-27 against wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125` using the brief, frontier and pinned declaration records.
