@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,576 accepted directly · 2,547 imported · 62,123 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,577 accepted directly · 2,547 imported · 62,124 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -6048,6 +6048,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`minc-marcus-block-permanent-inequality`](dossiers/minc-marcus-block-permanent-inequality.md) | Accepted | 2026-12-26T20:50:01.252Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-marcus-block-permanent-inequality) |
 | [`minc-normalized-minimum-permanent-monotonicity`](dossiers/minc-normalized-minimum-permanent-monotonicity.md) | Accepted | 2026-12-26T17:53:03.636Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-normalized-minimum-permanent-monotonicity) |
 | [`minc-ryser-design-minimum-permanent`](dossiers/minc-ryser-design-minimum-permanent.md) | Accepted | 2026-12-19T21:34:17.744Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-ryser-design-minimum-permanent) |
+| [`minc-wang-nonsingular-sign-matrices-per-eq-det`](dossiers/minc-wang-nonsingular-sign-matrices-per-eq-det.md) | Accepted | 2026-12-27T07:35:56.029Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-wang-nonsingular-sign-matrices-per-eq-det) |
 | [`minc-wang-nonvanishing-hadamard-permanent`](dossiers/minc-wang-nonvanishing-hadamard-permanent.md) | Accepted | 2026-12-26T16:27:43.066Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-wang-nonvanishing-hadamard-permanent) |
 | [`minimal-lattice-length-six-crossing-knots`](dossiers/minimal-lattice-length-six-crossing-knots.md) | Accepted | 2026-12-25T22:37:30.032Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimal-lattice-length-six-crossing-knots) |
 | [`minimal-prime-complete-rulers-gap-count`](dossiers/minimal-prime-complete-rulers-gap-count.md) | Accepted | 2026-12-23T22:42:57.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimal-prime-complete-rulers-gap-count) |
