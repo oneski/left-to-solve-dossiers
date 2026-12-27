@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,587 accepted directly · 2,547 imported · 62,134 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,588 accepted directly · 2,547 imported · 62,135 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5843,6 +5843,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`g-convex-volume-quadratic-oracle`](dossiers/g-convex-volume-quadratic-oracle.md) | Accepted | 2026-12-26T00:00:36.191Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/g-convex-volume-quadratic-oracle) |
 | [`g-edit-distance-constant-polylog`](dossiers/g-edit-distance-constant-polylog.md) | Accepted | 2026-12-26T05:24:19.141Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/g-edit-distance-constant-polylog) |
 | [`g-frank-wolfe-constant`](dossiers/g-frank-wolfe-constant.md) | Accepted | 2026-12-26T04:52:44.789Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/g-frank-wolfe-constant) |
+| [`g-gasca-maeztu-7`](dossiers/g-gasca-maeztu-7.md) | Accepted | 2026-12-27T07:43:24.535Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/g-gasca-maeztu-7) |
 | [`g-gaussian-graphical-model-sample-optimal`](dossiers/g-gaussian-graphical-model-sample-optimal.md) | Accepted | 2026-12-26T20:05:42.574Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/g-gaussian-graphical-model-sample-optimal) |
 | [`g-input-sparsity-spectral-lra`](dossiers/g-input-sparsity-spectral-lra.md) | Accepted | 2026-12-26T12:25:48.569Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/g-input-sparsity-spectral-lra) |
 | [`g-knyazev-argentati-sine`](dossiers/g-knyazev-argentati-sine.md) | Accepted | 2026-12-25T03:08:07.708Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/g-knyazev-argentati-sine) |
