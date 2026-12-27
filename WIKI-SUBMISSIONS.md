@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,540 accepted directly · 2,547 imported · 62,087 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,541 accepted directly · 2,547 imported · 62,088 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1105,6 +1105,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos816.erdos_816.variants.chen_ma`](dossiers/Erdos816.erdos_816.variants.chen_ma.md) | Accepted | 2026-12-18T03:53:20.728Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos816.erdos_816.variants.chen_ma) |
 | [`Erdos817.erdos_817.variants.bdd_power`](dossiers/Erdos817.erdos_817.variants.bdd_power.md) | Accepted | 2026-12-20T09:48:48.192Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos817.erdos_817.variants.bdd_power) |
 | [`Erdos818.erdos_818.variants.solymosi`](dossiers/Erdos818.erdos_818.variants.solymosi.md) | Accepted | 2026-12-18T04:42:21.197Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos818.erdos_818.variants.solymosi) |
+| [`Erdos819.erdos_819`](dossiers/Erdos819.erdos_819.md) | Accepted | 2026-12-27T07:09:49.309Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos819.erdos_819) |
 | [`Erdos819.erdos_819.variants.erdos_freud_lower`](dossiers/Erdos819.erdos_819.variants.erdos_freud_lower.md) | Accepted | 2026-12-18T03:43:03.955Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos819.erdos_819.variants.erdos_freud_lower) |
 | [`Erdos82.erdos_82`](dossiers/Erdos82.erdos_82.md) | Accepted | 2026-12-12T16:56:43.631Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos82.erdos_82) |
 | [`Erdos82.erdos_82.variants.F_upper_bound`](dossiers/Erdos82.erdos_82.variants.F_upper_bound.md) | Accepted | 2026-12-20T06:27:45.923Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos82.erdos_82.variants.F_upper_bound) |
