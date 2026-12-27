@@ -5213,7 +5213,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos30.erdos_30`](dossiers/Erdos30.erdos_30.md) | Accepted | 2026-12-15T23:41:46.526Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos30.erdos_30) |
 | [`Erdos307.erdos_307`](dossiers/Erdos307.erdos_307.md) | Accepted | 2026-12-08T19:19:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos307.erdos_307) |
 | [`Erdos311.erdos_311`](dossiers/Erdos311.erdos_311.md) | Accepted | 2026-12-08T19:19:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos311.erdos_311) |
-| [`Erdos312.erdos_312`](dossiers/Erdos312.erdos_312.md) | Accepted | 2026-12-08T19:19:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos312.erdos_312) |
+| [`Erdos312.erdos_312`](dossiers/Erdos312.erdos_312.md) | Accepted | 2026-12-27T09:39:13.807Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos312.erdos_312) |
 | [`Erdos313.erdos_313`](dossiers/Erdos313.erdos_313.md) | Accepted | 2026-12-11T07:04:52.869Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos313.erdos_313) |
 | [`Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite`](dossiers/Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite.md) | Accepted | 2026-12-08T19:20:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite) |
 | [`Erdos317.erdos_317.variants.claim2`](dossiers/Erdos317.erdos_317.variants.claim2.md) | Accepted | 2026-12-08T19:20:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos317.erdos_317.variants.claim2) |

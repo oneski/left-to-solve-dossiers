@@ -1,33 +1,29 @@
-# Erdős Problem 312
+## Summary
 
-**Left to Solve ID** `Erdos312.erdos_312`
+For sufficiently long lists of unit fractions whose total exceeds K > 1, seek a subsum at most one with deficit strictly smaller than exp(−cK), using a single positive c independent of K.
 
-Does there exist a constant `c > 0` such that, for any `K > 1`, whenever `A` is a sufficiently large
-finite multiset of integers with $\sum_{n \in A} 1/n > K$ there exists some $S \subseteq A$ such that
-$1 - \exp(-(c*K)) < \sum_{n \in S} 1/n \le 1$?
+**Left to Solve ID** `Erdos312.erdos_312` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos312.erdos_312) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/data/catalog.json)
 
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos312.erdos_312.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos312.erdos_312) · [Indexed root declaration](https://wiki.lefttosolve.com/api/problem/Erdos312.erdos_312)
+## Reduction tree
 
-## Reduction and accepted work
+The implication [#931397] separates an integral parameter conversion [#931395]. In [#3295101], compression [#3295099] preserves the total and lifts subsums while bounding repetitions by divisors. The outstanding estimate [#3295100] asks for a universal linear bound in the dyadic exponent when all subsums at most one stay a fixed distance away.
 
-The selected frontier dependency tree uses [`Erdos312.erdos_312.R2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos312.erdos_312.R2.lean). These reductions are conditional implications; the remaining leaf below is required to close this route.
+[Proof for #931395](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/Erdos312.erdos_312.R2.H1.lean) · [Reduction #931397](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos312.erdos_312.R2.lean#L38-L39) · [Proof for #3295099](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/proofs/Erdos312.erdos_312.R2.H2.R1.H1.lean) · [Reduction #3295101](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos312.erdos_312.R2.H2.R1.lean#L30-L114)
 
-- [Accepted `Erdos312.erdos_312.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos312.erdos_312.R2.H1.lean): discharges the sibling branch `Erdos312.erdos_312.R2.H1`. Indexed conclusion: `Prop := (∃ c : ℕ, 0 < c ∧ ∀ K : ℕ, 1 ≤ K → ∃ N₀ : ℕ, ∀ (n : ℕ) (a : Fin n → ℕ), n ≥ N₀ → (K : ℚ) < ∑ i : Fin n, (a i : ℚ)⁻¹ → ∃ S : Finset (Fin n), 2 ^ K * (1 - ∑ i ∈ S, (a i : ℚ)⁻¹) ^ c < 1 ∧ ∑ i ∈ S, (a i : ℚ)⁻¹ ≤ 1) → ∃ (c : ℝ), 0 < c ∧ ∀ (K : ℝ), 1 < K → ∃ (N₀ : ℕ), ∀ (n : ℕ) (a : Fin n → ℕ), (n ≥ N₀ ∧ (∑ i : Fin n, (a i : ℝ)⁻¹) > K) → ∃ (S : Finset (Fin n)), 1 - Real.exp (-(c * K)) < (∑ i ∈ S, (a i : ℝ)⁻¹) ∧ ∑ i ∈ S, (a i : ℝ)⁻¹ ≤ 1`.
+## Open hypotheses
 
-## Remaining Lean goal
-
-Open leaf **`Erdos312.erdos_312.R2.H2`**, declaration `OMA.R_Erdos312_erdos_312_R2.H2`: [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos312.erdos_312.R2.lean#L33-L36) · [full declaration record](https://wiki.lefttosolve.com/api/decl/899691).
+[`Erdos312.erdos_312.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos312.erdos_312.R2.H2.R1.lean#L22-L28) [#3295100]
 
 ```lean
-Prop := ∃ c : ℕ, 0 < c ∧ ∀ K : ℕ, 1 ≤ K → ∃ N₀ : ℕ, ∀ (n : ℕ) (a : Fin n → ℕ), n ≥ N₀ → (K : ℚ) < ∑ i : Fin n, (a i : ℚ)⁻¹ → ∃ S : Finset (Fin n), 2 ^ K * (1 - ∑ i ∈ S, (a i : ℚ)⁻¹) ^ c < 1 ∧ ∑ i ∈ S, (a i : ℚ)⁻¹ ≤ 1
+∃ C : ℕ, ∀ (m : ℕ), 1 ≤ m → ∀ (r : ℕ) (b : Fin r → ℕ), (∀ i, 0 < b i ∧ b i < 2 ^ m) → (∀ i : Fin r, ∀ p : ℕ, 1 < p → p ∣ b i → (Finset.univ.filter fun j => b j = b i).card < p) → (∀ U : Finset (Fin r), (∑ i ∈ U, (b i : ℚ)⁻¹) ≤ 1 → (1 : ℚ) / 2 ^ m ≤ 1 - (∑ i ∈ U, (b i : ℚ)⁻¹)) → (∑ i ∈ Finset.univ, (b i : ℚ)⁻¹) ≤ (C : ℚ) * m
 ```
 
-## Proof lead
+## Useful lemmas
 
-**Proposed, unverified.** Prove a quantitative reciprocal subset-sum approximation from below with an absolute exponent c. Split repeated denominator values from sparse denominators, and preserve the strict error inequality after clearing 2^K. No proof or computation was run for this dossier.
+Proposed, unverified. For [#3295100] group denominators in intervals [2^j, 2^(j+1)). A value repeated at most B times contributes with its entire class at most B per interval, by counting at most 2^j possible values and bounding each reciprocal by 2^(−j). First take B = 1 to absorb every even denominator, since the divisor two gives strict multiplicity below two. More generally isolate all values possessing a divisor between two and B+1. This gives a Lean sublemma costing Bm for the discarded portion. The complementary sublist inherits the deficit condition by inclusion of index sets. The missing estimate must handle arbitrarily large least prime factors without allowing B to grow with m.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). Existing local and wiki dossiers were checked; the wiki returned no dossier. Frontier evidence is the supplied `batch-12.json`; full context is the downloaded problem record. Reduction and proof links are pinned to the wiki revision.
+The reports identify losses in degree and rank propagation, changes of coordinates that increase occupation and counterexamples to unrestricted pairing estimates. Distinct prime labels also obstruct the proposed tensor cancellations. The elementary split only removes the bounded-multiplicity contribution and does not require those assertions.
 
-Upstream `main` snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: exact paths `proofs/Erdos312.erdos_312.lean`, `proofs/Erdos312.erdos_312.R2.H2.lean` were absent from the supplied proofs-tree inventory. This is a path-presence check, not a fresh build or a check of pending submissions. Full Lean sources were not downloaded; the pinned declaration records are the statement evidence. Desk availability and pending submissions were not checked. No claim or submission was made.
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.
