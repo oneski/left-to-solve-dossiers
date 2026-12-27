@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,575 accepted directly · 2,547 imported · 62,122 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,576 accepted directly · 2,547 imported · 62,123 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -6042,6 +6042,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`metric-tsp-subtour-lp-integrality-gap`](dossiers/metric-tsp-subtour-lp-integrality-gap.md) | Accepted | 2026-12-25T02:56:26.677Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/metric-tsp-subtour-lp-integrality-gap) |
 | [`minc-greenstein-permanent-spectrum-cubic-zero-one`](dossiers/minc-greenstein-permanent-spectrum-cubic-zero-one.md) | Accepted | 2026-12-27T04:26:46.997Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-greenstein-permanent-spectrum-cubic-zero-one) |
 | [`minc-gyires-permanent-ratio-inequality`](dossiers/minc-gyires-permanent-ratio-inequality.md) | Accepted | 2026-12-26T20:25:34.076Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-gyires-permanent-ratio-inequality) |
+| [`minc-integer-regular-minimum-permanent`](dossiers/minc-integer-regular-minimum-permanent.md) | Accepted | 2026-12-27T07:35:25.473Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-integer-regular-minimum-permanent) |
 | [`minc-lieb-permanental-dominance-conjecture`](dossiers/minc-lieb-permanental-dominance-conjecture.md) | Accepted | 2026-12-19T21:47:40.647Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-lieb-permanental-dominance-conjecture) |
 | [`minc-lih-wang-permanent-convexity-inequality`](dossiers/minc-lih-wang-permanent-convexity-inequality.md) | Accepted | 2026-12-24T04:48:13.981Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-lih-wang-permanent-convexity-inequality) |
 | [`minc-marcus-block-permanent-inequality`](dossiers/minc-marcus-block-permanent-inequality.md) | Accepted | 2026-12-26T20:50:01.252Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minc-marcus-block-permanent-inequality) |
