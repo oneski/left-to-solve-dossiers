@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,547 accepted directly · 2,547 imported · 62,094 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,548 accepted directly · 2,547 imported · 62,095 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4720,6 +4720,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`bdd-fc-conjecture`](dossiers/bdd-fc-conjecture.md) | Accepted | 2026-12-26T00:06:28.097Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bdd-fc-conjecture) |
 | [`beat-gilbert-varshamov-binary`](dossiers/beat-gilbert-varshamov-binary.md) | Accepted | 2026-12-26T05:09:35.181Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/beat-gilbert-varshamov-binary) |
 | [`benzenoid-sombor-index-internal-vertices`](dossiers/benzenoid-sombor-index-internal-vertices.md) | Accepted | 2026-12-25T03:51:51.875Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/benzenoid-sombor-index-internal-vertices) |
+| [`benzenoid-zero-flux-minimises-huckel-energy`](dossiers/benzenoid-zero-flux-minimises-huckel-energy.md) | Accepted | 2026-12-27T07:15:31.265Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/benzenoid-zero-flux-minimises-huckel-energy) |
 | [`bes-eight-edge-finite-deficit`](dossiers/bes-eight-edge-finite-deficit.md) | Accepted | 2026-12-24T05:50:41.587Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bes-eight-edge-finite-deficit) |
 | [`best-fit-random-order`](dossiers/best-fit-random-order.md) | Accepted | 2026-12-26T12:16:05.807Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/best-fit-random-order) |
 | [`bicyclic-graph-maximal-energy`](dossiers/bicyclic-graph-maximal-energy.md) | Accepted | 2026-12-26T20:29:36.490Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bicyclic-graph-maximal-energy) |
