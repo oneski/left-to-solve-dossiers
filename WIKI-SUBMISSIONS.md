@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,556 accepted directly · 2,547 imported · 62,103 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,557 accepted directly · 2,547 imported · 62,104 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -49745,6 +49745,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`uniformly-bounded-lattice-point-counts-on-short-circular-arc-p-0082`](dossiers/uniformly-bounded-lattice-point-counts-on-short-circular-arc-p-0082.md) | Accepted | 2026-12-27T06:53:48.383Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/uniformly-bounded-lattice-point-counts-on-short-circular-arc-p-0082) |
 | [`uniqueness-porous-medium-flow-fractional-pressure`](dossiers/uniqueness-porous-medium-flow-fractional-pressure.md) | Accepted | 2026-12-26T17:09:23.503Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/uniqueness-porous-medium-flow-fractional-pressure) |
 | [`universal-gluing-smooth-words`](dossiers/universal-gluing-smooth-words.md) | Accepted | 2026-12-26T20:48:25.798Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/universal-gluing-smooth-words) |
+| [`unnormalized-sum-difference-exponent`](dossiers/unnormalized-sum-difference-exponent.md) | Accepted | 2026-12-27T07:25:11.924Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/unnormalized-sum-difference-exponent) |
 | [`utz-addition-chain-length-counts`](dossiers/utz-addition-chain-length-counts.md) | Accepted | 2026-12-24T03:39:01.676Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/utz-addition-chain-length-counts) |
 | [`valiant-rigid-matrices`](dossiers/valiant-rigid-matrices.md) | Accepted | 2026-12-25T22:56:22.923Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/valiant-rigid-matrices) |
 | [`vass4-pspace`](dossiers/vass4-pspace.md) | Accepted | 2026-12-26T20:37:53.691Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/vass4-pspace) |
