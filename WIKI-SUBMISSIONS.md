@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,591 accepted directly · 2,547 imported · 62,138 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,592 accepted directly · 2,547 imported · 62,139 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1773,6 +1773,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`RudinsConjecture.rudins_conjecture_strong`](dossiers/RudinsConjecture.rudins_conjecture_strong.md) | Accepted | 2026-12-20T09:41:09.181Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RudinsConjecture.rudins_conjecture_strong) |
 | [`Sendov.sendov_conjecture.variants.eventually_true`](dossiers/Sendov.sendov_conjecture.variants.eventually_true.md) | Accepted | 2026-12-18T03:27:41.351Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Sendov.sendov_conjecture.variants.eventually_true) |
 | [`Sendov.sendov_conjecture.variants.le_eight`](dossiers/Sendov.sendov_conjecture.variants.le_eight.md) | Accepted | 2026-12-18T03:13:20.930Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Sendov.sendov_conjecture.variants.le_eight) |
+| [`SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_unramified`](dossiers/SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_unramified.md) | Accepted | 2026-12-27T07:45:53.042Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SerreMultiplicityConjectures.intersectionMultiplicity_pos_of_unramified) |
 | [`ShelahSpencerZeroOneLaw.zeroOne_irrational`](dossiers/ShelahSpencerZeroOneLaw.zeroOne_irrational.md) | Accepted | 2026-12-20T05:56:21.623Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ShelahSpencerZeroOneLaw.zeroOne_irrational) |
 | [`ShelahSpencerZeroOneLaw.zeroOne_rational`](dossiers/ShelahSpencerZeroOneLaw.zeroOne_rational.md) | Accepted | 2026-12-27T05:44:26.966Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ShelahSpencerZeroOneLaw.zeroOne_rational) |
 | [`SidorenkoConjecture.sidorenko_completeBipartiteGraph_graphon`](dossiers/SidorenkoConjecture.sidorenko_completeBipartiteGraph_graphon.md) | Accepted | 2026-12-18T01:22:31.288Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SidorenkoConjecture.sidorenko_completeBipartiteGraph_graphon) |
