@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,592 accepted directly · 2,547 imported · 62,139 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,593 accepted directly · 2,547 imported · 62,140 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -284,6 +284,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos110.erdos_110.variants.lambie_hanson`](dossiers/Erdos110.erdos_110.variants.lambie_hanson.md) | Accepted | 2026-12-19T12:30:46.268Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos110.erdos_110.variants.lambie_hanson) |
 | [`Erdos1100.erdos_1100.parts.i`](dossiers/Erdos1100.erdos_1100.parts.i.md) | Accepted | 2026-12-18T00:38:47.542Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1100.erdos_1100.parts.i) |
 | [`Erdos1100.erdos_1100.parts.ii`](dossiers/Erdos1100.erdos_1100.parts.ii.md) | Accepted | 2026-12-18T03:02:00.003Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1100.erdos_1100.parts.ii) |
+| [`Erdos1100.erdos_1100.parts.iii`](dossiers/Erdos1100.erdos_1100.parts.iii.md) | Accepted | 2026-12-27T07:46:22.403Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1100.erdos_1100.parts.iii) |
 | [`Erdos1100.erdos_1100.variants.eq_omega`](dossiers/Erdos1100.erdos_1100.variants.eq_omega.md) | Accepted | 2026-12-19T23:18:32.278Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1100.erdos_1100.variants.eq_omega) |
 | [`Erdos1100.erdos_1100.variants.erdos_hall`](dossiers/Erdos1100.erdos_1100.variants.erdos_hall.md) | Accepted | 2026-12-19T12:31:43.611Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1100.erdos_1100.variants.erdos_hall) |
 | [`Erdos1100.erdos_1100.variants.erdos_simonovits`](dossiers/Erdos1100.erdos_1100.variants.erdos_simonovits.md) | Accepted | 2026-12-19T12:31:57.636Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1100.erdos_1100.variants.erdos_simonovits) |
