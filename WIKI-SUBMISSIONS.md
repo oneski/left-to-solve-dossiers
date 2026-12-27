@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,578 accepted directly · 2,547 imported · 62,125 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,579 accepted directly · 2,547 imported · 62,126 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -49765,6 +49765,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`uniform-rwise-t-intersection-extremal`](dossiers/uniform-rwise-t-intersection-extremal.md) | Accepted | 2026-12-24T05:56:46.767Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/uniform-rwise-t-intersection-extremal) |
 | [`uniformly-bounded-lattice-point-counts-on-short-circular-arc-p-0082`](dossiers/uniformly-bounded-lattice-point-counts-on-short-circular-arc-p-0082.md) | Accepted | 2026-12-27T06:53:48.383Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/uniformly-bounded-lattice-point-counts-on-short-circular-arc-p-0082) |
 | [`uniqueness-porous-medium-flow-fractional-pressure`](dossiers/uniqueness-porous-medium-flow-fractional-pressure.md) | Accepted | 2026-12-26T17:09:23.503Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/uniqueness-porous-medium-flow-fractional-pressure) |
+| [`unitriangular-conjugacy-class-asymptotics`](dossiers/unitriangular-conjugacy-class-asymptotics.md) | Accepted | 2026-12-27T07:37:04.517Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/unitriangular-conjugacy-class-asymptotics) |
 | [`universal-gluing-smooth-words`](dossiers/universal-gluing-smooth-words.md) | Accepted | 2026-12-26T20:48:25.798Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/universal-gluing-smooth-words) |
 | [`unnormalized-sum-difference-exponent`](dossiers/unnormalized-sum-difference-exponent.md) | Accepted | 2026-12-27T07:25:11.924Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/unnormalized-sum-difference-exponent) |
 | [`utz-addition-chain-length-counts`](dossiers/utz-addition-chain-length-counts.md) | Accepted | 2026-12-24T03:39:01.676Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/utz-addition-chain-length-counts) |
