@@ -1,10 +1,10 @@
-# Erdős Problem 1165
+## Summary
+
+Erdős Problem 1165
 
 **Left to Solve ID** `Erdos1165.erdos_1165`
 
-## Summary
-
-Identify how many sites can tie for the maximum local time infinitely often in a planar simple random walk. The selected route seeks a summable four-site probability bound. [Pinned root](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1165.lean#L98) [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1165.erdos_1165)
+For planar simple random walk, the problem asks how often r sites can tie for the maximum local time. The formal target identifies that probability for every r ≥ 3.
 
 ```lean
 theorem erdos_1165 {Ω : Type*} [MeasureSpace Ω] [IsProbabilityMeasure (ℙ : Measure Ω)]
@@ -12,36 +12,30 @@ theorem erdos_1165 {Ω : Type*} [MeasureSpace Ω] [IsProbabilityMeasure (ℙ : M
     ℙ {ω | ∃ᶠ n in atTop, (favouriteSites X n ω).encard = (r : ℕ∞)} = erdos_1165.answer r
 ```
 
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1165.erdos_1165) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos1165.erdos_1165)
+
+Current route · [`Erdos1165.erdos_1165.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1165.erdos_1165.R1.H2.R1.H2.R1.lean#L76-L94) [#3461712]
+
 ## Reduction tree
 
-- `Erdos1165.erdos_1165.R1` derives `Erdos1165.erdos_1165` from its inputs. [#915026] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1165.erdos_1165.R1.lean#L70-L148)
-- `Erdos1165.erdos_1165.R1.H2.R1` derives `Erdos1165.erdos_1165.R1.H2` from its inputs. [#915022] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1165.erdos_1165.R1.H2.R1.lean#L150-L184)
+The cheapest route is [`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1165.erdos_1165.R1.lean#L70-L148) [#914281] with one open leaf. Solved input `H1` [#914278] chooses windows of record levels in which the probability of missing a triple tie is summable. The open core is a summable four-way tie bound, reduced to a finite-horizon estimate and then to a short-excursion estimate. Indexed lemmas include the Markov and return-probability bounds of `OMA.E1165Escape`. A reduction only derives its target from its hypotheses.
 
 ## Open hypotheses
 
-[Current frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1165.erdos_1165)
+**`Erdos1165.erdos_1165.R1.H2.R1.H2.R1.H2`** · [#3461712] · [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1165.erdos_1165.R1.H2.R1.H2.R1.lean#L76-L94)
 
-- `Erdos1165.erdos_1165.R1.H2.R1.H2` is indexed open. [#915021] [Exact Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/reductions/Erdos1165.erdos_1165.R1.H2.R1.lean#L141-L148) Polynomial-decay finite-horizon 4-way favourite-site tie bound (HLOZ24, Proposition 4.7): for
-every height `m ≥ 1`, the probability that some time `n < 2 ^ (m ^ 3)` achieves peak local time
-`m` with at least `4` favourite sites decays as `C / m ^ (1 + δ)`.
+There is B > 0 such that for every height m ≥ 1 and every k ∈ {1,2,3}, the probability that a new site joins the leaders within a window of length 2^{⌊m^{2/5}⌋} after the first time k sites reach local time m, before any site exceeds m, is at most B / m^{2k/5}.
 
-```lean
-let μ := Measure.infinitePi (fun _ : ℕ => ProbabilityTheory.cond (Measure.count : Measure (ℤ × ℤ)) steps) let inc (i : ℕ) (w : ℕ → ℤ × ℤ) := w i let peak (n : ℕ) (w : ℕ → ℤ × ℤ) := (Finset.range (n + 1)).sup fun i => localTime inc n w (position inc i w) ∃ (C δ : ℝ), 0 < C ∧ 0 < δ ∧ ∀ m : ℕ, 1 ≤ m → μ {w | ∃ n < 2 ^ (m ^ 3), peak n w = m ∧ (4 : ℕ∞) ≤ (favouriteSites inc n w).encard} ≤ ENNReal.ofReal (C / (m : ℝ) ^ (1 + δ))
-```
+The brief lists no ready reuse proof.
 
 ## Useful lemmas
 
-- Accepted proof for `Erdos1165.erdos_1165.R1.H1`. [#915023] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/62f5512761de50b128033827dc9056b2fbf014c1/proofs/Erdos1165.erdos_1165.R1.H1.lean#L4813) Choose windows of record levels in which the probability of missing a triple tie is summable.
-- Accepted proof for `Erdos1165.erdos_1165.R1.H2.R1.H1`. [#115498] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/proofs/Erdos1165.erdos_1165.R1.H2.R1.H1.lean#L624-L655) Polynomial-decay excursion lower tail at the origin: for every height `m ≥ 1`, the probability that the origin has been visited at most `m` times by step `2 ^ (m ^ 3)` decays as `C / m ^ (1 + δ)`.
+Proposed steps for [`Erdos1165.erdos_1165.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1165.erdos_1165.R1.H2.R1.H2.R1.lean#L76-L94) [#3461712] (unverified)
+
+This is the short-excursion estimate of Hao–Li–Okada–Zheng. After the first time k sites have local time m, a new site can join only by a visit that raises its local time to m. The planar local-time clock and the return probability O(1/log t) give a polynomial tail. The next Lean step is to combine the stopped no-return estimate already solved as `H1` [#3461711] with a union bound over candidate sites in the range of the walk during the short window. The window length 2^{m^{2/5}} is chosen so that the walk cannot reach too many new sites. These suggestions are unverified.
 
 ## Attempts and obstacles
 
-The root and displayed leaf failure histories returned no reports. [Failure history](https://wiki.lefttosolve.com/api/failures?target=Erdos1165.erdos_1165)
+The remaining obligations on this route are [`Erdos1165.erdos_1165.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1165.erdos_1165.R1.H2.R1.H2.R1.lean#L76-L94) [#3461712]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-### Proof lead
-
-Use first hitting times of successive levels of the peak local time to partition the event that four sites reach level m before time 2^(m³). Estimate the joint return excursions for four distinct sites under the displayed independent increment measure. The essential quantitative lemma needs a uniform C/m^(1+δ), with δ positive, so the accepted summability argument can be applied. This is a proposed approach.
-
-### Verification
-
-Checked 2026-12-09 against wiki index `6b0658b70e2ecb29d81e8b29ceff156f30b508ba` and upstream main `62f5512761de50b128033827dc9056b2fbf014c1`. The root and displayed frontier proof paths were absent on that main revision: `proofs/Erdos1165.erdos_1165.lean`, `proofs/Erdos1165.erdos_1165.R1.H2.R1.H2.lean`. The exact goals were checked against their Lean declaration records. No new Lean proof or computation was run.
+Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.

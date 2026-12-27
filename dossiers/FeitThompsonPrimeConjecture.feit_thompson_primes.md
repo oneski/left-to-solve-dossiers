@@ -1,49 +1,35 @@
 ## Summary
 
-**Feit-Thompson conjecture on primes** · Left to Solve ID `FeitThompsonPrimeConjecture.feit_thompson_primes` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/FeitThompsonPrimeConjecture.feit_thompson_primes) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.lean#L30-L36) [#957913]
+Feit–Thompson conjecture on primes
 
-Exclude divisibility between the two prime-length geometric sums under the given order constraints. [#957913]
+**Left to Solve ID** `FeitThompsonPrimeConjecture.feit_thompson_primes`
+
+For distinct odd primes p and q, the conjecture is that (q^p − 1)/(q − 1) does not divide (p^q − 1)/(p − 1). The remaining leaf is the last arithmetic case after several congruence obstructions.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/FeitThompsonPrimeConjecture.feit_thompson_primes) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/FeitThompsonPrimeConjecture.feit_thompson_primes)
+
+Current route · [`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.lean#L26-L30) [#957893]
 
 ## Reduction tree
 
-Frontier route [`FeitThompsonPrimeConjecture.feit_thompson_primes.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.lean#L30-L36) [#957913] derives `FeitThompsonPrimeConjecture.feit_thompson_primes` from H1, H2, H3. [#957913]
-Frontier route [`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.lean#L26-L33) [#957897] derives `FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3` from H1, H2. [#957912]
-Frontier route [`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.lean#L32-L33) [#957894] derives `FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2` from H1, H2. [#957896]
-Additional reduction [`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R2.lean#L214-L221) [#957909] derives `FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3` from H1, H2. [#957912]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H1.lean#L38) establishes [`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.lean#L16-L18) [#957910]. Its target is `∀ (p q : ℕ), p.Prime → q.Prime → p < q → q % p = 1 → ¬ (q ^ p - 1) / (q - 1) ∣ (p ^ q - 1) / (p - 1)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H2.lean#L72) establishes [`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.lean#L21-L23) [#957911]. Its target is `∀ (p q : ℕ), p.Prime → q.Prime → p < q → q % p ≠ 1 → p % 4 = 3 → q % 4 = 1 → ¬ (q ^ p - 1) / (q - 1) ∣ (p ^ q - 1) / (p - 1)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H1.lean#L54) establishes [`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.lean#L15-L18) [#957895]. Its target is `∀ (p q : ℕ), p.Prime → q.Prime → p < q → q % p ≠ 1 → ¬ (p % 4 = 3 ∧ q % 4 = 1) → (∃ r : ℕ, r.Prime ∧ r ∣ (q ^ p - 1) / (q - 1) ∧ ¬ q ∣ r - 1) → ¬ (q ^ p - 1) / (q - 1) ∣ (p ^ q - 1) / (p - 1)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.H1.lean#L8) establishes [`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.lean#L17-L24) [#957892].
+The cheapest route is [`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.lean#L30-L36) [#957913] with one open leaf. Solved inputs treat q ≡ 1 (mod p) and the Jacobi-reciprocity case p ≡ 3, q ≡ 1 (mod 4). The remaining pairs are reduced by a prime-factor order test. Indexed lemmas include a valuation criterion [#957903] and a squarefree criterion [#957907]. A reduction only derives its target from its hypotheses.
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#957913]
+**`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.H2`** · [#957893] · [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.lean#L26-L30)
 
-[`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.lean#L26-L30) [#957893]
+For primes 3 ≤ p < q with q ≢ 1 (mod p), excluding the reciprocity case, and assuming every prime factor r of ∑_{i<p} q^i satisfies q ∣ r−1, the sum ∑_{i<p} q^i does not divide ∑_{j<q} p^j.
 
-```lean
-∀ (p q : ℕ), 3 ≤ p → p.Prime → q.Prime → p < q → q % p ≠ 1 → ¬ (p % 4 = 3 ∧ q % 4 = 1) → (∀ r : ℕ, r.Prime → r ∣ ∑ i ∈ Finset.range p, q ^ i → q ∣ r - 1) → ¬ (∑ i ∈ Finset.range p, q ^ i) ∣ (∑ j ∈ Finset.range q, p ^ j)
-```
+The brief lists no ready reuse proof.
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For a prime r of the first sum, compare the orders of q and p modulo r under hypothetical divisibility. Seek a contradiction by combining the resulting congruences on r across the full factorization. [#957893]
+Proposed steps for [`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.lean#L26-L30) [#957893] (unverified)
+
+The hypothesis that every prime factor of (q^p − 1)/(q − 1) is 1 modulo q is already a strong restriction: such primes are primitive prime factors of q^p − 1. Zsigmondy’s theorem supplies at least one such factor for p ≥ 3. The next step is to compare valuations: if the left geometric sum divides the right one, each Zsigmondy prime of the left side must divide the right side, hence p has order dividing q−1 modulo that prime, which conflicts with the order of q. The indexed valuation lemma is the local half of that comparison. These suggestions are unverified.
 
 ## Attempts and obstacles
 
-The hypothesis already forces r congruent to one modulo q. The second order restriction must add information beyond that condition. [#957893]
+The remaining obligations on this route are [`FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.lean#L26-L30) [#957893]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#957913]
-
-Pending work by proof path
-
-- `proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/FeitThompsonPrimeConjecture.feit_thompson_primes.R1.H3.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
