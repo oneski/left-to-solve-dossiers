@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,595 accepted directly · 2,547 imported · 62,142 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,596 accepted directly · 2,547 imported · 62,143 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -380,6 +380,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos1184.erdos_1184.variants.upper`](dossiers/Erdos1184.erdos_1184.variants.upper.md) | Accepted | 2026-12-18T01:37:36.521Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1184.erdos_1184.variants.upper) |
 | [`Erdos1186.erdos_1186.variants.probabilistic`](dossiers/Erdos1186.erdos_1186.variants.probabilistic.md) | Accepted | 2026-12-19T23:19:04.292Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1186.erdos_1186.variants.probabilistic) |
 | [`Erdos1186.erdos_1186.variants.prs_bounds`](dossiers/Erdos1186.erdos_1186.variants.prs_bounds.md) | Accepted | 2026-12-20T06:21:01.732Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1186.erdos_1186.variants.prs_bounds) |
+| [`Erdos1189.erdos_1189.parts.i`](dossiers/Erdos1189.erdos_1189.parts.i.md) | Accepted | 2026-12-27T07:48:02.683Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1189.erdos_1189.parts.i) |
 | [`Erdos1189.erdos_1189.parts.iii`](dossiers/Erdos1189.erdos_1189.parts.iii.md) | Accepted | 2026-12-20T09:02:10.884Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1189.erdos_1189.parts.iii) |
 | [`Erdos1189.erdos_1189.parts.iv`](dossiers/Erdos1189.erdos_1189.parts.iv.md) | Accepted | 2026-12-18T01:56:47.659Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1189.erdos_1189.parts.iv) |
 | [`Erdos1189.erdos_1189.variants.simpson`](dossiers/Erdos1189.erdos_1189.variants.simpson.md) | Accepted | 2026-12-19T23:19:30.314Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1189.erdos_1189.variants.simpson) |
