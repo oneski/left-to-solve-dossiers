@@ -1,30 +1,29 @@
-# Bugeaud Collection of Conjectures and Open Questions: Fractional Parts of Powers — waldschmidt
+## Summary
 
-**Left to Solve ID** `Bugeaud01.waldschmidt`
+Can a single inverse power of the integer n serve as a strict lower bound for the distance from exp(n) to the integers for every n at least two?
 
-The distance from eⁿ to an integer should have a uniform polynomial lower bound for all n≥2. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Books/BugeaudDistributionModuloOne/IntDistanceDistribution.lean#L84); [wiki problem](https://wiki.lefttosolve.com/api/problem/Bugeaud01.waldschmidt).
+**Left to Solve ID** `Bugeaud01.waldschmidt` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Bugeaud01.waldschmidt) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/data/catalog.json)
 
-## Reduction and accepted work
+## Reduction tree
 
-Selected frontier route: [Bugeaud01.waldschmidt.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bugeaud01.waldschmidt.R1.lean) → [Bugeaud01.waldschmidt.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bugeaud01.waldschmidt.R1.H1.R1.lean). The reductions close their targets only after their hypotheses are supplied.
+The reductions [#836527] and [#836514] isolate [#836513]. It suffices to obtain a fixed positive integer exponent with a strict eventual product bound.
 
-- [Bugeaud01.waldschmidt.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bugeaud01.waldschmidt.R1.lean#L31-L32): Exact discharged sibling: `Prop := ∀ n : ℕ, 2 ≤ n → 0 < distToNearestInt (Real.exp n)`. [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Bugeaud01.waldschmidt.R1.H2.lean).
-- [Bugeaud01.waldschmidt.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bugeaud01.waldschmidt.R1.H1.R1.lean#L19-L21): Exact discharged sibling: `Prop := (∃ k N : ℕ, 1 ≤ k ∧ ∀ n : ℕ, N ≤ n → 1 < (n : ℝ) ^ k * distToNearestInt (Real.exp n)) → (∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, (n : ℝ) ^ (-c) < distToNearestInt (Real.exp n))`. [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Bugeaud01.waldschmidt.R1.H1.R1.H1.lean).
+[Reduction #836514](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Bugeaud01.waldschmidt.R1.H1.R1.lean#L26-L27) · [Reduction #836527](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Bugeaud01.waldschmidt.R1.lean#L34-L51)
 
-## Remaining Lean goal
+## Open hypotheses
 
-Open selected leaf: **`Bugeaud01.waldschmidt.R1.H1.R1.H2`**, declaration `OMA.R_Bugeaud01_waldschmidt_R1_H1_R1.H2`. [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Bugeaud01.waldschmidt.R1.H1.R1.lean); [declaration 805933](https://wiki.lefttosolve.com/api/decl/805933).
+[`Bugeaud01.waldschmidt.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Bugeaud01.waldschmidt.R1.H1.R1.lean#L23-L24) [#836513]
 
 ```lean
 ∃ k N : ℕ, 1 ≤ k ∧ ∀ n : ℕ, N ≤ n → 1 < (n : ℝ) ^ k * distToNearestInt (Real.exp n)
 ```
 
-This is the sufficient frontier chosen in the supplied index, not a claim that every alternative branch is listed. No reuse candidate is proposed; no adapted `OMA.solution` was downloaded or checked with `oma.sh check`.
+## Useful lemmas
 
-## Proof lead
+Proposed, unverified. For [#836513] let m be a nearest integer to exp(n). For n ≥ 2 the two arguments of the logarithm are positive and both at least exp(n)/2. The mean value estimate gives |log m − n| ≤ 2 exp(−n)|m − exp(n)|. Thus a sufficient target is a lower bound above 2 exp(−n)n^(−k) for this particular logarithmic difference. Formalize the interval derivative bound and handle the two possible orders of the endpoints. Nonvanishing alone gives no such uniform rate, and the quantitative lower bound remains open.
 
-Establish constants k≥1,N with n^k·dist(eⁿ,ℤ)>1 for every n≥N. Transcendence only yields a positive distance separately for each n; it gives no polynomial rate uniform in n. A quantitative exponential approximation theorem with this exact strength is needed, and no such source-matched theorem is asserted here.
+## Attempts and obstacles
 
-## Verification
+The root and current leaves have no indexed failure reports.
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki dossier endpoint returned no existing dossier; the local target was absent. Upstream `main` revision `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: the supplied proofs-directory tree (`23bc05e48bed46c868dafa22724d23831f7d4e9e`) contains neither `proofs/Bugeaud01.waldschmidt.lean`, `proofs/Bugeaud01.waldschmidt.R1.H1.R1.H2.lean`. This checks exact proof-path absence, not pending submissions or every alternative proof. Evidence here is the cached problem/declaration index and supplied frontier; full reduction/proof bodies were not downloaded, and no new computation or Lean check was run. Pending submissions and desk availability were not checked.
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.

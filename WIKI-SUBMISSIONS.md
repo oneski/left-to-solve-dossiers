@@ -4423,7 +4423,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Buchi.buchi_problem_M5`](dossiers/Buchi.buchi_problem_M5.md) | Accepted | 2026-12-15T17:57:14.933Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Buchi.buchi_problem_M5) |
 | [`Bugeaud01.problem_10_2`](dossiers/Bugeaud01.problem_10_2.md) | Accepted | 2026-12-08T19:05:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud01.problem_10_2) |
 | [`Bugeaud01.problem_10_3`](dossiers/Bugeaud01.problem_10_3.md) | Accepted | 2026-12-15T05:24:43.670Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud01.problem_10_3) |
-| [`Bugeaud01.waldschmidt`](dossiers/Bugeaud01.waldschmidt.md) | Accepted | 2026-12-08T19:05:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud01.waldschmidt) |
+| [`Bugeaud01.waldschmidt`](dossiers/Bugeaud01.waldschmidt.md) | Accepted | 2026-12-27T11:19:54.766Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud01.waldschmidt) |
 | [`Bugeaud07.problem_10_7`](dossiers/Bugeaud07.problem_10_7.md) | Accepted | 2026-12-15T17:43:15.089Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud07.problem_10_7) |
 | [`Bugeaud08.problem_10_8`](dossiers/Bugeaud08.problem_10_8.md) | Accepted | 2026-12-11T05:08:51.186Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud08.problem_10_8) |
 | [`Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero`](dossiers/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero.md) | Accepted | 2026-12-13T19:35:23.254Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero) |
