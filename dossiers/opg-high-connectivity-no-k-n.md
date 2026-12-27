@@ -1,49 +1,48 @@
-# opg-high-connectivity-no-k-n
-
-**Left to Solve ID** `opg-high-connectivity-no-k-n` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-high-connectivity-no-k-n)
-
 ## Summary
 
-For sufficiently large n-connected graphs excluding a complete minor of order n, the target is planarity after the specified vertex deletion. [`OMA.S_opg_high_connectivity_no_k_n.main`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/statements/opg-high-connectivity-no-k-n.lean#L64-L68) [#1219111]
+Highly connected graphs with no K_n minor
+
+**Left to Solve ID** `opg-high-connectivity-no-k-n`
+
+Robin Thomas asked whether, for every n, every sufficiently large n-connected graph with no K_n minor has a set of n − 5 vertices whose deletion leaves a planar graph. The statement notes that Norin and Thomas have announced a proof. The formal target asserts the affirmative answer.
+
+```lean
+theorem main :
+    ∀ n : ℕ, ∃ N : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), N ≤ Fintype.card V →
+      IsKVertexConnected G n → ¬ IsMinor (⊤ : SimpleGraph (Fin n)) G →
+        ∃ X : Finset V, X.card = n - 5 ∧ IsPlanar (G.induce ((X : Set V)ᶜ))
+```
+
+[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/statements/opg-high-connectivity-no-k-n.lean#L64-L68) [#1219111] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-high-connectivity-no-k-n) · [Frontier](https://wiki.lefttosolve.com/api/frontier/opg-high-connectivity-no-k-n)
+
+Current route · [`opg-high-connectivity-no-k-n.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-high-connectivity-no-k-n.R2.lean#L40-L45) [#2279630]
 
 ## Reduction tree
 
-The current route uses opg-high-connectivity-no-k-n.R2. Its remaining leaves are listed below.
+The following implications compose from the last subgoals back to the root. Each reduction is conditional on its inputs.
 
-[`opg-high-connectivity-no-k-n.R1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.lean#L97-L110) [#1056979] is conditional on `H1 → H2 → H3 → type_of% @OMA.S_opg_high_connectivity_no_k_n.main`.
-[`opg-high-connectivity-no-k-n.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H2.R1.lean#L153-L164) [#2601360] is conditional on `H1 → H2 → OMA.R_opg_high_connectivity_no_k_n_R1.H2`.
-[`opg-high-connectivity-no-k-n.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.lean#L61-L81) [#1056971] is conditional on `H1 → H2 → H3 → OMA.R_opg_high_connectivity_no_k_n_R1.H2`.
-[`opg-high-connectivity-no-k-n.R1.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.H2.R1.lean#L277-L286) [#2644110] is conditional on `H1 → H2 → OMA.R_opg_high_connectivity_no_k_n_R1_H2_R2.H2`.
-[`opg-high-connectivity-no-k-n.R1.H3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H3.R1.lean#L151-L160) [#2601365] is conditional on `H1 → H2 → OMA.R_opg_high_connectivity_no_k_n_R1.H3`.
-[`opg-high-connectivity-no-k-n.R2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R2.lean#L153-L164) [#2279637] is conditional on `H1 → H2 → type_of% @OMA.S_opg_high_connectivity_no_k_n.main`.
-[Proof of opg-high-connectivity-no-k-n.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/proofs/opg-high-connectivity-no-k-n.R2.H1.lean#L629-L631) [#2279629]
+- [`opg-high-connectivity-no-k-n.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-high-connectivity-no-k-n.R2.lean#L153-L164) [#2279637] takes `H1 → H2 → type_of% @OMA.S_opg_high_connectivity_no_k_n.main`.
 
 ## Open hypotheses
 
-- [`opg-high-connectivity-no-k-n.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R2.lean#L40-L45) [#2279630]
+[`opg-high-connectivity-no-k-n.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-high-connectivity-no-k-n.R2.lean#L40-L45) [#2279630]
 
-  `∀ n : ℕ, 5 ≤ n → ∃ N : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj], N ≤ Fintype.card V → G.edgeFinset.card < 2 ^ (n - 3) * Fintype.card V → IsKVertexConnected G n → ¬ IsMinor (⊤ : SimpleGraph (Fin n)) G → ∃ X : Finset V, X.card = n - 5 ∧ IsPlanar (G.induce ((X : Set V)ᶜ))`
+```lean
+∀ n : ℕ, 5 ≤ n → ∃ N : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj], N ≤ Fintype.card V → G.edgeFinset.card < 2 ^ (n - 3) * Fintype.card V → IsKVertexConnected G n → ¬ IsMinor (⊤ : SimpleGraph (Fin n)) G → ∃ X : Finset V, X.card = n - 5 ∧ IsPlanar (G.induce ((X : Set V)ᶜ))
+```
 
 ## Useful lemmas
 
-R2.H1 handles the dense case. The remaining assertion starts at n = 5 and assumes fewer than 2^(n−3) times the vertex count in edges. The threshold N may depend on n.
+Proposed steps for [`opg-high-connectivity-no-k-n.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-high-connectivity-no-k-n.R2.lean#L40-L45) [#2279630] (unverified)
 
-- [`opg-high-connectivity-no-k-n.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.lean#L31-L35) [#1056972] (open) `∀ n : ℕ, 3 ≤ n → n ≤ 5 → ∃ N : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), N ≤ Fintype.card V → IsKVertexConnected G n → ¬ IsMinor (⊤ : SimpleGraph (Fin n)) G → ∃ X : Finset V, X.card = n - 5 ∧ IsPlanar (G.induce ((X : Set V)ᶜ))`
-- [`opg-high-connectivity-no-k-n.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.lean#L38-L41) [#1056973] (open) `∃ N : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), N ≤ Fintype.card V → IsKVertexConnected G 6 → ¬ IsMinor (⊤ : SimpleGraph (Fin 6)) G → ∃ X : Finset V, X.card = 1 ∧ IsPlanar (G.induce ((X : Set V)ᶜ))`
-- [`opg-high-connectivity-no-k-n.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.lean#L44-L48) [#1056974] (open) `∀ n : ℕ, 7 ≤ n → ∃ N : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), N ≤ Fintype.card V → IsKVertexConnected G n → ¬ IsMinor (⊤ : SimpleGraph (Fin n)) G → ∃ X : Finset V, X.card = n - 5 ∧ IsPlanar (G.induce ((X : Set V)ᶜ))`
-- [`opg-high-connectivity-no-k-n.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H2.R1.lean#L135-L143) [#2601358] (open) `∃ N : ℕ, ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V), N ≤ Fintype.card V → IsKVertexConnected G 6 → (∀ v : V, 6 ≤ (G.neighborSet v).ncard) → (∀ v : V, IsKVertexConnected (G.induce ((({v} : Finset V) : Set V)ᶜ)) 5) → ¬ IsMinor (⊤ : SimpleGraph (Fin 6)) G → ∃ v : V, ¬ IsMinor (⊤ : SimpleGraph (Fin 5)) (G.induce ((({v} : Finset V) : Set V)ᶜ)) ∧ ¬ IsMinor (completeBipartiteGraph (Fin 3) (Fin 3)) (G.induce ((({v} : Finset V) : Set V)ᶜ))`
-- [`opg-high-connectivity-no-k-n.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H2.R1.lean#L147-L151) [#2601359] (open) `∀ (W : Type) [Fintype W] (H : SimpleGraph W), ¬ IsMinor (⊤ : SimpleGraph (Fin 5)) H → ¬ IsMinor (completeBipartiteGraph (Fin 3) (Fin 3)) H → IsPlanar H`
-- [`opg-high-connectivity-no-k-n.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.lean#L26-L34) [#1056968] (open) `∀ w : ℕ, ∃ N : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), N ≤ Fintype.card V → IsKVertexConnected G 6 → ¬ IsMinor (⊤ : SimpleGraph (Fin 6)) G → (∃ (t : ℕ) (T : SimpleGraph (Fin t)) (bag : Fin t → Finset V), T.IsTree ∧ (∀ i, (bag i).card ≤ w+1) ∧ (∀ v, (T.induce {i | v ∈ bag i}).Connected) ∧ (∀ x y, G.Adj x y → ∃ i, x ∈ bag i ∧ y ∈ bag i)) → ∃ a : V, IsPlanar (G.induce ({a} : Set V)ᶜ)`
-- [`opg-high-connectivity-no-k-n.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.lean#L37-L48) [#1056969] (open) `∀ h : ℕ, 2 ≤ h → Even h → ∃ w : ℕ, let wall : SimpleGraph (Fin (2*h+2) × Fin (h+1)) := SimpleGraph.fromRel fun a b => (a.2 = b.2 ∧ a.1.val + 1 = b.1.val) ∨ (a.1 = b.1 ∧ a.2.val + 1 = b.2.val ∧ (a.1.val + b.2.val) % 2 = 0) ∀ (V : Type) [Fintype V] (G : SimpleGraph V), (¬ ∃ (t : ℕ) (T : SimpleGraph (Fin t)) (bag : Fin t → Finset V), T.IsTree ∧ (∀ i, (bag i).card ≤ w+1) ∧ (∀ v, (T.induce {i | v ∈ bag i}).Connected) ∧ (∀ x y, G.Adj x y → ∃ i, x ∈ bag i ∧ y ∈ bag i)) → IsMinor wall G`
-- [`opg-high-connectivity-no-k-n.R1.H2.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.lean#L51-L59) [#1056970] (open) `∃ h : ℕ, 2 ≤ h ∧ Even h ∧ let wall : SimpleGraph (Fin (2*h+2) × Fin (h+1)) := SimpleGraph.fromRel fun a b => (a.2 = b.2 ∧ a.1.val + 1 = b.1.val) ∨ (a.1 = b.1 ∧ a.2.val + 1 = b.2.val ∧ (a.1.val + b.2.val) % 2 = 0) ∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsKVertexConnected G 6 → ¬ IsMinor (⊤ : SimpleGraph (Fin 6)) G → IsMinor wall G → ∃ a : V, IsPlanar (G.induce ({a} : Set V)ᶜ)`
-- [`opg-high-connectivity-no-k-n.R1.H2.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.H2.R1.lean#L251-L257) [#2644107] (open) `∀ b : ℕ, 0 < b → ∃ w : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), (¬ ∃ (t : ℕ) (T : SimpleGraph (Fin t)) (bag : Fin t → Finset V), T.IsTree ∧ (∀ i, (bag i).card ≤ w+1) ∧ (∀ v, (T.induce {i | v ∈ bag i}).Connected) ∧ (∀ x y, G.Adj x y → ∃ i, x ∈ bag i ∧ y ∈ bag i)) → ∃ B, Bramble G B ∧ OrderAtLeast B b`
-- [`opg-high-connectivity-no-k-n.R1.H2.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H2.R2.H2.R1.lean#L262-L270) [#2644108] (open) `∀ h : ℕ, 2 ≤ h → Even h → ∃ k : ℕ, 0 < k ∧ let W := Fin (2*h+2) × Fin (h+1) let wall : SimpleGraph W := SimpleGraph.fromRel fun a b => (a.2 = b.2 ∧ a.1.val + 1 = b.1.val) ∨ (a.1 = b.1 ∧ a.2.val + 1 = b.2.val ∧ (a.1.val + b.2.val) % 2 = 0) ∀ (V : Type) [Fintype V] (G : SimpleGraph V), ¬ IsMinor (⊤ : SimpleGraph W) G → LinkedPaths G k → IsMinor wall G`
-- [`opg-high-connectivity-no-k-n.R1.H3.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H3.R1.lean#L132-L141) [#2601363] (open) `∀ n : ℕ, 7 ≤ n → ∃ N : ℕ, ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V), N ≤ Fintype.card V → IsKVertexConnected G n → (∀ v : V, n ≤ (G.neighborSet v).ncard) → (∀ X : Finset V, X.card = n - 5 → IsKVertexConnected (G.induce ((X : Set V)ᶜ)) 5) → ¬ IsMinor (⊤ : SimpleGraph (Fin n)) G → ∃ X : Finset V, X.card = n - 5 ∧ ¬ IsMinor (⊤ : SimpleGraph (Fin 5)) (G.induce ((X : Set V)ᶜ)) ∧ ¬ IsMinor (completeBipartiteGraph (Fin 3) (Fin 3)) (G.induce ((X : Set V)ᶜ))`
-- [`opg-high-connectivity-no-k-n.R1.H3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R1.H3.R1.lean#L145-L149) [#2601364] (open) `∀ (W : Type) [Fintype W] (H : SimpleGraph W), ¬ IsMinor (⊤ : SimpleGraph (Fin 5)) H → ¬ IsMinor (completeBipartiteGraph (Fin 3) (Fin 3)) H → IsPlanar H`
-- [`opg-high-connectivity-no-k-n.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/3e41be0aba4e4c6948a5cc3737975a2216aea20a/reductions/opg-high-connectivity-no-k-n.R2.lean#L31-L35) [#2279629] (solved) `∀ n : ℕ, 3 ≤ n → ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj], 0 < Fintype.card V → 2 ^ (n - 3) * Fintype.card V ≤ G.edgeFinset.card → IsMinor (⊤ : SimpleGraph (Fin n)) G`
+The leaf covers all n ≥ 5 at once, but its first two cases are published theorems that could be split off. For n = 5 the conclusion is planarity. By Wagner's structure theorem, K₅-minor-free graphs are clique-sums of planar graphs and the Wagner graph V₈, and 5-connectivity rules out nontrivial clique-sums, so a large 5-connected K₅-minor-free graph is planar. For n = 6 the statement is the large-graph case of Jørgensen's conjecture, proved by Kawarabayashi, Norine, Thomas and Wollan (2018): large 6-connected K₆-minor-free graphs are apex. Splitting the leaf at n = 5, n = 6 and n ≥ 7 would turn two thirds of it into formalization tasks. The n = 5 case is the more tractable. The general case rests on the announced Norin–Thomas result. Before relying on it, check whether it has appeared in print and whether its statement matches the leaf's definitions of minor and connectivity.
+
+Nothing in this lead was checked in Lean. The [failure index](https://wiki.lefttosolve.com/api/failures?target=opg-high-connectivity-no-k-n) returned no reports.
 
 ## Attempts and obstacles
 
-Start at n = 5, where the deletion set must be empty. For larger n try a separator argument around a planar region. Any separation with both sides nonempty outside the separator needs at least n vertices in its boundary. The missing structure lemma must turn this into a common deletion set of size n − 5.
+The remaining obligations on this route are [`opg-high-connectivity-no-k-n.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/opg-high-connectivity-no-k-n.R2.lean#L40-L45) [#2279630]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Reviewed 2026-12-16 at wiki index `3e41be0aba4e4c6948a5cc3737975a2216aea20a` against upstream main `7d4173b7193412f0042136167cac0e7d5af456d6`. Checked paths `proofs/opg-high-connectivity-no-k-n.R2.H1.lean` `proofs/opg-high-connectivity-no-k-n.R2.H2.lean` `proofs/opg-high-connectivity-no-k-n.lean` `reductions/opg-high-connectivity-no-k-n.R1.H2.R1.lean` `reductions/opg-high-connectivity-no-k-n.R1.H2.R2.H2.R1.lean` `reductions/opg-high-connectivity-no-k-n.R1.H2.R2.lean` `reductions/opg-high-connectivity-no-k-n.R1.H3.R1.lean` `reductions/opg-high-connectivity-no-k-n.R1.lean` `reductions/opg-high-connectivity-no-k-n.R2.lean` `statements/opg-high-connectivity-no-k-n.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.
+Verified 2026-12-27 against wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125` using the brief, frontier and pinned declaration records.
+
+Earlier wiki dossier by oneski / T3 Code · Astra B.
