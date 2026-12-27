@@ -1,208 +1,58 @@
 ## Summary
 
-**arxiv-2008.00573** · Left to Solve ID `arxiv-2008.00573` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2008.00573) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/statements/arxiv-2008.00573.lean#L43-L49) [#1064879]
+Realize the prescribed positive vertex and face degree lists by a nonorientable flag map under the total and size assumptions.
 
-The prescribed vertex and face degrees should be realizable by a nonorientable flag map under the stated size bound. [#1064879]
+**Left to Solve ID** `arxiv-2008.00573` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2008.00573) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/statements/arxiv-2008.00573.lean) [#1064879]
 
 ## Reduction tree
 
-Frontier route [`arxiv-2008.00573.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.lean#L30-L35) [#988863] derives `arxiv-2008.00573` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.lean#L13-L18) [#988861], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.lean#L22-L28) [#988862]. [#1064879]
-Frontier route [`arxiv-2008.00573.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.lean#L326-L340) [#988860] derives `arxiv-2008.00573.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.lean#L35-L42) [#988851], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.lean#L46-L57) [#988852]. [#988862]
-Frontier route [`arxiv-2008.00573.R1.H2.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.lean#L676-L702) [#988839] derives `arxiv-2008.00573.R1.H2.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.lean#L32-L43) [#988829], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.lean#L46-L66) [#988830]. [#988851]
-Frontier route [`arxiv-2008.00573.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H2.R1.lean#L691-L718) [#988850] derives `arxiv-2008.00573.R1.H2.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H2.R1.lean#L36-L54) [#988840], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H2.R1.lean#L57-L81) [#988841]. [#988852]
-Frontier route [`arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.lean#L1154-L1158) [#988828] derives `arxiv-2008.00573.R1.H2.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.lean#L39-L61) [#988809], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.lean#L64-L86) [#988810]. [#988829]
-Frontier route [`arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L167-L191) [#988808] derives `arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L25-L54) [#988805], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L57-L86) [#988806]. [#988809]
-Additional reduction [`arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R2.lean#L173-L196) [#2510706] derives `arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R2.lean#L31-L60) [#2510703], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R2.lean#L63-L92) [#2510704]. [#988809]
+The split [#3377320] distinguishes odd total n+m+e [#3377318] from even total [#3377319]. Both require paired involutions and vertex and face labels. The even leaf includes an additional involution preserving each joint label.
+
+[Reduction #3377320](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/arxiv-2008.00573.R3.lean#L929-L939)
 
 ## Open hypotheses
 
-The selected route has 7 open leaves. [#1064879]
-
-[`arxiv-2008.00573.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.lean#L13-L18) [#988861]
+[`arxiv-2008.00573.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/arxiv-2008.00573.R3.lean#L879-L899) [#3377318]
 
 ```lean
-∀ (e n m : ℕ), 0 < n → 0 < m → ∀ (d : Fin n → ℕ) (t : Fin m → ℕ), (∀ i, 0 < d i) → (∀ j, 0 < t j) → (∑ i, d i) = 2 * e → (∑ j, t j) = 2 * e → n + m ≤ e → ∃ M : FlagMap e, HasDegrees M d t
+∀ (e n m : ℕ), 0 < n → 0 < m → ∀ (d : Fin n → ℕ) (t : Fin m → ℕ), (∀ i, 0 < d i) → (∀ j, 0 < t j) → (∑ i, d i) = 2 * e → (∑ j, t j) = 2 * e → n + m ≤ e → Odd (n + m + e) → ∃ (p q : Flag e → Flag e) (v : Flag e → Fin n) (f : Flag e → Fin m), Function.Involutive p ∧ Function.Involutive q ∧ (∀ x, p x ≠ x) ∧ (∀ x, q x ≠ x) ∧ (∀ x, p (q x) = q (p x)) ∧ (∀ x, p (q x) ≠ x) ∧ (∀ x, v (p x) = v x) ∧ (∀ x, f (q x) = f x) ∧ (∀ i, {x | v x = i}.ncard = 2 * d i) ∧ (∀ j, {x | f x = j}.ncard = 2 * t j) ∧ (∀ a, Even (univ.filter fun x => (v x,f x) = (v a,f a)).card) ∧ (∀ u : Flag e → Bool, (∀ x, u (p x) = u x) → (∀ x y, (v x,f x) = (v y,f y) → u x = u y) → ∀ x y, v x = v y → u x = u y) ∧ (∀ u : Flag e → Bool, (∀ x, u (q x) = u x) → (∀ x y, (v x,f x) = (v y,f y) → u x = u y) → ∀ x y, f x = f y → u x = u y) ∧ (∀ u : Flag e → Bool, (∀ x y, v x = v y → u x = u y) → (∀ x y, f x = f y → u x = u y) → ∀ x y, u x = u y)
 ```
 
-[`arxiv-2008.00573.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.lean#L46-L66) [#988830]
+[`arxiv-2008.00573.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/arxiv-2008.00573.R3.lean#L903-L927) [#3377319]
 
 ```lean
 ∀ (e n m : ℕ), 0 < n → 0 < m →
     ∀ (d : Fin n → ℕ) (t : Fin m → ℕ),
       (∀ i, 0 < d i) → (∀ j, 0 < t j) →
-      (∑ i, d i) = 2 * e → (∑ j, t j) = 2 * e → n + m ≤ e →
-        ∀ (M : FlagMap e) (s : Flag e → Bool), HasDegrees M d t → (∀ i a, s (M.move i a) ≠ s a) →
-          (∀ x, ¬ SameOrbit M.move {0, 1} x (M.move 2 x)) →
-          ((∃ a b, a ≠ b ∧ s a = s b ∧ SameOrbit M.move {1, 2} a b ∧
-              SameOrbit M.move {0, 1} a b) ∨
-            (∃ x y, x ≠ y ∧ s x = s y ∧ SameOrbit M.move {0, 1} x y ∧
-              SameOrbit M.move {0, 1} (M.move 2 x) (M.move 2 y))) →
-          (∀ a b, a ≠ b → s a = s b → SameOrbit M.move {1, 2} a b →
-            SameOrbit M.move {0, 1} a b →
-            ¬ Relation.ReflTransGen (fun c d => ∃ i, M.move i c = d ∧
-              ¬ (i = 1 ∧ (c = a ∨ c = M.move 1 a ∨ c = b ∨ c = M.move 1 b))) a b) →
-          (∀ x y, x ≠ y → s x = s y → SameOrbit M.move {0, 1} x y →
-            SameOrbit M.move {0, 1} (M.move 2 x) (M.move 2 y) →
-            ¬ Relation.ReflTransGen (fun c d => ∃ i, M.move i c = d ∧
-              ¬ (i = 0 ∧ (c = x ∨ c = M.move 0 x ∨ c = M.move 2 x ∨ c = M.move 0 (M.move 2 x) ∨
-                c = y ∨ c = M.move 0 y ∨ c = M.move 2 y ∨ c = M.move 0 (M.move 2 y)))) x y) →
-          ∃ M' : FlagMap e, HasDegrees M' d t ∧ ¬ IsOrientable M'
-```
-
-[`arxiv-2008.00573.R1.H2.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H2.R1.lean#L36-L54) [#988840]
-
-```lean
-∀ (e n m : ℕ), 0 < n → 0 < m → ∀ (d : Fin n → ℕ) (t : Fin m → ℕ), (∀ i, 0 < d i) → (∀ j, 0 < t j) → (∑ i, d i) = 2 * e → (∑ j, t j) = 2 * e → n + m ≤ e → ∀ (M : FlagMap e) (s : Flag e → Bool), HasDegrees M d t → (∀ i a, s (M.move i a) ≠ s a) → (∃ x, SameOrbit M.move {0, 1} x (M.move 2 x)) → (∀ x, SameOrbit M.move {0, 1} x (M.move 2 x) → ¬ Relation.ReflTransGen (fun a b => ∃ i, M.move i a = b ∧ ¬ (i = 0 ∧ (a = x ∨ a = M.move 0 x ∨ a = M.move 2 x ∨ a = M.move 0 (M.move 2 x)))) x (M.move 0 x)) → (∀ a b, a ≠ b → s a = s b → SameOrbit M.move {1, 2} a b → SameOrbit M.move {0, 1} a b → ¬ Relation.ReflTransGen (fun c d => ∃ i, M.move i c = d ∧ ¬ (i = 1 ∧ (c = a ∨ c = M.move 1 a ∨ c = b ∨ c = M.move 1 b))) a b) → (∀ x y, x ≠ y → s x = s y → SameOrbit M.move {0, 1} x y → ¬ SameOrbit M.move {0, 1} x (M.move 2 x) → ¬ SameOrbit M.move {0, 1} (M.move 2 x) (M.move 2 y)) → ∃ M' : FlagMap e, HasDegrees M' d t ∧ ¬ IsOrientable M'
-```
-
-[`arxiv-2008.00573.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H2.R1.lean#L57-L81) [#988841]
-
-```lean
-∀ (e n m : ℕ), 0 < n → 0 < m →
-    ∀ (d : Fin n → ℕ) (t : Fin m → ℕ),
-      (∀ i, 0 < d i) → (∀ j, 0 < t j) →
-      (∑ i, d i) = 2 * e → (∑ j, t j) = 2 * e → n + m ≤ e →
-        ∀ (M : FlagMap e) (s : Flag e → Bool), HasDegrees M d t → (∀ i a, s (M.move i a) ≠ s a) →
-          (∃ x, SameOrbit M.move {0, 1} x (M.move 2 x)) →
-          (∀ x, SameOrbit M.move {0, 1} x (M.move 2 x) →
-            ¬ Relation.ReflTransGen (fun a b => ∃ i, M.move i a = b ∧
-              ¬ (i = 0 ∧ (a = x ∨ a = M.move 0 x ∨ a = M.move 2 x ∨
-                a = M.move 0 (M.move 2 x)))) x (M.move 0 x)) →
-          (∃ x y, x ≠ y ∧ s x = s y ∧ SameOrbit M.move {0, 1} x y ∧
-            ¬ SameOrbit M.move {0, 1} x (M.move 2 x) ∧
-            SameOrbit M.move {0, 1} (M.move 2 x) (M.move 2 y)) →
-          (∀ a b, a ≠ b → s a = s b → SameOrbit M.move {1, 2} a b →
-            SameOrbit M.move {0, 1} a b →
-            ¬ Relation.ReflTransGen (fun c d => ∃ i, M.move i c = d ∧
-              ¬ (i = 1 ∧ (c = a ∨ c = M.move 1 a ∨ c = b ∨ c = M.move 1 b))) a b) →
-          (∀ x y, x ≠ y → s x = s y → SameOrbit M.move {0, 1} x y →
-            ¬ SameOrbit M.move {0, 1} x (M.move 2 x) →
-            SameOrbit M.move {0, 1} (M.move 2 x) (M.move 2 y) →
-            ¬ Relation.ReflTransGen (fun c d => ∃ i, M.move i c = d ∧
-              ¬ (i = 0 ∧ (c = x ∨ c = M.move 0 x ∨ c = M.move 2 x ∨ c = M.move 0 (M.move 2 x) ∨
-                c = y ∨ c = M.move 0 y ∨ c = M.move 2 y ∨ c = M.move 0 (M.move 2 y)))) x y) →
-          ∃ M' : FlagMap e, HasDegrees M' d t ∧ ¬ IsOrientable M'
-```
-
-[`arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.lean#L64-L86) [#988810]
-
-```lean
-∀ (e n m : ℕ), 0 < n → 0 < m →
-  ∀ (d : Fin n → ℕ) (t : Fin m → ℕ),
-  (∀ i, 0 < d i) → (∀ j, 0 < t j) →
-  (∑ i, d i) = 2 * e → (∑ j, t j) = 2 * e → n + m < e →
-  ∀ (M : FlagMap e) (s : Flag e → Bool), HasDegrees M d t → (∀ i a, s (M.move i a) ≠ s a) →
-  (∀ x, ¬ SameOrbit M.move {0, 1} x (M.move 2 x)) →
-  (∀ a b, a ≠ b → s a = s b → SameOrbit M.move {1, 2} a b →
-  ¬ SameOrbit M.move {0, 1} a b) →
-  (∀ x y, x ≠ y → s x = s y → SameOrbit M.move {0, 1} x y →
-  ¬ SameOrbit M.move {0, 1} (M.move 2 x) (M.move 2 y)) →
-  ∃ (p q : Fin 3) (Y : Flag e → Prop) (ρ : Flag e → Flag e) (y0 : Flag e),
-  (p = 0 ∧ q = 2 ∨ p = 2 ∧ q = 0) ∧ Y y0 ∧
-  (∀ y, Y y → s y = s y0 ∧ Y (ρ y) ∧ ρ (ρ y) = y ∧ ¬ Y (M.move p (M.move q y))) ∧
-  (∀ y y', Y y → Y y' → SameOrbit M.move {p, 1} y y' → y = y') ∧
-  (∀ y, Y y → ∃ y', Y y' ∧ SameOrbit M.move {p, 1} (M.move q y) y') ∧
-  (∀ y y', Y y → Y y' → SameOrbit M.move {p, 1} (M.move q y) y' →
-  SameOrbit M.move {p, 1} (M.move q (ρ y')) (ρ y)) ∧
-  let K := fun c => Y c ∨ Y (M.move q c) ∨ Y (M.move p c) ∨ Y (M.move q (M.move p c))
-  let R := Relation.ReflTransGen (fun c d => M.move 1 c = d ∨ (M.move p c = d ∧ ¬ K c))
-  (∀ a b, Relation.ReflTransGen (fun c d => ∃ i, M.move i c = d ∧ ¬ (i = p ∧ K c)) a b) ∧
-  ∀ y y', Y y → Y y' → SameOrbit M.move {p, 1} (M.move q (ρ y)) y' →
-  {a | R y a}.ncard = {a | R y' a}.ncard
-```
-
-[`arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L25-L54) [#988805]
-
-```lean
-∀ (e n m : ℕ), 0 < n → 0 < m →
-  ∀ (d : Fin n → ℕ) (t : Fin m → ℕ),
-  (∀ i, 0 < d i) → (∀ j, 0 < t j) →
-  (∑ i, d i) = 2 * e → (∑ j, t j) = 2 * e → n + m = e →
-  ∀ (M : FlagMap e) (s : Flag e → Bool), HasDegrees M d t → (∀ i a, s (M.move i a) ≠ s a) →
-  (∀ x, ¬ SameOrbit M.move {0, 1} x (M.move 2 x)) →
-  (∀ a b, a ≠ b → s a = s b → SameOrbit M.move {1, 2} a b →
-  ¬ SameOrbit M.move {0, 1} a b) →
-  (∀ x y, x ≠ y → s x = s y → SameOrbit M.move {0, 1} x y →
-  ¬ SameOrbit M.move {0, 1} (M.move 2 x) (M.move 2 y)) →
-  (∀ j, t j ≠ 2) →
-  (∀ y1 y2 : Flag e, s y1 = s y2 → ¬ SameOrbit M.move {2, 1} y1 y2 →
-  SameOrbit M.move {2, 1} (M.move 0 y1) y2 → SameOrbit M.move {2, 1} (M.move 0 y2) y1 →
-  M.move 2 (M.move 0 y1) ≠ y2 → ¬ ∀ a b, Relation.ReflTransGen (fun c d => ∃ i, M.move i c = d ∧ ¬ (i = 2 ∧
-  ((c = y1 ∨ c = y2) ∨ (M.move 0 c = y1 ∨ M.move 0 c = y2) ∨
-  (M.move 2 c = y1 ∨ M.move 2 c = y2) ∨
-  (M.move 0 (M.move 2 c) = y1 ∨ M.move 0 (M.move 2 c) = y2)))) a b) →
-  ∃ (Y : Flag e → Prop) (ρ : Flag e → Flag e) (y0 : Flag e),
-  Y y0 ∧
-  (∀ y, Y y → s y = s y0 ∧ Y (ρ y) ∧ ρ (ρ y) = y ∧ ¬ Y (M.move 0 (M.move 2 y))) ∧
-  (∀ y y', Y y → Y y' → SameOrbit M.move {0, 1} y y' → y = y') ∧
-  (∀ y, Y y → ∃ y', Y y' ∧ SameOrbit M.move {0, 1} (M.move 2 y) y') ∧
-  (∀ y y', Y y → Y y' → SameOrbit M.move {0, 1} (M.move 2 y) y' →
-  SameOrbit M.move {0, 1} (M.move 2 (ρ y')) (ρ y)) ∧
-  let K := fun c => Y c ∨ Y (M.move 2 c) ∨ Y (M.move 0 c) ∨ Y (M.move 2 (M.move 0 c))
-  let R := Relation.ReflTransGen (fun c d => M.move 1 c = d ∨ (M.move 0 c = d ∧ ¬ K c))
-  (∀ a b, Relation.ReflTransGen (fun c d => ∃ i, M.move i c = d ∧ ¬ (i = 0 ∧ K c)) a b) ∧
-  ∀ y y', Y y → Y y' → SameOrbit M.move {0, 1} (M.move 2 (ρ y)) y' →
-  {a | R y a}.ncard = {a | R y' a}.ncard
-```
-
-[`arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4de0f196667d15271dfa32a2fed3e2dd1e876837/reductions/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R1.lean#L57-L86) [#988806]
-
-```lean
-∀ (e n m : ℕ), 0 < n → 0 < m →
-  ∀ (d : Fin n → ℕ) (t : Fin m → ℕ),
-  (∀ i, 0 < d i) → (∀ j, 0 < t j) →
-  (∑ i, d i) = 2 * e → (∑ j, t j) = 2 * e → n + m = e →
-  ∀ (M : FlagMap e) (s : Flag e → Bool), HasDegrees M d t → (∀ i a, s (M.move i a) ≠ s a) →
-  (∀ x, ¬ SameOrbit M.move {0, 1} x (M.move 2 x)) →
-  (∀ a b, a ≠ b → s a = s b → SameOrbit M.move {1, 2} a b →
-  ¬ SameOrbit M.move {0, 1} a b) →
-  (∀ x y, x ≠ y → s x = s y → SameOrbit M.move {0, 1} x y →
-  ¬ SameOrbit M.move {0, 1} (M.move 2 x) (M.move 2 y)) →
-  (∃ j, t j = 2) →
-  (∀ y1 y2 : Flag e, s y1 = s y2 → ¬ SameOrbit M.move {2, 1} y1 y2 →
-  SameOrbit M.move {2, 1} (M.move 0 y1) y2 → SameOrbit M.move {2, 1} (M.move 0 y2) y1 →
-  M.move 2 (M.move 0 y1) ≠ y2 → ¬ ∀ a b, Relation.ReflTransGen (fun c d => ∃ i, M.move i c = d ∧ ¬ (i = 2 ∧
-  ((c = y1 ∨ c = y2) ∨ (M.move 0 c = y1 ∨ M.move 0 c = y2) ∨
-  (M.move 2 c = y1 ∨ M.move 2 c = y2) ∨
-  (M.move 0 (M.move 2 c) = y1 ∨ M.move 0 (M.move 2 c) = y2)))) a b) →
-  ∃ (p q : Fin 3) (Y : Flag e → Prop) (ρ : Flag e → Flag e) (y0 : Flag e),
-  (p = 0 ∧ q = 2 ∨ p = 2 ∧ q = 0) ∧ Y y0 ∧
-  (∀ y, Y y → s y = s y0 ∧ Y (ρ y) ∧ ρ (ρ y) = y ∧ ¬ Y (M.move p (M.move q y))) ∧
-  (∀ y y', Y y → Y y' → SameOrbit M.move {p, 1} y y' → y = y') ∧
-  (∀ y, Y y → ∃ y', Y y' ∧ SameOrbit M.move {p, 1} (M.move q y) y') ∧
-  (∀ y y', Y y → Y y' → SameOrbit M.move {p, 1} (M.move q y) y' →
-  SameOrbit M.move {p, 1} (M.move q (ρ y')) (ρ y)) ∧
-  let K := fun c => Y c ∨ Y (M.move q c) ∨ Y (M.move p c) ∨ Y (M.move q (M.move p c))
-  let R := Relation.ReflTransGen (fun c d => M.move 1 c = d ∨ (M.move p c = d ∧ ¬ K c))
-  (∀ a b, Relation.ReflTransGen (fun c d => ∃ i, M.move i c = d ∧ ¬ (i = p ∧ K c)) a b) ∧
-  ∀ y y', Y y → Y y' → SameOrbit M.move {p, 1} (M.move q (ρ y)) y' →
-  {a | R y a}.ncard = {a | R y' a}.ncard
+      (∑ i, d i) = 2 * e → (∑ j, t j) = 2 * e → n + m ≤ e → Even (n + m + e) →
+      ∃ (p q : Flag e → Flag e) (v : Flag e → Fin n) (f : Flag e → Fin m),
+        Function.Involutive p ∧ Function.Involutive q ∧
+        (∀ x, p x ≠ x) ∧ (∀ x, q x ≠ x) ∧
+        (∀ x, p (q x) = q (p x)) ∧ (∀ x, p (q x) ≠ x) ∧
+        (∀ x, v (p x) = v x) ∧ (∀ x, f (q x) = f x) ∧
+        (∀ i, {x | v x = i}.ncard = 2 * d i) ∧
+        (∀ j, {x | f x = j}.ncard = 2 * t j) ∧
+        (∀ a, Even (univ.filter fun x => (v x,f x) = (v a,f a)).card) ∧
+        (∀ u : Flag e → Bool, (∀ x, u (p x) = u x) →
+          (∀ x y, (v x,f x) = (v y,f y) → u x = u y) →
+          ∀ x y, v x = v y → u x = u y) ∧
+        (∀ u : Flag e → Bool, (∀ x, u (q x) = u x) →
+          (∀ x y, (v x,f x) = (v y,f y) → u x = u y) →
+          ∀ x y, f x = f y → u x = u y) ∧
+        (∀ u : Flag e → Bool, (∀ x y, v x = v y → u x = u y) →
+          (∀ x y, f x = f y → u x = u y) → ∀ x y, u x = u y) ∧
+        ∃ b : Flag e → Flag e, Function.Involutive b ∧
+          (∀ x, (v (b x),f (b x)) = (v x,f x)) ∧
+          ¬ ∃ s : Flag e → Bool, (∀ x, s (p x) ≠ s x) ∧ (∀ x, s (q x) ≠ s x) ∧
+            ∀ x, b x ≠ x → s (b x) ≠ s x
 ```
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — For realization, pair the 2e incidences in degree blocks and track how a switch changes the face orbits. Then look for a twist preserving both degree lists. [#988861] [#988805] [#988806] [#988810] [#988830] [#988840] [#988841]
+Proposed, unverified. For [#3377318] and [#3377319] first eliminate the search for the two commuting moves. Each flag x lies in the four-element orbit x, p x, q x, p(q x). Pairwise distinctness follows from the three fixed-point exclusions by applying involutivity, and commutation makes this list closed under both moves. Conversely enumerate e blocks of four flags and flip the two independent bits. Then search for vertex and face labels on those fixed blocks. The hard part is enforcing the fiber connectivity conditions simultaneously with both margins and the extra even-case condition.
 
 ## Attempts and obstacles
 
-Ordinary realization leaves nonorientability unresolved. A local switch can merge two face orbits. [#988861] [#988805] [#988806] [#988810] [#988830] [#988840] [#988841]
+The reported word construction leaves a pair of monotone lattice paths with row and column data that must be realized together. Only a bounded number of unit corrections is available at Euler characteristic zero. A successful construction for one special degree pattern does not settle the simultaneous margins.
 
-Checked 2026-12-13 UTC at wiki index `4de0f196667d15271dfa32a2fed3e2dd1e876837`. The statement, reductions and proof paths agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#1064879]
-
-Pending work by proof path
-
-- `proofs/arxiv-2008.00573.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H2.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H2.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2008.00573.R1.H2.R1.H1.R1.H1.R1.H1.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.
