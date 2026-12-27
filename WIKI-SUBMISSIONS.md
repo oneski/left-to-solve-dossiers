@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,584 accepted directly · 2,547 imported · 62,131 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,585 accepted directly · 2,547 imported · 62,132 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4657,6 +4657,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`barely-lonely-runners-sum-triple`](dossiers/barely-lonely-runners-sum-triple.md) | Accepted | 2026-12-25T23:39:12.440Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/barely-lonely-runners-sum-triple) |
 | [`bb25-2rb0ra`](dossiers/bb25-2rb0ra.md) | Accepted | 2026-12-26T04:26:50.061Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bb25-2rb0ra) |
 | [`bb25-3la1la`](dossiers/bb25-3la1la.md) | Accepted | 2026-12-25T03:14:18.378Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bb25-3la1la) |
+| [`bb25-3rb1lb`](dossiers/bb25-3rb1lb.md) | Accepted | 2026-12-27T07:41:14.278Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bb25-3rb1lb) |
 | [`bb25-4lb1ra`](dossiers/bb25-4lb1ra.md) | Accepted | 2026-12-26T20:08:56.868Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bb25-4lb1ra) |
 | [`bb25-4ra2ra`](dossiers/bb25-4ra2ra.md) | Accepted | 2026-12-26T20:18:20.656Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bb25-4ra2ra) |
 | [`bb25-4ra2rb`](dossiers/bb25-4ra2rb.md) | Accepted | 2026-12-26T17:28:14.297Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bb25-4ra2rb) |
