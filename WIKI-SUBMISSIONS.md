@@ -5618,7 +5618,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Green32.green_32`](dossiers/Green32.green_32.md) | Accepted | 2026-12-08T19:47:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green32.green_32) |
 | [`Green32.green_32.variants.log_regime`](dossiers/Green32.green_32.variants.log_regime.md) | Accepted | 2026-12-18T03:14:39.054Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green32.green_32.variants.log_regime) |
 | [`Green36.green_36`](dossiers/Green36.green_36.md) | Accepted | 2026-12-13T13:21:50.895Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green36.green_36) |
-| [`Green36.green_36.variants.cks05`](dossiers/Green36.green_36.variants.cks05.md) | Accepted | 2026-12-13T05:40:33.547Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green36.green_36.variants.cks05) |
+| [`Green36.green_36.variants.cks05`](dossiers/Green36.green_36.variants.cks05.md) | Accepted | 2026-12-27T11:09:58.684Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green36.green_36.variants.cks05) |
 | [`Green37.green_37_lower_bound`](dossiers/Green37.green_37_lower_bound.md) | Accepted | 2026-12-08T19:47:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green37.green_37_lower_bound) |
 | [`Green39.green_39`](dossiers/Green39.green_39.md) | Accepted | 2026-12-15T17:44:01.743Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green39.green_39) |
 | [`Green40.green_40`](dossiers/Green40.green_40.md) | Accepted | 2026-12-08T19:47:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green40.green_40) |
