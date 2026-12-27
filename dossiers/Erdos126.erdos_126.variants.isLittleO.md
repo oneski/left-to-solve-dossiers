@@ -1,46 +1,47 @@
-# Summary
-
-**Left to Solve ID** `Erdos126.erdos_126.variants.isLittleO` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos126.erdos_126.variants.isLittleO)
-
 ## Summary
 
-The problem seeks a little-o bound for the number of prime factors arising from pairwise sums. [Imported statement](https://wiki.lefttosolve.com/api/brief/Erdos126.erdos_126.variants.isLittleO)
+Distinct prime factors of pairwise sums, little-o form
+
+**Left to Solve ID** `Erdos126.erdos_126.variants.isLittleO`
+
+Erdős Problem 126 concerns the number of distinct prime factors of the product of pairwise sums from a set of integers. This variant asks for the little-o bound `f(n) = o(n / log n)`.
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos126.erdos_126.variants.isLittleO) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos126.erdos_126.variants.isLittleO) · [Erdős Problems 126](https://www.erdosproblems.com/126)
+
+Current route · [`Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2.R1.lean#L16-L24) [#3457830]
 
 ## Reduction tree
 
-The current route uses Erdos126.erdos_126.variants.isLittleO.R1, Erdos126.erdos_126.variants.isLittleO.R1.H2.R1. Its remaining leaves are listed below.
+The following implications compose from the last subgoals back to the root. Each reduction is conditional on its inputs.
 
-[`Erdos126.erdos_126.variants.isLittleO.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R1.lean#L46-L48) [#915076] is conditional on `H1 → H2 → type_of% @Erdos126.erdos_126.variants.isLittleO`.
-[`Erdos126.erdos_126.variants.isLittleO.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.lean#L36-L37) [#915055] is conditional on `H1 → H2 → OMA.R_Erdos126_erdos_126_variants_isLittleO_R1.H2`.
-[`Erdos126.erdos_126.variants.isLittleO.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R2.lean#L340-L389) [#915072] is conditional on `H1 → H2 → OMA.R_Erdos126_erdos_126_variants_isLittleO_R1.H2`.
-[`Erdos126.erdos_126.variants.isLittleO.R2`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R2.lean#L30-L30) [#915079] is conditional on `H1 → H2 → type_of% @Erdos126.erdos_126.variants.isLittleO`.
-[`Erdos126.erdos_126.variants.isLittleO.R3`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R3.lean#L90-L117) [#2662462] is conditional on `H1 → H2 → type_of% @Erdos126.erdos_126.variants.isLittleO`.
-[Proof of Erdos126.erdos_126.variants.isLittleO.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/proofs/Erdos126.erdos_126.variants.isLittleO.R1.H1.lean#L36-L91) [#915074]
-[Proof of Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/proofs/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H1.lean#L11-L27) [#915053]
-[Proof of Erdos126.erdos_126.variants.isLittleO.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/proofs/Erdos126.erdos_126.variants.isLittleO.R2.H1.lean#L6-L19) [#915077]
+- [`Erdos126.erdos_126.variants.isLittleO.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos126.erdos_126.variants.isLittleO.R1.lean#L46-L48) [#915076] takes `H1 → H2 → type_of% @Erdos126.erdos_126.variants.isLittleO`.
+- [`Erdos126.erdos_126.variants.isLittleO.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.lean#L36-L37) [#915055] takes `H1 → H2 → OMA.R_Erdos126_erdos_126_variants_isLittleO_R1.H2`.
+- [`Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2.R1.lean#L26-L109) [#3457831] takes `H1 → H2 → OMA.R_Erdos126_erdos_126_variants_isLittleO_R1_H2_R1.H2`.
 
 ## Open hypotheses
 
-- [`Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.lean#L31-L34) [#915054]
+[`Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2.R1.lean#L16-L24) [#3457830]
 
-  `∀ m : ℕ, 1 ≤ m → ∃ K : ℕ, 1 ≤ K ∧ ∀ k : ℕ, K ≤ k → ∃ A : Finset ℕ, A.card = 2 ^ k ∧ m * k * (∏ p ∈ A.offDiag, (p.1 + p.2)).primeFactors.card ≤ 2 ^ k`
+```lean
+∀ m C : ℕ, 1 ≤ m → 1 ≤ C → ∃ K : ℕ, ∀ k : ℕ, K ≤ k → ∃ B : Finset ℕ, 2 * 2 ^ k ≤ B.card ∧ ∀ T : Finset (ℕ × ℕ × ℕ), (∀ t ∈ T, t.1 ∈ B ∧ t.2.1 ∈ B ∧ t.1 ≠ t.2.1 ∧ Nat.Prime t.2.2 ∧ 2 ^ k / C < t.2.2 ∧ t.2.2 ∣ t.1 + t.2.1) → (∀ s ∈ T, ∀ t ∈ T, s ≠ t → s.1 ≠ t.1 ∧ s.1 ≠ t.2.1 ∧ s.2.1 ≠ t.1 ∧ s.2.1 ≠ t.2.1 ∧ s.2.2 ≠ t.2.2) → 2 * (m * k) * T.card ≤ 2 ^ k
+```
 
 ## Useful lemmas
 
-The accepted bridges pass from a dyadic construction to the asymptotic target and replace real tolerances by reciprocal integers. The remaining leaf asks for 2^k distinct naturals at every sufficiently large k for each fixed multiplier m.
+Proposed steps for [`Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2.R1.lean#L16-L24) [#3457830] (unverified)
 
-- [`Erdos126.erdos_126.variants.isLittleO.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R1.lean#L40-L44) [#915075] (open) `∀ ε : ℝ, 0 < ε → ∀ᶠ k : ℕ in atTop, ∃ A : Finset ℕ, A.card = 2 ^ k ∧ (((∏ p ∈ A.offDiag, (p.1 + p.2)).primeFactors.card : ℕ) : ℝ) ≤ ε * (2 ^ k : ℝ) / (k : ℝ)`
-- [`Erdos126.erdos_126.variants.isLittleO.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R2.lean#L328-L332) [#915070] (open) `∀ gain cutoff : ℕ, 1 ≤ gain → ∃ k ≥ max 2 cutoff, ∃ denominator gap : ℕ, ∃ support pool : Finset ℕ, gain * k * support.card ≤ 2 ^ k ∧ 2 ∈ support ∧ denominator.primeFactors ⊆ support ∧ 0 < gap ∧ gap < denominator ∧ (∀ unit ∈ pool, denominator - gap ≤ 2 * unit ∧ unit < denominator - gap ∧ unit.primeFactors ⊆ support ∧ (unit + gap).primeFactors ⊆ support) ∧ 2 ^ k + ((pool.offDiag.filter (fun pair => pair.1 < pair.2 ∧ ¬ (pair.1 + pair.2 + gap - denominator).primeFactors ⊆ support)).image Prod.snd).card ≤ pool.card + 2`
-- [`Erdos126.erdos_126.variants.isLittleO.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R2.lean#L334-L338) [#915071] (open) `∀ gain : ℕ, 1 ≤ gain → ∃ start : ℕ, ∀ k ≥ start, ∀ members : Finset ℕ, members.card = 2 ^ k → gain * k * (∏ pair ∈ members.offDiag, (pair.1 + pair.2)).primeFactors.card ≤ 2 ^ k → ∃ next ∈ Icc (k + 1) (k + 2), ∃ larger : Finset ℕ, larger.card = 2 ^ next ∧ gain * next * (∏ pair ∈ larger.offDiag, (pair.1 + pair.2)).primeFactors.card ≤ 2 ^ next`
-- [`Erdos126.erdos_126.variants.isLittleO.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R2.lean#L26-L28) [#915078] (open) `∀ f : ℕ → ℕ, Erdos126.IsMaximalAddFactorsCard f → ∀ m : ℕ, 0 < m → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → n ^ (m * f n) ≤ 2 ^ n`
-- [`Erdos126.erdos_126.variants.isLittleO.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R3.lean#L31-L34) [#2662455] (open) `(fun n : ℕ => (((Finset.range (n / (Nat.log 2 n + 1) + 1)).filter Nat.Prime).card : ℝ)) =o[atTop] (fun n : ℕ => (n : ℝ) / Real.log n)`
-- [`Erdos126.erdos_126.variants.isLittleO.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R3.lean#L38-L43) [#2662456] (open) `∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, ∃ A : Finset ℕ, A.card = n ∧ (((A.offDiag.biUnion (fun x => (x.1 + x.2).primeFactors)).filter (fun p => n / (Nat.log 2 n + 1) < p)).card : ℝ) ≤ ε * ((n : ℝ) / Real.log n)`
-- [`Erdos126.erdos_126.variants.isLittleO.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R1.lean#L29-L35) [#915074] (solved) `(∀ ε : ℝ, 0 < ε → ∀ᶠ k : ℕ in atTop, ∃ A : Finset ℕ, A.card = 2 ^ k ∧ (((∏ p ∈ A.offDiag, (p.1 + p.2)).primeFactors.card : ℕ) : ℝ) ≤ ε * (2 ^ k : ℝ) / (k : ℝ)) → ∀ (f : ℕ → ℕ), Erdos126.IsMaximalAddFactorsCard f → (fun n : ℕ => (f n : ℝ)) =o[atTop] (fun n : ℕ => (n : ℝ) / Real.log (n : ℝ))`
-- [`Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.lean#L20-L29) [#915053] (solved) `(∀ m : ℕ, 1 ≤ m → ∃ K : ℕ, 1 ≤ K ∧ ∀ k : ℕ, K ≤ k → ∃ A : Finset ℕ, A.card = 2 ^ k ∧ m * k * (∏ p ∈ A.offDiag, (p.1 + p.2)).primeFactors.card ≤ 2 ^ k) → ( ∀ ε : ℝ, 0 < ε → ∀ᶠ k : ℕ in atTop, ∃ A : Finset ℕ, A.card = 2 ^ k ∧ (((∏ p ∈ A.offDiag, (p.1 + p.2)).primeFactors.card : ℕ) : ℝ) ≤ ε * (2 ^ k : ℝ) / (k : ℝ) )`
-- [`Erdos126.erdos_126.variants.isLittleO.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f899ff2a2c713496237db1a25b6eb33d7c0c75c1/reductions/Erdos126.erdos_126.variants.isLittleO.R2.lean#L19-L23) [#915077] (solved) `(∀ f : ℕ → ℕ, Erdos126.IsMaximalAddFactorsCard f → ∀ m : ℕ, 0 < m → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → n ^ (m * f n) ≤ 2 ^ n) → ∀ (f : ℕ → ℕ), Erdos126.IsMaximalAddFactorsCard f → (fun (n : ℕ) => (f n : ℝ)) =o[atTop] (fun (n : ℕ) => n / Real.log n)`
+The leaf is a combinatorial construction. The pool must be large, but the labelled matchings inside it must stay small.
+
+1. Start from a dyadic interval of length `2^k`. The solved Chebyshev bound already controls the number of large primes in a related range. Use that bound to limit the number of available labels.
+2. A matching labelled by distinct primes can be viewed as a graph whose edges carry distinct prime labels dividing the endpoint sums. Bound the size of such a matching by the number of available large primes.
+3. The parent reduction already converts a small matching bound into the little-o statement. The remaining work is the construction of the pool `B`.
+
+These steps are unverified.
 
 ## Attempts and obstacles
 
-Use symmetry to replace the ordered off-diagonal product by a square without changing its prime support. A construction must bound the union of the prime supports of all pair sums by 2^k/(mk). Small individual supports alone do not suffice.
+The remaining obligations on this route are [`Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2.R1.lean#L16-L24) [#3457830]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Reviewed 2026-12-16 at wiki index `f899ff2a2c713496237db1a25b6eb33d7c0c75c1` against upstream main `1ed7fe81e58fe080957f165af5f471a8c97beefb`. Checked paths `proofs/Erdos126.erdos_126.variants.isLittleO.R1.H1.lean` `proofs/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H1.lean` `proofs/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.H2.lean` `proofs/Erdos126.erdos_126.variants.isLittleO.R2.H1.lean` `proofs/Erdos126.erdos_126.variants.isLittleO.lean` `reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R1.lean` `reductions/Erdos126.erdos_126.variants.isLittleO.R1.H2.R2.lean` `reductions/Erdos126.erdos_126.variants.isLittleO.R1.lean` `reductions/Erdos126.erdos_126.variants.isLittleO.R2.lean` `reductions/Erdos126.erdos_126.variants.isLittleO.R3.lean`. Root and frontier proof paths are absent at both revisions. Listed sources match. Source review only, without a local Lean run.
+Verified 2026-12-27 against wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125` using the brief, frontier and pinned declaration records.
+
+Earlier wiki dossier by oneski / T3 Code · Astra B.
