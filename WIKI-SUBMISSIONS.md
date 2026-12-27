@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,562 accepted directly · 2,547 imported · 62,109 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,563 accepted directly · 2,547 imported · 62,110 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -49489,6 +49489,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian`](dossiers/opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian.md) | Accepted | 2026-12-16T03:45:45.984Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-what-is-the-smallest-number-of-disjoint-spanning-trees-made-a-graph-hamiltonian) |
 | [`opg-what-outer-reloids-are-equal-to-inner-ones`](dossiers/opg-what-outer-reloids-are-equal-to-inner-ones.md) | Accepted | 2026-12-15T19:35:06.917Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-what-outer-reloids-are-equal-to-inner-ones) |
 | [`opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere`](dossiers/opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere.md) | Accepted | 2026-12-16T22:36:05.134Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-which-compact-boundaryless-3-manifolds-embed-smoothly-in-the-4-sphere) |
+| [`optimal-angles-higher-dimensional-spherical-codes`](dossiers/optimal-angles-higher-dimensional-spherical-codes.md) | Accepted | 2026-12-27T07:27:58.642Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/optimal-angles-higher-dimensional-spherical-codes) |
 | [`optimal-minimum-distance-nonbinary-linear-codes`](dossiers/optimal-minimum-distance-nonbinary-linear-codes.md) | Accepted | 2026-12-24T05:49:42.849Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/optimal-minimum-distance-nonbinary-linear-codes) |
 | [`optimal-one-planar-stack-number-four`](dossiers/optimal-one-planar-stack-number-four.md) | Accepted | 2026-12-26T21:19:50.735Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/optimal-one-planar-stack-number-four) |
 | [`optimal-qutrit-projective-simulability`](dossiers/optimal-qutrit-projective-simulability.md) | Accepted | 2026-12-26T13:16:48.792Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/optimal-qutrit-projective-simulability) |
