@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,594 accepted directly · 2,547 imported · 62,141 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,595 accepted directly · 2,547 imported · 62,142 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1045,6 +1045,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos763.erdos_763.variants.montgomery_vaughan`](dossiers/Erdos763.erdos_763.variants.montgomery_vaughan.md) | Accepted | 2026-12-19T13:11:35.904Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos763.erdos_763.variants.montgomery_vaughan) |
 | [`Erdos764.erdos_764.variants.vaughan`](dossiers/Erdos764.erdos_764.variants.vaughan.md) | Accepted | 2026-12-18T03:09:47.181Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos764.erdos_764.variants.vaughan) |
 | [`Erdos766.erdos_766.parts.ii`](dossiers/Erdos766.erdos_766.parts.ii.md) | Accepted | 2026-12-18T04:42:54.985Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos766.erdos_766.parts.ii) |
+| [`Erdos766.erdos_766.variants.minExtremalNumber_estimate`](dossiers/Erdos766.erdos_766.variants.minExtremalNumber_estimate.md) | Accepted | 2026-12-27T07:47:33.708Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos766.erdos_766.variants.minExtremalNumber_estimate) |
 | [`Erdos767.erdos_767.variants.czipszer`](dossiers/Erdos767.erdos_767.variants.czipszer.md) | Accepted | 2026-12-19T13:11:49.776Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos767.erdos_767.variants.czipszer) |
 | [`Erdos767.erdos_767.variants.posa`](dossiers/Erdos767.erdos_767.variants.posa.md) | Accepted | 2026-12-18T01:41:44.317Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos767.erdos_767.variants.posa) |
 | [`Erdos770.Nat.Prime.h_eq_add_one`](dossiers/Erdos770.Nat.Prime.h_eq_add_one.md) | Accepted | 2026-12-18T00:02:28.662Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos770.Nat.Prime.h_eq_add_one) |
