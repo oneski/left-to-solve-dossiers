@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,601 accepted directly · 2,547 imported · 62,148 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,602 accepted directly · 2,547 imported · 62,149 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5798,6 +5798,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`finance-berry-two-armed-bandit`](dossiers/finance-berry-two-armed-bandit.md) | Accepted | 2026-12-27T07:31:28.406Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-berry-two-armed-bandit) |
 | [`finance-budget-feasible-below-three`](dossiers/finance-budget-feasible-below-three.md) | Accepted | 2026-12-26T13:39:01.676Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-budget-feasible-below-three) |
 | [`finance-calibrated-lsv-wellposed`](dossiers/finance-calibrated-lsv-wellposed.md) | Accepted | 2026-12-26T03:13:41.232Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-calibrated-lsv-wellposed) |
+| [`finance-cds-clearing-hardness-point`](dossiers/finance-cds-clearing-hardness-point.md) | Accepted | 2026-12-27T07:52:55.397Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-cds-clearing-hardness-point) |
 | [`finance-cir-optimal-strong-rate`](dossiers/finance-cir-optimal-strong-rate.md) | Accepted | 2026-12-25T02:54:41.934Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-cir-optimal-strong-rate) |
 | [`finance-convex-body-complete-mixability`](dossiers/finance-convex-body-complete-mixability.md) | Accepted | 2026-12-26T14:43:22.009Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-convex-body-complete-mixability) |
 | [`finance-default-contagion-initial-jumps`](dossiers/finance-default-contagion-initial-jumps.md) | Accepted | 2026-12-25T04:50:56.793Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-default-contagion-initial-jumps) |
