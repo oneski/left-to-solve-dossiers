@@ -1,42 +1,29 @@
-# Erdős Problem 267 — generalisation ratio limit to infinity
+## Summary
 
-**Left to Solve ID** `Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity`
+For strictly increasing indices with superlinear growth, prove irrationality of the sum of the reciprocals of the corresponding Fibonacci numbers.
 
-Let $F_1=F_2=1$ and $F_{n+1} = F_n + F_{n-1}$ be the Fibonacci sequence.
-Let $n_1 < n_2 < \dots$ be an infinite sequence with $\frac {n_k}{k} \to \infty$. Must
-$\sum_k \frac 1 {F_{n_k}}$ be irrational?
+**Left to Solve ID** `Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/data/catalog.json)
 
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/267.lean#L47) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity) · [Problem record](https://wiki.lefttosolve.com/api/problem/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity)
+## Reduction tree
 
-## Reduction and accepted work
+The reductions [#929798] and [#3294895] leave [#3294893]. A proposed rational must eventually fall outside one of the specified partial-sum intervals even under the further growth restrictions.
 
-Selected frontier route: `Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1`. Reduction theorems derive their target conditionally; they do not prove the remaining leaf.
+[Reduction #929798](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.lean#L229-L242) · [Reduction #3294895](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.H2.R1.lean#L98-L113)
 
-- [Pinned `Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.lean)
+## Open hypotheses
 
-Supporting solved hypothesis [`OMA.R_Erdos267_erdos_267_variants_generalisation_ratio_limit_to_infinity_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.lean#L28-L30): Badea's theorem, in eventual form: if `n_(k+1) ≥ c n_k` for some `c > 1` and all large `k`,
-then `∑ 1/F_(n_k)` is irrational.
-
-Accepted proof files on this route (their node names identify the discharged hypotheses):
-
-- [`proofs/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.H1.lean)
-- [`proofs/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.H1.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.H1.R1.H1.lean)
-- [`proofs/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.H1.R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.H1.R1.H2.lean)
-
-## Remaining Lean goal
-
-Open leaf **`Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.H2`**: [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.lean#L34-L39) · [declaration record](https://wiki.lefttosolve.com/api/decl/898100).
+[`Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.H2.R1.lean#L17-L24) [#3294893]
 
 ```lean
-Prop := ∀ n : ℕ → ℕ, StrictMono n → Tendsto (fun k => (n (k + 1) / k.succ : ℝ)) atTop atTop → (∀ c : ℝ, 1 < c → ∃ᶠ k in atTop, (n (k + 1) : ℝ) < c * n k) → (∃ C : ℕ, ∀ k, n (k + 1) ≤ 2 * ∑ j ∈ range (k + 1), n j + C) → Irrational (∑' k, 1 / (Nat.fib (n k) : ℝ))
+∀ n : ℕ → ℕ, StrictMono n → Tendsto (fun k => (n (k + 1) / k.succ : ℝ)) atTop atTop → (∀ c : ℝ, 1 < c → ∃ᶠ k in atTop, (n (k + 1) : ℝ) < c * n k) → (∃ C : ℕ, ∀ k, n (k + 1) ≤ (∑ j ∈ range (k + 1), n j) + C) → ∀ r : ℚ, ∃ K : ℕ, 2 ≤ n (K + 1) ∧ let P := ∑ j ∈ range (K + 1), 1 / (Nat.fib (n j) : ℝ) (r : ℝ) < P ∨ P + 3 / Nat.fib (n (K + 1)) < (r : ℝ)
 ```
 
-The frontier marks no ready reuse proof for this leaf. No candidate `OMA.solution` was downloaded or checked with `oma.sh check`.
+## Useful lemmas
 
-## Proof lead
+Proposed, unverified. Let D be the least common multiple of the nonzero Fibonacci denominators through K. In [#3294893] show that D times the partial sum is integral, treating any zero-index term separately by the field convention. If r has denominator b and exceeds that partial sum, its gap is at least 1/(bD). Hence a stage with the next Fibonacci value above 3bD suffices unless equality occurs, in which case the next positive summand crosses r. Try reducing D by common Fibonacci factors at indices with shared divisors. Bounding it by the full product need not work under the cumulative upper bound on indices.
 
-Obtain a denominator/remainder contradiction for rational Fibonacci reciprocal sums. The bounded sum-growth condition controls denominators while the infinitely-often ratio condition must supply a subsequence with a nonzero small remainder. This lead is proposed and unverified; no published theorem is asserted to match the exact goal.
+## Attempts and obstacles
 
-## Verification
+The root and current leaves have no indexed failure reports.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki dossier endpoint reported no dossier and the local destination was absent. The supplied upstream `main` snapshot is `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`; its proofs tree was checked for exact paths `proofs/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.lean`, `proofs/Erdos267.erdos_267.variants.generalisation_ratio_limit_to_infinity.R1.H2.lean`, all absent. Leaf wording and solved statuses come from the problem declaration record; full Lean sources were not downloaded. Batch-20 supplies the selected frontier, so this is snapshot evidence rather than a fresh desk or pending-submission check. No claims, submissions, or Lean compilation were performed.
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.
