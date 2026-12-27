@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,596 accepted directly · 2,547 imported · 62,143 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,597 accepted directly · 2,547 imported · 62,144 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -609,6 +609,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos322.erdos_322`](dossiers/Erdos322.erdos_322.md) | Accepted | 2026-12-18T00:17:51.489Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos322.erdos_322) |
 | [`Erdos323.erdos_323.parts.i`](dossiers/Erdos323.erdos_323.parts.i.md) | Accepted | 2026-12-12T16:54:02.141Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos323.erdos_323.parts.i) |
 | [`Erdos326.erdos_326.variants.eq`](dossiers/Erdos326.erdos_326.variants.eq.md) | Accepted | 2026-12-18T01:40:12.737Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos326.erdos_326.variants.eq) |
+| [`Erdos329.erdos_329`](dossiers/Erdos329.erdos_329.md) | Accepted | 2026-12-27T07:49:34.178Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos329.erdos_329) |
 | [`Erdos329.erdos_329.variants.kruckeberg_1961`](dossiers/Erdos329.erdos_329.variants.kruckeberg_1961.md) | Accepted | 2026-12-20T09:43:11.781Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos329.erdos_329.variants.kruckeberg_1961) |
 | [`Erdos329.erdos_329.variants.lower_bound`](dossiers/Erdos329.erdos_329.variants.lower_bound.md) | Accepted | 2026-12-18T00:21:20.553Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos329.erdos_329.variants.lower_bound) |
 | [`Erdos329.erdos_329.variants.turan_1941`](dossiers/Erdos329.erdos_329.variants.turan_1941.md) | Accepted | 2026-12-18T02:02:25.023Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos329.erdos_329.variants.turan_1941) |
