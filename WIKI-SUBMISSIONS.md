@@ -53338,7 +53338,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mse-922134`](dossiers/mse-922134.md) | Accepted | 2026-12-11T06:57:18.299Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-922134) |
 | [`mse-95119`](dossiers/mse-95119.md) | Accepted | 2026-12-08T21:40:14Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-95119) |
 | [`oeis-a000001`](dossiers/oeis-a000001.md) | Accepted | 2026-12-09T06:23:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a000001) |
-| [`oeis-a000009`](dossiers/oeis-a000009.md) | Accepted | 2026-12-13T08:07:09.355Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a000009) |
+| [`oeis-a000009`](dossiers/oeis-a000009.md) | Accepted | 2026-12-27T09:13:35.903Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a000009) |
 | [`oeis-a000041`](dossiers/oeis-a000041.md) | Accepted | 2026-12-16T19:31:43.603Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a000041) |
 | [`oeis-a000043`](dossiers/oeis-a000043.md) | Accepted | 2026-12-26T22:37:05.797Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a000043) |
 | [`oeis-a000079`](dossiers/oeis-a000079.md) | Accepted | 2026-12-13T08:13:16.901Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a000079) |
