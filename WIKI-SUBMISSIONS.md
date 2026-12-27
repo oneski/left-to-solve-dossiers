@@ -62144,7 +62144,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a293482`](dossiers/oeis-a293482.md) | Accepted | 2026-12-24T08:23:04.630Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a293482) |
 | [`oeis-a304916`](dossiers/oeis-a304916.md) | Accepted | 2026-12-24T08:23:20.028Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a304916) |
 | [`oeis-a365368`](dossiers/oeis-a365368.md) | Accepted | 2026-12-24T08:23:31.097Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a365368) |
-| [`oeis-a393029`](dossiers/oeis-a393029.md) | Accepted | 2026-12-24T08:23:40.618Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a393029) |
+| [`oeis-a393029`](dossiers/oeis-a393029.md) | Accepted | 2026-12-27T11:39:52.455Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a393029) |
 | [`oeis-a397683`](dossiers/oeis-a397683.md) | Accepted | 2026-12-24T08:23:52.830Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a397683) |
 | [`opg-stable-set-meeting-all-longest-directed-paths`](dossiers/opg-stable-set-meeting-all-longest-directed-paths.md) | Accepted | 2026-12-24T08:24:04.604Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-stable-set-meeting-all-longest-directed-paths) |
 | [`wp-uniqueness-conjecture-for-markov-numbers`](dossiers/wp-uniqueness-conjecture-for-markov-numbers.md) | Accepted | 2026-12-27T04:35:04.783Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-uniqueness-conjecture-for-markov-numbers) |
