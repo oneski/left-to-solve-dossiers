@@ -49868,7 +49868,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-rokhlin-s`](dossiers/wp-rokhlin-s.md) | Accepted | 2026-12-15T18:36:45.300Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-rokhlin-s) |
 | [`wp-second-neighborhood-problem`](dossiers/wp-second-neighborhood-problem.md) | Accepted | 2026-12-17T18:32:30.075Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-second-neighborhood-problem) |
 | [`wp-serre-s-conjecture-ii`](dossiers/wp-serre-s-conjecture-ii.md) | Accepted | 2026-12-20T01:11:19.491Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-serre-s-conjecture-ii) |
-| [`wp-sphere-packing`](dossiers/wp-sphere-packing.md) | Accepted | 2026-12-16T18:28:35.815Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-sphere-packing) |
+| [`wp-sphere-packing`](dossiers/wp-sphere-packing.md) | Accepted | 2026-12-27T09:10:11.975Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-sphere-packing) |
 | [`wp-square-packing-in-a-square`](dossiers/wp-square-packing-in-a-square.md) | Accepted | 2026-12-12T18:39:55.490Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-square-packing-in-a-square) |
 | [`wp-strong-papadimitriou-ratajczak-conjecture`](dossiers/wp-strong-papadimitriou-ratajczak-conjecture.md) | Accepted | 2026-12-16T16:39:20.728Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-strong-papadimitriou-ratajczak-conjecture) |
 | [`wp-teschner-s-bondage-number-conjecture`](dossiers/wp-teschner-s-bondage-number-conjecture.md) | Accepted | 2026-12-16T05:57:56.099Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-teschner-s-bondage-number-conjecture) |
