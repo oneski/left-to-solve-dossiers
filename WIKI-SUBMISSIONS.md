@@ -5174,7 +5174,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos218.erdos_218.variants.ge`](dossiers/Erdos218.erdos_218.variants.ge.md) | Accepted | 2026-12-27T01:43:40.435Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos218.erdos_218.variants.ge) |
 | [`Erdos218.erdos_218.variants.infinite_equal_prime_gap`](dossiers/Erdos218.erdos_218.variants.infinite_equal_prime_gap.md) | Accepted | 2026-12-08T19:17:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos218.erdos_218.variants.infinite_equal_prime_gap) |
 | [`Erdos218.erdos_218.variants.le`](dossiers/Erdos218.erdos_218.variants.le.md) | Accepted | 2026-12-13T21:40:46.179Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos218.erdos_218.variants.le) |
-| [`Erdos23.erdos_23`](dossiers/Erdos23.erdos_23.md) | Accepted | 2026-12-13T08:32:55.371Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos23.erdos_23) |
+| [`Erdos23.erdos_23`](dossiers/Erdos23.erdos_23.md) | Accepted | 2026-12-27T10:56:12.046Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos23.erdos_23) |
 | [`Erdos233.erdos_233`](dossiers/Erdos233.erdos_233.md) | Accepted | 2026-12-08T19:17:14Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos233.erdos_233) |
 | [`Erdos234.erdos_234`](dossiers/Erdos234.erdos_234.md) | Accepted | 2026-12-27T00:44:19.492Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos234.erdos_234) |
 | [`Erdos236.erdos_236`](dossiers/Erdos236.erdos_236.md) | Accepted | 2026-12-26T22:40:28.018Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos236.erdos_236) |
