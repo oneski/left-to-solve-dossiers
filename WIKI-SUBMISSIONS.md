@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,183 accepted directly · 2,547 imported · 61,730 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,185 accepted directly · 2,547 imported · 61,732 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1267,6 +1267,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos979.erdos_979`](dossiers/Erdos979.erdos_979.md) | Accepted | 2026-12-12T16:55:41.213Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos979.erdos_979) |
 | [`Erdos979.erdos_979.variants.k2`](dossiers/Erdos979.erdos_979.variants.k2.md) | Accepted | 2026-12-18T02:59:13.395Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos979.erdos_979.variants.k2) |
 | [`Erdos98.erdos_98.variants.upper_bound`](dossiers/Erdos98.erdos_98.variants.upper_bound.md) | Accepted | 2026-12-19T14:04:55.570Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos98.erdos_98.variants.upper_bound) |
+| [`Erdos980.erdos_980`](dossiers/Erdos980.erdos_980.md) | Accepted | 2026-12-27T03:55:44.357Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos980.erdos_980) |
 | [`Erdos982.erdos_982`](dossiers/Erdos982.erdos_982.md) | Accepted | 2026-12-26T23:11:08.698Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos982.erdos_982) |
 | [`Erdos983.erdos_983.variants.upper_bound`](dossiers/Erdos983.erdos_983.variants.upper_bound.md) | Accepted | 2026-12-18T00:37:30.559Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos983.erdos_983.variants.upper_bound) |
 | [`Erdos990.erdos_990.variants.counterexample`](dossiers/Erdos990.erdos_990.variants.counterexample.md) | Accepted | 2026-12-19T13:23:58.923Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos990.erdos_990.variants.counterexample) |
@@ -30304,6 +30305,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-459641`](dossiers/mo-459641.md) | Accepted | 2026-12-16T15:52:40.142Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-459641) |
 | [`mo-459643`](dossiers/mo-459643.md) | Accepted | 2026-12-15T13:50:56.861Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-459643) |
 | [`mo-459645`](dossiers/mo-459645.md) | Accepted | 2026-12-26T04:19:30.712Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-459645) |
+| [`mo-459658`](dossiers/mo-459658.md) | Accepted | 2026-12-27T03:56:28.234Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-459658) |
 | [`mo-459660`](dossiers/mo-459660.md) | Accepted | 2026-12-16T23:27:20.458Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-459660) |
 | [`mo-459687`](dossiers/mo-459687.md) | Accepted | 2026-12-26T01:58:56.249Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-459687) |
 | [`mo-459691`](dossiers/mo-459691.md) | Accepted | 2026-12-26T19:06:46.474Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-459691) |
