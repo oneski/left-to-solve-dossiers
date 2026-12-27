@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,563 accepted directly · 2,547 imported · 62,110 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,564 accepted directly · 2,547 imported · 62,111 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5778,6 +5778,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`fermionic-k-body-purity-slater-maximal`](dossiers/fermionic-k-body-purity-slater-maximal.md) | Accepted | 2026-12-26T20:47:24.536Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/fermionic-k-body-purity-slater-maximal) |
 | [`ferromagnetic-spin-ring-singlet-below-triplet`](dossiers/ferromagnetic-spin-ring-singlet-below-triplet.md) | Accepted | 2026-12-26T20:42:53.539Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ferromagnetic-spin-ring-singlet-below-triplet) |
 | [`fewest-connected-induced-subgraphs-cut-vertices`](dossiers/fewest-connected-induced-subgraphs-cut-vertices.md) | Accepted | 2026-12-26T12:16:05.084Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/fewest-connected-induced-subgraphs-cut-vertices) |
+| [`fewest-points-spherical-8-design-s3`](dossiers/fewest-points-spherical-8-design-s3.md) | Accepted | 2026-12-27T07:28:25.319Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/fewest-points-spherical-8-design-s3) |
 | [`fewest-protons-nonconvex-electron-energies`](dossiers/fewest-protons-nonconvex-electron-energies.md) | Accepted | 2026-12-25T03:21:05.758Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/fewest-protons-nonconvex-electron-energies) |
 | [`finance-adaptive-squared-bessel`](dossiers/finance-adaptive-squared-bessel.md) | Accepted | 2026-12-26T19:00:12.204Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-adaptive-squared-bessel) |
 | [`finance-budget-feasible-below-three`](dossiers/finance-budget-feasible-below-three.md) | Accepted | 2026-12-26T13:39:01.676Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/finance-budget-feasible-below-three) |
