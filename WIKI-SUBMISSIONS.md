@@ -5441,7 +5441,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos733.erdos_733.variants.limit_exists`](dossiers/Erdos733.erdos_733.variants.limit_exists.md) | Accepted | 2026-12-08T19:35:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos733.erdos_733.variants.limit_exists) |
 | [`Erdos743.erdos_743`](dossiers/Erdos743.erdos_743.md) | Accepted | 2026-12-13T05:30:17.084Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos743.erdos_743) |
 | [`Erdos743.erdos_743.variants.almost_linear_degree`](dossiers/Erdos743.erdos_743.variants.almost_linear_degree.md) | Accepted | 2026-12-13T08:43:06.833Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos743.erdos_743.variants.almost_linear_degree) |
-| [`Erdos743.erdos_743.variants.bounded_degree`](dossiers/Erdos743.erdos_743.variants.bounded_degree.md) | Accepted | 2026-12-18T00:37:09.011Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos743.erdos_743.variants.bounded_degree) |
+| [`Erdos743.erdos_743.variants.bounded_degree`](dossiers/Erdos743.erdos_743.variants.bounded_degree.md) | Accepted | 2026-12-27T08:49:40.408Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos743.erdos_743.variants.bounded_degree) |
 | [`Erdos749.erdos_749`](dossiers/Erdos749.erdos_749.md) | Accepted | 2026-12-10T20:48:48.348Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos749.erdos_749) |
 | [`Erdos761.erdos_761.parts.i`](dossiers/Erdos761.erdos_761.parts.i.md) | Accepted | 2026-12-08T19:35:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos761.erdos_761.parts.i) |
 | [`Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn`](dossiers/Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn.md) | Accepted | 2026-12-13T05:30:25.452Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos766.erdos_766.variants.minExtremalNumber_strictMonoOn) |
@@ -36854,7 +36854,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mse-3459480`](dossiers/mse-3459480.md) | Accepted | 2026-12-15T01:30:19.441Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3459480) |
 | [`mse-3506375`](dossiers/mse-3506375.md) | Accepted | 2026-12-15T12:41:13.308Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3506375) |
 | [`mse-3527765-conditional-correlation`](dossiers/mse-3527765-conditional-correlation.md) | Accepted | 2026-12-26T20:00:52.733Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3527765-conditional-correlation) |
-| [`mse-3534503`](dossiers/mse-3534503.md) | Accepted | 2026-12-10T13:52:33.098Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3534503) |
+| [`mse-3534503`](dossiers/mse-3534503.md) | Accepted | 2026-12-27T08:51:27.676Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3534503) |
 | [`mse-3543357`](dossiers/mse-3543357.md) | Accepted | 2026-12-17T21:34:04.908Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3543357) |
 | [`mse-3563821`](dossiers/mse-3563821.md) | Accepted | 2026-12-15T13:38:05.524Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3563821) |
 | [`mse-3566033`](dossiers/mse-3566033.md) | Accepted | 2026-12-15T13:59:19.922Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3566033) |
