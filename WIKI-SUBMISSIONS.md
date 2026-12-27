@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,589 accepted directly · 2,547 imported · 62,136 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,590 accepted directly · 2,547 imported · 62,137 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -49756,6 +49756,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`transcendence-of-the-feigenbaum-bifurcation-constant-p-0013`](dossiers/transcendence-of-the-feigenbaum-bifurcation-constant-p-0013.md) | Accepted | 2026-12-25T02:55:58.095Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/transcendence-of-the-feigenbaum-bifurcation-constant-p-0013) |
 | [`transitive-ca-mixing`](dossiers/transitive-ca-mixing.md) | Accepted | 2026-12-26T19:28:29.152Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/transitive-ca-mixing) |
 | [`tree-evaluation-in-l`](dossiers/tree-evaluation-in-l.md) | Accepted | 2026-12-26T19:14:35.453Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/tree-evaluation-in-l) |
+| [`tricyclic-graph-maximal-energy`](dossiers/tricyclic-graph-maximal-energy.md) | Accepted | 2026-12-27T07:44:37.091Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/tricyclic-graph-maximal-energy) |
 | [`true-2-sets-p-0110`](dossiers/true-2-sets-p-0110.md) | Accepted | 2026-12-25T22:57:46.251Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/true-2-sets-p-0110) |
 | [`truncated-octahedron-clusters-most-contacts`](dossiers/truncated-octahedron-clusters-most-contacts.md) | Accepted | 2026-12-25T02:56:03.791Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/truncated-octahedron-clusters-most-contacts) |
 | [`tumour-immune-singular-transcritical-bt-unfolding`](dossiers/tumour-immune-singular-transcritical-bt-unfolding.md) | Accepted | 2026-12-26T05:40:00.820Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/tumour-immune-singular-transcritical-bt-unfolding) |
