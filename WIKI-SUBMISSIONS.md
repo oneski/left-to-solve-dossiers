@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,569 accepted directly · 2,547 imported · 62,116 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,570 accepted directly · 2,547 imported · 62,117 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5910,6 +5910,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`hartshorne-complete-intersection-conjecture`](dossiers/hartshorne-complete-intersection-conjecture.md) | Accepted | 2026-12-26T20:01:52.581Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/hartshorne-complete-intersection-conjecture) |
 | [`heisenberg-icosahedron-single-metamagnetic-transition`](dossiers/heisenberg-icosahedron-single-metamagnetic-transition.md) | Accepted | 2026-12-26T00:03:49.876Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/heisenberg-icosahedron-single-metamagnetic-transition) |
 | [`heisenberg-odd-ring-first-excited-state`](dossiers/heisenberg-odd-ring-first-excited-state.md) | Accepted | 2026-12-26T20:12:49.754Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/heisenberg-odd-ring-first-excited-state) |
+| [`heisenberg-spin-rings-odd-k-rule`](dossiers/heisenberg-spin-rings-odd-k-rule.md) | Accepted | 2026-12-27T07:31:56.982Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/heisenberg-spin-rings-odd-k-rule) |
 | [`helium-hartree-fock-ground-state-unique`](dossiers/helium-hartree-fock-ground-state-unique.md) | Accepted | 2026-12-26T17:56:52.176Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/helium-hartree-fock-ground-state-unique) |
 | [`helium-natural-occupation-numbers-never-zero`](dossiers/helium-natural-occupation-numbers-never-zero.md) | Accepted | 2026-12-26T19:23:03.146Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/helium-natural-occupation-numbers-never-zero) |
 | [`hertling-variance-lower-bound-conjecture`](dossiers/hertling-variance-lower-bound-conjecture.md) | Accepted | 2026-12-25T23:50:40.773Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/hertling-variance-lower-bound-conjecture) |
