@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,600 accepted directly · 2,547 imported · 62,147 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,601 accepted directly · 2,547 imported · 62,148 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1375,6 +1375,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Green15.green_15_ap4`](dossiers/Green15.green_15_ap4.md) | Accepted | 2026-12-19T13:24:16.688Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green15.green_15_ap4) |
 | [`Green16.green_16`](dossiers/Green16.green_16.md) | Accepted | 2026-12-20T09:13:16.818Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green16.green_16) |
 | [`Green16.green_16_lower_bound`](dossiers/Green16.green_16_lower_bound.md) | Accepted | 2026-12-17T23:56:09.906Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green16.green_16_lower_bound) |
+| [`Green17.green_17.parts.i`](dossiers/Green17.green_17.parts.i.md) | Accepted | 2026-12-27T07:51:35.150Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green17.green_17.parts.i) |
 | [`Green17.green_17.variants.symmetric`](dossiers/Green17.green_17.variants.symmetric.md) | Accepted | 2026-12-18T01:14:28.440Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green17.green_17.variants.symmetric) |
 | [`Green18.green_18.bmz_corners`](dossiers/Green18.green_18.bmz_corners.md) | Accepted | 2026-12-18T04:12:37.736Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green18.green_18.bmz_corners) |
 | [`Green19.green_19`](dossiers/Green19.green_19.md) | Accepted | 2026-12-20T09:17:43.008Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green19.green_19) |
