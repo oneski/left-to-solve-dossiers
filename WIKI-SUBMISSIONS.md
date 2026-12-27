@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,590 accepted directly · 2,547 imported · 62,137 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,591 accepted directly · 2,547 imported · 62,138 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -6061,6 +6061,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`minimal-prime-complete-rulers-gap-count`](dossiers/minimal-prime-complete-rulers-gap-count.md) | Accepted | 2026-12-23T22:42:57.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimal-prime-complete-rulers-gap-count) |
 | [`minimax-regret-bandits-expert-advice-oblivious-adversary`](dossiers/minimax-regret-bandits-expert-advice-oblivious-adversary.md) | Accepted | 2026-12-27T05:18:04.087Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimax-regret-bandits-expert-advice-oblivious-adversary) |
 | [`minimum-dilation-triangulation-complexity`](dossiers/minimum-dilation-triangulation-complexity.md) | Accepted | 2026-12-27T05:46:09.684Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimum-dilation-triangulation-complexity) |
+| [`minimum-matchsticks-for-consecutive-squares`](dossiers/minimum-matchsticks-for-consecutive-squares.md) | Accepted | 2026-12-27T07:45:26.463Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimum-matchsticks-for-consecutive-squares) |
 | [`minimum-spacing-of-lattice-points-projected-onto-the-unit-sp-p-0092`](dossiers/minimum-spacing-of-lattice-points-projected-onto-the-unit-sp-p-0092.md) | Accepted | 2026-12-25T04:40:01.978Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimum-spacing-of-lattice-points-projected-onto-the-unit-sp-p-0092) |
 | [`minimum-symmetric-qubit-code-three-errors`](dossiers/minimum-symmetric-qubit-code-three-errors.md) | Accepted | 2026-12-26T20:03:17.376Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimum-symmetric-qubit-code-three-errors) |
 | [`minimum-wiener-cubic-diameter-plus-one`](dossiers/minimum-wiener-cubic-diameter-plus-one.md) | Accepted | 2026-12-26T12:10:07.848Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimum-wiener-cubic-diameter-plus-one) |
