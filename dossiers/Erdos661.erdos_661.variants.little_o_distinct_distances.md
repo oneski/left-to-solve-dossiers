@@ -1,29 +1,37 @@
-# Erdős Problem 661 — little o distinct distances
-
-**Left to Solve ID** `Erdos661.erdos_661.variants.little_o_distinct_distances` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos661.erdos_661.variants.little_o_distinct_distances)
-
 ## Summary
 
-Make the minimum cross-distance count negligible compared with the ordinary minimum at twice the size. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos661.erdos_661.variants.little_o_distinct_distances) and the pinned reduction target below.
+Compare the smallest number of distances between two planar sets with the smallest number of ordinary distances on twice as many points, seeking a ratio tending to zero.
 
-`theorem erdos_661.variants.little_o_distinct_distances : (fun n => (minimalCrossDistances ℝ² n : ℝ)) =o[atTop] (fun n => (minimalDistinctDistances ℝ² (2 * n) : ℝ))`
+**Left to Solve ID** `Erdos661.erdos_661.variants.little_o_distinct_distances` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos661.erdos_661.variants.little_o_distinct_distances) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/data/catalog.json)
 
 ## Reduction tree
 
-The integer comparison for every multiplier implies little o by an accepted result. Another branch converts a squared integer estimate into a real lower bound for ordinary distances. [Erdos661.erdos_661.variants.little_o_distinct_distances.R1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.lean#L34-L55) [#947043] derives its target conditionally from `H1 → H2`. [Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.lean#L33-L34) [#947040] derives its target conditionally from `H1 → H2 → OMA.R_Erdos661_erdos_661_variants_little_o_distinct_distances_R1.H2`. [Erdos661.erdos_661.variants.little_o_distinct_distances.R2](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.lean#L31-L32) [#947046] derives its target conditionally from `H1 → H2`. [Accepted proof of Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.H1.lean#L13-L43) [#947038] [Accepted proof of Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/proofs/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H1.lean#L6-L27) [#947044]
+The reduction [#947043] separates a cross-distance construction [#947041] from the ordinary distance bound, refined by [#3002026] to [#3002024] on dyadic sizes with limited collinearity.
+
+Further conditional steps in frontier order — [#947040].
+
+[Reduction #947040](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.lean#L33-L34) · [Reduction #947043](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.lean#L34-L55) · [Reduction #3002026](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.H2.R1.lean#L44-L80)
 
 ## Open hypotheses
 
-- [`Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.lean#L27-L29) [#947045]
+[`Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.lean#L23-L25) [#947041]
 
-  `∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, M * Erdos661.minimalCrossDistances ℝ² n ≤ minimalDistinctDistances ℝ² (2 * n)`
+```lean
+(fun n : ℕ => (Erdos661.minimalCrossDistances (EuclideanSpace ℝ (Fin 2)) n : ℝ)) =o[atTop] (fun n : ℕ => (n : ℝ) / (n : ℝ).log.sqrt)
+```
+
+[`Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.H2.R1.lean#L15-L21) [#3002024]
+
+```lean
+∃ C K : ℕ, 1 ≤ C ∧ ∀ k : ℕ, K ≤ k → ∀ P : Finset (EuclideanSpace ℝ (Fin 2)), P.card = 2 * 2 ^ k → (∀ f : ℝ → EuclideanSpace ℝ (Fin 2), Isometry f → ∀ S : Finset ℝ, (∀ x ∈ S, f x ∈ P) → k * (S.card - 1) ^ 2 < (2 ^ k) ^ 2) → (2 ^ k) ^ 2 ≤ C * k * (distinctDistances P) ^ 2
+```
 
 ## Useful lemmas
 
-The selected route uses `Erdos661.erdos_661.variants.little_o_distinct_distances.R2`. Other indexed declarations include [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.lean#L23-L25) [#947041], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.lean#L29-L32) [#947042], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.lean#L29-L31) [#947039], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R1.H2.R1.lean#L20-L27) [#947038], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/eab84902afcd866070d019049921c006aa2230c9/reductions/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.lean#L20-L24) [#947044]. [#947043] [#947040] [#947046]
+Proposed, unverified. For [#3002024] first partition unordered distinct pairs by their squared distance. If E counts ordered pairs of such pairs of equal length, Cauchy gives D E ≥ choose(2·2^k,2)² with D the distance count. Thus a sufficient estimate is E ≤ A·(2^k)³·√k with a fixed positive A. Square the resulting inequality and enlarge A² to a natural constant to match the goal. This isolates the energy bound needed from the line hypothesis. It does not provide the separate two-set construction.
 
 ## Attempts and obstacles
 
-Proposed approach, unverified. For a fixed multiplier M compare a constructed pair of n-point sets with a lower bound valid for every 2n-point set. If the latter scale is n over square root log n, the former must save an arbitrarily small factor at that scale. A constant saving for a single construction does not cover every M. [#947045]
+The isometry argument records distances within a matched subset of each color. Those distances can be absent between colors. The separate residue-class experiment also leaves a genuine obstruction at the first split-prime digit.
 
-Reviewed 2026-12-15 UTC at wiki index `eab84902afcd866070d019049921c006aa2230c9`. The source inventory and Git blobs agree with upstream main `bdee646fa8e3d15064c5dd28c6c7da758473ae0b`. Checked `proofs/Erdos661.erdos_661.variants.little_o_distinct_distances.lean`, `proofs/Erdos661.erdos_661.variants.little_o_distinct_distances.R2.H2.lean`. No pending match for these paths at 2026-12-15T05:08:55.678Z. Source review only, without local Lean execution.
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.
