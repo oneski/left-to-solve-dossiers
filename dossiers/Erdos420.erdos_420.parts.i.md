@@ -1,34 +1,31 @@
-# Erdős Problem 420 — i
+## Summary
 
-**Left to Solve ID** `Erdos420.erdos_420.parts.i`
+For every sufficiently large real exponent C, establish divergence to positive infinity for F evaluated on the logarithmic power function.
 
-If $\tau(n)$ counts the number of divisors of $n$ then let $$F(f,n)=\frac{\tau((n+\lfloor f(n)\rfloor)!)}{\tau(n!)}.$$ Is it true that $$\lim_{n\to \infty}F((\log n)^C,n)=\infty$$ for large $C$? "For large $C$" means for all sufficiently large real $C$. Since $(\log n)^C$ increases with $C$ for $n \geq 3$ and $F(f,n)$ is nondecreasing in $f(n)$, this is equivalent to asking for one such $C$.
+**Left to Solve ID** `Erdos420.erdos_420.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos420.erdos_420.parts.i) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/data/catalog.json)
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos420.erdos_420.parts.i) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos420.erdos_420.parts.i.lean)
+## Reduction tree
 
-## Reduction and accepted work
+The route [#940008] leads to [#3001957], a lower bound on distinct triples in a short interval above every sufficiently large x. Each triple gives a multiplier, an exponent and a prime.
 
-The selected frontier route is [`Erdos420.erdos_420.parts.i.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos420.erdos_420.parts.i.R1.lean) → [`Erdos420.erdos_420.parts.i.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos420.erdos_420.parts.i.R1.H1.R1.lean). Each reduction derives its parent from its hypotheses; these are conditional implications, not proofs of the open leaf.
+Further conditional steps in frontier order — [#940002] [#3001960].
 
-- Accepted indexed proof [`Erdos420.erdos_420.parts.i.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos420.erdos_420.parts.i.R1.H1.R1.H1.lean) closes that named sibling obligation; its indexed conclusion is `Such cofactor certificates can be converted to products with real-log width bounds.`. It does not close the remaining leaf below.
-- Accepted indexed proof [`Erdos420.erdos_420.parts.i.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos420.erdos_420.parts.i.R1.H2.lean) closes that named sibling obligation; its indexed conclusion is `Prop := ∀ a b p s : ℕ, p.Prime → 0 < s → s < p → a < s * p → s * p ≤ b → (s + 1) * (σ 0 a.factorial) ≤ s * (σ 0 b.factorial)`. It does not close the remaining leaf below.
+[Reduction #940002](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos420.erdos_420.parts.i.R1.H1.R1.lean#L20-L20) · [Reduction #940008](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos420.erdos_420.parts.i.R1.lean#L132-L179) · [Reduction #3001960](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos420.erdos_420.parts.i.R1.H1.R1.H2.R1.lean#L48-L88)
 
-## Remaining Lean goal
+## Open hypotheses
 
-Every sufficiently large x is within a fixed polylogarithmic distance of a prime multiple with a polylogarithmic cofactor smaller than its prime factor.
-
-Open leaf: [`Erdos420.erdos_420.parts.i.R1.H1.R1.H2`](https://wiki.lefttosolve.com/api/decl/908241) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos420.erdos_420.parts.i.R1.H1.R1.lean).
+[`Erdos420.erdos_420.parts.i.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e34b8236d24dbdc79db6aae53a3fdc11c6303125/reductions/Erdos420.erdos_420.parts.i.R1.H1.R1.H2.R1.lean#L9-L14) [#3001957]
 
 ```lean
-∃ A : ℕ, ∀ᶠ x : ℕ in atTop, ∃ j s : ℕ, 0 < j ∧ j ≤ (Nat.log 3 x)^A ∧ 0 < s ∧ s ≤ (Nat.log 3 x)^A ∧ s ∣ x+j ∧ s^2 < x+j ∧ ((x+j)/s).Prime
+∃ A : ℕ, ∀ᶠ x : ℕ in atTop, ∃ w b : ℕ, w ≤ (Nat.log 3 x)^A ∧ w^2 < x ∧ b ≤ w ∧ ∃ T : Finset (ℕ × ℕ × ℕ), b * Nat.log 2 (x+w) < T.card ∧ ∀ t ∈ T, 0 < t.1 ∧ t.1 ≤ b ∧ 0 < t.2.1 ∧ t.2.2.Prime ∧ x < t.1 * t.2.2 ^ t.2.1 ∧ t.1 * t.2.2 ^ t.2.1 ≤ x+w
 ```
 
-The displayed quantifiers and side conditions are part of the obligation. Definitions and namespace context must be taken from the linked declaration/source. The frontier marks no ready reuse proof for this leaf; no downloaded `OMA.solution` is proposed and `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+Proposed, unverified. From any candidate T in [#3001957] first extract a collision in the multiplier and exponent coordinates. The prime base is at least two, so the exponent is between one and Nat.log 2 (x+w). The strict cardinality bound forces two distinct primes with the same multiplier and exponent. For exponent at least two the gap in the scaled powers exceeds w, since a·p^e > x > w² implies a·p^(e−1) > w. Hence the collision must occur at exponent one. This gives a useful necessary test for any construction. One close pair still falls short of the required total count.
 
-Construct a prime multiple x+j with both offset j and cofactor s bounded by a fixed power of log₃ x; prove s²<x+j to force the prime factor to exceed s. This is a proposed, unverified route; no computation or Lean proof was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+The root and current leaves have no indexed failure reports.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki problem and dossier endpoints were fetched; no existing wiki dossier was returned. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` was checked for exact paths `proofs/Erdos420.erdos_420.parts.i.lean` and `proofs/Erdos420.erdos_420.parts.i.R1.H1.R1.H2.lean`: all absent. This is a path-presence check, not a source compilation or an exhaustive search of alternate proof routes. The root catalog statement and pinned leaf declaration above are the statement evidence; full reduction sources were not downloaded. Pending submissions and desk availability were not checked.
+Reviewed 2026-12-27 against the brief, frontier, failure history and pinned Lean declarations at wiki index `e34b8236d24dbdc79db6aae53a3fdc11c6303125`. The proposed argument has not been Lean-checked.
