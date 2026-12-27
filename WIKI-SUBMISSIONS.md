@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,593 accepted directly · 2,547 imported · 62,140 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,594 accepted directly · 2,547 imported · 62,141 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -742,6 +742,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos448.erdos_448.variants.erdos_tenenbaum`](dossiers/Erdos448.erdos_448.variants.erdos_tenenbaum.md) | Accepted | 2026-12-21T16:30:02.414Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos448.erdos_448.variants.erdos_tenenbaum) |
 | [`Erdos448.erdos_448.variants.ford`](dossiers/Erdos448.erdos_448.variants.ford.md) | Accepted | 2026-12-20T07:07:29.207Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos448.erdos_448.variants.ford) |
 | [`Erdos450.erdos_450`](dossiers/Erdos450.erdos_450.md) | Accepted | 2026-12-20T09:08:12.192Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos450.erdos_450) |
+| [`Erdos452.erdos_452`](dossiers/Erdos452.erdos_452.md) | Accepted | 2026-12-27T07:46:58.121Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos452.erdos_452) |
 | [`Erdos454.erdos_454.variants.two_le_limsup`](dossiers/Erdos454.erdos_454.variants.two_le_limsup.md) | Accepted | 2026-12-19T23:23:52.423Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos454.erdos_454.variants.two_le_limsup) |
 | [`Erdos455.erdos_455.variants.liminf`](dossiers/Erdos455.erdos_455.variants.liminf.md) | Accepted | 2026-12-18T00:48:09.927Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos455.erdos_455.variants.liminf) |
 | [`Erdos456.erdos_456.variants.m_div_n`](dossiers/Erdos456.erdos_456.variants.m_div_n.md) | Accepted | 2026-12-19T12:53:40.223Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos456.erdos_456.variants.m_div_n) |
