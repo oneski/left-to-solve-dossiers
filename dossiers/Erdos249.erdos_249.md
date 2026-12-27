@@ -1,40 +1,42 @@
 ## Summary
 
-**Erdős Problem 249** · Left to Solve ID `Erdos249.erdos_249` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos249.erdos_249) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.lean#L42-L44) [#929583]
+Irrationality of \(\sum \varphi(n)/2^n\)
 
-The totient series irrationality route compares weighted partial sums with candidate rational values. [#929583]
+**Left to Solve ID** `Erdos249.erdos_249`
+
+Is \(\sum_n \varphi(n)/2^n\) irrational?
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos249.erdos_249) · [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos249.erdos_249)
+
+Current route · [`Erdos249.erdos_249.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos249.erdos_249.R1.H2.R1.H2.R1.lean#L14-L16) [#3001863]
 
 ## Reduction tree
 
-Frontier route [`Erdos249.erdos_249.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.lean#L42-L44) [#929583] derives `Erdos249.erdos_249` from H1, H2. [#929583]
-Frontier route [`Erdos249.erdos_249.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.H2.R1.lean#L31-L32) [#929580] derives `Erdos249.erdos_249.R1.H2` from H1, H2. [#929582]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos249.erdos_249.R1.H1.lean#L154) establishes [`Erdos249.erdos_249.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.lean#L28-L32) [#929581]. Its target is `(∀ p q : ℕ, 1 ≤ q → ∃ M : ℕ, p * 2 ^ M ≤ q * (∑ n ∈ Finset.range (M + 1), φ n * 2 ^ (M - n)) ∨ q * (∑ n ∈ Finset.range (M + 1), φ n * 2 ^ (M - n)) + q * (M + 2) < p * 2 ^ M) → Irrational (∑' n : ℕ, (φ n : ℝ) / (2 ^ n : ℝ))`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos249.erdos_249.R1.H2.R1.H1.lean#L7) establishes [`Erdos249.erdos_249.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.H2.R1.lean#L14-L23) [#929578].
+`R1` uses summability, dyadic tail bounds, and a rational-exclusion bridge [#929581]. A reduction to a dyadic core is solved [#929578]. Exponential growth of the error allowance is solved [#3001862]. A prefix split is solved [#3294843].
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#929583]
-
-[`Erdos249.erdos_249.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos249.erdos_249.R1.H2.R1.lean#L25-L29) [#929579]
+**`Erdos249.erdos_249.R1.H2.R1.H2.R1.H2`** · [#3001863] · [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos249.erdos_249.R1.H2.R1.H2.R1.lean)
 
 ```lean
-∀ p q : ℕ, 3 ≤ q → Nat.Coprime p q → q < p → 2 * p < 3 * q → ∃ M : ℕ, p * 2 ^ M ≤ q * (∑ n ∈ Finset.range (M + 1), φ n * 2 ^ (M - n)) ∨ q * (∑ n ∈ Finset.range (M + 1), φ n * 2 ^ (M - n)) + q * (M + 2) < p * 2 ^ M
+∀ q : ℕ, 3 ≤ q → ∀ N : ℕ, ∃ k : ℕ, N ≤ k ∧
+  2 * ((q * (∑ i ∈ Finset.range k, φ (k + 1 + i) * 2 ^ (k - 1 - i))) % 2 ^ k) < 2 ^ k
 ```
+
+For every denominator \(q\ge 3\) and every start \(N\), some later \(k\) makes a scaled partial totient sum avoid a half-period residue. No reuse proof is offered.
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Clear the denominator and multiply by 2ᴹ. Bound the rescaled tail by summing (M + j)/2ʲ for j ≥ 1, which gives M + 2. Seek an index where the integer residual exceeds this allowance. [#929579]
+Proposed steps for [`Erdos249.erdos_249.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos249.erdos_249.R1.H2.R1.H2.R1.lean#L14-L16) [#3001863] (unverified)
+
+If the sum were rational \(a/q\), the dyadic tail would force the partial sums to hit a restricted set of residues modulo \(2^k\). The leaf says those residues are missed infinitely often.
+
+A concrete next step is to use the average order of \(\varphi\) to show that the weighted sum modulo \(2^k\) is equidistributed enough to leave the forbidden residue class. The solved tail bound [#929581] already controls the remainder.
+
+This is unverified.
 
 ## Attempts and obstacles
 
-The crude tail estimate only bounds the allowable residual. The strict inequality excluding each proposed rational value still needs an arithmetic construction. [#929579]
+The remaining obligations on this route are [`Erdos249.erdos_249.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos249.erdos_249.R1.H2.R1.H2.R1.lean#L14-L16) [#3001863]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#929583]
-
-Pending work by proof path
-
-- `proofs/Erdos249.erdos_249.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos249.erdos_249.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos249.erdos_249.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos249.erdos_249.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos249.erdos_249.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
