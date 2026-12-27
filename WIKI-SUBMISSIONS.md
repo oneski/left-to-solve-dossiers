@@ -49009,7 +49009,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OeisA230507.conjecture_1`](dossiers/OeisA230507.conjecture_1.md) | Accepted | 2026-12-10T17:03:45.859Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA230507.conjecture_1) |
 | [`OeisA230507.conjecture_2`](dossiers/OeisA230507.conjecture_2.md) | Accepted | 2026-12-08T20:06:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA230507.conjecture_2) |
 | [`OeisA230718.conjecture`](dossiers/OeisA230718.conjecture.md) | Accepted | 2026-12-13T16:38:35.229Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA230718.conjecture) |
-| [`OeisA231201.conjecture`](dossiers/OeisA231201.conjecture.md) | Accepted | 2026-12-08T20:06:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA231201.conjecture) |
+| [`OeisA231201.conjecture`](dossiers/OeisA231201.conjecture.md) | Accepted | 2026-12-27T11:41:08.232Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA231201.conjecture) |
 | [`OeisA231830.conjecture`](dossiers/OeisA231830.conjecture.md) | Accepted | 2026-12-27T01:40:20.081Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA231830.conjecture) |
 | [`OeisA232194.conjecture_1`](dossiers/OeisA232194.conjecture_1.md) | Accepted | 2026-12-08T20:06:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA232194.conjecture_1) |
 | [`OeisA232194.conjecture_2`](dossiers/OeisA232194.conjecture_2.md) | Accepted | 2026-12-08T20:06:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA232194.conjecture_2) |
