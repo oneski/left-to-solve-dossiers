@@ -58950,7 +58950,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-stable-field-conjecture`](dossiers/wp-stable-field-conjecture.md) | Accepted | 2026-12-09T04:39:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-stable-field-conjecture) |
 | [`wp-strongly-regular`](dossiers/wp-strongly-regular.md) | Accepted | 2026-12-09T04:40:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-strongly-regular) |
 | [`wp-sumner-s-conjecture`](dossiers/wp-sumner-s-conjecture.md) | Accepted | 2026-12-15T21:13:24.416Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-sumner-s-conjecture) |
-| [`wp-sunflower-conjecture`](dossiers/wp-sunflower-conjecture.md) | Accepted | 2026-12-18T00:12:19.566Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-sunflower-conjecture) |
+| [`wp-sunflower-conjecture`](dossiers/wp-sunflower-conjecture.md) | Accepted | 2026-12-27T04:34:00.716Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-sunflower-conjecture) |
 | [`wp-superpermutation`](dossiers/wp-superpermutation.md) | Accepted | 2026-12-18T14:25:25.900Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-superpermutation) |
 | [`wp-supersingular-primes`](dossiers/wp-supersingular-primes.md) | Accepted | 2026-12-10T13:31:47.141Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-supersingular-primes) |
 | [`wp-szpiro-s-conjecture`](dossiers/wp-szpiro-s-conjecture.md) | Accepted | 2026-12-09T04:40:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-szpiro-s-conjecture) |
