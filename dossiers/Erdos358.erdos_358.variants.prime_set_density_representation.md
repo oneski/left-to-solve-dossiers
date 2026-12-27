@@ -1,40 +1,42 @@
 ## Summary
 
-**Erdős Problem 358 — prime set density representation** · Left to Solve ID `Erdos358.erdos_358.variants.prime_set_density_representation` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos358.erdos_358.variants.prime_set_density_representation) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R1.lean#L103-L153) [#931943]
+Erdős Problem 358 — prime set density representation
 
-Positive upper density for sums of consecutive primes is reduced to finding infinitely many scales with a controlled fraction of crowded blocks. [#931943]
+**Left to Solve ID** `Erdos358.erdos_358.variants.prime_set_density_representation`
+
+When A is the set of primes, it is conjectured that the set of n that can be written as a sum of consecutive primes has positive upper density.
+
+```lean
+theorem erdos_358.variants.prime_set_density_representation :
+    0 < {n : ℕ | intervalRepresentations (Nat.nth Nat.Prime) n |>.Nonempty}.upperDensity
+```
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos358.erdos_358.variants.prime_set_density_representation) · [Erdős Problems 358](https://www.erdosproblems.com/358) · [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R1.lean#L103-L153)
+
+The catalogue records the Lean target above. The brief lists no statements file for this problem.
+
+Current route · [`Erdos358.erdos_358.variants.prime_set_density_representation.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R1.H2.R1.lean#L13-L21) [#3470724]
 
 ## Reduction tree
 
-Frontier route [`Erdos358.erdos_358.variants.prime_set_density_representation.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R1.lean#L103-L153) [#931943] derives `Erdos358.erdos_358.variants.prime_set_density_representation` from H1, H2. [#931943]
-Additional reduction [`Erdos358.erdos_358.variants.prime_set_density_representation.R3`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R3.lean#L200-L270) [#931948] derives `Erdos358.erdos_358.variants.prime_set_density_representation` from H1, H2. [#931943]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos358.erdos_358.variants.prime_set_density_representation.R1.H1.lean#L65) establishes [`Erdos358.erdos_358.variants.prime_set_density_representation.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R1.lean#L11-L11) [#931937]. Its target is `∀ s : ℕ, Nat.nth Nat.Prime (2^s) ≤ 16 * (s+1) * 2^s`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos358.erdos_358.variants.prime_set_density_representation.R3.H1.lean#L642) establishes [`Erdos358.erdos_358.variants.prime_set_density_representation.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R3.lean#L11-L15) [#931944]. Its target is `let total (b : ℕ) := ∑ i ∈ range b, Nat.nth Nat.Prime (i+1) let weight (p : ℕ × ℕ) := total p.2 - total p.1 let blocks (x : ℕ) := ((range x) ×ˢ (range x)).filter fun p => p.1 < p.2 ∧ weight p < x ∀ᶠ x : ℕ in atTop, x ≤ 2 * (blocks x).card`.
+Two root reductions each have cost 1. The recorded cheapest route is [`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R1.lean#L103-L153) [#931943]. An explicit weak Chebyshev upper bound on a prime of dyadic index is solved [#931937]. The remaining leaf is a collision bound: on arbitrarily high scales, at least half of the sampled prime intervals have a sum that occurs at most a fixed number of times. Route `R3` already records a four-point bound [#931946] and a Cauchy–Schwarz image bound [#931947]. A reduction only derives its target from its hypotheses.
 
 ## Open hypotheses
 
-The following route has 1 open leaf. [#931943]
+**`Erdos358.erdos_358.variants.prime_set_density_representation.R1.H2.R1.H2`** · [#3470724] · [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R1.H2.R1.lean#L13-L21)
 
-[`Erdos358.erdos_358.variants.prime_set_density_representation.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R1.lean#L15-L22) [#931938]
+Each pair of dyadic boxes has at most C times the random-scale number of equal sums of different lengths, on a common unbounded sequence of scales.
 
-```lean
-let blocks (k : ℕ) : Finset (ℕ × ℕ) := (range k).biUnion fun j => (Ico (2^j) (2^(j+1))) ×ˢ (range (2^(2*k-j))) let value (b : ℕ × ℕ) := ∑ i ∈ Icc (b.2+1) (b.2+b.1), Nat.nth Nat.Prime i let crowded (k B : ℕ) := (blocks k).filter fun b => B < ((blocks k).filter fun c => value c = value b).card ∃ B : ℕ, 0 < B ∧ ∃ᶠ k : ℕ in atTop, 2 * (crowded k B).card ≤ (blocks k).card
-```
+The brief lists no ready reuse proof.
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Count representations per block and estimate the number exceeding a fixed threshold by the total multiplicity. On the complementary blocks convert the representation count into distinct values. [#931938]
+Proposed steps for [`Erdos358.erdos_358.variants.prime_set_density_representation.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R1.H2.R1.lean#L13-L21) [#3470724] (unverified)
+
+A sum of consecutive primes is determined by a starting index and a length. On a dyadic scale there are about 2^{2k} such pairs, and their sums lie in a range of size about 2^{2k} log. If collisions are rare, the image has positive density in that range. The remaining leaf asks for a uniform bound on equal sums of different lengths. The next step is to apply the already recorded four-point bound and Cauchy–Schwarz estimate to convert a second-moment collision count into an image-size lower bound. These suggestions are unverified.
 
 ## Attempts and obstacles
 
-The threshold must stay fixed along infinitely many scales. A bound growing with the scale may make the final density estimate vanish. [#931938]
+The remaining obligations on this route are [`Erdos358.erdos_358.variants.prime_set_density_representation.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos358.erdos_358.variants.prime_set_density_representation.R1.H2.R1.lean#L13-L21) [#3470724]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#931943]
-
-Pending work by proof path
-
-- `proofs/Erdos358.erdos_358.variants.prime_set_density_representation.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos358.erdos_358.variants.prime_set_density_representation.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos358.erdos_358.variants.prime_set_density_representation.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos358.erdos_358.variants.prime_set_density_representation.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos358.erdos_358.variants.prime_set_density_representation.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.

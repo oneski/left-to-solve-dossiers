@@ -1,32 +1,46 @@
-# Erdős Problem 950 — i
-
-**Left to Solve ID** `Erdos950.erdos_950.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos950.erdos_950.parts.i)
-
 ## Summary
 
-Obtain the required lower estimate for prime counts immediately below n. The root is imported. See the [wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos950.erdos_950.parts.i) and the pinned reduction target below.
+Erdős Problem 950 — i
 
-`theorem erdos_950.parts.i : atTop.liminf (fun n : ℕ ↦ (f n : EReal)) = 1`
+**Left to Solve ID** `Erdos950.erdos_950.parts.i`
+
+Erdős asked whether liminf f(n) = 1, where f(n) is the sum of reciprocals of distances from n to smaller primes.
+
+```lean
+theorem erdos_950.parts.i :
+    atTop.liminf (fun n : ℕ ↦ (f n : EReal)) = 1
+```
+
+[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos950.erdos_950.parts.i) · [Erdős Problems 950](https://www.erdosproblems.com/950) · [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos950.erdos_950.parts.i.R2.lean#L593-L606)
+
+The catalogue records the Lean target above. The brief lists no statements file for this problem.
+
+Current route · [`Erdos950.erdos_950.parts.i.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos950.erdos_950.parts.i.R2.lean#L541-L545) [#3649350] [`Erdos950.erdos_950.parts.i.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos950.erdos_950.parts.i.R2.lean#L549-L552) [#3649351]
 
 ## Reduction tree
 
-The split is at d³ = n². Equality goes into the large-interval case. [Erdos950.erdos_950.parts.i.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos950.erdos_950.parts.i.R1.lean#L27-L28) [#956550] derives its target conditionally from `H1 → H2`. [Erdos950.erdos_950.parts.i.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos950.erdos_950.parts.i.R1.H2.R1.lean#L24-L26) [#956547] derives its target conditionally from `H1 → H2 → OMA.R_Erdos950_erdos_950_parts_i_R1.H2`. [Erdos950.erdos_950.parts.i.R1.H2.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos950.erdos_950.parts.i.R1.H2.R1.H1.R1.lean#L122-L235) [#2617641] derives its target conditionally from `H1 → H2 → OMA.R_Erdos950_erdos_950_parts_i_R1_H2_R1.H1`. [Accepted proof of Erdos950.erdos_950.parts.i.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos950.erdos_950.parts.i.R1.H1.lean#L6-L64) [#956548] [Accepted proof of Erdos950.erdos_950.parts.i.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/proofs/Erdos950.erdos_950.parts.i.R1.H2.R1.H2.lean#L245-L299) [#956546]
+Two root reductions exist. The cheaper is [`R2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos950.erdos_950.parts.i.R2.lean#L593-L606) [#3649353] with two open leaves. The function f is expanded as a sum over preceding primes [#3649344]. Endpoint and harmonic comparisons are recorded [#3649330] [#3649340]. The remaining work splits into a weighted short-gap estimate and a long-range prime-rank estimate. A reduction only derives its target from its hypotheses.
 
 ## Open hypotheses
 
-- [`Erdos950.erdos_950.parts.i.R1.H2.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos950.erdos_950.parts.i.R1.H2.R1.H1.R1.lean#L109-L113) [#2617639]
+**`Erdos950.erdos_950.parts.i.R2.H1`** · [#3649350] · [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos950.erdos_950.parts.i.R2.lean#L541-L545)
 
-  `∀ m : ℕ, 1 ≤ m → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ d : ℕ, 1 ≤ d → d < n → d ^ 3 < n ^ 2 → Real.log (n : ℝ) ≤ (4 * (m : ℝ)) * Real.log ((d : ℝ) + 1) → (1 - (4 * (m : ℝ))⁻¹) * (d : ℝ) ≤ Real.log (n : ℝ) * (((Ico (n - d) n).filter Nat.Prime).card : ℝ)`
-- [`Erdos950.erdos_950.parts.i.R1.H2.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos950.erdos_950.parts.i.R1.H2.R1.H1.R1.lean#L116-L120) [#2617640]
+The first R preceding gaps, weighted by reciprocal rank with a shift. The smallest admissible R is the ceiling of N^{2/3} minus one. The shift can depend on N and prevents a few extremely recent gaps from dominating the test.
 
-  `∀ m : ℕ, 1 ≤ m → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ d : ℕ, 1 ≤ d → d < n → n ^ 2 ≤ d ^ 3 → (1 - (4 * (m : ℝ))⁻¹) * (d : ℝ) ≤ Real.log (n : ℝ) * (((Ico (n - d) n).filter Nat.Prime).card : ℝ)`
+**`Erdos950.erdos_950.parts.i.R2.H2`** · [#3649351] · [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos950.erdos_950.parts.i.R2.lean#L549-L552)
+
+Long ranges in prime rank: for k ≤ N with N² ≤ k³, the prime gap from rank N−k to rank N is at most k(1+ε) log N.
+
+The brief lists no ready reuse proof.
 
 ## Useful lemmas
 
-The selected route uses `Erdos950.erdos_950.parts.i.R1`, `Erdos950.erdos_950.parts.i.R1.H2.R1`, `Erdos950.erdos_950.parts.i.R1.H2.R1.H1.R1`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos950.erdos_950.parts.i.R1.lean#L21-L25) [#956549], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos950.erdos_950.parts.i.R1.H2.R1.lean#L15-L17) [#956545], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos950.erdos_950.parts.i.R1.lean#L12-L19) [#956548], [H2 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/622253ef1fb6e73cbcc272ef038b648e434b5207/reductions/Erdos950.erdos_950.parts.i.R1.H2.R1.lean#L20-L22) [#956546]. [#956550] [#956547] [#2617641]
+Proposed steps for [`Erdos950.erdos_950.parts.i.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos950.erdos_950.parts.i.R2.lean#L541-L545) [#3649350] [`Erdos950.erdos_950.parts.i.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos950.erdos_950.parts.i.R2.lean#L549-L552) [#3649351] (unverified)
+
+The sum f(n) = ∑_{p < n} 1/(n−p) is large when many primes lie just below n, and small when n sits after a long prime gap. The liminf equal to 1 means that infinitely often the nearby primes contribute a total reciprocal distance close to 1. The second leaf is a short-interval prime-number-theorem statement in rank form. The first leaf controls the weighted contribution of recent gaps. The next step is to apply a known short-interval estimate, such as Huxley’s theorem, to close the long-range leaf, and then bound the weighted recent gaps by a Brun–Titchmarsh estimate. These suggestions are unverified.
 
 ## Attempts and obstacles
 
-Proposed approach, unverified. Write the half-open prime count as a difference of counting functions at n−1 and n−d−1. The smaller range needs a uniform error relative to d, so an error bound only relative to n cannot close it. [#2617639] [#2617640]
+The remaining obligations on this route are [`Erdos950.erdos_950.parts.i.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos950.erdos_950.parts.i.R2.lean#L541-L545) [#3649350] [`Erdos950.erdos_950.parts.i.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos950.erdos_950.parts.i.R2.lean#L549-L552) [#3649351]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
 
-Reviewed 2026-12-15 UTC at wiki index `622253ef1fb6e73cbcc272ef038b648e434b5207`. The cited source files agree with upstream main `2aa4b637a90920435038a83e5a8a17f0497f142f`. Checked `proofs/Erdos950.erdos_950.parts.i.lean`, `proofs/Erdos950.erdos_950.parts.i.R1.H2.R1.H1.R1.H1.lean`, `proofs/Erdos950.erdos_950.parts.i.R1.H2.R1.H1.R1.H2.lean`. Source review only, without local Lean execution.
+Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
