@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,554 accepted directly · 2,547 imported · 62,101 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,555 accepted directly · 2,547 imported · 62,102 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -544,6 +544,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos264.erdos_264.variants.ko_tao_pos`](dossiers/Erdos264.erdos_264.variants.ko_tao_pos.md) | Accepted | 2026-12-18T03:56:52.029Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos264.erdos_264.variants.ko_tao_pos) |
 | [`Erdos269.erdos_269.variants.infinite`](dossiers/Erdos269.erdos_269.variants.infinite.md) | Accepted | 2026-12-18T00:57:53.660Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos269.erdos_269.variants.infinite) |
 | [`Erdos270.erdos_270.variants.linear`](dossiers/Erdos270.erdos_270.variants.linear.md) | Accepted | 2026-12-18T01:58:27.657Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos270.erdos_270.variants.linear) |
+| [`Erdos272.erdos_272`](dossiers/Erdos272.erdos_272.md) | Accepted | 2026-12-27T07:24:11.054Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos272.erdos_272) |
 | [`Erdos272.erdos_272.variants.isBigO_sq`](dossiers/Erdos272.erdos_272.variants.isBigO_sq.md) | Accepted | 2026-12-18T03:21:30.462Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos272.erdos_272.variants.isBigO_sq) |
 | [`Erdos272.erdos_272.variants.szabo`](dossiers/Erdos272.erdos_272.variants.szabo.md) | Accepted | 2026-12-20T09:27:17.570Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos272.erdos_272.variants.szabo) |
 | [`Erdos272.erdos_272.variants.szabo_strong`](dossiers/Erdos272.erdos_272.variants.szabo_strong.md) | Accepted | 2026-12-18T01:14:02.705Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos272.erdos_272.variants.szabo_strong) |
