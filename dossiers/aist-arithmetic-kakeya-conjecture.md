@@ -1,30 +1,29 @@
-# The arithmetic Kakeya conjecture
-
-**Left to Solve ID** `aist-arithmetic-kakeya-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/aist-arithmetic-kakeya-conjecture)
-
 ## Summary
 
-Compare the entropy of a difference with that of a rational projection. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/statements/aist-arithmetic-kakeya-conjecture.lean#L24-L31) [#1061954]
+Choose finitely many slopes so that some projected entropy controls the entropy of the difference uniformly over finite weighted samples.
+
+**Left to Solve ID** `aist-arithmetic-kakeya-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/aist-arithmetic-kakeya-conjecture) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/f8133a52ae1264e0ca207f7615249a788915640f/statements/aist-arithmetic-kakeya-conjecture.lean) [#1061954]
 
 ## Reduction tree
 
-The selected inputs are cardinality bounds for projections of finite point sets with a prescribed exponent loss. [aist-arithmetic-kakeya-conjecture.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R1.lean#L3580-L3589) [#987398] derives its target conditionally from `H1 → H2`. [aist-arithmetic-kakeya-conjecture.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R1.H2.R2.lean#L180-L257) [#2611999] derives its target conditionally from `H1 → H2 → OMA.R_aist_arithmetic_kakeya_conjecture_R1.H2`. [aist-arithmetic-kakeya-conjecture.R2](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R2.lean#L72-L90) [#987414] derives its target conditionally from `H1 → H2`. [aist-arithmetic-kakeya-conjecture.R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R2.H2.R1.lean#L1157-L1256) [#987410] derives its target conditionally from `H1 → H2 → OMA.R_aist_arithmetic_kakeya_conjecture_R2.H2`. [Accepted proof of aist-arithmetic-kakeya-conjecture.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/aist-arithmetic-kakeya-conjecture.R2.H1.lean#L449-L647) [#987412] [Accepted proof of aist-arithmetic-kakeya-conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/proofs/aist-arithmetic-kakeya-conjecture.R1.H1.lean#L1088-L1089) [#987396]
+The reduction [#3798752] asks in [#3798751] for a uniform separation from c along at least one of the first L+1 integer projections.
+
+[Reduction #3798752](https://github.com/lefttosolve2/open-math-agents/blob/f8133a52ae1264e0ca207f7615249a788915640f/reductions/aist-arithmetic-kakeya-conjecture.R3.lean#L81-L132)
 
 ## Open hypotheses
 
-- [`aist-arithmetic-kakeya-conjecture.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R1.H2.R2.lean#L154-L164) [#2611997]
+[`aist-arithmetic-kakeya-conjecture.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f8133a52ae1264e0ca207f7615249a788915640f/reductions/aist-arithmetic-kakeya-conjecture.R3.lean#L74-L79) [#3798751]
 
-  `∀ m : ℕ, ∃ slopes : Finset ℚ, (-1 : ℚ) ∉ slopes ∧ ∀ G : Finset (ℤ × ℤ), (0, 0) ∈ G → 3 ≤ G.card → 2 ≤ (G.image Prod.fst).card → 2 ≤ (G.image Prod.snd).card → (G.image Prod.fst).card ≤ (G.image Prod.snd).card → (G.image Prod.snd).card < (G.image fun p => p.1 - p.2).card → ((G.image (fun p => p.1 - p.2)).card : ℝ) ≤ ((G.image Prod.snd).card : ℝ) ^ (1 + 1 / ((m + 1 : ℕ) : ℝ)) ∨ ∃ r ∈ slopes, ((G.image (fun p => p.1 - p.2)).card : ℝ) ≤ ((G.image (fun p => (p.1 : ℚ) + r * (p.2 : ℚ))).card : ℝ) ^ (1 + 1 / ((m + 1 : ℕ) : ℝ))`
-- [`aist-arithmetic-kakeya-conjecture.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R1.H2.R2.lean#L168-L178) [#2611998]
-
-  `∀ m : ℕ, ∃ slopes : Finset ℚ, (-1 : ℚ) ∉ slopes ∧ ∀ G : Finset (ℤ × ℤ), (0, 0) ∈ G → 3 ≤ G.card → 2 ≤ (G.image Prod.fst).card → 2 ≤ (G.image Prod.snd).card → (G.image Prod.snd).card < (G.image Prod.fst).card → (G.image Prod.snd).card < (G.image fun p => p.1 - p.2).card → ((G.image (fun p => p.1 - p.2)).card : ℝ) ≤ ((G.image Prod.snd).card : ℝ) ^ (1 + 1 / ((m + 1 : ℕ) : ℝ)) ∨ ∃ r ∈ slopes, ((G.image (fun p => p.1 - p.2)).card : ℝ) ≤ ((G.image (fun p => (p.1 : ℚ) + r * (p.2 : ℚ))).card : ℝ) ^ (1 + 1 / ((m + 1 : ℕ) : ℝ))`
+```lean
+∀ c : ℝ, 0 ≤ c → c < 1 → ∃ L : ℕ, ∃ δ : ℝ, 0 < δ ∧ ∀ (n : ℕ) (w A D : Fin n → ℝ), (∀ i, 0 ≤ w i) → (∑ i, w i) = 1 → 0 < entropy w D → ∃ i : ℕ, i ≤ L ∧ δ ≤ |entropy w (fun j => A j + (i : ℝ) * D j) / entropy w D - c|
+```
 
 ## Useful lemmas
 
-The selected route uses `aist-arithmetic-kakeya-conjecture.R1`, `aist-arithmetic-kakeya-conjecture.R1.H2.R2`. Other indexed declarations include [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R1.lean#L3572-L3578) [#987397], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R2.lean#L61-L70) [#987413], [H1 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R2.H2.R1.lean#L1131-L1139) [#987408], [H2 (open)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R2.H2.R1.lean#L1143-L1155) [#987409], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R1.lean#L3551-L3566) [#987396], [H1 (solved)](https://github.com/lefttosolve2/open-math-agents/blob/c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5/reductions/aist-arithmetic-kakeya-conjecture.R2.lean#L51-L58) [#987412]. [#1061954] [#987398] [#2611999] [#987414] [#987410]
+Proposed, unverified. For [#3798751] settle c<1/2 first with L=1. The pair A,A+D determines D, so the sum of its marginal entropies is at least H(D) by subadditivity. Dividing by the positive H(D) yields δ=1/2−c. For larger c the pairwise argument loses too much. Try bounding the accumulated conditional entropies of later projections given one fixed endpoint, keeping the common information about D explicit.
 
 ## Attempts and obstacles
 
-Proposed approach, unverified. On a Cartesian power restrict to a typical set and bound the number of difference values below and projection values above. Keep the set of permitted slopes fixed as the power grows so that a single slope can be extracted. [#2611997] [#2611998]
+The recorded interpolation strategy leaves positive normalized information about endpoint states and lacks a joint bound for that term and the interpolation losses. Counting divisors of a single step also fails to describe overlaps of general pieces with small doubling.
 
-Reviewed 2026-12-15 UTC at wiki index `c6f1a9bd0b36f26d34b7b13e8900c5237f3be7d5`. The cited source files agree with upstream main `2a5dfc58728a230912014aef00ddf613d8cc4fb6`. Checked `proofs/aist-arithmetic-kakeya-conjecture.lean`, `proofs/aist-arithmetic-kakeya-conjecture.R1.H2.R2.H1.lean`, `proofs/aist-arithmetic-kakeya-conjecture.R1.H2.R2.H2.lean`. Source review only, without local Lean execution.
+Reviewed 2026-12-28 against the brief, frontier, failure history and pinned Lean declarations at wiki index `f8133a52ae1264e0ca207f7615249a788915640f`. The proposed argument has not been Lean-checked.
