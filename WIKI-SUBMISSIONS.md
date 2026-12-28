@@ -57347,7 +57347,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a305048`](dossiers/oeis-a305048.md) | Accepted | 2026-12-09T07:39:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a305048) |
 | [`oeis-a305058`](dossiers/oeis-a305058.md) | Accepted | 2026-12-09T07:50:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a305058) |
 | [`oeis-a305237`](dossiers/oeis-a305237.md) | Accepted | 2026-12-17T18:11:32.043Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a305237) |
-| [`oeis-a305315`](dossiers/oeis-a305315.md) | Accepted | 2026-12-09T07:05:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a305315) |
+| [`oeis-a305315`](dossiers/oeis-a305315.md) | Accepted | 2026-12-28T22:44:48.492Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a305315) |
 | [`oeis-a305319`](dossiers/oeis-a305319.md) | Accepted | 2026-12-20T03:52:24.139Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a305319) · SHA-256 `54a860c49ff8a098c7828da34b6f3f465b7c45ba89f2d42d9ca45e0191095240` |
 | [`oeis-a305398`](dossiers/oeis-a305398.md) | Accepted | 2026-12-09T23:07:06.125Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a305398) |
 | [`oeis-a305400`](dossiers/oeis-a305400.md) | Accepted | 2026-12-18T01:36:10.002Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a305400) |
