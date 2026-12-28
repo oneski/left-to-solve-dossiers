@@ -1,34 +1,31 @@
-# Erdős Problem 675 — i
+## Summary
 
-**Left to Solve ID** `Erdos675.erdos_675.parts.i`
+Establish the translation property for the set of sums of two nonnegative squares.
 
-Translate sums-of-two-squares integers while preserving representability. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/675.lean#L97) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos675.erdos_675.parts.i)
+**Left to Solve ID** `Erdos675.erdos_675.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos675.erdos_675.parts.i) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/data/catalog.json)
 
-## Reduction and accepted work
+## Reduction tree
 
-The selected conditional route is [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos675.erdos_675.parts.i.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos675.erdos_675.parts.i.R1.H2.R1.lean). Each reduction derives its parent from its hypotheses; the remaining inputs are listed below.
+The branch [#2746545] reaches [#2746544], taking arbitrarily large common shifts for every triple as a premise and asking for one positive shift for the full finite set.
 
-- [Erdos675.erdos_675.parts.i.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/Erdos675.erdos_675.parts.i.R1.H1.lean): Fermat two-squares equivalence bridge: the translation property for numbers with even
-`q`-adic valuation at every prime `q ≡ 3 (mod 4)` implies `Erdos675.erdos_675.parts.i`.
+Further conditional steps in frontier order — [#947406].
 
-## Remaining Lean goal
+[Reduction #947406](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/Erdos675.erdos_675.parts.i.R1.lean#L36-L38) · [Reduction #2746545](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/Erdos675.erdos_675.parts.i.R1.H2.R2.lean#L205-L219)
 
-**`Erdos675.erdos_675.parts.i.R1.H2.R1.H1`** — [declaration 915318](https://wiki.lefttosolve.com/api/decl/915318).
+## Open hypotheses
 
-```lean
-∀ n : ℕ, 25 ≤ n → ∃ shift : ℕ, 0 < shift ∧ n.factorial ^ 2 ∣ shift ∧ ∀ a : ℕ, 1 ≤ a → a ≤ n → (a = 1 ∨ a.Prime) → (∀ q : ℕ, q.Prime → q % 4 = 3 → Even (a.factorization q)) → ∀ q : ℕ, q.Prime → q % 4 = 3 → n < q → Even ((a + shift).factorization q)
-```
-
-**`Erdos675.erdos_675.parts.i.R1.H2.R1.H2`** — [declaration 915319](https://wiki.lefttosolve.com/api/decl/915319).
+[`Erdos675.erdos_675.parts.i.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/Erdos675.erdos_675.parts.i.R1.H2.R2.lean#L198-L203) [#2746544]
 
 ```lean
-∀ n : ℕ, 25 ≤ n → (∃ shift : ℕ, 0 < shift ∧ n.factorial ^ 2 ∣ shift ∧ ∀ a : ℕ, 1 ≤ a → a ≤ n → (a = 1 ∨ a.Prime) → (∀ q : ℕ, q.Prime → q % 4 = 3 → Even (a.factorization q)) → ∀ q : ℕ, q.Prime → q % 4 = 3 → n < q → Even ((a + shift).factorization q)) → ∃ shift : ℕ, 0 < shift ∧ n.factorial ^ 2 ∣ shift ∧ ∀ a : ℕ, 1 ≤ a → a ≤ n → (∀ q : ℕ, q.Prime → q % 4 = 3 → Even (a.factorization q)) → ∀ q : ℕ, q.Prime → q % 4 = 3 → n < q → Even ((a + shift).factorization q)
+let S := {a : ℕ | ∃ x y : ℕ, a = x ^ 2 + y ^ 2} ∀ F : Finset ℕ, (∀ a ∈ F, 0 < a ∧ a ∈ S) → (∀ a ∈ F, ∀ b ∈ F, ∀ c ∈ F, ∀ L : ℕ, ∃ t : ℕ, L < t ∧ a + t ∈ S ∧ b + t ∈ S ∧ c + t ∈ S) → ∃ t : ℕ, 0 < t ∧ ∀ a ∈ F, a + t ∈ S
 ```
 
-## Proof lead
+## Useful lemmas
 
-Use factorial-square divisibility to control small prime valuations of a+shift. H1 must control every new prime q>n in the 3 mod 4 class for prime or unit a; H2 then extends that control to composite admissible a, which requires a compatibility lemma rather than independent shifts. This is an unverified research lead; no computation or Lean proof was run for this dossier.
+Proposed, unverified. For [#2746544] dispatch cardinalities up to three by repeating entries and using cutoff zero, with shift one for the empty set. For a larger family fix a triple and collect the valid shifts rather than choosing one. Seek a refinement lemma that retains an unbounded set of shifts when adjoining another entry. A special case occurs when every member shares a representation with the same first square u²: replace u by u+1 and translate by 2u+1. Arbitrary triple witnesses need not share such a coordinate.
 
-## Verification
+## Attempts and obstacles
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier, and the repository destination was absent before writing. Upstream `main` revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/Erdos675.erdos_675.parts.i.lean`, `proofs/Erdos675.erdos_675.parts.i.R1.H2.R1.H1.lean`, `proofs/Erdos675.erdos_675.parts.i.R1.H2.R1.H2.lean`. Evidence comprises the cached problem/declaration records, pinned reduction links, and the complete upstream proof-tree listing; full Lean source bodies were not downloaded or compiled. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos675.erdos_675.parts.i)
+The root and current leaves have no indexed failure reports.
+
+Reviewed 2026-12-28 against the brief, frontier, failure history and pinned Lean declarations at wiki index `a6d70b7492612b24b0aa3d46ef55ae514a5f0859`. The proposed argument has not been Lean-checked.
