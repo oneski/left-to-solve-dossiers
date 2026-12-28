@@ -5400,7 +5400,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos661.erdos_661`](dossiers/Erdos661.erdos_661.md) | Accepted | 2026-12-15T18:42:22.893Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos661.erdos_661) |
 | [`Erdos661.erdos_661.variants.little_o_distinct_distances`](dossiers/Erdos661.erdos_661.variants.little_o_distinct_distances.md) | Accepted | 2026-12-27T11:31:38.611Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos661.erdos_661.variants.little_o_distinct_distances) |
 | [`Erdos663.erdos_663`](dossiers/Erdos663.erdos_663.md) | Accepted | 2026-12-27T01:44:12.490Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos663.erdos_663) |
-| [`Erdos665.erdos_665`](dossiers/Erdos665.erdos_665.md) | Accepted | 2026-12-08T19:32:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos665.erdos_665) |
+| [`Erdos665.erdos_665`](dossiers/Erdos665.erdos_665.md) | Accepted | 2026-12-28T18:47:59.213Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos665.erdos_665) |
 | [`Erdos667.erdos_667`](dossiers/Erdos667.erdos_667.md) | Accepted | 2026-12-08T19:32:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos667.erdos_667) |
 | [`Erdos668.erdos_668.parts.i`](dossiers/Erdos668.erdos_668.parts.i.md) | Accepted | 2026-12-11T07:14:55.233Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos668.erdos_668.parts.i) · SHA-256 `6eb72431d29ccddac0064be4e53880125710e2261b0f6c2b7c53681aed36a8b7` |
 | [`Erdos67.erdos_67`](dossiers/Erdos67.erdos_67.md) | Accepted | 2026-12-16T19:18:46.065Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos67.erdos_67) |
