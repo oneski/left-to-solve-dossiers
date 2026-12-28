@@ -4379,7 +4379,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2609.01866`](dossiers/arxiv-2609.01866.md) | Accepted | 2026-12-17T18:56:51.802Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.01866) |
 | [`arxiv-2609.02409`](dossiers/arxiv-2609.02409.md) | Accepted | 2026-12-16T21:01:24.599Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.02409) |
 | [`arxiv-2609.02795`](dossiers/arxiv-2609.02795.md) | Accepted | 2026-12-15T19:34:03.535Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.02795) |
-| [`arxiv-2609.06553`](dossiers/arxiv-2609.06553.md) | Accepted | 2026-12-10T16:39:54.457Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.06553) |
+| [`arxiv-2609.06553`](dossiers/arxiv-2609.06553.md) | Accepted | 2026-12-28T19:18:16.611Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.06553) |
 | [`Arxiv.0805.3777.isGenericRank_of_le_critical`](dossiers/Arxiv.0805.3777.isGenericRank_of_le_critical.md) | Accepted | 2026-12-16T18:38:29.245Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.0805.3777.isGenericRank_of_le_critical) |
 | [`Arxiv.0912.2382.curling_number_conjecture`](dossiers/Arxiv.0912.2382.curling_number_conjecture.md) | Accepted | 2026-12-13T06:23:17.608Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.0912.2382.curling_number_conjecture) |
 | [`Arxiv.1207.5099.conjecture`](dossiers/Arxiv.1207.5099.conjecture.md) | Accepted | 2026-12-08T19:03:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.1207.5099.conjecture) |
