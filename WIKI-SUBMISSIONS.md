@@ -57252,7 +57252,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a298077`](dossiers/oeis-a298077.md) | Accepted | 2026-12-09T07:39:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a298077) |
 | [`oeis-a298299`](dossiers/oeis-a298299.md) | Accepted | 2026-12-09T02:00:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a298299) |
 | [`oeis-a298368`](dossiers/oeis-a298368.md) | Accepted | 2026-12-12T19:16:11.366Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a298368) |
-| [`oeis-a298398`](dossiers/oeis-a298398.md) | Accepted | 2026-12-09T02:00:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a298398) |
+| [`oeis-a298398`](dossiers/oeis-a298398.md) | Accepted | 2026-12-28T22:41:19.250Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a298398) |
 | [`oeis-a298472`](dossiers/oeis-a298472.md) | Accepted | 2026-12-13T05:23:05.122Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a298472) |
 | [`oeis-a298607`](dossiers/oeis-a298607.md) | Accepted | 2026-12-09T02:00:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a298607) |
 | [`oeis-a298736`](dossiers/oeis-a298736.md) | Accepted | 2026-12-09T02:00:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a298736) |
