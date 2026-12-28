@@ -55060,7 +55060,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a176268`](dossiers/oeis-a176268.md) | Accepted | 2026-12-12T23:17:33.430Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a176268) |
 | [`oeis-a176477`](dossiers/oeis-a176477.md) | Accepted | 2026-12-12T19:02:03.198Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a176477) |
 | [`oeis-a176545`](dossiers/oeis-a176545.md) | Accepted | 2026-12-28T20:59:27.422Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a176545) |
-| [`oeis-a176549`](dossiers/oeis-a176549.md) | Accepted | 2026-12-09T07:12:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a176549) |
+| [`oeis-a176549`](dossiers/oeis-a176549.md) | Accepted | 2026-12-28T21:13:06.413Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a176549) |
 | [`oeis-a176584`](dossiers/oeis-a176584.md) | Accepted | 2026-12-10T10:09:40.646Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a176584) |
 | [`oeis-a176781`](dossiers/oeis-a176781.md) | Accepted | 2026-12-09T04:52:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a176781) |
 | [`oeis-a176881`](dossiers/oeis-a176881.md) | Accepted | 2026-12-09T07:54:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a176881) |
