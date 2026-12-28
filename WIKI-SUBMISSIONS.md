@@ -58363,7 +58363,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a365474`](dossiers/oeis-a365474.md) | Accepted | 2026-12-09T06:37:34Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a365474) |
 | [`oeis-a365573`](dossiers/oeis-a365573.md) | Accepted | 2026-12-09T05:57:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a365573) |
 | [`oeis-a365642`](dossiers/oeis-a365642.md) | Accepted | 2026-12-08T18:46:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a365642) |
-| [`oeis-a365740`](dossiers/oeis-a365740.md) | Accepted | 2026-12-09T02:45:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a365740) |
+| [`oeis-a365740`](dossiers/oeis-a365740.md) | Accepted | 2026-12-28T20:30:58.319Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a365740) |
 | [`oeis-a365861`](dossiers/oeis-a365861.md) | Accepted | 2026-12-18T03:10:45.315Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a365861) |
 | [`oeis-a365938`](dossiers/oeis-a365938.md) | Accepted | 2026-12-27T03:11:54.429Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a365938) |
 | [`oeis-a365970`](dossiers/oeis-a365970.md) | Accepted | 2026-12-10T04:34:42.412Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a365970) · SHA-256 `85eb249b22603774a9c262681213c5245bb796695c4a0190a79809899b2b0091` |
