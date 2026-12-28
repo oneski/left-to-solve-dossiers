@@ -1,49 +1,107 @@
 ## Summary
 
-**List colorings of edge-critical graphs** · Left to Solve ID `opg-list-colorings-of-edge-critical-graphs` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-list-colorings-of-edge-critical-graphs) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/statements/opg-list-colorings-of-edge-critical-graphs.lean#L36-L42) [#1219209]
+Determine when the indicated edge-critical graph admits a proper coloring from the prescribed edge lists, allowing the stated constant-list alternative.
 
-For an edge-critical graph seek a proper edge coloring from the prescribed lists. The new reduction offers a separate decomposition of the list constraints. [#1219209]
+**Left to Solve ID** `opg-list-colorings-of-edge-critical-graphs` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-list-colorings-of-edge-critical-graphs) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/statements/opg-list-colorings-of-edge-critical-graphs.lean) [#1219209]
 
 ## Reduction tree
 
-Since the previous review at `47583886fc5d1cd6d437f2e13443badd31c0e694`, upstream added [reduction `opg-list-colorings-of-edge-critical-graphs.R2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R2.lean). [#1219209]
-Frontier route [`opg-list-colorings-of-edge-critical-graphs.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R1.lean#L499-L510) [#1057091] derives `opg-list-colorings-of-edge-critical-graphs` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R1.lean#L473-L482) [#1057089], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R1.lean#L486-L497) [#1057090]. [#1219209]
-Frontier route [`opg-list-colorings-of-edge-critical-graphs.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.lean#L32-L36) [#2437443] derives `opg-list-colorings-of-edge-critical-graphs.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.lean#L8-L18) [#2437441], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.lean#L20-L30) [#2437442]. [#1057089]
-Additional reduction [`opg-list-colorings-of-edge-critical-graphs.R2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R2.lean#L329-L343) [#2542937] derives `opg-list-colorings-of-edge-critical-graphs` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R2.lean#L296-L308) [#2542935], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R2.lean#L313-L327) [#2542936]. [#1219209]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/proofs/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H1.lean#L6)  establishes [`opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.lean#L8-L18) [#2437441].
+The branch through [#3207833] includes a four-color palette case [#3207831] and local recoloring conditions [#3680607] and [#3680608].
+
+Further conditional steps in frontier order — [#1057091] [#2437443] [#3680609].
+
+[Reduction #1057091](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/opg-list-colorings-of-edge-critical-graphs.R1.lean#L499-L510) · [Reduction #2437443](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.lean#L32-L36) · [Reduction #3207833](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2.R1.lean#L684-L709) · [Reduction #3680609](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H2.R2.lean#L228-L267)
 
 ## Open hypotheses
 
-The selected route has 2 open leaves. [#1219209]
-
-[`opg-list-colorings-of-edge-critical-graphs.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R1.lean#L486-L497) [#1057090]
+[`opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2.R1.lean#L646-L662) [#3207831]
 
 ```lean
-∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], ¬ EdgeColorable G G.maxDegree → (∀ e ∈ G.edgeSet, EdgeColorable (G.deleteEdges {e}) G.maxDegree) → ∀ L : Sym2 V → Finset ℕ, (∀ e ∈ G.edgeSet, (L e).card = G.maxDegree) → (palette G L).card < G.edgeFinset.card → G.maxDegree + 1 < (palette G L).card → (∀ a ∈ palette G L, ∀ b ∈ palette G L, a ≠ b → ∃ e ∈ G.edgeSet, a ∈ L e ∧ b ∈ L e) → (palette G L).card * ((palette G L).card - 1) ≤ G.edgeFinset.card * G.maxDegree * (G.maxDegree - 1) → ∃ c : Sym2 V → ℕ, IsProperEdgeColoring G c ∧ ∀ e ∈ G.edgeSet, c e ∈ L e
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], G.maxDegree = 3 → ¬ EdgeColorable G 3 → (∀ e ∈ G.edgeSet, EdgeColorable (G.deleteEdges {e}) 3) → (∀ u v : V, G.Adj u v → 5 ≤ G.degree u + G.degree v) → (∃ u v : V, G.Adj u v ∧ G.degree u < 3) → ∀ L : Sym2 V → Finset ℕ, (∀ e ∈ G.edgeSet, (L e).card = 3) → (Finset.univ.biUnion (fun e : G.edgeSet => L e.val)).card < G.edgeFinset.card → (Finset.univ.biUnion (fun e : G.edgeSet => L e.val)).card = 4 → (∀ a ∈ Finset.univ.biUnion (fun e : G.edgeSet => L e.val), ∃ u v w : V, G.Adj u v ∧ G.Adj u w ∧ v ≠ w ∧ a ∈ L s(u, v) ∧ a ∈ L s(u, w)) → (∀ a ∈ Finset.univ.biUnion (fun e : G.edgeSet => L e.val), ∀ M : Finset (Sym2 V), M.Nonempty → M ⊆ G.edgeFinset.filter (fun e => a ∈ L e) → (∀ e₁ ∈ M, ∀ e₂ ∈ M, e₁ ≠ e₂ → ∀ x : V, ¬ (x ∈ e₁ ∧ x ∈ e₂)) → 3 ≤ ((G.edgeFinset.filter (fun e => a ∈ L e)) \ M).card) → ∃ c : Sym2 V → ℕ, IsProperEdgeColoring G c ∧ ∀ e ∈ G.edgeSet, c e ∈ L e
 ```
 
-[`opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.lean#L20-L30) [#2437442]
+[`opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2.R1.lean#L666-L682) [#3207832]
 
 ```lean
-∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], 3 ≤ G.maxDegree → ¬ EdgeColorable G G.maxDegree → (∀ e ∈ G.edgeSet, EdgeColorable (G.deleteEdges {e}) G.maxDegree) → ∀ L : Sym2 V → Finset ℕ, (∀ e ∈ G.edgeSet, (L e).card = G.maxDegree) → (Finset.univ.biUnion (fun e : G.edgeSet => L e.val)).card < G.edgeFinset.card → (Finset.univ.biUnion (fun e : G.edgeSet => L e.val)).card = G.maxDegree + 1 → (∀ a ∈ Finset.univ.biUnion (fun e : G.edgeSet => L e.val), ∃ u v w : V, G.Adj u v ∧ G.Adj u w ∧ v ≠ w ∧ a ∈ L s(u,v) ∧ a ∈ L s(u,w)) → ∃ c : Sym2 V → ℕ, IsProperEdgeColoring G c ∧ ∀ e ∈ G.edgeSet, c e ∈ L e
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],
+    4 ≤ G.maxDegree →
+    ¬ EdgeColorable G G.maxDegree →
+    (∀ e ∈ G.edgeSet, EdgeColorable (G.deleteEdges {e}) G.maxDegree) →
+    (∀ u v : V, G.Adj u v → G.maxDegree + 2 ≤ G.degree u + G.degree v) →
+    (∃ u v : V, G.Adj u v ∧ G.degree u < G.maxDegree) →
+    ∀ L : Sym2 V → Finset ℕ, (∀ e ∈ G.edgeSet, (L e).card = G.maxDegree) →
+      (Finset.univ.biUnion (fun e : G.edgeSet => L e.val)).card < G.edgeFinset.card →
+      (Finset.univ.biUnion (fun e : G.edgeSet => L e.val)).card = G.maxDegree + 1 →
+      (∀ a ∈ Finset.univ.biUnion (fun e : G.edgeSet => L e.val),
+        ∃ u v w : V, G.Adj u v ∧ G.Adj u w ∧ v ≠ w ∧ a ∈ L s(u, v) ∧ a ∈ L s(u, w)) →
+      (∀ a ∈ Finset.univ.biUnion (fun e : G.edgeSet => L e.val),
+        ∀ M : Finset (Sym2 V), M.Nonempty → M ⊆ G.edgeFinset.filter (fun e => a ∈ L e) →
+          (∀ e₁ ∈ M, ∀ e₂ ∈ M, e₁ ≠ e₂ → ∀ x : V, ¬ (x ∈ e₁ ∧ x ∈ e₂)) →
+          G.maxDegree ≤ ((G.edgeFinset.filter (fun e => a ∈ L e)) \ M).card) →
+      ∃ c : Sym2 V → ℕ, IsProperEdgeColoring G c ∧ ∀ e ∈ G.edgeSet, c e ∈ L e
+```
+
+[`opg-list-colorings-of-edge-critical-graphs.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H2.R2.lean#L178-L202) [#3680607]
+
+```lean
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],
+  ¬ EdgeColorable G G.maxDegree →
+  (∀ e ∈ G.edgeSet, EdgeColorable (G.deleteEdges {e}) G.maxDegree) →
+  ∀ L : Sym2 V → Finset ℕ, (∀ e ∈ G.edgeSet, (L e).card = G.maxDegree) →
+  let P := Finset.univ.biUnion (fun e : G.edgeSet => L e.val)
+  P.card < G.edgeFinset.card →
+  G.maxDegree + 1 < P.card →
+  (∀ a ∈ P, ∀ b ∈ P, a ≠ b → ∃ e ∈ G.edgeSet, a ∈ L e ∧ b ∈ L e) →
+  P.card * (P.card - 1) ≤ G.edgeFinset.card * G.maxDegree * (G.maxDegree - 1) →
+  let good := fun (S : Finset (Sym2 V)) (c : Sym2 V → ℕ) =>
+    (∀ e ∈ S, c e ∈ L e) ∧
+    ∀ e ∈ S, ∀ f ∈ S, e ≠ f → (∃ x : V, x ∈ e ∧ x ∈ f) → c e ≠ c f
+  let mobile := fun (S : Finset (Sym2 V)) =>
+    ∀ e ∈ S, (∃ c, good (S.erase e) c ∧
+      ∀ a ∈ L e, ∃ f ∈ S.erase e, (∃ x : V, x ∈ e ∧ x ∈ f) ∧ c f = a) ∧
+      ∀ c, good (S.erase e) c →
+        let swing := fun f : Sym2 V =>
+          f ∈ S.erase e ∧ (∃ x : V, x ∈ e ∧ x ∈ f) ∧ c f ∈ L e ∧
+          good (S.erase f) (Function.update c e (c f))
+        ∃ f g, swing f ∧ swing g ∧ c f ≠ c g
+  ∀ S ⊂ G.edgeFinset, mobile S →
+    (∃ d : Sym2 V → Fin G.maxDegree, ∀ e ∈ S, ∀ f ∈ S, e ≠ f →
+      (∃ x : V, x ∈ e ∧ x ∈ f) → d e ≠ d f) →
+    ∃ c, good S c
+```
+
+[`opg-list-colorings-of-edge-critical-graphs.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/opg-list-colorings-of-edge-critical-graphs.R1.H2.R2.lean#L205-L226) [#3680608]
+
+```lean
+∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],
+  ¬ EdgeColorable G G.maxDegree →
+  (∀ e ∈ G.edgeSet, EdgeColorable (G.deleteEdges {e}) G.maxDegree) →
+  ∀ L : Sym2 V → Finset ℕ, (∀ e ∈ G.edgeSet, (L e).card = G.maxDegree) →
+  let P := Finset.univ.biUnion (fun e : G.edgeSet => L e.val)
+  P.card < G.edgeFinset.card →
+  G.maxDegree + 1 < P.card →
+  (∀ a ∈ P, ∀ b ∈ P, a ≠ b → ∃ e ∈ G.edgeSet, a ∈ L e ∧ b ∈ L e) →
+  P.card * (P.card - 1) ≤ G.edgeFinset.card * G.maxDegree * (G.maxDegree - 1) →
+  let good := fun (S : Finset (Sym2 V)) (c : Sym2 V → ℕ) =>
+    (∀ e ∈ S, c e ∈ L e) ∧
+    ∀ e ∈ S, ∀ f ∈ S, e ≠ f → (∃ x : V, x ∈ e ∧ x ∈ f) → c e ≠ c f
+  let mobile := fun (S : Finset (Sym2 V)) =>
+    ∀ e ∈ S, (∃ c, good (S.erase e) c ∧
+      ∀ a ∈ L e, ∃ f ∈ S.erase e, (∃ x : V, x ∈ e ∧ x ∈ f) ∧ c f = a) ∧
+      ∀ c, good (S.erase e) c →
+        let swing := fun f : Sym2 V =>
+          f ∈ S.erase e ∧ (∃ x : V, x ∈ e ∧ x ∈ f) ∧ c f ∈ L e ∧
+          good (S.erase f) (Function.update c e (c f))
+        ∃ f g, swing f ∧ swing g ∧ c f ≠ c g
+  mobile G.edgeFinset → ∃ c, good G.edgeFinset c
 ```
 
 ## Useful lemmas
 
-Proposed approach, unverified in Lean — Count occurrences of each color at a vertex. Where no incident pair shares a color, that color creates no local conflict. Otherwise use alternating paths for the shared colors and compare the number of forbidden choices with the palette bound. [#2437442] [#1057090]
+Proposed, unverified. In [#3207831] label each edge by the unique omitted color among the four. At a degree-three vertex a proper coloring assigns three different colors and leaves one spare. Given a partial coloring and an uncolored edge, enumerate the allowed colors absent from one endpoint. A color used at the other endpoint has a unique blocking edge there. Removing that edge and inserting the new one preserves propriety. To obtain the two distinct swings required in the later leaves, analyze the case where all but one allowed color occur on both ends.
 
 ## Attempts and obstacles
 
-Recoloring across a path is legal only when every new color belongs to its edge list. Ordinary criticality alone does not guarantee this. [#2437442] [#1057090]
+The recorded attempt identifies a gap between the criticality assumptions and a list-compatible recoloring procedure. An ordinary edge-coloring after deletion gives no guarantee that a subsequent alternating exchange respects each edge list.
 
-Checked 2026-12-13 UTC at wiki index `f5c4cab3b15bf4422aa5c990c7159e0cc9dcb8d7`. The statement, reductions and proof paths agree with upstream main `42978eccbb285b8af3d34de87127fb041f0799a8`. Source review only, without a local Lean run. [#1219209]
-
-Pending work by proof path
-
-- `proofs/opg-list-colorings-of-edge-critical-graphs.lean` — pending listing for PR #35816 (unverified, excluded from proof evidence) at 2026-12-13T17:54:58.243Z
-- `proofs/opg-list-colorings-of-edge-critical-graphs.R1.H1.lean` — no entry at 2026-12-13T17:54:58.243Z
-- `proofs/opg-list-colorings-of-edge-critical-graphs.R1.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
-- `proofs/opg-list-colorings-of-edge-critical-graphs.R2.H1.lean` — no entry at 2026-12-13T17:54:58.243Z
-- `proofs/opg-list-colorings-of-edge-critical-graphs.R2.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
-- `proofs/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H1.lean` — no entry at 2026-12-13T17:54:58.243Z
-- `proofs/opg-list-colorings-of-edge-critical-graphs.R1.H1.R1.H2.lean` — no entry at 2026-12-13T17:54:58.243Z
+Reviewed 2026-12-28 against the brief, frontier, failure history and pinned Lean declarations at wiki index `a6d70b7492612b24b0aa3d46ef55ae514a5f0859`. The proposed argument has not been Lean-checked.
