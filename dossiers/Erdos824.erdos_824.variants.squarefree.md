@@ -1,34 +1,31 @@
-# Erdős Problem 824 — squarefree
+## Summary
 
-**Left to Solve ID** `Erdos824.erdos_824.variants.squarefree`
+Obtain an eventual lower bound of x to every exponent below two for hSquarefree.
 
-A similar question can be asked if the condition $(a,b)=1$ is replaced by the condition that $a$ and $b$ are squarefree. Let $h'(x)$ count the number of squarefree integers $1\leq a<b<x$ with $\sigma(a)=\sigma(b)$. Is it true that $h'(x)>x^{2-o(1)}$?
+**Left to Solve ID** `Erdos824.erdos_824.variants.squarefree` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos824.erdos_824.variants.squarefree) · [Pinned catalog](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/data/catalog.json)
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos824.erdos_824.variants.squarefree) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos824.erdos_824.variants.squarefree.lean)
+## Reduction tree
 
-## Reduction and accepted work
+The route through [#3896471] leaves a von Mangoldt weighted sum [#3896470] over n up to 5y with n+1 smooth at y^δ.
 
-The selected frontier route is [`Erdos824.erdos_824.variants.squarefree.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos824.erdos_824.variants.squarefree.R1.lean) → [`Erdos824.erdos_824.variants.squarefree.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos824.erdos_824.variants.squarefree.R1.H1.R1.lean). Each reduction derives its parent from its hypotheses; these are conditional implications, not proofs of the open leaf.
+Further conditional steps in frontier order — [#953261] [#953236].
 
-- Accepted indexed proof [`Erdos824.erdos_824.variants.squarefree.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos824.erdos_824.variants.squarefree.R1.H1.R1.H2.lean) closes that named sibling obligation; its indexed conclusion is `Prop := ∀ η : ℝ, 0 < η → ∃ e : ℝ, 0 < e ∧ ∀ᶠ y : ℝ in atTop, Chebyshev.psi (5*y) - Chebyshev.theta (5*y) + y^(1-η) * Real.log (5*y) < y^(1-e)`. It does not close the remaining leaf below.
-- Accepted indexed proof [`Erdos824.erdos_824.variants.squarefree.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos824.erdos_824.variants.squarefree.R1.H2.lean) closes that named sibling obligation; its indexed conclusion is `Prop := ∀ (P : Finset ℕ) (Y s k x : ℕ), (∀ p ∈ P, p ≤ Y) → (∀ p ∈ P, ∀ q ∈ (p+1).primeFactors, q ≤ s) → (Y+1)^k ≤ x → ((P.powersetCard k).image (fun T => ∏ p ∈ T, (p + 1))).card ≤ (Nat.log 2 x + 1)^(s+1)`. It does not close the remaining leaf below.
+[Reduction #953236](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/Erdos824.erdos_824.variants.squarefree.R1.H1.R1.lean#L45-L61) · [Reduction #953261](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/Erdos824.erdos_824.variants.squarefree.R1.lean#L731-L736) · [Reduction #3896471](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/Erdos824.erdos_824.variants.squarefree.R1.H1.R1.H1.R1.lean#L21-L25)
 
-## Remaining Lean goal
+## Open hypotheses
 
-The von Mangoldt mass of n≤5y whose successor has no prime factor above y^δ is at least y^(1-e), eventually for every δ∈(0,1/4) and e>0.
-
-Open leaf: [`Erdos824.erdos_824.variants.squarefree.R1.H1.R1.H1`](https://wiki.lefttosolve.com/api/decl/920960) in [pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos824.erdos_824.variants.squarefree.R1.H1.R1.lean).
+[`Erdos824.erdos_824.variants.squarefree.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a6d70b7492612b24b0aa3d46ef55ae514a5f0859/reductions/Erdos824.erdos_824.variants.squarefree.R1.H1.R1.H1.R1.lean#L16-L19) [#3896470]
 
 ```lean
-∀ δ : ℝ, 0 < δ → δ < 1/4 → ∀ e : ℝ, 0 < e → ∀ᶠ y : ℝ in atTop, y ^ (1 - e) ≤ ∑ n ∈ (Iic ⌊5*y⌋₊).filter (fun n => ∀ q : ℕ, q ∈ (n+1).primeFactors → (q : ℝ) ≤ y^δ), vonMangoldt n
+∀ δ : ℝ, 0 < δ → 0 < δ → δ < 1/4 → ∀ e : ℝ, 0 < e → ∀ᶠ y : ℝ in atTop, y ^ (1 - e) ≤ ∑ n ∈ (Iic ⌊5*y⌋₊).filter (fun n => ∀ q : ℕ, q ∈ (n+1).primeFactors → (q : ℝ) ≤ y^δ), vonMangoldt n
 ```
 
-The displayed quantifiers and side conditions are part of the obligation. Definitions and namespace context must be taken from the linked declaration/source. The frontier marks no ready reuse proof for this leaf; no downloaded `OMA.solution` is proposed and `oma.sh check` was not run.
+## Useful lemmas
 
-## Proof lead
+Proposed, unverified. For [#3896470] restrict to primes in (y,5y] by nonnegativity. It suffices to count y^(1−e)/log y such primes satisfying the smoothness condition. Try factoring p+1=ab with both factors smooth and a in a prescribed dyadic interval. The inner count now has p≡−1 modulo a. To transfer a lower bound, bound the number of such divisors per p and budget that loss inside e. Distribution in these progressions with the second factor restricted remains the obstacle.
 
-Establish a lower bound for the von Mangoldt mass of n with y^δ-smooth n+1 up to 5y, uniformly for each positive δ<1/4. Ordinary smooth-number counts do not imply this shifted prime-weighted estimate. This is a proposed, unverified route; no computation or Lean proof was performed for this dossier.
+## Attempts and obstacles
 
-## Verification
+The root and current leaves have no indexed failure reports.
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki problem and dossier endpoints were fetched; no existing wiki dossier was returned. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` was checked for exact paths `proofs/Erdos824.erdos_824.variants.squarefree.lean` and `proofs/Erdos824.erdos_824.variants.squarefree.R1.H1.R1.H1.lean`: all absent. This is a path-presence check, not a source compilation or an exhaustive search of alternate proof routes. The root catalog statement and pinned leaf declaration above are the statement evidence; full reduction sources were not downloaded. Pending submissions and desk availability were not checked.
+Reviewed 2026-12-28 against the brief, frontier, failure history and pinned Lean declarations at wiki index `a6d70b7492612b24b0aa3d46ef55ae514a5f0859`. The proposed argument has not been Lean-checked.
