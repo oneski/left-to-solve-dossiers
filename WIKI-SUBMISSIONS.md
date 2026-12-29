@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,394 accepted directly · 2,547 imported · 62,941 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,395 accepted directly · 2,547 imported · 62,942 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -38207,6 +38207,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a023199`](dossiers/oeis-a023199.md) | Accepted | 2026-12-13T20:48:08.405Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a023199) |
 | [`oeis-a023365`](dossiers/oeis-a023365.md) | Accepted | 2026-12-14T01:39:16.203Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a023365) |
 | [`oeis-a023408`](dossiers/oeis-a023408.md) | Accepted | 2026-12-15T21:31:53.615Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a023408) |
+| [`oeis-a023503-c2`](dossiers/oeis-a023503-c2.md) | Accepted | 2026-12-29T13:38:27.074Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a023503-c2) |
 | [`oeis-a023554`](dossiers/oeis-a023554.md) | Accepted | 2026-12-15T02:17:59.633Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a023554) |
 | [`oeis-a023634`](dossiers/oeis-a023634.md) | Accepted | 2026-12-16T04:44:11.976Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a023634) |
 | [`oeis-a023688`](dossiers/oeis-a023688.md) | Accepted | 2026-12-16T23:06:51.900Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a023688) |
