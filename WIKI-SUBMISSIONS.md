@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,289 accepted directly · 2,547 imported · 62,836 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,290 accepted directly · 2,547 imported · 62,837 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -37630,6 +37630,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`must-large-multiplicative-subgroups-of-prime-fields-contain-p-0085`](dossiers/must-large-multiplicative-subgroups-of-prime-fields-contain-p-0085.md) | Accepted | 2026-12-26T17:09:50.207Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/must-large-multiplicative-subgroups-of-prime-fields-contain-p-0085) |
 | [`nearest-neighbour-spacing-on-the-sphere-is-exponential-p-0095`](dossiers/nearest-neighbour-spacing-on-the-sphere-is-exponential-p-0095.md) | Accepted | 2026-12-25T03:41:24.321Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/nearest-neighbour-spacing-on-the-sphere-is-exponential-p-0095) |
 | [`needle-sum-of-odd-part`](dossiers/needle-sum-of-odd-part.md) | Accepted | 2026-12-26T13:26:29.655Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/needle-sum-of-odd-part) |
+| [`neural-code-convexity-decidable`](dossiers/neural-code-convexity-decidable.md) | Accepted | 2026-12-29T07:29:35.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-convexity-decidable) |
 | [`neural-code-decomposable-convexity`](dossiers/neural-code-decomposable-convexity.md) | Accepted | 2026-12-29T07:17:40.993Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-decomposable-convexity) |
 | [`neural-code-four-maximal-codewords-convex`](dossiers/neural-code-four-maximal-codewords-convex.md) | Accepted | 2026-12-29T06:53:04.354Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-four-maximal-codewords-convex) |
 | [`neural-code-max-nondegenerate-dimension-grows`](dossiers/neural-code-max-nondegenerate-dimension-grows.md) | Accepted | 2026-12-29T06:46:05.079Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-max-nondegenerate-dimension-grows) |
