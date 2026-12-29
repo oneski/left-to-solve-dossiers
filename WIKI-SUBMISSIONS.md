@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,320 accepted directly · 2,547 imported · 62,867 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,321 accepted directly · 2,547 imported · 62,868 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -50468,6 +50468,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`threefold-riesz-projection-interpolation-inequality-p-0102`](dossiers/threefold-riesz-projection-interpolation-inequality-p-0102.md) | Accepted | 2026-12-26T20:27:49.769Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/threefold-riesz-projection-interpolation-inequality-p-0102) |
 | [`timpanella-permutation-trinomial-ea-classes`](dossiers/timpanella-permutation-trinomial-ea-classes.md) | Accepted | 2026-12-26T17:53:03.243Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/timpanella-permutation-trinomial-ea-classes) |
 | [`topp-1-steiner-triangulation-attainment`](dossiers/topp-1-steiner-triangulation-attainment.md) | Accepted | 2026-12-26T14:56:26.027Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/topp-1-steiner-triangulation-attainment) |
+| [`topp-12-dynamic-planar-hull-line-stabbing`](dossiers/topp-12-dynamic-planar-hull-line-stabbing.md) | Accepted | 2026-12-29T07:40:13.449Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/topp-12-dynamic-planar-hull-line-stabbing) |
 | [`topp-14-optimal-size-logarithmic-height-bsp`](dossiers/topp-14-optimal-size-logarithmic-height-bsp.md) | Accepted | 2026-12-26T20:23:39.429Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/topp-14-optimal-size-logarithmic-height-bsp) |
 | [`topp-2-quadratic-kinetic-voronoi`](dossiers/topp-2-quadratic-kinetic-voronoi.md) | Accepted | 2026-12-25T22:56:34.850Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/topp-2-quadratic-kinetic-voronoi) |
 | [`toroidal-queen-domination-number`](dossiers/toroidal-queen-domination-number.md) | Accepted | 2026-12-26T05:03:08.015Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/toroidal-queen-domination-number) |
