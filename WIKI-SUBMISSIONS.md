@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,677 accepted directly · 2,547 imported · 62,224 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,678 accepted directly · 2,547 imported · 62,225 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4793,6 +4793,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`boolean-identity-implies-not-16`](dossiers/boolean-identity-implies-not-16.md) | Accepted | 2026-12-26T14:12:07.639Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/boolean-identity-implies-not-16) |
 | [`boolean-identity-or-not-19`](dossiers/boolean-identity-or-not-19.md) | Accepted | 2026-12-26T04:50:28.591Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/boolean-identity-or-not-19) |
 | [`bounded-arithmetic-hierarchy`](dossiers/bounded-arithmetic-hierarchy.md) | Accepted | 2026-12-26T14:59:54.648Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bounded-arithmetic-hierarchy) |
+| [`bounded-cfl-inherent-ambiguity-decidable`](dossiers/bounded-cfl-inherent-ambiguity-decidable.md) | Accepted | 2026-12-29T03:43:12.361Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bounded-cfl-inherent-ambiguity-decidable) |
 | [`bourgain-demeter-kth-powers-in-arithmetic-progressions-k-3-p-0113`](dossiers/bourgain-demeter-kth-powers-in-arithmetic-progressions-k-3-p-0113.md) | Accepted | 2026-12-26T20:00:29.386Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bourgain-demeter-kth-powers-in-arithmetic-progressions-k-3-p-0113) |
 | [`bourgain-s-question-on-bounded-occupancy-of-thin-strips-in-t-p-0083`](dossiers/bourgain-s-question-on-bounded-occupancy-of-thin-strips-in-t-p-0083.md) | Accepted | 2026-12-26T20:34:50.322Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bourgain-s-question-on-bounded-occupancy-of-thin-strips-in-t-p-0083) |
 | [`boyd-mahler-rational-multiplier-congruence`](dossiers/boyd-mahler-rational-multiplier-congruence.md) | Accepted | 2026-12-26T05:23:33.866Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/boyd-mahler-rational-multiplier-congruence) |
