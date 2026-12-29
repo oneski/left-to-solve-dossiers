@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,317 accepted directly · 2,547 imported · 62,864 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,318 accepted directly · 2,547 imported · 62,865 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -50253,6 +50253,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`ph-infinite`](dossiers/ph-infinite.md) | Accepted | 2026-12-26T04:26:30.013Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ph-infinite) |
 | [`pinwheel-squares-binary`](dossiers/pinwheel-squares-binary.md) | Accepted | 2026-12-24T06:02:24.678Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/pinwheel-squares-binary) |
 | [`pit-derandomization`](dossiers/pit-derandomization.md) | Accepted | 2026-12-29T06:56:11.982Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/pit-derandomization) |
+| [`planar-3-tree-maximum-track-number`](dossiers/planar-3-tree-maximum-track-number.md) | Accepted | 2026-12-29T07:37:56.468Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/planar-3-tree-maximum-track-number) |
 | [`planar-graph-maximum-queue-number`](dossiers/planar-graph-maximum-queue-number.md) | Accepted | 2026-12-29T06:47:49.417Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/planar-graph-maximum-queue-number) |
 | [`planar-graph-maximum-track-number`](dossiers/planar-graph-maximum-track-number.md) | Accepted | 2026-12-29T07:09:52.069Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/planar-graph-maximum-track-number) |
 | [`plane-spanners-maximum-degree-three`](dossiers/plane-spanners-maximum-degree-three.md) | Accepted | 2026-12-25T04:01:12.884Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/plane-spanners-maximum-degree-three) |
