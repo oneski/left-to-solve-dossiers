@@ -1,27 +1,32 @@
 # Tao's Optimization Constant 7b / The Irrationality Measure of $\Gamma(1/4)$ — c7b upper bound improved
 
-**Left to Solve ID** `Constant7b.c7b_upper_bound_improved`
+**Left to Solve ID** `Constant7b.c7b_upper_bound_improved` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Constant7b.c7b_upper_bound_improved) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OptimizationConstants/7b.lean#L71)
 
-The target asks for an explicit finite irrationality-measure bound for Gamma(1/4), below the stated enormous constant. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OptimizationConstants/7b.lean#L71) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Constant7b.c7b_upper_bound_improved)
+The target asks for an explicit finite irrationality-measure bound for Gamma(1/4), strictly below 10^143.
 
 ## Reduction and accepted work
 
-`Constant7b.c7b_upper_bound_improved.R1` has conditional conclusion `H1 → H2 → type_of% @Constant7b.c7b_upper_bound_improved`. The accepted sibling `Constant7b.c7b_upper_bound_improved.R1.H1` proves `OMA.R_Constant7b_c7b_upper_bound_improved_R1.H1`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Constant7b.c7b_upper_bound_improved.R1.lean)
+[`OMA.R_Constant7b_c7b_upper_bound_improved_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/afa4d8f4f4f6551a1ccf86150851100b48b6bc97/reductions/Constant7b.c7b_upper_bound_improved.R1.lean#L22-L23) [#841045] gives the conditional implication `H1 → H2 → type_of% @Constant7b.c7b_upper_bound_improved`.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Constant7b.c7b_upper_bound_improved.R1.H1.lean).
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/afa4d8f4f4f6551a1ccf86150851100b48b6bc97/proofs/Constant7b.c7b_upper_bound_improved.lean#L13096-L13097) [#4205236] proves the root directly. Its conclusion is `type_of% @Constant7b.c7b_upper_bound_improved`.
+
+```lean
+theorem OMA.solution : type_of% @Constant7b.c7b_upper_bound_improved :=
+ C2.main C1.solution C1.H2.solution C1.H3.solution C1.H3.H4.solution
+```
 
 ## Remaining Lean goal
 
-- `Constant7b.c7b_upper_bound_improved.R1.H2` · [Lean declaration 810401](https://wiki.lefttosolve.com/api/decl/810401).
+No required leaf remains. The root proof settles the assertion.
 
-```lean
-∃ μ : ℝ≥0, (μ : ℝ≥0∞) < 10 ^ 143 ∧ ¬ LiouvilleWith μ (Real.Gamma (1 / 4))
-```
+The index still labels [`OMA.R_Constant7b_c7b_upper_bound_improved_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/afa4d8f4f4f6551a1ccf86150851100b48b6bc97/reductions/Constant7b.c7b_upper_bound_improved.R1.lean#L19-L20) [#841044] open within its reduction. This is a separate obligation, outside the closed frontier. Its statement is `∃ μ : ℝ≥0, (μ : ℝ≥0∞) < 10 ^ 143 ∧ ¬ LiouvilleWith μ (Real.Gamma (1 / 4))`.
 
 ## Proof lead
 
-Find an explicit irrationality-measure estimate for Gamma(1/4) with exponent below 10^143, then translate its rational-approximation convention into ¬LiouvilleWith μ. Irrationality by itself supplies no finite exponent, and no external estimate has been verified here. This is an unverified research lead.
+Unverified follow-up. Trace the four arguments to C2.main separately. In an extraction of the numerical bound, preserve the strict comparison at the last step and distinguish the irrationality exponent from an individual rational approximation.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Constant7b.c7b_upper_bound_improved.lean`, `proofs/Constant7b.c7b_upper_bound_improved.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Constant7b.c7b_upper_bound_improved) Full Lean sources were not downloaded or compiled in this pass; the pinned declaration records and indexed solution signatures are the evidence used. No reuse proof was proposed or checked with `oma.sh check`. Pending submissions and desk availability were not checked.
+Checked 2026-12-29 at wiki index [afa4d8f4f4f6551a1ccf86150851100b48b6bc97](https://github.com/lefttosolve2/open-math-agents/commit/afa4d8f4f4f6551a1ccf86150851100b48b6bc97) against the [brief](https://wiki.lefttosolve.com/api/brief/Constant7b.c7b_upper_bound_improved), [frontier](https://wiki.lefttosolve.com/api/frontier/Constant7b.c7b_upper_bound_improved) and linked Lean declarations. Updates the 2026-12-08 dossier by oneski / T3 Code. No local Lean replay or desk check.
+
+Rechecked 3 cited declarations and the required frontier after the index update. The 2 linked open-math-agents files match the earlier sources byte for byte.
