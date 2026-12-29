@@ -1,67 +1,25 @@
-## Summary
+# Erdős Problem 102 — five
 
-[Left to Solve ID `Erdos102.erdos_102.variants.five`](https://wiki.lefttosolve.com/api/problem/Erdos102.erdos_102.variants.five) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/102.lean#L124-L125) [#850888]
+**Left to Solve ID** `Erdos102.erdos_102.variants.five` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos102.erdos_102.variants.five) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/102.lean#L124-L125)
 
-Force a five-point line in the stated dense incidence regime. [#850888]
+Force a five-point line in the stated dense incidence regime.
 
-## Reduction tree
+## Reduction and accepted work
 
-[Erdos102.erdos_102.variants.five.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos102.erdos_102.variants.five.R1.lean#L34-L36) supplies the conditional implication `H1 → H2 → type_of% @Erdos102.erdos_102.variants.five`. Its remaining premises are listed below. [#850888]
+[`OMA.R_Erdos102_erdos_102_variants_five_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/afa4d8f4f4f6551a1ccf86150851100b48b6bc97/reductions/Erdos102.erdos_102.variants.five.R1.lean#L34-L36) [#850888] gives the conditional implication `H1 → H2 → type_of% @Erdos102.erdos_102.variants.five`.
 
-The [accepted proof for `Erdos102.erdos_102.variants.five.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos102.erdos_102.variants.five.R1.H2.lean) discharges this premise [#850886]
+[`FL.PH.PH.RD.RD.Sw.RD.AN.RD.RD.RD.Bands.OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/afa4d8f4f4f6551a1ccf86150851100b48b6bc97/proofs/Erdos102.erdos_102.variants.five.lean#L5660-L5667) [#2728034] proves the root directly. Its conclusion is `type_of% @Erdos102.erdos_102.variants.five`.
 
-```lean
-(∀ c : ℝ, 0 < c → ∀ᶠ n : ℕ in atTop,
-    ∀ P : Finset ℝ², P.card = n →
-      c * (n : ℝ) ^ 2 ≤ Erdos102.richLineCount P →
-      ∃ L : AffineSubspace ℝ ℝ², IsLine L ∧ 5 ≤ Erdos102.pointsOn P L) →
-  ∀ c : ℝ, 0 < c → ∀ᶠ n : ℕ in atTop, (5 : ℕ∞) ≤ Erdos102.h c n
-```
+## Remaining Lean goal
 
-[Erdos102.erdos_102.variants.five.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos102.erdos_102.variants.five.R1.H1.R1.lean#L41-L65) supplies the conditional implication `H1 → H2 → OMA.R_Erdos102_erdos_102_variants_five_R1.H1`. Its remaining premises are listed below. [#850884]
+No required leaf remains. The root proof settles the assertion.
 
-The [accepted proof for `Erdos102.erdos_102.variants.five.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos102.erdos_102.variants.five.R1.H1.R1.H2.lean) discharges this premise [#850882]
+The index still labels [`OMA.R_Erdos102_erdos_102_variants_five_R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/afa4d8f4f4f6551a1ccf86150851100b48b6bc97/reductions/Erdos102.erdos_102.variants.five.R3.lean#L22-L27) [#2748244] open within its reduction. This is a separate obligation, outside the closed frontier. Its statement is `∀ c : ℝ, 0 < c → ∀ᶠ n : ℕ in atTop, ∀ P : Finset ℝ², Admissible c n P → (¬ ∃ S : Finset (AffineSubspace ℝ ℝ²), S.card ≤ 4 ∧ (∀ L ∈ S, IsLine L) ∧ (∀ p ∈ P, ∃ L ∈ S, p ∈ L)) → ∃ L : AffineSubspace ℝ ℝ², IsLine L ∧ 5 ≤ pointsOn P L`.
 
-```lean
-∀ c : ℝ, 0 < c → ∀ P : Finset ℝ²,
-    c * (P.card : ℝ) ^ 2 ≤ Erdos102.richLineCount P →
-    ∃ Q ⊆ P,
-      c / 2 * (P.card : ℝ) ^ 2 ≤ Erdos102.richLineCount Q ∧
-      c / 2 * (P.card : ℝ) ^ 2 ≤ (Q.card : ℝ) ^ 2 ∧
-      ∀ q ∈ Q, c / 2 * (P.card : ℝ) ≤
-        ({L : AffineSubspace ℝ ℝ² | IsLine L ∧ q ∈ L ∧ 3 < Erdos102.pointsOn Q L}.ncard : ℝ)
-```
+## Proof lead
 
-[Erdos102.erdos_102.variants.five.R1.H1.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos102.erdos_102.variants.five.R1.H1.R1.H1.R1.lean#L29-L41) supplies the conditional implication `H1 → H2 → OMA.R_Erdos102_erdos_102_variants_five_R1_H1_R1.H1`. Its remaining premises are listed below. [#850880]
+Unverified follow-up. Specialize FL.FR.sparse at five and the fixed positive density c. At each sufficiently large n, negate the five-collinear conclusion and apply sparsity to contradict the required incidence lower bound. The threshold may depend on c.
 
-The [accepted proof for `Erdos102.erdos_102.variants.five.R1.H1.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos102.erdos_102.variants.five.R1.H1.R1.H1.R1.H2.lean) discharges this premise [#850879]
+## Verification
 
-```lean
-∀ P : Finset ℝ²,
-    (∀ L : AffineSubspace ℝ ℝ², IsLine L → Erdos102.pointsOn P L < 5) →
-    0 < P.card → 12 * Erdos102.richLineCount P < P.card ^ 2
-```
-
-## Open hypotheses
-
-[`Erdos102.erdos_102.variants.five.R1.H1.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos102.erdos_102.variants.five.R1.H1.R1.H1.R1.lean#L13-L20) remains open. [#850878]
-
-```lean
-∀ c : ℝ, 0 < c → c < 1 / 12 → ∀ᶠ m : ℕ in atTop,
-    ∀ Q : Finset ℝ², Q.card = m →
-      c * (m : ℝ) ^ 2 ≤ Erdos102.richLineCount Q →
-      (∀ q ∈ Q, c * (m : ℝ) ≤
-        ({L : AffineSubspace ℝ ℝ² | IsLine L ∧ q ∈ L ∧
-          3 < Erdos102.pointsOn Q L}.ncard : ℝ)) →
-      ∃ L : AffineSubspace ℝ ℝ², IsLine L ∧ 5 ≤ Erdos102.pointsOn Q L
-```
-
-## Useful lemmas
-
-Assume every rich line has exactly four points. Count incidences at each point and count the six distinct unordered pairs consumed by each such line. Separate pairs on two- and three-point lines. [#850878]
-
-## Attempts and obstacles
-
-The elementary pair budget still permits small positive density. A geometric obstruction must exploit the pointwise lower bound simultaneously. [#850878]
-
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos102.erdos_102.variants.five.lean`, `proofs/Erdos102.erdos_102.variants.five.R1.H1.R1.H1.R1.H1.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#850888]
+Checked 2026-12-29 at wiki index [afa4d8f4f4f6551a1ccf86150851100b48b6bc97](https://github.com/lefttosolve2/open-math-agents/commit/afa4d8f4f4f6551a1ccf86150851100b48b6bc97) against the [brief](https://wiki.lefttosolve.com/api/brief/Erdos102.erdos_102.variants.five), [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos102.erdos_102.variants.five) and linked Lean declarations. Updates the 2026-12-12 dossier by oneski / T3 Code. No local Lean replay or desk check.
