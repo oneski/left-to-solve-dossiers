@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,640 accepted directly · 2,547 imported · 63,187 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,642 accepted directly · 2,547 imported · 63,189 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5461,7 +5461,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos588.erdos_588`](dossiers/Erdos588.erdos_588.md) | Accepted | 2026-12-08T19:30:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos588.erdos_588) |
 | [`Erdos59.erdos_59.variants.big_o`](dossiers/Erdos59.erdos_59.variants.big_o.md) | Accepted | 2026-12-17T04:30:29.602Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos59.erdos_59.variants.big_o) |
 | [`Erdos595.erdos_595`](dossiers/Erdos595.erdos_595.md) | Accepted | 2026-12-15T21:05:24.329Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos595.erdos_595) |
-| [`Erdos596.erdos_596.variants.K4_K3_exceptional_iff`](dossiers/Erdos596.erdos_596.variants.K4_K3_exceptional_iff.md) | Accepted | 2026-12-08T19:30:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos596.erdos_596.variants.K4_K3_exceptional_iff) |
+| [`Erdos596.erdos_596.variants.K4_K3_exceptional_iff`](dossiers/Erdos596.erdos_596.variants.K4_K3_exceptional_iff.md) | Accepted | 2026-12-29T17:00:29.594Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos596.erdos_596.variants.K4_K3_exceptional_iff) |
 | [`Erdos597.erdos_597.variants.baumgartner`](dossiers/Erdos597.erdos_597.variants.baumgartner.md) | Accepted | 2026-12-13T06:25:28.188Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos597.erdos_597.variants.baumgartner) |
 | [`Erdos60.erdos_60`](dossiers/Erdos60.erdos_60.md) | Accepted | 2026-12-27T03:19:57.165Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos60.erdos_60) |
 | [`Erdos60.erdos_60.variants.two_copies`](dossiers/Erdos60.erdos_60.variants.two_copies.md) | Accepted | 2026-12-17T18:43:23.481Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos60.erdos_60.variants.two_copies) |
@@ -45016,6 +45016,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a272261`](dossiers/oeis-a272261.md) | Accepted | 2026-12-16T14:54:19.323Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a272261) |
 | [`oeis-a272295`](dossiers/oeis-a272295.md) | Accepted | 2026-12-16T04:09:30.516Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a272295) |
 | [`oeis-a272336`](dossiers/oeis-a272336.md) | Accepted | 2026-12-13T06:35:41.980Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a272336) |
+| [`oeis-a272336-c2`](dossiers/oeis-a272336-c2.md) | Accepted | 2026-12-29T16:59:55.247Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a272336-c2) |
 | [`oeis-a272459`](dossiers/oeis-a272459.md) | Accepted | 2026-12-15T03:00:56.365Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a272459) |
 | [`oeis-a272468`](dossiers/oeis-a272468.md) | Accepted | 2026-12-17T02:33:32.022Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a272468) |
 | [`oeis-a272515`](dossiers/oeis-a272515.md) | Accepted | 2026-12-16T15:49:12.756Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a272515) |
@@ -50234,6 +50235,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`one-parameter-module-pencils`](dossiers/one-parameter-module-pencils.md) | Accepted | 2026-12-25T22:43:44.653Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/one-parameter-module-pencils) |
 | [`one-relation-monoid-word-problem`](dossiers/one-relation-monoid-word-problem.md) | Accepted | 2026-12-26T05:05:25.255Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/one-relation-monoid-word-problem) |
 | [`one-rule-srs-nonlooping`](dossiers/one-rule-srs-nonlooping.md) | Accepted | 2026-12-26T20:43:37.092Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/one-rule-srs-nonlooping) |
+| [`one-rule-srs-termination-decidable`](dossiers/one-rule-srs-termination-decidable.md) | Accepted | 2026-12-29T17:00:12.670Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/one-rule-srs-termination-decidable) |
 | [`online-makespan-four-machines`](dossiers/online-makespan-four-machines.md) | Accepted | 2026-12-26T18:20:35.677Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/online-makespan-four-machines) |
 | [`online-makespan-many-machines`](dossiers/online-makespan-many-machines.md) | Accepted | 2026-12-25T22:33:09.477Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/online-makespan-many-machines) |
 | [`onsager-rod-fluid-minimisers-are-uniaxial`](dossiers/onsager-rod-fluid-minimisers-are-uniaxial.md) | Accepted | 2026-12-25T22:38:37.454Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/onsager-rod-fluid-minimisers-are-uniaxial) |
