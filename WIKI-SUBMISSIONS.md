@@ -5833,7 +5833,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular`](dossiers/LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular.md) | Accepted | 2026-12-16T22:37:36.312Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LinearArboricityConjecture.linear_arboricity_conjecture.variants.regular) |
 | [`LittlewoodConjecture.littlewood_conjecture`](dossiers/LittlewoodConjecture.littlewood_conjecture.md) | Accepted | 2026-12-27T03:30:52.397Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LittlewoodConjecture.littlewood_conjecture) |
 | [`LittlewoodConjecture.padic_littlewood_conjecture`](dossiers/LittlewoodConjecture.padic_littlewood_conjecture.md) | Accepted | 2026-12-13T05:40:58.055Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LittlewoodConjecture.padic_littlewood_conjecture) |
-| [`LocalUniformization.local_uniformization_after_finite_extension`](dossiers/LocalUniformization.local_uniformization_after_finite_extension.md) | Accepted | 2026-12-08T19:55:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LocalUniformization.local_uniformization_after_finite_extension) |
+| [`LocalUniformization.local_uniformization_after_finite_extension`](dossiers/LocalUniformization.local_uniformization_after_finite_extension.md) | Accepted | 2026-12-29T17:47:22.578Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LocalUniformization.local_uniformization_after_finite_extension) |
 | [`LocalUniformization.local_uniformization_of_charZero`](dossiers/LocalUniformization.local_uniformization_of_charZero.md) | Accepted | 2026-12-08T19:55:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LocalUniformization.local_uniformization_of_charZero) |
 | [`LocalUniformization.local_uniformization_of_trdeg_le_three`](dossiers/LocalUniformization.local_uniformization_of_trdeg_le_three.md) | Accepted | 2026-12-13T19:40:29.594Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LocalUniformization.local_uniformization_of_trdeg_le_three) |
 | [`LonelyRunnerConjecture.lonely_runner_conjecture`](dossiers/LonelyRunnerConjecture.lonely_runner_conjecture.md) | Accepted | 2026-12-16T18:41:18.221Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/LonelyRunnerConjecture.lonely_runner_conjecture) |
@@ -29345,7 +29345,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-437250`](dossiers/mo-437250.md) | Accepted | 2026-12-17T08:21:56.646Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-437250) |
 | [`mo-437251`](dossiers/mo-437251.md) | Accepted | 2026-12-17T22:35:51.924Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-437251) |
 | [`mo-437300`](dossiers/mo-437300.md) | Accepted | 2026-12-16T18:56:40.489Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-437300) |
-| [`mo-437309`](dossiers/mo-437309.md) | Accepted | 2026-12-19T21:28:10.239Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-437309) |
+| [`mo-437309`](dossiers/mo-437309.md) | Accepted | 2026-12-29T17:48:25.030Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-437309) |
 | [`mo-437318`](dossiers/mo-437318.md) | Accepted | 2026-12-26T04:10:13.388Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-437318) |
 | [`mo-437369`](dossiers/mo-437369.md) | Accepted | 2026-12-26T12:27:53.171Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-437369) |
 | [`mo-437377`](dossiers/mo-437377.md) | Accepted | 2026-12-15T05:33:18.550Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-437377) |
@@ -49930,7 +49930,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OeisA120424.conjecture2`](dossiers/OeisA120424.conjecture2.md) | Accepted | 2026-12-08T19:59:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA120424.conjecture2) |
 | [`OeisA130911.conjecture`](dossiers/OeisA130911.conjecture.md) | Accepted | 2026-12-08T19:59:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA130911.conjecture) |
 | [`OeisA145355.conjecture`](dossiers/OeisA145355.conjecture.md) | Accepted | 2026-12-08T19:59:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA145355.conjecture) |
-| [`OeisA153330.conjecture1`](dossiers/OeisA153330.conjecture1.md) | Accepted | 2026-12-10T13:30:18.805Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA153330.conjecture1) |
+| [`OeisA153330.conjecture1`](dossiers/OeisA153330.conjecture1.md) | Accepted | 2026-12-29T17:47:54.399Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA153330.conjecture1) |
 | [`OeisA153330.conjecture2`](dossiers/OeisA153330.conjecture2.md) | Accepted | 2026-12-27T02:18:55.790Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA153330.conjecture2) |
 | [`OeisA153330.conjecture3`](dossiers/OeisA153330.conjecture3.md) | Accepted | 2026-12-11T16:52:49.185Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA153330.conjecture3) |
 | [`OeisA153330.conjecture4`](dossiers/OeisA153330.conjecture4.md) | Accepted | 2026-12-13T08:20:12.347Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA153330.conjecture4) |
@@ -52697,7 +52697,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-315708`](dossiers/mo-315708.md) | Accepted | 2026-12-09T07:17:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-315708) |
 | [`mo-315770`](dossiers/mo-315770.md) | Accepted | 2026-12-15T18:26:14.991Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-315770) |
 | [`mo-315804`](dossiers/mo-315804.md) | Accepted | 2026-12-12T21:51:37.104Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-315804) |
-| [`mo-315828`](dossiers/mo-315828.md) | Accepted | 2026-12-08T21:20:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-315828) |
+| [`mo-315828`](dossiers/mo-315828.md) | Accepted | 2026-12-29T17:48:11.675Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-315828) |
 | [`mo-315834`](dossiers/mo-315834.md) | Accepted | 2026-12-09T19:25:22.566Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-315834) |
 | [`mo-315925`](dossiers/mo-315925.md) | Accepted | 2026-12-09T07:28:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-315925) |
 | [`mo-315929`](dossiers/mo-315929.md) | Accepted | 2026-12-12T21:34:48.486Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-315929) |
