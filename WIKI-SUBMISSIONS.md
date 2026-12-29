@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,603 accepted directly · 2,547 imported · 62,150 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,604 accepted directly · 2,547 imported · 62,151 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1388,6 +1388,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Green22.green_22.variants.green_sawhney_bound`](dossiers/Green22.green_22.variants.green_sawhney_bound.md) | Accepted | 2026-12-18T00:34:59.330Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green22.green_22.variants.green_sawhney_bound) |
 | [`Green22.green_22.variants.lower_nine`](dossiers/Green22.green_22.variants.lower_nine.md) | Accepted | 2026-12-18T04:36:27.752Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green22.green_22.variants.lower_nine) |
 | [`Green22.green_22.variants.moreira_infinite`](dossiers/Green22.green_22.variants.moreira_infinite.md) | Accepted | 2026-12-18T04:39:10.193Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green22.green_22.variants.moreira_infinite) |
+| [`Green24.green_24`](dossiers/Green24.green_24.md) | Accepted | 2026-12-29T02:09:11.474Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green24.green_24) |
 | [`Green24.variants.lower_HL`](dossiers/Green24.variants.lower_HL.md) | Accepted | 2026-12-18T04:12:18.000Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green24.variants.lower_HL) |
 | [`Green24.variants.upper_HL`](dossiers/Green24.variants.upper_HL.md) | Accepted | 2026-12-19T23:27:51.899Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green24.variants.upper_HL) |
 | [`Green25.green_25.lower`](dossiers/Green25.green_25.lower.md) | Accepted | 2026-12-27T05:15:08.267Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green25.green_25.lower) |
