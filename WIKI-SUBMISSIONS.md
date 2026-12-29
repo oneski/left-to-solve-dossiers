@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,318 accepted directly · 2,547 imported · 62,865 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,319 accepted directly · 2,547 imported · 62,866 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -37671,6 +37671,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`neural-code-six-neurons-7max-5`](dossiers/neural-code-six-neurons-7max-5.md) | Accepted | 2026-12-29T07:29:48.981Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-5) |
 | [`neural-code-six-neurons-7max-6`](dossiers/neural-code-six-neurons-7max-6.md) | Accepted | 2026-12-29T07:18:38.227Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-6) |
 | [`neural-code-six-neurons-7max-7`](dossiers/neural-code-six-neurons-7max-7.md) | Accepted | 2026-12-29T06:55:33.227Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-7) |
+| [`neural-code-six-neurons-7max-8`](dossiers/neural-code-six-neurons-7max-8.md) | Accepted | 2026-12-29T07:38:24.861Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-8) |
 | [`neural-code-six-neurons-7max-9`](dossiers/neural-code-six-neurons-7max-9.md) | Accepted | 2026-12-29T06:46:47.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-9) |
 | [`neural-code-six-neurons-quadruples-1`](dossiers/neural-code-six-neurons-quadruples-1.md) | Accepted | 2026-12-29T07:08:41.103Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-1) |
 | [`neural-code-six-neurons-quadruples-10`](dossiers/neural-code-six-neurons-quadruples-10.md) | Accepted | 2026-12-29T06:50:17.563Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-10) |
