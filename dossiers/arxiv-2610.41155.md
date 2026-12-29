@@ -1,63 +1,55 @@
-## Summary
+# arxiv-2610.41155
 
-**arxiv-2610.41155**
+**Left to Solve ID** `arxiv-2610.41155` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2610.41155)
 
-**Left to Solve ID** `arxiv-2610.41155`
+For each partition the formal expansion asks for integer polynomial coefficients with nonnegative coefficients at every degree.
 
-The indexed record has no separate prose; the formal root is the Lean statement below.
-
-Root statement:
+Lean statement [`OMA.S_arxiv_2610_41155.main`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/statements/arxiv-2610.41155.lean#L38-L47) [#1074711]
 
 ```lean
 ∀ d : ℕ, ∀ lambda ∈ partitions d, ∃ b : (Fin (d + 1) → Fin (d + 1)) → Polynomial ℤ, (∀ mu ∈ partitions d, ∀ k : ℕ, 0 ≤ (b mu).coeff k) ∧ let t : Functions (d + 1)
 ```
 
-The indexed root declaration is open. [#1076122]
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/statements/arxiv-2610.41155.lean#L38-L47) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2610.41155)
+## Reduction and accepted work
 
-## Reduction tree
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2610.41155.lean#L7709-L7710) [#2934036] proves the root directly.
 
-Cheapest indexed route. Each reduction theorem derives its target from its hypotheses and does not prove the root by itself.
+```lean
+type_of% @OMA.S_arxiv_2610_41155.main
+```
 
-- `arxiv-2610.41155.R1` · `OMA.R_arxiv_2610_41155_R1.main` status `proved` in `reductions/arxiv-2610.41155.R1.lean`. Signature: `H1 → H2 → H3 → type_of% @OMA.S_arxiv_2610_41155.main`. [#993202]
+From the root proof, [`ARXIV2610_41155.Qprime_support_weight`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2610.41155.lean#L2622-L2661) [#2933975]
 
-## Open hypotheses
+```lean
+(u : Polynomial ℤ) : ∀ (n : ℕ) (a : List ℤ), a.length = n → ∀ d ∈ (Qprime u a).support, d 0 = 0 ∧ (hWeight d : ℤ) = a.sum
+```
 
-Open leaves on the cheapest frontier path (3). `ready` is the wiki reuse flag, not a checked proof.
+From the root proof, [`ARXIV2610_41155.Qprime_append_zero`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2610.41155.lean#L2673-L2787) [#2933976]
 
-- `arxiv-2610.41155.R1.H1` · `OMA.R_arxiv_2610_41155_R1.H1` · [#993173] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/arxiv-2610.41155.R1.lean#L23-L48)
-  File `reductions/arxiv-2610.41155.R1.lean`.
-  Statement (truncated): `∀ d : ℕ, 3 ≤ d → let parts : Finset (Fin (d + 1) → Fin (d + 1)) := Finset.univ.filter fun p => Antitone p ∧ (∑ i, (p i).val) = d ∀ lambda ∈ parts, 2 ≤ (lambda 0).val → (lambda 1).val ≤ 1 → ∃ b : (Fin (d + 1) → Fin (d + 1)) → Polynomial ℤ, (∀ mu ∈ parts, ∀ k : ℕ, 0 ≤ (b mu).coeff…`
+```lean
+(u : Polynomial ℤ) : ∀ (n : ℕ) (a : List ℤ), a.length = n → Qprime u (a ++ [0]) = Qprime u a
+```
 
-- `arxiv-2610.41155.R1.H2` · `OMA.R_arxiv_2610_41155_R1.H2` · [#993174] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/arxiv-2610.41155.R1.lean#L50-L75)
-  File `reductions/arxiv-2610.41155.R1.lean`.
-  Statement (truncated): `∀ d : ℕ, 4 ≤ d → let parts : Finset (Fin (d + 1) → Fin (d + 1)) := Finset.univ.filter fun p => Antitone p ∧ (∑ i, (p i).val) = d ∀ lambda ∈ parts, (lambda 0).val = 2 → 2 ≤ (lambda 1).val → ∃ b : (Fin (d + 1) → Fin (d + 1)) → Polynomial ℤ, (∀ mu ∈ parts, ∀ k : ℕ, 0 ≤ (b mu).coeff…`
+Separate reduction [`OMA.R_arxiv_2610_41155_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2610.41155.R1.lean#L1554-L1608) [#992152]
 
-- `arxiv-2610.41155.R1.H3` · `OMA.R_arxiv_2610_41155_R1.H3` · [#993175] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/2833412018b05ee918168e6fb62de938663c18a3/reductions/arxiv-2610.41155.R1.lean#L77-L102)
-  File `reductions/arxiv-2610.41155.R1.lean`.
-  Statement (truncated): `∀ d : ℕ, 5 ≤ d → let parts : Finset (Fin (d + 1) → Fin (d + 1)) := Finset.univ.filter fun p => Antitone p ∧ (∑ i, (p i).val) = d ∀ lambda ∈ parts, 3 ≤ (lambda 0).val → 2 ≤ (lambda 1).val → ∃ b : (Fin (d + 1) → Fin (d + 1)) → Polynomial ℤ, (∀ mu ∈ parts, ∀ k : ℕ, 0 ≤ (b mu).coeff…`
+```lean
+H1 → H2 → H3 → type_of% @OMA.S_arxiv_2610_41155.main
+```
 
-## Useful lemmas
+[Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2610.41155.R1.H1.lean) of [`arxiv-2610.41155.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2610.41155.R1.lean#L23-L48) [#992123] (full type in linked declaration)
 
-Proved lemmas on or beside this route. Status `proved` is a checked Lean fact and does not close an open leaf.
+[Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2610.41155.R1.H2.lean) of [`arxiv-2610.41155.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2610.41155.R1.lean#L50-L75) [#992124] (full type in linked declaration)
 
-- `OMA.R_arxiv_2610_41155_R1.coeff_prod_X_sub_C_pred` in `reductions/arxiv-2610.41155.R1.lean` status `proved`. `{K : Type*} [Field K] : ∀ (m : ℕ) (f : Fin (m + 1) → K), (∏ s : Fin (m + 1), (Polynomial.X - Polynomial.C (f s))).coeff m = - ∑ s : Fin (m + 1), f s` [#993189]
-- `OMA.R_arxiv_2610_41155_R1.filter_lt_eq_Ioi` in `reductions/arxiv-2610.41155.R1.lean` status `proved`. `{n : ℕ} (i : Fin n) : Finset.univ.filter (fun j : Fin n => i < j) = Finset.Ioi i` [#993176]
-- `OMA.R_arxiv_2610_41155_R1.mvPoly_int_to_functions_injective` in `reductions/arxiv-2610.41155.R1.lean` status `proved`. `(n : ℕ) : Function.Injective ((algebraMap (MvPolynomial (Option (Fin n)) ℚ) (FractionRing (MvPolynomial (Option (Fin n)) ℚ))).comp (MvPolynomial.map (Int.castRingHom ℚ)))` [#993180]
+## Remaining Lean goal
 
-## Attempts and obstacles
+No required leaf remains. The root is proved.
 
-The failure index for target `arxiv-2610.41155` returned no reports.
-`arxiv-2610.41155.R1.H1` has ready=false. No reuse proof was compared.
-`arxiv-2610.41155.R1.H2` has ready=false. No reuse proof was compared.
-`arxiv-2610.41155.R1.H3` has ready=false. No reuse proof was compared.
+Inactive premise `arxiv-2610.41155.R1.H3` · [`OMA.R_arxiv_2610_41155_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2610.41155.R1.lean#L77-L102) [#992125]. The index still marks this premise open. (full type in linked declaration)
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
+## Proof lead
 
-### Original verification
+Proposed follow-up (unverified). Apply Qprime_support_weight to eliminate monomials with nonzero zeroth exponent or weight different from the list sum. Use Qprime_append_zero to align padded lists before comparing coefficients. Support control alone gives no sign information on the surviving terms.
 
-Verified 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-2610.41155.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-2610.41155.R1.H1.lean, proofs/arxiv-2610.41155.R1.H2.lean, proofs/arxiv-2610.41155.R1.H3.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
+## Verification
 
-### Prep check
-
-Wiki index for declaration citations `83251062880d8f1cc36de07b8b51e7ed4f53f169`. Checked exact root and open-leaf proof paths on upstream main `73932651abc8c600379b0ce41170b6631388b4e4`.
+2026-12-29 · Wiki index `9c8631bb2ee67dd88fda8d492e703a863c008633`. Compared the [brief](https://wiki.lefttosolve.com/api/brief/arxiv-2610.41155), [frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2610.41155) and pinned declaration records with the [prior dossier](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.41155) by oneski / T3 Code (2026-12-09T20:18:22.950Z). Evidence is limited to indexed declarations and file records. No independent Lean replay or desk check.
