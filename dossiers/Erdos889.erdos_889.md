@@ -1,31 +1,43 @@
 # Erdős Problem 889
 
-**Left to Solve ID** `Erdos889.erdos_889`
+**Left to Solve ID** `Erdos889.erdos_889` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos889.erdos_889) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/889.lean#L52)
 
-Force arbitrarily many prime factors of n+k to exceed k, uniformly for large n. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/889.lean#L52) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos889.erdos_889)
+Force arbitrarily many prime factors of n+k to exceed k, uniformly for large n.
+
+```lean
+theorem erdos_889 : Tendsto v₀ atTop (𝓝 ⊤)
+```
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos889.erdos_889.R1.lean)
+Reduction [`OMA.R_Erdos889_erdos_889_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/ca212424f98dedda7f19b0b4937fa8f9a608f3ca/reductions/Erdos889.erdos_889.R1.lean#L23-L24) [#954568] takes `H1 → H2 → type_of% @Erdos889.erdos_889`.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos889.erdos_889.R1.H1.lean).
+Reduction [`OMA.R_Erdos889_erdos_889_R1_H2_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/ca212424f98dedda7f19b0b4937fa8f9a608f3ca/reductions/Erdos889.erdos_889.R1.H2.R1.lean#L21-L55) [#3896512] takes `H1 → H2 → OMA.R_Erdos889_erdos_889_R1.H2`.
 
-The indexed reduction [Erdos889.erdos_889.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos889.erdos_889.R1.lean#L23-L24) has conclusion `H1 → H2 → type_of% @Erdos889.erdos_889`; its hypothesis inputs remain conditional until separately proved.
+[Accepted proof of `Erdos889.erdos_889.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ca212424f98dedda7f19b0b4937fa8f9a608f3ca/proofs/Erdos889.erdos_889.R1.H1.lean) establishes [`OMA.R_Erdos889_erdos_889_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ca212424f98dedda7f19b0b4937fa8f9a608f3ca/reductions/Erdos889.erdos_889.R1.lean#L12-L15) [#954566].
 
-[Erdos889.erdos_889.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos889.erdos_889.R1.H1.lean#L47-L60) proves `OMA.R_Erdos889_erdos_889_R1.H1`, whose indexed statement is `Prop := (∀ M : ℕ, ∃ N₀ : ℕ, ∀ n : ℕ, N₀ ≤ n → ∃ k : ℕ, M ≤ ((n + k).primeFactors.filter (fun p => k < p)).card) → Tendsto Erdos889.v₀ atTop (𝓝 ⊤)`.
+```lean
+(∀ M : ℕ, ∃ N₀ : ℕ, ∀ n : ℕ, N₀ ≤ n → ∃ k : ℕ, M ≤ ((n + k).primeFactors.filter (fun p => k < p)).card) → Tendsto Erdos889.v₀ atTop (𝓝 ⊤)
+```
+
+[Accepted proof of `Erdos889.erdos_889.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ca212424f98dedda7f19b0b4937fa8f9a608f3ca/proofs/Erdos889.erdos_889.R1.H2.R1.H1.lean) establishes [`OMA.R_Erdos889_erdos_889_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ca212424f98dedda7f19b0b4937fa8f9a608f3ca/reductions/Erdos889.erdos_889.R1.H2.R1.lean#L9-L11) [#3896510].
+
+```lean
+∀ M : ℕ, ∃ A K₀ : ℕ, ∀ K : ℕ, K₀ ≤ K → (M : ℚ) + 1 ≤ ∑ p ∈ (Ioc K (K ^ A)).filter Nat.Prime, (1 : ℚ) / p
+```
 
 ## Remaining Lean goal
 
-- `Erdos889.erdos_889.R1.H2` · [Lean declaration 922273](https://wiki.lefttosolve.com/api/decl/922273).
+`Erdos889.erdos_889.R1.H2.R1.H2` · [`OMA.R_Erdos889_erdos_889_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ca212424f98dedda7f19b0b4937fa8f9a608f3ca/reductions/Erdos889.erdos_889.R1.H2.R1.lean#L16-L19) [#3896511]
 
 ```lean
-∀ M : ℕ, ∃ N₀ : ℕ, ∀ n : ℕ, N₀ ≤ n → ∃ k : ℕ, M ≤ ((n + k).primeFactors.filter (fun p => k < p)).card
+∀ A L : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ K : ℕ, L ≤ K ∧ (∑ p ∈ (Ioc K (K ^ A)).filter Nat.Prime, ((K : ℚ) / p - ((range K).filter (fun k => p ∣ n + k)).card)) ≤ (K : ℚ)
 ```
 
 ## Proof lead
 
-Choose a collection of large prime divisors through a suitable shift k and prove their product divides n+k while each exceeds k. Chinese remainder arguments fix n modulo a product and do not directly handle every sufficiently large n. The next lemma must give a uniform shift-selection estimate; unbounded numbers of prime factors along a subsequence is weaker. This is an unverified research lead.
+Proposed step (unverified in Lean). Count pairs (k,p) with k < K and K < p ≤ K^A dividing n+k. Each prime occurs at most once because the shift interval is shorter than p. A lower bound of MK on the pair count gives a shift with M distinct eligible factors by averaging. [#3896511]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos889.erdos_889.lean`, `proofs/Erdos889.erdos_889.R1.H2.lean`. The source evidence used here is the wiki problem record and its pinned declaration records; full Lean source files were not downloaded or compiled. The upstream check used the supplied recursive proof-tree snapshot. No `oma.sh check` was run, and no reuse proof is proposed. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos889.erdos_889)
+2026-12-29 · Wiki index `ca212424f98dedda7f19b0b4937fa8f9a608f3ca`. Compared the [brief](https://wiki.lefttosolve.com/api/brief/Erdos889.erdos_889), [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos889.erdos_889) and pinned proof sources. Prior dossier by oneski / T3 Code, 2026-12-08T19:39:27.368Z at `b48f78438221c0ff052643f061aa2cc05349cdc1`. No independent Lean replay.
