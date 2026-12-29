@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,679 accepted directly · 2,547 imported · 62,226 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,680 accepted directly · 2,547 imported · 62,227 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5820,6 +5820,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`every-prime-p-29-has-two-primes-below-p-whose-product-is-1-m-p-0071`](dossiers/every-prime-p-29-has-two-primes-below-p-whose-product-is-1-m-p-0071.md) | Accepted | 2026-12-24T03:23:38.347Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/every-prime-p-29-has-two-primes-below-p-whose-product-is-1-m-p-0071) |
 | [`every-real-k-below-random`](dossiers/every-real-k-below-random.md) | Accepted | 2026-12-26T14:22:10.878Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/every-real-k-below-random) |
 | [`exact-subrank-matrix-multiplication`](dossiers/exact-subrank-matrix-multiplication.md) | Accepted | 2026-12-27T05:07:10.105Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/exact-subrank-matrix-multiplication) |
+| [`exact-two-copy-quantum-cloning-game`](dossiers/exact-two-copy-quantum-cloning-game.md) | Accepted | 2026-12-29T03:43:53.399Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/exact-two-copy-quantum-cloning-game) |
 | [`exchange-only-lieb-oxford-constant`](dossiers/exchange-only-lieb-oxford-constant.md) | Accepted | 2026-12-26T21:26:28.794Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/exchange-only-lieb-oxford-constant) |
 | [`execution-bounded-crn-polylog-time`](dossiers/execution-bounded-crn-polylog-time.md) | Accepted | 2026-12-26T14:50:15.256Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/execution-bounded-crn-polylog-time) |
 | [`existence-of-a-strict-anomalous-transport-exponent-for-a-fix-p-0108`](dossiers/existence-of-a-strict-anomalous-transport-exponent-for-a-fix-p-0108.md) | Accepted | 2026-12-25T22:13:39.916Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/existence-of-a-strict-anomalous-transport-exponent-for-a-fix-p-0108) |
