@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,774 accepted directly · 2,547 imported · 62,321 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,775 accepted directly · 2,547 imported · 62,322 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1848,6 +1848,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_ge`](dossiers/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_ge.md) | Accepted | 2026-12-18T01:01:34.842Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SymbolLengthMilnorKTheory.symbol_length_problem.variants.degree_two_ge) |
 | [`TarskiExponentialFunctionProblem.isDecidable_completeTheory_real_orderedField`](dossiers/TarskiExponentialFunctionProblem.isDecidable_completeTheory_real_orderedField.md) | Accepted | 2026-12-20T06:18:29.626Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/TarskiExponentialFunctionProblem.isDecidable_completeTheory_real_orderedField) |
 | [`Taxicab.taxicab_for_5_2_n`](dossiers/Taxicab.taxicab_for_5_2_n.md) | Accepted | 2026-12-26T20:58:30.113Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Taxicab.taxicab_for_5_2_n) |
+| [`ThabitNumber.exists_thabit_amicable_exponent_gt_seven`](dossiers/ThabitNumber.exists_thabit_amicable_exponent_gt_seven.md) | Accepted | 2026-12-29T04:16:15.526Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ThabitNumber.exists_thabit_amicable_exponent_gt_seven) |
 | [`ThabitNumber.infinitely_many_thabit_primes`](dossiers/ThabitNumber.infinitely_many_thabit_primes.md) | Accepted | 2026-12-25T04:48:07.119Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ThabitNumber.infinitely_many_thabit_primes) |
 | [`ThabitNumber.thabit_amicable_rule`](dossiers/ThabitNumber.thabit_amicable_rule.md) | Accepted | 2026-12-18T00:09:23.267Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ThabitNumber.thabit_amicable_rule) |
 | [`TotalColoringConjecture.total_coloring_conjecture`](dossiers/TotalColoringConjecture.total_coloring_conjecture.md) | Accepted | 2026-12-15T21:29:30.710Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/TotalColoringConjecture.total_coloring_conjecture) |
