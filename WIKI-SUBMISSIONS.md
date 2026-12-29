@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,669 accepted directly · 2,547 imported · 62,216 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,670 accepted directly · 2,547 imported · 62,217 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -971,6 +971,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos686.erdos_686`](dossiers/Erdos686.erdos_686.md) | Accepted | 2026-12-13T14:44:58.842Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos686.erdos_686) |
 | [`Erdos686.erdos_686.variants.four_three`](dossiers/Erdos686.erdos_686.variants.four_three.md) | Accepted | 2026-12-18T00:31:32.015Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos686.erdos_686.variants.four_three) |
 | [`Erdos686.erdos_686.variants.square`](dossiers/Erdos686.erdos_686.variants.square.md) | Accepted | 2026-12-16T22:44:27.650Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos686.erdos_686.variants.square) |
+| [`Erdos687.erdos_687.parts.i`](dossiers/Erdos687.erdos_687.parts.i.md) | Accepted | 2026-12-29T03:39:07.689Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos687.erdos_687.parts.i) |
 | [`Erdos687.erdos_687.parts.iii`](dossiers/Erdos687.erdos_687.parts.iii.md) | Accepted | 2026-12-26T23:09:40.904Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos687.erdos_687.parts.iii) |
 | [`Erdos687.erdos_687.variants.fgkmt`](dossiers/Erdos687.erdos_687.variants.fgkmt.md) | Accepted | 2026-12-12T18:35:02.210Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos687.erdos_687.variants.fgkmt) |
 | [`Erdos690.erdos_690.variants.large_k`](dossiers/Erdos690.erdos_690.variants.large_k.md) | Accepted | 2026-12-20T09:32:25.423Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos690.erdos_690.variants.large_k) |
