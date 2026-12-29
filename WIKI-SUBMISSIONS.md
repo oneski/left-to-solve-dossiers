@@ -28162,7 +28162,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-423760`](dossiers/mo-423760.md) | Accepted | 2026-12-17T07:55:58.664Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-423760) |
 | [`mo-423769`](dossiers/mo-423769.md) | Accepted | 2026-12-15T13:16:13.678Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-423769) |
 | [`mo-423808`](dossiers/mo-423808.md) | Accepted | 2026-12-16T06:16:14.313Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-423808) |
-| [`mo-423819`](dossiers/mo-423819.md) | Accepted | 2026-12-20T08:28:32.348Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-423819) |
+| [`mo-423819`](dossiers/mo-423819.md) | Accepted | 2026-12-29T17:15:37.957Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-423819) |
 | [`mo-423832`](dossiers/mo-423832.md) | Accepted | 2026-12-17T00:20:18.893Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-423832) |
 | [`mo-423834`](dossiers/mo-423834.md) | Accepted | 2026-12-16T07:16:43.396Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-423834) |
 | [`mo-423839`](dossiers/mo-423839.md) | Accepted | 2026-12-17T20:05:43.573Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-423839) |
