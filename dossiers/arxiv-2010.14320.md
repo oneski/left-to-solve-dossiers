@@ -1,46 +1,53 @@
-## Summary
+# Limiting zero law under repeated differentiation
 
-A deterministic limit for zeros after repeated differentiation
+**Left to Solve ID** `arxiv-2010.14320` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2010.14320) · [`OMA.S_arxiv_2010_14320.main`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/statements/arxiv-2010.14320.lean#L35-L43) [#1065155]
 
-**Left to Solve ID** `arxiv-2010.14320`
+The question asks whether the empirical distribution of zeros converges to a deterministic limit after repeated differentiation.
 
-Hoskins and Kabluchko study the zeros of a random polynomial after ⌊t n⌋ differentiations. The formal target is that, for any common law of i.i.d. roots and any 0 ≤ t < 1, the empirical zero measure converges in probability to a deterministic measure of total mass 1 − t.
+## Reduction and accepted work
 
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/statements/arxiv-2010.14320.lean#L35-L43) [#1065155] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2010.14320) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/arxiv-2010.14320) · [arXiv:2010.14320](https://arxiv.org/abs/2010.14320)
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2010.14320.lean#L7102-L7128) [#3867641] proves the root directly.
+
+Alternative reduction [`OMA.R_arxiv_2010_14320_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2010.14320.R1.lean#L58-L92) [#3106029] takes `H1 → H2 → H3 → H4 → type_of% @OMA.S_arxiv_2010_14320.main`.
+
+Alternative reduction [`OMA.R_arxiv_2010_14320_R1_H4_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2010.14320.R1.H4.R1.lean#L52-L79) [#3106024] takes `H1 → H2 → H3 → OMA.R_arxiv_2010_14320_R1.H4`.
+
+[Accepted proof of `arxiv-2010.14320.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2010.14320.R1.H1.lean) establishes [`OMA.R_arxiv_2010_14320_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2010.14320.R1.lean#L15-L18) [#3106025].
 
 ```lean
-∀ (μ₀ : Measure ℂ) [IsProbabilityMeasure μ₀] (t : ℝ), 0 ≤ t → t < 1 →
-  ∃ μt : Measure ℂ, μt Set.univ = ENNReal.ofReal (1 - t) ∧
-    ∀ (f : ℂ →ᵇ ℝ) (ε : ℝ), 0 < ε →
-      Tendsto (fun n : ℕ =>
-        (Measure.infinitePi (fun _ : ℕ => μ₀))
-          {z | ε ≤ |rootStatistic n t z f - ∫ w, f w ∂μt|}) atTop (𝓝 0)
+∀ (μ : Measure ℂ) [IsProbabilityMeasure μ] (g : ℂ →ᵇ ℝ) (δ : ℝ), 0 < δ → Tendsto (fun n : ℕ => (Measure.infinitePi (fun _ : ℕ => μ)) {z | δ ≤ |(∑ i ∈ range n, g (z i)) / (n:ℝ) - ∫ w, g w ∂μ|}) atTop (𝓝 0)
 ```
 
-Current route · [`arxiv-2010.14320.R1.H4.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/arxiv-2010.14320.R1.H4.R1.lean#L35-L50) [#3106023]
+[Accepted proof of `arxiv-2010.14320.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2010.14320.R1.H2.lean) establishes [`OMA.R_arxiv_2010_14320_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2010.14320.R1.lean#L23-L30) [#3106026].
 
-## Reduction tree
+```lean
+∀ (n k : ℕ) (w : ℂ), let Q := fun z : ℕ → ℂ => (∏ i ∈ range n, (X + C (w-z i))).coeff k ∃ c : ℕ → (ℕ → ℂ) → ℂ, (∀ i, Measurable (c i)) ∧ ∀ (i : ℕ), i < n → ∀ z : ℕ → ℂ, ‖Q z‖ < (n+1:ℝ)⁻¹ * ‖Q (Function.update z i 0) - Q (Function.update z i 1)‖ → dist (z i) (c i (Function.update z i 0)) < (n+1:ℝ)⁻¹
+```
 
-[`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/arxiv-2010.14320.R1.lean#L58-L92) [#3106029] splits the claim into four inputs. Three are solved: a weak law for one bounded continuous probe [#3106025], a prediction lemma when a Taylor coefficient is small compared with its dependence on a single root [#3106026], and a bound on the number of distinct locations that can be predicted from the other coordinates [#3106027].
+[Accepted proof of `arxiv-2010.14320.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2010.14320.R1.H3.lean) establishes [`OMA.R_arxiv_2010_14320_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2010.14320.R1.lean#L33-L40) [#3106027].
 
-The remaining deterministic potential problem is reduced further. Identifying the residue by varying one root, and the differential equation for the polynomial part off the poles, are both solved. The remaining leaf asks for the deterministic limit from that differential equation together with a bound on the number of distinct poles with large residues.
+```lean
+∀ (μ : Measure ℂ) [IsProbabilityMeasure μ] (c : ℕ → ℕ → (ℕ → ℂ) → ℂ), (∀ n i, Measurable (c n i)) → ∀ δ : ℝ, 0 < δ → Tendsto (fun n : ℕ => (Measure.infinitePi (fun _ : ℕ => μ)) {z | δ*n ≤ (((range n).filter (fun i => dist (z i) (c n i (Function.update z i 0)) < (n+1:ℝ)⁻¹)).image z).card}) atTop (𝓝 0)
+```
 
-## Open hypotheses
+[Accepted proof of `arxiv-2010.14320.R1.H4.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2010.14320.R1.H4.R1.H1.lean) establishes [`OMA.R_arxiv_2010_14320_R1_H4_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2010.14320.R1.H4.R1.lean#L16-L22) [#3106021].
 
-**`arxiv-2010.14320.R1.H4.R1.H3`** · [#3106023] · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/arxiv-2010.14320.R1.H4.R1.lean#L35-L50)
+For p_z(X) = ∏_{i<n} (X + u − zᵢ), let B be the result of applying divX k times. Its constant coefficient is the coefficient of degree k in p_z. At zᵢ − u the value of B differs from that constant by zᵢ − u times the difference of the degree-k coefficients obtained by replacing zᵢ with zero and one, respectively. [#3106021]
 
-For every probability μ on ℂ and 0 ≤ t < 1, there is a measure ν of mass 1 − t such that, whenever finitely many empirical averages of test functions are close to their μ-integrals and the differentiated polynomial satisfies the recorded differential identity and distinct-location bound, the root statistic is within ε of the ν-integral.
+[Accepted proof of `arxiv-2010.14320.R1.H4.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2010.14320.R1.H4.R1.H2.lean) establishes [`OMA.R_arxiv_2010_14320_R1_H4_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2010.14320.R1.H4.R1.lean#L25-L31) [#3106022].
 
-## Useful lemmas
+For w distinct from zero and from every zᵢ − u, the sum over i < n of (B(w) − B(zᵢ − u))/(w − (zᵢ − u)) equals B′(w) + k(B(w) − B(0))/w. [#3106022]
 
-Proposed steps for [`arxiv-2010.14320.R1.H4.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/arxiv-2010.14320.R1.H4.R1.lean#L35-L50) [#3106023] (unverified)
+## Remaining Lean goal
 
-The leaf is a deterministic statement: once the empirical measure of the original roots is close to μ, the zeros after ⌊t n⌋ differentiations should concentrate near a measure determined by μ and t. The paper’s argument uses the logarithmic derivative and a free-probability description of repeated differentiation.
+No active leaf remains. The frontier does not require [`OMA.R_arxiv_2010_14320_R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2010.14320.R1.lean#L44-L56) [#3106028], [`OMA.R_arxiv_2010_14320_R1_H4_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2010.14320.R1.H4.R1.lean#L35-L50) [#3106023].
 
-A concrete next step is to identify ν as the free additive convolution, or as the pushforward of μ under the deterministic flow of the paper, and to check that the differential equation in the leaf is exactly that flow. These leads are unverified. The target does not include the specialized formulas for symmetric laws.
+## Proof lead
 
-## Attempts and obstacles
+Follow-up check (unverified in Lean). Trace uniqueness of the limiting finite measure by testing against bounded continuous functions. The constant function one checks total mass 1−t. Keep the normalization by the original degree when translating the root statistic to an integral, since normalization by the remaining degree changes that mass. [#3867641]
 
-The remaining obligations on this route are [`arxiv-2010.14320.R1.H4.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/arxiv-2010.14320.R1.H4.R1.lean#L35-L50) [#3106023]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
+## Verification
 
-Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
+2026-12-29 · Wiki index `9c8631bb2ee67dd88fda8d492e703a863c008633`. Compared the [brief](https://wiki.lefttosolve.com/api/brief/arxiv-2010.14320), [frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2010.14320) and pinned proof sources. Prior dossier by oneski / T3 Code, 2026-12-27T02:01:13.100Z at `8f28ef159670fc0b6fca72fc12a84ca132752313`. No independent Lean replay.
+
+Rechecked 11 cited declarations and the required frontier after the index update. The 9 linked open-math-agents files match the earlier sources byte for byte.
