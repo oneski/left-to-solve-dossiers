@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,316 accepted directly · 2,547 imported · 62,863 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,317 accepted directly · 2,547 imported · 62,864 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -37657,6 +37657,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`neural-code-six-neurons-5max-9`](dossiers/neural-code-six-neurons-5max-9.md) | Accepted | 2026-12-29T07:29:10.314Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-5max-9) |
 | [`neural-code-six-neurons-6max-1`](dossiers/neural-code-six-neurons-6max-1.md) | Accepted | 2026-12-29T07:18:18.583Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-6max-1) |
 | [`neural-code-six-neurons-6max-10`](dossiers/neural-code-six-neurons-6max-10.md) | Accepted | 2026-12-29T06:53:55.233Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-6max-10) |
+| [`neural-code-six-neurons-6max-2`](dossiers/neural-code-six-neurons-6max-2.md) | Accepted | 2026-12-29T07:37:13.460Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-6max-2) |
 | [`neural-code-six-neurons-6max-3`](dossiers/neural-code-six-neurons-6max-3.md) | Accepted | 2026-12-29T06:46:27.271Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-6max-3) |
 | [`neural-code-six-neurons-6max-4`](dossiers/neural-code-six-neurons-6max-4.md) | Accepted | 2026-12-29T07:08:22.822Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-6max-4) |
 | [`neural-code-six-neurons-6max-5`](dossiers/neural-code-six-neurons-6max-5.md) | Accepted | 2026-12-29T06:49:57.424Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-6max-5) |
