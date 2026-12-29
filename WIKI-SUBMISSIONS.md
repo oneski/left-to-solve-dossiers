@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,602 accepted directly · 2,547 imported · 62,149 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,603 accepted directly · 2,547 imported · 62,150 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -791,6 +791,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos51.erdos_51`](dossiers/Erdos51.erdos_51.md) | Accepted | 2026-12-16T17:50:24.562Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos51.erdos_51) |
 | [`Erdos510.erdos_510.variants.bedert`](dossiers/Erdos510.erdos_510.variants.bedert.md) | Accepted | 2026-12-18T03:11:26.688Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos510.erdos_510.variants.bedert) |
 | [`Erdos510.erdos_510.variants.ruzsa`](dossiers/Erdos510.erdos_510.variants.ruzsa.md) | Accepted | 2026-12-18T03:48:31.829Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos510.erdos_510.variants.ruzsa) |
+| [`Erdos513.erdos_513`](dossiers/Erdos513.erdos_513.md) | Accepted | 2026-12-29T02:07:06.707Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos513.erdos_513) |
 | [`Erdos513.erdos_513.variants.lower_bound`](dossiers/Erdos513.erdos_513.variants.lower_bound.md) | Accepted | 2026-12-18T03:40:16.444Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos513.erdos_513.variants.lower_bound) |
 | [`Erdos522.erdos_522.variants.number_real_roots`](dossiers/Erdos522.erdos_522.variants.number_real_roots.md) | Accepted | 2026-12-18T00:58:22.919Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos522.erdos_522.variants.number_real_roots) |
 | [`Erdos522.erdos_522.variants.yakir_solution`](dossiers/Erdos522.erdos_522.variants.yakir_solution.md) | Accepted | 2026-12-18T03:41:50.562Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos522.erdos_522.variants.yakir_solution) |
