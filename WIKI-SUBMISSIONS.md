@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,667 accepted directly · 2,547 imported · 62,214 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,668 accepted directly · 2,547 imported · 62,215 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -441,6 +441,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos145.erdos_145.variants.le_two`](dossiers/Erdos145.erdos_145.variants.le_two.md) | Accepted | 2026-12-18T00:25:22.986Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos145.erdos_145.variants.le_two) |
 | [`Erdos146.erdos_146`](dossiers/Erdos146.erdos_146.md) | Accepted | 2026-12-18T02:09:46.509Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos146.erdos_146) |
 | [`Erdos147.erdos_147.variants.janzer_conjecture`](dossiers/Erdos147.erdos_147.variants.janzer_conjecture.md) | Accepted | 2026-12-12T16:51:42.881Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos147.erdos_147.variants.janzer_conjecture) |
+| [`Erdos148.erdos_148`](dossiers/Erdos148.erdos_148.md) | Accepted | 2026-12-29T03:38:17.565Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos148.erdos_148) |
 | [`Erdos148.erdos_148.variants.lower_bound`](dossiers/Erdos148.erdos_148.variants.lower_bound.md) | Accepted | 2026-12-18T03:54:55.676Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos148.erdos_148.variants.lower_bound) |
 | [`Erdos148.erdos_148.variants.upper_bound`](dossiers/Erdos148.erdos_148.variants.upper_bound.md) | Accepted | 2026-12-18T01:15:55.345Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos148.erdos_148.variants.upper_bound) |
 | [`Erdos150.erdos_150.variants.erdos_nesetril`](dossiers/Erdos150.erdos_150.variants.erdos_nesetril.md) | Accepted | 2026-12-18T04:34:23.674Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos150.erdos_150.variants.erdos_nesetril) |
