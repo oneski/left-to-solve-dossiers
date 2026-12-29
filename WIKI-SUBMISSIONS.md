@@ -56815,7 +56815,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a231516`](dossiers/oeis-a231516.md) | Accepted | 2026-12-08T18:23:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a231516) |
 | [`oeis-a231555`](dossiers/oeis-a231555.md) | Accepted | 2026-12-13T02:39:29.417Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a231555) |
 | [`oeis-a231557`](dossiers/oeis-a231557.md) | Accepted | 2026-12-27T00:32:13.894Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a231557) |
-| [`oeis-a231561`](dossiers/oeis-a231561.md) | Accepted | 2026-12-10T04:27:42.284Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a231561) · SHA-256 `115d293e712d98797b5f36a44765ecd9c777c4c6f9bb512d9551d4ad11836c1c` |
+| [`oeis-a231561`](dossiers/oeis-a231561.md) | Accepted | 2026-12-29T18:02:22.890Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a231561) · SHA-256 `115d293e712d98797b5f36a44765ecd9c777c4c6f9bb512d9551d4ad11836c1c` |
 | [`oeis-a231569`](dossiers/oeis-a231569.md) | Accepted | 2026-12-09T08:12:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a231569) |
 | [`oeis-a231570`](dossiers/oeis-a231570.md) | Accepted | 2026-12-08T23:33:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a231570) |
 | [`oeis-a231571`](dossiers/oeis-a231571.md) | Accepted | 2026-12-09T06:10:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a231571) |
