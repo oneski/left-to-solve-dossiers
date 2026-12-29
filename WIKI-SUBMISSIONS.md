@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,785 accepted directly · 2,547 imported · 62,332 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,786 accepted directly · 2,547 imported · 62,333 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5975,6 +5975,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`gegenbauer-turan-shifted-parameter-coefficient-positivity`](dossiers/gegenbauer-turan-shifted-parameter-coefficient-positivity.md) | Accepted | 2026-12-25T23:51:10.666Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/gegenbauer-turan-shifted-parameter-coefficient-positivity) |
 | [`gelfond-sum-of-digits-of-polynomial-values`](dossiers/gelfond-sum-of-digits-of-polynomial-values.md) | Accepted | 2026-12-26T21:21:49.889Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/gelfond-sum-of-digits-of-polynomial-values) |
 | [`generalized-littlewood-conjecture-lattices`](dossiers/generalized-littlewood-conjecture-lattices.md) | Accepted | 2026-12-26T17:12:36.964Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/generalized-littlewood-conjecture-lattices) |
+| [`generalized-monodromy-conjecture-ideals`](dossiers/generalized-monodromy-conjecture-ideals.md) | Accepted | 2026-12-29T04:24:07.232Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/generalized-monodromy-conjecture-ideals) |
 | [`generalized-pythagorean-partition-regularity-conjecture`](dossiers/generalized-pythagorean-partition-regularity-conjecture.md) | Accepted | 2026-12-26T14:27:56.097Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/generalized-pythagorean-partition-regularity-conjecture) |
 | [`generalized-tuza-conjecture-m-set-transversals`](dossiers/generalized-tuza-conjecture-m-set-transversals.md) | Accepted | 2026-12-26T12:23:30.632Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/generalized-tuza-conjecture-m-set-transversals) |
 | [`giansiracusa-tropical-linear-space-dual`](dossiers/giansiracusa-tropical-linear-space-dual.md) | Accepted | 2026-12-26T20:00:53.187Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/giansiracusa-tropical-linear-space-dual) |
