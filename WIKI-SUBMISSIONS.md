@@ -53360,7 +53360,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-415268`](dossiers/mo-415268.md) | Accepted | 2026-12-17T23:56:55.412Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-415268) |
 | [`mo-415350`](dossiers/mo-415350.md) | Accepted | 2026-12-08T17:57:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-415350) |
 | [`mo-415439`](dossiers/mo-415439.md) | Accepted | 2026-12-09T08:11:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-415439) |
-| [`mo-415442`](dossiers/mo-415442.md) | Accepted | 2026-12-08T17:57:27Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-415442) |
+| [`mo-415442`](dossiers/mo-415442.md) | Accepted | 2026-12-29T18:32:25.510Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-415442) |
 | [`mo-415812`](dossiers/mo-415812.md) | Accepted | 2026-12-18T15:39:01.327Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-415812) |
 | [`mo-415975`](dossiers/mo-415975.md) | Accepted | 2026-12-15T05:11:24.727Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-415975) · SHA-256 `74c43ceaa82880cbe825096169d034a7bdd9710ec6daf519b478c7af4ad09710` |
 | [`mo-415994`](dossiers/mo-415994.md) | Accepted | 2026-12-10T09:51:54.414Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-415994) |
