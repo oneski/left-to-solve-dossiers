@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,671 accepted directly · 2,547 imported · 62,218 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,672 accepted directly · 2,547 imported · 62,219 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1436,6 +1436,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Green35.variants.c_inf_upper_ggtw25`](dossiers/Green35.variants.c_inf_upper_ggtw25.md) | Accepted | 2026-12-18T00:03:23.442Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green35.variants.c_inf_upper_ggtw25) |
 | [`Green37.green_37`](dossiers/Green37.green_37.md) | Accepted | 2026-12-20T09:13:44.834Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green37.green_37) |
 | [`Green37.green_37_asymptotic`](dossiers/Green37.green_37_asymptotic.md) | Accepted | 2026-12-27T05:55:16.813Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green37.green_37_asymptotic) |
+| [`Green37.green_37_theta`](dossiers/Green37.green_37_theta.md) | Accepted | 2026-12-29T03:40:09.546Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green37.green_37_theta) |
 | [`Green38.green_38.lower`](dossiers/Green38.green_38.lower.md) | Accepted | 2026-12-19T14:07:50.743Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green38.green_38.lower) |
 | [`Green38.green_38.variants.best_lower`](dossiers/Green38.green_38.variants.best_lower.md) | Accepted | 2026-12-17T23:42:45.823Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green38.green_38.variants.best_lower) |
 | [`Green38.green_38.variants.best_upper`](dossiers/Green38.green_38.variants.best_upper.md) | Accepted | 2026-12-20T05:51:18.107Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green38.green_38.variants.best_upper) |
