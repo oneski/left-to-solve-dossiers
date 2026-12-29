@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,331 accepted directly · 2,547 imported · 62,878 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,338 accepted directly · 2,547 imported · 62,885 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -37677,6 +37677,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`neural-code-six-neurons-7max-10`](dossiers/neural-code-six-neurons-7max-10.md) | Accepted | 2026-12-29T06:46:37.490Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-10) |
 | [`neural-code-six-neurons-7max-2`](dossiers/neural-code-six-neurons-7max-2.md) | Accepted | 2026-12-29T07:08:31.668Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-2) |
 | [`neural-code-six-neurons-7max-3`](dossiers/neural-code-six-neurons-7max-3.md) | Accepted | 2026-12-29T06:50:08.204Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-3) |
+| [`neural-code-six-neurons-7max-4`](dossiers/neural-code-six-neurons-7max-4.md) | Accepted | 2026-12-29T07:41:52.357Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-4) |
 | [`neural-code-six-neurons-7max-5`](dossiers/neural-code-six-neurons-7max-5.md) | Accepted | 2026-12-29T07:29:48.981Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-5) |
 | [`neural-code-six-neurons-7max-6`](dossiers/neural-code-six-neurons-7max-6.md) | Accepted | 2026-12-29T07:18:38.227Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-6) |
 | [`neural-code-six-neurons-7max-7`](dossiers/neural-code-six-neurons-7max-7.md) | Accepted | 2026-12-29T06:55:33.227Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-7) |
@@ -37684,6 +37685,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`neural-code-six-neurons-7max-9`](dossiers/neural-code-six-neurons-7max-9.md) | Accepted | 2026-12-29T06:46:47.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-9) |
 | [`neural-code-six-neurons-quadruples-1`](dossiers/neural-code-six-neurons-quadruples-1.md) | Accepted | 2026-12-29T07:08:41.103Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-1) |
 | [`neural-code-six-neurons-quadruples-10`](dossiers/neural-code-six-neurons-quadruples-10.md) | Accepted | 2026-12-29T06:50:17.563Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-10) |
+| [`neural-code-six-neurons-quadruples-2`](dossiers/neural-code-six-neurons-quadruples-2.md) | Accepted | 2026-12-29T07:42:06.621Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-2) |
 | [`neural-code-six-neurons-quadruples-3`](dossiers/neural-code-six-neurons-quadruples-3.md) | Accepted | 2026-12-29T07:29:59.628Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-3) |
 | [`neural-code-six-neurons-quadruples-4`](dossiers/neural-code-six-neurons-quadruples-4.md) | Accepted | 2026-12-29T07:19:25.775Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-4) |
 | [`neural-code-six-neurons-quadruples-5`](dossiers/neural-code-six-neurons-quadruples-5.md) | Accepted | 2026-12-29T06:55:42.610Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-5) |
@@ -37691,6 +37693,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`neural-code-six-neurons-quadruples-7`](dossiers/neural-code-six-neurons-quadruples-7.md) | Accepted | 2026-12-29T06:47:36.117Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-7) |
 | [`neural-code-six-neurons-quadruples-8`](dossiers/neural-code-six-neurons-quadruples-8.md) | Accepted | 2026-12-29T07:09:37.573Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-8) |
 | [`neural-code-six-neurons-quadruples-9`](dossiers/neural-code-six-neurons-quadruples-9.md) | Accepted | 2026-12-29T06:50:27.210Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-9) |
+| [`neural-code-six-neurons-triples-1`](dossiers/neural-code-six-neurons-triples-1.md) | Accepted | 2026-12-29T07:42:16.556Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-1) |
 | [`neural-code-six-neurons-triples-10`](dossiers/neural-code-six-neurons-triples-10.md) | Accepted | 2026-12-29T07:30:15.714Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-10) |
 | [`neural-code-six-neurons-triples-2`](dossiers/neural-code-six-neurons-triples-2.md) | Accepted | 2026-12-29T07:19:35.439Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-2) |
 | [`neural-code-six-neurons-triples-3`](dossiers/neural-code-six-neurons-triples-3.md) | Accepted | 2026-12-29T06:55:52.072Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-3) |
@@ -37698,6 +37701,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`neural-code-six-neurons-triples-5`](dossiers/neural-code-six-neurons-triples-5.md) | Accepted | 2026-12-29T06:47:00.668Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-5) |
 | [`neural-code-six-neurons-triples-6`](dossiers/neural-code-six-neurons-triples-6.md) | Accepted | 2026-12-29T07:09:13.274Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-6) |
 | [`neural-code-six-neurons-triples-7`](dossiers/neural-code-six-neurons-triples-7.md) | Accepted | 2026-12-29T06:50:36.886Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-7) |
+| [`neural-code-six-neurons-triples-8`](dossiers/neural-code-six-neurons-triples-8.md) | Accepted | 2026-12-29T07:42:30.397Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-8) |
 | [`neural-code-six-neurons-triples-9`](dossiers/neural-code-six-neurons-triples-9.md) | Accepted | 2026-12-29T07:30:28.000Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-9) |
 | [`neural-code-wheel-bubbles-up`](dossiers/neural-code-wheel-bubbles-up.md) | Accepted | 2026-12-29T07:19:47.421Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-wheel-bubbles-up) |
 | [`neural-code-wheel-rim-not-codeword`](dossiers/neural-code-wheel-rim-not-codeword.md) | Accepted | 2026-12-29T06:56:01.524Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-wheel-rim-not-codeword) |
@@ -49432,6 +49436,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a395839`](dossiers/oeis-a395839.md) | Accepted | 2026-12-14T22:35:28.369Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395839) |
 | [`oeis-a395896`](dossiers/oeis-a395896.md) | Accepted | 2026-12-14T22:35:22.779Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395896) |
 | [`oeis-a395909`](dossiers/oeis-a395909.md) | Accepted | 2026-12-20T10:01:40.025Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395909) |
+| [`oeis-a395976`](dossiers/oeis-a395976.md) | Accepted | 2026-12-29T07:42:43.091Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395976) |
 | [`oeis-a396093`](dossiers/oeis-a396093.md) | Accepted | 2026-12-14T22:35:17.051Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a396093) |
 | [`oeis-a396097`](dossiers/oeis-a396097.md) | Accepted | 2026-12-16T10:04:39.446Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a396097) |
 | [`oeis-a396099`](dossiers/oeis-a396099.md) | Accepted | 2026-12-16T12:17:59.389Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a396099) |
@@ -50396,6 +50401,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`split-step-pade-poles`](dossiers/split-step-pade-poles.md) | Accepted | 2026-12-24T04:05:06.435Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/split-step-pade-poles) |
 | [`square-boards-in-two-dimensional-nim21`](dossiers/square-boards-in-two-dimensional-nim21.md) | Accepted | 2026-12-26T20:25:08.954Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/square-boards-in-two-dimensional-nim21) |
 | [`squares-are-p-for-p-4-rudin-p-0098`](dossiers/squares-are-p-for-p-4-rudin-p-0098.md) | Accepted | 2026-12-25T23:19:36.640Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/squares-are-p-for-p-4-rudin-p-0098) |
+| [`squares-cube-and-power-of-eight-representation`](dossiers/squares-cube-and-power-of-eight-representation.md) | Accepted | 2026-12-29T07:42:53.699Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/squares-cube-and-power-of-eight-representation) |
 | [`sroiq-cq-entailment`](dossiers/sroiq-cq-entailment.md) | Accepted | 2026-12-26T04:47:28.990Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/sroiq-cq-entailment) |
 | [`srs-aaa-babb`](dossiers/srs-aaa-babb.md) | Accepted | 2026-12-26T20:17:45.869Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/srs-aaa-babb) |
 | [`srs-gebhardt-13`](dossiers/srs-gebhardt-13.md) | Accepted | 2026-12-27T06:24:51.124Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/srs-gebhardt-13) |
@@ -50599,6 +50605,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-sphere-packing`](dossiers/wp-sphere-packing.md) | Accepted | 2026-12-27T09:10:11.975Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-sphere-packing) |
 | [`wp-square-packing-in-a-square`](dossiers/wp-square-packing-in-a-square.md) | Accepted | 2026-12-12T18:39:55.490Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-square-packing-in-a-square) |
 | [`wp-strong-papadimitriou-ratajczak-conjecture`](dossiers/wp-strong-papadimitriou-ratajczak-conjecture.md) | Accepted | 2026-12-16T16:39:20.728Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-strong-papadimitriou-ratajczak-conjecture) |
+| [`wp-telescope-conjecture`](dossiers/wp-telescope-conjecture.md) | Accepted | 2026-12-29T07:43:04.717Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-telescope-conjecture) |
 | [`wp-teschner-s-bondage-number-conjecture`](dossiers/wp-teschner-s-bondage-number-conjecture.md) | Accepted | 2026-12-16T05:57:56.099Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-teschner-s-bondage-number-conjecture) |
 | [`wp-thomson-problem`](dossiers/wp-thomson-problem.md) | Accepted | 2026-12-16T00:57:19.792Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-thomson-problem) |
 | [`wp-torsion-conjecture`](dossiers/wp-torsion-conjecture.md) | Accepted | 2026-12-12T14:55:13.862Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-torsion-conjecture) |
