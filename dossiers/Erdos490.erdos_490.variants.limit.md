@@ -1,43 +1,25 @@
-## Summary
+# Erdős Problem 490 — limit
 
-**Erdős Problem 490 — limit** · Left to Solve ID `Erdos490.erdos_490.variants.limit` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos490.erdos_490.variants.limit) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos490.erdos_490.variants.limit.R1.lean#L68-L126) [#941835]
+**Left to Solve ID** `Erdos490.erdos_490.variants.limit`
 
-The limit problem separates extraction of configurations with controlled prime overlap from transfer to larger intervals. [#941835]
+Erdős asked whether lim max |A||B|·log N / N² exists, where A, B ⊆ [N] are such that all products ab with a ∈ A, b ∈ B are distinct, and if so what the limit is. The index now holds an accepted proof that the limit exists.
 
-## Reduction tree
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/490.lean#L59-L64) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos490.erdos_490.variants.limit)
 
-Frontier route [`Erdos490.erdos_490.variants.limit.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos490.erdos_490.variants.limit.R1.lean#L68-L126) [#941835] derives `Erdos490.erdos_490.variants.limit` from H1, H2, H3. [#941835]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos490.erdos_490.variants.limit.R1.H3.lean#L151) establishes [`Erdos490.erdos_490.variants.limit.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos490.erdos_490.variants.limit.R1.lean#L40-L45) [#941833].
+## Reduction and accepted work
 
-## Open hypotheses
+[`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e7e6640f37c890d939323647e6fb02082cd5595a/reductions/Erdos490.erdos_490.variants.limit.R1.lean#L68-L126) [#941835] used three inputs. [`R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7e6640f37c890d939323647e6fb02082cd5595a/reductions/Erdos490.erdos_490.variants.limit.R1.lean#L15-L24) [#941831] and [`R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7e6640f37c890d939323647e6fb02082cd5595a/reductions/Erdos490.erdos_490.variants.limit.R1.lean#L28-L37) [#941832] concern pairs (A, B) separated by large prime factors and are still open. [`R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e7e6640f37c890d939323647e6fb02082cd5595a/reductions/Erdos490.erdos_490.variants.limit.R1.lean#L40-L45) [#941833], an upper bound for pairs whose elements are a bounded factor times a Y-rough number, is solved.
 
-The following route has 2 open leaves. [#941835]
+The root was proved directly by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e7e6640f37c890d939323647e6fb02082cd5595a/proofs/Erdos490.erdos_490.variants.limit.lean#L7873-L7874) [#2965398] in `proofs/Erdos490.erdos_490.variants.limit.lean`. Its basic definitions are product-injectivity [`Erdos490Proof.IsProdInj`](https://github.com/lefttosolve2/open-math-agents/blob/e7e6640f37c890d939323647e6fb02082cd5595a/proofs/Erdos490.erdos_490.variants.limit.lean#L13-L14) [#2965374], admissible pairs [`Erdos490Proof.IsAdm`](https://github.com/lefttosolve2/open-math-agents/blob/e7e6640f37c890d939323647e6fb02082cd5595a/proofs/Erdos490.erdos_490.variants.limit.lean#L17-L18) [#2965375], and the extremal value M(N) [`Erdos490Proof.maxProd`](https://github.com/lefttosolve2/open-math-agents/blob/e7e6640f37c890d939323647e6fb02082cd5595a/proofs/Erdos490.erdos_490.variants.limit.lean#L21-L24) [#2965376], which matches the `sSup` in the upstream statement.
 
-[`Erdos490.erdos_490.variants.limit.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos490.erdos_490.variants.limit.R1.lean#L15-L24) [#941831]
+## Remaining Lean goal
 
-```lean
-let adm := fun (n : ℕ) (A B : Finset ℕ) => A ⊆ Finset.Icc 1 n ∧ B ⊆ Finset.Icc 1 n ∧ ∀ a ∈ A, ∀ b ∈ B, ∀ a' ∈ A, ∀ b' ∈ B, a*b = a'*b' → a = a' ∧ b = b' let sep := fun (Y K : ℕ) (A B : Finset ℕ) => (∀ a ∈ A, ∀ b ∈ B, ∀ p : ℕ, p.Prime → Y ≤ p → p ∣ a → ¬p ∣ b) ∧ ∀ z ∈ A ∪ B, ∃ u : ℕ, u ≤ K ∧ u ∣ z ∧ ∀ p : ℕ, p.Prime → p ∣ z / u → Y ≤ p let val := fun (n : ℕ) (A B : Finset ℕ) => (A.card * B.card : ℝ) * Real.log n / (n : ℝ)^2 ∀ ε : ℝ, 0 < ε → ∀ᶠ Y : ℕ in atTop, ∃ K : ℕ, ∀ᶠ n : ℕ in atTop, ∀ A B : Finset ℕ, adm n A B → ∃ a b : Finset ℕ, a ⊆ A ∧ b ⊆ B ∧ sep Y K a b ∧ val n A B ≤ val n a b + ε
-```
+No open leaf remains for the root: the frontier marks it closed. [`R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e7e6640f37c890d939323647e6fb02082cd5595a/reductions/Erdos490.erdos_490.variants.limit.R1.lean#L15-L24) [#941831] and [`R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e7e6640f37c890d939323647e6fb02082cd5595a/reductions/Erdos490.erdos_490.variants.limit.R1.lean#L28-L37) [#941832] are open but off the needed path.
 
-[`Erdos490.erdos_490.variants.limit.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos490.erdos_490.variants.limit.R1.lean#L28-L37) [#941832]
+## Proof lead
 
-```lean
-let adm := fun (n : ℕ) (A B : Finset ℕ) => A ⊆ Finset.Icc 1 n ∧ B ⊆ Finset.Icc 1 n ∧ ∀ a ∈ A, ∀ b ∈ B, ∀ a' ∈ A, ∀ b' ∈ B, a*b = a'*b' → a = a' ∧ b = b' let sep := fun (Y K : ℕ) (A B : Finset ℕ) => (∀ a ∈ A, ∀ b ∈ B, ∀ p : ℕ, p.Prime → Y ≤ p → p ∣ a → ¬p ∣ b) ∧ ∀ z ∈ A ∪ B, ∃ u : ℕ, u ≤ K ∧ u ∣ z ∧ ∀ p : ℕ, p.Prime → p ∣ z / u → Y ≤ p let val := fun (n : ℕ) (A B : Finset ℕ) => (A.card * B.card : ℝ) * Real.log n / (n : ℝ)^2 ∀ ε : ℝ, 0 < ε → ∀ᶠ Y : ℕ in atTop, ∀ K : ℕ, ∀ᶠ n : ℕ in atTop, ∀ A B : Finset ℕ, adm n A B → sep Y K A B → ∀ᶠ m : ℕ in atTop, ∃ a b : Finset ℕ, adm m a b ∧ val n A B ≤ val m a b + ε
-```
+No proof work remains for this variant. The upstream problem also asks for the value of the limit. Check whether the accepted proof identifies L or only proves existence, for example via a subadditivity or compactness argument. If it only proves existence, determining L is the natural next problem: compare the proof's extremal construction with Erdős's lower-bound construction. This is an unverified proposal; nothing in it was checked in Lean.
 
-## Useful lemmas
+## Verification
 
-Proposed approach, unverified in Lean — Use the multiplicative uniqueness condition to charge lost products while pruning large-prime collisions. Choose the separation parameters before the ambient size, then transfer the surviving pattern. [#941831] [#941832]
-
-## Attempts and obstacles
-
-A loss small for one fixed set may grow with the ambient interval. The normalized error must remain within the prescribed ε uniformly. [#941831] [#941832]
-
-Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#941835]
-
-Pending work by proof path
-
-- `proofs/Erdos490.erdos_490.variants.limit.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos490.erdos_490.variants.limit.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos490.erdos_490.variants.limit.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos490.erdos_490.variants.limit.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+2026-12-29. Checked the live dossier record (written 2026-12-13 by oneski / T3 Code, marked stale), the brief, the [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos490.erdos_490.variants.limit) and the problem declaration list at wiki index `e7e6640f37c890d939323647e6fb02082cd5595a`; all GitHub links are pinned to that revision. No Lean build, desk check or pending-submission check was run for this refresh.
