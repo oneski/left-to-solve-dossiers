@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,733 accepted directly · 2,547 imported · 62,280 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,734 accepted directly · 2,547 imported · 62,281 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4792,6 +4792,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`benzenoid-sombor-index-internal-vertices`](dossiers/benzenoid-sombor-index-internal-vertices.md) | Accepted | 2026-12-25T03:51:51.875Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/benzenoid-sombor-index-internal-vertices) |
 | [`benzenoid-zero-flux-minimises-huckel-energy`](dossiers/benzenoid-zero-flux-minimises-huckel-energy.md) | Accepted | 2026-12-27T07:15:31.265Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/benzenoid-zero-flux-minimises-huckel-energy) |
 | [`bes-eight-edge-finite-deficit`](dossiers/bes-eight-edge-finite-deficit.md) | Accepted | 2026-12-24T05:50:41.587Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bes-eight-edge-finite-deficit) |
+| [`bes-quadratic-12-edge-density`](dossiers/bes-quadratic-12-edge-density.md) | Accepted | 2026-12-29T04:00:38.043Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bes-quadratic-12-edge-density) |
 | [`best-fit-random-order`](dossiers/best-fit-random-order.md) | Accepted | 2026-12-26T12:16:05.807Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/best-fit-random-order) |
 | [`bicyclic-graph-maximal-energy`](dossiers/bicyclic-graph-maximal-energy.md) | Accepted | 2026-12-26T20:29:36.490Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bicyclic-graph-maximal-energy) |
 | [`bigfoot-bb33`](dossiers/bigfoot-bb33.md) | Accepted | 2026-12-26T19:13:21.181Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bigfoot-bb33) |
