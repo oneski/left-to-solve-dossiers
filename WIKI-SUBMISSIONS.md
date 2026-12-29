@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,614 accepted directly · 2,547 imported · 62,161 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,615 accepted directly · 2,547 imported · 62,162 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1741,6 +1741,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OpenQuantumProblem23.qubitSICFamily_pairwise`](dossiers/OpenQuantumProblem23.qubitSICFamily_pairwise.md) | Accepted | 2026-12-18T04:32:54.735Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.qubitSICFamily_pairwise) |
 | [`OpenQuantumProblem35.ame_10_6_open`](dossiers/OpenQuantumProblem35.ame_10_6_open.md) | Accepted | 2026-12-12T18:02:56.033Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_10_6_open) |
 | [`OpenQuantumProblem35.ame_12_6_open`](dossiers/OpenQuantumProblem35.ame_12_6_open.md) | Accepted | 2026-12-12T18:03:06.650Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.ame_12_6_open) |
+| [`OpenQuantumProblem35.oqp_35`](dossiers/OpenQuantumProblem35.oqp_35.md) | Accepted | 2026-12-29T02:13:39.887Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem35.oqp_35) |
 | [`PartitionParity.ahlgren.even`](dossiers/PartitionParity.ahlgren.even.md) | Accepted | 2026-12-12T14:30:35.530Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PartitionParity.ahlgren.even) |
 | [`PartitionParity.bellaiche_nicolas.odd_explicit`](dossiers/PartitionParity.bellaiche_nicolas.odd_explicit.md) | Accepted | 2026-12-17T04:38:15.870Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PartitionParity.bellaiche_nicolas.odd_explicit) |
 | [`PartitionParity.kolberg`](dossiers/PartitionParity.kolberg.md) | Accepted | 2026-12-18T01:34:59.940Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PartitionParity.kolberg) |
