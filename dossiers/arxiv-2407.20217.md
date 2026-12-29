@@ -1,41 +1,47 @@
 # arxiv-2407.20217: reduction status and open leaves
 
-**Left to Solve ID** `arxiv-2407.20217` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2407.20217)
+**Left to Solve ID** `arxiv-2407.20217` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2407.20217) · [`OMA.S_arxiv_2407_20217.main`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/statements/arxiv-2407.20217.lean#L67-L73) [#1069721]
 
-## Summary
+Show that every connected reliability maximizer with n vertices and n+5 edges at a fixed interior probability is a balanced weak Petersen subdivision.
 
-Show that every connected reliability maximizer with n vertices and n+5 edges at a fixed interior probability is a balanced weak Petersen subdivision. [#1069721] [`OMA.S_arxiv_2407_20217.main`](https://github.com/lefttosolve2/open-math-agents/blob/d0fc3b2d3d52e85c366d9ee3ebb195e1a59b141a/statements/arxiv-2407.20217.lean#L67-L73) [#1069721]
+## Reduction and accepted work
 
-## Reduction tree
+[`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2407.20217.lean#L13809-L13810) [#4201694] proves the root directly.
 
-The current route uses arxiv-2407.20217.R1. Its remaining leaves are listed below.
+A step used in the final argument is [`OMA.R_arxiv_2407_20217_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2407.20217.lean#L145-L166) [#4201680].
 
-- [`OMA.R_arxiv_2407_20217_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/d0fc3b2d3d52e85c366d9ee3ebb195e1a59b141a/reductions/arxiv-2407.20217.R1.lean#L137-L158) [#2812685] (proved) reduces its target to its hypotheses: `H1 → H2 → H3 → H4 → type_of% @OMA.S_arxiv_2407_20217.main`
+```lean
+H1 → H2 → H3 → H4 → type_of% @OMA.S_arxiv_2407_20217.main
+```
 
-## Open hypotheses
+Alternative reduction [`OMA.R_arxiv_2407_20217_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2407.20217.R1.lean#L137-L158) [#2812685] takes `H1 → H2 → H3 → H4 → type_of% @OMA.S_arxiv_2407_20217.main`.
 
-- [`OMA.R_arxiv_2407_20217_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/d0fc3b2d3d52e85c366d9ee3ebb195e1a59b141a/reductions/arxiv-2407.20217.R1.lean#L13-L36) [#2812678] (leaf, open)
+Alternative reduction [`OMA.R_arxiv_2407_20217_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2407.20217.R2.lean#L26-L33) [#4079975] takes `H1 → H2 → type_of% @OMA.S_arxiv_2407_20217.main`.
 
-  The complete quantified statement is in the linked declaration.
-- [`OMA.R_arxiv_2407_20217_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/d0fc3b2d3d52e85c366d9ee3ebb195e1a59b141a/reductions/arxiv-2407.20217.R1.lean#L38-L58) [#2812679] (leaf, open)
+[Accepted proof of `arxiv-2407.20217.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2407.20217.R1.H1.lean) establishes [`OMA.R_arxiv_2407_20217_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2407.20217.R1.lean#L13-L36) [#2812678] with the full assumptions in the linked declaration.
 
-  The complete quantified statement is in the linked declaration.
-- [`OMA.R_arxiv_2407_20217_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/d0fc3b2d3d52e85c366d9ee3ebb195e1a59b141a/reductions/arxiv-2407.20217.R1.lean#L60-L70) [#2812680] (leaf, open)
+[Accepted proof of `arxiv-2407.20217.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2407.20217.R1.H2.lean) establishes [`OMA.R_arxiv_2407_20217_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2407.20217.R1.lean#L38-L58) [#2812679] with the full assumptions in the linked declaration.
 
-  `let C (K : PetersenEdge → PetersenVertex × PetersenVertex) (x : PetersenEdge → ℕ) (k : ℕ) := ∑ S ∈ ((Finset.univ : Finset PetersenEdge).powersetCard k).filter (fun S => ∀ a b, Relation.ReflTransGen (fun u v => ∃ i ∉ S, Endpoints (K i) u v) a b), ∏ i ∈ S, x i ∀ (n : ℕ) (x : PetersenEdge → ℕ), (∀ e, 0 < x e) → (∑ e,x e) = n+5 → ∃ G : MultiGraph n (n+5), ConnectedWith G Finset.univ ∧ ∀ p : ℝ, reliability G p = ∑ k ∈ Finset.range 7, (C petersenEdge x k : ℝ) * p^(n+5-k) * (1-p)^k`
-- [`OMA.R_arxiv_2407_20217_R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/d0fc3b2d3d52e85c366d9ee3ebb195e1a59b141a/reductions/arxiv-2407.20217.R1.lean#L72-L80) [#2812681] (leaf, open)
+[Accepted proof of `arxiv-2407.20217.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2407.20217.R1.H3.lean) establishes [`OMA.R_arxiv_2407_20217_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2407.20217.R1.lean#L60-L70) [#2812680].
 
-  `∀ n, 1 ≤ n → n ≤ 9 → ∀ G : MultiGraph n (n+5), ConnectedWith G Finset.univ → let c (J : MultiGraph n (n+5)) (k : ℕ) := ((Finset.univ : Finset (Fin (n+5))).powerset.filter (fun S => S.card = k ∧ ConnectedWith J S)).card BalancedWeakSubdivision G ∨ ∃ J : MultiGraph n (n+5), ConnectedWith J Finset.univ ∧ (∀ k ≤ n+5, c G k ≤ c J k) ∧ ∃ k ≤ n+5, c G k < c J k`
-- [`OMA.S_arxiv_2407_20217.main`](https://github.com/lefttosolve2/open-math-agents/blob/d0fc3b2d3d52e85c366d9ee3ebb195e1a59b141a/statements/arxiv-2407.20217.lean#L67-L73) [#1069721] (alternate or non-leaf, open)
+```lean
+let C (K : PetersenEdge → PetersenVertex × PetersenVertex) (x : PetersenEdge → ℕ) (k : ℕ) := ∑ S ∈ ((Finset.univ : Finset PetersenEdge).powersetCard k).filter (fun S => ∀ a b, Relation.ReflTransGen (fun u v => ∃ i ∉ S, Endpoints (K i) u v) a b), ∏ i ∈ S, x i ∀ (n : ℕ) (x : PetersenEdge → ℕ), (∀ e, 0 < x e) → (∑ e,x e) = n+5 → ∃ G : MultiGraph n (n+5), ConnectedWith G Finset.univ ∧ ∀ p : ℝ, reliability G p = ∑ k ∈ Finset.range 7, (C petersenEdge x k : ℝ) * p^(n+5-k) * (1-p)^k
+```
 
-  `∀ n : ℕ, 1 ≤ n → ∀ p : ℝ, 0 < p → p < 1 → ∀ G : MultiGraph n (n + 5), ConnectedWith G Finset.univ → (∀ H : MultiGraph n (n + 5), ConnectedWith H Finset.univ → reliability H p ≤ reliability G p) → BalancedWeakSubdivision G`
+[Accepted proof of `arxiv-2407.20217.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/proofs/arxiv-2407.20217.R1.H4.lean) establishes [`OMA.R_arxiv_2407_20217_R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2407.20217.R1.lean#L72-L80) [#2812681].
 
-## Useful lemmas
+```lean
+∀ n, 1 ≤ n → n ≤ 9 → ∀ G : MultiGraph n (n+5), ConnectedWith G Finset.univ → let c (J : MultiGraph n (n+5)) (k : ℕ) := ((Finset.univ : Finset (Fin (n+5))).powerset.filter (fun S => S.card = k ∧ ConnectedWith J S)).card BalancedWeakSubdivision G ∨ ∃ J : MultiGraph n (n+5), ConnectedWith J Finset.univ ∧ (∀ k ≤ n+5, c G k ≤ c J k) ∧ ∃ k ≤ n+5, c G k < c J k
+```
 
-For a proposed subdivision, prove a positive chain cannot lose two edges in a connected spanning state when that would isolate its interior segment. Count intact chains and chains with one deletion, then push connectivity down to the contracted core. [#1069721]
+## Remaining Lean goal
 
-## Attempts and obstacles
+No active leaf remains. The frontier does not require [`OMA.R_arxiv_2407_20217_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2407.20217.R2.lean#L11-L16) [#4079973], [`OMA.R_arxiv_2407_20217_R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9c8631bb2ee67dd88fda8d492e703a863c008633/reductions/arxiv-2407.20217.R2.lean#L19-L24) [#4079974].
 
-The maximizer can depend on p. Comparing a single coefficient cannot certify optimality throughout the interval. The converse must recover the vertex quotient, the zero-edge forest and the edge bijection even when lengths vanish. [#1069721]
+## Proof lead
 
-Reviewed 2026-12-19 at wiki index `d0fc3b2d3d52e85c366d9ee3ebb195e1a59b141a` against upstream main `50ed7a46fcbfc21ea533e3ade98a19a680f87eef`. Source scan of the pinned files: `reductions/arxiv-2407.20217.R1.lean` 160 lines, 0 sorry, 0 axiom, 0 native_decide; `statements/arxiv-2407.20217.lean` 75 lines, 1 sorry, 0 axiom, 0 native_decide. The statements and statuses above come from the live brief and frontier at that index; earlier prose and any pending-submission records from earlier reviews were not carried forward unless time-independent. Source review only, without a local Lean run.
+Follow-up check (unverified in Lean). Inspect the subdivision comparison at one fixed interior probability. A balancing move must preserve both n and n+5 edges and must leave a connected competitor. Prove strict reliability improvement for a forbidden imbalance, since equality alone is compatible with the maximizer hypothesis. [#4201694]
+
+## Verification
+
+2026-12-29 · Wiki index `9c8631bb2ee67dd88fda8d492e703a863c008633`. Compared the [brief](https://wiki.lefttosolve.com/api/brief/arxiv-2407.20217), [frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2407.20217) and pinned proof sources. Prior dossier by oneski / T3 Code, 2026-12-19T23:28:54.409Z at `d0fc3b2d3d52e85c366d9ee3ebb195e1a59b141a`. No independent Lean replay.
