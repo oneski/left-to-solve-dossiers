@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,655 accepted directly · 2,547 imported · 62,202 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,656 accepted directly · 2,547 imported · 62,203 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4974,6 +4974,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`e-freezetag-ratio`](dossiers/e-freezetag-ratio.md) | Accepted | 2026-12-25T03:38:59.892Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-freezetag-ratio) |
 | [`e-incr-topo`](dossiers/e-incr-topo.md) | Accepted | 2026-12-26T12:40:00.203Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-incr-topo) |
 | [`e-lions-grid`](dossiers/e-lions-grid.md) | Accepted | 2026-12-26T20:16:00.791Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-lions-grid) |
+| [`e-lll-loglog`](dossiers/e-lll-loglog.md) | Accepted | 2026-12-29T03:33:24.264Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-lll-loglog) |
 | [`e-mdt-complexity`](dossiers/e-mdt-complexity.md) | Accepted | 2026-12-26T13:12:04.674Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-mdt-complexity) |
 | [`e-misr-ptas`](dossiers/e-misr-ptas.md) | Accepted | 2026-12-25T23:50:06.030Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-misr-ptas) |
 | [`e-mwt-ptas`](dossiers/e-mwt-ptas.md) | Accepted | 2026-12-26T19:06:58.469Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-mwt-ptas) |
