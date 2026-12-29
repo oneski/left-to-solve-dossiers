@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,722 accepted directly · 2,547 imported · 62,269 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,723 accepted directly · 2,547 imported · 62,270 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -23,6 +23,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`AgrawalConjecture.agrawal_conjecture`](dossiers/AgrawalConjecture.agrawal_conjecture.md) | Accepted | 2026-12-27T09:02:55.602Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AgrawalConjecture.agrawal_conjecture) |
 | [`AgrawalConjecture.agrawal_conjecture.variants.popovych`](dossiers/AgrawalConjecture.agrawal_conjecture.variants.popovych.md) | Accepted | 2026-12-13T06:23:08.747Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AgrawalConjecture.agrawal_conjecture.variants.popovych) |
 | [`AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField`](dossiers/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.md) | Accepted | 2026-12-18T04:48:20.831Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField) |
+| [`AlgebraicGeometry.resolution_of_singularities`](dossiers/AlgebraicGeometry.resolution_of_singularities.md) | Accepted | 2026-12-29T03:59:10.718Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlgebraicGeometry.resolution_of_singularities) |
 | [`AlgebraicGeometry.resolution_of_singularities_of_topologicalKrullDim_le_three`](dossiers/AlgebraicGeometry.resolution_of_singularities_of_topologicalKrullDim_le_three.md) | Accepted | 2026-12-23T23:49:02.054Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlgebraicGeometry.resolution_of_singularities_of_topologicalKrullDim_le_three) |
 | [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture`](dossiers/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.md) | Accepted | 2026-12-18T00:51:45.596Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture) |
 | [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak`](dossiers/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak.md) | Accepted | 2026-12-19T12:18:54.581Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.graham_pollak) |
