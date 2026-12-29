@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,300 accepted directly · 2,547 imported · 62,847 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,301 accepted directly · 2,547 imported · 62,848 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -50384,6 +50384,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`stern-shifted-hankel-determinants-nonvanishing`](dossiers/stern-shifted-hankel-determinants-nonvanishing.md) | Accepted | 2026-12-25T04:51:26.111Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/stern-shifted-hankel-determinants-nonvanishing) |
 | [`strategyproof-anonymous-unanimous-rank-aggregation-odd-voters`](dossiers/strategyproof-anonymous-unanimous-rank-aggregation-odd-voters.md) | Accepted | 2026-12-26T20:59:34.286Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/strategyproof-anonymous-unanimous-rank-aggregation-odd-voters) |
 | [`straubing-therien-level-four`](dossiers/straubing-therien-level-four.md) | Accepted | 2026-12-25T23:17:06.127Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/straubing-therien-level-four) |
+| [`strong-monodromy-conjecture-regular-functions`](dossiers/strong-monodromy-conjecture-regular-functions.md) | Accepted | 2026-12-29T07:32:18.223Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/strong-monodromy-conjecture-regular-functions) |
 | [`strong-tate-conjecture-over-finite-fields`](dossiers/strong-tate-conjecture-over-finite-fields.md) | Accepted | 2026-12-26T03:46:06.440Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/strong-tate-conjecture-over-finite-fields) |
 | [`subgroup-membership-sl3z`](dossiers/subgroup-membership-sl3z.md) | Accepted | 2026-12-26T18:23:18.095Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/subgroup-membership-sl3z) |
 | [`subpolynomial-gaps-between-consecutive-sums-of-two-squares-p-0093`](dossiers/subpolynomial-gaps-between-consecutive-sums-of-two-squares-p-0093.md) | Accepted | 2026-12-24T03:18:42.840Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/subpolynomial-gaps-between-consecutive-sums-of-two-squares-p-0093) |
