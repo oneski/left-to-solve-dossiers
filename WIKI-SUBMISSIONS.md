@@ -1790,7 +1790,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`RamseyNumbers.ramsey_number_three_seven`](dossiers/RamseyNumbers.ramsey_number_three_seven.md) | Accepted | 2026-12-21T17:35:04.867Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RamseyNumbers.ramsey_number_three_seven) |
 | [`RamseyNumbers.ramsey_number_three_six`](dossiers/RamseyNumbers.ramsey_number_three_six.md) | Accepted | 2026-12-20T06:46:27.859Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RamseyNumbers.ramsey_number_three_six) |
 | [`RamseyNumbers.ramsey_number_three_three`](dossiers/RamseyNumbers.ramsey_number_three_three.md) | Accepted | 2026-12-18T04:26:49.131Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RamseyNumbers.ramsey_number_three_three) |
-| [`RationalDistanceProblem.rational_distance_problem`](dossiers/RationalDistanceProblem.rational_distance_problem.md) | Accepted | 2026-12-20T09:37:40.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RationalDistanceProblem.rational_distance_problem) |
+| [`RationalDistanceProblem.rational_distance_problem`](dossiers/RationalDistanceProblem.rational_distance_problem.md) | Accepted | 2026-12-29T18:59:49.986Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RationalDistanceProblem.rational_distance_problem) |
 | [`ReconstructionConjecture.edge_reconstruction_conjecture`](dossiers/ReconstructionConjecture.edge_reconstruction_conjecture.md) | Accepted | 2026-12-27T00:40:33.619Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ReconstructionConjecture.edge_reconstruction_conjecture) |
 | [`ReconstructionConjecture.reconstruction_conjecture`](dossiers/ReconstructionConjecture.reconstruction_conjecture.md) | Accepted | 2026-12-16T18:24:20.821Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ReconstructionConjecture.reconstruction_conjecture) |
 | [`RefactorableNumber.infinitely_many_consecutive_refactorable_pairs`](dossiers/RefactorableNumber.infinitely_many_consecutive_refactorable_pairs.md) | Accepted | 2026-12-18T03:22:21.107Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RefactorableNumber.infinitely_many_consecutive_refactorable_pairs) |
@@ -4491,7 +4491,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Brocard.brocard_conjecture.ferreira_large_n`](dossiers/Brocard.brocard_conjecture.ferreira_large_n.md) | Accepted | 2026-12-13T08:42:25.154Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Brocard.brocard_conjecture.ferreira_large_n) |
 | [`Buchi.buchi_problem`](dossiers/Buchi.buchi_problem.md) | Accepted | 2026-12-09T22:15:19.769Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Buchi.buchi_problem) |
 | [`Buchi.buchi_problem_M5`](dossiers/Buchi.buchi_problem_M5.md) | Accepted | 2026-12-15T17:57:14.933Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Buchi.buchi_problem_M5) |
-| [`Bugeaud01.problem_10_2`](dossiers/Bugeaud01.problem_10_2.md) | Accepted | 2026-12-08T19:05:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud01.problem_10_2) |
+| [`Bugeaud01.problem_10_2`](dossiers/Bugeaud01.problem_10_2.md) | Accepted | 2026-12-29T19:00:27.585Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud01.problem_10_2) |
 | [`Bugeaud01.problem_10_3`](dossiers/Bugeaud01.problem_10_3.md) | Accepted | 2026-12-15T05:24:43.670Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud01.problem_10_3) |
 | [`Bugeaud01.waldschmidt`](dossiers/Bugeaud01.waldschmidt.md) | Accepted | 2026-12-27T11:19:54.766Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud01.waldschmidt) |
 | [`Bugeaud07.problem_10_7`](dossiers/Bugeaud07.problem_10_7.md) | Accepted | 2026-12-15T17:43:15.089Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Bugeaud07.problem_10_7) |
@@ -30969,7 +30969,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-456572`](dossiers/mo-456572.md) | Accepted | 2026-12-26T12:08:37.183Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-456572) |
 | [`mo-456606`](dossiers/mo-456606.md) | Accepted | 2026-12-16T22:24:27.368Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-456606) |
 | [`mo-456634`](dossiers/mo-456634.md) | Accepted | 2026-12-16T03:28:29.348Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-456634) |
-| [`mo-456653`](dossiers/mo-456653.md) | Accepted | 2026-12-20T08:13:28.122Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-456653) |
+| [`mo-456653`](dossiers/mo-456653.md) | Accepted | 2026-12-29T19:00:08.574Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-456653) |
 | [`mo-456658`](dossiers/mo-456658.md) | Accepted | 2026-12-26T15:10:41.967Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-456658) |
 | [`mo-45666`](dossiers/mo-45666.md) | Accepted | 2026-12-25T23:14:44.617Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-45666) |
 | [`mo-45667`](dossiers/mo-45667.md) | Accepted | 2026-12-26T04:46:45.873Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-45667) |
@@ -50051,7 +50051,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OeisA234360.conjecture_3`](dossiers/OeisA234360.conjecture_3.md) | Accepted | 2026-12-13T15:30:29.782Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA234360.conjecture_3) |
 | [`OeisA234642.conjecture`](dossiers/OeisA234642.conjecture.md) | Accepted | 2026-12-26T23:09:19.976Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA234642.conjecture) |
 | [`OeisA234694.conjecture_1`](dossiers/OeisA234694.conjecture_1.md) | Accepted | 2026-12-11T04:56:19.843Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA234694.conjecture_1) |
-| [`OeisA234694.conjecture_2`](dossiers/OeisA234694.conjecture_2.md) | Accepted | 2026-12-08T20:08:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA234694.conjecture_2) |
+| [`OeisA234694.conjecture_2`](dossiers/OeisA234694.conjecture_2.md) | Accepted | 2026-12-29T18:59:30.008Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA234694.conjecture_2) |
 | [`OeisA234694.conjecture_4`](dossiers/OeisA234694.conjecture_4.md) | Accepted | 2026-12-13T05:26:00.041Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA234694.conjecture_4) |
 | [`OeisA234694.conjecture_5`](dossiers/OeisA234694.conjecture_5.md) | Accepted | 2026-12-08T20:08:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA234694.conjecture_5) |
 | [`OeisA234694.conjecture_6`](dossiers/OeisA234694.conjecture_6.md) | Accepted | 2026-12-08T20:08:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA234694.conjecture_6) |
@@ -50114,7 +50114,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OeisA262446.conjecture_2`](dossiers/OeisA262446.conjecture_2.md) | Accepted | 2026-12-08T20:12:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA262446.conjecture_2) |
 | [`OeisA262781.conjecture_1`](dossiers/OeisA262781.conjecture_1.md) | Accepted | 2026-12-13T05:45:39.421Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA262781.conjecture_1) |
 | [`OeisA262781.conjecture_2`](dossiers/OeisA262781.conjecture_2.md) | Accepted | 2026-12-13T05:56:52.069Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA262781.conjecture_2) |
-| [`OeisA262781.conjecture_3`](dossiers/OeisA262781.conjecture_3.md) | Accepted | 2026-12-08T20:12:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA262781.conjecture_3) |
+| [`OeisA262781.conjecture_3`](dossiers/OeisA262781.conjecture_3.md) | Accepted | 2026-12-29T19:01:17.380Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA262781.conjecture_3) |
 | [`OeisA262813.conjecture_2`](dossiers/OeisA262813.conjecture_2.md) | Accepted | 2026-12-13T08:20:36.443Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA262813.conjecture_2) |
 | [`OeisA262824.conjecture_1`](dossiers/OeisA262824.conjecture_1.md) | Accepted | 2026-12-28T20:45:02.480Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA262824.conjecture_1) |
 | [`OeisA262824.conjecture_2`](dossiers/OeisA262824.conjecture_2.md) | Accepted | 2026-12-10T23:52:32.419Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA262824.conjecture_2) |
