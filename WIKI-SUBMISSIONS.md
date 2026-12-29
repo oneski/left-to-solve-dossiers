@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,639 accepted directly · 2,547 imported · 63,186 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,640 accepted directly · 2,547 imported · 63,187 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -37695,6 +37695,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`neural-code-convexity-decidable`](dossiers/neural-code-convexity-decidable.md) | Accepted | 2026-12-29T07:29:35.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-convexity-decidable) |
 | [`neural-code-decomposable-convexity`](dossiers/neural-code-decomposable-convexity.md) | Accepted | 2026-12-29T07:17:40.993Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-decomposable-convexity) |
 | [`neural-code-four-maximal-codewords-convex`](dossiers/neural-code-four-maximal-codewords-convex.md) | Accepted | 2026-12-29T06:53:04.354Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-four-maximal-codewords-convex) |
+| [`neural-code-max-closed-dimension-grows`](dossiers/neural-code-max-closed-dimension-grows.md) | Accepted | 2026-12-29T16:55:51.061Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-max-closed-dimension-grows) |
 | [`neural-code-max-nondegenerate-dimension-grows`](dossiers/neural-code-max-nondegenerate-dimension-grows.md) | Accepted | 2026-12-29T06:46:05.079Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-max-nondegenerate-dimension-grows) |
 | [`neural-code-max-open-dimension-grows`](dossiers/neural-code-max-open-dimension-grows.md) | Accepted | 2026-12-29T07:07:27.043Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-max-open-dimension-grows) |
 | [`neural-code-obstructions-and-wheels-suffice`](dossiers/neural-code-obstructions-and-wheels-suffice.md) | Accepted | 2026-12-29T06:49:38.845Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-obstructions-and-wheels-suffice) |
