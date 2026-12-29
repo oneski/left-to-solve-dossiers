@@ -51340,7 +51340,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2412.03863`](dossiers/arxiv-2412.03863.md) | Accepted | 2026-12-09T05:58:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2412.03863) |
 | [`arxiv-2412.04288`](dossiers/arxiv-2412.04288.md) | Accepted | 2026-12-09T21:41:23.705Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2412.04288) |
 | [`arxiv-2412.06557`](dossiers/arxiv-2412.06557.md) | Accepted | 2026-12-19T21:49:39.196Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2412.06557) · SHA-256 `58d20e8f1fbce9ae1db2f41e1142346a0fd88e2d438aa920a174d483fe9e98bf` |
-| [`arxiv-2412.08399`](dossiers/arxiv-2412.08399.md) | Accepted | 2026-12-08T20:34:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2412.08399) |
+| [`arxiv-2412.08399`](dossiers/arxiv-2412.08399.md) | Accepted | 2026-12-29T21:24:40.877Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2412.08399) |
 | [`arxiv-2412.16150`](dossiers/arxiv-2412.16150.md) | Accepted | 2026-12-13T01:00:17.209Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2412.16150) |
 | [`arxiv-2412.16340`](dossiers/arxiv-2412.16340.md) | Accepted | 2026-12-11T16:42:44.334Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2412.16340) |
 | [`arxiv-2412.20094`](dossiers/arxiv-2412.20094.md) | Accepted | 2026-12-09T07:13:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2412.20094) |
