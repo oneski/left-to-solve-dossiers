@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,130 accepted directly · 2,547 imported · 62,677 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,131 accepted directly · 2,547 imported · 62,678 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -37528,6 +37528,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`neural-code-six-neurons-6max-3`](dossiers/neural-code-six-neurons-6max-3.md) | Accepted | 2026-12-29T06:46:27.271Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-6max-3) |
 | [`neural-code-six-neurons-7max-10`](dossiers/neural-code-six-neurons-7max-10.md) | Accepted | 2026-12-29T06:46:37.490Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-10) |
 | [`neural-code-six-neurons-7max-9`](dossiers/neural-code-six-neurons-7max-9.md) | Accepted | 2026-12-29T06:46:47.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-9) |
+| [`neural-code-six-neurons-quadruples-7`](dossiers/neural-code-six-neurons-quadruples-7.md) | Accepted | 2026-12-29T06:47:36.117Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-7) |
 | [`neural-code-six-neurons-triples-5`](dossiers/neural-code-six-neurons-triples-5.md) | Accepted | 2026-12-29T06:47:00.668Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-5) |
 | [`nexp-not-in-tc0`](dossiers/nexp-not-in-tc0.md) | Accepted | 2026-12-26T20:52:15.471Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/nexp-not-in-tc0) |
 | [`nexp-vs-conexp`](dossiers/nexp-vs-conexp.md) | Accepted | 2026-12-26T20:50:09.102Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/nexp-vs-conexp) |
