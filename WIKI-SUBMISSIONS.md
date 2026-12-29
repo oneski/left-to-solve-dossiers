@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,701 accepted directly · 2,547 imported · 62,248 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,702 accepted directly · 2,547 imported · 62,249 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4947,6 +4947,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`crnt-endotactic-explosion-order-three`](dossiers/crnt-endotactic-explosion-order-three.md) | Accepted | 2026-12-26T19:16:45.633Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/crnt-endotactic-explosion-order-three) |
 | [`croft-optimal-axis`](dossiers/croft-optimal-axis.md) | Accepted | 2026-12-25T04:40:32.449Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/croft-optimal-axis) |
 | [`crooked-nonquadratic`](dossiers/crooked-nonquadratic.md) | Accepted | 2026-12-26T14:27:49.575Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/crooked-nonquadratic) |
+| [`ctln-clique-rule-threshold-linear`](dossiers/ctln-clique-rule-threshold-linear.md) | Accepted | 2026-12-29T03:53:30.764Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ctln-clique-rule-threshold-linear) |
 | [`ctln-proper-sources-die`](dossiers/ctln-proper-sources-die.md) | Accepted | 2026-12-29T02:11:03.930Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ctln-proper-sources-die) |
 | [`cyclotomic-numerical-semigroups-complete-intersections`](dossiers/cyclotomic-numerical-semigroups-complete-intersections.md) | Accepted | 2026-12-27T07:26:35.988Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/cyclotomic-numerical-semigroups-complete-intersections) |
 | [`d-ascent-subdiagonal`](dossiers/d-ascent-subdiagonal.md) | Accepted | 2026-12-26T17:09:16.842Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/d-ascent-subdiagonal) |
