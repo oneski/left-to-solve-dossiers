@@ -1,34 +1,25 @@
-# Kühn–Mycroft–Osthus (2011): the conjecture holds for all sufficiently large $n$.
+# Sumner's conjecture for sufficiently large tournaments
 
 **Left to Solve ID** `SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n`
 
-Prove that every sufficiently large oriented tree on n vertices embeds in every tournament on 2*n-2 vertices. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean#L71) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n)
+Kühn–Mycroft–Osthus proved that every oriented tree on `n` vertices embeds in every tournament on `2n−2` vertices once `n` is large. That large-`n` form is now solved in the index. [Wiki problem](https://wiki.lefttosolve.com/problem/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n)
 
 ## Reduction and accepted work
 
-The conditional route is [SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.R1.lean) → [SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.R1.H2.R1.lean). Each reduction derives its parent from its hypotheses; it does not establish the open inputs.
+Two routes are indexed. R1 split bounded-degree trees from the remaining high-degree trees [#981600]; both inputs are solved, including a further split of the high-degree case [#981598] [#981599] [#981584] [#981585]. R2 split consistently oriented stars from all other trees [#2765445]. R2.H1 is solved [#2765443] [#4007805].
 
-- [SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.R1.H2.R1.H2.lean) — A finite oriented tree admits an injective topological numbering.
+The root is closed by [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/d2b74877b70139864c2123b58ce7d919eaa55670/proofs/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.lean) [#3307847]. Several intermediate solutions record that a uniform threshold `N = 2` already suffices for the reduced subcases [#2993209] [#2993207]. R2.H2, the non-star large case, remains marked open [#2765444].
 
 ## Remaining Lean goal
 
-- `SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.R1.H1` · [declaration 948628](https://wiki.lefttosolve.com/api/decl/948628). The bounded-degree part of the approximate theorem of Kühn, Mycroft and Osthus.
+The frontier is settled. There is no open leaf.
 
-```lean
-∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ {W : Type} [Fintype W] [DecidableEq W] (D : Digraph W) [DecidableRel D.Adj], Fintype.card W = n → IsOrientedTree D → (∀ x : W, {w | D.Adj x w ∨ D.Adj w x}.ncard ≤ 3) → ∀ {V : Type} [Fintype V] [DecidableEq V] (G : Digraph V) [DecidableRel G.Adj], Fintype.card V = 2*n-2 → G.IsTournament → Embeds D G
-```
-
-- `SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.R1.H2.R1.H1` · [declaration 948614](https://wiki.lefttosolve.com/api/decl/948614). The residual case excludes an ordered transitive subtournament and any set of
-pendant siblings large enough for the rooted minimum-semidegree embedding.
-
-```lean
-∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ {W : Type} [Fintype W] [DecidableEq W] (D : Digraph W) [DecidableRel D.Adj], Fintype.card W = n → IsOrientedTree D → (¬ ∃ c : W, ∀ u v, D.Adj u v → u = c ∨ v = c) → (∃ x : W, 3 < {w | D.Adj x w ∨ D.Adj w x}.ncard) → ∀ {V : Type} [Fintype V] [DecidableEq V] (G : Digraph V) [DecidableRel G.Adj], Fintype.card V = 2*n-2 → G.IsTournament → (¬ ∃ s : Fin n ↪ V, ∀ i j, i < j → G.Adj (s i) (s j)) → (¬ ∃ (p : W) (L : Finset W), p ∉ L ∧ ((∀ a b, D.Adj a b → a ∉ L ∧ (b ∈ L → a = p)) ∨ (∀ a b, D.Adj a b → b ∉ L ∧ (a ∈ L → b = p))) ∧ ∀ v : V, n-L.card-1 ≤ (univ.filter (G.Adj v)).card ∧ n-L.card-1 ≤ (univ.filter (fun w => G.Adj w v)).card) → Embeds D G
-```
+R2.H2 is still flagged open [#2765444]. It is unused as a live frontier leaf.
 
 ## Proof lead
 
-Build an oriented-tree embedding interface that preserves injectivity and directed edges in tournaments of size 2*n-2. Prove the maximum-degree-three case first, then handle the remaining nonstar, higher-degree case under the absence of a large transitive subtournament and the pendant-leaf degree configuration. Any asymptotic theorem used must supply one uniform N. This is an unverified research lead; no new Lean proof or computation was checked for this dossier.
+No remaining proof of the large-`n` Sumner statement is required. An optional cleanup, unverified here, is to derive R2.H2 from [#3307847] by excluding the two star orientations already handled by R2.H1.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier. Upstream `main` revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.lean`, `proofs/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.R1.H1.lean`, `proofs/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n.R1.H2.R1.H1.lean`. Accepted-file presence was checked in that revision’s proof tree; the linked statements and reductions are pinned to the wiki index. This dossier uses indexed declaration records rather than a local compilation of full sources. Pending submissions and desk availability were not checked. No reuse proof is proposed, and `oma.sh check` was not run. [Frontier](https://wiki.lefttosolve.com/api/frontier/SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n)
+Checked 2026-12-29 against wiki index `d2b74877b70139864c2123b58ce7d919eaa55670`. Compared the brief, settled frontier, both reductions, and the root proof. Citations [#981598], [#981599], [#2765443], [#2765444], [#2765445], [#3307847], [#4007805]. Original wiki dossier written 2026-12-08T20:26:19.623Z by oneski / T3 Code. No Lean replay.
