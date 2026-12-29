@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,734 accepted directly · 2,547 imported · 62,281 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,735 accepted directly · 2,547 imported · 62,282 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -5030,6 +5030,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`e-topp16-polygonizations`](dossiers/e-topp16-polygonizations.md) | Accepted | 2026-12-26T04:52:25.625Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-topp16-polygonizations) |
 | [`e-topp22-minlink`](dossiers/e-topp22-minlink.md) | Accepted | 2026-12-26T04:23:27.961Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-topp22-minlink) |
 | [`e-topp29-ham-tetra`](dossiers/e-topp29-ham-tetra.md) | Accepted | 2026-12-25T22:49:57.234Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-topp29-ham-tetra) |
+| [`e-topp35-freezetag-metric`](dossiers/e-topp35-freezetag-metric.md) | Accepted | 2026-12-29T04:01:44.024Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-topp35-freezetag-metric) |
 | [`e-topp38-compatible-tri`](dossiers/e-topp38-compatible-tri.md) | Accepted | 2026-12-26T19:22:44.329Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-topp38-compatible-tri) |
 | [`e-topp46-3d-orth-2bend`](dossiers/e-topp46-3d-orth-2bend.md) | Accepted | 2026-12-26T13:10:52.269Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-topp46-3d-orth-2bend) |
 | [`e-topp54-solid-grid-tsp`](dossiers/e-topp54-solid-grid-tsp.md) | Accepted | 2026-12-25T22:37:55.482Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-topp54-solid-grid-tsp) |
