@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,120 accepted directly · 2,547 imported · 62,667 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,130 accepted directly · 2,547 imported · 62,677 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -36512,6 +36512,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-81731`](dossiers/mo-81731.md) | Accepted | 2026-12-16T11:32:19.064Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-81731) |
 | [`mo-81741`](dossiers/mo-81741.md) | Accepted | 2026-12-16T19:39:08.862Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-81741) |
 | [`mo-81797`](dossiers/mo-81797.md) | Accepted | 2026-12-24T03:17:08.367Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-81797) |
+| [`mo-81798`](dossiers/mo-81798.md) | Accepted | 2026-12-29T06:45:20.049Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-81798) |
 | [`mo-81802`](dossiers/mo-81802.md) | Accepted | 2026-12-15T15:01:02.796Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-81802) |
 | [`mo-81812`](dossiers/mo-81812.md) | Accepted | 2026-12-16T07:05:20.043Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-81812) |
 | [`mo-81816`](dossiers/mo-81816.md) | Accepted | 2026-12-15T13:15:50.967Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-81816) |
@@ -36860,6 +36861,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-90007`](dossiers/mo-90007.md) | Accepted | 2026-12-26T18:20:55.845Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-90007) |
 | [`mo-90011`](dossiers/mo-90011.md) | Accepted | 2026-12-26T12:49:12.874Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-90011) |
 | [`mo-90024`](dossiers/mo-90024.md) | Accepted | 2026-12-16T22:47:58.195Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-90024) |
+| [`mo-90024-c2`](dossiers/mo-90024-c2.md) | Accepted | 2026-12-29T06:45:31.547Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-90024-c2) |
 | [`mo-90076`](dossiers/mo-90076.md) | Accepted | 2026-12-16T11:09:29.740Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-90076) |
 | [`mo-90082`](dossiers/mo-90082.md) | Accepted | 2026-12-15T00:26:24.891Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-90082) |
 | [`mo-90084`](dossiers/mo-90084.md) | Accepted | 2026-12-17T11:37:36.511Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-90084) |
@@ -37268,6 +37270,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`monotone-influence-vs-sensitivity`](dossiers/monotone-influence-vs-sensitivity.md) | Accepted | 2026-12-26T04:03:00.542Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/monotone-influence-vs-sensitivity) |
 | [`mostar-index-odd-value-infinitely-often`](dossiers/mostar-index-odd-value-infinitely-often.md) | Accepted | 2026-12-26T20:33:29.768Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mostar-index-odd-value-infinitely-often) |
 | [`mother-of-giants-1rc`](dossiers/mother-of-giants-1rc.md) | Accepted | 2026-12-26T04:57:30.536Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mother-of-giants-1rc) |
+| [`mse-1022617-c2`](dossiers/mse-1022617-c2.md) | Accepted | 2026-12-29T06:45:43.224Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1022617-c2) |
 | [`mse-1054560`](dossiers/mse-1054560.md) | Accepted | 2026-12-14T02:24:15.243Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1054560) |
 | [`mse-107395`](dossiers/mse-107395.md) | Accepted | 2026-12-27T05:53:15.961Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-107395) |
 | [`mse-1141526`](dossiers/mse-1141526.md) | Accepted | 2026-12-15T13:35:16.042Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1141526) |
@@ -37418,6 +37421,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mse-4238053`](dossiers/mse-4238053.md) | Accepted | 2026-12-13T23:29:36.730Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-4238053) |
 | [`mse-4250823`](dossiers/mse-4250823.md) | Accepted | 2026-12-13T23:29:45.028Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-4250823) |
 | [`mse-4265952`](dossiers/mse-4265952.md) | Accepted | 2026-12-15T15:50:52.803Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-4265952) |
+| [`mse-4269988-c2`](dossiers/mse-4269988-c2.md) | Accepted | 2026-12-29T06:45:53.995Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-4269988-c2) |
 | [`mse-4325531`](dossiers/mse-4325531.md) | Accepted | 2026-12-16T15:57:02.539Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-4325531) |
 | [`mse-4361332`](dossiers/mse-4361332.md) | Accepted | 2026-12-15T20:52:29.866Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-4361332) |
 | [`mse-4385468`](dossiers/mse-4385468.md) | Accepted | 2026-12-13T23:30:17.197Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-4385468) |
@@ -37519,6 +37523,12 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`must-large-multiplicative-subgroups-of-prime-fields-contain-p-0085`](dossiers/must-large-multiplicative-subgroups-of-prime-fields-contain-p-0085.md) | Accepted | 2026-12-26T17:09:50.207Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/must-large-multiplicative-subgroups-of-prime-fields-contain-p-0085) |
 | [`nearest-neighbour-spacing-on-the-sphere-is-exponential-p-0095`](dossiers/nearest-neighbour-spacing-on-the-sphere-is-exponential-p-0095.md) | Accepted | 2026-12-25T03:41:24.321Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/nearest-neighbour-spacing-on-the-sphere-is-exponential-p-0095) |
 | [`needle-sum-of-odd-part`](dossiers/needle-sum-of-odd-part.md) | Accepted | 2026-12-26T13:26:29.655Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/needle-sum-of-odd-part) |
+| [`neural-code-max-nondegenerate-dimension-grows`](dossiers/neural-code-max-nondegenerate-dimension-grows.md) | Accepted | 2026-12-29T06:46:05.079Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-max-nondegenerate-dimension-grows) |
+| [`neural-code-six-neurons-5max-5`](dossiers/neural-code-six-neurons-5max-5.md) | Accepted | 2026-12-29T06:46:14.675Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-5max-5) |
+| [`neural-code-six-neurons-6max-3`](dossiers/neural-code-six-neurons-6max-3.md) | Accepted | 2026-12-29T06:46:27.271Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-6max-3) |
+| [`neural-code-six-neurons-7max-10`](dossiers/neural-code-six-neurons-7max-10.md) | Accepted | 2026-12-29T06:46:37.490Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-10) |
+| [`neural-code-six-neurons-7max-9`](dossiers/neural-code-six-neurons-7max-9.md) | Accepted | 2026-12-29T06:46:47.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-9) |
+| [`neural-code-six-neurons-triples-5`](dossiers/neural-code-six-neurons-triples-5.md) | Accepted | 2026-12-29T06:47:00.668Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-5) |
 | [`nexp-not-in-tc0`](dossiers/nexp-not-in-tc0.md) | Accepted | 2026-12-26T20:52:15.471Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/nexp-not-in-tc0) |
 | [`nexp-vs-conexp`](dossiers/nexp-vs-conexp.md) | Accepted | 2026-12-26T20:50:09.102Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/nexp-vs-conexp) |
 | [`nikolov-rafailov-constant-powered-distance-sums`](dossiers/nikolov-rafailov-constant-powered-distance-sums.md) | Accepted | 2026-12-26T05:24:25.368Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/nikolov-rafailov-constant-powered-distance-sums) |
