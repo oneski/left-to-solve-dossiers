@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,162 accepted directly · 2,547 imported · 62,709 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,163 accepted directly · 2,547 imported · 62,710 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -37375,6 +37375,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mse-3142145`](dossiers/mse-3142145.md) | Accepted | 2026-12-15T13:36:43.275Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3142145) |
 | [`mse-3163862`](dossiers/mse-3163862.md) | Accepted | 2026-12-17T11:45:27.550Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3163862) |
 | [`mse-3193902`](dossiers/mse-3193902.md) | Accepted | 2026-12-15T12:34:07.677Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3193902) |
+| [`mse-3193902-c2`](dossiers/mse-3193902-c2.md) | Accepted | 2026-12-29T06:54:18.955Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3193902-c2) |
 | [`mse-3197125`](dossiers/mse-3197125.md) | Accepted | 2026-12-16T23:30:10.135Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3197125) |
 | [`mse-3219050`](dossiers/mse-3219050.md) | Accepted | 2026-12-10T13:52:29.137Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3219050) |
 | [`mse-3241568`](dossiers/mse-3241568.md) | Accepted | 2026-12-16T15:56:45.991Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3241568) |
