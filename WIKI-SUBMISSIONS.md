@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,672 accepted directly · 2,547 imported · 62,219 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,673 accepted directly · 2,547 imported · 62,220 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1825,6 +1825,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`SquarePacking.least_eleven_square_packing_in_square`](dossiers/SquarePacking.least_eleven_square_packing_in_square.md) | Accepted | 2026-12-27T04:22:32.398Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SquarePacking.least_eleven_square_packing_in_square) |
 | [`SquarePacking.least_fifteen_circle_packing_in_circle`](dossiers/SquarePacking.least_fifteen_circle_packing_in_circle.md) | Accepted | 2026-12-20T11:15:01.644Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SquarePacking.least_fifteen_circle_packing_in_circle) |
 | [`SquarePacking.least_seventeen_square_packing_in_square`](dossiers/SquarePacking.least_seventeen_square_packing_in_square.md) | Accepted | 2026-12-29T03:23:19.454Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SquarePacking.least_seventeen_square_packing_in_square) |
+| [`SquarePacking.least_twenty_one_circle_packing_in_square`](dossiers/SquarePacking.least_twenty_one_circle_packing_in_square.md) | Accepted | 2026-12-29T03:40:44.873Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SquarePacking.least_twenty_one_circle_packing_in_square) |
 | [`SquarePacking.seventeen_square_packing_in_square_bound`](dossiers/SquarePacking.seventeen_square_packing_in_square_bound.md) | Accepted | 2026-12-18T04:29:14.758Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SquarePacking.seventeen_square_packing_in_square_bound) |
 | [`SquarePacking.three_square_packing_in_circle_bound`](dossiers/SquarePacking.three_square_packing_in_circle_bound.md) | Accepted | 2026-12-18T00:58:13.153Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SquarePacking.three_square_packing_in_circle_bound) |
 | [`SquarePacking.twenty_one_circle_packing_in_square_bound`](dossiers/SquarePacking.twenty_one_circle_packing_in_square_bound.md) | Accepted | 2026-12-18T03:41:19.874Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/SquarePacking.twenty_one_circle_packing_in_square_bound) |
