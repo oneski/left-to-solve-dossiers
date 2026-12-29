@@ -51643,7 +51643,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`itp-gaussian-interference-channel`](dossiers/itp-gaussian-interference-channel.md) | Accepted | 2026-12-15T23:02:16.722Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/itp-gaussian-interference-channel) |
 | [`minkowski-product-linear-forms`](dossiers/minkowski-product-linear-forms.md) | Accepted | 2026-12-17T04:26:18.545Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minkowski-product-linear-forms) |
 | [`mo-100554`](dossiers/mo-100554.md) | Accepted | 2026-12-13T01:56:47.089Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-100554) |
-| [`mo-100612`](dossiers/mo-100612.md) | Accepted | 2026-12-12T23:03:30.440Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-100612) |
+| [`mo-100612`](dossiers/mo-100612.md) | Accepted | 2026-12-29T18:12:06.306Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-100612) |
 | [`mo-100844`](dossiers/mo-100844.md) | Accepted | 2026-12-09T06:35:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-100844) |
 | [`mo-101044`](dossiers/mo-101044.md) | Accepted | 2026-12-12T22:15:34.359Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-101044) |
 | [`mo-10125`](dossiers/mo-10125.md) | Accepted | 2026-12-12T19:33:56.306Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-10125) |
