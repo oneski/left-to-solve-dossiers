@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,141 accepted directly · 2,547 imported · 62,688 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,151 accepted directly · 2,547 imported · 62,698 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -37298,6 +37298,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mse-1558028`](dossiers/mse-1558028.md) | Accepted | 2026-12-14T18:01:02.123Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1558028) |
 | [`mse-158293`](dossiers/mse-158293.md) | Accepted | 2026-12-18T14:36:02.827Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-158293) |
 | [`mse-1696714`](dossiers/mse-1696714.md) | Accepted | 2026-12-15T15:43:10.513Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1696714) |
+| [`mse-1697145-c2`](dossiers/mse-1697145-c2.md) | Accepted | 2026-12-29T06:49:29.545Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1697145-c2) |
 | [`mse-1730882`](dossiers/mse-1730882.md) | Accepted | 2026-12-26T14:31:17.877Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1730882) |
 | [`mse-1731766`](dossiers/mse-1731766.md) | Accepted | 2026-12-15T09:20:15.534Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1731766) |
 | [`mse-1737737`](dossiers/mse-1737737.md) | Accepted | 2026-12-15T12:35:46.446Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1737737) |
@@ -37529,12 +37530,19 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`nearest-neighbour-spacing-on-the-sphere-is-exponential-p-0095`](dossiers/nearest-neighbour-spacing-on-the-sphere-is-exponential-p-0095.md) | Accepted | 2026-12-25T03:41:24.321Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/nearest-neighbour-spacing-on-the-sphere-is-exponential-p-0095) |
 | [`needle-sum-of-odd-part`](dossiers/needle-sum-of-odd-part.md) | Accepted | 2026-12-26T13:26:29.655Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/needle-sum-of-odd-part) |
 | [`neural-code-max-nondegenerate-dimension-grows`](dossiers/neural-code-max-nondegenerate-dimension-grows.md) | Accepted | 2026-12-29T06:46:05.079Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-max-nondegenerate-dimension-grows) |
+| [`neural-code-obstructions-and-wheels-suffice`](dossiers/neural-code-obstructions-and-wheels-suffice.md) | Accepted | 2026-12-29T06:49:38.845Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-obstructions-and-wheels-suffice) |
 | [`neural-code-six-neurons-5max-5`](dossiers/neural-code-six-neurons-5max-5.md) | Accepted | 2026-12-29T06:46:14.675Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-5max-5) |
+| [`neural-code-six-neurons-5max-7`](dossiers/neural-code-six-neurons-5max-7.md) | Accepted | 2026-12-29T06:49:48.000Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-5max-7) |
 | [`neural-code-six-neurons-6max-3`](dossiers/neural-code-six-neurons-6max-3.md) | Accepted | 2026-12-29T06:46:27.271Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-6max-3) |
+| [`neural-code-six-neurons-6max-5`](dossiers/neural-code-six-neurons-6max-5.md) | Accepted | 2026-12-29T06:49:57.424Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-6max-5) |
 | [`neural-code-six-neurons-7max-10`](dossiers/neural-code-six-neurons-7max-10.md) | Accepted | 2026-12-29T06:46:37.490Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-10) |
+| [`neural-code-six-neurons-7max-3`](dossiers/neural-code-six-neurons-7max-3.md) | Accepted | 2026-12-29T06:50:08.204Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-3) |
 | [`neural-code-six-neurons-7max-9`](dossiers/neural-code-six-neurons-7max-9.md) | Accepted | 2026-12-29T06:46:47.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-7max-9) |
+| [`neural-code-six-neurons-quadruples-10`](dossiers/neural-code-six-neurons-quadruples-10.md) | Accepted | 2026-12-29T06:50:17.563Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-10) |
 | [`neural-code-six-neurons-quadruples-7`](dossiers/neural-code-six-neurons-quadruples-7.md) | Accepted | 2026-12-29T06:47:36.117Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-7) |
+| [`neural-code-six-neurons-quadruples-9`](dossiers/neural-code-six-neurons-quadruples-9.md) | Accepted | 2026-12-29T06:50:27.210Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-quadruples-9) |
 | [`neural-code-six-neurons-triples-5`](dossiers/neural-code-six-neurons-triples-5.md) | Accepted | 2026-12-29T06:47:00.668Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-5) |
+| [`neural-code-six-neurons-triples-7`](dossiers/neural-code-six-neurons-triples-7.md) | Accepted | 2026-12-29T06:50:36.886Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/neural-code-six-neurons-triples-7) |
 | [`nexp-not-in-tc0`](dossiers/nexp-not-in-tc0.md) | Accepted | 2026-12-26T20:52:15.471Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/nexp-not-in-tc0) |
 | [`nexp-vs-conexp`](dossiers/nexp-vs-conexp.md) | Accepted | 2026-12-26T20:50:09.102Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/nexp-vs-conexp) |
 | [`nikolov-rafailov-constant-powered-distance-sums`](dossiers/nikolov-rafailov-constant-powered-distance-sums.md) | Accepted | 2026-12-26T05:24:25.368Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/nikolov-rafailov-constant-powered-distance-sums) |
@@ -41805,6 +41813,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a202049`](dossiers/oeis-a202049.md) | Accepted | 2026-12-16T07:07:21.422Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a202049) |
 | [`oeis-a202050`](dossiers/oeis-a202050.md) | Accepted | 2026-12-16T07:57:28.126Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a202050) |
 | [`oeis-a202051`](dossiers/oeis-a202051.md) | Accepted | 2026-12-17T22:03:32.725Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a202051) |
+| [`oeis-a202054`](dossiers/oeis-a202054.md) | Accepted | 2026-12-29T06:50:46.109Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a202054) |
 | [`oeis-a202056`](dossiers/oeis-a202056.md) | Accepted | 2026-12-15T03:40:33.193Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a202056) |
 | [`oeis-a202077`](dossiers/oeis-a202077.md) | Accepted | 2026-12-20T12:45:30.597Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a202077) |
 | [`oeis-a202137`](dossiers/oeis-a202137.md) | Accepted | 2026-12-15T15:07:59.225Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a202137) |
@@ -50106,6 +50115,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`positivity-order6-wildberger-sequences`](dossiers/positivity-order6-wildberger-sequences.md) | Accepted | 2026-12-26T14:41:13.102Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/positivity-order6-wildberger-sequences) |
 | [`power-saving-bk-sets-of-kth-powers`](dossiers/power-saving-bk-sets-of-kth-powers.md) | Accepted | 2026-12-24T03:11:43.481Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/power-saving-bk-sets-of-kth-powers) |
 | [`ppad-in-pls`](dossiers/ppad-in-pls.md) | Accepted | 2026-12-26T13:38:34.067Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ppad-in-pls) |
+| [`ppt-squared-dim4`](dossiers/ppt-squared-dim4.md) | Accepted | 2026-12-29T06:50:54.897Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ppt-squared-dim4) |
 | [`ppt-state-schmidt-number-three-two-ququarts`](dossiers/ppt-state-schmidt-number-three-two-ququarts.md) | Accepted | 2026-12-26T20:15:54.620Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ppt-state-schmidt-number-three-two-ququarts) |
 | [`pr-vs-npr`](dossiers/pr-vs-npr.md) | Accepted | 2026-12-25T23:27:02.468Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/pr-vs-npr) |
 | [`prescribed-class-sizes-connected-max-degree-delta`](dossiers/prescribed-class-sizes-connected-max-degree-delta.md) | Accepted | 2026-12-25T23:33:32.278Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/prescribed-class-sizes-connected-max-degree-delta) |
