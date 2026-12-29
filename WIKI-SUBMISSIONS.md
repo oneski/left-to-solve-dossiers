@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,866 accepted directly · 2,547 imported · 62,413 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,867 accepted directly · 2,547 imported · 62,414 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -20018,6 +20018,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-326444`](dossiers/mo-326444.md) | Accepted | 2026-12-13T09:17:49.863Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-326444) |
 | [`mo-326459`](dossiers/mo-326459.md) | Accepted | 2026-12-13T09:17:54.055Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-326459) |
 | [`mo-32648`](dossiers/mo-32648.md) | Accepted | 2026-12-19T14:52:58.942Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-32648) |
+| [`mo-326487`](dossiers/mo-326487.md) | Accepted | 2026-12-29T05:06:32.241Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-326487) |
 | [`mo-326493`](dossiers/mo-326493.md) | Accepted | 2026-12-26T04:57:34.317Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-326493) |
 | [`mo-326516`](dossiers/mo-326516.md) | Accepted | 2026-12-13T09:18:03.016Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-326516) |
 | [`mo-326517`](dossiers/mo-326517.md) | Accepted | 2026-12-25T23:43:14.208Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-326517) |
