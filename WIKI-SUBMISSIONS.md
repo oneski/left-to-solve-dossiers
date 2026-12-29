@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,303 accepted directly · 2,547 imported · 62,850 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,304 accepted directly · 2,547 imported · 62,851 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -37373,6 +37373,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`monostable-homogeneous-simplex-dimension-nine`](dossiers/monostable-homogeneous-simplex-dimension-nine.md) | Accepted | 2026-12-26T04:52:32.379Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/monostable-homogeneous-simplex-dimension-nine) |
 | [`monotone-circuit-truly-exponential`](dossiers/monotone-circuit-truly-exponential.md) | Accepted | 2026-12-26T14:57:01.964Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/monotone-circuit-truly-exponential) |
 | [`monotone-influence-vs-sensitivity`](dossiers/monotone-influence-vs-sensitivity.md) | Accepted | 2026-12-26T04:03:00.542Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/monotone-influence-vs-sensitivity) |
+| [`morse-cluster-ground-state`](dossiers/morse-cluster-ground-state.md) | Accepted | 2026-12-29T07:34:58.376Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/morse-cluster-ground-state) |
 | [`mostar-index-odd-value-infinitely-often`](dossiers/mostar-index-odd-value-infinitely-often.md) | Accepted | 2026-12-26T20:33:29.768Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mostar-index-odd-value-infinitely-often) |
 | [`mother-of-giants-1rc`](dossiers/mother-of-giants-1rc.md) | Accepted | 2026-12-26T04:57:30.536Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mother-of-giants-1rc) |
 | [`mse-1022617-c2`](dossiers/mse-1022617-c2.md) | Accepted | 2026-12-29T06:45:43.224Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-1022617-c2) |
