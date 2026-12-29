@@ -49371,7 +49371,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a383111`](dossiers/oeis-a383111.md) | Accepted | 2026-12-16T06:19:00.738Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a383111) |
 | [`oeis-a383115`](dossiers/oeis-a383115.md) | Accepted | 2026-12-16T06:01:36.791Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a383115) |
 | [`oeis-a383131`](dossiers/oeis-a383131.md) | Accepted | 2026-12-27T00:36:37.175Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a383131) |
-| [`oeis-a383135`](dossiers/oeis-a383135.md) | Accepted | 2026-12-19T22:45:37.804Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a383135) |
+| [`oeis-a383135`](dossiers/oeis-a383135.md) | Accepted | 2026-12-29T20:15:08.842Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a383135) |
 | [`oeis-a383165`](dossiers/oeis-a383165.md) | Accepted | 2026-12-15T05:03:23.732Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a383165) |
 | [`oeis-a383166`](dossiers/oeis-a383166.md) | Accepted | 2026-12-15T13:57:25.373Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a383166) |
 | [`oeis-a383229`](dossiers/oeis-a383229.md) | Accepted | 2026-12-15T13:16:06.246Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a383229) |
