@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,617 accepted directly · 2,547 imported · 62,164 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,618 accepted directly · 2,547 imported · 62,165 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -181,6 +181,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos101.erdos_101`](dossiers/Erdos101.erdos_101.md) | Accepted | 2026-12-13T21:45:34.032Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos101.erdos_101) |
 | [`Erdos1010.erdos_1010.variants.erdos`](dossiers/Erdos1010.erdos_1010.variants.erdos.md) | Accepted | 2026-12-18T02:49:50.206Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1010.erdos_1010.variants.erdos) |
 | [`Erdos1010.erdos_1010.variants.rademacher`](dossiers/Erdos1010.erdos_1010.variants.rademacher.md) | Accepted | 2026-12-20T10:47:15.315Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1010.erdos_1010.variants.rademacher) |
+| [`Erdos1013.erdos_1013.parts.i`](dossiers/Erdos1013.erdos_1013.parts.i.md) | Accepted | 2026-12-29T02:16:06.793Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1013.erdos_1013.parts.i) |
 | [`Erdos1013.erdos_1013.variants.graver_yackel`](dossiers/Erdos1013.erdos_1013.variants.graver_yackel.md) | Accepted | 2026-12-18T02:47:06.775Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1013.erdos_1013.variants.graver_yackel) |
 | [`Erdos1013.erdos_1013.variants.lower`](dossiers/Erdos1013.erdos_1013.variants.lower.md) | Accepted | 2026-12-22T01:57:50.234Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1013.erdos_1013.variants.lower) |
 | [`Erdos1013.erdos_1013.variants.upper`](dossiers/Erdos1013.erdos_1013.variants.upper.md) | Accepted | 2026-12-21T17:49:45.276Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1013.erdos_1013.variants.upper) |
