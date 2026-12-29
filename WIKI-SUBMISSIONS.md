@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**59,678 accepted directly · 2,547 imported · 62,225 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**59,679 accepted directly · 2,547 imported · 62,226 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4952,6 +4952,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`decision-tree-vs-degree`](dossiers/decision-tree-vs-degree.md) | Accepted | 2026-12-25T22:14:15.158Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/decision-tree-vs-degree) |
 | [`delone-set-crystalline-kernel-conjecture`](dossiers/delone-set-crystalline-kernel-conjecture.md) | Accepted | 2026-12-27T06:42:18.694Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/delone-set-crystalline-kernel-conjecture) |
 | [`demark-et-al-disklike-single-restriction`](dossiers/demark-et-al-disklike-single-restriction.md) | Accepted | 2026-12-26T13:31:21.244Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/demark-et-al-disklike-single-restriction) |
+| [`deterministic-linear-space-dynamic-membership-exponent`](dossiers/deterministic-linear-space-dynamic-membership-exponent.md) | Accepted | 2026-12-29T03:43:32.478Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/deterministic-linear-space-dynamic-membership-exponent) |
 | [`detour-different-distance-sets-hamiltonian-graphs`](dossiers/detour-different-distance-sets-hamiltonian-graphs.md) | Accepted | 2026-12-27T06:54:56.789Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/detour-different-distance-sets-hamiltonian-graphs) |
 | [`dimension-six-stabilization-zero-sum-fp6`](dossiers/dimension-six-stabilization-zero-sum-fp6.md) | Accepted | 2026-12-26T12:23:23.688Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/dimension-six-stabilization-zero-sum-fp6) |
 | [`discounted-st-cut-bounded-cost-fpt`](dossiers/discounted-st-cut-bounded-cost-fpt.md) | Accepted | 2026-12-26T17:07:19.407Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/discounted-st-cut-bounded-cost-fpt) |
