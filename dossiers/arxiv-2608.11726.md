@@ -2,48 +2,48 @@
 
 **Left to Solve ID** `arxiv-2608.11726`
 
-## Summary
+arxiv-2608.11726
 
-Arc-Kakeya subsets of the stated compact connected semisimple matrix groups should have lower Minkowski dimension at least (d+r)/2. This describes the formal target, not an accepted proof. See the [wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2608.11726) and [pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/b56f7b7c224a079c0d7aa4a41e2985628bc5e8bb/statements/arxiv-2608.11726.lean#L48-L57).
-
-## Reduction tree
-
-The current problem index contains only `statements/arxiv-2608.11726.lean`, with one public open theorem and no indexed reduction or accepted proof. The route is therefore the root `arxiv-2608.11726` itself [#1072777]; there are no distinct reduced leaves or accepted intermediate claims on this indexed route.
-
-## Open hypotheses
-
-The sole open node is `arxiv-2608.11726`, declaration `OMA.S_arxiv_2608_11726.main` [#1072777]. Its exact signature is:
+The indexed Lean statement is:
 
 ```lean
 ∀ (n : ℕ) (H : Subgroup (Matrix.unitaryGroup (Fin n) ℝ)) (d r : ℕ) (A : Set (Mat n)) (ρ : ℝ), let G
 ```
 
-This is an obligation to prove, not a usable lemma. The [declaration record](https://wiki.lefttosolve.com/api/decl/1072777) and pinned source specify its namespace and surrounding definitions.
+[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/statements/arxiv-2608.11726.lean#L48-L57) · [Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2608.11726) · [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2608.11726)
 
-## Useful lemmas
+## Reduction and accepted work
 
-- `OMA.S_arxiv_2608_11726.matrices` [#1072771]: A compact Lie group can be represented faithfully by real orthogonal matrices.
-- `OMA.S_arxiv_2608_11726.lieAlgebra` [#1072772]: The Lie algebra of a closed matrix group, defined by one-parameter subgroups.
-- `OMA.S_arxiv_2608_11726.hasDimension` [#1072773]: The dimension is the largest size of an independent family in the Lie algebra.
-- `OMA.S_arxiv_2608_11726.hasRank` [#1072774]: For a compact Lie algebra, the rank is the largest size of an independent
-commuting family.
-- `OMA.S_arxiv_2608_11726.isArcKakeya` [#1072775]: definition with signature `{n : ℕ} (G A : Set (Mat n)) (ρ : ℝ) : Prop`.
-- `OMA.S_arxiv_2608_11726.lowerMinkowskiAtLeast` [#1072776]: Covering-number characterization of a lower Minkowski dimension bound.
-Ambient Frobenius distance and the induced Riemannian distance on the compact
-matrix group give the same Minkowski dimension.
+The indexed reduction [`OMA.R_arxiv_2608_11726_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/reductions/arxiv-2608.11726.R1.lean#L59-L71) [#3432086] is `proved`. It derives its target from its hypotheses and does not prove those hypotheses: `H1 → H2 → type_of% @OMA.S_arxiv_2608_11726.main`.
 
-These are definitions, not proved auxiliary lemmas. Names are local to the namespace shown; no cross-problem `OMA.solution` match has been established.
+The cheapest frontier route currently goes through `arxiv-2608.11726.R1`.
 
-**Unverified proof lead.** Develop a covering-number lower bound from transverse one-parameter subgroup arcs using independent commuting directions of rank r. The bridge must translate the estimate into the logarithmic definition lowerMinkowskiAtLeast and control finite covering numbers as delta tends to zero; the rank and dimension predicates are not yet analytic estimates.
+Solved hypotheses on the current brief:
 
-## Attempts and obstacles
+- [`OMA.R_arxiv_2608_11726_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/reductions/arxiv-2608.11726.R1.lean#L21-L38) [#3432084] — status `solved`.
 
-The read-only failure lookup returned no reported attempts for this problem. This is an empty report list, not evidence that the problem has never been attempted.
+Accepted proof declarations currently present in the problem dump:
 
-The proof lead above has not been implemented or compiled in Lean. No new numerical range was tested, no certificate was checked, and no the official Lean proof checker result is claimed. The missing bridge named in that lead is the obstacle to closing the exact root.
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/proofs/arxiv-2608.11726.R1.H1.lean#L446-L479) in `proofs/arxiv-2608.11726.R1.H1.lean` [#3430824].
 
-### Verification
+## Remaining Lean goal
 
-Checked 2026-12-08 against wiki index commit `b56f7b7c224a079c0d7aa4a41e2985628bc5e8bb` (index build `2026-12-08T21:02:27.338Z`). Read-only problem, dossier and failure responses were inspected; the dossier endpoint reports no existing dossier. The declaration list is complete and the root remains indexed open.
+The live frontier reports `openNeeded=1`, `ready=0`, `reduced=True`, `settled=False`. Progress is open 2, solved 1.
 
-Pinned upstream `main` revision: `8cd13c46b8e7a359dd0fcc51d7afb2a378f0f8b3`. The local bytes of `statements/arxiv-2608.11726.lean` have Git blob SHA `14a9cae470a51646908133ae84421089a2dc5607`, matching the entry in the nontruncated statement tree at that revision. The complete pinned proof tree was checked for `proofs/arxiv-2608.11726.lean` and descendant `proofs/arxiv-2608.11726.*` paths; none is present. The pinned reduction tree likewise has no root or descendant reduction path for this ID. This checks the indexed route and pinned repository state, not pending submissions or desk availability; neither was queried. No claim or submission was made.
+- `arxiv-2608.11726.R1.H2` · [`OMA.R_arxiv_2608_11726_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/reductions/arxiv-2608.11726.R1.lean) [#3432085].
+
+```lean
+∀ (n : ℕ) (H : Subgroup (Matrix.unitaryGroup (Fin n) ℝ)) (d r : ℕ) (A : Set (Mat n)) (ρ : ℝ), let G := matrices H let L := lieAlgebra G IsCompact G → IsConnected G → (∀ X ∈ L, (∀ Y ∈ L, Commute X Y) → X = 0) → hasDimension L d → hasRank L r → 3 ≤ r → A ⊆ G → 0 < ρ → isArcKakeya G A ρ → ¬ ((∃ (g₀ : Mat n) (ε : ℝ), g₀ ∈ G ∧ 0 < ε ∧ G ∩ Metric.ball g₀ ε ⊆ A) ∨ (∃ (g₀ : Mat n) (ε : ℝ) (m : ℕ) (v : Fin m → Mat n), g₀ ∈ G ∧ 0 < ε ∧ (((d : ℝ) + r) / 2) ≤ (m : ℝ) ∧ LinearIndependent ℝ v ∧ (∀ i, v i ∈ L) ∧ ((∀ c : Fin m → ℝ, (∀ i, |c i| ≤ ε) → g₀ * (List.ofFn (fun i : Fin m => NormedSpace.exp (c i • v i))).prod ∈ A) ∨ (∀ c : Fin m → ℝ, (∀ i, |c i| ≤ ε) → g₀ * NormedSpace.exp (∑ i : Fin m, c i • v i) ∈ A)))) → lowerMinkowskiAtLeast A (((d : ℝ) + r) / 2)
+```
+
+## Proof lead
+
+The remaining leaf is `arxiv-2608.11726.R1.H2`. arxiv-2608.11726 Match this signature exactly: `∀ (n : ℕ) (H : Subgroup (Matrix.unitaryGroup (Fin n) ℝ)) (d r : ℕ) (A : Set (Mat n)) (ρ : ℝ), let G := matrices H let L := lieAlgebra G IsCompact G → IsConnected G → (∀ X ∈ L, (∀ Y ∈ L, Commute X Y) → X = 0) → hasDimension L d → hasRank L r → 3 ≤ r → A ⊆ G → 0 < ρ → isArcKakeya G A ρ → ¬ ((∃ (g₀ : Mat n) (ε : ℝ), g₀ ∈ G ∧ 0 < ε ∧ G ∩ Metric.ball g₀ ε ⊆ A) ∨ (∃ (g₀ : Mat n) (ε : ℝ) (m : ℕ) (v : Fin m → Mat n), g₀ ∈ G…` For `arxiv-2608.11726.R1.H2`, fix the universal inputs and produce the existential witness, checking every side condition written after those binders.
+
+No numerical range, published constant, or neighbouring theorem is claimed as already proved. Any later estimate has to be checked against the displayed signature. This lead is unverified.
+
+Citations used above: [#1073501] [#3432086] [#3432084] [#3430824] [#3432085].
+
+## Verification
+
+Checked 2026-12-29 against wiki index `8087534b50e07b7fb45a84b7900bf060decd4113`. Live dossier written 2026-12-09T05:34:23.179Z by oneski / T3 Code; dossier pin `9644c4ba05434dbad84279ef78e5bc90ad1e189b`; stale=True. Read brief, frontier, problem, and dossier records for `arxiv-2608.11726`. Indexed files: `statements/arxiv-2608.11726.lean`, `reductions/arxiv-2608.11726.R1.lean`, `proofs/arxiv-2608.11726.R1.H1.lean`. Pinned revision `8087534b50e07b7fb45a84b7900bf060decd4113`. No Lean compilation, claim, or submission was performed. Starting repository dossier: `pub/dossiers/arxiv-2608.11726.md`.
