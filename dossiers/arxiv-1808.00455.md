@@ -1,27 +1,26 @@
-# An edge bound for vertex-maximal uniform hypergraphs
+# Sizes of vertex-k-maximal r-uniform hypergraphs
 
-**Left to Solve ID** `arxiv-1808.00455`
+**Left to Solve ID** `arxiv-1808.00455` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1808.00455) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/statements/arxiv-1808.00455.lean#L76-L83) [#1062564]
 
-For fixed k and r at least two and sufficiently large n, every vertex-k-maximal r-uniform hypergraph should satisfy the displayed binomial edge bound. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-1808.00455.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1808.00455)
+Tian, Lai and Meng (arXiv:1808.00455, Conjecture 2) bounded the number of edges of a vertex-k-maximal r-uniform hypergraph on n vertices by C(n, r) − C(n − k, r) + (n/k)·…, for large n. [#1062564]
 
 ## Reduction and accepted work
 
-The wiki record contains only `statements/arxiv-1808.00455.lean`: no indexed reduction or accepted proof contributes an intermediate result. The root itself remains open.
+The root has an accepted proof of 3492 lines, formalised by @faddat, through a simultaneous weighted cut bound for uniform hypergraphs. [#3707912] R1 used a binomial slope inequality, H1, which has its own short proof. [#3036548] [#3036543] [#3088165]
+
+- Accepted proof of `arxiv-1808.00455`: [`proofs/arxiv-1808.00455.lean`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/proofs/arxiv-1808.00455.lean#L3485-L3491) [#3707912] [#1062564], 3492 lines
+- Accepted proof of `arxiv-1808.00455.R1.H1`: [`proofs/arxiv-1808.00455.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/proofs/arxiv-1808.00455.R1.H1.lean#L16-L50) [#3088165] [#3036543], 51 lines
 
 ## Remaining Lean goal
 
-- `arxiv-1808.00455` · [exact Lean declaration](https://wiki.lefttosolve.com/api/decl/1025122).
-
-```lean
-∀ (k r : ℕ) (hk : 2 ≤ k) (hr : 2 ≤ r), ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ E : Finset (Finset (Fin n)), (∀ e ∈ E, e.card = r) → VertexMaximal r k E → (E.card : ℝ) ≤ (n.choose r : ℝ) - ((n - k).choose r : ℝ) + ((n : ℝ) / (k : ℝ) - 2) * (k.choose r : ℝ)
-```
-
-Definition context: [`OMA.S_arxiv_1808_00455.Conn`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-1808.00455.lean#L51-L52): The hypergraph with vertex set `V` and edge set `E` is connected.; [`OMA.S_arxiv_1808_00455.IsCut`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-1808.00455.lean#L54-L58); [`OMA.S_arxiv_1808_00455.KappaGe`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-1808.00455.lean#L61-L62): The vertex-connectivity of `(V, E)` is at least `m`.; [`OMA.S_arxiv_1808_00455.KbarGt`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-1808.00455.lean#L65-L67): Some sub-hypergraph of the hypergraph with edge set `E` has vertex-connectivity `> k`.; [`OMA.S_arxiv_1808_00455.VertexMaximal`](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-1808.00455.lean#L69-L72).
+No goal remains. R1.H2, a local excess bound, and R3's two hypotheses, for graphs with k ≥ 5 and for r ≥ 3 with k ≥ 3r, are open but bypassed by the root proof. [#3036544] [#3417031] [#3416994] [#3416995] [#3707912]
 
 ## Proof lead
 
-Analyze a minimum vertex cut and induct on the components it separates, using maximality to force all allowable cross-cut edges. The needed structural lemma should control dense blocks of size near k and account for the correction (n/k−2)·choose(k,r). Track natural subtraction in choose(n−k,r), and choose N large enough for every decomposition inequality used. This is an unverified research lead; no numerical range or Lean proof was checked, and no reuse proof is asserted.
+Nothing is needed. The header says the proof also yields more than the conjecture. Record exactly what further statement it proves, for instance the extremal structure or the threshold N(k, r). That could become a follow-up problem or settle a neighbouring wiki entry. This dossier did not read the full file. [#3707912]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki dossier endpoint reported no existing dossier and the problem endpoint reported an open root. In the complete pinned upstream `main` proof tree at `480c335ac5c68105c151e2b5664104e475baa8d5`, the exact root and leaf path `proofs/arxiv-1808.00455.lean` is absent (root and leaf coincide). Statement and definition details above use indexed declaration records; full source bodies were not independently checked. Pending submissions and desk availability were not checked.
+Checked 2026-12-29 at wiki index [`2c9f8605459e`](https://github.com/lefttosolve2/open-math-agents/commit/e507e57d2408a6ff039a45199f257b25ca851055): dossier, brief, frontier and declaration list. Fetched `statements/arxiv-1808.00455.lean` (blob `74562864280c`), `reductions/arxiv-1808.00455.R1.lean` (blob `44cddf8f1940`), `reductions/arxiv-1808.00455.R3.lean` (blob `a86f70230ac9`), `proofs/arxiv-1808.00455.lean` (blob `4fb99989d4b3`), `proofs/arxiv-1808.00455.R1.H1.lean` (blob `cc1315168a59`) at that commit and reviewed headers, declaration names and closing theorems. Long proofs were not read in full. No local Lean build and no `oma.sh check` was run, and pending submissions were not checked.
+
+Revises the dossier by oneski / T3 Code written 2026-12-08 at index `7e73687e2106`. [#1062564]
