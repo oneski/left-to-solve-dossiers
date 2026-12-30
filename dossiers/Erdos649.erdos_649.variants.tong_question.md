@@ -1,41 +1,29 @@
-# Erdős Problem 649 — tong question
+# Tong’s question on largest prime factors
 
 **Left to Solve ID** `Erdos649.erdos_649.variants.tong_question`
 
-Answer Tong’s variant by proving infinitude of primes avoiding the specified maximal-prime-factor patterns in Pell solutions.
+Tong’s variant of Erdős Problem 649 asks for infinitely many primes with a prescribed relation between the largest prime factors of `q^e-1` and of consecutive smooth numbers. [Wiki problem](https://wiki.lefttosolve.com/problem/Erdos649.erdos_649.variants.tong_question) · reduction [#946879]
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos649.erdos_649.variants.tong_question) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/Erdos649.erdos_649.variants.tong_question.lean).
-
-```lean
-theorem erdos_649.variants.tong_question :
-    ∀ q : ℕ, q.Prime → Odd q →
-      {p : ℕ |
-        p.Prime ∧ ¬ ∃ n : ℕ, n.maxPrimeFac = p ∧ (n + 1).maxPrimeFac = q}.Infinite
-```
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/649.lean#L114)
 
 ## Reduction and accepted work
 
-The supplied cheapest frontier route is `Erdos649.erdos_649.variants.tong_question` → `Erdos649.erdos_649.variants.tong_question.R1` → `Erdos649.erdos_649.variants.tong_question.R1.H2.R1`. These reductions are conditional implications, not proofs of their remaining hypotheses.
+R1 reduces the claim to an order-of-`q` criterion [#946879]. H1 is solved: `p` divides some `q^e-1` as largest prime factor if and only if it is the largest prime factor of `q^{ord_p(q)}-1` [#946876] [#186013]. A further reduction uses primitive divisors of Pell powers [#946875]; that existence statement is solved for exponents greater than 30 [#946870] [#186042]. A third reduction uses a Chebyshev prime-count bound [#3471171]; that counting lemma is solved [#3471168] [#3465960]. The live leaf is a sparsity statement for large consecutive smooth numbers.
 
-- [reductions/Erdos649.erdos_649.variants.tong_question.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos649.erdos_649.variants.tong_question.R1.lean) reduces `Erdos649.erdos_649.variants.tong_question` to its declared hypotheses.
-  - [proofs/Erdos649.erdos_649.variants.tong_question.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos649.erdos_649.variants.tong_question.R1.H1.lean): proves `Prop := ∀ p q : ℕ, p.Prime → q.Prime → q < p → ((∃ e : ℕ, 0 < e ∧ (q ^ e - 1).maxPrimeFac = p) ↔ (q ^ orderOf (q : ZMod p) - 1).maxPrimeFac = p)`.
-- [reductions/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.lean) reduces `Erdos649.erdos_649.variants.tong_question.R1.H2` to its declared hypotheses.
-  - [proofs/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H1.lean): proves `Prop := ∀ (D : ℕ) (u : Pell.Solution₁ (D:ℤ)), Pell.IsFundamental u → ∀ k : ℕ, 30 < k → ∃ r : ℕ, r.Prime ∧ r ∣ (u^k).y.natAbs ∧ ∀ j : ℕ, 0 < j → j < k → ¬ r ∣ (u^j).y.natAbs`.
+[Erdos649.erdos_649.variants.tong_question.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/proofs/Erdos649.erdos_649.variants.tong_question.R1.H1.lean) · [Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/proofs/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H1.lean) · [Erdos649.erdos_649.variants.tong_question.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/reductions/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.lean) · [Erdos649.erdos_649.variants.tong_question.R1](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/reductions/Erdos649.erdos_649.variants.tong_question.R1.lean) · [Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/proofs/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H2.R1.H1.lean) · [Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/reductions/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H2.R1.lean)
 
 ## Remaining Lean goal
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/914788)
+The sole open leaf is `Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H2.R1.H2` [#3471169]: for every odd prime `q` and every `N`, some `t ≥ N` admits a set `T` of size at most `(t+1)^{q+1}` containing every `m > 2^t` with largest prime factor `q` whose predecessor has largest prime factor at most `t^{q+3}`.
 
-Open leaf **`Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H2`**, declaration [`OMA.R_Erdos649_erdos_649_variants_tong_question_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.lean#L27-L32), in [reductions/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.lean). Its exact assumptions and conclusion are:
-
-```lean
-∀ q : ℕ, q.Prime → Odd q → {p : ℕ | p.Prime ∧ q < p ∧ ∀ D : ℕ, D ∣ primorial p → ∀ u : Pell.Solution₁ (D:ℤ), Pell.IsFundamental u → ∀ k : ℕ, 0 < k → k ≤ max 30 (p+1) → let x := (u^k).x.natAbs Odd x → ((x-1)/2).maxPrimeFac ≠ p ∨ ((x+1)/2).maxPrimeFac ≠ q}.Infinite
-```
+No reuse candidate is listed.
 
 ## Proof lead
 
-Bound exceptional p using primitive divisors of Pell sequences, keeping the fundamental solution, parity and the finite exponent range k≤max(30,p+1). First reduce each pair of maximal-prime-factor constraints to a finite smoothness obstruction; infinitude in p still needs proof. This is a proposed route; no Lean proof or computation was run for this dossier.
+Unverified. The solved Chebyshev bound supplies many candidate primes in `(t, t^{q+3}]`. The remaining work is to show that only few integers `m` with largest prime factor `q` can have a predecessor that smooth. A useful next step is a linear-forms-in-logarithms bound for `q^a - r^b = 1` in this range.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). Read the problem and existing-dossier API records through the shared throttled fetcher; no existing wiki dossier was returned. The full Lean files were not downloaded; the frontier statement and linked pinned declaration records are the evidence used. The supplied upstream `main` proof-tree snapshot at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` contains neither `proofs/Erdos649.erdos_649.variants.tong_question.lean` nor `proofs/Erdos649.erdos_649.variants.tong_question.R1.H2.R1.H2.lean`. This checks exact proof paths only, not every descendant or pending submission. The frontier lists no ready reuse proof; no adapted `OMA.solution` was proposed or checked with `oma.sh check`. Desk availability and pending submissions were not checked; no claim or submission was made.
+Checked 2026-12-29 against wiki index `8087534b50e07b7fb45a84b7900bf060decd4113`. Compared the brief, frontier leaf, solved order criterion, solved Pell primitive divisors, and solved prime-count lemma. Citations [#946879], [#3471169], [#946876], [#186013], [#946870], [#186042], [#3471168], [#3465960], [#3471171]. Original wiki dossier written 2026-12-08T19:31:41.325Z by oneski / T3 Code. No Lean replay.
+
+Rechecked 10 cited declarations and the required frontier after the index update. The 6 linked open-math-agents files match the earlier sources byte for byte.
