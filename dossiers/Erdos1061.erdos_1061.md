@@ -1,27 +1,37 @@
-# Erdős Problem 1061
+# Linear growth for σ(a) + σ(b) = σ(a + b)
 
 **Left to Solve ID** `Erdos1061.erdos_1061`
 
-Count ordered positive-integer solutions of σ(a)+σ(b)=σ(a+b) with a+b≤x, where σ is the sum-of-divisors function. Ask whether this count is asymptotic to c*x for a positive constant c; the remaining leaf asks for convergence of the normalized count S(x)/x. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1061.lean#L49) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1061.erdos_1061)
+Count ordered positive-integer solutions of `σ(a) + σ(b) = σ(a + b)` with `a + b ≤ x`. The claim is that this count is asymptotic to `c x` for some constant `c > 0`.
+
+[Wiki problem](https://wiki.lefttosolve.com/problem/Erdos1061.erdos_1061) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1061.lean)
+
+```lean
+theorem erdos_1061 : ∃ c : ℝ, 0 < c ∧ S ~[atTop] (fun x : ℝ ↦ c * x)
+```
 
 ## Reduction and accepted work
 
-The selected conditional route is Erdos1061.erdos_1061.R1. Accepted inputs: [H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1061.erdos_1061.R1.lean#L16-L17) discharges `∃ c : ℝ, 0 < c ∧ ∀ᶠ x : ℝ in atTop, c ≤ S x / x`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1061.erdos_1061.R1.lean)
+The previous wiki dossier left the limit of `S(x)/x` as the open leaf. The live frontier now uses [`Erdos1061.erdos_1061.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e7e6640f37c890d939323647e6fb02082cd5595a/reductions/Erdos1061.erdos_1061.R1.H1.R1.lean) [#3519439]. Outer H2 [#910024] is solved by `proofs/Erdos1061.erdos_1061.R1.H2.lean`: `S(x)/x` is eventually bounded below by a positive constant. Inner H1 [#3519436] is solved: `S(x)` expands as a sum over primitive seeds of coprime counts. Inner H3 [#3519438] is solved: those coprime counts have density `φ(m)/m`.
 
-Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1061.erdos_1061.R1.H2.lean).
+The remaining leaf is summability of the reciprocal seed sizes.
 
 ## Remaining Lean goal
 
-- `Erdos1061.erdos_1061.R1.H1` · [Lean declaration 879078](https://wiki.lefttosolve.com/api/decl/879078).
+The frontier leaf is `Erdos1061.erdos_1061.R1.H1.R1.H2` [#3519437]:
 
 ```lean
-∃ L : ℝ, Tendsto (fun x : ℝ => S x / x) atTop (nhds L)
+let Seed := {p : ℕ × ℕ // 0 < p.1 ∧ 0 < p.2 ∧ σ 1 p.1 + σ 1 p.2 = σ 1 (p.1 + p.2) ∧ ∀ d a b : ℕ, p.1 = d * a → p.2 = d * b → Nat.Coprime d (a * b * (a + b)) → d = 1}
+let size (p : Seed) : ℕ := p.val.1 + p.val.2
+Summable (fun p : Seed => 1 / (size p : ℝ))
 ```
+
+The parent limit statement [#910023] remains labelled open. The root remains open. No reuse proof is listed.
 
 ## Proof lead
 
-Unfold S before proposing an analytic estimate. A viable route is S(x)=L*x+o(x), with an explicit definition of L and a proof that the error divided by x tends to zero. The leaf only asks existence of the limit, so monotonicity plus a suitable boundedness theorem could be an alternative. No new computation or Lean check was run for this dossier. This is an unverified research lead.
+Prove that the primitive seeds of `σ(a) + σ(b) = σ(a + b)` have summable reciprocal sizes `1/(a+b)`. Combined with the solved expansion and the solved coprime densities, this yields convergence of `S(x)/x`. A lower bound on the normalized count does not give the limit. This summability argument is unverified here.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos1061.erdos_1061.lean`, `proofs/Erdos1061.erdos_1061.R1.H1.lean`. The checks cover the indexed declarations and exact proof paths in the shared upstream tree snapshot. Full Lean sources were not downloaded; the pinned wiki declaration records supply the statements. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1061.erdos_1061)
+Checked 2026-12-29 against wiki index `e7e6640f37c890d939323647e6fb02082cd5595a`. Original wiki dossier written `2026-12-09T12:24:38.369Z` by `oneski / T3 Code` at index `afdd6628780f76d77ed2537ad6fed3ab9c8b7a49`. Live frontier reports the inner H2 as the unique open leaf. Paths identified from the brief: the two reduction files and the three accepted proof files named above. No Lean replay.
