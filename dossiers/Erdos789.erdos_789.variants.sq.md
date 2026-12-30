@@ -1,44 +1,51 @@
-## Summary
+# Erdős Problem 789 — sq
 
-**Erdős Problem 789 — sq** · Left to Solve ID `Erdos789.erdos_789.variants.sq` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos789.erdos_789.variants.sq) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R1.lean#L22-L24) [#953015]
+**Left to Solve ID** `Erdos789.erdos_789.variants.sq`
 
-The remaining direction asks for a square-root lower bound on the Erdős–Straus subset-sum threshold. [#953015]
+Erdős Problem 789 — sq
 
-## Reduction tree
+[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos789.erdos_789.variants.sq.R1.H2.R1.lean) · [Wiki problem](https://wiki.lefttosolve.com/problem/Erdos789.erdos_789.variants.sq) · [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos789.erdos_789.variants.sq)
 
-Frontier route [`Erdos789.erdos_789.variants.sq.R1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R1.lean#L22-L24) [#953015] derives `Erdos789.erdos_789.variants.sq` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R1.lean#L15-L16) [#953013], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R1.lean#L19-L20) [#953014]. [#953015]
-Frontier route [`Erdos789.erdos_789.variants.sq.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R1.H2.R1.lean#L27-L28) [#953012] derives `Erdos789.erdos_789.variants.sq.R1.H2` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R1.H2.R1.lean#L18-L22) [#953010], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R1.H2.R1.lean#L24-L25) [#953011]. [#953014]
-Additional reduction [`Erdos789.erdos_789.variants.sq.R2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R2.lean#L29-L29) [#953018] derives `Erdos789.erdos_789.variants.sq` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R2.lean#L19-L22) [#953016], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R2.lean#L25-L27) [#953017]. [#953015]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/Erdos789.erdos_789.variants.sq.R1.H1.lean#L157)  establishes [`Erdos789.erdos_789.variants.sq.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R1.lean#L15-L16) [#953013]. Its target is `(fun n : ℕ ↦ (Erdos789.subsetSumThreshold n : ℝ)) =O[atTop] fun n : ℕ ↦ Real.sqrt (n : ℝ)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/Erdos789.erdos_789.variants.sq.R2.H1.lean#L6)  establishes [`Erdos789.erdos_789.variants.sq.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R2.lean#L19-L22) [#953016]. Its target is `(∃ C N : ℕ, 1 ≤ C ∧ ∀ n ≥ N, Erdos789.subsetSumThreshold n ^ 2 ≤ C ^ 2 * n ∧ n ≤ C ^ 2 * Erdos789.subsetSumThreshold n ^ 2) → (fun n ↦ (Erdos789.subsetSumThreshold n : ℝ)) =Θ[atTop] fun n ↦ √n`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/proofs/Erdos789.erdos_789.variants.sq.R1.H2.R1.H1.lean#L5)  establishes [`Erdos789.erdos_789.variants.sq.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R1.H2.R1.lean#L18-L22) [#953010]. Its target is `(∃ C N : ℕ, 1 ≤ C ∧ ∀ n : ℕ, N ≤ n → n ≤ C * (Erdos789.subsetSumThreshold n) ^ 2) → ( (fun n : ℕ ↦ Real.sqrt (n : ℝ)) =O[atTop] fun n : ℕ ↦ (Erdos789.subsetSumThreshold n : ℝ) )`.
+## Reduction and accepted work
 
-## Open hypotheses
+The indexed reduction [`OMA.R_Erdos789_erdos_789_variants_sq_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos789.erdos_789.variants.sq.R1.lean#L22-L24) [#953015] is `proved`. It derives its target from its hypotheses and does not prove those hypotheses: `H1 → H2 → type_of% @Erdos789.erdos_789.variants.sq`.
 
-The selected route has 1 open leaf. [#953015]
+The indexed reduction [`OMA.R_Erdos789_erdos_789_variants_sq_R1_H2_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos789.erdos_789.variants.sq.R1.H2.R1.lean#L27-L28) [#953012] is `proved`. It derives its target from its hypotheses and does not prove those hypotheses: `H1 → H2 → OMA.R_Erdos789_erdos_789_variants_sq_R1.H2`.
 
-[`Erdos789.erdos_789.variants.sq.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/57889e416bae2215a96fde189ed823321b3e04f6/reductions/Erdos789.erdos_789.variants.sq.R1.H2.R1.lean#L24-L25) [#953011]
+The indexed reduction [`OMA.R_Erdos789_erdos_789_variants_sq_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos789.erdos_789.variants.sq.R2.lean#L29-L29) [#953018] is `proved`. It derives its target from its hypotheses and does not prove those hypotheses: `H1 → H2 → type_of% @Erdos789.erdos_789.variants.sq`.
+
+The cheapest frontier route currently goes through `Erdos789.erdos_789.variants.sq.R1`, `Erdos789.erdos_789.variants.sq.R1.H2.R1`.
+
+Solved hypotheses on the current brief:
+
+- [`OMA.R_Erdos789_erdos_789_variants_sq_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos789.erdos_789.variants.sq.R1.lean#L15-L16) [#953013] — status `solved`. Straus's upper bound for the subset-sum threshold.
+- [`OMA.R_Erdos789_erdos_789_variants_sq_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos789.erdos_789.variants.sq.R1.H2.R1.lean#L18-L22) [#953010] — status `solved`.
+- [`OMA.R_Erdos789_erdos_789_variants_sq_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos789.erdos_789.variants.sq.R2.lean#L19-L22) [#953016] — status `solved`. Bridge: the squared integer two-sided bound gives `h = Θ(√n)`.
+
+Accepted proof declarations currently present in the problem dump:
+
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/proofs/Erdos789.erdos_789.variants.sq.R1.H1.lean#L157-L205) in `proofs/Erdos789.erdos_789.variants.sq.R1.H1.lean` [#2516740].
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/proofs/Erdos789.erdos_789.variants.sq.R1.H2.R1.H1.lean#L5-L14) in `proofs/Erdos789.erdos_789.variants.sq.R1.H2.R1.H1.lean` [#201727].
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/proofs/Erdos789.erdos_789.variants.sq.R2.H1.lean#L6-L21) in `proofs/Erdos789.erdos_789.variants.sq.R2.H1.lean` [#3484600].
+
+## Remaining Lean goal
+
+The live frontier reports `openNeeded=1`, `ready=0`, `reduced=True`, `settled=False`. Progress is open 3, solved 3.
+
+- `Erdos789.erdos_789.variants.sq.R1.H2.R1.H2` · [`OMA.R_Erdos789_erdos_789_variants_sq_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos789.erdos_789.variants.sq.R1.H2.R1.lean) [#953011].
 
 ```lean
 ∃ C N : ℕ, 1 ≤ C ∧ ∀ n : ℕ, N ≤ n → n ≤ C * (Erdos789.subsetSumThreshold n) ^ 2
 ```
 
-## Useful lemmas
+## Proof lead
 
-Proposed approach, unverified in Lean — Work in natural numbers and target a dyadic interval bound. On each block starting at 2ᵏ seek a uniform lower bound for the square of the threshold by a fixed fraction of 2ᵏ, then double the constant for the upper endpoint. [#953011]
+The remaining leaf is `Erdos789.erdos_789.variants.sq.R1.H2.R1.H2`. Erdős Problem 789 — sq Match this signature exactly: `∃ C N : ℕ, 1 ≤ C ∧ ∀ n : ℕ, N ≤ n → n ≤ C * (Erdos789.subsetSumThreshold n) ^ 2` For `Erdos789.erdos_789.variants.sq.R1.H2.R1.H2`, fix the universal inputs and produce the existential witness, checking every side condition written after those binders.
 
-## Attempts and obstacles
+No numerical range, published constant, or neighbouring theorem is claimed as already proved. Any later estimate has to be checked against the displayed signature. This lead is unverified.
 
-The accepted upper estimate has the opposite direction. A lower bound only at block endpoints needs a monotonicity bridge. [#953011]
+Citations used above: [#953015] [#953012] [#953018] [#953013] [#953010] [#953016] [#2516740] [#201727] [#3484600] [#953011].
 
-Checked 2026-12-13 UTC at wiki index `57889e416bae2215a96fde189ed823321b3e04f6`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `8a09ceef84cc87ee50184d31f2040722aae0f690`. Source review only, without a local Lean run. [#953015]
+## Verification
 
-Pending work by proof path
-
-- `proofs/Erdos789.erdos_789.variants.sq.lean` — no entry at 2026-12-13T12:27:25.493Z
-- `proofs/Erdos789.erdos_789.variants.sq.R1.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
-- `proofs/Erdos789.erdos_789.variants.sq.R1.H2.lean` — no entry at 2026-12-13T12:27:25.493Z
-- `proofs/Erdos789.erdos_789.variants.sq.R2.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
-- `proofs/Erdos789.erdos_789.variants.sq.R2.H2.lean` — no entry at 2026-12-13T12:27:25.493Z
-- `proofs/Erdos789.erdos_789.variants.sq.R1.H2.R1.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
-- `proofs/Erdos789.erdos_789.variants.sq.R1.H2.R1.H2.lean` — no entry at 2026-12-13T12:27:25.493Z
+Checked 2026-12-29 against wiki index `dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4`. Live dossier written 2026-12-13T13:20:46.406Z by oneski / T3 Code; dossier pin `57889e416bae2215a96fde189ed823321b3e04f6`; stale=True. Read brief, frontier, problem, and dossier records for `Erdos789.erdos_789.variants.sq`. Indexed files: `reductions/Erdos789.erdos_789.variants.sq.R1.lean`, `reductions/Erdos789.erdos_789.variants.sq.R1.H2.R1.lean`, `reductions/Erdos789.erdos_789.variants.sq.R2.lean`, `proofs/Erdos789.erdos_789.variants.sq.R1.H1.lean`, `proofs/Erdos789.erdos_789.variants.sq.R1.H2.R1.H1.lean`, `proofs/Erdos789.erdos_789.variants.sq.R2.H1.lean`. Pinned revision `dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4`. No Lean compilation, claim, or submission was performed. Starting repository dossier: `pub/dossiers/Erdos789.erdos_789.variants.sq.md`.

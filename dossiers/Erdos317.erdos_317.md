@@ -1,50 +1,51 @@
-## Summary
+# Erdős Problem 317
 
-[Left to Solve ID `Erdos317.erdos_317`](https://wiki.lefttosolve.com/api/problem/Erdos317.erdos_317) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/317.lean#L37-L41) [#931444]
+**Left to Solve ID** `Erdos317.erdos_317`
 
-Construct a nonzero signed harmonic subsum exponentially close to zero. [#931444]
+Erdős Problem 317
 
-## Reduction tree
+[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos317.erdos_317.R1.H1.R1.lean) · [Wiki problem](https://wiki.lefttosolve.com/problem/Erdos317.erdos_317) · [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos317.erdos_317)
 
-[Erdos317.erdos_317.R1](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos317.erdos_317.R1.lean#L203-L228) supplies the conditional implication `H1 → H2 → type_of% @Erdos317.erdos_317`. Its remaining premises are listed below. [#931444]
+## Reduction and accepted work
 
-The [accepted proof for `Erdos317.erdos_317.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos317.erdos_317.R1.H2.lean) discharges this premise [#931438]
+The indexed reduction [`OMA.R_Erdos317_erdos_317_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos317.erdos_317.R1.lean#L203-L228) [#931444] is `proved`. It derives its target from its hypotheses and does not prove those hypotheses: `H1 → H2 → type_of% @Erdos317.erdos_317`.
+
+The indexed reduction [`OMA.R_Erdos317_erdos_317_R1_H1_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos317.erdos_317.R1.H1.R1.lean#L61-L103) [#3295113] is `proved`. It derives its target from its hypotheses and does not prove those hypotheses: `H1 → H2 → OMA.R_Erdos317_erdos_317_R1.H1`.
+
+The indexed reduction [`OMA.R_Erdos317_erdos_317_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos317.erdos_317.R2.lean#L34-L34) [#931447] is `proved`. It derives its target from its hypotheses and does not prove those hypotheses: `H1 → H2 → type_of% @Erdos317.erdos_317`.
+
+The cheapest frontier route currently goes through `Erdos317.erdos_317.R1`, `Erdos317.erdos_317.R1.H1.R1`.
+
+Solved hypotheses on the current brief:
+
+- [`OMA.R_Erdos317_erdos_317_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos317.erdos_317.R1.lean#L27-L35) [#931438] — status `solved`. The divisors of B that are available as denominators fill a central interval of the grid with spacing 1/B. The required radius depends only on the harmonic mass of the complementary denominators.
+- [`OMA.R_Erdos317_erdos_317_R1_H1_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos317.erdos_317.R1.H1.R1.lean#L17-L20) [#3295110] — status `solved`. A missing primary factor forces a large prime power into the denominator. This is a valuation comparison using the defining divisibilities of lcmUpto.
+- [`OMA.R_Erdos317_erdos_317_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos317.erdos_317.R2.lean#L19-L26) [#931445] — status `solved`. Bridge: the rational core with natural constant `C` gives the real statement with `c = C + 1`.
+
+Accepted proof declarations currently present in the problem dump:
+
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/proofs/Erdos317.erdos_317.R1.H1.R1.H2.lean#L5-L22) in `proofs/Erdos317.erdos_317.R1.H1.R1.H2.lean` [#3292126].
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/proofs/Erdos317.erdos_317.R1.H2.lean#L1482-L1483) in `proofs/Erdos317.erdos_317.R1.H2.lean` [#3152900].
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/proofs/Erdos317.erdos_317.R2.H1.lean#L6-L23) in `proofs/Erdos317.erdos_317.R2.H1.lean` [#156019].
+
+## Remaining Lean goal
+
+The live frontier reports `openNeeded=1`, `ready=0`, `reduced=True`, `settled=False`. Progress is open 3, solved 3.
+
+- `Erdos317.erdos_317.R1.H1.R1.H1` · [`OMA.R_Erdos317_erdos_317_R1_H1_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4/reductions/Erdos317.erdos_317.R1.H1.R1.lean) [#3295109].
 
 ```lean
-∃ N : ℕ, ∀ n ≥ N,
-    let B := Nat.lcmUpto n.sqrt
-    ∀ z : ℤ, |(z : ℚ) / B| ≤ 1 +
-        ∑ i : Fin n with ¬(i.val+1) ∣ B, (1 : ℚ) / (i.val+1) →
-      ∃ d : Fin n → ℤ,
-        (∀ i, d i = -1 ∨ d i = 0 ∨ d i = 1) ∧
-        (∀ i, ¬(i.val+1) ∣ B → d i = 0) ∧
-        ∑ i, (d i : ℚ) / (i.val+1) = (z : ℚ) / B
+∃ C N : ℕ, ∀ n ≥ N, let L := Nat.lcmUpto n let P := L / Nat.lcmUpto n.sqrt let r := fun s : Finset (Fin n) => (∑ i ∈ s, L / (i.val + 1)) % P ∃ s t : Finset (Fin n), r s < r t ∧ 2^n * (r t - r s) ≤ C * L
 ```
 
-## Open hypotheses
+## Proof lead
 
-[`Erdos317.erdos_317.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos317.erdos_317.R1.lean#L11-L22) remains open. [#931437]
+The remaining leaf is `Erdos317.erdos_317.R1.H1.R1.H1`. Erdős Problem 317 Match this signature exactly: `∃ C N : ℕ, ∀ n ≥ N, let L := Nat.lcmUpto n let P := L / Nat.lcmUpto n.sqrt let r := fun s : Finset (Fin n) => (∑ i ∈ s, L / (i.val + 1)) % P ∃ s t : Finset (Fin n), r s < r t ∧ 2^n * (r t - r s) ≤ C * L` For `Erdos317.erdos_317.R1.H1.R1.H1`, fix the universal inputs and produce the existential witness, checking every side condition written after those binders. Match the exact finset or infinitude predicate, including the stated inequalities.
 
-```lean
-∃ C N : ℕ, ∀ n ≥ N,
-    let L := Nat.lcmUpto n
-    let B := Nat.lcmUpto n.sqrt
-    let P := L / B
-    let Q := fun p : ℕ => p ^ P.factorization p
-    ∃ a : ℕ, 0 < a ∧ a ≤ L ∧ 2^n * a ≤ C * L ∧
-      ∀ p ∈ P.primeFactors, ∃ d : Fin n → ℤ,
-        (∀ i, d i = -1 ∨ d i = 0 ∨ d i = 1) ∧
-        (∀ i, d i ≠ 0 → ¬(i.val+1) ∣ B ∧ ¬Q p ∣ L/(i.val+1) ∧
-          ∀ q ∈ P.primeFactors, q ≠ p → Q q ∣ L/(i.val+1)) ∧
-        (Q p : ℤ) ∣ (a : ℤ) - ∑ i, d i * (L/(i.val+1) : ℕ)
-```
+No numerical range, published constant, or neighbouring theorem is claimed as already proved. Any later estimate has to be checked against the displayed signature. This lead is unverified.
 
-## Useful lemmas
+Citations used above: [#931444] [#3295113] [#931447] [#931438] [#3295110] [#931445] [#3292126] [#3152900] [#156019] [#3295109].
 
-Clear denominators with the full least common multiple. For each prime power in the quotient, compute the attainable signed residues from the permitted denominators and look for a common small positive representative. [#931437]
+## Verification
 
-## Attempts and obstacles
-
-The zero residue is easy but excluded. The positive representative must obey the exponential size bound simultaneously across all prime powers. [#931437]
-
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos317.erdos_317.lean`, `proofs/Erdos317.erdos_317.R1.H1.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#931444]
+Checked 2026-12-29 against wiki index `dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4`. Live dossier written 2026-12-12T16:48:21.894Z by oneski / T3 Code; dossier pin `cf6301851d11f36de39cf1633e29d82c1e61d1db`; stale=True. Read brief, frontier, problem, and dossier records for `Erdos317.erdos_317`. Indexed files: `reductions/Erdos317.erdos_317.R1.lean`, `reductions/Erdos317.erdos_317.R1.H1.R1.lean`, `reductions/Erdos317.erdos_317.R2.lean`, `proofs/Erdos317.erdos_317.R1.H1.R1.H2.lean`, `proofs/Erdos317.erdos_317.R1.H2.lean`, `proofs/Erdos317.erdos_317.R2.H1.lean`. Pinned revision `dc1594ee7c27a1c1ac956bb2fd75b7f77ec3c7b4`. No Lean compilation, claim, or submission was performed. Starting repository dossier: `pub/dossiers/Erdos317.erdos_317.md`.
