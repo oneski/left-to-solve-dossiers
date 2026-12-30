@@ -1,41 +1,31 @@
-## Summary
+# Helly clique-graph iterates and homotopy permanence
 
-**arxiv-2205.09237** · Left to Solve ID `arxiv-2205.09237` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2205.09237) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/statements/arxiv-2205.09237.lean#L50-L55) [#1066773]
+**Left to Solve ID** `arxiv-2205.09237`
 
-A finite graph with a Helly clique iterate should retain its homotopy type under every positive clique iteration. [#1066773]
+Islas-Gómez and Villarroel-Flores conjecture that if some clique-graph iterate of a finite graph is Helly, then every clique-graph iterate is homotopy equivalent to the original graph. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/ada8a518b9e2786254b1c47ada611bf512b2714e/statements/arxiv-2205.09237.lean#L50-L55) [#1066773] · [Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2205.09237)
 
-## Reduction tree
+## Reduction and accepted work
 
-Frontier route [`arxiv-2205.09237.R1`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/arxiv-2205.09237.R1.lean#L79-L82) [#2510724] derives `arxiv-2205.09237` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/arxiv-2205.09237.R1.lean#L14-L18) [#2510718], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/arxiv-2205.09237.R1.lean#L22-L24) [#2510719]. [#1066773]
+[R1](https://github.com/lefttosolve2/open-math-agents/blob/ada8a518b9e2786254b1c47ada611bf512b2714e/reductions/arxiv-2205.09237.R1.lean) reduces permanence to a one-step homotopy equivalence H1 and Escalante’s preservation of the Helly property H2 [#2510724]. H2 is solved [#2510719] [#3486447]. Once one step is a homotopy equivalence, iteration and H2 give the full permanence statement.
 
-## Open hypotheses
+## Remaining Lean goal
 
-The selected route has 2 open leaves. [#1066773]
-
-[`arxiv-2205.09237.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/arxiv-2205.09237.R1.lean#L14-L18) [#2510718]
+The sole open leaf is `arxiv-2205.09237.R1.H1` [#2510718]:
 
 ```lean
-∀ (G : OMA.S_arxiv_2205_09237.Graph), Finite G.Vertex → (∃ m : ℕ, 1 ≤ m ∧ IsHelly (iterateClique G m)) → Nonempty (ContinuousMap.HomotopyEquiv (Realization G) (Realization (cliqueGraph G)))
+∀ (G : Graph), Finite G.Vertex →
+  (∃ m : ℕ, 1 ≤ m ∧ IsHelly (iterateClique G m)) →
+  Nonempty (ContinuousMap.HomotopyEquiv (Realization G) (Realization (cliqueGraph G)))
 ```
 
-[`arxiv-2205.09237.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/9e775e04ec5a193eb51dfaf4bae59673893c1989/reductions/arxiv-2205.09237.R1.lean#L22-L24) [#2510719]
+No reuse candidate is listed.
 
-```lean
-∀ (G : OMA.S_arxiv_2205_09237.Graph), Finite G.Vertex → IsHelly G → IsHelly (cliqueGraph G)
-```
+## Proof lead
 
-## Useful lemmas
+Unverified. The clique complex of a Helly graph is homotopy equivalent to the graph realization under standard nerve arguments. Here the Helly hypothesis is only eventual. The next lemma should show that if `K^m(G)` is Helly, then the clique map `G → K(G)` already induces a homotopy equivalence on realizations, perhaps by comparing clique complexes of successive iterates.
 
-Proposed approach, unverified in Lean — For H2 express each maximal clique of the clique graph as the cliques through one vertex using Helly. For H1 try a nerve comparison and isolate how eventual Helly controls intersections. [#2510718] [#2510719]
+A concrete route is to prove that eventual Helly implies that the clique operator does not change the homotopy type, using that Helly graphs are dismantlable or clique-dismantlable. The Lean gap is a nerve theorem for the clique complex of a finite graph, then a comparison of nerves along the clique operator.
 
-## Attempts and obstacles
+## Verification
 
-The first Helly iterate can occur beyond step one. Assuming the starting graph is Helly would shorten the quantifier range. [#2510718] [#2510719]
-
-Checked 2026-12-13 UTC at wiki index `9e775e04ec5a193eb51dfaf4bae59673893c1989`. The statement, reductions and proof paths agree with upstream main `8a09ceef84cc87ee50184d31f2040722aae0f690`. Source review only, without a local Lean run. [#1066773]
-
-Pending work by proof path
-
-- `proofs/arxiv-2205.09237.lean` — no entry at 2026-12-13T12:27:25.493Z
-- `proofs/arxiv-2205.09237.R1.H1.lean` — no entry at 2026-12-13T12:27:25.493Z
-- `proofs/arxiv-2205.09237.R1.H2.lean` — no entry at 2026-12-13T12:27:25.493Z
+Checked 2026-12-29 against wiki index `ada8a518b9e2786254b1c47ada611bf512b2714e`. Compared the brief, frontier leaf H1, and solved Helly preservation. Citations [#1066773], [#2510718], [#2510719], [#2510724], [#3486447]. Original wiki dossier written 2026-12-13T12:55:30.367Z by oneski / T3 Code. No Lean replay.
