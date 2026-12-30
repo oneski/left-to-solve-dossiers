@@ -1,41 +1,28 @@
-## Summary
-
-Erdős Problem 1165
+# Erdős Problem 1165
 
 **Left to Solve ID** `Erdos1165.erdos_1165`
 
-For planar simple random walk, the problem asks how often r sites can tie for the maximum local time. The formal target identifies that probability for every r ≥ 3.
+Erdős Problem 1165 (Erdős–Révész), on favourite sites of the two-dimensional simple random walk: is the number of points that are simultaneously most visited at time n, in the limsup, equal to 3 almost surely? The index holds an accepted proof.
 
-```lean
-theorem erdos_1165 {Ω : Type*} [MeasureSpace Ω] [IsProbabilityMeasure (ℙ : Measure Ω)]
-    {X : ℕ → Ω → ℤ × ℤ} (hX : IsSimpleRandomWalkSteps X) (r : ℕ) (hr : 3 ≤ r) :
-    ℙ {ω | ∃ᶠ n in atTop, (favouriteSites X n ω).encard = (r : ℕ∞)} = erdos_1165.answer r
-```
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1165.lean#L82-L86) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1165.erdos_1165)
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1165.erdos_1165) · [Wiki brief](https://wiki.lefttosolve.com/api/brief/Erdos1165.erdos_1165)
+## Reduction and accepted work
 
-Current route · [`Erdos1165.erdos_1165.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1165.erdos_1165.R1.H2.R1.H2.R1.lean#L76-L94) [#3461712]
+[`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/Erdos1165.erdos_1165.R1.lean#L70-L148) [#914281] split the problem into an upper bound (four-way ties occur only finitely often), [`R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/Erdos1165.erdos_1165.R1.lean#L29-L37) [#914279], solved through [`R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/Erdos1165.erdos_1165.R1.H1.R1.lean#L161-L260) [#914266] with its inputs [`R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/Erdos1165.erdos_1165.R1.H1.R1.lean#L134-L142) [#914264] and [`R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/Erdos1165.erdos_1165.R1.H1.R1.lean#L147-L159) [#914265], and a lower bound (three-way ties infinitely often), [`R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/Erdos1165.erdos_1165.R1.H2.R1.lean#L141-L148) [#914276]. [`R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/Erdos1165.erdos_1165.R1.H2.R1.lean#L150-L184) [#914277] and [`R1.H2.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/Erdos1165.erdos_1165.R1.H2.R1.H2.R1.lean#L96-L213) [#3461713] reduced the lower bound further, with open inputs [`R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/Erdos1165.erdos_1165.R1.lean#L18-L25) [#914278] and [`R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/Erdos1165.erdos_1165.R1.H2.R1.H2.R1.lean#L76-L94) [#3461712].
 
-## Reduction tree
+The root was proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1165.erdos_1165.lean#L8022-L8023) [#3815072], through [`Erdos1165Main.erdos_1165_proof`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1165.erdos_1165.lean#L7979-L8018) [#3815071] and [`hao_li_okada_zheng_proof`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1165.erdos_1165.lean#L7916-L7918) [#3815070]. The assembly [`FavouriteTies.assemble`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1165.erdos_1165.lean#L184-L236) [#3815046] combines [`FavouriteTies.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1165.erdos_1165.lean#L165-L171) [#3815044], summability of four-way ties by local-time height (Hao–Li–Okada–Zheng 2024, Prop. 4.7), and [`FavouriteTies.H3`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1165.erdos_1165.lean#L177-L182) [#3815045], infinitely many three-way ties. The latter comes from a single-scale lower bound [`HLOZH3.Chain.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1165.erdos_1165.lean#L396-L404) [#3815047] and asymptotic mixing across separated windows [`HLOZH3.Chain.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1165.erdos_1165.lean#L409-L421) [#3815048].
 
-The cheapest route is [`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1165.erdos_1165.R1.lean#L70-L148) [#914281] with one open leaf. Solved input `H1` [#914278] chooses windows of record levels in which the probability of missing a triple tie is summable. The open core is a summable four-way tie bound, reduced to a finite-horizon estimate and then to a short-excursion estimate. Indexed lemmas include the Markov and return-probability bounds of `OMA.E1165Escape`. A reduction only derives its target from its hypotheses.
+## Remaining Lean goal
 
-## Open hypotheses
+No open leaf affects the root: the frontier marks it closed. The R1.H2 subtree remains open but is not needed.
 
-**`Erdos1165.erdos_1165.R1.H2.R1.H2.R1.H2`** · [#3461712] · [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1165.erdos_1165.R1.H2.R1.H2.R1.lean#L76-L94)
+## Proof lead
 
-There is B > 0 such that for every height m ≥ 1 and every k ∈ {1,2,3}, the probability that a new site joins the leaders within a window of length 2^{⌊m^{2/5}⌋} after the first time k sites reach local time m, before any site exceeds m, is at most B / m^{2k/5}.
+No proof work remains for the root. This is the formalisation of the 2024 theorem of Hao, Li, Okada and Zheng that the planar simple random walk has three favourite sites infinitely often and four only finitely often, which resolved the Erdős–Révész question.
+Follow-ups:
+(1) Check whether the Hao–Li–Okada–Zheng inputs [`FavouriteTies.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1165.erdos_1165.lean#L165-L171) [#3815044] and [`FavouriteTies.H3`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1165.erdos_1165.lean#L177-L182) [#3815045] are proved in the file or passed as hypotheses to [`FavouriteTies.assemble`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1165.erdos_1165.lean#L184-L236) [#3815046]. The evidence shows the assembly takes them as arguments, and `hao_li_okada_zheng_proof` is marked proved, so confirm with `#print axioms` that no input is an axiom.
+(2) Mark the R1.H2 subtree as superseded. This is an unverified proposal; nothing in it was checked in Lean.
 
-The brief lists no ready reuse proof.
+## Verification
 
-## Useful lemmas
-
-Proposed steps for [`Erdos1165.erdos_1165.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1165.erdos_1165.R1.H2.R1.H2.R1.lean#L76-L94) [#3461712] (unverified)
-
-This is the short-excursion estimate of Hao–Li–Okada–Zheng. After the first time k sites have local time m, a new site can join only by a visit that raises its local time to m. The planar local-time clock and the return probability O(1/log t) give a polynomial tail. The next Lean step is to combine the stopped no-return estimate already solved as `H1` [#3461711] with a union bound over candidate sites in the range of the walk during the short window. The window length 2^{m^{2/5}} is chosen so that the walk cannot reach too many new sites. These suggestions are unverified.
-
-## Attempts and obstacles
-
-The remaining obligations on this route are [`Erdos1165.erdos_1165.R1.H2.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8f28ef159670fc0b6fca72fc12a84ca132752313/reductions/Erdos1165.erdos_1165.R1.H2.R1.H2.R1.lean#L76-L94) [#3461712]. No failure reports were indexed for the root or these leaves at review. The proposed argument has not been Lean-checked.
-
-Verified 2026-12-27 against wiki index `8f28ef159670fc0b6fca72fc12a84ca132752313` using the brief, frontier and pinned declaration records.
+2026-12-29. Checked the live dossier record (written 2026-12-27 by oneski / T3 Code, marked stale), the brief, the [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1165.erdos_1165) and the problem declaration list at wiki index `f0497009ad166e5ded737eb116be52646655415a`; all GitHub links are pinned to that revision. No Lean build, desk check or pending-submission check was run for this refresh.
