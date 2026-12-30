@@ -1,33 +1,37 @@
-# Erdős Problem 205 — odd counterexamples
+# Infinitely many odd counterexamples in Erdos problem 205
 
 **Left to Solve ID** `Erdos205.erdos_205.variants.odd_counterexamples`
 
-Construct arbitrarily large odd moduli whose common factors with a shifted power-of-two family have many prime factors. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/205.lean#L107) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos205.erdos_205.variants.odd_counterexamples)
+The known counterexamples in Erdos problem 205 are divisible by a large power of 2. This variant asks whether there are infinitely many odd counterexamples.
+
+[Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/205.lean) · [Wiki problem](https://wiki.lefttosolve.com/problem/Erdos205.erdos_205.variants.odd_counterexamples)
+
+```lean
+theorem erdos_205.variants.odd_counterexamples : {n : ℕ | Odd n ∧ ¬ IsRepresentable (fun m => Real.log (Real.log m)) n}.Infinite
+```
 
 ## Reduction and accepted work
 
-The selected conditional reduction tree is:
+The live cheapest route uses [`R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/0c91e7185931c16e49abacae3dcb5d9a59479efd/reductions/Erdos205.erdos_205.variants.odd_counterexamples.R1.H1.R1.lean). The solved inputs are R1.H2, the inner H2, and R2.H2, each with an accepted proof file.
 
-- `Erdos205.erdos_205.variants.odd_counterexamples` is reduced by [Erdos205.erdos_205.variants.odd_counterexamples.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos205.erdos_205.variants.odd_counterexamples.R1.lean).
-
-Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos205.erdos_205.variants.odd_counterexamples.R1.H2.lean).
-
-The completed inputs contribute:
-
-- `Erdos205.erdos_205.variants.odd_counterexamples.R1.H2`: `Ω` is monotone along divisibility. Elementary. [Accepted input declaration](https://wiki.lefttosolve.com/api/decl/896644).
+The remaining leaf constructs arbitrarily large products of odd primes with controlled orders of 2.
 
 ## Remaining Lean goal
 
-- `Erdos205.erdos_205.variants.odd_counterexamples.R1.H1` · [Lean declaration 896643](https://wiki.lefttosolve.com/api/decl/896643).
+[`Erdos205.erdos_205.variants.odd_counterexamples.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/0c91e7185931c16e49abacae3dcb5d9a59479efd/reductions/Erdos205.erdos_205.variants.odd_counterexamples.R1.H1.R1.lean#L11-L17) [#3528958]
 
-```lean
-∀ N : ℕ, ∃ M r : ℕ, Odd M ∧ N ≤ M ∧ ∀ k : ℕ, 2 ^ k < 4 * M → Real.log (Real.log ((4 * M : ℕ) : ℝ)) ≤ (Ω (Int.gcd (M : ℤ) ((r : ℤ) - 2 ^ k)) : ℝ)
-```
+The frontier leaf is the inner H1 [#3528958]. For every `N` it asks for a finite set of odd primes, each with a positive order of 2, whose product is at least `N`, and such that every `k` with `2^k < 4` times that product has `log log` of `4` times the product bounded by the number of those primes whose order divides `k` in a prescribed residue.
+
+The parent covering hypothesis [#928212] remains labelled open. The root remains open. No reuse proof is listed.
 
 ## Proof lead
 
-Use a covering system of exponents k and assign prime-power divisors of M so r ≡ 2^k holds on the covered classes. Combine compatible congruences by CRT and bound Ω(gcd(M,r−2^k)) below by log log(4M) for every 2^k<4M. The difficult quantitative step is synchronizing the coverage with the final size of M while retaining oddness. This is an unverified research lead.
+Proposed argument (unverified). Fix the prime set and periods first. Enumerate the finite range 2^k < 4∏p and view each residue choice as covering a subset of these indices. Double-count total incidences to obtain a necessary capacity bound before solving the simultaneous covering conditions.
+
+Construct arbitrarily large odd products with the displayed order and covering conditions. Combined with the solved inputs, this yields infinitely many odd counterexamples. This construction is unverified here.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos205.erdos_205.variants.odd_counterexamples.lean`, `proofs/Erdos205.erdos_205.variants.odd_counterexamples.R1.H1.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos205.erdos_205.variants.odd_counterexamples) Full Lean source files were not downloaded in this pass; source checks use the indexed declarations and their pinned source references. No complete reuse proof is proposed, and `oma.sh check` was not run. Desk availability and pending submissions were not checked.
+Checked 2026-12-29 against wiki index `0c91e7185931c16e49abacae3dcb5d9a59479efd`. Original wiki dossier written `2026-12-08T19:16:23.675Z` by `oneski / T3 Code`. Live frontier reports the inner H1 as the unique open leaf. Paths identified from the brief: the three reduction files and the three accepted proof files named above. No Lean replay.
+
+Rechecked 2 cited declarations and the required frontier after the index update. The 2 linked open-math-agents files match the earlier sources byte for byte.
