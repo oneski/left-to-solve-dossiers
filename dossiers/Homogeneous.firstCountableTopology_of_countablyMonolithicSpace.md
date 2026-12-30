@@ -2,28 +2,60 @@
 
 **Left to Solve ID** `Homogeneous.firstCountableTopology_of_countablyMonolithicSpace`
 
-Show compact Hausdorff homogeneous countably monolithic nonseparable spaces are first countable. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/Homogenous.lean#L94) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace)
+Problem 15 in [Ar2013]: Is every homogeneous ω-monolithic compact hausdorff space first countable?
+
+The indexed Lean statement is:
+
+```lean
+theorem firstCountableTopology_of_countablyMonolithicSpace :
+    ∀ (X : Type) (_ : TopologicalSpace X), T2Space X → CompactSpace X →
+      HomogeneousSpace X → CountablyMonolithicSpace X → FirstCountableTopology X
+```
+
+[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/fea620560f09b6337be025d4c7edb0eccec9269e/reductions/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1.lean) · [Wiki problem](https://wiki.lefttosolve.com/problem/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace) · [Frontier](https://wiki.lefttosolve.com/api/frontier/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace)
 
 ## Reduction and accepted work
 
-The linked reductions give a conditional route to the root; each remaining input below must be proved. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.lean)
+The indexed reduction [`OMA.R_Homogeneous_firstCountableTopology_of_countablyMonolithicSpace_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/fea620560f09b6337be025d4c7edb0eccec9269e/reductions/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.lean#L26-L31) [#963380] is `proved`. It derives its target from its hypotheses and does not prove those hypotheses: `H1 → H2 → type_of% @Homogeneous.firstCountableTopology_of_countablyMonolithicSpace`.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H1.lean).
+The indexed reduction [`OMA.R_Homogeneous_firstCountableTopology_of_countablyMonolithicSpace_R1_H2_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/fea620560f09b6337be025d4c7edb0eccec9269e/reductions/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1.lean#L50-L59) [#3726334] is `proved`. It derives its target from its hypotheses and does not prove those hypotheses: `H1 → H2 → OMA.R_Homogeneous_firstCountableTopology_of_countablyMonolithicSpace_R1.H2`.
 
-The indexed solved inputs contribute: [OMA.R_Homogeneous_firstCountableTopology_of_countablyMonolithicSpace_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.lean#L15-L18): The separable case (the space is then the closure of a countable set, so metrizable).
+The cheapest frontier route currently goes through `Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1`, `Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1`.
+
+Solved hypotheses on the current brief:
+
+- [`OMA.R_Homogeneous_firstCountableTopology_of_countablyMonolithicSpace_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/fea620560f09b6337be025d4c7edb0eccec9269e/reductions/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.lean#L15-L18) [#963378] — status `solved`. The separable case (the space is then the closure of a countable set, so metrizable).
+
+Accepted proof declarations currently present in the problem dump:
+
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/fea620560f09b6337be025d4c7edb0eccec9269e/proofs/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H1.lean#L6-L15) in `proofs/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H1.lean` [#236074].
 
 ## Remaining Lean goal
 
-- `Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2` · [Lean declaration 930931](https://wiki.lefttosolve.com/api/decl/930931) · [pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.lean#L21-L24).
+The live frontier reports `openNeeded=2`, `ready=0`, `reduced=True`, `settled=False`. Progress is open 3, solved 1.
+
+- `Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1.H1` · [`OMA.R_Homogeneous_firstCountableTopology_of_countablyMonolithicSpace_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/fea620560f09b6337be025d4c7edb0eccec9269e/reductions/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1.lean) [#3726332].
 
 ```lean
-∀ (X : Type) (_ : TopologicalSpace X), T2Space X → CompactSpace X → Homogeneous.HomogeneousSpace X → Homogeneous.CountablyMonolithicSpace X → ¬ TopologicalSpace.SeparableSpace X → FirstCountableTopology X
+∀ (X : Type) (_ : TopologicalSpace X), T2Space X → CompactSpace X → Nonempty X → Homogeneous.HomogeneousSpace X → Homogeneous.CountablyMonolithicSpace X → ¬ SeparableSpace X → #X ≤ 𝔠 → ∃ x : X, (𝓝 x).IsCountablyGenerated
+```
+
+- `Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1.H2` · [`OMA.R_Homogeneous_firstCountableTopology_of_countablyMonolithicSpace_R1_H2_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/fea620560f09b6337be025d4c7edb0eccec9269e/reductions/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1.lean) [#3726333].
+
+```lean
+∀ (X : Type) (_ : TopologicalSpace X), T2Space X → CompactSpace X → Nonempty X → Homogeneous.HomogeneousSpace X → Homogeneous.CountablyMonolithicSpace X → ¬ SeparableSpace X → 𝔠 < #X → ∃ x : X, (𝓝 x).IsCountablyGenerated
 ```
 
 ## Proof lead
 
-Unfold CountablyMonolithicSpace and use homogeneity to reduce to a local character bound at one point. A concrete bridge would turn countable networks on closures of countable subsets into countable local bases; compactness alone does not automatically supply this implication. This is an unverified research lead.
+The remaining leaf is `Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1.H1`. Problem 15 in [Ar2013]: Is every homogeneous ω-monolithic compact hausdorff space first countable? Match this signature exactly: `∀ (X : Type) (_ : TopologicalSpace X), T2Space X → CompactSpace X → Nonempty X → Homogeneous.HomogeneousSpace X → Homogeneous.CountablyMonolithicSpace X → ¬ SeparableSpace X → #X ≤ 𝔠 → ∃ x : X, (𝓝 x).IsCountablyGenerated` For `Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1.H1`, fix the universal inputs and produce the existential witness, checking every side condition written after those binders.
+
+The remaining leaf is `Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1.H2`. Problem 15 in [Ar2013]: Is every homogeneous ω-monolithic compact hausdorff space first countable? Match this signature exactly: `∀ (X : Type) (_ : TopologicalSpace X), T2Space X → CompactSpace X → Nonempty X → Homogeneous.HomogeneousSpace X → Homogeneous.CountablyMonolithicSpace X → ¬ SeparableSpace X → 𝔠 < #X → ∃ x : X, (𝓝 x).IsCountablyGenerated` For `Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1.H2`, fix the universal inputs and produce the existential witness, checking every side condition written after those binders.
+
+No numerical range, published constant, or neighbouring theorem is claimed as already proved. Any later estimate has to be checked against the displayed signature. This lead is unverified.
+
+Citations used above: [#963380] [#3726334] [#963378] [#236074] [#3726332] [#3726333].
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.lean`, `proofs/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths; full Lean sources were not downloaded or compiled for this dossier. No reuse proof is proposed. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace)
+Checked 2026-12-29 against wiki index `fea620560f09b6337be025d4c7edb0eccec9269e`. Live dossier written 2026-12-08T19:51:26.781Z by oneski / T3 Code; dossier pin `b48f78438221c0ff052643f061aa2cc05349cdc1`; stale=True. Read brief, frontier, problem, and dossier records for `Homogeneous.firstCountableTopology_of_countablyMonolithicSpace`. Indexed files: `reductions/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.lean`, `reductions/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H2.R1.lean`, `proofs/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.R1.H1.lean`. Pinned revision `fea620560f09b6337be025d4c7edb0eccec9269e`. No Lean compilation, claim, or submission was performed. Starting repository dossier: `pub/dossiers/Homogeneous.firstCountableTopology_of_countablyMonolithicSpace.md`.
