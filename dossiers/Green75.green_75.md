@@ -1,40 +1,23 @@
-## Summary
+# Bounded imbalance of a line through two points
 
-**Ben Green's Open Problem 75** · Left to Solve ID `Green75.green_75` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green75.green_75) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green75.green_75.R1.lean#L35-L41) [#962098]
+**Left to Solve ID** `Green75.green_75`
 
-In the heavily collinear case find a pair determining a line with side-count imbalance at most one hundred. [#962098]
+Green’s Problem 75 asked whether every finite planar set with at least two points has a line through two of them whose two open sides differ in cardinality by at most 100. The live index records a disproof. [Wiki problem](https://wiki.lefttosolve.com/problem/Green75.green_75) · reduction [#962098]
 
-## Reduction tree
+## Reduction and accepted work
 
-Frontier route [`Green75.green_75.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green75.green_75.R1.lean#L35-L41) [#962098] derives `Green75.green_75` from H1, H2. [#962098]
-Frontier route [`Green75.green_75.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green75.green_75.R1.H2.R1.lean#L20-L27) [#962095] derives `Green75.green_75.R1.H2` from H1, H2. [#962097]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Green75.green_75.R1.H1.lean#L155) establishes [`Green75.green_75.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green75.green_75.R1.lean#L24-L27) [#962096]. Its target is `∀ X : Finset (ℝ × ℝ), 2 ≤ #X → (∀ p ∈ X, ∀ q ∈ X, ∀ x ∈ X, p ≠ q → x ≠ p → x ≠ q → cross p q x ≠ 0) → ∃ p ∈ X, ∃ q ∈ X, p ≠ q ∧ imbalance X p q ≤ 1`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Green75.green_75.R1.H2.R1.H1.lean#L126) establishes [`Green75.green_75.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green75.green_75.R1.H2.R1.lean#L10-L13) [#962093]. Its target is `∀ X : Finset (ℝ × ℝ), 2 ≤ #X → (∀ p ∈ X, ∀ q ∈ X, p ≠ q → #{x ∈ X | cross p q x = 0} ≤ 101) → ∃ p ∈ X, ∃ q ∈ X, p ≠ q ∧ imbalance X p q ≤ 100`.
+R1 split general position from configurations with three collinear points [#962098]. H1 is solved: in general position the imbalance can be made at most 1 [#962096] [#231591]. Further reductions treated lines with at most 101 points and configurations supported on two lines [#962095] [#2837506]; those cases are solved [#962093] [#2837504] [#2380780] [#3347437]. The leftover cores remain marked open [#962097] [#962094] [#2837505], but they are no longer frontier leaves.
 
-## Open hypotheses
+The root is closed by [OMA.disproof](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/proofs/Green75.green_75.lean) [#3817158]. The same file also disproves the existence of any uniform constant [#3817157].
 
-The following route has 1 open leaf. [#962098]
+## Remaining Lean goal
 
-[`Green75.green_75.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Green75.green_75.R1.H2.R1.lean#L15-L18) [#962094]
+The frontier is settled and disproved: `openNeeded = 0`, no leaves. There is no remaining proof obligation for the root.
 
-```lean
-∀ X : Finset (ℝ × ℝ), 2 ≤ #X → (∃ p ∈ X, ∃ q ∈ X, p ≠ q ∧ 102 ≤ #{x ∈ X | cross p q x = 0}) → ∃ p ∈ X, ∃ q ∈ X, p ≠ q ∧ imbalance X p q ≤ 100
-```
+## Proof lead
 
-## Useful lemmas
+No proof of the constant-100 claim is needed. A useful follow-up, unverified here, is to extract from [#3817158] an explicit configuration whose every determined line has imbalance greater than 100.
 
-Proposed approach, unverified in Lean — Rotate a line through a chosen point of the large collinear set. Track the signed side count before and after each event and evaluate it at the event with all collinear points removed. [#962094]
+## Verification
 
-## Attempts and obstacles
-
-A large simultaneous crossing can jump over zero. The bound must apply at a line through two points, including the tied points on that line. [#962094]
-
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#962098]
-
-Pending work by proof path
-
-- `proofs/Green75.green_75.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Green75.green_75.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Green75.green_75.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Green75.green_75.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Green75.green_75.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Checked 2026-12-29 against wiki index `8087534b50e07b7fb45a84b7900bf060decd4113`. Compared the brief, disproved frontier, solved general-position and two-line cases, and pinned disproof. Citations [#962098], [#962096], [#231591], [#962093], [#2837504], [#2380780], [#3347437], [#3817157], [#3817158]. Original wiki dossier written 2026-12-13T05:40:42.418Z by oneski / T3 Code. No Lean replay.
