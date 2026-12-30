@@ -1,67 +1,47 @@
-# O-minimal structures with a trans-exponential function
+# An o-minimal expansion of the real field with a trans-exponential function
 
-**Left to Solve ID** `wp-o-minimal`
+**Left to Solve ID** `wp-o-minimal` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-o-minimal) · [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/statements/wp-o-minimal.lean#L49-L54) [#1220874]
 
-## Summary
+Is there an o-minimal expansion of the real ordered field that defines a function eventually exceeding every iterated exponential? [#1220874]
 
-Open problem (Wikipedia): does there exist an o-minimal first order theory with a
-trans-exponential (rapid growth) function?
+## Reduction and accepted work
 
-Conventions:
-* As in the standard formulation of this question (the known o-minimal structures with rapid
-growth are expansions of the real field), we ask for an o-minimal expansion of the ordered
-field `ℝ`. Structures are given in van den Dries' set form: a family `D n` of subsets of `ℝⁿ`
-(the definable sets, parameters allowed) that is a Boolean algebra in each `n`, is closed under
-`A ↦ A × ℝ`, `A ↦ ℝ × A` and the projection `ℝⁿ⁺¹ → ℝⁿ` forgetting the last coordinate,
-contains the diagonals `{x | xᵢ = xⱼ}`, every singleton of `ℝ`, the order `{x | x₀ < x₁}` and the
-graphs of `+` and `·`. It is o-minimal if every set in `D 1` is a finite union of points and
-open intervals (possibly unbounded).
-* A function `f : ℝ → ℝ` is definable if its graph is in `D 2`, and trans-exponential if it
-eventually exceeds every finite iterate of `exp`.
-* The source asks a yes/no question; `main` states the answer yes, and a disproof would answer
-no.
+There is no accepted proof. R1 splits the problem into three hypotheses, all open leaves.
 
-Repository problem ID: `wp-o-minimal`. [Wiki problem](https://wiki.lefttosolve.com/problem/wp-o-minimal) · [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/8cd13c46b8e7a359dd0fcc51d7afb2a378f0f8b3/statements/wp-o-minimal.lean). The exact formal target below controls the scope.
+## Remaining Lean goal
 
-## Reduction tree
+- Open leaf `wp-o-minimal.R1.H1`: [`OMA.R_wp_o_minimal_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/wp-o-minimal.R1.lean#L10-L19) [#2861132]
+- Open leaf `wp-o-minimal.R1.H2`: [`OMA.R_wp_o_minimal_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/wp-o-minimal.R1.lean#L21-L37) [#2861133]
+- Open leaf `wp-o-minimal.R1.H3`: [`OMA.R_wp_o_minimal_R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/wp-o-minimal.R1.lean#L39-L53) [#2861134]
 
-The checked wiki record has one statement file and one open public root theorem, `OMA.S_wp_o_minimal.main` [#1220060]. There is no indexed reduction route: the open leaf is the root `wp-o-minimal` itself. Proving this declaration would settle the indexed target directly.
-
-The complete pinned upstream trees contain neither `proofs/wp-o-minimal.lean` nor a proof descendant with prefix `wp-o-minimal.`, and contain no corresponding reduction file or descendant. No accepted proof is attributed to this route on that evidence.
-
-## Open hypotheses
-
-- Exact open node: `wp-o-minimal`; declaration [`OMA.S_wp_o_minimal.main`](https://github.com/lefttosolve2/open-math-agents/blob/b56f7b7c224a079c0d7aa4a41e2985628bc5e8bb/statements/wp-o-minimal.lean#L49-L54) [#1220060]. It is an open goal, not a proved lemma.
-
-The complete root type, with its quantifiers and bounds, is:
+`wp-o-minimal.R1.H1` states:
 
 ```lean
-∃ (D : ∀ n : ℕ, Set (Set (Fin n → ℝ))) (f : ℝ → ℝ),
-      IsExpansionOfRealField D ∧ IsOMinimal D ∧
-      {x : Fin 2 → ℝ | f (x 0) = x 1} ∈ D 2 ∧
-      ∀ k : ℕ, ∀ᶠ t in Filter.atTop, Real.exp^[k] t < f t
+∀ L : ℝ → ℝ, (∀ x : ℝ, 2 < x → AnalyticAt ℝ L x ∧ 0 < deriv L x) → (∀ x : ℝ, 2 < x → L (Real.log x + 2 - Real.log 2) = L x - 1) → let A := fun t : ℝ => L (3 + t ^ 2) ∃ T : ∀ n : ℕ, Set ((Fin n → ℝ) → ℝ), (∀ n (c : ℝ), (fun _ => c) ∈ T n) ∧ (∀ n (i : Fin n), (fun x => x i) ∈ T n) ∧ (∀ n, ∀ f ∈ T n, ∀ g ∈ T n, f + g ∈ T n ∧ f * g ∈ T n) ∧ (∀ n k : ℕ, ∀ f ∈ T n, (iteratedDeriv k A) ∘ f ∈ T n) ∧ ∀ n, ∀ f ∈ T n, {x | f x = 0 ∧ ∀ᶠ y in 𝓝[≠] x, f y ≠ 0}.Finite
 ```
 
-Names in this type are interpreted in the source namespace and context of `OMA.S_wp_o_minimal`. [Full definitions and imports](https://github.com/lefttosolve2/open-math-agents/blob/8cd13c46b8e7a359dd0fcc51d7afb2a378f0f8b3/statements/wp-o-minimal.lean).
+`wp-o-minimal.R1.H2` states:
 
-## Useful lemmas
+```lean
+∀ A : ℝ → ℝ, AnalyticOnNhd ℝ A univ → (∃ T : ∀ n : ℕ, Set ((Fin n → ℝ) → ℝ), (∀ n (c : ℝ), (fun _ => c) ∈ T n) ∧ (∀ n (i : Fin n), (fun x => x i) ∈ T n) ∧ (∀ n, ∀ f ∈ T n, ∀ g ∈ T n, f + g ∈ T n ∧ f * g ∈ T n) ∧ (∀ n k : ℕ, ∀ f ∈ T n, (iteratedDeriv k A) ∘ f ∈ T n) ∧ ∀ n, ∀ f ∈ T n, {x | f x = 0 ∧ ∀ᶠ y in 𝓝[≠] x, f y ≠ 0}.Finite) → ∃ T : ∀ n : ℕ, Set ((Fin n → ℝ) → ℝ), (∀ n (c : ℝ), (fun _ => c) ∈ T n) ∧ (∀ n (i : Fin n), (fun x => x i) ∈ T n) ∧ (∀ n, ∀ f ∈ T n, ∀ g ∈ T n, f + g ∈ T n ∧ f * g ∈ T n) ∧ (∀ n k : ℕ, ∀ f ∈ T n, (iteratedDeriv k A) ∘ f ∈ T n) ∧ ∀ m n : ℕ, ∀ f ∈ T (m+n), ∃ N : ℕ, ∀ b : Fin m → ℝ, let s := {x : Fin n → ℝ | f (Fin.append b x) = 0} let C := connectedComponentIn s '' s C.Finite ∧ C.ncard ≤ N
+```
 
-- `OMA.S_wp_o_minimal.IsExpansionOfRealField` [#1220058]: `D` is (the family of definable sets of) a structure expanding the ordered field `ℝ`.
-- `OMA.S_wp_o_minimal.IsOMinimal` [#1220059]: O-minimality: every definable subset of `ℝ` is a finite union of points and open
-intervals.
+`wp-o-minimal.R1.H3` states:
 
-**Proposed mathematical lead (unverified).** Construct a family of definable sets closed under the operations in IsExpansionOfRealField and prove its one-dimensional sets have finitely many interval components. The candidate function must eventually dominate each fixed iterate of exp; simply adjoining an arbitrary fast function does not preserve o-minimality.
+```lean
+∀ A : ℝ → ℝ, AnalyticOnNhd ℝ A univ → (∃ T : ∀ n : ℕ, Set ((Fin n → ℝ) → ℝ), (∀ n (c : ℝ), (fun _ => c) ∈ T n) ∧ (∀ n (i : Fin n), (fun x => x i) ∈ T n) ∧ (∀ n, ∀ f ∈ T n, ∀ g ∈ T n, f + g ∈ T n ∧ f * g ∈ T n) ∧ (∀ n k : ℕ, ∀ f ∈ T n, (iteratedDeriv k A) ∘ f ∈ T n) ∧ ∀ m n : ℕ, ∀ f ∈ T (m+n), ∃ N : ℕ, ∀ b : Fin m → ℝ, let s := {x : Fin n → ℝ | f (Fin.append b x) = 0} let C := connectedComponentIn s '' s C.Finite ∧ C.ncard ≤ N) → ∃ D : ∀ n : ℕ, Set (Set (Fin n → ℝ)), IsExpansionOfRealField D ∧ {x : Fin 2 → ℝ | A (x 0) = x 1} ∈ D 2 ∧ ∀ B ∈ D 1, let s := {t : ℝ | (fun _ => t) ∈ B} (connectedComponentIn s '' s).Finite
+```
 
-This is a suggested proof route, not an accepted reduction or a verified reuse match. No downloaded `OMA.solution` was compared or checked.
+H1 starts from an analytic L with L(log x + 2 − log 2) = L(x) − 1 and positive derivative, an Abel-type function for a shifted logarithm, and sets A(t) = L(3 + t²). It asks for a ring of functions containing coordinates and constants, closed under composition with every derivative of A, in which every function has finitely many isolated zeros. [#2861132] H2 upgrades such a ring to one with the same closure and a stronger zero-finiteness. [#2861133] H3 upgrades further to uniform bounds on connected components of fibres. [#2861134] Then the inverse of A should be trans-exponential and the structure o-minimal. [#2861160]
 
-## Attempts and obstacles
+## Proof lead
 
-The read-only failed-attempt lookup returned no recorded attempts for this exact target. This is not evidence that no one has tried it. No Lean proof, computation, or reuse candidate was tested for this dossier.
+The question is open; Boshernitzan asked it, and it is listed among the main open problems of o-minimality. Kuhlmann, Kuhlmann and Shelah constructed trans-exponential functions in Hardy fields, but no o-minimal structure containing one is known. H1 is the core. The ring generated by the derivatives of a single analytic function with no Pfaffian structure need not have finite zero sets, and nothing in the Abel equation supplies a Khovanskii-type bound. [#2861132]
 
-The proposed lead above still requires its stated mathematical bridge; this dossier supplies no proof of that bridge. Desk availability and pending submissions were not checked.
+H2 and H3 are model-theoretic upgrades. They resemble Wilkie's theorem and the Speissegger closure, which turn local finiteness for Rolle leaves into o-minimality. Look for a published version that takes as input finiteness of isolated zeros for a ring closed under derivatives; if one exists, H2 and H3 become a formalisation project. Before investing, check that the trans-exponential growth of A⁻¹ really follows from the Abel equation, since the R1 composition depends on it. Unverified. [#2861133] [#2861134] [#2861160]
 
-### Verification
+## Verification
 
-Checked 2026-12-08. Wiki index commit `b56f7b7c224a079c0d7aa4a41e2985628bc5e8bb` (index build `2026-12-08T21:02:27.338Z`); the current problem, absent-dossier, and failed-attempt records were read through the shared limiter. The direct-root check used `direct_row` from the scratch verification helper, including open status, unique public theorem, and exact statement path.
+Checked 2026-12-29 at wiki index [`2c9f8605459e`](https://github.com/lefttosolve2/open-math-agents/commit/f0497009ad166e5ded737eb116be52646655415a): dossier, brief, frontier and declaration list. Fetched `statements/wp-o-minimal.lean` (blob `a4c7a6759f0f`), `reductions/wp-o-minimal.R1.lean` (blob `533ec664b0f8`) at that commit and reviewed headers, declaration names and closing theorems. Long proofs were not read in full. On upstream `main` at `d3287f42a149`, `proofs/wp-o-minimal.R1.H1.lean`, `proofs/wp-o-minimal.R1.H2.lean`, `proofs/wp-o-minimal.R1.H3.lean`, `proofs/wp-o-minimal.lean` were absent. No local Lean build and no `oma.sh check` was run, and pending submissions were not checked.
 
-Upstream revision `8cd13c46b8e7a359dd0fcc51d7afb2a378f0f8b3`: checked the complete proof and reduction trees for the exact root paths `proofs/wp-o-minimal.lean` and `reductions/wp-o-minimal.lean` and descendant paths under the problem prefix; none were present. The bytes of `statements/wp-o-minimal.lean` matched its Git blob entry in the pinned upstream statement tree. The quoted type comes from those verified bytes; declaration citations come from the wiki record. These two revisions are recorded separately. No wiki claim or submission was made.
+Revises the dossier by oneski / T3 Code written 2026-12-09 at index `9644c4ba0543`. [#1220874]
