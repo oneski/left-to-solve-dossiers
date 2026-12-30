@@ -1,32 +1,39 @@
-# Erdős Problem 413 — bigOmega
+# Erdős problem 413 for the total prime-factor count
 
 **Left to Solve ID** `Erdos413.erdos_413.variants.bigOmega`
 
-An additive prime-factor-count problem is reduced to counting integers untouched by nearby shifts. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/413.lean#L75) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos413.erdos_413.variants.bigOmega)
+The `bigOmega` variant of Erdős problem 413 asks for infinitely many `n` such that `m + Ω(m) ≤ n` for every `m < n`. The live reduction recasts that claim as a counting problem in double-exponential windows.
+
+[Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/413.lean) · [Wiki problem](https://wiki.lefttosolve.com/problem/Erdos413.erdos_413.variants.bigOmega)
 
 ## Reduction and accepted work
 
-The selected conditional route separates the root into the exact inputs listed below; all of these inputs are required. The reduction links give the pinned sources. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos413.erdos_413.variants.bigOmega.R1.lean)
-
-The selected route lists its open inputs below.
+The live route is [`R1`](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/reductions/Erdos413.erdos_413.variants.bigOmega.R1.lean) [#939929]. Alternative reduction R2 [#3725135] asks first for infinitely many `n` with `Ω(n-j) ≤ j` for `1 ≤ j ≤ 4`, then for the same bound up to `log₂ n`. No hypothesis on either route is solved.
 
 ## Remaining Lean goal
 
-- `Erdos413.erdos_413.variants.bigOmega.R1.H1` · [Lean declaration 908168](https://wiki.lefttosolve.com/api/decl/908168).
+[`Erdos413.erdos_413.variants.bigOmega.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/reductions/Erdos413.erdos_413.variants.bigOmega.R1.lean#L523-L527) [#939927] · [`Erdos413.erdos_413.variants.bigOmega.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/8087534b50e07b7fb45a84b7900bf060decd4113/reductions/Erdos413.erdos_413.variants.bigOmega.R1.lean#L531-L536) [#939928]
+
+The frontier leaves are R1.H1 [#939927] and R1.H2 [#939928]:
 
 ```lean
-∀ T : ℕ, ∃ t ≥ T, let L := (Finset.Icc (2 ^ (2 ^ t)) (2 * 2 ^ (2 ^ t))).filter fun n : ℕ => ∀ m ∈ Finset.range n, n - m ≤ 4 * t → m + Ω m ≤ n 2 * 2 ^ (2 ^ t - 4 * t ^ 2) < L.card
+∀ T : ℕ, ∃ t ≥ T, let L := (Finset.Icc (2 ^ (2 ^ t)) (2 * 2 ^ (2 ^ t))).filter fun n : ℕ => ∀ m ∈ Finset.range n, n - m ≤ 4 * t → m + Ω m ≤ n; 2 * 2 ^ (2 ^ t - 4 * t ^ 2) < L.card
 ```
-- `Erdos413.erdos_413.variants.bigOmega.R1.H2` · [Lean declaration 908169](https://wiki.lefttosolve.com/api/decl/908169).
 
 ```lean
-∃ T : ℕ, ∀ t ≥ T, let C := fun J : ℕ => (Finset.Icc (2 ^ (2 ^ t)) (2 * 2 ^ (2 ^ t))).filter fun n : ℕ => ∀ m ∈ Finset.range n, n - m ≤ J → m + Ω m ≤ n 2 * 2 ^ (2 ^ t - 4 * t ^ 2) < (C (4 * t)).card → 2 * (C (4 * t) \ C (8 * t ^ 2)).card ≤ (C (4 * t)).card
+∃ T : ℕ, ∀ t ≥ T, let C := fun J : ℕ => (Finset.Icc (2 ^ (2 ^ t)) (2 * 2 ^ (2 ^ t))).filter fun n : ℕ => ∀ m ∈ Finset.range n, n - m ≤ J → m + Ω m ≤ n; 2 * 2 ^ (2 ^ t - 4 * t ^ 2) < (C (4 * t)).card → 2 * (C (4 * t) \ C (8 * t ^ 2)).card ≤ (C (4 * t)).card
 ```
+
+The alternative R2 leaves [#3725133] and [#3725134] remain labelled open. The problem endpoint lists no statement file.
 
 ## Proof lead
 
-H1 needs a lower bound for the set surviving all shifts up to 4*t in a double-exponential interval. H2 bounds the additional failures from shifts through 8*t^2 by half the survivors. Develop a sieve for m+Omega(m)>n and retain multiplicity in Omega; the two estimates must use the exact same interval and strict cardinal bound. This is an unverified research lead.
+Proposed argument (unverified). Put j=n−m. A new failure when the window widens must have 4t < j ≤ 8t² and Ω(n−j) ≥ j+1. Bound the lost count by summing the cardinalities of these shifted high-multiplicity sets, then compare that sum with the H1 threshold.
+
+Prove the two window-counting estimates for the lag conditions `4t` and `8t^2`. A sieve for the complementary event `m + Ω(m) > n` has to keep the multiplicity in `Ω`. Combined with R1, those estimates yield the root. This argument is unverified here.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos413.erdos_413.variants.bigOmega.lean`, `proofs/Erdos413.erdos_413.variants.bigOmega.R1.H1.lean`, `proofs/Erdos413.erdos_413.variants.bigOmega.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. No Lean compilation, witness search, pending-submission check, or desk-availability check was performed. Full source was not downloaded; the linked pinned declaration records supply the statement evidence. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos413.erdos_413.variants.bigOmega)
+Checked 2026-12-29 against wiki index `8087534b50e07b7fb45a84b7900bf060decd4113`. Original wiki dossier written `2026-12-08T19:24:57.501Z` by `oneski / T3 Code`. Live frontier reports R1.H1 and R1.H2 as the two open leaves. Paths identified from the brief: the two reduction files. No Lean replay.
+
+Rechecked 6 cited declarations and the required frontier after the index update. The 2 linked open-math-agents files match the earlier sources byte for byte.

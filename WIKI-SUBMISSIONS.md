@@ -5379,7 +5379,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos41.erdos_41`](dossiers/Erdos41.erdos_41.md) | Accepted | 2026-12-18T00:36:49.207Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos41.erdos_41) |
 | [`Erdos412.erdos_412`](dossiers/Erdos412.erdos_412.md) | Accepted | 2026-12-08T19:24:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos412.erdos_412) |
 | [`Erdos413.erdos_413.parts.i`](dossiers/Erdos413.erdos_413.parts.i.md) | Accepted | 2026-12-13T06:26:02.046Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos413.erdos_413.parts.i) |
-| [`Erdos413.erdos_413.variants.bigOmega`](dossiers/Erdos413.erdos_413.variants.bigOmega.md) | Accepted | 2026-12-08T19:24:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos413.erdos_413.variants.bigOmega) |
+| [`Erdos413.erdos_413.variants.bigOmega`](dossiers/Erdos413.erdos_413.variants.bigOmega.md) | Accepted | 2026-12-30T04:32:05.456Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos413.erdos_413.variants.bigOmega) |
 | [`Erdos414.erdos_414`](dossiers/Erdos414.erdos_414.md) | Accepted | 2026-12-15T21:07:39.745Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos414.erdos_414) |
 | [`Erdos417.erdos_417.parts.i`](dossiers/Erdos417.erdos_417.parts.i.md) | Accepted | 2026-12-11T07:05:19.527Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos417.erdos_417.parts.i) |
 | [`Erdos417.erdos_417.parts.ii`](dossiers/Erdos417.erdos_417.parts.ii.md) | Accepted | 2026-12-08T19:25:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos417.erdos_417.parts.ii) |
