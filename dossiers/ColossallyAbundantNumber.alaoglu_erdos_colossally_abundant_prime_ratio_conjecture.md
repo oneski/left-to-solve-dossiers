@@ -1,43 +1,36 @@
-## Summary
+# Alaoglu–Erdős Prime-Ratio Conjecture
 
-**Alaoglu–Erdős Prime-Ratio Conjecture** · Left to Solve ID `ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.lean#L22-L30) [#1289689]
+**Left to Solve ID** `ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture`
 
-Consecutive colossally abundant numbers should have prime ratio. The reduction isolates the change of definition and a possible simultaneous jump. [#1289689]
+The Alaoglu–Erdős conjecture: the ratio of consecutive colossally abundant numbers is always a prime. Alaoglu and Erdős proved that the ratio is either a prime or a product of two distinct primes.
 
-## Reduction tree
+[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean#L156-L160) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture)
 
-Frontier route [`ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.lean#L22-L30) [#1289689] derives `ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture` from H1, H2, H3. [#1289689]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H2.lean#L2240) establishes [`ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.lean#L13-L16) [#1289687]. Its target is `∀ m n : ℕ, ColossallyAbundantNumber.AreConsecutiveAlaogluErdosColossallyAbundant m n → (∃ p : ℕ, p.Prime ∧ n = p * m) ∨ ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ p ≠ q ∧ n = p * q * m`.
+## Reduction and accepted work
 
-## Open hypotheses
+[`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.lean#L22-L30) [#1289689] uses three inputs. [`R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.lean#L9-L11) [#1289686] says every colossally abundant number is colossally abundant in the Alaoglu–Erdős parametrised sense. [`R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.lean#L13-L16) [#1289687], solved, says consecutive Alaoglu–Erdős numbers differ by a factor p or pq. [`R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.lean#L18-L20) [#1289688] says the factor is never pq. [`R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H1.R1.lean#L48-L53) [#3206385] splits R1.H1 into n = 2, [`R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H1.R1.lean#L39-L41) [#3206383], solved, and n ≠ 2, [`R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H1.R1.lean#L44-L46) [#3206384].
 
-The following route has 2 open leaves. [#1289689]
+## Remaining Lean goal
 
-[`ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.lean#L9-L11) [#1289686]
+Open node `ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H1.R1.H2` · [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H1.R1.lean#L44-L46) [#3206384].
 
 ```lean
-∀ n : ℕ, ColossallyAbundantNumber.IsColossallyAbundant n → ColossallyAbundantNumber.IsAlaogluErdosColossallyAbundant n
+∀ n : ℕ, ColossallyAbundantNumber.IsColossallyAbundant n → n ≠ 2 → ColossallyAbundantNumber.IsAlaogluErdosColossallyAbundant n
 ```
 
-[`ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.lean#L18-L20) [#1289688]
+Open node `ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H3` · [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.lean#L18-L20) [#1289688].
 
 ```lean
 ∀ m p q : ℕ, p.Prime → q.Prime → p ≠ q → ¬ ColossallyAbundantNumber.AreConsecutiveAlaogluErdosColossallyAbundant m (p * q * m)
 ```
 
-## Useful lemmas
+R1.H1.R1.H2 is a definitional equivalence between two descriptions of colossally abundant numbers. R1.H3 rules out the two-prime ratio.
 
-Proposed approach, unverified in Lean — Compare the optimizing inequalities for the two definitions at a common exponent. To exclude a two-prime jump, test the two intermediate numbers obtained by multiplying by just one prime. [#1289686] [#1289688]
+## Proof lead
 
-## Attempts and obstacles
+(1) R1.H1.R1.H2 is a formalisation task, not open mathematics. Alaoglu and Erdős (1944) showed that n is colossally abundant exactly when it maximises σ(n)/n^(1+ε) for some ε > 0, and that such n have the explicit exponent form e_p = ⌊log((p^(1+ε) − 1)/(p^ε − 1))/log p⌋ − 1. Prove that every n maximising σ(n)/n^(1+ε) has exponents given by this formula for one ε. The proof is a local comparison: multiply or divide n by a prime p and compare σ(n)/n^(1+ε). Check the precise forms of `IsColossallyAbundant` and `IsAlaogluErdosColossallyAbundant` first. The n = 2 split suggests an edge case where ε lies outside the range used by the parametrised definition.
+(2) R1.H3 is the real conjecture. A ratio pq would require p^x and q^x both rational for some transcendental x. Ruling this out is an instance of the four exponentials conjecture, which is open. The three-prime ratio is excluded by the six exponentials theorem, and that is how Alaoglu–Erdős got "p or pq". So R1.H3 is out of reach. This is an unverified proposal; nothing in it was checked in Lean.
 
-A tied maximum at a transition exponent can affect which integers count as consecutive. Track strict and weak inequalities separately. [#1289686] [#1289688]
+## Verification
 
-Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1289689]
-
-Pending work by proof path
-
-- `proofs/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H3.lean` — no entry at 2026-12-13T04:44:43.894Z
+2026-12-29. Checked the live dossier record (written 2026-12-13 by oneski / T3 Code, marked stale), the brief, the [frontier](https://wiki.lefttosolve.com/api/frontier/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture) and the problem declaration list at wiki index `f0497009ad166e5ded737eb116be52646655415a`; all GitHub links are pinned to that revision. No Lean build, desk check or pending-submission check was run for this refresh.
