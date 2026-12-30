@@ -137,7 +137,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`ColossallyAbundantNumber.infinite_colossallyAbundant`](dossiers/ColossallyAbundantNumber.infinite_colossallyAbundant.md) | Accepted | 2026-12-20T09:40:02.569Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ColossallyAbundantNumber.infinite_colossallyAbundant) |
 | [`ComplexityTheory.P_subset_BPP`](dossiers/ComplexityTheory.P_subset_BPP.md) | Accepted | 2026-12-18T00:00:55.413Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ComplexityTheory.P_subset_BPP) |
 | [`ComplexityTheory.coP_eq_P`](dossiers/ComplexityTheory.coP_eq_P.md) | Accepted | 2026-12-18T01:40:47.882Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ComplexityTheory.coP_eq_P) |
-| [`Constant14.c14_le_20`](dossiers/Constant14.c14_le_20.md) | Accepted | 2026-12-12T16:56:11.804Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Constant14.c14_le_20) |
+| [`Constant14.c14_le_20`](dossiers/Constant14.c14_le_20.md) | Accepted | 2026-12-30T06:06:52.665Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Constant14.c14_le_20) |
 | [`Constant14.c14_le_432`](dossiers/Constant14.c14_le_432.md) | Accepted | 2026-12-12T16:59:55.934Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Constant14.c14_le_432) |
 | [`Constant1a.c1a_eq`](dossiers/Constant1a.c1a_eq.md) | Accepted | 2026-12-20T10:15:47.171Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Constant1a.c1a_eq) |
 | [`Constant1a.c1a_lower_bound`](dossiers/Constant1a.c1a_lower_bound.md) | Accepted | 2026-12-18T00:14:19.016Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Constant1a.c1a_lower_bound) |
