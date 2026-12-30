@@ -1,29 +1,37 @@
-# Separation of the two lowest infinite Chern bands
+# Simple lowest eigenvalue of an infinite Chern band
 
 **Left to Solve ID** `arxiv-2610.21462`
 
-For every permitted magnetic parameter and positive coupling, prove the lattice Bloch operator has a lowest eigenvalue with one-dimensional eigenspace. This expresses separation of the two lowest bands. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/statements/arxiv-2610.21462.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2610.21462)
+The claim is that for magnetic parameters in the stated range, the lattice Hamiltonian has a simple lowest eigenvalue at every momentum.
 
-## Reduction and accepted work
-
-The root is statement-only in the checked index; no accepted reduction or proof is indexed for this problem.
-
-The open goal is the root declaration.
-
-The selected route lists its open inputs below.
-
-## Remaining Lean goal
-
-- `arxiv-2610.21462` · [Lean declaration 1036747](https://wiki.lefttosolve.com/api/decl/1036747).
+[Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/0c91e7185931c16e49abacae3dcb5d9a59479efd/statements/arxiv-2610.21462.lean) · [Wiki problem](https://wiki.lefttosolve.com/problem/arxiv-2610.21462)
 
 ```lean
 ∀ B h : ℝ, 0 ≤ B → B < Real.pi → 0 < h → ∀ k₁ k₂ : ℝ, ∃ (E : ℝ) (u : Lattice → ℂ), IsEigenvector B h k₁ k₂ E u ∧ (∀ E' v, IsEigenvector B h k₁ k₂ E' v → E ≤ E') ∧ ∀ v, IsEigenvector B h k₁ k₂ E v → ∃ c : ℂ, ∀ j, v j = c * u j
 ```
 
+## Reduction and accepted work
+
+The live cheapest route is [`arxiv-2610.21462.R1`](https://github.com/lefttosolve2/open-math-agents/blob/0c91e7185931c16e49abacae3dcb5d9a59479efd/reductions/arxiv-2610.21462.R1.lean) [#3799102]. H1 [#3799078] is solved by `proofs/arxiv-2610.21462.R1.H1.lean`. An alternative reduction R2 [#4080032] has solved H1 [#4080030] and still lists a complementary parameter leaf as open.
+
+[Accepted proof of `arxiv-2610.21462.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/0c91e7185931c16e49abacae3dcb5d9a59479efd/proofs/arxiv-2610.21462.R1.H1.lean#L122-L142) [#4168608] · [Accepted proof of `arxiv-2610.21462.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/0c91e7185931c16e49abacae3dcb5d9a59479efd/proofs/arxiv-2610.21462.R2.H1.lean#L3-L5) [#4084840]
+
+## Remaining Lean goal
+
+[`arxiv-2610.21462.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/0c91e7185931c16e49abacae3dcb5d9a59479efd/reductions/arxiv-2610.21462.R1.lean#L29-L39) [#3799079]
+
+The frontier leaf is R1.H2 [#3799079]. For `0 < B < pi` and `h > 0`, at every momentum that is not uniquely closest to a lattice point by the displayed quadratic gap, it asks that every lowest eigenvector be unique up to scale. The full declaration is at [the pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/0c91e7185931c16e49abacae3dcb5d9a59479efd/reductions/arxiv-2610.21462.R1.lean).
+
+The root [#1074392] remains open. No reuse proof is listed.
+
 ## Proof lead
 
-Construct a self-adjoint realization of the lattice operator, prove compact resolvent from the growing diagonal, and identify a lowest eigenvector. Then seek a positivity-improving or magnetic comparison argument proving simplicity uniformly for 0≤B<π and all k₁,k₂. Discreteness alone does not prevent a repeated ground eigenvalue. This is an unverified research lead.
+Proposed argument (unverified). Reduce uniqueness to triviality of the intersection of the ground eigenspace with the kernel of evaluation at a fixed lattice site. Choose a site where one eigenvector is nonzero and subtract a multiple of it from a second. The open issue is excluding a nonzero ground state vanishing at that site.
+
+Prove simplicity of the lowest eigenvalue at the remaining momenta. The solved H1 covers the uniquely closest lattice-point case and the boundary `B = 0`. The R2 leaf is an alternative route. This argument is unverified here.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki reported no existing dossier. Upstream revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/arxiv-2610.21462.lean`. The checks cover the indexed declarations and exact proof paths in the pinned, nontruncated proof tree. Declaration records are the source evidence; full Lean sources and proposed arguments were not compiled. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2610.21462)
+Checked 2026-12-29 against wiki index `0c91e7185931c16e49abacae3dcb5d9a59479efd`. Original wiki dossier written `2026-12-08T17:49:40.216Z` by `oneski / T3 Code`. Live frontier reports R1.H2 as the unique open leaf. Paths identified from the brief: the statement, both reduction files, and the two accepted proof files named above. No Lean replay.
+
+Rechecked 8 cited declarations and the required frontier after the index update. The 5 linked open-math-agents files match the earlier sources byte for byte.
