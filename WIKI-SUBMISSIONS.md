@@ -60033,7 +60033,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a402170`](dossiers/oeis-a402170.md) | Accepted | 2026-12-28T20:37:46.777Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402170) |
 | [`oeis-a402173`](dossiers/oeis-a402173.md) | Accepted | 2026-12-12T23:24:20.299Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402173) |
 | [`oeis-a402181`](dossiers/oeis-a402181.md) | Accepted | 2026-12-13T06:11:05.391Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402181) |
-| [`oeis-a402275`](dossiers/oeis-a402275.md) | Accepted | 2026-12-09T04:26:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402275) |
+| [`oeis-a402275`](dossiers/oeis-a402275.md) | Accepted | 2026-12-30T03:04:49.789Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402275) |
 | [`oeis-a402276`](dossiers/oeis-a402276.md) | Accepted | 2026-12-09T04:26:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402276) |
 | [`oeis-a402459`](dossiers/oeis-a402459.md) | Accepted | 2026-12-13T07:36:48.495Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a402459) |
 | [`opg-2-accessibility-of-primes`](dossiers/opg-2-accessibility-of-primes.md) | Accepted | 2026-12-13T06:51:57.002Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-2-accessibility-of-primes) |
