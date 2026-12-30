@@ -1,27 +1,30 @@
-# Erdős Problem 1165 — hao li okada zheng
+# Three favourite sites for planar simple random walk
 
-**Left to Solve ID** `Erdos1165.erdos_1165.variants.hao_li_okada_zheng`
+**Left to Solve ID** `Erdos1165.erdos_1165.variants.hao_li_okada_zheng` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1165.erdos_1165.variants.hao_li_okada_zheng) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1165.lean#L113-L115)
 
-The selected route requires summability of probabilities of four or more favourite sites at a fixed maximal local time. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1165.lean#L113) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1165.erdos_1165.variants.hao_li_okada_zheng)
+Hao, Li, Okada and Zheng proved that, for simple random walk on ℤ², the lim sup of the number of favourite sites is almost surely 3. The statement is this theorem.
 
 ## Reduction and accepted work
 
-The selected route is conditional: its reduction theorem closes the root only after all listed inputs are supplied. [H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.lean#L172-L174) is indexed solved and supplies `∀ᵐ s ∂(Measure.infinitePi (fun _ : ℕ => ProbabilityTheory.cond Measure.count Erdos1165.steps)), ∀ M : ℕ, ∃ n : ℕ, M ≤ Erdos1165.localTime (fun k (s : ℕ → ℤ × ℤ) => s k) n s (0, 0)`. [H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.lean#L192-L197) is indexed solved and supplies `∀ᵐ s ∂(Measure.infinitePi (fun _ : ℕ => ProbabilityTheory.cond Measure.count Erdos1165.steps)), ∀ M : ℕ, ∃ m ≥ M, ∃ n : ℕ, (∀ x, Erdos1165.localTime (fun k (s : ℕ → ℤ × ℤ) => s k) n s x ≤ m) ∧ (∃ x, Erdos1165.localTime (fun k (s : ℕ → ℤ × ℤ) => s k) n s x = m) ∧ (3 : ℕ∞) ≤ (Erdos1165.favouriteSites (fun k (s : ℕ → ℤ × ℤ) => s k) n s).encard`. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.lean)
+The root has an accepted proof of 7913 lines. [#3806265] It merges and modifies several Apache-2.0 proofs from the repository, unifying the path space and heat-kernel estimates, and removes a separate recurrence hypothesis from the height-to-time conversion. The source is Theorem 1.1 of arXiv:2409.00995, and the original contributor credits, including @tkaiman, @MechaNuggan and @Qwert-ly, are kept. [#3806265]
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H1.lean), [R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H3.lean).
+Under R1, H1 is Pólya recurrence, proved through cylinder events alone. [#914298] [#914295] H3 is proved, infinitely many three-way ties, assembled from @Narden91's scale-ladder reduction and later lower bounds. [#914297]
+
+- Accepted proof of `Erdos1165.erdos_1165.variants.hao_li_okada_zheng`: [`proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.lean`](https://github.com/lefttosolve2/open-math-agents/blob/60612d8aa12a4c94ddb0d8dd79f2e390ae304224/proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.lean#L7911-L7912) [#3806265], 7913 lines
+- Accepted proof of `Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H1`: [`proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/60612d8aa12a4c94ddb0d8dd79f2e390ae304224/proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H1.lean) [#914295], 593 lines
+- Accepted proof of `Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H2.R1.H1`: [`proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/60612d8aa12a4c94ddb0d8dd79f2e390ae304224/proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H2.R1.H1.lean) [#3723847], 30 lines
+- Accepted proof of `Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H3`: [`proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H3.lean`](https://github.com/lefttosolve2/open-math-agents/blob/60612d8aa12a4c94ddb0d8dd79f2e390ae304224/proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H3.lean) [#914297], 4875 lines
 
 ## Remaining Lean goal
 
-- `Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H2` · [Lean declaration 883125](https://wiki.lefttosolve.com/api/decl/883125) · [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.lean#L180-L186).
-
-```lean
-(∑' m : ℕ, Measure.infinitePi (fun _ : ℕ => ProbabilityTheory.cond Measure.count Erdos1165.steps) {s : ℕ → ℤ × ℤ | ∃ n : ℕ, (∀ x, Erdos1165.localTime (fun k (s : ℕ → ℤ × ℤ) => s k) n s x ≤ m) ∧ (∃ x, Erdos1165.localTime (fun k (s : ℕ → ℤ × ℤ) => s k) n s x = m) ∧ (4 : ℕ∞) ≤ (Erdos1165.favouriteSites (fun k (s : ℕ → ℤ × ℤ) => s k) n s).encard}) ≠ ∞
-```
+No goal remains. H2, summability of four-way ties, has its own reduction R1.H2.R1 whose geometry lemma H1 is proved and whose transition bound H2 is open. The root proof bypasses both. [#914296] [#3723852] [#3723849] [#3723847] [#3806265]
 
 ## Proof lead
 
-Define the event E_m exactly as the existential-time event in H2. A sufficient next lemma is a bound μ(E_m)≤C/(m+1)^(1+ε) with ε>0. Verify the infinite product step measure and local-time convention before transferring any random-walk estimate; a fixed-time bound alone is insufficient. This is an unverified research lead.
+Nothing is needed. Tóth's one-dimensional theorem, at most three favourite sites eventually, is the natural sibling. Check whether that variant is open on the wiki and whether the H3 machinery transfers to ℤ. This has not been checked. [#914297]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.lean`, `proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H2.lean`. The checks cover the indexed declaration records and exact proof paths in the supplied upstream tree. Full Lean source files were not downloaded or compiled in this pass; no `oma.sh check` was run. No reuse proof is proposed as checked. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1165.erdos_1165.variants.hao_li_okada_zheng)
+Checked 2026-12-29 at wiki index [`2c9f8605459e`](https://github.com/lefttosolve2/open-math-agents/commit/60612d8aa12a4c94ddb0d8dd79f2e390ae304224): dossier, brief, frontier and declaration list. Fetched `reductions/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.lean` (blob `b2a13786e7de`), `reductions/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H2.R1.lean` (blob `89e725426cac`), `proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.lean` (blob `dac7c73ad257`), `proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H1.lean` (blob `503fba673159`), `proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H2.R1.H1.lean` (blob `618406969b7e`), `proofs/Erdos1165.erdos_1165.variants.hao_li_okada_zheng.R1.H3.lean` (blob `f474c9048bac`) at that commit and reviewed headers, declaration names and closing theorems. Long proofs were not read in full. No local Lean build and no `oma.sh check` was run, and pending submissions were not checked.
+
+Revises the dossier by oneski / T3 Code written 2026-12-09 at index `afdd6628780f`. [#914298]
