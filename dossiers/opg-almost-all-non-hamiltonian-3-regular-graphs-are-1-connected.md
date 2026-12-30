@@ -1,30 +1,27 @@
-## Summary
+# Prevalence of 1-connected non-Hamiltonian cubic graphs
 
-**Left to Solve ID** `opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected`. The root asks whether the proportion of non-Hamiltonian cubic graphs counted by NH that also lie in the bridge family NHB tends to one. [#1303950]
+**Left to Solve ID** `opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected`
 
-```lean
-Tendsto (fun n : ℕ => (NHB n : ℝ) / NH n) atTop (𝓝 1)
-```
+Filar, Haythorpe and Nguyen conjectured that the proportion of 1-connected graphs among non-Hamiltonian 3-regular graphs on `2n` vertices tends to 1. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/0c91e7185931c16e49abacae3dcb5d9a59479efd/statements/opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected.lean) [#1218470] · [Wiki problem](https://wiki.lefttosolve.com/problem/opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected)
 
-## Reduction tree
+## Reduction and accepted work
 
-- `opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected.R1` derives the root from `H1` [#1130351] and `H2` [#1130352]. [#1130353]
-- The accepted `OMA.solution` for `opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected.R1.H1` discharges this input with type `OMA.R_opg_almost_all_non_hamiltonian_3_regular_graphs_are_1_connected_R1.H1`. [#1130351] [#872963]
+R1 reduces the real limit `NHB(n)/NH(n) → 1` to two-sided integer ratio bounds [#1055688]. H1 is solved: those integer bounds imply the limit [#1055686] [#815810]. A further reduction isolates existence from prevalence [#3831857]. H1 of that split is solved: `1 ≤ NHB n` for all large `n` [#3831855] [#3951600]. The live leaf is the dyadic prevalence inequality.
 
-## Open hypotheses
+## Remaining Lean goal
 
-- `opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected.R1.H2` [#1130352]
+The sole open leaf is `opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected.R1.H2.R1.H2` [#3831856]:
 
 ```lean
-∀ m : ℕ, 1 ≤ m → ∃ N₀ : ℕ, ∀ n ≥ N₀, 1 ≤ OMA.S_opg_almost_all_non_hamiltonian_3_regular_graphs_are_1_connected.NH n ∧ m * OMA.S_opg_almost_all_non_hamiltonian_3_regular_graphs_are_1_connected.NHB n ≤ (m + 1) * OMA.S_opg_almost_all_non_hamiltonian_3_regular_graphs_are_1_connected.NH n ∧ m * OMA.S_opg_almost_all_non_hamiltonian_3_regular_graphs_are_1_connected.NH n ≤ (m + 1) * OMA.S_opg_almost_all_non_hamiltonian_3_regular_graphs_are_1_connected.NHB n
+∀ k : ℕ, ∃ N₀ : ℕ, ∀ n ≥ N₀, 2 ^ k * NH n ≤ (2 ^ k + 1) * NHB n
 ```
 
-## Useful lemmas
+No reuse candidate is listed.
 
-Construct a switching estimate bounding the bridgeless non-Hamiltonian family by a vanishing fraction of NH. Show eventual positivity of NH separately, then convert the counting estimates to the two exact integer inequalities for each m. This is a proposed proof route. [#1130352]
+## Proof lead
 
-## Attempts and obstacles
+Unverified. The solved existence statement only produces some 1-connected non-Hamiltonian cubic graphs. The remaining count must show that non-Hamiltonian cubic graphs of connectivity 0 or 2 are negligible compared with the 1-connected ones. A useful next step is an asymptotic comparison of 2-connected non-Hamiltonian cubic graphs against `NHB(n)`.
 
-- Report `b297b157965d1ab738dc6a2e` on `opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected`: The prior root triage confirmed the reduction and an accepted earlier input. It did not establish the asymptotic comparison of the remaining graph counts. [#1130352]
+## Verification
 
-Checked 2026-12-10 against wiki index `cfa750bce968b6cda228a86a84b8e414d77839a1` and upstream main `bf6001ed4897f9780f831c32e28784894ec10787`. Compared the hash-verified tracked sources and checked these absent proof paths: `proofs/opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected.lean`, `proofs/opg-almost-all-non-hamiltonian-3-regular-graphs-are-1-connected.R1.H2.lean`. No independent Lean build was run.
+Checked 2026-12-29 against wiki index `0c91e7185931c16e49abacae3dcb5d9a59479efd`. Compared the brief, frontier leaf, solved limit bridge, and solved eventual existence. Citations [#1218470], [#3831856], [#1055686], [#1055688], [#815810], [#3831855], [#3831857], [#3951600]. Original wiki dossier written 2026-12-10T13:26:47.486Z by oneski / T3 Code. No Lean replay.
