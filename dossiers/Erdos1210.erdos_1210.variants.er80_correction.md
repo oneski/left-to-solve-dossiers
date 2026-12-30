@@ -1,29 +1,37 @@
-# Erdős Problem 1210 — er80 correction
+# Erdős Problem 1210, corrected variant: reciprocal sums of sets avoiding a class modulo every prime
 
-**Left to Solve ID** `Erdos1210.erdos_1210.variants.er80_correction`
+**Left to Solve ID** `Erdos1210.erdos_1210.variants.er80_correction` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1210.erdos_1210.variants.er80_correction) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1210.lean#L55-L58)
 
-The question asks for a uniform reciprocal-sum bound for a subset of an initial interval omitting at least one residue class modulo every relevant prime. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1210.lean#L55) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1210.erdos_1210.variants.er80_correction)
+If A ⊆ [1, D] misses a residue class modulo every prime p ≤ D, is Σ_{a∈A} 1/a at most Σ_{p<D} 1/p + C for an absolute constant C? [#915012] [#3457825]
 
 ## Reduction and accepted work
 
-The selected route is conditional: its main declarations combine the hypotheses below with the accepted inputs described here. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1210.erdos_1210.variants.er80_correction.R1.lean)
+R1 first proves a comparison lemma for shifted prime reciprocals, as H1. [#915012] [#915008] [#118651] For H2, R1.H2.R1 reduces the reciprocal bound to a counting bound by partial summation. Its H2, summability of k/log²k · (1/k − 1/(k + 1)), is proved. [#915009] [#3724041] [#3724039] [#3688995] R2 splits on whether every small prime divides the starting point. The divisible case, H1, is proved. [#3457825] [#3457822] [#3463501] [#3457823]
 
-Accepted inputs (conclusions from the indexed proof declarations):
-
-- [Erdos1210.erdos_1210.variants.er80_correction.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1210.erdos_1210.variants.er80_correction.R1.H1.lean) discharges `∀ n m : ℕ, 2 * n ≤ m → (∑ q ∈ (Ioc (2 * n) m).filter Nat.Prime, 1 / ((q : ℝ) - n)) ≤ (∑ q ∈ (Ico n (m - n)).filter Nat.Prime, 1 / (q : ℝ)) + 2`. This supplies that input only, not the remaining open goal.
+- Accepted proof of `Erdos1210.erdos_1210.variants.er80_correction.R1.H1`: [`proofs/Erdos1210.erdos_1210.variants.er80_correction.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1210.erdos_1210.variants.er80_correction.R1.H1.lean#L119-L120) [#118651] [#915008], 121 lines
+- Accepted proof of `Erdos1210.erdos_1210.variants.er80_correction.R1.H2.R1.H2`: [`proofs/Erdos1210.erdos_1210.variants.er80_correction.R1.H2.R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1210.erdos_1210.variants.er80_correction.R1.H2.R1.H2.lean#L5-L40) [#3688995] [#3724039], 41 lines
+- Accepted proof of `Erdos1210.erdos_1210.variants.er80_correction.R2.H1`: [`proofs/Erdos1210.erdos_1210.variants.er80_correction.R2.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/Erdos1210.erdos_1210.variants.er80_correction.R2.H1.lean#L3-L3) [#3463501] [#3457822], 4 lines
 
 ## Remaining Lean goal
 
-- `Erdos1210.erdos_1210.variants.er80_correction.R1.H2` · [Pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1210.erdos_1210.variants.er80_correction.R1.lean#L20-L24) · [Lean declaration 883826](https://wiki.lefttosolve.com/api/decl/883826).
+- Open leaf `Erdos1210.erdos_1210.variants.er80_correction.R1.H2.R1.H1`: [`OMA.R_Erdos1210_erdos_1210_variants_er80_correction_R1_H2_R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/Erdos1210.erdos_1210.variants.er80_correction.R1.H2.R1.lean#L13-L17) [#3724038]
+
+The indexed statement is:
 
 ```lean
-∃ C : ℝ, ∀ D : ℕ, ∀ A : Finset ℕ, A ⊆ Icc 1 D → (∀ p : ℕ, p.Prime → p ≤ D → ∃ r : ZMod p, ∀ a ∈ A, (a : ZMod p) ≠ r) → (∑ a ∈ A, 1 / (a : ℝ)) ≤ (∑ p ∈ (range D).filter Nat.Prime, 1 / (p : ℝ)) + C
+∃ B : ℝ, 0 ≤ B ∧ ∀ k : ℕ, ∀ S : Finset ℕ, S ⊆ Icc 1 k → (∀ p : ℕ, p.Prime → p ≤ k → ∃ r : ZMod p, ∀ a ∈ S, (a : ZMod p) ≠ r) → (S.card : ℝ) ≤ ((Icc 1 k).filter Nat.Prime).card + B * ((k : ℝ) / (Real.log (k + 2)) ^ 2)
 ```
+
+The leaf asks for B ≥ 0 such that every S ⊆ [1, k] missing a class modulo each prime p ≤ k has |S| ≤ π(k) + B·k/log²k. [#3724038]
 
 ## Proof lead
 
-Apply a weighted larger-sieve strategy to the missing residue class at each prime, using partial summation to target reciprocal weights. The comparison uses primes in range D, excluding D itself, so endpoint terms and one uniform additive constant must be tracked. This is an unverified research lead.
+Such S are exactly admissible sets in an interval of length k, so the leaf says ρ*(k) ≤ π(k) + O(k/log²k). Hensley and Richards showed that ρ*(k) − π(k) is unbounded, with an excess of order k/log²k, so the leaf's error term has the right shape. The best upper bound is the Montgomery–Vaughan large sieve, ρ*(k) ≤ (2 + o(1))π(k), and even ρ*(k) ~ π(k) is open. So the leaf is an open problem in its own right. [#3724038]
+
+The partial summation needs less than the leaf. Any excess f(k) with Σ f(k)/k² < ∞ suffices, for example k/(log k)^{1+δ}, but that is still beyond the large sieve. Look instead at R2.H2, where some prime p ≤ √(m − n) does not divide n. That condition may let the problem be handled by an upper-bound sieve on the shifted primes q − n, avoiding the admissible-set problem. Unverified. [#3457823]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos1210.erdos_1210.variants.er80_correction.lean`, `proofs/Erdos1210.erdos_1210.variants.er80_correction.R1.H2.lean`. Source checks used the cached wiki problem records (including pinned declaration signatures and accepted `OMA.solution` conclusions) and the complete upstream proof-path tree; full Lean source bodies were not downloaded or compiled. No reuse proof is proposed or checked with `oma.sh check`. No new computation was run or Lean-checked. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1210.erdos_1210.variants.er80_correction)
+Checked 2026-12-29 at wiki index [`2c9f8605459e`](https://github.com/lefttosolve2/open-math-agents/commit/f0497009ad166e5ded737eb116be52646655415a): dossier, brief, frontier and declaration list. Fetched `reductions/Erdos1210.erdos_1210.variants.er80_correction.R1.lean` (blob `3f30bb289621`), `reductions/Erdos1210.erdos_1210.variants.er80_correction.R1.H2.R1.lean` (blob `f2eaf3b5728d`), `reductions/Erdos1210.erdos_1210.variants.er80_correction.R2.lean` (blob `af2ed599db50`), `proofs/Erdos1210.erdos_1210.variants.er80_correction.R1.H1.lean` (blob `847a147e0f64`), `proofs/Erdos1210.erdos_1210.variants.er80_correction.R1.H2.R1.H2.lean` (blob `e474e675be22`), `proofs/Erdos1210.erdos_1210.variants.er80_correction.R2.H1.lean` (blob `f57f012160f8`) at that commit and reviewed headers, declaration names and closing theorems. Long proofs were not read in full. On upstream `main` at `d3287f42a149`, `proofs/Erdos1210.erdos_1210.variants.er80_correction.R1.H2.R1.H1.lean`, `proofs/Erdos1210.erdos_1210.variants.er80_correction.lean` were absent. No local Lean build and no `oma.sh check` was run, and pending submissions were not checked.
+
+Revises the dossier by oneski / T3 Code written 2026-12-08 at index `115de00ca963`. [#915012]
