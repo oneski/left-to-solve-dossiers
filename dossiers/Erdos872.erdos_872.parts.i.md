@@ -1,31 +1,25 @@
-# Erdős Problem 872 — i
+# Erdős Problem 872, part (i)
 
-**Left to Solve ID** `Erdos872.erdos_872.parts.i` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos872.erdos_872.parts.i)
+**Left to Solve ID** `Erdos872.erdos_872.parts.i`
 
-## Summary
+Part (i) asked for a constant `ε > 0` such that the Prolonger-first primitive-set game lasts at least `ε n` moves for all large `n`. The live index records a disproof. [Wiki problem](https://wiki.lefttosolve.com/problem/Erdos872.erdos_872.parts.i)
 
-The proposed eventual positive linear lower bound for the Prolonger-first game fails. The indexed root has a disproof at [OMA.disproof](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos872.erdos_872.parts.i.lean#L963-L978) [#2605727].
+## Reduction and accepted work
 
-## Reduction tree
+Two older reductions remain on the books. [R1](https://github.com/lefttosolve2/open-math-agents/blob/60612d8aa12a4c94ddb0d8dd79f2e390ae304224/reductions/Erdos872.erdos_872.parts.i.R1.lean) asked for a linear-target Prolonger invariant [#954282]; its soundness bridge H1 is solved [#954280] [#206277]. [R2](https://github.com/lefttosolve2/open-math-agents/blob/60612d8aa12a4c94ddb0d8dd79f2e390ae304224/reductions/Erdos872.erdos_872.parts.i.R2.lean) asked for a natural `k` with `n ≤ k L(n)` eventually [#954285]; its real-to-integer bridge is solved [#954283] [#2914391]. Those leftover cores are no longer frontier leaves.
 
-The disproof combines game_length_bound and exceptional_bound to obtain K times the length at most eight times n for sufficiently large n.
+The root is closed by [OMA.disproof](https://github.com/lefttosolve2/open-math-agents/blob/60612d8aa12a4c94ddb0d8dd79f2e390ae304224/proofs/Erdos872.erdos_872.parts.i.lean) [#2605727], which proves the negation of the linear lower bound. The accepted argument uses a sublinear upper bound on the game length.
 
-- Conditional reduction [OMA.R_Erdos872_erdos_872_parts_i_R1.main](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos872.erdos_872.parts.i.R1.lean#L60-L62) [#954282] from `H1 → H2`
-- Conditional reduction [OMA.R_Erdos872_erdos_872_parts_i_R2.main](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos872.erdos_872.parts.i.R2.lean#L26-L27) [#954285] from `H1 → H2`
+## Remaining Lean goal
 
-## Open hypotheses
+The frontier is settled and disproved: `openNeeded = 0`, no leaves. There is no remaining proof obligation for the root.
 
-The frontier is settled with no open leaves. [OMA.disproof](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos872.erdos_872.parts.i.lean#L963-L978) [#2605727] targets `¬ (type_of% @Erdos872.erdos_872.parts.i)`. Any open labels below belong to alternative reductions and do not block the root.
+R1.H2 [#954281] and R2.H2 [#954284] are still marked open in the declaration index. After a root disproof they are unused leftovers, not live targets.
 
-## Useful lemmas
+## Proof lead
 
-- [OMA.R_Erdos872_erdos_872_parts_i_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos872.erdos_872.parts.i.R1.lean#L46-L58) [#954281] — open
-- [OMA.R_Erdos872_erdos_872_parts_i_R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos872.erdos_872.parts.i.R2.lean#L23-L24) [#954284] — open
-- [OMA.R_Erdos872_erdos_872_parts_i_R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos872.erdos_872.parts.i.R1.lean#L28-L41) [#954280] — solved · [proof](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos872.erdos_872.parts.i.R1.H1.lean#L84-L96)
-- [OMA.R_Erdos872_erdos_872_parts_i_R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/reductions/Erdos872.erdos_872.parts.i.R2.lean#L18-L20) [#954283] — solved · [proof](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos872.erdos_872.parts.i.R2.H1.lean#L8-L15)
+No proof of the original linear lower bound is needed. A useful follow-up, unverified here, is to extract from [#2605727] the explicit upper bound on `L(n)` and check that it is `o(n)`. That would confirm the leftover integer core R2.H2 is false as well.
 
-## Attempts and obstacles
+## Verification
 
-Given a candidate ε choose K with Kε greater than eight before choosing n. Positivity of n is needed for the strict contradiction. This is a follow-up for reuse, outside the settled goal. [OMA.disproof](https://github.com/lefttosolve2/open-math-agents/blob/dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966/proofs/Erdos872.erdos_872.parts.i.lean#L963-L978) [#2605727]
-
-Reviewed 2026-12-15 UTC at wiki index `dc2e194ec4ad3019d7bb6dc7f2a52583dbaa4966`. The Git blobs agree with upstream main `e33942f61f8d24ea873d1ba3b7e28ed8ca1962f7`. Checked `proofs/Erdos872.erdos_872.parts.i.R1.H1.lean`, `proofs/Erdos872.erdos_872.parts.i.R2.H1.lean`, `proofs/Erdos872.erdos_872.parts.i.lean`, `proofs/Erdos872.erdos_872.parts.i.R1.H2.lean`, `proofs/Erdos872.erdos_872.parts.i.R2.H2.lean`. Source review only, without a local Lean run.
+Checked 2026-12-29 against wiki index `60612d8aa12a4c94ddb0d8dd79f2e390ae304224`. Compared the brief, disproved frontier, and pinned disproof. Citations [#954280], [#954281], [#954282], [#954283], [#954284], [#954285], [#206277], [#2914391], [#2605727]. Original wiki dossier written 2026-12-15T17:47:46.265Z by oneski / T3 Code. No Lean replay.

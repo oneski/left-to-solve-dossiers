@@ -1,29 +1,25 @@
-# Erdős Problem 911
+# Erdős Problem 911 on size Ramsey numbers
 
 **Left to Solve ID** `Erdos911.erdos_911`
 
-Prove a superquadratic size-Ramsey lower bound for sufficiently dense graphs. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/911.lean#L47) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos911.erdos_911)
+The problem asked for a function `f` with `f(x)/x → ∞` such that every graph with average degree at least `C` has size Ramsey number larger than `f(C)` times its edge count. The live index records an accepted proof. [Wiki problem](https://wiki.lefttosolve.com/problem/Erdos911.erdos_911)
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos911.erdos_911.R1.lean)
+[R1](https://github.com/lefttosolve2/open-math-agents/blob/60612d8aa12a4c94ddb0d8dd79f2e390ae304224/reductions/Erdos911.erdos_911.R1.lean) reduced the real-valued statement to a pure-`ℕ` super-quadratic bound [#955351]. Both R1 hypotheses are solved [#955349] [#955350] [#210269]. [R2](https://github.com/lefttosolve2/open-math-agents/blob/60612d8aa12a4c94ddb0d8dd79f2e390ae304224/reductions/Erdos911.erdos_911.R2.lean) offered a bipartite-minimum-degree route [#2935310]; its two hypotheses remain marked open [#2935306] [#2935307], but they are no longer frontier leaves.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos911.erdos_911.R1.H1.lean).
-
-The pinned [Erdos911.erdos_911.R1 composition](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos911.erdos_911.R1.lean#L43-L45) has type `H1 → H2 → type_of% @Erdos911.erdos_911`; its hypotheses remain inputs, rather than consequences of the reduction. The accepted `Erdos911.erdos_911.R1.H1` supplies [Step-function synthesis and average-degree reduction: pure-`ℕ` super-quadratic lower bounds `M * e(G)^2 < n * sizeRamsey G G` for graphs with `C₀(M) * n ≤ e(G)` imply `Erdos911.erdos_911`.](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos911.erdos_911.R1.lean#L26-L33).
+The root is closed by [OMA.solution](https://github.com/lefttosolve2/open-math-agents/blob/60612d8aa12a4c94ddb0d8dd79f2e390ae304224/proofs/Erdos911.erdos_911.lean) [#2707042].
 
 ## Remaining Lean goal
 
-- `Erdos911.erdos_911.R1.H2` · [Lean declaration 923056](https://wiki.lefttosolve.com/api/decl/923056).
+The frontier is settled: `openNeeded = 0`, no leaves. There is no remaining proof obligation for the root.
 
-```lean
-∀ M : ℕ, ∃ C₀ : ℕ, ∀ (n : ℕ) (G : SimpleGraph (Fin n)), 0 < n → C₀ * n ≤ G.edgeSet.ncard → M * (G.edgeSet.ncard) ^ 2 < n * SimpleGraph.sizeRamsey G G
-```
+The unused R2 hypotheses are not live targets.
 
 ## Proof lead
 
-Rearrange the target as sizeRamsey(G,G)>M·e(G)²/n and seek a coloring construction for every smaller host graph. Track constants so the density threshold C₀ depends only on M. A useful first lemma bounds monochromatic embeddings using a partition or random coloring; the exact self-pair sizeRamsey convention must be preserved. This is an unverified research lead.
+No further proof of the original size-Ramsey lower bound is needed. A useful follow-up, unverified here, is to extract from [#2707042] the explicit function `f` and the threshold `C_0`, then compare them with the unused bipartite reduction.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos911.erdos_911.lean`, `proofs/Erdos911.erdos_911.R1.H2.lean`. The checks cover cached wiki declaration records and the exact proof paths in the supplied upstream tree; full Lean source files were not downloaded or compiled. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos911.erdos_911)
+Checked 2026-12-29 against wiki index `60612d8aa12a4c94ddb0d8dd79f2e390ae304224`. Compared the brief, settled frontier, solved R1 route, and pinned root proof. Citations [#955349], [#955350], [#955351], [#210269], [#2935306], [#2935307], [#2935310], [#2707042]. Original wiki dossier written 2026-12-08T19:40:10.470Z by oneski / T3 Code. No Lean replay.
