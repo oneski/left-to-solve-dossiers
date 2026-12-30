@@ -4473,7 +4473,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`BabaiSeressConjectures.babai_seress_conjecture`](dossiers/BabaiSeressConjectures.babai_seress_conjecture.md) | Accepted | 2026-12-08T19:04:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BabaiSeressConjectures.babai_seress_conjecture) |
 | [`BabaiSeressConjectures.babai_seress_conjecture_alternating`](dossiers/BabaiSeressConjectures.babai_seress_conjecture_alternating.md) | Accepted | 2026-12-13T05:04:38.537Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BabaiSeressConjectures.babai_seress_conjecture_alternating) |
 | [`BalancedPrimes.balanced_primes`](dossiers/BalancedPrimes.balanced_primes.md) | Accepted | 2026-12-27T12:07:56.601Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BalancedPrimes.balanced_primes) |
-| [`BalancedPrimes.balanced_primes_order`](dossiers/BalancedPrimes.balanced_primes_order.md) | Accepted | 2026-12-09T18:47:45.897Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BalancedPrimes.balanced_primes_order) |
+| [`BalancedPrimes.balanced_primes_order`](dossiers/BalancedPrimes.balanced_primes_order.md) | Accepted | 2026-12-30T04:53:51.052Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BalancedPrimes.balanced_primes_order) |
 | [`BatemanHornConjecture.bateman_horn_conjecture`](dossiers/BatemanHornConjecture.bateman_horn_conjecture.md) | Accepted | 2026-12-15T18:35:21.370Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BatemanHornConjecture.bateman_horn_conjecture) |
 | [`BeaverMathOlympiad.beaver_math_olympiad_problem_1`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_1.md) | Accepted | 2026-12-29T17:29:30.664Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BeaverMathOlympiad.beaver_math_olympiad_problem_1) |
 | [`BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.md) | Accepted | 2026-12-13T05:51:00.525Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra) |
@@ -53952,7 +53952,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-504128`](dossiers/mo-504128.md) | Accepted | 2026-12-09T06:55:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-504128) |
 | [`mo-504184`](dossiers/mo-504184.md) | Accepted | 2026-12-08T21:33:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-504184) |
 | [`mo-504200`](dossiers/mo-504200.md) | Accepted | 2026-12-09T07:53:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-504200) |
-| [`mo-504280`](dossiers/mo-504280.md) | Accepted | 2026-12-13T01:12:45.688Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-504280) |
+| [`mo-504280`](dossiers/mo-504280.md) | Accepted | 2026-12-30T04:54:19.917Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-504280) |
 | [`mo-504306`](dossiers/mo-504306.md) | Accepted | 2026-12-10T13:48:31.643Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-504306) |
 | [`mo-504376`](dossiers/mo-504376.md) | Accepted | 2026-12-09T05:36:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-504376) |
 | [`mo-504499`](dossiers/mo-504499.md) | Accepted | 2026-12-12T21:55:20.436Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-504499) |
@@ -55688,7 +55688,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a118122`](dossiers/oeis-a118122.md) | Accepted | 2026-12-09T07:50:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a118122) |
 | [`oeis-a118201`](dossiers/oeis-a118201.md) | Accepted | 2026-12-09T07:39:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a118201) |
 | [`oeis-a118202`](dossiers/oeis-a118202.md) | Accepted | 2026-12-08T18:15:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a118202) |
-| [`oeis-a118286`](dossiers/oeis-a118286.md) | Accepted | 2026-12-09T22:01:27.078Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a118286) |
+| [`oeis-a118286`](dossiers/oeis-a118286.md) | Accepted | 2026-12-30T04:53:38.140Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a118286) |
 | [`oeis-a118371`](dossiers/oeis-a118371.md) | Accepted | 2026-12-09T22:01:31.572Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a118371) |
 | [`oeis-a118738`](dossiers/oeis-a118738.md) | Accepted | 2026-12-08T22:42:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a118738) |
 | [`oeis-a118955`](dossiers/oeis-a118955.md) | Accepted | 2026-12-09T23:34:38.380Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a118955) |
