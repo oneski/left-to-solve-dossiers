@@ -5094,7 +5094,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`erdos-1163`](dossiers/erdos-1163.md) | Accepted | 2026-12-30T03:38:09.758Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1163) |
 | [`erdos-117`](dossiers/erdos-117.md) | Accepted | 2026-12-19T21:51:23.282Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-117) |
 | [`erdos-1188`](dossiers/erdos-1188.md) | Accepted | 2026-12-16T03:41:46.113Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1188) |
-| [`erdos-1208`](dossiers/erdos-1208.md) | Accepted | 2026-12-19T21:22:08.841Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1208) |
+| [`erdos-1208`](dossiers/erdos-1208.md) | Accepted | 2026-12-30T04:47:59.722Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-1208) |
 | [`erdos-129`](dossiers/erdos-129.md) | Accepted | 2026-12-17T22:28:44.508Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-129) |
 | [`erdos-130`](dossiers/erdos-130.md) | Accepted | 2026-12-16T08:14:51.998Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-130) |
 | [`erdos-132`](dossiers/erdos-132.md) | Accepted | 2026-12-16T18:38:15.199Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-132) |
