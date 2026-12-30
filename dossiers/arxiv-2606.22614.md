@@ -1,40 +1,27 @@
-## Summary
+# arxiv-2606.22614
 
-**arxiv-2606.22614** · Left to Solve ID `arxiv-2606.22614` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2606.22614) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/statements/arxiv-2606.22614.lean#L31-L39) [#1073141]
+**Left to Solve ID** `arxiv-2606.22614`
 
-For d at least four the high-region counting polynomial has a short-side correction of degree at most d−s−1. [#1073141]
+arXiv:2606.22614 counts height functions on the Miura-ori flip graph. The formal root asks for each d ≥ 4 for a bivariate polynomial p such that the degree counts on m × n grids agree with p up to a correction polynomial of controlled degree. The index now holds accepted root proofs.
 
-## Reduction tree
+[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/statements/arxiv-2606.22614.lean#L31-L39) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2606.22614)
 
-Additional reduction [`arxiv-2606.22614.R1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/arxiv-2606.22614.R1.lean#L4286-L4290) [#2293883] derives `arxiv-2606.22614` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/arxiv-2606.22614.R1.lean#L32-L45) [#2293880], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/arxiv-2606.22614.R1.lean#L47-L72) [#2293881], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/arxiv-2606.22614.R1.lean#L74-L99) [#2293882]. [#1073141]
-Additional reduction [`arxiv-2606.22614.R2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/arxiv-2606.22614.R2.lean#L336-L349) [#991192] derives `arxiv-2606.22614` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/arxiv-2606.22614.R2.lean#L111-L118) [#991177], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/arxiv-2606.22614.R2.lean#L122-L124) [#991178], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/arxiv-2606.22614.R2.lean#L129-L131) [#991179]. [#1073141]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/arxiv-2606.22614.lean#L7357-L7358) [#306437] establishes [`arxiv-2606.22614`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/statements/arxiv-2606.22614.lean#L31-L39) [#1073141].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/arxiv-2606.22614.R2.H1.lean#L2458)  establishes [`arxiv-2606.22614.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/arxiv-2606.22614.R2.lean#L111-L118) [#991177]. Its target is `∀ d m n : ℕ, 4 ≤ d → 2 ≤ m → 2 ≤ n → degreeCount d m n = ∑ w₁ ∈ Finset.Icc 2 d, ∑ w₂ ∈ Finset.Icc 2 d, ∑ gR ∈ Finset.range w₁, ∑ gC ∈ Finset.range w₂, coreCount d w₁ w₂ gR gC * gapMult w₁ gR m * gapMult w₂ gC n`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/arxiv-2606.22614.R2.H2.lean#L1754)  establishes [`arxiv-2606.22614.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/arxiv-2606.22614.R2.lean#L122-L124) [#991178]. Its target is `∀ d w₁ w₂ gR gC : ℕ, 4 ≤ d → coreCount d w₁ w₂ gR gC ≠ 0 → w₁ ≤ d - 2 + gR ∧ w₂ ≤ d - 2 + gC`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/proofs/arxiv-2606.22614.R2.H3.lean#L7413)  establishes [`arxiv-2606.22614.R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/a931025a58f1bbc5088feedef2ac50a763f0ee38/reductions/arxiv-2606.22614.R2.lean#L129-L131) [#991179]. Its target is `∀ d s : ℕ, 4 ≤ d → 2 ≤ s → s ≤ d - 2 → ∀ k : ℕ, d - s ≤ k → (violationCorrPoly d s).coeff k = 0`.
+## Reduction and accepted work
 
-## Open hypotheses
+Route R2, [`R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/reductions/arxiv-2606.22614.R2.lean#L336-L349) [#991192], used three solved inputs: a decomposition of the degree count by core counts and gap multiplicities [`R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/reductions/arxiv-2606.22614.R2.lean#L111-L118) [#991177], a support bound for core counts [`R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/reductions/arxiv-2606.22614.R2.lean#L122-L124) [#991178], and a vanishing statement for high coefficients of the violation-correction polynomial [`R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/reductions/arxiv-2606.22614.R2.lean#L129-L131) [#991179]. Route R1, [`R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/reductions/arxiv-2606.22614.R1.lean#L4286-L4290) [#2293883], has inputs [`R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/reductions/arxiv-2606.22614.R1.lean#L32-L45) [#2293880] and [`R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/reductions/arxiv-2606.22614.R1.lean#L47-L72) [#2293881] open and [`R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/reductions/arxiv-2606.22614.R1.lean#L74-L99) [#2293882] solved.
 
-The frontier is settled. [#1073141]
+The root is proved by [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/proofs/arxiv-2606.22614.lean#L7357-L7358) [#306437] in `proofs/arxiv-2606.22614.lean`. The file covers the height-function bijection, compression bijections and Theorem A. Two further root-typed results live in leaf files: [`oma_root_solution`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/proofs/arxiv-2606.22614.R1.H3.lean#L7283-L7284) [#2852220] in `proofs/arxiv-2606.22614.R1.H3.lean` and [`arxiv2606_root_credit`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/proofs/arxiv-2606.22614.R2.H3.lean#L6780-L6781) [#2503773] in `proofs/arxiv-2606.22614.R2.H3.lean`.
 
-The root has an accepted proof. [#1073141]
+## Remaining Lean goal
 
-## Useful lemmas
+No open leaf affects the root: the frontier marks it closed. [`R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/reductions/arxiv-2606.22614.R1.lean#L32-L45) [#2293880] and [`R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/reductions/arxiv-2606.22614.R1.lean#L47-L72) [#2293881] on the unused R1 route remain open.
 
-Follow main_proved and the finite-difference treatment of the type counts. The proof distributes the iterated difference over a finite sum and takes a common cutoff. [#1073141]
+## Proof lead
 
-## Attempts and obstacles
+No proof work remains for the root. Optional work:
+(1) The R1 inputs restrict to d ≥ 5 and 1 ≤ r ≤ d − 4 and quantify over a polynomial g of degree ≤ r. They look like refinements of the paper's Theorem A, not consequences of the root. Check them against the paper before trying to close them from the accepted proof.
+(2) Three root-typed declarations exist. Before citing the result, decide which file is the canonical proof, and check that the two in leaf files are not duplicates of [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/e507e57d2408a6ff039a45199f257b25ca851055/proofs/arxiv-2606.22614.lean#L7357-L7358) [#306437] with a different credit line. This is an unverified proposal; nothing in it was checked in Lean.
 
-The correction is evaluated starting at width d−1. An eventual identity alone would leave initial widths unchecked. [#1073141]
+## Verification
 
-Checked 2026-12-13 UTC at wiki index `a931025a58f1bbc5088feedef2ac50a763f0ee38`. The statement, reductions and proof paths agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#1073141]
-
-Pending work by proof path
-
-- `proofs/arxiv-2606.22614.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2606.22614.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2606.22614.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2606.22614.R1.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2606.22614.R2.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2606.22614.R2.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/arxiv-2606.22614.R2.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
+2026-12-29. Checked the live dossier record (written 2026-12-13 by oneski / T3 Code, marked stale), the brief, the [frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-2606.22614) and the problem declaration list at wiki index `e507e57d2408a6ff039a45199f257b25ca851055`; all GitHub links are pinned to that revision. No Lean build, desk check or pending-submission check was run for this refresh.
