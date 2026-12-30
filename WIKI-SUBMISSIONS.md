@@ -5527,7 +5527,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos713.erdos_713.parts.i`](dossiers/Erdos713.erdos_713.parts.i.md) | Accepted | 2026-12-16T18:37:13.335Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos713.erdos_713.parts.i) |
 | [`Erdos713.erdos_713.parts.ii`](dossiers/Erdos713.erdos_713.parts.ii.md) | Accepted | 2026-12-15T21:22:58.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos713.erdos_713.parts.ii) |
 | [`Erdos714.erdos_714`](dossiers/Erdos714.erdos_714.md) | Accepted | 2026-12-08T19:34:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos714.erdos_714) |
-| [`Erdos719.erdos_719`](dossiers/Erdos719.erdos_719.md) | Accepted | 2026-12-08T19:34:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos719.erdos_719) |
+| [`Erdos719.erdos_719`](dossiers/Erdos719.erdos_719.md) | Accepted | 2026-12-30T04:04:57.396Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos719.erdos_719) |
 | [`Erdos722.erdos_722`](dossiers/Erdos722.erdos_722.md) | Accepted | 2026-12-11T07:43:21.049Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos722.erdos_722) |
 | [`Erdos723.erdos_723`](dossiers/Erdos723.erdos_723.md) | Accepted | 2026-12-27T10:56:48.494Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos723.erdos_723) |
 | [`Erdos724.erdos_724`](dossiers/Erdos724.erdos_724.md) | Accepted | 2026-12-08T19:35:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos724.erdos_724) |
