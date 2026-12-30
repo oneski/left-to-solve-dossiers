@@ -55155,7 +55155,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a082607`](dossiers/oeis-a082607.md) | Accepted | 2026-12-15T16:18:41.940Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a082607) |
 | [`oeis-a082613`](dossiers/oeis-a082613.md) | Accepted | 2026-12-18T03:19:02.811Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a082613) |
 | [`oeis-a082615`](dossiers/oeis-a082615.md) | Accepted | 2026-12-11T13:44:51.061Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a082615) |
-| [`oeis-a082769`](dossiers/oeis-a082769.md) | Accepted | 2026-12-08T22:14:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a082769) |
+| [`oeis-a082769`](dossiers/oeis-a082769.md) | Accepted | 2026-12-30T03:55:56.134Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a082769) |
 | [`oeis-a082770`](dossiers/oeis-a082770.md) | Accepted | 2026-12-10T04:25:50.984Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a082770) · SHA-256 `f15b63fcf47b0eb185525969a681512841afd6c7b9e9ec19f81de8dd58b0854a` |
 | [`oeis-a082871`](dossiers/oeis-a082871.md) | Accepted | 2026-12-08T22:14:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a082871) |
 | [`oeis-a082885`](dossiers/oeis-a082885.md) | Accepted | 2026-12-08T18:11:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a082885) |
