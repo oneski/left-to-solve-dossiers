@@ -54290,7 +54290,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mse-3099983`](dossiers/mse-3099983.md) | Accepted | 2026-12-13T13:01:19.343Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3099983) |
 | [`mse-3131506`](dossiers/mse-3131506.md) | Accepted | 2026-12-09T05:18:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3131506) |
 | [`mse-3145465`](dossiers/mse-3145465.md) | Accepted | 2026-12-09T05:22:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3145465) |
-| [`mse-3196785`](dossiers/mse-3196785.md) | Accepted | 2026-12-09T07:42:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3196785) |
+| [`mse-3196785`](dossiers/mse-3196785.md) | Accepted | 2026-12-30T00:24:52.151Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3196785) |
 | [`mse-3198101`](dossiers/mse-3198101.md) | Accepted | 2026-12-08T21:37:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3198101) |
 | [`mse-3200433`](dossiers/mse-3200433.md) | Accepted | 2026-12-20T03:54:48.271Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3200433) · SHA-256 `18db6af635b5172c345ad79d5da383ef9dcd8e08e666fa21f3b7badbfd218ef6` |
 | [`mse-3202090`](dossiers/mse-3202090.md) | Accepted | 2026-12-27T11:23:04.843Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-3202090) |
