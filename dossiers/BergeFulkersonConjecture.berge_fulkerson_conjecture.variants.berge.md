@@ -1,40 +1,41 @@
-## Summary
+# Berge's conjecture: five perfect matchings cover a bridgeless cubic graph
 
-**Berge's conjecture: five perfect matchings covering every edge.** · Left to Solve ID `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.lean#L32-L36) [#836127]
+**Left to Solve ID** `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean#L79-L83)
 
-The remaining cubic graph case seeks four matchings leaving edges that can all be covered by a fifth perfect matching. [#836127]
+Can the edges of every bridgeless cubic graph be covered by five perfect matchings? [#836127]
 
-## Reduction tree
+## Reduction and accepted work
 
-Frontier route [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.lean#L32-L36) [#836127] derives `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge` from H1, H2. [#836127]
-Frontier route [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.lean#L32-L47) [#2388272] derives `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2` from H1, H2. [#836126]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H1.lean#L61) establishes [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.lean#L19-L23) [#836125]. Its target is `∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], IsCubic G → G.lineGraph.Colorable 3 → ∃ M : Fin 5 → G.Subgraph, (∀ i, (M i).IsPerfectMatching) ∧ ∀ e ∈ G.edgeSet, ∃ i, e ∈ (M i).edgeSet`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H2.lean#L41) establishes [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.lean#L27-L30) [#2388271]. Its target is `∀ {V : Type} [Finite V] (G : SimpleGraph V) (F : G.Subgraph), F.IsMatching → (∀ u, ¬ (G.induce F.vertsᶜ).IsTutteViolator u) → ∃ N : G.Subgraph, N.IsPerfectMatching ∧ F ≤ N`.
+R1 [#836127] uses the accepted 3-edge-colourable case [#836125] [#9647]. Its complementary case [#836126] remains open.
 
-## Open hypotheses
+The next reduction [#2388272] separates the extension step [#2388271] [#2378425] from construction of four perfect matchings with an extendible uncovered set. That construction [#2388270] remains open.
 
-The following route has 1 open leaf. [#836127]
+The inner reduction [#4087190] uses the accepted case of at most eight vertices [#4087188] [#4109243]. The remaining order range starts at ten.
 
-[`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.lean#L18-L24) [#2388270]
+- Accepted proof of `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H1`: [`proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H1.lean#L61-L77) [#9647] [#836125], 78 lines
+- Accepted proof of `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H1.R1.H1`: [`proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H1.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H1.R1.H1.lean#L1795-L1806) [#4109243] [#4087188], 1807 lines
+- Accepted proof of `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H2`: [`proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H2.lean#L41-L43) [#2378425] [#2388271], 44 lines
+
+## Remaining Lean goal
+
+- Open leaf `BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H1.R1.H2`: [`OMA.R_BergeFulkersonConjecture_berge_fulkerson_conjecture_variants_berge_R1_H2_R1_H1_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/f0497009ad166e5ded737eb116be52646655415a/reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H1.R1.lean#L58-L65) [#4087189]
+
+The indexed statement is:
 
 ```lean
-∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], IsCubic G → G.IsBridgeless → ¬ G.lineGraph.Colorable 3 → ∃ (M : Fin 4 → G.Subgraph) (F : G.Subgraph), (∀ i, (M i).IsPerfectMatching) ∧ F.IsMatching ∧ (∀ e, e ∈ F.edgeSet ↔ e ∈ G.edgeSet ∧ ∀ i, e ∉ (M i).edgeSet) ∧ ∀ u, ¬ (G.induce F.vertsᶜ).IsTutteViolator u
+∀ {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj], 10 ≤ Fintype.card V → Even (Fintype.card V) → IsCubic G → G.IsBridgeless → ¬ G.lineGraph.Colorable 3 → ∃ (M : Fin 4 → G.Subgraph) (F : G.Subgraph), (∀ i, (M i).IsPerfectMatching) ∧ F.IsMatching ∧ (∀ e, e ∈ F.edgeSet ↔ e ∈ G.edgeSet ∧ ∀ i, e ∉ (M i).edgeSet) ∧ ∀ u, ¬ (G.induce F.vertsᶜ).IsTutteViolator u
 ```
 
-## Useful lemmas
+The leaf asks for such four matchings and F for every bridgeless, non-3-edge-colourable cubic graph with at least 10 vertices. [#4087189]
 
-Proposed approach, unverified in Lean — Check that the uncovered edges form a matching F, delete their endpoints, and apply the stated Tutte condition to the induced complement. Join the resulting matching with F. [#2388270]
+## Proof lead
 
-## Attempts and obstacles
+Unverified. Choose four perfect matchings and count distinct incident edges used at each vertex. At least two distinct edges at every vertex is equivalent to the uncovered edges forming a matching, since G is cubic. Take F to have precisely the endpoints of those uncovered edges. A fifth matching extending F restricts to a perfect matching on the induced complement. Thus a direct construction of that matching would certify the required Tutte condition. [#4087189]
 
-A perfect matching somewhere in the original graph need not contain F. The obstruction must be excluded after those endpoints are removed. [#2388270]
+## Verification
 
-Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#836127]
+Checked 2026-12-29 at wiki index [`f0497009ad16`](https://github.com/lefttosolve2/open-math-agents/commit/f0497009ad166e5ded737eb116be52646655415a): dossier, brief, frontier and declaration list. Fetched `reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.lean` (blob `4e1f17b979b1`), `reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.lean` (blob `f6acdafa4020`), `reductions/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H1.R1.lean` (blob `b712f1b9f4e2`), `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H1.lean` (blob `9f27e0c2c959`), `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H1.R1.H1.lean` (blob `bf71ccf0def1`), `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H2.lean` (blob `c977c6b2f6a2`) at that commit and reviewed headers, declaration names and closing theorems. Long proofs were not read in full. On upstream `main` at `d3287f42a149`, `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H1.R1.H2.lean`, `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.lean` were absent. No local Lean build and no `oma.sh check` was run, and pending submissions were not checked.
 
-Pending work by proof path
+Revises the dossier by oneski / T3 Code written 2026-12-13 at index `4ddae9a7d9f5`. [#836127]
 
-- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+2026-12-30 — Rechecked 12 cited declarations and the required frontier after the index update. The 6 linked open-math-agents files match the earlier sources byte for byte.
