@@ -54388,7 +54388,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-435196`](dossiers/mo-435196.md) | Accepted | 2026-12-29T17:34:36.874Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-435196) |
 | [`mo-435208`](dossiers/mo-435208.md) | Accepted | 2026-12-08T21:26:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-435208) |
 | [`mo-435725`](dossiers/mo-435725.md) | Accepted | 2026-12-09T07:18:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-435725) |
-| [`mo-435881`](dossiers/mo-435881.md) | Accepted | 2026-12-10T10:01:14.662Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-435881) |
+| [`mo-435881`](dossiers/mo-435881.md) | Accepted | 2026-12-31T23:53:48.657Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-435881) |
 | [`mo-435985`](dossiers/mo-435985.md) | Accepted | 2026-12-09T07:19:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-435985) |
 | [`mo-436170`](dossiers/mo-436170.md) | Accepted | 2026-12-09T07:26:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-436170) |
 | [`mo-436248`](dossiers/mo-436248.md) | Accepted | 2026-12-09T07:35:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-436248) |
@@ -57151,7 +57151,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a190898`](dossiers/oeis-a190898.md) | Accepted | 2026-12-27T03:34:54.118Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a190898) |
 | [`oeis-a191100`](dossiers/oeis-a191100.md) | Accepted | 2026-12-09T07:59:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191100) |
 | [`oeis-a191355`](dossiers/oeis-a191355.md) | Accepted | 2026-12-13T07:23:38.845Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191355) |
-| [`oeis-a191457`](dossiers/oeis-a191457.md) | Accepted | 2026-12-10T09:56:50.474Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191457) |
+| [`oeis-a191457`](dossiers/oeis-a191457.md) | Accepted | 2026-12-31T23:53:35.399Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191457) |
 | [`oeis-a191458`](dossiers/oeis-a191458.md) | Accepted | 2026-12-09T22:06:08.318Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191458) |
 | [`oeis-a191677`](dossiers/oeis-a191677.md) | Accepted | 2026-12-28T19:46:55.571Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191677) |
 | [`oeis-a191858`](dossiers/oeis-a191858.md) | Accepted | 2026-12-13T07:43:23.835Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191858) |
@@ -60702,7 +60702,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a392184`](dossiers/oeis-a392184.md) | Accepted | 2026-12-10T09:39:39.370Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392184) |
 | [`oeis-a392241`](dossiers/oeis-a392241.md) | Accepted | 2026-12-30T04:58:03.158Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392241) |
 | [`oeis-a392244`](dossiers/oeis-a392244.md) | Accepted | 2026-12-31T19:41:40.000Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392244) |
-| [`oeis-a392283`](dossiers/oeis-a392283.md) | Accepted | 2026-12-10T13:26:19.719Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392283) |
+| [`oeis-a392283`](dossiers/oeis-a392283.md) | Accepted | 2026-12-31T23:54:42.907Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392283) |
 | [`oeis-a392319`](dossiers/oeis-a392319.md) | Accepted | 2026-12-10T04:29:31.924Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392319) · SHA-256 `1ad8c2bba01cb3e3199d71305c7239d87b5dca738669c075d2f10d7a34ec7cdb` |
 | [`oeis-a392329`](dossiers/oeis-a392329.md) | Accepted | 2026-12-27T11:04:35.640Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392329) |
 | [`oeis-a392363`](dossiers/oeis-a392363.md) | Accepted | 2026-12-15T22:59:34.986Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392363) |
@@ -61121,7 +61121,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr`](dossiers/wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr.md) | Accepted | 2026-12-31T21:26:37.867Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr) |
 | [`wp-chern-s-conjecture-affine-geometry`](dossiers/wp-chern-s-conjecture-affine-geometry.md) | Accepted | 2026-12-15T17:41:37.686Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-chern-s-conjecture-affine-geometry) |
 | [`wp-chvatal-s-toughness-conjecture`](dossiers/wp-chvatal-s-toughness-conjecture.md) | Accepted | 2026-12-16T16:40:46.933Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-chvatal-s-toughness-conjecture) |
-| [`wp-conference-graph`](dossiers/wp-conference-graph.md) | Accepted | 2026-12-10T09:31:02.487Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-conference-graph) |
+| [`wp-conference-graph`](dossiers/wp-conference-graph.md) | Accepted | 2026-12-31T23:53:21.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-conference-graph) |
 | [`wp-connellys-blooming-conjecture`](dossiers/wp-connellys-blooming-conjecture.md) | Accepted | 2026-12-13T06:52:13.098Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-connellys-blooming-conjecture) |
 | [`wp-consistency`](dossiers/wp-consistency.md) | Accepted | 2026-12-31T22:46:41.258Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-consistency) |
 | [`wp-convergence-of-the-flint-hills-series`](dossiers/wp-convergence-of-the-flint-hills-series.md) | Accepted | 2026-12-13T14:19:24.016Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-convergence-of-the-flint-hills-series) |
@@ -61215,7 +61215,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-n-conjecture`](dossiers/wp-n-conjecture.md) | Accepted | 2026-12-10T09:40:30.421Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-n-conjecture) |
 | [`wp-nagata-biran-conjecture`](dossiers/wp-nagata-biran-conjecture.md) | Accepted | 2026-12-09T04:38:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-nagata-biran-conjecture) |
 | [`wp-nakai-conjecture`](dossiers/wp-nakai-conjecture.md) | Accepted | 2026-12-15T21:00:46.614Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-nakai-conjecture) |
-| [`wp-nearby-lagrangian-conjecture`](dossiers/wp-nearby-lagrangian-conjecture.md) | Accepted | 2026-12-10T10:09:18.768Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-nearby-lagrangian-conjecture) |
+| [`wp-nearby-lagrangian-conjecture`](dossiers/wp-nearby-lagrangian-conjecture.md) | Accepted | 2026-12-31T23:54:15.848Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-nearby-lagrangian-conjecture) |
 | [`wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers`](dossiers/wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers.md) | Accepted | 2026-12-27T04:41:03.507Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers) |
 | [`wp-new-mersenne-conjecture`](dossiers/wp-new-mersenne-conjecture.md) | Accepted | 2026-12-31T22:10:01.521Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-new-mersenne-conjecture) |
 | [`wp-newman-s-conjecture`](dossiers/wp-newman-s-conjecture.md) | Accepted | 2026-12-27T00:11:04.869Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-newman-s-conjecture) |

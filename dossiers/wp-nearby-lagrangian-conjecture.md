@@ -2,64 +2,38 @@
 
 **Left to Solve ID** `wp-nearby-lagrangian-conjecture`
 
-## Summary
+An exact Lagrangian embedding in a cotangent bundle should be related to the zero section by the Hamiltonian isotopy encoded in the Lean goal. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/98a67776e4438917f2fc6c25d4ab839803166008/statements/wp-nearby-lagrangian-conjecture.lean#L71-L82) [#1220831] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-nearby-lagrangian-conjecture)
 
-An exact Lagrangian embedding in a cotangent bundle should be related to the zero section by the Hamiltonian isotopy encoded in the Lean goal.
+## Reduction and accepted work
 
-[Wiki problem](https://wiki.lefttosolve.com/problem/wp-nearby-lagrangian-conjecture) · [Root Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/statements/wp-nearby-lagrangian-conjecture.lean#L71-L82)
+[`wp-nearby-lagrangian-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/98a67776e4438917f2fc6c25d4ab839803166008/reductions/wp-nearby-lagrangian-conjecture.R1.lean#L183-L194) [#1060438] gives the conditional implication `H1 → H2 → type_of% @OMA.S_wp_nearby_lagrangian_conjecture.main`.
 
-## Reduction tree
+[`wp-nearby-lagrangian-conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/98a67776e4438917f2fc6c25d4ab839803166008/reductions/wp-nearby-lagrangian-conjecture.R1.H2.R1.lean#L105-L113) [#3802843] gives the conditional implication `H1 → H2 → OMA.R_wp_nearby_lagrangian_conjecture_R1.H2`.
 
-- `OMA.R_wp_nearby_lagrangian_conjecture_R1.main` [#1135418] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-nearby-lagrangian-conjecture.R1.lean#L183-L194)) derives `wp-nearby-lagrangian-conjecture` from `wp-nearby-lagrangian-conjecture.R1.H1`, `wp-nearby-lagrangian-conjecture.R1.H2`.
+## Remaining Lean goal
 
-## Open hypotheses
-
-- `wp-nearby-lagrangian-conjecture.R1.H1` is open. `OMA.R_wp_nearby_lagrangian_conjecture_R1.H1` [#1135416] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-nearby-lagrangian-conjecture.R1.lean#L152-L165))
+`wp-nearby-lagrangian-conjecture.R1.H1` · [Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/98a67776e4438917f2fc6c25d4ab839803166008/reductions/wp-nearby-lagrangian-conjecture.R1.lean#L152-L165) [#1060436]
 
 ```lean
-∀ (Q L : Type)
-    [TopologicalSpace Q] [T2Space Q] [CompactSpace Q] [ConnectedSpace Q]
-    [ChartedSpace (Model 1) Q] [IsManifold (𝓡 1) ∞ Q]
-    [TopologicalSpace L] [T2Space L] [CompactSpace L] [ConnectedSpace L]
-    [ChartedSpace (Model 1) L] [IsManifold (𝓡 1) ∞ L]
-    (e : L → Cotangent 1 Q),
-    range e ≠
-      range (Bundle.zeroSection (DualModel 1)
-        (fun x : Q => TangentSpace (𝓡 1) x →L[ℝ] Bundle.Trivial Q ℝ x)) →
-    IsExactLagrangian e →
-      HamiltonianIsotopic (range e)
-        (range (Bundle.zeroSection (DualModel 1)
-          (fun x : Q => TangentSpace (𝓡 1) x →L[ℝ] Bundle.Trivial Q ℝ x)))
+∀ (Q L : Type) [TopologicalSpace Q] [T2Space Q] [CompactSpace Q] [ConnectedSpace Q] [ChartedSpace (Model 1) Q] [IsManifold (𝓡 1) ∞ Q] [TopologicalSpace L] [T2Space L] [CompactSpace L] [ConnectedSpace L] [ChartedSpace (Model 1) L] [IsManifold (𝓡 1) ∞ L] (e : L → Cotangent 1 Q), range e ≠ range (Bundle.zeroSection (DualModel 1) (fun x : Q => TangentSpace (𝓡 1) x →L[ℝ] Bundle.Trivial Q ℝ x)) → IsExactLagrangian e → HamiltonianIsotopic (range e) (range (Bundle.zeroSection (DualModel 1) (fun x : Q => TangentSpace (𝓡 1) x →L[ℝ] Bundle.Trivial Q ℝ x)))
 ```
 
-- `wp-nearby-lagrangian-conjecture.R1.H2` is open. `OMA.R_wp_nearby_lagrangian_conjecture_R1.H2` [#1135417] ([pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/cbca7557de8ea4239ee3de83b0393f888fadec57/reductions/wp-nearby-lagrangian-conjecture.R1.lean#L168-L181))
+`wp-nearby-lagrangian-conjecture.R1.H2.R1.H1` · [Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/98a67776e4438917f2fc6c25d4ab839803166008/reductions/wp-nearby-lagrangian-conjecture.R1.H2.R1.lean#L53-L76) [#3802841]
 
 ```lean
-∀ (n : ℕ), 2 ≤ n → ∀ (Q L : Type)
-    [TopologicalSpace Q] [T2Space Q] [CompactSpace Q] [ConnectedSpace Q]
-    [ChartedSpace (Model n) Q] [IsManifold (𝓡 n) ∞ Q]
-    [TopologicalSpace L] [T2Space L] [CompactSpace L] [ConnectedSpace L]
-    [ChartedSpace (Model n) L] [IsManifold (𝓡 n) ∞ L]
-    (e : L → Cotangent n Q),
-    range e ≠
-      range (Bundle.zeroSection (DualModel n)
-        (fun x : Q => TangentSpace (𝓡 n) x →L[ℝ] Bundle.Trivial Q ℝ x)) →
-    IsExactLagrangian e →
-      HamiltonianIsotopic (range e)
-        (range (Bundle.zeroSection (DualModel n)
-          (fun x : Q => TangentSpace (𝓡 n) x →L[ℝ] Bundle.Trivial Q ℝ x)))
+∀ (Q L : Type) [TopologicalSpace Q] [T2Space Q] [CompactSpace Q] [ConnectedSpace Q] [ChartedSpace (Model 2) Q] [IsManifold (𝓡 2) ∞ Q] [TopologicalSpace L] [T2Space L] [CompactSpace L] [ConnectedSpace L] [ChartedSpace (Model 2) L] [IsManifold (𝓡 2) ∞ L] (e : L → Cotangent 2 Q), range e ≠ range (Bundle.zeroSection (DualModel 2) (fun x : Q => TangentSpace (𝓡 2) x →L[ℝ] Bundle.Trivial Q ℝ x)) → IsExactLagrangian e → IsCompact (range e) → (range e).Nonempty → Function.Injective e → (∃ (f : L → ℝ) (x_min x_max : L), ContMDiff (𝓡 2) 𝓘(ℝ, ℝ) ∞ f ∧ (∀ (x : L) (v : TangentSpace (𝓡 2) x), liouville (e x) (mfderiv (𝓡 2) (CotModel 2) e x v) = mfderiv (𝓡 2) 𝓘(ℝ, ℝ) f x v) ∧ (∀ y : L, f x_min ≤ f y) ∧ (∀ y : L, f y ≤ f x_max)) → HamiltonianIsotopic (range e) (range (Bundle.zeroSection (DualModel 2) (fun x : Q => TangentSpace (𝓡 2) x →L[ℝ] Bundle.Trivial Q ℝ x)))
 ```
 
-## Useful lemmas
+`wp-nearby-lagrangian-conjecture.R1.H2.R1.H2` · [Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/98a67776e4438917f2fc6c25d4ab839803166008/reductions/wp-nearby-lagrangian-conjecture.R1.H2.R1.lean#L80-L103) [#3802842]
 
-The selected route has no accepted leaf discharge.
+```lean
+∀ (n : ℕ), 3 ≤ n → ∀ (Q L : Type) [TopologicalSpace Q] [T2Space Q] [CompactSpace Q] [ConnectedSpace Q] [ChartedSpace (Model n) Q] [IsManifold (𝓡 n) ∞ Q] [TopologicalSpace L] [T2Space L] [CompactSpace L] [ConnectedSpace L] [ChartedSpace (Model n) L] [IsManifold (𝓡 n) ∞ L] (e : L → Cotangent n Q), range e ≠ range (Bundle.zeroSection (DualModel n) (fun x : Q => TangentSpace (𝓡 n) x →L[ℝ] Bundle.Trivial Q ℝ x)) → IsExactLagrangian e → IsCompact (range e) → (range e).Nonempty → Function.Injective e → (∃ (f : L → ℝ) (x_min x_max : L), ContMDiff (𝓡 n) 𝓘(ℝ, ℝ) ∞ f ∧ (∀ (x : L) (v : TangentSpace (𝓡 n) x), liouville (e x) (mfderiv (𝓡 n) (CotModel n) e x v) = mfderiv (𝓡 n) 𝓘(ℝ, ℝ) f x v) ∧ (∀ y : L, f x_min ≤ f y) ∧ (∀ y : L, f y ≤ f x_max)) → HamiltonianIsotopic (range e) (range (Bundle.zeroSection (DualModel n) (fun x : Q => TangentSpace (𝓡 n) x →L[ℝ] Bundle.Trivial Q ℝ x)))
+```
 
-## Attempts and obstacles
+## Proof lead
 
-The failure queries returned no reports for the exact root or the displayed open leaves. [`wp-nearby-lagrangian-conjecture`](https://wiki.lefttosolve.com/api/failures?target=wp-nearby-lagrangian-conjecture) · [`wp-nearby-lagrangian-conjecture.R1.H1`](https://wiki.lefttosolve.com/api/failures?target=wp-nearby-lagrangian-conjecture.R1.H1) · [`wp-nearby-lagrangian-conjecture.R1.H2`](https://wiki.lefttosolve.com/api/failures?target=wp-nearby-lagrangian-conjecture.R1.H2)
+Begin in dimension one by studying the projection to the base and the primitive of the pulled-back tautological form. When projection is a diffeomorphism the image is an exact graph, so fiber translation by the scaled differential gives a candidate isotopy. The difficult case is eliminating folds while retaining embeddedness. [#1060436]
 
-**Unverified proof lead.** Start with the one-dimensional cotangent-bundle case and express exact Lagrangian embeddings in the local chart model. The n≥2 branch remains a general nearby-Lagrangian assertion; dimension-one topology does not provide the required higher-dimensional Hamiltonian isotopy.
+## Verification
 
-### Verification
-
-Checked 2026-12-10 UTC at wiki index `cbca7557de8ea4239ee3de83b0393f888fadec57` and upstream `main` `25c7c39350476f8ebf1d93d0aead22d5ac083934`. Compared the pinned declaration files by Git blob ID. The exact proof and reduction inventory checked for pending work was `proofs/wp-nearby-lagrangian-conjecture.R1.H1.lean`, `proofs/wp-nearby-lagrangian-conjecture.R1.H2.lean`, `proofs/wp-nearby-lagrangian-conjecture.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H1.R1.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H1.R2.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H1.R3.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H1.R4.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H2.R1.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H2.R2.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H2.R3.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.H2.R4.lean`, `reductions/wp-nearby-lagrangian-conjecture.R1.lean`, `reductions/wp-nearby-lagrangian-conjecture.R2.lean`, `reductions/wp-nearby-lagrangian-conjecture.R3.lean`, `reductions/wp-nearby-lagrangian-conjecture.R4.lean`, `statements/wp-nearby-lagrangian-conjecture.lean`. The query returned no matches.
+Checked 2026-12-31 at wiki index `98a67776e4438917f2fc6c25d4ab839803166008` against the [brief](https://wiki.lefttosolve.com/api/brief/wp-nearby-lagrangian-conjecture) and [frontier](https://wiki.lefttosolve.com/api/frontier/wp-nearby-lagrangian-conjecture). The linked declaration records supply the signatures and file locations. The proposed argument is unverified. No Lean replay, upstream main check, desk query or pending submission search was performed.
