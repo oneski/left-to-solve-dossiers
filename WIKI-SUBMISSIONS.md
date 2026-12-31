@@ -52241,7 +52241,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2412.16340`](dossiers/arxiv-2412.16340.md) | Accepted | 2026-12-11T16:42:44.334Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2412.16340) |
 | [`arxiv-2412.20094`](dossiers/arxiv-2412.20094.md) | Accepted | 2026-12-09T07:13:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2412.20094) |
 | [`arxiv-2501.02639`](dossiers/arxiv-2501.02639.md) | Accepted | 2026-12-13T01:18:24.454Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2501.02639) |
-| [`arxiv-2501.03754`](dossiers/arxiv-2501.03754.md) | Accepted | 2026-12-09T05:20:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2501.03754) |
+| [`arxiv-2501.03754`](dossiers/arxiv-2501.03754.md) | Accepted | 2026-12-31T19:01:05.788Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2501.03754) |
 | [`arxiv-2501.07319`](dossiers/arxiv-2501.07319.md) | Accepted | 2026-12-13T14:36:21.113Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2501.07319) |
 | [`arxiv-2501.09455`](dossiers/arxiv-2501.09455.md) | Accepted | 2026-12-13T01:01:05.545Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2501.09455) |
 | [`arxiv-2501.12623`](dossiers/arxiv-2501.12623.md) | Accepted | 2026-12-13T01:06:55.106Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2501.12623) |
@@ -53763,7 +53763,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-338528`](dossiers/mo-338528.md) | Accepted | 2026-12-27T02:05:55.109Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-338528) |
 | [`mo-338593`](dossiers/mo-338593.md) | Accepted | 2026-12-30T03:41:24.804Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-338593) |
 | [`mo-338621`](dossiers/mo-338621.md) | Accepted | 2026-12-12T20:54:55.741Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-338621) |
-| [`mo-338748`](dossiers/mo-338748.md) | Accepted | 2026-12-09T05:17:01Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-338748) |
+| [`mo-338748`](dossiers/mo-338748.md) | Accepted | 2026-12-31T19:00:36.685Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-338748) |
 | [`mo-338884`](dossiers/mo-338884.md) | Accepted | 2026-12-13T16:55:16.352Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-338884) |
 | [`mo-338963`](dossiers/mo-338963.md) | Accepted | 2026-12-27T12:16:30.775Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-338963) |
 | [`mo-339347`](dossiers/mo-339347.md) | Accepted | 2026-12-09T07:20:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-339347) |
@@ -57419,7 +57419,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a216539`](dossiers/oeis-a216539.md) | Accepted | 2026-12-27T10:34:13.424Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a216539) |
 | [`oeis-a216590`](dossiers/oeis-a216590.md) | Accepted | 2026-12-08T23:25:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a216590) |
 | [`oeis-a216714`](dossiers/oeis-a216714.md) | Accepted | 2026-12-09T22:10:43.595Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a216714) |
-| [`oeis-a216835`](dossiers/oeis-a216835.md) | Accepted | 2026-12-09T05:26:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a216835) |
+| [`oeis-a216835`](dossiers/oeis-a216835.md) | Accepted | 2026-12-31T19:01:32.059Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a216835) |
 | [`oeis-a216880`](dossiers/oeis-a216880.md) | Accepted | 2026-12-09T12:21:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a216880) |
 | [`oeis-a216944`](dossiers/oeis-a216944.md) | Accepted | 2026-12-28T19:29:33.463Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a216944) |
 | [`oeis-a217016`](dossiers/oeis-a217016.md) | Accepted | 2026-12-27T02:40:57.513Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a217016) |
@@ -61314,7 +61314,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wpc-zeta-5-irrational`](dossiers/wpc-zeta-5-irrational.md) | Accepted | 2026-12-29T19:22:28.649Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wpc-zeta-5-irrational) |
 | [`yamaguchi-jacobi-coefficient-nonvanishing`](dossiers/yamaguchi-jacobi-coefficient-nonvanishing.md) | Accepted | 2026-12-26T21:01:05.392Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/yamaguchi-jacobi-coefficient-nonvanishing) |
 | [`yang-maximal-eigenvalue-k-electron-density-matrix`](dossiers/yang-maximal-eigenvalue-k-electron-density-matrix.md) | Accepted | 2026-12-26T20:44:20.838Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/yang-maximal-eigenvalue-k-electron-density-matrix) |
-| [`zariski-cancellation-affine-three-space`](dossiers/zariski-cancellation-affine-three-space.md) | Accepted | 2026-12-09T04:44:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/zariski-cancellation-affine-three-space) |
+| [`zariski-cancellation-affine-three-space`](dossiers/zariski-cancellation-affine-three-space.md) | Accepted | 2026-12-31T18:59:56.923Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/zariski-cancellation-affine-three-space) |
 | [`AgohGiuga.isWeakGiuga_iff_sum_primeFactors`](dossiers/AgohGiuga.isWeakGiuga_iff_sum_primeFactors.md) | Imported | 2026-12-21T12:06:12.989Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/AgohGiuga.isWeakGiuga_iff_sum_primeFactors) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/AgohGiuga.isWeakGiuga_iff_sum_primeFactors.md) |
 | [`Algebra.exists_quadraticAlgebra_of_isQuadraticExtension`](dossiers/Algebra.exists_quadraticAlgebra_of_isQuadraticExtension.md) | Imported | 2026-12-21T12:06:13.891Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/Algebra.exists_quadraticAlgebra_of_isQuadraticExtension) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/Algebra.exists_quadraticAlgebra_of_isQuadraticExtension.md) |
 | [`AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles`](dossiers/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles.md) | Imported | 2026-12-21T12:06:14.810Z | [Wiki](https://wiki.lefttosolve.com/api/dossier/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles) · [Source at 892fcb2](https://github.com/oneski/left-to-solve-dossiers/blob/892fcb2ceac26c639fad918c9a5fed02dad8a911/dossiers/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles.md) |
