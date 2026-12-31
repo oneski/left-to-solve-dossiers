@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**61,221 accepted directly · 2,547 imported · 63,768 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**61,226 accepted directly · 2,547 imported · 63,773 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4600,6 +4600,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2609.20071`](dossiers/arxiv-2609.20071.md) | Accepted | 2026-12-15T19:34:21.982Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.20071) |
 | [`arxiv-2609.20153`](dossiers/arxiv-2609.20153.md) | Accepted | 2026-12-15T15:51:53.227Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.20153) |
 | [`arxiv-2609.20196`](dossiers/arxiv-2609.20196.md) | Accepted | 2026-12-15T23:46:28.217Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.20196) |
+| [`arxiv-2609.20196-c2`](dossiers/arxiv-2609.20196-c2.md) | Accepted | 2026-12-31T16:45:54.264Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.20196-c2) |
 | [`arxiv-2609.20422`](dossiers/arxiv-2609.20422.md) | Accepted | 2026-12-15T08:49:00.995Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.20422) |
 | [`arxiv-2609.20685`](dossiers/arxiv-2609.20685.md) | Accepted | 2026-12-15T01:45:27.342Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.20685) |
 | [`arxiv-2609.21794`](dossiers/arxiv-2609.21794.md) | Accepted | 2026-12-19T08:49:59.429Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.21794) |
@@ -4817,6 +4818,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`ball-packing-average-coordination-upper-bound`](dossiers/ball-packing-average-coordination-upper-bound.md) | Accepted | 2026-12-26T13:16:39.587Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ball-packing-average-coordination-upper-bound) |
 | [`ban-linial-internal-partitions-eight-regular`](dossiers/ban-linial-internal-partitions-eight-regular.md) | Accepted | 2026-12-26T12:29:26.800Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ban-linial-internal-partitions-eight-regular) |
 | [`barely-lonely-runners-sum-triple`](dossiers/barely-lonely-runners-sum-triple.md) | Accepted | 2026-12-25T23:39:12.440Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/barely-lonely-runners-sum-triple) |
+| [`barnard-steinerberger-autocorrelation-constant`](dossiers/barnard-steinerberger-autocorrelation-constant.md) | Accepted | 2026-12-31T16:46:09.066Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/barnard-steinerberger-autocorrelation-constant) |
 | [`bb25-2rb0ra`](dossiers/bb25-2rb0ra.md) | Accepted | 2026-12-26T04:26:50.061Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bb25-2rb0ra) |
 | [`bb25-3la1la`](dossiers/bb25-3la1la.md) | Accepted | 2026-12-25T03:14:18.378Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bb25-3la1la) |
 | [`bb25-3rb1lb`](dossiers/bb25-3rb1lb.md) | Accepted | 2026-12-27T07:41:14.278Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bb25-3rb1lb) |
@@ -6009,6 +6011,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`flagged-hesse-ququart-projective-simulability`](dossiers/flagged-hesse-ququart-projective-simulability.md) | Accepted | 2026-12-25T04:34:44.879Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/flagged-hesse-ququart-projective-simulability) |
 | [`floating-body-homothety-conjecture`](dossiers/floating-body-homothety-conjecture.md) | Accepted | 2026-12-24T05:38:15.499Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/floating-body-homothety-conjecture) |
 | [`fontaine-mazur-conjecture`](dossiers/fontaine-mazur-conjecture.md) | Accepted | 2026-12-29T03:52:58.450Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/fontaine-mazur-conjecture) |
+| [`forest-quiver-topological-zero-pole`](dossiers/forest-quiver-topological-zero-pole.md) | Accepted | 2026-12-31T16:46:18.643Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/forest-quiver-topological-zero-pole) |
 | [`formulas-vs-linear-circuits`](dossiers/formulas-vs-linear-circuits.md) | Accepted | 2026-12-26T21:35:29.154Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/formulas-vs-linear-circuits) |
 | [`four-light-primitive-elements-cyclotomic-field`](dossiers/four-light-primitive-elements-cyclotomic-field.md) | Accepted | 2026-12-24T03:28:56.550Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/four-light-primitive-elements-cyclotomic-field) |
 | [`four-reaction-networks-homoclinic-orbit`](dossiers/four-reaction-networks-homoclinic-orbit.md) | Accepted | 2026-12-26T21:54:47.598Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/four-reaction-networks-homoclinic-orbit) |
@@ -6181,6 +6184,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`ko2018-derived-indecomposable-nef-canonical`](dossiers/ko2018-derived-indecomposable-nef-canonical.md) | Accepted | 2026-12-27T05:07:32.212Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ko2018-derived-indecomposable-nef-canonical) |
 | [`kohn-sham-gga-ground-state-many-electron-pairs`](dossiers/kohn-sham-gga-ground-state-many-electron-pairs.md) | Accepted | 2026-12-25T03:20:12.122Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/kohn-sham-gga-ground-state-many-electron-pairs) |
 | [`kohnen-period-conjecture-modular-forms`](dossiers/kohnen-period-conjecture-modular-forms.md) | Accepted | 2026-12-26T20:04:32.200Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/kohnen-period-conjecture-modular-forms) |
+| [`kolakoski-complement`](dossiers/kolakoski-complement.md) | Accepted | 2026-12-31T16:46:34.338Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/kolakoski-complement) |
 | [`kolakoski-recurrent`](dossiers/kolakoski-recurrent.md) | Accepted | 2026-12-29T03:53:15.774Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/kolakoski-recurrent) |
 | [`kourovka-19-10b-free-pro-p-simple-envelope`](dossiers/kourovka-19-10b-free-pro-p-simple-envelope.md) | Accepted | 2026-12-27T05:45:51.423Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/kourovka-19-10b-free-pro-p-simple-envelope) |
 | [`kourovka-19-6a-upper-near-frattini`](dossiers/kourovka-19-6a-upper-near-frattini.md) | Accepted | 2026-12-24T05:29:37.716Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/kourovka-19-6a-upper-near-frattini) |
@@ -6467,6 +6471,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-104523`](dossiers/mo-104523.md) | Accepted | 2026-12-12T19:07:36.622Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-104523) |
 | [`mo-104535`](dossiers/mo-104535.md) | Accepted | 2026-12-26T19:57:54.737Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-104535) |
 | [`mo-104538`](dossiers/mo-104538.md) | Accepted | 2026-12-17T01:21:36.860Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-104538) |
+| [`mo-104559-c2`](dossiers/mo-104559-c2.md) | Accepted | 2026-12-31T16:46:45.138Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-104559-c2) |
 | [`mo-104573`](dossiers/mo-104573.md) | Accepted | 2026-12-26T14:51:39.594Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-104573) |
 | [`mo-104582`](dossiers/mo-104582.md) | Accepted | 2026-12-16T15:09:36.554Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-104582) |
 | [`mo-104584`](dossiers/mo-104584.md) | Accepted | 2026-12-19T09:40:00.253Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-104584) |
