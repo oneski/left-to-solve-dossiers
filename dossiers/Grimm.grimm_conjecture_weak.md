@@ -1,63 +1,33 @@
-## Summary
+# The weak form of Grimm’s conjecture
 
-**Grimm's Conjecture, weaker version** · Left to Solve ID `Grimm.grimm_conjecture_weak` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Grimm.grimm_conjecture_weak) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Grimm.grimm_conjecture_weak.R1.lean#L293-L313) [#962556]
+**Left to Solve ID** `Grimm.grimm_conjecture_weak`
 
-Limit the smooth entries of a composite interval in the remaining lcm and length regimes. [#962556]
+Show that every run of k consecutive composite numbers starting at a positive integer has at least k distinct prime divisors in its union. Several of those primes may divide the same term. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/Grimm.lean#L49-L51) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Grimm.grimm_conjecture_weak)
 
-## Reduction tree
+## Reduction and accepted work
 
-Frontier route [`Grimm.grimm_conjecture_weak.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Grimm.grimm_conjecture_weak.R1.lean#L293-L313) [#962556] derives `Grimm.grimm_conjecture_weak` from H1, H2. [#962556]
-Frontier route [`Grimm.grimm_conjecture_weak.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Grimm.grimm_conjecture_weak.R1.H1.R2.lean#L98-L109) [#2435512] derives `Grimm.grimm_conjecture_weak.R1.H1` from H1, H2. [#962549]
-Frontier route [`Grimm.grimm_conjecture_weak.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Grimm.grimm_conjecture_weak.R1.H2.R1.lean#L31-L32) [#962548] derives `Grimm.grimm_conjecture_weak.R1.H2` from H1, H2. [#962550]
-Additional reduction [`Grimm.grimm_conjecture_weak.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Grimm.grimm_conjecture_weak.R1.H1.R1.lean#L1042-L1054) [#962545] derives `Grimm.grimm_conjecture_weak.R1.H1` from H1, H2. [#962549]
-Additional reduction [`Grimm.grimm_conjecture_weak.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Grimm.grimm_conjecture_weak.R1.H2.R2.lean#L104-L166) [#2333032] derives `Grimm.grimm_conjecture_weak.R1.H2` from H1, H2. [#962550]
-Additional reduction [`Grimm.grimm_conjecture_weak.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Grimm.grimm_conjecture_weak.R1.H1.R1.H2.R1.lean#L232-L244) [#2202082] derives `Grimm.grimm_conjecture_weak.R1.H1.R1.H2` from H1, H2. [#962526]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Grimm.grimm_conjecture_weak.R1.H2.R1.H1.lean#L4) establishes [`Grimm.grimm_conjecture_weak.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Grimm.grimm_conjecture_weak.R1.H2.R1.lean#L19-L24) [#962546]. Its target is `(∀ j : ℕ, 9 ≤ Nat.nth Nat.Prime (j + 1) - Nat.nth Nat.Prime j → (Nat.nth Nat.Prime (j + 1) - Nat.nth Nat.Prime j - 1) ^ 2 ≤ (Nat.log 2 (Nat.nth Nat.Prime j + 1)) ^ 5) → (∀ n k : ℕ, 8 ≤ k → (∀ i : Fin k, (n + i).Composite) → k ^ 2 ≤ (Nat.log 2 n) ^ 5)`.
+R2 handles k ≤ 5 directly. If there are fewer than k primes, mark one position maximizing the valuation for each prime. For an unmarked position, each prime power in its term divides the distance to the corresponding marked position. Thus the term divides lcm(1,…,k−1). H1 treats this obstruction for large starting points and H2 seeks to exclude smaller starting points.
 
-## Open hypotheses
+- [R2](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Grimm.grimm_conjecture_weak.R2.lean#L198-L209) [#4213334] reduces `Grimm.grimm_conjecture_weak`.
 
-The following route has 3 open leaves. [#962556]
+## Remaining Lean goal
 
-[`Grimm.grimm_conjecture_weak.R1.H1.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Grimm.grimm_conjecture_weak.R1.H1.R2.lean#L80-L86) [#2435510]
+- `Grimm.grimm_conjecture_weak.R2.H1` · [H1](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Grimm.grimm_conjecture_weak.R2.lean#L41-L45) [#4213327]
 
 ```lean
-∀ n k : ℕ, 8 ≤ k → k ≤ Nat.log 2 n → 256 ≤ n → 4 ≤ Nat.primeCounting k → n ≤ (Finset.Ico 1 k).lcm id → (∃ j : Fin k, (n + j) ∣ (Finset.Ico 1 k).lcm id) → (∀ i : Fin k, (n + i).Composite) → (Finset.univ.filter (fun j : Fin k => (n + j) ∈ Nat.smoothNumbers (k + 1))).card ≤ Nat.primeCounting k
+∀ n k : ℕ, 6 ≤ k → k ^ 2 ≤ n → (∃ j : Fin k, (n + j) ∣ (Finset.Ico 1 k).lcm id) → (∀ i : Fin k, (n + i).Composite) → k ≤ ((Finset.univ : Finset (Fin k)).biUnion (fun i : Fin k => (n + i).primeFactors)).card
 ```
 
-[`Grimm.grimm_conjecture_weak.R1.H1.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Grimm.grimm_conjecture_weak.R1.H1.R2.lean#L89-L96) [#2435511]
+- `Grimm.grimm_conjecture_weak.R2.H2` · [H2](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Grimm.grimm_conjecture_weak.R2.lean#L50-L51) [#4213328]
 
 ```lean
-∀ n k : ℕ, 8 ≤ k → Nat.log 2 n < k → k ^ 2 ≤ (Nat.log 2 n) ^ 5 → 114 ≤ n → k < n → 4 ≤ Nat.primeCounting k → n ≤ (Finset.Ico 1 k).lcm id → (∃ j : Fin k, (n + j) ∣ (Finset.Ico 1 k).lcm id) → (∀ i : Fin k, (n + i).Composite) → (Finset.univ.filter (fun j : Fin k => (n + j) ∈ Nat.smoothNumbers (k + 1))).card ≤ Nat.primeCounting k
+∀ n k : ℕ, 6 ≤ k → (∀ i : Fin k, (n + i).Composite) → k ^ 2 ≤ n
 ```
 
-[`Grimm.grimm_conjecture_weak.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Grimm.grimm_conjecture_weak.R1.H2.R1.lean#L26-L29) [#962547]
+## Proof lead
 
-```lean
-∀ j : ℕ, 9 ≤ Nat.nth Nat.Prime (j + 1) - Nat.nth Nat.Prime j → (Nat.nth Nat.Prime (j + 1) - Nat.nth Nat.Prime j - 1) ^ 2 ≤ (Nat.log 2 (Nat.nth Nat.Prime j + 1)) ^ 5
-```
+For H1 fix the exceptional divisor d of the lcm and write n = d−j. Since d ≥ k² while every prime power in it is below k, it must contain at least three distinct primes. Count indices with a prime ≥ k separately, as those primes cannot repeat in the interval. It suffices to show the count of remaining indices is bounded by the number of distinct smaller primes available. For H2, seek a prime in [n,n+k) under n < k² and n ≥ 4, handling n < 4 directly. This uniform prime-gap step remains open. [#4213327] [#4213328]
 
-## Useful lemmas
+## Verification
 
-Proposed approach, unverified in Lean — For each prime up to k mark an entry attaining maximal valuation. Bound the product of all unmarked smooth entries by comparing their valuation counts with those of a factorial. [#2435510] [#2435511] [#962547]
-
-## Attempts and obstacles
-
-Maxima for different primes can coincide. To obtain the cardinality bound, show that an additional unmarked smooth entry forces a size contradiction. [#2435510] [#2435511] [#962547]
-
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#962556]
-
-Pending work by proof path
-
-- `proofs/Grimm.grimm_conjecture_weak.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H1.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H1.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H2.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H2.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H1.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Grimm.grimm_conjecture_weak.R1.H1.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Checked 2026-12-31 at wiki index `6450617d1111a0125f31d656b14971b176788ab7` against the [brief](https://wiki.lefttosolve.com/api/brief/Grimm.grimm_conjecture_weak) and [frontier](https://wiki.lefttosolve.com/api/frontier/Grimm.grimm_conjecture_weak). Matched 1 pinned Lean file(s) to the cited route. The proposed argument has not been checked in Lean.
