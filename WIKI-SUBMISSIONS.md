@@ -3835,7 +3835,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2411.02312`](dossiers/arxiv-2411.02312.md) | Accepted | 2026-12-15T07:13:37.871Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2411.02312) |
 | [`arxiv-2411.02667`](dossiers/arxiv-2411.02667.md) | Accepted | 2026-12-16T03:57:49.277Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2411.02667) |
 | [`arxiv-2411.03006`](dossiers/arxiv-2411.03006.md) | Accepted | 2026-12-15T12:57:58.519Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2411.03006) |
-| [`arxiv-2411.07234`](dossiers/arxiv-2411.07234.md) | Accepted | 2026-12-10T17:19:38.097Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2411.07234) |
+| [`arxiv-2411.07234`](dossiers/arxiv-2411.07234.md) | Accepted | 2026-12-31T22:48:33.654Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2411.07234) |
 | [`arxiv-2411.07564`](dossiers/arxiv-2411.07564.md) | Accepted | 2026-12-17T03:33:11.751Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2411.07564) |
 | [`arxiv-2411.07689`](dossiers/arxiv-2411.07689.md) | Accepted | 2026-12-17T18:49:12.526Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2411.07689) |
 | [`arxiv-2411.09113`](dossiers/arxiv-2411.09113.md) | Accepted | 2026-12-15T14:28:32.916Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2411.09113) |
@@ -5468,7 +5468,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos393.erdos_393`](dossiers/Erdos393.erdos_393.md) | Accepted | 2026-12-13T15:51:24.295Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos393.erdos_393) |
 | [`Erdos393.erdos_393.variants.infinitely_often_one`](dossiers/Erdos393.erdos_393.variants.infinitely_often_one.md) | Accepted | 2026-12-13T14:41:17.785Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos393.erdos_393.variants.infinitely_often_one) |
 | [`Erdos394.erdos_394.variants.factorial_gap_conjecture`](dossiers/Erdos394.erdos_394.variants.factorial_gap_conjecture.md) | Accepted | 2026-12-27T01:24:24.698Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos394.erdos_394.variants.factorial_gap_conjecture) |
-| [`Erdos398.erdos_398`](dossiers/Erdos398.erdos_398.md) | Accepted | 2026-12-10T18:11:58.225Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos398.erdos_398) |
+| [`Erdos398.erdos_398`](dossiers/Erdos398.erdos_398.md) | Accepted | 2026-12-31T22:49:08.949Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos398.erdos_398) |
 | [`Erdos40.erdos_40.variants.weaker`](dossiers/Erdos40.erdos_40.variants.weaker.md) | Accepted | 2026-12-16T18:31:54.076Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos40.erdos_40.variants.weaker) |
 | [`Erdos400.erdos_400.parts.i`](dossiers/Erdos400.erdos_400.parts.i.md) | Accepted | 2026-12-08T19:23:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos400.erdos_400.parts.i) |
 | [`Erdos400.erdos_400.parts.ii`](dossiers/Erdos400.erdos_400.parts.ii.md) | Accepted | 2026-12-11T05:15:57.643Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos400.erdos_400.parts.ii) |
