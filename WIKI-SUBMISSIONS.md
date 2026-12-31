@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,643 accepted directly · 2,547 imported · 63,190 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,644 accepted directly · 2,547 imported · 63,191 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1341,6 +1341,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`EuclideanRamseyCircle.at_most_five_circle_points_ramsey`](dossiers/EuclideanRamseyCircle.at_most_five_circle_points_ramsey.md) | Accepted | 2026-12-18T01:16:42.757Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EuclideanRamseyCircle.at_most_five_circle_points_ramsey) |
 | [`EulerBrick.cuboidTwo`](dossiers/EulerBrick.cuboidTwo.md) | Accepted | 2026-12-23T22:37:33.221Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EulerBrick.cuboidTwo) |
 | [`EulerBrick.cuboid_perfect_euler_brick`](dossiers/EulerBrick.cuboid_perfect_euler_brick.md) | Accepted | 2026-12-18T03:15:51.265Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EulerBrick.cuboid_perfect_euler_brick) |
+| [`EulerBrick.four_dim_euler_brick_existence`](dossiers/EulerBrick.four_dim_euler_brick_existence.md) | Accepted | 2026-12-31T13:16:28.489Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EulerBrick.four_dim_euler_brick_existence) |
 | [`EulerBrick.n_dim_euler_brick_existence`](dossiers/EulerBrick.n_dim_euler_brick_existence.md) | Accepted | 2026-12-26T17:22:56.726Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EulerBrick.n_dim_euler_brick_existence) |
 | [`EulerBrick.perfect_euler_brick_existence`](dossiers/EulerBrick.perfect_euler_brick_existence.md) | Accepted | 2026-12-20T09:30:37.859Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EulerBrick.perfect_euler_brick_existence) |
 | [`FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field`](dossiers/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field.md) | Accepted | 2026-12-18T03:30:43.320Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field) |
