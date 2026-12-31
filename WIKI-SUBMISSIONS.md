@@ -692,7 +692,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos382.erdos_382.variants.ramachandra`](dossiers/Erdos382.erdos_382.variants.ramachandra.md) | Accepted | 2026-12-18T00:19:20.913Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos382.erdos_382.variants.ramachandra) |
 | [`Erdos387.erdos_387`](dossiers/Erdos387.erdos_387.md) | Accepted | 2026-12-27T05:43:53.603Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos387.erdos_387) |
 | [`Erdos388.erdos_388.variants.classification`](dossiers/Erdos388.erdos_388.variants.classification.md) | Accepted | 2026-12-20T09:06:03.302Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos388.erdos_388.variants.classification) |
-| [`Erdos389.erdos_389`](dossiers/Erdos389.erdos_389.md) | Accepted | 2026-12-12T16:59:01.171Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos389.erdos_389) |
+| [`Erdos389.erdos_389`](dossiers/Erdos389.erdos_389.md) | Accepted | 2026-12-31T19:51:45.900Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos389.erdos_389) |
 | [`Erdos39.erdos_39`](dossiers/Erdos39.erdos_39.md) | Accepted | 2026-12-15T21:06:16.175Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos39.erdos_39) |
 | [`Erdos390.erdos_390.variants.theta`](dossiers/Erdos390.erdos_390.variants.theta.md) | Accepted | 2026-12-18T01:29:58.761Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos390.erdos_390.variants.theta) |
 | [`Erdos392.erdos_392.variants.lower`](dossiers/Erdos392.erdos_392.variants.lower.md) | Accepted | 2026-12-20T06:37:25.392Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos392.erdos_392.variants.lower) |
