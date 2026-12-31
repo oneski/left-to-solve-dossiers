@@ -2,32 +2,30 @@
 
 **Left to Solve ID** `Erdos1057.erdos_1057`
 
-The logarithm of the Carmichael counting function divided by log x should tend to one. The remaining route asks for strong quantitative lower bounds on dyadic counts. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1057.lean#L57) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1057.erdos_1057)
+The logarithm of the Carmichael counting function divided by log x should tend to one. [Lean reduction targeting the statement](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/Erdos1057.erdos_1057.R1.lean#L41-L43) [#909693] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1057.erdos_1057)
 
 ## Reduction and accepted work
 
-The conditional route from the root is [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos1057.erdos_1057.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos1057.erdos_1057.R1.H2.R1.lean). Each reduction derives its parent from its inputs; the remaining leaves below must all be supplied for this selected route.
+[`Erdos1057.erdos_1057.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/Erdos1057.erdos_1057.R1.lean#L41-L43) [#909693] gives the conditional implication `H1 → H2 → type_of% @Erdos1057.erdos_1057`.
 
-- [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/Erdos1057.erdos_1057.R1.H1.lean) discharges this route input: `(∀ K : ℕ, 1 ≤ K → ∃ M : ℕ, ∀ m : ℕ, M ≤ m → 2 ^ (m * (K - 1)) ≤ (((Finset.Iic (2 ^ m)).filter IsCarmichael).card) ^ K) → Tendsto (fun x : ℝ => Real.log (Erdos1057.carmichaelCounting x) / Real.log x) atTop (𝓝 1)`.
+[`Erdos1057.erdos_1057.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/proofs/Erdos1057.erdos_1057.R1.H1.lean) supplies [the solved input](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/Erdos1057.erdos_1057.R1.lean#L28-L32) [#909691] — `(∀ K : ℕ, 1 ≤ K → ∃ M : ℕ, ∀ m : ℕ, M ≤ m → 2 ^ (m * (K - 1)) ≤ (((Finset.Iic (2 ^ m)).filter IsCarmichael).card) ^ K) → Tendsto (fun x : ℝ => Real.log (Erdos1057.carmichaelCounting x) / Real.log x) atTop (𝓝 1)`.
+
+[`Erdos1057.erdos_1057.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/Erdos1057.erdos_1057.R1.H2.R2.lean#L28-L87) [#3519417] gives the conditional implication `H1 → H2 → OMA.R_Erdos1057_erdos_1057_R1.H2`.
+
+[`Erdos1057.erdos_1057.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/proofs/Erdos1057.erdos_1057.R1.H2.R2.H1.lean) supplies [the solved input](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/Erdos1057.erdos_1057.R1.H2.R2.lean#L11-L14) [#3519415] — `∀ (L : ℕ) (S : Finset ℕ), 2 ≤ S.card → (∀ p ∈ S, Nat.Prime p ∧ p - 1 ∣ L) → (∏ p ∈ S, p) ≡ 1 [MOD L] → IsCarmichael (∏ p ∈ S, p)`.
 
 ## Remaining Lean goal
 
-- `Erdos1057.erdos_1057.R1.H2.R1.H1` · [declaration 878743](https://wiki.lefttosolve.com/api/decl/878743).
+`Erdos1057.erdos_1057.R1.H2.R2.H2` · [Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/Erdos1057.erdos_1057.R1.H2.R2.lean#L18-L26) [#3519416]
 
 ```lean
-∃ M : ℕ, ∀ m : ℕ, M ≤ m → 2 ^ m ≤ (((Finset.Iic (2 ^ m)).filter IsCarmichael).card) ^ 2
-```
-
-- `Erdos1057.erdos_1057.R1.H2.R1.H2` · [declaration 878744](https://wiki.lefttosolve.com/api/decl/878744).
-
-```lean
-∀ K : ℕ, 3 ≤ K → ∃ M : ℕ, ∀ m : ℕ, M ≤ m → 2 ^ (m * (K - 1)) ≤ (((Finset.Iic (2 ^ m)).filter IsCarmichael).card) ^ K
+∀ K : ℕ, 1 ≤ K → ∃ M : ℕ, ∀ m : ℕ, M ≤ m → ∃ (P : Finset ℕ) (L B t d : ℕ), (∀ p ∈ P, Nat.Prime p ∧ p - 1 ∣ L ∧ p ≤ B) ∧ 1 ≤ B ∧ B ^ t ≤ 2 ^ m ∧ d + 2 ≤ t ∧ (∀ R : Finset ℕ, R ⊆ P → d < R.card → ∃ U : Finset ℕ, U ⊆ R ∧ U.Nonempty ∧ (∏ p ∈ U, p) ≡ 1 [MOD L]) ∧ 2 ^ (m * (K - 1)) * (∑ i ∈ range (d + 1), P.card.choose i) ^ K ≤ (P.card.choose t) ^ K
 ```
 
 ## Proof lead
 
-Translate the dyadic count inequalities into a lower bound for Carmichael numbers up to x. H1 needs exponent 1/2, while H2 for arbitrarily large K approaches exponent one. Establish the required quantitative construction with constants and thresholds before attempting the Lean cardinality bridge; merely proving infinitely many Carmichael numbers is insufficient. This is an unverified research lead, not a Lean proof or a confirmed published-theorem match.
+Translate the last inequality into a lower bound on the ratio of the t-th binomial coefficient to the partial sum through d. Use consecutive coefficient ratios when d<t≤|P|/2. The construction must simultaneously bound B^t and guarantee a nonempty product-one subset in every collection larger than d. [#3519416]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The wiki reported no existing dossier, and the repository had no dossier at this path before writing. Upstream `main` revision `1e99b5a3aec37484f26b0f846707cc3bc7f14151` has no file at `proofs/Erdos1057.erdos_1057.lean`, `proofs/Erdos1057.erdos_1057.R1.H2.R1.H1.lean`, `proofs/Erdos1057.erdos_1057.R1.H2.R1.H2.lean`. Accepted links above were checked against that revision's proof tree; signatures and definitions were taken from the pinned index records. Full source was not independently compiled; `oma.sh check` was not run. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1057.erdos_1057)
+Checked 2026-12-31 at wiki index `2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a` against the [brief](https://wiki.lefttosolve.com/api/brief/Erdos1057.erdos_1057) and [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1057.erdos_1057). The linked declaration records supply the signatures and file locations. The proposed argument is unverified. No Lean replay, upstream main check, desk query or pending submission search was performed.
