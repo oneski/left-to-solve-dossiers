@@ -1039,7 +1039,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos731.erdos_731.variants.egrs75`](dossiers/Erdos731.erdos_731.variants.egrs75.md) | Accepted | 2026-12-19T13:10:39.825Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos731.erdos_731.variants.egrs75) |
 | [`Erdos732.erdos_732.parts.i`](dossiers/Erdos732.erdos_732.parts.i.md) | Accepted | 2026-12-20T09:12:25.930Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos732.erdos_732.parts.i) |
 | [`Erdos732.erdos_732.parts.ii`](dossiers/Erdos732.erdos_732.parts.ii.md) | Accepted | 2026-12-19T20:53:56.758Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos732.erdos_732.parts.ii) |
-| [`Erdos734.erdos_734`](dossiers/Erdos734.erdos_734.md) | Accepted | 2026-12-12T16:55:15.180Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos734.erdos_734) |
+| [`Erdos734.erdos_734`](dossiers/Erdos734.erdos_734.md) | Accepted | 2026-12-31T19:53:44.272Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos734.erdos_734) |
 | [`Erdos739.erdos_739.variants.aleph_zero`](dossiers/Erdos739.erdos_739.variants.aleph_zero.md) | Accepted | 2026-12-18T04:38:40.923Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos739.erdos_739.variants.aleph_zero) |
 | [`Erdos739.erdos_739.variants.induced`](dossiers/Erdos739.erdos_739.variants.induced.md) | Accepted | 2026-12-19T13:10:54.138Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos739.erdos_739.variants.induced) |
 | [`Erdos742.erdos_742`](dossiers/Erdos742.erdos_742.md) | Accepted | 2026-12-19T13:11:09.411Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos742.erdos_742) |
