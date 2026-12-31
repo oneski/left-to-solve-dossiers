@@ -2,46 +2,34 @@
 
 **Left to Solve ID** `opg-pentagon-problem`
 
-Prove high-girth cubic graphs admit the pentagon-related homomorphisms in the indexed formulation. The route passes through Petersen-graph colorings, controlled monochromatic deletion components, and a two-edge-separator case. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/opg-pentagon-problem.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-pentagon-problem)
+Prove high-girth cubic graphs admit the pentagon-related homomorphisms in the indexed formulation. The route passes through Petersen-graph colorings, controlled monochromatic deletion components, and a two-edge-separator case. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2c02c3f15369153a4b7d5511d5a4a2c78d191483/statements/opg-pentagon-problem.lean#L24-L26) [#1219349] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-pentagon-problem)
 
 ## Reduction and accepted work
 
-Starting from the root, follow the reductions in this order; their implications are conditional on all the listed residual hypotheses. They do not by themselves prove the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-pentagon-problem.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/opg-pentagon-problem.R1.H1.R1.lean)
-
-The selected route lists its open inputs below.
-
-Indexed proved helpers already available in the reduction source:
-- [boundary_glue](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-pentagon-problem.R1.lean#L35-L73): The exact boundary condition for dihedral gluing across two marked edges.
-- [glue_of_no_crossing](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-pentagon-problem.R1.lean#L96-L99): If there are no crossing edges, arbitrary colourings of the two sides glue.
-- [bipartite_ports](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/opg-pentagon-problem.R1.lean#L180-L203): Any two distinct nonadjacent vertices of a connected bipartite
-graph can be sent to the nonadjacent pair 0, 2 of the pentagon.
-
-Indexed route details:
-
-- `opg-pentagon-problem.R1`: Conditional reduction to the displayed hypotheses. Its checked implication is `H1 → H2 → type_of% @OMA.S_opg_pentagon_problem.main`.
-- `opg-pentagon-problem.R1.H1.R1`: The pentagon problem via a Petersen vertex homomorphism. Its checked implication is `H1 → H2 → OMA.R_opg_pentagon_problem_R1.H1`.
+- [R2](https://github.com/lefttosolve2/open-math-agents/blob/2c02c3f15369153a4b7d5511d5a4a2c78d191483/reductions/opg-pentagon-problem.R2.lean#L133-L150) [#4036435] reduces `opg-pentagon-problem` (Connected-Component, Bipartite-Discharge, and Bridgeless vs. Bridged Split for Nešetřil's Pentagon Problem).
+- [R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/2c02c3f15369153a4b7d5511d5a4a2c78d191483/reductions/opg-pentagon-problem.R2.H1.R1.lean#L53-L75) [#4231303] reduces `opg-pentagon-problem.R2.H1`.
+  - [H2](https://github.com/lefttosolve2/open-math-agents/blob/2c02c3f15369153a4b7d5511d5a4a2c78d191483/reductions/opg-pentagon-problem.R2.H1.R1.lean#L23-L23) [#4231298] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2c02c3f15369153a4b7d5511d5a4a2c78d191483/proofs/opg-pentagon-problem.R2.H1.R1.H2.lean) — `∀ (V : Type) (G : SimpleGraph V), evenLoops G → G.Colorable 2`
+- [R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/2c02c3f15369153a4b7d5511d5a4a2c78d191483/reductions/opg-pentagon-problem.R2.H2.R1.lean#L80-L116) [#4224620] reduces `opg-pentagon-problem.R2.H2`.
+  - [H2](https://github.com/lefttosolve2/open-math-agents/blob/2c02c3f15369153a4b7d5511d5a4a2c78d191483/reductions/opg-pentagon-problem.R2.H2.R1.lean#L19-L21) [#4224616] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/2c02c3f15369153a4b7d5511d5a4a2c78d191483/proofs/opg-pentagon-problem.R2.H2.R1.H2.lean) — Moving one specified color next to another by a single endomorphism.
 
 ## Remaining Lean goal
 
-- `opg-pentagon-problem.R1.H1.R1.H1` · [Lean declaration 1020181](https://wiki.lefttosolve.com/api/decl/1020181). The Petersen vertex-homomorphism problem on the cubic graphs left by the cut bound.
-Petersen vertices are pairs from a five-set, with disjoint pairs adjacent.
+- `opg-pentagon-problem.R2.H1.R1.H1` · [H1](https://github.com/lefttosolve2/open-math-agents/blob/2c02c3f15369153a4b7d5511d5a4a2c78d191483/reductions/opg-pentagon-problem.R2.H1.R1.lean#L15-L21) [#4231297]
 
 ```lean
-∃ γ : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), G.Connected → (∀ a b : V, ¬ G.IsBridge s(a,b)) → (∀ v : V, (G.neighborSet v).ncard = 3) → (γ : ℕ∞) ≤ G.egirth → (∀ c : V → Fin 2, G.egirth ≤ ((3 * Set.ncard {v : V | ∃ w, G.Adj v w ∧ c v = c w} : ℕ) : ℕ∞)) → ∃ f : V → {a : Finset (Fin 5) // a.card = 2}, ∀ ⦃u v : V⦄, G.Adj u v → Disjoint (f u).val (f v).val
+∃ g : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj], G.Connected → ¬ G.Colorable 2 → (∀ a b : V, ¬ G.IsBridge s(a,b)) → G.IsRegularOfDegree 3 → (g : ℕ∞) ≤ G.egirth → ∃ S : Set V, (∀ x y, G.Adj x y → x ∈ S → y ∉ S) ∧ (∀ x y, G.Adj x y → boundary G S x → ¬ boundary G S y) ∧ evenLoops (G.induce Sᶜ)
 ```
-- `opg-pentagon-problem.R1.H1.R1.H2` · [Lean declaration 1020182](https://wiki.lefttosolve.com/api/decl/1020182). Within the Petersen-colorable class, find a labeling and a fiber whose deletion
-leaves only bipartite components and components of uniformly bounded radius.
-- `opg-pentagon-problem.R1.H2` · [Lean declaration 1020223](https://wiki.lefttosolve.com/api/decl/1020223). The remaining graphs have a two-edge separator, but none of
-the explicitly removable cuts or compressible bipartite pieces.
+
+- `opg-pentagon-problem.R2.H2.R1.H1` · [H1](https://github.com/lefttosolve2/open-math-agents/blob/2c02c3f15369153a4b7d5511d5a4a2c78d191483/reductions/opg-pentagon-problem.R2.H2.R1.lean#L11-L16) [#4224615]
 
 ```lean
-∃ γ : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V), G.Connected → (∀ a b : V, ¬ G.IsBridge s(a,b)) → HasTwoEdgeSeparator G → CutCore G → (∀ v, (G.neighborSet v).ncard ≤ 3) → (γ : ℕ∞) ≤ G.egirth → Nonempty (G →g C5)
+∃ g : ℕ, ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj], G.Connected → ¬ G.Colorable 2 → (∃ a b : V, G.IsBridge s(a,b)) → G.IsRegularOfDegree 3 → (g : ℕ∞) ≤ G.egirth → ∀ C : (pieces G).ConnectedComponent, Nonempty ((pieces G).induce C.supp →g cycleGraph 5)
 ```
 
 ## Proof lead
 
-Interpret the two-element subsets of Fin 5 as vertices of the Petersen graph, with disjointness as adjacency. H1 needs a homomorphism under the high-girth obstruction hypothesis; H2 strengthens it by controlling components after removing one color. H3 separately requires a gluing lemma across the two-edge separator. No computation or Lean check was performed for this lead. This is an unverified research lead.
+Seek S as an independent odd-cycle transversal. Among such transversals minimize the number of edges between boundary vertices. Try local exchanges along alternating paths to remove a bad edge, using the girth bound to keep the modified neighborhoods disjoint and preserving bipartiteness of the complement.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/opg-pentagon-problem.lean`, `proofs/opg-pentagon-problem.R1.H1.R1.H1.lean`, `proofs/opg-pentagon-problem.R1.H1.R1.H2.lean`, `proofs/opg-pentagon-problem.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. Full source files were not downloaded; pinned declaration records and indexed signatures were used. Pending submissions and desk availability were not checked. No `oma.sh check` was run, and no reuse proof is recommended as verified. [Frontier](https://wiki.lefttosolve.com/api/frontier/opg-pentagon-problem)
+Checked 2026-12-31 at wiki index `2c02c3f15369153a4b7d5511d5a4a2c78d191483` against the [brief](https://wiki.lefttosolve.com/api/brief/opg-pentagon-problem) and [frontier](https://wiki.lefttosolve.com/api/frontier/opg-pentagon-problem). Matched 6 pinned Lean file(s) to the cited route. The proposed argument has not been checked in Lean.

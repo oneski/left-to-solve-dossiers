@@ -55924,7 +55924,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a074208`](dossiers/oeis-a074208.md) | Accepted | 2026-12-31T20:16:08.992Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a074208) |
 | [`oeis-a074270`](dossiers/oeis-a074270.md) | Accepted | 2026-12-08T22:10:18Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a074270) |
 | [`oeis-a074386`](dossiers/oeis-a074386.md) | Accepted | 2026-12-08T22:10:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a074386) |
-| [`oeis-a074399`](dossiers/oeis-a074399.md) | Accepted | 2026-12-09T03:14:10.379Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a074399) |
+| [`oeis-a074399`](dossiers/oeis-a074399.md) | Accepted | 2026-12-31T22:29:20.714Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a074399) |
 | [`oeis-a074482`](dossiers/oeis-a074482.md) | Accepted | 2026-12-15T18:01:10.342Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a074482) |
 | [`oeis-a074483`](dossiers/oeis-a074483.md) | Accepted | 2026-12-08T22:10:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a074483) |
 | [`oeis-a074636`](dossiers/oeis-a074636.md) | Accepted | 2026-12-16T19:33:10.390Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a074636) |
@@ -60661,7 +60661,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a390228`](dossiers/oeis-a390228.md) | Accepted | 2026-12-17T17:42:33.120Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390228) |
 | [`oeis-a390352`](dossiers/oeis-a390352.md) | Accepted | 2026-12-13T01:30:23.902Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390352) |
 | [`oeis-a390366`](dossiers/oeis-a390366.md) | Accepted | 2026-12-10T04:29:21.612Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390366) · SHA-256 `8241024d67b7ec9255ca6db7ea1f9d4d57749a6a99da2268d3c08c3cb144e27b` |
-| [`oeis-a390380`](dossiers/oeis-a390380.md) | Accepted | 2026-12-09T02:55:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390380) |
+| [`oeis-a390380`](dossiers/oeis-a390380.md) | Accepted | 2026-12-31T22:29:03.744Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390380) |
 | [`oeis-a390394`](dossiers/oeis-a390394.md) | Accepted | 2026-12-09T07:29:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390394) |
 | [`oeis-a390457`](dossiers/oeis-a390457.md) | Accepted | 2026-12-13T05:14:11.399Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390457) |
 | [`oeis-a390549`](dossiers/oeis-a390549.md) | Accepted | 2026-12-09T07:49:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390549) |
@@ -60904,7 +60904,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a401194`](dossiers/oeis-a401194.md) | Accepted | 2026-12-16T17:55:29.101Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401194) |
 | [`oeis-a401314`](dossiers/oeis-a401314.md) | Accepted | 2026-12-26T22:25:39.479Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401314) |
 | [`oeis-a401368`](dossiers/oeis-a401368.md) | Accepted | 2026-12-09T04:25:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401368) |
-| [`oeis-a401378`](dossiers/oeis-a401378.md) | Accepted | 2026-12-09T04:25:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401378) |
+| [`oeis-a401378`](dossiers/oeis-a401378.md) | Accepted | 2026-12-31T22:29:35.381Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401378) |
 | [`oeis-a401383`](dossiers/oeis-a401383.md) | Accepted | 2026-12-09T04:45:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401383) |
 | [`oeis-a401456`](dossiers/oeis-a401456.md) | Accepted | 2026-12-09T07:13:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401456) |
 | [`oeis-a401476`](dossiers/oeis-a401476.md) | Accepted | 2026-12-09T07:12:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401476) |
@@ -61031,7 +61031,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2`](dossiers/opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2.md) | Accepted | 2026-12-11T05:30:41.081Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-partition-of-a-cubic-3-connected-graphs-into-paths-of-length-2) |
 | [`opg-partitioning-planar-digraphs`](dossiers/opg-partitioning-planar-digraphs.md) | Accepted | 2026-12-15T18:11:05.962Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-partitioning-planar-digraphs) |
 | [`opg-pebbling-a-cartesian-product`](dossiers/opg-pebbling-a-cartesian-product.md) | Accepted | 2026-12-10T13:27:02.489Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-pebbling-a-cartesian-product) |
-| [`opg-pentagon-problem`](dossiers/opg-pentagon-problem.md) | Accepted | 2026-12-09T04:31:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-pentagon-problem) |
+| [`opg-pentagon-problem`](dossiers/opg-pentagon-problem.md) | Accepted | 2026-12-31T22:29:48.505Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-pentagon-problem) |
 | [`opg-ptas-for-feedback-arc-set-in-tournaments`](dossiers/opg-ptas-for-feedback-arc-set-in-tournaments.md) | Accepted | 2026-12-10T05:03:24.843Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-ptas-for-feedback-arc-set-in-tournaments) |
 | [`opg-rainbow-ap-4-in-an-almost-equinumerous-coloring`](dossiers/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.md) | Accepted | 2026-12-18T15:30:53.748Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring) |
 | [`opg-ramsey-properties-of-cayley-graphs`](dossiers/opg-ramsey-properties-of-cayley-graphs.md) | Accepted | 2026-12-10T13:27:06.695Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-ramsey-properties-of-cayley-graphs) |
