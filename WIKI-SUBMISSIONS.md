@@ -5709,7 +5709,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Green31.green_31.variants.abelian`](dossiers/Green31.green_31.variants.abelian.md) | Accepted | 2026-12-13T08:31:28.237Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green31.green_31.variants.abelian) |
 | [`Green31.green_31.variants.sidon_01n`](dossiers/Green31.green_31.variants.sidon_01n.md) | Accepted | 2026-12-08T19:47:17Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green31.green_31.variants.sidon_01n) |
 | [`Green31.green_31.variants.zmod_p`](dossiers/Green31.green_31.variants.zmod_p.md) | Accepted | 2026-12-15T05:27:54.738Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green31.green_31.variants.zmod_p) |
-| [`Green32.green_32`](dossiers/Green32.green_32.md) | Accepted | 2026-12-08T19:47:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green32.green_32) |
+| [`Green32.green_32`](dossiers/Green32.green_32.md) | Accepted | 2026-12-31T12:34:29.450Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green32.green_32) |
 | [`Green32.green_32.variants.log_regime`](dossiers/Green32.green_32.variants.log_regime.md) | Accepted | 2026-12-18T03:14:39.054Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green32.green_32.variants.log_regime) |
 | [`Green36.green_36`](dossiers/Green36.green_36.md) | Accepted | 2026-12-13T13:21:50.895Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green36.green_36) |
 | [`Green36.green_36.variants.cks05`](dossiers/Green36.green_36.variants.cks05.md) | Accepted | 2026-12-27T11:09:58.684Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green36.green_36.variants.cks05) |
