@@ -53060,7 +53060,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-222250`](dossiers/mo-222250.md) | Accepted | 2026-12-13T12:46:13.386Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-222250) |
 | [`mo-222316`](dossiers/mo-222316.md) | Accepted | 2026-12-13T01:05:27.041Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-222316) · SHA-256 `4d33ddf96c515e0ffdd23e91250725cc1f5305d63e8b7d65c756984ebbb2e0d1` |
 | [`mo-222417`](dossiers/mo-222417.md) | Accepted | 2026-12-12T22:17:15.365Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-222417) |
-| [`mo-222646`](dossiers/mo-222646.md) | Accepted | 2026-12-09T04:59:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-222646) |
+| [`mo-222646`](dossiers/mo-222646.md) | Accepted | 2026-12-31T21:28:12.944Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-222646) |
 | [`mo-222716`](dossiers/mo-222716.md) | Accepted | 2026-12-13T19:57:45.929Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-222716) |
 | [`mo-222829`](dossiers/mo-222829.md) | Accepted | 2026-12-12T19:32:27.557Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-222829) |
 | [`mo-223124`](dossiers/mo-223124.md) | Accepted | 2026-12-12T21:40:06.846Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-223124) |
@@ -55059,7 +55059,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-78411`](dossiers/mo-78411.md) | Accepted | 2026-12-10T04:25:05.747Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-78411) · SHA-256 `855c1bd7a5f150cbdc8367d88f4bcac605031c4615bc457355628fd5cd48ae14` |
 | [`mo-78486`](dossiers/mo-78486.md) | Accepted | 2026-12-12T22:30:09.276Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-78486) |
 | [`mo-78602`](dossiers/mo-78602.md) | Accepted | 2026-12-12T22:40:16.892Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-78602) |
-| [`mo-79463`](dossiers/mo-79463.md) | Accepted | 2026-12-09T04:45:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-79463) |
+| [`mo-79463`](dossiers/mo-79463.md) | Accepted | 2026-12-31T21:27:53.876Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-79463) |
 | [`mo-79879`](dossiers/mo-79879.md) | Accepted | 2026-12-12T22:24:35.683Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-79879) |
 | [`mo-80550`](dossiers/mo-80550.md) | Accepted | 2026-12-16T18:15:08.177Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-80550) |
 | [`mo-80690`](dossiers/mo-80690.md) | Accepted | 2026-12-08T21:36:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-80690) |
@@ -55689,7 +55689,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a058887`](dossiers/oeis-a058887.md) | Accepted | 2026-12-10T13:38:57.729Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a058887) |
 | [`oeis-a058914`](dossiers/oeis-a058914.md) | Accepted | 2026-12-13T14:40:36.194Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a058914) |
 | [`oeis-a059044`](dossiers/oeis-a059044.md) | Accepted | 2026-12-29T18:22:46.089Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a059044) |
-| [`oeis-a059363`](dossiers/oeis-a059363.md) | Accepted | 2026-12-09T05:17:18Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a059363) |
+| [`oeis-a059363`](dossiers/oeis-a059363.md) | Accepted | 2026-12-31T21:28:29.089Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a059363) |
 | [`oeis-a059455`](dossiers/oeis-a059455.md) | Accepted | 2026-12-08T18:09:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a059455) |
 | [`oeis-a059786`](dossiers/oeis-a059786.md) | Accepted | 2026-12-30T00:36:37.625Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a059786) |
 | [`oeis-a059850`](dossiers/oeis-a059850.md) | Accepted | 2026-12-09T23:28:52.649Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a059850) |
@@ -61270,7 +61270,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-vojta-s-conjecture`](dossiers/wp-vojta-s-conjecture.md) | Accepted | 2026-12-10T04:30:06.538Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-vojta-s-conjecture) · SHA-256 `6dda1bebf4df19173acdb3239559a5bfaef793f41e126b487e5af5ef19612c59` |
 | [`wp-volume-conjecture`](dossiers/wp-volume-conjecture.md) | Accepted | 2026-12-15T16:16:48.218Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-volume-conjecture) |
 | [`wp-voronoi-diagram`](dossiers/wp-voronoi-diagram.md) | Accepted | 2026-12-15T05:51:58.285Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-voronoi-diagram) |
-| [`wp-walescki-s-theorem-for-hypergraphs`](dossiers/wp-walescki-s-theorem-for-hypergraphs.md) | Accepted | 2026-12-09T04:40:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-walescki-s-theorem-for-hypergraphs) |
+| [`wp-walescki-s-theorem-for-hypergraphs`](dossiers/wp-walescki-s-theorem-for-hypergraphs.md) | Accepted | 2026-12-31T21:27:38.217Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-walescki-s-theorem-for-hypergraphs) |
 | [`wp-weight-monodromy-conjecture`](dossiers/wp-weight-monodromy-conjecture.md) | Accepted | 2026-12-15T17:41:51.137Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-weight-monodromy-conjecture) |
 | [`wp-weinstein-conjecture`](dossiers/wp-weinstein-conjecture.md) | Accepted | 2026-12-17T23:41:59.437Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-weinstein-conjecture) |
 | [`wp-what-is-the-exact-value-of-landau-s-constants-including-bloch-s-constant`](dossiers/wp-what-is-the-exact-value-of-landau-s-constants-including-bloch-s-constant.md) | Accepted | 2026-12-09T04:40:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-what-is-the-exact-value-of-landau-s-constants-including-bloch-s-constant) |
