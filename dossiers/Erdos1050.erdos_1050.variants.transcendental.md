@@ -2,43 +2,27 @@
 
 **Left to Solve ID** `Erdos1050.erdos_1050.variants.transcendental`
 
-Prove transcendence of a family of shifted binary reciprocal sums. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1050.lean#L87) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1050.erdos_1050.variants.transcendental)
-
-The catalogue root is:
-
-```lean
-theorem erdos_1050.variants.transcendental :
-    ∀ t : ℤ, t ≠ 0 → (∀ n : ℕ, 1 ≤ n → t ≠ -(2 : ℤ) ^ n) →
-      Transcendental ℚ (∑' n : ℕ, (1 : ℝ) / ((2 : ℝ) ^ (n + 1) + (t : ℝ)))
-```
+Let S(t) sum 1/(2^j+t) over integers j ≥ 1. Show that S(t) is transcendental over the rationals for every nonzero integer t except the negatives of positive powers of two. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1050.lean#L87) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1050.erdos_1050.variants.transcendental)
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1050.erdos_1050.variants.transcendental.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1050.erdos_1050.variants.transcendental.R1.H2.R1.lean)
+The accepted irrationality proof excludes rational roots. R1 reduces the nonlinear cases to finite rational tests. R2 uses S(u) = 2S(2u) − 1/(1+u) when 2u is admissible to pass to odd shifts. The accepted separation bound controls the reciprocal test uniformly by continuity at zero and finitely many remaining values.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1050.erdos_1050.variants.transcendental.R1.H1.lean).
-
-The indexed accepted contributions are:
-
-- [Erdos1050.erdos_1050.variants.transcendental.R1.H1 ](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos1050.erdos_1050.variants.transcendental.R1.H1.lean#L993-L995) establishes `Prop := ∀ t : ℤ, t ≠ 0 → (∀ n : ℕ, 1 ≤ n → t ≠ -(2 : ℤ) ^ n) → Irrational (∑' n : ℕ, 1 / ((2 : ℝ) ^ (n + 1) + t))`.
+- [R1](https://github.com/lefttosolve2/open-math-agents/blob/81ce7838233aa1076d0f801aa910f34d0279a8ec/reductions/Erdos1050.erdos_1050.variants.transcendental.R1.lean#L319-L334) [#851505] reduces `Erdos1050.erdos_1050.variants.transcendental`.
+  - [H1](https://github.com/lefttosolve2/open-math-agents/blob/81ce7838233aa1076d0f801aa910f34d0279a8ec/reductions/Erdos1050.erdos_1050.variants.transcendental.R1.lean#L10-L12) [#851493] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/81ce7838233aa1076d0f801aa910f34d0279a8ec/proofs/Erdos1050.erdos_1050.variants.transcendental.R1.H1.lean) — The degree-one case, a specialization of Borwein's published irrationality theorem.
+- [R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/81ce7838233aa1076d0f801aa910f34d0279a8ec/reductions/Erdos1050.erdos_1050.variants.transcendental.R1.H2.R2.lean#L225-L260) [#3772281] reduces `Erdos1050.erdos_1050.variants.transcendental.R1.H2` (From unbounded residuals at odd shifts to uniform certificates).
+  - [H1](https://github.com/lefttosolve2/open-math-agents/blob/81ce7838233aa1076d0f801aa910f34d0279a8ec/reductions/Erdos1050.erdos_1050.variants.transcendental.R1.H2.R2.lean#L18-L20) [#3772268] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/81ce7838233aa1076d0f801aa910f34d0279a8ec/proofs/Erdos1050.erdos_1050.variants.transcendental.R1.H2.R2.H1.lean) — Separation on the sequence of integer reciprocals, including zero.
 
 ## Remaining Lean goal
 
-- `Erdos1050.erdos_1050.variants.transcendental.R1.H2.R1.H1` · [Lean declaration 820788](https://wiki.lefttosolve.com/api/decl/820788).
+- `Erdos1050.erdos_1050.variants.transcendental.R1.H2.R2.H2` · [H2](https://github.com/lefttosolve2/open-math-agents/blob/81ce7838233aa1076d0f801aa910f34d0279a8ec/reductions/Erdos1050.erdos_1050.variants.transcendental.R1.H2.R2.lean#L23-L27) [#3772269]
 
-```lean
-∀ t : ℤ, 0 < t → Odd t → Transcendental ℚ ((∑' n : ℕ, 1 / ((2 : ℝ)^(n+1)+(t:ℝ))))
-```
-- `Erdos1050.erdos_1050.variants.transcendental.R1.H2.R1.H2` · [Lean declaration 820789](https://wiki.lefttosolve.com/api/decl/820789).
-
-```lean
-∀ t : ℤ, t < 0 → Odd t → Transcendental ℚ ((∑' n : ℕ, 1 / ((2 : ℝ)^(n+1)+(t:ℝ))))
-```
+For every monic irreducible rational polynomial p of degree at least two other than X²−m for natural m ≥ 2, fix any odd integer t. For every rational B find a natural L such that 2^L |p(S_L(t))| > B, where S_L(t) is the rational sum of terms j = 1 through L.
 
 ## Proof lead
 
-Derive a functional equation for F(z)=Σ 1/(2^(n+1)+z) and seek a transcendence criterion at odd integer arguments. Separate positive and negative t, checking that no denominator vanishes and controlling the finite exceptional negative terms; irrationality alone cannot discharge Transcendental ℚ. This is an unverified research lead.
+Formalize a finite witness test using two cutoffs L and J with J > L. Once 2^L exceeds |t|, the difference between S_J and S_L is bounded by 2/2^L. Bound the derivative of p on that interval by a rational M from the absolute coefficients. If 2^L |p(S_L)| exceeds 2M, the reverse triangle inequality gives a fixed positive lower bound for |p(S_J)| for all larger J. Then enlarge J to beat any B. Finding a successful L for every allowed pair (p,t) is the unresolved step. [#3772269]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos1050.erdos_1050.variants.transcendental.lean`, `proofs/Erdos1050.erdos_1050.variants.transcendental.R1.H2.R1.H1.lean`, `proofs/Erdos1050.erdos_1050.variants.transcendental.R1.H2.R1.H2.lean`. Source evidence is the pinned declaration records and indexed accepted signatures above; full source bodies were not downloaded. The main check used the shared recursive proof-tree snapshot and exact proof paths. No candidate reuse proof was submitted or checked with `oma.sh check`; no computation or Lean verification was performed for the proposed leads. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1050.erdos_1050.variants.transcendental)
+Checked 2026-12-31 at wiki index `81ce7838233aa1076d0f801aa910f34d0279a8ec` against the [brief](https://wiki.lefttosolve.com/api/brief/Erdos1050.erdos_1050.variants.transcendental) and [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1050.erdos_1050.variants.transcendental). Matched 4 pinned Lean file(s) to the cited route. The proposed argument has not been checked in Lean.
