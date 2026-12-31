@@ -2,30 +2,30 @@
 
 **Left to Solve ID** `wp-zariski-lipman-conjecture`
 
-Conventions. `V` is an affine complex variety: `R` is a finitely generated `ℂ`-algebra that is an integral domain. The derivations are `Derivation ℂ R R`; smoothness of `V` is Mathlib's `Algebra.Smooth ℂ R`. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-zariski-lipman-conjecture.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-zariski-lipman-conjecture)
+Conventions. `V` is an affine complex variety: `R` is a finitely generated `ℂ`-algebra that is an integral domain. The derivations are `Derivation ℂ R R`; smoothness of `V` is Mathlib's `Algebra.Smooth ℂ R`. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/statements/wp-zariski-lipman-conjecture.lean#L19-L22) [#1221500] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-zariski-lipman-conjecture)
 
 ## Reduction and accepted work
 
-The selected conditional route is listed below; its open hypotheses must be supplied before its conclusion can be used. The indexed solved inputs contribute: `OMA.R_wp_zariski_lipman_conjecture_R1.H1`: Rank at most `1` (`Module.finrank R (Derivation ℂ R R) ≤ 1`, affine curves and points): proved
-theorem by Joseph Lipman (1965, Amer. J. Math. 87: 874-898). [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-zariski-lipman-conjecture.R1.lean)
+[`wp-zariski-lipman-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/wp-zariski-lipman-conjecture.R1.lean#L125-L137) [#1061133] gives the conditional implication `H1 → H2 → type_of% @OMA.S_wp_zariski_lipman_conjecture.main`.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/wp-zariski-lipman-conjecture.R1.H1.lean).
+[`wp-zariski-lipman-conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/proofs/wp-zariski-lipman-conjecture.R1.H1.lean) supplies [the solved input](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/wp-zariski-lipman-conjecture.R1.lean#L99-L109) [#1061131] — `∀ (R : Type) [CommRing R] [IsDomain R] [Algebra ℂ R], Algebra.FiniteType ℂ R → Algebra.FinitePresentation ℂ R → IsNoetherianRing R → ¬ Function.Surjective (algebraMap ℂ R) → ¬ Algebra.Etale ℂ R → Module.Finite R (Derivation ℂ R R) → Module.Free R (Derivation ℂ R R) → Module.finrank R (Derivation ℂ R R) ≤ 1 → Algebra.Smooth ℂ R`.
+
+[`wp-zariski-lipman-conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/wp-zariski-lipman-conjecture.R1.H2.R1.lean#L295-L311) [#4159766] gives the conditional implication `H1 → H2 → OMA.R_wp_zariski_lipman_conjecture_R1.H2`.
+
+[`wp-zariski-lipman-conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/proofs/wp-zariski-lipman-conjecture.R1.H2.R1.H2.lean) supplies [the solved input](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/wp-zariski-lipman-conjecture.R1.H2.R1.lean#L286-L293) [#4159765].
 
 ## Remaining Lean goal
 
-- `wp-zariski-lipman-conjecture.R1.H2` · [Lean declaration 1023710](https://wiki.lefttosolve.com/api/decl/1023710).
+`wp-zariski-lipman-conjecture.R1.H2.R1.H1` · [Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/wp-zariski-lipman-conjecture.R1.H2.R1.lean#L276-L282) [#4159764]
 
 ```lean
-∀ (R : Type) [CommRing R] [IsDomain R] [Algebra ℂ R], Algebra.FiniteType ℂ R → Algebra.FinitePresentation ℂ R → IsNoetherianRing R → ¬ Function.Surjective (algebraMap ℂ R) → ¬ Algebra.Etale ℂ R → Module.Finite R (Derivation ℂ R R) → Module.Free R (Derivation ℂ R R) → 2 ≤ Module.finrank R (Derivation ℂ R R) → Algebra.Smooth ℂ R
+∀ (R : Type) [CommRing R] [IsDomain R] [Algebra ℂ R], Algebra.FiniteType ℂ R → Module.Finite R (Derivation ℂ R R) → Module.Free R (Derivation ℂ R R) → 2 ≤ Module.finrank R (Derivation ℂ R R) → ∀ P : Ideal R, P ≠ ⊥ → P.IsPrime → (∀ (D : Derivation ℂ R R) (a : R), a ∈ P → D a ∈ P) → (∀ J : Ideal R, P < J → (∀ (D : Derivation ℂ R R) (a : R), a ∈ J → D a ∈ J) → J = ⊤) → ∀ D : Derivation ℂ R R, (∀ x, D x ∈ P) → ∀ f : Dual R (Derivation ℂ R R), f D ∈ P
 ```
-
-For `wp-zariski-lipman-conjecture.R1.H2`: Rank at least `2` (`2 ≤ Module.finrank R (Derivation ℂ R R)`, affine surfaces and
-higher-dimensional varieties): the open Zariski-Lipman Conjecture.
 
 ## Proof lead
 
-Use freeness of derivations to construct a local smoothness criterion at each prime ideal. The bridge must cover arbitrary finite-type complex domains with derivation rank at least two; proving only curves or assuming normality would miss the hypotheses. This is an unverified research lead.
+Choose a local basis of derivations where available and express evaluation on ring generators as a matrix over the residue field. Injectivity after reduction would force the coefficient vector of D to vanish there. Investigate whether the ideal generated by maximal minors is stable under derivations by differentiating determinants. [#4159764]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-zariski-lipman-conjecture.lean`, `proofs/wp-zariski-lipman-conjecture.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths using the downloaded upstream tree. Full Lean sources were not compiled locally; no `oma.sh check`, witness computation, desk availability check, or pending-submission check was performed. No reuse proof is asserted to match this leaf. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-zariski-lipman-conjecture)
+Checked 2026-12-31 at wiki index `2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a` against the [brief](https://wiki.lefttosolve.com/api/brief/wp-zariski-lipman-conjecture) and [frontier](https://wiki.lefttosolve.com/api/frontier/wp-zariski-lipman-conjecture). The linked declaration records supply the signatures and file locations. The proposed argument is unverified. No Lean replay, upstream main check, desk query or pending submission search was performed.
