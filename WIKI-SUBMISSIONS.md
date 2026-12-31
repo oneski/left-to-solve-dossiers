@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,766 accepted directly · 2,547 imported · 63,313 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,771 accepted directly · 2,547 imported · 63,318 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4655,6 +4655,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2610.25732`](dossiers/arxiv-2610.25732.md) | Accepted | 2026-12-26T20:25:33.558Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.25732) |
 | [`arxiv-2610.25780`](dossiers/arxiv-2610.25780.md) | Accepted | 2026-12-15T17:38:57.742Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.25780) |
 | [`arxiv-2610.25845`](dossiers/arxiv-2610.25845.md) | Accepted | 2026-12-20T07:18:07.845Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.25845) |
+| [`arxiv-2610.25845-c2`](dossiers/arxiv-2610.25845-c2.md) | Accepted | 2026-12-31T14:09:07.937Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.25845-c2) |
 | [`arxiv-2610.26409`](dossiers/arxiv-2610.26409.md) | Accepted | 2026-12-19T23:55:54.293Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.26409) |
 | [`arxiv-2610.26774`](dossiers/arxiv-2610.26774.md) | Accepted | 2026-12-17T03:51:54.960Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.26774) |
 | [`arxiv-2610.27814`](dossiers/arxiv-2610.27814.md) | Accepted | 2026-12-17T23:06:10.892Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.27814) |
@@ -6095,6 +6096,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`is-the-animated-pd-envelope-of-a-quasiregular-pair-static-ma-p-0003`](dossiers/is-the-animated-pd-envelope-of-a-quasiregular-pair-static-ma-p-0003.md) | Accepted | 2026-12-27T06:27:00.145Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-the-animated-pd-envelope-of-a-quasiregular-pair-static-ma-p-0003) |
 | [`is-the-list-total-chromatic-number-at-most-the-total-chromat-p-0030`](dossiers/is-the-list-total-chromatic-number-at-most-the-total-chromat-p-0030.md) | Accepted | 2026-12-25T23:22:00.192Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-the-list-total-chromatic-number-at-most-the-total-chromat-p-0030) |
 | [`is-the-natural-logarithm-of-2-normal-in-base-two-p-0060`](dossiers/is-the-natural-logarithm-of-2-normal-in-base-two-p-0060.md) | Accepted | 2026-12-26T20:35:14.264Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-the-natural-logarithm-of-2-normal-in-base-two-p-0060) |
+| [`is-the-optimal-randomized-canadian-traveller-ratio-k-o-k-p-0109`](dossiers/is-the-optimal-randomized-canadian-traveller-ratio-k-o-k-p-0109.md) | Accepted | 2026-12-31T14:09:24.125Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-the-optimal-randomized-canadian-traveller-ratio-k-o-k-p-0109) |
 | [`is-the-strict-simplicial-complexity-of-every-odd-dimensional-p-0106`](dossiers/is-the-strict-simplicial-complexity-of-every-odd-dimensional-p-0106.md) | Accepted | 2026-12-26T20:10:59.632Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-the-strict-simplicial-complexity-of-every-odd-dimensional-p-0106) |
 | [`is-there-a-number-that-is-a-palindrome-in-four-consecutive-n-p-0119`](dossiers/is-there-a-number-that-is-a-palindrome-in-four-consecutive-n-p-0119.md) | Accepted | 2026-12-24T04:28:47.533Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-there-a-number-that-is-a-palindrome-in-four-consecutive-n-p-0119) |
 | [`is-there-an-island-of-non-primes-with-more-than-13-cells-in-p-0135`](dossiers/is-there-an-island-of-non-primes-with-more-than-13-cells-in-p-0135.md) | Accepted | 2026-12-24T04:49:28.002Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-there-an-island-of-non-primes-with-more-than-13-cells-in-p-0135) |
@@ -6633,6 +6635,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-109636`](dossiers/mo-109636.md) | Accepted | 2026-12-23T11:29:47.521Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-109636) |
 | [`mo-109645`](dossiers/mo-109645.md) | Accepted | 2026-12-12T19:37:42.337Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-109645) |
 | [`mo-109658`](dossiers/mo-109658.md) | Accepted | 2026-12-12T19:37:52.871Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-109658) |
+| [`mo-109658-c2`](dossiers/mo-109658-c2.md) | Accepted | 2026-12-31T14:09:39.052Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-109658-c2) |
 | [`mo-109659`](dossiers/mo-109659.md) | Accepted | 2026-12-12T19:38:01.603Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-109659) |
 | [`mo-109672`](dossiers/mo-109672.md) | Accepted | 2026-12-12T19:38:10.211Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-109672) |
 | [`mo-109695`](dossiers/mo-109695.md) | Accepted | 2026-12-17T03:57:30.331Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-109695) |
@@ -6965,6 +6968,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-118460`](dossiers/mo-118460.md) | Accepted | 2026-12-12T20:12:33.856Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118460) |
 | [`mo-118465`](dossiers/mo-118465.md) | Accepted | 2026-12-26T20:46:47.951Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118465) |
 | [`mo-118478`](dossiers/mo-118478.md) | Accepted | 2026-12-12T20:12:37.868Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118478) |
+| [`mo-118478-c2`](dossiers/mo-118478-c2.md) | Accepted | 2026-12-31T14:09:54.715Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118478-c2) |
 | [`mo-118545`](dossiers/mo-118545.md) | Accepted | 2026-12-24T05:07:44.518Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118545) |
 | [`mo-118549`](dossiers/mo-118549.md) | Accepted | 2026-12-12T20:12:42.422Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118549) |
 | [`mo-118589`](dossiers/mo-118589.md) | Accepted | 2026-12-13T22:59:50.154Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-118589) |
@@ -7588,6 +7592,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-131984-c2`](dossiers/mo-131984-c2.md) | Accepted | 2026-12-29T02:14:51.929Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-131984-c2) |
 | [`mo-132005`](dossiers/mo-132005.md) | Accepted | 2026-12-12T21:43:54.665Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-132005) |
 | [`mo-132007`](dossiers/mo-132007.md) | Accepted | 2026-12-12T21:44:01.825Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-132007) |
+| [`mo-132037-c2`](dossiers/mo-132037-c2.md) | Accepted | 2026-12-31T14:10:17.905Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-132037-c2) |
 | [`mo-132057`](dossiers/mo-132057.md) | Accepted | 2026-12-26T05:06:45.552Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-132057) |
 | [`mo-132059`](dossiers/mo-132059.md) | Accepted | 2026-12-27T07:29:47.634Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-132059) |
 | [`mo-132076`](dossiers/mo-132076.md) | Accepted | 2026-12-12T21:44:08.849Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-132076) |
