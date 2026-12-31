@@ -57474,7 +57474,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a220091`](dossiers/oeis-a220091.md) | Accepted | 2026-12-27T00:51:56.736Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a220091) |
 | [`oeis-a220095`](dossiers/oeis-a220095.md) | Accepted | 2026-12-11T17:33:06.438Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a220095) |
 | [`oeis-a220167`](dossiers/oeis-a220167.md) | Accepted | 2026-12-09T08:15:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a220167) |
-| [`oeis-a220290`](dossiers/oeis-a220290.md) | Accepted | 2026-12-09T05:22:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a220290) |
+| [`oeis-a220290`](dossiers/oeis-a220290.md) | Accepted | 2026-12-31T22:30:44.946Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a220290) |
 | [`oeis-a220419`](dossiers/oeis-a220419.md) | Accepted | 2026-12-28T21:28:53.288Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a220419) |
 | [`oeis-a220431`](dossiers/oeis-a220431.md) | Accepted | 2026-12-15T04:50:59.102Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a220431) |
 | [`oeis-a220455`](dossiers/oeis-a220455.md) | Accepted | 2026-12-27T00:16:58.377Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a220455) |
@@ -59047,7 +59047,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a285786`](dossiers/oeis-a285786.md) | Accepted | 2026-12-26T23:38:27.714Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a285786) |
 | [`oeis-a285796`](dossiers/oeis-a285796.md) | Accepted | 2026-12-09T01:55:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a285796) |
 | [`oeis-a285797`](dossiers/oeis-a285797.md) | Accepted | 2026-12-13T06:10:48.295Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a285797) |
-| [`oeis-a285848`](dossiers/oeis-a285848.md) | Accepted | 2026-12-09T04:53:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a285848) |
+| [`oeis-a285848`](dossiers/oeis-a285848.md) | Accepted | 2026-12-31T22:30:30.319Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a285848) |
 | [`oeis-a285933`](dossiers/oeis-a285933.md) | Accepted | 2026-12-08T18:35:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a285933) |
 | [`oeis-a286297`](dossiers/oeis-a286297.md) | Accepted | 2026-12-28T20:12:26.520Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a286297) |
 | [`oeis-a286302`](dossiers/oeis-a286302.md) | Accepted | 2026-12-28T22:36:50.030Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a286302) |
@@ -61125,7 +61125,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-connellys-blooming-conjecture`](dossiers/wp-connellys-blooming-conjecture.md) | Accepted | 2026-12-13T06:52:13.098Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-connellys-blooming-conjecture) |
 | [`wp-consistency`](dossiers/wp-consistency.md) | Accepted | 2026-12-10T09:40:13.545Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-consistency) |
 | [`wp-convergence-of-the-flint-hills-series`](dossiers/wp-convergence-of-the-flint-hills-series.md) | Accepted | 2026-12-13T14:19:24.016Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-convergence-of-the-flint-hills-series) |
-| [`wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices`](dossiers/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices.md) | Accepted | 2026-12-09T04:35:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices) |
+| [`wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices`](dossiers/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices.md) | Accepted | 2026-12-31T22:30:16.933Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices) |
 | [`wp-crossing-number`](dossiers/wp-crossing-number.md) | Accepted | 2026-12-16T17:49:41.507Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-crossing-number) |
 | [`wp-dade-s-conjecture`](dossiers/wp-dade-s-conjecture.md) | Accepted | 2026-12-16T18:13:26.817Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-dade-s-conjecture) |
 | [`wp-danzer-set`](dossiers/wp-danzer-set.md) | Accepted | 2026-12-09T08:07:33Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-danzer-set) |
