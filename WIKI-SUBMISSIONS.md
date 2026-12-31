@@ -46451,7 +46451,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a284028`](dossiers/oeis-a284028.md) | Accepted | 2026-12-17T15:57:58.584Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a284028) |
 | [`oeis-a284049`](dossiers/oeis-a284049.md) | Accepted | 2026-12-17T22:17:04.695Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a284049) |
 | [`oeis-a284125`](dossiers/oeis-a284125.md) | Accepted | 2026-12-16T05:08:58.352Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a284125) |
-| [`oeis-a284156`](dossiers/oeis-a284156.md) | Accepted | 2026-12-10T16:44:45.208Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a284156) |
+| [`oeis-a284156`](dossiers/oeis-a284156.md) | Accepted | 2026-12-31T23:55:24.835Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a284156) |
 | [`oeis-a284156-c2`](dossiers/oeis-a284156-c2.md) | Accepted | 2026-12-29T13:43:52.316Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a284156-c2) |
 | [`oeis-a284175`](dossiers/oeis-a284175.md) | Accepted | 2026-12-16T20:45:21.475Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a284175) |
 | [`oeis-a284175-c2`](dossiers/oeis-a284175-c2.md) | Accepted | 2026-12-31T17:47:20.965Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a284175-c2) |
@@ -60405,7 +60405,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a373545`](dossiers/oeis-a373545.md) | Accepted | 2026-12-31T23:36:04.653Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373545) |
 | [`oeis-a373560`](dossiers/oeis-a373560.md) | Accepted | 2026-12-29T23:20:45.787Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373560) |
 | [`oeis-a373610`](dossiers/oeis-a373610.md) | Accepted | 2026-12-10T23:32:10.956Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373610) |
-| [`oeis-a373611`](dossiers/oeis-a373611.md) | Accepted | 2026-12-10T19:17:27.538Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373611) |
+| [`oeis-a373611`](dossiers/oeis-a373611.md) | Accepted | 2026-12-31T23:56:04.957Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373611) |
 | [`oeis-a373613`](dossiers/oeis-a373613.md) | Accepted | 2026-12-13T14:56:28.448Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373613) |
 | [`oeis-a373615`](dossiers/oeis-a373615.md) | Accepted | 2026-12-09T02:48:27Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373615) |
 | [`oeis-a373616`](dossiers/oeis-a373616.md) | Accepted | 2026-12-13T07:40:54.567Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373616) |
@@ -60694,7 +60694,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a391906`](dossiers/oeis-a391906.md) | Accepted | 2026-12-08T18:49:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a391906) |
 | [`oeis-a391907`](dossiers/oeis-a391907.md) | Accepted | 2026-12-13T14:17:54.207Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a391907) |
 | [`oeis-a391938`](dossiers/oeis-a391938.md) | Accepted | 2026-12-27T02:18:25.539Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a391938) |
-| [`oeis-a392116`](dossiers/oeis-a392116.md) | Accepted | 2026-12-10T18:29:24.538Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392116) |
+| [`oeis-a392116`](dossiers/oeis-a392116.md) | Accepted | 2026-12-31T23:55:49.930Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392116) |
 | [`oeis-a392129`](dossiers/oeis-a392129.md) | Accepted | 2026-12-09T06:35:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392129) |
 | [`oeis-a392130`](dossiers/oeis-a392130.md) | Accepted | 2026-12-09T23:15:18.274Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392130) |
 | [`oeis-a392155`](dossiers/oeis-a392155.md) | Accepted | 2026-12-17T04:16:08.988Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a392155) |
@@ -61240,7 +61240,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-rota-s-basis-conjecture`](dossiers/wp-rota-s-basis-conjecture.md) | Accepted | 2026-12-13T01:56:25.069Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-rota-s-basis-conjecture) |
 | [`wp-ryser-s-conjecture`](dossiers/wp-ryser-s-conjecture.md) | Accepted | 2026-12-15T18:23:55.817Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-ryser-s-conjecture) |
 | [`wp-sarnak-conjecture`](dossiers/wp-sarnak-conjecture.md) | Accepted | 2026-12-13T20:58:02.988Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-sarnak-conjecture) |
-| [`wp-selberg-s-1-4-conjecture`](dossiers/wp-selberg-s-1-4-conjecture.md) | Accepted | 2026-12-10T13:35:46.009Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-selberg-s-1-4-conjecture) |
+| [`wp-selberg-s-1-4-conjecture`](dossiers/wp-selberg-s-1-4-conjecture.md) | Accepted | 2026-12-31T23:55:06.672Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-selberg-s-1-4-conjecture) |
 | [`wp-selberg-s-orthogonality-conjecture`](dossiers/wp-selberg-s-orthogonality-conjecture.md) | Accepted | 2026-12-17T18:29:06.891Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-selberg-s-orthogonality-conjecture) |
 | [`wp-shephard-s-problem-a-k-a-durer-s-conjecture`](dossiers/wp-shephard-s-problem-a-k-a-durer-s-conjecture.md) | Accepted | 2026-12-29T17:51:49.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-shephard-s-problem-a-k-a-durer-s-conjecture) |
 | [`wp-simple-continued-fraction`](dossiers/wp-simple-continued-fraction.md) | Accepted | 2026-12-09T23:17:46.813Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-simple-continued-fraction) |
