@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**61,384 accepted directly · 2,547 imported · 63,931 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**61,387 accepted directly · 2,547 imported · 63,934 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -32228,6 +32228,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-467184`](dossiers/mo-467184.md) | Accepted | 2026-12-16T01:28:27.706Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-467184) |
 | [`mo-467188`](dossiers/mo-467188.md) | Accepted | 2026-12-25T03:36:55.711Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-467188) |
 | [`mo-467195-c2`](dossiers/mo-467195-c2.md) | Accepted | 2026-12-31T17:04:57.504Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-467195-c2) |
+| [`mo-4672-c2`](dossiers/mo-4672-c2.md) | Accepted | 2026-12-31T17:35:30.733Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-4672-c2) |
 | [`mo-467200`](dossiers/mo-467200.md) | Accepted | 2026-12-16T19:08:10.756Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-467200) |
 | [`mo-467201`](dossiers/mo-467201.md) | Accepted | 2026-12-19T22:23:34.593Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-467201) |
 | [`mo-467220`](dossiers/mo-467220.md) | Accepted | 2026-12-16T05:55:59.561Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-467220) |
@@ -32455,6 +32456,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-470377`](dossiers/mo-470377.md) | Accepted | 2026-12-17T09:32:32.654Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-470377) |
 | [`mo-470397`](dossiers/mo-470397.md) | Accepted | 2026-12-19T05:08:09.755Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-470397) |
 | [`mo-470400`](dossiers/mo-470400.md) | Accepted | 2026-12-16T05:17:45.207Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-470400) |
+| [`mo-470403`](dossiers/mo-470403.md) | Accepted | 2026-12-31T17:35:41.645Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-470403) |
 | [`mo-470412`](dossiers/mo-470412.md) | Accepted | 2026-12-17T09:32:44.391Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-470412) |
 | [`mo-470427`](dossiers/mo-470427.md) | Accepted | 2026-12-15T09:10:37.284Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-470427) |
 | [`mo-470456`](dossiers/mo-470456.md) | Accepted | 2026-12-17T00:33:54.390Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-470456) |
@@ -32871,6 +32873,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-474898`](dossiers/mo-474898.md) | Accepted | 2026-12-17T09:42:19.482Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-474898) |
 | [`mo-474918`](dossiers/mo-474918.md) | Accepted | 2026-12-26T14:11:09.709Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-474918) |
 | [`mo-474936`](dossiers/mo-474936.md) | Accepted | 2026-12-18T14:08:34.300Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-474936) |
+| [`mo-474963`](dossiers/mo-474963.md) | Accepted | 2026-12-31T17:35:52.610Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-474963) |
 | [`mo-474968`](dossiers/mo-474968.md) | Accepted | 2026-12-14T23:37:46.273Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-474968) |
 | [`mo-474971`](dossiers/mo-474971.md) | Accepted | 2026-12-19T00:40:34.903Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-474971) |
 | [`mo-474984`](dossiers/mo-474984.md) | Accepted | 2026-12-26T18:25:49.190Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-474984) |
