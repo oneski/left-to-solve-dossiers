@@ -5459,7 +5459,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos385.erdos_385.parts.i`](dossiers/Erdos385.erdos_385.parts.i.md) | Accepted | 2026-12-08T19:23:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos385.erdos_385.parts.i) |
 | [`Erdos385.erdos_385.parts.ii`](dossiers/Erdos385.erdos_385.parts.ii.md) | Accepted | 2026-12-08T19:23:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos385.erdos_385.parts.ii) |
 | [`Erdos385.erdos_385.variants.lb`](dossiers/Erdos385.erdos_385.variants.lb.md) | Accepted | 2026-12-08T19:23:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos385.erdos_385.variants.lb) |
-| [`Erdos386.erdos_386`](dossiers/Erdos386.erdos_386.md) | Accepted | 2026-12-08T19:23:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos386.erdos_386) |
+| [`Erdos386.erdos_386`](dossiers/Erdos386.erdos_386.md) | Accepted | 2026-12-31T18:27:52.198Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos386.erdos_386) |
 | [`Erdos386.erdos_386.variants.forall`](dossiers/Erdos386.erdos_386.variants.forall.md) | Accepted | 2026-12-29T20:46:22.694Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos386.erdos_386.variants.forall) |
 | [`Erdos386.erdos_386.variants.two`](dossiers/Erdos386.erdos_386.variants.two.md) | Accepted | 2026-12-26T23:00:11.319Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos386.erdos_386.variants.two) |
 | [`Erdos388.erdos_388`](dossiers/Erdos388.erdos_388.md) | Accepted | 2026-12-15T21:23:37.793Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos388.erdos_388) |
