@@ -4950,7 +4950,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`bsd-234446-second-derivative`](dossiers/bsd-234446-second-derivative.md) | Accepted | 2026-12-24T03:40:55.967Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bsd-234446-second-derivative) |
 | [`bugeaud-durand-cantor-irrationality-exponents`](dossiers/bugeaud-durand-cantor-irrationality-exponents.md) | Accepted | 2026-12-24T04:56:07.162Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bugeaud-durand-cantor-irrationality-exponents) |
 | [`bujtas-et-al-majority-coloring-edge-critical`](dossiers/bujtas-et-al-majority-coloring-edge-critical.md) | Accepted | 2026-12-25T22:45:29.149Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/bujtas-et-al-majority-coloring-edge-critical) |
-| [`burdzy-brownian-trace-arcs-finite-intersection`](dossiers/burdzy-brownian-trace-arcs-finite-intersection.md) | Accepted | 2026-12-13T13:22:39.480Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/burdzy-brownian-trace-arcs-finite-intersection) |
+| [`burdzy-brownian-trace-arcs-finite-intersection`](dossiers/burdzy-brownian-trace-arcs-finite-intersection.md) | Accepted | 2026-12-31T23:07:54.384Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/burdzy-brownian-trace-arcs-finite-intersection) |
 | [`BusyBeaver.BB_5`](dossiers/BusyBeaver.BB_5.md) | Accepted | 2026-12-31T22:43:47.029Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BusyBeaver.BB_5) |
 | [`CarmichaelTotient.carchimaelTotient_bound`](dossiers/CarmichaelTotient.carchimaelTotient_bound.md) | Accepted | 2026-12-31T18:26:58.145Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CarmichaelTotient.carchimaelTotient_bound) |
 | [`CarmichaelTotient.charmichaelTotient`](dossiers/CarmichaelTotient.charmichaelTotient.md) | Accepted | 2026-12-26T22:29:22.195Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CarmichaelTotient.charmichaelTotient) |
@@ -55355,7 +55355,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a005669`](dossiers/oeis-a005669.md) | Accepted | 2026-12-09T21:42:50.852Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a005669) |
 | [`oeis-a005809`](dossiers/oeis-a005809.md) | Accepted | 2026-12-18T00:11:06.167Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a005809) |
 | [`oeis-a005843`](dossiers/oeis-a005843.md) | Accepted | 2026-12-13T14:36:49.074Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a005843) |
-| [`oeis-a006018`](dossiers/oeis-a006018.md) | Accepted | 2026-12-13T13:07:56.937Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a006018) |
+| [`oeis-a006018`](dossiers/oeis-a006018.md) | Accepted | 2026-12-31T23:07:40.738Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a006018) |
 | [`oeis-a006077`](dossiers/oeis-a006077.md) | Accepted | 2026-12-09T19:38:40.051Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a006077) |
 | [`oeis-a006093`](dossiers/oeis-a006093.md) | Accepted | 2026-12-16T18:29:10.697Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a006093) |
 | [`oeis-a006318`](dossiers/oeis-a006318.md) | Accepted | 2026-12-13T20:57:03.049Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a006318) |
