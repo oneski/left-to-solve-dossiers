@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,644 accepted directly · 2,547 imported · 63,191 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,645 accepted directly · 2,547 imported · 63,192 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1953,6 +1953,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`anti-recurrence-automatic`](dossiers/anti-recurrence-automatic.md) | Accepted | 2026-12-25T23:58:46.289Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/anti-recurrence-automatic) |
 | [`anti-recurrence-bounded`](dossiers/anti-recurrence-bounded.md) | Accepted | 2026-12-26T19:07:04.666Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/anti-recurrence-bounded) |
 | [`antichain-shadow-bounded-vc-dimension`](dossiers/antichain-shadow-bounded-vc-dimension.md) | Accepted | 2026-12-15T13:35:48.110Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/antichain-shadow-bounded-vc-dimension) |
+| [`antichain-shadow-bounded-vc-dimension-c2`](dossiers/antichain-shadow-bounded-vc-dimension-c2.md) | Accepted | 2026-12-31T13:16:59.168Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/antichain-shadow-bounded-vc-dimension-c2) |
 | [`apn-permutation-dim8`](dossiers/apn-permutation-dim8.md) | Accepted | 2026-12-26T18:11:37.849Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/apn-permutation-dim8) |
 | [`are-561-and-6601-the-only-carmichael-numbers-with-gcd-p-1-q-p-0118`](dossiers/are-561-and-6601-the-only-carmichael-numbers-with-gcd-p-1-q-p-0118.md) | Accepted | 2026-12-24T03:11:19.916Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/are-561-and-6601-the-only-carmichael-numbers-with-gcd-p-1-q-p-0118) |
 | [`are-there-exactly-two-binary-8-deck-collisions-at-length-67-p-0063`](dossiers/are-there-exactly-two-binary-8-deck-collisions-at-length-67-p-0063.md) | Accepted | 2026-12-26T02:19:38.361Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/are-there-exactly-two-binary-8-deck-collisions-at-length-67-p-0063) |
