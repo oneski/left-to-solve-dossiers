@@ -4567,7 +4567,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`BalancedPrimes.balanced_primes_order`](dossiers/BalancedPrimes.balanced_primes_order.md) | Accepted | 2026-12-30T04:53:51.052Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BalancedPrimes.balanced_primes_order) |
 | [`BatemanHornConjecture.bateman_horn_conjecture`](dossiers/BatemanHornConjecture.bateman_horn_conjecture.md) | Accepted | 2026-12-15T18:35:21.370Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BatemanHornConjecture.bateman_horn_conjecture) |
 | [`BeaverMathOlympiad.beaver_math_olympiad_problem_1`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_1.md) | Accepted | 2026-12-29T17:29:30.664Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BeaverMathOlympiad.beaver_math_olympiad_problem_1) |
-| [`BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.md) | Accepted | 2026-12-13T05:51:00.525Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra) |
+| [`BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.md) | Accepted | 2026-12-31T19:50:49.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra) |
 | [`BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.variants.set`](dossiers/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.variants.set.md) | Accepted | 2026-12-08T19:04:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BeaverMathOlympiad.beaver_math_olympiad_problem_2_antihydra.variants.set) |
 | [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge`](dossiers/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge.md) | Accepted | 2026-12-30T05:53:08.224Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.berge) |
 | [`BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud`](dossiers/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud.md) | Accepted | 2026-12-17T04:34:15.040Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/BergeFulkersonConjecture.berge_fulkerson_conjecture.variants.fan_raspaud) |
@@ -56711,7 +56711,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a132991`](dossiers/oeis-a132991.md) | Accepted | 2026-12-08T18:16:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a132991) |
 | [`oeis-a133144`](dossiers/oeis-a133144.md) | Accepted | 2026-12-09T06:41:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a133144) |
 | [`oeis-a133154`](dossiers/oeis-a133154.md) | Accepted | 2026-12-30T05:35:23.391Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a133154) |
-| [`oeis-a133223`](dossiers/oeis-a133223.md) | Accepted | 2026-12-13T06:00:49.403Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a133223) |
+| [`oeis-a133223`](dossiers/oeis-a133223.md) | Accepted | 2026-12-31T19:51:09.944Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a133223) |
 | [`oeis-a133501`](dossiers/oeis-a133501.md) | Accepted | 2026-12-30T04:30:53.480Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a133501) |
 | [`oeis-a133568`](dossiers/oeis-a133568.md) | Accepted | 2026-12-18T15:41:05.288Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a133568) |
 | [`oeis-a133604`](dossiers/oeis-a133604.md) | Accepted | 2026-12-29T19:46:35.356Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a133604) |
@@ -57528,7 +57528,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a223934`](dossiers/oeis-a223934.md) | Accepted | 2026-12-15T16:05:25.884Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a223934) |
 | [`oeis-a223942`](dossiers/oeis-a223942.md) | Accepted | 2026-12-27T10:34:54.020Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a223942) |
 | [`oeis-a224030`](dossiers/oeis-a224030.md) | Accepted | 2026-12-27T01:54:18.467Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a224030) |
-| [`oeis-a224183`](dossiers/oeis-a224183.md) | Accepted | 2026-12-13T06:11:47.549Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a224183) |
+| [`oeis-a224183`](dossiers/oeis-a224183.md) | Accepted | 2026-12-31T19:51:26.070Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a224183) |
 | [`oeis-a224197`](dossiers/oeis-a224197.md) | Accepted | 2026-12-08T23:28:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a224197) |
 | [`oeis-a224241`](dossiers/oeis-a224241.md) | Accepted | 2026-12-13T00:02:44.076Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a224241) |
 | [`oeis-a224242`](dossiers/oeis-a224242.md) | Accepted | 2026-12-27T00:26:28.558Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a224242) |
