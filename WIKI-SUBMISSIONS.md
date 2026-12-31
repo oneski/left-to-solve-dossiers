@@ -50903,7 +50903,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OeisA229232.conjecture_1`](dossiers/OeisA229232.conjecture_1.md) | Accepted | 2026-12-15T05:19:42.906Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA229232.conjecture_1) |
 | [`OeisA229232.conjecture_2`](dossiers/OeisA229232.conjecture_2.md) | Accepted | 2026-12-27T03:23:51.246Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA229232.conjecture_2) |
 | [`OeisA229232.conjecture_3`](dossiers/OeisA229232.conjecture_3.md) | Accepted | 2026-12-30T03:27:13.245Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA229232.conjecture_3) |
-| [`OeisA229969.conjecture_1`](dossiers/OeisA229969.conjecture_1.md) | Accepted | 2026-12-13T15:36:36.810Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA229969.conjecture_1) |
+| [`OeisA229969.conjecture_1`](dossiers/OeisA229969.conjecture_1.md) | Accepted | 2026-12-31T22:05:10.473Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA229969.conjecture_1) |
 | [`OeisA229969.conjecture_2`](dossiers/OeisA229969.conjecture_2.md) | Accepted | 2026-12-27T09:23:08.614Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA229969.conjecture_2) |
 | [`OeisA229969.conjecture_3a`](dossiers/OeisA229969.conjecture_3a.md) | Accepted | 2026-12-08T20:05:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA229969.conjecture_3a) |
 | [`OeisA229969.conjecture_4`](dossiers/OeisA229969.conjecture_4.md) | Accepted | 2026-12-13T15:04:04.831Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA229969.conjecture_4) |
@@ -50928,7 +50928,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OeisA233544.conjecture_1`](dossiers/OeisA233544.conjecture_1.md) | Accepted | 2026-12-31T20:08:21.675Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA233544.conjecture_1) |
 | [`OeisA233544.conjecture_2`](dossiers/OeisA233544.conjecture_2.md) | Accepted | 2026-12-08T20:07:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA233544.conjecture_2) |
 | [`OeisA233544.conjecture_3`](dossiers/OeisA233544.conjecture_3.md) | Accepted | 2026-12-31T21:59:16.340Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA233544.conjecture_3) |
-| [`OeisA233549.conjecture_1`](dossiers/OeisA233549.conjecture_1.md) | Accepted | 2026-12-13T16:02:48.178Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA233549.conjecture_1) |
+| [`OeisA233549.conjecture_1`](dossiers/OeisA233549.conjecture_1.md) | Accepted | 2026-12-31T22:05:30.109Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA233549.conjecture_1) |
 | [`OeisA233549.conjecture_2`](dossiers/OeisA233549.conjecture_2.md) | Accepted | 2026-12-27T03:24:26.477Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA233549.conjecture_2) |
 | [`OeisA233549.conjecture_3`](dossiers/OeisA233549.conjecture_3.md) | Accepted | 2026-12-08T20:07:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA233549.conjecture_3) |
 | [`OeisA233566.conjecture_1`](dossiers/OeisA233566.conjecture_1.md) | Accepted | 2026-12-08T20:07:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA233566.conjecture_1) |
@@ -55687,7 +55687,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a058362`](dossiers/oeis-a058362.md) | Accepted | 2026-12-08T18:09:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a058362) |
 | [`oeis-a058853`](dossiers/oeis-a058853.md) | Accepted | 2026-12-09T21:47:38.626Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a058853) |
 | [`oeis-a058887`](dossiers/oeis-a058887.md) | Accepted | 2026-12-10T13:38:57.729Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a058887) |
-| [`oeis-a058914`](dossiers/oeis-a058914.md) | Accepted | 2026-12-13T14:40:36.194Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a058914) |
+| [`oeis-a058914`](dossiers/oeis-a058914.md) | Accepted | 2026-12-31T22:04:55.051Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a058914) |
 | [`oeis-a059044`](dossiers/oeis-a059044.md) | Accepted | 2026-12-29T18:22:46.089Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a059044) |
 | [`oeis-a059363`](dossiers/oeis-a059363.md) | Accepted | 2026-12-31T21:28:29.089Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a059363) |
 | [`oeis-a059455`](dossiers/oeis-a059455.md) | Accepted | 2026-12-08T18:09:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a059455) |
@@ -61167,7 +61167,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-froberg-conjecture-on-the-hilbert-functions-of-a-set-of-forms`](dossiers/wp-froberg-conjecture-on-the-hilbert-functions-of-a-set-of-forms.md) | Accepted | 2026-12-27T04:37:37.110Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-froberg-conjecture-on-the-hilbert-functions-of-a-set-of-forms) |
 | [`wp-fujita-conjecture`](dossiers/wp-fujita-conjecture.md) | Accepted | 2026-12-27T10:08:48.739Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-fujita-conjecture) |
 | [`wp-generalized-riemann-hypothesis-for-selberg-class`](dossiers/wp-generalized-riemann-hypothesis-for-selberg-class.md) | Accepted | 2026-12-15T21:11:08.122Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-generalized-riemann-hypothesis-for-selberg-class) |
-| [`wp-gilbert-pollak-conjecture`](dossiers/wp-gilbert-pollak-conjecture.md) | Accepted | 2026-12-13T14:23:18.336Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-gilbert-pollak-conjecture) |
+| [`wp-gilbert-pollak-conjecture`](dossiers/wp-gilbert-pollak-conjecture.md) | Accepted | 2026-12-31T22:04:38.056Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-gilbert-pollak-conjecture) |
 | [`wp-gillies-conjecture-on-the-distribution-of-prime-divisors-of-mersenne-numbers`](dossiers/wp-gillies-conjecture-on-the-distribution-of-prime-divisors-of-mersenne-numbers.md) | Accepted | 2026-12-09T07:01:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-gillies-conjecture-on-the-distribution-of-prime-divisors-of-mersenne-numbers) |
 | [`wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients`](dossiers/wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients.md) | Accepted | 2026-12-17T23:41:42.254Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-give-a-combinatorial-interpretation-of-the-kronecker-coefficients) |
 | [`wp-gnrs-conjecture`](dossiers/wp-gnrs-conjecture.md) | Accepted | 2026-12-13T06:42:14.786Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-gnrs-conjecture) |

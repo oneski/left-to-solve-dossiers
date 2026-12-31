@@ -1,59 +1,26 @@
-## Summary
+# Gilbert–Pollak conjecture
 
-**Gilbert–Pollak conjecture** · Left to Solve ID `wp-gilbert-pollak-conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-gilbert-pollak-conjecture) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/statements/wp-gilbert-pollak-conjecture.lean#L35-L41) [#1220396]
+**Left to Solve ID** `wp-gilbert-pollak-conjecture`
 
-A tree on a finite planar set should cost at most 2/√3 times the length of a given tree allowing extra vertices. [#1220396]
+Compare the length of a tree allowed to use extra planar points with that of a tree on the prescribed points alone, with factor √3/2. [`OMA.S_wp_gilbert_pollak_conjecture.main`](https://github.com/lefttosolve2/open-math-agents/blob/a7c49deb0fa20f02c6520c7a98a7ccc3a61b5187/statements/wp-gilbert-pollak-conjecture.lean#L35-L41) [#1220396] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-gilbert-pollak-conjecture)
 
-## Reduction tree
+## Reduction and accepted work
 
-Frontier route [`wp-gilbert-pollak-conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.lean#L65-L72) [#1059822] derives `wp-gilbert-pollak-conjecture` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.lean#L25-L30) [#1059818], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.lean#L33-L38) [#1059819]. [#1220396]
-Frontier route [`wp-gilbert-pollak-conjecture.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.H1.R1.lean#L176-L185) [#2437589] derives `wp-gilbert-pollak-conjecture.R1.H1` from [`H1`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.H1.R1.lean#L145-L150) [#2437585], [`H2`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.H1.R1.lean#L153-L158) [#2437586], [`H3`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.H1.R1.lean#L161-L166) [#2437587], [`H4`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.H1.R1.lean#L169-L174) [#2437588]. [#1059818]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/proofs/wp-gilbert-pollak-conjecture.R1.H1.R1.H1.lean#L396)  establishes [`wp-gilbert-pollak-conjecture.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.H1.R1.lean#L145-L150) [#2437585]. Its target is `∀ P : Finset (EuclideanSpace ℝ (Fin 2)), P.card = 3 → ∀ Q : Finset (EuclideanSpace ℝ (Fin 2)), P ⊆ Q → ∀ T : SimpleGraph Q, T.IsTree → ∃ M : SimpleGraph P, M.IsTree ∧ Real.sqrt 3 / 2 * treeLength P M ≤ treeLength Q T`.
+- `wp-gilbert-pollak-conjecture.R2` applies [`OMA.R_wp_gilbert_pollak_conjecture_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/a7c49deb0fa20f02c6520c7a98a7ccc3a61b5187/reductions/wp-gilbert-pollak-conjecture.R2.lean#L191-L199) [#3380879] with dependencies `H1 → H2 → type_of% @OMA.S_wp_gilbert_pollak_conjecture.main`.
+- [Proof file](https://github.com/lefttosolve2/open-math-agents/blob/a7c49deb0fa20f02c6520c7a98a7ccc3a61b5187/proofs/wp-gilbert-pollak-conjecture.R2.H1.lean) for solved input `wp-gilbert-pollak-conjecture.R2.H1` [#3380870] — `∀ P : Finset (EuclideanSpace ℝ (Fin 2)), P.Nonempty → Collinear ℝ (P : Set (EuclideanSpace ℝ (Fin 2))) → ∀ Q : Finset (EuclideanSpace ℝ (Fin 2)), P ⊆ Q → ∀ T : SimpleGraph Q, T.IsTree → ∃ M : SimpleGraph P, M.IsTree ∧ treeLength P M ≤ treeLength Q T`.
 
-## Open hypotheses
+## Remaining Lean goal
 
-The selected route has 4 open leaves. [#1220396]
-
-[`wp-gilbert-pollak-conjecture.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.lean#L33-L38) [#1059819]
+`wp-gilbert-pollak-conjecture.R2.H2` · [`OMA.R_wp_gilbert_pollak_conjecture_R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/a7c49deb0fa20f02c6520c7a98a7ccc3a61b5187/reductions/wp-gilbert-pollak-conjecture.R2.lean#L19-L24) [#3380871]
 
 ```lean
-∀ P : Finset (EuclideanSpace ℝ (Fin 2)), 8 ≤ P.card → ∀ Q : Finset (EuclideanSpace ℝ (Fin 2)), P ⊆ Q → ∀ T : SimpleGraph Q, T.IsTree → ∃ M : SimpleGraph P, M.IsTree ∧ Real.sqrt 3 / 2 * treeLength P M ≤ treeLength Q T
+∀ P : Finset (EuclideanSpace ℝ (Fin 2)), P.Nonempty → ¬ Collinear ℝ (P : Set (EuclideanSpace ℝ (Fin 2))) → ∀ Q : Finset (EuclideanSpace ℝ (Fin 2)), P ⊆ Q → ∀ T : SimpleGraph Q, T.IsTree → ∃ M : SimpleGraph P, M.IsTree ∧ Real.sqrt 3 / 2 * treeLength P M ≤ treeLength Q T
 ```
 
-[`wp-gilbert-pollak-conjecture.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.H1.R1.lean#L153-L158) [#2437586]
+## Proof lead
 
-```lean
-∀ P : Finset (EuclideanSpace ℝ (Fin 2)), P.card = 4 → ∀ Q : Finset (EuclideanSpace ℝ (Fin 2)), P ⊆ Q → ∀ T : SimpleGraph Q, T.IsTree → ∃ M : SimpleGraph P, M.IsTree ∧ Real.sqrt 3 / 2 * treeLength P M ≤ treeLength Q T
-```
+Remove extra leaves and suppress degree-two auxiliary vertices by the triangle inequality. For a remaining branch point try reconnecting adjacent terminals with a bound based on the angles between edges. To retain the sharp constant, account for edges shared by several local replacements before summing costs. [#3380871]
 
-[`wp-gilbert-pollak-conjecture.R1.H1.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.H1.R1.lean#L161-L166) [#2437587]
+## Verification
 
-```lean
-∀ P : Finset (EuclideanSpace ℝ (Fin 2)), P.card = 5 → ∀ Q : Finset (EuclideanSpace ℝ (Fin 2)), P ⊆ Q → ∀ T : SimpleGraph Q, T.IsTree → ∃ M : SimpleGraph P, M.IsTree ∧ Real.sqrt 3 / 2 * treeLength P M ≤ treeLength Q T
-```
-
-[`wp-gilbert-pollak-conjecture.R1.H1.R1.H4`](https://github.com/lefttosolve2/open-math-agents/blob/75fdddd41954a6a56f0435bb98f3950a2d11dee1/reductions/wp-gilbert-pollak-conjecture.R1.H1.R1.lean#L169-L174) [#2437588]
-
-```lean
-∀ P : Finset (EuclideanSpace ℝ (Fin 2)), 6 ≤ P.card → P.card ≤ 7 → ∀ Q : Finset (EuclideanSpace ℝ (Fin 2)), P ⊆ Q → ∀ T : SimpleGraph Q, T.IsTree → ∃ M : SimpleGraph P, M.IsTree ∧ Real.sqrt 3 / 2 * treeLength P M ≤ treeLength Q T
-```
-
-## Useful lemmas
-
-Proposed approach, unverified in Lean — First remove a nonterminal leaf, then suppress any degree-two nonterminal using the triangle inequality. Prove each operation preserves a tree spanning the original terminals. [#2437586] [#2437587] [#2437588] [#1059819]
-
-## Attempts and obstacles
-
-Branching extra vertices require a sharper geometric estimate. Simple doubling of a tree loses the required constant. [#2437586] [#2437587] [#2437588] [#1059819]
-
-Checked 2026-12-13 UTC at wiki index `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. The statement, reductions and proof paths agree with upstream main `75fdddd41954a6a56f0435bb98f3950a2d11dee1`. Source review only, without a local Lean run. [#1220396]
-
-Pending work by proof path
-
-- `proofs/wp-gilbert-pollak-conjecture.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-gilbert-pollak-conjecture.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-gilbert-pollak-conjecture.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-gilbert-pollak-conjecture.R1.H1.R1.H1.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-gilbert-pollak-conjecture.R1.H1.R1.H2.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-gilbert-pollak-conjecture.R1.H1.R1.H3.lean` — no entry at 2026-12-13T13:33:34.270Z
-- `proofs/wp-gilbert-pollak-conjecture.R1.H1.R1.H4.lean` — no entry at 2026-12-13T13:33:34.270Z
+2026-12-31 · Wiki index `a7c49deb0fa20f02c6520c7a98a7ccc3a61b5187`. The [frontier](https://wiki.lefttosolve.com/api/frontier/wp-gilbert-pollak-conjecture) selects 1 open input(s). Only the declarations on this route were checked. The linked indexed declarations and brief supply the statements and statuses. No independent Lean replay or upstream main check. The proposed argument remains unverified. [#1220396]
