@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,642 accepted directly · 2,547 imported · 63,189 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,643 accepted directly · 2,547 imported · 63,190 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -165,6 +165,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`EllipticCurveRank.WeierstrassCurve.thirtyone_le_rank_claudeAlpogeHowell31`](dossiers/EllipticCurveRank.WeierstrassCurve.thirtyone_le_rank_claudeAlpogeHowell31.md) | Accepted | 2026-12-18T01:27:49.023Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EllipticCurveRank.WeierstrassCurve.thirtyone_le_rank_claudeAlpogeHowell31) |
 | [`EllipticCurveRank.WeierstrassCurve.twentyeight_le_rank_elkies28`](dossiers/EllipticCurveRank.WeierstrassCurve.twentyeight_le_rank_elkies28.md) | Accepted | 2026-12-18T01:16:15.331Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EllipticCurveRank.WeierstrassCurve.twentyeight_le_rank_elkies28) |
 | [`EquationalTheories_677_255.Equation677_not_implies_Equation255`](dossiers/EquationalTheories_677_255.Equation677_not_implies_Equation255.md) | Accepted | 2026-12-18T00:30:34.905Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/EquationalTheories_677_255.Equation677_not_implies_Equation255) |
+| [`Equidistribution.isAccumulationPoint_three_halves_pow`](dossiers/Equidistribution.isAccumulationPoint_three_halves_pow.md) | Accepted | 2026-12-31T13:15:50.182Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Equidistribution.isAccumulationPoint_three_halves_pow) |
 | [`Equidistribution.isAccumulationPoint_three_halves_pow_infinite`](dossiers/Equidistribution.isAccumulationPoint_three_halves_pow_infinite.md) | Accepted | 2026-12-19T12:19:11.194Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Equidistribution.isAccumulationPoint_three_halves_pow_infinite) |
 | [`Equidistribution.isEquidistributedModuloOne_transcendental_three_halves_pow`](dossiers/Equidistribution.isEquidistributedModuloOne_transcendental_three_halves_pow.md) | Accepted | 2026-12-20T09:40:16.691Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Equidistribution.isEquidistributedModuloOne_transcendental_three_halves_pow) |
 | [`Erdos1.erdos_1.variants.lb`](dossiers/Erdos1.erdos_1.variants.lb.md) | Accepted | 2026-12-18T00:31:43.283Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1.erdos_1.variants.lb) |
