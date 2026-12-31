@@ -55764,7 +55764,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a065714`](dossiers/oeis-a065714.md) | Accepted | 2026-12-08T21:59:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a065714) |
 | [`oeis-a065764`](dossiers/oeis-a065764.md) | Accepted | 2026-12-29T23:45:54.919Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a065764) |
 | [`oeis-a065806`](dossiers/oeis-a065806.md) | Accepted | 2026-12-12T23:19:18.434Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a065806) |
-| [`oeis-a066001`](dossiers/oeis-a066001.md) | Accepted | 2026-12-09T04:58:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a066001) |
+| [`oeis-a066001`](dossiers/oeis-a066001.md) | Accepted | 2026-12-31T20:29:34.906Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a066001) |
 | [`oeis-a066049`](dossiers/oeis-a066049.md) | Accepted | 2026-12-12T23:27:32.295Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a066049) |
 | [`oeis-a066065`](dossiers/oeis-a066065.md) | Accepted | 2026-12-30T05:58:58.246Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a066065) |
 | [`oeis-a066175`](dossiers/oeis-a066175.md) | Accepted | 2026-12-09T12:21:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a066175) |
@@ -59540,7 +59540,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a329412`](dossiers/oeis-a329412.md) | Accepted | 2026-12-13T01:46:44.774Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329412) |
 | [`oeis-a329413`](dossiers/oeis-a329413.md) | Accepted | 2026-12-28T22:54:56.682Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329413) |
 | [`oeis-a329414`](dossiers/oeis-a329414.md) | Accepted | 2026-12-30T00:31:10.856Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329414) |
-| [`oeis-a329415`](dossiers/oeis-a329415.md) | Accepted | 2026-12-09T04:45:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329415) |
+| [`oeis-a329415`](dossiers/oeis-a329415.md) | Accepted | 2026-12-31T20:29:20.403Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329415) |
 | [`oeis-a329416`](dossiers/oeis-a329416.md) | Accepted | 2026-12-08T18:39:30Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329416) |
 | [`oeis-a329417`](dossiers/oeis-a329417.md) | Accepted | 2026-12-09T07:40:37Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329417) |
 | [`oeis-a329423`](dossiers/oeis-a329423.md) | Accepted | 2026-12-28T20:18:29.527Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329423) |
@@ -60590,7 +60590,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a385658`](dossiers/oeis-a385658.md) | Accepted | 2026-12-31T19:53:07.020Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a385658) |
 | [`oeis-a385676`](dossiers/oeis-a385676.md) | Accepted | 2026-12-09T07:11:18Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a385676) |
 | [`oeis-a385678`](dossiers/oeis-a385678.md) | Accepted | 2026-12-10T05:01:18.413Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a385678) |
-| [`oeis-a385812`](dossiers/oeis-a385812.md) | Accepted | 2026-12-09T03:39:46.268Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a385812) |
+| [`oeis-a385812`](dossiers/oeis-a385812.md) | Accepted | 2026-12-31T20:28:19.596Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a385812) |
 | [`oeis-a385881`](dossiers/oeis-a385881.md) | Accepted | 2026-12-30T02:56:20.006Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a385881) |
 | [`oeis-a386311`](dossiers/oeis-a386311.md) | Accepted | 2026-12-09T06:52:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a386311) |
 | [`oeis-a386424`](dossiers/oeis-a386424.md) | Accepted | 2026-12-09T02:53:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a386424) |
@@ -61013,7 +61013,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`opg-linial-berge-path-partition-duality`](dossiers/opg-linial-berge-path-partition-duality.md) | Accepted | 2026-12-15T18:14:37.402Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-linial-berge-path-partition-duality) |
 | [`opg-list-colorings-of-edge-critical-graphs`](dossiers/opg-list-colorings-of-edge-critical-graphs.md) | Accepted | 2026-12-28T19:08:28.652Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-list-colorings-of-edge-critical-graphs) |
 | [`opg-long-directed-cycles-in-digraph-with-minimum-in-and-out-degree`](dossiers/opg-long-directed-cycles-in-digraph-with-minimum-in-and-out-degree.md) | Accepted | 2026-12-13T15:36:28.938Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-long-directed-cycles-in-digraph-with-minimum-in-and-out-degree) |
-| [`opg-lovasz-path-removal-conjecture`](dossiers/opg-lovasz-path-removal-conjecture.md) | Accepted | 2026-12-09T04:30:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-lovasz-path-removal-conjecture) |
+| [`opg-lovasz-path-removal-conjecture`](dossiers/opg-lovasz-path-removal-conjecture.md) | Accepted | 2026-12-31T20:28:35.662Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-lovasz-path-removal-conjecture) |
 | [`opg-m-n-cycle-covers`](dossiers/opg-m-n-cycle-covers.md) | Accepted | 2026-12-15T04:55:11.549Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-m-n-cycle-covers) |
 | [`opg-maceachen-conjecture`](dossiers/opg-maceachen-conjecture.md) | Accepted | 2026-12-13T06:05:19.056Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-maceachen-conjecture) |
 | [`opg-mapping-planar-graphs-to-odd-cycles`](dossiers/opg-mapping-planar-graphs-to-odd-cycles.md) | Accepted | 2026-12-15T16:33:54.652Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-mapping-planar-graphs-to-odd-cycles) |
@@ -61099,7 +61099,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-are-there-infinitely-many-wagstaff-primes`](dossiers/wp-are-there-infinitely-many-wagstaff-primes.md) | Accepted | 2026-12-10T09:30:57.901Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-infinitely-many-wagstaff-primes) |
 | [`wp-are-there-infinitely-many-woodall-primes`](dossiers/wp-are-there-infinitely-many-woodall-primes.md) | Accepted | 2026-12-09T07:05:50Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-infinitely-many-woodall-primes) |
 | [`wp-arnold-givental-conjecture`](dossiers/wp-arnold-givental-conjecture.md) | Accepted | 2026-12-09T23:16:57.009Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-arnold-givental-conjecture) |
-| [`wp-artin-conjecture-l-functions`](dossiers/wp-artin-conjecture-l-functions.md) | Accepted | 2026-12-09T04:34:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-artin-conjecture-l-functions) |
+| [`wp-artin-conjecture-l-functions`](dossiers/wp-artin-conjecture-l-functions.md) | Accepted | 2026-12-31T20:28:58.927Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-artin-conjecture-l-functions) |
 | [`wp-babai-s-problem`](dossiers/wp-babai-s-problem.md) | Accepted | 2026-12-08T18:51:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-babai-s-problem) |
 | [`wp-bass-quillen-conjecture`](dossiers/wp-bass-quillen-conjecture.md) | Accepted | 2026-12-13T14:59:23.878Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-bass-quillen-conjecture) |
 | [`wp-berge-conjecture`](dossiers/wp-berge-conjecture.md) | Accepted | 2026-12-18T15:38:31.926Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-berge-conjecture) |
