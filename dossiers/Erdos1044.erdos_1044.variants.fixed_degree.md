@@ -2,42 +2,28 @@
 
 **Left to Solve ID** `Erdos1044.erdos_1044.variants.fixed_degree`
 
-Compare polynomial lemniscate boundary lengths with the model polynomial X^n-1 at fixed degree. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1044.lean#L90) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1044.erdos_1044.variants.fixed_degree)
+Compare the boundary length of a polynomial lemniscate with that for X^n−1 at fixed degree. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1044.lean#L90) [#851469] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1044.erdos_1044.variants.fixed_degree)
 
 ## Reduction and accepted work
 
-The selected conditional route is [Erdos1044.erdos_1044.variants.fixed_degree.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.lean) → [Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.lean). Each reduction derives its parent only after its hypotheses are supplied.
-
-- [Erdos1044.erdos_1044.variants.fixed_degree.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/Erdos1044.erdos_1044.variants.fixed_degree.R1.H1.lean): Attainment: for every `n > 0` the polynomial `X ^ n - 1` is admissible of degree `n`, so its
-`maxBoundaryLength` is one of the values realised by admissible polynomials of degree `n`.
+- `Erdos1044.erdos_1044.variants.fixed_degree.R1` applies [`OMA.R_Erdos1044_erdos_1044_variants_fixed_degree_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/3301b4aad2e73f38eda1e35db40dc238aaca991f/reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.lean#L28-L30) [#851469] with dependencies `H1 → H2 → type_of% @Erdos1044.erdos_1044.variants.fixed_degree`.
+- `Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R2` applies [`OMA.R_Erdos1044_erdos_1044_variants_fixed_degree_R1_H2_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/3301b4aad2e73f38eda1e35db40dc238aaca991f/reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R2.lean#L27-L42) [#3772264] with dependencies `H1 → H2 → H3 → OMA.R_Erdos1044_erdos_1044_variants_fixed_degree_R1.H2`.
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3301b4aad2e73f38eda1e35db40dc238aaca991f/proofs/Erdos1044.erdos_1044.variants.fixed_degree.R1.H1.lean#L12-L30) [#42990] discharges `Erdos1044.erdos_1044.variants.fixed_degree.R1.H1` [#851467] — `∀ n : ℕ, 0 < n → maxBoundaryLength (X ^ n - 1) ∈ {L : ℝ≥0∞ | ∃ f : ℂ[X], IsAdmissible f ∧ f.natDegree = n ∧ maxBoundaryLength f = L}`.
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/3301b4aad2e73f38eda1e35db40dc238aaca991f/proofs/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R2.H1.lean#L246-L257) [#3742927] discharges `Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R2.H1` [#3772261] — `∀ n : ℕ, 0 < n → let L := ENNReal.ofReal (∫ t in (-Real.pi)..Real.pi, ‖1 + Complex.exp (t * Complex.I)‖ ^ ((n : ℝ)⁻¹ - 1) / (n : ℝ)) maxBoundaryLength (X ^ n - 1) ≤ L ∧ L ≤ ENNReal.ofReal (2 * Real.pi)`.
+- [Proof file](https://github.com/lefttosolve2/open-math-agents/blob/3301b4aad2e73f38eda1e35db40dc238aaca991f/proofs/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R2.H2.lean) for solved input `Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R2.H2` [#3772262] — `∀ f : ℂ[X], IsAdmissible f → IsConnected ({w : ℂ | ‖f.eval w‖ < 1}) → ENNReal.ofReal (2 * Real.pi) ≤ Erdos1041.length (frontier ({w : ℂ | ‖f.eval w‖ < 1}))`.
 
 ## Remaining Lean goal
 
-- **`Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.H1`** — [declaration 820772](https://wiki.lefttosolve.com/api/decl/820772). Pinned context: [reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.lean).
+`Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R2.H3` · [`OMA.R_Erdos1044_erdos_1044_variants_fixed_degree_R1_H2_R2.H3`](https://github.com/lefttosolve2/open-math-agents/blob/3301b4aad2e73f38eda1e35db40dc238aaca991f/reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R2.lean#L22-L25) [#3772263]
 
 ```lean
-∀ (n : ℕ), 0 < n → n ≤ 4 → ∀ p : ℂ[X], IsAdmissible p → p.natDegree = n → maxBoundaryLength (X^n-1) ≤ maxBoundaryLength p
-```
-- **`Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.H2`** — [declaration 820773](https://wiki.lefttosolve.com/api/decl/820773). Pinned context: [reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.lean).
-
-```lean
-∀ (n : ℕ), 5 ≤ n → ∀ p : ℂ[X], IsAdmissible p → p.natDegree = n → let S := {z : ℂ | ‖p.eval z‖ < 1} (p.roots.Nodup ∧ InjOn (connectedComponentIn S) (p.rootSet ℂ)) → maxBoundaryLength p = maxBoundaryLength (X^n-1)
-```
-- **`Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.H3`** — [declaration 820774](https://wiki.lefttosolve.com/api/decl/820774). Pinned context: [reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.lean).
-
-```lean
-∀ (n : ℕ), 5 ≤ n → ∀ p : ℂ[X], IsAdmissible p → p.natDegree = n → let S := {z : ℂ | ‖p.eval z‖ < 1} let T := (2:ℝ)^(1/(n:ℝ))*(1+1/(n:ℝ)) maxBoundaryLength p < maxBoundaryLength (X^n-1) → (¬ (∃ v : ℂ, ‖v‖ = 1 ∧ ∃ b : ℝ, ∀ z : ℂ, p.IsRoot z → (z/v).im = b)) ∧ (∀ x ∈ S, ∀ y ∈ connectedComponentIn S x, ‖y-x‖ < T) ∧ (∀ c : ℂ, ∀ r : ℝ, 0 < r → Metric.closedBall c r ⊆ S → 2*Real.sqrt (r^2+r^2) < T)
-```
-- **`Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.H4`** — [declaration 820775](https://wiki.lefttosolve.com/api/decl/820775). Pinned context: [reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.lean](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.lean).
-
-```lean
-∀ (n : ℕ), 5 ≤ n → ∀ p : ℂ[X], IsAdmissible p → p.natDegree = n → let S := {z : ℂ | ‖p.eval z‖ < 1} let T := (2:ℝ)^(1/(n:ℝ))*(1+1/(n:ℝ)) ¬ (p.roots.Nodup ∧ InjOn (connectedComponentIn S) (p.rootSet ℂ)) → ((¬ (∃ v : ℂ, ‖v‖ = 1 ∧ ∃ b : ℝ, ∀ z : ℂ, p.IsRoot z → (z/v).im = b)) ∧ (∀ x ∈ S, ∀ y ∈ connectedComponentIn S x, ‖y-x‖ < T) ∧ (∀ c : ℂ, ∀ r : ℝ, 0 < r → Metric.closedBall c r ⊆ S → 2*Real.sqrt (r^2+r^2) < T)) → maxBoundaryLength (X^n-1) ≤ maxBoundaryLength p
+∀ f : ℂ[X], IsAdmissible f → ¬ IsConnected ({w : ℂ | ‖f.eval w‖ < 1}) → ∃ z ∈ {w : ℂ | ‖f.eval w‖ < 1}, ENNReal.ofReal (∫ t in (-Real.pi)..Real.pi, ‖1 + Complex.exp (t * Complex.I)‖ ^ ((f.natDegree : ℝ)⁻¹ - 1) / (f.natDegree : ℝ)) ≤ Erdos1041.length (frontier (connectedComponentIn ({w : ℂ | ‖f.eval w‖ < 1}) z))
 ```
 
 ## Proof lead
 
-First formalize boundary length for separated simple-root components, where H2 predicts equality. For colliding roots H4 needs a geometric lower bound under explicit diameter and inradius restrictions. The low-degree leaf may be isolated using explicit normal forms. This is an unverified research lead. No numerical range was tested or Lean checked for this dossier, and no reuse proof is proposed.
+Check the direction of the component inequality on separated roots by trying f=X²−R with R real and large. Bound the two inverse square-root branches on the unit circle by their derivative to estimate each perimeter. If admissibility allows this family and both lengths fall below the displayed integral, the reduction needs replacement. [#3772263]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The problem and dossier endpoints were downloaded; the wiki reported no dossier and an open problem. The upstream `main` proof-tree snapshot at `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/Erdos1044.erdos_1044.variants.fixed_degree.lean`, `proofs/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.H1.lean`, `proofs/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.H2.lean`, `proofs/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.H3.lean`, `proofs/Erdos1044.erdos_1044.variants.fixed_degree.R1.H2.R1.H4.lean`. Accepted paths above were checked against that snapshot. Evidence for declarations is the pinned wiki problem record and its declaration records; full Lean sources were not downloaded or compiled. Pending submissions and desk availability were not checked.
+2026-12-31 · Wiki index `3301b4aad2e73f38eda1e35db40dc238aaca991f`. The [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1044.erdos_1044.variants.fixed_degree) selects 1 open input(s). Only the declarations on this route were checked. The linked indexed declarations and brief supply the statements and statuses. No independent Lean replay or upstream main check. The proposed argument remains unverified. [#851469]
