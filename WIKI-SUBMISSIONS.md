@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,883 accepted directly · 2,547 imported · 63,430 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,887 accepted directly · 2,547 imported · 63,434 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4474,6 +4474,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2608.28484`](dossiers/arxiv-2608.28484.md) | Accepted | 2026-12-15T12:33:58.856Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2608.28484) |
 | [`arxiv-2608.29400`](dossiers/arxiv-2608.29400.md) | Accepted | 2026-12-15T15:17:47.643Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2608.29400) |
 | [`arxiv-2608.30571`](dossiers/arxiv-2608.30571.md) | Accepted | 2026-12-15T21:03:15.765Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2608.30571) |
+| [`arxiv-2608.30571-c2`](dossiers/arxiv-2608.30571-c2.md) | Accepted | 2026-12-31T14:57:22.710Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2608.30571-c2) |
 | [`arxiv-2609.00462`](dossiers/arxiv-2609.00462.md) | Accepted | 2026-12-17T23:22:15.129Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.00462) |
 | [`arxiv-2609.00777`](dossiers/arxiv-2609.00777.md) | Accepted | 2026-12-15T16:55:58.880Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.00777) |
 | [`arxiv-2609.01367`](dossiers/arxiv-2609.01367.md) | Accepted | 2026-12-17T03:50:33.717Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2609.01367) |
@@ -4668,6 +4669,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2610.26409`](dossiers/arxiv-2610.26409.md) | Accepted | 2026-12-19T23:55:54.293Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.26409) |
 | [`arxiv-2610.26774`](dossiers/arxiv-2610.26774.md) | Accepted | 2026-12-17T03:51:54.960Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.26774) |
 | [`arxiv-2610.27814`](dossiers/arxiv-2610.27814.md) | Accepted | 2026-12-17T23:06:10.892Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.27814) |
+| [`arxiv-2610.27967`](dossiers/arxiv-2610.27967.md) | Accepted | 2026-12-31T14:57:35.721Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.27967) |
 | [`arxiv-2610.28446`](dossiers/arxiv-2610.28446.md) | Accepted | 2026-12-15T07:22:34.225Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.28446) |
 | [`arxiv-2610.28956`](dossiers/arxiv-2610.28956.md) | Accepted | 2026-12-15T16:32:19.040Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.28956) |
 | [`arxiv-2610.29846`](dossiers/arxiv-2610.29846.md) | Accepted | 2026-12-16T20:27:42.810Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.29846) |
@@ -5078,6 +5080,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`e-mdt-complexity`](dossiers/e-mdt-complexity.md) | Accepted | 2026-12-26T13:12:04.674Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-mdt-complexity) |
 | [`e-misr-ptas`](dossiers/e-misr-ptas.md) | Accepted | 2026-12-25T23:50:06.030Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-misr-ptas) |
 | [`e-mwt-ptas`](dossiers/e-mwt-ptas.md) | Accepted | 2026-12-26T19:06:58.469Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-mwt-ptas) |
+| [`e-one-vs-two-cycles`](dossiers/e-one-vs-two-cycles.md) | Accepted | 2026-12-31T14:57:46.589Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-one-vs-two-cycles) |
 | [`e-par-maxflow`](dossiers/e-par-maxflow.md) | Accepted | 2026-12-26T12:34:15.500Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-par-maxflow) |
 | [`e-planar-3ec`](dossiers/e-planar-3ec.md) | Accepted | 2026-12-26T19:04:52.120Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-planar-3ec) |
 | [`e-planar-euclid-matching`](dossiers/e-planar-euclid-matching.md) | Accepted | 2026-12-26T12:30:43.408Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-planar-euclid-matching) |
@@ -6109,6 +6112,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`is-the-optimal-randomized-canadian-traveller-ratio-k-o-k-p-0109`](dossiers/is-the-optimal-randomized-canadian-traveller-ratio-k-o-k-p-0109.md) | Accepted | 2026-12-31T14:09:24.125Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-the-optimal-randomized-canadian-traveller-ratio-k-o-k-p-0109) |
 | [`is-the-strict-simplicial-complexity-of-every-odd-dimensional-p-0106`](dossiers/is-the-strict-simplicial-complexity-of-every-odd-dimensional-p-0106.md) | Accepted | 2026-12-26T20:10:59.632Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-the-strict-simplicial-complexity-of-every-odd-dimensional-p-0106) |
 | [`is-there-a-number-that-is-a-palindrome-in-four-consecutive-n-p-0119`](dossiers/is-there-a-number-that-is-a-palindrome-in-four-consecutive-n-p-0119.md) | Accepted | 2026-12-24T04:28:47.533Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-there-a-number-that-is-a-palindrome-in-four-consecutive-n-p-0119) |
+| [`is-there-a-run-of-eight-terms-with-the-same-digit-product-un-p-0128`](dossiers/is-there-a-run-of-eight-terms-with-the-same-digit-product-un-p-0128.md) | Accepted | 2026-12-31T14:57:57.498Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-there-a-run-of-eight-terms-with-the-same-digit-product-un-p-0128) |
 | [`is-there-an-island-of-non-primes-with-more-than-13-cells-in-p-0135`](dossiers/is-there-an-island-of-non-primes-with-more-than-13-cells-in-p-0135.md) | Accepted | 2026-12-24T04:49:28.002Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/is-there-an-island-of-non-primes-with-more-than-13-cells-in-p-0135) |
 | [`isbell-gordon-game-cyclic-primes`](dossiers/isbell-gordon-game-cyclic-primes.md) | Accepted | 2026-12-24T05:12:44.996Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/isbell-gordon-game-cyclic-primes) |
 | [`isoperimetric-fourier-zeros-convex-bodies`](dossiers/isoperimetric-fourier-zeros-convex-bodies.md) | Accepted | 2026-12-24T06:07:56.472Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/isoperimetric-fourier-zeros-convex-bodies) |
