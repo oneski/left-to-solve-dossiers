@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**61,320 accepted directly · 2,547 imported · 63,867 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**61,325 accepted directly · 2,547 imported · 63,872 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1812,6 +1812,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`RiemannHypothesis.beurling_nyman_criterion`](dossiers/RiemannHypothesis.beurling_nyman_criterion.md) | Accepted | 2026-12-20T11:15:59.417Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RiemannHypothesis.beurling_nyman_criterion) |
 | [`RiemannHypothesis.robin_criterion`](dossiers/RiemannHypothesis.robin_criterion.md) | Accepted | 2026-12-17T18:45:06.520Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RiemannHypothesis.robin_criterion) |
 | [`RiemannZetaMoments.moment_isEquiv`](dossiers/RiemannZetaMoments.moment_isEquiv.md) | Accepted | 2026-12-20T11:16:27.972Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RiemannZetaMoments.moment_isEquiv) |
+| [`RiemannZetaMoments.moment_isEquiv-122`](dossiers/RiemannZetaMoments.moment_isEquiv-122.md) | Accepted | 2026-12-31T17:18:53.152Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RiemannZetaMoments.moment_isEquiv-122) |
 | [`RiemannZetaValues.apery_central_binomial_series`](dossiers/RiemannZetaValues.apery_central_binomial_series.md) | Accepted | 2026-12-20T06:47:24.760Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RiemannZetaValues.apery_central_binomial_series) |
 | [`RiemannZetaValues.exists_irrational_of_five_seven_nine_eleven`](dossiers/RiemannZetaValues.exists_irrational_of_five_seven_nine_eleven.md) | Accepted | 2026-12-18T01:21:51.626Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RiemannZetaValues.exists_irrational_of_five_seven_nine_eleven) |
 | [`RiemannZetaValues.infinite_irrational_at_odd`](dossiers/RiemannZetaValues.infinite_irrational_at_odd.md) | Accepted | 2026-12-19T13:35:53.495Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/RiemannZetaValues.infinite_irrational_at_odd) |
@@ -49542,6 +49543,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a367118`](dossiers/oeis-a367118.md) | Accepted | 2026-12-18T13:03:33.343Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a367118) |
 | [`oeis-a367119`](dossiers/oeis-a367119.md) | Accepted | 2026-12-16T00:16:36.524Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a367119) |
 | [`oeis-a367121`](dossiers/oeis-a367121.md) | Accepted | 2026-12-15T07:50:35.138Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a367121) |
+| [`oeis-a367121-c2`](dossiers/oeis-a367121-c2.md) | Accepted | 2026-12-31T17:16:33.469Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a367121-c2) |
 | [`oeis-a367122`](dossiers/oeis-a367122.md) | Accepted | 2026-12-15T19:36:07.448Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a367122) |
 | [`oeis-a367147`](dossiers/oeis-a367147.md) | Accepted | 2026-12-17T18:01:19.106Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a367147) |
 | [`oeis-a367175`](dossiers/oeis-a367175.md) | Accepted | 2026-12-15T00:32:40.399Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a367175) |
@@ -50382,6 +50384,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a395110`](dossiers/oeis-a395110.md) | Accepted | 2026-12-19T15:52:04.376Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395110) |
 | [`oeis-a395111`](dossiers/oeis-a395111.md) | Accepted | 2026-12-14T22:36:32.288Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395111) |
 | [`oeis-a395149`](dossiers/oeis-a395149.md) | Accepted | 2026-12-14T22:36:17.877Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395149) |
+| [`oeis-a395149-c2`](dossiers/oeis-a395149-c2.md) | Accepted | 2026-12-31T17:16:43.319Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395149-c2) |
 | [`oeis-a395156`](dossiers/oeis-a395156.md) | Accepted | 2026-12-17T18:30:08.486Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395156) |
 | [`oeis-a395160`](dossiers/oeis-a395160.md) | Accepted | 2026-12-16T18:18:30.063Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395160) |
 | [`oeis-a395235`](dossiers/oeis-a395235.md) | Accepted | 2026-12-14T22:36:10.296Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395235) |
@@ -51284,6 +51287,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`quadratic-two-way-capacity-additive-gaussian-noise`](dossiers/quadratic-two-way-capacity-additive-gaussian-noise.md) | Accepted | 2026-12-26T13:11:24.239Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/quadratic-two-way-capacity-additive-gaussian-noise) |
 | [`quadratic-uncertainty-principle`](dossiers/quadratic-uncertainty-principle.md) | Accepted | 2026-12-26T15:01:51.741Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/quadratic-uncertainty-principle) |
 | [`quadratic-word-equation-length-equalities-decidable`](dossiers/quadratic-word-equation-length-equalities-decidable.md) | Accepted | 2026-12-26T02:05:34.701Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/quadratic-word-equation-length-equalities-decidable) |
+| [`quantum-zhang-yeung-inequality-von-neumann-entropy`](dossiers/quantum-zhang-yeung-inequality-von-neumann-entropy.md) | Accepted | 2026-12-31T17:16:56.965Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/quantum-zhang-yeung-inequality-von-neumann-entropy) |
 | [`quasi-assouad-dimension-of-self-similar-sets-on-the-real-lin-p-0080`](dossiers/quasi-assouad-dimension-of-self-similar-sets-on-the-real-lin-p-0080.md) | Accepted | 2026-12-25T23:07:16.093Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/quasi-assouad-dimension-of-self-similar-sets-on-the-real-lin-p-0080) |
 | [`radial-time-averages-equal-vortex-model`](dossiers/radial-time-averages-equal-vortex-model.md) | Accepted | 2026-12-26T16:27:36.739Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/radial-time-averages-equal-vortex-model) |
 | [`rainbow-partite-matching-exact-minimum-offset`](dossiers/rainbow-partite-matching-exact-minimum-offset.md) | Accepted | 2026-12-26T20:37:45.655Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/rainbow-partite-matching-exact-minimum-offset) |
@@ -51573,6 +51577,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio`](dossiers/wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio.md) | Accepted | 2026-12-15T04:28:49.917Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-mcmullen-problem-on-projectively-transforming-sets-of-points-into-convex-positio) |
 | [`wp-more-than-seven-faces`](dossiers/wp-more-than-seven-faces.md) | Accepted | 2026-12-20T11:25:34.679Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-more-than-seven-faces) |
 | [`wp-nagata-s-conjecture-on-curves`](dossiers/wp-nagata-s-conjecture-on-curves.md) | Accepted | 2026-12-27T03:54:50.572Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-nagata-s-conjecture-on-curves) |
+| [`wp-no-three-in-line-problem-c2`](dossiers/wp-no-three-in-line-problem-c2.md) | Accepted | 2026-12-31T17:17:14.428Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-no-three-in-line-problem-c2) |
 | [`wp-novikov-conjecture`](dossiers/wp-novikov-conjecture.md) | Accepted | 2026-12-12T18:39:48.081Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-novikov-conjecture) |
 | [`wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes`](dossiers/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes.md) | Accepted | 2026-12-15T20:58:19.083Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-opaque-forest-problem-on-finding-opaque-sets-for-various-planar-shapes) |
 | [`wp-problem-of-finding-the-ultimate-core-model-one-that-contains-all-large-cardinals`](dossiers/wp-problem-of-finding-the-ultimate-core-model-one-that-contains-all-large-cardinals.md) | Accepted | 2026-12-29T07:10:37.500Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-problem-of-finding-the-ultimate-core-model-one-that-contains-all-large-cardinals) |
