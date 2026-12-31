@@ -3,31 +3,32 @@
 **Left to Solve ID** `WallSunSun.infinite_isWallSunSunPrime`
 
 A prime $p$ is a Wall–Sun–Sun prime if and only if $L_p \equiv 1 \pmod{p^2}$, where $L_p$ is the
-$p$-th Lucas number. It is conjectured that there are infinitely many Wall-Sun-Sun primes.
-
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/WallSunSun.infinite_isWallSunSunPrime.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/WallSunSun.infinite_isWallSunSunPrime) · [Indexed root declaration](https://wiki.lefttosolve.com/api/problem/WallSunSun.infinite_isWallSunSunPrime)
+$p$-th Lucas number. It is conjectured that there are infinitely many Wall-Sun-Sun primes. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/WallSunSun.lean#L143) [#982673] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/WallSunSun.infinite_isWallSunSunPrime)
 
 ## Reduction and accepted work
 
-The selected frontier dependency tree uses [`WallSunSun.infinite_isWallSunSunPrime.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/WallSunSun.infinite_isWallSunSunPrime.R1.lean), [`WallSunSun.infinite_isWallSunSunPrime.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/WallSunSun.infinite_isWallSunSunPrime.R1.H1.R1.lean). These reductions are conditional implications; the remaining leaf below is required to close this route.
-
-- [Accepted `WallSunSun.infinite_isWallSunSunPrime.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/WallSunSun.infinite_isWallSunSunPrime.R1.H1.R1.H1.lean): discharges the sibling branch `WallSunSun.infinite_isWallSunSunPrime.R1.H1.R1.H1`. Indexed conclusion: `Prop := (∀ B : ℕ, ∃ n : ℕ, B ≤ n ∧ 2 ≤ n ∧ ∃ p : ℕ, n < p ∧ p.Prime ∧ (p ^ 2 ∣ Nat.fib (n.factorial / 2) ∨ p ^ 2 ∣ Nat.fib (n.factorial / 2 - 1) + Nat.fib (n.factorial / 2 + 1))) → (∀ B : ℕ, ∃ n ≥ B, ∃ p > n, p.Prime ∧ p ^ 2 ∣ Nat.fib n.factorial)`.
-- [Accepted `WallSunSun.infinite_isWallSunSunPrime.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/WallSunSun.infinite_isWallSunSunPrime.R1.H2.lean): discharges the sibling branch `WallSunSun.infinite_isWallSunSunPrime.R1.H2`. Indexed conclusion: `Prop := ∀ n p : ℕ, p.Prime → 5 < p → p.Coprime n → p ^ 2 ∣ Nat.fib n → ∃ m ∈ ({p - 1, p + 1} : Set ℕ), p ^ 2 ∣ Nat.fib m`.
+- `WallSunSun.infinite_isWallSunSunPrime.R1` applies [`OMA.R_WallSunSun_infinite_isWallSunSunPrime_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/d8814bb31c2cae743ba6c8ef017815908d8094db/reductions/WallSunSun.infinite_isWallSunSunPrime.R1.lean#L184-L192) [#982673] with dependencies `H1 → H2 → type_of% @WallSunSun.infinite_isWallSunSunPrime`.
+- `WallSunSun.infinite_isWallSunSunPrime.R1.H1.R2` applies [`OMA.R_WallSunSun_infinite_isWallSunSunPrime_R1_H1_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/d8814bb31c2cae743ba6c8ef017815908d8094db/reductions/WallSunSun.infinite_isWallSunSunPrime.R1.H1.R2.lean#L197-L215) [#4335689] with dependencies `H1 → H2 → OMA.R_WallSunSun_infinite_isWallSunSunPrime_R1.H1`.
+- [`OMA.solution`](https://github.com/lefttosolve2/open-math-agents/blob/d8814bb31c2cae743ba6c8ef017815908d8094db/proofs/WallSunSun.infinite_isWallSunSunPrime.R1.H2.lean#L5-L6) [#270668] discharges `WallSunSun.infinite_isWallSunSunPrime.R1.H2` [#982670] — `∀ n p : ℕ, p.Prime → 5 < p → p.Coprime n → p ^ 2 ∣ Nat.fib n → ∃ m ∈ ({p - 1, p + 1} : Set ℕ), p ^ 2 ∣ Nat.fib m`.
 
 ## Remaining Lean goal
 
-Open leaf **`WallSunSun.infinite_isWallSunSunPrime.R1.H1.R1.H2`**, declaration `OMA.R_WallSunSun_infinite_isWallSunSunPrime_R1_H1_R1.H2`: [pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/WallSunSun.infinite_isWallSunSunPrime.R1.H1.R1.lean#L23-L26) · [full declaration record](https://wiki.lefttosolve.com/api/decl/949673).
+`WallSunSun.infinite_isWallSunSunPrime.R1.H1.R2.H1` · [`OMA.R_WallSunSun_infinite_isWallSunSunPrime_R1_H1_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/d8814bb31c2cae743ba6c8ef017815908d8094db/reductions/WallSunSun.infinite_isWallSunSunPrime.R1.H1.R2.lean#L178-L185) [#4335687]
 
 ```lean
-Prop := ∀ B : ℕ, ∃ n : ℕ, B ≤ n ∧ 2 ≤ n ∧ ∃ p : ℕ, n < p ∧ p.Prime ∧ (p ^ 2 ∣ Nat.fib (n.factorial / 2) ∨ p ^ 2 ∣ Nat.fib (n.factorial / 2 - 1) + Nat.fib (n.factorial / 2 + 1))
+∀ B ≥ 5, ∀ L : ℕ, ∃ X ≥ L, 0 < ∑ t ∈ (Icc B X).filter (fun t => (t+1).Prime), let p := t+1 let Q : ZMod p := ∑ i ∈ range (p+1), if Even i then ((1 : ZMod p)-5^(i/2)) * (i : ZMod p)⁻¹ else 0 let freq := fun a : ZMod p => 4*a.val < p ∨ 3*p < 4*a.val (1/2 + (∑ a ∈ (univ.erase (0 : ZMod p)).filter freq, (ZMod.stdAddChar (a * Q)).re)) / p
+```
+
+`WallSunSun.infinite_isWallSunSunPrime.R1.H1.R2.H2` · [`OMA.R_WallSunSun_infinite_isWallSunSunPrime_R1_H1_R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/d8814bb31c2cae743ba6c8ef017815908d8094db/reductions/WallSunSun.infinite_isWallSunSunPrime.R1.H1.R2.lean#L188-L195) [#4335688]
+
+```lean
+∀ B ≥ 5, ∀ᶠ X : ℕ in atTop, 0 ≤ ∑ t ∈ (Icc B X).filter (fun t => (t+1).Prime), let p := t+1 let Q : ZMod p := ∑ i ∈ range (p+1), if Even i then ((1 : ZMod p)-5^(i/2)) * (i : ZMod p)⁻¹ else 0 let freq := fun a : ZMod p => 4*a.val < p ∨ 3*p < 4*a.val (1/2 + (∑ a ∈ (univ.erase (0 : ZMod p)).filter (fun a => ¬ freq a), (ZMod.stdAddChar (a * Q)).re)) / p
 ```
 
 ## Proof lead
 
-**Proposed, unverified.** Construct arbitrarily large n with a prime p>n whose square divides one of the two Fibonacci expressions. First prove rank-of-apparition divisibility lemmas for the factorial index; ordinary prime divisibility is too weak for this leaf. No proof or computation was run for this dossier.
+Add the complementary frequency sums at a common endpoint. The two half constants supply the zero mode, so character orthogonality detects Q=0. For separate sign estimates pair a with −a and rewrite each band as a real trigonometric kernel. Seek cancellation over primes in each band, choosing the strict positive endpoint after the eventual threshold of the complement. [#4335687] [#4335688]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). Existing local and wiki dossiers were checked; the wiki returned no dossier. Frontier evidence is the supplied `batch-12.json`; full context is the downloaded problem record. Reduction and proof links are pinned to the wiki revision.
-
-Upstream `main` snapshot `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: exact paths `proofs/WallSunSun.infinite_isWallSunSunPrime.lean`, `proofs/WallSunSun.infinite_isWallSunSunPrime.R1.H1.R1.H2.lean` were absent from the supplied proofs-tree inventory. This is a path-presence check, not a fresh build or a check of pending submissions. Full Lean sources were not downloaded; the pinned declaration records are the statement evidence. Desk availability and pending submissions were not checked. No claim or submission was made.
+2026-12-31 · Wiki index `d8814bb31c2cae743ba6c8ef017815908d8094db`. The [frontier](https://wiki.lefttosolve.com/api/frontier/WallSunSun.infinite_isWallSunSunPrime) selects 2 open input(s). The linked indexed declarations and brief supply the statements and statuses. No independent Lean replay or upstream main check. The proposed argument remains unverified. [#982673]
