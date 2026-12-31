@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,887 accepted directly · 2,547 imported · 63,434 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,891 accepted directly · 2,547 imported · 63,438 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -6233,6 +6233,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`minimum-spacing-of-lattice-points-projected-onto-the-unit-sp-p-0092`](dossiers/minimum-spacing-of-lattice-points-projected-onto-the-unit-sp-p-0092.md) | Accepted | 2026-12-25T04:40:01.978Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimum-spacing-of-lattice-points-projected-onto-the-unit-sp-p-0092) |
 | [`minimum-symmetric-qubit-code-three-errors`](dossiers/minimum-symmetric-qubit-code-three-errors.md) | Accepted | 2026-12-26T20:03:17.376Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimum-symmetric-qubit-code-three-errors) |
 | [`minimum-wiener-cubic-diameter-plus-one`](dossiers/minimum-wiener-cubic-diameter-plus-one.md) | Accepted | 2026-12-26T12:10:07.848Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minimum-wiener-cubic-diameter-plus-one) |
+| [`minkowski-question-mark-second-moment-borel-formula`](dossiers/minkowski-question-mark-second-moment-borel-formula.md) | Accepted | 2026-12-31T14:58:43.767Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/minkowski-question-mark-second-moment-borel-formula) |
 | [`misere-octal-0552-0553-algebraic-periodicity`](dossiers/misere-octal-0552-0553-algebraic-periodicity.md) | Accepted | 2026-12-23T22:22:39.847Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/misere-octal-0552-0553-algebraic-periodicity) |
 | [`misere-octal-0734-0735-algebraic-periodicity`](dossiers/misere-octal-0734-0735-algebraic-periodicity.md) | Accepted | 2026-12-24T04:23:39.921Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/misere-octal-0734-0735-algebraic-periodicity) |
 | [`miura-subleading-laurent`](dossiers/miura-subleading-laurent.md) | Accepted | 2026-12-26T13:15:54.214Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/miura-subleading-laurent) |
@@ -6702,6 +6703,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-110960`](dossiers/mo-110960.md) | Accepted | 2026-12-12T19:46:06.602Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-110960) |
 | [`mo-110972`](dossiers/mo-110972.md) | Accepted | 2026-12-12T19:46:17.878Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-110972) |
 | [`mo-110994`](dossiers/mo-110994.md) | Accepted | 2026-12-12T19:46:29.618Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-110994) |
+| [`mo-111047`](dossiers/mo-111047.md) | Accepted | 2026-12-31T14:58:56.593Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-111047) |
 | [`mo-111070`](dossiers/mo-111070.md) | Accepted | 2026-12-12T19:46:43.677Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-111070) |
 | [`mo-111079`](dossiers/mo-111079.md) | Accepted | 2026-12-12T19:46:58.243Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-111079) |
 | [`mo-111110`](dossiers/mo-111110.md) | Accepted | 2026-12-20T09:54:57.436Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-111110) |
@@ -7155,6 +7157,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-122225`](dossiers/mo-122225.md) | Accepted | 2026-12-13T23:02:18.297Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-122225) |
 | [`mo-122262`](dossiers/mo-122262.md) | Accepted | 2026-12-12T20:25:11.039Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-122262) |
 | [`mo-122273`](dossiers/mo-122273.md) | Accepted | 2026-12-12T20:25:14.820Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-122273) |
+| [`mo-122305`](dossiers/mo-122305.md) | Accepted | 2026-12-31T14:59:12.242Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-122305) |
 | [`mo-122306`](dossiers/mo-122306.md) | Accepted | 2026-12-16T04:10:59.125Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-122306) |
 | [`mo-122309`](dossiers/mo-122309.md) | Accepted | 2026-12-24T00:23:22.137Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-122309) |
 | [`mo-122340`](dossiers/mo-122340.md) | Accepted | 2026-12-12T20:25:18.458Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-122340) |
@@ -7700,6 +7703,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-133499`](dossiers/mo-133499.md) | Accepted | 2026-12-12T21:50:33.290Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-133499) |
 | [`mo-133510`](dossiers/mo-133510.md) | Accepted | 2026-12-15T03:46:07.390Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-133510) |
 | [`mo-133561`](dossiers/mo-133561.md) | Accepted | 2026-12-12T21:50:51.124Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-133561) |
+| [`mo-133561-c2`](dossiers/mo-133561-c2.md) | Accepted | 2026-12-31T14:59:25.351Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-133561-c2) |
 | [`mo-133595`](dossiers/mo-133595.md) | Accepted | 2026-12-24T00:35:53.081Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-133595) |
 | [`mo-133615`](dossiers/mo-133615.md) | Accepted | 2026-12-17T03:59:16.293Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-133615) |
 | [`mo-133632`](dossiers/mo-133632.md) | Accepted | 2026-12-12T21:50:57.959Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-133632) |
