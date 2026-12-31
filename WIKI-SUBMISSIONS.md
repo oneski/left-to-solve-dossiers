@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,848 accepted directly · 2,547 imported · 63,395 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,853 accepted directly · 2,547 imported · 63,400 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -31,6 +31,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov`](dossiers/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov.md) | Accepted | 2026-12-18T03:46:21.931Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlonSaksSeymourConjecture.alon_saks_seymour_conjecture.variants.huang_sudakov) |
 | [`AlspachConjecture.alspach_conjecture`](dossiers/AlspachConjecture.alspach_conjecture.md) | Accepted | 2026-12-13T17:16:34.957Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlspachConjecture.alspach_conjecture) |
 | [`Andrica.andrica_conjecture`](dossiers/Andrica.andrica_conjecture.md) | Accepted | 2026-12-17T04:38:39.481Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Andrica.andrica_conjecture) |
+| [`ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one`](dossiers/ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one.md) | Accepted | 2026-12-31T14:45:35.853Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one) |
 | [`ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one`](dossiers/ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.md) | Accepted | 2026-12-26T20:58:16.281Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one) |
 | [`Arxiv.0805.3777.cprank_le_of_square_slices`](dossiers/Arxiv.0805.3777.cprank_le_of_square_slices.md) | Accepted | 2026-12-20T06:14:10.769Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.0805.3777.cprank_le_of_square_slices) |
 | [`Arxiv.0805.3777.cprank_le_of_three_slices`](dossiers/Arxiv.0805.3777.cprank_le_of_three_slices.md) | Accepted | 2026-12-20T05:25:53.018Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Arxiv.0805.3777.cprank_le_of_three_slices) |
@@ -5044,6 +5045,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`e-3mfd-homeo-np`](dossiers/e-3mfd-homeo-np.md) | Accepted | 2026-12-26T18:19:05.410Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-3mfd-homeo-np) |
 | [`e-bip-euclid-subq`](dossiers/e-bip-euclid-subq.md) | Accepted | 2026-12-26T05:45:55.217Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-bip-euclid-subq) |
 | [`e-byz-line-search`](dossiers/e-byz-line-search.md) | Accepted | 2026-12-26T02:32:24.426Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-byz-line-search) |
+| [`e-ccv-nc`](dossiers/e-ccv-nc.md) | Accepted | 2026-12-31T14:45:51.227Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-ccv-nc) |
 | [`e-clique-lb`](dossiers/e-clique-lb.md) | Accepted | 2026-12-25T04:15:43.084Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-clique-lb) |
 | [`e-coloring-sqrt-delta`](dossiers/e-coloring-sqrt-delta.md) | Accepted | 2026-12-29T04:46:18.830Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-coloring-sqrt-delta) |
 | [`e-deg3-emst-ratio`](dossiers/e-deg3-emst-ratio.md) | Accepted | 2026-12-26T21:23:07.904Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/e-deg3-emst-ratio) |
@@ -44547,6 +44549,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a265104`](dossiers/oeis-a265104.md) | Accepted | 2026-12-15T08:06:58.633Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265104) |
 | [`oeis-a265108`](dossiers/oeis-a265108.md) | Accepted | 2026-12-17T02:31:29.854Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265108) |
 | [`oeis-a265159`](dossiers/oeis-a265159.md) | Accepted | 2026-12-15T21:19:27.805Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265159) |
+| [`oeis-a265159-c2`](dossiers/oeis-a265159-c2.md) | Accepted | 2026-12-31T14:44:54.956Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265159-c2) |
 | [`oeis-a265161`](dossiers/oeis-a265161.md) | Accepted | 2026-12-16T18:23:21.153Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265161) |
 | [`oeis-a265207`](dossiers/oeis-a265207.md) | Accepted | 2026-12-16T08:06:49.105Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265207) |
 | [`oeis-a265210`](dossiers/oeis-a265210.md) | Accepted | 2026-12-17T02:31:39.445Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a265210) |
@@ -44866,6 +44869,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a267880`](dossiers/oeis-a267880.md) | Accepted | 2026-12-16T10:02:05.293Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a267880) |
 | [`oeis-a267881`](dossiers/oeis-a267881.md) | Accepted | 2026-12-15T22:55:11.317Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a267881) |
 | [`oeis-a267882`](dossiers/oeis-a267882.md) | Accepted | 2026-12-15T17:47:51.804Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a267882) |
+| [`oeis-a267882-c2`](dossiers/oeis-a267882-c2.md) | Accepted | 2026-12-31T14:45:10.939Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a267882-c2) |
 | [`oeis-a267884`](dossiers/oeis-a267884.md) | Accepted | 2026-12-15T21:08:30.875Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a267884) |
 | [`oeis-a267885`](dossiers/oeis-a267885.md) | Accepted | 2026-12-16T22:52:19.444Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a267885) |
 | [`oeis-a267886`](dossiers/oeis-a267886.md) | Accepted | 2026-12-15T02:50:23.453Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a267886) |
@@ -45129,6 +45133,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a270682`](dossiers/oeis-a270682.md) | Accepted | 2026-12-19T04:13:55.496Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a270682) |
 | [`oeis-a270683`](dossiers/oeis-a270683.md) | Accepted | 2026-12-16T20:16:50.545Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a270683) |
 | [`oeis-a270684`](dossiers/oeis-a270684.md) | Accepted | 2026-12-17T07:40:59.896Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a270684) |
+| [`oeis-a270684-c2`](dossiers/oeis-a270684-c2.md) | Accepted | 2026-12-31T14:45:23.255Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a270684-c2) |
 | [`oeis-a270724`](dossiers/oeis-a270724.md) | Accepted | 2026-12-15T07:22:09.780Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a270724) |
 | [`oeis-a270751`](dossiers/oeis-a270751.md) | Accepted | 2026-12-15T23:11:10.876Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a270751) |
 | [`oeis-a270753`](dossiers/oeis-a270753.md) | Accepted | 2026-12-15T22:02:40.106Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a270753) |
