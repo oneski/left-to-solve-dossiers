@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,646 accepted directly · 2,547 imported · 63,193 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,647 accepted directly · 2,547 imported · 63,194 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -1169,6 +1169,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos859.erdos_859.variants.erdos_upper_lower_bounds`](dossiers/Erdos859.erdos_859.variants.erdos_upper_lower_bounds.md) | Accepted | 2026-12-20T06:57:00.737Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos859.erdos_859.variants.erdos_upper_lower_bounds) |
 | [`Erdos859.erdos_859.variants.positive_density`](dossiers/Erdos859.erdos_859.variants.positive_density.md) | Accepted | 2026-12-20T11:00:42.563Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos859.erdos_859.variants.positive_density) |
 | [`Erdos86.erdos_86`](dossiers/Erdos86.erdos_86.md) | Accepted | 2026-12-15T21:24:01.400Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos86.erdos_86) |
+| [`Erdos860.erdos_860`](dossiers/Erdos860.erdos_860.md) | Accepted | 2026-12-31T13:19:46.324Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos860.erdos_860) |
 | [`Erdos860.erdos_860.variants.erdos_pomerance_upper`](dossiers/Erdos860.erdos_860.variants.erdos_pomerance_upper.md) | Accepted | 2026-12-18T02:52:25.711Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos860.erdos_860.variants.erdos_pomerance_upper) |
 | [`Erdos860.erdos_860.variants.erdos_selfridge_lower`](dossiers/Erdos860.erdos_860.variants.erdos_selfridge_lower.md) | Accepted | 2026-12-18T04:21:59.295Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos860.erdos_860.variants.erdos_selfridge_lower) |
 | [`Erdos860.erdos_860.variants.ruzsa`](dossiers/Erdos860.erdos_860.variants.ruzsa.md) | Accepted | 2026-12-18T04:50:49.670Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos860.erdos_860.variants.ruzsa) |
