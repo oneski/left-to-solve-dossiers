@@ -5622,7 +5622,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos694.erdos_694.variants.carmichael`](dossiers/Erdos694.erdos_694.variants.carmichael.md) | Accepted | 2026-12-13T05:35:38.832Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos694.erdos_694.variants.carmichael) |
 | [`Erdos695.erdos_695`](dossiers/Erdos695.erdos_695.md) | Accepted | 2026-12-08T19:33:50Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos695.erdos_695) |
 | [`Erdos699.erdos_699`](dossiers/Erdos699.erdos_699.md) | Accepted | 2026-12-15T23:16:39.125Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos699.erdos_699) |
-| [`Erdos699.erdos_szekeres_strengthening`](dossiers/Erdos699.erdos_szekeres_strengthening.md) | Accepted | 2026-12-08T19:33:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos699.erdos_szekeres_strengthening) |
+| [`Erdos699.erdos_szekeres_strengthening`](dossiers/Erdos699.erdos_szekeres_strengthening.md) | Accepted | 2026-12-31T22:15:16.555Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos699.erdos_szekeres_strengthening) |
 | [`Erdos7.erdos_7`](dossiers/Erdos7.erdos_7.md) | Accepted | 2026-12-17T04:38:47.012Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos7.erdos_7) |
 | [`Erdos70.erdos_70`](dossiers/Erdos70.erdos_70.md) | Accepted | 2026-12-11T07:15:09.403Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos70.erdos_70) |
 | [`Erdos700.erdos_700.parts.iii`](dossiers/Erdos700.erdos_700.parts.iii.md) | Accepted | 2026-12-11T05:16:46.551Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos700.erdos_700.parts.iii) |
