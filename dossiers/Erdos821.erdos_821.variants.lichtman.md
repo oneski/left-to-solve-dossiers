@@ -2,38 +2,30 @@
 
 **Left to Solve ID** `Erdos821.erdos_821.variants.lichtman`
 
-The root asks for Lichtman’s lower bound in an Erdős problem on smooth shifted primes. The remaining leaf counts primes p≤x whose predecessor p−1 has only prime factors at most x^0.284312, requiring at least x^0.999999 such primes eventually.
-
-[Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/821.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos821.erdos_821.variants.lichtman)
+The best known bound is that there are infinitely many $n$ such that $g(n) > n^{0.71568\cdots}$, obtained by Lichtman [Li22] as a consequence of proving that there are $\geq \frac{x}{(\log x)^{O(1)}}$ many primes $p\leq x$ such that all prime factors of $p-1$ are $\leq x^{0.2843\cdots}$ (which improves a number of previous exponents, most recently Baker and Harman [BaHa98]). [Lean statement](https://wiki.lefttosolve.com/api/brief/Erdos821.erdos_821.variants.lichtman) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos821.erdos_821.variants.lichtman)
 
 ## Reduction and accepted work
 
-The supplied frontier selects the following route, with 1 open leaf and 0 ready reuse proofs. A reduction proves its target only after its hypotheses are supplied.
+- [`Erdos821.erdos_821.variants.lichtman.R1`](https://github.com/lefttosolve2/open-math-agents/blob/13d251556c754909866808ffe58de8e74e65f826/reductions/Erdos821.erdos_821.variants.lichtman.R1.lean#L82-L154) [#953213] takes `H1 → H2` to `Erdos821.erdos_821.variants.lichtman`.
+- [`Erdos821.erdos_821.variants.lichtman.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/13d251556c754909866808ffe58de8e74e65f826/reductions/Erdos821.erdos_821.variants.lichtman.R1.H1.R1.lean#L29-L37) [#3113755] takes `H1 → H2` to `Erdos821.erdos_821.variants.lichtman.R1.H1`.
 
-- [`OMA.R_Erdos821_erdos_821_variants_lichtman_R1.main`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos821.erdos_821.variants.lichtman.R1.lean#L82-L154): `H1 → H2 → type_of% @Erdos821.erdos_821.variants.lichtman`. This accepted reduction derives its target from the displayed hypotheses.
+Solved inputs on this route
 
-Accepted siblings on this route contribute:
-
-- [`OMA.R_Erdos821_erdos_821_variants_lichtman_R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos821.erdos_821.variants.lichtman.R1.lean#L22-L26): `Prop := ∀ (P : Finset ℕ) (X B k : ℕ) (z : ℝ), (∀ p ∈ P, p.Prime) → (∀ p ∈ P, p≤X) → (∀ p ∈ P, ∀ q : ℕ, q.Prime → q ∣ p-1 → q≤B) → 0≤z → ((Nat.log 2 (X^k)+1:ℕ):ℝ)^B*z < (P.card.choose k : ℝ) → ∃ n : ℕ, 0<n ∧ n≤X^k ∧ z < g n`. Accepted proof: [solution](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos821.erdos_821.variants.lichtman.R1.H2.lean#L62-L166).
+- [`Erdos821.erdos_821.variants.lichtman.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/13d251556c754909866808ffe58de8e74e65f826/proofs/Erdos821.erdos_821.variants.lichtman.R1.H2.lean) [#953209] supplies Count products of distinct primes by the range of their totient.
+- [`Erdos821.erdos_821.variants.lichtman.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/13d251556c754909866808ffe58de8e74e65f826/proofs/Erdos821.erdos_821.variants.lichtman.R1.H1.R1.H2.lean) [#3113754] supplies `∀ C : ℕ, ∀ᶠ x : ℕ in atTop, (x:ℝ)^((999999:ℝ)/1000000) ≤ (x:ℝ)/(Real.log x)^C`.
 
 ## Remaining Lean goal
 
-**Exact open node:** `Erdos821.erdos_821.variants.lichtman.R1.H1`. [Pinned Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos821.erdos_821.variants.lichtman.R1.lean#L17-L19) · [Wiki declaration record](https://wiki.lefttosolve.com/api/decl/920935).
+[`Erdos821.erdos_821.variants.lichtman.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/13d251556c754909866808ffe58de8e74e65f826/reductions/Erdos821.erdos_821.variants.lichtman.R1.H1.R1.lean#L20-L22) [#3113753] · [Declaration](https://wiki.lefttosolve.com/api/decl/3113753)
 
 ```lean
-∀ᶠ x : ℕ in atTop, ∃ P : Finset ℕ, (x:ℝ)^((999999:ℝ)/1000000) ≤ P.card ∧ ∀ p ∈ P, p.Prime ∧ p≤x ∧ ∀ q : ℕ, q.Prime → q ∣ p-1 → (q:ℝ) ≤ (x:ℝ)^((284312:ℝ)/1000000)
+∃ C : ℕ, ∀ᶠ x : ℕ in atTop, ∃ P : Finset ℕ, (x:ℝ)/(Real.log x)^C ≤ P.card ∧ ∀ p ∈ P, p.Prime ∧ p≤x ∧ ∀ q : ℕ, q.Prime → q ∣ p-1 → (q:ℝ) ≤ (x:ℝ)^((284312:ℝ)/1000000)
 ```
-
-Names and auxiliary predicates retain the namespace of this pinned source. The leaf above is the remaining obligation on the selected route; other routes may have different open hypotheses. No candidate reuse proof is proposed: the supplied frontier reports no ready match, and no adapted `OMA.solution` was downloaded or run through `oma.sh check`.
 
 ## Proof lead
 
-Isolate a theorem counting primes p≤x for which p-1 is x^0.284312-smooth, with at least x^0.999999 such primes. Any published smooth shifted-prime result must match both decimal exponents and its eventual quantifiers. Then convert its counting convention to a Finset P and translate prime-divisor smoothness; no such external source match has been verified here.
-
-This is a proposed next step, not a checked proof. No new computation or Lean verification was performed for this dossier.
+Work with the filtered finset of all primes p ≤ x whose predecessor is smooth at the exact real cutoff. Its maximality removes the existential P. Seek a lower bound by counting p=1+ab with both factors smooth, controlling the number of factorizations per p. A bound along a subsequence would need a separate interpolation argument for the eventual quantifier.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (index built 2026-12-07T18:41:45.201Z); catalogue upstream revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The problem API and wiki dossier endpoint were retrieved through the shared throttled helper; the latter reported no dossier, and the local destination was absent before writing. The retrieved problem record leaves this goal open.
-
-The available archived upstream proofs tree, associated with `5f302851fdad06232e043f894cce5cc07b09bb80` (proofs subtree `eaedd14899456c97fe210c636cf0b90095fd2165`), was checked for exact paths `proofs/Erdos821.erdos_821.variants.lichtman.lean` and `proofs/Erdos821.erdos_821.variants.lichtman.R1.H1.lean`; neither is present. This is not a live-main or pending-submission audit. Full Lean bodies were not downloaded; pinned declaration signatures and indexed statuses are the evidence used. Desk availability and pending submissions were not checked. No claim or submission was made.
+Checked 2026-12-31 at wiki index `13d251556c754909866808ffe58de8e74e65f826` against the [brief](https://wiki.lefttosolve.com/api/brief/Erdos821.erdos_821.variants.lichtman), [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos821.erdos_821.variants.lichtman) and indexed declarations and file paths. The lead is unverified. No Lean replay, independent main-branch check, pending submission search or desk check was performed.
