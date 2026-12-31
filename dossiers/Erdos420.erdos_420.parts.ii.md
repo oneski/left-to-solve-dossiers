@@ -2,33 +2,32 @@
 
 **Left to Solve ID** `Erdos420.erdos_420.parts.ii`
 
-Approximate prescribed positive rational ratios using divisor counts of nearby factorials, where the factorial arguments differ by floor(log n).
-
-[Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos420.erdos_420.parts.ii) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos420.erdos_420.parts.ii).
+Approximate prescribed positive rational ratios using divisor counts of nearby factorials, where the factorial arguments differ by floor(log n). [Lean reduction targeting the statement](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos420.erdos_420.parts.ii.R1.lean#L971-L986) [#940082] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos420.erdos_420.parts.ii)
 
 ## Reduction and accepted work
 
-- [Erdos420.erdos_420.parts.ii.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos420.erdos_420.parts.ii.R2.lean): Erdős Problem 420 (ii): an integer core for density of `F(n) = τ((n + ⌊log n⌋)!)/τ(n!)` in `(1, ∞)`.
-- [proofs/Erdos420.erdos_420.parts.ii.R2.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos420.erdos_420.parts.ii.R2.H1.lean) supplies `Erdos420.erdos_420.parts.ii.R2.H1`. This is an accepted proof of that node.
+[`Erdos420.erdos_420.parts.ii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos420.erdos_420.parts.ii.R1.lean#L971-L986) [#940082] gives the conditional implication `H1 → H2 → H3 → type_of% @Erdos420.erdos_420.parts.ii`.
 
-These reductions prove implications from their hypotheses; they do not establish the remaining leaf. The frontier selects this route rather than asserting that every alternative route is closed.
+[`Erdos420.erdos_420.parts.ii.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/proofs/Erdos420.erdos_420.parts.ii.R1.H2.lean) supplies [the solved input](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos420.erdos_420.parts.ii.R1.lean#L571-L577) [#940067] — `∀ (b : Finset ℕ), (∀ j ∈ b, 0 < j) → ∀ (k : ℕ), 0 < k → ∀ ρ η : ℝ, 0 < ρ → 0 < η → ∀ᶠ X : ℕ in atTop, ∀ M a : ℕ, ModulusOK b X M a → ∀ d ∈ Ioc (lowCut b X) (highCut X), (pairCount b ρ k X M a d : ℝ) ≤ η * scale b X M * ((lowCut b X : ℝ) / d + 1 / (1 + Real.log (highCut X)))`.
+
+[`Erdos420.erdos_420.parts.ii.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/proofs/Erdos420.erdos_420.parts.ii.R1.H3.lean) supplies [the solved input](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos420.erdos_420.parts.ii.R1.lean#L580-L587) [#940068] — `∀ (b : Finset ℕ), Admissible b → (∀ j ∈ b, 0 < j) → ∀ (k : ℕ), 0 < k → ∀ K B : ℕ, (∀ j ∈ b, k * j ≤ B) → ∀ᶠ X : ℕ in atTop, ∃ M a : ℕ, ModulusOK b X M a ∧ ∀ u ∈ anchors X M a, (∀ x ∈ leftWindow k X u, Covered M (lowCut b X) x) ∧ (∀ x ∈ Icc (k * u) (k * u + B + 1), (∀ j ∈ b, x ≠ k * (u + j)) → Covered M K x)`.
+
+[`Erdos420.erdos_420.parts.ii.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos420.erdos_420.parts.ii.R1.H1.R1.lean#L48-L94) [#3725147] gives the conditional implication `H1 → H2 → OMA.R_Erdos420_erdos_420_parts_ii_R1.H1`.
+
+[`Erdos420.erdos_420.parts.ii.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/proofs/Erdos420.erdos_420.parts.ii.R1.H1.R1.H1.lean) supplies [the solved input](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos420.erdos_420.parts.ii.R1.H1.R1.lean#L32-L33) [#3725145] — `∀ K : ℕ, ∃ b : Finset ℕ, K ≤ b.card ∧ Admissible b ∧ ∀ j ∈ b, 0 < j`.
 
 ## Remaining Lean goal
 
-[Exact Lean declaration](https://wiki.lefttosolve.com/api/decl/908325)
-
-`Erdos420.erdos_420.parts.ii.R2.H2` — [exact declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos420.erdos_420.parts.ii.R2.lean#L28-L31).
+`Erdos420.erdos_420.parts.ii.R1.H1.R1.H2` · [Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos420.erdos_420.parts.ii.R1.H1.R1.lean#L38-L46) [#3725146]
 
 ```lean
-∀ a b k : ℕ, 0 < b → b < a → ∃ n : ℕ, ((k : ℤ) + 1) * |((σ 0 (n + ⌊Real.log (n : ℝ)⌋₊).factorial : ℕ) : ℤ) * b - a * ((σ 0 n.factorial : ℕ) : ℤ)| < b * ((σ 0 n.factorial : ℕ) : ℤ)
+∀ m : ℕ, 0 < m → ∃ K : ℕ, ∀ b : Finset ℕ, K ≤ b.card → Admissible b → (∀ j ∈ b, 0 < j) → ∃ ρ C : ℝ, 0 < ρ ∧ 0 < C ∧ ∀ᶠ X : ℕ in atTop, ∀ M a : ℕ, ModulusOK b X M a → ∃ w : ℕ → ℝ, (∀ u ∈ roughAnchors b ρ X M a, 0 ≤ w u ∧ w u ≤ C) ∧ (∑ u ∈ roughAnchors b ρ X M a, w u) ≤ scale b X M ∧ ∀ j ∈ b, ((m : ℝ) + 1) * scale b X M ≤ (b.card : ℝ) * ∑ u ∈ roughAnchors b ρ X M a with (u + j).Prime, w u
 ```
-
-The displayed quantifiers and side conditions are part of the target. No adapted reuse proof is proposed or checked here; `oma.sh check` was not run.
 
 ## Proof lead
 
-Write divisor counts of factorials as products of their prime valuations plus one, then estimate the ratio between `n!` and `(n+floor(log n))!`. Construct `n` for which that ratio approximates `a/b` to the displayed `k`-dependent tolerance. Coarse growth estimates do not supply the required density of ratios.
+Normalize the weights against scale and sum the required lower bounds over shifts. This forces weighted prime multiplicity at least m+1 on average when the scale is positive. For the converse construct weights with a separate lower estimate for every shift, since a large total can concentrate on a proper subset. [#3725146]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). Queried both the wiki dossier and problem records through the shared rate-limited fetcher; no existing wiki or local dossier was found when writing. Compared the supplied upstream `main` proof tree at `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: `proofs/Erdos420.erdos_420.parts.ii.lean`, `proofs/Erdos420.erdos_420.parts.ii.R2.H2.lean` are absent. The pinned wiki declarations and indexed file records, rather than downloaded full Lean sources, support the route above. The tree comparison establishes file absence at that revision, not pending-submission availability. No desk or pending-submission check was made. No computation or Lean proof was executed.
+Checked 2026-12-31 at wiki index `6450617d1111a0125f31d656b14971b176788ab7` against the [brief](https://wiki.lefttosolve.com/api/brief/Erdos420.erdos_420.parts.ii) and [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos420.erdos_420.parts.ii). The linked declaration records supply the signatures and file locations. The proposed argument is unverified. No Lean replay, upstream main check, desk query or pending submission search was performed.
