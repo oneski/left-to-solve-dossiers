@@ -1,43 +1,28 @@
-## Summary
+# Erdős Problem 962
 
-**Erdős Problem 962** · Left to Solve ID `Erdos962.erdos_962` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos962.erdos_962) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos962.erdos_962.R2.lean#L41-L253) [#956715]
+**Left to Solve ID** `Erdos962.erdos_962`
 
-The residual estimate concerns a short block of length H and changes in fractional residues across its endpoints. [#956715]
+Let k(n) be the largest k ≤ n for which some m ≤ n starts a run m+1 through m+k whose terms each have a prime divisor greater than k. Prove log k(n) ≤ (log n)^(1/2+ε(n)) eventually for some ε tending to zero. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/962.lean#L59-L64) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos962.erdos_962)
 
-## Reduction tree
+## Reduction and accepted work
 
-Frontier route [`Erdos962.erdos_962.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos962.erdos_962.R2.lean#L41-L253) [#956715] derives `Erdos962.erdos_962` from H1, H2. [#956715]
-Additional reduction [`Erdos962.erdos_962.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos962.erdos_962.R1.lean#L42-L44) [#956712] derives `Erdos962.erdos_962` from H1, H2. [#956715]
-Additional reduction [`Erdos962.erdos_962.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos962.erdos_962.R1.H2.R1.lean#L72-L77) [#956709] derives `Erdos962.erdos_962.R1.H2` from H1, H2. [#956711]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Erdos962.erdos_962.R1.H1.lean#L17) establishes [`Erdos962.erdos_962.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos962.erdos_962.R1.lean#L25-L32) [#956710].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/Erdos962.erdos_962.R2.H1.lean#L420) establishes [`Erdos962.erdos_962.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos962.erdos_962.R2.lean#L24-L30) [#956713]. Its target is `∀ ε : ℝ, 0 < ε → ε ≤ 1/4 → ∃ J : ℕ, ∀ j ≥ J, let H : ℕ := 2^⌊((j:ℝ)+1)^(1/2+ε)⌋₊ ∀ a : ℕ, 2^j ≤ a*H → a*H ≤ 2^(j+1)+H → let S := (Finset.Icc (a+1) (2*(a+1))).filter (fun u => ∀ p : ℕ, p.Prime → p ∣ u → p ≤ H) Real.sqrt (H:ℝ) ≤ ∑ u ∈ S, (H:ℝ)/(u:ℝ)`.
+- [R2](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos962.erdos_962.R2.lean#L41-L253) [#956715] reduces `Erdos962.erdos_962` (A fixed dyadic reciprocal-sum criterion for Erdős problem 962).
+  - [H1](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos962.erdos_962.R2.lean#L24-L30) [#956713] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/proofs/Erdos962.erdos_962.R2.H1.lean) — Uniform harmonic mass of smooth seeds in each prescribed interval.
+- [R2.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos962.erdos_962.R2.H2.R1.lean#L30-L37) [#4271102] reduces `Erdos962.erdos_962.R2.H2`.
+  - [H1](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos962.erdos_962.R2.H2.R1.lean#L13-L19) [#4271100] · [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/proofs/Erdos962.erdos_962.R2.H2.R1.H1.lean) — The negative-ε branch is vacuous because it also requires 0 < ε. The entire positive range remains in H2.
 
-## Open hypotheses
+## Remaining Lean goal
 
-The following route has 1 open leaf. [#956715]
-
-[`Erdos962.erdos_962.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/Erdos962.erdos_962.R2.lean#L33-L39) [#956714]
+- `Erdos962.erdos_962.R2.H2.R1.H2` · [H2](https://github.com/lefttosolve2/open-math-agents/blob/6450617d1111a0125f31d656b14971b176788ab7/reductions/Erdos962.erdos_962.R2.H2.R1.lean#L22-L28) [#4271101]
 
 ```lean
-∀ ε : ℝ, 0 < ε → ε ≤ 1/4 → ∃ J : ℕ, ∀ j ≥ J, let H : ℕ := 2^⌊((j:ℝ)+1)^(1/2+ε)⌋₊ ∀ a : ℕ, 2^j ≤ a*H → a*H ≤ 2^(j+1)+H → let S := (Finset.Icc (a+1) (2*(a+1))).filter (fun u => ∀ p : ℕ, p.Prime → p ∣ u → p ≤ H) (∑ u ∈ S, (((((a*H+H)%u:ℕ):ℝ) - (((a*H)%u:ℕ):ℝ))/(u:ℝ))) < Real.sqrt (H:ℝ)
+∀ (ε : ℝ), ¬ (ε < 0) → 0 < ε → ε ≤ 1/4 → ∃ J : ℕ, ∀ j ≥ J, let H : ℕ := 2^⌊((j:ℝ)+1)^(1/2+ε)⌋₊ ∀ a : ℕ, 2^j ≤ a*H → a*H ≤ 2^(j+1)+H → let S := (Finset.Icc (a+1) (2*(a+1))).filter (fun u => ∀ p : ℕ, p.Prime → p ∣ u → p ≤ H) (∑ u ∈ S, (((((a*H+H)%u:ℕ):ℝ) - (((a*H)%u:ℕ):ℝ))/(u:ℝ))) < Real.sqrt (H:ℝ)
 ```
 
-## Useful lemmas
+## Proof lead
 
-Proposed approach, unverified in Lean — Rewrite each normalized residue difference as H/u minus the number of multiples of u crossed by the block. Sum the crossing counts by interchanging the order of summation. [#956714]
+Write X = aH. For each smooth u in S, rewrite the signed term as H/u minus the number of multiples of u in (X,X+H]. Cast both residues to the reals before subtracting to preserve the sign. After summing, interchange the count to obtain the number of divisors from S across those H integers, with multiplicity. The precise target is a strict lower bound on this count by H times the reciprocal mass minus √H. The accepted mass estimate controls only the main term. A lower estimate uniform in a is still needed. [#4271101]
 
-## Attempts and obstacles
+## Verification
 
-Bounding the rounding error by one for each u loses the square-root threshold. The required cancellation must hold uniformly for the allowed starting points. [#956714]
-
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#956715]
-
-Pending work by proof path
-
-- `proofs/Erdos962.erdos_962.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos962.erdos_962.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos962.erdos_962.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos962.erdos_962.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos962.erdos_962.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos962.erdos_962.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos962.erdos_962.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Checked 2026-12-31 at wiki index `6450617d1111a0125f31d656b14971b176788ab7` against the [brief](https://wiki.lefttosolve.com/api/brief/Erdos962.erdos_962) and [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos962.erdos_962). Matched 4 pinned Lean file(s) to the cited route. The proposed argument has not been checked in Lean.
