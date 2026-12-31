@@ -5594,7 +5594,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos657.erdos_657`](dossiers/Erdos657.erdos_657.md) | Accepted | 2026-12-16T18:05:32.450Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos657.erdos_657) |
 | [`Erdos657.erdos_657.variants.higher_dim`](dossiers/Erdos657.erdos_657.variants.higher_dim.md) | Accepted | 2026-12-15T23:24:30.101Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos657.erdos_657.variants.higher_dim) |
 | [`Erdos66.erdos_66`](dossiers/Erdos66.erdos_66.md) | Accepted | 2026-12-29T17:30:58.535Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos66.erdos_66) |
-| [`Erdos660.erdos_660`](dossiers/Erdos660.erdos_660.md) | Accepted | 2026-12-09T03:42:52.194Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos660.erdos_660) |
+| [`Erdos660.erdos_660`](dossiers/Erdos660.erdos_660.md) | Accepted | 2026-12-31T23:37:15.933Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos660.erdos_660) |
 | [`Erdos660.erdos_660.variants.Er75f`](dossiers/Erdos660.erdos_660.variants.Er75f.md) | Accepted | 2026-12-29T20:46:50.401Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos660.erdos_660.variants.Er75f) |
 | [`Erdos661.erdos_661`](dossiers/Erdos661.erdos_661.md) | Accepted | 2026-12-15T18:42:22.893Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos661.erdos_661) |
 | [`Erdos661.erdos_661.variants.little_o_distinct_distances`](dossiers/Erdos661.erdos_661.variants.little_o_distinct_distances.md) | Accepted | 2026-12-27T11:31:38.611Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos661.erdos_661.variants.little_o_distinct_distances) |
@@ -54549,7 +54549,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-459820`](dossiers/mo-459820.md) | Accepted | 2026-12-08T18:00:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-459820) |
 | [`mo-459918`](dossiers/mo-459918.md) | Accepted | 2026-12-12T21:33:17.840Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-459918) |
 | [`mo-459972`](dossiers/mo-459972.md) | Accepted | 2026-12-15T03:57:53.923Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-459972) |
-| [`mo-460013`](dossiers/mo-460013.md) | Accepted | 2026-12-09T03:17:13.087Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-460013) |
+| [`mo-460013`](dossiers/mo-460013.md) | Accepted | 2026-12-31T23:37:02.829Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-460013) |
 | [`mo-46039`](dossiers/mo-46039.md) | Accepted | 2026-12-08T18:00:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-46039) |
 | [`mo-460505`](dossiers/mo-460505.md) | Accepted | 2026-12-09T21:14:02.347Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-460505) |
 | [`mo-460862`](dossiers/mo-460862.md) | Accepted | 2026-12-30T05:37:29.814Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-460862) |
@@ -60667,7 +60667,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a390549`](dossiers/oeis-a390549.md) | Accepted | 2026-12-09T07:49:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390549) |
 | [`oeis-a390550`](dossiers/oeis-a390550.md) | Accepted | 2026-12-10T10:07:49.395Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390550) |
 | [`oeis-a390642`](dossiers/oeis-a390642.md) | Accepted | 2026-12-11T16:42:37.553Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390642) |
-| [`oeis-a390730`](dossiers/oeis-a390730.md) | Accepted | 2026-12-09T02:55:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390730) |
+| [`oeis-a390730`](dossiers/oeis-a390730.md) | Accepted | 2026-12-31T23:36:47.891Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390730) |
 | [`oeis-a390762`](dossiers/oeis-a390762.md) | Accepted | 2026-12-29T18:45:22.416Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390762) |
 | [`oeis-a390795`](dossiers/oeis-a390795.md) | Accepted | 2026-12-30T04:32:58.251Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390795) |
 | [`oeis-a390799`](dossiers/oeis-a390799.md) | Accepted | 2026-12-13T06:40:42.032Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390799) · SHA-256 `96db91a4e1f1daff46773812aee987f9466281112b8f92e5d6cc656fcff0d01a` |
@@ -60915,7 +60915,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a401617`](dossiers/oeis-a401617.md) | Accepted | 2026-12-31T19:42:20.191Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401617) |
 | [`oeis-a401670`](dossiers/oeis-a401670.md) | Accepted | 2026-12-27T03:22:27.756Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401670) |
 | [`oeis-a401688`](dossiers/oeis-a401688.md) | Accepted | 2026-12-09T04:26:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401688) |
-| [`oeis-a401735`](dossiers/oeis-a401735.md) | Accepted | 2026-12-09T04:26:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401735) |
+| [`oeis-a401735`](dossiers/oeis-a401735.md) | Accepted | 2026-12-31T23:37:38.237Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401735) |
 | [`oeis-a401736`](dossiers/oeis-a401736.md) | Accepted | 2026-12-12T23:53:59.112Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401736) |
 | [`oeis-a401737`](dossiers/oeis-a401737.md) | Accepted | 2026-12-09T04:26:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401737) |
 | [`oeis-a401787`](dossiers/oeis-a401787.md) | Accepted | 2026-12-15T16:21:47.763Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401787) |
@@ -61145,7 +61145,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-does-a-moore-graph-with-girth-5-and-degree-57-exist`](dossiers/wp-does-a-moore-graph-with-girth-5-and-degree-57-exist.md) | Accepted | 2026-12-17T23:41:25.256Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-does-a-moore-graph-with-girth-5-and-degree-57-exist) |
 | [`wp-does-every-convex-polyhedron-have-rupert-s-property`](dossiers/wp-does-every-convex-polyhedron-have-rupert-s-property.md) | Accepted | 2026-12-12T22:33:24.443Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-does-every-convex-polyhedron-have-rupert-s-property) |
 | [`wp-does-there-exist-a-jonsson-algebra-on`](dossiers/wp-does-there-exist-a-jonsson-algebra-on.md) | Accepted | 2026-12-31T18:36:54.452Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-does-there-exist-a-jonsson-algebra-on) |
-| [`wp-earth-moon-problem`](dossiers/wp-earth-moon-problem.md) | Accepted | 2026-12-09T04:35:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-earth-moon-problem) |
+| [`wp-earth-moon-problem`](dossiers/wp-earth-moon-problem.md) | Accepted | 2026-12-31T23:37:53.710Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-earth-moon-problem) |
 | [`wp-ehrhart-s-volume-conjecture`](dossiers/wp-ehrhart-s-volume-conjecture.md) | Accepted | 2026-12-13T07:26:15.534Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-ehrhart-s-volume-conjecture) |
 | [`wp-erdos-conjecture-on-arithmetic-progressions`](dossiers/wp-erdos-conjecture-on-arithmetic-progressions.md) | Accepted | 2026-12-31T23:02:39.588Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-erdos-conjecture-on-arithmetic-progressions) |
 | [`wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques`](dossiers/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques.md) | Accepted | 2026-12-13T07:09:47.661Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-erdos-faber-lovasz-conjecture-on-coloring-unions-of-cliques) |

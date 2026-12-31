@@ -8,23 +8,21 @@ It is known to be at least `9` (Sulanke, 1974: `K₆` joined with `C₅`) and at
 Ringel's original guess of `8` was refuted by Sulanke's example. The source records Ellen
 Gethner's 2018 conjecture that the correct number is `11`; following the rule "state the
 conjectured answer when the source gives one", `main` states that conjecture: the maximum of
-the chromatic numbers of biplanar graphs exists and equals `11`. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/wp-earth-moon-problem.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-earth-moon-problem)
+the chromatic numbers of biplanar graphs exists and equals `11`. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/statements/wp-earth-moon-problem.lean#L54-L59) [#1220203] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-earth-moon-problem)
 
 ## Reduction and accepted work
 
-The selected route reduces this problem to the following inputs; each arrow is conditional on its hypotheses. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/wp-earth-moon-problem.R1.lean)
-
-The selected route lists its open inputs below.
+[`wp-earth-moon-problem.R1`](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/wp-earth-moon-problem.R1.lean#L17-L19) [#1059563] gives the conditional implication `H1 → H2 → type_of% @OMA.S_wp_earth_moon_problem.main`.
 
 ## Remaining Lean goal
 
-- `wp-earth-moon-problem.R1.H1` · [Lean declaration 1022218](https://wiki.lefttosolve.com/api/decl/1022218).
+`wp-earth-moon-problem.R1.H1` · [Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/wp-earth-moon-problem.R1.lean#L8-L10) [#1059561]
 
 ```lean
 11 ∈ {k : ℕ∞ | ∃ (V : Type) (_ : Fintype V) (G : SimpleGraph V), IsBiplanar G ∧ G.chromaticNumber = k}
 ```
 
-- `wp-earth-moon-problem.R1.H2` · [Lean declaration 1022219](https://wiki.lefttosolve.com/api/decl/1022219).
+`wp-earth-moon-problem.R1.H2` · [Lean goal](https://github.com/lefttosolve2/open-math-agents/blob/2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a/reductions/wp-earth-moon-problem.R1.lean#L13-L15) [#1059562]
 
 ```lean
 ∀ k ∈ {k : ℕ∞ | ∃ (V : Type) (_ : Fintype V) (G : SimpleGraph V), IsBiplanar G ∧ G.chromaticNumber = k}, k ≤ 11
@@ -32,8 +30,8 @@ The selected route lists its open inputs below.
 
 ## Proof lead
 
-For H1 supply an explicit biplanar graph with an 11-chromatic certificate: two planar decompositions and a no-10-coloring proof are both needed. H2 is a uniform 11-color upper bound for the union of two planar graphs; the elementary product coloring only supplies 16 and cannot close this leaf. This is an unverified research lead.
+For the lower bound supply two planar edge layers on a common vertex set together with an obstruction to ten colors and an eleven-color witness. For the upper bound analyze a minimal counterexample of minimum degree at least eleven. The planar edge sums alone give a degree below twelve, leaving a degree-eleven recoloring case. [#1059561]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/wp-earth-moon-problem.lean`, `proofs/wp-earth-moon-problem.R1.H1.lean`, `proofs/wp-earth-moon-problem.R1.H2.lean`. The checks use the indexed declarations and exact proof paths in the supplied upstream tree snapshot; full source files were not downloaded. Pending submissions and desk availability were not checked. No reuse proof is proposed and oma.sh check was not run. [Frontier](https://wiki.lefttosolve.com/api/frontier/wp-earth-moon-problem)
+Checked 2026-12-31 at wiki index `2b6a6a78d919dd6e0a7ec7beca73ed4b19d1e27a` against the [brief](https://wiki.lefttosolve.com/api/brief/wp-earth-moon-problem) and [frontier](https://wiki.lefttosolve.com/api/frontier/wp-earth-moon-problem). The linked declaration records supply the signatures and file locations. The proposed argument is unverified. No Lean replay, upstream main check, desk query or pending submission search was performed.
