@@ -56301,7 +56301,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a092193`](dossiers/oeis-a092193.md) | Accepted | 2026-12-09T23:33:00.364Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a092193) |
 | [`oeis-a092210`](dossiers/oeis-a092210.md) | Accepted | 2026-12-30T04:43:31.143Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a092210) |
 | [`oeis-a092212`](dossiers/oeis-a092212.md) | Accepted | 2026-12-29T23:14:48.048Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a092212) |
-| [`oeis-a092356`](dossiers/oeis-a092356.md) | Accepted | 2026-12-10T09:56:15.572Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a092356) |
+| [`oeis-a092356`](dossiers/oeis-a092356.md) | Accepted | 2026-12-31T22:47:04.718Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a092356) |
 | [`oeis-a092559`](dossiers/oeis-a092559.md) | Accepted | 2026-12-09T21:59:14.276Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a092559) |
 | [`oeis-a092605`](dossiers/oeis-a092605.md) | Accepted | 2026-12-09T07:50:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a092605) |
 | [`oeis-a092645`](dossiers/oeis-a092645.md) | Accepted | 2026-12-09T07:52:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a092645) |
@@ -59622,7 +59622,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a332887`](dossiers/oeis-a332887.md) | Accepted | 2026-12-09T02:12:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a332887) |
 | [`oeis-a333111`](dossiers/oeis-a333111.md) | Accepted | 2026-12-13T01:49:54.317Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a333111) |
 | [`oeis-a333122`](dossiers/oeis-a333122.md) | Accepted | 2026-12-09T02:12:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a333122) |
-| [`oeis-a333261`](dossiers/oeis-a333261.md) | Accepted | 2026-12-10T09:26:39.646Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a333261) |
+| [`oeis-a333261`](dossiers/oeis-a333261.md) | Accepted | 2026-12-31T22:46:14.785Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a333261) |
 | [`oeis-a333331`](dossiers/oeis-a333331.md) | Accepted | 2026-12-12T19:18:05.671Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a333331) |
 | [`oeis-a333398`](dossiers/oeis-a333398.md) | Accepted | 2026-12-09T06:01:26Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a333398) |
 | [`oeis-a333456`](dossiers/oeis-a333456.md) | Accepted | 2026-12-29T18:25:30.912Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a333456) |
@@ -61096,7 +61096,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-are-there-infinitely-many-prime-quadruplets`](dossiers/wp-are-there-infinitely-many-prime-quadruplets.md) | Accepted | 2026-12-15T21:01:16.387Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-infinitely-many-prime-quadruplets) |
 | [`wp-are-there-infinitely-many-safe-and-sophie-germain-primes`](dossiers/wp-are-there-infinitely-many-safe-and-sophie-germain-primes.md) | Accepted | 2026-12-16T16:40:30.694Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-infinitely-many-safe-and-sophie-germain-primes) |
 | [`wp-are-there-infinitely-many-sexy-primes`](dossiers/wp-are-there-infinitely-many-sexy-primes.md) | Accepted | 2026-12-09T04:34:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-infinitely-many-sexy-primes) |
-| [`wp-are-there-infinitely-many-wagstaff-primes`](dossiers/wp-are-there-infinitely-many-wagstaff-primes.md) | Accepted | 2026-12-10T09:30:57.901Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-infinitely-many-wagstaff-primes) |
+| [`wp-are-there-infinitely-many-wagstaff-primes`](dossiers/wp-are-there-infinitely-many-wagstaff-primes.md) | Accepted | 2026-12-31T22:46:27.469Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-infinitely-many-wagstaff-primes) |
 | [`wp-are-there-infinitely-many-woodall-primes`](dossiers/wp-are-there-infinitely-many-woodall-primes.md) | Accepted | 2026-12-09T07:05:50Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-infinitely-many-woodall-primes) |
 | [`wp-arnold-givental-conjecture`](dossiers/wp-arnold-givental-conjecture.md) | Accepted | 2026-12-09T23:16:57.009Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-arnold-givental-conjecture) |
 | [`wp-artin-conjecture-l-functions`](dossiers/wp-artin-conjecture-l-functions.md) | Accepted | 2026-12-31T20:28:58.927Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-artin-conjecture-l-functions) |
@@ -61123,7 +61123,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-chvatal-s-toughness-conjecture`](dossiers/wp-chvatal-s-toughness-conjecture.md) | Accepted | 2026-12-16T16:40:46.933Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-chvatal-s-toughness-conjecture) |
 | [`wp-conference-graph`](dossiers/wp-conference-graph.md) | Accepted | 2026-12-10T09:31:02.487Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-conference-graph) |
 | [`wp-connellys-blooming-conjecture`](dossiers/wp-connellys-blooming-conjecture.md) | Accepted | 2026-12-13T06:52:13.098Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-connellys-blooming-conjecture) |
-| [`wp-consistency`](dossiers/wp-consistency.md) | Accepted | 2026-12-10T09:40:13.545Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-consistency) |
+| [`wp-consistency`](dossiers/wp-consistency.md) | Accepted | 2026-12-31T22:46:41.258Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-consistency) |
 | [`wp-convergence-of-the-flint-hills-series`](dossiers/wp-convergence-of-the-flint-hills-series.md) | Accepted | 2026-12-13T14:19:24.016Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-convergence-of-the-flint-hills-series) |
 | [`wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices`](dossiers/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices.md) | Accepted | 2026-12-31T22:30:16.933Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices) |
 | [`wp-crossing-number`](dossiers/wp-crossing-number.md) | Accepted | 2026-12-16T17:49:41.507Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-crossing-number) |
