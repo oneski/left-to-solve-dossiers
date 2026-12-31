@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**61,088 accepted directly · 2,547 imported · 63,635 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**61,093 accepted directly · 2,547 imported · 63,640 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -725,6 +725,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos416.erdos_416.parts.ii`](dossiers/Erdos416.erdos_416.parts.ii.md) | Accepted | 2026-12-27T05:54:30.695Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos416.erdos_416.parts.ii) |
 | [`Erdos416.erdos_416.variants.Erdos`](dossiers/Erdos416.erdos_416.variants.Erdos.md) | Accepted | 2026-12-20T07:06:47.535Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos416.erdos_416.variants.Erdos) |
 | [`Erdos416.erdos_416.variants.Ford`](dossiers/Erdos416.erdos_416.variants.Ford.md) | Accepted | 2026-12-31T15:30:20.440Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos416.erdos_416.variants.Ford) |
+| [`Erdos416.erdos_416.variants.Maier_Pomerance`](dossiers/Erdos416.erdos_416.variants.Maier_Pomerance.md) | Accepted | 2026-12-31T16:08:48.824Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos416.erdos_416.variants.Maier_Pomerance) |
 | [`Erdos416.erdos_416.variants.Pillai`](dossiers/Erdos416.erdos_416.variants.Pillai.md) | Accepted | 2026-12-18T03:09:01.879Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos416.erdos_416.variants.Pillai) |
 | [`Erdos418.erdos_418.variants.sigma`](dossiers/Erdos418.erdos_418.variants.sigma.md) | Accepted | 2026-12-19T12:53:05.522Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos418.erdos_418.variants.sigma) |
 | [`Erdos418.erdos_418.variants.soln`](dossiers/Erdos418.erdos_418.variants.soln.md) | Accepted | 2026-12-18T02:06:12.187Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos418.erdos_418.variants.soln) |
@@ -1767,6 +1768,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OhbaConjecture.ohba_conjecture`](dossiers/OhbaConjecture.ohba_conjecture.md) | Accepted | 2026-12-18T02:08:08.206Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OhbaConjecture.ohba_conjecture) |
 | [`OhbaConjecture.ohba_conjecture.variants.erdos_rubin_taylor`](dossiers/OhbaConjecture.ohba_conjecture.variants.erdos_rubin_taylor.md) | Accepted | 2026-12-18T01:05:47.573Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OhbaConjecture.ohba_conjecture.variants.erdos_rubin_taylor) |
 | [`OneTwoThreeConjecture.one_two_three_conjecture`](dossiers/OneTwoThreeConjecture.one_two_three_conjecture.md) | Accepted | 2026-12-18T04:03:57.626Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OneTwoThreeConjecture.one_two_three_conjecture) |
+| [`OpenQuantumProblem13.mutuallyUnbiasedBases`](dossiers/OpenQuantumProblem13.mutuallyUnbiasedBases.md) | Accepted | 2026-12-31T16:08:59.495Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem13.mutuallyUnbiasedBases) |
 | [`OpenQuantumProblem23.hasSICPOVM_72`](dossiers/OpenQuantumProblem23.hasSICPOVM_72.md) | Accepted | 2026-12-16T17:45:56.596Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_72) |
 | [`OpenQuantumProblem23.hasSICPOVM_three`](dossiers/OpenQuantumProblem23.hasSICPOVM_three.md) | Accepted | 2026-12-18T00:11:52.410Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_three) |
 | [`OpenQuantumProblem23.hasSICPOVM_two`](dossiers/OpenQuantumProblem23.hasSICPOVM_two.md) | Accepted | 2026-12-18T04:22:58.232Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OpenQuantumProblem23.hasSICPOVM_two) |
@@ -48082,6 +48084,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a329450`](dossiers/oeis-a329450.md) | Accepted | 2026-12-19T15:29:13.138Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329450) |
 | [`oeis-a329454-c2`](dossiers/oeis-a329454-c2.md) | Accepted | 2026-12-31T15:29:30.932Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329454-c2) |
 | [`oeis-a329455`](dossiers/oeis-a329455.md) | Accepted | 2026-12-12T18:26:00.804Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329455) |
+| [`oeis-a329456-c2`](dossiers/oeis-a329456-c2.md) | Accepted | 2026-12-31T16:08:14.143Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329456-c2) |
 | [`oeis-a329478`](dossiers/oeis-a329478.md) | Accepted | 2026-12-12T18:38:13.853Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329478) |
 | [`oeis-a329479`](dossiers/oeis-a329479.md) | Accepted | 2026-12-15T06:20:34.239Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329479) |
 | [`oeis-a329512`](dossiers/oeis-a329512.md) | Accepted | 2026-12-17T17:19:14.637Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a329512) |
@@ -49026,6 +49029,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a358976`](dossiers/oeis-a358976.md) | Accepted | 2026-12-17T17:50:18.385Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a358976) |
 | [`oeis-a358977`](dossiers/oeis-a358977.md) | Accepted | 2026-12-16T21:47:10.357Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a358977) |
 | [`oeis-a358982`](dossiers/oeis-a358982.md) | Accepted | 2026-12-15T15:32:57.627Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a358982) |
+| [`oeis-a358982-c2`](dossiers/oeis-a358982-c2.md) | Accepted | 2026-12-31T16:08:24.250Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a358982-c2) |
 | [`oeis-a359005`](dossiers/oeis-a359005.md) | Accepted | 2026-12-16T14:57:41.113Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a359005) |
 | [`oeis-a359087`](dossiers/oeis-a359087.md) | Accepted | 2026-12-15T00:11:26.407Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a359087) |
 | [`oeis-a359114`](dossiers/oeis-a359114.md) | Accepted | 2026-12-15T21:49:36.685Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a359114) |
@@ -51229,6 +51233,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`three-equal-sums-of-cubes`](dossiers/three-equal-sums-of-cubes.md) | Accepted | 2026-12-25T02:55:21.913Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/three-equal-sums-of-cubes) |
 | [`three-orbital-density-current-representability`](dossiers/three-orbital-density-current-representability.md) | Accepted | 2026-12-26T21:16:10.791Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/three-orbital-density-current-representability) |
 | [`three-qubit-magic-purity-threshold`](dossiers/three-qubit-magic-purity-threshold.md) | Accepted | 2026-12-26T19:30:57.607Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/three-qubit-magic-purity-threshold) |
+| [`three-ququart-genuinely-unextendible-product-basis`](dossiers/three-ququart-genuinely-unextendible-product-basis.md) | Accepted | 2026-12-31T16:08:35.801Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/three-ququart-genuinely-unextendible-product-basis) |
 | [`three-small-salem-numbers-is-there-an-integral-interlacer-af-p-0126`](dossiers/three-small-salem-numbers-is-there-an-integral-interlacer-af-p-0126.md) | Accepted | 2026-12-26T17:16:37.386Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/three-small-salem-numbers-is-there-an-integral-interlacer-af-p-0126) |
 | [`threefold-riesz-projection-interpolation-inequality-p-0102`](dossiers/threefold-riesz-projection-interpolation-inequality-p-0102.md) | Accepted | 2026-12-26T20:27:49.769Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/threefold-riesz-projection-interpolation-inequality-p-0102) |
 | [`timpanella-permutation-trinomial-ea-classes`](dossiers/timpanella-permutation-trinomial-ea-classes.md) | Accepted | 2026-12-26T17:53:03.243Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/timpanella-permutation-trinomial-ea-classes) |
