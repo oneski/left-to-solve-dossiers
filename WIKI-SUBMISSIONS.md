@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,658 accepted directly · 2,547 imported · 63,205 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,659 accepted directly · 2,547 imported · 63,206 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -6002,6 +6002,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`g-truthful-auction-submodular-constant`](dossiers/g-truthful-auction-submodular-constant.md) | Accepted | 2026-12-25T23:46:34.704Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/g-truthful-auction-submodular-constant) |
 | [`g-two-sided-simes`](dossiers/g-two-sided-simes.md) | Accepted | 2026-12-25T03:56:13.235Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/g-two-sided-simes) |
 | [`g-weighted-data-selection-2-2-3`](dossiers/g-weighted-data-selection-2-2-3.md) | Accepted | 2026-12-26T05:14:44.847Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/g-weighted-data-selection-2-2-3) |
+| [`gal-gamma-positivity-flag-homology-spheres`](dossiers/gal-gamma-positivity-flag-homology-spheres.md) | Accepted | 2026-12-31T13:27:02.433Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/gal-gamma-positivity-flag-homology-spheres) |
 | [`gallagher-s-exponential-law-for-normalized-prime-gaps-p-0116`](dossiers/gallagher-s-exponential-law-for-normalized-prime-gaps-p-0116.md) | Accepted | 2026-12-25T22:55:48.367Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/gallagher-s-exponential-law-for-normalized-prime-gaps-p-0116) |
 | [`galvin-countable-chain-cover-conjecture`](dossiers/galvin-countable-chain-cover-conjecture.md) | Accepted | 2026-12-26T20:01:58.777Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/galvin-countable-chain-cover-conjecture) |
 | [`gauss-group-values-below-seven-halves`](dossiers/gauss-group-values-below-seven-halves.md) | Accepted | 2026-12-24T03:46:01.858Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/gauss-group-values-below-seven-halves) |
