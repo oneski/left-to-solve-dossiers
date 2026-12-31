@@ -5518,7 +5518,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos470.erdos_470.parts.ii`](dossiers/Erdos470.erdos_470.parts.ii.md) | Accepted | 2026-12-13T16:53:00.507Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos470.erdos_470.parts.ii) |
 | [`Erdos470.erdos_470.variants.odd_weird_10_pow_21`](dossiers/Erdos470.erdos_470.variants.odd_weird_10_pow_21.md) | Accepted | 2026-12-13T21:41:22.949Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos470.erdos_470.variants.odd_weird_10_pow_21) |
 | [`Erdos472.erdos_472`](dossiers/Erdos472.erdos_472.md) | Accepted | 2026-12-08T19:27:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos472.erdos_472) |
-| [`Erdos478.erdos_478`](dossiers/Erdos478.erdos_478.md) | Accepted | 2026-12-09T03:40:27.336Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos478.erdos_478) |
+| [`Erdos478.erdos_478`](dossiers/Erdos478.erdos_478.md) | Accepted | 2026-12-31T21:26:19.063Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos478.erdos_478) |
 | [`Erdos479.erdos_479`](dossiers/Erdos479.erdos_479.md) | Accepted | 2026-12-08T19:27:10Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos479.erdos_479) |
 | [`Erdos483.erdos_483`](dossiers/Erdos483.erdos_483.md) | Accepted | 2026-12-08T19:27:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos483.erdos_483) |
 | [`Erdos49.erdos_49.variants.primes_maximal`](dossiers/Erdos49.erdos_49.variants.primes_maximal.md) | Accepted | 2026-12-13T14:52:34.678Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos49.erdos_49.variants.primes_maximal) |
@@ -60390,7 +60390,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a372700`](dossiers/oeis-a372700.md) | Accepted | 2026-12-31T18:57:30.120Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a372700) |
 | [`oeis-a372707`](dossiers/oeis-a372707.md) | Accepted | 2026-12-31T20:26:10.461Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a372707) |
 | [`oeis-a372846`](dossiers/oeis-a372846.md) | Accepted | 2026-12-12T22:43:22.700Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a372846) |
-| [`oeis-a372891`](dossiers/oeis-a372891.md) | Accepted | 2026-12-09T02:47:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a372891) |
+| [`oeis-a372891`](dossiers/oeis-a372891.md) | Accepted | 2026-12-31T21:25:27.449Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a372891) |
 | [`oeis-a372916`](dossiers/oeis-a372916.md) | Accepted | 2026-12-20T04:15:44.906Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a372916) · SHA-256 `bdb5bddb5ed887e6eeb3d167b3498df61ebe3b9bc8d9cc2b401d3f22b1f9ce20` |
 | [`oeis-a372975`](dossiers/oeis-a372975.md) | Accepted | 2026-12-09T02:47:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a372975) |
 | [`oeis-a373049`](dossiers/oeis-a373049.md) | Accepted | 2026-12-09T04:53:37Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373049) |
@@ -60776,7 +60776,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a395528`](dossiers/oeis-a395528.md) | Accepted | 2026-12-15T16:13:37.285Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395528) |
 | [`oeis-a395565`](dossiers/oeis-a395565.md) | Accepted | 2026-12-09T05:30:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395565) |
 | [`oeis-a395792`](dossiers/oeis-a395792.md) | Accepted | 2026-12-09T08:08:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395792) |
-| [`oeis-a395970`](dossiers/oeis-a395970.md) | Accepted | 2026-12-09T02:58:53Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395970) |
+| [`oeis-a395970`](dossiers/oeis-a395970.md) | Accepted | 2026-12-31T21:26:02.141Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a395970) |
 | [`oeis-a396013`](dossiers/oeis-a396013.md) | Accepted | 2026-12-09T05:33:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a396013) |
 | [`oeis-a396018`](dossiers/oeis-a396018.md) | Accepted | 2026-12-09T06:05:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a396018) |
 | [`oeis-a396060`](dossiers/oeis-a396060.md) | Accepted | 2026-12-09T07:51:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a396060) |
@@ -61118,7 +61118,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-catalan-dickson-conjecture-on-aliquot-sequences`](dossiers/wp-catalan-dickson-conjecture-on-aliquot-sequences.md) | Accepted | 2026-12-28T20:58:33.601Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-catalan-dickson-conjecture-on-aliquot-sequences) |
 | [`wp-catalan-s-mersenne-conjecture`](dossiers/wp-catalan-s-mersenne-conjecture.md) | Accepted | 2026-12-09T05:54:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-catalan-s-mersenne-conjecture) |
 | [`wp-categorical`](dossiers/wp-categorical.md) | Accepted | 2026-12-10T09:40:07.995Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-categorical) |
-| [`wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr`](dossiers/wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr.md) | Accepted | 2026-12-09T04:34:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr) |
+| [`wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr`](dossiers/wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr.md) | Accepted | 2026-12-31T21:26:37.867Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-cereceda-s-conjecture-on-the-diameter-of-the-space-of-colorings-of-degenerate-gr) |
 | [`wp-chern-s-conjecture-affine-geometry`](dossiers/wp-chern-s-conjecture-affine-geometry.md) | Accepted | 2026-12-15T17:41:37.686Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-chern-s-conjecture-affine-geometry) |
 | [`wp-chvatal-s-toughness-conjecture`](dossiers/wp-chvatal-s-toughness-conjecture.md) | Accepted | 2026-12-16T16:40:46.933Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-chvatal-s-toughness-conjecture) |
 | [`wp-conference-graph`](dossiers/wp-conference-graph.md) | Accepted | 2026-12-10T09:31:02.487Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-conference-graph) |
