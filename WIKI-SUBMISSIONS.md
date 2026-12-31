@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**60,657 accepted directly · 2,547 imported · 63,204 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**60,658 accepted directly · 2,547 imported · 63,205 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -4640,6 +4640,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2610.22550`](dossiers/arxiv-2610.22550.md) | Accepted | 2026-12-16T15:08:41.363Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.22550) |
 | [`arxiv-2610.22629`](dossiers/arxiv-2610.22629.md) | Accepted | 2026-12-15T01:22:29.203Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.22629) |
 | [`arxiv-2610.23504`](dossiers/arxiv-2610.23504.md) | Accepted | 2026-12-16T18:56:07.312Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.23504) |
+| [`arxiv-2610.23504-c2`](dossiers/arxiv-2610.23504-c2.md) | Accepted | 2026-12-31T13:26:28.466Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.23504-c2) |
 | [`arxiv-2610.25035`](dossiers/arxiv-2610.25035.md) | Accepted | 2026-12-16T15:08:57.186Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.25035) |
 | [`arxiv-2610.25732`](dossiers/arxiv-2610.25732.md) | Accepted | 2026-12-26T20:25:33.558Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.25732) |
 | [`arxiv-2610.25780`](dossiers/arxiv-2610.25780.md) | Accepted | 2026-12-15T17:38:57.742Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2610.25780) |
