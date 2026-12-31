@@ -1,6 +1,6 @@
 # Wiki submission status
 
-**61,052 accepted directly · 2,547 imported · 63,599 submitted in total · 0 submitted and unconfirmed · 0 rejected**
+**61,055 accepted directly · 2,547 imported · 63,602 submitted in total · 0 submitted and unconfirmed · 0 rejected**
 
 Accepted rows record direct submissions. Imported rows record site-admin imports credited to this repository. Both count toward the submitted total. The timestamp records the wiki publication for imports.
 
@@ -35600,6 +35600,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-511288`](dossiers/mo-511288.md) | Accepted | 2026-12-30T03:43:01.384Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-511288) |
 | [`mo-511317`](dossiers/mo-511317.md) | Accepted | 2026-12-26T12:23:29.989Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-511317) |
 | [`mo-51132`](dossiers/mo-51132.md) | Accepted | 2026-12-15T08:41:48.269Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-51132) |
+| [`mo-51132-c2`](dossiers/mo-51132-c2.md) | Accepted | 2026-12-31T15:54:20.801Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-51132-c2) |
 | [`mo-511322`](dossiers/mo-511322.md) | Accepted | 2026-12-25T23:35:19.153Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-511322) |
 | [`mo-511336`](dossiers/mo-511336.md) | Accepted | 2026-12-16T13:46:10.967Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-511336) |
 | [`mo-511338`](dossiers/mo-511338.md) | Accepted | 2026-12-17T21:15:27.074Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-511338) |
@@ -36004,6 +36005,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-54494`](dossiers/mo-54494.md) | Accepted | 2026-12-26T04:57:19.096Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-54494) |
 | [`mo-54568`](dossiers/mo-54568.md) | Accepted | 2026-12-17T11:06:13.267Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-54568) |
 | [`mo-54588`](dossiers/mo-54588.md) | Accepted | 2026-12-15T02:00:39.384Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-54588) |
+| [`mo-54588-c2`](dossiers/mo-54588-c2.md) | Accepted | 2026-12-31T15:54:33.820Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-54588-c2) |
 | [`mo-54589`](dossiers/mo-54589.md) | Accepted | 2026-12-15T15:39:30.756Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-54589) |
 | [`mo-54600`](dossiers/mo-54600.md) | Accepted | 2026-12-13T19:46:20.509Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-54600) |
 | [`mo-54637`](dossiers/mo-54637.md) | Accepted | 2026-12-15T07:23:35.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-54637) |
@@ -36620,6 +36622,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-72739`](dossiers/mo-72739.md) | Accepted | 2026-12-16T13:23:59.017Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72739) |
 | [`mo-72764`](dossiers/mo-72764.md) | Accepted | 2026-12-24T04:09:46.258Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72764) |
 | [`mo-7279`](dossiers/mo-7279.md) | Accepted | 2026-12-17T21:22:59.144Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-7279) |
+| [`mo-72801-c2`](dossiers/mo-72801-c2.md) | Accepted | 2026-12-31T15:54:44.834Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72801-c2) |
 | [`mo-72815`](dossiers/mo-72815.md) | Accepted | 2026-12-17T11:19:20.123Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72815) |
 | [`mo-72835`](dossiers/mo-72835.md) | Accepted | 2026-12-26T17:48:59.559Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72835) |
 | [`mo-72924`](dossiers/mo-72924.md) | Accepted | 2026-12-18T13:56:43.194Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-72924) |
