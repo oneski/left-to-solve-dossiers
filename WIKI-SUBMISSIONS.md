@@ -5563,7 +5563,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos579.erdos_579`](dossiers/Erdos579.erdos_579.md) | Accepted | 2026-12-11T07:11:53.654Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos579.erdos_579) |
 | [`Erdos583.erdos_583`](dossiers/Erdos583.erdos_583.md) | Accepted | 2026-12-17T18:23:42.025Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos583.erdos_583) |
 | [`Erdos587.erdos_587.variants.nguyen_vu`](dossiers/Erdos587.erdos_587.variants.nguyen_vu.md) | Accepted | 2026-12-13T05:51:35.040Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos587.erdos_587.variants.nguyen_vu) |
-| [`Erdos588.erdos_588`](dossiers/Erdos588.erdos_588.md) | Accepted | 2026-12-08T19:30:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos588.erdos_588) |
+| [`Erdos588.erdos_588`](dossiers/Erdos588.erdos_588.md) | Accepted | 2027-01-01T00:19:52.492Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos588.erdos_588) |
 | [`Erdos59.erdos_59.variants.big_o`](dossiers/Erdos59.erdos_59.variants.big_o.md) | Accepted | 2026-12-17T04:30:29.602Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos59.erdos_59.variants.big_o) |
 | [`Erdos595.erdos_595`](dossiers/Erdos595.erdos_595.md) | Accepted | 2026-12-15T21:05:24.329Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos595.erdos_595) |
 | [`Erdos596.erdos_596.variants.K4_K3_exceptional_iff`](dossiers/Erdos596.erdos_596.variants.K4_K3_exceptional_iff.md) | Accepted | 2026-12-29T17:00:29.594Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos596.erdos_596.variants.K4_K3_exceptional_iff) |
@@ -5684,7 +5684,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos839.erdos_839.parts.ii`](dossiers/Erdos839.erdos_839.parts.ii.md) | Accepted | 2026-12-08T19:38:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos839.erdos_839.parts.ii) |
 | [`Erdos849.erdos_849`](dossiers/Erdos849.erdos_849.md) | Accepted | 2026-12-08T19:38:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos849.erdos_849) |
 | [`Erdos85.erdos_85`](dossiers/Erdos85.erdos_85.md) | Accepted | 2026-12-31T23:21:03.607Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos85.erdos_85) |
-| [`Erdos850.erdos_850`](dossiers/Erdos850.erdos_850.md) | Accepted | 2026-12-08T19:38:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos850.erdos_850) |
+| [`Erdos850.erdos_850`](dossiers/Erdos850.erdos_850.md) | Accepted | 2027-01-01T00:20:10.021Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos850.erdos_850) |
 | [`Erdos853.erdos_853.parts.i`](dossiers/Erdos853.erdos_853.parts.i.md) | Accepted | 2026-12-08T19:38:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos853.erdos_853.parts.i) |
 | [`Erdos854.erdos_854.parts.ii`](dossiers/Erdos854.erdos_854.parts.ii.md) | Accepted | 2026-12-10T23:10:56.921Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos854.erdos_854.parts.ii) |
 | [`Erdos855.erdos_855`](dossiers/Erdos855.erdos_855.md) | Accepted | 2026-12-08T19:38:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos855.erdos_855) |
@@ -5778,7 +5778,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Firoozbakht.firoozbakht_conjecture_consequence`](dossiers/Firoozbakht.firoozbakht_conjecture_consequence.md) | Accepted | 2026-12-27T09:16:21.685Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Firoozbakht.firoozbakht_conjecture_consequence) |
 | [`Fuglede.FugledeConjecture.variants.dim_1`](dossiers/Fuglede.FugledeConjecture.variants.dim_1.md) | Accepted | 2026-12-27T09:50:50.890Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Fuglede.FugledeConjecture.variants.dim_1) |
 | [`FusibleNumber.conj_7_1`](dossiers/FusibleNumber.conj_7_1.md) | Accepted | 2026-12-29T18:36:24.816Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FusibleNumber.conj_7_1) |
-| [`GapConjecture.gap_conjecture`](dossiers/GapConjecture.gap_conjecture.md) | Accepted | 2026-12-08T19:44:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GapConjecture.gap_conjecture) |
+| [`GapConjecture.gap_conjecture`](dossiers/GapConjecture.gap_conjecture.md) | Accepted | 2027-01-01T00:20:24.560Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GapConjecture.gap_conjecture) |
 | [`GaussCircleProblem.error_isBigO`](dossiers/GaussCircleProblem.error_isBigO.md) | Accepted | 2026-12-29T17:06:54.815Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GaussCircleProblem.error_isBigO) |
 | [`Gilbreath.gilbreath_conjecture`](dossiers/Gilbreath.gilbreath_conjecture.md) | Accepted | 2026-12-16T17:50:51.468Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Gilbreath.gilbreath_conjecture) |
 | [`GoldbachConjecture.goldbach`](dossiers/GoldbachConjecture.goldbach.md) | Accepted | 2026-12-16T18:35:18.872Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/GoldbachConjecture.goldbach) |
