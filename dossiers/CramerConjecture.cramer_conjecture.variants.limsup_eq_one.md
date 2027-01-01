@@ -2,41 +2,62 @@
 
 **Left to Solve ID** `CramerConjecture.cramer_conjecture.variants.limsup_eq_one`
 
-The limit superior of normalized consecutive prime gaps is conjectured to equal one. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/CramerConjecture.lean#L102) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/CramerConjecture.cramer_conjecture.variants.limsup_eq_one)
+The limit superior of normalized consecutive prime gaps is conjectured to equal one. [Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.lean#L26-L29) [#841135] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/CramerConjecture.cramer_conjecture.variants.limsup_eq_one)
+
+```lean
+theorem cramer_conjecture.variants.limsup_eq_one :
+    (∀ ε : ℝ, 0 < ε → ∀ᶠ n in Filter.atTop, cramerRatio n ≤ 1 + ε) ∧
+      (∀ ε : ℝ, 0 < ε → ∃ᶠ n in Filter.atTop, 1 - ε ≤ cramerRatio n)
+```
 
 ## Reduction and accepted work
 
-The following reduction route proves its target only after the listed open hypotheses are supplied.
+- [`CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.lean#L26-L29) [#841135] derives `CramerConjecture.cramer_conjecture.variants.limsup_eq_one` from `H1`, `H2`.
+- [`CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.lean#L26-L28) [#841125] derives `CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1` from `H1`, `H2`.
+  - [Accepted proof of `CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/proofs/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H1.lean#L11-L30) [#19219] supplies [#841123]
 
-Accepted [proofs/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H1.lean#L11-L30) proves `OMA.R_CramerConjecture_cramer_conjecture_variants_limsup_eq_one_R1_H1_R1.H1`; this discharges that branch only. [R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.lean) → [R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.lean)
-
-Accepted proof files on this route include [R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/proofs/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H1.lean).
-
-The accepted branch converts the quantified eventual gap bound into an eventual bound on cramerRatio. It is a conditional bridge, not the conjectural gap bound itself.
+    ```lean
+    (∀ k : ℕ, 1 ≤ k → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → (k : ℝ) * (primeGap n : ℝ) ≤ ((k : ℝ) + 1) * Real.log (Nat.nth Nat.Prime n : ℝ) ^ 2) → (∀ ε : ℝ, 0 < ε → Filter.Eventually (fun n => CramerConjecture.cramerRatio n ≤ 1 + ε) Filter.atTop)
+    ```
+- [`CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H2.R1.lean#L15-L19) [#3419474] derives `CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H2` from `H1`, `H2`.
+- [`CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.lean#L116-L169) [#841132] derives `CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2` from `H1`, `H2`, `H3`.
 
 ## Remaining Lean goal
 
-- `CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H2` — For every k≥1, eventually the normalized prime gap is at most (k+1)/k. [Lean declaration 810481](https://wiki.lefttosolve.com/api/decl/810481) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.lean).
+[`CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H2.R1.lean#L9-L10) [#3419472]
 
 ```lean
-∀ k : ℕ, 1 ≤ k → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → (k : ℝ) * (primeGap n : ℝ) ≤ ((k : ℝ) + 1) * Real.log (Nat.nth Nat.Prime n : ℝ) ^ 2
+∀ k : ℕ, 1 ≤ k → k ≤ 10 → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → (k : ℝ) * (primeGap n : ℝ) ≤ ((k : ℝ) + 1) * Real.log (Nat.nth Nat.Prime n : ℝ) ^ 2
 ```
-- `CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.H1` — The average density of empty coprime residue windows must exceed the explicit exponential lower bound. [Lean declaration 810486](https://wiki.lefttosolve.com/api/decl/810486) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.lean).
+
+[`CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H2.R1.lean#L12-L13) [#3419473]
+
+```lean
+∀ k : ℕ, 10 < k → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → (k : ℝ) * (primeGap n : ℝ) ≤ ((k : ℝ) + 1) * Real.log (Nat.nth Nat.Prime n : ℝ) ^ 2
+```
+
+[`CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.lean#L78-L86) [#841129]
 
 ```lean
 ∀ c : ℝ, 0 < c → c < 1 → ∃ N : ℕ, ∀ x ≥ N, let w := ⌈c * Real.log (2 * x : ℝ) ^ 2⌉₊ 2 * Real.exp (Real.log x / 20) < (∑ i ∈ Finset.range x, let q := primorial (Nat.findGreatest (fun z => (primorial z : ℝ) ≤ (Nat.totient (primorial z) : ℝ) * Real.log (x + i)) (x + i)) (∑ a ∈ Finset.range q, let n := ((Finset.range w).filter (fun j => q.Coprime (a + j + 1))).card (if n = 0 then 1 else 0 : ℝ)) / q)
 ```
-- `CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.H2` — The finite moment expansion must approximate the residue-window expression with the stated uniform error. [Lean declaration 810487](https://wiki.lefttosolve.com/api/decl/810487) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.lean).
+
+[`CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.lean#L89-L98) [#841130]
 
 ```lean
 ∀ c : ℝ, 0 < c → c < 1 → ∃ C₀ : ℕ, ∀ C ≥ C₀, ∃ N : ℕ, ∀ x ≥ N, let w := ⌈c * Real.log (2 * x : ℝ) ^ 2⌉₊ let k := 2 * ⌈(C : ℝ) * Real.log (2 * x : ℝ)⌉₊ + 1 (∑ i ∈ Finset.range x, let q := primorial (Nat.findGreatest (fun z => (primorial z : ℝ) ≤ (Nat.totient (primorial z) : ℝ) * Real.log (x + i)) (x + i)) (∑ a ∈ Finset.range q, let n := ((Finset.range w).filter (fun j => q.Coprime (a + j + 1))).card (if n = 0 then 0 else ((n - 1).choose k : ℝ))) / q) ≤ Real.exp (Real.log x / 20)
 ```
-- `CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.H3` — Arbitrarily large scales and parameters must satisfy the signed moment inequality producing a gap witness. [Lean declaration 810488](https://wiki.lefttosolve.com/api/decl/810488) · [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/11f4e7370d10c88084285a0edf6fa6345e013807/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.lean).
+
+[`CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.H3`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.lean#L102-L114) [#841131]
+
+```lean
+∀ c : ℝ, 0 < c → c < 1 → ∀ C₀ : ℕ, ∃ C ≥ C₀, ∀ N : ℕ, ∃ x ≥ N, let w := ⌈c * Real.log (2 * x : ℝ) ^ 2⌉₊ let k := 2 * ⌈(C : ℝ) * Real.log (2 * x : ℝ)⌉₊ + 1 (∑ i ∈ Finset.range x, let q := primorial (Nat.findGreatest (fun z => (primorial z : ℝ) ≤ (Nat.totient (primorial z) : ℝ) * Real.log (x + i)) (x + i)) (∑ a ∈ Finset.range q, let n := ((Finset.range w).filter (fun j => q.Coprime (a + j + 1))).card (∑ j ∈ Finset.range (k + 1), (-1 : ℝ) ^ j * (n.choose j : ℝ))) / q) ≤ (∑ i ∈ Finset.range x, let n := ((Finset.range w).filter (fun a => (x + i + a + 1).Prime)).card (∑ j ∈ Finset.range (k + 1), (-1 : ℝ) ^ j * (n.choose j : ℝ))) + Real.exp (Real.log x / 20)
+```
 
 ## Proof lead
 
-The first leaf is already an asymptotic prime-gap upper bound at the conjectural log² scale. Treat the primorial moment estimates in the other leaves as new substantive sieve statements: establish a precise factorial-moment identity for the coprimality count before attempting their uniform error estimates. This is an unverified research lead.
+For positive k, divide the upper inequality by k times the squared logarithm to expose the margin 1/k. Try proving a uniform empty-interval estimate beyond a threshold depending on k. For the opposite direction, expand the residue-count average over shifts a by exchanging the sum with the coprimality filter. [#3419472] [#3419473] [#841129] [#841130] [#841131]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `11f4e7370d10c88084285a0edf6fa6345e013807`. The wiki reported no existing dossier. Upstream revision `17b53fc6e6af43569512a7bbb03f2e8452a7e810` has no file at `proofs/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.lean`, `proofs/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H1.R1.H2.lean`, `proofs/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.H1.lean`, `proofs/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.H2.lean`, `proofs/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.R1.H2.R1.H3.lean`. The checks cover the indexed declarations and exact proof paths. Full source was not downloaded or compiled; the linked pinned files and declaration records are the evidence used. Pending submissions and desk availability were not checked. No computation or oma.sh check was run. [Wiki record](https://wiki.lefttosolve.com/api/problem/CramerConjecture.cramer_conjecture.variants.limsup_eq_one)
+Reviewed 2026-12-31 at wiki index `5af709398956cee7c57e577b240e05895a97609a` against the [brief](https://wiki.lefttosolve.com/api/brief/CramerConjecture.cramer_conjecture.variants.limsup_eq_one) and [frontier](https://wiki.lefttosolve.com/api/frontier/CramerConjecture.cramer_conjecture.variants.limsup_eq_one). Source references use indexed Lean declarations and file records. The proposed argument is unverified. No Lean replay, upstream main, desk or pending submission check.
