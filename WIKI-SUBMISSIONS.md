@@ -60909,7 +60909,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a401456`](dossiers/oeis-a401456.md) | Accepted | 2026-12-09T07:13:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401456) |
 | [`oeis-a401476`](dossiers/oeis-a401476.md) | Accepted | 2026-12-09T07:12:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401476) |
 | [`oeis-a401477`](dossiers/oeis-a401477.md) | Accepted | 2026-12-11T13:12:00.604Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401477) |
-| [`oeis-a401478`](dossiers/oeis-a401478.md) | Accepted | 2026-12-12T23:39:02.786Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401478) |
+| [`oeis-a401478`](dossiers/oeis-a401478.md) | Accepted | 2027-01-01T02:19:16.628Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401478) |
 | [`oeis-a401609`](dossiers/oeis-a401609.md) | Accepted | 2026-12-30T05:59:08.503Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401609) |
 | [`oeis-a401614`](dossiers/oeis-a401614.md) | Accepted | 2026-12-27T03:22:04.034Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401614) |
 | [`oeis-a401617`](dossiers/oeis-a401617.md) | Accepted | 2026-12-31T19:42:20.191Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a401617) |
