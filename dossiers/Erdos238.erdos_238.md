@@ -1,47 +1,26 @@
-## Summary
+# Erdős Problem 238
 
-**Erdős Problem 238** · Left to Solve ID `Erdos238.erdos_238` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos238.erdos_238) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos238.erdos_238.R2.lean#L34-L35) [#929372]
+**Left to Solve ID** `Erdos238.erdos_238`
 
-Find long consecutive prime runs below X whose internal gaps all exceed b. [#929372]
+Find long blocks of consecutive primes below x with every adjacent gap above a prescribed constant. [Lean statement](https://wiki.lefttosolve.com/api/brief/Erdos238.erdos_238) · [Wiki](https://wiki.lefttosolve.com/api/problem/Erdos238.erdos_238)
 
-## Reduction tree
+## Reduction and accepted work
 
-Frontier route [`Erdos238.erdos_238.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos238.erdos_238.R2.lean#L34-L35) [#929372] derives `Erdos238.erdos_238` from H1, H2. [#929372]
-Additional reduction [`Erdos238.erdos_238.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos238.erdos_238.R1.lean#L71-L137) [#929369] derives `Erdos238.erdos_238` from H1, H2. [#929372]
-Additional reduction [`Erdos238.erdos_238.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos238.erdos_238.R1.H1.R1.lean#L130-L170) [#929362] derives `Erdos238.erdos_238.R1.H1` from H1, H2. [#929366]
-Additional reduction [`Erdos238.erdos_238.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos238.erdos_238.R1.H2.R1.lean#L23-L71) [#929365] derives `Erdos238.erdos_238.R1.H2` from H1, H2. [#929367]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos238.erdos_238.R2.H1.lean#L6) establishes [`Erdos238.erdos_238.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos238.erdos_238.R2.lean#L20-L26) [#929370].
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos238.erdos_238.R1.H1.R1.H1.lean#L1269) establishes [`Erdos238.erdos_238.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos238.erdos_238.R1.H1.R1.lean#L18-L22) [#929355]. Its target is `∀ A > (0 : ℝ), ∀ η > (0 : ℝ), ∀ᶠ x : ℝ in atTop, let N := ⌊x⌋₊ let T := ⌊A * (Real.log x)^2⌋₊ (1 - η) * (A * Real.log x) * (Ico (N / 2) (N - T)).card ≤ ((T + 1 : ℕ) : ℝ) * ((Ico (N / 2 + T) (N - T)).filter Nat.Prime).card`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos238.erdos_238.R1.H2.R1.H1.lean#L19) establishes [`Erdos238.erdos_238.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos238.erdos_238.R1.H2.R1.lean#L12-L13) [#929363]. Its target is `∀ A : ℝ, 0 < A → ∃ a : ℕ, 0 < a ∧ ∀ᶠ x : ℝ in atTop, ⌊A * (Real.log x)^2⌋₊ ≤ min (⌊x⌋₊ / 4) (a * (Nat.log 2 (⌊x⌋₊ + 1) + 1)^2)`.
+- [Erdos238.erdos_238.R3](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/Erdos238.erdos_238.R3.lean#L41-L48) [#2822376] combines `H1 → H2 → type_of% @Erdos238.erdos_238`.
+- [Erdos238.erdos_238.R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/proofs/Erdos238.erdos_238.R3.H1.lean) [target](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/Erdos238.erdos_238.R3.lean#L18-L20) [#2822373] supplies `∀ c₁ : ℝ, 0 < c₁ → ∀ᶠ (x : ℝ) in atTop, ∃ (k : ℕ), c₁ * log x < k ∧ ∃ f : Fin k → ℕ, ∃ m, (∀ i, f i ≤ x ∧ f i = (m + i.1).nth Nat.Prime) ∧ ∀ i : Fin (k - 1), 1 < primeGap (m + i.1)`.
 
-## Open hypotheses
+## Remaining Lean goal
 
-The following route has 1 open leaf. [#929372]
-
-[`Erdos238.erdos_238.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos238.erdos_238.R2.lean#L29-L32) [#929371]
+[Erdos238.erdos_238.R3.H2](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/Erdos238.erdos_238.R3.lean#L23-L25) [#2822374]
 
 ```lean
-∀ a b : ℕ, ∃ N : ℕ, ∀ X ≥ N, ∃ k : ℕ, a * Nat.log 2 X < k ∧ ∃ f : Fin k → ℕ, ∃ m, (∀ i, f i ≤ X ∧ f i = (m + i.1).nth Nat.Prime) ∧ ∀ i : Fin (k - 1), b < primeGap (m + i.1)
+∀ c₁ c₂ : ℕ, 0 < c₁ → 2 ≤ c₂ → ∀ᶠ (x : ℝ) in atTop, ∃ (k : ℕ), (c₁ : ℝ) * log x < k ∧ ∃ f : Fin k → ℕ, ∃ m, (∀ i, f i ≤ x ∧ f i = (m + i.1).nth Nat.Prime) ∧ ∀ i : Fin (k - 1), c₂ < primeGap (m + i.1)
 ```
 
-## Useful lemmas
+## Proof lead
 
-Proposed approach, unverified in Lean — Mark indices with a short following gap and bound the number of long unmarked intervals by a spacing argument. A sharper route is to find intervals where close pairs are sparser than their global average. [#929371]
+Mark the small gaps among primes through x and partition the prime list into maximal runs between marks. The longest run is at least the total number of primes divided by one plus the mark count. Compare this sufficient bound with c₁ log x. If the average is too small, seek intervals with a locally reduced proportion of marks. (Unverified.)
 
-## Attempts and obstacles
+## Verification
 
-A global upper bound of the usual logarithmic scale may yield only a fixed multiple of log X. The coefficient a is arbitrary. [#929371]
-
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#929372]
-
-Pending work by proof path
-
-- `proofs/Erdos238.erdos_238.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos238.erdos_238.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos238.erdos_238.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos238.erdos_238.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos238.erdos_238.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos238.erdos_238.R1.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos238.erdos_238.R1.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos238.erdos_238.R1.H2.R1.H1.lean` — pending listing for PR #181122 on a path already present on main, excluded from the proof evidence at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos238.erdos_238.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Checked 2026-12-31 at wiki index `1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d` against the public dossier by oneski / T3 Code (2026-12-13T08:24:01.515Z), the brief, frontier and pinned problem declarations. Links identify the indexed sources. No independent Lean replay or upstream branch check.

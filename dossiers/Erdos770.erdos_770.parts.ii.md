@@ -1,46 +1,28 @@
-## Summary
+# Erdős Problem 770 — ii
 
-**Erdős Problem 770 — ii** · Left to Solve ID `Erdos770.erdos_770.parts.ii` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos770.erdos_770.parts.ii) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R1.lean#L22-L23) [#952719]
+**Left to Solve ID** `Erdos770.erdos_770.parts.ii`
 
-Every sufficiently large exponent should admit one prime above M making every small base an n-th root of unity. [#952719]
+Make the eventual lower limit infinite by finding a common prime for the small-base congruences. [Lean statement](https://wiki.lefttosolve.com/api/brief/Erdos770.erdos_770.parts.ii) · [Wiki](https://wiki.lefttosolve.com/api/problem/Erdos770.erdos_770.parts.ii)
 
-## Reduction tree
+## Reduction and accepted work
 
-Frontier route [`Erdos770.erdos_770.parts.ii.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R1.lean#L22-L23) [#952719] derives `Erdos770.erdos_770.parts.ii` from H1, H2. [#952719]
-Additional reduction [`Erdos770.erdos_770.parts.ii.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R2.lean#L29-L30) [#952722] derives `Erdos770.erdos_770.parts.ii` from H1, H2. [#952719]
-Additional reduction [`Erdos770.erdos_770.parts.ii.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R3.lean#L220-L236) [#952733] derives `Erdos770.erdos_770.parts.ii` from H1, H2. [#952719]
-Additional reduction [`Erdos770.erdos_770.parts.ii.R3.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R3.H1.R1.lean#L233-L240) [#2281614] derives `Erdos770.erdos_770.parts.ii.R3.H1` from H1, H2. [#952723]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos770.erdos_770.parts.ii.R1.H1.lean#L4) establishes [`Erdos770.erdos_770.parts.ii.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R1.lean#L11-L16) [#952717]. Its target is `( ∀ M : ℕ, 2 ≤ M → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ p : ℕ, p.Prime ∧ M < p ∧ ∀ i : ℕ, 2 ≤ i → i ≤ M → i ^ n % p = 1 ) → liminf Erdos770.h atTop = ⊤`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos770.erdos_770.parts.ii.R2.H1.lean#L12) establishes [`Erdos770.erdos_770.parts.ii.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R2.lean#L19-L22) [#952720]. Its target is `(∀ M : ℕ, ∃ N : ℕ, ∀ n ≥ N, ∀ m : ℕ, 2 < m → m ≤ M → ((Finset.Icc 2 m).image fun i => (i ^ n - 1)).gcd id ≠ 1) → liminf Erdos770.h atTop = ⊤`.
+- [Erdos770.erdos_770.parts.ii.R1](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/Erdos770.erdos_770.parts.ii.R1.lean#L22-L23) [#952719] combines `H1 → H2 → type_of% @Erdos770.erdos_770.parts.ii`.
+- [Erdos770.erdos_770.parts.ii.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/proofs/Erdos770.erdos_770.parts.ii.R1.H1.lean#L3-L33) [#200155] supplies `( ∀ M : ℕ, 2 ≤ M → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ p : ℕ, p.Prime ∧ M < p ∧ ∀ i : ℕ, 2 ≤ i → i ≤ M → i ^ n % p = 1 ) → liminf Erdos770.h atTop = ⊤`.
+- [Erdos770.erdos_770.parts.ii.R1.H2.R2](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/Erdos770.erdos_770.parts.ii.R1.H2.R2.lean#L25-L40) [#3725566] combines `H1 → H2 → OMA.R_Erdos770_erdos_770_parts_ii_R1.H2`.
+- [Erdos770.erdos_770.parts.ii.R1.H2.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/proofs/Erdos770.erdos_770.parts.ii.R1.H2.R2.H1.lean#L3-L26) [#3752210] supplies `∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ p : ℕ, p.Prime ∧ 2 < p ∧ 2 ^ n % p = 1`.
 
-## Open hypotheses
+## Remaining Lean goal
 
-The following route has 1 open leaf. [#952719]
-
-[`Erdos770.erdos_770.parts.ii.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos770.erdos_770.parts.ii.R1.lean#L18-L20) [#952718]
+[Erdos770.erdos_770.parts.ii.R1.H2.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/Erdos770.erdos_770.parts.ii.R1.H2.R2.lean#L21-L23) [#3725565]
 
 ```lean
-∀ M : ℕ, 2 ≤ M → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ p : ℕ, p.Prime ∧ M < p ∧ ∀ i : ℕ, 2 ≤ i → i ≤ M → i ^ n % p = 1
+∀ r : ℕ, 2 ≤ r → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ p : ℕ, p.Prime ∧ 2 ^ r < p ∧ ∀ i : ℕ, 2 ≤ i → i ≤ 2 ^ r → i ^ n % p = 1
 ```
 
-## Useful lemmas
+## Proof lead
 
-Proposed approach, unverified in Lean — Recast the condition as a large prime divisor of the gcd of i^n−1 over the indicated bases. First handle exponents divisible by q−1 for some prime q above M and isolate the exceptional exponents. [#952718]
+For fixed r reduce the simultaneous congruences to prime bases at most 2^r by multiplicativity. Equivalently seek a prime above that cutoff dividing the gcd of the finitely many numbers b^n−1 for those bases. The quantifiers require success for every sufficiently large n, so a construction limited to multiples of a fixed exponent is insufficient. (Unverified.)
 
-## Attempts and obstacles
+## Verification
 
-Separate prime divisors for individual bases are insufficient. The same q must divide the whole gcd. [#952718]
-
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#952719]
-
-Pending work by proof path
-
-- `proofs/Erdos770.erdos_770.parts.ii.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos770.erdos_770.parts.ii.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos770.erdos_770.parts.ii.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos770.erdos_770.parts.ii.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos770.erdos_770.parts.ii.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos770.erdos_770.parts.ii.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos770.erdos_770.parts.ii.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos770.erdos_770.parts.ii.R3.H1.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos770.erdos_770.parts.ii.R3.H1.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Checked 2026-12-31 at wiki index `1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d` against the public dossier by oneski / T3 Code (2026-12-13T08:18:36.683Z), the brief, frontier and pinned problem declarations. Links identify the indexed sources. No independent Lean replay or upstream branch check.
