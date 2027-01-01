@@ -2,39 +2,39 @@
 
 **Left to Solve ID** `Green29.green_29`
 
-The problem seeks a large set whose eightfold product lies in the fourth power of an approximate subgroup. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/GreensOpenProblems/29.lean#L52) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Green29.green_29)
-
-Root assertion: `theorem green_29 :
-    ∃ C c : ℝ, 0 < C ∧ 0 < c ∧
-      ∀ {G : Type*} [Group G] [DecidableEq G] (K : ℝ) (A : Finset G),
-        1 ≤ K → IsApproximateSubgroup K (A : Set G) →
-          ∃ S : Finset G, C * K ^ (-c) * (A.card : ℝ) ≤ (S.card : ℝ) ∧
-            S ^ 8 ⊆ A ^ 4`.
+Find a polynomially large subset whose eightfold product lies in the fourth power of an approximate subgroup. [Lean statement](https://wiki.lefttosolve.com/api/brief/Green29.green_29) · [Wiki](https://wiki.lefttosolve.com/api/problem/Green29.green_29)
 
 ## Reduction and accepted work
 
-R1 splits the approximate-subgroup assertion into commutative and noncommutative groups, retaining polynomial-size lower bounds in both branches. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Green29.green_29.R1.lean)
-
-The selected route lists its open inputs below.
+- [Green29.green_29.R1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/Green29.green_29.R1.lean#L261-L349) [#961133] combines `H1 → H2 → type_of% @Green29.green_29`.
+- [Green29.green_29.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/Green29.green_29.R1.H1.R1.lean#L356-L416) [#3897116] combines `H1 → H2 → OMA.R_Green29_green_29_R1.H1`.
+- [Green29.green_29.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/Green29.green_29.R1.H2.R1.lean#L212-L227) [#3897123] combines `H1 → H2 → OMA.R_Green29_green_29_R1.H2`.
+- [Green29.green_29.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/proofs/Green29.green_29.R1.H2.R1.H1.lean#L7-L8) [#3862415] supplies `∀ (G : Type) [Group G] [DecidableEq G] (A B : Finset G) (L : ℕ) (f : G → ℕ), f 1 = L + 1 → (∀ z, 0 < f z → z ∈ B) → ∃ P ⊆ A, (∀ x ∈ P, ∀ y ∈ P, (∀ z, f (x⁻¹ * z) ≤ f (y⁻¹ * z) + 1 ∧ f (y⁻¹ * z) ≤ f (x⁻¹ * z) + 1) → x = y) ∧ ∃ S : Finset G, S ⊆ A⁻¹ * A ∧ A ⊆ P * S ∧ S ^ L ⊆ B`.
 
 ## Remaining Lean goal
 
-- `Green29.green_29.R1.H1` · [Lean declaration 928744](https://wiki.lefttosolve.com/api/decl/928744). [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Green29.green_29.R1.lean#L235-L244). Abelian case of Breuillard–Green–Tao Problem 6.6 at dyadic scales in `Type 0`: there exist absolute constants `C₁, c₁ > 0` such that every `2 ^ m`-approximate subgroup (`m ≥ 1`) of a commutative group `G₀ : Type 0` admits `S` with `|S| ≥ C₁ (2 ^ m)^(-c₁) |A|` and `S ^ 8 ⊆ A ^ 4`.
+[Green29.green_29.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/Green29.green_29.R1.H1.R1.lean#L330-L338) [#3897114]
 
 ```lean
-∃ C₁ c₁ : ℝ, 0 < C₁ ∧ 0 < c₁ ∧ ∀ (G₀ : Type) [Group G₀] [DecidableEq G₀], (∀ x y : G₀, x * y = y * x) → ∀ (m : ℕ), 1 ≤ m → ∀ (A : Finset G₀), IsApproximateSubgroup ((2 : ℝ) ^ m) (A : Set G₀) → ∃ S : Finset G₀, C₁ * ((2 : ℝ) ^ m) ^ (-c₁) * (A.card : ℝ) ≤ (S.card : ℝ) ∧ S ^ 8 ⊆ A ^ 4
+∃ C₁ c₁ : ℝ, 0 < C₁ ∧ 0 < c₁ ∧ ∀ (G : Type) [CommGroup G] [Fintype G] [DecidableEq G] (m : ℕ), 1 ≤ m → ∀ (A : Finset G), IsApproximateSubgroup ((2 : ℝ) ^ m) (A : Set G) → 2 ^ m < A.card → ¬ (A ^ 2 ⊆ A) → ∃ S : Finset G, C₁ * ((2 : ℝ) ^ m) ^ (-c₁) * (A.card : ℝ) ≤ (S.card : ℝ) ∧ S ^ 8 ⊆ A ^ 4
 ```
 
-- `Green29.green_29.R1.H2` · [Lean declaration 928745](https://wiki.lefttosolve.com/api/decl/928745). [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Green29.green_29.R1.lean#L250-L259). Non-abelian case of Breuillard–Green–Tao Problem 6.6 at dyadic scales in `Type 0`: there exist absolute constants `C₂, c₂ > 0` such that every `2 ^ m`-approximate subgroup (`m ≥ 1`) of a non-commutative group `G₀ : Type 0` admits `S` with `|S| ≥ C₂ (2 ^ m)^(-c₂) |A|` and `S ^ 8 ⊆ A ^ 4`.
+[Green29.green_29.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/Green29.green_29.R1.H1.R1.lean#L342-L350) [#3897115]
 
 ```lean
-∃ C₂ c₂ : ℝ, 0 < C₂ ∧ 0 < c₂ ∧ ∀ (G₀ : Type) [Group G₀] [DecidableEq G₀], (∃ x y : G₀, x * y ≠ y * x) → ∀ (m : ℕ), 1 ≤ m → ∀ (A : Finset G₀), IsApproximateSubgroup ((2 : ℝ) ^ m) (A : Set G₀) → ∃ S : Finset G₀, C₂ * ((2 : ℝ) ^ m) ^ (-c₂) * (A.card : ℝ) ≤ (S.card : ℝ) ∧ S ^ 8 ⊆ A ^ 4
+∃ C₂ c₂ : ℝ, 0 < C₂ ∧ 0 < c₂ ∧ ∀ (G : Type) [CommGroup G] [Group.FG G] [Infinite G] [DecidableEq G] (m : ℕ), 1 ≤ m → ∀ (A : Finset G), IsApproximateSubgroup ((2 : ℝ) ^ m) (A : Set G) → 2 ^ m < A.card → ¬ (A ^ 2 ⊆ A) → ∃ S : Finset G, C₂ * ((2 : ℝ) ^ m) ^ (-c₂) * (A.card : ℝ) ≤ (S.card : ℝ) ∧ S ^ 8 ⊆ A ^ 4
+```
+
+[Green29.green_29.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/Green29.green_29.R1.H2.R1.lean#L45-L54) [#3897118]
+
+```lean
+∃ c : ℝ, 0 < c ∧ ∀ (G : Type) [Group G] [DecidableEq G], (∃ x y : G, x * y ≠ y * x) → ∀ m : ℕ, 1 ≤ m → ∀ A : Finset G, IsApproximateSubgroup ((2 : ℝ) ^ m) (A : Set G) → ∃ f : G → ℕ, f 1 = 9 ∧ (∀ z, f z ≤ 9) ∧ (∀ z, 0 < f z → z ∈ A ^ 4) ∧ ∀ P ⊆ A, (∀ x ∈ P, ∀ y ∈ P, (∀ z, f (x⁻¹ * z) ≤ f (y⁻¹ * z) + 1 ∧ f (y⁻¹ * z) ≤ f (x⁻¹ * z) + 1) → x = y) → (P.card : ℝ) ≤ ((2 : ℝ) ^ m) ^ c
 ```
 
 ## Proof lead
 
-For H1, develop an abelian additive-combinatorial covering lemma producing S with polynomial loss in the doubling parameter. H2 asks for the same strength in noncommutative groups and needs ordered product control. Keep constants independent of the group, m, and A; a bound exponential in 2^m would not satisfy the stated polynomial form. This is an unverified research lead.
+In the commutative infinite case try a finite quotient injective on all products needed to test containment, ensuring that selected quotient elements can be lifted into controlled products. In the noncommutative case use a maximal separated family of translates of f. Eight successive errors of at most one preserve positivity from height nine, with multiplication order tracked explicitly. (Unverified.)
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Green29.green_29.lean`, `proofs/Green29.green_29.R1.H1.lean`, `proofs/Green29.green_29.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths; they do not establish desk availability or absence of pending submissions. No Lean proof was compiled or computation certified for this dossier. [Frontier](https://wiki.lefttosolve.com/api/frontier/Green29.green_29)
+Checked 2026-12-31 at wiki index `94dbcbacaaec04dbd7e7168f56f3f4f404b4b233` against the public dossier by oneski / T3 Code (2026-12-08T19:47:10.880Z), the brief, frontier and pinned problem declarations. Links identify the indexed sources. No independent Lean replay or upstream branch check.
