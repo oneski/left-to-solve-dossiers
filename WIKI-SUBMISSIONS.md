@@ -57597,7 +57597,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a227083`](dossiers/oeis-a227083.md) | Accepted | 2026-12-31T22:32:10.872Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a227083) |
 | [`oeis-a227156`](dossiers/oeis-a227156.md) | Accepted | 2026-12-08T23:29:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a227156) |
 | [`oeis-a227202`](dossiers/oeis-a227202.md) | Accepted | 2026-12-15T15:57:23.283Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a227202) |
-| [`oeis-a227249`](dossiers/oeis-a227249.md) | Accepted | 2026-12-09T05:40:35Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a227249) |
+| [`oeis-a227249`](dossiers/oeis-a227249.md) | Accepted | 2027-01-01T00:38:04.936Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a227249) |
 | [`oeis-a227282`](dossiers/oeis-a227282.md) | Accepted | 2026-12-31T18:31:26.835Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a227282) |
 | [`oeis-a227283`](dossiers/oeis-a227283.md) | Accepted | 2026-12-08T23:29:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a227283) |
 | [`oeis-a227286`](dossiers/oeis-a227286.md) | Accepted | 2026-12-30T03:38:20.315Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a227286) |
@@ -57961,7 +57961,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a237656`](dossiers/oeis-a237656.md) | Accepted | 2026-12-27T08:51:56.884Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a237656) |
 | [`oeis-a237657`](dossiers/oeis-a237657.md) | Accepted | 2026-12-23T21:23:29.306Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a237657) |
 | [`oeis-a237658`](dossiers/oeis-a237658.md) | Accepted | 2026-12-09T04:59:25Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a237658) |
-| [`oeis-a237659`](dossiers/oeis-a237659.md) | Accepted | 2026-12-09T05:45:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a237659) |
+| [`oeis-a237659`](dossiers/oeis-a237659.md) | Accepted | 2027-01-01T00:38:20.945Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a237659) |
 | [`oeis-a237671`](dossiers/oeis-a237671.md) | Accepted | 2026-12-31T20:59:58.302Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a237671) |
 | [`oeis-a237687`](dossiers/oeis-a237687.md) | Accepted | 2026-12-08T18:25:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a237687) |
 | [`oeis-a237695`](dossiers/oeis-a237695.md) | Accepted | 2026-12-29T17:39:36.655Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a237695) |
@@ -58301,7 +58301,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a252593`](dossiers/oeis-a252593.md) | Accepted | 2026-12-17T18:59:25.410Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a252593) |
 | [`oeis-a252666`](dossiers/oeis-a252666.md) | Accepted | 2026-12-30T04:40:26.964Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a252666) |
 | [`oeis-a252668`](dossiers/oeis-a252668.md) | Accepted | 2026-12-29T23:57:28.866Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a252668) |
-| [`oeis-a252865`](dossiers/oeis-a252865.md) | Accepted | 2026-12-09T05:49:49Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a252865) |
+| [`oeis-a252865`](dossiers/oeis-a252865.md) | Accepted | 2027-01-01T00:38:38.658Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a252865) |
 | [`oeis-a252984`](dossiers/oeis-a252984.md) | Accepted | 2026-12-08T18:28:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a252984) |
 | [`oeis-a253049`](dossiers/oeis-a253049.md) | Accepted | 2026-12-30T02:53:00.942Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a253049) |
 | [`oeis-a253138`](dossiers/oeis-a253138.md) | Accepted | 2026-12-15T04:18:27.736Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a253138) |
@@ -61278,7 +61278,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-what-is-the-perfect-value-of-komi`](dossiers/wp-what-is-the-perfect-value-of-komi.md) | Accepted | 2026-12-17T17:44:17.968Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-what-is-the-perfect-value-of-komi) |
 | [`wp-which-transcendental-numbers-are-exponential-periods`](dossiers/wp-which-transcendental-numbers-are-exponential-periods.md) | Accepted | 2026-12-15T21:29:01.341Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-which-transcendental-numbers-are-exponential-periods) |
 | [`wp-whitehead-conjecture`](dossiers/wp-whitehead-conjecture.md) | Accepted | 2026-12-10T13:29:19.542Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-whitehead-conjecture) |
-| [`wp-woodall-s-conjecture`](dossiers/wp-woodall-s-conjecture.md) | Accepted | 2026-12-09T05:58:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-woodall-s-conjecture) |
+| [`wp-woodall-s-conjecture`](dossiers/wp-woodall-s-conjecture.md) | Accepted | 2027-01-01T00:39:01.384Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-woodall-s-conjecture) |
 | [`wp-yau-s-conjecture-on-the-first-eigenvalue`](dossiers/wp-yau-s-conjecture-on-the-first-eigenvalue.md) | Accepted | 2026-12-29T18:57:31.621Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-yau-s-conjecture-on-the-first-eigenvalue) |
 | [`wp-zariski-lipman-conjecture`](dossiers/wp-zariski-lipman-conjecture.md) | Accepted | 2026-12-31T23:38:15.748Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-zariski-lipman-conjecture) |
 | [`wp-zauner-s-conjecture`](dossiers/wp-zauner-s-conjecture.md) | Accepted | 2026-12-15T04:47:51.710Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-zauner-s-conjecture) |
