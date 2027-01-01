@@ -5770,7 +5770,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`FactorialPrime.infinitely_many_factorial_primes`](dossiers/FactorialPrime.infinitely_many_factorial_primes.md) | Accepted | 2026-12-08T19:44:12Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FactorialPrime.infinitely_many_factorial_primes) |
 | [`FeitThompsonPrimeConjecture.feit_thompson_primes`](dossiers/FeitThompsonPrimeConjecture.feit_thompson_primes.md) | Accepted | 2026-12-27T00:13:02.072Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FeitThompsonPrimeConjecture.feit_thompson_primes) |
 | [`Fermat.exists_fermat_not_squarefree`](dossiers/Fermat.exists_fermat_not_squarefree.md) | Accepted | 2026-12-11T07:55:43.722Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Fermat.exists_fermat_not_squarefree) |
-| [`FermatCatalanConjecture.fermat_catalan`](dossiers/FermatCatalanConjecture.fermat_catalan.md) | Accepted | 2026-12-13T08:41:44.814Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FermatCatalanConjecture.fermat_catalan) |
+| [`FermatCatalanConjecture.fermat_catalan`](dossiers/FermatCatalanConjecture.fermat_catalan.md) | Accepted | 2027-01-01T05:02:06.536Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FermatCatalanConjecture.fermat_catalan) |
 | [`FermatCatalanConjecture.fermat_catalan.variants.darmon_granville`](dossiers/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville.md) | Accepted | 2026-12-11T07:18:27.230Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville) |
 | [`FibonacciPrimes.fib_primes_infinite`](dossiers/FibonacciPrimes.fib_primes_infinite.md) | Accepted | 2026-12-15T05:25:36.597Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FibonacciPrimes.fib_primes_infinite) |
 | [`FibonacciPrimes.fib_primes_infinite.variant`](dossiers/FibonacciPrimes.fib_primes_infinite.variant.md) | Accepted | 2027-01-01T00:34:01.966Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FibonacciPrimes.fib_primes_infinite.variant) |
@@ -25095,7 +25095,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-379524`](dossiers/mo-379524.md) | Accepted | 2026-12-13T19:00:53.483Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-379524) |
 | [`mo-379540`](dossiers/mo-379540.md) | Accepted | 2026-12-13T19:00:58.830Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-379540) |
 | [`mo-379558`](dossiers/mo-379558.md) | Accepted | 2026-12-15T03:32:12.700Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-379558) |
-| [`mo-379560`](dossiers/mo-379560.md) | Accepted | 2026-12-13T12:59:51.239Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-379560) |
+| [`mo-379560`](dossiers/mo-379560.md) | Accepted | 2027-01-01T05:02:20.898Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-379560) |
 | [`mo-379590`](dossiers/mo-379590.md) | Accepted | 2026-12-26T05:07:21.979Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-379590) |
 | [`mo-379592`](dossiers/mo-379592.md) | Accepted | 2026-12-26T21:56:05.119Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-379592) |
 | [`mo-379594`](dossiers/mo-379594.md) | Accepted | 2026-12-15T03:58:12.391Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-379594) |
@@ -50887,7 +50887,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`OeisA219838.conjecture_3`](dossiers/OeisA219838.conjecture_3.md) | Accepted | 2026-12-31T23:24:34.336Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA219838.conjecture_3) |
 | [`OeisA223086.conjecture`](dossiers/OeisA223086.conjecture.md) | Accepted | 2026-12-27T00:38:18.759Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA223086.conjecture) |
 | [`OeisA224.conjecture`](dossiers/OeisA224.conjecture.md) | Accepted | 2026-12-26T22:20:50.948Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA224.conjecture) |
-| [`OeisA227923.conjecture_2`](dossiers/OeisA227923.conjecture_2.md) | Accepted | 2026-12-13T13:11:53.454Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA227923.conjecture_2) |
+| [`OeisA227923.conjecture_2`](dossiers/OeisA227923.conjecture_2.md) | Accepted | 2027-01-01T05:02:42.896Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA227923.conjecture_2) |
 | [`OeisA227923.conjecture_3`](dossiers/OeisA227923.conjecture_3.md) | Accepted | 2026-12-13T14:46:49.355Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA227923.conjecture_3) |
 | [`OeisA228425.conjecture_1`](dossiers/OeisA228425.conjecture_1.md) | Accepted | 2026-12-27T03:23:27.536Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA228425.conjecture_1) |
 | [`OeisA228425.conjecture_2`](dossiers/OeisA228425.conjecture_2.md) | Accepted | 2026-12-08T20:04:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/OeisA228425.conjecture_2) |
