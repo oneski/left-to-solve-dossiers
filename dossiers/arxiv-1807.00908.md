@@ -2,37 +2,26 @@
 
 **Left to Solve ID** `arxiv-1807.00908`
 
-The 7x±1 problem reduces to descent in two remaining residue classes. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/arxiv-1807.00908.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1807.00908)
-
-The indexed root statement is:
-
-```lean
-∀ n : ℕ, 0 < n → ∃ k : ℕ, f^[k] n = 1
-```
+The 7x±1 problem reduces to descent in two remaining residue classes. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/statements/arxiv-1807.00908.lean#L19-L20) [#1062492] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1807.00908)
 
 ## Reduction and accepted work
 
-The selected conditional route reduces the root to the exact inputs below; every listed open input is still required. [R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/arxiv-1807.00908.R2.lean)
+[`arxiv-1807.00908.R3`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/arxiv-1807.00908.R3.lean#L127-L178) [#3900335] derives its parent conditionally via `H1 → H2 → type_of% @OMA.S_arxiv_1807_00908.main`.
 
-The selected route lists its open inputs below.
+- [Accepted `arxiv-1807.00908.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/proofs/arxiv-1807.00908.R3.H1.lean) supplies [H1](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/arxiv-1807.00908.R3.lean#L118-L120) [#3900333] here, discharging `∀ m : ℕ, m%2=1 → m%7 ≠ 0 → let ok (x : ℕ) := x ≤ 147*m ∧ x%2=1 ∧ x%7 ≠ 0 ∧ ∃ j : ℕ, f x = 2^j*m ∃ x y, ok x ∧ ok y ∧ x ≠ y`.
 
 ## Remaining Lean goal
 
-- `arxiv-1807.00908.R2.H1` · [Lean declaration 954681](https://wiki.lefttosolve.com/api/decl/954681).
+[`arxiv-1807.00908.R3.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/arxiv-1807.00908.R3.lean#L123-L125) [#3900334] · [Declaration](https://wiki.lefttosolve.com/api/decl/3900334)
 
 ```lean
-∀ n : ℕ, n % 8 = 3 → n % 64 ∉ ([5,13,51,59] : List ℕ) → n % 343 ∉ ([36,50,111,146,197,232,293,307,4,39,143,157,186,200,304,339] : List ℕ) → (n % 7 ≠ 2 ∧ n % 7 ≠ 5 ∧ n % 49 ∉ ([8,20,29,41] : List ℕ)) → ∃ m, 0 < m ∧ m < n ∧ ∃ i j : ℕ, f^[i] n = f^[j] m
-```
-- `arxiv-1807.00908.R2.H2` · [Lean declaration 954682](https://wiki.lefttosolve.com/api/decl/954682).
-
-```lean
-∀ n : ℕ, n % 8 = 5 → n % 64 ∉ ([5,13,51,59] : List ℕ) → n % 343 ∉ ([36,50,111,146,197,232,293,307,4,39,143,157,186,200,304,339] : List ℕ) → (n % 7 ≠ 2 ∧ n % 7 ≠ 5 ∧ n % 49 ∉ ([8,20,29,41] : List ℕ)) → ∃ m, 0 < m ∧ m < n ∧ ∃ i j : ℕ, f^[i] n = f^[j] m
+∀ N : ℕ, ∃ k t : ℕ, N ≤ k ∧ ((Finset.range (294^k+1)).filter (fun x => x%2=1 ∧ x%7 ≠ 0 ∧ ∀ j : ℕ, j ≤ t → f^[j] x ≠ 1)).card < 2^k
 ```
 
 ## Proof lead
 
-Symbolically iterate f on affine forms n=A*t+B for the allowed residue classes 3 and 5 modulo 8. Seek a finite residue refinement with a smaller positive orbit-equivalent representative; prove each affine step and all excluded modulus conditions before assembling the cover. This is an unverified research lead.
+For a fixed k certify successful starting values by a finite tree of residue classes, attaching a hitting time to each covered value. Take the largest time for t and count the uncovered odd nonmultiples of seven. To reach arbitrary N, seek a refinement whose exceptional count grows by a factor strictly below two per level. (Unverified.) [#3900334]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/arxiv-1807.00908.lean`, `proofs/arxiv-1807.00908.R2.H1.lean`, `proofs/arxiv-1807.00908.R2.H2.lean`. The checks cover the indexed declarations and exact proof paths in the cached upstream tree, not a fresh checkout build. Full reduction sources were not downloaded; the linked pinned declaration records are the statement evidence. No reuse proof was proposed or checked with `oma.sh check`. No computation was performed or Lean-checked. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-1807.00908)
+Checked 2026-12-31 at wiki index `ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f` using the [brief](https://wiki.lefttosolve.com/api/brief/arxiv-1807.00908), [frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-1807.00908) and pinned declarations above. The links identify indexed source locations. No full-source replay, Lean check, pending submission search or desk check was performed.

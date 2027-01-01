@@ -2,28 +2,31 @@
 
 **Left to Solve ID** `PartitionParity.parkin_shanks`
 
-Even and odd partition numbers should each occur with natural density one half. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/PartitionParity.lean#L75); [wiki problem](https://wiki.lefttosolve.com/api/problem/PartitionParity.parkin_shanks).
+The natural density of `n` where the partition number `p(n)` is even (resp. odd) exists and
+equals `1/2`. [Lean statement in brief](https://wiki.lefttosolve.com/api/brief/PartitionParity.parkin_shanks) [#977537] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/PartitionParity.parkin_shanks)
 
 ## Reduction and accepted work
 
-Selected frontier route: [PartitionParity.parkin_shanks.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PartitionParity.parkin_shanks.R2.lean). The reductions close their targets only after their hypotheses are supplied.
+[`PartitionParity.parkin_shanks.R2`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/PartitionParity.parkin_shanks.R2.lean#L32-L32) [#977537] derives its parent conditionally via `H1 → H2 → type_of% @PartitionParity.parkin_shanks`.
 
-- [PartitionParity.parkin_shanks.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PartitionParity.parkin_shanks.R2.lean#L18-L23): Bridge: the two integer cores give both densities `1/2`. [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/PartitionParity.parkin_shanks.R2.H1.lean).
+- [Accepted `PartitionParity.parkin_shanks.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/proofs/PartitionParity.parkin_shanks.R2.H1.lean) supplies [H1](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/PartitionParity.parkin_shanks.R2.lean#L18-L23) [#977535] here, discharging `((∀ k : ℕ, ∃ N : ℕ, ∀ b ≥ N, ((k : ℤ) + 1) * |2 * ((((open Nat in {n : ℕ | Even (partitionNumber n)}) ∩ Set.Iio b).ncard : ℕ) : ℤ) - 1 * (b : ℤ)| … ) → (open Nat in {n : ℕ | Even (partitionNumber n)}).HasDensity (1 / 2) ∧ (open Nat in {n : ℕ | Odd (partitionNumber n)}).HasDensity (1 / 2)`.
+
+[`PartitionParity.parkin_shanks.R2.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/PartitionParity.parkin_shanks.R2.H2.R2.lean#L158-L176) [#4041116] derives its parent conditionally via `H1 → H2 → OMA.R_PartitionParity_parkin_shanks_R2.H2`.
+
+- [Accepted `PartitionParity.parkin_shanks.R2.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/proofs/PartitionParity.parkin_shanks.R2.H2.R2.H1.lean) supplies [H1](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/PartitionParity.parkin_shanks.R2.H2.R2.lean#L25-L30) [#4041109] here, discharging `∀ k : ℕ, ∃ M : ℕ, ∀ L ≥ M, ∀ F : PowerSeries (ZMod 2), F.coeff 0 ≠ 0 → (∀ n : ℕ, (L^3)^2 ≤ n → F.coeff n = 0) → ∀ c : ZMod 2, let P := PowerSeries.mk (fun n : ℕ => (Fintype.card (Nat.Partition n) : ZMod 2)) let T := (Ico (2*L^3-2) (24*(L^3)^2)).filter (fun n => (F*P).coeff n ≠ c) k * (2*L+1) ≤ T.card`.
 
 ## Remaining Lean goal
 
-Open selected leaf: **`PartitionParity.parkin_shanks.R2.H2`**, declaration `OMA.R_PartitionParity_parkin_shanks_R2.H2`. [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PartitionParity.parkin_shanks.R2.lean); [declaration 944636](https://wiki.lefttosolve.com/api/decl/944636).
+[`PartitionParity.parkin_shanks.R2.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/PartitionParity.parkin_shanks.R2.H2.R2.lean#L35-L43) [#4041110] · [Declaration](https://wiki.lefttosolve.com/api/decl/4041110)
 
 ```lean
-(∀ k : ℕ, ∃ N : ℕ, ∀ b ≥ N, ((k : ℤ) + 1) * |2 * ((((open Nat in {n : ℕ | Even (partitionNumber n)}) ∩ Set.Iio b).ncard : ℕ) : ℤ) - 1 * (b : ℤ)| < 2 * (b : ℤ)) ∧ (∀ k : ℕ, ∃ N : ℕ, ∀ b ≥ N, ((k : ℤ) + 1) * |2 * ((((open Nat in {n : ℕ | Odd (partitionNumber n)}) ∩ Set.Iio b).ncard : ℕ) : ℤ) - 1 * (b : ℤ)| < 2 * (b : ℤ))
+∀ k M : ℕ, ∃ N : ℕ, ∀ b ≥ N, ∃ L ≥ M, 24*(L^3)^2 ≤ b ∧ ∃ F : PowerSeries (ZMod 2), F.coeff 0 ≠ 0 ∧ (∀ n : ℕ, (L^3)^2 ≤ n → F.coeff n = 0) ∧ ∃ c : ZMod 2, let P := PowerSeries.mk (fun n : ℕ => (Fintype.card (Nat.Partition n) : ZMod 2)) let T := (Ico (2*L^3-2) (24*(L^3)^2)).filter (fun n => (F*P).coeff n ≠ c) let s (n : ℕ) : ℤ := if Even (Nat.partitionNumber n) then 1 else -1 (k : ℤ) * (∑ i ∈ T, ∑ j ∈ T with L < Nat.dist i j, ∑ n ∈ range b, s ((n+i)%b) * s ((n+j)%b)) ≤ (b : ℤ) * (T.card : ℤ)^2
 ```
-
-This is the sufficient frontier chosen in the supplied index, not a claim that every alternative branch is listed. No reuse candidate is proposed; no adapted `OMA.solution` was downloaded or checked with `oma.sh check`.
 
 ## Proof lead
 
-Prove one parity discrepancy bound |2E(b)−b|=o(b), then use complementarity of parity to obtain the odd version with the same rate. The integer parameter k encodes arbitrary relative error, not a fixed numerical tolerance. Infinitely many even and odd partition values or finite experiments do not establish this density assertion.
+Group the cyclic correlation by the difference of the two shifts modulo b. The weight of each lag is the number of ordered pairs of elements of T realizing it after the distance cutoff. Seek a polynomial F with constant coefficient one whose exceptional support gives small total weight to lags with large positive correlation. Keep the degree cutoff strict and choose L before taking the support. (Unverified.) [#4041110]
 
 ## Verification
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built `2026-12-07T18:41:45.201Z`). The wiki dossier endpoint returned no existing dossier; the local target was absent. Upstream `main` revision `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95`: the supplied proofs-directory tree (`23bc05e48bed46c868dafa22724d23831f7d4e9e`) contains neither `proofs/PartitionParity.parkin_shanks.lean`, `proofs/PartitionParity.parkin_shanks.R2.H2.lean`. This checks exact proof-path absence, not pending submissions or every alternative proof. Evidence here is the cached problem/declaration index and supplied frontier; full reduction/proof bodies were not downloaded, and no new computation or Lean check was run. Pending submissions and desk availability were not checked.
+Checked 2026-12-31 at wiki index `ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f` using the [brief](https://wiki.lefttosolve.com/api/brief/PartitionParity.parkin_shanks), [frontier](https://wiki.lefttosolve.com/api/frontier/PartitionParity.parkin_shanks) and pinned declarations above. The links identify indexed source locations. No full-source replay, Lean check, pending submission search or desk check was performed.
