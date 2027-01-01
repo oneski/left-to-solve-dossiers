@@ -5685,7 +5685,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos849.erdos_849`](dossiers/Erdos849.erdos_849.md) | Accepted | 2026-12-08T19:38:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos849.erdos_849) |
 | [`Erdos85.erdos_85`](dossiers/Erdos85.erdos_85.md) | Accepted | 2026-12-31T23:21:03.607Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos85.erdos_85) |
 | [`Erdos850.erdos_850`](dossiers/Erdos850.erdos_850.md) | Accepted | 2027-01-01T00:20:10.021Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos850.erdos_850) |
-| [`Erdos853.erdos_853.parts.i`](dossiers/Erdos853.erdos_853.parts.i.md) | Accepted | 2026-12-08T19:38:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos853.erdos_853.parts.i) |
+| [`Erdos853.erdos_853.parts.i`](dossiers/Erdos853.erdos_853.parts.i.md) | Accepted | 2027-01-01T01:37:36.954Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos853.erdos_853.parts.i) |
 | [`Erdos854.erdos_854.parts.ii`](dossiers/Erdos854.erdos_854.parts.ii.md) | Accepted | 2026-12-10T23:10:56.921Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos854.erdos_854.parts.ii) |
 | [`Erdos855.erdos_855`](dossiers/Erdos855.erdos_855.md) | Accepted | 2026-12-08T19:38:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos855.erdos_855) |
 | [`Erdos859.erdos_859`](dossiers/Erdos859.erdos_859.md) | Accepted | 2026-12-30T02:57:33.445Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos859.erdos_859) |
@@ -5796,7 +5796,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Green14.W_3_21_eq`](dossiers/Green14.W_3_21_eq.md) | Accepted | 2026-12-08T19:45:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_21_eq) |
 | [`Green14.W_3_22_eq`](dossiers/Green14.W_3_22_eq.md) | Accepted | 2026-12-08T19:46:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_22_eq) |
 | [`Green14.W_3_24_eq`](dossiers/Green14.W_3_24_eq.md) | Accepted | 2026-12-09T03:42:58.618Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_24_eq) |
-| [`Green14.W_3_25_eq`](dossiers/Green14.W_3_25_eq.md) | Accepted | 2026-12-08T19:46:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_25_eq) |
+| [`Green14.W_3_25_eq`](dossiers/Green14.W_3_25_eq.md) | Accepted | 2027-01-01T01:37:51.467Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_25_eq) |
 | [`Green14.W_3_28_eq`](dossiers/Green14.W_3_28_eq.md) | Accepted | 2026-12-08T19:46:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green14.W_3_28_eq) |
 | [`Green16.zhao_question`](dossiers/Green16.zhao_question.md) | Accepted | 2026-12-08T19:46:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green16.zhao_question) |
 | [`Green17.green_17.parts.ii`](dossiers/Green17.green_17.parts.ii.md) | Accepted | 2026-12-13T05:36:42.081Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Green17.green_17.parts.ii) |
