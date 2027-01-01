@@ -56489,7 +56489,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a109132`](dossiers/oeis-a109132.md) | Accepted | 2026-12-13T18:26:33.303Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a109132) |
 | [`oeis-a109136`](dossiers/oeis-a109136.md) | Accepted | 2026-12-30T03:24:07.032Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a109136) |
 | [`oeis-a109280`](dossiers/oeis-a109280.md) | Accepted | 2026-12-10T09:56:26.364Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a109280) |
-| [`oeis-a109381`](dossiers/oeis-a109381.md) | Accepted | 2026-12-09T08:02:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a109381) |
+| [`oeis-a109381`](dossiers/oeis-a109381.md) | Accepted | 2027-01-01T08:03:31.164Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a109381) |
 | [`oeis-a109385`](dossiers/oeis-a109385.md) | Accepted | 2026-12-31T20:18:53.532Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a109385) |
 | [`oeis-a109411`](dossiers/oeis-a109411.md) | Accepted | 2026-12-08T18:14:14Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a109411) |
 | [`oeis-a109730`](dossiers/oeis-a109730.md) | Accepted | 2026-12-30T03:46:11.970Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a109730) |
@@ -57064,7 +57064,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a181471`](dossiers/oeis-a181471.md) | Accepted | 2026-12-10T09:54:34.843Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a181471) |
 | [`oeis-a181487`](dossiers/oeis-a181487.md) | Accepted | 2026-12-18T15:08:59.650Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a181487) |
 | [`oeis-a181553`](dossiers/oeis-a181553.md) | Accepted | 2026-12-13T07:06:38.152Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a181553) · SHA-256 `0584d842932b15fc45bdb66b84721cfc7157164c105017de2c60c9fcb7a7005c` |
-| [`oeis-a181777`](dossiers/oeis-a181777.md) | Accepted | 2026-12-09T08:13:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a181777) |
+| [`oeis-a181777`](dossiers/oeis-a181777.md) | Accepted | 2027-01-01T08:04:02.392Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a181777) |
 | [`oeis-a181901`](dossiers/oeis-a181901.md) | Accepted | 2026-12-28T19:42:55.451Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a181901) |
 | [`oeis-a182003`](dossiers/oeis-a182003.md) | Accepted | 2026-12-31T21:16:43.589Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a182003) |
 | [`oeis-a182049`](dossiers/oeis-a182049.md) | Accepted | 2026-12-27T00:49:25.807Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a182049) |
@@ -58161,7 +58161,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a245204`](dossiers/oeis-a245204.md) | Accepted | 2026-12-30T03:48:33.187Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a245204) |
 | [`oeis-a245206`](dossiers/oeis-a245206.md) | Accepted | 2027-01-01T00:37:26.295Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a245206) |
 | [`oeis-a245264`](dossiers/oeis-a245264.md) | Accepted | 2026-12-18T03:04:42.068Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a245264) |
-| [`oeis-a245305`](dossiers/oeis-a245305.md) | Accepted | 2026-12-09T08:08:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a245305) |
+| [`oeis-a245305`](dossiers/oeis-a245305.md) | Accepted | 2027-01-01T08:03:47.997Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a245305) |
 | [`oeis-a245329`](dossiers/oeis-a245329.md) | Accepted | 2026-12-12T19:12:49.068Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a245329) |
 | [`oeis-a245340`](dossiers/oeis-a245340.md) | Accepted | 2027-01-01T04:30:30.805Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a245340) |
 | [`oeis-a245396`](dossiers/oeis-a245396.md) | Accepted | 2026-12-12T23:28:37.283Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a245396) |
@@ -59492,7 +59492,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a326409`](dossiers/oeis-a326409.md) | Accepted | 2026-12-29T20:23:00.801Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a326409) |
 | [`oeis-a326410`](dossiers/oeis-a326410.md) | Accepted | 2026-12-27T03:05:23.821Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a326410) |
 | [`oeis-a326823`](dossiers/oeis-a326823.md) | Accepted | 2027-01-01T06:50:00.966Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a326823) |
-| [`oeis-a326825`](dossiers/oeis-a326825.md) | Accepted | 2026-12-09T12:22:21Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a326825) |
+| [`oeis-a326825`](dossiers/oeis-a326825.md) | Accepted | 2027-01-01T08:04:23.368Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a326825) |
 | [`oeis-a326923`](dossiers/oeis-a326923.md) | Accepted | 2027-01-01T07:56:51.046Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a326923) |
 | [`oeis-a326929`](dossiers/oeis-a326929.md) | Accepted | 2026-12-09T02:09:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a326929) |
 | [`oeis-a326952`](dossiers/oeis-a326952.md) | Accepted | 2026-12-31T22:32:52.960Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a326952) |
