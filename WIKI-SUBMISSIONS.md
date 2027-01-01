@@ -51774,7 +51774,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-hodge-conjecture`](dossiers/wp-hodge-conjecture.md) | Accepted | 2026-12-15T18:35:13.952Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hodge-conjecture) |
 | [`wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl`](dossiers/wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl.md) | Accepted | 2026-12-19T06:55:38.306Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl) |
 | [`wp-imbalance-conjecture`](dossiers/wp-imbalance-conjecture.md) | Accepted | 2026-12-17T18:31:44.519Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-imbalance-conjecture) |
-| [`wp-in-meissner-body`](dossiers/wp-in-meissner-body.md) | Accepted | 2026-12-10T17:44:04.825Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-in-meissner-body) |
+| [`wp-in-meissner-body`](dossiers/wp-in-meissner-body.md) | Accepted | 2027-01-01T06:02:50.716Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-in-meissner-body) |
 | [`wp-is-every-group-surjunctive`](dossiers/wp-is-every-group-surjunctive.md) | Accepted | 2026-12-19T06:52:19.501Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-is-every-group-surjunctive) |
 | [`wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever`](dossiers/wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever.md) | Accepted | 2026-12-30T05:27:23.914Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever) |
 | [`wp-is-there-a-covering-system-with-odd-distinct-moduli`](dossiers/wp-is-there-a-covering-system-with-odd-distinct-moduli.md) | Accepted | 2026-12-24T04:00:36.002Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-is-there-a-covering-system-with-odd-distinct-moduli) |
@@ -57028,7 +57028,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a179234`](dossiers/oeis-a179234.md) | Accepted | 2026-12-09T08:04:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a179234) |
 | [`oeis-a179240`](dossiers/oeis-a179240.md) | Accepted | 2026-12-29T19:05:40.914Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a179240) |
 | [`oeis-a179256`](dossiers/oeis-a179256.md) | Accepted | 2026-12-18T14:38:11.088Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a179256) |
-| [`oeis-a179295`](dossiers/oeis-a179295.md) | Accepted | 2026-12-10T19:12:19.384Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a179295) |
+| [`oeis-a179295`](dossiers/oeis-a179295.md) | Accepted | 2027-01-01T06:03:35.632Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a179295) |
 | [`oeis-a179328`](dossiers/oeis-a179328.md) | Accepted | 2026-12-30T05:09:03.789Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a179328) |
 | [`oeis-a179383`](dossiers/oeis-a179383.md) | Accepted | 2026-12-08T18:18:31Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a179383) |
 | [`oeis-a179406`](dossiers/oeis-a179406.md) | Accepted | 2027-01-01T00:57:28.241Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a179406) |
@@ -58394,7 +58394,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a257329`](dossiers/oeis-a257329.md) | Accepted | 2026-12-09T01:37:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257329) |
 | [`oeis-a257330`](dossiers/oeis-a257330.md) | Accepted | 2026-12-18T15:30:05.523Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257330) |
 | [`oeis-a257331`](dossiers/oeis-a257331.md) | Accepted | 2026-12-09T06:24:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257331) |
-| [`oeis-a257332`](dossiers/oeis-a257332.md) | Accepted | 2026-12-10T13:48:36.605Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257332) |
+| [`oeis-a257332`](dossiers/oeis-a257332.md) | Accepted | 2027-01-01T06:02:25.883Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257332) |
 | [`oeis-a257335`](dossiers/oeis-a257335.md) | Accepted | 2026-12-31T23:13:04.864Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257335) |
 | [`oeis-a257336`](dossiers/oeis-a257336.md) | Accepted | 2026-12-08T18:29:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257336) |
 | [`oeis-a257337`](dossiers/oeis-a257337.md) | Accepted | 2026-12-09T07:14:13Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257337) |
@@ -61034,7 +61034,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`opg-pentagon-problem`](dossiers/opg-pentagon-problem.md) | Accepted | 2026-12-31T22:29:48.505Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-pentagon-problem) |
 | [`opg-ptas-for-feedback-arc-set-in-tournaments`](dossiers/opg-ptas-for-feedback-arc-set-in-tournaments.md) | Accepted | 2026-12-10T05:03:24.843Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-ptas-for-feedback-arc-set-in-tournaments) |
 | [`opg-rainbow-ap-4-in-an-almost-equinumerous-coloring`](dossiers/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring.md) | Accepted | 2026-12-18T15:30:53.748Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-rainbow-ap-4-in-an-almost-equinumerous-coloring) |
-| [`opg-ramsey-properties-of-cayley-graphs`](dossiers/opg-ramsey-properties-of-cayley-graphs.md) | Accepted | 2026-12-10T13:27:06.695Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-ramsey-properties-of-cayley-graphs) |
+| [`opg-ramsey-properties-of-cayley-graphs`](dossiers/opg-ramsey-properties-of-cayley-graphs.md) | Accepted | 2027-01-01T06:02:11.104Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-ramsey-properties-of-cayley-graphs) |
 | [`opg-random-stable-roommates`](dossiers/opg-random-stable-roommates.md) | Accepted | 2026-12-29T17:20:46.873Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-random-stable-roommates) |
 | [`opg-rank-vs-genus`](dossiers/opg-rank-vs-genus.md) | Accepted | 2026-12-09T04:31:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-rank-vs-genus) |
 | [`opg-refuting-random-3sat-instances-on-o-n-clauses-weak-form`](dossiers/opg-refuting-random-3sat-instances-on-o-n-clauses-weak-form.md) | Accepted | 2026-12-15T23:16:22.033Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-refuting-random-3sat-instances-on-o-n-clauses-weak-form) |

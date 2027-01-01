@@ -2,46 +2,30 @@
 
 **Left to Solve ID** `wp-in-meissner-body`
 
-## Summary
+Among three-dimensional constant-width-one bodies, the Meissner tetrahedra are conjectured to minimize volume. The remaining branch excludes centrally symmetric and axially symmetric bodies. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/statements/wp-in-meissner-body.lean#L39-L40) [#1220613] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-in-meissner-body)
 
-Among three-dimensional constant-width-one bodies, the Meissner tetrahedra are conjectured to minimize volume. The remaining branch excludes centrally symmetric and axially symmetric bodies.
+## Reduction and accepted work
 
-Formal target `OMA.S_wp_in_meissner_body.main`. [#1306097] [Pinned Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/statements/wp-in-meissner-body.lean#L39-L40) [Wiki problem](https://wiki.lefttosolve.com/api/problem/wp-in-meissner-body)
+[wp-in-meissner-body.R1](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/wp-in-meissner-body.R1.lean#L331-L340) [#1060097] derives `wp-in-meissner-body` conditionally via `H1 → H2 → type_of% @OMA.S_wp_in_meissner_body.main`.
 
-## Reduction tree
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/proofs/wp-in-meissner-body.R1.H1.lean) supplies [wp-in-meissner-body.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/wp-in-meissner-body.R1.lean#L315-L320) [#1060095], discharging `∀ K : Set E, IsConstantWidthOne K → ¬ (∃ c : E, ∀ x ∈ K, (2 : ℝ) • c - x ∈ K) → (∃ (c u : E), ‖u‖ = 1 ∧ ∀ g : E ≃ₗᵢ[ℝ] E, g u = u → (fun x : E => c + g (x - c)) '' K = K) → meissnerVolume ≤ (volume K).toReal`.
 
-- `wp-in-meissner-body.R1` gives the conditional theorem `OMA.R_wp_in_meissner_body_R1.main`. [#1135048] [Pinned reduction](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/wp-in-meissner-body.R1.lean#L331-L340)
+[wp-in-meissner-body.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/wp-in-meissner-body.R1.H2.R1.lean#L999-L1031) [#4304409] derives `wp-in-meissner-body.R1.H2` conditionally via `H1 → H2 → OMA.R_wp_in_meissner_body_R1.H2`.
 
-  - The accepted solution supplies the input `wp-in-meissner-body.R1.H1`. [#882383] [Pinned proof](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/wp-in-meissner-body.R1.H1.lean#L795-L798)
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/proofs/wp-in-meissner-body.R1.H2.R1.H1.lean) supplies [wp-in-meissner-body.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/wp-in-meissner-body.R1.H2.R1.lean#L969-L975) [#4304407], discharging `∀ K : Set E, IsConstantWidthOne K → K ⊆ Metric.closedBall (0 : E) (597 / 1000) → 2 * (volume K).toReal + 2 * Real.pi / 3 ≤ ∫ x in K, 2 * (‖x‖ ^ 2 + 3 * (643591 / 1000000 : ℝ)) / (‖x‖ ^ 2 + (643591 / 1000000 : ℝ)) ^ 2`.
 
-  - Input `wp-in-meissner-body.R1.H2` stays open on this route. [#1135047]
+## Remaining Lean goal
 
-## Open hypotheses
-
-- `wp-in-meissner-body.R1.H2` requests `OMA.R_wp_in_meissner_body_R1.H2`. [#1135047] [Pinned declaration](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/wp-in-meissner-body.R1.lean#L324-L329)
+[wp-in-meissner-body.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/wp-in-meissner-body.R1.H2.R1.lean#L982-L997) [#4304408]
 
 ```lean
-∀ K : Set E, IsConstantWidthOne K → ¬ (∃ c : E, ∀ x ∈ K, (2 : ℝ) • c - x ∈ K) → ¬ (∃ (c u : E), ‖u‖ = 1 ∧ ∀ g : E ≃ₗᵢ[ℝ] E, g u = u → (fun x : E => c + g (x - c)) '' K = K) → meissnerVolume ≤ (volume K).toReal
+∀ (K : Set E) (c : E) (R : ℝ) (u : Fin 4 → E) (w : Fin 4 → ℝ), IsConstantWidthOne K → ¬ (∃ c₀ : E, ∀ x ∈ K, (2 : ℝ) • c₀ - x ∈ K) → ¬ (∃ (c₀ v : E), ‖v‖ = 1 ∧ ∀ g : E ≃ₗᵢ[ℝ] E, g v = v → (fun x : E => c₀ + g (x - c₀)) '' K = K) → 597 / 1000 < R → R ≤ Real.sqrt 6 / 4 → K ⊆ Metric.closedBall c R → (∀ i : Fin 4, ‖u i‖ = 1 ∧ c + R • u i ∈ K ∧ 0 < w i) → (∑ i : Fin 4, w i = 1) → (∑ i : Fin 4, w i • u i = 0) → (∀ i j : Fin 4, i ≠ j → -(1 / (2 * R ^ 2) - 1) ≤ inner ℝ (u i) (u j) ∧ inner ℝ (u i) (u j) ≤ 4 * (1 / (2 * R ^ 2) - 1) ^ 2 / (1 - (1 / (2 * R ^ 2) - 1)) - 1) → meissnerVolume ≤ (volume K).toReal
 ```
 
-## Useful lemmas
+## Proof lead
 
-- The exact discharge of `wp-in-meissner-body.R1.H1` fixes one input of the conditional chain. [#882383] [Accepted Lean proof](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/wp-in-meissner-body.R1.H1.lean#L795-L798)
+Translate the contact center to zero and sum the supporting inequalities with the prescribed weights to cancel linear terms. Seek a quantitative volume lower bound in terms of the contact configuration, checking separately where the excluded symmetries would force equality.
 
-### Proof lead
+## Verification
 
-Unverified. For the remaining nonsymmetric leaf, formalize the support-function identity `h_K(u) + h_K(-u) = 1` on unit directions from `IsConstantWidthOne K`. Before looking for a minimization argument, identify a volume formula with hypotheses verified for the compact convex sets in the pinned goal. The outstanding estimate is the Meissner lower bound in that formulation for sets lacking either symmetry.
-
-## Attempts and obstacles
-
-### `wp-in-meissner-body`
-
-[Indexed attempts](https://wiki.lefttosolve.com/api/failures?target=wp-in-meissner-body)
-
-- Report `509fd81fa5af482f644b7d5f` (other). Reduced on main R1
-
-- Report `fc948f05c7a20ba6419fdc5d` (known barrier). Meissner bodies minimize volume constant width Bonnesen-Fenchel open
-
-### Verification
-
-Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `9eb13f2da731de0c6da0d7fd11b5d4d9fc393957`. The tree comparison included the exact root and selected leaf proof paths. The linked Lean declarations are pinned.
+2026-12-31 · Wiki index `740e0fefb593226ef0d8f83b4e152b128aeb33e4`. Compared the public dossier and local record with the brief, frontier and indexed declarations. Links use the indexed sources. The proposed argument has not been checked in Lean.
