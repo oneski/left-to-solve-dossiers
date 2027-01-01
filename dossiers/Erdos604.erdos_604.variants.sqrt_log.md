@@ -1,48 +1,41 @@
-## Summary
+# Erdős Problem 604 — sqrt log
 
-**Erdős Problem 604 — sqrt log** · Left to Solve ID `Erdos604.erdos_604.variants.sqrt_log` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos604.erdos_604.variants.sqrt_log) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.lean#L101-L170) [#944499]
+**Left to Solve ID** `Erdos604.erdos_604.variants.sqrt_log`
 
-Bound a sum of pinned-distance statistics for integral planar points with many high-multiplicity radii. [#944499]
+Given $n$ distinct points $A\subset\mathbb{R}^2$, must there be a point $x\in A$ such that
+$$\#\{ d(x,y) : y \in A\} \gg \frac{n}{\sqrt{\log n}}?$$
 
-## Reduction tree
+[Lean statement](https://wiki.lefttosolve.com/api/brief/Erdos604.erdos_604.variants.sqrt_log) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos604.erdos_604.variants.sqrt_log)
 
-Frontier route [`Erdos604.erdos_604.variants.sqrt_log.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.lean#L101-L170) [#944499] derives `Erdos604.erdos_604.variants.sqrt_log` from H1, H2. [#944499]
-Frontier route [`Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.lean#L31-L37) [#944494] derives `Erdos604.erdos_604.variants.sqrt_log.R1.H2` from H1, H2. [#944496]
-Additional reduction [`Erdos604.erdos_604.variants.sqrt_log.R2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos604.erdos_604.variants.sqrt_log.R2.lean#L138-L192) [#944508] derives `Erdos604.erdos_604.variants.sqrt_log` from H1, H2. [#944499]
-Additional reduction [`Erdos604.erdos_604.variants.sqrt_log.R3`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos604.erdos_604.variants.sqrt_log.R3.lean#L111-L197) [#2271383] derives `Erdos604.erdos_604.variants.sqrt_log` from H1, H2. [#944499]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos604.erdos_604.variants.sqrt_log.R1.H1.lean#L668) establishes [`Erdos604.erdos_604.variants.sqrt_log.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.lean#L27-L30) [#944495]. Its target is `∀ A : Finset ℝ², ∃ B : Finset ℝ², B.card = A.card ∧ (∀ b ∈ B, ∀ i : Fin 2, IsIntegral ℤ (b i)) ∧ B.sup (distinctDistancesFrom B) ≤ A.sup (distinctDistancesFrom A)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos604.erdos_604.variants.sqrt_log.R2.H1.lean#L668) establishes [`Erdos604.erdos_604.variants.sqrt_log.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos604.erdos_604.variants.sqrt_log.R2.lean#L120-L123) [#944506]. Its target is `∀ A : Finset ℝ², ∃ B : Finset ℝ², B.card = A.card ∧ (∀ b ∈ B, ∀ i : Fin 2, IsIntegral ℤ (b i)) ∧ B.sup (distinctDistancesFrom B) ≤ A.sup (distinctDistancesFrom A)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos604.erdos_604.variants.sqrt_log.R3.H1.lean#L79) establishes [`Erdos604.erdos_604.variants.sqrt_log.R3.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos604.erdos_604.variants.sqrt_log.R3.lean#L96-L99) [#2271381]. Its target is `∀ A : Finset ℝ², ∀ k : ℕ, (∀ S : Finset ℝ², S ⊆ A → Collinear ℝ (S : Set ℝ²) → S.card ≤ k) → A.card - 1 ≤ (k + 1) * A.sup (distinctDistancesFrom A)`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/proofs/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H1.lean#L42) establishes [`Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.lean#L17-L29) [#944493].
+## Reduction and accepted work
 
-## Open hypotheses
+- `Erdos604.erdos_604.variants.sqrt_log.R1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.lean#L101-L170) [#944499] takes `H1 → H2 → type_of% @Erdos604.erdos_604.variants.sqrt_log`.
+  - [Accepted Erdos604.erdos_604.variants.sqrt_log.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/proofs/Erdos604.erdos_604.variants.sqrt_log.R1.H1.lean) supplies Every finite planar configuration admits one of the same size with algebraic integer coordinates and no increase in its largest pinned distance count. [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.lean#L27-L30) [#944495]
+- `Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.lean#L31-L37) [#944494] takes `H1 → H2 → OMA.R_Erdos604_erdos_604_variants_sqrt_log_R1.H2`.
+  - [Accepted Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/proofs/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H1.lean) supplies `∀ (P : ℕ → Finset ℝ² → Prop), (∃ A : ℕ, 0 < A ∧ ∀ᶠ n : ℕ in atTop, ∀ B : Finset ℝ², P n B → (∀ x ∈ B, 2 * ((B.erase x).filter (fun y => 2 * ((B.erase x).filter (fun z => dist z x = dist y x)).card ^ 2 ≤ Nat.log 2 n)).card ≤ n) → n ^ 4 ≤ A * (Nat.log 2 n + 1) * (∑ x ∈ B, ((B.erase x).image (fun y => dist y x)).card)^2) → ∃ C : ℝ, 0 < C ∧ ∀ᶠ n : ℕ in atTop, ∀ B : Finset ℝ², P n B → (∀ x ∈ B, 2 * ((B.erase x).filter (fun y => (((B.erase x).filter (fun z => dist z x = dist y x)).card : ℝ) ≤ (n : ℝ).log.sqrt)).card ≤ n) → C * (n : ℝ) ^ 2 / (n : ℝ).log.sqrt ≤ ∑ x ∈ B, ∑ y ∈ B.erase x, (((B.erase x).filter (fun z => dist z x = dist y x)).card : ℝ)⁻¹` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.lean#L17-L29) [#944493]
+- `Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H2.R1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H2.R1.lean#L22-L67) [#3471139] takes `H1 → H2 → OMA.R_Erdos604_erdos_604_variants_sqrt_log_R1_H2_R1.H2`.
+  - [Accepted Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/proofs/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H2.R1.H1.lean) supplies `∀ T : Finset ℝ², Collinear ℝ (T : Set ℝ²) → ∀ (x : ℝ²) (r : ℝ), (T.filter (fun y => dist y x = r)).card ≤ 2` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H2.R1.lean#L7-L10) [#3471137]
 
-The following route has 1 open leaf. [#944499]
+## Remaining Lean goal
 
-[`Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/dea2736a9d0db0c78c0012b7200f3ed937254fbd/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.lean#L9-L14) [#944492]
+- `Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H2.R1.H2` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H2.R1.lean#L12-L20) [#3471138]
 
 ```lean
-∃ A : ℕ, 0 < A ∧ ∀ᶠ n : ℕ in atTop, ∀ B : Finset ℝ², B.card = n → (∀ b ∈ B, ∀ i : Fin 2, IsIntegral ℤ (b i)) → (∀ x ∈ B, 2 * ((B.erase x).filter (fun y => 2 * ((B.erase x).filter (fun z => dist z x = dist y x)).card ^ 2 ≤ Nat.log 2 n)).card ≤ n) → n ^ 4 ≤ A * (Nat.log 2 n + 1) * (∑ x ∈ B, ((B.erase x).image (fun y => dist y x)).card)^2
+open Classical in
+/-- The remaining estimate only concerns sets with fewer than
+n / sqrt(1 + floor(log₂ n)) points on every line. -/
+def H2 : Prop := ∃ A : ℕ, 0 < A ∧ ∀ᶠ n : ℕ in atTop, ∀ B : Finset ℝ², B.card = n →
+  (∀ b ∈ B, ∀ i : Fin 2, IsIntegral ℤ (b i)) →
+  (∀ x ∈ B, 2 * ((B.erase x).filter (fun y =>
+    2 * ((B.erase x).filter (fun z => dist z x = dist y x)).card ^ 2 ≤ Nat.log 2 n)).card ≤ n) →
+  (∀ T ⊆ B, Collinear ℝ (T : Set ℝ²) → (Nat.log 2 n + 1) * T.card ^ 2 < n ^ 2) →
+  n ^ 4 ≤ A * (Nat.log 2 n + 1) * (∑ x ∈ B, ((B.erase x).image (fun y => dist y x)).card)^2
 ```
 
-## Useful lemmas
+## Proof lead
 
-Proposed approach, unverified in Lean — Group neighbors of each center by squared distance and apply Cauchy–Schwarz to relate distinct radii to equal-distance triples. Exploit integrality by grouping the corresponding perpendicular bisectors by primitive direction. [#944492]
+For each center count coincidences of distances by the multiplicities on its concentric circles. Cauchy–Schwarz converts the total number of ordered pairs into a lower bound on the sum of distinct radii once the isosceles-triple count is controlled. Track the diagonal separately because the center is erased in the target sum.
 
-## Attempts and obstacles
+## Verification
 
-The given condition counts points in small fibers, not the number of small fibers. Preserve that weighting in the sum over centers. [#944492]
-
-Checked 2026-12-13 UTC at wiki index `dea2736a9d0db0c78c0012b7200f3ed937254fbd`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#944499]
-
-Pending work by proof path
-
-- `proofs/Erdos604.erdos_604.variants.sqrt_log.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos604.erdos_604.variants.sqrt_log.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos604.erdos_604.variants.sqrt_log.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos604.erdos_604.variants.sqrt_log.R2.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos604.erdos_604.variants.sqrt_log.R2.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos604.erdos_604.variants.sqrt_log.R3.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos604.erdos_604.variants.sqrt_log.R3.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos604.erdos_604.variants.sqrt_log.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Checked 2026-12-31 at wiki index `b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1` against the [brief](https://wiki.lefttosolve.com/api/brief/Erdos604.erdos_604.variants.sqrt_log) and [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos604.erdos_604.variants.sqrt_log). The cited open-math-agents files were retrieved at that revision. The proposed argument has not been checked in Lean.
