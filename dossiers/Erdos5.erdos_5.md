@@ -1,60 +1,36 @@
-## Summary
-
-**Erdős Problem 5**
+# Erdos5.erdos_5
 
 **Left to Solve ID** `Erdos5.erdos_5`
 
-Let $C\geq 0$. Is there an infinite sequence of $n_i$ such that
-$$\lim_{i\to \infty}\frac{p_{n_i+1}-p_{n_i}}{\log n_i}=C?$$
+Determine whether every nonnegative real number occurs as a subsequential limit of normalized consecutive prime gaps. [Lean source](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/reductions/Erdos5.erdos_5.R1.lean#L32-L34) [#941882] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos5.erdos_5)
 
-We formalise "an infinite sequence of $n_i$" as a strictly monotone sequence of indices
-`n : ℕ → ℕ`. Note that the numerator is the gap between the two *consecutive* primes
-$p_{n_i}$ and $p_{n_i+1}$, which is `primeGap (n i)`, and not the gap between the primes
-indexed by two consecutive members of the sequence.
+## Reduction and accepted work
 
-[Wiki problem page](https://wiki.lefttosolve.com/api/problem/Erdos5.erdos_5) · [Indexed Lean statement](https://wiki.lefttosolve.com/api/problem/Erdos5.erdos_5)
+- [`Erdos5.erdos_5.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/reductions/Erdos5.erdos_5.R1.lean#L32-L34) [#941882] derives `Erdos5.erdos_5` from `H1`, `H2`.
+  - [Accepted proof of `Erdos5.erdos_5.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/proofs/Erdos5.erdos_5.R1.H2.lean#L5-L5) [#173174] supplies [#941881]
 
-```lean
-theorem erdos_5 : ∀ C : ℝ, 0 ≤ C →
-    ∃ n : ℕ → ℕ, StrictMono n ∧ Tendsto (fun i => normalizedGap (n i)) atTop (𝓝 C)
-```
+    ```lean
+    ∀ x : ℝ, x ∈ Erdos5.limitPointSet → ∃ n : ℕ → ℕ, StrictMono n ∧ Tendsto (fun i => Erdos5.normalizedGap (n i)) atTop (𝓝 x)
+    ```
+- [`Erdos5.erdos_5.R1.H1.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/reductions/Erdos5.erdos_5.R1.H1.R2.lean#L194-L231) [#3896067] derives `Erdos5.erdos_5.R1.H1` from `H1`, `H2`.
+  - [Accepted proof of `Erdos5.erdos_5.R1.H1.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/proofs/Erdos5.erdos_5.R1.H1.R2.H1.lean#L558-L572) [#3858393] supplies [#3896065]
 
-The [wiki catalogue theorem](https://wiki.lefttosolve.com/api/problem/Erdos5.erdos_5) remains open. The selected reduction targets this exact theorem.
+    ```lean
+    let model := fun (t : ℝ) (j N : ℕ) => let H := ⌊t * Real.log N⌋₊ let Q := H.factorial let units := (range Q).filter fun r => r.Coprime Q let scale := (Q : ℝ) / (units.card * Real.log N) (∑ r ∈ units, ((((Icc 1 H).filter fun h => (r+h).Coprime Q).card.choose j : ℝ))) / units.card * scale^j ∀ t : ℝ, 0 < t → ∀ j : ℕ, Tendsto (model t j) atTop (𝓝 (t^j / j.factorial))
+    ```
 
-## Reduction tree
+## Remaining Lean goal
 
-[Erdos5.erdos_5.R2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos5.erdos_5.R2.lean) reduces its parent to its named hypotheses. `H1` is indexed solved: Bridge: arbitrarily late `1/(M+1)`-approximations of `C` give a subsequence converging to `C`. `H2` is indexed open: Core: for every `C ≥ 0` and all `M, N`, some `n ≥ N` has `|g(n) - C| < 1/(M+1)`.
-
-Accepted proof files on this route: [Erdos5.erdos_5.R2.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos5.erdos_5.R2.H1.lean). Each discharges its named sibling hypothesis; it does not prove the remaining leaf.
-
-- `reductions/Erdos5.erdos_5.R2.lean` supplies a conditional reduction. [#1005833]
-
-Accepted `OMA.solution` discharges `Erdos5.erdos_5.R2.H1`. [#190711]
-
-## Open hypotheses
-
-**`Erdos5.erdos_5.R2.H2`** — [pinned Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos5.erdos_5.R2.lean) · [declaration 910021](https://wiki.lefttosolve.com/api/decl/1005832)
+[`Erdos5.erdos_5.R1.H1.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/reductions/Erdos5.erdos_5.R1.H1.R2.lean#L177-L192) [#3896066]
 
 ```lean
-∀ C : ℝ, 0 ≤ C → ∀ M N : ℕ, ∃ n ≥ N, |Erdos5.normalizedGap n - C| < 1 / ((M : ℝ) + 1)
+let model := fun (t : ℝ) (j N : ℕ) => let H := ⌊t * Real.log N⌋₊ let Q := H.factorial let units := (range Q).filter fun r => r.Coprime Q let scale := (Q : ℝ) / (units.card * Real.log N) (∑ r ∈ units, ((((Icc 1 H).filter fun h => (r+h).Coprime Q).card.choose j : ℝ))) / units.card * scale^j let count := fun (t : ℝ) (n : ℕ) => ((Icc 1 ⌊t * Real.log n⌋₊).filter fun h => (Nat.nth Nat.Prime n + h).Prime).card let obs := fun (t : ℝ) (j N : ℕ) => (∑ n ∈ Ico N (2*N), ((count t n).choose j : ℝ)) / N ∀ a b : ℝ, 0 < a → a < b → ∀ J : ℕ, ∀ δ : ℝ, 0 < δ → ∃ᶠ N : ℕ in atTop, ∀ j ≤ J, (-1:ℝ)^j * (model a j N - obs a j N) ≤ δ ∧ (-1:ℝ)^j * (obs b j N - model b j N) ≤ δ
 ```
 
-The supplied frontier selects 1 open leaf and reports 0 ready reuse proofs. No reuse proof is proposed here, so no downloaded `OMA.solution` match or `oma.sh check` is asserted.
+## Proof lead
 
-- `Erdos5.erdos_5.R2.H2` remains open. [#1005832]
+Expand each binomial count as a sum over distinct ordered offsets divided by j factorial. Average over the dyadic interval and compare with the model for every j through J. Seek one common subsequence for both endpoints, tracking the reversed sign of each odd moment before combining inequalities. [#3896066]
 
-## Useful lemmas
+## Verification
 
-The checked route and its accepted work are listed above.
-
-## Attempts and obstacles
-
-The current wiki failure history has no reports for the root or the open leaves.
-
-### Proof lead
-
-Prove that every nonnegative real is a subsequential limit of the exact normalized prime gap. Translate a quantitative density statement into witnesses beyond arbitrary N; one bounded-gap subsequence covers only C=0. This is an unverified research direction; no numerical range was tested and no Lean proof was checked.
-
-### Verification
-
-Wiki index `2d5e8e9dd6e9dc422738ab483053f51ea866b372`. Exact root and leaf proof paths checked on upstream main `66699716ead8aea1aba013a02310239abdef0247`.
+Reviewed 2026-12-31 at wiki index `e5c6d8d47d8de7949bd15a461b2c735d4046d485` against the [brief](https://wiki.lefttosolve.com/api/brief/Erdos5.erdos_5) and [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos5.erdos_5). Source references use indexed Lean declarations and file records. The proposed argument is unverified. No Lean replay, upstream main, desk or pending submission check.
