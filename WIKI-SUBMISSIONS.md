@@ -5952,7 +5952,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Mandelbrot.volume_frontier_mandelbrotSet_eq_zero`](dossiers/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.md) | Accepted | 2026-12-15T18:05:26.853Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero) |
 | [`Mandelbrot.volume_frontier_multibrotSet_eq_zero`](dossiers/Mandelbrot.volume_frontier_multibrotSet_eq_zero.md) | Accepted | 2026-12-15T05:52:53.841Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mandelbrot.volume_frontier_multibrotSet_eq_zero) |
 | [`MathOverflow434111.restricted_prime_number_theorem`](dossiers/MathOverflow434111.restricted_prime_number_theorem.md) | Accepted | 2026-12-16T18:00:22.249Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MathOverflow434111.restricted_prime_number_theorem) |
-| [`MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence`](dossiers/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.md) | Accepted | 2026-12-13T08:29:42.757Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence) |
+| [`MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence`](dossiers/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.md) | Accepted | 2027-01-01T08:34:10.418Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence) |
 | [`Mathoverflow339137.mathoverflow_339137`](dossiers/Mathoverflow339137.mathoverflow_339137.md) | Accepted | 2026-12-15T23:02:29.478Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mathoverflow339137.mathoverflow_339137) |
 | [`Mathoverflow34145.rectangles_cover_unit_square`](dossiers/Mathoverflow34145.rectangles_cover_unit_square.md) | Accepted | 2027-01-01T03:43:42.329Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mathoverflow34145.rectangles_cover_unit_square) |
 | [`Mathoverflow34145.rectangles_pack_unit_square`](dossiers/Mathoverflow34145.rectangles_pack_unit_square.md) | Accepted | 2026-12-17T23:43:39.297Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Mathoverflow34145.rectangles_pack_unit_square) |
@@ -53156,7 +53156,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-239175`](dossiers/mo-239175.md) | Accepted | 2026-12-09T06:39:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-239175) |
 | [`mo-239382`](dossiers/mo-239382.md) | Accepted | 2026-12-09T20:33:33.197Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-239382) |
 | [`mo-239470`](dossiers/mo-239470.md) | Accepted | 2026-12-09T04:52:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-239470) |
-| [`mo-239499`](dossiers/mo-239499.md) | Accepted | 2026-12-13T08:09:35.559Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-239499) |
+| [`mo-239499`](dossiers/mo-239499.md) | Accepted | 2027-01-01T08:33:45.685Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-239499) |
 | [`mo-239660`](dossiers/mo-239660.md) | Accepted | 2026-12-12T22:06:52.093Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-239660) |
 | [`mo-239974`](dossiers/mo-239974.md) | Accepted | 2026-12-18T01:16:05.956Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-239974) |
 | [`mo-240196`](dossiers/mo-240196.md) | Accepted | 2027-01-01T03:37:03.640Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-240196) |
@@ -58045,7 +58045,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a240167`](dossiers/oeis-a240167.md) | Accepted | 2026-12-31T19:12:30.528Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a240167) |
 | [`oeis-a240170`](dossiers/oeis-a240170.md) | Accepted | 2026-12-26T22:47:21.112Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a240170) |
 | [`oeis-a240232`](dossiers/oeis-a240232.md) | Accepted | 2026-12-26T23:13:57.671Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a240232) |
-| [`oeis-a240233`](dossiers/oeis-a240233.md) | Accepted | 2026-12-13T07:49:04.813Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a240233) |
+| [`oeis-a240233`](dossiers/oeis-a240233.md) | Accepted | 2027-01-01T08:33:00.694Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a240233) |
 | [`oeis-a240301`](dossiers/oeis-a240301.md) | Accepted | 2026-12-09T06:43:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a240301) |
 | [`oeis-a240545`](dossiers/oeis-a240545.md) | Accepted | 2026-12-11T13:18:12.317Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a240545) |
 | [`oeis-a240568`](dossiers/oeis-a240568.md) | Accepted | 2026-12-18T00:12:38.587Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a240568) |
@@ -60990,7 +60990,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`opg-finding-k-edge-outerplanar-graph-embeddings`](dossiers/opg-finding-k-edge-outerplanar-graph-embeddings.md) | Accepted | 2026-12-09T05:30:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-finding-k-edge-outerplanar-graph-embeddings) |
 | [`opg-forcing-a-k-6-minor`](dossiers/opg-forcing-a-k-6-minor.md) | Accepted | 2026-12-15T05:42:22.093Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-forcing-a-k-6-minor) |
 | [`opg-fractional-hadwiger`](dossiers/opg-fractional-hadwiger.md) | Accepted | 2026-12-09T04:29:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-fractional-hadwiger) |
-| [`opg-frankls-union-closed-sets-conjecture`](dossiers/opg-frankls-union-closed-sets-conjecture.md) | Accepted | 2026-12-13T07:58:14.597Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-frankls-union-closed-sets-conjecture) |
+| [`opg-frankls-union-closed-sets-conjecture`](dossiers/opg-frankls-union-closed-sets-conjecture.md) | Accepted | 2027-01-01T08:33:23.639Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-frankls-union-closed-sets-conjecture) |
 | [`opg-friendly-partitions`](dossiers/opg-friendly-partitions.md) | Accepted | 2026-12-13T07:09:17.334Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-friendly-partitions) |
 | [`opg-generalised-empty-hexagon-conjecture`](dossiers/opg-generalised-empty-hexagon-conjecture.md) | Accepted | 2027-01-01T00:41:14.298Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-generalised-empty-hexagon-conjecture) |
 | [`opg-giugas-conjecture-on-primality`](dossiers/opg-giugas-conjecture-on-primality.md) | Accepted | 2026-12-18T03:01:26.439Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-giugas-conjecture-on-primality) |
