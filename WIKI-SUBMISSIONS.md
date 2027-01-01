@@ -56328,7 +56328,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a093811`](dossiers/oeis-a093811.md) | Accepted | 2026-12-15T23:14:34.121Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a093811) |
 | [`oeis-a094044`](dossiers/oeis-a094044.md) | Accepted | 2026-12-09T07:06:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094044) |
 | [`oeis-a094045`](dossiers/oeis-a094045.md) | Accepted | 2026-12-09T23:33:14.514Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094045) |
-| [`oeis-a094087`](dossiers/oeis-a094087.md) | Accepted | 2026-12-09T03:31:37.780Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094087) |
+| [`oeis-a094087`](dossiers/oeis-a094087.md) | Accepted | 2027-01-01T07:52:53.976Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094087) |
 | [`oeis-a094189`](dossiers/oeis-a094189.md) | Accepted | 2026-12-09T07:49:45Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094189) |
 | [`oeis-a094339`](dossiers/oeis-a094339.md) | Accepted | 2026-12-12T23:34:27.472Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094339) |
 | [`oeis-a094340`](dossiers/oeis-a094340.md) | Accepted | 2026-12-31T19:04:03.723Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a094340) |
@@ -60757,7 +60757,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a394543`](dossiers/oeis-a394543.md) | Accepted | 2026-12-13T19:51:50.466Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a394543) |
 | [`oeis-a394555`](dossiers/oeis-a394555.md) | Accepted | 2026-12-30T04:13:32.238Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a394555) |
 | [`oeis-a394657`](dossiers/oeis-a394657.md) | Accepted | 2026-12-30T05:59:24.236Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a394657) |
-| [`oeis-a394660`](dossiers/oeis-a394660.md) | Accepted | 2026-12-09T02:58:23Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a394660) |
+| [`oeis-a394660`](dossiers/oeis-a394660.md) | Accepted | 2027-01-01T07:52:39.056Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a394660) |
 | [`oeis-a394750`](dossiers/oeis-a394750.md) | Accepted | 2026-12-13T06:12:49.966Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a394750) |
 | [`oeis-a394752`](dossiers/oeis-a394752.md) | Accepted | 2026-12-31T18:58:08.373Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a394752) |
 | [`oeis-a394782`](dossiers/oeis-a394782.md) | Accepted | 2026-12-31T21:52:51.888Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a394782) |
@@ -60877,7 +60877,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a399970`](dossiers/oeis-a399970.md) | Accepted | 2026-12-26T22:57:28.477Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399970) |
 | [`oeis-a399995`](dossiers/oeis-a399995.md) | Accepted | 2027-01-01T05:38:19.963Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399995) |
 | [`oeis-a399998`](dossiers/oeis-a399998.md) | Accepted | 2027-01-01T06:44:45.170Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399998) |
-| [`oeis-a400000`](dossiers/oeis-a400000.md) | Accepted | 2026-12-09T04:24:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a400000) |
+| [`oeis-a400000`](dossiers/oeis-a400000.md) | Accepted | 2027-01-01T07:53:12.837Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a400000) |
 | [`oeis-a400171`](dossiers/oeis-a400171.md) | Accepted | 2026-12-13T08:04:53.271Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a400171) |
 | [`oeis-a400370`](dossiers/oeis-a400370.md) | Accepted | 2026-12-13T12:53:27.612Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a400370) |
 | [`oeis-a400405`](dossiers/oeis-a400405.md) | Accepted | 2026-12-13T12:53:37.705Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a400405) |
@@ -61079,7 +61079,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-algebraically-closed`](dossiers/wp-algebraically-closed.md) | Accepted | 2026-12-13T13:04:24.207Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-algebraically-closed) |
 | [`wp-apex-graph`](dossiers/wp-apex-graph.md) | Accepted | 2026-12-15T16:25:48.131Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-apex-graph) |
 | [`wp-are-all-mersenne-numbers-of-prime-index-square-free`](dossiers/wp-are-all-mersenne-numbers-of-prime-index-square-free.md) | Accepted | 2026-12-09T04:33:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-all-mersenne-numbers-of-prime-index-square-free) |
-| [`wp-are-infinite-sequences-of-flips-possible-in-dimensions-greater-than-3`](dossiers/wp-are-infinite-sequences-of-flips-possible-in-dimensions-greater-than-3.md) | Accepted | 2026-12-09T04:33:51Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-infinite-sequences-of-flips-possible-in-dimensions-greater-than-3) |
+| [`wp-are-infinite-sequences-of-flips-possible-in-dimensions-greater-than-3`](dossiers/wp-are-infinite-sequences-of-flips-possible-in-dimensions-greater-than-3.md) | Accepted | 2027-01-01T07:53:28.930Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-infinite-sequences-of-flips-possible-in-dimensions-greater-than-3) |
 | [`wp-are-the-nim-sequences-of-all-finite-octal-games-eventually-periodic`](dossiers/wp-are-the-nim-sequences-of-all-finite-octal-games-eventually-periodic.md) | Accepted | 2027-01-01T07:22:41.765Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-the-nim-sequences-of-all-finite-octal-games-eventually-periodic) |
 | [`wp-are-there-any-pairs-of-relatively-prime-amicable-numbers`](dossiers/wp-are-there-any-pairs-of-relatively-prime-amicable-numbers.md) | Accepted | 2026-12-09T07:25:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-any-pairs-of-relatively-prime-amicable-numbers) |
 | [`wp-are-there-any-wall-sun-sun-primes`](dossiers/wp-are-there-any-wall-sun-sun-primes.md) | Accepted | 2026-12-09T05:35:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-are-there-any-wall-sun-sun-primes) |
