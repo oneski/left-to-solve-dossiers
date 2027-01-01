@@ -53468,7 +53468,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-297601`](dossiers/mo-297601.md) | Accepted | 2027-01-01T02:40:31.970Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297601) |
 | [`mo-297655`](dossiers/mo-297655.md) | Accepted | 2026-12-09T05:53:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297655) |
 | [`mo-297662`](dossiers/mo-297662.md) | Accepted | 2026-12-12T21:43:44.666Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297662) |
-| [`mo-297783`](dossiers/mo-297783.md) | Accepted | 2026-12-08T21:18:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297783) |
+| [`mo-297783`](dossiers/mo-297783.md) | Accepted | 2027-01-01T03:47:11.356Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297783) |
 | [`mo-297921`](dossiers/mo-297921.md) | Accepted | 2026-12-10T03:23:54.064Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297921) |
 | [`mo-297937`](dossiers/mo-297937.md) | Accepted | 2026-12-09T06:03:29Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297937) |
 | [`mo-298268`](dossiers/mo-298268.md) | Accepted | 2026-12-12T21:51:22.853Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-298268) |
@@ -54656,7 +54656,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-476245`](dossiers/mo-476245.md) | Accepted | 2026-12-09T05:02:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-476245) |
 | [`mo-476254`](dossiers/mo-476254.md) | Accepted | 2026-12-17T04:23:31.546Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-476254) |
 | [`mo-476259`](dossiers/mo-476259.md) | Accepted | 2026-12-12T21:19:01.667Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-476259) |
-| [`mo-476578`](dossiers/mo-476578.md) | Accepted | 2026-12-08T21:29:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-476578) |
+| [`mo-476578`](dossiers/mo-476578.md) | Accepted | 2027-01-01T03:47:31.857Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-476578) |
 | [`mo-476650`](dossiers/mo-476650.md) | Accepted | 2026-12-12T21:50:00.912Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-476650) |
 | [`mo-477262`](dossiers/mo-477262.md) | Accepted | 2026-12-18T14:50:40.744Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-477262) |
 | [`mo-477462`](dossiers/mo-477462.md) | Accepted | 2026-12-12T22:29:41.578Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-477462) |
@@ -55172,7 +55172,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mse-2674160`](dossiers/mse-2674160.md) | Accepted | 2026-12-09T08:10:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-2674160) |
 | [`mse-2689843`](dossiers/mse-2689843.md) | Accepted | 2026-12-30T05:29:19.972Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-2689843) |
 | [`mse-2700254`](dossiers/mse-2700254.md) | Accepted | 2027-01-01T01:31:58.995Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-2700254) |
-| [`mse-2749067`](dossiers/mse-2749067.md) | Accepted | 2026-12-08T21:37:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-2749067) |
+| [`mse-2749067`](dossiers/mse-2749067.md) | Accepted | 2027-01-01T03:47:48.939Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-2749067) |
 | [`mse-2751545`](dossiers/mse-2751545.md) | Accepted | 2026-12-27T09:26:51.758Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-2751545) |
 | [`mse-2751881`](dossiers/mse-2751881.md) | Accepted | 2026-12-26T22:28:33.364Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-2751881) |
 | [`mse-2861089`](dossiers/mse-2861089.md) | Accepted | 2026-12-09T08:05:57Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mse-2861089) |
