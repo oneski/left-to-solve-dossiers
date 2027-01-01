@@ -2,40 +2,30 @@
 
 **Left to Solve ID** `Erdos627.erdos_627`
 
-Determine sharp asymptotic chromatic-to-clique ratios for all graphs. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/627.lean#L67) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos627.erdos_627)
-
-Root statement (in its declaration context):
-
-```lean
-theorem erdos_627 :
-    ∃ L : ℝ, Tendsto (fun n : ℕ ↦ maxChromaticCliqueRatio n / ((n : ℝ) / Real.logb 2 n ^ 2))
-      atTop (𝓝 L)
-```
+Determine sharp asymptotic chromatic-to-clique ratios for all graphs. [Lean reduction targeting the imported statement](https://github.com/lefttosolve2/open-math-agents/blob/021719c1251871827ec5b91d365eceda0eaef525/reductions/Erdos627.erdos_627.R1.lean#L40-L41) [#944663] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos627.erdos_627)
 
 ## Reduction and accepted work
 
-The selected conditional route reduces the root to the exact open inputs below; its reduction is not itself a proof of those inputs. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos627.erdos_627.R1.lean)
+[Erdos627.erdos_627.R1](https://github.com/lefttosolve2/open-math-agents/blob/021719c1251871827ec5b91d365eceda0eaef525/reductions/Erdos627.erdos_627.R1.lean#L40-L41) [#944663] derives `Erdos627.erdos_627` conditionally via `H1 → H2 → type_of% @Erdos627.erdos_627`.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos627.erdos_627.R1.H1.lean).
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/021719c1251871827ec5b91d365eceda0eaef525/proofs/Erdos627.erdos_627.R1.H1.lean) supplies [Erdos627.erdos_627.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/021719c1251871827ec5b91d365eceda0eaef525/reductions/Erdos627.erdos_627.R1.lean#L15-L26) [#944661], discharging `(∀ k : ℕ, 1 ≤ k → ∃ p q N : ℕ, 1 ≤ q ∧ 4 ≤ N ∧ ∀ n ≥ N, (∀ G : SimpleGraph (Fin n), ∃ c w : ℕ, 1 ≤ w ∧ (∃ f : Fin n → Fin c, ∀ u v : Fin n, G.Adj … c * (Nat.log 2 n) ^ 2)) → ∃ L : ℝ, Tendsto (fun n : ℕ ↦ Erdos627.maxChromaticCliqueRatio n / ((n : ℝ) / Real.logb 2 n ^ 2)) atTop (𝓝 L)`.
 
-The indexed accepted solutions contribute as follows:
+[Erdos627.erdos_627.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/021719c1251871827ec5b91d365eceda0eaef525/reductions/Erdos627.erdos_627.R1.H2.R1.lean#L30-L86) [#3797927] derives `Erdos627.erdos_627.R1.H2` conditionally via `H1 → H2 → OMA.R_Erdos627_erdos_627_R1.H2`.
 
-- [Erdos627.erdos_627.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos627.erdos_627.R1.H1.lean#L66-L192): `OMA.solution` has target `OMA.R_Erdos627_erdos_627_R1.H1`. Lossless pure-`ℕ` Cauchy-pinching reduction of Erdős Problem #627: replaces `Real.logb 2 n` by `Nat.log 2 n` (ratio `→ 1`) and expresses convergence of `maxChromaticCliqueRatio n / (n / (Nat.log 2 n)^2)` via pure-`ℕ` rational traps `p / q ≤ v n ≤ p / q + 1 / k` using explicit proper vertex colorings and cliques, eliminating `L`, `Tendsto`, `𝓝`, `maxChromaticCliqueRatio`, `⨆`, `chromaticNumber`, `cliqueNum`, `Real.logb`, and `ℝ`.
-
-These are indexed declaration checks; full proof bodies were not independently downloaded or compiled.
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/021719c1251871827ec5b91d365eceda0eaef525/proofs/Erdos627.erdos_627.R1.H2.R1.H2.lean) supplies [Erdos627.erdos_627.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/021719c1251871827ec5b91d365eceda0eaef525/reductions/Erdos627.erdos_627.R1.H2.R1.lean#L22-L28) [#3797926], discharging `∀ (n t D b : ℕ) (G : SimpleGraph (Fin n)), 0 < D → (∀ U : Finset (Fin n), t < U.card → ∃ B : Finset (Fin n), B ⊆ U ∧ (∀ u ∈ B, ∀ v ∈ B, ¬ G.Adj u v) ∧ D ≤ b * B.card) → ∃ c : ℕ, (∃ f : Fin n → Fin c, ∀ u v : Fin n, G.Adj u v → f u ≠ f v) ∧ D * c ≤ b * n + D * t`.
 
 ## Remaining Lean goal
 
-- `Erdos627.erdos_627.R1.H2` · [Lean declaration 912633](https://wiki.lefttosolve.com/api/decl/912633).
+[Erdos627.erdos_627.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/021719c1251871827ec5b91d365eceda0eaef525/reductions/Erdos627.erdos_627.R1.H2.R1.lean#L7-L18) [#3797925]
 
-For every k≥1, the leaf requires a common rational parameter p/q (q≥1) and cutoff N. Above N it simultaneously bounds every graph’s chromatic/clique ratio and constructs a graph with the matching lower ratio, using the exact factors kq, kp+q and (Nat.log 2 n)² in the linked declaration.
+```lean
+∀ r : ℕ, 1 ≤ r → ∃ p N : ℕ, ∀ n ≥ N, ∃ t : ℕ, r * (Nat.log 2 n)^2 * t ≤ n ∧ (∀ (G : SimpleGraph (Fin n)) (U : Finset (Fin n)), t < U.card → ∃ A B : Finset (Fin n), A ⊆ U ∧ B ⊆ U ∧ (∀ u ∈ A, ∀ v ∈ A, u ≠ v → G.Adj u v) ∧ (∀ u ∈ B, ∀ v ∈ B, ¬ G.Adj u v) ∧ r * (Nat.log 2 n)^2 ≤ (p + 1) * A.card * B.card) ∧ (∃ (G : SimpleGraph (Fin n)) (w a : ℕ), 1 ≤ w ∧ 1 ≤ a ∧ (∀ A : Finset (Fin n), (∀ u ∈ A, ∀ v ∈ A, u ≠ v → G.Adj u v) → A.card ≤ w) ∧ (∀ B : Finset (Fin n), (∀ u ∈ B, ∀ v ∈ B, ¬ G.Adj u v) → B.card ≤ a) ∧ p * w * a ≤ r * (Nat.log 2 n)^2)
+```
 
 ## Proof lead
 
-Separate the two conjuncts: a universal coloring upper bound and a family witnessing a matching lower bound. Formalize the elementary conversions between colorings, chromatic obstruction and clique bounds first. The common rational p/q must work for both and for every sufficiently large n, so independent loose estimates will not establish the stated asymptotic precision. This is an unverified research lead.
+Take t to be the floor of n divided by r times the squared binary logarithm, with the entire product in the denominator. This maximizes the permitted cutoff. Compare the worst induced clique–independence product above t with the whole-graph minimum, retaining one integer p for every sufficiently large n.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos627.erdos_627.lean`, `proofs/Erdos627.erdos_627.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos627.erdos_627)
-
-Desk availability and pending submissions were not checked. No reuse proof was proposed or run through `oma.sh check`; no Lean compilation was performed for this dossier.
+2026-12-31 · Wiki index `021719c1251871827ec5b91d365eceda0eaef525`. Compared the public dossier and local record with the brief, frontier and indexed declarations. Links use the indexed sources. The proposed argument has not been checked in Lean.
