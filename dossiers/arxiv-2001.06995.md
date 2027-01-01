@@ -1,50 +1,31 @@
-## Summary
+# arxiv-2001.06995
 
-**arxiv-2001.06995** · Left to Solve ID `arxiv-2001.06995` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2001.06995) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/arxiv-2001.06995.lean#L22-L26) [#1064206]
+**Left to Solve ID** `arxiv-2001.06995`
 
-Choose a symmetric family of representatives for a cyclic Steiner triple system. [#1064206]
+Construct the required representatives of a cyclic Steiner triple system by matching. [Statement](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/statements/arxiv-2001.06995.lean#L22-L26) [#1064206] · [Wiki](https://wiki.lefttosolve.com/api/problem/arxiv-2001.06995)
 
-## Reduction tree
+## Reduction and accepted work
 
-Frontier route [`arxiv-2001.06995.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-2001.06995.R1.lean#L179-L189) [#2126207] derives `arxiv-2001.06995` from H1, H2. [#1064206]
-Frontier route [`arxiv-2001.06995.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-2001.06995.R1.H1.R1.lean#L169-L200) [#2466017] derives `arxiv-2001.06995.R1.H1` from H1, H2. [#2126205]
+- [arxiv-2001.06995.R3](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/arxiv-2001.06995.R3.lean#L1615-L1627) [#3377295] combines `H1 → H2 → type_of% @OMA.S_arxiv_2001_06995.main`.
 
-## Open hypotheses
+## Remaining Lean goal
 
-The following route has 3 open leaves. [#1064206]
-
-[`arxiv-2001.06995.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-2001.06995.R1.lean#L173-L177) [#2126206]
+[arxiv-2001.06995.R3.H1](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/arxiv-2001.06995.R3.lean#L1543-L1560) [#3377292]
 
 ```lean
-∀ v : ℕ, 13 ≤ v → v % 6 = 1 → ¬ v.Prime → ∀ blocks : Finset (Finset (ZMod v)), IsCyclicSteinerTripleSystem blocks → ∃ reps : Finset (Finset (ZMod v)), IsSymmetricRepresentativeFamily blocks reps
+∀ (X Y A : Type) [DecidableEq X] [DecidableEq Y] (U : Finset X) (V : Finset Y) (E : Finset A) (P : A → Finset X) (K : A → Y), 6 ≤ V.card → U.card = 3 * V.card → (∀ e ∈ E, K e ∈ V) → (∀ e ∈ E, P e ⊆ U) → (∀ e ∈ E, (P e).card = 3) → (∀ c ∈ V, 6 * V.card ≤ (E.filter fun e => K e = c).card + 5) → (∀ i ∈ U, ∀ c ∈ V, ((E.filter fun e => i ∈ P e).filter fun e => K e = c).card ≤ 6) → (∀ i ∈ U, 5 * V.card ≤ (E.filter fun e => i ∈ P e).card + 4) → (∀ i ∈ U, ∀ j ∈ U, i ≠ j → ((E.filter fun e => i ∈ P e).filter fun e => j ∈ P e).card ≤ 4) → (∀ s ⊆ U, ∀ t ⊆ V, s.card = 3 * t.card → 18 * (V.card - t.card) + 6 ≤ V.card → let T := E.filter fun e => K e ∈ t ∧ P e ⊆ s ∃ w : A → ℚ, (∀ e ∈ T, 0 < w e) ∧ (∀ c ∈ t, (∑ e ∈ T with K e = c, w e) = 1) ∧ ∀ i ∈ s, (∑ e ∈ T with i ∈ P e, w e) = 1) → ∃ R ⊆ E, Set.InjOn K R ∧ (∀ e ∈ R, ∀ f ∈ R, e ≠ f → Disjoint (P e) (P f)) ∧ (V.card - R.card)^4 ≤ V.card^3
 ```
 
-[`arxiv-2001.06995.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-2001.06995.R1.H1.R1.lean#L154-L159) [#2466015]
+[arxiv-2001.06995.R3.H2](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/arxiv-2001.06995.R3.lean#L1564-L1575) [#3377293]
 
 ```lean
-∀ v : ℕ, 13 ≤ v → v % 6 = 1 → v.Prime → ∀ blocks R : Finset (Block v), IsCyclicSteinerTripleSystem blocks → PartialFamily blocks R → v ≤ 18*R.card+9 → ∀ B ∈ blocks, Missing R B → (∀ C ∈ blocks, Missing R C → Orbit B C) → Larger blocks R
+∀ (v : ℕ) [NeZero v], v % 6 = 1 → 37 ≤ v → ∀ 𝓑 : Finset (Finset (ZMod v)), IsCyclicSteinerTripleSystem 𝓑 → let L := fun z : ZMod v => ({z,-z} : Finset (ZMod v)) let P := fun B : Finset (ZMod v) => B.image L let K := fun B : Finset (ZMod v) => univ.image fun t => S_arxiv_2001_06995.translate t B let V := 𝓑.image K let E := 𝓑.filter fun B => (0 : ZMod v) ∉ B ∧ ∀ x ∈ B, -x ∉ B let Match := fun R : Finset (Finset (ZMod v)) => R ⊆ E ∧ Set.InjOn K R ∧ (∀ B ∈ R, ∀ T ∈ R, B ≠ T → Disjoint (P B) (P T)) ∀ R, Match R → R.card < V.card → (V.card - R.card)^4 ≤ V.card^3 → ∃ S, Match S ∧ R.card < S.card ∧ ∃ B ∈ R, B ∈ S
 ```
 
-[`arxiv-2001.06995.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/arxiv-2001.06995.R1.H1.R1.lean#L162-L167) [#2466016]
+## Proof lead
 
-```lean
-∀ v : ℕ, 13 ≤ v → v % 6 = 1 → v.Prime → ∀ blocks R : Finset (Block v), IsCyclicSteinerTripleSystem blocks → PartialFamily blocks R → v ≤ 18*R.card+9 → ∀ B ∈ blocks, ∀ C ∈ blocks, Missing R B → Missing R C → ¬ Orbit B C → Larger blocks R
-```
+The first leaf gives a matching with a fourth-power bound on its deficit. Choose a maximum-cardinality matching among the finite candidates. Its deficit is no larger, so the second leaf would strictly enlarge it if it were incomplete. The overlap requirement in that leaf suggests an alternating exchange that leaves at least one chosen block fixed. (Unverified.)
 
-## Useful lemmas
+## Verification
 
-Proposed approach, unverified in Lean — Start with a maximal partial representative family. Distinguish missing blocks in one orbit from missing blocks in distinct orbits and try an alternating exchange increasing the family size. [#2466015] [#2466016] [#2126206]
-
-## Attempts and obstacles
-
-Each exchange must preserve symmetry and avoid duplicate orbit representatives. A larger collection alone does not contradict maximality. [#2466015] [#2466016] [#2126206]
-
-Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1064206]
-
-Pending work by proof path
-
-- `proofs/arxiv-2001.06995.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/arxiv-2001.06995.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/arxiv-2001.06995.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/arxiv-2001.06995.R1.H1.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/arxiv-2001.06995.R1.H1.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
+Checked 2026-12-31 at wiki index `1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d` against the public dossier by oneski / T3 Code (2026-12-13T02:25:12.227Z), the brief, frontier and pinned problem declarations. Links identify the indexed sources. No independent Lean replay or upstream branch check.
