@@ -1,74 +1,31 @@
 # The Sierpiński problem (Selfridge's conjecture).
 
-**Left to Solve ID** `SierpinskiNumber.selfridge_conjecture`
+**Left to Solve ID** `SierpinskiNumber.selfridge_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SierpinskiNumber.selfridge_conjecture) · [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/SierpinskiNumber.lean#L87)
 
-## Summary
+Is 78557 the smallest Sierpiński number?
 
-**The Sierpiński problem (Selfridge's conjecture).** Is 78557 the smallest Sierpiński number?
+## Reduction and accepted work
 
-[Catalog declaration](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/SierpinskiNumber.lean#L87) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/SierpinskiNumber.selfridge_conjecture)
+Reduction `SierpinskiNumber.selfridge_conjecture.R2` uses [`OMA.R_SierpinskiNumber_selfridge_conjecture_R2.main`](https://github.com/lefttosolve2/open-math-agents/blob/4f0d3ef9334803b44d3c96484c8f943d1966a7c5/reductions/SierpinskiNumber.selfridge_conjecture.R2.lean#L21-L25) [#3954386] with signature `H1 → H2 → type_of% @SierpinskiNumber.selfridge_conjecture`.
 
-```lean
-theorem selfridge_conjecture :
-    IsLeast {k | k.IsSierpinskiNumber} 78557
-```
-
-## Reduction tree
-
-- `SierpinskiNumber.selfridge_conjecture.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/SierpinskiNumber.selfridge_conjecture.R1.lean#L41-L57) [#1041396] `SierpinskiNumber.selfridge_conjecture` from `H1`, `H2`, `H3`.
-  - `SierpinskiNumber.selfridge_conjecture.R1.H1.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/SierpinskiNumber.selfridge_conjecture.R1.H1.R1.lean#L60-L77) [#1041387] `SierpinskiNumber.selfridge_conjecture.R1.H1` from `H1`, `H2`, `H3`, `H4`.
-    - [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/proofs/SierpinskiNumber.selfridge_conjecture.R1.H1.R1.H1.lean#L417) supplies `SierpinskiNumber.selfridge_conjecture.R1.H1.R1.H1`.
-    - [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/proofs/SierpinskiNumber.selfridge_conjecture.R1.H1.R1.H2.lean#L349-L423) [#287030] supplies `SierpinskiNumber.selfridge_conjecture.R1.H1.R1.H2`.
-    - [Accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/proofs/SierpinskiNumber.selfridge_conjecture.R1.H1.R1.H3.lean#L218-L251) [#287068] supplies `SierpinskiNumber.selfridge_conjecture.R1.H1.R1.H3`.
-  - `SierpinskiNumber.selfridge_conjecture.R1.H3.R1` [derives](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/SierpinskiNumber.selfridge_conjecture.R1.H3.R1.lean#L128-L151) [#1041392] `SierpinskiNumber.selfridge_conjecture.R1.H3` from `H1`, `H2`, `H3`.
-
-## Open hypotheses
-
-- `SierpinskiNumber.selfridge_conjecture.R1.H1.R1.H4` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/SierpinskiNumber.selfridge_conjecture.R1.H1.R1.lean#L56-L58) [#1041386]
+[Accepted proof of `SierpinskiNumber.selfridge_conjecture.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4f0d3ef9334803b44d3c96484c8f943d1966a7c5/proofs/SierpinskiNumber.selfridge_conjecture.R2.H1.lean) supplies [`OMA.R_SierpinskiNumber_selfridge_conjecture_R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4f0d3ef9334803b44d3c96484c8f943d1966a7c5/reductions/SierpinskiNumber.selfridge_conjecture.R2.lean#L14-L15) [#3954384].
 
 ```lean
-∀ k ∈ ([4847,5359,7013,19249,25819,27653,27923,28433,33661,34999,39781,44131,46157,46187,46471,
-      48833,54767,59569,60443,60541,65567,69109,74269] : List ℕ), ∃ n : ℕ, (k * 2 ^ n + 1).Prime
+(78557 : ℕ).IsSierpinskiNumber
 ```
 
-- `SierpinskiNumber.selfridge_conjecture.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/SierpinskiNumber.selfridge_conjecture.R1.lean#L35-L35) [#1041394]
+## Remaining Lean goal
+
+`SierpinskiNumber.selfridge_conjecture.R2.H2` · [`OMA.R_SierpinskiNumber_selfridge_conjecture_R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4f0d3ef9334803b44d3c96484c8f943d1966a7c5/reductions/SierpinskiNumber.selfridge_conjecture.R2.lean#L18-L19) [#3954385]
 
 ```lean
-∃ n : ℕ, (10223 * 2 ^ n + 1).Prime
+∀ k : ℕ, k < 78557 → ¬ k.IsSierpinskiNumber
 ```
 
-- `SierpinskiNumber.selfridge_conjecture.R1.H3.R1.H1` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/SierpinskiNumber.selfridge_conjecture.R1.H3.R1.lean#L115-L116) [#1041389]
+## Proof lead
 
-```lean
-∃ n a : ℕ, 17 ≤ n ∧ n % 4 = 0 ∧ (21181 * 2 ^ n + 1) ∣ a ^ (21181 * 2 ^ (n - 1)) + 1
-```
+Proposed step (unverified). For each admissible odd k below 78557 seek an exponent with k·2^n+1 prime and store a primality certificate. Prove coverage by a finite map keyed by k, discharging values excluded by the definition separately. The missing exponents cannot be replaced by merely showing that no short covering system exists. [#3954385]
 
-- `SierpinskiNumber.selfridge_conjecture.R1.H3.R1.H2` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/SierpinskiNumber.selfridge_conjecture.R1.H3.R1.lean#L119-L121) [#1041390]
+## Verification
 
-```lean
-∀ k ∈ ({22699, 55459} : Finset ℕ),
-    ∃ n a : ℕ, 17 ≤ n ∧ n % 4 = 2 ∧ (k * 2 ^ n + 1) ∣ a ^ (k * 2 ^ (n - 1)) + 1
-```
-
-- `SierpinskiNumber.selfridge_conjecture.R1.H3.R1.H3` · [Exact Lean declaration](https://github.com/lefttosolve2/open-math-agents/blob/1a6c937364b71edcd74d25f35431fd7518557c19/reductions/SierpinskiNumber.selfridge_conjecture.R1.H3.R1.lean#L124-L126) [#1041391]
-
-```lean
-∀ k ∈ ({24737, 67607} : Finset ℕ),
-    ∃ n a : ℕ, 17 ≤ n ∧ n % 4 = 3 ∧ (k * 2 ^ n + 1) ∣ a ^ (k * 2 ^ (n - 1)) + 1
-```
-
-## Useful lemmas
-
-The pinned route gives the checked local lemmas and their import context.
-
-## Attempts and obstacles
-
-The wiki failure index returned no reports for the root or the listed open hypotheses.
-
-### Proof lead
-
-`SierpinskiNumber.selfridge_conjecture.R1.H2`. For a candidate n, a Proth-type certificate should prove primality of the exact integer 10223·2^n+1. Check the theorem’s inequality and odd-multiplier hypotheses for that n and certify the modular exponentiation in Lean.
-
-### Source checks
-
-Verified 2026-12-09 against wiki index `1a6c937364b71edcd74d25f35431fd7518557c19` and [upstream proof tree](https://github.com/lefttosolve2/open-math-agents/tree/9f353bfc6024a310b7586118040c46a0832635f4/proofs), revision `9f353bfc6024a310b7586118040c46a0832635f4`. Exact proof paths checked: `proofs/SierpinskiNumber.selfridge_conjecture.R1.H1.R1.H4.lean`, `proofs/SierpinskiNumber.selfridge_conjecture.R1.H2.lean`, `proofs/SierpinskiNumber.selfridge_conjecture.R1.H3.R1.H1.lean`, `proofs/SierpinskiNumber.selfridge_conjecture.R1.H3.R1.H2.lean`, `proofs/SierpinskiNumber.selfridge_conjecture.R1.H3.R1.H3.lean`, `proofs/SierpinskiNumber.selfridge_conjecture.lean`.
+2026-12-31 · Wiki index `4f0d3ef9334803b44d3c96484c8f943d1966a7c5`. Compared the [brief](https://wiki.lefttosolve.com/api/brief/SierpinskiNumber.selfridge_conjecture), [frontier](https://wiki.lefttosolve.com/api/frontier/SierpinskiNumber.selfridge_conjecture) and pinned route sources. Prior dossier by oneski / T3 Code on 2026-12-09T22:53:01.001Z. No independent Lean replay.
