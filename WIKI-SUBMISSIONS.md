@@ -1951,7 +1951,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`AlspachConjecture.alspach_conjecture.variants.oberwolfach`](dossiers/AlspachConjecture.alspach_conjecture.variants.oberwolfach.md) | Accepted | 2026-12-15T18:02:22.484Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AlspachConjecture.alspach_conjecture.variants.oberwolfach) |
 | [`AmicableNumbers.infinitely_many_amicable`](dossiers/AmicableNumbers.infinitely_many_amicable.md) | Accepted | 2026-12-11T13:21:50.863Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AmicableNumbers.infinitely_many_amicable) |
 | [`AndrewsCurtis.andrews_curtis_conjecture`](dossiers/AndrewsCurtis.andrews_curtis_conjecture.md) | Accepted | 2026-12-18T00:21:29.096Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/AndrewsCurtis.andrews_curtis_conjecture) |
-| [`Andrica.andrica_conjecture.ferreira_large_n`](dossiers/Andrica.andrica_conjecture.ferreira_large_n.md) | Accepted | 2026-12-13T08:34:32.647Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Andrica.andrica_conjecture.ferreira_large_n) |
+| [`Andrica.andrica_conjecture.ferreira_large_n`](dossiers/Andrica.andrica_conjecture.ferreira_large_n.md) | Accepted | 2027-01-01T01:26:59.848Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Andrica.andrica_conjecture.ferreira_large_n) |
 | [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i`](dossiers/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.md) | Accepted | 2026-12-15T18:27:06.841Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i) |
 | [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii`](dossiers/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii.md) | Accepted | 2026-12-15T18:13:57.123Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.ii) |
 | [`ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one`](dossiers/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one.md) | Accepted | 2026-12-29T20:38:05.431Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one) |
@@ -52925,7 +52925,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-1975`](dossiers/mo-1975.md) | Accepted | 2026-12-10T04:35:33.041Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-1975) · SHA-256 `f83748ccb7a50877ad1bcd6a53f144e12fe09a2f4af8477a8a24ccac547d02be` |
 | [`mo-197894`](dossiers/mo-197894.md) | Accepted | 2026-12-31T21:12:50.157Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-197894) |
 | [`mo-198298`](dossiers/mo-198298.md) | Accepted | 2026-12-15T16:08:34.753Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-198298) |
-| [`mo-198423`](dossiers/mo-198423.md) | Accepted | 2026-12-13T12:59:02.028Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-198423) |
+| [`mo-198423`](dossiers/mo-198423.md) | Accepted | 2027-01-01T01:27:14.249Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-198423) |
 | [`mo-198442`](dossiers/mo-198442.md) | Accepted | 2026-12-12T21:43:51.309Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-198442) |
 | [`mo-198739`](dossiers/mo-198739.md) | Accepted | 2026-12-09T05:36:19Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-198739) |
 | [`mo-198749`](dossiers/mo-198749.md) | Accepted | 2026-12-09T05:23:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-198749) |
@@ -60478,7 +60478,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a377179`](dossiers/oeis-a377179.md) | Accepted | 2026-12-09T05:13:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a377179) |
 | [`oeis-a377182`](dossiers/oeis-a377182.md) | Accepted | 2026-12-30T05:05:28.293Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a377182) |
 | [`oeis-a377236`](dossiers/oeis-a377236.md) | Accepted | 2026-12-30T05:43:40.325Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a377236) |
-| [`oeis-a377285`](dossiers/oeis-a377285.md) | Accepted | 2026-12-13T13:08:27.377Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a377285) |
+| [`oeis-a377285`](dossiers/oeis-a377285.md) | Accepted | 2027-01-01T01:27:34.158Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a377285) |
 | [`oeis-a377288`](dossiers/oeis-a377288.md) | Accepted | 2026-12-09T05:37:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a377288) |
 | [`oeis-a377334`](dossiers/oeis-a377334.md) | Accepted | 2026-12-13T05:56:00.331Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a377334) |
 | [`oeis-a377335`](dossiers/oeis-a377335.md) | Accepted | 2026-12-09T06:13:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a377335) |
