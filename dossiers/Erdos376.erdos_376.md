@@ -2,40 +2,30 @@
 
 **Left to Solve ID** `Erdos376.erdos_376`
 
-The selected route compares the sizes of candidate and retained finite configurations, seeking growth and bounded-loss estimates. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/376.lean#L34) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos376.erdos_376)
+Are there infinitely many $n$ such that ${2n\choose n}$ is coprime to $105$? [Lean statement in brief](https://wiki.lefttosolve.com/api/brief/Erdos376.erdos_376) [#932619] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos376.erdos_376)
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos376.erdos_376.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos376.erdos_376.R1.H2.R1.lean)
+[`Erdos376.erdos_376.R1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/Erdos376.erdos_376.R1.lean#L24-L25) [#932619] derives its parent conditionally via `H1 → H2 → type_of% @Erdos376.erdos_376`.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos376.erdos_376.R1.H1.lean).
+- [Accepted `Erdos376.erdos_376.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/proofs/Erdos376.erdos_376.R1.H1.lean) supplies [H1](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/Erdos376.erdos_376.R1.lean#L9-L16) [#932617] here, discharging `( ∀ N : ℕ, ∃ n : ℕ, N ≤ n ∧ (∀ k : ℕ, (n / 3 ^ k) % 3 ≤ 1) ∧ (∀ k : ℕ, (n / 5 ^ k) % 5 ≤ 2) ∧ (∀ k : ℕ, (n / 7 ^ k) % 7 ≤ 3) ) → { (n : ℕ) | n.centralBinom.Coprime 105 }.Infinite`.
 
-Accepted solution conclusions (the surrounding definitions determine their meaning):
+[`Erdos376.erdos_376.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/Erdos376.erdos_376.R1.H2.R2.lean#L52-L67) [#3470877] derives its parent conditionally via `H1 → H2 → OMA.R_Erdos376_erdos_376_R1.H2`.
 
-- [proofs/Erdos376.erdos_376.R1.H1.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos376.erdos_376.R1.H1.lean#L24-L35): `OMA.R_Erdos376_erdos_376_R1.H1` — Prop := ( ∀ N : ℕ, ∃ n : ℕ, N ≤ n ∧ (∀ k : ℕ, (n / 3 ^ k) % 3 ≤ 1) ∧ (∀ k : ℕ, (n / 5 ^ k) % 5 ≤ 2) ∧ (∀ k : ℕ, (n / 7 ^ k) % 7 ≤ 3) ) → { (n : ℕ) | n.centralBinom.Coprime 105 }.Infinite.
-- [proofs/Erdos376.erdos_376.R2.H3.lean](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos376.erdos_376.R2.H3.lean#L6-L19): `OMA.R_Erdos376_erdos_376_R2.H3` — Arithmetic transfer: simultaneous nondivisibility by `3`, `5`, and `7` gives coprimality with `105`, and the resulting infinite family is exactly the required set of indices.
+- [Accepted `Erdos376.erdos_376.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/proofs/Erdos376.erdos_376.R1.H2.R2.H1.lean) supplies [H1](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/Erdos376.erdos_376.R1.H2.R2.lean#L6-L9) [#3470874] here, discharging `∀ ε : ℝ, 0 < ε → ∀ L : ℝ, ∃ a b c : ℕ, L ≤ (3 : ℝ) ^ a ∧ |(3 : ℝ) ^ a / 5 ^ b - 1| < ε ∧ |(3 : ℝ) ^ a / 7 ^ c - 1| < ε`.
 
 ## Remaining Lean goal
 
-- `Erdos376.erdos_376.R1.H2.R1.H1` · [Lean declaration 900904](https://wiki.lefttosolve.com/api/decl/900904).
+[`Erdos376.erdos_376.R1.H2.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/Erdos376.erdos_376.R1.H2.R2.lean#L12-L18) [#3470875] · [Declaration](https://wiki.lefttosolve.com/api/decl/3470875)
 
 ```lean
-∀ B : ℕ, ∃ m : ℕ, B * 7 ^ m < 4 ^ m * (candidates m).card
+let survivor := fun (b : ℕ) (x : ℝ) => 0 ≤ x ∧ x ≤ 1 / 2 ∧ ∀ j : ℕ, ∃ m : ℕ, (m : ℝ) ≤ x * b ^ j ∧ x * b ^ j ≤ m + 1 / 2 ∃ ε δ : ℝ, 0 < ε ∧ 0 < δ ∧ ∀ r s : ℝ, |r - 1| < ε → |s - 1| < ε → ∃ x : ℝ, δ ≤ x ∧ survivor 3 x ∧ survivor 5 (r * x) ∧ survivor 7 (s * x)
 ```
-- `Erdos376.erdos_376.R1.H2.R1.H2` · [Lean declaration 900905](https://wiki.lefttosolve.com/api/decl/900905).
-
-```lean
-∃ C : ℕ, ∀ m : ℕ, 4 ^ m * (candidates m).card ≤ C * 7 ^ m * (retained m).card
-```
-
-`Erdos376.erdos_376.R1.H2.R1.H1`: The two-base count, weighted by the base-seven digit density, is unbounded. [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos376.erdos_376.R1.H2.R1.lean#L28-L29).
-
-`Erdos376.erdos_376.R1.H2.R1.H2`: The base-seven filter retains at least a fixed positive fraction of its expected share. [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos376.erdos_376.R1.H2.R1.lean#L32-L34).
 
 ## Proof lead
 
-Estimate candidates m from below at a rate exceeding (7/4)^m by an unbounded factor, then construct a bounded-multiplicity map from candidates to retained configurations. Formalize the loss bound C independently so it can compose with the growth estimate. This is an unverified research lead.
+Truncate the survivor tests at depth J. Each test gives a finite union of closed intervals with endpoints m/b^j and (m+1/2)/b^j, rescaled by the relevant positive parameter. Seek a nonempty intersection inside [δ,1/2] for every J with the same positive δ and parameter neighborhood. Nested compactness would then give one point passing every depth. Allowing δ to shrink would admit the trivial zero limit. (Unverified.) [#3470875]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos376.erdos_376.lean`, `proofs/Erdos376.erdos_376.R1.H2.R1.H1.lean`, `proofs/Erdos376.erdos_376.R1.H2.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. Full Lean sources were not compiled in this dossier pass; long or truncated frontier statements must be read at their linked declaration records. Pending submissions and desk availability were not checked. No `oma.sh check` was run. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos376.erdos_376)
+Checked 2026-12-31 at wiki index `ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f` using the [brief](https://wiki.lefttosolve.com/api/brief/Erdos376.erdos_376), [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos376.erdos_376) and pinned declarations above. The links identify indexed source locations. No full-source replay, Lean check, pending submission search or desk check was performed.

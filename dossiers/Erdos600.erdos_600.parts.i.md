@@ -2,38 +2,30 @@
 
 **Left to Solve ID** `Erdos600.erdos_600.parts.i`
 
-The graph problem compares extremal edge counts when the allowed number of triangles through an edge increases. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/600.lean#L53) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos600.erdos_600.parts.i)
-
-The indexed root statement is:
-
-```lean
-theorem erdos_600.parts.i :
-    ∀ r : ℕ, 2 ≤ r →
-      Tendsto (fun (n : ℕ) ↦ (eFunction n (r + 1) : ℝ) - (eFunction n r : ℝ)) atTop atTop
-```
+Let $r \geq 2$. Is it true that $e(n,r+1) - e(n,r) \to \infty$ as $n \to \infty$? [Lean statement in brief](https://wiki.lefttosolve.com/api/brief/Erdos600.erdos_600.parts.i) [#944414] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos600.erdos_600.parts.i)
 
 ## Reduction and accepted work
 
-The selected conditional route reduces the root to the exact inputs below; every listed open input is still required. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos600.erdos_600.parts.i.R1.lean)
+[`Erdos600.erdos_600.parts.i.R1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/Erdos600.erdos_600.parts.i.R1.lean#L38-L39) [#944414] derives its parent conditionally via `H1 → H2 → type_of% @Erdos600.erdos_600.parts.i`.
 
-Accepted proof files on this route include [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos600.erdos_600.parts.i.R1.H1.lean).
+- [Accepted `Erdos600.erdos_600.parts.i.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/proofs/Erdos600.erdos_600.parts.i.R1.H1.lean) supplies [H1](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/Erdos600.erdos_600.parts.i.R1.lean#L12-L25) [#944412] here, discharging `( ∀ r M : ℕ, 2 ≤ r → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ e : ℕ, (∃ G : SimpleGraph (Fin n), e ≤ G.edgeFinset.card ∧ ∀ u v : Fin n, G.Adj u v → 1 ≤ (Finse … v w).card < r + 1 ) → ∀ r : ℕ, 2 ≤ r → Tendsto (fun (n : ℕ) ↦ (Erdos600.eFunction n (r + 1) : ℝ) - (Erdos600.eFunction n r : ℝ)) atTop atTop`.
 
-The indexed accepted contributions are:
+[`Erdos600.erdos_600.parts.i.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/Erdos600.erdos_600.parts.i.R1.H2.R1.lean#L40-L91) [#3797908] derives its parent conditionally via `H1 → H2 → OMA.R_Erdos600_erdos_600_parts_i_R1.H2`.
 
-- `Erdos600.erdos_600.parts.i.R1.H1` discharges `OMA.R_Erdos600_erdos_600_parts_i_R1.H1`. Its indexed conclusion is: Prop := ( ∀ r M : ℕ, 2 ≤ r → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ e : ℕ, (∃ G : SimpleGraph (Fin n), e ≤ G.edgeFinset.card ∧ ∀ u v : Fin n, G.Adj u v → 1 ≤ (Finset.univ.filter fun w : Fin n => G.Adj u w ∧ G.Adj v w).card ∧ (Finset.univ.filter fun w : Fin n => G.Adj u w ∧ G.Adj v w).card < r) → ∃ H : SimpleGraph (Fin n), e + M ≤ H.edgeFinset.card ∧ ∀ u v : Fin n, H.Adj u v → 1 ≤ (Finset.univ.filter fun w : Fin n => H.Adj u w ∧ H.Adj v w).card ∧ (Finset.univ.filter fun w : Fin n => H.Adj u w ∧ H.Adj v w).card < r + 1 ) → ∀ r : ℕ, 2 ≤ r → Tendsto (fun (n : ℕ) ↦ (Erdos600.eFunction n (r + 1) : ℝ) - (Erdos600.eFunction n r : ℝ)) atTop atTop. [Accepted declaration](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos600.erdos_600.parts.i.R1.H1.lean#L95-L147)
+- [Accepted `Erdos600.erdos_600.parts.i.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/proofs/Erdos600.erdos_600.parts.i.R1.H2.R1.H2.lean) supplies [H2](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/Erdos600.erdos_600.parts.i.R1.H2.R1.lean#L23-L38) [#3797907] here, discharging `∀ n r : ℕ, 2 ≤ r → ∀ F : SimpleGraph (Fin n), (∀ u v : Fin n, F.Adj u v → (Finset.univ.filter fun w => F.Adj u w ∧ F.Adj v w).card ∈ Finset.Icc 1 … Adj u v) ∧ (H.Adj u v → (Finset.univ.filter fun w => H.Adj u w ∧ H.Adj v w).card = (Finset.univ.filter fun w => F.Adj u w ∧ F.Adj v w).card)`.
 
 ## Remaining Lean goal
 
-- `Erdos600.erdos_600.parts.i.R1.H2` · [Lean declaration 912390](https://wiki.lefttosolve.com/api/decl/912390).
+[`Erdos600.erdos_600.parts.i.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/Erdos600.erdos_600.parts.i.R1.H2.R1.lean#L9-L19) [#3797906] · [Declaration](https://wiki.lefttosolve.com/api/decl/3797906)
 
 ```lean
-Prop := ∀ r M : ℕ, 2 ≤ r → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ e : ℕ, (∃ G : SimpleGraph (Fin n), e ≤ G.edgeFinset.card ∧ ∀ u v : Fin n, G.Adj u v → 1 ≤ (Finset.univ.filter fun w : Fin n => G.Adj u w ∧ G.Adj v w).card ∧ (Finset.univ.filter fun w : Fin n => G.Adj u w ∧ G.Adj v w).card < r) → ∃ H : SimpleGraph (Fin n), e + M ≤ H.edgeFinset.card ∧ ∀ u v : Fin n, H.Adj u v → 1 ≤ (Finset.univ.filter fun w : Fin n => H.Adj u w ∧ H.Adj v w).card ∧ (Finset.univ.filter fun w : Fin n => H.Adj u w ∧ H.Adj v w).card < r + 1
+∀ r B : ℕ, 2 ≤ r → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∃ G : SimpleGraph (Fin n), (∀ u v : Fin n, G.Adj u v → (Finset.univ.filter fun w => G.Adj u w ∧ G.Adj v w).card ∈ Finset.Ico 1 r) ∧ (∀ F : SimpleGraph (Fin n), (∀ u v : Fin n, F.Adj u v → (Finset.univ.filter fun w => F.Adj u w ∧ F.Adj v w).card ∈ Finset.Ico 1 r) → F.edgeFinset.card ≤ G.edgeFinset.card) ∧ ∀ S : Finset (Fin n), S.card ≤ B → ∃ x y : Fin n, x ∉ S ∧ y ∉ S ∧ x ≠ y ∧ ¬ G.Adj x y ∧ (Finset.univ.filter fun w => G.Adj x w ∧ G.Adj y w).card ∈ Finset.Icc 1 r
 ```
 
 ## Proof lead
 
-Construct a graph modification that adds at least M edges while preserving positive codegree and raising its upper bound from r-1 to r. Prove a local codegree update lemma for adding a vertex gadget, then show enough disjoint placements exist for all sufficiently large n. This is an unverified research lead.
+Form the graph of eligible nonedges of an extremizer, retaining only pairs with between one and r common neighbors. It suffices to find a matching of size B+1 in this graph. If a maximal matching is small, its endpoints cover every eligible pair. Seek a contradiction to extremality by analyzing the remaining vertices, where each nonedge has zero or more than r common neighbors. (Unverified.) [#3797906]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos600.erdos_600.parts.i.lean`, `proofs/Erdos600.erdos_600.parts.i.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths in the cached upstream tree, not a fresh checkout build. Full reduction sources were not downloaded; the linked pinned declaration records are the statement evidence. No reuse proof was proposed or checked with `oma.sh check`. No computation was performed or Lean-checked. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos600.erdos_600.parts.i)
+Checked 2026-12-31 at wiki index `ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f` using the [brief](https://wiki.lefttosolve.com/api/brief/Erdos600.erdos_600.parts.i), [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos600.erdos_600.parts.i) and pinned declarations above. The links identify indexed source locations. No full-source replay, Lean check, pending submission search or desk check was performed.
