@@ -1,40 +1,31 @@
-## Summary
+# Erdős Problem 589
 
-**Erdős Problem 589** · Left to Solve ID `erdos-589` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-589) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/statements/erdos-589.lean#L56-L62) [#1075550]
+**Left to Solve ID** `erdos-589`
 
-The point-set problem seeks a lower bound proportional to √n log n for the guaranteed size of a subset avoiding collinear triples. [#1075550]
+The point-set problem seeks a lower bound proportional to √n log n for the guaranteed size of a subset avoiding collinear triples. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/statements/erdos-589.lean#L56-L62) [#1075550] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/erdos-589)
 
-## Reduction tree
+## Reduction and accepted work
 
-Frontier route [`erdos-589.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/erdos-589.R1.lean#L26-L27) [#992887] derives `erdos-589` from H1, H2. [#1075550]
-Frontier route [`erdos-589.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/erdos-589.R1.H2.R1.lean#L37-L37) [#992884] derives `erdos-589.R1.H2` from H1, H2. [#992886]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/erdos-589.R1.H1.lean#L6) establishes [`erdos-589.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/erdos-589.R1.lean#L14-L17) [#992885]. Its target is `(∀ ε : ℝ, 0 < ε → (fun n : ℕ => (g n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ ((5 : ℝ) / 6 + ε))) → (fun n : ℕ => (g n : ℝ)) =o[atTop] (fun n : ℕ => (n : ℝ))`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/erdos-589.R1.H2.R1.H2.lean#L2638) establishes [`erdos-589.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/erdos-589.R1.H2.R1.lean#L34-L35) [#992883]. Its target is `∀ ε : ℝ, 0 < ε → (fun n : ℕ => (g n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ ((5 : ℝ) / 6 + ε))`.
+[erdos-589.R1](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/erdos-589.R1.lean#L26-L27) [#992887] derives `erdos-589` conditionally via `H1 → H2 → type_of% @OMA.S_erdos_589.main`.
 
-## Open hypotheses
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/proofs/erdos-589.R1.H1.lean) supplies [erdos-589.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/erdos-589.R1.lean#L14-L17) [#992885], discharging `(∀ ε : ℝ, 0 < ε → (fun n : ℕ => (g n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ ((5 : ℝ) / 6 + ε))) → (fun n : ℕ => (g n : ℝ)) =o[atTop] (fun n : ℕ => (n : ℝ))`.
 
-The following route has 1 open leaf. [#1075550]
+[erdos-589.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/erdos-589.R1.H2.R1.lean#L37-L37) [#992884] derives `erdos-589.R1.H2` conditionally via `H1 → H2 → OMA.R_erdos_589_R1.H2`.
 
-[`erdos-589.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/erdos-589.R1.H2.R1.lean#L29-L30) [#992882]
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/proofs/erdos-589.R1.H2.R1.H2.lean) supplies [erdos-589.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/erdos-589.R1.H2.R1.lean#L34-L35) [#992883], discharging `∀ ε : ℝ, 0 < ε → (fun n : ℕ => (g n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ ((5 : ℝ) / 6 + ε))`.
+
+## Remaining Lean goal
+
+[erdos-589.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/erdos-589.R1.H2.R1.lean#L29-L30) [#992882]
 
 ```lean
 ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, c * Real.sqrt n * Real.log n ≤ (g n : ℝ)
 ```
 
-## Useful lemmas
+## Proof lead
 
-Proposed approach, unverified in Lean — Use the hypergraph of collinear triples and estimate its vertex degrees and pair codegrees separately. Try sampling to reduce high codegrees before applying an independence bound. [#992882]
+Encode collinear triples as hyperedges and estimate their concentration on lines of each occupancy scale. Seek an independent-set estimate after sampling and deleting high-codegree pairs. Track how much logarithmic gain survives the deletion to reach the full √n log n threshold.
 
-## Attempts and obstacles
+## Verification
 
-A simple random-deletion argument may lose the logarithmic gain. The stated logarithm multiplies the square root rather than appearing under it. [#992882]
-
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The statement, reductions and proof paths agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#1075550]
-
-Pending work by proof path
-
-- `proofs/erdos-589.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/erdos-589.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/erdos-589.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/erdos-589.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/erdos-589.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+2026-12-31 · Wiki index `740e0fefb593226ef0d8f83b4e152b128aeb33e4`. Compared the public dossier and local record with the brief, frontier and indexed declarations. Links use the indexed sources. The proposed argument has not been checked in Lean.
