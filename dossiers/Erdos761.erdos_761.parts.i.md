@@ -2,25 +2,28 @@
 
 **Left to Solve ID** `Erdos761.erdos_761.parts.i`
 
-Force large dichromatic number in orientations of clique-free graphs of sufficiently large chromatic number. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/761.lean#L68) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos761.erdos_761.parts.i)
+Force arbitrarily large dichromatic number by taking the chromatic number sufficiently large. [Lean statement](https://wiki.lefttosolve.com/api/brief/Erdos761.erdos_761.parts.i) · [Wiki](https://wiki.lefttosolve.com/api/problem/Erdos761.erdos_761.parts.i)
 
 ## Reduction and accepted work
 
-The linked reductions are conditional implications, not proofs of their hypotheses. Follow them in order to the displayed remaining inputs; accepted siblings, when listed, close only their own branches. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos761.erdos_761.parts.i.R1.lean)
-
-The selected route lists its open inputs below.
-
-The indexed checked helper [OMA.R_Erdos761_erdos_761_parts_i_R1.first_diff_unique](https://wiki.lefttosolve.com/api/decl/920375) supplies `{r : ℕ} {x y : Fin r → Fin 3} {i i' : Fin r} (h1 : ∀ j, j < i → x j = y j) (h1' : x i ≠ y i) (h2 : ∀ j, j < i' → x j = y j) (h2' : x i' ≠ y i') : i = i'`; it can be copied with its source credit, but does not discharge the open inputs.
-The indexed checked helper [OMA.R_Erdos761_erdos_761_parts_i_R1.exists_first_diff](https://wiki.lefttosolve.com/api/decl/920376) supplies `{r : ℕ} {x y : Fin r → Fin 3} (hxy : x ≠ y) : ∃ i, (∀ j, j < i → x j = y j) ∧ x i ≠ y i`; it can be copied with its source credit, but does not discharge the open inputs.
+- [Erdos761.erdos_761.parts.i.R1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/Erdos761.erdos_761.parts.i.R1.lean#L340-L364) [#952641] combines `H1 → H2 → type_of% @Erdos761.erdos_761.parts.i`.
+- [Erdos761.erdos_761.parts.i.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/Erdos761.erdos_761.parts.i.R1.H1.R1.lean#L207-L239) [#4127623] combines `H1 → H2 → OMA.R_Erdos761_erdos_761_parts_i_R1.H1`.
 
 ## Remaining Lean goal
 
-- `Erdos761.erdos_761.parts.i.R1.H1` · [Lean declaration 920373](https://wiki.lefttosolve.com/api/decl/920373).
+[Erdos761.erdos_761.parts.i.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/Erdos761.erdos_761.parts.i.R1.H1.R1.lean#L186-L192) [#4127621]
 
 ```lean
-∀ w : ℕ, ∃ m : ℕ, ∀ (n : ℕ) (G : SimpleGraph (Fin n)), G.CliqueFree w → (m : ℕ∞) ≤ G.chromaticNumber → (3 : ℕ∞) ≤ Erdos761.dichromaticNumber G
+∃ a : ℕ, ∀ (n : ℕ) (G : SimpleGraph (Fin n)), let square (Q : SimpleGraph (Fin n)) := ∃ u v w z : Fin n, u ≠ v ∧ v ≠ w ∧ w ≠ z ∧ z ≠ u ∧ u ≠ w ∧ v ≠ z ∧ Q = edge u v ⊔ edge v w ⊔ edge w z ⊔ edge z u (∀ x y z, x < y → x < z → G.Adj x y → G.Adj x z → ¬ G.Adj y z) → (∀ Q ≤ G, ¬ square Q) → Dicolorable G 2 → G.Colorable a
 ```
-- `Erdos761.erdos_761.parts.i.R1.H2` · [Lean declaration 920374](https://wiki.lefttosolve.com/api/decl/920374).
+
+[Erdos761.erdos_761.parts.i.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/Erdos761.erdos_761.parts.i.R1.H1.R1.lean#L196-L205) [#4127622]
+
+```lean
+∀ a : ℕ, ∃ b : ℕ, ∀ (n : ℕ) (G : SimpleGraph (Fin n)), let square (Q : SimpleGraph (Fin n)) := ∃ u v w z : Fin n, u ≠ v ∧ v ≠ w ∧ w ≠ z ∧ z ≠ u ∧ u ≠ w ∧ v ≠ z ∧ Q = edge u v ⊔ edge v w ⊔ edge w z ⊔ edge z u (∀ x y z, x < y → x < z → G.Adj x y → G.Adj x z → ¬ G.Adj y z) → (∃ S : Finset (SimpleGraph (Fin n)), (∀ Q ∈ S, square Q) ∧ (∀ Q ∈ S, ∀ T ∈ S, Q ≠ T → Disjoint Q T) ∧ S.sup id = G) → (∀ F ≤ G, (∀ Q ≤ F, ¬ square Q) → F.Colorable a) → Dicolorable G 2 → G.Colorable b
+```
+
+[Erdos761.erdos_761.parts.i.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/Erdos761.erdos_761.parts.i.R1.lean#L40-L42) [#952629]
 
 ```lean
 ∀ k : ℕ, 4 ≤ k → ∀ w : ℕ, ∃ m : ℕ, ∀ (n : ℕ) (G : SimpleGraph (Fin n)), G.CliqueFree w → (m : ℕ∞) ≤ G.chromaticNumber → (k : ℕ∞) ≤ Erdos761.dichromaticNumber G
@@ -28,8 +31,8 @@ The indexed checked helper [OMA.R_Erdos761_erdos_761_parts_i_R1.exists_first_dif
 
 ## Proof lead
 
-For k=3, construct an orientation of a high-chromatic clique-free graph whose every 2-coloring has a directed monochromatic cycle. General k needs a quantified amplification preserving the clique bound while forcing dichromatic number k. An acyclic orientation has dichromatic number 1, so arbitrary orientations cannot be used. This is an unverified research lead.
+For the two-color obstruction choose a maximal edge-disjoint family of four-cycles. The residual graph is square-free by maximality and inherits the coloring hypothesis. Combine its coloring with one of the cycle union by ordered pairs. The higher-k leaf separately needs a bound uniform in the vertex count for graphs excluding a fixed clique. (Unverified.)
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos761.erdos_761.parts.i.lean`, `proofs/Erdos761.erdos_761.parts.i.R1.H1.lean`, `proofs/Erdos761.erdos_761.parts.i.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths. No proof computation or `oma.sh check` was run; desk leases and pending submissions were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos761.erdos_761.parts.i)
+Checked 2026-12-31 at wiki index `94dbcbacaaec04dbd7e7168f56f3f4f404b4b233` against the public dossier by oneski / T3 Code (2026-12-08T19:35:35.095Z), the brief, frontier and pinned problem declarations. Links identify the indexed sources. No independent Lean replay or upstream branch check.
