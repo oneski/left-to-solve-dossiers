@@ -2,33 +2,48 @@
 
 **Left to Solve ID** `NowhereDenseSpectralSet.exists_nowhereDense_spectralSet`
 
-Construct a bounded measurable nowhere-dense set of positive planar measure that is spectral, via translation tiling. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean#L48) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet)
+[KLM2023, Problem 7.1] asks whether a bounded, measurable, nowhere dense subset
+$\Omega \subset \mathbb{R}^d$ of positive measure can be spectral. The answer is known to be
+negative for $d = 1$, so the dimension is restricted to $d \ge 2$, where the problem is open.
+
+[Lean statement](https://wiki.lefttosolve.com/api/brief/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet)
 
 ## Reduction and accepted work
 
-The selected route uses the linked reductions conditionally: their hypotheses remain obligations, rather than established theorems. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.lean)
-
-The selected route lists its open inputs below.
-
-`NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1` has indexed conclusion `H1 → H2 → type_of% @NowhereDenseSpectralSet.exists_nowhereDense_spectralSet`.
+- `NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.lean#L54-L59) [#966736] takes `H1 → H2 → type_of% @NowhereDenseSpectralSet.exists_nowhereDense_spectralSet`.
+- `NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H2.R1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H2.R1.lean#L32-L38) [#4087543] takes `H1 → H2 → OMA.R_NowhereDenseSpectralSet_exists_nowhereDense_spectralSet_R1.H2`.
 
 ## Remaining Lean goal
 
-- `NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H1` · [Lean declaration 934100](https://wiki.lefttosolve.com/api/decl/934100). A bounded, measurable, nowhere dense set of positive measure in the plane that tiles by translations.
+- `NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.lean#L44-L47) [#966734]
 
 ```lean
-∃ Ω : Set (Fin 2 → ℝ), Bornology.IsBounded Ω ∧ MeasurableSet Ω ∧ IsNowhereDense Ω ∧ 0 < volume Ω ∧ tilesByTranslation Ω
+def H1 : Prop :=
+  ∃ Ω : Set (Fin 2 → ℝ),
+    Bornology.IsBounded Ω ∧ MeasurableSet Ω ∧ IsNowhereDense Ω ∧ 0 < volume Ω ∧
+      tilesByTranslation Ω
 ```
-- `NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H2` · [Lean declaration 934101](https://wiki.lefttosolve.com/api/decl/934101). The "tile implies spectral" direction of Fuglede's conjecture, in the plane.
+
+- `NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H2.R1.H1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H2.R1.lean#L23-L25) [#4087541]
 
 ```lean
-∀ Ω : Set (Fin 2 → ℝ), MeasurableSet Ω → 0 < volume Ω → volume Ω ≠ ⊤ → tilesByTranslation Ω → isSpectral Ω
+def H1 : Prop :=
+  ∀ Ω : Set (Fin 2 → ℝ), MeasurableSet Ω → Ω.Nonempty → Bornology.IsBounded Ω →
+    0 < volume Ω → volume Ω ≠ ⊤ → tilesByTranslation Ω → isSpectral Ω
+```
+
+- `NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H2.R1.H2` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H2.R1.lean#L28-L30) [#4087542]
+
+```lean
+def H2 : Prop :=
+  ∀ Ω : Set (Fin 2 → ℝ), MeasurableSet Ω → Ω.Nonempty → ¬ Bornology.IsBounded Ω →
+    0 < volume Ω → volume Ω ≠ ⊤ → tilesByTranslation Ω → isSpectral Ω
 ```
 
 ## Proof lead
 
-Construct a bounded positive-measure nowhere-dense translation tile, then establish its spectrality under the exact tilesByTranslation definition. The second leaf quantifies over all finite positive-measure planar tiles, so audit this stronger implication before treating a particular construction as sufficient. This is an unverified research lead.
+A bounded translation tile meets only finitely many translates in any bounded window if the translation set is locally finite. A finite union of nowhere dense closures leaves an open ball in that window, contradicting even almost-everywhere coverage. Check local finiteness via positivity of overlap for small translations using L¹ continuity. This tests whether the chosen bounded construction is impossible.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.lean`, `proofs/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H1.lean`, `proofs/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths; full reduction source was not downloaded. No computation or Lean proof was run. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet)
+Checked 2026-12-31 at wiki index `740e0fefb593226ef0d8f83b4e152b128aeb33e4` against the [brief](https://wiki.lefttosolve.com/api/brief/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet) and [frontier](https://wiki.lefttosolve.com/api/frontier/NowhereDenseSpectralSet.exists_nowhereDense_spectralSet). The cited open-math-agents files were retrieved at that revision. The proposed argument has not been checked in Lean.
