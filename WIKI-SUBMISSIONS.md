@@ -848,7 +848,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos566.erdos_566`](dossiers/Erdos566.erdos_566.md) | Accepted | 2026-12-20T10:43:25.641Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos566.erdos_566) |
 | [`Erdos569.erdos_569`](dossiers/Erdos569.erdos_569.md) | Accepted | 2026-12-20T10:17:57.035Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos569.erdos_569) |
 | [`Erdos570.erdos_570`](dossiers/Erdos570.erdos_570.md) | Accepted | 2026-12-21T16:49:06.172Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos570.erdos_570) |
-| [`Erdos572.erdos_572`](dossiers/Erdos572.erdos_572.md) | Accepted | 2026-12-12T16:54:57.867Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos572.erdos_572) |
+| [`Erdos572.erdos_572`](dossiers/Erdos572.erdos_572.md) | Accepted | 2027-01-01T07:08:29.285Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos572.erdos_572) |
 | [`Erdos573.erdos_573.variants.c4_c5`](dossiers/Erdos573.erdos_573.variants.c4_c5.md) | Accepted | 2026-12-18T03:27:30.491Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos573.erdos_573.variants.c4_c5) |
 | [`Erdos573.erdos_573.variants.kst`](dossiers/Erdos573.erdos_573.variants.kst.md) | Accepted | 2026-12-18T03:58:40.987Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos573.erdos_573.variants.kst) |
 | [`Erdos578.erdos_578`](dossiers/Erdos578.erdos_578.md) | Accepted | 2026-12-19T14:10:49.456Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos578.erdos_578) |
@@ -57912,7 +57912,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a236539`](dossiers/oeis-a236539.md) | Accepted | 2026-12-08T23:39:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a236539) |
 | [`oeis-a236548`](dossiers/oeis-a236548.md) | Accepted | 2026-12-12T23:22:42.365Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a236548) |
 | [`oeis-a236552`](dossiers/oeis-a236552.md) | Accepted | 2026-12-08T23:39:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a236552) |
-| [`oeis-a236567`](dossiers/oeis-a236567.md) | Accepted | 2026-12-13T01:25:46.011Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a236567) |
+| [`oeis-a236567`](dossiers/oeis-a236567.md) | Accepted | 2027-01-01T07:08:58.973Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a236567) |
 | [`oeis-a236568`](dossiers/oeis-a236568.md) | Accepted | 2026-12-09T07:22:09Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a236568) |
 | [`oeis-a236569`](dossiers/oeis-a236569.md) | Accepted | 2026-12-15T16:09:25.264Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a236569) |
 | [`oeis-a236573`](dossiers/oeis-a236573.md) | Accepted | 2026-12-08T23:39:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a236573) |
@@ -60974,7 +60974,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`opg-dense-rational-distance-sets-in-the-plane`](dossiers/opg-dense-rational-distance-sets-in-the-plane.md) | Accepted | 2027-01-01T04:28:17.525Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-dense-rational-distance-sets-in-the-plane) |
 | [`opg-diagonal-ramsey-numbers`](dossiers/opg-diagonal-ramsey-numbers.md) | Accepted | 2026-12-18T03:01:00.226Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-diagonal-ramsey-numbers) |
 | [`opg-dividing-up-the-unrestricted-partitions`](dossiers/opg-dividing-up-the-unrestricted-partitions.md) | Accepted | 2026-12-10T09:30:38.887Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-dividing-up-the-unrestricted-partitions) |
-| [`opg-divisibility-of-central-binomial-coefficients`](dossiers/opg-divisibility-of-central-binomial-coefficients.md) | Accepted | 2026-12-13T01:36:16.216Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-divisibility-of-central-binomial-coefficients) |
+| [`opg-divisibility-of-central-binomial-coefficients`](dossiers/opg-divisibility-of-central-binomial-coefficients.md) | Accepted | 2027-01-01T07:09:16.817Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-divisibility-of-central-binomial-coefficients) |
 | [`opg-does-the-symmetric-chromatic-function-distinguish-trees`](dossiers/opg-does-the-symmetric-chromatic-function-distinguish-trees.md) | Accepted | 2026-12-17T04:28:32.900Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-does-the-symmetric-chromatic-function-distinguish-trees) |
 | [`opg-double-critical-graph-conjecture`](dossiers/opg-double-critical-graph-conjecture.md) | Accepted | 2026-12-28T18:35:42.359Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-double-critical-graph-conjecture) |
 | [`opg-drawing-disconnected-graphs-on-surfaces`](dossiers/opg-drawing-disconnected-graphs-on-surfaces.md) | Accepted | 2026-12-15T16:22:42.495Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-drawing-disconnected-graphs-on-surfaces) |
