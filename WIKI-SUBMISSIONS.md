@@ -5773,7 +5773,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`FermatCatalanConjecture.fermat_catalan`](dossiers/FermatCatalanConjecture.fermat_catalan.md) | Accepted | 2026-12-13T08:41:44.814Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FermatCatalanConjecture.fermat_catalan) |
 | [`FermatCatalanConjecture.fermat_catalan.variants.darmon_granville`](dossiers/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville.md) | Accepted | 2026-12-11T07:18:27.230Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FermatCatalanConjecture.fermat_catalan.variants.darmon_granville) |
 | [`FibonacciPrimes.fib_primes_infinite`](dossiers/FibonacciPrimes.fib_primes_infinite.md) | Accepted | 2026-12-15T05:25:36.597Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FibonacciPrimes.fib_primes_infinite) |
-| [`FibonacciPrimes.fib_primes_infinite.variant`](dossiers/FibonacciPrimes.fib_primes_infinite.variant.md) | Accepted | 2026-12-09T03:20:26.274Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FibonacciPrimes.fib_primes_infinite.variant) |
+| [`FibonacciPrimes.fib_primes_infinite.variant`](dossiers/FibonacciPrimes.fib_primes_infinite.variant.md) | Accepted | 2027-01-01T00:34:01.966Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/FibonacciPrimes.fib_primes_infinite.variant) |
 | [`Firoozbakht.firoozbakht_conjecture`](dossiers/Firoozbakht.firoozbakht_conjecture.md) | Accepted | 2026-12-31T23:21:24.751Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Firoozbakht.firoozbakht_conjecture) |
 | [`Firoozbakht.firoozbakht_conjecture_consequence`](dossiers/Firoozbakht.firoozbakht_conjecture_consequence.md) | Accepted | 2026-12-27T09:16:21.685Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Firoozbakht.firoozbakht_conjecture_consequence) |
 | [`Fuglede.FugledeConjecture.variants.dim_1`](dossiers/Fuglede.FugledeConjecture.variants.dim_1.md) | Accepted | 2026-12-27T09:50:50.890Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Fuglede.FugledeConjecture.variants.dim_1) |
@@ -60407,7 +60407,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a373610`](dossiers/oeis-a373610.md) | Accepted | 2026-12-10T23:32:10.956Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373610) |
 | [`oeis-a373611`](dossiers/oeis-a373611.md) | Accepted | 2026-12-31T23:56:04.957Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373611) |
 | [`oeis-a373613`](dossiers/oeis-a373613.md) | Accepted | 2026-12-13T14:56:28.448Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373613) |
-| [`oeis-a373615`](dossiers/oeis-a373615.md) | Accepted | 2026-12-09T02:48:27Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373615) |
+| [`oeis-a373615`](dossiers/oeis-a373615.md) | Accepted | 2027-01-01T00:33:04.893Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373615) |
 | [`oeis-a373616`](dossiers/oeis-a373616.md) | Accepted | 2026-12-13T07:40:54.567Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373616) |
 | [`oeis-a373617`](dossiers/oeis-a373617.md) | Accepted | 2026-12-10T23:37:35.287Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373617) |
 | [`oeis-a373623`](dossiers/oeis-a373623.md) | Accepted | 2026-12-15T04:40:36.857Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a373623) |
@@ -60535,7 +60535,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a380581`](dossiers/oeis-a380581.md) | Accepted | 2026-12-12T22:12:55.393Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a380581) |
 | [`oeis-a380582`](dossiers/oeis-a380582.md) | Accepted | 2026-12-12T22:15:11.867Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a380582) |
 | [`oeis-a380609`](dossiers/oeis-a380609.md) | Accepted | 2026-12-12T23:12:06.010Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a380609) |
-| [`oeis-a380984`](dossiers/oeis-a380984.md) | Accepted | 2026-12-09T02:52:15Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a380984) |
+| [`oeis-a380984`](dossiers/oeis-a380984.md) | Accepted | 2027-01-01T00:33:20.782Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a380984) |
 | [`oeis-a381003`](dossiers/oeis-a381003.md) | Accepted | 2026-12-27T03:15:44.179Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a381003) |
 | [`oeis-a381044`](dossiers/oeis-a381044.md) | Accepted | 2026-12-10T09:39:19.897Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a381044) |
 | [`oeis-a381055`](dossiers/oeis-a381055.md) | Accepted | 2026-12-09T05:42:39Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a381055) |
@@ -60676,7 +60676,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a390878`](dossiers/oeis-a390878.md) | Accepted | 2026-12-10T10:13:23.722Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a390878) |
 | [`oeis-a391017`](dossiers/oeis-a391017.md) | Accepted | 2026-12-31T21:53:21.090Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a391017) |
 | [`oeis-a391037`](dossiers/oeis-a391037.md) | Accepted | 2026-12-13T01:07:20.136Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a391037) |
-| [`oeis-a391038`](dossiers/oeis-a391038.md) | Accepted | 2026-12-09T02:55:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a391038) |
+| [`oeis-a391038`](dossiers/oeis-a391038.md) | Accepted | 2027-01-01T00:33:41.639Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a391038) |
 | [`oeis-a391055`](dossiers/oeis-a391055.md) | Accepted | 2026-12-09T02:55:46Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a391055) |
 | [`oeis-a391118`](dossiers/oeis-a391118.md) | Accepted | 2026-12-29T21:06:33.116Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a391118) |
 | [`oeis-a391120`](dossiers/oeis-a391120.md) | Accepted | 2026-12-31T23:46:56.088Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a391120) |
