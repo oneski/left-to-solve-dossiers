@@ -54585,7 +54585,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-463238`](dossiers/mo-463238.md) | Accepted | 2026-12-09T15:37:28.357Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-463238) |
 | [`mo-463476`](dossiers/mo-463476.md) | Accepted | 2026-12-18T01:26:58.781Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-463476) |
 | [`mo-463658`](dossiers/mo-463658.md) | Accepted | 2026-12-09T15:37:37.702Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-463658) |
-| [`mo-464189`](dossiers/mo-464189.md) | Accepted | 2026-12-09T05:02:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-464189) |
+| [`mo-464189`](dossiers/mo-464189.md) | Accepted | 2027-01-01T01:52:10.611Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-464189) |
 | [`mo-464215`](dossiers/mo-464215.md) | Accepted | 2026-12-12T22:06:27.076Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-464215) |
 | [`mo-464253`](dossiers/mo-464253.md) | Accepted | 2026-12-30T03:51:50.922Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-464253) |
 | [`mo-464361`](dossiers/mo-464361.md) | Accepted | 2026-12-10T03:29:34.578Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-464361) |
@@ -58404,7 +58404,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a257347`](dossiers/oeis-a257347.md) | Accepted | 2026-12-31T22:36:38.996Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257347) |
 | [`oeis-a257348`](dossiers/oeis-a257348.md) | Accepted | 2026-12-28T20:03:26.694Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257348) |
 | [`oeis-a257364`](dossiers/oeis-a257364.md) | Accepted | 2026-12-31T19:28:58.914Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257364) |
-| [`oeis-a257474`](dossiers/oeis-a257474.md) | Accepted | 2026-12-09T04:42:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257474) |
+| [`oeis-a257474`](dossiers/oeis-a257474.md) | Accepted | 2027-01-01T01:51:54.340Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257474) |
 | [`oeis-a257480`](dossiers/oeis-a257480.md) | Accepted | 2026-12-09T01:37:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257480) |
 | [`oeis-a257497`](dossiers/oeis-a257497.md) | Accepted | 2026-12-29T21:02:32.463Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257497) |
 | [`oeis-a257534`](dossiers/oeis-a257534.md) | Accepted | 2026-12-27T02:52:18.117Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a257534) |
@@ -60936,7 +60936,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`opg-4-connected-graphs-are-not-uniquely-hamiltonian`](dossiers/opg-4-connected-graphs-are-not-uniquely-hamiltonian.md) | Accepted | 2026-12-30T03:44:05.669Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-4-connected-graphs-are-not-uniquely-hamiltonian) |
 | [`opg-4-flow-conjecture`](dossiers/opg-4-flow-conjecture.md) | Accepted | 2026-12-15T18:01:42.102Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-4-flow-conjecture) |
 | [`opg-5-flow-conjecture`](dossiers/opg-5-flow-conjecture.md) | Accepted | 2026-12-26T23:43:45.553Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-5-flow-conjecture) |
-| [`opg-5-local-tensions`](dossiers/opg-5-local-tensions.md) | Accepted | 2026-12-09T04:27:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-5-local-tensions) |
+| [`opg-5-local-tensions`](dossiers/opg-5-local-tensions.md) | Accepted | 2027-01-01T01:51:26.321Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-5-local-tensions) |
 | [`opg-a-discrete-iteration-related-to-pierce-expansions`](dossiers/opg-a-discrete-iteration-related-to-pierce-expansions.md) | Accepted | 2026-12-09T04:27:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-a-discrete-iteration-related-to-pierce-expansions) |
 | [`opg-a-generalization-of-vizings-theorem`](dossiers/opg-a-generalization-of-vizings-theorem.md) | Accepted | 2026-12-16T22:35:47.686Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-a-generalization-of-vizings-theorem) |
 | [`opg-a-nowhere-zero-point-in-a-linear-mapping`](dossiers/opg-a-nowhere-zero-point-in-a-linear-mapping.md) | Accepted | 2026-12-15T23:13:02.056Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/opg-a-nowhere-zero-point-in-a-linear-mapping) |
@@ -61174,7 +61174,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-gold-partition-conjecture`](dossiers/wp-gold-partition-conjecture.md) | Accepted | 2026-12-08T18:51:43Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-gold-partition-conjecture) |
 | [`wp-graham-s-pebbling-conjecture-on-the-pebbling-number-of-cartesian-products-of-gra`](dossiers/wp-graham-s-pebbling-conjecture-on-the-pebbling-number-of-cartesian-products-of-gra.md) | Accepted | 2026-12-15T04:26:18.479Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-graham-s-pebbling-conjecture-on-the-pebbling-number-of-cartesian-products-of-gra) |
 | [`wp-grand-riemann-hypothesis`](dossiers/wp-grand-riemann-hypothesis.md) | Accepted | 2026-12-09T04:36:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-grand-riemann-hypothesis) |
-| [`wp-green-s-conjecture`](dossiers/wp-green-s-conjecture.md) | Accepted | 2026-12-09T04:36:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-green-s-conjecture) |
+| [`wp-green-s-conjecture`](dossiers/wp-green-s-conjecture.md) | Accepted | 2027-01-01T01:51:40.011Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-green-s-conjecture) |
 | [`wp-grothendieck-katz-p-curvature-conjecture`](dossiers/wp-grothendieck-katz-p-curvature-conjecture.md) | Accepted | 2026-12-09T04:36:56Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-grothendieck-katz-p-curvature-conjecture) |
 | [`wp-grunbaum-nash-williams-conjecture`](dossiers/wp-grunbaum-nash-williams-conjecture.md) | Accepted | 2026-12-09T05:37:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-grunbaum-nash-williams-conjecture) |
 | [`wp-hadwiger-conjecture`](dossiers/wp-hadwiger-conjecture.md) | Accepted | 2026-12-16T18:25:50.365Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hadwiger-conjecture) |
