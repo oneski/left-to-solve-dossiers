@@ -2,25 +2,33 @@
 
 **Left to Solve ID** `Erdos1085.erdos_1085.variants.upper_d3`
 
-A three-dimensional unit-distance bound is reduced to lattice shells and representation counts. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1085.lean#L62) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1085.erdos_1085.variants.upper_d3)
+A three-dimensional unit-distance bound is reduced to lattice shells and representation counts. [Lean source](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/Erdos1085.erdos_1085.variants.upper_d3.R1.lean#L49-L131) [#911232] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1085.erdos_1085.variants.upper_d3)
+
+```lean
+theorem erdos_1085.variants.upper_d3 :
+    (fun n ↦ (f 3 n : ℝ)) =O[atTop] (fun n : ℕ ↦ (n : ℝ) ^ (4/3 : ℝ) * log (log n))
+```
 
 ## Reduction and accepted work
 
-The linked reduction route is conditional: its hypotheses below must all be proved to close this branch. The splits and auxiliary estimates do not by themselves establish the root. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos1085.erdos_1085.variants.upper_d3.R1.lean)
-
-The selected route lists its open inputs below.
-
-
-Indexed proved helpers in these reductions include [OMA.R_Erdos1085_erdos_1085_variants_upper_d3_R1.cubePlacements_le](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos1085.erdos_1085.variants.upper_d3.R1.lean#L20-L28), with statement `(side : ℕ) (shell : Finset (Fin 3 → ℕ)) : (∑ d ∈ shell, ∏ i : Fin 3, (side + 1 - d i)) ≤ (side + 1)^3 * shell.card`. These establish only their displayed auxiliary facts.
+- [`Erdos1085.erdos_1085.variants.upper_d3.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/Erdos1085.erdos_1085.variants.upper_d3.R1.lean#L49-L131) [#911232] derives `Erdos1085.erdos_1085.variants.upper_d3` from `H1`, `H2`.
+- [`Erdos1085.erdos_1085.variants.upper_d3.R1.H1.R1`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/Erdos1085.erdos_1085.variants.upper_d3.R1.H1.R1.lean#L196-L246) [#3470215] derives `Erdos1085.erdos_1085.variants.upper_d3.R1.H1` from `H1`, `H2`.
 
 ## Remaining Lean goal
 
-- `Erdos1085.erdos_1085.variants.upper_d3.R1.H1` · [Lean declaration 880154](https://wiki.lefttosolve.com/api/decl/880154).
+[`Erdos1085.erdos_1085.variants.upper_d3.R1.H1.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/Erdos1085.erdos_1085.variants.upper_d3.R1.H1.R1.lean#L181-L186) [#3470213]
 
 ```lean
-let shell (m : ℕ) : Finset (Fin 3 → ℕ) := (Fintype.piFinset fun _ : Fin 3 => Finset.range (m + 1)).filter (fun d => ∑ i, d i ^ 2 = m) ∃ C > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ P : Finset (EuclideanSpace ℝ (Fin 3)), P.card = n → ∃ side m : ℕ, 0 < m ∧ m ≤ side^2 ∧ ((side : ℝ) + 1)^3 ≤ C * n ∧ (unitDistNum P : ℝ) ≤ C * (↑(∑ d ∈ shell m, ∏ i : Fin 3, (side + 1 - d i)) : ℝ)
+∃ ρ : ℝ, 0 < ρ ∧ ∃ A : ℝ, 0 < A ∧ ∀ᶠ k : ℕ in atTop, ∀ (a b : (EuclideanSpace ℝ (Fin 3))) (S : Finset (EuclideanSpace ℝ (Fin 3))), S.Nonempty → S.card ≤ k ^ 3 → (↑S : Set (EuclideanSpace ℝ (Fin 3))) ⊆ ball a ρ ∪ ball b ρ → ∃ x ∈ S, ((S.filter (fun y => dist x y = 1)).card : ℝ) ≤ A * k * Real.log (Real.log (k : ℝ))
 ```
-- `Erdos1085.erdos_1085.variants.upper_d3.R1.H2` · [Lean declaration 880155](https://wiki.lefttosolve.com/api/decl/880155).
+
+[`Erdos1085.erdos_1085.variants.upper_d3.R1.H1.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/Erdos1085.erdos_1085.variants.upper_d3.R1.H1.R1.lean#L189-L194) [#3470214]
+
+```lean
+∃ c : ℝ, 0 < c ∧ ∀ᶠ k : ℕ in atTop, ∃ r : ℕ, 0 < r ∧ r ≤ k ∧ c * k * Real.log (Real.log (k : ℝ)) ≤ (((Fintype.piFinset fun _ : Fin 3 => Finset.range (r ^ 2 + 1)).filter (fun d => ∑ i, d i ^ 2 = r ^ 2)).card : ℝ)
+```
+
+[`Erdos1085.erdos_1085.variants.upper_d3.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/5af709398956cee7c57e577b240e05895a97609a/reductions/Erdos1085.erdos_1085.variants.upper_d3.R1.lean#L42-L47) [#911231]
 
 ```lean
 let shell (m : ℕ) : Finset (Fin 3 → ℕ) := (Fintype.piFinset fun _ : Fin 3 => Finset.range (m + 1)).filter (fun d => ∑ i, d i ^ 2 = m) ∃ D > (0 : ℝ), ∀ m : ℕ, 0 < m → ((shell m).card : ℝ) ≤ D * Real.sqrt m * Real.log (Real.log ((m : ℝ) + Real.exp 1))
@@ -28,8 +36,8 @@ let shell (m : ℕ) : Finset (Fin 3 → ℕ) := (Fintype.piFinset fun _ : Fin 3 
 
 ## Proof lead
 
-H2 suggests bounding representations m=d₁²+d₂²+d₃² by sqrt(m)·log log(m+e), retaining the nonnegative-coordinate shell convention. H1 is a separate domination of arbitrary point configurations by a lattice-shell count and needs a geometric argument. Proving only the arithmetic shell estimate does not control arbitrary P. This is an unverified research lead.
+Bound the number of neighbors at unit distance by translating a point to the origin and rescaling to the integer shell. Account for signs and zero coordinates in the map to nonnegative triples. For the shell estimate sum two-square representation counts over the last coordinate, seeking an average divisor bound uniform in m. [#3470213] [#3470214] [#911231]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos1085.erdos_1085.variants.upper_d3.lean`, `proofs/Erdos1085.erdos_1085.variants.upper_d3.R1.H1.lean`, `proofs/Erdos1085.erdos_1085.variants.upper_d3.R1.H2.lean`. The checks cover the indexed declarations and exact proof paths in the supplied upstream tree; no independent fetch of upstream main was made. No Lean computation or `oma.sh check` was run. Pending submissions and desk availability were not checked. Full leaf sources were not fetched; the linked wiki declaration records are the evidence used. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1085.erdos_1085.variants.upper_d3)
+Reviewed 2026-12-31 at wiki index `5af709398956cee7c57e577b240e05895a97609a` against the [brief](https://wiki.lefttosolve.com/api/brief/Erdos1085.erdos_1085.variants.upper_d3) and [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1085.erdos_1085.variants.upper_d3). Source references use indexed Lean declarations and file records. The proposed argument is unverified. No Lean replay, upstream main, desk or pending submission check.
