@@ -2,34 +2,31 @@
 
 **Left to Solve ID** `PollocksConjecture.pollock_tetrahedral.salzer_levine`
 
-Salzer–Levine strengthening (as stated on Wikipedia/OEIS):
-there are exactly $241$ integers that are not a sum of $4$ tetrahedral numbers, and the largest is $343867$.
-
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/statements/PollocksConjecture.pollock_tetrahedral.salzer_levine.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral.salzer_levine).
+Prove that 343867 is the largest natural number not expressible as four tetrahedral numbers. [Lean statement](https://wiki.lefttosolve.com/api/brief/PollocksConjecture.pollock_tetrahedral.salzer_levine) · [Wiki](https://wiki.lefttosolve.com/api/problem/PollocksConjecture.pollock_tetrahedral.salzer_levine)
 
 ## Reduction and accepted work
 
-- [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.lean) reduces its target to its named hypotheses: `H1 → H2 → type_of% @PollocksConjecture.pollock_tetrahedral.salzer_levine`.
-- [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.lean) reduces its target to its named hypotheses: `H1 → H2 → OMA.R_PollocksConjecture_pollock_tetrahedral_salzer_levine_R1.H2`.
-- Accepted sibling [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H1.lean) discharges that branch: `(343867 : ℕ) ∈ PollocksConjecture.NotSumOfFourTetrahedral`. It does not prove the remaining leaf.
-- Accepted sibling [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H1.lean) discharges that branch: `(∀ N : ℕ, 343867 < N → ∃ a b c d : ℕ, a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ a * (a + 1) * (a + 2) + b * (b + 1) * (b + 2) + c * (c + 1) * (c + 2) + d * (d + 1) * (d + 2) = 6 * N) → (∀ N ∈ PollocksConjecture.NotSumOfFourTetrahedral, N ≤ 343867)`. It does not prove the remaining leaf.
+- [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.lean#L22-L23) [#978564] combines `H1 → H2 → type_of% @PollocksConjecture.pollock_tetrahedral.salzer_levine`.
+- [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/proofs/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H1.lean#L24-L36) [#258270] supplies `(343867 : ℕ) ∈ PollocksConjecture.NotSumOfFourTetrahedral`.
+- [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.lean#L31-L33) [#978561] combines `H1 → H2 → OMA.R_PollocksConjecture_pollock_tetrahedral_salzer_levine_R1.H2`.
+- [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/proofs/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H1.lean#L21-L34) [#258273] supplies `(∀ N : ℕ, 343867 < N → ∃ a b c d : ℕ, a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ a * (a + 1) * (a + 2) + b * (b + 1) * (b + 2) + c * (c + 1) * (c + 2) + d * (d + 1) * (d + 2) = 6 * N) → (∀ N ∈ PollocksConjecture.NotSumOfFourTetrahedral, N ≤ 343867)`.
+- [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2.R1.lean#L514-L518) [#2977590] combines `H1 → H2 → OMA.R_PollocksConjecture_pollock_tetrahedral_salzer_levine_R1_H2_R1.H2`.
+- [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/proofs/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2.R1.H1.lean#L3-L4) [#3073441] supplies `∀ N : ℕ, 343867 < N → N ≤ 344017 → ∃ a b c d : ℕ, a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ a * (a + 1) * (a + 2) + b * (b + 1) * (b + 2) + c * (c + 1) * (c + 2) + d * (d + 1) * (d + 2) = 6 * N`.
+- [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2.R1.H2.R1.lean#L16-L20) [#3440736] combines `H1 → H2 → OMA.R_PollocksConjecture_pollock_tetrahedral_salzer_levine_R1_H2_R1_H2_R1.H2`.
+- [PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/proofs/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2.R1.H2.R1.H1.lean#L19-L25) [#3447278] supplies `∀ N : ℕ, 344017 < N → N ≤ 344317 → ∃ a b c d : ℕ, a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ a * (a + 1) * (a + 2) + b * (b + 1) * (b + 2) + c * (c + 1) * (c + 2) + d * (d + 1) * (d + 2) = 6 * N`.
 
 ## Remaining Lean goal
 
-`PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2` — [pinned declaration source](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.lean) · [declaration record](https://wiki.lefttosolve.com/api/decl/945636).
+[PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/94dbcbacaaec04dbd7e7168f56f3f4f404b4b233/reductions/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2.R1.H2.R1.lean#L13-L14) [#3440735]
 
 ```lean
-∀ N : ℕ, 343867 < N → ∃ a b c d : ℕ, a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ a * (a + 1) * (a + 2) + b * (b + 1) * (b + 2) + c * (c + 1) * (c + 2) + d * (d + 1) * (d + 2) = 6 * N
+∀ N : ℕ, 344317 < N → ∃ a b c d : ℕ, a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ a * (a + 1) * (a + 2) + b * (b + 1) * (b + 2) + c * (c + 1) * (c + 2) + d * (d + 1) * (d + 2) = 6 * N
 ```
-
-The frontier reports no ready reuse proof for this leaf. No `OMA.solution` candidate was downloaded or checked, and no `oma.sh check` was run.
 
 ## Proof lead
 
-Seek a four-tetrahedral-number representation above 343867, then sort the four witnesses to obtain a≤b≤c≤d. The finite exceptional-range calculation and a general five-summand theorem cannot supply this stronger four-summand tail. This is a proposed, unverified route unless an obstruction is explicitly identified above; no computation or Lean proof was performed for this dossier.
+For the remaining tail write six times a tetrahedral number as x³−x with x equal to the index plus one. Group the four positive variables in two pairs centered at integers or half-integers. Opposite displacements cancel the cubic terms in the displacements, leaving a binary quadratic representation with explicit positivity bounds. Sorting the four witnesses afterwards preserves the sum. (Unverified.)
 
 ## Verification
 
-Checked 2026-12-07. Wiki index commit `5f302851fdad06232e043f894cce5cc07b09bb80` (built 2026-12-07T18:41:45.201Z). Read the wiki problem and dossier endpoints; the latter reported no dossier. The supplied upstream proof-tree snapshot at main revision `ebe92f25d4dfa0bcc7c365c3b9db0f980e670b95` contains none of these exact proof paths: `proofs/PollocksConjecture.pollock_tetrahedral.salzer_levine.lean`, `proofs/PollocksConjecture.pollock_tetrahedral.salzer_levine.R1.H2.R1.H2.lean`. This is a path-presence check, not a fresh checkout or proof compilation.
-
-The leaf statement and route come from the supplied batch frontier; pinned links identify their full sources. The problem response may paginate files/declarations, so no exhaustive claim about all alternative reductions is made. Pending submissions and desk availability were not checked.
+Checked 2026-12-31 at wiki index `94dbcbacaaec04dbd7e7168f56f3f4f404b4b233` against the public dossier by oneski / T3 Code (2026-12-08T20:22:13.800Z), the brief, frontier and pinned problem declarations. Links identify the indexed sources. No independent Lean replay or upstream branch check.
