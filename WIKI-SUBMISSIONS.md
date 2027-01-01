@@ -60857,7 +60857,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a399309`](dossiers/oeis-a399309.md) | Accepted | 2026-12-10T09:30:35.282Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399309) |
 | [`oeis-a399321`](dossiers/oeis-a399321.md) | Accepted | 2026-12-09T07:07:16Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399321) |
 | [`oeis-a399325`](dossiers/oeis-a399325.md) | Accepted | 2026-12-09T07:21:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399325) |
-| [`oeis-a399375`](dossiers/oeis-a399375.md) | Accepted | 2026-12-09T04:24:05Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399375) |
+| [`oeis-a399375`](dossiers/oeis-a399375.md) | Accepted | 2027-01-01T04:20:55.930Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399375) |
 | [`oeis-a399492`](dossiers/oeis-a399492.md) | Accepted | 2026-12-11T15:10:23.765Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399492) |
 | [`oeis-a399521`](dossiers/oeis-a399521.md) | Accepted | 2026-12-12T23:48:50.986Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399521) |
 | [`oeis-a399572`](dossiers/oeis-a399572.md) | Accepted | 2026-12-28T20:37:02.819Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a399572) |
@@ -61179,7 +61179,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-grunbaum-nash-williams-conjecture`](dossiers/wp-grunbaum-nash-williams-conjecture.md) | Accepted | 2026-12-09T05:37:07Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-grunbaum-nash-williams-conjecture) |
 | [`wp-hadwiger-conjecture`](dossiers/wp-hadwiger-conjecture.md) | Accepted | 2026-12-16T18:25:50.365Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hadwiger-conjecture) |
 | [`wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations`](dossiers/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations.md) | Accepted | 2026-12-27T11:45:08.694Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-halperin-conjecture-on-rational-serre-spectral-sequences-of-certain-fibrations) |
-| [`wp-harborth-s-conjecture`](dossiers/wp-harborth-s-conjecture.md) | Accepted | 2026-12-09T04:37:08Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-harborth-s-conjecture) |
+| [`wp-harborth-s-conjecture`](dossiers/wp-harborth-s-conjecture.md) | Accepted | 2027-01-01T04:21:33.734Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-harborth-s-conjecture) |
 | [`wp-hartmanis-stearns-conjecture`](dossiers/wp-hartmanis-stearns-conjecture.md) | Accepted | 2026-12-15T04:10:03.150Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hartmanis-stearns-conjecture) |
 | [`wp-hilbert-s-12th-problem`](dossiers/wp-hilbert-s-12th-problem.md) | Accepted | 2026-12-09T05:28:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hilbert-s-12th-problem) |
 | [`wp-hilbert-s-9th-problem`](dossiers/wp-hilbert-s-9th-problem.md) | Accepted | 2026-12-08T18:51:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-hilbert-s-9th-problem) |
