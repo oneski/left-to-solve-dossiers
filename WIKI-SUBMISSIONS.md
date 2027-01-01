@@ -4990,7 +4990,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`CramerConjecture.cramer_conjecture.variants.baker_harman_pintz`](dossiers/CramerConjecture.cramer_conjecture.variants.baker_harman_pintz.md) | Accepted | 2026-12-13T05:33:09.247Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CramerConjecture.cramer_conjecture.variants.baker_harman_pintz) |
 | [`CramerConjecture.cramer_conjecture.variants.granville`](dossiers/CramerConjecture.cramer_conjecture.variants.granville.md) | Accepted | 2026-12-15T17:50:01.150Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CramerConjecture.cramer_conjecture.variants.granville) |
 | [`CramerConjecture.cramer_conjecture.variants.limsup_eq_one`](dossiers/CramerConjecture.cramer_conjecture.variants.limsup_eq_one.md) | Accepted | 2027-01-01T00:18:57.003Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CramerConjecture.cramer_conjecture.variants.limsup_eq_one) |
-| [`CramerConjecture.cramer_conjecture.variants.strict_bound`](dossiers/CramerConjecture.cramer_conjecture.variants.strict_bound.md) | Accepted | 2026-12-13T06:25:36.523Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CramerConjecture.cramer_conjecture.variants.strict_bound) |
+| [`CramerConjecture.cramer_conjecture.variants.strict_bound`](dossiers/CramerConjecture.cramer_conjecture.variants.strict_bound.md) | Accepted | 2027-01-01T08:31:34.999Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CramerConjecture.cramer_conjecture.variants.strict_bound) |
 | [`CunninghamChain.infinitely_many_firstKind_chains`](dossiers/CunninghamChain.infinitely_many_firstKind_chains.md) | Accepted | 2026-12-15T18:27:22.493Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CunninghamChain.infinitely_many_firstKind_chains) |
 | [`CunninghamChain.infinitely_many_secondKind_chains`](dossiers/CunninghamChain.infinitely_many_secondKind_chains.md) | Accepted | 2026-12-29T23:34:51.338Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/CunninghamChain.infinitely_many_secondKind_chains) |
 | [`DeGiorgi.DeGiorgi_eight`](dossiers/DeGiorgi.DeGiorgi_eight.md) | Accepted | 2027-01-01T01:35:54.924Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/DeGiorgi.DeGiorgi_eight) |
@@ -52816,7 +52816,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-169218`](dossiers/mo-169218.md) | Accepted | 2026-12-09T05:49:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-169218) |
 | [`mo-169232`](dossiers/mo-169232.md) | Accepted | 2026-12-31T23:10:36.474Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-169232) |
 | [`mo-170350`](dossiers/mo-170350.md) | Accepted | 2027-01-01T02:01:10.544Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-170350) |
-| [`mo-17058`](dossiers/mo-17058.md) | Accepted | 2026-12-13T06:18:26.286Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-17058) |
+| [`mo-17058`](dossiers/mo-17058.md) | Accepted | 2027-01-01T08:31:13.423Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-17058) |
 | [`mo-171428`](dossiers/mo-171428.md) | Accepted | 2026-12-31T21:55:40.552Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-171428) |
 | [`mo-171524`](dossiers/mo-171524.md) | Accepted | 2026-12-12T19:59:51.843Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-171524) |
 | [`mo-171776`](dossiers/mo-171776.md) | Accepted | 2026-12-30T05:44:44.826Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-171776) |
@@ -58814,7 +58814,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a275115`](dossiers/oeis-a275115.md) | Accepted | 2026-12-29T21:00:43.538Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a275115) |
 | [`oeis-a275150`](dossiers/oeis-a275150.md) | Accepted | 2026-12-28T20:09:08.775Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a275150) |
 | [`oeis-a275168`](dossiers/oeis-a275168.md) | Accepted | 2026-12-15T20:56:21.353Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a275168) |
-| [`oeis-a275169`](dossiers/oeis-a275169.md) | Accepted | 2026-12-13T06:36:01.598Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a275169) |
+| [`oeis-a275169`](dossiers/oeis-a275169.md) | Accepted | 2027-01-01T08:31:50.224Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a275169) |
 | [`oeis-a275235`](dossiers/oeis-a275235.md) | Accepted | 2026-12-28T22:14:43.793Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a275235) |
 | [`oeis-a275297`](dossiers/oeis-a275297.md) | Accepted | 2027-01-01T01:55:32.154Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a275297) |
 | [`oeis-a275298`](dossiers/oeis-a275298.md) | Accepted | 2026-12-15T16:12:16.140Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a275298) |
