@@ -1,45 +1,48 @@
-## Summary
+# Erdős Problem 743
 
-**Erdős Problem 743** · Left to Solve ID `Erdos743.erdos_743` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos743.erdos_743) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos743.erdos_743.R1.lean#L84-L95) [#952482]
+**Left to Solve ID** `Erdos743.erdos_743`
 
-The tree-packing problem isolates families containing trees outside the star and path cases. [#952482]
-
-## Reduction tree
-
-Frontier route [`Erdos743.erdos_743.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos743.erdos_743.R1.lean#L84-L95) [#952482] derives `Erdos743.erdos_743` from H1, H2. [#952482]
-Frontier route [`Erdos743.erdos_743.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos743.erdos_743.R1.H2.R1.lean#L780-L817) [#2271408] derives `Erdos743.erdos_743.R1.H2` from H1, H2. [#952479]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/proofs/Erdos743.erdos_743.R1.H1.lean#L270) establishes [`Erdos743.erdos_743.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos743.erdos_743.R1.lean#L26-L31) [#952478]. Its target is `∀ n : ℕ, ∀ T : (k : ℕ) → SimpleGraph (Fin k), (∀ k ∈ Set.Icc 2 n, (T k).IsTree ∧ ((∃ c : Fin k, T k = starGraph c) ∨ Nonempty (T k ≃g pathGraph k))) → (∃ k ∈ Set.Icc 2 n, ¬ ∃ c : Fin k, T k = starGraph c) → IsPacking n (Set.Icc 2 n) T`.
-
-## Open hypotheses
-
-The following route has 2 open leaves. [#952482]
-
-[`Erdos743.erdos_743.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos743.erdos_743.R1.H2.R1.lean#L764-L770) [#2271406]
+[Lean source](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/reductions/Erdos743.erdos_743.R1.lean#L84-L95) [#952482] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos743.erdos_743)
 
 ```lean
-∀ n : ℕ, 6 ≤ n → ∀ T : (k : ℕ) → SimpleGraph (Fin k), (∀ k ∈ Set.Icc 2 n, (T k).IsTree) → (¬ ∃ c : Fin n, T n = starGraph c) → Nonempty (T n ≃g pathGraph n) → (∃ k ∈ Set.Icc 5 (n - 1), (¬ ∃ c : Fin k, T k = starGraph c) ∧ IsEmpty (T k ≃g pathGraph k)) → IsPacking n (Set.Icc 2 n) T
+theorem erdos_743 :
+    ∀ n : ℕ, ∀ T : (k : ℕ) → SimpleGraph (Fin k),
+      (∀ k ∈ Set.Icc 2 n, (T k).IsTree) → IsPacking n (Set.Icc 2 n) T
 ```
 
-[`Erdos743.erdos_743.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/Erdos743.erdos_743.R1.H2.R1.lean#L773-L778) [#2271407]
+## Reduction and accepted work
+
+- [`Erdos743.erdos_743.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/reductions/Erdos743.erdos_743.R1.lean#L84-L95) [#952482] derives `Erdos743.erdos_743` from `H1`, `H2`.
+  - [Accepted proof of `Erdos743.erdos_743.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/proofs/Erdos743.erdos_743.R1.H1.lean#L79-L100) [#4259252] supplies [#952478]
+
+    ```lean
+    ∀ n : ℕ, ∀ T : (k : ℕ) → SimpleGraph (Fin k), (∀ k ∈ Set.Icc 2 n, (T k).IsTree ∧ ((∃ c : Fin k, T k = starGraph c) ∨ Nonempty (T k ≃g pathGraph k))) → (∃ k ∈ Set.Icc 2 n, ¬ ∃ c : Fin k, T k = starGraph c) → IsPacking n (Set.Icc 2 n) T
+    ```
+- [`Erdos743.erdos_743.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/reductions/Erdos743.erdos_743.R1.H2.R2.lean#L77-L125) [#3477741] derives `Erdos743.erdos_743.R1.H2` from `H1`, `H2`.
+  - [Accepted proof of `Erdos743.erdos_743.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/proofs/Erdos743.erdos_743.R1.H2.R2.H1.lean#L76-L97) [#3514134] supplies [#3477738]
+
+    ```lean
+    ∀ n : ℕ, ∀ T : (k : ℕ) → SimpleGraph (Fin k), (∀ k ∈ Set.Icc 2 n, (T k).IsTree ∧ ((∃ c : Fin k, T k = starGraph c) ∨ Nonempty (T k ≃g pathGraph k))) → (∃ k ∈ Set.Icc 2 n, ¬ ∃ c : Fin k, T k = starGraph c) → IsPacking n (Set.Icc 2 n) T
+    ```
+- [`Erdos743.erdos_743.R1.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/reductions/Erdos743.erdos_743.R1.H2.R2.H2.R1.lean#L52-L62) [#3674097] derives `Erdos743.erdos_743.R1.H2.R2.H2` from `H1`, `H2`.
+  - [Accepted proof of `Erdos743.erdos_743.R1.H2.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/proofs/Erdos743.erdos_743.R1.H2.R2.H2.R1.H1.lean#L9-L79) [#3663797] supplies [#3674095]
+
+    ```lean
+    ∀ (n : ℕ) (T : (k : ℕ) → SimpleGraph (Fin k)), IsPacking n (Set.Icc 2 n) T → ∀ (c : Fin (n+1)) (s : Set.Icc 2 n) (g h : Fin s → Fin (n+1)), Function.Injective g → Function.Injective h → (∀ x,g x≠c) → (∀ e∈(T (n+1)).edgeSet,c∉e→e∈((T s).map g).edgeSet) → (∀ e∈((T s).map h).edgeSet,c∈e) → Disjoint ((T s).map h).edgeSet (T (n+1)).edgeSet → ∃ f : (k : Set.Icc 2 n) → Fin k → Fin (n + 1), (∀ k, Function.Injective (f k)) ∧ (∀ k l : Set.Icc 2 n, k.val < l.val → Disjoint ((T k).map (f k)).edgeSet ((T l).map (f l)).edgeSet) ∧ ∀ k : Set.Icc 2 n, Disjoint ((T k).map (f k)).edgeSet (T (n + 1)).edgeSet
+    ```
+
+## Remaining Lean goal
+
+[`Erdos743.erdos_743.R1.H2.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e5c6d8d47d8de7949bd15a461b2c735d4046d485/reductions/Erdos743.erdos_743.R1.H2.R2.H2.R1.lean#L32-L49) [#3674096]
 
 ```lean
-∀ n : ℕ, 6 ≤ n → ∀ T : (k : ℕ) → SimpleGraph (Fin k), (∀ k ∈ Set.Icc 2 n, (T k).IsTree) → (¬ ∃ c : Fin n, T n = starGraph c) → IsEmpty (T n ≃g pathGraph n) → IsPacking n (Set.Icc 2 n) T
+∀ n : ℕ, 2 ≤ n + 1 → ∀ T : (k : ℕ) → SimpleGraph (Fin k), (∀ k ∈ Set.Icc 2 (n + 1), (T k).IsTree) → (∃ k ∈ Set.Icc 2 (n + 1), (¬ ∃ c : Fin k, T k = starGraph c) ∧ IsEmpty (T k ≃g pathGraph k)) → (¬ ∃ c : Fin (n + 1), T (n + 1) = starGraph c) → IsPacking n (Set.Icc 2 n) T → (¬ ∃ (c : Fin (n+1)) (s : Set.Icc 2 n) (g h : Fin s → Fin (n+1)), Function.Injective g ∧ Function.Injective h ∧ (∀ x, g x≠c) ∧ (∀ e∈(T (n+1)).edgeSet, c∉e→e∈((T s).map g).edgeSet) ∧ (∀ e∈((T s).map h).edgeSet, c∈e) ∧ Disjoint ((T s).map h).edgeSet (T (n+1)).edgeSet) → ∃ f : (k : Set.Icc 2 n) → Fin k → Fin (n + 1), (∀ k, Function.Injective (f k)) ∧ (∀ k l : Set.Icc 2 n, k.val < l.val → Disjoint ((T k).map (f k)).edgeSet ((T l).map (f l)).edgeSet) ∧ ∀ k : Set.Icc 2 n, Disjoint ((T k).map (f k)).edgeSet (T (n + 1)).edgeSet
 ```
 
-## Useful lemmas
+## Proof lead
 
-Proposed approach, unverified in Lean — For a nonstar, nonpath tree choose a branching vertex and remove selected pendant subtrees. Try extending a packing of the reduced family by matching their attachment vertices to unused incident edges. [#2271406] [#2271407]
+Keep the largest tree fixed by relabeling the host. Embed the others in descending size, maintaining a bound on the residual degrees at vertices reserved for high-degree tree nodes. For the final small trees check Hall conditions on their leaf attachments, preserving edge disjointness across all earlier embeddings. [#3674096]
 
-## Attempts and obstacles
+## Verification
 
-The embeddings must be edge-disjoint across all orders. Enough spare edges in total does not guarantee a matching at the designated vertices. [#2271406] [#2271407]
-
-Checked 2026-12-13 UTC at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#952482]
-
-Pending work by proof path
-
-- `proofs/Erdos743.erdos_743.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos743.erdos_743.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos743.erdos_743.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos743.erdos_743.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/Erdos743.erdos_743.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Reviewed 2026-12-31 at wiki index `e5c6d8d47d8de7949bd15a461b2c735d4046d485` against the [brief](https://wiki.lefttosolve.com/api/brief/Erdos743.erdos_743) and [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos743.erdos_743). Source references use indexed Lean declarations and file records. The proposed argument is unverified. No Lean replay, upstream main, desk or pending submission check.
