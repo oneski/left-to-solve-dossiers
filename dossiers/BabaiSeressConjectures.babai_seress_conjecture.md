@@ -2,26 +2,34 @@
 
 **Left to Solve ID** `BabaiSeressConjectures.babai_seress_conjecture`
 
-Finite nonabelian simple groups should have diameter bounded by a fixed power of the logarithm of their order. The exponent must be independent of the group. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean#L168) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BabaiSeressConjectures.babai_seress_conjecture)
+Finite nonabelian simple groups should have diameter bounded by a fixed power of the logarithm of their order. The exponent must be independent of the group. [Lean statement in brief](https://wiki.lefttosolve.com/api/brief/BabaiSeressConjectures.babai_seress_conjecture) [#834021] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/BabaiSeressConjectures.babai_seress_conjecture)
 
 ## Reduction and accepted work
 
-The selected conditional route reduces the root to the exact open inputs below; solved sibling inputs are supplied by the accepted files where listed. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/BabaiSeressConjectures.babai_seress_conjecture.R1.lean)
+[`BabaiSeressConjectures.babai_seress_conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/BabaiSeressConjectures.babai_seress_conjecture.R1.lean#L32-L33) [#834021] derives its parent conditionally via `H1 → H2 → type_of% @BabaiSeressConjectures.babai_seress_conjecture`.
 
-- [R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/BabaiSeressConjectures.babai_seress_conjecture.R1.H1.lean): Bridge: the base-3 logarithm integer bound gives the real logarithm bound.
+- [Accepted `BabaiSeressConjectures.babai_seress_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/proofs/BabaiSeressConjectures.babai_seress_conjecture.R1.H1.lean) supplies [H1](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/BabaiSeressConjectures.babai_seress_conjecture.R1.lean#L17-L24) [#834019] here, discharging `(∃ C : ℕ, ∀ (G : Type) [Group G] [Fintype G] [IsSimpleGroup G], (∃ a b : G, a * b ≠ b * a) → BabaiSeressConjectures.groupDiam G ≤ Nat.log 3 (Fintype.card G) ^ C) → ∃ C : ℕ, ∀ (G : Type) [Group G] [Fintype G] [IsSimpleGroup G], (∃ a b : G, a * b ≠ b * a) → (BabaiSeressConjectures.groupDiam G : ℝ) ≤ (Real.log (Fintype.card G : ℝ)) ^ C`.
+
+[`BabaiSeressConjectures.babai_seress_conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/BabaiSeressConjectures.babai_seress_conjecture.R1.H2.R1.lean#L234-L274) [#3353325] derives its parent conditionally via `H1 → H2 → OMA.R_BabaiSeressConjectures_babai_seress_conjecture_R1.H2`.
 
 ## Remaining Lean goal
 
-- `BabaiSeressConjectures.babai_seress_conjecture.R1.H2` · [Declaration 804285](https://wiki.lefttosolve.com/api/decl/804285). Integer core: `diam(G) ≤ (log₃ |G|)^C` for every nonabelian finite simple group.
+[`BabaiSeressConjectures.babai_seress_conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/BabaiSeressConjectures.babai_seress_conjecture.R1.H2.R1.lean#L31-L34) [#3353311] · [Declaration](https://wiki.lefttosolve.com/api/decl/3353311)
 
 ```lean
-∃ C : ℕ, ∀ (G : Type) [Group G] [Fintype G] [IsSimpleGroup G], (∃ a b : G, a * b ≠ b * a) → BabaiSeressConjectures.groupDiam G ≤ Nat.log 3 (Fintype.card G) ^ C
+∃ C N₁ : ℕ, ∀ n : ℕ, N₁ ≤ n → BabaiSeressConjectures.groupDiam (alternatingGroup (Fin n)) ≤ Nat.log 3 (Fintype.card (alternatingGroup (Fin n))) ^ C
+```
+
+[`BabaiSeressConjectures.babai_seress_conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f/reductions/BabaiSeressConjectures.babai_seress_conjecture.R1.H2.R1.lean#L37-L42) [#3353312] · [Declaration](https://wiki.lefttosolve.com/api/decl/3353312)
+
+```lean
+∃ C N₂ : ℕ, ∀ (G : Type) [Group G] [Fintype G] [IsSimpleGroup G], N₂ ≤ Fintype.card G → (∃ a b : G, a * b ≠ b * a) → (∀ n : ℕ, IsEmpty (G ≃* alternatingGroup (Fin n))) → BabaiSeressConjectures.groupDiam G ≤ Nat.log 3 (Fintype.card G) ^ C
 ```
 
 ## Proof lead
 
-Develop a diameter bound for arbitrary generating sets of a finite nonabelian simple group and compare its exponent with log base three of the group order. The constant C must be uniform over all groups; estimates for a single family or one chosen generating set need an additional uniformity theorem. This is an unverified research lead; no new computation or Lean check was performed.
+First bound word lengths for a structured generating family in the original generators. Compose with a diameter estimate in that family by flattening the words. Both powers of the logarithm must have absolute exponents for the composition to give a uniform result. (Unverified.) [#3353311] [#3353312]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki dossier endpoint reported no existing dossier. Inspected upstream `main` revision `d7700836f6df0023beff5a609bf4f23ca80e080d` and found no file at `proofs/BabaiSeressConjectures.babai_seress_conjecture.lean`, `proofs/BabaiSeressConjectures.babai_seress_conjecture.R1.H2.lean`. The upstream check used the complete proofs-tree listing; statements and reduction context were checked through the indexed problem/declaration records linked above, rather than compiling full sources. No reuse proof is proposed. Pending submissions and desk availability were not checked. [Indexed frontier](https://wiki.lefttosolve.com/api/frontier/BabaiSeressConjectures.babai_seress_conjecture)
+Checked 2026-12-31 at wiki index `ad4e8b30e90ad5e70fe28571b3d584b3108a5d0f` using the [brief](https://wiki.lefttosolve.com/api/brief/BabaiSeressConjectures.babai_seress_conjecture), [frontier](https://wiki.lefttosolve.com/api/frontier/BabaiSeressConjectures.babai_seress_conjecture) and pinned declarations above. The links identify indexed source locations. No full-source replay, Lean check, pending submission search or desk check was performed.
