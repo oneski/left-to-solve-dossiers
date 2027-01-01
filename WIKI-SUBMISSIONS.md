@@ -53294,7 +53294,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-268590`](dossiers/mo-268590.md) | Accepted | 2026-12-27T09:40:15.876Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-268590) |
 | [`mo-268772`](dossiers/mo-268772.md) | Accepted | 2026-12-12T19:46:11.524Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-268772) |
 | [`mo-26890`](dossiers/mo-26890.md) | Accepted | 2026-12-31T23:06:28.290Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-26890) |
-| [`mo-268929`](dossiers/mo-268929.md) | Accepted | 2026-12-09T05:20:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-268929) |
+| [`mo-268929`](dossiers/mo-268929.md) | Accepted | 2027-01-01T07:54:43.721Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-268929) |
 | [`mo-269080`](dossiers/mo-269080.md) | Accepted | 2026-12-08T21:17:41Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-269080) |
 | [`mo-269089`](dossiers/mo-269089.md) | Accepted | 2026-12-10T10:01:07.878Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-269089) |
 | [`mo-269278`](dossiers/mo-269278.md) | Accepted | 2026-12-30T04:59:15.536Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-269278) |
@@ -55643,7 +55643,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a055171`](dossiers/oeis-a055171.md) | Accepted | 2026-12-12T23:38:48.592Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a055171) |
 | [`oeis-a055173`](dossiers/oeis-a055173.md) | Accepted | 2027-01-01T01:14:54.245Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a055173) |
 | [`oeis-a055174`](dossiers/oeis-a055174.md) | Accepted | 2027-01-01T03:24:32.117Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a055174) |
-| [`oeis-a055176`](dossiers/oeis-a055176.md) | Accepted | 2026-12-09T04:56:22Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a055176) |
+| [`oeis-a055176`](dossiers/oeis-a055176.md) | Accepted | 2027-01-01T07:54:10.988Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a055176) |
 | [`oeis-a055177`](dossiers/oeis-a055177.md) | Accepted | 2026-12-30T03:37:51.290Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a055177) |
 | [`oeis-a055179`](dossiers/oeis-a055179.md) | Accepted | 2026-12-29T19:48:15.569Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a055179) |
 | [`oeis-a055180`](dossiers/oeis-a055180.md) | Accepted | 2026-12-27T11:51:57.838Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a055180) |
@@ -57196,7 +57196,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a195352`](dossiers/oeis-a195352.md) | Accepted | 2026-12-09T08:16:04Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a195352) |
 | [`oeis-a195378`](dossiers/oeis-a195378.md) | Accepted | 2026-12-13T21:36:35.177Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a195378) |
 | [`oeis-a195465`](dossiers/oeis-a195465.md) | Accepted | 2026-12-08T22:58:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a195465) |
-| [`oeis-a195588`](dossiers/oeis-a195588.md) | Accepted | 2026-12-09T05:15:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a195588) |
+| [`oeis-a195588`](dossiers/oeis-a195588.md) | Accepted | 2027-01-01T07:54:27.131Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a195588) |
 | [`oeis-a195901`](dossiers/oeis-a195901.md) | Accepted | 2026-12-26T23:26:29.421Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a195901) |
 | [`oeis-a196750`](dossiers/oeis-a196750.md) | Accepted | 2026-12-08T18:19:32Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a196750) |
 | [`oeis-a196778`](dossiers/oeis-a196778.md) | Accepted | 2026-12-31T23:52:39.673Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a196778) |
@@ -61249,7 +61249,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`wp-solving-the-happy-ending-problem-for-arbitrary-n`](dossiers/wp-solving-the-happy-ending-problem-for-arbitrary-n.md) | Accepted | 2026-12-26T23:50:10.838Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-solving-the-happy-ending-problem-for-arbitrary-n) |
 | [`wp-spectral-gap-conjecture`](dossiers/wp-spectral-gap-conjecture.md) | Accepted | 2026-12-18T00:02:55.368Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-spectral-gap-conjecture) |
 | [`wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem`](dossiers/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem.md) | Accepted | 2026-12-10T05:02:31.284Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem) |
-| [`wp-stable-field-conjecture`](dossiers/wp-stable-field-conjecture.md) | Accepted | 2026-12-09T04:39:58Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-stable-field-conjecture) |
+| [`wp-stable-field-conjecture`](dossiers/wp-stable-field-conjecture.md) | Accepted | 2027-01-01T07:53:56.103Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-stable-field-conjecture) |
 | [`wp-strongly-regular`](dossiers/wp-strongly-regular.md) | Accepted | 2026-12-29T20:52:48.105Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-strongly-regular) |
 | [`wp-sumner-s-conjecture`](dossiers/wp-sumner-s-conjecture.md) | Accepted | 2026-12-30T00:21:54.254Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-sumner-s-conjecture) |
 | [`wp-sunflower-conjecture`](dossiers/wp-sunflower-conjecture.md) | Accepted | 2026-12-27T04:34:00.716Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/wp-sunflower-conjecture) |
