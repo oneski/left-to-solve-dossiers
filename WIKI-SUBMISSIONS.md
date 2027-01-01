@@ -52384,7 +52384,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2606.30287`](dossiers/arxiv-2606.30287.md) | Accepted | 2026-12-17T04:33:11.158Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2606.30287) |
 | [`arxiv-2607.04903`](dossiers/arxiv-2607.04903.md) | Accepted | 2026-12-08T20:36:42Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2607.04903) |
 | [`arxiv-2607.05997`](dossiers/arxiv-2607.05997.md) | Accepted | 2026-12-30T02:51:45.107Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2607.05997) |
-| [`arxiv-2607.10971`](dossiers/arxiv-2607.10971.md) | Accepted | 2026-12-09T18:43:48.686Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2607.10971) |
+| [`arxiv-2607.10971`](dossiers/arxiv-2607.10971.md) | Accepted | 2027-01-01T05:06:23.418Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2607.10971) |
 | [`arxiv-2607.15741`](dossiers/arxiv-2607.15741.md) | Accepted | 2026-12-15T18:08:57.911Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2607.15741) |
 | [`arxiv-2607.16945`](dossiers/arxiv-2607.16945.md) | Accepted | 2026-12-12T22:33:18.238Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2607.16945) |
 | [`arxiv-2607.23004`](dossiers/arxiv-2607.23004.md) | Accepted | 2026-12-13T07:22:23.599Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2607.23004) |
@@ -52507,7 +52507,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`erdos-431`](dossiers/erdos-431.md) | Accepted | 2026-12-29T21:28:17.543Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-431) |
 | [`erdos-451`](dossiers/erdos-451.md) | Accepted | 2026-12-10T22:22:14.695Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-451) |
 | [`erdos-460`](dossiers/erdos-460.md) | Accepted | 2026-12-08T17:30:28Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-460) |
-| [`erdos-475`](dossiers/erdos-475.md) | Accepted | 2026-12-13T14:37:54.626Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-475) |
+| [`erdos-475`](dossiers/erdos-475.md) | Accepted | 2027-01-01T05:06:44.758Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-475) |
 | [`erdos-520`](dossiers/erdos-520.md) | Accepted | 2026-12-10T03:21:39.357Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-520) |
 | [`erdos-528`](dossiers/erdos-528.md) | Accepted | 2026-12-31T19:52:25.886Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-528) |
 | [`erdos-529`](dossiers/erdos-529.md) | Accepted | 2026-12-18T03:14:21.930Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-529) |
@@ -52531,7 +52531,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`erdos-953`](dossiers/erdos-953.md) | Accepted | 2026-12-11T13:46:05.174Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-953) |
 | [`erdos-970`](dossiers/erdos-970.md) | Accepted | 2026-12-27T02:25:22.702Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-970) |
 | [`erdos-993`](dossiers/erdos-993.md) | Accepted | 2026-12-09T20:19:13.102Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-993) |
-| [`flatness-constant-dimension-three`](dossiers/flatness-constant-dimension-three.md) | Accepted | 2026-12-09T14:10:48Z | [Wiki accepted the submission](https://wiki.lefttosolve.com/api/dossier/flatness-constant-dimension-three) |
+| [`flatness-constant-dimension-three`](dossiers/flatness-constant-dimension-three.md) | Accepted | 2027-01-01T05:06:07.502Z | [Wiki accepted the submission](https://wiki.lefttosolve.com/api/dossier/flatness-constant-dimension-three) |
 | [`gillibert-fair-traversal`](dossiers/gillibert-fair-traversal.md) | Accepted | 2026-12-15T18:11:31.282Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/gillibert-fair-traversal) |
 | [`hartsfield-ringel-antimagic-conjecture`](dossiers/hartsfield-ringel-antimagic-conjecture.md) | Accepted | 2026-12-15T18:18:34.421Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/hartsfield-ringel-antimagic-conjecture) |
 | [`hippchen-longest-paths-conjecture`](dossiers/hippchen-longest-paths-conjecture.md) | Accepted | 2026-12-31T14:35:00.906Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/hippchen-longest-paths-conjecture) |
@@ -57174,7 +57174,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a193178`](dossiers/oeis-a193178.md) | Accepted | 2026-12-10T03:58:27.590Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a193178) |
 | [`oeis-a193230`](dossiers/oeis-a193230.md) | Accepted | 2026-12-08T22:58:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a193230) |
 | [`oeis-a193262`](dossiers/oeis-a193262.md) | Accepted | 2026-12-09T08:08:38Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a193262) |
-| [`oeis-a193555`](dossiers/oeis-a193555.md) | Accepted | 2026-12-08T22:58:24Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a193555) |
+| [`oeis-a193555`](dossiers/oeis-a193555.md) | Accepted | 2027-01-01T05:05:46.339Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a193555) |
 | [`oeis-a193628`](dossiers/oeis-a193628.md) | Accepted | 2026-12-18T01:33:11.955Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a193628) |
 | [`oeis-a194184`](dossiers/oeis-a194184.md) | Accepted | 2026-12-29T23:40:41.599Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a194184) |
 | [`oeis-a194217`](dossiers/oeis-a194217.md) | Accepted | 2026-12-09T22:06:34.868Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a194217) |
