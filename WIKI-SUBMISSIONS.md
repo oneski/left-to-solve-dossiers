@@ -51316,7 +51316,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`PoincareConjecture.poincare_conjecture.variants.dimension_four`](dossiers/PoincareConjecture.poincare_conjecture.variants.dimension_four.md) | Accepted | 2026-12-31T21:47:22.170Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PoincareConjecture.poincare_conjecture.variants.dimension_four) |
 | [`PoincareConjecture.poincare_conjecture.variants.dimension_ge_five`](dossiers/PoincareConjecture.poincare_conjecture.variants.dimension_ge_five.md) | Accepted | 2026-12-15T23:40:16.104Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PoincareConjecture.poincare_conjecture.variants.dimension_ge_five) |
 | [`PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four`](dossiers/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four.md) | Accepted | 2026-12-15T18:39:46.326Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PoincareConjecture.poincare_conjecture.variants.smooth_dimension_four) |
-| [`PoincareConjecture.poincare_conjecture.variants.smooth_for_three`](dossiers/PoincareConjecture.poincare_conjecture.variants.smooth_for_three.md) | Accepted | 2026-12-08T20:21:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PoincareConjecture.poincare_conjecture.variants.smooth_for_three) |
+| [`PoincareConjecture.poincare_conjecture.variants.smooth_for_three`](dossiers/PoincareConjecture.poincare_conjecture.variants.smooth_for_three.md) | Accepted | 2027-01-01T02:39:38.652Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PoincareConjecture.poincare_conjecture.variants.smooth_for_three) |
 | [`PoincareConjecture.poincare_conjecture.variants.smooth_implication`](dossiers/PoincareConjecture.poincare_conjecture.variants.smooth_implication.md) | Accepted | 2026-12-15T17:46:50.372Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PoincareConjecture.poincare_conjecture.variants.smooth_implication) |
 | [`PoincareConjecture.poincare_conjecture.variants.smooth_other_cases`](dossiers/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases.md) | Accepted | 2026-12-16T18:23:38.548Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PoincareConjecture.poincare_conjecture.variants.smooth_other_cases) |
 | [`PollocksConjecture.pollock_tetrahedral`](dossiers/PollocksConjecture.pollock_tetrahedral.md) | Accepted | 2026-12-11T00:00:04.636Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/PollocksConjecture.pollock_tetrahedral) |
@@ -51887,7 +51887,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-1807.00908`](dossiers/arxiv-1807.00908.md) | Accepted | 2027-01-01T01:39:15.609Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1807.00908) |
 | [`arxiv-1807.02955`](dossiers/arxiv-1807.02955.md) | Accepted | 2026-12-13T01:00:57.736Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1807.02955) · SHA-256 `378174ba71c86e53b636601134e4129506fe138472a01b2bad587a25d2e16a28` |
 | [`arxiv-1807.04826`](dossiers/arxiv-1807.04826.md) | Accepted | 2026-12-30T03:01:15.381Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1807.04826) |
-| [`arxiv-1807.04860`](dossiers/arxiv-1807.04860.md) | Accepted | 2026-12-08T20:30:44Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1807.04860) |
+| [`arxiv-1807.04860`](dossiers/arxiv-1807.04860.md) | Accepted | 2027-01-01T02:39:53.995Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1807.04860) |
 | [`arxiv-1807.06436`](dossiers/arxiv-1807.06436.md) | Accepted | 2026-12-10T18:08:08.956Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1807.06436) |
 | [`arxiv-1808.00455`](dossiers/arxiv-1808.00455.md) | Accepted | 2026-12-30T05:36:08.793Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.00455) |
 | [`arxiv-1808.09719`](dossiers/arxiv-1808.09719.md) | Accepted | 2026-12-08T20:30:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-1808.09719) |
@@ -52331,7 +52331,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`arxiv-2512.22413`](dossiers/arxiv-2512.22413.md) | Accepted | 2027-01-01T01:39:27.781Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2512.22413) |
 | [`arxiv-2512.23204`](dossiers/arxiv-2512.23204.md) | Accepted | 2026-12-09T20:16:50.259Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2512.23204) |
 | [`arxiv-2512.24343`](dossiers/arxiv-2512.24343.md) | Accepted | 2026-12-11T16:45:37.386Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2512.24343) |
-| [`arxiv-2512.24832`](dossiers/arxiv-2512.24832.md) | Accepted | 2026-12-08T20:35:36Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2512.24832) |
+| [`arxiv-2512.24832`](dossiers/arxiv-2512.24832.md) | Accepted | 2027-01-01T02:40:18.471Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2512.24832) |
 | [`arxiv-2601.00291`](dossiers/arxiv-2601.00291.md) | Accepted | 2026-12-08T20:35:40Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2601.00291) |
 | [`arxiv-2601.00727`](dossiers/arxiv-2601.00727.md) | Accepted | 2026-12-11T16:46:20.855Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2601.00727) |
 | [`arxiv-2601.04431`](dossiers/arxiv-2601.04431.md) | Accepted | 2026-12-29T23:39:52.041Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/arxiv-2601.04431) |
@@ -53465,7 +53465,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-297498`](dossiers/mo-297498.md) | Accepted | 2026-12-09T15:32:06.362Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297498) |
 | [`mo-297505`](dossiers/mo-297505.md) | Accepted | 2026-12-12T22:10:46.114Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297505) |
 | [`mo-297566`](dossiers/mo-297566.md) | Accepted | 2026-12-09T15:32:13.690Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297566) |
-| [`mo-297601`](dossiers/mo-297601.md) | Accepted | 2026-12-08T21:18:48Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297601) |
+| [`mo-297601`](dossiers/mo-297601.md) | Accepted | 2027-01-01T02:40:31.970Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297601) |
 | [`mo-297655`](dossiers/mo-297655.md) | Accepted | 2026-12-09T05:53:54Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297655) |
 | [`mo-297662`](dossiers/mo-297662.md) | Accepted | 2026-12-12T21:43:44.666Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297662) |
 | [`mo-297783`](dossiers/mo-297783.md) | Accepted | 2026-12-08T21:18:52Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-297783) |
