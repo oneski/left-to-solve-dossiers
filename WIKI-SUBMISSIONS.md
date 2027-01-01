@@ -42531,7 +42531,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a191792`](dossiers/oeis-a191792.md) | Accepted | 2026-12-17T13:33:47.512Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191792) |
 | [`oeis-a191796`](dossiers/oeis-a191796.md) | Accepted | 2026-12-16T19:13:28.214Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191796) |
 | [`oeis-a191821`](dossiers/oeis-a191821.md) | Accepted | 2026-12-15T13:13:29.565Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191821) |
-| [`oeis-a191837`](dossiers/oeis-a191837.md) | Accepted | 2026-12-12T14:41:02.738Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191837) |
+| [`oeis-a191837`](dossiers/oeis-a191837.md) | Accepted | 2027-01-01T04:45:36.555Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191837) |
 | [`oeis-a191873`](dossiers/oeis-a191873.md) | Accepted | 2026-12-15T01:26:26.856Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191873) |
 | [`oeis-a191898`](dossiers/oeis-a191898.md) | Accepted | 2026-12-15T19:38:13.472Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191898) |
 | [`oeis-a191904`](dossiers/oeis-a191904.md) | Accepted | 2026-12-15T22:15:10.221Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a191904) |
@@ -58665,7 +58665,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`oeis-a267969`](dossiers/oeis-a267969.md) | Accepted | 2027-01-01T00:30:06.688Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a267969) |
 | [`oeis-a267970`](dossiers/oeis-a267970.md) | Accepted | 2026-12-27T02:52:34.026Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a267970) |
 | [`oeis-a268081`](dossiers/oeis-a268081.md) | Accepted | 2026-12-29T17:40:36.256Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a268081) · SHA-256 `1a1242c145da8d64a02ab16a6b833ad0af8d24e70f712ebc7db710fa8f9d5a12` |
-| [`oeis-a268084`](dossiers/oeis-a268084.md) | Accepted | 2026-12-11T12:41:43.075Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a268084) |
+| [`oeis-a268084`](dossiers/oeis-a268084.md) | Accepted | 2027-01-01T04:45:17.170Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a268084) |
 | [`oeis-a268112`](dossiers/oeis-a268112.md) | Accepted | 2026-12-16T22:41:37.872Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a268112) |
 | [`oeis-a268197`](dossiers/oeis-a268197.md) | Accepted | 2026-12-28T22:25:30.119Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a268197) |
 | [`oeis-a268212`](dossiers/oeis-a268212.md) | Accepted | 2026-12-08T18:32:20Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/oeis-a268212) |
