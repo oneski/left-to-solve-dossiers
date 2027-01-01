@@ -1,40 +1,50 @@
-## Summary
+# Littlewood conjectures — padic littlewood conjecture
 
-**Littlewood conjectures — padic littlewood conjecture** · Left to Solve ID `LittlewoodConjecture.padic_littlewood_conjecture` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/LittlewoodConjecture.padic_littlewood_conjecture) · [`Lean reduction targeting the imported statement`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.lean#L35-L42) [#964999]
+**Left to Solve ID** `LittlewoodConjecture.padic_littlewood_conjecture`
 
-The p-adic Littlewood route leaves real numbers with an eventual lower bound on the ordinary approximation product. [#964999]
+For real number $\alpha$ and prime $p$,
+$$
+  \liminf\_{n \to\infty} n |n|\_{p}\||n\alpha\|| = 0
+$$
+where $\||x\|| := \min(|x - \lfloor x \rfloor|, |x - \lceil x \rceil|)$ is the distance
+to the nearest integer, and $|x|\_{p}$ is the $p$-adic norm.
 
-## Reduction tree
+[Lean statement](https://wiki.lefttosolve.com/api/brief/LittlewoodConjecture.padic_littlewood_conjecture) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/LittlewoodConjecture.padic_littlewood_conjecture)
 
-Frontier route [`LittlewoodConjecture.padic_littlewood_conjecture.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.lean#L35-L42) [#964999] derives `LittlewoodConjecture.padic_littlewood_conjecture` from H1, H2. [#964999]
-Frontier route [`LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.lean#L34-L35) [#964996] derives `LittlewoodConjecture.padic_littlewood_conjecture.R1.H2` from H1, H2. [#964998]
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/LittlewoodConjecture.padic_littlewood_conjecture.R1.H1.lean#L26) establishes [`LittlewoodConjecture.padic_littlewood_conjecture.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.lean#L24-L27) [#964997]. Its target is `∀ (α : ℝ) (p : ℕ), p.Prime → (∀ ε : ℝ, 0 < ε → ∃ᶠ n : ℕ in atTop, n * distToNearestInt (n * α) < ε) → atTop.liminf (fun (n : ℕ) ↦ n * padicNorm p n * distToNearestInt (n * α)) = 0`.
-[The accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/proofs/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H1.lean#L7) establishes [`LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.lean#L19-L26) [#964994].
+## Reduction and accepted work
 
-## Open hypotheses
+- `LittlewoodConjecture.padic_littlewood_conjecture.R1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.lean#L35-L42) [#964999] takes `H1 → H2 → type_of% @LittlewoodConjecture.padic_littlewood_conjecture`.
+  - [Accepted LittlewoodConjecture.padic_littlewood_conjecture.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/proofs/LittlewoodConjecture.padic_littlewood_conjecture.R1.H1.lean) supplies The case of an `α` that is not badly approximable. [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.lean#L24-L27) [#964997]
+- `LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.lean#L34-L35) [#964996] takes `H1 → H2 → OMA.R_LittlewoodConjecture_padic_littlewood_conjecture_R1.H2`.
+  - [Accepted LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/proofs/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H1.lean) supplies `(∀ (α : ℝ) (p : ℕ), p.Prime → (∃ m N₀ : ℕ, 1 ≤ m ∧ ∀ n : ℕ, N₀ ≤ n → 1 ≤ (m : ℝ) * ((n : ℝ) * distToNearestInt (n * α))) → ∀ k N : ℕ, 1 ≤ k → ∃ n : ℕ, N ≤ n ∧ (k : ℝ) * ((n : ℝ) * distToNearestInt (n * α)) < (p : ℝ) ^ (padicValNat p n)) → (∀ (α : ℝ) (p : ℕ), p.Prime → (∃ ε : ℝ, 0 < ε ∧ ∀ᶠ n : ℕ in atTop, ε ≤ n * distToNearestInt (n * α)) → atTop.liminf (fun (n : ℕ) ↦ n * padicNorm p n * distToNearestInt (n * α)) = 0)` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.lean#L19-L26) [#964994]
+- `LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H2.R1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H2.R1.lean#L23-L27) [#3798242] takes `H1 → H2 → OMA.R_LittlewoodConjecture_padic_littlewood_conjecture_R1_H2_R1.H2`.
 
-The following route has 1 open leaf. [#964999]
+## Remaining Lean goal
 
-[`LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/e0dfb0cc794637d33127087327143083939f1fb4/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.lean#L28-L32) [#964995]
+- `LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H2.R1.H1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H2.R1.lean#L11-L15) [#3798240]
 
 ```lean
-∀ (α : ℝ) (p : ℕ), p.Prime → (∃ m N₀ : ℕ, 1 ≤ m ∧ ∀ n : ℕ, N₀ ≤ n → 1 ≤ (m : ℝ) * ((n : ℝ) * distToNearestInt (n * α))) → ∀ k N : ℕ, 1 ≤ k → ∃ n : ℕ, N ≤ n ∧ (k : ℝ) * ((n : ℝ) * distToNearestInt (n * α)) < (p : ℝ) ^ (padicValNat p n)
+def H1 : Prop :=
+  ∀ (α : ℝ), α ≤ 0 → ∀ (p : ℕ), p.Prime →
+    (∃ m N₀ : ℕ, 1 ≤ m ∧ ∀ n : ℕ, N₀ ≤ n → 1 ≤ (m : ℝ) * ((n : ℝ) * distToNearestInt (n * α))) →
+    ∀ k N : ℕ, 1 ≤ k → ∃ n : ℕ, N ≤ n ∧
+      (k : ℝ) * ((n : ℝ) * distToNearestInt (n * α)) < (p : ℝ) ^ (padicValNat p n)
 ```
 
-## Useful lemmas
+- `LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H2.R1.H2` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H2.R1.lean#L17-L21) [#3798241]
 
-Proposed approach, unverified in Lean — Write n = pᵉm with p not dividing m. Cancel pᵉ in the displayed inequality to focus on m times the distance of m pᵉα to an integer. Seek unusually good approximants along this orbit. [#964995]
+```lean
+def H2 : Prop :=
+  ∀ (α : ℝ), 0 < α → ∀ (p : ℕ), p.Prime →
+    (∃ m N₀ : ℕ, 1 ≤ m ∧ ∀ n : ℕ, N₀ ≤ n → 1 ≤ (m : ℝ) * ((n : ℝ) * distToNearestInt (n * α))) →
+    ∀ k N : ℕ, 1 ≤ k → ∃ n : ℕ, N ≤ n ∧
+      (k : ℝ) * ((n : ℝ) * distToNearestInt (n * α)) < (p : ℝ) ^ (padicValNat p n)
+```
 
-## Attempts and obstacles
+## Proof lead
 
-Ordinary bad approximability concerns α with the original denominator n. It gives no uniform improvement along the scaled orbit by itself. [#964995]
+Write n = p^j m with p not dividing m. Cancel p^j from both sides to obtain k m times the distance of m p^j α to an integer less than one. Vary j to satisfy the original lower cutoff and seek an unusually good approximation to a scaled α with denominator coprime to p.
 
-Checked 2026-12-13 UTC at wiki index `e0dfb0cc794637d33127087327143083939f1fb4`. The reductions and proof paths (root referenced by name in the pinned reduction) agree with upstream main `1a7da267c6832efc90596caf961facdde943c15d`. Source review only, without a local Lean run. [#964999]
+## Verification
 
-Pending work by proof path
-
-- `proofs/LittlewoodConjecture.padic_littlewood_conjecture.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LittlewoodConjecture.padic_littlewood_conjecture.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H1.lean` — no entry at 2026-12-13T04:44:43.894Z
-- `proofs/LittlewoodConjecture.padic_littlewood_conjecture.R1.H2.R1.H2.lean` — no entry at 2026-12-13T04:44:43.894Z
+Checked 2026-12-31 at wiki index `b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1` against the [brief](https://wiki.lefttosolve.com/api/brief/LittlewoodConjecture.padic_littlewood_conjecture) and [frontier](https://wiki.lefttosolve.com/api/frontier/LittlewoodConjecture.padic_littlewood_conjecture). The cited open-math-agents files were retrieved at that revision. The proposed argument has not been checked in Lean.
