@@ -1,63 +1,31 @@
-## Summary
+# Kourovka.20.51.kourovka_20_51
 
 **Left to Solve ID** `Kourovka.20.51.kourovka_20_51`
 
-Conjecture 20.51
+For every prime t above three, find an odd d strictly between one and t such that every prime divisor of d(t−d)+1 is one modulo d. [Lean reduction targeting the imported statement](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/Kourovka.20.51.kourovka_20_51.R2.lean#L52-L75) [#964408] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Kourovka.20.51.kourovka_20_51)
 
-[Wiki problem](https://wiki.lefttosolve.com/api/problem/Kourovka.20.51.kourovka_20_51). Formal statement [Pinned catalog Lean](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Kourovka/20_51.lean#L37).
+## Reduction and accepted work
 
-```lean
-theorem kourovka_20_51 :
-    ∀ t > 3, Odd t → ∃ (G : Type) (_ : Group G), Finite G ∧ (∃ a b : G, a * b ≠ b * a) ∧
-      Odd (Nat.card G) ∧ Nat.card (ConjClasses G) = t
-```
+[Kourovka.20.51.kourovka_20_51.R2](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/Kourovka.20.51.kourovka_20_51.R2.lean#L52-L75) [#964408] derives `Kourovka.20.51.kourovka_20_51` conditionally via `H1 → H2 → type_of% @Kourovka.«20.51».kourovka_20_51`.
 
-## Reduction tree
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/proofs/Kourovka.20.51.kourovka_20_51.R2.H2.lean) supplies [Kourovka.20.51.kourovka_20_51.R2.H2](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/Kourovka.20.51.kourovka_20_51.R2.lean#L19-L22) [#964405], discharging `∀ d N : ℕ, ∀ u : ZMod N, 1 < d → Odd d → 1 < N → Odd N → u ^ d = 1 → (∀ i : ℕ, 0 < i → i < d → IsUnit (1 - u ^ i)) → ∃ (G : Type) (_ : Group G), Finite G ∧ (∃ a b : G, a * b ≠ b * a) ∧ Odd (Nat.card G) ∧ Nat.card (ConjClasses G) = d + (N - 1) / d`.
 
-- `Kourovka.20.51.kourovka_20_51.R2` uses the conditional theorem `OMA.R_Kourovka_20_51_kourovka_20_51_R2.main` [#1029029] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Kourovka.20.51.kourovka_20_51.R2.lean#L52-L75).
+[Kourovka.20.51.kourovka_20_51.R2.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/Kourovka.20.51.kourovka_20_51.R2.H1.R1.lean#L21-L35) [#964390] derives `Kourovka.20.51.kourovka_20_51.R2.H1` conditionally via `H1 → H2 → OMA.R_Kourovka_20_51_kourovka_20_51_R2.H1`.
 
-```lean
-H1 → H2 → type_of% @Kourovka.«20.51».kourovka_20_51
-```
+The [accepted proof](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/proofs/Kourovka.20.51.kourovka_20_51.R2.H1.R1.H2.lean) supplies [Kourovka.20.51.kourovka_20_51.R2.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/Kourovka.20.51.kourovka_20_51.R2.H1.R1.lean#L16-L19) [#964389], discharging `∀ d N : ℕ, 1 < d → 1 < N → (∀ r : ℕ, r.Prime → r ∣ N → d ∣ r - 1) → ∃ u : ZMod N, u ^ d = 1 ∧ ∀ i : ℕ, 0 < i → i < d → IsUnit (1 - u ^ i)`.
 
-- `Kourovka.20.51.kourovka_20_51.R2.H1.R1` uses the conditional theorem `OMA.R_Kourovka_20_51_kourovka_20_51_R2_H1_R1.main` [#1029011] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Kourovka.20.51.kourovka_20_51.R2.H1.R1.lean#L21-L35).
+## Remaining Lean goal
 
-```lean
-H1 → H2 → OMA.R_Kourovka_20_51_kourovka_20_51_R2.H1
-```
-
-## Open hypotheses
-
-### `Kourovka.20.51.kourovka_20_51.R2.H1.R1.H1`
-
-`OMA.R_Kourovka_20_51_kourovka_20_51_R2_H1_R1.H1` [#1029009] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/reductions/Kourovka.20.51.kourovka_20_51.R2.H1.R1.lean#L10-L13).
+[Kourovka.20.51.kourovka_20_51.R2.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/Kourovka.20.51.kourovka_20_51.R2.H1.R1.lean#L10-L13) [#964388]
 
 ```lean
 ∀ t : ℕ, t.Prime → 3 < t → ∃ d : ℕ, 1 < d ∧ Odd d ∧ d < t ∧ ∀ r : ℕ, r.Prime → r ∣ d * (t - d) + 1 → d ∣ r - 1
 ```
 
-## Useful lemmas
+## Proof lead
 
-- `Kourovka.20.51.kourovka_20_51.R2.H2` is discharged by `OMA.solution` [#257650] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Kourovka.20.51.kourovka_20_51.R2.H2.lean#L136-L230).
+Test d=3 first. A prime divisor congruent to two modulo three must occur with even total multiplicity among such divisors because the whole number is one modulo three. When that obstruction occurs, seek another odd d by controlling each prime divisor individually.
 
-```lean
-OMA.R_Kourovka_20_51_kourovka_20_51_R2.H2
-```
-- `Kourovka.20.51.kourovka_20_51.R2.H1.R1.H2` is discharged by `OMA.solution` [#257632] [Pinned Lean](https://github.com/lefttosolve2/open-math-agents/blob/df2f84311089e48341b6b83fdcdb3197eba3479e/proofs/Kourovka.20.51.kourovka_20_51.R2.H1.R1.H2.lean#L96-L98).
+## Verification
 
-```lean
-OMA.R_Kourovka_20_51_kourovka_20_51_R2_H1_R1.H2
-```
-
-## Attempts and obstacles
-
-- `Kourovka.20.51.kourovka_20_51` (other). R2 on main Break point reported as Work on R2 leaves.
-- `Kourovka.20.51.kourovka_20_51` (known_barrier). direct proof attempt triage for Kourovka.20.51.kourovka_20_51: theorem kourovka_20_51 : ∀ t &gt; 3, Odd t → ∃ (G : Type) (_ : Group G), Finite G ∧ (∃ a b : G, a * b ≠ b * a) ∧ Odd (Nat.card G) ∧ Nat.card (ConjClasses G) = t Break point reported as DEAD END: fleet worker 4 triage. Root is already reduced on main (reductions/Kourovka.20.51.kourovka_20_51.R1.lean, reductions/Kourovka.20.51.kourovka_20_51.R2.H1.R1.lean, reductions/Kourovka.20.51.kourovka_20_51.R2.H1.R2.lean). Target: theorem kourovka_20_51 : ∀ t &gt; 3, Odd t → ∃ (G : Type) (_ : Group G), Finite G ∧ (∃ a b : G, a * b ≠ b * a) ∧ Odd (Nat.card G) ∧ Nat.card (ConjClasses G) = t Reduc.
-
-[Failure records](https://wiki.lefttosolve.com/api/failures?target=Kourovka.20.51.kourovka_20_51)
-
-**Proof lead (unverified).** For each prime t>3, seek an odd d between 1 and t and certify that every prime divisor r of `d*(t-d)+1` satisfies `r ≡ 1 (mod d)`. The exact condition allows a composite value, so a search or lemma can use its full factorization.
-
-### Verification
-
-Checked 2026-12-10 against wiki index `df2f84311089e48341b6b83fdcdb3197eba3479e` and upstream main `fa0ae2353c75a8236c214f266e73297a6c40fe60`. Exact proof paths checked: `proofs/Kourovka.20.51.kourovka_20_51.lean`, `proofs/Kourovka.20.51.kourovka_20_51.R2.H1.R1.H1.lean`. The LTS pending-path snapshot at `2026-12-10T18:02:05.473Z` returned no earlier open PR for those paths.
+2026-12-31 · Wiki index `740e0fefb593226ef0d8f83b4e152b128aeb33e4`. Compared the public dossier and local record with the brief, frontier and indexed declarations. Links use the indexed sources. The proposed argument has not been checked in Lean.
