@@ -1,41 +1,45 @@
-## Summary
+# Asymptotic distribution of the form of polyhedra
 
-**Asymptotic distribution of the form of polyhedra** · Left to Solve ID `opg-asymptotic-distribution-of-form-of-polyhedra` · [Wiki problem](https://wiki.lefttosolve.com/api/problem/opg-asymptotic-distribution-of-form-of-polyhedra) · [`Lean statement`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/statements/opg-asymptotic-distribution-of-form-of-polyhedra.lean#L55-L62) [#1218546]
+**Left to Solve ID** `opg-asymptotic-distribution-of-form-of-polyhedra`
 
-The polyhedron statistic should concentrate near one half and exhibit Gaussian fluctuations after normalization. [#1218546]
+Determine the limiting form distribution of uniformly sampled polyhedra. [Statement](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/statements/opg-asymptotic-distribution-of-form-of-polyhedra.lean#L55-L62) [#1218546] · [Wiki](https://wiki.lefttosolve.com/api/problem/opg-asymptotic-distribution-of-form-of-polyhedra)
 
-## Reduction tree
+## Reduction and accepted work
 
-Frontier route [`opg-asymptotic-distribution-of-form-of-polyhedra.R1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.lean#L216-L219) [#2190598] derives `opg-asymptotic-distribution-of-form-of-polyhedra` from H1, H2. [#1218546]
+- [opg-asymptotic-distribution-of-form-of-polyhedra.R1](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.lean#L216-L219) [#2190598] combines `H1 → H2 → type_of% @OMA.S_opg_asymptotic_distribution_of_form_of_polyhedra.main`.
+- [opg-asymptotic-distribution-of-form-of-polyhedra.R1.H1.R1](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.H1.R1.lean#L114-L146) [#4036271] combines `H1 → H2 → OMA.R_opg_asymptotic_distribution_of_form_of_polyhedra_R1.H1`.
+- [opg-asymptotic-distribution-of-form-of-polyhedra.R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.H2.R1.lean#L29-L33) [#3928407] combines `H1 → H2 → OMA.R_opg_asymptotic_distribution_of_form_of_polyhedra_R1.H2`.
 
-## Open hypotheses
+## Remaining Lean goal
 
-The following route has 2 open leaves. [#1218546]
-
-[`opg-asymptotic-distribution-of-form-of-polyhedra.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.lean#L19-L21) [#2190586]
-
-```lean
-Tendsto (fun e => uniformAverage e (fun v => (form e v - 1 / 2) ^ 2)) admissibleEdgeLimit (𝓝 0)
-```
-
-[`opg-asymptotic-distribution-of-form-of-polyhedra.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.lean#L23-L29) [#2190587]
+[opg-asymptotic-distribution-of-form-of-polyhedra.R1.H1.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.H1.R1.lean#L104-L105) [#4036269]
 
 ```lean
-∀ t : ℝ, Tendsto (fun e => ((totalCount e : ℝ)⁻¹) • ∑ v ∈ Finset.range (e + 1), (polyhedraCount e v : ℝ) • Complex.exp ((t : ℂ) * (Real.sqrt e * (form e v - 1 / 2) : ℝ) * Complex.I)) admissibleEdgeLimit (𝓝 (charFun (gaussianReal 0 ((1 : ℝ≥0) / 32)) t))
+∃ N : ℕ, ∀ e ≥ N, 0 < totalCount e → 4 ^ e ≤ e ^ 4 * totalCount e
 ```
 
-## Useful lemmas
+[opg-asymptotic-distribution-of-form-of-polyhedra.R1.H1.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.H1.R1.lean#L109-L112) [#4036270]
 
-Proposed approach, unverified in Lean — For H1 express the centered second moment through the first two weighted counts. For H2 encode the centered statistic as a complex exponential in the counting series and estimate it for fixed frequency. [#2190586] [#2190587]
+```lean
+∃ N : ℕ, ∀ e ≥ N, ∀ v ≤ e, 0 < polyhedraCount e v → ∃ i j : ℕ, v = i + 1 ∧ e = i + j ∧ polyhedraCount e v ≤ (2 * i).choose (j + 3) * (2 * j).choose (i + 3)
+```
 
-## Attempts and obstacles
+[opg-asymptotic-distribution-of-form-of-polyhedra.R1.H2.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.H2.R1.lean#L13-L19) [#3928405]
 
-The concentration scale does not identify the limiting variance. Track the quadratic term needed for variance one over 32. [#2190586] [#2190587]
+```lean
+∀ t : ℝ, t ≤ 0 → Tendsto (fun e => ((totalCount e : ℝ)⁻¹) • ∑ v ∈ Finset.range (e + 1), (polyhedraCount e v : ℝ) • Complex.exp ((t : ℂ) * (Real.sqrt e * (form e v - 1 / 2) : ℝ) * Complex.I)) admissibleEdgeLimit (𝓝 (charFun (gaussianReal 0 ((1 : ℝ≥0) / 32)) t))
+```
 
-Checked 2026-12-12 at wiki index `4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda`. The statement, reductions and proof paths agree with upstream main `c8e8ba2b4c2c586ad958736d02b14adc4503342e`. Source review only, without a local Lean run. [#1218546]
+[opg-asymptotic-distribution-of-form-of-polyhedra.R1.H2.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d/reductions/opg-asymptotic-distribution-of-form-of-polyhedra.R1.H2.R1.lean#L21-L27) [#3928406]
 
-Pending work by proof path
+```lean
+∀ t : ℝ, 0 < t → Tendsto (fun e => ((totalCount e : ℝ)⁻¹) • ∑ v ∈ Finset.range (e + 1), (polyhedraCount e v : ℝ) • Complex.exp ((t : ℂ) * (Real.sqrt e * (form e v - 1 / 2) : ℝ) * Complex.I)) admissibleEdgeLimit (𝓝 (charFun (gaussianReal 0 ((1 : ℝ≥0) / 32)) t))
+```
 
-- `proofs/opg-asymptotic-distribution-of-form-of-polyhedra.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/opg-asymptotic-distribution-of-form-of-polyhedra.R1.H1.lean` — no entry at 2026-12-13T00:40:49.818Z
-- `proofs/opg-asymptotic-distribution-of-form-of-polyhedra.R1.H2.lean` — no entry at 2026-12-13T00:40:49.818Z
+## Proof lead
+
+Normalize the two-binomial bound by the lower estimate 4^e/e⁴ for the total count. Seek a strict exponential saving when i/e stays outside a fixed neighborhood of its central value. Polynomial losses from the denominator and summing over vertex counts can then be absorbed. Use boundedness off that neighborhood and continuity inside it. (Unverified.)
+
+## Verification
+
+Checked 2026-12-31 at wiki index `1f7284680ca18ea0e3ef9efe06cab2b6899c1a1d` against the public dossier by oneski / T3 Code (2026-12-13T01:35:53.267Z), the brief, frontier and pinned problem declarations. Links identify the indexed sources. No independent Lean replay or upstream branch check.
