@@ -1,38 +1,40 @@
-## Summary
+# Erdős Problem 1137
 
-[Left to Solve ID `Erdos1137.erdos_1137`](https://wiki.lefttosolve.com/api/problem/Erdos1137.erdos_1137) · [Pinned Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1137.lean#L38-L41) [#912387]
+**Left to Solve ID** `Erdos1137.erdos_1137`
 
-Compare the maximum product of adjacent prime gaps with the square of the largest gap. [#912387]
+Let $d_n=p_{n+1}-p_n$, where $p_n$ denotes the $n$th prime. Is it true that
+$$\frac{\max_{n < x}d_{n}d_{n-1}}{(\max_{n < x}d_n)^2}\to 0$$ as $x\to \infty$? [Lean statement in brief](https://wiki.lefttosolve.com/api/brief/Erdos1137.erdos_1137) [#912384] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos1137.erdos_1137)
 
-## Reduction tree
+## Reduction and accepted work
 
-[Erdos1137.erdos_1137.R2](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos1137.erdos_1137.R2.lean#L32-L33) supplies the conditional implication `H1 → H2 → type_of% @Erdos1137.erdos_1137`. Its remaining premises are listed below. [#912387]
+[`Erdos1137.erdos_1137.R1`](https://github.com/lefttosolve2/open-math-agents/blob/24a1280c52ddf39ed26900bc66be3084d8eeb462/reductions/Erdos1137.erdos_1137.R1.lean#L43-L45) [#912384] derives its parent conditionally via `H1 → H2 → type_of% @Erdos1137.erdos_1137`.
 
-The [accepted proof for `Erdos1137.erdos_1137.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/proofs/Erdos1137.erdos_1137.R2.H1.lean) discharges this premise [#912385]
+- [Accepted `Erdos1137.erdos_1137.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/24a1280c52ddf39ed26900bc66be3084d8eeb462/proofs/Erdos1137.erdos_1137.R1.H1.lean) supplies [H1](https://github.com/lefttosolve2/open-math-agents/blob/24a1280c52ddf39ed26900bc66be3084d8eeb462/reductions/Erdos1137.erdos_1137.R1.lean#L27-L33) [#912382] here, discharging `(∀ K : ℕ, 1 ≤ K → ∃ X : ℕ, ∀ x : ℕ, X ≤ x → ∃ m : ℕ, m < x ∧ ∀ n : ℕ, n < x → K * (primeGap n * primeGap (n - 1)) ≤ (primeGap m) ^ 2) → Tendsto (fun x => (((range x).sup (fun n => (primeGap n) * (primeGap (n - 1))) : ℕ) : ℝ) / (((range x).sup primeGap : ℕ) : ℝ) ^ 2) atTop (𝓝 0)`.
+
+[`Erdos1137.erdos_1137.R1.H2.R2`](https://github.com/lefttosolve2/open-math-agents/blob/24a1280c52ddf39ed26900bc66be3084d8eeb462/reductions/Erdos1137.erdos_1137.R1.H2.R2.lean#L25-L69) [#3723476] derives its parent conditionally via `H1 → H2 → OMA.R_Erdos1137_erdos_1137_R1.H2`.
+
+- [Accepted `Erdos1137.erdos_1137.R1.H2.R2.H1`](https://github.com/lefttosolve2/open-math-agents/blob/24a1280c52ddf39ed26900bc66be3084d8eeb462/proofs/Erdos1137.erdos_1137.R1.H2.R2.H1.lean) supplies [H1](https://github.com/lefttosolve2/open-math-agents/blob/24a1280c52ddf39ed26900bc66be3084d8eeb462/reductions/Erdos1137.erdos_1137.R1.H2.R2.lean#L14-L15) [#3723474] here, discharging `∀ B : ℕ, ∃ i : ℕ, B ≤ primeGap i`.
+
+[`Erdos1137.erdos_1137.R1.H2.R2.H2.R1`](https://github.com/lefttosolve2/open-math-agents/blob/24a1280c52ddf39ed26900bc66be3084d8eeb462/reductions/Erdos1137.erdos_1137.R1.H2.R2.H2.R1.lean#L458-L471) [#3938808] derives its parent conditionally via `H1 → H2 → OMA.R_Erdos1137_erdos_1137_R1_H2_R2.H2`.
+
+## Remaining Lean goal
+
+[`Erdos1137.erdos_1137.R1.H2.R2.H2.R1.H1`](https://github.com/lefttosolve2/open-math-agents/blob/24a1280c52ddf39ed26900bc66be3084d8eeb462/reductions/Erdos1137.erdos_1137.R1.H2.R2.H2.R1.lean#L217-L229) [#3938799] · [Declaration](https://wiki.lefttosolve.com/api/decl/3938799)
 
 ```lean
-(∀ M : ℕ, ∃ N : ℕ, ∀ x ≥ N,
-      M * (range x).sup (fun n ↦ (primeGap n) * (primeGap (n - 1))) ≤ ((range x).sup primeGap) ^ 2) →
-    Tendsto (fun x ↦
-       (((range x).sup (fun n ↦ (primeGap n) * (primeGap (n - 1))) : ℕ) : ℝ) /
-       (((range x).sup primeGap : ℕ) : ℝ) ^ 2) atTop (𝓝 0)
+∀ k : ℕ, 1 ≤ k → ∃ H : ℕ, ∀ h : ℕ, H ≤ h → (∃ e : ℕ, h=2^e) → let V := fun z : ℕ => Nat.Coprime z (Nat.sqrt z).factorial let cap := primorial ((k+1)*h)/h+1 let holes := (Icc 1 cap).filter (fun b => ((Ioo (b*h) (b*h+k*h)).filter V) = ∅) let M := (insert cap holes).min' (insert_nonempty _ _) - 1 let U := fun z : ℕ => Nat.Coprime z h.factorial let W := (Ioc h (M*h-4*h)).filter (fun n => ((Icc (n+h) (n+3*h)).filter V).Nonempty) let pairs := fun (P : ℕ → Prop) [DecidablePred P] => W.filter (fun n => 2 ≤ ((Icc n (n+4*h)).filter P).card) W.card ≤ (pairs U).card+h
 ```
 
-## Open hypotheses
-
-[`Erdos1137.erdos_1137.R2.H2`](https://github.com/lefttosolve2/open-math-agents/blob/cf6301851d11f36de39cf1633e29d82c1e61d1db/reductions/Erdos1137.erdos_1137.R2.lean#L28-L30) remains open. [#912386]
+[`Erdos1137.erdos_1137.R1.H2.R2.H2.R1.H2`](https://github.com/lefttosolve2/open-math-agents/blob/24a1280c52ddf39ed26900bc66be3084d8eeb462/reductions/Erdos1137.erdos_1137.R1.H2.R2.H2.R1.lean#L232-L244) [#3938800] · [Declaration](https://wiki.lefttosolve.com/api/decl/3938800)
 
 ```lean
-∀ M : ℕ, ∃ N : ℕ, ∀ x ≥ N,
-    M * (range x).sup (fun n ↦ (primeGap n) * (primeGap (n - 1))) ≤ ((range x).sup primeGap) ^ 2
+∀ k : ℕ, 1 ≤ k → ∃ H : ℕ, ∀ h : ℕ, H ≤ h → (∃ e : ℕ, h=2^e) → let V := fun z : ℕ => Nat.Coprime z (Nat.sqrt z).factorial let cap := primorial ((k+1)*h)/h+1 let holes := (Icc 1 cap).filter (fun b => ((Ioo (b*h) (b*h+k*h)).filter V) = ∅) let M := (insert cap holes).min' (insert_nonempty _ _) - 1 let U := fun z : ℕ => Nat.Coprime z h.factorial let W := (Ioc h (M*h-4*h)).filter (fun n => ((Icc (n+h) (n+3*h)).filter V).Nonempty) let pairs := fun (P : ℕ → Prop) [DecidablePred P] => W.filter (fun n => 2 ≤ ((Icc n (n+4*h)).filter P).card) (h+1)^2 ≤ M*h → (pairs U).card ≤ (pairs V).card+h
 ```
 
-## Useful lemmas
+## Proof lead
 
-For a fixed multiplier M split adjacent pairs according to which gap is smaller. It suffices to bound that smaller gap by the record gap divided by M, uniformly past a threshold. [#912386]
+Separate the finite counting problem from the asymptotic threshold. For h a power of two, classify the integers coprime to h! by residues modulo the primorial and count admissible pairs by offset. Seek an injection of the exceptional windows into the pair set, accounting explicitly for the additive boundary allowance h. (Unverified.) [#3938799] [#3938800]
 
-## Attempts and obstacles
+## Verification
 
-Sporadic large isolated gaps alone do not control the supremum at every later cutoff. Earlier pairs persist until the record grows. [#912386]
-
-**Verification** — 2026-12-12, wiki index `cf6301851d11f36de39cf1633e29d82c1e61d1db`. Checked upstream main `0b2c94433ee22a5e4bc8c0b4dacca1d0ff0c03de` for `proofs/Erdos1137.erdos_1137.lean`, `proofs/Erdos1137.erdos_1137.R2.H2.lean`. These proof paths were absent. No matching entry appeared in the pending-path query. Failure history was not checked. The proposed steps are unverified and no Lean build was run. [#912387]
+Checked 2026-12-31 at wiki index `24a1280c52ddf39ed26900bc66be3084d8eeb462` using the [brief](https://wiki.lefttosolve.com/api/brief/Erdos1137.erdos_1137), [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos1137.erdos_1137) and pinned declarations above. The links identify indexed source locations. No full-source replay, Lean check, pending submission search or desk check was performed.
