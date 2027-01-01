@@ -36183,7 +36183,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`mo-515081`](dossiers/mo-515081.md) | Accepted | 2026-12-18T14:58:19.569Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-515081) |
 | [`mo-515092`](dossiers/mo-515092.md) | Accepted | 2026-12-18T23:41:30.709Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-515092) |
 | [`mo-515113`](dossiers/mo-515113.md) | Accepted | 2026-12-26T05:29:04.447Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-515113) |
-| [`mo-515117`](dossiers/mo-515117.md) | Accepted | 2026-12-10T16:41:01.561Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-515117) |
+| [`mo-515117`](dossiers/mo-515117.md) | Accepted | 2027-01-01T08:15:43.161Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-515117) |
 | [`MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture`](dossiers/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture.md) | Accepted | 2026-12-27T03:37:16.724Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture) |
 | [`MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area`](dossiers/MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area.md) | Accepted | 2026-12-21T01:53:44.240Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/MovingSofa.ambidextrousSofaConstant_eq_romiksSofa_area) |
 | [`mo-515131`](dossiers/mo-515131.md) | Accepted | 2026-12-16T02:01:44.050Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/mo-515131) |
