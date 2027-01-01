@@ -2,24 +2,36 @@
 
 **Left to Solve ID** `arxiv-2503.07696`
 
-Under RH, simplicity of nontrivial ζ zeros, and Hypothesis D (no branch points of Re η = 0), the liminf over type-2 zeros ρ' of (β' - 1/2) log γ' equals 0 iff the liminf of (γ+ - γ-) log γ' equals 0. [Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/db8e14c76273a10ba83031a530acc7013d906632/statements/arxiv-2503.07696.lean) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-2503.07696)
+Relate type-two zeros of the zeta derivative to nearby zeta zeros under the stated hypotheses. [Statement](https://github.com/lefttosolve2/open-math-agents/blob/0622333e2883095c8779bd7a1535b5da4edeeaca/statements/arxiv-2503.07696.lean#L119-L127) [#1070650] · [Wiki](https://wiki.lefttosolve.com/api/problem/arxiv-2503.07696)
 
 ## Reduction and accepted work
 
-The checked wiki record contains the root statement and no reduction or accepted proof file. The open goal is the root declaration itself.
+- [arxiv-2503.07696.R1](https://github.com/lefttosolve2/open-math-agents/blob/0622333e2883095c8779bd7a1535b5da4edeeaca/reductions/arxiv-2503.07696.R1.lean#L81-L120) [#3216125] combines `H1 → H2 → H3 → type_of% @OMA.S_arxiv_2503_07696.main`.
 
 ## Remaining Lean goal
 
-- `arxiv-2503.07696` · [Lean declaration 1043890](https://wiki.lefttosolve.com/api/decl/1043890) (`OMA.S_arxiv_2503_07696.main`).
+[arxiv-2503.07696.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/0622333e2883095c8779bd7a1535b5da4edeeaca/reductions/arxiv-2503.07696.R1.lean#L51-L58) [#3216122]
 
 ```lean
-RiemannHypothesis → (∀ s : ℂ, riemannZeta s = 0 → 0 < s.im → deriv riemannZeta s ≠ 0) → (∀ s : ℂ, 0 < s.im → (eta s).re = 0 → deriv eta s ≠ 0) → ((∀ ε : ℝ, 0 < ε → ∀ T : ℝ, ∃ (ρ' : ℂ) (γm γp : ℝ), IsType2 ρ' γm γp ∧ T < ρ'.im ∧ (ρ'.re - 1 / 2) * Real.log ρ'.im < ε) ↔ (∀ ε : ℝ, 0 < ε → ∀ T : ℝ, ∃ (ρ' : ℂ) (γm γp : ℝ), IsType2 ρ' γm γp ∧ T < ρ'.im ∧ (γp - γm) * Real.log ρ'.im < ε))
+RiemannHypothesis → (∀ s : ℂ, riemannZeta s = 0 → 0 < s.im → deriv riemannZeta s ≠ 0) → (∀ s : ℂ, 0 < s.im → (eta s).re = 0 → deriv eta s ≠ 0) → ∃ C δ T : ℝ, 0 ≤ C ∧ 0 < δ ∧ ∀ (z : ℂ) (m p : ℝ), IsType2 z m p → T < z.im → (z.re - 1 / 2) * Real.log z.im < δ → ((z.im - m) * (p - z.im) - (z.re - 1 / 2) ^ 2) * Real.log z.im ≤ C * (z.re - 1 / 2)
+```
+
+[arxiv-2503.07696.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/0622333e2883095c8779bd7a1535b5da4edeeaca/reductions/arxiv-2503.07696.R1.lean#L62-L68) [#3216123]
+
+```lean
+RiemannHypothesis → (∀ s : ℂ, riemannZeta s = 0 → 0 < s.im → deriv riemannZeta s ≠ 0) → (∀ s : ℂ, 0 < s.im → (eta s).re = 0 → deriv eta s ≠ 0) → ∃ B δ T : ℝ, 0 ≤ B ∧ 0 < δ ∧ ∀ (z : ℂ) (m p : ℝ), IsType2 z m p → T < z.im → (z.re - 1 / 2) * Real.log z.im < δ → ((z.im - m) - (p - z.im)) ^ 2 ≤ B * ((z.im - m) * (p - z.im))
+```
+
+[arxiv-2503.07696.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/0622333e2883095c8779bd7a1535b5da4edeeaca/reductions/arxiv-2503.07696.R1.lean#L73-L79) [#3216124]
+
+```lean
+RiemannHypothesis → (∀ s : ℂ, riemannZeta s = 0 → 0 < s.im → deriv riemannZeta s ≠ 0) → (∀ s : ℂ, 0 < s.im → (eta s).re = 0 → deriv eta s ≠ 0) → ∃ K δ T : ℝ, 0 < K ∧ 0 < δ ∧ ∀ (z : ℂ) (m p : ℝ), IsType2 z m p → T < z.im → (p - m) * Real.log z.im < δ → (z.re - 1 / 2) ^ 2 ≤ K ^ 2 * ((z.im - m) * (p - z.im))
 ```
 
 ## Proof lead
 
-This is the main conjecture of Stopple's paper, a restriction of Soundararajan's close-pair conjecture to type-2 ζ'-zeros with log γ- replaced by log γ'. It is well beyond Lean-formalizable mathematics today: Mathlib has `riemannZeta` but neither the fundamental result that nontrivial zeros are simple, nor sophisticated zero-density/pair-correlation machinery. A productive Lean lead is to formalize the setup: define `eta`, `LevelArc`, and `IsType2` and prove `eta s = Complex.Gammaℝ s * deriv riemannZeta s` is holomorphic on `Im s > 0`, and that at ζ'-zeros ρ' with Im ρ' > 0 the zeros of `eta` match those of ζ'. The implication `⇐` is reduced in Section 7 to Ge's theorem plus identifying the canonical pair; `⇒` to a curvature bound on the level curve. This is an unverified research lead.
+Set u and v equal to the two vertical distances. The identity (u+v)²=(u−v)²+4uv converts the imbalance bound into a comparison of the full gap squared with uv. Apply the horizontal displacement estimates in their respective smallness regimes, intersecting height thresholds and retaining the logarithmic factor before taking lower limits. (Unverified.)
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `db8e14c76273a10ba83031a530acc7013d906632`. The wiki reported no existing dossier. Upstream revision `d3b1933a9c2d34036bcfd130ce02211b57c31ed1` has no file at `proofs/arxiv-2503.07696.lean`. The checks cover the indexed declarations and exact proof paths. The proposed lead was not Lean-checked. Pending submissions and desk availability were not checked. [Wiki record](https://wiki.lefttosolve.com/api/problem/arxiv-2503.07696)
+Checked 2026-12-31 at wiki index `0622333e2883095c8779bd7a1535b5da4edeeaca` against the public dossier by oneski / T3 Code (2026-12-09T06:42:24.690Z), the brief, frontier and pinned problem declarations. Links identify the indexed sources. No independent Lean replay or upstream branch check.
