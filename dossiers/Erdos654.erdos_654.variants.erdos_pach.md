@@ -2,41 +2,27 @@
 
 **Left to Solve ID** `Erdos654.erdos_654.variants.erdos_pach`
 
-Show a perpendicular-bisector incidence count is subquadratic under the stated planar restrictions. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/654.lean#L154) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos654.erdos_654.variants.erdos_pach)
-
-Root Lean target:
-
-```lean
-theorem erdos_654.variants.erdos_pach :
-    ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition A →
-      AtMostTwoPerCircle A → ∃ x ∈ A, (1 - ε) * (n : ℝ) < (distinctDistancesFrom A x : ℝ)
-```
+Show a perpendicular-bisector incidence count is subquadratic under the stated planar restrictions. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/654.lean#L154) · [‘Conditional theorem’](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/Erdos654.erdos_654.variants.erdos_pach.R2.lean#L32-L34) [#2870747] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos654.erdos_654.variants.erdos_pach)
 
 ## Reduction and accepted work
 
-The frontier combines the following conditional reductions. [R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos654.erdos_654.variants.erdos_pach.R1.lean)
-
-Accepted proof files on this route include [R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/proofs/Erdos654.erdos_654.variants.erdos_pach.R1.H2.lean).
-
-The solved inputs supply the following facts:
-
-- [OMA.R_Erdos654_erdos_654_variants_erdos_pach_R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos654.erdos_654.variants.erdos_pach.R1.lean#L50-L52): In a planar set with no three collinear points, the perpendicular bisector of
-two distinct points meets the set in at most two points.
-
-Reduction composition: [Erdos654.erdos_654.variants.erdos_pach.R1](https://github.com/lefttosolve2/open-math-agents/blob/5f302851fdad06232e043f894cce5cc07b09bb80/reductions/Erdos654.erdos_654.variants.erdos_pach.R1.lean#L54-L132) has conditional conclusion `H1 → H2 → type_of% @Erdos654.erdos_654.variants.erdos_pach`. These implications require the open inputs below; they are not standalone proofs of the root.
+- [‘Erdos654.erdos_654.variants.erdos_pach.R2’](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/Erdos654.erdos_654.variants.erdos_pach.R2.lean#L32-L34) [#2870747] derives `Erdos654.erdos_654.variants.erdos_pach` conditionally on `H1 → H2 `. Reduction of the Erdős–Pach general-position form to the unrestricted `1 - ε` form
+  - [‘Erdos654.erdos_654.variants.erdos_pach.R2.H2’](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/proofs/Erdos654.erdos_654.variants.erdos_pach.R2.H2.lean#L7-L10) [#3037939] supplies the input `(∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition A → ∃ x ∈ A, (1 - ε) * (n : ℝ) < (distinctDistancesFrom A x : ℝ)) → ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InG…`.
+- [‘Erdos654.erdos_654.variants.erdos_pach.R2.H1.R1’](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/Erdos654.erdos_654.variants.erdos_pach.R2.H1.R1.lean#L20-L24) [#3953355] derives `Erdos654.erdos_654.variants.erdos_pach.R2.H1` conditionally on `H1 → H2 → OMA.R_Erdos654_erdos_654_variants_erdos_pach_R2.H1`.
+  - [‘Erdos654.erdos_654.variants.erdos_pach.R2.H1.R1.H2’](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/proofs/Erdos654.erdos_654.variants.erdos_pach.R2.H1.R1.H2.lean#L12-L20) [#3961350] supplies the input `∀ ε > (0 : ℝ), 1 < ε → ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition A → ∃ x ∈ A, (1 - ε) * (n : ℝ) < (distinctDistancesFrom A x : ℝ)`.
 
 ## Remaining Lean goal
 
-- `Erdos654.erdos_654.variants.erdos_pach.R1.H1` · [Lean declaration 914886](https://wiki.lefttosolve.com/api/decl/914886).
+**`Erdos654.erdos_654.variants.erdos_pach.R2.H1.R1.H1`** · [‘OMA.R_Erdos654_erdos_654_variants_erdos_pach_R2_H1_R1.H1’](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/Erdos654.erdos_654.variants.erdos_pach.R2.H1.R1.lean#L12-L14) [#3953353]
 
 ```lean
-∀ η > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², A.card = n → InGeneralPosition A → Erdos654.AtMostTwoPerCircle A → ((A.offDiag.filter fun p ↦ ∃ x ∈ A, x ∈ AffineSubspace.perpBisector p.1 p.2).card : ℝ) < η * (n : ℝ) ^ 2
+∀ ε > (0 : ℝ), ε ≤ 1 → ∀ᶠ n : ℕ in atTop, ∀ A : Finset ℝ², #A = n → InGeneralPosition A → ∃ x ∈ A, (1 - ε) * (n : ℝ) < (distinctDistancesFrom A x : ℝ)
 ```
 
 ## Proof lead
 
-Count ordered pairs by their perpendicular bisector and charge incidences to circles centered at the witnessing point. Preserve both general position and AtMostTwoPerCircle; a generic incidence estimate must yield o(n²), not merely a fixed quadratic constant. This is an unverified research lead.
+For `Erdos654.erdos_654.variants.erdos_pach.R2.H1.R1.H1`, for each center count the excess of its neighbor count over the number of nonempty distance classes. Bound that excess by the number of unordered equal-radius pairs there. A subquadratic global bound for these isosceles triples would give a suitable center by averaging. This proposal has not been checked in Lean. [#3953353]
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `5f302851fdad06232e043f894cce5cc07b09bb80`. The wiki reported no existing dossier. Upstream revision `d7700836f6df0023beff5a609bf4f23ca80e080d` has no file at `proofs/Erdos654.erdos_654.variants.erdos_pach.lean`, `proofs/Erdos654.erdos_654.variants.erdos_pach.R1.H1.lean`. Source review used the wiki problem record (declaration signatures, statuses, definition names and pinned source links); full Lean source files were not downloaded. No reuse proof is proposed, and `oma.sh check` was not run. No computations were executed or Lean-certified. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos654.erdos_654.variants.erdos_pach)
+Checked 2026-12-31 at wiki index `b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1` against the public dossier, brief, frontier and linked declaration records. The route lists 1 required open inputs. Evidence comes from the index, without a separate upstream checkout or proof replay.
