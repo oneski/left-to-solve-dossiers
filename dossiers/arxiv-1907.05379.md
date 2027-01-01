@@ -1,4 +1,6 @@
-## Summary
+# The constant in the longest convex chain problem is 3 (arXiv:1907.05379)
+
+**Left to Solve ID** `arxiv-1907.05379`
 
 **The constant in the longest convex chain problem is 3 (arXiv:1907.05379)**
 
@@ -8,43 +10,41 @@ Let `T ⊂ ℝ²` be a triangle with vertices `p₀, p₁, p₂` and let `X_n` b
 
 Root statement:
 
-```lean
-∀ p₀ p₁ p₂ : ℝ × ℝ, AffineIndependent ℝ ![p₀, p₁, p₂] → Tendsto (fun n : ℕ => expectedLongest p₀ p₁ p₂ n / (n : ℝ) ^ ((1 : ℝ) / 3)) atTop (nhds 3)
-```
+[Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/statements/arxiv-1907.05379.lean#L56-L58) [#1063649] · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1907.05379)
 
-The indexed root declaration is open. [#1065021]
-[Lean statement](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/arxiv-1907.05379.lean#L56-L58) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/arxiv-1907.05379)
+## Reduction and accepted work
 
-## Reduction tree
+- `arxiv-1907.05379.R1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/arxiv-1907.05379.R1.lean#L44-L47) [#3120312] takes `H1 → H2 → H3 → H4 → type_of% @OMA.S_arxiv_1907_05379.main`.
+  - [Accepted arxiv-1907.05379.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/proofs/arxiv-1907.05379.R1.H1.lean) supplies Finite block tests characterize the limiting slope in both directions. [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/arxiv-1907.05379.R1.lean#L15-L20) [#3120308]
+  - [Accepted arxiv-1907.05379.R1.H2](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/proofs/arxiv-1907.05379.R1.H2.lean) supplies Transfer at cubic sample sizes suffices for the full sequence. [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/arxiv-1907.05379.R1.lean#L23-L27) [#3120309]
+  - [Accepted arxiv-1907.05379.R1.H3](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/proofs/arxiv-1907.05379.R1.H3.lean) supplies Poisson block concatenation and comparison at cubes. [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/arxiv-1907.05379.R1.lean#L30-L36) [#3120310]
+- `arxiv-1907.05379.R1.H4.R1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/arxiv-1907.05379.R1.H4.R1.lean#L29-L36) [#4031438] takes `H1 → H2 → OMA.R_arxiv_1907_05379_R1.H4`.
 
-The frontier response lists no intermediate `via` nodes. The open leaves below are the recorded route.
+## Remaining Lean goal
 
-## Open hypotheses
-
-Open leaves on the cheapest frontier path (1). `ready` is the wiki reuse flag, not a checked proof.
-
-- `arxiv-1907.05379` · `OMA.S_arxiv_1907_05379.main` · [#1065021] [Pinned source](https://github.com/lefttosolve2/open-math-agents/blob/6b0658b70e2ecb29d81e8b29ceff156f30b508ba/statements/arxiv-1907.05379.lean#L56-L58)
-  File `statements/arxiv-1907.05379.lean`.
+- `arxiv-1907.05379.R1.H4.R1.H1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/arxiv-1907.05379.R1.H4.R1.lean#L17-L20) [#4031436]
 
 ```lean
-∀ p₀ p₁ p₂ : ℝ × ℝ, AffineIndependent ℝ ![p₀, p₁, p₂] → Tendsto (fun n : ℕ => expectedLongest p₀ p₁ p₂ n / (n : ℝ) ^ ((1 : ℝ) / 3)) atTop (nhds 3)
+def H1 : Prop :=
+  ∀ p q r : ℝ × ℝ, AffineIndependent ℝ ![p,q,r] →
+    ∀ t : ℕ, 0 < t → ∀ m : ℕ,
+      trunc (expectedLongest p q r) t m / t ≤ 3
 ```
 
-## Useful lemmas
+- `arxiv-1907.05379.R1.H4.R1.H2` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1/reductions/arxiv-1907.05379.R1.H4.R1.lean#L23-L27) [#4031437]
 
-The fetched declaration pages contain no proved lemma outside the statement file.
+```lean
+def H2 : Prop :=
+  ∀ p q r : ℝ × ℝ, AffineIndependent ℝ ![p,q,r] →
+    ∀ r' : ℝ, r' < 3 →
+      ∃ t : ℕ, 0 < t ∧ ∃ m : ℕ,
+        r' < trunc (expectedLongest p q r) t m / t
+```
 
-## Attempts and obstacles
+## Proof lead
 
-The failure index for target `arxiv-1907.05379` returned no reports.
-`arxiv-1907.05379` has ready=false. No reuse proof was compared.
+For the lower bound choose a positive error 3 − r′ and look for one finite truncation whose normalized expectation exceeds r′. Prove monotonicity in the truncation depth to transfer that witness. For the upper bound seek a recursive potential whose expected increase is at most three per time step, uniform over nondegenerate initial triangles.
 
-Next step, conditional on the indexed frontier and not Lean-checked here: prove the open leaves exactly as stated. The reduction theorems on the route then discharge their targets from those hypotheses. The root statement stays open until every leaf on a closing route is proved.
+## Verification
 
-### Original verification
-
-Verified 2026-12-09. Wiki index commit `2833412018b05ee918168e6fb62de938663c18a3`; upstream commit from `/api/info` is `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Root proof path `proofs/arxiv-1907.05379.lean` is not in the indexed file list. Leaf proof paths checked: proofs/arxiv-1907.05379.lean; present: none. The dossier endpoint returned no public dossier. Pending submissions and desk availability were not checked.
-
-### Prep check
-
-Wiki index for declaration citations `83251062880d8f1cc36de07b8b51e7ed4f53f169`. Checked exact root and open-leaf proof paths on upstream main `73932651abc8c600379b0ce41170b6631388b4e4`.
+Checked 2026-12-31 at wiki index `b0560607ebf4a0b15d7f3c9ffe2a32aaaa8fd3c1` against the [brief](https://wiki.lefttosolve.com/api/brief/arxiv-1907.05379) and [frontier](https://wiki.lefttosolve.com/api/frontier/arxiv-1907.05379). The cited open-math-agents files were retrieved at that revision. The proposed argument has not been checked in Lean.
