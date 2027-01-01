@@ -5240,7 +5240,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`erdos-796`](dossiers/erdos-796.md) | Accepted | 2026-12-13T16:58:14.537Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/erdos-796) |
 | [`Erdos10.erdos_10`](dossiers/Erdos10.erdos_10.md) | Accepted | 2026-12-13T13:20:00.298Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos10.erdos_10) |
 | [`Erdos10.erdos_10.variants.gallagher`](dossiers/Erdos10.erdos_10.variants.gallagher.md) | Accepted | 2026-12-08T19:11:55Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos10.erdos_10.variants.gallagher) |
-| [`Erdos10.erdos_10.variants.granville_soundararajan_odd`](dossiers/Erdos10.erdos_10.variants.granville_soundararajan_odd.md) | Accepted | 2026-12-08T19:11:59Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos10.erdos_10.variants.granville_soundararajan_odd) |
+| [`Erdos10.erdos_10.variants.granville_soundararajan_odd`](dossiers/Erdos10.erdos_10.variants.granville_soundararajan_odd.md) | Accepted | 2027-01-01T06:28:52.887Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos10.erdos_10.variants.granville_soundararajan_odd) |
 | [`Erdos100.erdos_100`](dossiers/Erdos100.erdos_100.md) | Accepted | 2026-12-08T19:12:03Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos100.erdos_100) |
 | [`Erdos100.erdos_100.variants.strong`](dossiers/Erdos100.erdos_100.variants.strong.md) | Accepted | 2026-12-15T05:34:27.336Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos100.erdos_100.variants.strong) |
 | [`Erdos1002.erdos_1002`](dossiers/Erdos1002.erdos_1002.md) | Accepted | 2026-12-18T00:05:22.699Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos1002.erdos_1002) |
@@ -5411,7 +5411,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos3.erdos_3.variants.leng_sah_sawhney`](dossiers/Erdos3.erdos_3.variants.leng_sah_sawhney.md) | Accepted | 2026-12-27T00:24:59.776Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos3.erdos_3.variants.leng_sah_sawhney) |
 | [`Erdos30.erdos_30`](dossiers/Erdos30.erdos_30.md) | Accepted | 2026-12-15T23:41:46.526Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos30.erdos_30) |
 | [`Erdos307.erdos_307`](dossiers/Erdos307.erdos_307.md) | Accepted | 2027-01-01T05:13:39.673Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos307.erdos_307) |
-| [`Erdos311.erdos_311`](dossiers/Erdos311.erdos_311.md) | Accepted | 2026-12-08T19:19:47Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos311.erdos_311) |
+| [`Erdos311.erdos_311`](dossiers/Erdos311.erdos_311.md) | Accepted | 2027-01-01T06:29:04.419Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos311.erdos_311) |
 | [`Erdos312.erdos_312`](dossiers/Erdos312.erdos_312.md) | Accepted | 2026-12-27T09:39:13.807Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos312.erdos_312) |
 | [`Erdos313.erdos_313`](dossiers/Erdos313.erdos_313.md) | Accepted | 2026-12-11T07:04:52.869Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos313.erdos_313) |
 | [`Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite`](dossiers/Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite.md) | Accepted | 2026-12-08T19:20:00Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite) |
@@ -5457,7 +5457,7 @@ On December 21, 2026, we checked the former Ready queue against the public wiki.
 | [`Erdos382.erdos_382.parts.i`](dossiers/Erdos382.erdos_382.parts.i.md) | Accepted | 2026-12-27T02:26:20.260Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos382.erdos_382.parts.i) |
 | [`Erdos383.erdos_383`](dossiers/Erdos383.erdos_383.md) | Accepted | 2027-01-01T03:42:14.550Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos383.erdos_383) |
 | [`Erdos385.erdos_385.parts.i`](dossiers/Erdos385.erdos_385.parts.i.md) | Accepted | 2026-12-08T19:23:02Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos385.erdos_385.parts.i) |
-| [`Erdos385.erdos_385.parts.ii`](dossiers/Erdos385.erdos_385.parts.ii.md) | Accepted | 2026-12-08T19:23:06Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos385.erdos_385.parts.ii) |
+| [`Erdos385.erdos_385.parts.ii`](dossiers/Erdos385.erdos_385.parts.ii.md) | Accepted | 2027-01-01T06:29:16.204Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos385.erdos_385.parts.ii) |
 | [`Erdos385.erdos_385.variants.lb`](dossiers/Erdos385.erdos_385.variants.lb.md) | Accepted | 2026-12-08T19:23:11Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos385.erdos_385.variants.lb) |
 | [`Erdos386.erdos_386`](dossiers/Erdos386.erdos_386.md) | Accepted | 2026-12-31T18:27:52.198Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos386.erdos_386) |
 | [`Erdos386.erdos_386.variants.forall`](dossiers/Erdos386.erdos_386.variants.forall.md) | Accepted | 2026-12-29T20:46:22.694Z | [Published on the wiki](https://wiki.lefttosolve.com/api/dossier/Erdos386.erdos_386.variants.forall) |

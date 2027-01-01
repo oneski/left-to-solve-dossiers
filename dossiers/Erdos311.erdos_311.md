@@ -2,38 +2,40 @@
 
 **Left to Solve ID** `Erdos311.erdos_311`
 
-Study how closely subset-sum-free sets of unit fractions can approach one. [Lean statement](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/311.lean#L55) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos311.erdos_311)
+Let $\delta(N)$ be the minimal non-zero value of $\lvert 1-\sum_{n\in A}\frac{1}{n}\rvert$ as $A$
+ranges over all subsets of $\{1,\ldots,N\}$. Is it true that
+$$\delta(N)=e^{-(c+o(1))N}$$
+for some constant $c\in (0,1)$?
+
+[Lean statement](https://wiki.lefttosolve.com/api/brief/Erdos311.erdos_311) · [Wiki problem](https://wiki.lefttosolve.com/api/problem/Erdos311.erdos_311)
 
 ## Reduction and accepted work
 
-The selected conditional route is [R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos311.erdos_311.R1.lean) → [R1.H2.R1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/reductions/Erdos311.erdos_311.R1.H2.R1.lean). Each reduction derives its parent only after all of its inputs are proved; the route is not an unconditional proof.
-
-- [Erdos311.erdos_311.R1.H1](https://github.com/lefttosolve2/open-math-agents/blob/b5e5328b95fd573da1ae6e0464c7d6c0395b071f/proofs/Erdos311.erdos_311.R1.H1.lean): Finite-minimum positivity, `sInf`-elimination, and log-limit bridge: two-sided exponential
-bounds on `|1 - ∑_{n ∈ A} (1 : ℚ) / n|` over `A ⊆ Icc 1 N` with `∑ 1 / n ≠ 1` imply
-`Erdos311.erdos_311`. [Input declaration](https://wiki.lefttosolve.com/api/decl/899656).
-
-```lean
-(∃ c ∈ Set.Ioo (0 : ℝ) 1, ∀ ε : ℝ, 0 < ε → ∀ᶠ N : ℕ in atTop, (∀ A ⊆ Finset.Icc 1 N, (∑ n ∈ A, (1 : ℚ) / n) ≠ 1 → Real.exp (-(c + ε) * (N : ℝ)) ≤ |1 - ((∑ n ∈ A, (1 : ℚ) / n : ℚ) : ℝ)|) ∧ (∃ A ⊆ Finset.Icc 1 N, (∑ n ∈ A, (1 : ℚ) / n) ≠ 1 ∧ |1 - ((∑ n ∈ A, (1 : ℚ) / n : ℚ) : ℝ)| ≤ Real.exp (-(c - ε) * (N : ℝ)))) → ∃ c ∈ Set.Ioo (0 : ℝ) 1, Tendsto (fun N : ℕ => -Real.log (Erdos311.delta N) / N) atTop (𝓝 c)
-```
+- `Erdos311.erdos_311.R2` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/Erdos311.erdos_311.R2.lean#L314-L327) [#3629469] takes `H1 → H2 → type_of% @Erdos311.erdos_311`.
 
 ## Remaining Lean goal
 
-- **`Erdos311.erdos_311.R1.H2.R1.H1`**: [declaration 899650](https://wiki.lefttosolve.com/api/decl/899650).
+- `Erdos311.erdos_311.R2.H1` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/Erdos311.erdos_311.R2.lean#L24-L26) [#3629456]
 
 ```lean
-∃ c₀ : ℝ, 0 < c₀ ∧ ∀ᶠ N : ℕ in atTop, ∃ A ⊆ Finset.Icc 1 N, (∀ S ⊆ A, (∑ n ∈ S, (1 : ℚ) / n) ≠ 1) ∧ |1 - ((∑ n ∈ A, (1 : ℚ) / n : ℚ) : ℝ)| ≤ Real.exp (-c₀ * (N : ℝ))
+def H1 : Prop :=
+  ∃ c ∈ Ioo (0 : ℝ) 1,
+    Tendsto (fun n : ℕ => -Real.log (delta (2 ^ n)) / (↑(2 ^ n : ℕ) : ℝ)) atTop (𝓝 c)
 ```
 
-- **`Erdos311.erdos_311.R1.H2.R1.H2`**: [declaration 899651](https://wiki.lefttosolve.com/api/decl/899651).
+- `Erdos311.erdos_311.R2.H2` [Lean](https://github.com/lefttosolve2/open-math-agents/blob/740e0fefb593226ef0d8f83b4e152b128aeb33e4/reductions/Erdos311.erdos_311.R2.lean#L28-L31) [#3629457]
 
 ```lean
-∀ b ε : ℝ, 0 < b → 0 < ε → (∃ᶠ M : ℕ in atTop, ∀ A ⊆ Finset.Icc 1 M, (∀ S ⊆ A, (∑ n ∈ S, (1 : ℚ) / n) ≠ 1) → Real.exp (-b * (M : ℝ)) ≤ |1 - ((∑ n ∈ A, (1 : ℚ) / n : ℚ) : ℝ)|) → (∀ᶠ N : ℕ in atTop, ∀ A ⊆ Finset.Icc 1 N, (∀ S ⊆ A, (∑ n ∈ S, (1 : ℚ) / n) ≠ 1) → Real.exp (-(b + ε) * (N : ℝ)) ≤ |1 - ((∑ n ∈ A, (1 : ℚ) / n : ℚ) : ℝ)|)
+def H2 : Prop :=
+  ∀ j : ℕ, ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop,
+    delta (3 ^ (j + 1) * 2 ^ n) ≤
+      Real.exp (ε * (↑(3 ^ (j + 1) * 2 ^ n : ℕ) : ℝ)) * delta (3 ^ j * 2 ^ n) ^ 3
 ```
 
 ## Proof lead
 
-For H1 construct sets A⊆[1,N] with no subcollection summing to one and exponentially small total deficit, proving both properties together. For H2 establish an interpolation lemma that transfers infinitely many denominator cutoffs to all large cutoffs with loss ε in the exponent. Monotonicity alone may leave gaps too large for this quantitative conclusion. This is an unverified research lead. No new computation or Lean check was run for this dossier.
+Put L(N) = −log(delta N)/N. Under positivity the tripling inequality becomes L(3N) ≥ L(N) − ε. First prove positivity by taking the minimum over finitely many nonzero errors, then iterate for a fixed number of triplings with a divided error budget. The dyadic convergence still needs an independent Cauchy estimate and strict bounds on the limit.
 
 ## Verification
 
-Checked 2026-12-07 against wiki index `b5e5328b95fd573da1ae6e0464c7d6c0395b071f`. The problem record remains open and the wiki dossier endpoint reported no dossier. Upstream `main` snapshot `1e99b5a3aec37484f26b0f846707cc3bc7f14151` was checked for these exact absent proof paths: `proofs/Erdos311.erdos_311.lean`, `proofs/Erdos311.erdos_311.R1.H2.R1.H1.lean`, `proofs/Erdos311.erdos_311.R1.H2.R1.H2.lean`. Accepted links above were checked against that proof-tree snapshot. The pinned declaration records supply goal evidence where full Lean source was not downloaded. Pending submissions and desk availability were not checked. [Frontier](https://wiki.lefttosolve.com/api/frontier/Erdos311.erdos_311)
+Checked 2026-12-31 at wiki index `740e0fefb593226ef0d8f83b4e152b128aeb33e4` against the [brief](https://wiki.lefttosolve.com/api/brief/Erdos311.erdos_311) and [frontier](https://wiki.lefttosolve.com/api/frontier/Erdos311.erdos_311). The linked Lean files were retrieved at that revision. The proposed argument has not been checked in Lean.
